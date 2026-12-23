@@ -7,7 +7,7 @@
   }
 
   // =========================================================================
-  // 1. NACIOS & WORMELLE / PHILLIPS / DALTON / PRATT PEOPLE (27 people)
+  // 1. NACIOS & WORMELLE / PHILLIPS / DALTON / PRATT PEOPLE (45 people)
   // =========================================================================
   D.addPeople([
     // --- Gen -1 (Living minors: minimal & respectful) ---
@@ -386,14 +386,16 @@
       id: 'ethel-pratt',
       name: 'Ethel Alice Pratt',
       maidenName: 'Pratt',
-      dates: 'b. July 19, 1883',
+      dates: 'July 19, 1883 – Dec. 14, 1966',
       birthYear: 1883,
+      deathYear: 1966,
       birthPlace: 'Stoughton, MA',
+      deathPlace: 'Fort Lauderdale, FL',
       branch: 'wormelle',
       generation: 3,
       status: 'verified',
       tagline: 'One of 12 surviving Pratt children featured in a 1903 Boston Globe profile',
-      summary: 'Born July 19, 1883 in Stoughton, Norfolk County, Massachusetts, seventh of twelve surviving children of Civil War veteran and Stoughton Selectmen Chair George William Pratt and Clara Isabelle "Carrie" Pierce. Married Stoughton manufacturer Fred C. Phillips on July 18, 1914.',
+      summary: 'Born July 19, 1883 in Stoughton, Norfolk County, Massachusetts, seventh of twelve surviving children of Civil War veteran and Stoughton Selectmen Chair George William Pratt and Clara Isabelle "Carrie" Pierce. Married Stoughton manufacturer Fred C. Phillips on July 18, 1914; died December 14, 1966 in Fort Lauderdale, Florida.',
       tidbits: [
         {
           title: 'Featured in the March 1903 Boston Globe',
@@ -559,16 +561,22 @@
       generation: 4,
       status: 'verified',
       tagline: 'Cape Breton, Nova Scotia native; matriarch of the Boston/Brockton Wormelles',
-      summary: 'Born July 1, 1848 in North Sydney, Cape Breton, Nova Scotia, Canada, daughter of James Lawley and Isabella (Elizabeth) Musgrave. Married Prussian-born mariner William Charles Wormell in Boston on August 22, 1867; mother of six children (Isabella, Maud, Grace, Blanche, Avard Lawley, and Charles Frederick William); died November 8, 1921 in Winthrop, Massachusetts.',
+      summary: 'Born July 1, 1848 in North Sydney, Cape Breton, Nova Scotia, Canada, daughter of London-born North Sydney shipbuilder James Lawley (1811–1897) and Isabella Kelly (c. 1816–1881) — and granddaughter of Elizabeth Musgrave (1781–1865), daughter of United Empire Loyalist Bartholomew Musgrave. Married Prussian-born mariner William Charles Wormell in Boston on August 22, 1867; mother of six children (Isabella, Maud, Grace, Blanche, Avard Lawley, and Charles Frederick William); died November 8, 1921 in Winthrop, Massachusetts.',
       tidbits: [
         {
           title: 'Surname Echoed Across Generations',
           text: 'Her Cape Breton maiden name Lawley was passed as a middle name to both her son Avard Lawley Wormell (1878) and her great-grandson James Lawley Wormelle.',
           confidence: 'verified'
+        },
+        {
+          title: 'Maternity Correction Verified (Isabella Kelly, Not Elizabeth Musgrave)',
+          text: 'Her August 22, 1867 Boston marriage record explicitly names her parents as "James and Isabella Lawley." Earlier conflated trees substituted her maternal grandmother Elizabeth Musgrave (1781–1865, age 67 in 1848) for her actual mother, Isabella Kelly (c. 1816–1881).',
+          confidence: 'verified'
         }
       ],
       sources: [
-        { label: 'Elizabeth Rachel Lawley Profile (WikiTree)', url: 'https://www.wikitree.com/' }
+        { label: 'Elizabeth Rachel Lawley Profile (WikiTree)', url: 'https://www.wikitree.com/' },
+        { label: 'North Sydney Shipbuilding & Loyalist Families (Nova Scotia Historical Review / novascotia.ca)', url: 'https://novascotia.ca/' }
       ]
     },
     {
@@ -598,24 +606,27 @@
       id: 'emma-bradbury',
       name: 'Emma Bradbury',
       maidenName: 'Bradbury',
-      dates: 'b. c. 1859',
+      dates: '1859 – 1930',
       birthYear: 1859,
+      deathYear: 1930,
       birthPlace: 'Bedworth, Warwickshire, England',
+      deathPlace: 'Brockton, MA',
       branch: 'wormelle',
       generation: 4,
       status: 'verified',
       tagline: 'Warwickshire native who crossed the Atlantic with a 9-month-old infant',
-      summary: 'Born circa 1859 in Bedworth, Warwickshire, England (near the Leicestershire border). Married Walter Dalton in England and sailed to Massachusetts with their nine-month-old daughter Edith Emily around early 1885, settling in Brockton.',
+      summary: 'Born in 1859 in Bedworth, Warwickshire, England (Foleshill registration district), daughter of William Bradbury and Emma Beasley. Married Walter Dalton in England, sailed to Massachusetts with their nine-month-old daughter Edith Emily around early 1885, settled in Brockton, and died there in 1930.',
       tidbits: [
         {
           title: 'Birthplace Precision',
-          text: 'The chart lists "Warwick, England" — referring to the county of Warwickshire; Dalton Genealogical Society records pinpoint the specific town of Bedworth, Warwickshire.',
+          text: 'The chart lists "Warwick, England" — referring to the county of Warwickshire; Dalton Genealogical Society and WikiTree records pinpoint Bedworth, Warwickshire, and verify her 1930 Brockton death.',
           confidence: 'verified'
         }
       ],
       chartNotes: 'Chart says "Warwick, England"; verified as Bedworth, Warwickshire, England.',
       sources: [
-        { label: 'Daltons in History (Dalton Genealogical Society)', url: 'https://www.daltongenealogicalsociety.org/' }
+        { label: 'Daltons in History (Dalton Genealogical Society)', url: 'https://www.daltongenealogicalsociety.org/' },
+        { label: 'Emma Bradbury Profile (WikiTree)', url: 'https://www.wikitree.com/' }
       ]
     },
     {
@@ -679,7 +690,7 @@
       generation: 4,
       status: 'verified',
       tagline: 'Civil War veteran, 1623 Plymouth Colony descendant & Stoughton civic pillar',
-      summary: 'Born July 10, 1843 in Chelsea, Massachusetts; lineal descendant of 1623 Plymouth Colony settler Phineas Pratt. Served in Company H, 43rd Massachusetts Infantry during the Civil War, married Clara Isabelle "Carrie" Pierce in May 1868, moved to Stoughton in 1878, and served as Chairman of the Board of Selectmen, G.A.R. adjutant, and President of the Stoughton Historical Society (1922–1927).',
+      summary: 'Born July 10, 1843 in Chelsea, Massachusetts, son of Chelsea real-estate owner Allen Pratt and Oriann Lawrence; lineal descendant of 1623 Plymouth Colony settler Phinehas Pratt and Mayflower passenger Degory Priest. Served in Company H, 43rd Massachusetts Infantry during the Civil War, married Clara Isabelle "Carrie" Pierce in May 1868, moved to Stoughton in 1878, and served as Chairman of the Board of Selectmen, G.A.R. adjutant, and President of the Stoughton Historical Society (1922–1927).',
       tidbits: [
         {
           title: 'Civil War Veteran & Historian',
@@ -724,11 +735,428 @@
       sources: [
         { label: 'George W. Pratt Family Feature (Stoughton Historical Society)', url: 'https://stoughtonhistory.com/' }
       ]
+    },
+
+    // --- Gen 4 (Green: Pendel parents) ---
+    {
+      id: 'john-joseph-pendel-sr',
+      name: 'John Joseph Pendel Sr.',
+      dates: 'b. c. 1850',
+      birthYear: 1850,
+      birthPlace: 'Austria-Hungary',
+      branch: 'nacios',
+      generation: 4,
+      status: 'strong-lead',
+      tagline: 'Austro-Hungarian patriarch of the Pendel family (father of Theresa & 4 siblings)',
+      summary: 'Born circa 1850 in the Austro-Hungarian Empire. Married Mary Fletcher; FamilySearch family records link them as parents of Theresa (Pendel) Sakosky (1883–1955, who immigrated c. 1900 to Throop, PA) alongside siblings John Joseph Pendel Jr., Andrew John Pendel, Elizabeth V. Pendel, and Mary (Pendel) Scepanik.',
+      tidbits: [
+        {
+          title: 'Five-Child Pendel Sibling Cluster',
+          text: 'FamilySearch links Theresa with four siblings — John Joseph Pendel Jr., Andrew John Pendel, Elizabeth V. Pendel, and Mary (Pendel) Scepanik — anchoring the family in the Lackawanna County anthracite region.',
+          confidence: 'strong-lead'
+        }
+      ],
+      nextLookups: [
+        'Inspect Theresa Pendel’s 1955 PA death certificate and her siblings’ Lackawanna County marriage/naturalization records to verify exact village of origin in Austria-Hungary.'
+      ],
+      sources: [
+        { label: 'John Joseph Pendel Sr. & Family (FamilySearch)', url: 'https://www.familysearch.org/' }
+      ]
+    },
+    {
+      id: 'mary-fletcher',
+      name: 'Mary Fletcher',
+      maidenName: 'Fletcher',
+      dates: 'b. c. 1855',
+      birthYear: 1855,
+      birthPlace: 'Austria-Hungary',
+      branch: 'nacios',
+      generation: 4,
+      status: 'strong-lead',
+      tagline: 'Mother of Theresa Pendel; "Fletcher" may anglicize Fleischer or Fleszar',
+      summary: 'Born circa 1855 in Austria-Hungary; married John Joseph Pendel Sr. and mothered Theresa (Pendel) Sakosky plus siblings John Joseph Jr., Andrew John, Elizabeth V., and Mary Scepanik.',
+      tidbits: [
+        {
+          title: 'Possible Anglicization of Fleischer or Fleszar',
+          text: 'For an Austro-Hungarian mother recorded in U.S. records as "Mary Fletcher," the surname frequently represents an anglicization of Central European Fleischer (German) or Fleszar (Polish/Slovak).',
+          confidence: 'strong-lead'
+        }
+      ],
+      nextLookups: [
+        'Verify original European maiden spelling on Theresa (Pendel) Sakosky’s 1955 PA death certificate or her siblings’ parish records.'
+      ],
+      sources: [
+        { label: 'Mary Fletcher & Pendel Family (FamilySearch)', url: 'https://www.familysearch.org/' }
+      ]
+    },
+
+    // --- Gen 5 (Pink: Wormell, Lawley/Kelly, Dalton/Noble, Bradbury/Beasley, Pratt/Lawrence) ---
+    {
+      id: 'charles-wormell',
+      name: 'Charles Wormell',
+      nicknames: ['Charles Womell'],
+      dates: 'fl. 1839',
+      birthPlace: 'Prussia, Germany',
+      branch: 'wormelle',
+      generation: 5,
+      status: 'verified',
+      tagline: 'Prussian-born father of Boston mariner William Charles Wormell',
+      summary: 'Named alongside his wife Anna as the parents of Prussian-born Boston mariner William Charles Wormell (b. Feb. 12, 1839) on William’s August 22, 1867 Boston, Massachusetts marriage record (surname indexed as both Wormell and Womell).',
+      tidbits: [
+        {
+          title: 'Verified on 1867 Boston Marriage Record',
+          text: 'Massachusetts vital records from William’s August 22, 1867 wedding to Elizabeth Rachel Lawley establish Charles and Anna Wormell as Prussian/German parents.',
+          confidence: 'verified'
+        }
+      ],
+      nextLookups: [
+        'Check William Charles Wormell’s 1908 Brockton death certificate and Prussian emigration/church lists for Charles’s original German given name (Karl) and home province.'
+      ],
+      sources: [
+        { label: 'William Charles Wormell 1867 Marriage & Parents (WikiTree)', url: 'https://www.wikitree.com/' }
+      ]
+    },
+    {
+      id: 'anna-wormell',
+      name: 'Anna (Wormell)',
+      dates: 'fl. 1839',
+      birthPlace: 'Prussia, Germany',
+      branch: 'wormelle',
+      generation: 5,
+      status: 'verified',
+      tagline: 'Prussian-born mother of Boston mariner William Charles Wormell',
+      summary: 'Named as "Anna" alongside husband Charles Wormell on son William Charles Wormell’s August 22, 1867 Boston marriage record. Her maiden surname and Prussian hometown remain open for primary German archive lookup.',
+      tidbits: [],
+      nextLookups: [
+        'Inspect William Charles Wormell’s Dec. 23, 1908 Brockton, MA death record for Anna’s maiden surname.'
+      ],
+      sources: [
+        { label: 'William Charles Wormell 1867 Marriage & Parents (WikiTree)', url: 'https://www.wikitree.com/' }
+      ]
+    },
+    {
+      id: 'james-lawley',
+      name: 'James Lawley',
+      dates: 'c. Nov. 4, 1811 – Nov. 9, 1897',
+      birthYear: 1811,
+      deathYear: 1897,
+      birthPlace: 'Stepney, Middlesex (London), England',
+      deathPlace: 'North Sydney, Cape Breton, Nova Scotia',
+      branch: 'wormelle',
+      generation: 5,
+      status: 'verified',
+      tagline: 'London-born North Sydney shipbuilder of the Isabella (1842) & brig Alert (1843)',
+      summary: 'Born circa November 4, 1811 in Stepney, Middlesex (London), England and baptized at St. Dunstan and All Saints (son of Richard Lawley). Emigrated to Cape Breton, Nova Scotia, where he became a prominent mariner and shipbuilder in North Sydney, married Isabella Kelly, fathered Elizabeth Rachel (Lawley) Wormell, and died November 9, 1897 in North Sydney.',
+      tidbits: [
+        {
+          title: 'North Sydney Shipbuilder (Isabella & Alert)',
+          text: 'Documented in Nova Scotia maritime histories as the builder of Cape Breton vessels including the Isabella (also recorded as Isabella Lawley, launched 1842 and named for his wife) and the brig Alert (1843).',
+          confidence: 'verified'
+        },
+        {
+          title: 'From East London’s "Church of the High Seas" to Cape Breton',
+          text: 'Baptized at St. Dunstan and All Saints, Stepney — London’s historic parish of sailors and shipwrights — before carrying his maritime craft across the Atlantic to Sydney Harbour.',
+          confidence: 'verified'
+        }
+      ],
+      sources: [
+        { label: 'North Sydney Shipbuilding & Lawley Family (Nova Scotia Historical Review / novascotia.ca)', url: 'https://novascotia.ca/' },
+        { label: 'James Lawley Profile (WikiTree)', url: 'https://www.wikitree.com/' },
+        { label: 'Cape Breton Genealogy & Historical Association', url: 'https://www.capebretongenealogy.com/' }
+      ]
+    },
+    {
+      id: 'isabella-kelly',
+      name: 'Isabella Kelly',
+      maidenName: 'Kelly',
+      dates: 'c. 1816 – Dec. 20, 1881',
+      birthYear: 1816,
+      deathYear: 1881,
+      birthPlace: 'Cape Breton, Nova Scotia',
+      deathPlace: 'North Sydney, Cape Breton, Nova Scotia',
+      branch: 'wormelle',
+      generation: 5,
+      status: 'verified',
+      tagline: 'Cape Breton wife of shipbuilder James Lawley; namesake of his 1842 vessel Isabella',
+      summary: 'Born circa 1816 in Cape Breton, Nova Scotia, daughter of Michael Kelly and Elizabeth Musgrave (and granddaughter of United Empire Loyalists Bartholomew Musgrave and Anne Sparling). Married London-born shipbuilder James Lawley, mothered Elizabeth Rachel Lawley (1848–1921), and died December 20, 1881 in North Sydney, Nova Scotia.',
+      tidbits: [
+        {
+          title: 'Namesake Vessel & Maternity Verification',
+          text: 'James Lawley named his 1842 North Sydney vessel Isabella after her. Daughter Elizabeth’s 1867 Boston marriage record explicitly names "James and Isabella Lawley," resolving earlier confusion with Isabella’s mother Elizabeth Musgrave (1781–1865).',
+          confidence: 'verified'
+        }
+      ],
+      sources: [
+        { label: 'North Sydney Shipbuilding & Kelly/Lawley Lineage (Nova Scotia Historical Review / novascotia.ca)', url: 'https://novascotia.ca/' },
+        { label: 'Isabella Kelly Profile (WikiTree)', url: 'https://www.wikitree.com/' },
+        { label: 'Cape Breton Genealogy & Historical Association', url: 'https://www.capebretongenealogy.com/' }
+      ]
+    },
+    {
+      id: 'william-dalton',
+      name: 'William Dalton',
+      dates: 'chr. Dec. 19, 1819',
+      birthYear: 1819,
+      birthPlace: 'Mansfield Woodhouse, Nottinghamshire, England',
+      branch: 'wormelle',
+      generation: 5,
+      status: 'verified',
+      tagline: 'Nottinghamshire millwright; father of Brockton hatter Walter Dalton',
+      summary: 'Born in Mansfield Woodhouse, Nottinghamshire, England and christened December 19, 1819 at St. Mary’s, Nottingham, son of Edward Dalton and Amy Taupin. Worked as a millwright in Nottinghamshire, married Mary Ann Noble, and fathered Walter Dalton (b. c. 1854, Newark-on-Trent), who emigrated to Brockton, Massachusetts.',
+      tidbits: [
+        {
+          title: 'Traced by the Dalton Genealogical Society',
+          text: 'Documented in the Dalton Genealogical Society’s Daltons in History (Vol. 7, No. 12, Dec. 2004), connecting his St. Mary’s Nottingham baptism to Walter Dalton’s Newark-on-Trent and Brockton family.',
+          confidence: 'verified'
+        }
+      ],
+      sources: [
+        { label: 'Daltons in History Vol. 7 No. 12 (Dalton Genealogical Society, Dec. 2004)', url: 'https://www.daltongenealogicalsociety.org/' }
+      ]
+    },
+    {
+      id: 'mary-ann-noble',
+      name: 'Mary Ann Noble',
+      maidenName: 'Noble',
+      dates: 'fl. 1854',
+      birthPlace: 'Nottinghamshire, England',
+      branch: 'wormelle',
+      generation: 5,
+      status: 'verified',
+      tagline: 'Nottinghamshire wife of millwright William Dalton; mother of Walter Dalton',
+      summary: 'Married Nottinghamshire millwright William Dalton and mothered Walter Dalton (born circa 1854 in Newark-on-Trent, Nottinghamshire), maternal great-grandfather of Gail (Wormelle) Nacios.',
+      tidbits: [],
+      sources: [
+        { label: 'Daltons in History Vol. 7 No. 12 (Dalton Genealogical Society, Dec. 2004)', url: 'https://www.daltongenealogicalsociety.org/' }
+      ]
+    },
+    {
+      id: 'william-bradbury',
+      name: 'William Bradbury',
+      dates: 'c. 1814 – c. 1890',
+      birthYear: 1814,
+      deathYear: 1890,
+      birthPlace: 'Bedworth, Warwickshire, England',
+      deathPlace: 'Bedworth, Warwickshire, England',
+      branch: 'wormelle',
+      generation: 5,
+      status: 'verified',
+      tagline: 'Bedworth, Warwickshire patriarch; father of Emma (Bradbury) Dalton',
+      summary: 'Born circa 1814 in Bedworth, Warwickshire, England and died there circa 1890. Married Emma Beasley; father of Emma Bradbury (1859–1930), who married Walter Dalton and emigrated to Brockton, Massachusetts around 1885.',
+      tidbits: [
+        {
+          title: 'Verified Against Conflated Bedworth Families',
+          text: 'WikiTree links William Bradbury and Emma Beasley directly to daughter Emma’s 1930 Brockton, Massachusetts death — distinguishing them from an unrelated same-town Bedworth Bradbury family.',
+          confidence: 'verified'
+        }
+      ],
+      sources: [
+        { label: 'William Bradbury & Emma Beasley Family (WikiTree)', url: 'https://www.wikitree.com/' }
+      ]
+    },
+    {
+      id: 'emma-beasley',
+      name: 'Emma Beasley',
+      maidenName: 'Beasley',
+      dates: 'c. 1820 – 1892',
+      birthYear: 1820,
+      deathYear: 1892,
+      birthPlace: 'Bedworth, Warwickshire, England',
+      deathPlace: 'Bedworth, Warwickshire, England',
+      branch: 'wormelle',
+      generation: 5,
+      status: 'verified',
+      tagline: 'Bedworth, Warwickshire matriarch; mother & namesake of Emma (Bradbury) Dalton',
+      summary: 'Born circa 1820 in Bedworth, Warwickshire, England and died there in 1892. Married William Bradbury; mother and namesake of Emma Bradbury (1859–1930), who emigrated to Brockton, Massachusetts with husband Walter Dalton.',
+      tidbits: [],
+      sources: [
+        { label: 'Emma Beasley Profile (WikiTree)', url: 'https://www.wikitree.com/' }
+      ]
+    },
+    {
+      id: 'allen-pratt',
+      name: 'Allen Pratt',
+      dates: 'Sept. 7, 1814 – Jan. 4, 1892',
+      birthYear: 1814,
+      deathYear: 1892,
+      birthPlace: 'Massachusetts',
+      deathPlace: 'Chelsea, MA',
+      branch: 'wormelle',
+      generation: 5,
+      status: 'verified',
+      tagline: 'Chelsea real-estate owner & 6th-gen descendant of 1622 Plymouth settler Phinehas Pratt & Mayflower lineage',
+      summary: 'Born September 7, 1814 in Massachusetts and died January 4, 1892 in Chelsea, Massachusetts. Chelsea real-estate businessman who married Oriann Lawrence on February 25, 1843 and fathered Civil War veteran George William Pratt (b. July 10, 1843). Documented in the 1897 Phinehas Pratt genealogy as a 6th-generation descendant of 1622 Sparrow / 1623 Plymouth First Comer Phinehas Pratt and Mary Priest — a direct lineage to 1620 Mayflower passenger Degory Priest.',
+      tidbits: [
+        {
+          title: 'Verified Mayflower & 1623 Plymouth First Comer Chain',
+          text: 'Eleazer Franklin Pratt’s 1897 genealogy documents the exact six-generation line: Allen⁶ ← Thomas⁵ ← Thomas⁴ ← Aaron³ ← Aaron² ← Phinehas Pratt¹ (c. 1593–1680, arrived 1622 on the Sparrow; Plymouth First Comer 1623), who married Mary Priest, daughter of Mayflower passenger Degory Priest.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Chelsea Real Estate & 1903 Globe Continuity',
+          text: 'Allen’s Chelsea real-estate business anchored the Pratt family in Suffolk County; his widow Oriann was still living in Chelsea at age 89 when The Boston Globe profiled their son George’s twelve surviving children in March 1903.',
+          confidence: 'verified'
+        }
+      ],
+      sources: [
+        { label: 'Eleazer Franklin Pratt, Phinehas Pratt and Some of His Descendants (Boston, 1897 / archive.org)', url: 'https://archive.org/' },
+        { label: 'Suffolk County / Boston Marriage Records (Genealogy Trails)', url: 'https://www.genealogytrails.com/' },
+        { label: 'George W. Pratt Family & 1903 Boston Globe (Stoughton Historical Society)', url: 'https://stoughtonhistory.com/' }
+      ]
+    },
+    {
+      id: 'oriann-lawrence',
+      name: 'Oriann Lawrence',
+      maidenName: 'Lawrence',
+      nicknames: ['Oriana'],
+      dates: 'b. c. 1814 – living Mar. 1903',
+      birthYear: 1814,
+      birthPlace: 'Massachusetts',
+      branch: 'wormelle',
+      generation: 5,
+      status: 'verified',
+      tagline: 'Married Allen Pratt in 1843; living in Chelsea at age 89 in the 1903 Boston Globe',
+      summary: 'Born circa 1814 (also recorded as Oriana Lawrence). Married Chelsea real-estate owner Allen Pratt on February 25, 1843 in Boston/Chelsea; mother of Civil War veteran and Stoughton Selectmen Chair George William Pratt. Confirmed still living in Chelsea at age 89 in the March 1903 Boston Globe feature on her son’s twelve surviving children.',
+      tidbits: [
+        {
+          title: 'Age-89 Longevity Confirmed in 1903 Boston Globe',
+          text: 'While one garbled secondary transcription printed an impossible 1823 death date (two decades before her 1843 marriage), the March 1903 Boston Globe explicitly confirms she was alive and living in Chelsea at age 89.',
+          confidence: 'verified'
+        }
+      ],
+      sources: [
+        { label: 'Suffolk County / Boston Marriage Records (Genealogy Trails)', url: 'https://www.genealogytrails.com/' },
+        { label: 'George W. Pratt Family & 1903 Boston Globe (Stoughton Historical Society)', url: 'https://stoughtonhistory.com/' },
+        { label: 'Phinehas Pratt and Some of His Descendants (1897 / archive.org)', url: 'https://archive.org/' }
+      ]
+    },
+
+    // --- Gen 6 (Pink bonus: Kelly/Musgrave & Nottinghamshire Dalton/Taupin) ---
+    {
+      id: 'michael-kelly',
+      name: 'Michael Kelly',
+      dates: 'b. c. 1780',
+      birthYear: 1780,
+      branch: 'wormelle',
+      generation: 6,
+      status: 'verified',
+      tagline: 'Cape Breton patriarch; married Loyalist daughter Elizabeth Musgrave in 1800',
+      summary: 'Born circa 1780; married Elizabeth Musgrave (daughter of United Empire Loyalists Bartholomew Musgrave and Anne Sparling) in 1800 in Cape Breton, Nova Scotia. Father of Isabella (Kelly) Lawley (c. 1816–1881).',
+      tidbits: [],
+      sources: [
+        { label: 'Cape Breton Genealogy & Historical Association', url: 'https://www.capebretongenealogy.com/' },
+        { label: 'Musgrave & Kelly Cape Breton Lineage (simonhoyt.com)', url: 'https://www.simonhoyt.com/' }
+      ]
+    },
+    {
+      id: 'elizabeth-musgrave',
+      name: 'Elizabeth Musgrave',
+      maidenName: 'Musgrave',
+      dates: '1781 – 1865',
+      birthYear: 1781,
+      deathYear: 1865,
+      deathPlace: 'Cape Breton, Nova Scotia',
+      branch: 'wormelle',
+      generation: 6,
+      status: 'verified',
+      tagline: 'Daughter of United Empire Loyalists Bartholomew Musgrave & Anne Sparling',
+      summary: 'Born in 1781 to United Empire Loyalists Bartholomew Musgrave (1757–1837) and Anne Sparling (1760–1833), who fled Revolutionary New York for Cape Breton, Nova Scotia in the 1780s. Married Michael Kelly in 1800, mothered Isabella (Kelly) Lawley, and died in 1865.',
+      tidbits: [
+        {
+          title: 'Grandmother — Not Mother — of Elizabeth Rachel Lawley',
+          text: 'Several online trees skipped a generation and attributed 1848-born Elizabeth Rachel Lawley directly to Elizabeth Musgrave (age 67 in 1848). Primary records confirm Elizabeth Musgrave was Isabella Kelly’s mother and Elizabeth Lawley’s maternal grandmother.',
+          confidence: 'verified'
+        }
+      ],
+      sources: [
+        { label: 'Nova Scotia Historical Review & Archives (novascotia.ca)', url: 'https://novascotia.ca/' },
+        { label: 'Cape Breton Genealogy & Historical Association', url: 'https://www.capebretongenealogy.com/' },
+        { label: 'Musgrave & Kelly Lineage (simonhoyt.com)', url: 'https://www.simonhoyt.com/' }
+      ]
+    },
+    {
+      id: 'edward-dalton',
+      name: 'Edward Dalton',
+      dates: 'fl. 1819',
+      birthPlace: 'Nottinghamshire, England',
+      branch: 'wormelle',
+      generation: 6,
+      status: 'verified',
+      tagline: 'Nottinghamshire ancestor; father of millwright William Dalton (chr. 1819)',
+      summary: 'Recorded alongside wife Amy Taupin in Nottinghamshire parish registers (via the Dalton Genealogical Society) as the parents of millwright William Dalton, born in Mansfield Woodhouse and christened December 19, 1819 at St. Mary’s, Nottingham.',
+      tidbits: [],
+      sources: [
+        { label: 'Daltons in History Vol. 7 No. 12 (Dalton Genealogical Society, Dec. 2004)', url: 'https://www.daltongenealogicalsociety.org/' }
+      ]
+    },
+    {
+      id: 'amy-taupin',
+      name: 'Amy Taupin',
+      maidenName: 'Taupin',
+      dates: 'fl. 1819',
+      birthPlace: 'Nottinghamshire, England',
+      branch: 'wormelle',
+      generation: 6,
+      status: 'verified',
+      tagline: 'Nottinghamshire mother of millwright William Dalton (chr. 1819)',
+      summary: 'Married Edward Dalton in Nottinghamshire, England; documented in St. Mary’s, Nottingham parish records (Dalton Genealogical Society) as the mother of millwright William Dalton (christened December 19, 1819).',
+      tidbits: [],
+      sources: [
+        { label: 'Daltons in History Vol. 7 No. 12 (Dalton Genealogical Society, Dec. 2004)', url: 'https://www.daltongenealogicalsociety.org/' }
+      ]
+    },
+
+    // --- Gen 7 (Pink bonus: United Empire Loyalists Musgrave & Sparling) ---
+    {
+      id: 'bartholomew-musgrave',
+      name: 'Bartholomew Musgrave',
+      dates: '1757 – 1837',
+      birthYear: 1757,
+      deathYear: 1837,
+      birthPlace: 'Penrith, England',
+      deathPlace: 'Cape Breton, Nova Scotia',
+      branch: 'wormelle',
+      generation: 7,
+      status: 'verified',
+      tagline: 'United Empire Loyalist from Penrith, England → Revolutionary NY → Cape Breton settler',
+      summary: 'Born in 1757 in Penrith, Cumberland, England. Married Anne Sparling on September 27, 1778 in New York during the American Revolution; relocated as a United Empire Loyalist to Upper North Sydney, Cape Breton, Nova Scotia in the 1780s, where he died in 1837.',
+      tidbits: [
+        {
+          title: 'United Empire Loyalist Founder on Sydney Harbour',
+          text: 'Following the Revolutionary War evacuation from New York in the 1780s, Bartholomew and Anne settled at Upper North Sydney on Cape Breton Island — planting the Loyalist family root later linked to shipbuilder James Lawley and the Boston Wormelles.',
+          confidence: 'verified'
+        }
+      ],
+      sources: [
+        { label: 'Nova Scotia Historical Review & Archives (novascotia.ca)', url: 'https://novascotia.ca/' },
+        { label: 'Cape Breton Genealogy & Historical Association', url: 'https://www.capebretongenealogy.com/' },
+        { label: 'Musgrave Loyalist Genealogy (simonhoyt.com)', url: 'https://www.simonhoyt.com/' }
+      ]
+    },
+    {
+      id: 'anne-sparling',
+      name: 'Anne Sparling',
+      maidenName: 'Sparling',
+      dates: '1760 – 1833',
+      birthYear: 1760,
+      deathYear: 1833,
+      deathPlace: 'Cape Breton, Nova Scotia',
+      branch: 'wormelle',
+      generation: 7,
+      status: 'verified',
+      tagline: 'Married Loyalist Bartholomew Musgrave in 1778 NY; settled Cape Breton in the 1780s',
+      summary: 'Born in 1760; married Bartholomew Musgrave in New York on September 27, 1778 during the American Revolution. Accompanied him as a United Empire Loyalist to Upper North Sydney, Cape Breton, Nova Scotia in the 1780s, mothered Elizabeth (Musgrave) Kelly (1781–1865), and died in 1833.',
+      tidbits: [],
+      sources: [
+        { label: 'Nova Scotia Historical Review & Archives (novascotia.ca)', url: 'https://novascotia.ca/' },
+        { label: 'Cape Breton Genealogy & Historical Association', url: 'https://www.capebretongenealogy.com/' },
+        { label: 'Musgrave & Sparling Lineage (simonhoyt.com)', url: 'https://www.simonhoyt.com/' }
+      ]
     }
   ]);
 
   // =========================================================================
-  // 2. EDGES (35 edges — stitches cleanly to meaghy-lang in data/paternal.js)
+  // 2. EDGES (69 edges — stitches cleanly to meaghy-lang in data/paternal.js)
   // =========================================================================
   D.addEdges([
     // Marriage linking paternal Lang/Moag line to James Nacios
@@ -797,13 +1225,85 @@
     { from: 'michael-sakosky', to: 'julia-sakosky', type: 'parent' },
     { from: 'theresa-pendel', to: 'julia-sakosky', type: 'parent' },
     { from: 'michael-sakosky', to: 'mary-visotski', type: 'parent' },
-    { from: 'theresa-pendel', to: 'mary-visotski', type: 'parent' }
+    { from: 'theresa-pendel', to: 'mary-visotski', type: 'parent' },
+
+    // Gen 4 Green -> Gen 3 (John Joseph Pendel Sr. & Mary Fletcher -> Theresa Pendel)
+    { from: 'john-joseph-pendel-sr', to: 'mary-fletcher', type: 'spouse' },
+    { from: 'john-joseph-pendel-sr', to: 'theresa-pendel', type: 'parent' },
+    { from: 'mary-fletcher', to: 'theresa-pendel', type: 'parent' },
+
+    // Gen 5 Pink -> Gen 4 (Charles & Anna Wormell -> William Charles Wormell)
+    { from: 'charles-wormell', to: 'anna-wormell', type: 'spouse' },
+    { from: 'charles-wormell', to: 'william-wormell', type: 'parent' },
+    { from: 'anna-wormell', to: 'william-wormell', type: 'parent' },
+
+    // Gen 5 Pink -> Gen 4 (James Lawley & Isabella Kelly -> Elizabeth Rachel Lawley)
+    { from: 'james-lawley', to: 'isabella-kelly', type: 'spouse' },
+    { from: 'james-lawley', to: 'elizabeth-lawley', type: 'parent' },
+    { from: 'isabella-kelly', to: 'elizabeth-lawley', type: 'parent' },
+
+    // Gen 5 Pink -> Gen 4 (William Dalton & Mary Ann Noble -> Walter Dalton)
+    { from: 'william-dalton', to: 'mary-ann-noble', type: 'spouse' },
+    { from: 'william-dalton', to: 'walter-dalton', type: 'parent' },
+    { from: 'mary-ann-noble', to: 'walter-dalton', type: 'parent' },
+
+    // Gen 5 Pink -> Gen 4 (William Bradbury & Emma Beasley -> Emma Bradbury)
+    { from: 'william-bradbury', to: 'emma-beasley', type: 'spouse' },
+    { from: 'william-bradbury', to: 'emma-bradbury', type: 'parent' },
+    { from: 'emma-beasley', to: 'emma-bradbury', type: 'parent' },
+
+    // Gen 5 Pink -> Gen 4 (Allen Pratt & Oriann Lawrence -> George William Pratt)
+    { from: 'allen-pratt', to: 'oriann-lawrence', type: 'spouse', label: 'm. Feb. 25, 1843' },
+    { from: 'allen-pratt', to: 'george-pratt', type: 'parent' },
+    { from: 'oriann-lawrence', to: 'george-pratt', type: 'parent' },
+
+    // Gen 6 Pink -> Gen 5 (Michael Kelly & Elizabeth Musgrave -> Isabella Kelly)
+    { from: 'michael-kelly', to: 'elizabeth-musgrave', type: 'spouse', label: 'm. 1800' },
+    { from: 'michael-kelly', to: 'isabella-kelly', type: 'parent' },
+    { from: 'elizabeth-musgrave', to: 'isabella-kelly', type: 'parent' },
+
+    // Gen 6 Pink -> Gen 5 (Edward Dalton & Amy Taupin -> William Dalton)
+    { from: 'edward-dalton', to: 'amy-taupin', type: 'spouse' },
+    { from: 'edward-dalton', to: 'william-dalton', type: 'parent' },
+    { from: 'amy-taupin', to: 'william-dalton', type: 'parent' },
+
+    // Gen 7 Pink -> Gen 6 (Bartholomew Musgrave & Anne Sparling -> Elizabeth Musgrave)
+    { from: 'bartholomew-musgrave', to: 'anne-sparling', type: 'spouse', label: 'm. Sept. 27, 1778' },
+    { from: 'bartholomew-musgrave', to: 'elizabeth-musgrave', type: 'parent' },
+    { from: 'anne-sparling', to: 'elizabeth-musgrave', type: 'parent' }
   ]);
 
   // =========================================================================
   // 3. TIMELINE MILESTONES (Nacios / Wormelle / Phillips / Pratt)
   // =========================================================================
   D.addTimeline([
+    {
+      id: 'tl-musgrave-loyalists-1778',
+      year: '1778',
+      sortYear: 1778,
+      title: 'United Empire Loyalists Marry in Revolutionary New York',
+      text: 'Penrith-born Bartholomew Musgrave (1757–1837) marries Anne Sparling on September 27, 1778 in New York before relocating as United Empire Loyalists to Upper North Sydney, Cape Breton, Nova Scotia in the 1780s.',
+      branch: 'wormelle',
+      personIds: ['bartholomew-musgrave', 'anne-sparling', 'elizabeth-musgrave']
+    },
+    {
+      id: 'tl-allen-pratt-1814',
+      year: '1814',
+      sortYear: 1814,
+      title: 'Birth of Allen Pratt (Mayflower & 1623 Plymouth Lineage)',
+      text: 'Born September 7, 1814 in Massachusetts, Chelsea real-estate owner Allen Pratt stands 6th in descent from 1622 Sparrow / 1623 Plymouth First Comer Phinehas Pratt and Mary Priest — daughter of 1620 Mayflower passenger Degory Priest.',
+      branch: 'wormelle',
+      personIds: ['allen-pratt', 'oriann-lawrence', 'george-pratt']
+    },
+    {
+      id: 'tl-lawley-shipbuilding-1842',
+      year: '1842–43',
+      sortYear: 1842,
+      title: 'James Lawley Launches the Isabella & Alert in North Sydney',
+      text: 'London-born shipbuilder James Lawley launches the vessel Isabella (1842, named for wife Isabella Kelly) and the brig Alert (1843) on Sydney Harbour in Cape Breton, Nova Scotia.',
+      branch: 'wormelle',
+      personIds: ['james-lawley', 'isabella-kelly', 'elizabeth-lawley']
+    },
     {
       id: 'tl-wormell-marriage-1867',
       year: '1867',
@@ -889,6 +1389,7 @@
               'samuel-lang', 'michael-allen-lang', 'robert-a-lang', 'charles-g-lang',
               'charles-conrad-lang', 'j-carl-lang', 'caroline-muhly-lang', 'eberhard-muhly',
               'johanna-carolina-klotz', 'johann-christoph-muhly', 'anna-catharina-stroh',
+              'johann-anton-muhly', 'anna-sabine-pickhardt',
               'elizabeth-kratz', 'genevieve-koenig', 'frederick-koenig', 'genevieve-koenig-sr',
               'beth-moag', 'john-a-moag-sr', 'marie-weber', 'joseph-weber', 'ida-bies'
             ]
@@ -967,7 +1468,7 @@
             personIds: [
               'samuel-lang', 'beth-moag', 'john-a-moag-sr', 'john-andrew-moag',
               'stewart-moag-1871', 'stewart-moag-1823', 'john-moag-ballycrune',
-              'stewart-moag-1783', 'john-moag-1747', 'mary-petticrew'
+              'stewart-moag-1783', 'john-moag-1747', 'mary-petticrew', 'john-moak-carr'
             ]
           },
           {
@@ -986,7 +1487,7 @@
             personIds: [
               'samuel-lang', 'beth-moag', 'john-a-moag-sr', 'john-andrew-moag',
               'stewart-moag-1871', 'stewart-moag-1823', 'john-moag-ballycrune',
-              'stewart-moag-1783', 'john-moag-1747', 'mary-petticrew'
+              'stewart-moag-1783', 'john-moag-1747', 'mary-petticrew', 'john-moak-carr'
             ]
           }
         ]
@@ -1068,12 +1569,12 @@
           'Southern Rhineland-Palatinate, Hesse & Western Thuringia'
         ],
         branchOwner: 'Paternal · Muhly & Lang (Baltimore Lutheran)',
-        summary: 'Verified directly via Eberhard Muhly (b. 1801, Allendorf an der Lumda, Hesse-Darmstadt; OFB Rabenau & OFB Baltimore) and strongly supported by the 1870 Baltimore Ward 17 census lead for Charles/J. Carl Lang (HDAR, Hesse-Darmstadt) plus adjacent 15th Ward Koenig father candidate Frederic Koenig (HCAS, Hesse-Cassel).',
+        summary: 'Verified directly via Eberhard Muhly (b. 1801, Allendorf an der Lumda, Hesse-Darmstadt; traced back to 1748 Johann Anton Muhly via OFB Rabenau & OFB Baltimore) and strongly supported by the 1870 Baltimore Ward 17 census lead for Charles/J. Carl Lang (HDAR, Hesse-Darmstadt) plus adjacent 15th Ward Koenig father candidate Frederic Koenig (HCAS, Hesse-Cassel).',
         personIds: [
           'samuel-lang', 'michael-allen-lang', 'robert-a-lang', 'charles-g-lang',
           'charles-conrad-lang', 'j-carl-lang', 'caroline-muhly-lang', 'eberhard-muhly',
-          'johann-christoph-muhly', 'anna-catharina-stroh', 'elizabeth-kratz',
-          'genevieve-koenig', 'frederick-koenig'
+          'johann-christoph-muhly', 'anna-catharina-stroh', 'johann-anton-muhly',
+          'anna-sabine-pickhardt', 'elizabeth-kratz', 'genevieve-koenig', 'frederick-koenig'
         ]
       },
       {
@@ -1142,7 +1643,7 @@
     {
       id: 'paternal',
       label: 'Paternal Deep (Lang · Muhly · Donovan · Fischer)',
-      description: 'Full paternal ancestry to 1801 Allendorf/Hesse (Muhly & Lang), plus Bud Lang, Lou Dudrow, Rockette Joan Orner, Mathias Fischer & Ella Haas.',
+      description: 'Full paternal ancestry to 1748 Allendorf/Hesse (Muhly & Lang), plus Bud Lang, Lou Dudrow, Rockette Joan Orner, Mathias Fischer & Ella Haas.',
       focusId: 'michael-allen-lang',
       visibleIds: [
         'brooke-lang', 'cara-lang', 'meaghy-lang', 'michael-lang-jr', 'samuel-lang',
@@ -1157,13 +1658,14 @@
         'mathias-fischer', 'ella-haas',
         'j-carl-lang', 'caroline-muhly-lang', 'christian-muhly', 'sonny-muhly',
         'eberhard-muhly', 'johanna-carolina-klotz', 'louisa-eitel',
-        'johann-christoph-muhly', 'anna-catharina-stroh'
+        'johann-christoph-muhly', 'anna-catharina-stroh',
+        'johann-anton-muhly', 'anna-sabine-pickhardt'
       ]
     },
     {
       id: 'maternal',
       label: 'Maternal Deep (Moag · Weber · Swanson · Plattner)',
-      description: 'Full maternal ancestry to 1747 Ballymurphy Co. Down, Setesdal Norway, Saarlouis Ida Bies, Tyrol Plattner/Dorigalie, Baltimore Moag siblings, Prof. Joseph Moag & WWI Plattners.',
+      description: 'Full maternal ancestry to pre-1738 Carr & 1747 Ballymurphy Co. Down, Setesdal Norway, Saarlouis Ida Bies, Tyrol Plattner/Dorigalie, Baltimore Moag siblings, Prof. Joseph Moag & WWI Plattners.',
       focusId: 'beth-moag',
       visibleIds: [
         'brooke-lang', 'cara-lang', 'meaghy-lang', 'michael-lang-jr', 'samuel-lang',
@@ -1176,13 +1678,14 @@
         'svenson-norway', 'carrie-norway', 'henry-plattner', 'josephine-dorigalie', 'elder-martin-plattner',
         'stewart-moag-1823',
         'stewart-moag-1783', 'john-moag-ballycrune',
-        'john-moag-1747', 'mary-petticrew'
+        'john-moag-1747', 'mary-petticrew',
+        'john-moak-carr'
       ]
     },
     {
       id: 'nacios',
       label: 'Meaghy & James Nacios Tree',
-      description: 'Ceres, Odin & Nova with Meaghy & James Nacios, connecting Michael/Beth and Edward/Gail to the Wormelle–Phillips–Dalton–Pratt and Scranton Nacios–Sakosky–Pendel lines.',
+      description: 'Ceres, Odin & Nova with Meaghy & James Nacios, connecting Michael/Beth and Edward/Gail to Gen 5 Wormelle–Lawley–Dalton–Bradbury–Pratt (Mayflower/1623 Plymouth) & Scranton Pendel lines — click +2 on Isabella Kelly or William Dalton to unfold Loyalist Gen 6–7.',
       focusId: 'meaghy-lang',
       visibleIds: [
         'ceres-nacios', 'odin-nacios', 'nova-nacios',
@@ -1192,7 +1695,11 @@
         'frederick-wormelle-sr', 'edith-dalton', 'frederick-phillips', 'ethel-pratt',
         'william-nacios-sr', 'mary-domislawska', 'michael-sakosky', 'theresa-pendel',
         'william-wormell', 'elizabeth-lawley', 'walter-dalton', 'emma-bradbury',
-        'moses-phillips', 'viola-hall', 'george-pratt', 'carrie-pierce'
+        'moses-phillips', 'viola-hall', 'george-pratt', 'carrie-pierce',
+        'john-joseph-pendel-sr', 'mary-fletcher',
+        'charles-wormell', 'anna-wormell', 'james-lawley', 'isabella-kelly',
+        'william-dalton', 'mary-ann-noble', 'william-bradbury', 'emma-beasley',
+        'allen-pratt', 'oriann-lawrence'
       ]
     },
     {

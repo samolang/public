@@ -1322,24 +1322,32 @@
     {
       id: 'johann-christoph-muhly',
       name: 'Johann Christoph Muhly',
-      dates: 'Late 18th – Early 19th c.',
+      dates: 'b. July 4, 1779',
+      birthYear: 1779,
       birthPlace: 'Allendorf an der Lumda, Hesse-Darmstadt',
       deathPlace: 'Hesse-Darmstadt, Germany',
       branch: 'muhly',
       generation: 7,
       status: 'verified',
-      tagline: 'Father of Eberhard Muhly; rooted in the 113-entry Muhly clan of Allendorf an der Lumda, Hesse',
-      summary: 'Resident of Allendorf an der Lumda in the Gießen district of Hesse-Darmstadt, Germany. Married Anna Catharina Stroh and fathered Eberhard Muhly (b. June 8, 1801) and sister Christina Muhly (b. June 2, 1812, who also emigrated to Baltimore).',
+      tagline: 'Born July 4, 1779 in Allendorf an der Lumda, Hesse; father of Baltimore bakery founder Eberhard Muhly',
+      summary: 'Born July 4, 1779, in Allendorf an der Lumda, Gießen district, Hesse-Darmstadt (corroborated across CompGen OFB Rabenau/Gießen and WikiTree), son of Johann Anton Muhly and Anna Sabine Pickhardt. Married Anna Catharina Stroh and fathered Eberhard Muhly (b. June 8, 1801) and sister Christina Muhly (1812–1879, who also emigrated to Baltimore).',
       tidbits: [
         {
-          title: '113 Muhly Entries in OFB Rabenau',
-          text: 'CompGen\'s Ortsfamilienbuch Rabenau documents 113 Muhly entries anchored in Allendorf an der Lumda, placing this paternal lineage dead-center inside Samuel Lang\'s AncestryDNA Hesse Journey.',
+          title: '113 Muhly Entries in OFB Rabenau & Exact 1779 DOB',
+          text: 'CompGen\'s Ortsfamilienbuch Rabenau/Gießen corroborates his exact birth date (July 4, 1779—age 21 years 11 months at Eberhard\'s June 8, 1801 birth) among 113 Muhly entries anchored in Allendorf an der Lumda, dead-center inside Samuel Lang\'s AncestryDNA Hesse Journey.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Sibling Chain Migration to Baltimore',
+          text: 'OFB Baltimore independently documents his daughter Christina Muhly (b. June 2, 1812, Allendorf an der Lumda; d. 1879 Baltimore City), showing Eberhard was not the only Allendorf Muhly sibling to settle in Baltimore.',
           confidence: 'verified'
         }
       ],
-      dnaLinks: ['journey-hesse'],
+      dnaLinks: ['journey-hesse', 'dna-nw-germany'],
       sources: [
-        { label: 'CompGen OFB Rabenau — Allendorf an der Lumda', url: 'https://www.online-ofb.de/rabenau/' },
+        { label: 'CompGen OFB Rabenau / Gießen — Allendorf an der Lumda', url: 'https://www.online-ofb.de/rabenau/' },
+        { label: 'CompGen OFB Baltimore — Christina Muhly (1812–1879)', url: 'https://www.online-ofb.de/baltimore/' },
+        { label: 'WikiTree — Johann Christoph Muhly (b. 1779)', url: 'https://www.wikitree.com/' },
         { label: 'FamilySearch — Johann Christoph Muhly', url: 'https://www.familysearch.org/' }
       ]
     },
@@ -1347,26 +1355,98 @@
       id: 'anna-catharina-stroh',
       name: 'Anna Catharina Stroh',
       maidenName: 'Stroh',
-      dates: 'b. Dec. 13, 1779 (strong OFB match)',
+      dates: 'b. Dec. 13, 1779',
       birthYear: 1779,
       birthPlace: 'Allendorf an der Lumda, Hesse-Darmstadt',
       deathPlace: 'Hesse-Darmstadt, Germany',
       branch: 'muhly',
       generation: 7,
       status: 'verified',
-      tagline: 'Mother of Eberhard Muhly in Allendorf an der Lumda, Hesse-Darmstadt',
-      summary: 'Wife of Johann Christoph Muhly and mother of Baltimore bakery founder Eberhard Muhly (b. June 8, 1801). CompGen\'s OFB Rabenau indexes an Anna Catharina Stroh born December 13, 1779, in Allendorf an der Lumda—age 21.5 at Eberhard\'s birth.',
+      tagline: 'Born Dec. 13, 1779 in Allendorf an der Lumda, Hesse; mother of Eberhard Muhly',
+      summary: 'Born December 13, 1779, in Allendorf an der Lumda, Hesse-Darmstadt (indexed verbatim in CompGen\'s OFB Rabenau as "STROH, Anna Catharina ✶ 13.12.1779 in Allendorf/Lumda"—age 21.5 at Eberhard\'s June 8, 1801 birth). Wife of Johann Christoph Muhly and mother of Baltimore bakery founder Eberhard Muhly.',
       tidbits: [
         {
-          title: 'Middle Hesse Ancestral Anchor',
-          text: 'With her husband Johann Christoph Muhly, anchors the oldest verified German village on the paternal side (Allendorf an der Lumda, ~65 km north of Frankfurt).',
+          title: 'Middle Hesse Ancestral Anchor (OFB Rabenau)',
+          text: 'With her husband Johann Christoph Muhly (also born 1779 in Allendorf an der Lumda), anchors the paternal Hessian lineage ~65 km north of Frankfurt.',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-hesse'],
+      nextLookups: [
+        'Request the Allendorf an der Lumda Stroh Familienbogen (OFB Rabenau compiler / Archion Hesse parish churchbooks) to identify Anna Catharina Stroh\'s parents'
+      ],
       sources: [
-        { label: 'CompGen OFB Rabenau — Anna Catharina Stroh (1779)', url: 'https://www.online-ofb.de/rabenau/' },
+        { label: 'CompGen OFB Rabenau — Anna Catharina Stroh (Dec. 13, 1779)', url: 'https://www.online-ofb.de/rabenau/' },
         { label: 'FamilySearch — Eberhard Muhly Parents', url: 'https://www.familysearch.org/' }
+      ]
+    },
+
+    // =========================================================================
+    // GENERATION 8 — 18TH-CENTURY ALLENDORF AN DER LUMDA, HESSE
+    // =========================================================================
+    {
+      id: 'johann-anton-muhly',
+      name: 'Johann Anton Muhly',
+      dates: 'Apr. 10, 1748 – 1812',
+      birthYear: 1748,
+      deathYear: 1812,
+      birthPlace: 'Allendorf an der Lumda, Hesse-Darmstadt',
+      deathPlace: 'Lumda, Gießen, Hesse-Darmstadt',
+      branch: 'muhly',
+      generation: 8,
+      status: 'strong-lead',
+      tagline: '1748 patriarch of the Allendorf an der Lumda Muhly clan; earliest dated ancestor on the paternal line',
+      summary: 'Born April 10, 1748, in Allendorf an der Lumda (Gießen district, Hesse-Darmstadt) and died in 1812 in Lumda. Corroborated across WikiTree and CompGen OFB Gießen/Rabenau as husband of Anna Sabine Pickhardt and father of Johann Christoph Muhly (b. July 4, 1779).',
+      tidbits: [
+        {
+          title: 'Allendorf Muhly Roots Dating Back to 1578',
+          text: 'Local Hessian records in Allendorf an der Lumda document Muhly taxpayers as early as 1578, establishing more than two and a half centuries of deep Lumda-valley ancestry prior to Eberhard Muhly\'s 1840 migration to Baltimore.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Family Naming Echo in Baltimore',
+          text: 'His middle name Anton echoed across generations in Baltimore when grandson Eberhard Muhly named one of his American-born sons Henry Anton Muhly (1850–1933).',
+          confidence: 'verified'
+        }
+      ],
+      dnaLinks: ['journey-hesse', 'dna-nw-germany'],
+      chartNotes: 'Corroborated across WikiTree (exact lineage chain) and CompGen OFB Gießen/Rabenau (exact DOB 10.04.1748 & son\'s DOB 04.07.1779). Classified Strong Lead pending direct inspection of the July 1779 Allendorf parish baptismal book.',
+      nextLookups: [
+        'Inspect July 1779 Allendorf an der Lumda evangelical baptismal register (Archion / Hessisches Staatsarchiv Marburg) to lock Johann Anton Muhly\'s direct parentage of Johann Christoph Muhly and trace Gen 9'
+      ],
+      sources: [
+        { label: 'CompGen OFB Gießen / Rabenau — Johann Anton Muhly (Apr. 10, 1748)', url: 'https://www.genealogy.net/' },
+        { label: 'WikiTree — Johann Anton Muhly (1748–1812)', url: 'https://www.wikitree.com/' }
+      ]
+    },
+    {
+      id: 'anna-sabine-pickhardt',
+      name: 'Anna Sabine Pickhardt',
+      maidenName: 'Pickhardt',
+      dates: '1759 – 1816',
+      birthYear: 1759,
+      deathYear: 1816,
+      birthPlace: 'Lumda (Allendorf an der Lumda), Hesse-Darmstadt',
+      deathPlace: 'Lumda, Gießen, Hesse-Darmstadt',
+      branch: 'muhly',
+      generation: 8,
+      status: 'strong-lead',
+      tagline: '18th-century Lumda, Hesse matriarch; wife of Johann Anton Muhly & grandmother of Eberhard Muhly',
+      summary: 'Born in 1759 in Lumda (Allendorf an der Lumda, Gießen district, Hesse-Darmstadt) and died there in 1816. Wife of Johann Anton Muhly (1748–1812) and mother of Johann Christoph Muhly (b. July 4, 1779) on WikiTree and regional Lumda genealogies.',
+      tidbits: [
+        {
+          title: 'Lumda Valley Pickhardt–Muhly Union',
+          text: 'Both the Pickhardt and Muhly surnames appear extensively across the historic parish registers of the Lumda / Rabenau valley in Middle Hesse.',
+          confidence: 'verified'
+        }
+      ],
+      dnaLinks: ['journey-hesse', 'dna-nw-germany'],
+      nextLookups: [
+        'Inspect Allendorf an der Lumda marriage & baptismal registers (c. 1775–1779, Archion / Marburg) for her exact marriage date to Johann Anton Muhly and her parents\' names'
+      ],
+      sources: [
+        { label: 'WikiTree — Anna Sabine Pickhardt (1759–1816)', url: 'https://www.wikitree.com/' },
+        { label: 'CompGen OFB Rabenau — Lumda Valley Families', url: 'https://www.online-ofb.de/rabenau/' }
       ]
     }
   ]);
@@ -1453,13 +1533,26 @@
     // Gen 7 -> Gen 6 (Muhly)
     { from: 'johann-christoph-muhly', to: 'anna-catharina-stroh', type: 'spouse' },
     { from: 'johann-christoph-muhly', to: 'eberhard-muhly', type: 'parent' },
-    { from: 'anna-catharina-stroh', to: 'eberhard-muhly', type: 'parent' }
+    { from: 'anna-catharina-stroh', to: 'eberhard-muhly', type: 'parent' },
+
+    // Gen 8 -> Gen 7 (Muhly — Allendorf an der Lumda, Hesse)
+    { from: 'johann-anton-muhly', to: 'anna-sabine-pickhardt', type: 'spouse' },
+    { from: 'johann-anton-muhly', to: 'johann-christoph-muhly', type: 'parent' },
+    { from: 'anna-sabine-pickhardt', to: 'johann-christoph-muhly', type: 'parent' }
   ]);
 
   // ===========================================================================
-  // PATERNAL TIMELINE MILESTONES (1801 → 2023)
+  // PATERNAL TIMELINE MILESTONES (1748 → 2023)
   // ===========================================================================
   DATA.addTimeline([
+    {
+      year: '1748',
+      sortYear: 1748,
+      title: 'Johann Anton Muhly Born in Allendorf an der Lumda, Hesse',
+      text: 'Born April 10, 1748, in Allendorf an der Lumda (where Muhly taxpayers appear as early as 1578). With wife Anna Sabine Pickhardt (1759–1816), anchors Gen 8 of the paternal Hesse lineage.',
+      branch: 'muhly',
+      personIds: ['johann-anton-muhly', 'anna-sabine-pickhardt', 'johann-christoph-muhly']
+    },
     {
       year: '1801',
       sortYear: 1801,

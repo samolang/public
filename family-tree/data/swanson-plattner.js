@@ -182,22 +182,23 @@
           confidence: 'strong-lead'
         },
         {
-          title: 'Patronymic Tradition & Setesdalslaget Heritage',
-          text: 'In 19th-century Setesdal, Svenson stems from patronymic Sveinsson / Svendsen / Svensen (“son of Svein/Svend”), often kept in America after dropping the ancestral farm name (gardsnavn). Emigrants from Bygland, Valle, and Bykle later organized Setesdalslaget i Amerika (founded June 30, 1909 by Anend Rysstad, led 30+ years by Bjørgulv D. Bjørnaraa) to preserve valley history and Heimar og folk lineages.',
+          title: 'Pre-1923 Patronymic System & Gen 5 “Svein / Svend” Naming Clue',
+          text: 'Before Norway’s First Name Act of 1923 (Lov om personnavn), rural Bygland and Valle strictly combined a given name, a fluid patronymic ([Father]-sen/-son for sons; -datter/-dotter for daughters), and a residential farm name (gårdsnavn) tied to a Matrikkelgård (e.g., Løyland, Rysstad, Hovet). If Svenson carried a true first-generation Setesdal patronymic (Sveinsson / Svendsen), his Gen 5 father’s given name was Svein or Svend (caveat: late-1800s “surname freezing” means Svendsen could also be inherited from an earlier generation). Emigrants from Bygland, Valle, and Bykle later organized Setesdalslaget i Amerika (founded June 30, 1909 by Anend Rysstad, led 30+ years by Bjørgulv D. Bjørnaraa) to preserve valley history and Heimar og folk lineages.',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-norway', 'dna-norway', 'dna-denmark'],
       chartNotes:
-        'Listed only as “Svenson, Norway (Norwegian)” with no given name or dates. Deliberately left without an unverified Norwegian parish candidate because Sveinsson/Svendsen is common across Aust-Agder and requires Chicago vital records first to obtain his given name and farm name.',
+        'Listed only as “Svenson, Norway (Norwegian)” with no given name or dates. Deliberately left without an unverified Norwegian parish candidate or Gen 5 node because Sveinsson/Svendsen is common across Aust-Agder and requires Chicago vital records first to obtain his given name and farm name.',
       nextLookups: [
-        'Obtain his given name from Vernon Swanson’s Cook County birth/death record or 1900–1910 Chicago Census entry.',
-        'Once given name and farm/birth date are known, cross-check Bygland & Valle Ministerialbøker (Digitalarkivet.no) and bygdeboks (Bygland gard og ætt / Valle kommune: Gards- og ættesoge).'
+        'Obtain his given name from Vernon Swanson’s Cook County birth/death record or 1900–1910 Chicago Census entry (and Carrie’s Chicago death/Lutheran church record).',
+        'Once given name, DOB, and farm name are known, match in Bygland & Valle 1865/1875 censuses & Ministerialbøker on Digitalarkivet.no / Histreg.no, then consult bygdeboks (Bygland gard og ætt / Valle kommune: Gards- og ættesoge).'
       ],
       sources: [
         { label: 'Setesdalswiki (Setesdal Emigration & Bygland/Valle Farm Histories)', url: 'https://setesdalswiki.no/' },
         { label: 'Wikipedia: Setesdalslaget i Amerika (Est. June 30, 1909)', url: 'https://en.wikipedia.org/wiki/Setesdalslaget' },
-        { label: 'Digitalarkivet (National Archives of Norway)', url: 'https://www.digitalarkivet.no/' }
+        { label: 'Digitalarkivet (National Archives of Norway)', url: 'https://www.digitalarkivet.no/' },
+        { label: 'Norwegian Roots Project (Pre-1923 Patronymics & Farm Names)', url: 'https://www.norwegianrootsproject.com/' }
       ]
     },
 
@@ -221,9 +222,9 @@
           confidence: 'verified'
         },
         {
-          title: 'Likely Baptized “Kari” in Setesdal Parish Registers',
-          text: 'In 1860s Aust-Agder and Telemark church books (Ministerialbøker / Klokkerbøker), American “Carrie” almost always maps to Kari (the standard Norwegian equivalent), Karine, Karoline, or Karen.',
-          confidence: 'strong-lead'
+          title: 'Likely Baptized “Kari” Under Pre-1923 Setesdal Naming Rules',
+          text: 'In 1860s Aust-Agder and Telemark church books (Ministerialbøker / Klokkerbøker), American “Carrie” almost always maps to Kari, Karine, Karoline, or Karen. Prior to the 1923 Norwegian Name Act, rural women kept their own father’s patronymic (-datter / -dotter) for life alongside their residential farm name (gårdsnavn) rather than taking a husband’s surname in Norway.',
+          confidence: 'verified'
         },
         {
           title: 'Widowed Chicago Household Clue',
@@ -233,15 +234,16 @@
       ],
       dnaLinks: ['journey-norway', 'dna-norway', 'dna-denmark'],
       chartNotes:
-        'Listed on the chart as “Carrie, Norway, 1866 (Norwegian)” without maiden surname. Unverifiable in open web indexes without first retrieving her Chicago census/death record to match an exact birth date and farm name in Bygland or Valle.',
+        'Listed on the chart as “Carrie, Norway, 1866 (Norwegian)” without maiden surname. Gen 5 parents stay honestly open in open web indexes until her Chicago census/death record yields an exact DOB and maiden/farm name to match in Bygland or Valle.',
       nextLookups: [
         'Search login-gated 1900/1910/1920 Chicago Federal Censuses for Carrie/Kari Sven* or Swan* (b. ~1866 Norway) with son Vernon (b. ~1898 IL).',
-        'Check Cook County Death Certificates & Chicago Norwegian Lutheran church records for Carrie’s exact DOB and maiden/farm name, then match on Digitalarkivet.no / Histreg.no (Bygland & Valle 1865–67 baptisms).'
+        'Pull Cook County Death Certificate & Chicago Norwegian Lutheran church records for Carrie’s exact DOB and patronymic/farm name, then match on Digitalarkivet.no / Histreg.no (Bygland & Valle 1865/1875 censuses & 1865–67 baptisms).'
       ],
       sources: [
         { label: 'Setesdalswiki (Amerikafeber i Setesdal & 1844–46 Emigration Statistics)', url: 'https://setesdalswiki.no/' },
         { label: 'Historisk befolkningsregister (Histreg.no)', url: 'https://histreg.no/' },
-        { label: 'FamilySearch Norway & Chicago Records Catalog', url: 'https://www.familysearch.org/' }
+        { label: 'FamilySearch Norway & Chicago Records Catalog', url: 'https://www.familysearch.org/' },
+        { label: 'Norwegian Roots Project (Pre-1923 Patronymics & Farm Names)', url: 'https://www.norwegianrootsproject.com/' }
       ]
     },
 
@@ -470,13 +472,13 @@
           confidence: 'strong-lead'
         },
         {
-          title: '50th Wedding Anniversary & 33 Years on Chicago Surface Lines',
-          text: 'The Southtown Economist (Dec. 6, 1944, p. 23) reported that Mr. and Mrs. Martin Plattner of 6107 S. Artesian Ave. (ages 72 and 69, both born in Germany) hosted 100 guests for their golden wedding anniversary. He retired in 1942 after 33 years with the Chicago Surface Lines, belonged to John B. Sherman Masonic Lodge (A.F. & A.M.), and raised four children: John, Fred, Thomas, and Ann.',
+          title: '50th Wedding Anniversary, Four Verified Children & WWII Medic Grandchild',
+          text: 'The Southtown Economist (Dec. 6, 1944, p. 23) reported that Mr. and Mrs. Martin Plattner of 6107 S. Artesian Ave. (ages 72 and 69, both born in Germany) hosted 100 guests for their golden wedding anniversary. He retired in 1942 after 33 years with the Chicago Surface Lines and belonged to John B. Sherman Masonic Lodge (A.F. & A.M.). Their four children were John A. Plattner (of Wilmette), Fred J. Plattner (of Crawford), Thomas Albert Plattner (1905–1976; married Edyth Ethelwyn Freeman, 1907–1990; son Fred Martin Plattner, 1941–1980, per FamilySearch), and Ann Plattner (at home), along with six grandchildren — including one serving overseas with an infantry medical detachment in WWII.',
           confidence: 'verified'
         },
         {
           title: 'Critical Identity Safeguard Against Conflation',
-          text: 'Completely distinct from WWI 28th Division veteran Martin Robert Plattner (1895–1963, married Alice Bertha Rempet, resided 8 blocks away at 5617 S. Homan Ave., Three Links American Legion Post No. 361).',
+          text: 'Completely distinct from WWI 28th Division veteran Martin Robert Plattner (1895–1963, married Alice Bertha Rempet, resided 8 blocks away at 5617 S. Homan Ave., Three Links American Legion Post No. 361). Also keep elder Martin’s German-born wife (b. c. 1875, alive in Dec. 1944) strictly separate from Henry Plattner’s wife Josephine Dorigalie (d. 1916).',
           confidence: 'verified'
         }
       ],
@@ -487,7 +489,8 @@
         'Compare parents’ names and German birth village on elder Martin Plattner’s post-1944 Cook County death certificate and naturalization papers against Henry Plattner’s 1947 death certificate.'
       ],
       sources: [
-        { label: 'Southtown Economist (Dec. 6, 1944, p. 23 via NewspaperArchive)', url: 'https://newspaperarchive.com/' }
+        { label: 'Southtown Economist (Dec. 6, 1944, p. 23 via NewspaperArchive)', url: 'https://newspaperarchive.com/' },
+        { label: 'FamilySearch Ancestors (Son Thomas Albert Plattner, 1905–1976)', url: 'https://ancestors.familysearch.org/' }
       ]
     }
   ]);

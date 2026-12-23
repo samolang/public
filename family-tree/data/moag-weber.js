@@ -631,7 +631,7 @@
         },
         {
           title: '1850s–1880s Near North Side Chicago German-Catholic Bies Cluster',
-          text: 'Digitized Chicago City Directories (Internet Archive) bracketing Ida’s ~1870 Illinois birth reveal a tight German Bies cluster centered in Chicago’s Near North Side German-Catholic district (St. Joseph / St. Michael parishes): Michael Bies (Bies & Grass flour/feed dealers at N. Clark & Chicago Ave.; later coal dealer on N. Market & E. North Ave.), expressman Peter Bies (5 Ogden Pl.), wagonmaker Stephen Bies (S. Bies & Co.), and John & John D. Bies (Milwaukee Plank Road).',
+          text: 'Digitized Chicago City Directories (including Edwards’ Annual Directory of Chicago, Internet Archive) bracketing Ida’s ~1870 Illinois birth reveal a tight German Bies cluster centered in Chicago’s Near North Side German-Catholic district (St. Joseph / St. Michael parishes): Michael Bies (partnered with Mathias Grass in flour/feed firm Bies & Grass at SW corner N. Clark St. & Chicago Ave., residing on the east side of Gere/Green St. between White & Hinsdale Sts., later a coal dealer on N. Market & E. North Ave.), expressman Peter Bies (5 Ogden Pl.), wagonmaker Stephen Bies (S. Bies & Co.), and John & John D. Bies (Milwaukee Plank Road).',
           confidence: 'verified'
         }
       ],
@@ -807,12 +807,60 @@
           title: 'Earliest Surviving Boardmills Parish Register Entries',
           text: '1st Boardmills Presbyterian baptismal records survive starting in 1782; John Moag and Mary Petticrew appear almost immediately in July 1783 (Stewart) and April 1786 (Margaret).',
           confidence: 'verified'
+        },
+        {
+          title: '1496 Scottish Roots (petit cru) & 1775 Drumbo Pettigrew Kin',
+          text: 'The surname Petticrew (Pettigrew) derives from Old French petit cru ("small growth/stock"), documented in Scotland by 1496 (Matthew Petigru under the Archbishop of Glasgow) before spreading from Lanarkshire and Ayrshire into Ulster during the Plantation. Contemporaneous PRONI Downshire records (Ros Davies) record John Pettigrew (age 7 in a 1775 Ballymacbrennan lease) in the exact same Parish of Drumbo as John Moak of Carr, alongside Joseph Petticrew (m. Jean Armour, 1st Boardmills baptisms 1799/1803).',
+          confidence: 'verified'
         }
       ],
       dnaLinks: ['dna-ulster', 'dna-scotland'],
       sources: [
-        { label: 'Ros Davies’ Co. Down Surname Index — 1st Boardmills Presbyterian Church', url: 'https://freepages.rootsweb.com/~rosdavies/' },
-        { label: 'Irish Family Roots — Creating a Research Plan for John Moag', url: 'https://www.irishfamilyroots.com/' }
+        { label: 'Ros Davies’ Co. Down Surname Index — 1st Boardmills & Drumbo Petticrew/Pettigrew', url: 'https://freepages.rootsweb.com/~rosdavies/' },
+        { label: 'Irish Family Roots — Creating a Research Plan for John Moag', url: 'https://www.irishfamilyroots.com/' },
+        { label: 'FamilyTreeDNA — Petticrew / Pettigrew Scottish Origins (1496)', url: 'https://www.familytreedna.com/' }
+      ]
+    },
+
+    // =========================================================================
+    // GENERATION 8 — Earliest Archival County Down Moak Lead (PRONI 1759)
+    // =========================================================================
+    {
+      id: 'john-moak-carr',
+      name: 'John Moak of Carr',
+      nicknames: ['Jno Moak'],
+      dates: 'b. pre-1738 – d. 1790',
+      birthYear: 1725,
+      deathYear: 1790,
+      birthPlace: 'County Down, Ireland (probable)',
+      deathPlace: 'Carr, Parish of Drumbo, County Down, Ireland',
+      branch: 'moag',
+      generation: 8,
+      status: 'strong-lead',
+      tagline: 'Earliest archival Moag/Moak — 1759 Downshire Castlereagh Estate leaseholder in Carr, Drumbo (~3 mi from Ballymurphy)',
+      summary:
+        'Verified primary historical individual recorded in PRONI’s Marquis of Downshire Castlereagh Estate Lease Book (D671/A4/A8) and 1786 Drumbo Freeholder Records, holding a 1759 lease for lives in Carr, Parish of Drumbo — directly adjoining Boardmills and roughly three miles from Ballymurphy. Because John Moag of Ballymurphy (b. c. 1747) was only ~12 in 1759 and lived 37 years past 1790, genealogist Donna Moughty flags John Moak of Carr as a strong candidate father one generation earlier.',
+      tidbits: [
+        {
+          title: 'PRONI D671/A4/A8 — The 1759 Castlereagh Estate Lease & Verbatim Marginalia',
+          text: 'Photographed in PRONI’s Marquis of Downshire Papers (Castlereagh Estate Lease Book, 1730–1800), his 1759 lease for lives in Carr (Parish of Drumbo) named three lives: Hill Wilson, Jno Moak, and Jno Shanks (beside leaseholders David & Geo. Shannon). Estate marginalia record: “Mr Wilson… died many years ago,” “Jno Moak died in 1790,” “Jno Shanks, a Printer in London is the only life in being he was heard of 3 or 4 years ago,” and “The Lease is so defaced that it cannot be read.” He also appears in 1786 Drumbo/Carr Freeholder Records.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Why He Stands One Generation Above John Moag of Ballymurphy',
+          text: 'Ballymurphy patriarch John Moag (age 58 in May 1805, born c. 1747) would have been only ~12 years old in 1759 (too young to sign an adult lease) and survived until Nov. 3, 1827 — 37 years after “Jno Moak died in 1790.” Both men held Downshire leases within ~3 miles of each other and used the exact gravestone/estate spelling “John Moak,” pointing strongly to a father-son link across the pre-1782 parish-register barrier.',
+          confidence: 'strong-lead'
+        }
+      ],
+      dnaLinks: ['dna-ulster', 'dna-scotland'],
+      chartNotes:
+        'Primary PRONI archival discovery extending beyond the uploaded chart (b. pre-1738, est. c. 1715–1735). Linked via dashed candidate-parent edge because 1st Boardmills Presbyterian registers do not begin until 1782 and the 1759 lease is defaced.',
+      nextLookups: [
+        'Inspect original PRONI Marquis of Downshire Estate rentals/maps (D671) for Carr (Drumbo) & Ballymurphy (Annahilt) pre-1800 and Dublin Registry of Deeds memorials for County Down Moak/Moag transfers.'
+      ],
+      sources: [
+        { label: 'Irish Family Roots — "Oh No! Another John Moag" (PRONI D671/A4/A8, Apr. 2024)', url: 'https://www.irishfamilyroots.com/' },
+        { label: 'PRONI — Marquis of Downshire Papers (D671/A4/A8, Castlereagh Estate Lease Book 1730–1800)', url: 'https://www.nidirect.gov.uk/proni' }
       ]
     }
   ]);
@@ -918,13 +966,30 @@
       to: 'john-moag-ballycrune',
       type: 'candidate-parent',
       label: 'Likely eldest son (pre-1782)'
+    },
+    {
+      from: 'john-moak-carr',
+      to: 'john-moag-1747',
+      type: 'candidate-parent',
+      label: 'Candidate father (PRONI 1759)',
+      note: 'Verified primary individual in PRONI D671/A4/A8 (1759 Castlereagh Estate lease in Carr, Drumbo, ~3 mi from Ballymurphy; died 1790); exact filiation unproven due to pre-1782 Boardmills register gap and defaced lease.'
     }
   ]);
 
   // ===========================================================================
-  // TIMELINE — Maternal Moag & Weber Milestones (1783 → 2014)
+  // TIMELINE — Maternal Moag & Weber Milestones (1759 → 2014)
   // ===========================================================================
   FD.addTimeline([
+    {
+      id: 'tl-moak-carr-1759',
+      year: '1759',
+      date: '1759',
+      sortYear: 1759,
+      title: 'John Moak of Carr Holds Downshire Lease in Drumbo, County Down',
+      text: 'PRONI Marquis of Downshire Castlereagh Estate records (D671/A4/A8) document John Moak holding a 1759 lease for lives in Carr, Parish of Drumbo — ~3 miles from Ballymurphy — alongside lives Hill Wilson and London printer John Shanks, with marginalia recording "Jno Moak died in 1790."',
+      branch: 'moag',
+      personIds: ['john-moak-carr', 'john-moag-1747']
+    },
     {
       id: 'tl-moag-boardmills-1783',
       year: '1783',

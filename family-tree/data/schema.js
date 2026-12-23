@@ -27,6 +27,7 @@
   };
 
   const GENERATION_LABELS = {
+    '8':  'Gen 8 · 6× Great-Grandparents',
     '7':  'Gen 7 · 5× Great-Grandparents',
     '6':  'Gen 6 · 4× Great-Grandparents',
     '5':  'Gen 5 · 3× Great-Grandparents',

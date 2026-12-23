@@ -35,7 +35,7 @@
   const ROW_STEP = CARD_H + ROW_GAP;
   const LANE_LEFT_PAD = 28;
 
-  const MIN_SCALE = 0.22;
+  const MIN_SCALE = 0.12;
   const MAX_SCALE = 1.9;
 
   // =========================================================================
