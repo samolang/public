@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Lang · Moag · Nacios — Archival Family Atlas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top Archival Navigation Bar -->
+    <header class="topbar" role="banner">
+      <div class="topbar-brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="5" r="2.5"></circle>
+            <circle cx="6" cy="18" r="2.5"></circle>
+            <circle cx="18" cy="18" r="2.5"></circle>
+            <path d="M12 7.5V12M12 12H6V15.5M12 12H18V15.5"></path>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1 class="brand-title">Family Atlas</h1>
+          <span id="visible-counter" class="brand-count" title="Visible people out of total cataloged">0 / 0</span>
+        </div>
+      </div>
+
+      <!-- Preset Selector Strip -->
+      <nav id="preset-bar" class="preset-bar" aria-label="Tree View Presets"></nav>
+
+      <!-- Global Actions: Search, DNA Map, Timeline, Theme -->
+      <div class="topbar-actions">
+        <div class="search-wrap" id="search-wrap">
+          <svg class="search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7.5"></circle>
+            <path d="M21 21l-4.35-4.35"></path>
+          </svg>
+          <input
+            id="search-input"
+            class="search-input"
+            type="search"
+            placeholder="Search people, places, stories..."
+            autocomplete="off"
+            aria-label="Search family archive (press slash to focus)"
+          >
+          <kbd class="search-kbd" aria-hidden="true">/</kbd>
+          <div id="search-results" class="search-dropdown hidden" role="listbox" aria-label="Search results"></div>
+        </div>
+
+        <button id="btn-dna" class="nav-btn" type="button" aria-pressed="false" title="AncestryDNA Map &amp; Journeys">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 5c4 0 4 14 8 14s4-14 8-14"></path>
+            <path d="M4 19c4 0 4-14 8-14s4 14 8 14"></path>
+            <line x1="7" y1="9" x2="17" y2="9"></line>
+            <line x1="7" y1="15" x2="17" y2="15"></line>
+          </svg>
+          <span class="nav-btn-label">DNA Map</span>
+        </button>
+
+        <button id="btn-timeline" class="nav-btn" type="button" aria-pressed="false" title="Chronological Family Timeline">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="6" x2="20" y2="6"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="18" x2="14" y2="18"></line>
+            <circle cx="8" cy="6" r="1.5" fill="currentColor"></circle>
+            <circle cx="15" cy="12" r="1.5" fill="currentColor"></circle>
+            <circle cx="10" cy="18" r="1.5" fill="currentColor"></circle>
+          </svg>
+          <span class="nav-btn-label">Timeline</span>
+        </button>
+
+        <button id="btn-theme" class="nav-btn icon-only" type="button" title="Toggle Dark Atlas / Archival Parchment theme" aria-label="Toggle color theme">
+          <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Interactive Tree Workspace -->
+    <main class="workspace" id="workspace">
+      <!-- Active DNA Filter / Custom Focus Banner -->
+      <div id="status-banner" class="status-banner hidden" role="status" aria-live="polite"></div>
+
+      <!-- Interactive Pan & Zoom Viewport -->
+      <div id="viewport" class="viewport" tabindex="0" aria-label="Interactive Family Tree Canvas. Drag to pan, scroll to zoom.">
+        <div id="world" class="world">
+          <div id="gen-lanes" class="gen-lanes" aria-hidden="true"></div>
+          <svg id="edge-layer" class="edge-layer" aria-hidden="true"></svg>
+          <div id="node-layer" class="node-layer"></div>
+        </div>
+      </div>
+
+      <!-- Empty / Error fallback state -->
+      <div id="empty-state" class="empty-state hidden">
+        <p>No family records loaded.</p>
+      </div>
+
+      <!-- Floating DNA Map Panel (Left Side) -->
+      <aside id="dna-panel" class="side-panel side-panel-left hidden" aria-label="AncestryDNA Map and Journeys">
+        <div class="panel-header">
+          <div>
+            <span class="panel-eyebrow">AncestryDNA Profile</span>
+            <h2 class="panel-title">Genetic Geography</h2>
+          </div>
+          <button id="dna-close" class="close-btn" type="button" aria-label="Close DNA panel">&times;</button>
+        </div>
+        <div id="dna-content" class="panel-body"></div>
+      </aside>
+
+      <!-- Floating Timeline Drawer (Left Side) -->
+      <aside id="timeline-panel" class="side-panel side-panel-left hidden" aria-label="Chronological Family Timeline">
+        <div class="panel-header">
+          <div>
+            <span class="panel-eyebrow">Archival Chronology</span>
+            <h2 class="panel-title" id="timeline-title">Family Timeline</h2>
+          </div>
+          <button id="timeline-close" class="close-btn" type="button" aria-label="Close Timeline drawer">&times;</button>
+        </div>
+        <div class="timeline-filters" id="timeline-filters"></div>
+        <div id="timeline-content" class="panel-body"></div>
+      </aside>
+
+      <!-- Rich Person Dossier Slide-Over Drawer (Right Side) -->
+      <aside id="dossier-drawer" class="dossier-drawer hidden" aria-label="Person Dossier">
+        <div id="dossier-content" class="dossier-inner"></div>
+      </aside>
+
+      <!-- Bottom-Left Collapsible Legend -->
+      <div id="legend-box" class="legend-box" aria-label="Atlas Legend">
+        <button id="legend-toggle" class="legend-toggle" type="button" aria-expanded="true">
+          <span class="legend-title">Legend</span>
+          <svg class="legend-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </button>
+        <div id="legend-body" class="legend-body">
+          <div id="legend-branches" class="legend-branches"></div>
+          <div class="legend-divider"></div>
+          <div class="legend-lines">
+            <div class="legend-line-item">
+              <span class="line-swatch solid"></span>
+              <span>Verified lineage / marriage</span>
+            </div>
+            <div class="legend-line-item">
+              <span class="line-swatch dashed"></span>
+              <span>Candidate lead / conflict</span>
+            </div>
+            <div class="legend-line-item">
+              <span class="expand-swatch">+N</span>
+              <span>Expand hidden relatives</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom-Right Canvas Zoom & Navigation Controls -->
+      <div class="canvas-controls" role="toolbar" aria-label="Canvas controls">
+        <button id="btn-expand-all" class="ctrl-btn ctrl-text" type="button" title="Reveal all family members in the archive">All</button>
+        <span class="ctrl-sep" aria-hidden="true"></span>
+        <button id="btn-zoom-out" class="ctrl-btn" type="button" title="Zoom out (-)" aria-label="Zoom out">&minus;</button>
+        <span id="zoom-readout" class="zoom-readout" title="Current zoom level">100%</span>
+        <button id="btn-zoom-in" class="ctrl-btn" type="button" title="Zoom in (+)" aria-label="Zoom in">+</button>
+        <span class="ctrl-sep" aria-hidden="true"></span>
+        <button id="btn-fit" class="ctrl-btn ctrl-text" type="button" title="Fit visible tree in viewport (F)">Fit</button>
+        <button id="btn-reset" class="ctrl-btn ctrl-text" type="button" title="Reset to Core Tree">Reset</button>
+      </div>
+    </main>
+  </div>
+
+  <!-- Zero-Dependency Classic Script Loading Order -->
+  <script src="data/schema.js"></script>
+  <script src="data/paternal.js"></script>
+  <script src="data/moag-weber.js"></script>
+  <script src="data/swanson-plattner.js"></script>
+  <script src="data/nacios-dna.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
