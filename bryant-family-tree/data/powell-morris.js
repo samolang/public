@@ -1,6 +1,6 @@
 /**
  * Family Atlas — Powell, Rustin/Hooker/Willett & Morris Lineages (61 people)
- * Maternal-in-law lines entering through Margaret "Meg" (Powell) Bryant.
+ * Maternal-in-law lines entering through Margaret (Powell) Bryant.
  * Loaded after data/schema.js (zero-dependency, file:// safe).
  */
 (function (global) {
@@ -18,17 +18,16 @@
     // -----------------------------------------------------------------------
     {
       id: 'margaret-powell-bryant',
-      name: 'Margaret "Meg" (Powell) Bryant',
+      name: 'Margaret (Powell) Bryant',
       maidenName: 'Powell',
-      nicknames: ['Meg'],
       dates: 'Living',
       birthPlace: 'Baltimore, Maryland',
       branch: 'powell',
       generation: 1,
       status: 'verified',
-      tagline: 'Mother of Carter, Rustin & Jack Bryant; co-host of White Hall’s 3 Blessings Christmas Tree Farm',
+      tagline: 'Mother of Carter, Rustin & Freddy Bryant; co-host of White Hall’s 3 Blessings Christmas Tree Farm',
       summary:
-        'Daughter of Philip Noble Powell and Margaret Glenn "Margie" Morris, raised in Baltimore’s Towson/Ruxton community. Married Frederic Morse "Ric" Bryant IV; mother of Caroline "Carter" Bryant, Rustin Bryant, and Jack Bryant. Together with Ric she co-hosts White Hall’s 3 Blessings Christmas Tree Farm in northern Baltimore County, bridging the Powell–Rustin–Morris episcopal and colonial-heritage lines with the Bryant–Herring family.',
+        'Daughter of Philip Noble Powell and Margaret Glenn "Margie" Morris, raised in Baltimore’s Towson/Ruxton community. Married Frederic Morse "Ric" Bryant IV; mother of Caroline "Carter" Bryant, Rustin Bryant, and Frederick Jackson "Freddy" Bryant. Together with Ric she co-hosts White Hall’s 3 Blessings Christmas Tree Farm in northern Baltimore County, bridging the Powell–Rustin–Morris episcopal and colonial-heritage lines with the Bryant–Herring family.',
       tidbits: [
         {
           title: 'White Hall’s 3 Blessings Christmas Tree Farm',
@@ -37,7 +36,7 @@
         },
         {
           title: 'Carrying Forward Ancestral Names',
-          text: 'Son Rustin Bryant’s given name honors Meg’s grandmother Mary Wilkins (Rustin) Powell and the Omaha–Farmington Rustin lineage.',
+          text: 'Son Rustin Bryant’s given name honors Margaret’s grandmother Mary Wilkins (Rustin) Powell and the Omaha–Farmington Rustin lineage.',
           confidence: 'verified'
         }
       ],
@@ -128,11 +127,11 @@
       status: 'verified',
       tagline: 'Daughter of Philip & Margie Powell; married to Mac Finney',
       summary:
-        'Daughter of Philip Noble Powell and Margaret Glenn "Margie" Morris, and sister of Meg Bryant, Missy Adams, and Noby Powell. Married to Mac Finney; named alongside her siblings in both her mother Margie’s and sister Missy’s 2026 family tributes.',
+        'Daughter of Philip Noble Powell and Margaret Glenn "Margie" Morris, and sister of Margaret Bryant, Missy Adams, and Noby Powell. Married to Mac Finney; named alongside her siblings in both her mother Margie’s and sister Missy’s 2026 family tributes.',
       tidbits: [
         {
           title: 'Four Powell Siblings',
-          text: 'One of the four children raised by Philip and Margie Powell in Towson/Ruxton alongside Meg Bryant, Missy Adams, and Philip "Noby" Powell Jr.',
+          text: 'One of the four children raised by Philip and Margie Powell in Towson/Ruxton alongside Margaret Bryant, Missy Adams, and Philip "Noby" Powell Jr.',
           confidence: 'verified'
         }
       ],
@@ -172,7 +171,7 @@
         },
         {
           title: 'Towson/Ruxton Community Pillars',
-          text: 'With Margie, raised four children (Meg, Missy, Noby, and Molly) in Towson/Ruxton, active in the Church of the Good Shepherd and Baltimore’s L’Hirondelle Club.',
+          text: 'With Margie, raised four children (Margaret, Missy, Noby, and Molly) in Towson/Ruxton, active in the Church of the Good Shepherd and Baltimore’s L’Hirondelle Club.',
           confidence: 'verified'
         },
         {
@@ -456,7 +455,7 @@
         },
         {
           title: 'Namesake of Great-Grandson Rustin Bryant',
-          text: 'Her maiden surname lives on in Baltimore as the given name of her great-grandson Rustin Bryant (son of Meg Powell & Ric Bryant).',
+          text: 'Her maiden surname lives on in Baltimore as the given name of her great-grandson Rustin Bryant (son of Margaret Powell & Ric Bryant).',
           confidence: 'verified'
         }
       ],
@@ -2355,7 +2354,7 @@
       year: '2008–26',
       sortYear: 2008,
       title: 'Priscilla "Missy" (Powell) Adams Co-Founds Themis Bar Review',
-      text: 'Educator and legal-prep pioneer Priscilla "Missy" (Powell) Adams (1956–2026) co-founds Themis Bar Review while her siblings Meg Bryant, Noby Powell, and Molly Finney carry forward Baltimore’s Powell–Morris traditions.',
+      text: 'Educator and legal-prep pioneer Priscilla "Missy" (Powell) Adams (1956–2026) co-founds Themis Bar Review while her siblings Margaret Bryant, Noby Powell, and Molly Finney carry forward Baltimore’s Powell–Morris traditions.',
       branch: 'powell',
       personIds: ['missy-powell-adams', 'margaret-powell-bryant', 'noby-powell', 'molly-powell-finney']
     }

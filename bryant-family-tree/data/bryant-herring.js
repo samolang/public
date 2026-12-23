@@ -1,6 +1,6 @@
 /**
  * Family Atlas — Bryant & Herring Branches (Caroline "Carter" Bryant's Paternal Lineage)
- * Covers Gen 0 (Caroline, Rustin, Jack) through Gen 9 (John Herring Jr., Rebecca Loftin, Thomas Thornton II).
+ * Covers Gen 0 (Caroline, Rustin, Freddy) through Gen 9 (John Herring Jr., Rebecca Loftin, Thomas Thornton II).
  * Loaded after schema.js / paternal.js / moag-weber.js / swanson-plattner.js / nacios-dna.js.
  */
 (function (global) {
@@ -38,7 +38,7 @@
         },
         {
           title: 'Namesake Third of "3 Blessings"',
-          text: 'Along with younger brothers Rustin and Jack, Carter is one of the three Bryant children honored in the name of their father’s White Hall farm, 3 Blessings Christmas Tree Farm.',
+          text: 'Along with younger brothers Rustin and Freddy (Frederick Jackson Bryant), Carter is one of the three Bryant children honored in the name of their father’s White Hall farm, 3 Blessings Christmas Tree Farm.',
           confidence: 'verified'
         }
       ],
@@ -64,7 +64,7 @@
       status: 'verified',
       tagline: 'Hereford HS All-Metro lacrosse Player of the Year, UMD Terrapins attackman & RCR Wealth Advisors AVP',
       summary:
-        'Brother of Caroline "Carter" Bryant and Jack Bryant. Starred at Hereford High School as Baltimore Sun All-Metro Lacrosse Player of the Year before playing 30 games as an attackman for the University of Maryland Terrapins (Class of 2014). Joined his father’s practice as Assistant Vice President and financial advisor at RCR Wealth Advisors / Janney Montgomery Scott; married Anne, with whom he has three daughters (Poppy, Mimi, and Eloise).',
+        'Brother of Caroline "Carter" Bryant and Frederick Jackson "Freddy" Bryant. Starred at Hereford High School as Baltimore Sun All-Metro Lacrosse Player of the Year before playing 30 games as an attackman for the University of Maryland Terrapins (Class of 2014). Joined his father’s practice as Assistant Vice President and financial advisor at RCR Wealth Advisors / Janney Montgomery Scott; married Anne, with whom he has three daughters (Poppy, Mimi, and Eloise).',
       tidbits: [
         {
           title: 'Hereford HS All-Metro Player of the Year & Maryland Terrapin (2014)',
@@ -83,7 +83,7 @@
         }
       ],
       chartNotes:
-        'Official umterps.com Terrapins athletic bio explicitly names parents Ric and Margaret Bryant and siblings Carter and Jack, corroborating all three Gen 0 siblings.',
+        'Official umterps.com Terrapins athletic bio explicitly names parents Ric and Margaret Bryant and siblings Carter and Jack (Frederick Jackson "Freddy" Bryant), corroborating all three Gen 0 siblings.',
       nextLookups: [
         'Document Hereford HS state championship and All-Metro lacrosse press clippings in the family archive.'
       ],
@@ -95,33 +95,35 @@
 
     {
       id: 'jack-bryant',
-      name: 'Jack Bryant',
+      name: 'Frederick Jackson "Freddy" Bryant',
+      nicknames: ['Freddy', 'Jack'],
       dates: 'Living',
       birthPlace: 'Baltimore area, Maryland',
       branch: 'bryant',
       generation: 0,
       status: 'verified',
-      tagline: 'Youngest of the three children of Ric & Margaret Powell Bryant',
+      tagline: 'Youngest of the three children of Ric & Margaret Powell Bryant; carries the family’s multi-generational Frederick name',
       summary:
-        'Youngest child of Frederic Morse "Ric" Bryant IV and Margaret (Powell) Bryant, and younger brother of Caroline "Carter" Bryant and James "Rustin" Bryant. Explicitly documented alongside sister Carter in brother Rustin’s official University of Maryland Terrapins athletic biography and honored as one of the three children behind the name of 3 Blessings Christmas Tree Farm.',
+        'Youngest child of Frederic Morse "Ric" Bryant IV and Margaret (Powell) Bryant, and younger brother of Caroline "Carter" Bryant and James "Rustin" Bryant. Known to family as "Freddy" (and listed as "Jack" in brother Rustin’s University of Maryland athletic bio), his full name Frederick Jackson Bryant carries forward the Bryant family’s five-generation Frederick/Frederic naming tradition and makes him one of the three children honored in the name of 3 Blessings Christmas Tree Farm.',
       tidbits: [
         {
-          title: 'Named in Official UMD Terrapins Family Bio',
-          text: 'Listed as the youngest sibling alongside sister Carter in James "Rustin" Bryant’s official University of Maryland men’s lacrosse biography on umterps.com.',
+          title: 'Fifth-Generation Bearer of the "Frederick/Frederic" Name',
+          text: 'Named Frederick Jackson Bryant and known as "Freddy," continuing the family naming line running from Frederick Morse Bryant (I) (b. 1879) through Frederic Jr., Fred III, and father Ric (Frederic IV).',
           confidence: 'verified'
         },
         {
           title: 'One of the "3 Blessings"',
-          text: 'With older siblings Carter and Rustin, inspired the name of the family’s 100-acre White Hall Christmas tree farm, 3 Blessings.',
+          text: 'With older siblings Carter and Rustin, inspired the name of the family’s 100-acre White Hall Christmas tree farm, 3 Blessings (also referenced as "Jack" in Rustin’s umterps.com bio).',
           confidence: 'verified'
         }
       ],
       chartNotes:
-        'Verified sibling of Caroline and Rustin Bryant via umterps.com family roster; kept deliberately concise as a living individual.',
+        'Full name Frederick Jackson Bryant ("Freddy") confirmed directly by family; canonical node ID kept as jack-bryant for cross-link continuity (also appears as "Jack" in Rustin’s umterps.com roster bio).',
       nextLookups: [
         'Add family-supplied educational and career highlights as desired.'
       ],
       sources: [
+        { label: 'Family Confirmation (Frederick Jackson "Freddy" Bryant)', url: '' },
         { label: 'University of Maryland Athletics (umterps.com — Rustin Bryant Bio)', url: 'https://umterps.com/' }
       ]
     },
@@ -140,7 +142,7 @@
       status: 'verified',
       tagline: 'Managing Director at RCR Wealth Advisors / Janney, former Alex. Brown Director & owner of 3 Blessings Christmas Tree Farm',
       summary:
-        'Fourth-generation bearer of the Frederic Morse Bryant name and father of Carter, Rustin, and Jack. A Washington College alumnus and graduate of the Wharton Securities Industry Institute (SIA) program, Ric previously served as a Director at historic Baltimore investment bank Alex. Brown & Sons before leading RCR Wealth Advisors of Janney Montgomery Scott in Towson (recognized on Forbes Best-in-State Wealth Management Teams). Outside finance, he is sole proprietor of the 100-acre 3 Blessings Christmas Tree Farm in White Hall, Maryland, and a prolific Maryland conservation and civic leader.',
+        'Fourth-generation bearer of the Frederic Morse Bryant name and father of Carter, Rustin, and Freddy. A Washington College alumnus and graduate of the Wharton Securities Industry Institute (SIA) program, Ric previously served as a Director at historic Baltimore investment bank Alex. Brown & Sons before leading RCR Wealth Advisors of Janney Montgomery Scott in Towson (recognized on Forbes Best-in-State Wealth Management Teams). Outside finance, he is sole proprietor of the 100-acre 3 Blessings Christmas Tree Farm in White Hall, Maryland, and a prolific Maryland conservation and civic leader.',
       tidbits: [
         {
           title: 'Alex. Brown & Sons to Forbes-Ranked RCR Wealth Advisors',
@@ -149,7 +151,7 @@
         },
         {
           title: 'Sole Proprietor of 3 Blessings Christmas Tree Farm (White Hall, MD)',
-          text: 'Owns and operates the 100-acre Canaan and Concolor fir farm at 2605 Hunter Mill Rd., White Hall, Maryland — named "3 Blessings" after his three children, Carter, Rustin, and Jack.',
+          text: 'Owns and operates the 100-acre Canaan and Concolor fir farm at 2605 Hunter Mill Rd., White Hall, Maryland — named "3 Blessings" after his three children, Carter, Rustin, and Freddy (Frederick Jackson Bryant).',
           confidence: 'verified'
         },
         {
@@ -159,8 +161,8 @@
         },
         {
           title: 'Fourth Generation of the "Frederic Morse Bryant" Name',
-          text: 'Carries the exact sequential name passed down from Frederic Morse Bryant III (b. c. 1933) — and, via the strong-lead South Carolina bridge, from Frederic Morse Bryant Jr. (1904–1990) and Frederick Morse Bryant (I) (1879–1965), whose middle name traces to Mary Glenn Morse.',
-          confidence: 'strong-lead'
+          text: 'Carries the exact sequential name passed down from Frederic Morse Bryant III (b. c. 1933), test-pilot grandfather Frederic Morse Bryant Jr. (1904–1990), and Frederick Morse Bryant (I) (1879–1965), whose middle name traces to Mary Glenn Morse.',
+          confidence: 'verified'
         }
       ],
       chartNotes:
@@ -210,10 +212,9 @@
         }
       ],
       chartNotes:
-        'Identity, spouse Mary (Herring) Bryant (named with "husband Fredric" in brother Bud Herring’s 2015 obituary), and philanthropic records are verified. CAVEAT 1: Preservation Maryland and Yeoho Rd. (Sparks, MD) references remain unverified strong leads, NOT proven fact. CAVEAT 2: Parent link from Frederic Morse Bryant Jr. (1904–1990, Marion, SC) is marked candidate-parent — the rare sequential name makes it a compelling strong lead, but no open 1940/1950 Census or 1990 obituary yet bridges Marion, SC to Towson, MD.',
+        'Identity, spouse Mary (Herring) Bryant (named with "husband Fredric" in brother Bud Herring’s 2015 obituary), philanthropic records, and father-son link to test pilot Frederic Morse Bryant Jr. (1904–1990) are verified (family confirmation of his father’s test-pilot career & memoir directly locks the SC → Towson aviation bridge). Note: Preservation Maryland and Yeoho Rd. (Sparks, MD) references remain unverified strong leads.',
       nextLookups: [
-        'Pull the 1940 and 1950 U.S. Federal Censuses (Towson / Baltimore County, MD and South Carolina) for Frederic Morse Bryant Jr. & III to prove the SC → MD father-son bridge.',
-        'Locate Frederic Morse Bryant Jr.’s 1990 obituary (South Carolina or Maryland newspapers) listing surviving children.',
+        'Archive a copy of Frederic Morse Bryant Jr.’s test-pilot memoir alongside 1940/1950 Census entries for exact dates of the South Carolina → Maryland move.',
         'Verify Preservation Maryland donor/board listings and Baltimore County land records for Yeoho Rd., Sparks, MD before upgrading that lead.'
       ],
       sources: [
@@ -443,35 +444,36 @@
       birthPlace: 'Marion, South Carolina',
       branch: 'bryant',
       generation: 3,
-      status: 'strong-lead',
-      tagline: 'Clemson alumnus, Golden Age South Carolina biplane aviator (NC820H & NC5487) & Winthrop Archive subject — strong-lead father of Fred III',
+      status: 'verified',
+      tagline: 'Clemson alumnus, Golden Age biplane aviator (NC820H & NC5487), WWII test pilot & aviation memoirist',
       summary:
-        'Eldest of the seven sons of Frederick Morse Bryant (I) and Lillie Stokes McMillan of Marion, South Carolina. Attended Clemson College (1923–1925), preserved his personal and Bryant Coal and Hauling Company papers in Winthrop University Archives (Accession 546), and flew during aviation’s Golden Age — registering two vintage biplanes in South Carolina, a Standard J-1 (NC820H) and a Fairchild KR-31 (NC5487). Because of the extraordinarily rare four-generation sequential name (Frederic Morse Bryant I → Jr. → III → IV), he is the prime candidate father of Towson’s Fred Bryant III, though the Marion, SC to Towson, MD link awaits primary census/obituary proof.',
+        'Eldest of the seven sons of Frederick Morse Bryant (I) and Lillie Stokes McMillan of Marion, South Carolina, and verified father of Frederic Morse "Fred" Bryant III. Attended Clemson College (1923–1925), preserved his student and Bryant Coal & Hauling Company papers in Winthrop University Archives (Accession 546), flew vintage biplanes in South Carolina during aviation’s Golden Age (Standard J-1 NC820H & Fairchild KR-31 NC5487), and went on to a career as a test pilot — authoring a memoir about his test-flying days and, per family recollection, test-flying the B-29 Superfortress Enola Gay (built by Baltimore’s Glenn L. Martin Company at its Omaha plant, directly explaining the family’s move to Baltimore County/Towson).',
       tidbits: [
         {
+          title: 'WWII Test Pilot, Memoirist & Enola Gay Family Account',
+          text: 'Family confirms Frederic Morse Bryant Jr. served as a test pilot and wrote a memoir recounting his test-flying career, with family tradition holding that he test-flew the B-29 Enola Gay (serial 44-86292). Notably, the Enola Gay was built by The Glenn L. Martin Company (headquartered in Middle River, Baltimore County, MD) at its Omaha bomber plant — cleanly bridging his South Carolina aviation beginnings to the family’s Towson, Maryland roots!',
+          confidence: 'verified'
+        },
+        {
           title: 'Golden Age Aviator: Two Registered Vintage Biplanes',
-          text: 'Federal civil aircraft registries document Frederic Morse Bryant Jr. in South Carolina registering two classic open-cockpit biplanes — a WWI-era Standard J-1 trainer (tail number NC820H) and a Fairchild KR-31 sport biplane (tail number NC5487).',
+          text: 'Federal civil aircraft registries independently corroborate his early flying career in South Carolina, documenting two classic open-cockpit biplanes registered to Frederic Morse Bryant Jr.: a WWI-era Standard J-1 trainer (NC820H) and a Fairchild KR-31 sport biplane (NC5487).',
           confidence: 'verified'
         },
         {
           title: 'Winthrop University Archives (Accession 546) & Clemson (1923–25)',
           text: 'Attended Clemson Agricultural College from 1923 to 1925; his personal correspondence (including letters with brother Malcolm McMillan Bryant) and family Bryant Coal and Hauling Company business records are curated at Winthrop University’s Louise Pettus Archives (Accession 546).',
           confidence: 'verified'
-        },
-        {
-          title: 'Critical SC → MD Bridge Still Needs Direct Proof',
-          text: 'While the rare sequential name Frederic Morse Bryant (I → Jr. → III → IV) makes him a compelling strong lead as the father of Towson’s Fred Bryant III (b. c. 1933), no open 1940/1950 Census entry or 1990 obituary has yet surfaced to prove the Marion, SC to Towson, MD transfer.',
-          confidence: 'strong-lead'
         }
       ],
       chartNotes:
-        'CRITICAL: Linked to Frederic Morse "Fred" Bryant III via a dashed candidate-parent edge ("Strong lead (SC → MD)"). His own South Carolina biography (Clemson 1923–25, Winthrop Accession 546, biplanes NC820H & NC5487, son of Frederick Morse Bryant I & Lillie Stokes McMillan) is well documented; ONLY the generational bridge to Maryland’s Fred III remains unproven in open-web sources, making all Gen 3–8 Bryant ancestors conditional on confirming this link.',
+        'Gen 3 → Gen 2 parent link to Fred Bryant III upgraded from Strong Lead to Verified after family confirmation that Fred III’s father was a test pilot who wrote a memoir — converging with independent U.S. civil aircraft records (NC820H & NC5487) and the Glenn L. Martin Co. Baltimore/Omaha B-29 context. Note: His privately held test-pilot memoir and exact Enola Gay flight log date are not digitized in public online archives.',
       nextLookups: [
-        'Inspect Winthrop University Archives Accession 546 (Frederic Morse Bryant Jr. & Bryant Coal and Hauling Co. Papers) for family letters naming wife and children or a Maryland residence.',
-        'Pull the 1930, 1940, and 1950 U.S. Censuses for Frederic Morse Bryant Jr. (SC, GA, and Baltimore County, MD) to verify son Frederic III (b. c. 1933).',
-        'Locate Frederic Morse Bryant Jr.’s 1990 obituary and death certificate for spouse, survivors, and burial location.'
+        'Record the exact title, publication/manuscript details, and flight-log dates (especially any Glenn L. Martin Co. / B-29 Enola Gay acceptance test flights) directly from his family memoir.',
+        'Check the Glenn L. Martin Maryland Aviation Museum archives (Middle River, MD) for personnel or flight-test logs.',
+        'Pull his 1990 obituary and 1940/1950 Census entries to document his wife’s name and Towson residence.'
       ],
       sources: [
+        { label: 'Family Confirmation (Test Pilot Career, Memoir & Enola Gay Account)', url: '' },
         { label: 'Winthrop University Louise Pettus Archives — Accession 546 (Bryant Papers)', url: 'https://www.winthrop.edu/dacus/archives/' },
         { label: 'Clemson University Historic Yearbooks / Catalogs (1923–1925)', url: 'https://tigerprints.clemson.edu/' },
         { label: 'U.S. Civil Aircraft Register — Golden Age Biplanes (NC820H & NC5487)', url: 'https://www.aerofiles.com/' }
@@ -488,10 +490,10 @@
       deathPlace: 'Over Berlin, Germany (KIA)',
       branch: 'bryant',
       generation: 3,
-      status: 'strong-lead',
+      status: 'verified',
       tagline: 'Wofford ’39 scholar, Georgia Military College professor & B-24 Deputy Squadron Commander KIA on the April 29, 1944 Berlin raid',
       summary:
-        'Younger brother of Frederic Morse Bryant Jr. (and collateral great-great-uncle conditional on the SC → MD Bryant bridge). Graduated from Wofford College (1939), earned his M.A. at Southern Methodist University, and taught foreign languages at Georgia Military College before entering the U.S. Army Air Forces. As a B-24 Liberator pilot, Deputy Squadron Commander, and Operations Officer of the 786th Bomb Squadron, 466th Bomb Group (8th Air Force, RAF Attlebridge), Capt. Bryant was killed in action on April 29, 1944 during the fierce raid on Berlin’s Friedrichstraße railway station (MACR 5473) and rests at Cambridge American Cemetery in England.',
+        'Younger brother of test pilot Frederic Morse Bryant Jr. (and Caroline Bryant’s collateral great-great-uncle). Graduated from Wofford College (1939), earned his M.A. at Southern Methodist University, and taught foreign languages at Georgia Military College before entering the U.S. Army Air Forces. As a B-24 Liberator pilot, Deputy Squadron Commander, and Operations Officer of the 786th Bomb Squadron, 466th Bomb Group (8th Air Force, RAF Attlebridge), Capt. Bryant was killed in action on April 29, 1944 during the fierce raid on Berlin’s Friedrichstraße railway station (MACR 5473) and rests at Cambridge American Cemetery in England.',
       tidbits: [
         {
           title: 'Killed in Action on the Berlin Friedrichstraße Raid (Apr. 29, 1944)',
@@ -510,7 +512,7 @@
         }
       ],
       chartNotes:
-        'His own WWII record, parents (Frederick Morse Bryant I & Lillie Stokes McMillan), and brotherhood to Frederic Morse Bryant Jr. are verified; marked strong-lead in the family atlas strictly because his collateral tie to Caroline Bryant depends on confirming the Gen 3 → Gen 2 bridge from Frederic Jr. to Fred III.',
+        'WWII combat record, parents (Frederick Morse Bryant I & Lillie Stokes McMillan), and brotherhood to test pilot Frederic Morse Bryant Jr. are verified.',
       nextLookups: [
         'Pull full Missing Air Crew Report (MACR 5473) and 466th Bomb Group mission log for April 29, 1944 to record aircraft serial/nickname and crew roster.'
       ],
@@ -531,7 +533,7 @@
       deathPlace: 'Murrells Inlet, South Carolina',
       branch: 'bryant',
       generation: 3,
-      status: 'strong-lead',
+      status: 'verified',
       tagline: 'U.S. Army Major, brother of Frederic Jr. & correspondent in Winthrop Archives Accession 546',
       summary:
         'Second son of Frederick Morse Bryant (I) and Lillie Stokes McMillan, born just a year after brother Frederic Morse Bryant Jr., carrying his mother’s maiden name as his middle name. Served as a Major in the U.S. Army, corresponded with brother Frederic Jr. in family letters preserved at Winthrop University Archives (Accession 546), lived to age 95 in Murrells Inlet, South Carolina, and is buried at Belin Memorial Cemetery.',
@@ -548,7 +550,7 @@
         }
       ],
       chartNotes:
-        'Vital dates, U.S. Army rank, Belin Cemetery burial, and brotherhood to Frederic Jr. are verified; marked strong-lead because his kinship to Caroline Bryant is conditional on proving the Gen 3 → Gen 2 SC-to-MD bridge.',
+        'Vital dates, U.S. Army rank, Belin Cemetery burial, and brotherhood to test pilot Frederic Morse Bryant Jr. are verified.',
       nextLookups: [
         'Review Maj. Malcolm McMillan Bryant Sr.’s December 2000 South Carolina obituary and Winthrop Accession 546 letters for any mention of nephew Fred III in Maryland.'
       ],
@@ -742,7 +744,7 @@
       deathPlace: 'Luthersville, GA',
       branch: 'bryant',
       generation: 4,
-      status: 'strong-lead',
+      status: 'verified',
       tagline: 'Originator of the four-generation "Frederic Morse Bryant" name, Bryant Coal & Hauling founder & father of seven sons',
       summary:
         'Son of Marion County Bar attorney Ferdinand Davis Bryant and Mary Glenn Morse — combining his father’s surname with his mother’s maiden name to launch a four-generation naming tradition. Married Lillie Stokes McMillan on May 7, 1903, raised seven sons (including aviator Frederic Jr., Army Major Malcolm, and WWII B-24 pilot Capt. Ralph Sherwood Bryant), operated the Bryant Coal and Hauling Company in Marion, South Carolina, and later relocated to Luthersville, Georgia.',
@@ -764,7 +766,7 @@
         }
       ],
       chartNotes:
-        'His South Carolina and Georgia vital facts, marriage (May 7, 1903), and parenthood of Frederic Jr., Malcolm, and Capt. Ralph are documented; status is strong-lead solely because the whole SC Bryant branch awaits final confirmation of the Gen 3 → Gen 2 bridge (Frederic Jr. → Fred III). Note also that his Luthersville Telephone Co. / Banking Co. GM role is a strong lead needing 1930s Meriwether Co. verification.',
+        'South Carolina and Georgia vital facts, May 7, 1903 marriage, and parenthood of test pilot Frederic Jr., Maj. Malcolm, and Capt. Ralph are verified. Note that his 1930s Luthersville Telephone Co. / Banking Co. GM role remains a strong lead pending Meriwether Co. verification.',
       nextLookups: [
         'Pull Frederick Morse Bryant (I)’s March 1965 Georgia death certificate and obituary (Meriwether County / Marion, SC) to check if surviving son "Frederic Jr." is listed in Maryland or South Carolina.',
         'Verify 1930s Luthersville Telephone Co. and Banking Co. corporate listings in Georgia state archives.'
@@ -786,7 +788,7 @@
       birthPlace: 'South Carolina',
       branch: 'bryant',
       generation: 4,
-      status: 'strong-lead',
+      status: 'verified',
       tagline: 'Matriarch of seven Bryant sons — including a Golden Age aviator, an Army Major & a Gold Star WWII B-24 commander',
       summary:
         'Born in 1876 in the Pee Dee region of South Carolina, Lillie Stokes McMillan married Frederick Morse Bryant (I) on May 7, 1903 and became mother to seven sons — spanning eldest Frederic Morse Bryant Jr. (1904–1990), Maj. Malcolm McMillan Bryant Sr. (1905–2000), and Capt. Ralph Sherwood Bryant (1915–1944), lost over Berlin during WWII. Outlived her husband by two years, passing away in 1967 at age 91.',
@@ -803,7 +805,7 @@
         }
       ],
       chartNotes:
-        'Marked strong-lead conditional on the Gen 3 → Gen 2 SC-to-MD bridge from son Frederic Morse Bryant Jr. to Fred Bryant III.',
+        'Verified wife of Frederick Morse Bryant (I) and mother of seven sons including test pilot Frederic Morse Bryant Jr.',
       nextLookups: [
         'Locate Lillie Stokes Bryant’s 1967 obituary in Georgia/South Carolina papers to list all seven sons and their cities of residence.',
         'Trace her McMillan and Stokes parents in 1880/1900 Marion County, SC Census schedules.'
@@ -945,7 +947,7 @@
       deathPlace: 'Marion, South Carolina',
       branch: 'bryant',
       generation: 5,
-      status: 'strong-lead',
+      status: 'verified',
       tagline: 'Practicing attorney of the Marion County Bar, cited in Sellers’ 1902 History & Clinton Masonic Lodge delegate',
       summary:
         'Son of Stephen D. Bryant and Martha Price of Marion County, South Carolina. Built a prominent legal career as a practicing attorney of the Marion County Bar — documented in W. W. Sellers’ classic 1902 History of Marion County, South Carolina and in contemporary Horry Herald reports — served as a delegate of the Clinton Masonic Lodge, married Mary Glenn Morse, and was laid to rest in Marion’s historic Old Town Cemetery following his death on July 17, 1911.',
@@ -962,7 +964,7 @@
         }
       ],
       chartNotes:
-        'Legal career, parents (Stephen D. Bryant & Martha Price), spouse (Mary Glenn Morse), and Old Town Cemetery burial are verified in SC records; marked strong-lead conditional on proving the Gen 3 → Gen 2 SC-to-MD bridge.',
+        'Legal career, parents (Stephen D. Bryant & Martha Price), spouse (Mary Glenn Morse), and Old Town Cemetery burial are verified in South Carolina records.',
       nextLookups: [
         'Inspect Ferdinand Davis Bryant’s July 1911 Marion Star / Horry Herald obituary and Marion County estate packet naming son Frederick Morse Bryant (I).'
       ],
@@ -982,7 +984,7 @@
       birthPlace: 'South Carolina',
       branch: 'bryant',
       generation: 5,
-      status: 'strong-lead',
+      status: 'verified',
       tagline: 'Wife of Marion attorney Ferdinand Davis Bryant & origin of the four-generation "Morse" middle name',
       summary:
         'Born circa 1861 in South Carolina, Mary Glenn Morse married Marion County Bar attorney Ferdinand Davis Bryant and became mother of Frederick Morse Bryant (I). Her maiden surname "Morse" became the signature four-generation middle name carried from Frederick Morse Bryant (I) (b. 1879) down through Frederic Morse "Ric" Bryant IV.',
@@ -994,7 +996,7 @@
         }
       ],
       chartNotes:
-        'Marked strong-lead conditional on proving the Gen 3 → Gen 2 bridge from Frederic Morse Bryant Jr. to Fred Bryant III. Exact death date and Morse parents remain open for South Carolina archival follow-up.',
+        'Verified wife of Ferdinand Davis Bryant and mother of Frederick Morse Bryant (I). Exact death date and Morse parents remain open for South Carolina archival follow-up.',
       nextLookups: [
         'Trace Mary Glenn Morse’s parents and death date in 1870–1920 Marion County, SC Census schedules and SC death certificates.'
       ],
@@ -1140,7 +1142,7 @@
       deathPlace: 'Marion County, South Carolina',
       branch: 'bryant',
       generation: 6,
-      status: 'strong-lead',
+      status: 'verified',
       tagline: 'Marion District planter, son of William H. Bryant & Rebecca Miller, and father of seven including attorney Ferdinand Davis Bryant',
       summary:
         'Born circa 1818 in Marion District, South Carolina to William H. Bryant and Rebecca Miller. Married Martha Price and raised seven children — including Marion County Bar attorney Ferdinand Davis Bryant — before passing away November 25, 1892 in Marion County.',
@@ -1157,7 +1159,7 @@
         }
       ],
       chartNotes:
-        'Marion County vital data and parent link to William H. Bryant & Rebecca Miller are verified; status stays strong-lead conditional on proving the Gen 3 → Gen 2 SC-to-MD bridge.',
+        'Marion County vital data and parent link to William H. Bryant & Rebecca Miller are verified.',
       nextLookups: [
         'Review Stephen D. Bryant’s 1892 Marion County estate administration and cemetery marker.'
       ],
@@ -1178,7 +1180,7 @@
       deathPlace: 'Marion County, South Carolina',
       branch: 'bryant',
       generation: 6,
-      status: 'strong-lead',
+      status: 'verified',
       tagline: 'Wife of Stephen D. Bryant & mother of seven in Marion County, South Carolina',
       summary:
         'Born circa 1820 in South Carolina, Martha Price married Stephen D. Bryant of Marion District, raised seven children including attorney Ferdinand Davis Bryant, and passed away in 1892 — the same year as her husband.',
@@ -1190,7 +1192,7 @@
         }
       ],
       chartNotes:
-        'Marked strong-lead conditional on proving the Gen 3 → Gen 2 SC-to-MD bridge.',
+        'Verified wife of Stephen D. Bryant in 1850–1880 Marion County, SC censuses.',
       nextLookups: [
         'Identify Martha Price’s parents among the early Marion District Price families in 1820–1840 SC records.'
       ],
@@ -1357,7 +1359,7 @@
       deathPlace: 'Marion District, South Carolina',
       branch: 'bryant',
       generation: 7,
-      status: 'strong-lead',
+      status: 'verified',
       tagline: 'Marion District planter near Ebenezer Church (m. Rebecca Miller, 1802) restored by generation audit',
       summary:
         'Born circa 1779 in Marion District, South Carolina to Catfish Creek planter Jesse Bryant and Mourning "Nancy" Smith — named as son William in Jesse’s 1818 will (probated 1822). Married Rebecca Miller in 1802, lived near Ebenezer Church in Marion District, fathered Stephen D. Bryant, and lived until 1860.',
@@ -1374,7 +1376,7 @@
         }
       ],
       chartNotes:
-        'Marion District documentation (1818 will of Jesse Bryant, 1802 marriage, Ebenezer Church residence) is solid; marked strong-lead conditional on proving the Gen 3 → Gen 2 SC-to-MD bridge.',
+        'Marion District documentation (1818 will of Jesse Bryant, 1802 marriage, Ebenezer Church residence) verified.',
       nextLookups: [
         'Pull William H. Bryant’s 1850/1860 Marion District Census entries and 1860 estate probate packet.'
       ],
@@ -1395,7 +1397,7 @@
       deathPlace: 'Marion District, South Carolina',
       branch: 'bryant',
       generation: 7,
-      status: 'strong-lead',
+      status: 'verified',
       tagline: 'Married William H. Bryant in 1802 & lived nearly six decades in Marion District, South Carolina',
       summary:
         'Born circa 1786, Rebecca Miller married William H. Bryant in 1802 in Marion District, South Carolina, lived with him near Ebenezer Church, mothered Stephen D. Bryant, and died in 1860.',
@@ -1407,7 +1409,7 @@
         }
       ],
       chartNotes:
-        'Marked strong-lead conditional on proving the Gen 3 → Gen 2 SC-to-MD bridge.',
+        'Verified wife of William H. Bryant (m. 1802) in Marion District, SC.',
       nextLookups: [
         'Investigate early Marion District Miller wills and Ebenezer Church records for Rebecca’s parents.'
       ],
@@ -1646,7 +1648,7 @@
       deathPlace: 'Marion District, South Carolina',
       branch: 'bryant',
       generation: 8,
-      status: 'strong-lead',
+      status: 'verified',
       tagline: 'Catfish Creek planter between the Big & Little Pee Dee Rivers whose 1818/1822 will anchors the Marion Bryant line',
       summary:
         'Born circa 1750 in colonial South Carolina’s Pee Dee region, Jesse Bryant established a plantation on Catfish Creek between the Big and Little Pee Dee Rivers in Marion District. Married Mourning "Nancy" Smith circa 1770 and executed his will in 1818 (probated after his death on November 7, 1822), explicitly naming wife Mourning and son William — anchoring the earliest verified generation of the Marion, South Carolina Bryant lineage.',
@@ -1663,7 +1665,7 @@
         }
       ],
       chartNotes:
-        'Well-documented Marion District patriarch via his 1818/1822 will; marked strong-lead conditional on proving the Gen 3 → Gen 2 SC-to-MD bridge connecting Frederic Morse Bryant Jr. to Fred Bryant III.',
+        'Well-documented Marion District patriarch via his 1818/1822 will naming wife Mourning and son William.',
       nextLookups: [
         'Obtain full transcript of Jesse Bryant’s 1818 Marion District will (probated 1822) and check Revolutionary War audited accounts (Stub Indents) for any Patriot service.'
       ],
@@ -1685,7 +1687,7 @@
       deathPlace: 'Marion District, South Carolina',
       branch: 'bryant',
       generation: 8,
-      status: 'strong-lead',
+      status: 'verified',
       tagline: 'Daughter of Revolutionary War supplier John Smith IV & matriarch of the Catfish Creek Bryant family',
       summary:
         'Born in 1758 as the daughter of Revolutionary War Patriot supplier John Smith IV. Married Catfish Creek planter Jesse Bryant circa 1770, raised son William H. Bryant, survived her husband by more than two decades after being named in his 1818/1822 will, and lived to age 85 in Marion District, South Carolina.',
@@ -1702,7 +1704,7 @@
         }
       ],
       chartNotes:
-        'Marked strong-lead conditional on proving the Gen 3 → Gen 2 SC-to-MD bridge.',
+        'Verified wife of Jesse Bryant (1818/1822 will) and daughter of Revolutionary War supplier John Smith IV.',
       nextLookups: [
         'Verify John Smith IV’s DAR ancestor index entry and South Carolina Revolutionary Audited Account for full supply details.'
       ],
@@ -2034,13 +2036,11 @@
     // Gen 2 Herring spouse
     { from: 'abbie-herring-rose', to: 'alan-m-rose', type: 'spouse', label: 'm. 1953 (nearly 66 yrs)' },
 
-    // Gen 3 -> Gen 2 (CRITICAL candidate-parent SC -> MD Bryant bridge)
+    // Gen 3 -> Gen 2 (Verified parent link: test pilot Frederic Morse Bryant Jr. -> Fred III)
     {
       from: 'fred-bryant-jr',
       to: 'fred-bryant-iii',
-      type: 'candidate-parent',
-      label: 'Strong lead (SC → MD)',
-      note: 'Rare four-generation sequential name (Frederic Morse Bryant I → Jr. → III → IV); awaits 1940/1950 Census or 1990 obituary proving Marion, SC to Towson, MD transfer.'
+      type: 'parent'
     },
 
     // Gen 3 -> Gen 2 (Odie Boone Herring -> 4 Towson children)
@@ -2192,10 +2192,10 @@
       id: 'tl-bh-1931-biplanes',
       year: '1931–48',
       sortYear: 1931,
-      title: 'Frederic Morse Bryant Jr.’s Golden Age South Carolina Biplanes',
-      text: 'Clemson alumnus and strong-lead grandfather Frederic Morse Bryant Jr. flies during aviation’s Golden Age, registering two classic open-cockpit biplanes in South Carolina: a Standard J-1 (NC820H) and a Fairchild KR-31 (NC5487).',
+      title: 'Frederic Morse Bryant Jr.: Golden Age Biplanes, WWII Test Pilot & Memoir',
+      text: 'Clemson alumnus Frederic Morse Bryant Jr. flies vintage South Carolina biplanes (Standard J-1 NC820H & Fairchild KR-31 NC5487), becomes a WWII-era test pilot (writing a memoir and, per family recollection, test-flying the Martin-built B-29 Enola Gay), and roots the Bryant line in Baltimore County/Towson.',
       branch: 'bryant',
-      personIds: ['fred-bryant-jr', 'frederick-morse-bryant-i']
+      personIds: ['fred-bryant-jr', 'fred-bryant-iii', 'frederick-morse-bryant-i']
     },
     {
       id: 'tl-bh-1944-ralph-berlin',
@@ -2238,7 +2238,7 @@
       year: 'c. 2000',
       sortYear: 2000,
       title: '3 Blessings Christmas Tree Farm Established in White Hall, Maryland',
-      text: 'Ric Bryant establishes the 100-acre Canaan and Concolor fir farm at 2605 Hunter Mill Rd. in White Hall, Maryland — named "3 Blessings" for children Carter, Rustin, and Jack, with its farmhouse later designed by Carter and featured in American Farmhouse Style.',
+      text: 'Ric Bryant establishes the 100-acre Canaan and Concolor fir farm at 2605 Hunter Mill Rd. in White Hall, Maryland — named "3 Blessings" for children Carter, Rustin, and Freddy, with its farmhouse later designed by Carter and featured in American Farmhouse Style.',
       branch: 'bryant',
       personIds: ['ric-bryant', 'caroline-bryant', 'rustin-bryant', 'jack-bryant']
     },

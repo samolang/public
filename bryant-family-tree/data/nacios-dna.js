@@ -1705,7 +1705,7 @@
     {
       id: 'bryant-core',
       label: 'Caroline Core (Bryant · Herring · Powell · Morris)',
-      description: 'Clean 4-generation starting tree for Caroline "Carter" Bryant (with Samuel Lang, brothers Rustin & Jack, parents Ric & Margaret, 4 grandparents & great-grandparents) — click +N on any card to unfold colonial & historic branches.',
+      description: 'Clean 4-generation starting tree for Caroline "Carter" Bryant (with Samuel Lang, brothers Rustin & Freddy, parents Ric & Margaret, 4 grandparents & great-grandparents) — click +N on any card to unfold colonial & historic branches.',
       focusId: 'caroline-bryant',
       visibleIds: [
         'samuel-lang', 'caroline-bryant', 'rustin-bryant', 'jack-bryant',
