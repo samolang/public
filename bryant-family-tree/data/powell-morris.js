@@ -27,7 +27,7 @@
       status: 'verified',
       tagline: 'Mother of Carter, Rustin & Freddy Bryant; co-host of White Hall’s 3 Blessings Christmas Tree Farm',
       summary:
-        'Daughter of Philip Noble Powell and Margaret Glenn "Margie" Morris, raised in Baltimore’s Towson/Ruxton community. Married Frederic Morse "Ric" Bryant IV; mother of Caroline "Carter" Bryant, Rustin Bryant, and Frederick Jackson "Freddy" Bryant. Together with Ric she co-hosts White Hall’s 3 Blessings Christmas Tree Farm in northern Baltimore County, bridging the Powell–Rustin–Morris episcopal and colonial-heritage lines with the Bryant–Herring family.',
+        'Daughter of Philip Noble Powell and Margaret Glenn "Margie" Morris, raised in Baltimore’s Towson/Ruxton community. Married Frederic Morse "Ric" Bryant IV; mother of Caroline "Carter" Bryant, Rustin Bryant, and Frederic Jackson "Freddy" Bryant. Together with Ric she co-hosts White Hall’s 3 Blessings Christmas Tree Farm in northern Baltimore County, bridging the Powell–Rustin–Morris episcopal and colonial-heritage lines with the Bryant–Herring family.',
       tidbits: [
         {
           title: 'White Hall’s 3 Blessings Christmas Tree Farm',

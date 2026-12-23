@@ -38,7 +38,7 @@
         },
         {
           title: 'Namesake Third of "3 Blessings"',
-          text: 'Along with younger brothers Rustin and Freddy (Frederick Jackson Bryant), Carter is one of the three Bryant children honored in the name of their father’s White Hall farm, 3 Blessings Christmas Tree Farm.',
+          text: 'Along with younger brothers Rustin and Freddy (Frederic Jackson Bryant), Carter is one of the three Bryant children honored in the name of their father’s White Hall farm, 3 Blessings Christmas Tree Farm.',
           confidence: 'verified'
         }
       ],
@@ -64,7 +64,7 @@
       status: 'verified',
       tagline: 'Hereford HS All-Metro lacrosse Player of the Year, UMD Terrapins attackman & RCR Wealth Advisors AVP',
       summary:
-        'Brother of Caroline "Carter" Bryant and Frederick Jackson "Freddy" Bryant. Starred at Hereford High School as Baltimore Sun All-Metro Lacrosse Player of the Year before playing 30 games as an attackman for the University of Maryland Terrapins (Class of 2014). Joined his father’s practice as Assistant Vice President and financial advisor at RCR Wealth Advisors / Janney Montgomery Scott; married Anne, with whom he has three daughters (Poppy, Mimi, and Eloise).',
+        'Brother of Caroline "Carter" Bryant and Frederic Jackson "Freddy" Bryant. Starred at Hereford High School as Baltimore Sun All-Metro Lacrosse Player of the Year before playing 30 games as an attackman for the University of Maryland Terrapins (Class of 2014). Joined his father’s practice as Assistant Vice President and financial advisor at RCR Wealth Advisors / Janney Montgomery Scott; married Anne, with whom he has three daughters (Poppy, Mimi, and Eloise).',
       tidbits: [
         {
           title: 'Hereford HS All-Metro Player of the Year & Maryland Terrapin (2014)',
@@ -83,7 +83,7 @@
         }
       ],
       chartNotes:
-        'Official umterps.com Terrapins athletic bio explicitly names parents Ric and Margaret Bryant and siblings Carter and Jack (Frederick Jackson "Freddy" Bryant), corroborating all three Gen 0 siblings.',
+        'Official umterps.com Terrapins athletic bio explicitly names parents Ric and Margaret Bryant and siblings Carter and Jack (Frederic Jackson "Freddy" Bryant), corroborating all three Gen 0 siblings.',
       nextLookups: [
         'Document Hereford HS state championship and All-Metro lacrosse press clippings in the family archive.'
       ],
@@ -95,20 +95,20 @@
 
     {
       id: 'jack-bryant',
-      name: 'Frederick Jackson "Freddy" Bryant',
+      name: 'Frederic Jackson "Freddy" Bryant',
       nicknames: ['Freddy', 'Jack'],
       dates: 'Living',
       birthPlace: 'Baltimore area, Maryland',
       branch: 'bryant',
       generation: 0,
       status: 'verified',
-      tagline: 'Youngest of the three children of Ric & Margaret Powell Bryant; carries the family’s multi-generational Frederick name',
+      tagline: 'Youngest of the three children of Ric & Margaret Powell Bryant; carries the family’s multi-generational Frederic name',
       summary:
-        'Youngest child of Frederic Morse "Ric" Bryant IV and Margaret (Powell) Bryant, and younger brother of Caroline "Carter" Bryant and James "Rustin" Bryant. Known to family as "Freddy" (and listed as "Jack" in brother Rustin’s University of Maryland athletic bio), his full name Frederick Jackson Bryant carries forward the Bryant family’s five-generation Frederick/Frederic naming tradition and makes him one of the three children honored in the name of 3 Blessings Christmas Tree Farm.',
+        'Youngest child of Frederic Morse "Ric" Bryant IV and Margaret (Powell) Bryant, and younger brother of Caroline "Carter" Bryant and James "Rustin" Bryant. Known to family as "Freddy" (and listed as "Jack" in brother Rustin’s University of Maryland athletic bio), his full name Frederic Jackson Bryant carries forward the Bryant family’s five-generation Frederic naming tradition and makes him one of the three children honored in the name of 3 Blessings Christmas Tree Farm.',
       tidbits: [
         {
-          title: 'Fifth-Generation Bearer of the "Frederick/Frederic" Name',
-          text: 'Named Frederick Jackson Bryant and known as "Freddy," continuing the family naming line running from Frederick Morse Bryant (I) (b. 1879) through Frederic Jr., Fred III, and father Ric (Frederic IV).',
+          title: 'Fifth-Generation Bearer of the "Frederic" Name',
+          text: 'Named Frederic Jackson Bryant (preserving the family’s distinctive no-"k" spelling) and known as "Freddy," continuing the naming line running from Frederick Morse Bryant (I) (b. 1879) through Frederic Jr., Fred III, and father Ric (Frederic IV).',
           confidence: 'verified'
         },
         {
@@ -118,12 +118,12 @@
         }
       ],
       chartNotes:
-        'Full name Frederick Jackson Bryant ("Freddy") confirmed directly by family; canonical node ID kept as jack-bryant for cross-link continuity (also appears as "Jack" in Rustin’s umterps.com roster bio).',
+        'Full name Frederic Jackson Bryant ("Freddy") confirmed directly by family; canonical node ID kept as jack-bryant for cross-link continuity (also appears as "Jack" in Rustin’s umterps.com roster bio).',
       nextLookups: [
         'Add family-supplied educational and career highlights as desired.'
       ],
       sources: [
-        { label: 'Family Confirmation (Frederick Jackson "Freddy" Bryant)', url: '' },
+        { label: 'Family Confirmation (Frederic Jackson "Freddy" Bryant)', url: '' },
         { label: 'University of Maryland Athletics (umterps.com — Rustin Bryant Bio)', url: 'https://umterps.com/' }
       ]
     },
@@ -151,7 +151,7 @@
         },
         {
           title: 'Sole Proprietor of 3 Blessings Christmas Tree Farm (White Hall, MD)',
-          text: 'Owns and operates the 100-acre Canaan and Concolor fir farm at 2605 Hunter Mill Rd., White Hall, Maryland — named "3 Blessings" after his three children, Carter, Rustin, and Freddy (Frederick Jackson Bryant).',
+          text: 'Owns and operates the 100-acre Canaan and Concolor fir farm at 2605 Hunter Mill Rd., White Hall, Maryland — named "3 Blessings" after his three children, Carter, Rustin, and Freddy (Frederic Jackson Bryant).',
           confidence: 'verified'
         },
         {
