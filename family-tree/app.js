@@ -1,5 +1,5 @@
 /**
- * Lang · Moag · Nacios — Interactive Archival Family Atlas
+ * Lang + Moag — Family Atlas
  * Zero-dependency frontend engine:
  *   - Non-overlapping PAV hierarchical pedigree layout
  *   - Coupled family-bus & candidate-curve SVG edge renderer
