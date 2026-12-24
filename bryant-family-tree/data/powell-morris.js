@@ -86,9 +86,9 @@
 
     {
       id: 'missy-powell-adams',
-      name: 'Priscilla "Missy" (Powell) Adams',
+      name: 'Priscilla Spalding "Missy" (Powell) Adams',
       maidenName: 'Powell',
-      nicknames: ['Missy'],
+      nicknames: ['Missy', 'Priscilla Spalding Powell'],
       dates: 'Sept. 28, 1956 – Apr. 17, 2026',
       birthYear: 1956,
       deathYear: 2026,
@@ -99,7 +99,7 @@
       status: 'strong-lead',
       tagline: 'Co-founder of Themis Bar Review, Sweet Briar alumna & Gibson Island sailor',
       summary:
-        'Daughter of Philip Noble Powell and Margaret Glenn "Margie" Morris. Educated at St. Paul’s School for Girls in Brooklandville and Sweet Briar College (her mother’s alma mater), Missy built a celebrated career in education and legal test preparation—teaching, working with BarBri, and co-founding Themis Bar Review. She met her husband Ross "Bubba" Adams while sailing at Gibson Island, later settling in Denver, Colorado, where they raised sons Philip and Whitman.',
+        'Daughter of Philip Noble Powell and Margaret Glenn "Margie" Morris (full maiden name Priscilla Spalding Powell per her May 30, 1982 Baltimore Sun engagement notice). Educated at St. Paul’s School for Girls in Brooklandville and Sweet Briar College (her mother’s alma mater), Missy built a celebrated career in education and legal test preparation—teaching, working with BarBri, and co-founding Themis Bar Review. She married William Ross "Bubba" Adams (of Roland Park and Rochester, NY) in September 1982 after meeting him sailing at Gibson Island, later settling in Denver, Colorado, where they raised sons Philip and Whitman.',
       tidbits: [
         {
           title: 'Co-Founder of Themis Bar Review',
@@ -108,16 +108,25 @@
         },
         {
           title: 'Gibson Island Sailing Romance & Ancestral Names',
-          text: 'Met husband Ross "Bubba" Adams sailing at Gibson Island on the Chesapeake Bay. Their sons Philip and Whitman honor both her father Philip Noble Powell and her great-grandmother Mary "Mamie" Irving (Whitman) Powell.',
+          text: 'Met husband William Ross "Bubba" Adams (a University of Rochester graduate then with Baker, Watts & Co.) sailing at Gibson Island on the Chesapeake Bay. Their sons Philip and Whitman honor both her father Philip Noble Powell and her great-grandmother Mary "Mamie" Irving (Whitman) Powell.',
           confidence: 'strong-lead'
         },
         {
-          title: 'St. Paul’s School for Girls & Sweet Briar College',
-          text: 'Graduated from St. Paul’s School for Girls in Baltimore County and followed mother Margie Morris Powell to Sweet Briar College in Virginia.',
-          confidence: 'strong-lead'
+          title: 'St. Paul’s School for Girls, Sweet Briar & 1982 Baltimore Sun Engagement',
+          text: 'Her May 30, 1982 Baltimore Sun engagement portrait confirms graduation from St. Paul’s School for Girls and Sweet Briar College, presentation at the Bachelors Cotillon, early work as catering sales manager at the Baltimore Convention Center, and her September 1982 wedding to William Ross Adams.',
+          confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/missy-powell-adams-1982-sun-engagement.jpg',
+          thumb: 'sources/thumbs/missy-powell-adams-1982-sun-engagement.jpg',
+          title: 'Adams–Powell Engagement (Portrait) — May 30, 1982 Baltimore Sun',
+          year: 1982,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Sunday, May 30, 1982, p. E10 / p. 90 (Newspapers.com)',
+          notes: 'Engagement portrait and announcement naming Priscilla Spalding Powell (St. Paul’s School for Girls, Sweet Briar College, Bachelors Cotillon) and William Ross Adams of Roland Park.'
+        },
         {
           file: 'sources/philip-noble-powell-2018-sun-obit.jpg',
           thumb: 'sources/thumbs/philip-noble-powell-2018-sun-obit.jpg',
@@ -129,10 +138,11 @@
         }
       ],
       sources: [
+        { label: 'The Baltimore Sun — Adams–Powell Engagement Portrait (May 30, 1982, p. 90 via Newspapers.com)', url: 'https://www.newspapers.com/image/377730571/' },
         { label: 'Priscilla "Missy" Powell Adams Obituary (Apr. 2026)', url: 'https://www.legacy.com/' },
         { label: 'Themis Bar Review Leadership History', url: 'https://www.themisbar.com/' }
       ],
-      chartNotes: 'The profile’s dates and career require independent evidence. Check an original death notice and the relevant professional records.',
+      chartNotes: 'Her 1982 engagement notice verifies her full maiden name, education, and spouse; her 2026 death date and Themis Bar Review biography await an original death notice and professional records.',
     },
 
     {
@@ -147,7 +157,7 @@
       status: 'strong-lead',
       tagline: 'Managing Director at Maury, Donnelly & Parr (colleague firm of Brendan Moag) & Pride of Baltimore supporter',
       summary:
-        'Only son of Philip Noble Powell and Margaret Glenn "Margie" Morris, carrying both his father’s and grandfather Bishop Noble Cilley Powell’s names. Married Anne Elizabeth "Betsy" Berndt in May 1986. Serves as Managing Director and Practice Leader for Asset Management Insurance at Baltimore’s historic brokerage Maury, Donnelly & Parr, Inc. (est. 1875)—a remarkable Baltimore crossover, as Samuel Lang’s uncle Brendan Moag works at the very same firm.',
+        'Only son of Philip Noble Powell and Margaret Glenn "Margie" Morris, carrying both his father’s and grandfather Bishop Noble Cilley Powell’s names. Graduated from Episcopal High School and attended Washington College; married Anne Elizabeth "Betsy" Berndt of Monkton on June 14, 1986 at Old St. Paul’s Episcopal Church (with his father as honor attendant). Serves as Managing Director and Practice Leader for Asset Management Insurance at Baltimore’s historic brokerage Maury, Donnelly & Parr, Inc. (est. 1875)—a remarkable Baltimore crossover, as Samuel Lang’s uncle Brendan Moag works at the very same firm.',
       tidbits: [
         {
           title: 'Baltimore Crossover: Maury, Donnelly & Parr, Inc.',
@@ -155,37 +165,66 @@
           confidence: 'strong-lead'
         },
         {
-          title: 'Maritime Heritage & Pride of Baltimore',
-          text: 'Longtime supporter of Pride of Baltimore and Maryland maritime preservation; married Anne Elizabeth "Betsy" Berndt in May 1986.',
-          confidence: 'strong-lead'
+          title: 'June 14, 1986 Wedding at Old St. Paul’s & Maritime Heritage',
+          text: 'The June 29, 1986 Baltimore Sun documents his June 14, 1986 marriage to Anne Elizabeth Berndt (daughter of Mr. and Mrs. William E. Berndt of Monkton) at Old St. Paul’s Episcopal Church, with Philip N. Powell Sr. as honor attendant; also a longtime supporter of Pride of Baltimore.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/noby-powell-1986-sun-wedding.jpg',
+          thumb: 'sources/thumbs/noby-powell-1986-sun-wedding.jpg',
+          title: 'Powell–Berndt Wedding (Portrait) — June 29, 1986 Baltimore Sun',
+          year: 1986,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Sunday, June 29, 1986, p. 123 (Weddings, Newspapers.com)',
+          notes: 'Wedding announcement with bridal portrait confirming June 14, 1986 marriage at Old St. Paul’s Episcopal Church, groom’s education at Episcopal High School and Washington College, and father as honor attendant.'
         }
       ],
       sources: [
-        { label: 'Maury, Donnelly & Parr Leadership Profile', url: 'https://www.mdpins.com/' },
-        { label: 'Baltimore Sun Marriage Notice (May 1986)', url: 'https://www.baltimoresun.com/' }
+        { label: 'The Baltimore Sun — Powell–Berndt Wedding Notice (June 29, 1986, p. 123 via Newspapers.com)', url: 'https://www.newspapers.com/image/378233366/' },
+        { label: 'Maury, Donnelly & Parr Leadership Profile', url: 'https://www.mdpins.com/' }
       ]
     },
 
     {
       id: 'molly-powell-finney',
-      name: 'Molly (Powell) Finney',
+      name: 'Mary Blair "Molly" (Powell) Finney',
       maidenName: 'Powell',
+      nicknames: ['Molly', 'Mary Blair Powell'],
       dates: 'Living',
       birthPlace: 'Baltimore, Maryland',
       branch: 'powell',
       generation: 1,
       status: 'verified',
-      tagline: 'Daughter of Philip & Margie Powell; married to Mac Finney',
+      tagline: 'Daughter of Philip & Margie Powell; married to James McDonnell "Mac" Finney',
       summary:
-        'Daughter of Philip Noble Powell and Margaret Glenn "Margie" Morris, and sister of Margaret Bryant, Missy Adams, and Noby Powell. Married to Mac Finney; named alongside her siblings in both her mother Margie’s and sister Missy’s 2026 family tributes.',
+        'Daughter of Philip Noble Powell and Margaret Glenn "Margie" Morris (full maiden name Mary Blair Powell per her Feb. 25, 1979 Baltimore Sun lead engagement announcement), and sister of Margaret Bryant, Missy Adams, and Noby Powell. Educated at St. Paul’s School for Girls, Stratford College (Danville, VA), and Towson State University, and presented at the Bachelors Cotillon. Engaged in February 1979 for a June wedding to James McDonnell "Mac" Finney (Gilman School & Bowdoin College, son of Dr. & Mrs. William H. M. Finney and grandson of Johns Hopkins surgeon Dr. John M. T. Finney).',
       tidbits: [
+        {
+          title: 'Feb. 25, 1979 Baltimore Sun Lead Engagement ("Miss Powell Is Engaged")',
+          text: 'Featured with a large portrait at the top of The Baltimore Sun’s society page on Feb. 25, 1979 announcing Mary Blair Powell’s engagement to James McDonnell Finney, tracing both sets of grandparents (Mr. & Mrs. Owen Morris of Richmond, Bishop Noble C. Powell & Mrs. Powell of Guilford, and Dr. & Mrs. John M. T. Finney of Roland Park).',
+          confidence: 'verified'
+        },
         {
           title: 'Four Powell Siblings',
           text: 'One of the four children raised by Philip and Margie Powell in Towson/Ruxton alongside Margaret Bryant, Missy Adams, and Philip "Noby" Powell Jr.',
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/molly-powell-finney-1979-sun-engagement.jpg',
+          thumb: 'sources/thumbs/molly-powell-finney-1979-sun-engagement.jpg',
+          title: '"Miss Powell Is Engaged" (Mary Blair Powell & James McDonnell Finney) — Feb. 25, 1979 Baltimore Sun',
+          year: 1979,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Sunday, February 25, 1979, p. 66 (Newspapers.com)',
+          notes: 'Lead society engagement portrait and announcement naming Mary Blair Powell (St. Paul’s School for Girls, Stratford College, Towson State, Bachelors Cotillon) and James McDonnell Finney.'
+        }
+      ],
       sources: [
+        { label: 'The Baltimore Sun — "Miss Powell Is Engaged" (Feb. 25, 1979, p. 66 via Newspapers.com)', url: 'https://www.newspapers.com/image/373393798/' },
         { label: 'Margaret Glenn "Margie" Morris Powell Obituary (2026)', url: 'https://www.legacy.com/' },
         { label: 'Priscilla "Missy" Powell Adams Obituary (Apr. 2026)', url: 'https://www.legacy.com/' }
       ]
@@ -259,6 +298,15 @@
           notes: 'Lists Philip Noble Powell as Engineer marrying Margaret Glenn Morris (daughter of Owen Morris & Priscilla Spalding), officiated by groom’s father Bishop Noble C. Powell.'
         },
         {
+          file: 'sources/powell-morris-1954-timesdispatch-wedding.jpg',
+          thumb: 'sources/thumbs/powell-morris-1954-timesdispatch-wedding.jpg',
+          title: '"Miss Margaret Glenn Morris Weds Philip Noble Powell" — Aug. 30, 1954 Richmond Times-Dispatch',
+          year: 1954,
+          type: 'newspaper',
+          citation: 'Richmond Times-Dispatch, Monday, August 30, 1954, p. 18 (Newspapers.com)',
+          notes: 'Detailed wedding report naming Bishop Noble C. Powell and Rev. Dr. Churchill J. Gibson as officiants, Lt. Thomas Hooker Powell as best man, Katharine Spalding Morris as maid of honor, and Owen Morris Jr. as usher.'
+        },
+        {
           file: 'sources/philip-noble-powell-2018-sun-obit.jpg',
           thumb: 'sources/thumbs/philip-noble-powell-2018-sun-obit.jpg',
           title: 'Philip Noble Powell — Oct. 3, 2018 Baltimore Sun Obituary (with Portrait)',
@@ -296,19 +344,31 @@
           confidence: 'strong-lead'
         },
         {
-          title: 'Orthopedic Surgeon in Wartime South Vietnam (1967–68)',
-          text: 'Served in the Mekong Delta as an orthopedic surgeon at Can Tho Municipal Hospital in South Vietnam during 1967–68, treating civilian and wartime trauma cases.',
-          confidence: 'strong-lead'
+          title: 'Orthopedic Surgeon in Wartime South Vietnam (Nov. 1967 Baltimore Sun)',
+          text: 'The Nov. 7, 1967 Baltimore Sun ("Doctor Is Viet Volunteer") confirms that Dr. Thomas H. Powell of the 5900 block Charlesmeade Road, an orthopedic surgeon at Johns Hopkins Hospital, was serving in South Vietnam for two months; secondary alumni and family records note he volunteered treating civilian and wartime trauma cases in the Mekong Delta.',
+          confidence: 'verified'
         },
         {
           title: 'Princeton, U.S. Army & Johns Hopkins Medicine',
-          text: 'Princeton A.B. (1954), U.S. Army 1st Lieutenant (1954–56), Johns Hopkins M.D. (1962), and member of the Johns Hopkins orthopedic surgery faculty.',
+          text: 'Princeton A.B. (1954), U.S. Army 1st Lieutenant (1954–56; named Lt. Thomas Hooker Powell as best man at brother Philip’s Aug. 1954 Richmond wedding), Johns Hopkins M.D. (1962), and Johns Hopkins orthopedic surgery faculty.',
           confidence: 'strong-lead'
         }
       ],
+      documents: [
+        {
+          file: 'sources/thomas-hooker-powell-1967-sun-vietnam.jpg',
+          thumb: 'sources/thumbs/thomas-hooker-powell-1967-sun-vietnam.jpg',
+          title: '"Doctor Is Viet Volunteer" — Nov. 7, 1967 Baltimore Sun',
+          year: 1967,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Tuesday, November 7, 1967, p. C15 / p. 35 (Newspapers.com)',
+          notes: 'Brief metro notice reporting Johns Hopkins Hospital orthopedic surgeon Dr. Thomas H. Powell serving a two-month volunteer tour in South Vietnam.'
+        }
+      ],
       chartNotes:
-        'Privacy guard: no primary scans are attached directly to this profile (potentially living); Thomas H. Powell appears in Bishop Noble C. Powell’s Oct. 17, 1941 Baltimore Sun family photograph and 1950 Baltimore census records. Check original birth and family records before attributing his middle name to a particular ancestor.',
+        'Privacy guard: only the public 1967 newspaper notice is attached directly to this potentially living profile (no vital, census, or portrait files); Thomas H. Powell also appears in Bishop Noble C. Powell’s Oct. 17, 1941 Baltimore Sun family photograph and 1950 Baltimore census records.',
       sources: [
+        { label: 'The Baltimore Sun — "Doctor Is Viet Volunteer" (Nov. 7, 1967, p. 35 via Newspapers.com)', url: 'https://www.newspapers.com/image/377291615/' },
         { label: 'Johns Hopkins Medicine & Princeton ’54 Alumni Records', url: 'https://alumni.princeton.edu/' },
         { label: 'David Hein, Noble Powell and the Episcopal Establishment in the Twentieth Century (2001)', url: 'https://www.worldcat.org/' }
       ]
@@ -333,8 +393,8 @@
       tidbits: [
         {
           title: '50 Years & 20-Year Executive Director: Maryland House & Garden Pilgrimage',
-          text: 'Stewarded Maryland’s premier historic-preservation home tour for five decades, serving 20 years as Executive Director. Quoted in Baltimore Magazine’s feature “Behind the Gilt Curtain”: “There’s definitely curiosity at work…”',
-          confidence: 'strong-lead'
+          text: 'Stewarded Maryland’s premier historic-preservation home tour for five decades—named on the MHGP central committee in the Apr. 22, 1979 Baltimore Sun and quoted as Executive Director in the Feb. 1, 2008 Bay Times & Record Observer ("our planning begins a year in advance as [our] committee members seek out the most interesting sites, some of which have never before been open to the public").',
+          confidence: 'verified'
         },
         {
           title: 'Names on the marriage certificate',
@@ -379,18 +439,45 @@
           type: 'marriage',
           citation: 'Virginia Certificate of Marriage (Richmond, VA, Aug. 28, 1954)',
           notes: 'Confirms parents Owen Morris & Priscilla Spalding and documents Bishop Noble C. Powell officiating her marriage to Philip Noble Powell.'
+        },
+        {
+          file: 'sources/powell-morris-1954-timesdispatch-wedding.jpg',
+          thumb: 'sources/thumbs/powell-morris-1954-timesdispatch-wedding.jpg',
+          title: '"Miss Margaret Glenn Morris Weds Philip Noble Powell" — Aug. 30, 1954 Richmond Times-Dispatch',
+          year: 1954,
+          type: 'newspaper',
+          citation: 'Richmond Times-Dispatch, Monday, August 30, 1954, p. 18 (Newspapers.com)',
+          notes: 'Wedding report describing her white organdie gown, bridal party including sister Katharine Spalding Morris (maid of honor) and brother Owen Morris Jr., and ceremony at St. James’s Episcopal Church.'
+        },
+        {
+          file: 'sources/margie-powell-1979-sun-mhgp.jpg',
+          thumb: 'sources/thumbs/margie-powell-1979-sun-mhgp.jpg',
+          title: '"House and Garden Pilgrimage Set" (Central Committee) — Apr. 22, 1979 Baltimore Sun',
+          year: 1979,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Sunday, April 22, 1979, p. E2 / p. 66 (Newspapers.com)',
+          notes: 'Names Mrs. Philip N. Powell on the central committee of the Maryland House and Garden Pilgrimage.'
+        },
+        {
+          file: 'sources/margie-powell-2008-baytimes-mhgp.jpg',
+          thumb: 'sources/thumbs/margie-powell-2008-baytimes-mhgp.jpg',
+          title: 'Maryland House & Garden Pilgrimage Feature (Executive Director Quote) — Feb. 1, 2008 Bay Times',
+          year: 2008,
+          type: 'newspaper',
+          citation: 'Bay Times and Record Observer (Centreville, MD), Friday, February 1, 2008, p. A6 (by Jennifer Gunshannon, Newspapers.com)',
+          notes: 'Quotes Margaret Powell as Executive Director of the 71st annual Maryland House and Garden Pilgrimage.'
         }
       ],
       chartNotes:
-        'The certificate names both parents. The exact vital dates and later biographical details come from outside references. Inspect the original notice and any Colonial Dames application with its supporting documents.',
+        'The 1954 certificate and press notices verify her parentage, wedding, and decades of MHGP leadership. Exact 2026 death date and Colonial Dames application details remain to be confirmed from primary records.',
       nextLookups: [
         'Request Margie Morris Powell’s qualifying ancestor record from NSCDA-MD (Mount Clare Museum House / Baltimore archives).'
       ],
       sources: [
         { label: 'Richmond Times-Dispatch Wedding Report (Aug. 30, 1954 via Newspapers.com)', url: 'https://www.newspapers.com/image/828637025/' },
+        { label: 'The Baltimore Sun — MHGP Central Committee (Apr. 22, 1979, p. 66 via Newspapers.com)', url: 'https://www.newspapers.com/image/373458905/' },
+        { label: 'Bay Times & Record Observer — MHGP Executive Director Feature (Feb. 1, 2008, p. A6 via Newspapers.com)', url: 'https://www.newspapers.com/image/115890387/' },
         { label: 'Virginia Certificate of Marriage (Aug. 28, 1954) & 1940 Richmond Census', url: 'https://www.ancestry.com/' },
-        { label: 'Baltimore Magazine — "Behind the Gilt Curtain" (Maryland House & Garden Pilgrimage)', url: 'https://www.baltimoremagazine.com/' },
-        { label: 'Sweet Briar College Class of 1954 Alumnae Notes', url: 'https://sbc.edu/' },
         { label: 'Margaret Glenn "Margie" Morris Powell Obituary (Oct. 2026)', url: 'https://www.legacy.com/' }
       ]
     },
@@ -398,35 +485,44 @@
     {
       id: 'owen-morris-jr',
       name: 'Owen Morris Jr.',
-      dates: 'c. 1935 – Nov. 20, 2011',
+      dates: 'c. 1935–36 – Nov. 20, 2011',
       birthYear: 1935,
       deathYear: 2011,
       birthPlace: 'Richmond, VA',
       deathPlace: 'Richmond, VA',
       branch: 'morris',
       generation: 2,
-      status: 'strong-lead',
+      status: 'verified',
       tagline: 'Brother of Margie Powell; purchasing executive for iconic American food brands & St. James’s pillar',
       summary:
-        'Brother of Margaret Glenn "Margie" (Morris) Powell and Katharine "Kathy" (Morris) Loomis, and only son of Owen Morris Sr. and Priscilla Moore Spalding. Educated at Episcopal High School (Class of 1956), the University of Virginia, and the University of Richmond, with service in the U.S. Army. Built an executive career as Director of Purchasing for beloved American consumer icons—American Tobacco, Eskimo Pie, C.F. Sauer, Whitman’s Chocolates, and Tasty Baking Co. Married Elsie Tucker Ellerson for 51 years; served on the vestry and as Sunday School Superintendent of St. James’s Episcopal Church in Richmond; interred at historic Hollywood Cemetery.',
+        'Brother of Margaret Glenn "Margie" (Morris) Powell and Katharine "Kathy" (Morris) Loomis, and only son of Owen Morris Sr. and Priscilla Moore Spalding. Educated at Thomas Jefferson High School, Episcopal High School, the University of Virginia, and the University of Richmond (graduate), with service in the U.S. Army. Built an executive career with American Tobacco Co., Eskimo Pie, C.F. Sauer Co., and (after relocating to Philadelphia in 1977) as Director of Purchasing for Whitman’s Chocolates and Tasty Baking Co. Married Elsie Tucker Ellerson for 51 years; served on the vestry and as Sunday School Superintendent of St. James’s Episcopal Church in Richmond; died Nov. 20, 2011 at age 75.',
       tidbits: [
         {
           title: 'Executive Behind Five Classic American Brands',
-          text: 'Directed purchasing and supply leadership across American Tobacco, Eskimo Pie, Richmond’s C.F. Sauer Co., Whitman’s Chocolates, and Tasty Baking Co. (Tastykake).',
-          confidence: 'strong-lead'
+          text: 'His Nov. 27, 2011 Richmond Times-Dispatch obituary confirms his career with American Tobacco Co., Eskimo Pie, Richmond’s C.F. Sauer Co., and (from 1977 in Philadelphia) as Director of Purchasing for Whitman’s Chocolates and Tasty Baking Co.',
+          confidence: 'verified'
         },
         {
-          title: 'St. James’s Episcopal Church & Hollywood Cemetery',
-          text: 'Lifelong leader at Richmond’s St. James’s Episcopal Church (the same sanctuary where sister Margie married Philip Powell in 1954), serving as vestryman and Sunday School Superintendent; buried in Richmond’s landmark Hollywood Cemetery beside father Owen Morris Sr.',
-          confidence: 'strong-lead'
+          title: 'St. James’s Episcopal Church & Family Croquet Champion',
+          text: 'Former Sunday School Superintendent and vestry member at St. James’s Episcopal Church (1205 W. Franklin St.), member of the Commonwealth Club and Westmoreland Club, and longtime competitor in the family’s 50+ year "East Coast Championship" annual croquet tournament.',
+          confidence: 'verified'
         },
         {
           title: '51-Year Marriage to Elsie Tucker Ellerson',
-          text: 'Married Elsie Tucker Ellerson for 51 years; educated at Episcopal High School (’56), UVA, and the University of Richmond before U.S. Army service.',
-          confidence: 'strong-lead'
+          text: 'Married Elsie Tucker Ellerson for 51 years, raising Tucker Morris Taylor, Owen Morris III, and Sarah Morris Walker; survived by eight grandchildren and sisters Margaret Morris Powell (Philip) of Baltimore and Katharine Morris Loomis (Robert) of Virginia Beach.',
+          confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/owen-morris-jr-2011-timesdispatch-obit.jpg',
+          thumb: 'sources/thumbs/owen-morris-jr-2011-timesdispatch-obit.jpg',
+          title: 'Owen Morris Jr. — Nov. 27, 2011 Richmond Times-Dispatch Obituary',
+          year: 2011,
+          type: 'newspaper',
+          citation: 'Richmond Times-Dispatch, Sunday, November 27, 2011, p. B11 (Newspapers.com)',
+          notes: 'Full obituary confirming Nov. 20, 2011 death at age 75, 51-year marriage to Elsie Tucker Ellerson, purchasing career across five American food brands, and surviving sisters Margaret Morris Powell and Katharine Morris Loomis.'
+        },
         {
           file: 'sources/priscilla-spalding-morris-1978-va-death-cert.jpg',
           thumb: 'sources/thumbs/priscilla-spalding-morris-1978-va-death-cert.jpg',
@@ -456,7 +552,7 @@
         }
       ],
       sources: [
-        { label: 'Richmond Times-Dispatch Obituary — Owen Morris Jr. (Nov. 2011)', url: 'https://richmond.com/' },
+        { label: 'Richmond Times-Dispatch Obituary — Owen Morris Jr. (Nov. 27, 2011, p. B11 via Newspapers.com)', url: 'https://www.newspapers.com/image/838148668/' },
         { label: '1940 U.S. Federal Census (Richmond, VA)', url: 'https://www.ancestry.com/' },
         { label: 'Hollywood Cemetery, Richmond, VA Interment Records', url: 'https://www.hollywoodcemetery.org/' }
       ]
@@ -464,9 +560,9 @@
 
     {
       id: 'kathy-morris-loomis',
-      name: 'Katharine "Kathy" (Morris) Loomis',
+      name: 'Katharine Spalding "Kathy" (Morris) Loomis',
       maidenName: 'Morris',
-      nicknames: ['Kathy'],
+      nicknames: ['Kathy', 'Katharine Spalding Morris'],
       dates: 'Living',
       birthPlace: 'Richmond, VA',
       branch: 'morris',
@@ -474,22 +570,34 @@
       status: 'verified',
       tagline: 'Younger surviving sister of Margie Morris Powell; 58-year partner of CDR Bob Loomis in Virginia Beach',
       summary:
-        'Younger daughter of Owen Morris Sr. and Priscilla Moore Spalding of Richmond, Virginia, and surviving sister of Margaret Glenn "Margie" (Morris) Powell and Owen Morris Jr. Married U.S. Navy Commander Robert Charles "Bob" Loomis for 58 years, settling in Virginia Beach, Virginia. Her married surname was the source of an earlier mix-up that mistakenly listed Margie’s maiden name as Loomis.',
+        'Younger daughter of Owen Morris Sr. and Priscilla Moore Spalding of Richmond, Virginia (full maiden name Katharine Spalding Morris), and surviving sister of Margaret Glenn "Margie" (Morris) Powell and Owen Morris Jr. Married U.S. Navy Lt. (later Commander) Robert Charles "Bob" Loomis Jr. on November 14, 1964 at St. James’s Episcopal Church in Richmond before relocating with him to Hawaii and later settling in Virginia Beach, Virginia. Her married surname was the source of an earlier mix-up that mistakenly listed Margie’s maiden name as Loomis.',
       tidbits: [
         {
-          title: 'Resolves the "Loomis" Maiden-Name Mix-Up',
-          text: 'Katharine "Kathy" Morris married Bob Loomis, explaining why Loomis appeared in secondary family notes near Margie Powell—both sisters were born Morris in Richmond.',
+          title: 'Nov. 14, 1964 St. James’s Wedding & Full Powell–Morris Bridal Party',
+          text: 'The Nov. 15, 1964 Richmond Times-Dispatch features her bridal portrait and names brother Owen Morris Jr. giving her in marriage, sister Mrs. Philip Noble Powell as matron of honor, Philip Noble Powell as usher, nieces Mary Blair Powell and Priscilla Spalding Powell as junior bridesmaids, and Margaret Cannon Rustin Powell & Elsie Tucker Morris as flower girls.',
           confidence: 'verified'
         },
         {
-          title: '58 Years with CDR Bob Loomis',
-          text: 'Shared 58 years of marriage and Navy life with Commander Robert Charles "Bob" Loomis, USN (Ret.), making their long-term home in Virginia Beach, Virginia.',
+          title: 'Resolves the "Loomis" Maiden-Name Mix-Up & 58-Year Marriage',
+          text: 'Katharine "Kathy" Morris married Bob Loomis, explaining why Loomis appeared in secondary family notes near Margie Powell—both sisters were born Morris in Richmond; shared 58 years of marriage with CDR Loomis in Hawaii and Virginia Beach.',
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/kathy-morris-loomis-1964-timesdispatch-wedding.jpg',
+          thumb: 'sources/thumbs/kathy-morris-loomis-1964-timesdispatch-wedding.jpg',
+          title: 'Loomis–Morris Wedding (Portrait) — Nov. 15, 1964 Richmond Times-Dispatch',
+          year: 1964,
+          type: 'newspaper',
+          citation: 'Richmond Times-Dispatch, Sunday, November 15, 1964, p. 4-B / p. 104 (Newspapers.com)',
+          notes: 'Bridal portrait and report of Katharine Spalding Morris’s Nov. 14, 1964 marriage to Lt. Robert Charles Loomis Jr., USN, at St. James’s Episcopal Church, Richmond.'
+        }
+      ],
       sources: [
-        { label: 'CDR Robert Charles "Bob" Loomis Obituary (Jan. 2023)', url: 'https://www.legacy.com/' },
-        { label: 'Owen Morris Jr. Obituary (Nov. 2011)', url: 'https://richmond.com/' }
+        { label: 'Richmond Times-Dispatch — Loomis–Morris Wedding Portrait (Nov. 15, 1964, p. 104 via Newspapers.com)', url: 'https://www.newspapers.com/image/829033605/' },
+        { label: 'Owen Morris Jr. Obituary (Richmond Times-Dispatch, Nov. 27, 2011 via Newspapers.com)', url: 'https://www.newspapers.com/image/838148668/' },
+        { label: 'CDR Robert Charles "Bob" Loomis Obituary (Jan. 2023)', url: 'https://www.legacy.com/' }
       ]
     },
 
@@ -506,11 +614,11 @@
       status: 'strong-lead',
       tagline: '25-year U.S. Navy commander: Mekong Delta Mobile Riverine Force, Antarctic support & Audubon naturalist',
       summary:
-        'Husband of Katharine "Kathy" (Morris) Loomis for 58 years and brother-in-law of Margie Morris Powell. Served 25 years as a U.S. Navy officer in remarkably varied theaters—from combat duty with the Mobile Riverine Force in Vietnam’s Mekong Delta to Antarctic logistical support based in Christchurch, New Zealand. Retired in Virginia Beach, where he was an active birder and member of the Virginia Beach Audubon Society.',
+        'Husband of Katharine Spalding "Kathy" (Morris) Loomis (married Nov. 14, 1964 at St. James’s Episcopal Church, Richmond, as Lt. Robert Charles Loomis Jr., USN, of Washington, before posting to Hawaii) and brother-in-law of Margie Morris Powell. Served 25 years as a U.S. Navy officer in remarkably varied theaters—from combat duty with the Mobile Riverine Force in Vietnam’s Mekong Delta to Antarctic logistical support based in Christchurch, New Zealand. Retired in Virginia Beach, where he was an active birder and member of the Virginia Beach Audubon Society.',
       tidbits: [
         {
           title: 'From Vietnam’s Mekong Delta to Antarctica',
-          text: 'His 25-year naval career spanned opposite ends of the globe: serving with the Mekong Delta Mobile Riverine Force in Vietnam (paralleling Dr. Thomas Hooker Powell’s 1967–68 surgical service in nearby Can Tho!) and supporting Antarctic operations out of Christchurch, New Zealand.',
+          text: 'His 25-year naval career spanned opposite ends of the globe: beginning with a Hawaii posting after his Nov. 14, 1964 Richmond wedding, serving with the Mekong Delta Mobile Riverine Force in Vietnam (paralleling Dr. Thomas Hooker Powell’s 1967–68 surgical service in nearby Can Tho!) and supporting Antarctic operations out of Christchurch, New Zealand.',
           confidence: 'strong-lead'
         },
         {
@@ -519,10 +627,22 @@
           confidence: 'strong-lead'
         }
       ],
+      documents: [
+        {
+          file: 'sources/kathy-morris-loomis-1964-timesdispatch-wedding.jpg',
+          thumb: 'sources/thumbs/kathy-morris-loomis-1964-timesdispatch-wedding.jpg',
+          title: 'Loomis–Morris Wedding (Portrait) — Nov. 15, 1964 Richmond Times-Dispatch',
+          year: 1964,
+          type: 'newspaper',
+          citation: 'Richmond Times-Dispatch, Sunday, November 15, 1964, p. 4-B / p. 104 (Newspapers.com)',
+          notes: 'Reports Nov. 14, 1964 wedding of Lt. Robert Charles Loomis Jr., USN (son of Mr. & Mrs. Loomis of Washington, with father as best man) to Katharine Spalding Morris; couple moving to Hawaii.'
+        }
+      ],
       sources: [
+        { label: 'Richmond Times-Dispatch — Loomis–Morris Wedding (Nov. 15, 1964, p. 104 via Newspapers.com)', url: 'https://www.newspapers.com/image/829033605/' },
         { label: 'CDR Robert Charles "Bob" Loomis Obituary (Virginian-Pilot / Legacy.com, Jan. 2023)', url: 'https://www.legacy.com/' }
       ],
-      chartNotes: 'The profile’s dates and career require independent evidence. Check an original death notice and the relevant professional records.',
+      chartNotes: 'His Nov. 14, 1964 marriage and USN commission are verified by the Times-Dispatch; vital dates and later naval postings await an original 2023 death notice and service records.',
     },
 
     // -----------------------------------------------------------------------
@@ -599,6 +719,24 @@
           notes: 'Confirms birth date Oct. 27, 1891 in Lowndesboro, Alabama during his Auburn / Virginia seminary transition.'
         },
         {
+          file: 'sources/noble-powell-1924-omaha-wedding.jpg',
+          thumb: 'sources/thumbs/noble-powell-1924-omaha-wedding.jpg',
+          title: 'Powell–Rustin Easter Monday Wedding Notice — Apr. 20, 1924 Omaha World-Herald',
+          year: 1924,
+          type: 'newspaper',
+          citation: 'Sunday World-Herald (Omaha), April 20, 1924, p. 36 (Newspapers.com)',
+          notes: 'Announces Easter Monday (Apr. 21, 1924) marriage of Rev. Noble C. Powell (rector of St. Paul’s, University, VA) and Mary Rustin, granddaughter of Omaha pioneers Capt. & Mrs. C. B. Rustin.'
+        },
+        {
+          file: 'sources/noble-powell-1924-dailyprogress-wedding.jpg',
+          thumb: 'sources/thumbs/noble-powell-1924-dailyprogress-wedding.jpg',
+          title: 'Powell–Rustin Wedding Report — Apr. 21, 1924 Charlottesville Daily Progress',
+          year: 1924,
+          type: 'newspaper',
+          citation: 'The Daily Progress (Charlottesville, VA), Monday, April 21, 1924, p. 3 (Newspapers.com)',
+          notes: 'Wedding-day report of Rev. Noble Cilley Powell and Mary Wilkins Rustin marrying at 4 p.m. at St. Paul’s Memorial Chapel, with sister Jennette Rustin as only attendant.'
+        },
+        {
           file: 'sources/noble-powell-1930-census.jpg',
           thumb: 'sources/thumbs/noble-powell-1930-census.jpg',
           title: 'Noble C. & Mary R. Powell with Infant Philip — 1930 Census (Charlottesville)',
@@ -633,10 +771,20 @@
           type: 'marriage',
           citation: 'Virginia Certificate of Marriage (Richmond, VA, Aug. 28, 1954)',
           notes: 'Signed by Bishop Noble C. Powell as officiating clergyman at son Philip’s wedding to Margie Morris in Richmond.'
+        },
+        {
+          file: 'sources/noble-cilley-powell-1968-sun-obit.jpg',
+          thumb: 'sources/thumbs/noble-cilley-powell-1968-sun-obit.jpg',
+          title: '"Episcopal Bishop Dies — Rt. Rev. Noble C. Powell, 77" — Nov. 30, 1968 Baltimore Sun',
+          year: 1968,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Saturday, November 30, 1968, p. B20 / p. 36 (Newspapers.com)',
+          notes: 'Portrait obituary reporting his death late Thursday night (Nov. 28, 1968) at Church Home and Hospital at age 77, tribute from successor Bishop Harry Lee Doll, and Emmanuel Church funeral.'
         }
       ],
       sources: [
-        { label: 'The Baltimore Sun Obituary (Nov. 30, 1968 via Newspapers.com)', url: 'https://www.newspapers.com/image/377351138/' },
+        { label: 'The Baltimore Sun Obituary (Nov. 30, 1968, p. 36 via Newspapers.com)', url: 'https://www.newspapers.com/image/377351138/' },
+        { label: 'Omaha World-Herald (Apr. 20, 1924) & Daily Progress (Apr. 21, 1924) Wedding Notices', url: 'https://www.newspapers.com/image/862754310/' },
         { label: 'The Baltimore Sun Consecration Feature & Portrait (Oct. 17, 1941, p. 32)', url: 'https://www.newspapers.com/' },
         { label: '1917 WWI Draft Card & 1910/1930/1940/1950 Federal Censuses', url: 'https://www.ancestry.com/' },
         { label: 'David Hein, Noble Powell and the Episcopal Establishment in the Twentieth Century (Univ. of Illinois Press, 2001)', url: 'https://www.worldcat.org/' },
@@ -662,8 +810,8 @@
       tidbits: [
         {
           title: 'April 21, 1924 Charlottesville Wedding to "Parson Powell"',
-          text: 'Married Rev. Noble Cilley Powell in Charlottesville, Virginia on April 21, 1924 during his iconic UVA chaplaincy, then stood beside him as First Lady of Washington National Cathedral (4500 Cathedral Ave NW) and the Diocese of Maryland (3601 N. Charles St.).',
-          confidence: 'strong-lead'
+          text: 'A graduate of Miss Porter’s School in Farmington, Connecticut, she met Rev. Noble Cilley Powell as a Sunday School teacher at St. Paul’s Memorial Church, Charlottesville, marrying him on Easter Monday, April 21, 1924 (documented in both The Daily Progress and Omaha World-Herald), before serving beside him in Washington and Baltimore.',
+          confidence: 'verified'
         },
         {
           title: 'Proposed New England ancestry',
@@ -730,38 +878,66 @@
           type: 'census',
           citation: '1950 U.S. Federal Census, Baltimore, Maryland (3601 N. Charles St.)',
           notes: 'Lists Mary at age 50 (one year older than her 1930 age of 29 / b. 1901) alongside Bishop Noble C. Powell (58) and son Thomas H. (17).'
+        },
+        {
+          file: 'sources/noble-powell-1924-omaha-wedding.jpg',
+          thumb: 'sources/thumbs/noble-powell-1924-omaha-wedding.jpg',
+          title: 'Powell–Rustin Easter Monday Wedding Notice — Apr. 20, 1924 Omaha World-Herald',
+          year: 1924,
+          type: 'newspaper',
+          citation: 'Sunday World-Herald (Omaha), April 20, 1924, p. 36 (Newspapers.com)',
+          notes: 'Omaha hometown notice of Miss Mary Rustin (dau. of Mrs. Fred Rustin, granddaughter of Capt. & Mrs. C. B. Rustin) marrying Rev. Noble C. Powell on Easter Monday, Apr. 21, 1924.'
+        },
+        {
+          file: 'sources/noble-powell-1924-dailyprogress-wedding.jpg',
+          thumb: 'sources/thumbs/noble-powell-1924-dailyprogress-wedding.jpg',
+          title: 'Powell–Rustin Wedding Report — Apr. 21, 1924 Charlottesville Daily Progress',
+          year: 1924,
+          type: 'newspaper',
+          citation: 'The Daily Progress (Charlottesville, VA), Monday, April 21, 1924, p. 3 (Newspapers.com)',
+          notes: 'Wedding-day report describing her white chiffon velvet gown, sister Jennette Rustin as only attendant, and St. Paul’s Memorial Chapel ceremony.'
+        },
+        {
+          file: 'sources/mary-rustin-powell-1974-sun-obit.jpg',
+          thumb: 'sources/thumbs/mary-rustin-powell-1974-sun-obit.jpg',
+          title: '"Mrs. Powell Dies at 73; Was Widow of Bishop" (Portrait) — May 29, 1974 Baltimore Sun',
+          year: 1974,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Wednesday, May 29, 1974, p. A15 / p. 15 (Newspapers.com)',
+          notes: 'Portrait obituary confirming May 28, 1974 death at 48 Hamill Ct., Cross Keys, age 73, Miss Porter’s School education, NSCDA-MD & Mount Vernon Club leadership, sons Philip & Dr. Thomas H. Powell, and sister Jennette Rustin.'
         }
       ],
       sources: [
+        { label: 'The Baltimore Sun Obituary (May 29, 1974, p. 15 via Newspapers.com)', url: 'https://www.newspapers.com/image/377008458/' },
+        { label: 'Omaha World-Herald (Apr. 20, 1924) & Daily Progress (Apr. 21, 1924) Wedding Reports', url: 'https://www.newspapers.com/image/862754310/' },
         { label: '1910 Omaha, 1930 Charlottesville, 1940 DC & 1950 Baltimore Censuses', url: 'https://www.ancestry.com/' },
-        { label: 'David Hein, Noble Powell and the Episcopal Establishment (2001)', url: 'https://www.worldcat.org/' },
-        { label: 'Virginia Marriage Record (Charlottesville, Apr. 21, 1924) & St. Thomas’ Cemetery', url: 'https://www.familysearch.org/' }
+        { label: 'David Hein, Noble Powell and the Episcopal Establishment (2001)', url: 'https://www.worldcat.org/' }
       ]
     },
 
     {
       id: 'jennette-how-rustin',
       name: 'Jennette How Rustin',
-      dates: 'Aug. 9, 1899 – Nov. 1985',
+      dates: 'Aug. 9, 1899 – Feb. 7, 1985',
       birthYear: 1899,
       deathYear: 1985,
-      birthPlace: 'Connecticut',
-      deathPlace: 'Virginia',
+      birthPlace: 'New Canaan, Connecticut',
+      deathPlace: 'Lutherville, Maryland',
       branch: 'rustin',
       generation: 3,
-      status: 'strong-lead',
-      tagline: 'Child of the Rustin household in Omaha',
-      summary: 'Both 1900 and 1910 record Connecticut as Jennette’s birthplace. She was ten in the 1910 Omaha household.',
+      status: 'verified',
+      tagline: 'UPenn & UVA scholar, Albemarle Garden Club president & Garden Club of Virginia daffodil leader',
+      summary: 'Born in 1899 in New Canaan, Connecticut to Dr. Frederick Rustin and Grace Frances How; enumerated in Omaha in 1900 and 1910. Educated in Paris, Miss Wheeler’s School (Providence, RI), Vassar College, the University of Pennsylvania, and the University of Virginia (M.S.). Moved to Charlottesville in 1920 with her mother and sister Mary, serving as parish secretary of St. Paul’s Memorial Church, president of the Albemarle Garden Club, and Daffodil Test Committee chair for the Garden Club of Virginia. Died February 7, 1985 in Lutherville, Maryland (correcting earlier secondary "Nov. 1985" notes).',
       tidbits: [
         {
-          title: 'Omaha Childhood & Connecticut Birthplace (1900 & 1910 Censuses)',
-          text: 'Both the 1900 and 1910 Omaha federal censuses record Connecticut as her birthplace; in 1910, age 10, she lived in Omaha alongside widowed mother Grace, younger sister Mary (9), and paternal grandmother Mary W. Rustin.',
+          title: 'Born in New Canaan, CT & Educated in Paris, Vassar, UPenn & UVA',
+          text: 'Her Feb. 10, 1985 Daily Progress obituary specifies New Canaan, Connecticut (corroborating 1900 & 1910 Omaha censuses listing Connecticut) and traces her education in Paris, Miss Wheeler’s School (Providence, RI), Vassar College, University of Pennsylvania, and an M.S. from the University of Virginia.',
           confidence: 'verified'
         },
         {
-          title: 'UPenn, UVA M.S. Economics (1930) & Garden Club of Virginia Trophy',
-          text: 'Academic and horticultural references credit her with a UPenn B.S.Ed., a 1930 University of Virginia M.S. in Economics, and the Garden Club of Virginia’s annual Jennette H. Rustin Trophy for parent-and-child daffodil cultivars.',
-          confidence: 'strong-lead'
+          title: 'Charlottesville Civic & Horticultural Leader (1920–1983) & Feb. 7, 1985 Passing',
+          text: 'Moved to Charlottesville in 1920 with her mother Grace and sister Mary; served as parish secretary of St. Paul’s Memorial Church, president of the Albemarle Garden Club, and chair of the Garden Club of Virginia’s Daffodil Test Committee (honored by the annual Jennette H. Rustin Trophy). Spent her final two years in Lutherville, MD near nephews Philip & Dr. Thomas H. Powell, dying Feb. 7, 1985.',
+          confidence: 'verified'
         }
       ],
       documents: [
@@ -782,14 +958,24 @@
           type: 'census',
           citation: '1910 U.S. Federal Census, Omaha, Douglas County, Nebraska',
           notes: 'Jennette’s birthplace reads Connecticut. Compare the 1900 return.'
+        },
+        {
+          file: 'sources/jennette-how-rustin-1985-dailyprogress-obit.jpg',
+          thumb: 'sources/thumbs/jennette-how-rustin-1985-dailyprogress-obit.jpg',
+          title: 'Jennette How Rustin — Feb. 10, 1985 Charlottesville Daily Progress Obituary',
+          year: 1985,
+          type: 'newspaper',
+          citation: 'The Daily Progress (Charlottesville, VA), Sunday, February 10, 1985, p. C2 / p. 26 (Newspapers.com)',
+          notes: 'Corrects death date to Feb. 7, 1985 in Lutherville, MD, specifies New Canaan, CT birthplace, details Paris/Vassar/UPenn/UVA education and Garden Club of Virginia leadership, and names nephews Philip & Dr. Thomas H. Powell and cousins Dr. Rustin McIntosh & Mrs. William D. Siceloff.'
         }
       ],
       sources: [
+        { label: 'The Daily Progress Obituary (Feb. 10, 1985, p. 26 via Newspapers.com)', url: 'https://www.newspapers.com/image/965535776/' },
         { label: '1900 & 1910 U.S. Federal Censuses (Omaha, NE)', url: 'https://www.ancestry.com/' },
         { label: 'Garden Club of Virginia — Daffodil Show Trophies & Awards', url: 'https://www.gcvirginia.org/' },
         { label: 'University of Virginia Graduate Theses (M.S. Economics, 1930)', url: 'https://search.lib.virginia.edu/' }
       ],
-      chartNotes: 'Check Connecticut birth registers for the proposed August 1899 date.',
+      chartNotes: 'Feb. 7, 1985 death in Lutherville, MD and 1899 New Canaan, CT birth are verified by The Daily Progress; check New Canaan birth registers for exact August 9 day.',
     },
 
     {
@@ -857,7 +1043,16 @@
           year: 1930,
           type: 'marriage',
           citation: 'Virginia Marriage Register (Richmond, VA, June 7, 1930)',
-          notes: 'The handwritten return names both sets of parents. The groom’s mother is Annie here and Addie on his death record.'
+          notes: 'The handwritten return names both sets of parents. The groom’s mother is Annie here and Addie on his death record (resolved as Addie Martin Glenn by her 1910 Tennessean obituary).'
+        },
+        {
+          file: 'sources/owen-morris-1930-timesdispatch-wedding.jpg',
+          thumb: 'sources/thumbs/owen-morris-1930-timesdispatch-wedding.jpg',
+          title: 'Morris–Spalding Wedding Report — June 8, 1930 Richmond Times-Dispatch',
+          year: 1930,
+          type: 'newspaper',
+          citation: 'Richmond Times-Dispatch, Sunday, June 8, 1930, p. 45 (Society, Newspapers.com)',
+          notes: 'Reports June 7, 1930 St. James’s wedding officiated by Rev. Churchill Gibson, brother Glenn Morris as best man, sister Mary H. Spalding as maid of honor, reception at 1108 Grove Ave., and father T. O. Morris Jr. among guests.'
         },
         {
           file: 'sources/owen-morris-1940-census.jpg',
@@ -894,13 +1089,23 @@
           type: 'death',
           citation: 'Virginia Department of Health Certificate of Death (Richmond, VA, Jan. 27, 1960)',
           notes: 'The return gives Tennessee and May 19, 1904. Owen died January 27, 1960, age 55, at Richmond Memorial Hospital.'
+        },
+        {
+          file: 'sources/owen-morris-sr-1960-timesdispatch-obit.jpg',
+          thumb: 'sources/thumbs/owen-morris-sr-1960-timesdispatch-obit.jpg',
+          title: '"Owen Morris, 55, Engineer, Dies" — Jan. 28, 1960 Richmond Times-Dispatch',
+          year: 1960,
+          type: 'newspaper',
+          citation: 'Richmond Times-Dispatch, Thursday, January 28, 1960, p. 8 (Newspapers.com)',
+          notes: 'Obituary confirming 2118 Stuart Ave., Vanderbilt University graduation, St. James’s Episcopal Church, Commonwealth Club, Sigma Chi, Hollywood Cemetery service, and surviving family.'
         }
       ],
-      chartNotes: 'The reported Vanderbilt graduation and managerial role need a graduation list and personnel record. His registration confirms the employer alone. The marriage calls his mother Annie Glenn, the death return Addie Glenn.',
+      chartNotes: 'The 1960 Times-Dispatch obituary corroborates his Vanderbilt graduation, Commonwealth Club, and Sigma Chi ties; mother’s given name is resolved as Addie Martin Glenn by her 1910 Nashville obituary.',
       sources: [
         { label: 'Richmond Times-Dispatch Obituary (Jan. 28, 1960, p. 8 via Newspapers.com)', url: 'https://www.newspapers.com/image/828749469/' },
+        { label: 'Richmond Times-Dispatch Wedding Report (June 8, 1930, p. 45 via Newspapers.com)', url: 'https://www.newspapers.com/image/827822510/' },
         { label: '1930 & 1940 Richmond Censuses, 1930 VA Marriage, 1942 WWII Draft & 1960 VA Death Cert', url: 'https://www.ancestry.com/' },
-        { label: 'Owen Morris Jr. Obituary (Richmond Times-Dispatch, Nov. 2011)', url: 'https://richmond.com/' },
+        { label: 'Owen Morris Jr. Obituary (Richmond Times-Dispatch, Nov. 27, 2011 via Newspapers.com)', url: 'https://www.newspapers.com/image/838148668/' },
         { label: 'Hollywood Cemetery, Richmond, VA Interment Records', url: 'https://www.hollywoodcemetery.org/' }
       ],
       nextLookups: ["Check the Vanderbilt commencement rolls and the Owens-Corning personnel directory for Owen Morris, born May 19, 1904."],
@@ -975,6 +1180,15 @@
           notes: 'The handwritten return names both sets of parents. The groom’s mother is Annie here and Addie on his death record.'
         },
         {
+          file: 'sources/owen-morris-1930-timesdispatch-wedding.jpg',
+          thumb: 'sources/thumbs/owen-morris-1930-timesdispatch-wedding.jpg',
+          title: 'Morris–Spalding Wedding Report — June 8, 1930 Richmond Times-Dispatch',
+          year: 1930,
+          type: 'newspaper',
+          citation: 'Richmond Times-Dispatch, Sunday, June 8, 1930, p. 45 (Society, Newspapers.com)',
+          notes: 'Describes Priscilla Moore Spalding’s June 7, 1930 wedding at St. James’s Episcopal Church, given in marriage by father Dr. Basil D. Spalding, sister Mary H. Spalding as maid of honor, brother Henry Spalding as groomsman, and reception at 1108 Grove Ave.'
+        },
+        {
           file: 'sources/owen-morris-1940-census.jpg',
           thumb: 'sources/thumbs/owen-morris-1940-census.jpg',
           title: 'Owen & Priscilla Morris with Margaret (8) — 1940 U.S. Census (Richmond, VA)',
@@ -1022,6 +1236,7 @@
       ],
       chartNotes: 'The birth card supplies no town. The death record gives Richmond. Ovarian cancer appears in Part II after the entry in Part I was struck through.',
       sources: [
+        { label: 'Richmond Times-Dispatch Wedding Report (June 8, 1930, p. 45 via Newspapers.com)', url: 'https://www.newspapers.com/image/827822510/' },
         { label: '1906 VA Birth Reg #764, 1910 Richmond & 1920 Harford County MD Censuses, 1930 Marriage & 1978 VA Death Cert', url: 'https://www.ancestry.com/' },
         { label: 'Hollywood Cemetery, Richmond, VA Interment Records', url: 'https://www.hollywoodcemetery.org/' }
       ]
@@ -1032,16 +1247,18 @@
     // -----------------------------------------------------------------------
     {
       id: 'basil-d-spalding',
-      name: 'Basil D. Spalding',
-      dates: 'c. 1864–67 – post-1920',
+      name: 'Dr. Basil Dennis Spalding, M.D.',
+      dates: 'c. 1864 – Feb. 17, 1934',
       birthYear: 1864,
+      deathYear: 1934,
       birthPlace: 'Maryland',
+      deathPlace: 'Richmond, Virginia',
       branch: 'morris',
       generation: 4,
       status: 'verified',
-      tagline: 'Physician in the Richmond and Harford County censuses',
+      tagline: 'Richmond & Harford County physician (1108 Grove Ave., Richmond)',
       summary:
-        'The 1910 Richmond schedule lists Basil D., 46, a general practitioner. In Harford County in 1920, B. D., a doctor aged 53, lived with Margaret C. and their children. The incorporated-place field is blank.',
+        'Born in Maryland c. 1864; enumerated as a general-practice physician in Richmond (1910, age 46) and as a doctor in Harford County, Maryland (1920, age 53) with wife Margaret Cannon and children. Returned to Richmond (1108 Grove Ave.), where he hosted daughter Priscilla’s June 1930 wedding reception. Died at 11:30 p.m. on Saturday, February 17, 1934 at 1108 Grove Avenue in his 71st year (age 70), leaving his widow, two sons, two daughters, two grandchildren, and a sister.',
       tidbits: [
         {
           title: 'Physician in Richmond (1910) & Harford County, Maryland (1920)',
@@ -1049,8 +1266,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Named Across Birth, Marriage & Death Certificates',
-          text: 'Appears as “B. D. Spalding” on Priscilla’s 1906 Virginia birth entry (#764), “Dr. B. D. Spalding” on her 1930 Richmond marriage register (#695), and clerically typed “Bosie Spalding” on her 1978 death certificate.',
+          title: 'Full Name & Feb. 17, 1934 Death Verified (Richmond Times-Dispatch)',
+          text: 'Both the Feb. 18 ("Too Late to Classify") and Feb. 19, 1934 Richmond Times-Dispatch notices supply his full name—Dr. Basil Dennis Spalding—and confirm his death at 11:30 p.m. on Feb. 17, 1934 at his 1108 Grove Avenue home in Richmond at age 70 (71st year).',
           confidence: 'verified'
         }
       ],
@@ -1092,6 +1309,24 @@
           notes: 'The district is listed. The incorporated-place field is blank.'
         },
         {
+          file: 'sources/basil-spalding-1934-timesdispatch-brief.jpg',
+          thumb: 'sources/thumbs/basil-spalding-1934-timesdispatch-brief.jpg',
+          title: 'Dr. Basil Dennis Spalding Death Notice — Feb. 18, 1934 Richmond Times-Dispatch',
+          year: 1934,
+          type: 'newspaper',
+          citation: 'Richmond Times-Dispatch, Sunday, February 18, 1934, p. 2 ("Too Late to Classify", Newspapers.com)',
+          notes: 'Confirms death Feb. 17, 1934 at 11:30 p.m., 1108 Grove Ave., Richmond, revealing full name Dr. Basil Dennis Spalding in his 71st year.'
+        },
+        {
+          file: 'sources/basil-spalding-1934-timesdispatch-obit.jpg',
+          thumb: 'sources/thumbs/basil-spalding-1934-timesdispatch-obit.jpg',
+          title: '"Dr. Basil D. Spalding To Be Buried Today" — Feb. 19, 1934 Richmond Times-Dispatch',
+          year: 1934,
+          type: 'newspaper',
+          citation: 'Richmond Times-Dispatch, Monday, February 19, 1934, p. 10 (Newspapers.com)',
+          notes: 'Funeral report confirming Dr. Basil Dennis Spalding, age 70, 1108 Grove Ave., survived by widow, two sons, two daughters, two grandchildren, and a sister.'
+        },
+        {
           file: 'sources/priscilla-spalding-morris-1978-va-death-cert.jpg',
           thumb: 'sources/thumbs/priscilla-spalding-morris-1978-va-death-cert.jpg',
           title: 'Priscilla Spalding Morris — Dec. 14, 1978 Virginia Certificate of Death',
@@ -1102,6 +1337,7 @@
         }
       ],
       sources: [
+        { label: 'Richmond Times-Dispatch — Dr. Basil Dennis Spalding Death & Funeral Notices (Feb. 18–19, 1934 via Newspapers.com)', url: 'https://www.newspapers.com/image/827795127/' },
         { label: '1906 VA Birth Reg #764, 1910 Richmond & 1920 Harford County MD Censuses & 1978 VA Death Cert', url: 'https://www.ancestry.com/' }
       ]
     },
@@ -1110,19 +1346,21 @@
       id: 'margaret-cannon-spalding',
       name: 'Margaret (Cannon) Spalding',
       maidenName: 'Cannon',
-      dates: 'c. 1878 – post-1920',
+      dates: 'c. 1878 – Oct. 9, 1943',
       birthYear: 1878,
+      deathYear: 1943,
       birthPlace: 'Virginia',
+      deathPlace: 'Richmond, Virginia',
       branch: 'morris',
       generation: 4,
       status: 'verified',
-      tagline: 'Mother of Priscilla Spalding in the Richmond marriage register',
+      tagline: 'Richmond Woman’s Club & St. James’s communicant; widow of Dr. Basil D. Spalding',
       summary:
-        'In 1910 Margaret was 32, living with Basil and Priscilla in Richmond. In 1920 Margaret C. was 42 in Harford County. Priscilla’s birth entry gives her mother’s initials as M. C. The 1930 marriage register supplies Margaret Cannon.',
+        'Born in Virginia c. 1878 (Cannon family of Richmond); enumerated with physician husband Dr. Basil Dennis Spalding in Richmond (1910, age 32) and Harford County, Maryland (1920, age 42). Communicant of St. James’s Episcopal Church and member of the Woman’s Club of Richmond. Died at 11:02 a.m. on Saturday, October 9, 1943 at age 65 at her home in the Berkeley Apartments, Richmond, and was buried at Hollywood Cemetery.',
       tidbits: [
         {
-          title: 'Maiden Name Confirmed on 1930 Marriage & 1978 Death Records',
-          text: 'Identified by initials “M. C. Spalding” on Priscilla’s Oct. 16, 1906 Virginia birth register (#764) and explicitly named “Margaret Cannon” on both Priscilla’s June 7, 1930 Richmond marriage register (#695) and Dec. 14, 1978 Virginia death certificate.',
+          title: 'Oct. 9, 1943 Obituary Names Four Children & Three Cannon Siblings',
+          text: 'The Oct. 10, 1943 Richmond Times-Dispatch (news obituary and paid death notice) resolves her death date (Oct. 9, 1943, 11:02 a.m., age 65, Berkeley Apartments; interment Hollywood Cemetery) and names her children (Basil D. Spalding Jr., Dr. Henry C. Spalding, Mrs. Harold Osterman of Richmond, Mrs. Owen Morris of Atlanta), brothers Thomas B. & Arthur M. Cannon of Richmond, sister Mrs. Milnor Price of Virginia Beach, and nine grandchildren.',
           confidence: 'verified'
         },
         {
@@ -1169,6 +1407,15 @@
           notes: 'The district is listed. The incorporated-place field is blank.'
         },
         {
+          file: 'sources/margaret-cannon-spalding-1943-timesdispatch-obit.jpg',
+          thumb: 'sources/thumbs/margaret-cannon-spalding-1943-timesdispatch-obit.jpg',
+          title: 'Margaret Cannon Spalding — Oct. 10, 1943 Richmond Times-Dispatch Obituary & Notice',
+          year: 1943,
+          type: 'newspaper',
+          citation: 'Richmond Times-Dispatch, Sunday, October 10, 1943, p. 28 / p. 12-B (Newspapers.com)',
+          notes: 'News obituary and paid death notice confirming Oct. 9, 1943 death at age 65, Hollywood Cemetery burial, four children, and three Cannon siblings.'
+        },
+        {
           file: 'sources/priscilla-spalding-morris-1978-va-death-cert.jpg',
           thumb: 'sources/thumbs/priscilla-spalding-morris-1978-va-death-cert.jpg',
           title: 'Priscilla Spalding Morris — Dec. 14, 1978 Virginia Certificate of Death',
@@ -1179,6 +1426,7 @@
         }
       ],
       sources: [
+        { label: 'Richmond Times-Dispatch Obituary & Death Notice (Oct. 10, 1943, p. 28 via Newspapers.com)', url: 'https://www.newspapers.com/image/828037125/' },
         { label: '1906 VA Birth Reg #764, 1910 Richmond & 1920 Harford County MD Censuses & 1978 VA Death Cert', url: 'https://www.ancestry.com/' }
       ]
     },
@@ -1186,24 +1434,26 @@
     {
       id: 'thomas-owen-morris-jr',
       name: 'Thomas Owen Morris Jr.',
-      dates: 'c. 1872 – post-1920',
-      birthYear: 1872,
+      dates: 'c. 1871–72 – Oct. 10, 1930',
+      birthYear: 1871,
+      deathYear: 1930,
       birthPlace: 'Nashville, Tennessee',
+      deathPlace: 'Nashville, Tennessee',
       branch: 'morris',
       generation: 4,
       status: 'verified',
-      tagline: 'Nashville broker in 1910 and produce merchant in 1920',
+      tagline: 'Prominent Nashville broker, produce merchant & son of former Nashville Mayor T. O. Morris',
       summary:
-        'T. O. Jr. is the widowed son on the 1910 Nashville return. In 1920 Thomas O. Jr., 48, is listed as a widowed produce merchant at 605 Demonbreun. Owen’s 1930 marriage entry identifies his parents as T. O. Morris Jr. and Annie Glenn.',
+        'Born and reared in Nashville, son of former Nashville Mayor Thomas Owen Morris Sr. and Mary Snow Morris. Married Addie Martin Glenn (c. 1900; widowed Jan. 9, 1910), raising sons Glenn S. and Owen Morris at 605 Demonbreun Street while working as a Nashville merchandise broker (1910) and produce merchant (1920). Died suddenly Friday night, October 10, 1930 at age 59 after a few hours’ illness; buried at Mount Olivet Cemetery, Nashville.',
       tidbits: [
         {
-          title: 'Nashville Merchandise Broker (1910) & Produce Merchant (1920) at 605 Demonbreun',
-          text: 'Both the 1910 (merchandise broker) and 1920 (produce merchant, age 48) Nashville censuses place widowed Thomas Owen Morris Jr. in his parents’ household at 605 Demonbreun Street alongside sons Glenn S. (8 / 17) and Owen T. Morris (5 / 15).',
+          title: 'Oct. 13, 1930 Front-Page Obituary Reveals Former Mayor Father & Mother’s Maiden Name',
+          text: 'The Nashville Banner’s Oct. 13, 1930 front-page obituary ("Services Held for Thomas O. Morris") resolves his death date (Friday night, Oct. 10, 1930, age 59; burial Mt. Olivet Cemetery; services at 605 Demonbreun St. by Dr. James I. Vance) and identifies him as son of the late former Nashville Mayor T. O. Morris and surviving mother Mrs. Mary Snow Morris, leaving sons Owen and Glenn, brothers E. L. and Dr. Henry Morris, and sister Miss Katherine Morris.',
           confidence: 'verified'
         },
         {
-          title: 'Confirmed Father of Owen Morris Sr. (1930 Marriage & 1960 Death Cert)',
-          text: 'Named as “T. O. Morris Jr.” on Owen Morris’s June 7, 1930 Richmond marriage register (#695) and “Thomas Owen Morris” on Owen’s Jan. 27, 1960 Virginia death certificate.',
+          title: 'Nashville Merchandise Broker (1910) & Produce Merchant (1920) at 605 Demonbreun',
+          text: 'Both the 1910 (merchandise broker) and 1920 (produce merchant, age 48) Nashville censuses place widowed Thomas Owen Morris Jr. in his parents’ household at 605 Demonbreun Street alongside sons Glenn S. (8 / 17) and Owen T. Morris (5 / 15).',
           confidence: 'verified'
         }
       ],
@@ -1215,7 +1465,7 @@
           year: 1910,
           type: 'census',
           citation: '1910 U.S. Federal Census, Nashville, Davidson County, Tennessee (605 Demonbreun St.)',
-          notes: 'The designation widowed does not identify the deceased wife.'
+          notes: 'Enumerated as widowed shortly after wife Addie Martin Glenn Morris’s Jan. 9, 1910 death.'
         },
         {
           file: 'sources/thomas-owen-morris-1920-nashville-census-p1.jpg',
@@ -1245,6 +1495,15 @@
           notes: 'The handwritten return names both sets of parents. The groom’s mother is Annie here and Addie on his death record.'
         },
         {
+          file: 'sources/thomas-owen-morris-jr-1930-banner-obit.jpg',
+          thumb: 'sources/thumbs/thomas-owen-morris-jr-1930-banner-obit.jpg',
+          title: '"Services Held for Thomas O. Morris" — Oct. 13, 1930 Nashville Banner (Front Page)',
+          year: 1930,
+          type: 'newspaper',
+          citation: 'Nashville Banner, Monday, October 13, 1930, p. 1 (Newspapers.com)',
+          notes: 'Front-page obituary resolving Oct. 10, 1930 death (age 59, Mt. Olivet Cemetery), confirming father T. O. Morris Sr. as former Mayor of Nashville and naming surviving mother Mrs. Mary Snow Morris.'
+        },
+        {
           file: 'sources/owen-morris-1960-va-death-cert.jpg',
           thumb: 'sources/thumbs/owen-morris-1960-va-death-cert.jpg',
           title: 'Owen Morris — 1960 VA Certificate of Death (Richmond, VA)',
@@ -1255,36 +1514,47 @@
         }
       ],
       sources: [
+        { label: 'Nashville Banner Front-Page Obituary (Oct. 13, 1930, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/604851837/' },
         { label: '1910 & 1920 Nashville Censuses (605 Demonbreun St.), 1930 VA Marriage & 1960 VA Death Cert', url: 'https://www.ancestry.com/' }
       ]
     },
 
     {
       id: 'addie-glenn-morris',
-      name: 'Addie / Annie (Glenn) Morris',
+      name: 'Addie Martin (Glenn) Morris',
       maidenName: 'Glenn',
       nicknames: ['Addie', 'Annie'],
-      dates: 'fl. 1904 – d. bef. Apr. 1910',
+      dates: 'd. Jan. 9, 1910',
+      deathYear: 1910,
       birthPlace: 'Tennessee',
-      deathPlace: 'Nashville, Tennessee (prob.)',
+      deathPlace: 'Nashville, Tennessee',
       branch: 'morris',
       generation: 4,
-      status: 'conflict',
-      tagline: 'Two forms of Owen Morris’s mother’s name',
-      summary: 'Owen’s marriage names Annie Glenn. His death certificate names Addie Glenn. His father was listed as widowed in Nashville in 1910.',
+      status: 'verified',
+      tagline: 'Daughter of John L. Glenn & wife of Thomas O. Morris Jr.; died of pneumonia Jan. 9, 1910',
+      summary: 'Born Addie Martin Glenn, daughter of the late Mr. and Mrs. John L. Glenn of Nashville (sister of Dr. W. F. Glenn, C. B. Glenn, and Mrs. Joseph Olwill). Married Thomas Owen Morris Jr. (son of ex-Mayor T. O. Morris) around 1900 and raised two young sons, Glenn and Owen. Died at 8:15 p.m. on Sunday, January 9, 1910 at her Linden Avenue home in Nashville after a two-week illness with pneumonia—just three months before her husband was enumerated as widowed in the April 1910 census.',
       tidbits: [
         {
-          title: 'Primary-Record Given-Name Conflict: “Annie Glenn” vs. “Addie Glenn”',
-          text: 'Son Owen Morris’s June 7, 1930 Richmond marriage register (#695) records his mother as “Annie Glenn,” whereas his Jan. 27, 1960 Virginia death certificate (informant Owen Morris Jr.) records “Addie Glenn.” Her surname Glenn was carried by son Glenn S. Morris and granddaughter Margaret Glenn Morris.',
-          confidence: 'conflict'
+          title: 'Resolved: Full Legal Name "Addie Martin Glenn" & Jan. 9, 1910 Death',
+          text: 'The Tennessean’s Jan. 10, 1910 obituary and death notice resolve the clerical discrepancy between son Owen’s 1930 Richmond marriage ("Annie Glenn") and 1960 death certificate ("Addie Glenn"): her full name was Addie Martin Glenn Morris, who died Jan. 9, 1910 at 8:15 p.m. on Linden Avenue of pneumonia, leaving husband T. O. Morris Jr. and young sons Glenn (aged 8) and Owen.',
+          confidence: 'verified'
         },
         {
-          title: 'Husband Widowed by April 1910 in Nashville',
-          text: 'Because Thomas Owen Morris Jr. is already enumerated as widowed at 605 Demonbreun St. in April 1910 with sons Glenn (8) and Owen (5), her death occurred between Owen’s May 1904 birth and April 1910.',
+          title: 'Nashville Glenn Family Ties Revealed',
+          text: 'Her Jan. 10, 1910 obituary names her late parents Mr. and Mrs. John L. Glenn, two brothers (Dr. W. F. Glenn and C. B. Glenn), and sister Mrs. Joseph Olwill—explaining the "Glenn" middle name passed to both son Glenn S. Morris and granddaughter Margaret Glenn Morris.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/addie-glenn-morris-1910-tennessean-obit.jpg',
+          thumb: 'sources/thumbs/addie-glenn-morris-1910-tennessean-obit.jpg',
+          title: 'Mrs. Addie Martin Glenn Morris — Jan. 10, 1910 Nashville Tennessean Obituary & Notice',
+          year: 1910,
+          type: 'newspaper',
+          citation: 'The Nashville Tennessean, Monday, January 10, 1910, p. 3 (Newspapers.com)',
+          notes: 'Resolves "Addie" vs. "Annie" conflict and exact death date (Jan. 9, 1910, 8:15 p.m., Linden Ave., pneumonia), naming parents Mr. & Mrs. John L. Glenn, husband T. O. Morris Jr. (son of ex-Mayor T. O. Morris), and sons Glenn (8) & Owen.'
+        },
         {
           file: 'sources/morris-spalding-1930-va-marriage.jpg',
           thumb: 'sources/thumbs/morris-spalding-1930-va-marriage.jpg',
@@ -1292,7 +1562,7 @@
           year: 1930,
           type: 'marriage',
           citation: 'Virginia Marriage Register (Richmond, VA, June 7, 1930)',
-          notes: 'The handwritten return names both sets of parents. The groom’s mother is Annie here and Addie on his death record.'
+          notes: 'Clerically renders the groom’s deceased mother as "Annie Glenn" (resolved as Addie Martin Glenn by her 1910 Tennessean obituary).'
         },
         {
           file: 'sources/owen-morris-1960-va-death-cert.jpg',
@@ -1301,13 +1571,14 @@
           year: 1960,
           type: 'death',
           citation: 'Virginia Department of Health Certificate of Death (Richmond, VA, Jan. 27, 1960)',
-          notes: 'The mother’s name reads Addie Glenn.'
+          notes: 'The mother’s name reads Addie Glenn, matching her Jan. 10, 1910 Tennessean obituary.'
         }
       ],
       sources: [
+        { label: 'The Nashville Tennessean Obituary & Death Notice (Jan. 10, 1910, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/604192669/' },
         { label: '1910 Nashville Census (Husband Widowed), 1930 VA Marriage & 1960 VA Death Cert', url: 'https://www.ancestry.com/' }
       ],
-      chartNotes: 'The census does not identify the deceased wife. Compare the parents’ Tennessee marriage and the sons’ original births.',
+      chartNotes: 'Previously flagged as a given-name conflict ("Annie" in 1930 vs. "Addie" in 1960); resolved by her Jan. 10, 1910 Tennessean obituary naming Mrs. Addie Martin Glenn Morris, daughter of Mr. & Mrs. John L. Glenn.',
     },
 
     {
@@ -1373,12 +1644,22 @@
           citation: 'Alabama County Marriage Records, Lowndes County (Dec. 18, 1890)',
           notes: 'Confirms Dec. 18, 1890 marriage of B. S. Powell and Mamie Whitman.'
         },
+        {
+          file: 'sources/benjamin-shelley-powell-1928-advertiser-obit.jpg',
+          thumb: 'sources/thumbs/benjamin-shelley-powell-1928-advertiser-obit.jpg',
+          title: 'Benjamin Shelly Powell — Oct. 4, 1928 Montgomery Advertiser Obituary',
+          year: 1928,
+          type: 'newspaper',
+          citation: 'The Montgomery Advertiser, Thursday, October 4, 1928, p. 6 (Newspapers.com)',
+          notes: 'Reports his Oct. 3, 1928 death at 5:40 p.m. at a Montgomery infirmary (age 69), naming wife, Rev. Noble Powell of Charlottesville, daughters Mrs. A. C. Mitchell Jr. & Miss Josephine Powell, brothers Gaston & Frank C. Powell, and sister Miss Kate Powell.'
+        },
       ],
-      chartNotes: 'Parentage to Seymour H. Powell and Josephine Judson Rice is triangulated across the saved 1860, 1870, 1880, 1890, and 1910 Lowndesboro records (including brother William S., 57, listed as Mamie’s brother-in-law in 1910). Inspect the original Oct. 3, 1928 Alabama death certificate (#25130) at an FSC/affiliate for cause of death and informant.',
+      chartNotes: 'Parentage to Seymour H. Powell and Josephine Judson Rice is triangulated across the saved 1860, 1870, 1880, 1890, and 1910 Lowndesboro records and corroborated by his 1928 Montgomery Advertiser obituary (naming siblings Gaston, Frank C., and Kate Powell). Inspect the original Oct. 3, 1928 Alabama death certificate (#25130) at an FSC/affiliate for cause of death and informant.',
       nextLookups: [
         '[FSC/Affiliate Lookup] View scanned Oct. 3, 1928 Alabama Certificate of Death (FHL Film 1908458, DGS 004025729, Image 2780, Cert #25130, ARK https://www.familysearch.org/ark:/61903/1:1:JDNM-9R9) for medical cause of death and informant.'
       ],
       sources: [
+        { label: 'The Montgomery Advertiser Obituary (Oct. 4, 1928, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/413598459/' },
         { label: 'Alabama Deaths Index (Oct. 3, 1928, Cert #25130, FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/1:1:JDNM-9R9' },
         { label: '1860, 1870, 1880 & 1910 Lowndes Co. Censuses & 1890 AL Marriage', url: 'https://www.ancestry.com/' },
         { label: 'Oakview Cemetery, Lowndesboro, AL Memorials (Find a Grave)', url: 'https://www.findagrave.com/' },
@@ -1449,9 +1730,19 @@
           type: 'newspaper',
           citation: 'The Baltimore Sun, Oct. 17, 1941, p. 32',
           notes: 'Reports that 85-year-old Mrs. Benjamin S. Powell traveled from Lowndesboro, AL with daughter Mrs. J. M. Richardson to sit in the front pew at son Noble’s consecration as Bishop Coadjutor of Maryland.'
+        },
+        {
+          file: 'sources/mary-whitman-powell-1942-sun-obit.jpg',
+          thumb: 'sources/thumbs/mary-whitman-powell-1942-sun-obit.jpg',
+          title: '"Bishop N. C. Powell At Mother’s Rites" — Apr. 22, 1942 Baltimore Sun',
+          year: 1942,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Wednesday, April 22, 1942, p. 4 (Newspapers.com)',
+          notes: 'Reports Bishop Noble C. Powell attending funeral rites in Lowndesboro, AL for his mother Mrs. Mary Whitman Powell, age 85, who died Sunday, April 19, 1942.'
         }
       ],
       sources: [
+        { label: 'The Baltimore Sun — "Bishop N. C. Powell At Mother’s Rites" (Apr. 22, 1942, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/373842602/' },
         { label: '1860 & 1910 Lowndes Co. Censuses, 1890 AL Marriage & Apr. 19, 1942 AL Death Record', url: 'https://www.ancestry.com/' },
         { label: 'Charles H. Farnam, History of the Descendants of John Whitman of Weymouth, Mass. (1889)', url: 'https://archive.org/' }
       ],
@@ -1734,10 +2025,20 @@
           type: 'death',
           citation: 'Virginia Certificate of Death (Charlottesville, VA, Jan. 12, 1943)',
           notes: 'Corrects exact lifespan to July 18, 1871 – Jan. 12, 1943, names estate “Pentucket,” and records removal to Haverhill, MA.'
+        },
+        {
+          file: 'sources/grace-rustin-1943-dailyprogress-obit.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1943-dailyprogress-obit.jpg',
+          title: 'Mrs. Grace H. Rustin — Jan. 12, 1943 Charlottesville Daily Progress Obituary',
+          year: 1943,
+          type: 'newspaper',
+          citation: 'The Daily Progress (Charlottesville, VA), Tuesday, January 12, 1943, p. 7 (Newspapers.com)',
+          notes: 'Reports death at "Pentucket" on Meadowbrook Hills, parents George C. & Frances Seeley How of Haverhill, MA, St. Paul’s funeral conducted by Bishop Powell & Rev. Stephen Davenport, and Haverhill interment.'
         }
       ],
       chartNotes: 'Pentucket appears as the usual residence. The earlier newspaper’s explanation of venue is conjecture. The saved reports do not establish the outcome of an appeal.',
       sources: [
+        { label: 'The Daily Progress Obituary (Jan. 12, 1943, p. 7 via Newspapers.com)', url: 'https://www.newspapers.com/image/1070034469/' },
         { label: 'Hartford Courant — Rustin v. Aetna Nebraska Supreme Court Appeal (1915 via Newspapers.com)', url: 'https://www.newspapers.com/image/369091910/' },
         { label: '1900/1910 Omaha Censuses, 1898 MA Marriage & Jan. 12, 1943 VA Death Cert', url: 'https://www.ancestry.com/' },
         { label: 'Rustin v. Aetna Life Insurance Co. Case File', url: 'https://www.courtlistener.com/' },
@@ -1749,32 +2050,32 @@
     {
       id: 'henry-b-rustin',
       name: 'Henry B. Rustin',
-      dates: '1865 – 1906',
+      dates: 'Sept. 4, 1865 – Feb. 27, 1906',
       birthYear: 1865,
       deathYear: 1906,
       birthPlace: 'Omaha, NE',
-      deathPlace: 'Omaha, NE',
+      deathPlace: 'Florence (Omaha), NE',
       branch: 'rustin',
       generation: 4,
-      status: 'strong-lead',
-      tagline: 'Electrical engineer and older brother of Dr. Frederick Rustin',
+      status: 'verified',
+      tagline: 'Gilded Age electrical engineer who illuminated Omaha (1898), Buffalo (1901) & St. Louis (1904) World’s Fairs',
       summary:
-        'Henry, 14, appears with Fred and Wilkins in the 1880 Omaha census. In 1908 the Omaha Daily News identified him as Frederick’s older brother and an electrical engineer. The exhibition projects need separate records.',
+        'Born September 4, 1865 in Omaha to Capt. Charles B. Rustin and Mary Elizabeth Wilkins; elder brother of Dr. Frederick Rustin. Graduated from Phillips Academy, Andover (1883) and Yale Sheffield Scientific School (1886). Electrified Portland, Oregon’s streetcar system (3 to 50 miles) before achieving international fame directing the electrical illumination of the 1898–99 Omaha expositions, the 1901 Pan-American Exposition in Buffalo, and the 1904 St. Louis World’s Fair (300,000 white bulbs, 80,000 colored bulbs, 80,000 arc lamps). Married Lola Goodwin in 1894; died of consumption on February 27, 1906 at his home at Florence near Omaha.',
       tidbits: [
         {
-          title: 'Illuminating the Iconic 1901 Buffalo Electric Tower',
-          text: 'As Chief of the Mechanical & Electrical Bureau for the 1901 Pan-American Exposition in Buffalo, Henry designed the theatrical dim-to-brilliant nocturnal illumination of the 409-foot Electric Tower powered by Niagara Falls—a defining spectacle of the Gilded Age.',
-          confidence: 'strong-lead'
+          title: 'Three World’s Fairs (1898, 1901, 1904) — Verified in 1901 & 1906 Omaha World-Herald',
+          text: 'Both the Nov. 9, 1901 front-page feature ("Rustin’s Next Exposition; Night Turned Into Day") and his full Feb. 28, 1906 portrait obituary document his electrical leadership across Omaha (1898–99), Buffalo (1901), and the 1904 St. Louis World’s Fair—designing 300,000 white bulbs, 80,000 colored lights, 80,000 arc lamps, 150,000 Pike lights, and 30,000 Philippine reservation lights.',
+          confidence: 'verified'
         },
         {
-          title: 'Three World’s Fairs (1898, 1901, 1904) — 460,000 Lamps at St. Louis!',
-          text: 'Trained under Luther Stieringer at Omaha’s 1898 Trans-Mississippi Exposition, commanded Buffalo’s 1901 Electric Tower, and served as Chief Mechanical & Electrical Engineer of the 1904 St. Louis World’s Fair — designing an astonishing spectacle of 300,000 white incandescent bulbs, 80,000 colored bulbs, and 80,000 arc lamps (Omaha World-Herald, 1901 & 1906).',
-          confidence: 'strong-lead'
+          title: 'Andover ’83, Yale Sheffield ’86, Portland Streetcars & 1894 Marriage to Lola Goodwin',
+          text: 'His Feb. 28, 1906 obituary confirms exact birth date (Sept. 4, 1865), Phillips Andover (1883), Yale Sheffield Scientific School (1886), five years wiring Portland, Oregon’s electric streetcar network, and his 1894 Vancouver marriage to Miss Lola Goodwin (daughter of Capt. W. P. Goodwin [printed Goodman], 14th Infantry), leaving wife, two children, mother Mrs. C. B. Rustin, brother Dr. Frederick Rustin, and sister Mrs. J. H. McIntosh of New York.',
+          confidence: 'verified'
         },
         {
-          title: 'Andover ’83, Yale Sheffield ’86, Marriage to Lola Goodwin & Early Death (Feb. 1906)',
-          text: 'Graduated Phillips Academy, Andover (1883) and Yale Sheffield Scientific School (1886); married Lola Goodwin in 1894. Contracted tuberculosis (“quick consumption”) and died in February 1906 at age 41 — the second of Capt. Charles B. Rustin’s three sons (alongside Wilkins and Dr. Frederick) to meet an untimely end.',
-          confidence: 'strong-lead'
+          title: 'Sacrificed His Health at St. Louis (d. Feb. 27, 1906)',
+          text: 'Contracted a severe lung cold during the wintry St. Louis dedication week and refused physicians’ orders to abandon his work until the fair’s opening; after serving a year as superintendent of the Omaha Water Company, succumbed to consumption on Feb. 27, 1906 at Florence.',
+          confidence: 'verified'
         }
       ],
       documents: [
@@ -1797,6 +2098,24 @@
           notes: 'The mother is entered as Sarah, 79. Confirm her maiden name independently.'
         },
         {
+          file: 'sources/henry-b-rustin-1901-omaha-worldsfair.jpg',
+          thumb: 'sources/thumbs/henry-b-rustin-1901-omaha-worldsfair.jpg',
+          title: '"Rustin’s Next Exposition; Night Turned Into Day" — Nov. 9, 1901 Evening World-Herald',
+          year: 1901,
+          type: 'newspaper',
+          citation: 'Evening World-Herald (Omaha), Saturday, November 9, 1901, p. 1 (Newspapers.com)',
+          notes: 'Front-page interview with Henry B. Rustin on dismantling Buffalo’s Pan-American electrical plant and taking full charge of electricity and illumination for the St. Louis World’s Fair.'
+        },
+        {
+          file: 'sources/henry-b-rustin-1906-omaha-obit.jpg',
+          thumb: 'sources/thumbs/henry-b-rustin-1906-omaha-obit.jpg',
+          title: '"Henry Rustin Dies at His Home at Florence" (Portrait) — Feb. 28, 1906 Omaha World-Herald',
+          year: 1906,
+          type: 'newspaper',
+          citation: 'Morning World-Herald (Omaha), Wednesday, February 28, 1906, p. 5 (Newspapers.com)',
+          notes: 'Three-column portrait obituary verifying exact dates (Sept. 4, 1865 – Feb. 27, 1906), Andover/Yale training, Portland streetcars, all three World’s Fairs, 1894 marriage to Lola Goodwin, and surviving family.'
+        },
+        {
           file: 'sources/frederick-rustin-1908-three-brothers.jpg',
           thumb: 'sources/thumbs/frederick-rustin-1908-three-brothers.jpg',
           title: '“Last of Three Brothers to Meet Untimely Death” — Sept. 2, 1908 Omaha Daily News',
@@ -1809,8 +2128,8 @@
       chartNotes:
         'Collateral great-great-uncle: elder brother of Dr. Frederick Rustin (child of Charles Bradley Rustin & Mary Elizabeth Wilkins), NOT a direct ancestor.',
       sources: [
-        { label: 'Omaha World-Herald — St. Louis World’s Fair Chief Engineer Feature (1901 via Newspapers.com)', url: 'https://www.newspapers.com/image/859691343/' },
-        { label: 'Omaha World-Herald — Henry B. Rustin Obituary (Feb. 1906 via Newspapers.com)', url: 'https://www.newspapers.com/image/860061541/' },
+        { label: 'Evening World-Herald — St. Louis World’s Fair Feature (Nov. 9, 1901, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/859691343/' },
+        { label: 'Morning World-Herald — Henry B. Rustin Portrait Obituary (Feb. 28, 1906, p. 5 via Newspapers.com)', url: 'https://www.newspapers.com/image/860061541/' },
         { label: '1880 U.S. Federal Census (Omaha, NE)', url: 'https://www.ancestry.com/' },
         { label: 'Electrical World & Engineer — Henry B. Rustin Tribute (1906)', url: 'https://archive.org/' }
       ]
@@ -1822,16 +2141,21 @@
     {
       id: 'thomas-owen-morris-sr',
       name: 'Thomas Owen Morris Sr.',
-      dates: 'c. 1846 – post-1920',
+      dates: 'c. 1846 – bef. Oct. 1930',
       birthYear: 1846,
       birthPlace: 'Tennessee',
       branch: 'morris',
       generation: 5,
       status: 'verified',
-      tagline: 'Nashville produce merchant in 1910 and magistrate in 1920',
+      tagline: 'Former Mayor of Nashville, produce merchant (1910) & magistrate (1920) at 605 Demonbreun St.',
       summary:
-        'In 1910 T. O. Morris was a produce merchant. The 1920 census places Thomas O., 74, at 605 Demonbreun in Nashville. His occupation reads magistrate, own office. His son was the produce merchant.',
+        'Former Mayor of Nashville, Tennessee (documented in both his daughter-in-law Addie’s 1910 Tennessean obituary and son Thomas O. Morris Jr.’s Oct. 13, 1930 Nashville Banner obituary). Enumerated at 605 Demonbreun Street in Nashville as a produce merchant in 1910 and as a 74-year-old magistrate ("Own Office") in 1920 alongside wife Mary Snow Morris, widowed son Thomas O. Jr., and grandsons Glenn and Owen. Died between 1920 and October 1930.',
       tidbits: [
+        {
+          title: 'Former Mayor of Nashville (Verified in 1910 & 1930 Nashville Obituaries)',
+          text: 'Both The Nashville Tennessean (Jan. 10, 1910, calling Thomas O. Jr. "a son of ex-Mayor T. O. Morris") and The Nashville Banner (Oct. 13, 1930, "son of the late T. O. Morris, former mayor here") identify Thomas Owen Morris Sr. as a former Mayor of Nashville.',
+          confidence: 'verified'
+        },
         {
           title: 'Produce Merchant (1910) & Nashville Magistrate (1920) at 605 Demonbreun St.',
           text: 'The 1910 Nashville schedule lists T. O. Morris Sr. as a produce merchant (“Merchant / produce”), while the 1920 schedule (ED 30, Dwelling 138, Family 249, Sheet 9A) records 74-year-old Thomas O. Morris Sr. as “Magistrate / Own Office” heading a three-generation household with wife Mary, widowed produce-merchant son Thomas O. Jr. (48), and grandsons Glenn S. (17) and Owen T. (15) on Sheet 9B.',
@@ -1865,26 +2189,42 @@
           type: 'census',
           citation: '1920 U.S. Federal Census, Nashville, Davidson County, Tennessee (Sheet 9B)',
           notes: 'The grandsons appear on sheet 9B.'
+        },
+        {
+          file: 'sources/thomas-owen-morris-jr-1930-banner-obit.jpg',
+          thumb: 'sources/thumbs/thomas-owen-morris-jr-1930-banner-obit.jpg',
+          title: '"Services Held for Thomas O. Morris" — Oct. 13, 1930 Nashville Banner (Front Page)',
+          year: 1930,
+          type: 'newspaper',
+          citation: 'Nashville Banner, Monday, October 13, 1930, p. 1 (Newspapers.com)',
+          notes: 'Identifies Thomas Owen Morris Jr. as "son of the late T. O. Morris, former mayor here," confirming both mayoral service and death prior to Oct. 1930.'
         }
       ],
       sources: [
+        { label: 'Nashville Banner — Thomas O. Morris Jr. Obituary (Oct. 13, 1930, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/604851837/' },
         { label: '1910 & 1920 U.S. Federal Censuses (Nashville, Davidson County, TN)', url: 'https://www.ancestry.com/' }
       ]
     },
 
     {
       id: 'mary-ann-morris',
-      name: 'Mary Ann Morris',
-      dates: 'c. 1847 – post-1920',
+      name: 'Mary Ann "Mary" (Snow) Morris',
+      maidenName: 'Snow',
+      dates: 'c. 1847 – post-Oct. 1930',
       birthYear: 1847,
       birthPlace: 'Tennessee',
       branch: 'morris',
       generation: 5,
       status: 'verified',
-      tagline: 'Mary Ann in the Nashville household in 1910',
+      tagline: 'Wife of former Nashville Mayor T. O. Morris Sr.; maiden surname Snow revealed in 1930 Banner',
       summary:
-        'The 1910 schedule gives Mary Ann. Sheet 9A in 1920 lists Mary, 72, as Thomas O. Morris’s wife. The household continues onto sheet 9B with grandsons Glenn S., 17, and Owen T., 15. The census records no caregiving arrangement.',
+        'Enumerated as Mary Ann in 1910 and Mary (age 72) in 1920 at 605 Demonbreun Street in Nashville alongside husband Thomas Owen Morris Sr. (former Mayor of Nashville), son Thomas O. Jr., and grandsons Glenn S. and Owen T. Her maiden surname Snow—and survival past October 1930—are established by son Thomas O. Morris Jr.’s Oct. 13, 1930 Nashville Banner obituary, which names his surviving mother "Mrs. Mary Snow Morris."',
       tidbits: [
+        {
+          title: 'Maiden Surname "Snow" Revealed in Oct. 13, 1930 Nashville Banner',
+          text: 'Son Thomas O. Morris Jr.’s Oct. 13, 1930 Nashville Banner front-page obituary explicitly names his surviving mother as "Mrs. Mary Snow Morris," establishing both her maiden surname and her survival into October 1930.',
+          confidence: 'verified'
+        },
         {
           title: 'Three-Generation Nashville Household (1910 & 1920 Censuses)',
           text: 'Recorded as “Mary Ann” in 1910 and “Mary” (age 72) in 1920 (ED 30, Sheet 9A) at 605 Demonbreun St., Nashville alongside husband Thomas O. Morris Sr., widowed son Thomas O. Jr., adult children Katherine and Kindred J., and grandsons Glenn S. (8 / 17) and Owen T. (5 / 15).',
@@ -1918,9 +2258,19 @@
           type: 'census',
           citation: '1920 U.S. Federal Census, Nashville, Davidson County, Tennessee (Sheet 9B)',
           notes: 'The grandsons appear on sheet 9B.'
+        },
+        {
+          file: 'sources/thomas-owen-morris-jr-1930-banner-obit.jpg',
+          thumb: 'sources/thumbs/thomas-owen-morris-jr-1930-banner-obit.jpg',
+          title: '"Services Held for Thomas O. Morris" — Oct. 13, 1930 Nashville Banner (Front Page)',
+          year: 1930,
+          type: 'newspaper',
+          citation: 'Nashville Banner, Monday, October 13, 1930, p. 1 (Newspapers.com)',
+          notes: 'Names surviving mother "Mrs. Mary Snow Morris," supplying maiden surname Snow and confirming she was living in October 1930.'
         }
       ],
       sources: [
+        { label: 'Nashville Banner — Thomas O. Morris Jr. Obituary (Oct. 13, 1930, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/604851837/' },
         { label: '1910 & 1920 U.S. Federal Censuses (Nashville, Davidson County, TN)', url: 'https://www.ancestry.com/' }
       ]
     },
@@ -3970,7 +4320,7 @@
   ]);
 
   // =========================================================================
-  // 4. VERBATIM TYPED PRINT TRANSCRIPTS (43/43 POWELL, RUSTIN & MORRIS SCANS)
+  // 4. STRUCTURED TYPED PRINT TRANSCRIPTS (71/71 POWELL, RUSTIN & MORRIS SCANS)
   // =========================================================================
   const DOC_PRINTS = {
     'sources/powell-rice-1852-al-marriage.jpg': {
@@ -4535,6 +4885,251 @@
         'Headline: Bryant–Powell',
         'Announcement: Marriage of Margaret Cannon Rustin Powell (dau. of Mr. & Mrs. Philip N. Powell of Ruxton) and Frederic Morse Bryant 4th (son of Mr. & Mrs. Frederic M. Bryant 3rd of Ruxton) performed at the Episcopal Church of the Good Shepherd',
         'Honor attendants: Mrs. J. McDonnell Finney, Mrs. W. Ross Adams (sisters of the bride), and Stephen Carney'
+      ].join('\n')
+    },
+    'sources/powell-morris-1954-timesdispatch-wedding.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/828637025/',
+      transcript: [
+        '### RICHMOND TIMES-DISPATCH • MONDAY, AUGUST 30, 1954, P. 18',
+        'Headline: Miss Margaret Glenn Morris Weds Philip Noble Powell',
+        'Wedding: Saturday, August 28 [1954] at 5 P.M., St. James Episcopal Church, Richmond; officiated by Bishop Noble C. Powell (Episcopal Diocese of Maryland, groom’s father) and Rev. Dr. Churchill J. Gibson',
+        'Bride & Parents: Miss Margaret Glenn Morris, daughter of Mr. and Mrs. Owen Morris of Richmond; given in marriage by her father in white organdie appliqued with Swiss embroidery',
+        'Groom & Parents: Philip Noble Powell of Baltimore, son of Rt. Rev. Noble C. Powell and Mrs. Powell',
+        'Bridal Party: Mrs. William Moore Passano Jr. (matron of honor); Miss Kathrine Spalding Morris [printed Morriss], sister of bride ([maid of honor; cropped in scan]); attendants [Mrs. George E. Hamilton III; cropped in scan] (Washington), Miss Penelope Hamilton Norman (Much Hadham, England), Miss Elinor Ludlow Vorys (Columbus, OH), Miss Ann Spalding Osterman (Richmond)',
+        'Groomsmen: Lt. Thomas Hooker Powell of Baltimore (brother, best man); ushers Lt. W. Conwell Smith Jr., Lt. William Moore Passano Jr., Richard Fownes Blue, John Hubner Rice Jr., James Dunlop King Jr., Frank Furnival Peard Jr., John Barton Kayan, and Owen Morris (brother of bride, Richmond)'
+      ].join('\n')
+    },
+    'sources/margie-powell-2008-baytimes-mhgp.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/115890387/',
+      transcript: [
+        '### BAY TIMES AND RECORD OBSERVER (CENTREVILLE, MD) • FRIDAY, FEBRUARY 1, 2008, P. A6',
+        'Headline: Celebrate spring with annual House and Garden Pilgrimage / Tour scheduled to visit Kent County on May 3',
+        'Byline: Jennifer Gunshannon, Staff Writer',
+        'Summary: Previews the 71st annual Maryland House and Garden Pilgrimage (over 60 historic sites across Maryland, including 11 Kent County stops on May 3, 2008).',
+        'Key Quote: "To ensure that the tours will have something for everyone our planning begins a year in advance as [our] committee members seek out the most interesting sites, some of which have never before been open to the public," said Margaret Powell, executive director, in a press release.'
+      ].join('\n')
+    },
+    'sources/margie-powell-1979-sun-mhgp.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/373458905/',
+      transcript: [
+        '### THE BALTIMORE SUN • SUNDAY, APRIL 22, 1979, P. E2 (P. 66)',
+        'Headline: House and garden pilgrimage set',
+        'Summary: Announces the 1979 Maryland House and Garden Pilgrimage tour schedule (April 28–May 13, 1979, proceeds benefiting historic preservation including the Hammond-Harwood House in Annapolis).',
+        'Central Committee: Lists Mrs. Philip N. Powell among the members of the central committee.'
+      ].join('\n')
+    },
+    'sources/noby-powell-1986-sun-wedding.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/378233366/',
+      transcript: [
+        '### THE BALTIMORE SUN • SUNDAY, JUNE 29, 1986, P. 123 (WEDDINGS)',
+        'Headline: Powell–Berndt (with bridal portrait captioned "Mrs. P. N. Powell Jr.")',
+        'Wedding: June 14 [1986] at Old St. Paul’s Episcopal Church',
+        'Couple: Anne Elizabeth Berndt (dau. of Mr. & Mrs. William E. Berndt of Monkton; St. Paul’s School for Girls, attending Notre Dame College) and Philip Noble Powell Jr. (son of Mr. & Mrs. Philip N. Powell of Ruxton; graduate of Episcopal High School, attended Washington College)',
+        'Honor Attendants: Kathleen Berndt and the bridegroom’s father (Philip Noble Powell)'
+      ].join('\n')
+    },
+    'sources/missy-powell-adams-1982-sun-engagement.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/377730571/',
+      transcript: [
+        '### THE BALTIMORE SUN • SUNDAY, MAY 30, 1982, P. E10 (P. 90, ENGAGEMENTS)',
+        'Headline: Adams–Powell (with portrait captioned "PRISCILLA POWELL")',
+        'Announcement: Mr. and Mrs. Philip Noble Powell of Ruxton announce engagement of daughter Priscilla Spalding Powell to William Ross Adams of Roland Park, son of Mr. & Mrs. O. Ross Adams of Rochester, NY',
+        'Details: Bride-elect presented at Bachelors Cotillon, graduated St. Paul’s School for Girls & Sweet Briar College, catering sales manager at Baltimore Convention Center; prospective bridegroom graduated Brighton High School & Univ. of Rochester, department manager of evaluation services at Baker, Watts & Co.; September wedding planned'
+      ].join('\n')
+    },
+    'sources/molly-powell-finney-1979-sun-engagement.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/373393798/',
+      transcript: [
+        '### THE BALTIMORE SUN • SUNDAY, FEBRUARY 25, 1979, P. 66',
+        'Headline: Miss Powell is engaged (with large portrait by Leonard L. Greif Jr.)',
+        'Announcement: Mr. and Mrs. Philip Noble Powell of Ruxton announce engagement of daughter Mary Blair Powell to James McDonnell Finney of Charlesmeade Rd., son of Dr. & Mrs. William H. M. Finney',
+        'Details: Bride-elect presented at Bachelors Cotillon, graduated St. Paul’s School for Girls, attended Stratford College (Danville, VA) & Towson State Univ.; granddaughter of late Mr. & Mrs. Owen Morris of Richmond and late Rt. Rev. Noble C. Powell (Bishop of Maryland) & late Mrs. Powell of Guilford. Groom graduated Gilman School and attended Bowdoin College (Brunswick, ME); grandson of late Mr. & Mrs. Auville Eager and late Dr. & Mrs. John M. T. Finney of Roland Park; June wedding planned'
+      ].join('\n')
+    },
+    'sources/thomas-hooker-powell-1967-sun-vietnam.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/377291615/',
+      transcript: [
+        '### THE BALTIMORE SUN • TUESDAY, NOVEMBER 7, 1967, P. C15 (P. 35)',
+        'Headline: Doctor Is Viet Volunteer',
+        'Brief: Reports Dr. Thomas H. Powell of the 5900 block Charlesmeade Road, an orthopedic surgeon at the Johns Hopkins Hospital, is serving in South Vietnam for two months [as a volunteer physician; clip truncated at bottom of column].'
+      ].join('\n')
+    },
+    'sources/owen-morris-jr-2011-timesdispatch-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/838148668/',
+      transcript: [
+        '### RICHMOND TIMES-DISPATCH • SUNDAY, NOVEMBER 27, 2011, P. B11',
+        'Subject: MORRIS, Owen Jr. — died November 20, 2011 in Richmond, VA, age 75',
+        'Survivors: Wife of 51 years Elsie Tucker Ellerson Morris; children Tucker Morris Taylor (Jack) of Alexandria, Owen Morris III (Alexandra) of Wilmington DE, Sarah Morris Walker (Richard) of Charlotte NC; eight grandchildren; two sisters Margaret Morris Powell (Philip) of Baltimore MD & Katharine Morris Loomis (Robert) of Virginia Beach VA',
+        'Education & Career: Thomas Jefferson High School, Episcopal High School, Univ. of Virginia, graduate of Univ. of Richmond; U.S. Army service; worked for American Tobacco Co., Eskimo Pie, C.F. Sauer Co. (Richmond); moved to Philadelphia in 1977 as Director of Purchasing for Whitman’s Chocolates and later Tasty Baking Co.',
+        'Civic & Service: Former Sunday School Superintendent and vestry member, St. James’s Episcopal Church (1205 W. Franklin St.); Commonwealth Club, Westmoreland Club, Richmond Assembly; 50+ yr family "East Coast Championship" croquet tournament; memorial service Monday 1 p.m. at St. James’s Episcopal Church'
+      ].join('\n')
+    },
+    'sources/kathy-morris-loomis-1964-timesdispatch-wedding.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/829033605/',
+      transcript: [
+        '### RICHMOND TIMES-DISPATCH • SUNDAY, NOVEMBER 15, 1964, P. 4-B (P. 104)',
+        'Headline: Couples [Exchange Promises] — Loomis–Morris (with Wendell Powell portrait of "Mrs. Robert Charles Loomis Jr., Formerly Miss Katharine Spalding Morris")',
+        'Wedding: yesterday [Saturday, November 14, 1964] at St. James’s Episcopal Church, Richmond; officiated by Rev. Richard R. Baker III',
+        'Couple: Miss Katharine Spalding Morris (dau. of Mrs. Owen Morris of Richmond & late Mr. Morris) and Lt. Robert Charles Loomis Jr., USN (son of Mr. & Mrs. Loomis of Washington)',
+        'Bridal Party: Given in marriage by brother Owen Morris Jr.; matron of honor Mrs. Philip Noble Powell of Ruxton, MD; maid of honor Miss Ann Spalding Osterman of Richmond; attendants Mrs. Owen Morris Jr. & Mrs. David Matthew Krause; junior bridesmaids Mary Blair Powell & Priscilla Spalding Powell of Ruxton; flower girls Elsie Tucker Morris & Margaret Cannon Rustin Powell of Ruxton; best man Mr. Loomis; ushers Henry Cannon Spalding Jr., Emil Otto Nolting Williams Jr., and Philip Noble Powell of Ruxton',
+        'Residence: The couple will live in Hawaii.'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1968-sun-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/377351138/',
+      transcript: [
+        '### THE BALTIMORE SUN • SATURDAY, NOVEMBER 30, 1968, P. B20 (P. 36)',
+        'Headline: EPISCOPAL BISHOP DIES / Rt. Rev. Noble C. Powell, 77, Retired In 1963 (with portrait)',
+        'Summary: Reports the death of retired Maryland Episcopal Bishop Noble C. Powell late Thursday night [Nov. 28, 1968] at Church Home and Hospital after a long illness, age 77. Lying in state at Cathedral of the Incarnation and Peace Chapel at Emmanuel Church; funeral Monday noon at Emmanuel Church (where he was rector 1931–37). Quotes successor Rt. Rev. Harry Lee Doll praising him as "a jovial, outgoing, loving person" who unified the diocese. (Continued on p. B8, col. 3.)'
+      ].join('\n')
+    },
+    'sources/noble-powell-1924-dailyprogress-wedding.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/1070321070/',
+      transcript: [
+        '### THE DAILY PROGRESS (CHARLOTTESVILLE, VA) • MONDAY, APRIL 21, 1924, P. 3',
+        'Section: Social and Personal — Powell–Rustin',
+        'Summary: Reports the 4 p.m. wedding at St. Paul’s Memorial Chapel of Miss Mary Wilkins Rustin (daughter of Mrs. Frederick Rustin of the University) to Rev. Noble Cilley Powell (rector of St. Paul’s), officiated by Rev. Beverly Tucker assisted by Rev. Roy Mason and Canon de Vries of Washington. Bride entered with cousin Mr. Russell Bradford and was given in marriage by her mother; sister Miss Jennette Rustin was her only attendant; best man was Rev. Paul Bowden of Warrenton, Va.; wedding reception followed at Mrs. Rustin’s home; Rev. and Mrs. Powell will reside at the University.'
+      ].join('\n')
+    },
+    'sources/noble-powell-1924-omaha-wedding.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/862754310/',
+      transcript: [
+        '### SUNDAY WORLD-HERALD (OMAHA, NE) • APRIL 20, 1924, P. 36',
+        '### VERBATIM NOTICE',
+        '> "Powell-Rustin. An out of town wedding which will take place on Easter Monday will be of local interest. On that day Miss Mary Rustin, daughter of Mrs. Fred Rustin of University, Va., formerly of Omaha, and a granddaughter of the late Captain and Mrs. C. B. Rustin, well known pioneers, and the Rev. Noble C. Powell, rector of St. Paul’s church of University, Va., will be married."'
+      ].join('\n')
+    },
+    'sources/mary-rustin-powell-1974-sun-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/377008458/',
+      transcript: [
+        '### THE BALTIMORE SUN • WEDNESDAY, MAY 29, 1974, P. A15 (P. 15)',
+        'Headline: Mrs. Powell dies at 73; was widow of bishop (with 1963 portrait captioned "MRS. NOBLE C. POWELL")',
+        'Death & Service: Died yesterday [May 28, 1974] after a short illness at her home, 48 Hamill Court in Cross Keys, age 73; funeral tomorrow 11 a.m. at Church of the Good Shepherd, Ruxton',
+        'Biography: Born in Omaha, Mary Wilkins Rustin graduated from Miss Porter’s School in Farmington, CT; met Rev. Noble C. Powell while teaching Sunday School at St. Paul’s Church in Charlottesville; lived in Washington, Charlottesville, and Baltimore. Member of Mount Vernon Club, Guilford Garden Club, National Society of Colonial Dames in the State of Maryland; former president women’s board of Church Home and Hospital, former member of the Junior League; active in United Fund and 1953 women’s division chair for National Foundation for Arthritis and Rheumatism',
+        'Survivors: Two sons Philip Noble Powell (Ruxton) and Dr. Thomas Hooker Powell (Baltimore); sister Jennette Howe [sic] Rustin (Charlottesville); four grandchildren'
+      ].join('\n')
+    },
+    'sources/jennette-how-rustin-1985-dailyprogress-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/965535776/',
+      transcript: [
+        '### THE DAILY PROGRESS (CHARLOTTESVILLE, VA) • SUNDAY, FEBRUARY 10, 1985, P. C2 (P. 26)',
+        'Headline: JENNETTE H. RUSTIN (Death Notice + Paid Obituary)',
+        'Death: Died Thursday, February 7, 1985 in Lutherville, Maryland, where she had resided for two years',
+        'Birth & Parents: Born 1899 in New Canaan, Connecticut, daughter of the late Dr. and Mrs. Frederick How [sic] Rustin',
+        'Education: Educated in Paris; graduate of Miss Wheeler’s School (Providence, RI); attended Vassar College; graduated Univ. of Pennsylvania; master’s degree from Univ. of Virginia',
+        'Charlottesville Years: Moved to Charlottesville in 1920 with mother and sister (former Mrs. Noble C. Powell); active member and parish secretary of St. Paul’s Memorial Church; former president Albemarle Garden Club; chairman Daffodil Test Committee for The Garden Club of Virginia',
+        'Survivors & Service: Nephews Dr. Thomas H. Powell and Philip Powell, three great-nieces and one great-nephew (all of Baltimore); cousins Dr. Rustin McIntosh (Tyringham, MA) and Mrs. William D. Siceloff (High Point, NC); memorial service St. Paul’s Memorial Church, 11 a.m. March 23'
+      ].join('\n')
+    },
+    'sources/grace-rustin-1943-dailyprogress-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/1070034469/',
+      transcript: [
+        '### THE DAILY PROGRESS (CHARLOTTESVILLE, VA) • TUESDAY, JANUARY 12, 1943, P. 7',
+        'Heading: MRS. GRACE H. RUSTIN',
+        'Death & Residence: Widow of Dr. Frederick Rustin; died this morning [Jan. 12, 1943] at her home, "Pentucket," on Meadowbrook Hills, after an extended illness',
+        'Origins & Parents: Native of Haverhill, Mass., daughter of late George C. and Frances Seeley How',
+        'Survivors: Daughters Miss Jeannette Rustin (Charlottesville) and Mrs. Mary Wilkins Powell (wife of Dr. Noble C. Powell, Bishop Coadjutor of Maryland, Baltimore)',
+        'Service & Burial: Funeral Thursday 3:30 p.m., St. Paul’s Memorial Church at the University, conducted by Bishop Powell and rector Rev. Stephen Davenport; interment in Haverhill, Mass.'
+      ].join('\n')
+    },
+    'sources/henry-b-rustin-1901-omaha-worldsfair.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/859691343/',
+      transcript: [
+        '### EVENING WORLD-HERALD (OMAHA, NE) • SATURDAY, NOVEMBER 9, 1901, P. 1',
+        'Headline: RUSTIN’S NEXT EXPOSITION; NIGHT TURNED INTO DAY / Old Sol Will Be Compelled to Play Second Fiddle at the Great St. Louis Fair.',
+        'Summary: Front-page interview with Omaha native Henry B. Rustin while visiting Omaha relatives before returning to Buffalo to dismantle the Pan-American Exposition electrical features and relocating to St. Louis as chief in full charge of electricity and illumination for the St. Louis World’s Fair [1904; scheduled in 1901 for 1903] ($30,000,000 exposition budget vs. $6,000,000 at Buffalo). Recalls his electrical leadership at both Omaha expositions (1898–99) and Buffalo (1901), noting railroad rates and President McKinley’s assassination hurt Buffalo attendance.'
+      ].join('\n')
+    },
+    'sources/henry-b-rustin-1906-omaha-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/860061541/',
+      transcript: [
+        '### MORNING WORLD-HERALD (OMAHA, NE) • WEDNESDAY, FEBRUARY 28, 1906, P. 5',
+        'Headline: HENRY RUSTIN DIES AT HIS HOME AT FLORENCE / Omahan Who Gained Fame by Illuminating Three Great Expositions Succumbs to Consumption (with portrait)',
+        'Birth & Death: Born in Omaha September 4, 1865, son of pioneer Capt. Charles B. Rustin; died Tuesday morning [Feb. 27, 1906] at his home at Florence of consumption after a relapse following a year as superintendent of the Omaha Water Company',
+        'Education & Early Career: Omaha public schools; Phillips Academy, Andover (grad. chemical & electrical dept. 1883); Yale Sheffield Scientific School (grad. 1886); bank cashier in Iowa (2 yrs); 5 years wiring Portland, OR (expanding electric streetcar mileage from 3 to 50 miles); 1893 Hazelton [Hazleton], PA (Hazelton Mfg. Co. power dept.)',
+        'World’s Fairs: Superintendent of electrical dept. at Omaha’s 1898 Trans-Mississippi & 1899 Greater America Expositions; electrical chief at Buffalo’s 1901 Pan-American Exposition; Chief Mechanical & Electrical Engineer of 1904 St. Louis World’s Fair (300,000 white bulbs, 80,000 colored lights, 80,000 arc lamps, 150,000 Pike lights, 30,000 Philippine reservation lights), where wintry dedication cold ruined his lungs',
+        'Family: Married Miss Lola Goodwin (dau. of Capt. W. P. Goodwin [printed Goodman], 14th Infantry) at Vancouver in 1894; leaves wife, two children, mother Mrs. C. B. Rustin, brother Dr. Frederick Rustin, and sister Mrs. J. H. McIntosh of New York'
+      ].join('\n')
+    },
+    'sources/owen-morris-sr-1960-timesdispatch-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/828749469/',
+      transcript: [
+        '### RICHMOND TIMES-DISPATCH • THURSDAY, JANUARY 28, 1960, P. 8',
+        'Headline: Owen Morris, 55, Engineer, Dies',
+        'Death & Residence: Civil engineer Owen Morris, 55, of 2118 Stuart Ave., died Wednesday [Jan. 27, 1960] at a Richmond hospital',
+        'Background & Affiliations: Native of Nashville; graduated from Vanderbilt University; member of St. James’s Episcopal Church, the Commonwealth Club, and Sigma Chi fraternity',
+        'Survivors & Burial: Wife Mrs. Priscilla Spalding Morris; daughters Mrs. Philip N. Powell (Baltimore) & Miss Katharine S. Morris (Richmond); son Owen Morris Jr. (Richmond); brother Glenn S. Morris (Nashville, TN); three grandchildren; funeral Friday noon at family section of Hollywood Cemetery (flowers omitted)'
+      ].join('\n')
+    },
+    'sources/owen-morris-1930-timesdispatch-wedding.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/827822510/',
+      transcript: [
+        '### RICHMOND TIMES-DISPATCH • SUNDAY, JUNE 8, 1930, P. 45 (SOCIETY)',
+        'Headline: Marriage Took Place Yesterday.',
+        'Wedding: Saturday evening, June 7, 1930, 6:30 p.m., St. James Episcopal Church, Richmond; officiated by Rev. Churchill Gibson',
+        'Couple: Miss Priscilla Moore Spalding (dau. of Dr. & Mrs. Basil D. Spalding) and Owen Morris (son of Thomas Owen Morris Jr. of Nashville [printed "Memphis"], Tenn.)',
+        'Bridal Party & Guests: Given in marriage by father; maid of honor [sister] Miss Mary H. Spalding; best man [brother] Glenn Morris; groomsmen included [brother] Henry Spalding; reception at 1108 Grove Avenue; out-of-town guests included T. O. Morris Jr., Mr. and Mrs. Walter Morris, and Misses Mary & Elise Morris [text continues on following page]'
+      ].join('\n')
+    },
+    'sources/basil-spalding-1934-timesdispatch-brief.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/827794413/',
+      transcript: [
+        '### RICHMOND TIMES-DISPATCH • SUNDAY, FEBRUARY 18, 1934, P. 2 (TOO LATE TO CLASSIFY — DEATHS)',
+        'Heading: [S]PALDING',
+        'Notice: Dr. Basil Dennis Spalding died February 17 [1934] at 11:30 p.m. at his residence, 1108 Grove Avenue, in his 71st year; funeral notice to follow'
+      ].join('\n')
+    },
+    'sources/basil-spalding-1934-timesdispatch-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/827795127/',
+      transcript: [
+        '### RICHMOND TIMES-DISPATCH • MONDAY, FEBRUARY 19, 1934, P. 10 (OBITUARIES)',
+        'Headline: Dr. Basil D. Spalding To Be Buried Today',
+        'Death & Funeral: Dr. Basil Dennis Spalding, age 70, died Saturday night [Feb. 17, 1934] at home, 1108 Grove Avenue; funeral services at 3 p.m. Monday from the residence',
+        'Survivors: Widow, two sons, two daughters, two grandchildren, and a sister'
+      ].join('\n')
+    },
+    'sources/margaret-cannon-spalding-1943-timesdispatch-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/828037125/',
+      transcript: [
+        '### RICHMOND TIMES-DISPATCH • SUNDAY, OCTOBER 10, 1943, P. 28 (P. 12-B)',
+        'News Obituary: "Mrs. Spaulding [sic] Dies at Home In Richmond" — Mrs. Margaret Cannon Spalding, 65, widow of Dr. Basil D. Spalding, died Saturday morning [Oct. 9, 1943] at her home in the Berkeley Apartments; communicant of St. James’s Episcopal Church and member of Woman’s Club of Richmond; funeral Monday 4 p.m. at residence of son Dr. Henry C. [news typo G.] Spalding, 1414 Park Ave., by Rev. Churchill J. Gibson & Rev. Clayton Torrance; burial Hollywood Cemetery',
+        'Paid Death Notice: "SPALDING—Died at her home in the Berkeley Apartments, October 9, 1943, at 11:02 A.M., Mrs. Margaret Cannon Spalding, widow of the late Dr. Basil D. Spalding... Interment in Hollywood."',
+        'Survivors: Two sons Basil D. Spalding Jr. & Dr. Henry C. Spalding (Richmond); two daughters Mrs. Harold Osterman (Richmond) & Mrs. Owen Morris (Atlanta, GA); two brothers Thomas B. Cannon & Arthur M. Cannon (Richmond); sister Mrs. Milnor Price (Virginia Beach); nine grandchildren'
+      ].join('\n')
+    },
+    'sources/thomas-owen-morris-jr-1930-banner-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/604851837/',
+      transcript: [
+        '### NASHVILLE BANNER • MONDAY, OCTOBER 13, 1930, P. 1',
+        'Headline: SERVICES HELD FOR THOMAS O. MORRIS / Prominent Broker Succumbs Friday Night After Few Hours’ Illness.',
+        'Summary: Funeral services for Thomas Owen Morris, 59, prominent Nashville broker and son of the late T. O. Morris, former mayor here, who died Friday night [Oct. 10, 1930], conducted Monday at 11 a.m. from 605 Demonbreun Street by Dr. James I. Vance; burial in Mt. Olivet Cemetery. Born and reared in Nashville; although in failing health, visited his brokerage offices daily and was ill only a few hours prior to death.',
+        'Survivors: Mother Mrs. Mary Snow Morris; two sons Owen and Glenn Morris; two brothers E. L. and Dr. Henry Morris; sister Miss Katherine Morris'
+      ].join('\n')
+    },
+    'sources/addie-glenn-morris-1910-tennessean-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/604192669/',
+      transcript: [
+        '### THE NASHVILLE TENNESSEAN • MONDAY, JANUARY 10, 1910, P. 3',
+        'Headline: OBITUARY — MRS. THOMAS O. MORRIS, JR. / Popular Young Woman Dies After Very Brief Illness.',
+        'Death Notice: "MORRIS—At her home on Linden avenue, Sunday, Jan. 9, 1910, at 8:15 o’clock p.m., Addie Glenn, wife of T. O. Morris, Jr."',
+        'Summary: Mrs. Addie Martin Glenn Morris, wife of Thomas O. Morris Jr., died last night at her Linden Avenue home after a two-week illness with pneumonia. Married about ten years earlier to a son of ex-Mayor T. O. Morris; survived by husband and two young sons, Glenn (aged 8) and Owen (a few years younger). Her parents Mr. and Mrs. John L. Glenn died some years ago; leaves two brothers Dr. W. F. Glenn and C. B. Glenn, and sister Mrs. Joseph Olwill.'
+      ].join('\n')
+    },
+    'sources/benjamin-shelley-powell-1928-advertiser-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/413598459/',
+      transcript: [
+        '### THE MONTGOMERY ADVERTISER • THURSDAY, OCTOBER 4, 1928, P. 6',
+        'Heading: BENJAMIN SHELLY [sic] POWELL',
+        'Death & Church: Age 69, of Lowndesboro, Ala.; died Wednesday afternoon at 5:40 p.m. [Oct. 3, 1928] at a Montgomery infirmary after an extended illness; member of the Methodist Church',
+        'Survivors & Arrangements: Wife; son Rev. Noble Powell (Charlottesville); daughters Mrs. A. C. Mitchell Jr. (Mobile, AL) & Miss Josephine Powell (Lowndesboro, AL); brothers Gaston Powell (Montgomery) & Frank C. Powell (Birmingham, AL); sister Miss Kate Powell (Montgomery); funeral arrangements by Leak Company'
+      ].join('\n')
+    },
+    'sources/mary-whitman-powell-1942-sun-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/373842602/',
+      transcript: [
+        '### THE BALTIMORE SUN • WEDNESDAY, APRIL 22, 1942, P. 4',
+        'Headline: Bishop N. C. Powell At Mother’s Rites',
+        'Summary: Reports Rt. Rev. Noble C. Powell (Bishop Coadjutor of Maryland) attended funeral services yesterday [Apr. 21, 1942] at Lowndesboro, Ala., for his mother, longtime resident Mrs. Mary Whitman Powell, age 85, who died Sunday [Apr. 19, 1942]; widow of Benjamin S. Powell'
       ].join('\n')
     }
   };
