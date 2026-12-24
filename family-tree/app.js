@@ -458,7 +458,11 @@
     if (Array.isArray(DATA.presets) && DATA.presets.length > 0) {
       for (const pr of DATA.presets) {
         if (!pr || !pr.id) continue;
+        if (Array.isArray(pr.requiredIds) && !pr.requiredIds.every(id => Boolean(PEOPLE[id]))) continue;
         const isAll = pr.visibleIds === 'ALL' || pr.visibleIds === '*' || !pr.visibleIds;
+        if (isAll && PRESETS.some(existing => Array.isArray(existing.visibleIds) && existing.visibleIds.length === allIds.length)) {
+          continue;
+        }
         const ids = isAll
           ? allIds.slice()
           : (Array.isArray(pr.visibleIds) ? pr.visibleIds.filter(id => Boolean(PEOPLE[id])) : []);
@@ -542,13 +546,18 @@
     if (id === 'core') return 'Samuel';
     if (id === 'paternal') return 'Paternal';
     if (id === 'maternal') return 'Maternal';
-    if (id === 'nacios') return 'Nacios';
+    if (id === 'nacios-core') return 'Nacios Core';
+    if (id === 'nacios') return 'Nacios Deep';
     if (id === 'bryant-core') return 'Caroline';
     if (id === 'bryant-deep') return 'Bryant Deep';
     if (id === 'all') return 'Full Atlas';
     // Strip long parentheticals for crisp pill labels
     const stripped = String(label).replace(/\s*\([^)]*\)\s*/g, '').trim();
     return stripped.length <= 22 ? stripped : truncate(stripped, 20);
+  }
+
+  function isDnaEnabled() {
+    return !window.FAMILY_ATLAS_HIDE_DNA && Boolean(DATA.dna && DATA.dna.subjectId && PEOPLE[DATA.dna.subjectId]);
   }
 
   function getDefaultPresetId() {
@@ -3014,6 +3023,7 @@
   }
 
   function toggleDnaHighlight(dnaId) {
+    if (!isDnaEnabled()) return;
     if (state.activeDnaId === dnaId) {
       clearDnaHighlight();
       return;
@@ -3982,7 +3992,8 @@
   // =========================================================================
 
   function toggleLeftPanel(panelName) {
-    const openDna = panelName === 'dna' && dom.dnaPanel.classList.contains('hidden');
+    const dnaAllowed = isDnaEnabled();
+    const openDna = panelName === 'dna' && dnaAllowed && dom.dnaPanel.classList.contains('hidden');
     const openTimeline = panelName === 'timeline' && dom.timelinePanel.classList.contains('hidden');
     const openSources = panelName === 'sources' && dom.sourcesPanel && dom.sourcesPanel.classList.contains('hidden');
 
@@ -3990,7 +4001,7 @@
     dom.timelinePanel.classList.toggle('hidden', !openTimeline);
     if (dom.sourcesPanel) dom.sourcesPanel.classList.toggle('hidden', !openSources);
 
-    dom.btnDna.setAttribute('aria-pressed', String(openDna));
+    if (dom.btnDna) dom.btnDna.setAttribute('aria-pressed', String(openDna));
     dom.btnTimeline.setAttribute('aria-pressed', String(openTimeline));
     if (dom.btnSources) dom.btnSources.setAttribute('aria-pressed', String(openSources));
 
@@ -4034,7 +4045,9 @@
       activatePreset(getDefaultPresetId(), { animate: true });
     });
     dom.btnExpandAll.addEventListener('click', () => {
-      const allPreset = PRESETS.find(p => p.visibleIds === 'ALL');
+      const total = Object.keys(PEOPLE).length;
+      const allPreset = PRESETS.find(p => p.visibleIds === 'ALL')
+        || PRESETS.find(p => Array.isArray(p.visibleIds) && p.visibleIds.length === total);
       if (allPreset) {
         activatePreset(allPreset.id, { animate: true });
       } else {
@@ -4192,7 +4205,17 @@
     initIndexes();
     renderLegend();
     renderPresets();
-    renderDnaPanel();
+    if (isDnaEnabled()) {
+      renderDnaPanel();
+    } else {
+      if (dom.btnDna) dom.btnDna.classList.add('hidden');
+      if (dom.dnaPanel) dom.dnaPanel.classList.add('hidden');
+    }
+    const defPresetId = getDefaultPresetId();
+    const defPresetObj = PRESETS.find(p => p.id === defPresetId);
+    if (dom.btnReset && defPresetObj) {
+      dom.btnReset.title = `Reset to ${defPresetObj.shortLabel || defPresetObj.label}`;
+    }
     renderTimelineDrawer();
     renderSourcesDrawer();
     setupPointerPanZoom();
