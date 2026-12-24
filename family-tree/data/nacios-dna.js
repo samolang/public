@@ -7,7 +7,7 @@
   }
 
   // =========================================================================
-  // 0. TYPED-PRINT EXTRACTS (11 / 11 Nacios & Wormelle Scans)
+  // 0. TYPED-PRINT EXTRACTS (30 / 30 Nacios & Wormelle Scans)
   // =========================================================================
   const TR = {
     'william-nacios-sr-1960-scranton-obit.jpg': `### HEADLINE & PUBLICATION
@@ -185,7 +185,220 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
 - Wormell, Isabelle H. (Daughter): Female · White · Born May 1872 (Age 28) · Born Massachusetts
 - Wormell, Maud E. (Daughter): Female · White · Born Apr. 1875 (Age 25) · Born Massachusetts
 - Wormell, Avard L. (Son): Male · White · Born May 1879 (Age 21) · Born Massachusetts · Brass Polisher
-- Wormell, Frederick W. (Son): Male · White · Born Jan. 1882 (Age 18) · Born Massachusetts · Messenger`
+- Wormell, Frederick W. (Son): Male · White · Born Jan. 1882 (Age 18) · Born Massachusetts · Messenger`,
+
+    'george-pratt-1903-globe-family.jpg': `### HEADLINE & PUBLICATION
+Publication: The Boston Globe (Boston, Massachusetts)
+Date & Page: Thursday, March 19, 1903, p. 4 (Newspapers.com)
+Headline: STOUGHTON'S INTERESTING FAMILY. — Mr and Mrs George W. Pratt of That Town Have 12 Living Children.
+
+### ILLUSTRATED GROUP PORTRAIT
+Full 14-person family photograph labeled: Ida B., Florence A., Stella M., Grace M., Albert W., Father [George W. Pratt], Mabel G., Walter G., Harold L., Ethel A., Mother [Clara Isabelle Pierce Pratt], Cora L., Oscar E., Eugene F.
+
+### VERBATIM ARTICLE TEXT
+> George William Pratt of Stoughton is the father of 12 children, and glad to have such a large family. He is a lineal descendant of Phineas Pratt, who came to Plymouth from England at a time when large families were in vogue. That was in 1623. He was born in Chelsea 60 years ago, went to the front in the civil war with H company, 43d Mass infantry, and removed to Stoughton in 1878.
+> Mr Pratt is adjutant of Theodore Winthrop post 35, G. A. R., of Chelsea. He is chairman of the board of selectmen of Stoughton and for the past 13 years he has had charge of the property his father left in Chelsea, where his mother, aged 89, still lives.
+> In May, 1868, Mr Pratt married Clara Isabelle Pierce of West Townsend. Their children are:
+> Ida Belle, born May 4, 1869.
+> Eugene Forrest, born Oct 19, 1871; married Etta A. Parker July 5, 1898.
+> Walter George, born Sept 7, 1873; married Emma A. Lowe April 29, 1896.
+> Albert William, born May 5, 1876.
+> Florence Amelia, born May 6, 1877; married to Frederic M. Oxton Jan 5, 1898.
+> Oscar Everett, born March 3, 1881.
+> Ethel Alice, born July 19, 1883.
+> Mabel Gertrude, born Dec 10, 1885.
+> Cora Lillian, born June 6, 1887.
+> Stella May, born Aug 23, 1888.
+> Harold Lester, born June 29, 1890.
+> Grace Marion, born Aug 27, 1894.`,
+
+    'george-pratt-1927-globe-obit.jpg': `### HEADLINE & PUBLICATION
+Publication: The Boston Globe (Boston, Massachusetts)
+Date & Page: Friday, August 19, 1927, p. 24 (Newspapers.com)
+Headline: G. W. PRATT, EX-HEAD OF STATE G. A. R., DIES — End Comes at Stoughton Home in 85th Year — 19 Years on Selectmen's Board — Survived by 12 Children (includes portrait photo by Conlin)
+
+### ARCHIVAL SUMMARY & KEY DETAILS
+- Died Aug. 18, 1927, shortly after 8 p.m. at home, 630 Washington St., Stoughton, MA, age 84, after an illness of slightly more than a month.
+- Born in Chelsea, July 10, 1843; descendant of 1622 Plymouth settler Phineas Pratt; educated in Chelsea public schools and Commercial Academy of New York City. [Archival conflict: obituary prints parents as "William and Phebe (Clark) Pratt", conflicting with the 1897 Phinehas Pratt genealogy naming Allen Pratt and Oriann Lawrence.]
+- Civil War: enlisted at age 19 in Co. H, 43rd Mass. Infantry; fought at Kingston, Whitehall, and Goldsboro, NC; after term expired, volunteered with 27 companions to help intercept Gen. Lee's retreat (Sandy Hook & Harper's Ferry); mustered out July 30, 1863.
+- Civic & G.A.R. career: joined Post 35 G.A.R. (Chelsea), transferred May 1883 to Post 72 G.A.R. (Stoughton; commander 1885 & 1889, adjutant 35 yrs); Massachusetts Department Commander of G.A.R., 1923–24; served 19 consecutive years on Stoughton Board of Selectmen (1903–1922, town record), plus board of assessors and overseers of the poor; Rising Star Lodge A.F.&A.M., Congregational Men's Club, Col. of Gen. Nelson A. Miles Command No. 25 U.V.U. and State Dept. Commander of U.V.U.
+- Marriage & survivors: married Clara Isabelle Pierce of Boston on May 26, 1868 ("died about five years ago" after 54 years of marriage, c. 1922); survived by all 12 children — sons Eugene F., Walter G., Albert W., Oscar E., and Harold L. Pratt (all of Stoughton) and daughters Miss Ida Pratt, Mrs. Fred C. Phillips, Mrs. Maurice L. Burt, Miss Cora L. Pratt (all of Stoughton), Mrs. Frederick Oxton (Chelsea), Mrs. Henry Leuthold (Milton), and Mrs. Cornelius Sprague (East Weymouth).`,
+
+    'george-pratt-1927-globe-funeral.jpg': `### HEADLINE & PUBLICATION
+Publication: Boston Evening Globe (Boston, Massachusetts)
+Date & Page: Monday, August 22, 1927, p. 7 (Newspapers.com)
+Headline: LAST TRIBUTE PAID PAST G. A. R. HEAD — Funeral at Stoughton of George W. Pratt
+
+### ARCHIVAL SUMMARY & KEY DETAILS
+- Funeral held Sunday afternoon, Aug. 21, 1927, at his home, 630 Washington St., Stoughton, attended by hundreds across town and state patriotic orders.
+- Dignitaries present included Congressman Louis A. Frothingham (representing the Federal Government), Mass. G.A.R. Dept. Senior Vice Commander Edwin J. Foster (Worcester), past commanders, Post 72 G.A.R., Post 89 American Legion, Sons of Union Veterans, Woman's Relief Corps, Stoughton Historical Society, selectmen, police, and fire apparatus escort.
+- Services conducted by Rev. David C. Reid of Quincy and Post 72 G.A.R. ritual; eulogy by Ex-Selectman George E. Malcolm; military burial at Evergreen Cemetery, Stoughton, with the final salute by Post 89 firing squad and taps by bugler Donald J. Patnude.`,
+
+    'elizabeth-lawley-1921-globe-obit.jpg': `### HEADLINE & PUBLICATION
+Publication: Boston Evening Globe (Boston, Massachusetts)
+Date & Page: Thursday, November 10, 1921, p. 17 (under DEATHS; Newspapers.com)
+
+### VERBATIM NOTICE TEXT
+> WORMELLE—In Winthrop, Nov. 8, Elizabeth R. Lauley [sic: Lawley], widow of William C. Wormelle, formerly of East Boston. Funeral from 61 Birch road on Thursday at 2 p. m.`,
+
+    'frederick-wormelle-sr-1952-ftlauderdale-obit.jpg': `### HEADLINE & PUBLICATION
+Publication: Fort Lauderdale News (Fort Lauderdale, Florida)
+Date & Page: Wednesday, December 31, 1952, p. 22 (10-B, under Obituaries; Newspapers.com)
+Headline: FREDERICK W. WORMELLE
+
+### ARCHIVAL SUMMARY & KEY DETAILS
+- Dr. Frederick William Wormelle, 71, died today [Dec. 31, 1952] at his home, 1635 Hayes St., Hollywood, FL.
+- Born in Boston, MA; retired optometrist who moved to Hollywood 13 months prior.
+- Fraternal offices (all Brockton, MA): Past Worshipful Master of Paul Revere Lodge, F&AM; Past Eminent Commander of Bay State Commandery No. 38; member of Shedad Grotto.
+- Survivors: wife Edith; son F. W. Jr. (Falmouth, MA); three daughters — Mrs. Robert B. Nelson (West Barnstable, MA), Mrs. D. M. Ebberts (Downey, CA), and Mrs. Donald Holt (Toledo, OH); 14 grandchildren.
+- Services scheduled Friday at 2 p.m. at Hollywood Mortuary, Rev. C. C. Frazier officiating.`,
+
+    'frederick-phillips-1963-globe-obit.jpg': `### HEADLINE & PUBLICATION
+Publication: The Boston Globe (Boston, Massachusetts)
+Date & Page: Thursday, May 9, 1963, p. 20 (under Obituaries; Newspapers.com)
+Headline: Fred C. Phillips, 79, Stoughton Manufacturer
+
+### ARCHIVAL SUMMARY & KEY DETAILS
+- Fred C. Phillips, 42 Warren Ave., Stoughton (printed age 79; born July 16, 1884, age 78), president of F. C. Phillips Screw Machine Co., died Tuesday [May 7, 1963] at Fort Lauderdale, FL.
+- Born in Wilbraham, MA; founded the machine company in 1911 — described as "the largest manufacturer of golf spikes in America."
+- Civic & club roles: president of Stoughton Cooperative Bank, past president of Stoughton Rotary Club, director of Stoughton Industrial Committee, Rising Star Lodge A.F.&A.M., Stoughton Lodge of Odd Fellows, Aleppo Temple (Boston), and charter member of the Falmouth Yacht Club and a member of the Fort Lauderdale Yacht Club.
+- Survivors: wife Ethel (Pratt) Phillips; daughters Mrs. Fred Wormelle (Falmouth), Mrs. Robert Snow (Stoughton), and Mrs. Robert Howard (East Bridgewater); nine grandchildren and two great-grandchildren.
+- Funeral Saturday at 2 p.m., First Congregational Church; burial at Evergreen Cemetery, Stoughton.`,
+
+    'frederick-phillips-1963-globe-notice.jpg': `### HEADLINE & PUBLICATION
+Publication: The Boston Globe (Boston, Massachusetts)
+Date & Page: Thursday, May 9, 1963, p. 20 (Col. 6, under DEATHS; Newspapers.com)
+
+### ARCHIVAL SUMMARY & KEY DETAILS
+- Paid death notice: "PHILLIPS—Of Stoughton and Falmouth, May 7, 1963, in Fort Lauderdale, Fla., Fred C., husband of Ethel (Pratt). Residence 42 Warren av., Stoughton."
+- Funeral Saturday, May 11 at 2 p.m., First Congregational Church, Pierce St., Stoughton; calling hours Friday at Lowe & Powers Funeral Home, 115 Monk St., Stoughton.`,
+
+    'frederick-phillips-1963-ftlauderdale-obit.jpg': `### HEADLINE & PUBLICATION
+Publication: Fort Lauderdale News (Fort Lauderdale, Florida)
+Date & Page: Thursday, May 9, 1963, p. 14 (14A, under To These Farewell; Newspapers.com)
+Headline: Fred C. Phillips
+
+### ARCHIVAL SUMMARY & KEY DETAILS
+- Records exact age 78 and Florida residence at 811 N. Rio Vista Blvd.; died Tuesday [May 7, 1963] at Broward General Hospital.
+- Survived by widow Ethel, three daughters, and nine grandchildren; arrangements by Fairchild N. Federal Funeral Home.`,
+
+    'ethel-pratt-1966-patriotledger-obit.jpg': `### HEADLINE & PUBLICATION
+Publication: The Patriot Ledger (Quincy, Massachusetts)
+Date & Page: Thursday, December 15, 1966, p. 4 (under OBITUARIES; Newspapers.com)
+Headline: Mrs. Fred C. Phillips
+
+### ARCHIVAL SUMMARY & KEY DETAILS
+- Mrs. Ethel A. (Pratt) Phillips, 83, of Fort Lauderdale, FL and Falmouth, MA, died yesterday [Dec. 14, 1966] at Broward Hospital, Fort Lauderdale.
+- Born in Stoughton and lived there until a year prior; member of Stoughton Chapter, Order of Eastern Star; widow of Fred C. Phillips.
+- Survivors: daughters Mrs. Robert Snow (Stoughton), Mrs. Robert Howard (East Bridgewater), and Mrs. Frederick Wormelle (Falmouth); brother Harold Pratt (Canton); four sisters — Mrs. Henry Leuthold (Milton), Mrs. Cornelius Sprague & Miss Cora L. Pratt (Stoughton), and Mrs. Maurice Burt (Hollywood, FL); nine grandchildren and two great-grandchildren.
+- Funeral Saturday 1:30 p.m. at Lowe & Powers Funeral Home, 115 Monk St., Rev. Richard K. Bailey officiating; burial Evergreen Cemetery, Stoughton.`,
+
+    'ethel-pratt-1966-ftlauderdale-obit.jpg': `### HEADLINE & PUBLICATION
+Publication: Fort Lauderdale News (Fort Lauderdale, Florida)
+Date & Page: Thursday, December 15, 1966, p. 47 (13C, under To These Farewell...; Newspapers.com)
+Headline: Mrs. Ethel A. Phillips
+
+### ARCHIVAL SUMMARY & KEY DETAILS
+- Mrs. Ethel A. Phillips, 83, of 811 N. Rio Vista Blvd., Fort Lauderdale, died yesterday [Dec. 14, 1966].
+- Notes she was a Fort Lauderdale winter resident for 25 years from Stoughton, MA; survived by three daughters and nine grandchildren; arrangements by Fairchild N. Federal Funeral Home.`,
+
+    'frederick-wormelle-jr-1963-globe-boating.jpg': `### HEADLINE & PUBLICATION
+Publication: The Boston Globe (Boston, Massachusetts)
+Date & Page: Sunday, April 14, 1963, p. 69 (Boating section p. 70; Newspapers.com)
+Headline: Fiberglass Boom No Problem to Boat Yards — By Barry Cadigan
+
+### ARCHIVAL SUMMARY & KEY DETAILS
+- Profiles Fred Wormelle, president of the American Boat Builders and Repairers Association, who had run Falmouth Marine Railways on Cape Cod for 25 years.
+- Covers how the yard adapted to fiberglass hulls, travel-lifts, marine electronics, and a quadrupled sail loft alongside traditional wooden yacht restoration.
+- Details the major 1963 expansion of the yard's harborfront Flying Bridge Restaurant: a 45-foot Honduras mahogany bar painted directly with a dozen sailing ships by Prescott Hathaway, "the Ship Mate" new restaurant, and the ground-floor "Down the Hatch Bar."
+- Spotlights wife Bea Wormelle as the decorator of the restaurant and lounges — assembling old ship models, swordfish and harpoons, an 1870 hand-carved figurehead, Adm. Farragut's old gangway board, and a tarnished gargoyle that once adorned Scollay Square’s Old Howard (picked up in a rummage sale).`,
+
+    'frederick-wormelle-jr-1999-patriotledger-obit.jpg': `### HEADLINE & PUBLICATION
+Publication: The Patriot Ledger (Quincy, Massachusetts)
+Date & Page: Wednesday, December 22, 1999, p. 37 (under OBITUARIES; Newspapers.com)
+Headline: Frederick W. Wormelle
+
+### ARCHIVAL SUMMARY & KEY DETAILS
+- Frederick W. Wormelle, 83, of Falmouth, owner and operator of Falmouth Marine Railway and the Flying Bridge Restaurant, died Monday [Dec. 20, 1999] at Royal Megansett Nursing Home.
+- Born in Brockton (Brockton High School graduate); taught sailing at Point Independence Yacht Club in Marion in his early teens.
+- Married in 1939, moved to Falmouth and purchased Hoyt's Boatyard (renamed Falmouth Marine Railway, Inc.); built the Flying Bridge Restaurant on Falmouth Harbor in 1958; sold the two businesses in 1981 and 1982.
+- Civic & club roles: past master of Marine Lodge AF&AM (Falmouth), founding member of Falmouth Yacht Club and Falmouth Waterways Committee, Finance Committee member, and former director of Falmouth National Bank and Damariscotta Bank (Maine).
+- Family note: "Husband of the late Beatrice H. (Philips) Wormelle and great-grandnephew of George Lawley of the Lawley Shipyard in Boston." Survived by sons Fred Phillips Wormelle (Falmouth) & James Lawley Wormelle (Fort Lauderdale), daughters Jeanne Wormelle (Sarasota, FL) & Gail Wormelle Nacios (Wayne, PA), 7 grandchildren, and 4 great-grandchildren.`,
+
+    'beatrice-phillips-1998-patriotledger-obit.jpg': `### HEADLINE & PUBLICATION
+Publication: The Patriot Ledger (Quincy, Massachusetts)
+Date & Page: Tuesday, June 16, 1998, p. 16 (under OBITUARIES; Newspapers.com)
+Headline: Beatrice H. Wormelle
+
+### ARCHIVAL SUMMARY & KEY DETAILS
+- Beatrice H. Wormelle, 82, longtime Falmouth resident, died Sunday [June 14, 1998] at Falmouth Hospital.
+- Born and raised in Stoughton; daughter of late Fred C. Phillips, founder of F.C. Phillips Inc. (golf and athletic spikes); graduated Stoughton High School (1934) and House In The Pines in Norton (1936).
+- Moved to Falmouth with her husband in 1939, purchasing Hoyt's Boatyard (renamed Falmouth Marine Railways Inc.) and building the Flying Bridge Restaurant in 1958; owned both until 1982.
+- Past matron of Falmouth Chapter, Order of Eastern Star; survived by husband of 58 years Frederick W. Wormelle Jr., sons Fred P. Wormelle (Falmouth) & James L. Wormelle (Fort Lauderdale), daughters Jeanne Wormelle (Sarasota, FL) & Gail Wormelle Nacios (Wayne, PA), sister Marjorie P. Snow (Falmouth), 7 grandchildren, 4 great-grandchildren, 4 nephews, and 1 niece.`,
+
+    'gail-wormelle-1978-globe-wedding.jpg': `### HEADLINE & PUBLICATION
+Publication: The Boston Globe (Boston, Massachusetts)
+Date & Page: Sunday, July 23, 1978, p. 49 (Newspapers.com)
+Headline: MRS. E. P. NACIOS / Nacios-Wormelle (with bridal portrait)
+
+### ARCHIVAL SUMMARY & KEY DETAILS
+- Announces the marriage of Gail Wormelle (daughter of Mr. and Mrs. Frederick W. Wormelle Jr., Falmouth) and Edward Paul Nacios (son of Mr. and Mrs. William A. Nacios, Scranton, PA) at Rooke Chapel, Bucknell University, Lewisburg, PA.
+- Education & careers: bride earned a BA in mathematics from Bucknell University and worked on the technical team at Computer Sciences Corp., Silver Spring, MD; groom earned a BS in electrical engineering from Lehigh University and worked as a senior sales representative for Digital Equipment Corp., Washington, DC; planned European honeymoon and Silver Spring residence.`,
+
+    'edward-nacios-1978-scranton-wedding.jpg': `### HEADLINE & PUBLICATION
+Publication: The Sunday Times / The Times-Tribune (Scranton, Pennsylvania)
+Date & Page: Sunday, July 23, 1978, p. 26 (C-2; Newspapers.com)
+Headline: MR. AND MRS. EDWARD PAUL NACIOS (with DePlante couple wedding portrait)
+
+### ARCHIVAL SUMMARY & KEY DETAILS
+- Confirms wedding date June 24 [1978] at Rooke Chapel, Bucknell University, Lewisburg, PA, officiated by Rev. Joseph A. Celia.
+- Parents: Mr. and Mrs. Frederick W. Wormelle Jr. (Falmouth, MA) and Mr. and Mrs. William A. Nacios (printed 1256 Watson St., Scranton).
+- Wedding party: matron of honor Mrs. Clayton N. Howard (Damariscotta, ME, sister of the bride); bridesmaids Norma Ellison Downie (Philadelphia) and Susan Legrys (Washington, DC; Bucknell Psi Mu sisters); best man brother William P. Nacios (Philadelphia); ushers Neil Price and Stuart Dogger (Washington, DC).
+- Background: bride graduated Walnut [Hill] School, Natick, MA (1971) and Bucknell (1975, mathematics), employed at Computer Sciences Corp.; groom graduated Lehigh (1971, electrical engineering), senior sales rep at Digital Equipment Corp.; extended European trip before residing in Silver Spring, MD.`,
+
+    'william-nacios-jr-1993-scranton-obit.jpg': `### HEADLINE & PUBLICATION
+Publication: The Scranton Times / The Times-Tribune (Scranton, Pennsylvania)
+Date & Page: Monday, December 27, 1993, p. 8 (Newspapers.com)
+Headline: William A. Nacios / December 26, 1993 (with studio portrait)
+
+### ARCHIVAL SUMMARY & KEY DETAILS
+- William A. Nacios, 1258 Watson St., Scranton, died Sunday Dec. 26, 1993 in Mercy Hospital; married to Jule L. Sakosky (would have celebrated their 60th anniversary in June).
+- Born in Throop, son of late William and Mary Nacios; graduated Throop High School, Penn State (BS business & master's degree), Dickinson Law School, and University of Pennsylvania Law School.
+- Career: longtime claims and office manager for USF&G (Dickson City), later PA State Welfare Office.
+- Athletics: avid amateur golfer who served as captain of the Penn State golf team and was "the first person to earn a letter in golf from the University of Pennsylvania."
+- Survivors: sons William P. (Bensalem) and Edward P. (Wayne) and nine grandchildren; Mass at St. Ann's Monastery Church; interment at St. John the Baptist Cemetery, Throop.`,
+
+    'julia-sakosky-2008-scranton-obit.jpg': `### HEADLINE & PUBLICATION
+Publication: The Times-Tribune (Scranton, Pennsylvania)
+Date & Page: Monday, March 17, 2008, p. B8 (under OBITUARIES; Newspapers.com)
+Headline: Jule L. Nacios / March 16, 2008
+
+### ARCHIVAL SUMMARY & KEY DETAILS
+- Jule L. Nacios, of Philadelphia and formerly Watson St., Scranton, died Sunday Mar. 16, 2008 at Sacred Heart Manor, Philadelphia; widow of William A. Nacios (d. Dec. 26, 1993).
+- Born in Scranton; educated at St. Anthony's School, Throop; member of St. Ann's Basilica Parish; retired bookkeeper for the Commonwealth of Pennsylvania.
+- Survivors: sons William P. Nacios (Bushkill) and Edward P. Nacios (Chapel Hill, NC); nine grandchildren and ten great-grandchildren.
+- Funeral from Thomas J. Hughes Funeral Home, Mass at St. Ann's Basilica, interment at St. John the Baptist Cemetery, Throop.`,
+
+    'mary-visotski-2007-inquirer-obit.jpg': `### HEADLINE & PUBLICATION
+Publication: The Philadelphia Inquirer (Philadelphia, Pennsylvania)
+Date & Page: Sunday, April 8, 2007, p. B13 (under Funeral Announcements; Newspapers.com)
+Headline: VISOTSKI
+
+### ARCHIVAL SUMMARY & KEY DETAILS
+- Mary Visotski died Apr. 3, 2007, age 92, formerly of Dickson City and Throop, PA; widow of Edward.
+- Survivors: daughters Marie (Tim) Sullivan and Theresa (Joe) Zack; stepchildren Ed and Bill Visotski and Linda Cortozar; 11 named grandchildren (Debbie O'Donnell, Nancy Micciolo, Frank Matyok, Gary Matyok, Joseph Zack, Randy Zack, Kim McBride, Tim Sullivan, Mike Sullivan, Mary Ellen Sullivan, Patti Ratcliffe); 13 great-grandchildren; and sister Jule Nacios.
+- Mass at St. Timothy Church, Philadelphia; interment at St. Anthony Cemetery, Dickson City.`,
+
+    'theresa-pendel-1955-scranton-obit.jpg': `### HEADLINE & PUBLICATION
+Publication: The Scrantonian / Scrantonian Tribune (Scranton, Pennsylvania)
+Date & Page: Sunday, July 24, 1955, p. 14 (Newspapers.com)
+Headline: Theresa Baran, Throop, Is Dead
+
+### ARCHIVAL SUMMARY & KEY DETAILS
+- Mrs. Theresa Sukosky Baran, 158 Brick St., Throop (text prints "wife of Stephen Sukosky", likely conflating first husband’s surname with second husband Baran), died Saturday morning [July 23, 1955] in State Hospital after a brief illness.
+- Native of Austria-Hungary; resident of Olyphant and Throop for 55 years; member of St. Anthony's Church, Throop.
+- Survivors: six daughters — Mrs. Michael Sirotnak, Mrs. Stephen Wrabel, Mrs. William Nacios, and Mrs. Mary O'Bel [later Visotski] (all of Throop), Mrs. Vera Lathan (Reading), and Mrs. William Mosher (Center Islip, NY); two sons — Michael Sukosky (Willow Springs, IL) and Joseph Sukosky (Philadelphia); 17 grandchildren and 1 great-grandchild; two sisters Wasilko and Mary Scepanik (Czechoslovakia); and brother Andrew Pendel (Reading).
+- Funeral Tuesday from Glinsky Funeral Home, 445 Sanderson St., Throop; Mass St. John the Baptist Church; interment parish cemetery.`
   };
 
   // =========================================================================
@@ -270,7 +483,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       generation: 1,
       status: 'verified',
       tagline: 'Cape Cod Wormelle–Phillips daughter; resides in Chapel Hill, NC',
-      summary: 'Daughter of Frederick Walter Wormelle Jr. and Beatrice Hall "Bea" Phillips; sister of Fred Phillips "Phil" Wormelle (1943–2010), James Lawley Wormelle, and Jeanne Sewall. Married Edward P. Nacios; resided in Chapel Hill, North Carolina.',
+      summary: 'Daughter of Frederick Walter Wormelle Jr. and Beatrice Hall "Bea" Phillips; sister of Fred Phillips "Phil" Wormelle (1943–2010), James Lawley Wormelle, and Jeanne Sewall. Graduated Walnut Hill School (Natick, MA, 1971) and Bucknell University (BA mathematics, 1975) before joining Computer Sciences Corp. in Silver Spring, MD. Married Edward Paul Nacios on June 24, 1978 at Rooke Chapel, Bucknell University; later resided in Wayne, PA and Chapel Hill, NC.',
       tidbits: [
         {
           title: 'Family Lineage Bridge',
@@ -278,7 +491,33 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/gail-wormelle-1978-globe-wedding.jpg',
+          thumb: 'sources/thumbs/gail-wormelle-1978-globe-wedding.jpg',
+          title: 'Gail Wormelle & Edward Paul Nacios Wedding — July 23, 1978 Boston Globe',
+          year: 1978,
+          type: 'newspaper',
+          citation: 'The Boston Globe, Sunday, July 23, 1978, p. 49 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/437033898/',
+          notes: 'Bridal portrait and announcement of her Bucknell Rooke Chapel wedding to Edward Paul Nacios, noting her Bucknell BA in mathematics and role at Computer Sciences Corp.',
+          transcript: TR['gail-wormelle-1978-globe-wedding.jpg']
+        },
+        {
+          file: 'sources/edward-nacios-1978-scranton-wedding.jpg',
+          thumb: 'sources/thumbs/edward-nacios-1978-scranton-wedding.jpg',
+          title: 'Mr. & Mrs. Edward Paul Nacios Wedding — July 23, 1978 Sunday Times (Scranton)',
+          year: 1978,
+          type: 'newspaper',
+          citation: 'The Sunday Times / The Times-Tribune (Scranton, PA), July 23, 1978, p. 26 / C-2 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/531175607/',
+          notes: 'Couple portrait by DePlante and full wedding report confirming June 24, 1978 ceremony at Rooke Chapel, Bucknell University, and both sets of parents.',
+          transcript: TR['edward-nacios-1978-scranton-wedding.jpg']
+        }
+      ],
       sources: [
+        { label: 'The Boston Globe — Nacios–Wormelle Wedding (July 23, 1978, p. 49)', url: 'https://www.newspapers.com/image/437033898/' },
+        { label: 'The Sunday Times (Scranton) — Mr. & Mrs. Edward Paul Nacios (July 23, 1978, p. C-2)', url: 'https://www.newspapers.com/image/531175607/' },
         { label: 'Fred Phillips Wormelle Obituary (Chapman Funeral, Mar. 2010)', url: 'https://www.chapmanfuneral.com/' },
         { label: 'Hall Families of New England (johnlisle.com)', url: 'https://www.johnlisle.com/' }
       ]
@@ -293,17 +532,43 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       branch: 'nacios',
       generation: 1,
       status: 'verified',
-      tagline: 'Scranton-born son of William A. & Jule Nacios; resides in Chapel Hill, NC',
-      summary: 'Edward Paul Nacios, born September 12, 1948 in Scranton, Pennsylvania, son of William A. Nacios and Julia "Jule L." (Sakosky) Nacios; brother of William P. Nacios. Married Gail Wormelle and resided in Chapel Hill, North Carolina.',
+      tagline: 'Scranton-born Lehigh EE graduate; married Gail Wormelle June 24, 1978',
+      summary: 'Edward Paul Nacios, born September 12, 1948 in Scranton, Pennsylvania, son of William A. Nacios and Julia "Jule L." (Sakosky) Nacios; brother of William P. Nacios. Earned a BS in electrical engineering from Lehigh University (1971) and worked for Digital Equipment Corp. in Washington, DC. Married Gail Wormelle on June 24, 1978 at Bucknell University; resided in Silver Spring, MD, Wayne, PA, and Chapel Hill, NC.',
       tidbits: [
         {
           title: 'Scranton and Chapel Hill references',
-          text: 'Independently confirmed in both his mother Jule L. Nacios’s March 2008 Scranton Times obituary ("Edward P. Nacios of Chapel Hill, N.C.") and his brother-in-law Phil Wormelle’s March 2010 Falmouth obituary.',
+          text: 'Independently confirmed in his July 23, 1978 wedding reports, his parents’ 1993 and 2008 Scranton Times-Tribune obituaries, and his brother-in-law Phil Wormelle’s March 2010 Falmouth obituary.',
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/edward-nacios-1978-scranton-wedding.jpg',
+          thumb: 'sources/thumbs/edward-nacios-1978-scranton-wedding.jpg',
+          title: 'Mr. & Mrs. Edward Paul Nacios Wedding — July 23, 1978 Sunday Times (Scranton)',
+          year: 1978,
+          type: 'newspaper',
+          citation: 'The Sunday Times / The Times-Tribune (Scranton, PA), July 23, 1978, p. 26 / C-2 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/531175607/',
+          notes: 'Couple wedding portrait and report confirming June 24, 1978 ceremony at Bucknell University, Lehigh ’71 EE degree, Digital Equipment Corp., and best man William P. Nacios.',
+          transcript: TR['edward-nacios-1978-scranton-wedding.jpg']
+        },
+        {
+          file: 'sources/gail-wormelle-1978-globe-wedding.jpg',
+          thumb: 'sources/thumbs/gail-wormelle-1978-globe-wedding.jpg',
+          title: 'Gail Wormelle & Edward Paul Nacios Wedding — July 23, 1978 Boston Globe',
+          year: 1978,
+          type: 'newspaper',
+          citation: 'The Boston Globe, Sunday, July 23, 1978, p. 49 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/437033898/',
+          notes: 'Boston Globe wedding announcement naming parents William A. Nacios (Scranton) and Frederick W. Wormelle Jr. (Falmouth).',
+          transcript: TR['gail-wormelle-1978-globe-wedding.jpg']
+        }
+      ],
       sources: [
-        { label: 'Jule L. Nacios Obituary (Scranton Times / Legacy.com, Mar. 2008)', url: 'https://www.legacy.com/' },
+        { label: 'The Sunday Times (Scranton) — Mr. & Mrs. Edward Paul Nacios (July 23, 1978, p. C-2)', url: 'https://www.newspapers.com/image/531175607/' },
+        { label: 'The Boston Globe — Nacios–Wormelle Wedding (July 23, 1978, p. 49)', url: 'https://www.newspapers.com/image/437033898/' },
+        { label: 'Jule L. Nacios Obituary (The Times-Tribune, Mar. 17, 2008, p. B8)', url: 'https://www.newspapers.com/image/521020905/' },
         { label: 'Fred Phillips Wormelle Obituary (Chapman Funeral, Mar. 2010)', url: 'https://www.chapmanfuneral.com/' }
       ]
     },
@@ -312,9 +577,9 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     {
       id: 'frederick-wormelle-jr',
       nextLookups: [
-        "Obtain the 1916 Brockton and Stoughton birth returns and the couple’s Massachusetts marriage entry. Compare both sets of parents."
+        "Obtain the 1916 Brockton and Stoughton birth returns and the couple’s 1939 Massachusetts marriage entry to confirm exact vital details alongside the 1963 Globe and 1999 Patriot Ledger records."
       ],
-      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
+      chartNotes: 'Verified by local 1963 Boston Globe boating feature and Dec. 22, 1999 Patriot Ledger obituary (identifying him as great-grandnephew of Boston shipbuilder George Lawley); civil 1916 birth and 1939 marriage returns remain useful supplements.',
       name: 'Frederick Walter Wormelle Jr.',
       dates: 'Apr. 16, 1916 – Dec. 20, 1999',
       birthYear: 1916,
@@ -323,39 +588,64 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Falmouth, MA',
       branch: 'wormelle',
       generation: 2,
-      status: 'strong-lead',
-      tagline: 'Cape Cod marine & restaurant entrepreneur; can-opener inventor',
-      summary: 'Born April 16, 1916 in Brockton, Plymouth County, Massachusetts (Brockton HS Class of 1934); died December 20, 1999 in Falmouth, Cape Cod. Moved to Falmouth with wife Beatrice Phillips around 1939, operating Falmouth Marine Railways and building The Flying Bridge Restaurant in 1958.',
+      status: 'verified',
+      tagline: 'Cape Cod marine & restaurant entrepreneur; owner of Falmouth Marine Railway & Flying Bridge',
+      summary: 'Born April 16, 1916 in Brockton, Massachusetts (Brockton HS Class of 1934); died December 20, 1999 at Royal Megansett Nursing Home in Falmouth, age 83. Married Beatrice Hall Phillips in 1939, moved to Falmouth, and purchased Hoyt’s Boatyard (renamed Falmouth Marine Railway, Inc.), later building The Flying Bridge Restaurant on Falmouth Harbor in 1958 and serving as president of the American Boat Builders and Repairers Association.',
       tidbits: [
         {
-          title: 'Built Cape Cod’s Iconic Flying Bridge Restaurant (1958)',
-          text: 'The Wormelle family built The Flying Bridge Restaurant on Falmouth Harbor in 1958 and operated Falmouth Marine Railways — turning Falmouth Harbor hospitality and marine services into a decades-long family enterprise.',
-          confidence: 'strong-lead'
+          title: 'Falmouth Marine Railway & Flying Bridge Restaurant (1939–1982)',
+          text: 'Profiled in the April 14, 1963 Boston Globe and his Dec. 22, 1999 Patriot Ledger obituary: bought Hoyt’s Boatyard in 1939, built The Flying Bridge Restaurant in 1958, and sold the two businesses in 1981 and 1982. Founding member of the Falmouth Yacht Club and past master of Marine Lodge AF&AM.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Great-Grandnephew of Boston Yacht Builder George Lawley',
+          text: 'His 1999 Patriot Ledger obituary explicitly identifies him as "great-grandnephew of George Lawley of the Lawley Shipyard in Boston" — matching the Nova Scotia–Boston shipbuilding kinship of his grandmother Elizabeth R. Lawley.',
+          confidence: 'verified'
         },
         {
           title: 'Patent Holder',
           text: 'Named inventor on U.S. patent filings for mechanical container/can-opener tooling in mid-20th-century Massachusetts.',
           confidence: 'strong-lead'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/frederick-wormelle-jr-1963-globe-boating.jpg',
+          thumb: 'sources/thumbs/frederick-wormelle-jr-1963-globe-boating.jpg',
+          title: 'Falmouth Marine Railways & Flying Bridge Feature — Apr. 14, 1963 Boston Globe',
+          year: 1963,
+          type: 'newspaper',
+          citation: 'The Boston Globe, Sunday, April 14, 1963, p. 69 / Boating p. 70 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/428555205/',
+          notes: 'Profiles Fred Wormelle as president of the American Boat Builders & Repairers Assn. (25 yrs running Falmouth Marine Railways) and wife Bea’s nautical decorating of The Flying Bridge Restaurant.',
+          transcript: TR['frederick-wormelle-jr-1963-globe-boating.jpg']
         },
         {
-          title: 'Middle Name Carries English Grandfather',
-          text: 'Walter also appears as the name of Edith’s father on her marriage return. No reason for the naming is given.',
-          confidence: 'strong-lead'
+          file: 'sources/frederick-wormelle-jr-1999-patriotledger-obit.jpg',
+          thumb: 'sources/thumbs/frederick-wormelle-jr-1999-patriotledger-obit.jpg',
+          title: 'Frederick W. Wormelle Obituary — Dec. 22, 1999 Patriot Ledger',
+          year: 1999,
+          type: 'newspaper',
+          citation: 'The Patriot Ledger (Quincy, MA), Wednesday, December 22, 1999, p. 37 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/1346653543/',
+          notes: 'Records his Dec. 20, 1999 death in Falmouth at age 83, 1939 marriage to Beatrice H. Phillips, Falmouth Marine Railway & Flying Bridge history, George Lawley kinship, and four surviving children.',
+          transcript: TR['frederick-wormelle-jr-1999-patriotledger-obit.jpg']
         }
       ],
       sources: [
+        { label: 'The Boston Globe — "Fiberglass Boom No Problem to Boat Yards" (Apr. 14, 1963, p. 69)', url: 'https://www.newspapers.com/image/428555205/' },
+        { label: 'The Patriot Ledger — Frederick W. Wormelle Obituary (Dec. 22, 1999, p. 37)', url: 'https://www.newspapers.com/image/1346653543/' },
         { label: 'Hall Families of New England (johnlisle.com)', url: 'https://www.johnlisle.com/' },
         { label: 'Brockton High School Class of 1934', url: 'https://www.brocktonhighschool.net/' },
-        { label: 'Fred Phillips Wormelle Obituary (Chapman Funeral, 2010)', url: 'https://www.chapmanfuneral.com/' },
         { label: 'Google Patents (Frederick W. Wormelle Jr.)', url: 'https://patents.google.com/' }
       ]
     },
     {
       id: 'beatrice-phillips',
       nextLookups: [
-        "Obtain the 1916 Brockton and Stoughton birth returns and the couple’s Massachusetts marriage entry. Compare both sets of parents."
+        "Obtain the 1916 Stoughton birth return and 1939 Massachusetts marriage entry to supplement the 1963 Globe feature and 1998 Patriot Ledger obituary."
       ],
-      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
+      chartNotes: 'Verified by local 1963 Boston Globe feature and June 16, 1998 Patriot Ledger obituary naming father Fred C. Phillips, husband Frederick W. Wormelle Jr., and all four children.',
       name: 'Beatrice Hall Phillips',
       maidenName: 'Phillips',
       nicknames: ['Bea'],
@@ -366,19 +656,49 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Falmouth, MA',
       branch: 'wormelle',
       generation: 2,
-      status: 'strong-lead',
-      tagline: 'Daughter of golf-spike industrialist Fred C. Phillips; Falmouth matriarch',
-      summary: 'Born January 8, 1916 in Stoughton, Norfolk County, Massachusetts, daughter of Frederick Camille "Fred" Phillips and Ethel Alice Pratt. Married Frederick Walter Wormelle Jr. around 1939 in Wareham, Massachusetts, raising four children on Cape Cod before passing away June 14, 1998 in Falmouth.',
+      status: 'verified',
+      tagline: 'Daughter of golf-spike industrialist Fred C. Phillips; Falmouth matriarch & Flying Bridge decorator',
+      summary: 'Born January 8, 1916 in Stoughton, Massachusetts, daughter of Frederick Camille "Fred" Phillips and Ethel Alice Pratt; graduated Stoughton High School (1934) and House In The Pines in Norton (1936). Married Frederick Walter Wormelle Jr. in 1939, moved to Falmouth to run Falmouth Marine Railways and decorate The Flying Bridge Restaurant, served as past matron of Falmouth Chapter Order of Eastern Star, and died June 14, 1998 at Falmouth Hospital.',
       tidbits: [
+        {
+          title: 'Decorator of Falmouth’s Flying Bridge Restaurant (1963 Globe)',
+          text: 'The April 14, 1963 Boston Globe credits "Wormelle’s wife, Bea" with designing the nautical interiors of The Flying Bridge Restaurant and its lounges — incorporating old ship models, swordfish and harpoons, an 1870 hand-carved figurehead, Adm. Farragut’s old gangway board, and a tarnished gargoyle that once adorned Scollay Square’s Old Howard (picked up in a rummage sale).',
+          confidence: 'verified'
+        },
         {
           title: 'Middle Name Preserves Hall Lineage',
           text: 'Beatrice’s middle name "Hall" honors her paternal grandmother Viola Hall, linking the family into John Lisle’s Hall Families of New England database.',
           confidence: 'strong-lead'
         }
       ],
+      documents: [
+        {
+          file: 'sources/frederick-wormelle-jr-1963-globe-boating.jpg',
+          thumb: 'sources/thumbs/frederick-wormelle-jr-1963-globe-boating.jpg',
+          title: 'Falmouth Marine Railways & Flying Bridge Feature (Beatrice "Bea" Wormelle) — Apr. 14, 1963 Boston Globe',
+          year: 1963,
+          type: 'newspaper',
+          citation: 'The Boston Globe, Sunday, April 14, 1963, p. 69 / Boating p. 70 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/428555205/',
+          notes: 'Spotlights Beatrice "Bea" Wormelle’s nautical interior design of The Flying Bridge Restaurant and its lounges on Falmouth Harbor.',
+          transcript: TR['frederick-wormelle-jr-1963-globe-boating.jpg']
+        },
+        {
+          file: 'sources/beatrice-phillips-1998-patriotledger-obit.jpg',
+          thumb: 'sources/thumbs/beatrice-phillips-1998-patriotledger-obit.jpg',
+          title: 'Beatrice H. Wormelle Obituary — June 16, 1998 Patriot Ledger',
+          year: 1998,
+          type: 'newspaper',
+          citation: 'The Patriot Ledger (Quincy, MA), Tuesday, June 16, 1998, p. 16 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/1344956600/',
+          notes: 'Confirms June 14, 1998 death at Falmouth Hospital (age 82), Stoughton birth, father Fred C. Phillips (F.C. Phillips Inc.), 1939 move to Falmouth, husband of 58 yrs, sister Marjorie P. Snow, and four children.',
+          transcript: TR['beatrice-phillips-1998-patriotledger-obit.jpg']
+        }
+      ],
       sources: [
-        { label: 'Hall Families of New England (johnlisle.com)', url: 'https://www.johnlisle.com/' },
-        { label: 'Fred Phillips Wormelle Obituary (Chapman Funeral, 2010)', url: 'https://www.chapmanfuneral.com/' }
+        { label: 'The Patriot Ledger — Beatrice H. Wormelle Obituary (June 16, 1998, p. 16)', url: 'https://www.newspapers.com/image/1344956600/' },
+        { label: 'The Boston Globe — "Fiberglass Boom No Problem to Boat Yards" (Apr. 14, 1963, p. 69)', url: 'https://www.newspapers.com/image/428555205/' },
+        { label: 'Hall Families of New England (johnlisle.com)', url: 'https://www.johnlisle.com/' }
       ]
     },
 
@@ -390,16 +710,21 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       birthYear: 1912,
       deathYear: 1993,
       birthPlace: 'Throop, PA',
-      deathPlace: 'Pennsylvania',
+      deathPlace: 'Scranton, PA',
       branch: 'nacios',
       generation: 2,
       status: 'conflict',
-      tagline: 'Dickinson School of Law student (1940 WWII Draft Card), USF&G Superintendent & Scranton Watson St. patriarch',
-      summary: 'William’s signed card reports July 11, 1912 in Throop, names wife Juel L. and lists him as a Dickinson School of Law student. The 1940 schedule records a waiter. The 1960 obituary of his father describes him as a United States Fidelity & Guaranty superintendent.',
+      tagline: 'Penn State golf captain, first UPenn golf letterman, Dickinson/UPenn Law alum & USF&G manager',
+      summary: 'William’s signed 1940 draft card reports July 11, 1912 in Throop, wife Juel L., and Dickinson School of Law. His Dec. 27, 1993 Scranton Times obituary records a Penn State BS (business) & master’s, Dickinson Law & UPenn Law, captaincy of the Penn State golf team, first UPenn varsity golf letter, and a longtime career as USF&G claims/office manager in Dickson City before his Dec. 26, 1993 death in Scranton.',
       tidbits: [
         {
-          title: 'Dickinson School of Law (1940 Draft Card) & USF&G Superintendent (1960 Obit)',
-          text: 'William reported July 11, 1912 and Dickinson School of Law on the draft card. The census records his employment as a waiter. His father’s 1960 obituary describes his later employment with United States Fidelity & Guaranty.',
+          title: 'Penn State Golf Captain & First UPenn Golf Letterman',
+          text: 'His Dec. 27, 1993 Scranton Times obituary highlights an unexpected collegiate sports milestone: he captained the Penn State golf team and was "the first person to earn a letter in golf from the University of Pennsylvania."',
+          confidence: 'verified'
+        },
+        {
+          title: 'Dickinson School of Law (1940 Draft Card) & USF&G Manager (1960 & 1993 Obits)',
+          text: 'William reported July 11, 1912 and Dickinson School of Law on his 1940 draft card. Both his father’s 1960 obituary and his own 1993 obituary document his career with United States Fidelity & Guaranty (USF&G) in Dickson City and the PA State Welfare Office.',
           confidence: 'verified'
         },
         {
@@ -409,6 +734,17 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
         }
       ],
       documents: [
+        {
+          file: 'sources/william-nacios-jr-1993-scranton-obit.jpg',
+          thumb: 'sources/thumbs/william-nacios-jr-1993-scranton-obit.jpg',
+          title: 'William A. Nacios Obituary (with Portrait) — Dec. 27, 1993 Scranton Times',
+          year: 1993,
+          type: 'newspaper',
+          citation: 'The Scranton Times / The Times-Tribune (Scranton, PA), Dec. 27, 1993, p. 8 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/531094903/',
+          notes: 'Portrait obituary recording Dec. 26, 1993 death at Mercy Hospital, near-60-year marriage to Jule L. Sakosky, Penn State/Dickinson/UPenn Law degrees, Penn State & UPenn golf milestones, and sons William P. & Edward P.',
+          transcript: TR['william-nacios-jr-1993-scranton-obit.jpg']
+        },
         {
           file: 'sources/william-nacios-sr-1960-pa-death-cert.jpg',
           thumb: 'sources/thumbs/william-nacios-sr-1960-pa-death-cert.jpg',
@@ -466,9 +802,10 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
         "Look for a Throop birth return and baptism in 1910–12. Compare both parents, address and date with William’s signed 1940 registration."
       ],
       sources: [
+        { label: 'The Scranton Times — William A. Nacios Obituary (Dec. 27, 1993, p. 8)', url: 'https://www.newspapers.com/image/531094903/' },
         { label: 'The Scrantonian Tribune — William Nacios Sr. Obituary (Feb. 21, 1960, p. 19)', url: 'https://www.newspapers.com/image/529356087/?article=411f247e-26fb-4a97-b8d7-a021d5c3cbf5' },
         { label: '1940 WWII Draft Card & 1930–1940 U.S. Censuses (Throop, Lackawanna Co., PA)', url: 'https://www.ancestry.com/' },
-        { label: 'Jule L. Nacios Obituary (Scranton Times / Legacy.com, Mar. 2008)', url: 'https://www.legacy.com/' }
+        { label: 'The Times-Tribune — Jule L. Nacios Obituary (Mar. 17, 2008, p. B8)', url: 'https://www.newspapers.com/image/521020905/' }
       ]
     },
     {
@@ -494,11 +831,22 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
         },
         {
           title: 'Sister Link Independently Confirmed',
-          text: 'FamilySearch lists sister Mary Gloria Sakosky (1914–2007), independently confirmed by Mary Visotski’s April 3, 2007 obituary (age 92, buried St. Anthony Cemetery, Dickson City), which names surviving sister "Jule Nacios."',
-          confidence: 'strong-lead'
+          text: 'Sister Mary Gloria Sakosky (1914–2007) is independently confirmed by her April 8, 2007 Philadelphia Inquirer notice (died April 3, 2007, age 92; buried St. Anthony Cemetery, Dickson City), which names surviving sister "Jule Nacios."',
+          confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/julia-sakosky-2008-scranton-obit.jpg',
+          thumb: 'sources/thumbs/julia-sakosky-2008-scranton-obit.jpg',
+          title: 'Jule L. Nacios Obituary — Mar. 17, 2008 Times-Tribune (Scranton)',
+          year: 2008,
+          type: 'newspaper',
+          citation: 'The Times-Tribune (Scranton, PA), Monday, March 17, 2008, p. B8 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/521020905/',
+          notes: 'Records Mar. 16, 2008 death at Sacred Heart Manor (Philadelphia), widow of William A. Nacios (d. Dec. 26, 1993), PA Commonwealth bookkeeper career, sons William P. & Edward P., and St. John the Baptist Cemetery burial.',
+          transcript: TR['julia-sakosky-2008-scranton-obit.jpg']
+        },
         {
           file: 'sources/william-nacios-jr-1940-wwii-draft.jpg',
           thumb: 'sources/thumbs/william-nacios-jr-1940-wwii-draft.jpg',
@@ -525,45 +873,59 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
         "Compare the Throop birth and baptismal registers for Julia or Jule Sakosky in 1910–12 with the bride’s details on her marriage return."
       ],
       sources: [
+        { label: 'The Times-Tribune — Jule L. Nacios Obituary (Mar. 17, 2008, p. B8)', url: 'https://www.newspapers.com/image/521020905/' },
+        { label: 'The Scranton Times — William A. Nacios Obituary (Dec. 27, 1993, p. 8)', url: 'https://www.newspapers.com/image/531094903/' },
         { label: '1940 U.S. Federal Census (Throop, Lackawanna Co., PA)', url: 'https://www.ancestry.com/' },
-        { label: 'Jule L. Nacios Obituary (Scranton Times / Legacy.com, Mar. 2008)', url: 'https://www.legacy.com/' },
-        { label: 'Sakosky–Pendel Family Group (FamilySearch)', url: 'https://www.familysearch.org/' },
-        { label: 'Mary Visotski Obituary (PennLive, Apr. 2007)', url: 'https://www.pennlive.com/' }
+        { label: 'The Philadelphia Inquirer — Mary Visotski Notice (Apr. 8, 2007, p. B13)', url: 'https://www.newspapers.com/image/201032670/' }
       ]
     },
     {
       id: 'mary-visotski',
       nextLookups: [
-        "Compare the Sakosky baptisms in Throop with the civil marriage and the parents’ Pennsylvania death certificates. Search surname variants before assigning a European parish."
+        "Compare the Sakosky baptisms in Throop with Mary’s earlier O’Bel marriage and later Visotski marriage."
       ],
-      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
+      chartNotes: 'Verified by local Apr. 8, 2007 Philadelphia Inquirer funeral notice (naming sister Jule Nacios) and mother Theresa Baran’s July 24, 1955 Scrantonian obituary (naming her "Mrs. Mary O’Bel" of Throop).',
       name: 'Mary Gloria Sakosky',
       maidenName: 'Sakosky',
-      nicknames: ['Mary Visotski'],
+      nicknames: ['Mary Visotski', 'Mary O’Bel'],
       dates: '1914 – Apr. 3, 2007',
       birthYear: 1914,
       deathYear: 2007,
       birthPlace: 'Throop, PA',
-      deathPlace: 'Pennsylvania',
+      deathPlace: 'Philadelphia, PA',
       branch: 'nacios',
       generation: 2,
-      status: 'strong-lead',
+      status: 'verified',
       tagline: 'Sister of Jule Nacios; obituary bridge confirming the Sakosky family',
-      summary: 'Daughter of Michael Sakosky and Theresa Pendel, born c. 1914 in Throop, Lackawanna County, Pennsylvania. Married Edward Visotski and resided in Dickson City and Throop before passing away April 3, 2007 at age 92; buried at St. Anthony Cemetery in Dickson City.',
+      summary: 'Daughter of Michael Sakosky and Theresa Pendel, born c. 1914 in Throop, Lackawanna County, Pennsylvania. Named "Mrs. Mary O’Bel" of Throop in her mother’s 1955 obituary and later married Edward Visotski; died April 3, 2007 at age 92, with Mass at St. Timothy Church, Philadelphia, and burial at St. Anthony Cemetery, Dickson City.',
       tidbits: [
         {
           title: 'Key Genealogical Rosetta Stone',
-          text: 'Her April 2007 obituary explicitly names surviving sister "Jule Nacios" and daughter Theresa Zack (named for mother Theresa Pendel), locking together Jule L. Nacios and FamilySearch’s Michael Sakosky × Theresa Pendel household.',
-          confidence: 'strong-lead'
+          text: 'Her April 8, 2007 Philadelphia Inquirer funeral notice names daughters Marie (Tim) Sullivan and Theresa (Joe) Zack, stepchildren Ed & Bill Visotski and Linda Cortozar, and surviving sister "Jule Nacios" — locking together Jule L. Nacios and Theresa (Pendel) Sakosky Baran’s 1955 household.',
+          confidence: 'verified'
         },
         {
           title: 'Conflation Guard',
           text: 'Distinct from an unrelated Mary (Krulewicz) Visotski (1921–2022, wife of Gustav Visotski) who also had Lackawanna County Polish roots.',
-          confidence: 'strong-lead'
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/mary-visotski-2007-inquirer-obit.jpg',
+          thumb: 'sources/thumbs/mary-visotski-2007-inquirer-obit.jpg',
+          title: 'Mary Visotski Funeral Notice — Apr. 8, 2007 Philadelphia Inquirer',
+          year: 2007,
+          type: 'newspaper',
+          citation: 'The Philadelphia Inquirer, Sunday, April 8, 2007, p. B13 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/201032670/',
+          notes: 'Confirms Apr. 3, 2007 death at age 92 (formerly of Dickson City & Throop), daughters Marie Sullivan & Theresa Zack, sister Jule Nacios, and St. Anthony Cemetery burial.',
+          transcript: TR['mary-visotski-2007-inquirer-obit.jpg']
         }
       ],
       sources: [
-        { label: 'Mary Visotski Obituary (PennLive, Apr. 2007)', url: 'https://www.pennlive.com/' },
+        { label: 'The Philadelphia Inquirer — Mary Visotski Notice (Apr. 8, 2007, p. B13)', url: 'https://www.newspapers.com/image/201032670/' },
+        { label: 'The Scrantonian — Theresa Baran Obituary (July 24, 1955, p. 14)', url: 'https://www.newspapers.com/image/527659169/' },
         { label: 'Sakosky–Pendel Family Group (FamilySearch)', url: 'https://www.familysearch.org/' }
       ]
     },
@@ -573,18 +935,20 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       id: 'frederick-wormelle-sr',
       name: 'Frederick W. Wormelle Sr.',
       nicknames: ['Charles Frederick William Wormell', 'Frederick William Wormelle'],
-      dates: 'b. Jan. 7, 1881',
+      dates: 'Jan. 7, 1881 – Dec. 31, 1952',
       birthYear: 1881,
+      deathYear: 1952,
       birthPlace: 'East Boston, MA',
+      deathPlace: 'Hollywood, FL',
       branch: 'wormelle',
       generation: 3,
       status: 'conflict',
-      tagline: 'Brockton optometrist (126 Main St.) born in East Boston; married Edith Emily Dalton Aug. 30, 1904',
-      summary: 'His 1904 Brockton return gives Boston as birthplace and 23 as his age. He reported January 7, 1881 when registering in 1918, and identified his wife Edith and his optometry practice. The 1900 census gives January 1882.',
+      tagline: 'Brockton optometrist (126 Main St.) & Masonic leader; retired to Hollywood, FL (d. 1952)',
+      summary: 'His 1904 Brockton marriage return gives Boston as birthplace and age 23; his 1918 draft card reports January 7, 1881, wife Edith, and his optometry practice at 126 Main St., Brockton (the 1900 census gives January 1882). Moved to Hollywood, Florida in late 1951 and died there December 31, 1952 at age 71.',
       tidbits: [
         {
-          title: 'Brockton Optometrist (1918 WWI Draft Card) & 1904 Marriage to Edith Dalton',
-          text: 'Two primary Massachusetts records lock in his adult life: his August 30, 1904 Brockton marriage return to Edith Emily Dalton (confirming both sets of parents) and his 1918 WWI Draft Registration Card listing his profession as Optometrist at 126 Main Street, Brockton.',
+          title: 'Brockton Optometrist, Masonic Leader & 1952 Hollywood, FL Obituary',
+          text: 'His Dec. 31, 1952 Fort Lauderdale News obituary documents his retirement to 1635 Hayes St., Hollywood, FL, Masonic leadership in Brockton (Past Worshipful Master of Paul Revere Lodge F&AM, Past Eminent Commander of Bay State Commandery No. 38, Shedad Grotto), surviving wife Edith, son F. W. Jr. (Falmouth), three daughters (Mrs. Robert B. Nelson, Mrs. D. M. Ebberts, Mrs. Donald Holt), and 14 grandchildren.',
           confidence: 'verified'
         },
         {
@@ -599,6 +963,17 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
         }
       ],
       documents: [
+        {
+          file: 'sources/frederick-wormelle-sr-1952-ftlauderdale-obit.jpg',
+          thumb: 'sources/thumbs/frederick-wormelle-sr-1952-ftlauderdale-obit.jpg',
+          title: 'Dr. Frederick William Wormelle Obituary — Dec. 31, 1952 Fort Lauderdale News',
+          year: 1952,
+          type: 'newspaper',
+          citation: 'Fort Lauderdale News (FL), Wednesday, December 31, 1952, p. 22 / 10-B (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/232433979/',
+          notes: 'Verifies Dec. 31, 1952 death at 1635 Hayes St., Hollywood, FL (age 71), Boston birth, retired optometrist career, Brockton Masonic offices, wife Edith, son F. W. Jr. (Falmouth), and three daughters.',
+          transcript: TR['frederick-wormelle-sr-1952-ftlauderdale-obit.jpg']
+        },
         {
           file: 'sources/william-wormell-1900-census.jpg',
           thumb: 'sources/thumbs/william-wormell-1900-census.jpg',
@@ -635,23 +1010,23 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
         "Check Boston birth registers for January 1881 and January 1882 under Wormell and Wormelle. Compare both parents with marriage no. 347 in Brockton."
       ],
       sources: [
+        { label: 'Fort Lauderdale News — Dr. Frederick W. Wormelle Obituary (Dec. 31, 1952, p. 22)', url: 'https://www.newspapers.com/image/232433979/' },
         { label: 'Massachusetts Marriage Return (Brockton, Aug. 30, 1904) & 1918 WWI Draft Card', url: 'https://www.ancestry.com/' },
-        { label: 'Elizabeth Rachel Lawley & Family Profile (WikiTree)', url: 'https://www.wikitree.com/' },
-        { label: 'Brockton High School 1934 (Frederick W. Wormelle Jr.)', url: 'https://www.brocktonhighschool.net/' }
+        { label: 'Elizabeth Rachel Lawley & Family Profile (WikiTree)', url: 'https://www.wikitree.com/' }
       ]
     },
     {
       id: 'edith-dalton',
       name: 'Edith Emily Dalton',
       maidenName: 'Dalton',
-      dates: 'b. May 1883',
+      dates: 'b. May 1883 – living Dec. 1952',
       birthYear: 1883,
       birthPlace: 'Leicester, Leicestershire, England',
       branch: 'wormelle',
       generation: 3,
       status: 'verified',
       tagline: 'Leicester-born daughter of Walter Dalton and Emma Bradbury',
-      summary: 'The 1900 census places Edith in Brockton, aged 17, working in dry goods. The 1904 marriage return names her parents and gives Leicester as her birthplace.',
+      summary: 'The 1900 census places Edith in Brockton, aged 17, working in dry goods. The 1904 marriage return names her parents and gives Leicester as her birthplace; she is recorded surviving husband Dr. Frederick W. Wormelle in Hollywood, FL on December 31, 1952.',
       tidbits: [
         {
           title: 'Birth year and immigration year',
@@ -660,6 +1035,17 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
         }
       ],
       documents: [
+        {
+          file: 'sources/frederick-wormelle-sr-1952-ftlauderdale-obit.jpg',
+          thumb: 'sources/thumbs/frederick-wormelle-sr-1952-ftlauderdale-obit.jpg',
+          title: 'Dr. Frederick William Wormelle Obituary (Names Wife Edith) — Dec. 31, 1952 Fort Lauderdale News',
+          year: 1952,
+          type: 'newspaper',
+          citation: 'Fort Lauderdale News (FL), Wednesday, December 31, 1952, p. 22 / 10-B (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/232433979/',
+          notes: 'Records Edith surviving her husband Dr. Frederick W. Wormelle at 1635 Hayes St., Hollywood, FL on Dec. 31, 1952.',
+          transcript: TR['frederick-wormelle-sr-1952-ftlauderdale-obit.jpg']
+        },
         {
           file: 'sources/frederick-wormelle-1918-wwi-draft.jpg',
           thumb: 'sources/thumbs/frederick-wormelle-1918-wwi-draft.jpg',
@@ -693,9 +1079,10 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       ],
       chartNotes: 'The Brockton census and marriage entry agree on an 1883 birth. Seek the Leicester civil entry for the day.',
       nextLookups: [
-        'Locate Edith Emily (Dalton) Wormelle’s Massachusetts death date and burial record.'
+        'Locate Edith Emily (Dalton) Wormelle’s post-1952 Florida or Massachusetts death date and burial record.'
       ],
       sources: [
+        { label: 'Fort Lauderdale News — Dr. Frederick W. Wormelle Obituary (Dec. 31, 1952, p. 22)', url: 'https://www.newspapers.com/image/232433979/' },
         { label: 'England & Wales GRO Birth Index (Q2 1883, Leicester, Vol. 7a, p. 234) & 1900 Census', url: 'https://www.ancestry.com/' },
         { label: 'Massachusetts Marriage Return (Brockton, Aug. 30, 1904)', url: 'https://www.ancestry.com/' },
         { label: 'Daltons in History (Dalton Genealogical Society)', url: 'https://www.daltongenealogicalsociety.org/' }
@@ -704,9 +1091,9 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     {
       id: 'frederick-phillips',
       nextLookups: [
-        "Check the 1883 Stoughton and 1884 Wilbraham birth registers against the parents named on the Massachusetts Phillips–Pratt marriage return."
+        "Check the 1884 Wilbraham birth register and 1914 Massachusetts Phillips–Pratt marriage return to document Moses Phillips and Viola Hall alongside the 1963 obituaries."
       ],
-      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
+      chartNotes: 'Death, Wilbraham birth, Stoughton golf-spike company, wife Ethel Pratt, and three daughters verified by May 9, 1963 Boston Globe and Fort Lauderdale News obituaries (Globe prints age 79; Fort Lauderdale prints exact age 78).',
       name: 'Frederick Camille "Fred" Phillips',
       nicknames: ['Fred'],
       dates: 'July 16, 1884 – May 7, 1963',
@@ -716,28 +1103,64 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Fort Lauderdale, FL',
       branch: 'wormelle',
       generation: 3,
-      status: 'strong-lead',
-      tagline: 'Founder of F.C. Phillips, Inc. (1911–2020) — "The Spike of Champions" golf spikes',
-      summary: 'Born July 16, 1884 in North Wilbraham, Massachusetts, son of barber Moses Phillips and Viola Hall. Orphaned young (losing his father at ~3 and mother at ~15), he rose to become a prominent Stoughton industrialist. Founded F.C. Phillips, Inc. on December 16, 1911; married Ethel Alice Pratt on July 18, 1914; died May 7, 1963 in Fort Lauderdale, Florida.',
+      status: 'verified',
+      tagline: 'Founder of F.C. Phillips, Inc. (1911–2020) — "largest manufacturer of golf spikes in America"',
+      summary: 'Born July 16, 1884 in Wilbraham, Massachusetts, son of barber Moses Phillips and Viola Hall. Founded F.C. Phillips Screw Machine Co. in Stoughton in 1911 ("the largest manufacturer of golf spikes in America"), served as president of Stoughton Cooperative Bank and Stoughton Rotary Club, and was a charter member of the Falmouth Yacht Club and a member of the Fort Lauderdale Yacht Club. Married Ethel Alice Pratt on July 18, 1914; died May 7, 1963 at Broward General Hospital, Fort Lauderdale, with burial in Evergreen Cemetery, Stoughton.',
       tidbits: [
         {
-          title: '"The Spike of Champions" — A 108-Year Manufacturing Empire',
-          text: 'F.C. Phillips, Inc. on Washington Street in Stoughton produced precision screw-machine parts (including Ford Model A components) and became world-famous for removable steel golf shoe spikes with proprietary cam-lock wrenches. The company operated for over a century before closing in early 2020.',
-          confidence: 'strong-lead'
+          title: '"The Largest Manufacturer of Golf Spikes in America" (1911–2020)',
+          text: 'His May 9, 1963 Boston Globe obituary confirms F.C. Phillips Screw Machine Co. (founded 1911 in Stoughton) became the largest manufacturer of golf spikes in America — operating for over a century before closing in early 2020.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/frederick-phillips-1963-globe-obit.jpg',
+          thumb: 'sources/thumbs/frederick-phillips-1963-globe-obit.jpg',
+          title: 'Fred C. Phillips, Stoughton Manufacturer Obituary — May 9, 1963 Boston Globe',
+          year: 1963,
+          type: 'newspaper',
+          citation: 'The Boston Globe, Thursday, May 9, 1963, p. 20 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/433901511/',
+          notes: 'Verifies May 7, 1963 death in Fort Lauderdale, Wilbraham birth, 1911 founding of F.C. Phillips Screw Machine Co., wife Ethel (Pratt), daughters Mrs. Fred Wormelle, Mrs. Robert Snow & Mrs. Robert Howard, and Evergreen Cemetery burial.',
+          transcript: TR['frederick-phillips-1963-globe-obit.jpg']
+        },
+        {
+          file: 'sources/frederick-phillips-1963-globe-notice.jpg',
+          thumb: 'sources/thumbs/frederick-phillips-1963-globe-notice.jpg',
+          title: 'Fred C. Phillips Paid Death Notice — May 9, 1963 Boston Globe',
+          year: 1963,
+          type: 'newspaper',
+          citation: 'The Boston Globe, Thursday, May 9, 1963, p. 20, Col. 6 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/433901511/',
+          notes: 'Records Stoughton & Falmouth residences (42 Warren Ave.), May 7, 1963 death in Fort Lauderdale, and First Congregational Church funeral.',
+          transcript: TR['frederick-phillips-1963-globe-notice.jpg']
+        },
+        {
+          file: 'sources/frederick-phillips-1963-ftlauderdale-obit.jpg',
+          thumb: 'sources/thumbs/frederick-phillips-1963-ftlauderdale-obit.jpg',
+          title: 'Fred C. Phillips Obituary — May 9, 1963 Fort Lauderdale News',
+          year: 1963,
+          type: 'newspaper',
+          citation: 'Fort Lauderdale News (FL), Thursday, May 9, 1963, p. 14 / 14A (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/272287023/',
+          notes: 'Confirms age 78, winter address at 811 N. Rio Vista Blvd., Fort Lauderdale, and death at Broward General Hospital.',
+          transcript: TR['frederick-phillips-1963-ftlauderdale-obit.jpg']
         }
       ],
       sources: [
+        { label: 'The Boston Globe — Fred C. Phillips Obituary (May 9, 1963, p. 20)', url: 'https://www.newspapers.com/image/433901511/' },
+        { label: 'Fort Lauderdale News — Fred C. Phillips Notice (May 9, 1963, p. 14A)', url: 'https://www.newspapers.com/image/272287023/' },
         { label: 'Fred C. Phillips Biography (Stoughton Historical Society)', url: 'https://stoughtonhistory.com/' },
-        { label: 'Hall Families of New England (johnlisle.com)', url: 'https://www.johnlisle.com/' },
         { label: 'F.C. Phillips Closing History (Today’s Machining World, 2020)', url: 'https://www.todaysmachiningworld.com/' }
       ]
     },
     {
       id: 'ethel-pratt',
       nextLookups: [
-        "Check the 1883 Stoughton and 1884 Wilbraham birth registers against the parents named on the Massachusetts Phillips–Pratt marriage return."
+        "Check the 1883 Stoughton birth register and 1914 Massachusetts Phillips–Pratt marriage return to supplement the 1903 Globe feature and 1966 obituaries."
       ],
-      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
+      chartNotes: 'Verified by local March 19, 1903 Boston Globe family feature (portrait & exact July 19, 1883 birth date) and Dec. 15, 1966 Patriot Ledger & Fort Lauderdale News obituaries.',
       name: 'Ethel Alice Pratt',
       maidenName: 'Pratt',
       dates: 'July 19, 1883 – Dec. 14, 1966',
@@ -747,18 +1170,55 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Fort Lauderdale, FL',
       branch: 'wormelle',
       generation: 3,
-      status: 'strong-lead',
-      tagline: 'One of 12 surviving Pratt children featured in a 1903 Boston Globe profile',
-      summary: 'Born July 19, 1883 in Stoughton, Norfolk County, Massachusetts, seventh of twelve surviving children of Civil War veteran and Stoughton Selectmen Chair George William Pratt and Clara Isabelle "Carrie" Pierce. Married Stoughton manufacturer Fred C. Phillips on July 18, 1914; died December 14, 1966 in Fort Lauderdale, Florida.',
+      status: 'verified',
+      tagline: 'One of 12 surviving Pratt children in the 1903 Boston Globe; wife of Fred C. Phillips',
+      summary: 'Born July 19, 1883 in Stoughton, Massachusetts, seventh of twelve surviving children of Civil War veteran and Stoughton Selectmen Chair George William Pratt and Clara Isabelle "Carrie" Pierce. Married Stoughton manufacturer Fred C. Phillips on July 18, 1914, wintered in Fort Lauderdale for 25 years, and died December 14, 1966 at Broward Hospital, Fort Lauderdale (age 83), with burial in Evergreen Cemetery, Stoughton.',
       tidbits: [
         {
-          title: 'Featured in the March 1903 Boston Globe',
-          text: 'Because all twelve children of George and Carrie Pratt survived to adulthood in Stoughton — an extraordinary rarity in the late 19th century — The Boston Globe profiled the family in March 1903.',
-          confidence: 'strong-lead'
+          title: 'Featured in the March 19, 1903 Boston Globe Family Portrait',
+          text: 'Pictured and labeled "ETHEL A." alongside her parents and 11 siblings in the March 19, 1903 Boston Globe profile ("Stoughton’s Interesting Family"), which records her exact birth date, July 19, 1883.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/george-pratt-1903-globe-family.jpg',
+          thumb: 'sources/thumbs/george-pratt-1903-globe-family.jpg',
+          title: 'George W. Pratt Family Portrait (with Ethel A. Pratt) — Mar. 19, 1903 Boston Globe',
+          year: 1903,
+          type: 'newspaper',
+          citation: 'The Boston Globe, Thursday, March 19, 1903, p. 4 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/430674818/',
+          notes: 'Full 14-person family portrait labeling Ethel A. Pratt alongside parents George W. and Clara Isabelle (Pierce) Pratt and recording her July 19, 1883 birth.',
+          transcript: TR['george-pratt-1903-globe-family.jpg']
+        },
+        {
+          file: 'sources/ethel-pratt-1966-patriotledger-obit.jpg',
+          thumb: 'sources/thumbs/ethel-pratt-1966-patriotledger-obit.jpg',
+          title: 'Mrs. Ethel A. (Pratt) Phillips Obituary — Dec. 15, 1966 Patriot Ledger',
+          year: 1966,
+          type: 'newspaper',
+          citation: 'The Patriot Ledger (Quincy, MA), Thursday, December 15, 1966, p. 4 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/1345232420/',
+          notes: 'Confirms Dec. 14, 1966 death at Broward Hospital (age 83), Stoughton roots, three daughters including Mrs. Frederick Wormelle (Falmouth), five surviving Pratt siblings, and Evergreen Cemetery burial.',
+          transcript: TR['ethel-pratt-1966-patriotledger-obit.jpg']
+        },
+        {
+          file: 'sources/ethel-pratt-1966-ftlauderdale-obit.jpg',
+          thumb: 'sources/thumbs/ethel-pratt-1966-ftlauderdale-obit.jpg',
+          title: 'Mrs. Ethel A. Phillips Obituary — Dec. 15, 1966 Fort Lauderdale News',
+          year: 1966,
+          type: 'newspaper',
+          citation: 'Fort Lauderdale News (FL), Thursday, December 15, 1966, p. 47 / 13C (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/272514486/',
+          notes: 'Records 811 N. Rio Vista Blvd. residence and 25 years as a Fort Lauderdale winter resident from Stoughton, MA.',
+          transcript: TR['ethel-pratt-1966-ftlauderdale-obit.jpg']
         }
       ],
       sources: [
-        { label: 'George W. Pratt Family Feature (Stoughton Historical Society)', url: 'https://stoughtonhistory.com/' },
+        { label: 'The Boston Globe — "Stoughton’s Interesting Family" (Mar. 19, 1903, p. 4)', url: 'https://www.newspapers.com/image/430674818/' },
+        { label: 'The Patriot Ledger — Mrs. Fred C. Phillips Obituary (Dec. 15, 1966, p. 4)', url: 'https://www.newspapers.com/image/1345232420/' },
+        { label: 'Fort Lauderdale News — Mrs. Ethel A. Phillips Notice (Dec. 15, 1966, p. 13C)', url: 'https://www.newspapers.com/image/272514486/' },
         { label: 'Hall Families of New England (johnlisle.com)', url: 'https://www.johnlisle.com/' }
       ]
     },
@@ -971,10 +1431,11 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     {
       id: 'theresa-pendel',
       nextLookups: [
-        "Compare the Sakosky baptisms in Throop with the civil marriage and the parents’ Pennsylvania death certificates. Search surname variants before assigning a European parish."
+        "Obtain Theresa Sukosky Baran’s July 23, 1955 PA death certificate to verify her exact birthplace in Austria-Hungary and parents’ names."
       ],
       name: 'Theresa Pendel',
       maidenName: 'Pendel',
+      nicknames: ['Theresa Sukosky Baran'],
       dates: 'June 23, 1883 – July 23, 1955',
       birthYear: 1883,
       deathYear: 1955,
@@ -982,14 +1443,19 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Throop, PA',
       branch: 'nacios',
       generation: 3,
-      status: 'strong-lead',
-      tagline: 'Immigrated c. 1900 to Throop, PA; chart had "Peudel" & anachronistic "Czechoslovakia"',
-      summary: 'Born June 23, 1883 in Austria-Hungary, daughter of John Joseph Pendel Sr. and Mary Fletcher. Immigrated to the United States around 1900, married Michael Sakosky circa 1901, lived for decades in Throop, Lackawanna County, Pennsylvania, and raised eight children before passing away July 23, 1955.',
+      status: 'verified',
+      tagline: 'Immigrated c. 1900 to Olyphant/Throop, PA; remarried surname Baran; mother of 8 Sakosky children',
+      summary: 'Born June 23, 1883 in Austria-Hungary, daughter of John Joseph Pendel Sr. and Mary Fletcher. Lived 55 years in Olyphant and Throop, PA (immigrating c. 1900), raised eight Sakosky/Sukosky children including Julia (Mrs. William Nacios) and Mary (O’Bel / Visotski), later remarried under the surname Baran, and died July 23, 1955 at State Hospital while residing at 158 Brick St., Throop.',
       tidbits: [
         {
+          title: '1955 Scrantonian Obit Breakthrough: Remarried "Baran" & Confirmed Pendel Siblings',
+          text: 'Her July 24, 1955 Scrantonian obituary ("Theresa Baran, Throop, Is Dead", printing first married surname "Sukosky") independently verifies her brother Andrew Pendel (Reading, PA), sisters Wasilko and Mary Scepanik (Czechoslovakia), and all eight children — including Mrs. William Nacios and Mrs. Mary O’Bel (later Visotski).',
+          confidence: 'verified'
+        },
+        {
           title: 'Two Clear Chart Fixes ("Peudel" → "Pendel"; No Czechoslovakia in 1883)',
-          text: 'The chart’s "Peudel" is a classic misreading of handwritten "n" as "u" for Pendel. Likewise, Czechoslovakia was not formed until October 1918 — in 1883 her birthplace was the Austro-Hungarian Empire (recorded as "Austria" on FamilySearch, likely in the Slovak/Carpathian region).',
-          confidence: 'strong-lead'
+          text: 'The chart’s "Peudel" is a misreading of handwritten "n" as "u" for Pendel (confirmed by brother Andrew Pendel in her 1955 obituary). Likewise, her 1955 obituary explicitly calls her a "native of Austria Hungary" (Czechoslovakia was formed in 1918).',
+          confidence: 'verified'
         },
         {
           title: 'Source of the June 23 Birthday Flag',
@@ -997,8 +1463,22 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
           confidence: 'strong-lead'
         }
       ],
-      chartNotes: 'Chart contained two clear errors: "Peudel" (reported Pendel) and "Czechoslovakia, 1883" (anachronistic; Austria-Hungary in 1883).',
+      documents: [
+        {
+          file: 'sources/theresa-pendel-1955-scranton-obit.jpg',
+          thumb: 'sources/thumbs/theresa-pendel-1955-scranton-obit.jpg',
+          title: 'Theresa Sukosky Baran Obituary — July 24, 1955 Scrantonian',
+          year: 1955,
+          type: 'newspaper',
+          citation: 'The Scrantonian / Scrantonian Tribune (Scranton, PA), July 24, 1955, p. 14 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/527659169/',
+          notes: 'Verifies July 23, 1955 death, 55-year Olyphant/Throop residency, Austria-Hungary birth, remarried surname Baran, brother Andrew Pendel, sisters Wasilko & Mary Scepanik, and all 8 children including Mrs. William Nacios & Mrs. Mary O’Bel.',
+          transcript: TR['theresa-pendel-1955-scranton-obit.jpg']
+        }
+      ],
+      chartNotes: 'July 24, 1955 Scrantonian obituary verifies "Pendel" (not chart "Peudel"), Austria-Hungary nativity, remarried surname Baran, and links to Mrs. William Nacios and Mary O’Bel/Visotski.',
       sources: [
+        { label: 'The Scrantonian — Theresa Baran Obituary (July 24, 1955, p. 14)', url: 'https://www.newspapers.com/image/527659169/' },
         { label: 'Theresa Pendel Profile (FamilySearch)', url: 'https://www.familysearch.org/' }
       ]
     },
@@ -1017,7 +1497,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       generation: 4,
       status: 'verified',
       tagline: 'German-born mariner enumerated in Boston in 1900',
-      summary: 'The 1900 return gives February 1839, Germany, arrival in 1860 and occupation mariner. His son’s marriage entry gives William C. as father and Elizabeth R. Lawley as mother.',
+      summary: 'The 1900 return gives February 1839, Germany, arrival in 1860 and occupation mariner. His son’s marriage entry gives William C. as father and Elizabeth R. Lawley as mother, and Elizabeth’s Nov. 10, 1921 Boston Evening Globe death notice identifies her as "widow of William C. Wormelle, formerly of East Boston."',
       tidbits: [
         {
           title: 'Prussian Mariner in East Boston',
@@ -1026,6 +1506,17 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
         }
       ],
       documents: [
+        {
+          file: 'sources/elizabeth-lawley-1921-globe-obit.jpg',
+          thumb: 'sources/thumbs/elizabeth-lawley-1921-globe-obit.jpg',
+          title: 'Elizabeth R. Lawley (Widow of William C. Wormelle) — Nov. 10, 1921 Boston Evening Globe',
+          year: 1921,
+          type: 'newspaper',
+          citation: 'Boston Evening Globe, Thursday, November 10, 1921, p. 17 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/430303805/',
+          notes: 'Death notice for widow Elizabeth R. Lawley ("Lauley") confirming late husband William C. Wormelle, formerly of East Boston.',
+          transcript: TR['elizabeth-lawley-1921-globe-obit.jpg']
+        },
         {
           file: 'sources/wormelle-dalton-1904-ma-marriage.jpg',
           thumb: 'sources/thumbs/wormelle-dalton-1904-ma-marriage.jpg',
@@ -1048,6 +1539,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
         }
       ],
       sources: [
+        { label: 'Boston Evening Globe — Elizabeth R. Lawley Wormelle Notice (Nov. 10, 1921, p. 17)', url: 'https://www.newspapers.com/image/430303805/' },
         { label: '1900 U.S. Federal Census (Boston Ward 1, Suffolk Co., MA)', url: 'https://www.ancestry.com/' },
         { label: 'William Charles (Wormell) Wormelle Profile (WikiTree)', url: 'https://www.wikitree.com/' }
       ]
@@ -1068,11 +1560,11 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       generation: 4,
       status: 'conflict',
       tagline: 'Cape Breton, Nova Scotia native; matriarch of the Boston/Brockton Wormelles',
-      summary: 'The 1904 marriage return names Elizabeth R. Lawley as Frederick’s mother. The 1900 Boston census reports June 1841 and age 58. A baptism and marriage return are needed to test the proposed July 1848 date.',
+      summary: 'The 1904 marriage return names Elizabeth R. Lawley as Frederick’s mother, and her Nov. 10, 1921 Boston Evening Globe death notice verifies her Nov. 8, 1921 death in Winthrop (61 Birch Rd., widow of William C. Wormelle, formerly of East Boston). The 1900 Boston census reports June 1841 and age 58.',
       tidbits: [
         {
-          title: 'Lawley in the Brockton marriage register',
-          text: 'The 1904 return identifies Frederick’s mother as Elizabeth R. Lawley. It does not name her parents.',
+          title: 'Lawley in the Brockton marriage register & 1921 Winthrop Death Notice',
+          text: 'The 1904 return identifies Frederick’s mother as Elizabeth R. Lawley; her Nov. 10, 1921 Boston Evening Globe notice confirms her Nov. 8, 1921 death in Winthrop (printing maiden name "Lauley"). Grandson Fred Jr.’s 1999 obituary also links the family to Boston shipbuilder George Lawley.',
           confidence: 'verified'
         },
         {
@@ -1082,6 +1574,17 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
         }
       ],
       documents: [
+        {
+          file: 'sources/elizabeth-lawley-1921-globe-obit.jpg',
+          thumb: 'sources/thumbs/elizabeth-lawley-1921-globe-obit.jpg',
+          title: 'Elizabeth R. Lawley Wormelle Death Notice — Nov. 10, 1921 Boston Evening Globe',
+          year: 1921,
+          type: 'newspaper',
+          citation: 'Boston Evening Globe, Thursday, November 10, 1921, p. 17 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/430303805/',
+          notes: 'Verifies Nov. 8, 1921 death in Winthrop, widow of William C. Wormelle, formerly of East Boston, funeral from 61 Birch Rd.',
+          transcript: TR['elizabeth-lawley-1921-globe-obit.jpg']
+        },
         {
           file: 'sources/wormelle-dalton-1904-ma-marriage.jpg',
           thumb: 'sources/thumbs/wormelle-dalton-1904-ma-marriage.jpg',
@@ -1104,6 +1607,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
         }
       ],
       sources: [
+        { label: 'Boston Evening Globe — Elizabeth R. Lawley Wormelle Notice (Nov. 10, 1921, p. 17)', url: 'https://www.newspapers.com/image/430303805/' },
         { label: '1900 U.S. Federal Census (Boston Ward 1, Suffolk Co., MA)', url: 'https://www.ancestry.com/' },
         { label: 'Elizabeth Rachel Lawley Profile (WikiTree)', url: 'https://www.wikitree.com/' },
         { label: 'North Sydney Shipbuilding & Loyalist Families (Nova Scotia Historical Review / novascotia.ca)', url: 'https://novascotia.ca/' }
@@ -1258,66 +1762,121 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     {
       id: 'george-pratt',
       nextLookups: [
-        "Locate Ethel Pratt’s Stoughton birth entry and compare the parents’ names and residences with the Pratt–Pierce marriage return."
+        "Inspect George W. Pratt’s 1843 Chelsea birth record and 1927 Stoughton death return to resolve the parent-name discrepancy between the 1897 genealogy (Allen Pratt & Oriann Lawrence) and his Aug. 19, 1927 Boston Globe obituary ('William and Phebe (Clark) Pratt')."
       ],
-      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
+      chartNotes: 'Life, portrait, Civil War service, 12 children, and Aug. 18, 1927 death are verified by three Boston Globe scans (1903 & 1927). Parent-name conflict flagged: the 1927 Globe obituary prints "William and Phebe (Clark) Pratt", conflicting with the 1897 Phinehas Pratt genealogy (Allen Pratt & Oriann Lawrence).',
       name: 'George William Pratt',
-      dates: 'July 10, 1843 – c. 1927',
+      dates: 'July 10, 1843 – Aug. 18, 1927',
       birthYear: 1843,
       deathYear: 1927,
       birthPlace: 'Chelsea, MA',
       deathPlace: 'Stoughton, MA',
       branch: 'wormelle',
       generation: 4,
-      status: 'strong-lead',
-      tagline: 'Civil War veteran, 1623 Plymouth Colony descendant & Stoughton civic pillar',
-      summary: 'Born July 10, 1843 in Chelsea, Massachusetts, son of Chelsea real-estate owner Allen Pratt and Oriann Lawrence; lineal descendant of 1623 Plymouth Colony settler Phinehas Pratt and Mayflower passenger Degory Priest. Served in Company H, 43rd Massachusetts Infantry during the Civil War, married Clara Isabelle "Carrie" Pierce in May 1868, moved to Stoughton in 1878, and served as Chairman of the Board of Selectmen, G.A.R. adjutant, and President of the Stoughton Historical Society (1922–1927).',
+      status: 'conflict',
+      tagline: 'Civil War veteran, Mass. G.A.R. Dept. Commander (1923–24), 19-yr Stoughton Selectman & father of 12',
+      summary: 'Born July 10, 1843 in Chelsea, Massachusetts; lineal descendant of 1622/1623 Plymouth settler Phineas Pratt. Enlisted at 19 in Company H, 43rd Massachusetts Infantry during the Civil War (fighting in NC and volunteering to intercept Lee’s retreat at Harper’s Ferry). Married Clara Isabelle "Carrie" Pierce on May 26, 1868, moved to Stoughton in 1878, served a record 19 years on the Board of Selectmen (1903–1922) and as Massachusetts Department Commander of the G.A.R. (1923–24), and died August 18, 1927 at 630 Washington St., Stoughton (buried Evergreen Cemetery).',
       tidbits: [
         {
-          title: 'Civil War Veteran & Historian',
-          text: 'Served in Co. H of the 43rd Massachusetts Infantry during the Civil War and later authored historical accounts of the war while leading the Stoughton Historical Society from 1922 to 1927.',
-          confidence: 'strong-lead'
+          title: 'Civil War Veteran & Mass. State G.A.R. Department Commander (1923–24)',
+          text: 'His Aug. 19, 1927 Boston Globe obituary details his Co. H, 43rd Mass. Inf. battles at Kingston, Whitehall, and Goldsboro, NC, his 1863 volunteer service at Sandy Hook & Harper’s Ferry, 35 years as Stoughton Post 72 G.A.R. adjutant, and election as Massachusetts Department Commander of the G.A.R. in 1923.',
+          confidence: 'verified'
         },
         {
-          title: '1623 Plymouth Colony Lineage',
-          text: 'Lineal descendant of Phineas Pratt, an early Plymouth Colony settler who arrived in New England in 1622/1623 (just after the Mayflower).',
-          confidence: 'strong-lead'
+          title: 'Father of 12 Surviving Children (March 19, 1903 Boston Globe Portrait)',
+          text: 'The March 19, 1903 Boston Globe ran an illustrated 3-column feature ("Stoughton’s Interesting Family") photographing George, Carrie, and all 12 living children with exact birth dates — and all 12 still survived him at his death in August 1927.',
+          confidence: 'verified'
         },
         {
-          title: 'Father of 12 Surviving Children',
-          text: 'George and Carrie raised 12 surviving children in Stoughton — a feat celebrated in a March 1903 feature article in The Boston Globe.',
-          confidence: 'strong-lead'
+          title: 'Parent-Name Discrepancy in 1927 Obituary',
+          text: 'While the 1897 Phinehas Pratt genealogy names his parents as Allen Pratt and Oriann Lawrence of Chelsea, his Aug. 19, 1927 Boston Globe obituary prints "son of William and Phebe (Clark) Pratt" — requiring a primary Chelsea birth or Stoughton death return check.',
+          confidence: 'conflict'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/george-pratt-1903-globe-family.jpg',
+          thumb: 'sources/thumbs/george-pratt-1903-globe-family.jpg',
+          title: 'Stoughton’s Interesting Family (14-Person Portrait) — Mar. 19, 1903 Boston Globe',
+          year: 1903,
+          type: 'newspaper',
+          citation: 'The Boston Globe, Thursday, March 19, 1903, p. 4 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/430674818/',
+          notes: 'Illustrated 3-column profile and group portrait of George W. Pratt, wife Clara Isabelle (Pierce) Pratt, and all 12 living children with exact birth dates.',
+          transcript: TR['george-pratt-1903-globe-family.jpg']
+        },
+        {
+          file: 'sources/george-pratt-1927-globe-obit.jpg',
+          thumb: 'sources/thumbs/george-pratt-1927-globe-obit.jpg',
+          title: 'G. W. Pratt, Ex-Head of State G.A.R., Dies (with Portrait) — Aug. 19, 1927 Boston Globe',
+          year: 1927,
+          type: 'newspaper',
+          citation: 'The Boston Globe, Friday, August 19, 1927, p. 24 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/431068167/',
+          notes: 'Full biography and portrait verifying Aug. 18, 1927 death at 630 Washington St., Stoughton, Civil War & G.A.R. career, May 26, 1868 marriage, and all 12 surviving children including Mrs. Fred C. Phillips.',
+          transcript: TR['george-pratt-1927-globe-obit.jpg']
+        },
+        {
+          file: 'sources/george-pratt-1927-globe-funeral.jpg',
+          thumb: 'sources/thumbs/george-pratt-1927-globe-funeral.jpg',
+          title: 'Last Tribute Paid Past G.A.R. Head (Funeral Report) — Aug. 22, 1927 Boston Evening Globe',
+          year: 1927,
+          type: 'newspaper',
+          citation: 'Boston Evening Globe, Monday, August 22, 1927, p. 7 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/431073768/',
+          notes: 'Detailed report of Stoughton civic and military funeral attended by Congressman Louis A. Frothingham and state G.A.R. leadership, with military burial at Evergreen Cemetery.',
+          transcript: TR['george-pratt-1927-globe-funeral.jpg']
         }
       ],
       sources: [
-        { label: 'George W. Pratt Biography & 1903 Boston Globe Feature (Stoughton Historical Society)', url: 'https://stoughtonhistory.com/' }
+        { label: 'The Boston Globe — "Stoughton’s Interesting Family" (Mar. 19, 1903, p. 4)', url: 'https://www.newspapers.com/image/430674818/' },
+        { label: 'The Boston Globe — George W. Pratt Obituary (Aug. 19, 1927, p. 24)', url: 'https://www.newspapers.com/image/431068167/' },
+        { label: 'Boston Evening Globe — George W. Pratt Funeral (Aug. 22, 1927, p. 7)', url: 'https://www.newspapers.com/image/431073768/' },
+        { label: 'George W. Pratt Biography (Stoughton Historical Society)', url: 'https://stoughtonhistory.com/' }
       ]
     },
     {
       id: 'carrie-pierce',
       nextLookups: [
-        "Locate Ethel Pratt’s Stoughton birth entry and compare the parents’ names and residences with the Pratt–Pierce marriage return."
+        "Locate Clara Isabelle Pierce’s May 26, 1868 Massachusetts marriage entry and c. 1922 Stoughton death return."
       ],
-      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
+      chartNotes: 'Verified by local March 19, 1903 Boston Globe portrait/profile ("Clara Isabelle Pierce of West Townsend") and husband George’s Aug. 19, 1927 Globe obituary (recording May 26, 1868 marriage and death "about five years ago" after 54 years of marriage, c. 1922).',
       name: 'Clara Isabelle "Carrie" Pierce',
       maidenName: 'Pierce',
       nicknames: ['Carrie'],
-      dates: 'b. c. 1850',
+      dates: 'c. 1850 – c. 1922',
       birthYear: 1850,
+      deathYear: 1922,
       birthPlace: 'West Townsend, MA',
+      deathPlace: 'Stoughton, MA',
       branch: 'wormelle',
       generation: 4,
-      status: 'strong-lead',
+      status: 'verified',
       tagline: 'West Townsend native; mother of 12 surviving Pratt children in Stoughton',
-      summary: 'Born circa 1850 in West Townsend, Middlesex County, Massachusetts as Clara Isabelle Pierce (known as "Carrie"). Married Civil War veteran George William Pratt in May 1868 and moved to Stoughton in 1878, raising twelve children who all reached adulthood.',
+      summary: 'Born circa 1850 in West Townsend, Massachusetts as Clara Isabelle Pierce (known as "Carrie"). Married Civil War veteran George William Pratt on May 26, 1868 and moved to Stoughton in 1878, raising twelve children who all reached adulthood and were photographed together in The Boston Globe (March 19, 1903). Died circa 1922 after 54 years of marriage.',
       tidbits: [
         {
-          title: 'Given name to verify',
-          text: 'Check Ethel’s birth record and the original marriage entry for George Pratt to determine whether Carrie Pierce and Clara Isabelle Pierce were the same person.',
-          confidence: 'strong-lead'
+          title: '1903 Boston Globe Portrait & c. 1922 Passing',
+          text: 'Photographed as "MOTHER" in the March 19, 1903 Boston Globe, which names her "Clara Isabelle Pierce of West Townsend." George’s 1927 obituary notes they were married 54 years (from May 26, 1868) before she died "about five years ago" (c. 1922).',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/george-pratt-1903-globe-family.jpg',
+          thumb: 'sources/thumbs/george-pratt-1903-globe-family.jpg',
+          title: 'Stoughton’s Interesting Family (with Clara Isabelle Pierce Pratt) — Mar. 19, 1903 Boston Globe',
+          year: 1903,
+          type: 'newspaper',
+          citation: 'The Boston Globe, Thursday, March 19, 1903, p. 4 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/430674818/',
+          notes: 'Group portrait labeling her as MOTHER and identifying her as Clara Isabelle Pierce of West Townsend, married May 1868, with all 12 children listed.',
+          transcript: TR['george-pratt-1903-globe-family.jpg']
         }
       ],
       sources: [
+        { label: 'The Boston Globe — "Stoughton’s Interesting Family" (Mar. 19, 1903, p. 4)', url: 'https://www.newspapers.com/image/430674818/' },
+        { label: 'The Boston Globe — George W. Pratt Obituary (Aug. 19, 1927, p. 24)', url: 'https://www.newspapers.com/image/431068167/' },
         { label: 'George W. Pratt Family Feature (Stoughton Historical Society)', url: 'https://stoughtonhistory.com/' }
       ]
     },
@@ -1814,7 +2373,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     { from: 'james-nacios', to: 'nova-nacios', type: 'parent' },
 
     // Gen 1 -> Gen 0 (Edward Nacios & Gail Wormelle -> James Nacios)
-    { from: 'edward-nacios', to: 'gail-wormelle', type: 'spouse' },
+    { from: 'edward-nacios', to: 'gail-wormelle', type: 'spouse', label: 'm. June 24, 1978' },
     { from: 'edward-nacios', to: 'james-nacios', type: 'parent' },
     { from: 'gail-wormelle', to: 'james-nacios', type: 'parent' },
 
@@ -1849,7 +2408,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     { from: 'viola-hall', to: 'frederick-phillips', type: 'parent' },
 
     // Gen 4 Pink -> Gen 3 (George Pratt & Carrie Pierce -> Ethel Pratt)
-    { from: 'george-pratt', to: 'carrie-pierce', type: 'spouse', label: 'm. May 1868' },
+    { from: 'george-pratt', to: 'carrie-pierce', type: 'spouse', label: 'm. May 26, 1868' },
     { from: 'george-pratt', to: 'ethel-pratt', type: 'parent' },
     { from: 'carrie-pierce', to: 'ethel-pratt', type: 'parent' },
 
@@ -1978,8 +2537,8 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       id: 'tl-pratt-globe-1903',
       year: '1903',
       sortYear: 1903,
-      title: 'Reported newspaper profile of the Pratt family',
-      text: 'Locate the original Boston Globe page and compare the children and ages with the Stoughton household schedules.',
+      title: 'Boston Globe profiles George & Carrie Pratt’s 12 living children',
+      text: 'The March 19, 1903 Boston Globe ("Stoughton’s Interesting Family", p. 4) photographed George W. Pratt, Clara Isabelle Pierce, and all 12 living children with exact birth dates including Ethel Alice Pratt (b. July 19, 1883).',
       branch: 'wormelle',
       personIds: ['george-pratt', 'carrie-pierce', 'ethel-pratt']
     },
@@ -1996,8 +2555,8 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       id: 'tl-flying-bridge-1958',
       year: '1958',
       sortYear: 1958,
-      title: 'Wormelle family business lead in Falmouth',
-      text: 'Check Falmouth business registrations and building permits for the Flying Bridge and compare the names with Frederick and Beatrice Wormelle.',
+      title: 'Frederick & Beatrice Wormelle Build The Flying Bridge in Falmouth',
+      text: 'Per their 1998 and 1999 Patriot Ledger obituaries and the April 14, 1963 Boston Globe feature, Frederick W. Wormelle Jr. and Beatrice (Phillips) Wormelle built The Flying Bridge Restaurant on Falmouth Harbor in 1958 alongside Falmouth Marine Railways, operating both until 1981–82.',
       branch: 'wormelle',
       personIds: ['frederick-wormelle-jr', 'beatrice-phillips']
     }
