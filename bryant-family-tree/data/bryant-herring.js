@@ -1903,21 +1903,26 @@
     {
       id: 'ferdinand-davis-bryant',
       name: 'Ferdinand Davis Bryant, Esq.',
-      dates: 'c. 1849 – July 17, 1911',
+      dates: 'c. 1848–49 – July 17, 1911',
       birthYear: 1849,
       deathYear: 1911,
       birthPlace: 'Marion County, SC',
-      deathPlace: 'Marion, South Carolina',
+      deathPlace: 'Mullins, Marion County, SC',
       branch: 'bryant',
       generation: 5,
-      status: 'strong-lead',
-      tagline: 'Marion County household and a possible link to attorney F. D. Bryant',
+      status: 'verified',
+      tagline: '40-year Marion County, SC attorney (d. July 17, 1911, age 63); father of Fred M. Bryant & Eva Stackhouse',
       summary:
-        'Sellers cites an attorney named F. D. Bryant. The number of generations separating the attorney from Stephen is uncertain.',
+        'Prominent Marion, South Carolina attorney for 40 years (cited in W. W. Sellers’ 1902 History of Marion County as "F. D. Bryant, Esq., of the Marion bar"). His July 18, 1911 Columbia State obituary confirms his death on July 17, 1911 at 6:45 p.m. at his daughter’s home in Mullins, age 63, leaving two children — Mrs. G. B. Stackhouse of Mullins and Fred M. Bryant — with burial in Marion cemetery, locking the 1880 Marion census household directly to the Marion attorney.',
       tidbits: [
         {
+          title: 'July 18, 1911 Columbia State Obituary Locks Attorney Career & Children',
+          text: 'The July 18, 1911 State ("Deaths in South Carolina — Fred D. Bryant", p. 3) confirms he died July 17, 1911 at 6:45 p.m. at his daughter’s home in Mullins after falling ill at the seashore four weeks earlier, age 63, after 40 years practicing law in South Carolina; names children Mrs. G. B. Stackhouse of Mullins and Fred M. Bryant [printed "of Lenoir, Ga."] with burial in Marion cemetery.',
+          confidence: 'verified'
+        },
+        {
           title: '1880 Marion Household & Sellers’ 1902 History Citation',
-          text: 'The June 7, 1880 Marion census (p. 13, lines 28–30) enumerates lawyer Ferd. D. Bryant (31), M. Glennie (19, born N.C., mother born Washington, D.C.), and infant Fred Morse (6/12), though the relationship column is blank. W. W. Sellers’ 1902 History of Marion County (p. 198) cites "F. D. Bryant, Esq., of the Marion bar" while explicitly qualifying his account of the Bryant family.',
+          text: 'The June 7, 1880 Marion census (p. 13, lines 28–30) enumerates lawyer Ferd. D. Bryant (31), M. Glennie (19, born N.C., mother born Washington, D.C.), and infant Fred Morse (6/12). W. W. Sellers’ 1902 History of Marion County (p. 198) cites "F. D. Bryant, Esq., of the Marion bar" while qualifying his account of earlier generations.',
           confidence: 'verified'
         }
       ],
@@ -1948,14 +1953,24 @@
           type: 'census',
           citation: '1900 U.S. Federal Census, Marion, Marion County, South Carolina (NARA)',
           notes: 'Line 2 gives November 1879 and age 20. No marriage date appears.'
+        },
+        {
+          file: 'sources/ferdinand-davis-bryant-1911-state-obit.jpg',
+          thumb: 'sources/thumbs/ferdinand-davis-bryant-1911-state-obit.jpg',
+          title: 'Fred D. Bryant (40-Year SC Lawyer) — July 18, 1911 Columbia State Obituary',
+          year: 1911,
+          type: 'newspaper',
+          citation: 'The State (Columbia, SC), Tuesday, July 18, 1911, p. 3 (Newspapers.com)',
+          notes: 'Confirms July 17, 1911 death in Mullins, SC at age 63 after 40 years of SC law practice, surviving children Mrs. G. B. Stackhouse (Mullins) & Fred M. Bryant [printed "of Lenoir, Ga."], and Marion cemetery burial.'
         }
       ],
       chartNotes:
-        'Match the census household to the attorney through estate, marriage or bar records.',
+        'July 18, 1911 State obituary links the 40-year Marion attorney directly to son Fred M. Bryant and daughter Mrs. G. B. Stackhouse; his parentage to Stephen D. Bryant still awaits Marion County estate/probate proof.',
       nextLookups: [
-        'Inspect Ferdinand Davis Bryant’s July 1911 Marion Star / Horry Herald obituary and Marion County estate packet.'
+        'Inspect Ferdinand Davis Bryant’s 1911 Marion County estate packet to verify parentage to Stephen D. Bryant.'
       ],
       sources: [
+        { label: 'The State (Columbia, SC) — Fred D. Bryant Obituary (July 18, 1911, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/746952662/' },
         { label: 'W. W. Sellers, A History of Marion County, SC (1902, pp. 198–199 — FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-99DX-4ZY' },
         { label: '1880 U.S. Federal Census (Marion County, SC)', url: 'https://www.ancestry.com/' },
         { label: 'Chronicling America — Horry Herald (Marion Bar & Masonic Mentions)', url: 'https://chroniclingamerica.loc.gov/' },
@@ -1975,11 +1990,16 @@
       deathPlace: 'Clio, Marlboro County, SC',
       branch: 'bryant',
       generation: 5,
-      status: 'strong-lead',
-      tagline: 'Mary Glenn Foxworth in the 1948 South Carolina death return',
+      status: 'verified',
+      tagline: 'Mother of Fred M. Bryant & Eva Stackhouse; remarried W. S. Foxworth (proved by 1948 State obit)',
       summary:
-        'The record gives April 17, 1861 and a February 5, 1948 death in Clio. It names William S. Foxworth. The town of birth and parental surnames are faint.',
+        'Wife of Marion attorney Ferdinand Davis Bryant and later widow of William S. Foxworth. Her February 6, 1948 Columbia State obituary ("Mrs. W. S. Foxworth", age 86, of Mullins) proves the Bryant–Foxworth identity conclusively by naming her surviving son Fred Bryant of Luthersville, Ga., daughter Mrs. Eva B. Stackhouse of Mullins, and grandson J. Edward Bryant (from whose home her funeral was held), corroborating South Carolina Death Certificate 02032 (Apr. 17, 1861 – Feb. 5, 1948).',
       tidbits: [
+        {
+          title: 'Feb. 6, 1948 State Obituary Proves Bryant–Foxworth Identity',
+          text: 'The Feb. 6, 1948 Columbia State ("Mrs. W. S. Foxworth", p. 2) reports services for Mrs. W. S. Foxworth, 86, of Mullins from grandson J. Edward Bryant’s home, naming surviving son Fred Bryant of Luthersville [printed Lutherville], Ga., daughter Mrs. Eva B. Stackhouse of Mullins, three stepdaughters (Mrs. Will Martin, Mrs. J. M. Thompson, Mrs. Virginia Winters), stepson Howard Foxworth, 11 grandchildren, and 19 great-grandchildren.',
+          confidence: 'verified'
+        },
         {
           title: '1948 SC Death Certificate ("Mrs. Mary Glenn Foxworth") & 1880 Marion Census',
           text: 'South Carolina State File 02032 (Clio, Marlboro Co., Feb. 5, 1948) records Mrs. Mary Glenn Foxworth, widow of William S. Foxworth, age 86y 9m 18d (b. Apr. 17, 1861, N.C.), with faint parental surnames reading Thomas Mor[se?] and Mary [Zimmerman?]. On the 1880 Marion census (p. 13, line 29), M. Glennie (19) lists her mother’s birthplace as Washington, D.C.',
@@ -2017,15 +2037,25 @@
           year: 1948,
           type: 'death',
           citation: 'South Carolina, Death Records, 1821–1972 — Clio, Marlboro County (Feb. 5, 1948)',
-          notes: 'Certificate in the name Mary Glenn Foxworth. The birthplace and parents’ surnames are difficult to read. Earlier marriages require separate records.'
+          notes: 'Certificate in the name Mary Glenn Foxworth. The birthplace and parents’ surnames are difficult to read.'
+        },
+        {
+          file: 'sources/mary-glenn-morse-1948-state-obit.jpg',
+          thumb: 'sources/thumbs/mary-glenn-morse-1948-state-obit.jpg',
+          title: 'Mrs. W. S. Foxworth (Names Son Fred Bryant & Eva Stackhouse) — Feb. 6, 1948 Columbia State',
+          year: 1948,
+          type: 'newspaper',
+          citation: 'The State (Columbia, SC), Friday, February 6, 1948, p. 2 (Newspapers.com)',
+          notes: 'Proves Mrs. W. S. Foxworth (86, Mullins) was mother of Fred Bryant of Luthersville, Ga. and Mrs. Eva B. Stackhouse of Mullins, with funeral from grandson J. Edward Bryant’s home.'
         }
       ],
       chartNotes:
-        'Verify the proposed identification of Glendora Moss on the 1870 schedule with a marriage or probate record before extending the Morse line.',
+        'Feb. 6, 1948 State obituary proves Mary Glenn Foxworth was the mother of Fred M. Bryant and Eva B. Stackhouse; the 1870 Glendora Moss match and Morse–Zimmerman parentage remain provisional.',
       nextLookups: [
         'Trace parents Thomas Morse and Mary Zimmerman in 1850–1860 Franklin County, NC records.'
       ],
       sources: [
+        { label: 'The State (Columbia, SC) — Mrs. W. S. Foxworth Obituary (Feb. 6, 1948, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/748888802/' },
         { label: 'South Carolina Certificate of Death — Mary Glenn Foxworth (Feb. 5, 1948)', url: 'https://www.ancestry.com/' },
         { label: '1870 (Horry Co.) & 1880 (Marion Co.) U.S. Federal Censuses', url: 'https://www.ancestry.com/' }
       ]
@@ -2034,68 +2064,38 @@
     {
       id: 'sidney-e-mcmillan',
       name: 'Major Sidney E. McMillan',
-      dates: 'fl. 1876–1880',
-      birthPlace: 'South Carolina',
+      dates: 'c. 1833 – Oct. 15, 1902',
+      birthYear: 1833,
+      deathYear: 1902,
+      birthPlace: 'Tabernacle, Marion County, SC',
+      deathPlace: 'Tabernacle, Marion County, SC',
       branch: 'bryant',
       generation: 5,
-      status: 'strong-lead',
-      tagline: 'Parent named in Lillie McMillan Bryant’s death record',
-      summary: 'Lillie’s 1967 death record names Major Sidney McMillan and Adelaide Sherwood. The newspaper uses the spelling Adeladia.',
+      status: 'verified',
+      tagline: 'Major, 10th SC Regt. ("Bloody Tenth"), Marion & Tabernacle Postmaster & editor of the Marion Crescent',
+      summary:
+        'Born circa 1833 at Tabernacle, nine miles below Marion, South Carolina ("nearing the allotted three score and ten" at his sudden death from heart disease on the night of October 15, 1902). Served as pre-war postmaster at Marion, helped organize a company in the famed 10th South Carolina Regiment ("Bloody Tenth") and rose to Major before ill health forced his resignation to resume Confederate postmaster duties at Marion; later edited the "Marion Crescent" and served as Tabernacle postmaster. Married (1) Cary Richardson (fathering Marion physician Dr. John C. McMillan) and (2) Adelaide Sherwood of Wilmington, N.C., parents of Lillie Stokes (McMillan) Bryant.',
       tidbits: [
+        {
+          title: 'Oct. 17, 1902 Columbia State Obituary: "Bloody Tenth" Major, Postmaster & Editor',
+          text: 'His detailed Oct. 17, 1902 Columbia State obituary (p. 2) documents his Oct. 15, 1902 death at Tabernacle, birth in Marion County (~1833), election as Major of a battalion in the 10th SC Regiment ("Bloody Tenth"), long postal tenure (pre-war and Confederate postmaster at Marion; late-life postmaster at Tabernacle), postwar editorship of the "Marion Crescent," and marriages to Cary Richardson (son Dr. John C. McMillan) and Adelaide Sherwood of Wilmington.',
+          confidence: 'verified'
+        },
         {
           title: 'Named Father on Daughter Lillie’s 1967 SC Death Certificate & Obituary',
-          text: 'Both Lillie McMillan Bryant’s June 27, 1967 South Carolina death certificate and her June 28, 1967 Florence Morning News obituary identify her father as Major Sidney McMillan of Marion County (Page 4 of the 1880 Rowell Township census is still needed above the saved Page 5 continuation).',
+          text: 'Both Lillie McMillan Bryant’s June 27, 1967 South Carolina death certificate and her June 28, 1967 Florence Morning News obituary identify her father as Major Sidney McMillan of Marion County.',
           confidence: 'verified'
         }
       ],
       documents: [
         {
-          file: 'sources/lillie-bryant-1967-sc-death-cert.jpg',
-          thumb: 'sources/thumbs/lillie-bryant-1967-sc-death-cert.jpg',
-          title: 'Lillie Stokes (McMillan) Bryant — 1967 SC Certificate of Death',
-          year: 1967,
-          type: 'death',
-          citation: 'South Carolina, Death Records, 1821–1972 — Marion County (June 27, 1967)',
-          notes: 'The certificate gives Major Sidney McMillan and Adelaide Sherwood. No parental birthplaces appear.'
-        }
-      ],
-      chartNotes: 'The 1880 continuation page omits both parents’ names. A marriage record and the preceding census page are needed.',
-      nextLookups: [
-        'Pull Major Sidney E. McMillan’s Marion County vital dates, estate records, and Civil War/militia service record.'
-      ],
-      sources: [
-        { label: '1880 U.S. Census (Marion County, SC) & 1967 SC Death Certificate of Lillie Bryant', url: 'https://www.ancestry.com/' }
-      ]
-    },
-
-    {
-      id: 'adelaide-sherwood-mcmillan',
-      name: 'Adelaide "Addie" (Sherwood) McMillan',
-      maidenName: 'Sherwood',
-      nicknames: ['Addie'],
-      dates: 'fl. 1876–1880',
-      birthPlace: 'North Carolina',
-      branch: 'bryant',
-      generation: 5,
-      status: 'strong-lead',
-      tagline: 'Parent named in Lillie McMillan Bryant’s death record',
-      summary: 'Lillie’s 1967 death record names Major Sidney McMillan and Adelaide Sherwood. The newspaper uses the spelling Adeladia.',
-      tidbits: [
-        {
-          title: 'Named on Lillie’s 1967 Certificate & Enumerated at Age 90 in 1930 Marion Census',
-          text: 'Daughter Lillie’s 1967 death certificate gives Adelaide Sherwood as her mother (matching the middle name of grandson Capt. Ralph Sherwood Bryant). Line 23 of Lillie’s 1930 Marion census page lists widowed mother-in-law Adelaide McMillan, age 90, in the Miles household (born N.C.; father born N.Y., mother born N.J.).',
-          confidence: 'verified'
-        }
-      ],
-      documents: [
-        {
-          file: 'sources/lillie-bryant-1930-census.jpg',
-          thumb: 'sources/thumbs/lillie-bryant-1930-census.jpg',
-          title: 'Lillie Stokes Bryant — 1930 U.S. Census (Marion, SC)',
-          year: 1930,
-          type: 'census',
-          citation: '1930 U.S. Federal Census, Marion, Marion County, South Carolina (NARA)',
-          notes: 'Adelaide appears in a separate household on the same page.'
+          file: 'sources/sidney-e-mcmillan-1902-state-obit.jpg',
+          thumb: 'sources/thumbs/sidney-e-mcmillan-1902-state-obit.jpg',
+          title: 'Major Sidney E. McMillan Obituary ("Bloody Tenth", Editor, Postmaster) — Oct. 17, 1902 Columbia State',
+          year: 1902,
+          type: 'newspaper',
+          citation: 'The State (Columbia, SC), Friday, October 17, 1902, p. 2 (Newspapers.com)',
+          notes: 'Full biographical obituary confirming Oct. 15, 1902 death at Tabernacle (~age 70), Major in 10th SC Regt. ("Bloody Tenth"), Marion/Tabernacle postmaster, editor of Marion Crescent, and marriages to Cary Richardson & Adelaide Sherwood.'
         },
         {
           file: 'sources/lillie-bryant-1967-sc-death-cert.jpg',
@@ -2107,12 +2107,80 @@
           notes: 'The certificate gives Major Sidney McMillan and Adelaide Sherwood. No parental birthplaces appear.'
         }
       ],
-      chartNotes: 'The 1880 continuation page omits both parents’ names. A marriage record and the preceding census page are needed.',
+      chartNotes: 'Oct. 17, 1902 State obituary verifies exact death date (Oct. 15, 1902), Tabernacle origin, 10th SC "Bloody Tenth" Major rank, Marion Crescent editorship, and marriage to Adelaide Sherwood; obtain CMSR and 1880 Rowell Twp. page 4 for exact birthdate.',
       nextLookups: [
-        'Trace Adelaide Sherwood’s North Carolina birth and parents in 1850–1870 NC census records.'
+        'Pull Major Sidney E. McMillan’s 10th SC Regiment CMSR file and Marion County estate packet to verify exact birthdate and parents.'
       ],
       sources: [
+        { label: 'The State (Columbia, SC) — Major Sidney E. McMillan Obituary (Oct. 17, 1902, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/746565297/' },
         { label: '1880 U.S. Census (Marion County, SC) & 1967 SC Death Certificate of Lillie Bryant', url: 'https://www.ancestry.com/' }
+      ]
+    },
+
+    {
+      id: 'adelaide-sherwood-mcmillan',
+      name: 'Adelaide "Addie" (Sherwood) McMillan',
+      maidenName: 'Sherwood',
+      nicknames: ['Addie'],
+      dates: 'Oct. 31, 1839 – Aug. 18, 1933',
+      birthYear: 1839,
+      deathYear: 1933,
+      birthPlace: 'Wilmington, New Hanover County, NC',
+      deathPlace: 'Marion, South Carolina',
+      branch: 'bryant',
+      generation: 5,
+      status: 'verified',
+      tagline: 'Born Oct. 31, 1839 in Wilmington, NC; married Maj. McMillan Dec. 6, 1859 & died at 93 as Marion’s oldest citizen',
+      summary:
+        'Born October 31, 1839 in Wilmington, North Carolina (parents born N.Y. and N.J. per 1930 Marion census). Married Major Sidney E. McMillan on December 6, 1859 and made Marion, South Carolina her home for nearly 74 years. Died August 18, 1933 in her 94th year at daughter Mrs. Cecil Miles’s home as "the oldest citizen of Marion," with services by Rev. Peter Stokes, D.D., and burial beside her husband in the Methodist church cemetery; her August 19, 1933 Columbia State obituary explicitly confirms surviving daughter Mrs. Fred Bryant.',
+      tidbits: [
+        {
+          title: 'Aug. 19, 1933 State Obituary Locks Exact DOB, Marriage Date, DOD & Daughter Mrs. Fred Bryant',
+          text: 'The Aug. 19, 1933 Columbia State ("Mrs. S. A. [sic] McMillan", p. 7) establishes her exact birth date and place (Wilmington, N.C., Oct. 31, 1839), marriage date (Dec. 6, 1859), death date (Aug. 18, 1933 at Mrs. Cecil Miles’s home), burial beside her husband in the Methodist church cemetery (officiated by Rev. Peter Stokes, D.D.), and survivors: daughters Mrs. W. M. Monroe, Mrs. Fred Bryant & Mrs. Cecil Miles (Marion), Mrs. W. H. Waller (Ninety-Six), Mrs. J. D. Humphreys (Bishopville), son F. M. McMillan (Myrtle Beach), 28 grandchildren, and 19 great-grandchildren.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Named on Lillie’s 1967 Certificate & Enumerated at Age 90 in 1930 Marion Census',
+          text: 'Daughter Lillie’s 1967 death certificate gives Adelaide Sherwood as her mother (matching the middle name of grandson Capt. Ralph Sherwood Bryant). Line 23 of Lillie’s 1930 Marion census page lists widowed mother-in-law Adelaide McMillan, age 90, in the Miles household (born N.C.; father born N.Y., mother born N.J.).',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/adelaide-sherwood-mcmillan-1933-state-obit.jpg',
+          thumb: 'sources/thumbs/adelaide-sherwood-mcmillan-1933-state-obit.jpg',
+          title: 'Mrs. Adelaide Sherwood McMillan ("Oldest Citizen of Marion") — Aug. 19, 1933 Columbia State',
+          year: 1933,
+          type: 'newspaper',
+          citation: 'The State (Columbia, SC), Saturday, August 19, 1933, p. 7 (Newspapers.com)',
+          notes: 'Locks Oct. 31, 1839 Wilmington, NC birth, Dec. 6, 1859 marriage, Aug. 18, 1933 death at age 93 (94th year), Methodist cemetery burial, and surviving daughter Mrs. Fred Bryant (prints husband’s middle initial as "A." rather than "E.").'
+        },
+        {
+          file: 'sources/lillie-bryant-1930-census.jpg',
+          thumb: 'sources/thumbs/lillie-bryant-1930-census.jpg',
+          title: 'Lillie Stokes Bryant — 1930 U.S. Census (Marion, SC)',
+          year: 1930,
+          type: 'census',
+          citation: '1930 U.S. Federal Census, Marion, Marion County, South Carolina (NARA)',
+          notes: 'Adelaide appears in a separate household (Mrs. Cecil Miles) on the same page.'
+        },
+        {
+          file: 'sources/lillie-bryant-1967-sc-death-cert.jpg',
+          thumb: 'sources/thumbs/lillie-bryant-1967-sc-death-cert.jpg',
+          title: 'Lillie Stokes (McMillan) Bryant — 1967 SC Certificate of Death',
+          year: 1967,
+          type: 'death',
+          citation: 'South Carolina, Death Records, 1821–1972 — Marion County (June 27, 1967)',
+          notes: 'The certificate gives Major Sidney McMillan and Adelaide Sherwood. No parental birthplaces appear.'
+        }
+      ],
+      chartNotes: 'Aug. 19, 1933 State obituary locks exact vital dates (Oct. 31, 1839 – Aug. 18, 1933), Wilmington birthplace, Dec. 6, 1859 marriage, and daughter Mrs. Fred Bryant; trace her NY/NJ-born Sherwood parents in 1850 Wilmington census.',
+      nextLookups: [
+        'Trace Adelaide Sherwood’s NY/NJ-born parents in the 1850 Wilmington, New Hanover County, NC federal census.'
+      ],
+      sources: [
+        { label: 'The State (Columbia, SC) — Mrs. Adelaide Sherwood McMillan Obituary (Aug. 19, 1933, p. 7 via Newspapers.com)', url: 'https://www.newspapers.com/image/748646798/' },
+        { label: '1880 & 1930 U.S. Censuses (Marion County, SC) & 1967 SC Death Certificate of Lillie Bryant', url: 'https://www.ancestry.com/' }
       ]
     },
 
@@ -2586,30 +2654,39 @@
       birthYear: 1817,
       deathYear: 1896,
       birthPlace: 'Sampson County, NC',
-      deathPlace: 'Sampson County, North Carolina',
+      deathPlace: 'Honeycutts, Sampson County, NC',
       branch: 'herring',
       generation: 6,
       status: 'strong-lead',
-      tagline: 'Sampson County planter buried at McGee UMC Cemetery & verified father of Emily Jane Underwood',
+      tagline: 'Honeycutts Township, Sampson County citizen (d. Nov. 27, 1896) & father of Emily Jane Underwood',
       summary:
-        'Born circa 1817 in Sampson County, North Carolina to Josiah Underwood and Sabra Royal. Married Mary Jane Parker and fathered Emily Jane (Underwood) Herring; died November 27, 1896 and rests at McGee United Methodist Church Cemetery alongside his wife and daughter.',
+        'Sampson County resident of Honeycutts Township (verified on daughter Emily Jane Underwood Herring’s 1925 NC death certificate with Mary Jane Parker). His Dec. 3, 1896 Sampson Democrat obituary confirms death on Friday morning, November 27, 1896 at his home in Honeycutts and names surviving daughter Mrs. A. B. Crumpler (wife of Rev. A. B. Crumpler, who officiated granddaughter Myrtle Herring’s 1900 wedding) alongside Junius, Livius, Walter Underwood, and Mrs. Dan Cooper—though the weekly omitted daughter Emily Jane and estimated his age as "about eighty four."',
       tidbits: [
         {
-          title: 'Genealogical Audit Restored Skipped Generation',
-          text: 'Careful cemetery and census verification confirmed Jacob Underwood (c. 1817–1896) and Mary Jane Parker as the true parents of Emily Jane Underwood (1850–1925), correcting compressed online snippets that skipped straight to grandfather Josiah Underwood.',
-          confidence: 'strong-lead'
+          title: 'Dec. 3, 1896 Sampson Democrat Obituary (Honeycutts & Mrs. A. B. Crumpler Link)',
+          text: 'Reports the death of "Mr. Jacob Underwood, a venerable and esteemed citizen of Honeycutts" on Friday morning, Nov. 27, 1896, a longtime Baptist, naming children Junius, Livius, Walter Underwood, Mrs. A. B. Crumpler (whose husband Rev. A. B. Crumpler officiated Emily Jane’s daughter Myrtle Herring’s Sept. 1900 wedding at J. B. Herring’s!), and Mrs. Dan Cooper. Note: the brief omits married daughter Emily Jane (Underwood) Herring and estimates age "about eighty four" (~1812 vs. c. 1817).',
+          confidence: 'verified'
         },
         {
-          title: 'Buried at McGee UMC Cemetery',
-          text: 'Interred at McGee United Methodist Church Cemetery in Sampson County, anchoring the multi-generational Underwood–Herring family burial ground.',
+          title: 'Genealogical Audit Restored Skipped Generation & McGee UMC Burial',
+          text: 'Emily Jane (Underwood) Herring’s 1925 Honeycutt Township death certificate proves Jacob Underwood and Mary Jane Parker as her parents, correcting compressed online snippets that skipped straight to Josiah Underwood; buried at McGee UMC Cemetery.',
           confidence: 'strong-lead'
         }
       ],
-      chartNotes: 'Treat this reconstruction as provisional. The saved documents do not establish both generations. Check the original wills, estate divisions and marriage entries for the named spouse and children before joining households.',
+      chartNotes: 'The Dec. 3, 1896 Sampson Democrat matches exact death date (Friday, Nov. 27, 1896), Honeycutts Township, and family tie to Rev. A. B. Crumpler, but estimates age "about eighty four" (~1812 vs. c. 1817) and omits married daughter Emily Jane (Underwood) Herring; verify full heir list in Sampson County 1896 probate.',
       nextLookups: [
-        'Transcribe full headstone inscription and 1896 estate settlement in Sampson County probate records.'
+        'Transcribe full headstone inscription and 1896 estate settlement in Sampson County probate records to reconcile age and confirm all heirs including Emily Jane Herring.'
       ],
       documents: [
+        {
+          file: 'sources/jacob-underwood-1896-sampson-obit.jpg',
+          thumb: 'sources/thumbs/jacob-underwood-1896-sampson-obit.jpg',
+          title: 'Death of Mr. Jacob Underwood (Honeycutts, Nov. 27) — Dec. 3, 1896 Sampson Democrat',
+          year: 1896,
+          type: 'newspaper',
+          citation: 'The Sampson Democrat (Clinton, NC), Thursday, December 3, 1896, p. 3 (Newspapers.com)',
+          notes: 'Confirms Nov. 27, 1896 death in Honeycutts and surviving daughter Mrs. A. B. Crumpler (corroborating Rev. A. B. Crumpler officiating granddaughter Myrtle Herring’s 1900 wedding); note that the weekly omits daughter Emily Jane Herring and prints age "about eighty four."'
+        },
         {
           file: 'sources/emily-underwood-herring-1925-nc-death-cert.jpg',
           thumb: 'sources/thumbs/emily-underwood-herring-1925-nc-death-cert.jpg',
@@ -2621,6 +2698,7 @@
         }
       ],
       sources: [
+        { label: 'The Sampson Democrat — Death of Mr. Jacob Underwood (Dec. 3, 1896, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/62635504/' },
         { label: 'Find a Grave — McGee UMC Cemetery, Sampson County, NC (Jacob Underwood, d. 1896)', url: 'https://www.findagrave.com/' },
         { label: 'FamilySearch — Sampson County, NC Censuses (1850–1880)', url: 'https://www.familysearch.org/' }
       ]
@@ -3113,32 +3191,43 @@
     {
       id: 'isaiah-warren-i',
       name: 'Isaiah Warren I',
-      dates: 'c. 1749 – Sept. 11, 1848',
+      dates: 'c. 1749–50 – Aug. 11, 1848',
       birthYear: 1749,
       deathYear: 1848,
       birthPlace: 'North Carolina',
       deathPlace: 'Sampson County, NC',
       branch: 'herring',
       generation: 8,
-      status: 'strong-lead',
-      tagline: 'Sampson County death notice and military service to verify',
+      status: 'verified',
+      tagline: 'Revolutionary War soldier (d. Aug. 11, 1848, 99th yr) who refused a pension on patriotic principle',
       summary:
-        'An index lead points to a September 13, 1848 death notice in the North Carolina Standard. If the reported wording is accurate, a death in the 99th year of life means 98 completed years. Check the original issue and match any service record to this household.',
+        'Verified by his contemporary September 5, 1848 Fayetteville Weekly Observer obituary: died in Sampson County "on Friday the 11th ult." (Friday, August 11, 1848 — correcting secondary September 11, 1848 transcriptions) in the 99th year of his age (98 completed years). A soldier of the American Revolution who refused on patriotic principle ever to draw a pension for his service, a staunch Whig, and survived by an aged widow (his fourth wife).',
       tidbits: [
         {
-          title: '1848 North Carolina Standard Death Notice Lead ("99th Year")',
-          text: 'Published abstracts cite a September 13, 1848 North Carolina Standard tribute reporting Isaiah Warren’s death on September 11 in his 99th year (98 completed years) and Revolutionary War service — original newspaper and pension/probate scans remain to be verified.',
-          confidence: 'strong-lead'
+          title: 'Sept. 5, 1848 Fayetteville Weekly Observer: Corrects Death Date to Aug. 11, 1848 & Pension Refusal',
+          text: 'The Sept. 5, 1848 Fayetteville Weekly Observer (p. 3) reports Isaiah Warren died in Sampson County "on Friday the 11th ult." (Friday, Aug. 11, 1848; Sept. 11 was a Monday 6 days after publication), in his 99th year, praising him as "a soldier of the American Revolution... endowed with such pure and patriotic principles, that he never would draw a pension for his services in that eventful struggle," survived by "an aged widow, which was his fourth wife," and steadfast Whig.',
+          confidence: 'verified'
         }
       ],
-      chartNotes: 'Compare the 1848 death notice, a pension or pay record, and Sampson County probate entries before assigning service or linking a daughter.',
+      documents: [
+        {
+          file: 'sources/isaiah-warren-i-1848-fayetteville-obit.jpg',
+          thumb: 'sources/thumbs/isaiah-warren-i-1848-fayetteville-obit.jpg',
+          title: 'Mr. Isaiah Warren (Revolutionary Soldier, 99th Year) — Sept. 5, 1848 Fayetteville Weekly Observer',
+          year: 1848,
+          type: 'newspaper',
+          citation: 'Fayetteville Weekly Observer (Fayetteville, NC), Tuesday, September 5, 1848, p. 3 (Newspapers.com)',
+          notes: 'Corrects death date to Friday, August 11, 1848 ("on Friday the 11th ult."), confirms 99th year, Revolutionary War service and refusal to draw a pension, aged widow (fourth wife), and Whig principles.'
+        }
+      ],
+      chartNotes: 'Sept. 5, 1848 Fayetteville Weekly Observer locks his death date as Friday, Aug. 11, 1848 (99th year), Revolutionary service, refusal of a pension, and fourth wife; check Sampson County probate entries to prove parentage of Pheroba (Warren) McPhail.',
       nextLookups: [
-        'Archive full transcript of Isaiah Warren I’s Revolutionary War pension / pay vouchers and the Sept. 13, 1848 North Carolina Standard notice.'
+        'Inspect Sampson County probate and estate records (1848–49) for Isaiah Warren I to document heir Pheroba McPhail and his four marriages.'
       ],
       sources: [
-        { label: 'North Carolina Standard (Sept. 13, 1848 Obituary via DigitalNC / Newspapers.com)', url: 'https://www.digitalnc.org/' },
+        { label: 'Fayetteville Weekly Observer — Isaiah Warren Obituary (Sept. 5, 1848, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/63248302/' },
         { label: 'DAR Patriot Index — Isaiah Warren (NC Revolutionary Soldier)', url: 'https://services.dar.org/' },
-        { label: 'Find a Grave — Sampson County, NC (Isaiah Warren I, d. Sept. 11, 1848)', url: 'https://www.findagrave.com/' }
+        { label: 'Find a Grave — Sampson County, NC (Isaiah Warren I, d. Aug. 11, 1848)', url: 'https://www.findagrave.com/' }
       ]
     },
 
@@ -4199,6 +4288,66 @@
         'Registration: November 18, 1798',
         '[Junior identifies the grantee on this deed. The text does not identify his father or match him to the later probate.]'
       ].join('\n')
+    },
+    'ferdinand-davis-bryant-1911-state-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/746952662/',
+      transcript: [
+        '### THE STATE (COLUMBIA, SC) • TUESDAY, JULY 18, 1911, P. 3 (DEATHS IN SOUTH CAROLINA)',
+        '### VERBATIM DISPATCH',
+        '> "Fred D. Bryant. Special to The State. Mullins, July 17.—Fred D. Bryant of Marion died at 6:45 this afternoon at the home of his daughter in this city. Mr. Bryant was taken ill while on the seashore four weeks ago and was removed here. He was 63 years of age and leaves two children, Mrs. G. B. Stackhouse of Mullins and Fred M. Bryant of Lenoir, Ga. [sic]. Mr. Bryant was one of the oldest lawyers in this State. He has been practicing law for 40 years. Burial services will be conducted at the Marion cemetery tomorrow."'
+      ].join('\n')
+    },
+    'mary-glenn-morse-1948-state-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/748888802/',
+      transcript: [
+        '### THE STATE (COLUMBIA, SC) • FRIDAY, FEBRUARY 6, 1948, P. 2',
+        'Headline: MRS. W. S. FOXWORTH (Special dispatch, Marion, Feb. 5)',
+        'Subject: Mrs. W. S. Foxworth, age 86, of Mullins',
+        'Service: Conducted at 4 p.m. Friday [Feb. 6, 1948] from the home of her grandson, J. Edward Bryant',
+        'Survivors: Son Fred Bryant of Lutherville [Luthersville], Ga.; daughter Mrs. Eva B. Stackhouse of Mullins; three step-daughters (Mrs. Will Martin, Mrs. J. M. Thompson, and Mrs. Virginia Winters, all of Marion); step-son Howard Foxworth; 11 grandchildren; and 19 great-grandchildren'
+      ].join('\n')
+    },
+    'sidney-e-mcmillan-1902-state-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/746565297/',
+      transcript: [
+        '### THE STATE (COLUMBIA, SC) • FRIDAY, OCTOBER 17, 1902, P. 2',
+        'Headline: MAJOR SIDNEY E. McMILLAN / Died Suddenly in Marion County Yesterday—Sketch of His Life.',
+        '### VERBATIM DISPATCH',
+        '> "Special to The State. Marion, Oct. 16.—Maj. Sidney E. McMillan died at his home in the Tabernacle community last night [Oct. 15, 1902]. His demise was very unexpected as he had been confined to his bed for only a few hours and his illness was not thought to be serious. Heart disease, attacks of which he had been subject to for several years, was probably the cause of his death."',
+        '> "Although he was nearing the allotted three score and ten he appeared to be an active man, his erect soldierly bearing being a striking characteristic. Major McMillan was born in this county and practically his whole life was spent here in the town of Marion and at Tabernacle, about nine miles below here, which was the place of his birth. He was a useful and prominent man of the highest personal character and public spirit, and leaves behind him a record of honor."',
+        '> "Prior to the civil war he held the position of postmaster at Marion. Soon after the commencement of hostilities in that internecine strife he was instrumental in organizing a company which became incorporated in the famouse [sic] Tenth regiment, known as the \'Bloody Tenth.\' A vacancy arising in the office of major in a battalion of this regiment the young officer was accorded the high honor of being selected to fill it. Not long afterwards ill health compelled him to resign and he returned to Marion holding the position of postmaster there under the Confederate government."',
+        '> "Several years subsequent to the war he conducted a newspaper known as the \'Marion Crescent,\' with considerable success. Of late years he resided at Tabernacle. He was postmaster at this place up to a year or two ago. His connection with the postal service thus extending over a remarkably long period of time."',
+        '> "Major McMillan was twice married; first to Miss Cary Richardson. Dr. John C. McMillan, one of Marion’s most prominent physicians, was born of this marriage. His second wife was a Miss Adelaide Sherwood of Wilmington. She, with several sons and daughters, survive him."'
+      ].join('\n')
+    },
+    'adelaide-sherwood-mcmillan-1933-state-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/748646798/',
+      transcript: [
+        '### THE STATE (COLUMBIA, SC) • SATURDAY, AUGUST 19, 1933, P. 7',
+        'Heading: MRS. S. A. [sic] McMILLAN (Special to The State, Marion, Aug. 18)',
+        'Subject: Mrs. Adelaide Sherwood McMillan, widow of Maj. Sidney A. [sic: E.] McMillan, died Friday morning [Aug. 18, 1933] at the home of her daughter, Mrs. Cecil Miles',
+        'Vital Details: Oldest citizen of Marion; born Wilmington, N.C., Oct. 31, 1839 (in her 94th year); married Dec. 6, 1859 and lived in Marion thereafter',
+        'Service: Saturday afternoon at 5 p.m. at the Miles residence by Rev. Peter Stokes, D.D. (First Methodist Church); interment in the Methodist church cemetery beside her husband; six grandsons as pallbearers',
+        'Survivors: Five daughters and one son — Mrs. W. M. Monroe, Mrs. Fred Bryant, and Mrs. Cecil Miles (Marion), Mrs. W. H. Waller (Ninety-Six), Mrs. J. D. Humphreys (Bishopville), and F. M. McMillan (Myrtle Beach); 28 grandchildren and 19 great-grandchildren'
+      ].join('\n')
+    },
+    'jacob-underwood-1896-sampson-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/62635504/',
+      transcript: [
+        '### THE SAMPSON DEMOCRAT (CLINTON, NC) • THURSDAY, DECEMBER 3, 1896, P. 3',
+        'Heading: Death of Mr. Jacob Underwood.',
+        '### VERBATIM NOTICE',
+        '> "Mr. Jacob Underwood, a venerable and esteemed citizen of Honeycutts, died at his home on Friday morning the 27th [Nov. 27, 1896] after a lingering illness from which the infirmatives [sic] of age forbade him to recover. Mr. Underwood was a man of the highest integrity, loved by his neighbors and respected by all who knew him. His christian virtues, square dealing with his fellow men, and uniformly inoffensive bearing, endeared him to all with whom he came in contact. He was at the time of his death about eighty four years of age. He had long been a member of the Baptist Church. His surviving children are Messrs. Junius, Livius, and Walter Underwood, and Mrs. A. B. Crumpler and Mrs. Dan Cooper."',
+        '[Note: Matches Honeycutts Township, Nov. 27, 1896 death, and daughter Mrs. A. B. Crumpler (wife of Rev. A. B. Crumpler, officiant at Emily Jane’s daughter Myrtle Herring’s 1900 wedding), though the weekly omits married daughter Emily Jane (Underwood) Herring and estimates age ~84.]'
+      ].join('\n')
+    },
+    'isaiah-warren-i-1848-fayetteville-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/63248302/',
+      transcript: [
+        '### FAYETTEVILLE WEEKLY OBSERVER (FAYETTEVILLE, NC) • TUESDAY, SEPTEMBER 5, 1848, P. 3',
+        '### VERBATIM OBITUARY',
+        '> "In Sampson county, on Friday the 11th ult. [Aug. 11, 1848], Mr. ISAIAH WARREN, a soldier of the American Revolution, in the 99th year of his age. In his death our country has lost a man endowed with such pure and patriotic principles, that he never would draw a pension for his services in that eventful struggle. He has left an aged widow, which was his fourth wife, and a large circle of relatives and friends, to mourn their irreparable loss. He died as he lived, a worthy member of society, and advocating all the great and patriotic measures advocated by the Whig party of the present day.—[Com."'
+      ].join('\n')
     }
   };
 
@@ -4277,7 +4426,7 @@
 
     { from: 'sidney-e-mcmillan', to: 'lillie-stokes-mcmillan', type: 'parent' },
     { from: 'adelaide-sherwood-mcmillan', to: 'lillie-stokes-mcmillan', type: 'parent' },
-    { from: 'sidney-e-mcmillan', to: 'adelaide-sherwood-mcmillan', type: 'spouse' },
+    { from: 'sidney-e-mcmillan', to: 'adelaide-sherwood-mcmillan', type: 'spouse', label: 'm. Dec. 6, 1859' },
 
     // Gen 5 -> Gen 4 (Herring — Owen Lafayette Herring & Sarah Caroline Boykin -> Adrian; Joseph Boon & Emily Jane -> Rosa Myrtle)
     { from: 'owen-lafayette-herring', to: 'adrian-herring', type: 'parent' },
@@ -4373,8 +4522,8 @@
       id: 'tl-bh-1848-isaiah-warren',
       year: '1848',
       sortYear: 1848,
-      title: 'Research lead · Isaiah Warren’s reported death',
-      text: 'Check the September 13, 1848 North Carolina Standard for the reported September 11 death. Service and family relationships require separate documentation.',
+      title: 'Revolutionary soldier Isaiah Warren dies in his 99th year (Aug. 11, 1848)',
+      text: 'The September 5, 1848 Fayetteville Weekly Observer reports Mr. Isaiah Warren, a Revolutionary War soldier who refused a pension on patriotic principle, died in Sampson County on Friday, August 11, 1848 in his 99th year, survived by his fourth wife. Link to Pheroba Warren awaits probate proof.',
       branch: 'herring',
       personIds: ['isaiah-warren-i', 'pheroba-warren']
     },

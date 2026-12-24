@@ -7,7 +7,7 @@
   }
 
   // =========================================================================
-  // 0. TYPED-PRINT EXTRACTS (30 / 30 Nacios & Wormelle Scans)
+  // 0. TYPED-PRINT EXTRACTS (34 / 34 Nacios & Wormelle Scans)
   // =========================================================================
   const TR = {
     'william-nacios-sr-1960-scranton-obit.jpg': `### HEADLINE & PUBLICATION
@@ -398,7 +398,30 @@ Headline: Theresa Baran, Throop, Is Dead
 - Mrs. Theresa Sukosky Baran, 158 Brick St., Throop (text prints "wife of Stephen Sukosky", likely conflating first husband’s surname with second husband Baran), died Saturday morning [July 23, 1955] in State Hospital after a brief illness.
 - Native of Austria-Hungary; resident of Olyphant and Throop for 55 years; member of St. Anthony's Church, Throop.
 - Survivors: six daughters — Mrs. Michael Sirotnak, Mrs. Stephen Wrabel, Mrs. William Nacios, and Mrs. Mary O'Bel [later Visotski] (all of Throop), Mrs. Vera Lathan (Reading), and Mrs. William Mosher (Center Islip, NY); two sons — Michael Sukosky (Willow Springs, IL) and Joseph Sukosky (Philadelphia); 17 grandchildren and 1 great-grandchild; two sisters Wasilko and Mary Scepanik (Czechoslovakia); and brother Andrew Pendel (Reading).
-- Funeral Tuesday from Glinsky Funeral Home, 445 Sanderson St., Throop; Mass St. John the Baptist Church; interment parish cemetery.`
+- Funeral Tuesday from Glinsky Funeral Home, 445 Sanderson St., Throop; Mass St. John the Baptist Church; interment parish cemetery.`,
+
+    'james-lawley-1897-halifax-obit.jpg': `### THE HALIFAX HERALD (HALIFAX, NS) • SATURDAY, JUNE 26, 1897, P. 1 (THE DEATH ROLL)
+### VERBATIM NOTICE (REPRINTING NORTH SYDNEY HERALD)
+> "An old and highly respected resident of North Sydney passed away in the person of James Lawley, whose death occurred on Friday last [June 18, 1897] at the advanced age of 86 years. The deceased had been a resident of North Sydney for nearly half a century. He was born in London, England, in 1811 and emigrated to this country in 1832. Mr. Lawley was a shipbuilder by trade and was a brother of George Lawley, of East Boston, head of the firm of George Lawley & Son, the builders of the famous yacht Puritan, which won the America’s cup a few years ago. The deceased with several of his sons carried on a very successful business in boat building at North Sydney for a number of years. Mr. Lawley was an elder of the Presbyterian church and was known to all classes in the community as an honest, upright man and a very worthy citizen. He leaves a family of four sons and three daughters.—North Sydney Herald."`,
+
+    'allen-pratt-1892-globe-obit.jpg': `### THE BOSTON GLOBE • WEDNESDAY, JANUARY 6, 1892, P. 6 (DEATHS — REPRINT OF JAN. 5, P. 2)
+### VERBATIM NOTICE
+> "PRATT.—In Chelsea, Jan. 4, C. Allen Pratt, 77 yrs. 3 mos. 27 ds."`,
+
+    'oriann-lawrence-1910-globe-obit.jpg': `### THE BOSTON GLOBE • MONDAY, DECEMBER 5, 1910, P. 13 (WITH HALFTONE PORTRAIT)
+Headline: OLD RESIDENT OF CHELSEA IS DEAD / Mrs Oriann L. Pratt Lived to Age of 87 Years. / Was One of the Earliest Settlers of City—Ill a Few Days.
+Portrait Caption: MRS ORIANN L. PRATT.
+
+### VERBATIM TEXT
+> "Mrs Oriann L. Pratt, aged 87, one of the oldest women residents of Chelsea, died early yesterday morning [Dec. 4, 1910] at her home, 20 John st, that city. Mrs Pratt had been in fairly good health until the first of last week, when she was stricken with a cold. Pleuropneumonia set in Wednesday and she gradually failed."
+> "Mrs Pratt was born in Epping, N H, in 1823, and was the last surviving member of a family of 10 children of the late Mr and Mrs Josiah Lawrence of Epping. She was the widow of Allen Pratt, the latter being the first undertaker in Chelsea."
+> "Mr [sic: Mrs] Pratt had resided in Chelsea for 67 years, she being one of the early settlers in the city. At the time she came to Chelsea there were but very few houses in the city. She is survived by one daughter, Mrs Frederick F. Marshall of Revere, and a granddaughter, Mrs William E. Hixon of Chelsea. The funeral services will be held at her home at 2 p m tomorrow."`,
+
+    'oriann-lawrence-1910-transcript-obit.jpg': `### BOSTON EVENING TRANSCRIPT • MONDAY, DECEMBER 5, 1910, P. 3
+Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City’s First Undertaker
+
+### VERBATIM TEXT
+> "Mrs. Oriann L. Pratt, aged eighty-seven years, one of the oldest women residents of Chelsea, died yesterday [Dec. 4, 1910] at her home at 20 John street, that city. Mrs. Pratt had been in fairly good health until the first of last week, when she was stricken with a cold. Pleuro-pneumonia set in on Wednesday and she gradually failed. Mrs. Pratt was born in Epping, N. H., in 1823, and was the last surviving member of a family of ten children of the late Mr. and Mrs. Josiah Lawrence of Epping. She was the widow of Allen Pratt, who was the first undertaker in Chelsea. Mrs. Pratt had resided in Chelsea for sixty-seven years. At the time she went to Chelsea there were only a few houses there. She is survived by one daughter, Mrs. Frederick F. Marshall of Revere, and a granddaughter, Mrs. William E. Hixon of Chelsea."`
   };
 
   // =========================================================================
@@ -1985,31 +2008,45 @@ Headline: Theresa Baran, Throop, Is Dead
       nextLookups: [
         "Obtain the original Cape Breton Lawley–Kelly marriage and baptisms of their children, checking sponsors and the maiden surname."
       ],
-      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
+      chartNotes: 'June 26, 1897 Halifax Herald (reprinting North Sydney Herald) verifies his death on Friday, June 18, 1897 at age 86 (correcting secondary Nov. 9, 1897 date), 1811 London birth, 1832 Canadian emigration, North Sydney boat-building business, and brotherhood to East Boston yacht-builder George Lawley; obtain Cape Breton parish entries for marriage to Isabella Kelly and parentage of Elizabeth Rachel Lawley.',
       name: 'James Lawley',
-      dates: 'c. Nov. 4, 1811 – Nov. 9, 1897',
+      dates: '1811 – June 18, 1897',
       birthYear: 1811,
       deathYear: 1897,
       birthPlace: 'Stepney, Middlesex (London), England',
       deathPlace: 'North Sydney, Cape Breton, Nova Scotia',
       branch: 'wormelle',
       generation: 5,
-      status: 'strong-lead',
-      tagline: 'London-born North Sydney shipbuilder of the Isabella (1842) & brig Alert (1843)',
-      summary: 'Born circa November 4, 1811 in Stepney, Middlesex (London), England and baptized at St. Dunstan and All Saints (son of Richard Lawley). Emigrated to Cape Breton, Nova Scotia, where he became a prominent mariner and shipbuilder in North Sydney, married Isabella Kelly, fathered Elizabeth Rachel (Lawley) Wormell, and died November 9, 1897 in North Sydney.',
+      status: 'verified',
+      tagline: 'London-born North Sydney shipbuilder & brother of East Boston’s George Lawley (builders of America’s Cup winner Puritan)',
+      summary: 'Born in London, England in 1811 (Stepney) and emigrated to Canada in 1832, living in North Sydney, Cape Breton for nearly half a century. His June 26, 1897 Halifax Herald obituary (reprinting the North Sydney Herald) corrects his death date to Friday, June 18, 1897 at age 86 and confirms he was a shipbuilder and brother of George Lawley of East Boston (head of George Lawley & Son, builders of America’s Cup winner Puritan)—explaining the family bridge to East Boston, where daughter Elizabeth Rachel Lawley married William Charles Wormell. Operated a successful boat-building business in North Sydney with several sons, served as Presbyterian elder, and left four sons and three daughters.',
       tidbits: [
         {
-          title: 'North Sydney Shipbuilder (Isabella & Alert)',
-          text: 'Documented in Nova Scotia maritime histories as the builder of Cape Breton vessels including the Isabella (also recorded as Isabella Lawley, launched 1842 and named for his wife) and the brig Alert (1843).',
-          confidence: 'strong-lead'
+          title: 'June 26, 1897 Halifax Herald Obituary: Brother of America’s Cup Yacht Builder George Lawley',
+          text: 'Reprinting the North Sydney Herald, the June 26, 1897 Halifax Herald confirms James Lawley died Friday, June 18, 1897 at age 86 (correcting Nov. 9, 1897), born London 1811, emigrated 1832, North Sydney boatbuilder & Presbyterian elder, and brother of George Lawley of East Boston (George Lawley & Son, builders of the America’s Cup–winning yacht Puritan)—corroborating great-grandson Fred Wormelle Jr.’s 1999 obituary!',
+          confidence: 'verified'
         },
         {
-          title: 'From East London’s "Church of the High Seas" to Cape Breton',
-          text: 'Baptized at St. Dunstan and All Saints, Stepney — London’s historic parish of sailors and shipwrights — before carrying his maritime craft across the Atlantic to Sydney Harbour.',
+          title: 'North Sydney Shipbuilder (Isabella & Alert) & East London Roots',
+          text: 'Nova Scotia maritime histories record him building the Isabella (1842) and brig Alert (1843) after Stepney parish origins in East London.',
           confidence: 'strong-lead'
         }
       ],
+      documents: [
+        {
+          file: 'sources/james-lawley-1897-halifax-obit.jpg',
+          thumb: 'sources/thumbs/james-lawley-1897-halifax-obit.jpg',
+          title: 'James Lawley Obituary (Brother of George Lawley, Builder of Puritan) — June 26, 1897 Halifax Herald',
+          year: 1897,
+          type: 'newspaper',
+          citation: 'The Halifax Herald (Halifax, NS), Saturday, June 26, 1897, p. 1 (reprinting North Sydney Herald, Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/774527390/',
+          notes: 'Corrects death date to Friday, June 18, 1897 (age 86), confirms 1811 London birth, 1832 emigration, North Sydney boatbuilding business, Presbyterian eldership, 4 sons & 3 daughters, and brotherhood to East Boston yacht-builder George Lawley.',
+          transcript: TR['james-lawley-1897-halifax-obit.jpg']
+        }
+      ],
       sources: [
+        { label: 'The Halifax Herald — James Lawley Obituary (June 26, 1897, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/774527390/' },
         { label: 'North Sydney Shipbuilding & Lawley Family (Nova Scotia Historical Review / novascotia.ca)', url: 'https://novascotia.ca/' },
         { label: 'James Lawley Profile (WikiTree)', url: 'https://www.wikitree.com/' },
         { label: 'Cape Breton Genealogy & Historical Association', url: 'https://www.capebretongenealogy.com/' }
@@ -2146,65 +2183,123 @@ Headline: Theresa Baran, Throop, Is Dead
     {
       id: 'allen-pratt',
       nextLookups: [
-        "Inspect the Chelsea birth register for George Pratt in 1843 and the parents’ Massachusetts marriage return."
+        "Inspect the Chelsea birth register for George Pratt in 1843 and the parents’ Massachusetts marriage return to resolve George’s 1927 obit ('William and Phebe (Clark) Pratt') and Oriann’s 1910 survivor list."
       ],
-      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
+      chartNotes: 'Jan. 6, 1892 Boston Globe notice verifies Jan. 4, 1892 death in Chelsea as "C. Allen Pratt, 77 yrs. 3 mos. 27 ds." (DOB Sept. 7–8, 1814), and Oriann’s Dec. 5, 1910 obituaries identify him as Chelsea’s first undertaker; however, George W. Pratt’s parentage remains conflicted between the 1897 genealogy (Allen Pratt & Oriann Lawrence), George’s 1927 obit (William & Phebe Clark Pratt), and Oriann’s 1910 obits (omitting George).',
       name: 'Allen Pratt',
-      dates: 'Sept. 7, 1814 – Jan. 4, 1892',
+      nicknames: ['C. Allen Pratt'],
+      dates: 'Sept. 8, 1814 – Jan. 4, 1892',
       birthYear: 1814,
       deathYear: 1892,
       birthPlace: 'Massachusetts',
       deathPlace: 'Chelsea, MA',
       branch: 'wormelle',
       generation: 5,
-      status: 'strong-lead',
-      tagline: 'Chelsea real-estate owner & 6th-gen descendant of 1622 Plymouth settler Phinehas Pratt & Mayflower lineage',
-      summary: 'Born September 7, 1814 in Massachusetts and died January 4, 1892 in Chelsea, Massachusetts. Chelsea real-estate businessman who married Oriann Lawrence on February 25, 1843 and fathered Civil War veteran George William Pratt (b. July 10, 1843). Documented in the 1897 Phinehas Pratt genealogy as a 6th-generation descendant of 1622 Sparrow / 1623 Plymouth First Comer Phinehas Pratt and Mary Priest — a direct lineage to 1620 Mayflower passenger Degory Priest.',
+      status: 'conflict',
+      tagline: 'First undertaker in Chelsea, MA (d. Jan. 4, 1892, age 77y 3m 27d); proposed 6th-gen Phinehas Pratt descendant',
+      summary: 'Recorded in his January 1892 Boston Globe death notice as "C. Allen Pratt," dying in Chelsea, Massachusetts on January 4, 1892 at age 77 years, 3 months, and 27 days (yielding birth Sept. 7–8, 1814). Widow Oriann L. Pratt’s December 5, 1910 obituaries identify Allen Pratt as "the first undertaker in Chelsea." The 1897 Phinehas Pratt genealogy records his Feb. 25, 1843 marriage to Oriann Lawrence and places him in a 6-generation Mayflower/Plymouth First Comer line (Phinehas Pratt & Mary Priest) as father of George William Pratt—a parent link requiring Chelsea civil verification due to conflicting 1910/1927 obituaries.',
       tidbits: [
         {
-          title: 'reported Mayflower & 1623 Plymouth First Comer Chain',
-          text: 'Eleazer Franklin Pratt’s 1897 genealogy documents the exact six-generation line: Allen⁶ ← Thomas⁵ ← Thomas⁴ ← Aaron³ ← Aaron² ← Phinehas Pratt¹ (c. 1593–1680, arrived 1622 on the Sparrow; Plymouth First Comer 1623), who married Mary Priest, daughter of Mayflower passenger Degory Priest.',
-          confidence: 'strong-lead'
+          title: 'Jan. 1892 Globe Death Notice & "First Undertaker in Chelsea"',
+          text: 'The Jan. 5–6, 1892 Boston Globe confirms death in Chelsea on Jan. 4, 1892 at 77 yrs. 3 mos. 27 ds. as C. Allen Pratt; both Dec. 5, 1910 obituaries of widow Oriann L. Pratt explicitly remember him as "the first undertaker in Chelsea."',
+          confidence: 'verified'
         },
         {
-          title: 'Chelsea Real Estate & 1903 Globe Continuity',
-          text: 'Allen’s Chelsea real-estate business anchored the Pratt family in Suffolk County; his widow Oriann was still living in Chelsea at age 89 when The Boston Globe profiled their son George’s twelve surviving children in March 1903.',
+          title: 'Reported Mayflower & 1623 Plymouth First Comer Chain (1897 Genealogy)',
+          text: 'Eleazer Franklin Pratt’s 1897 genealogy documents the six-generation line: Allen⁶ ← Thomas⁵ ← Thomas⁴ ← Aaron³ ← Aaron² ← Phinehas Pratt¹ (c. 1593–1680, arrived 1622 on the Sparrow; Plymouth First Comer 1623), who married Mary Priest, daughter of Mayflower passenger Degory Priest.',
           confidence: 'strong-lead'
         }
       ],
+      documents: [
+        {
+          file: 'sources/allen-pratt-1892-globe-obit.jpg',
+          thumb: 'sources/thumbs/allen-pratt-1892-globe-obit.jpg',
+          title: 'C. Allen Pratt Death Notice (Chelsea, 77y 3m 27d) — Jan. 6, 1892 Boston Globe',
+          year: 1892,
+          type: 'newspaper',
+          citation: 'The Boston Globe, Wednesday, January 6, 1892, p. 6 (reprint of Jan. 5, p. 2, Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/430733146/',
+          notes: 'Verifies Jan. 4, 1892 death in Chelsea as "C. Allen Pratt, 77 yrs. 3 mos. 27 ds." (exact DOB Sept. 7–8, 1814).',
+          transcript: TR['allen-pratt-1892-globe-obit.jpg']
+        },
+        {
+          file: 'sources/oriann-lawrence-1910-transcript-obit.jpg',
+          thumb: 'sources/thumbs/oriann-lawrence-1910-transcript-obit.jpg',
+          title: 'Mrs. O. L. Pratt ("Widow of That City’s First Undertaker") — Dec. 5, 1910 Boston Evening Transcript',
+          year: 1910,
+          type: 'newspaper',
+          citation: 'Boston Evening Transcript, Monday, December 5, 1910, p. 3 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/735630815/',
+          notes: 'Identifies Allen Pratt as the first undertaker in Chelsea and husband of Oriann L. (Lawrence) Pratt.',
+          transcript: TR['oriann-lawrence-1910-transcript-obit.jpg']
+        }
+      ],
       sources: [
+        { label: 'The Boston Globe — C. Allen Pratt Death Notice (Jan. 6, 1892, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/430733146/' },
+        { label: 'Boston Evening Transcript — Widow Oriann L. Pratt Obituary (Dec. 5, 1910, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/735630815/' },
         { label: 'Eleazer Franklin Pratt, Phinehas Pratt and Some of His Descendants (Boston, 1897 / archive.org)', url: 'https://archive.org/' },
-        { label: 'Suffolk County / Boston Marriage Records (Genealogy Trails)', url: 'https://www.genealogytrails.com/' },
-        { label: 'George W. Pratt Family & 1903 Boston Globe (Stoughton Historical Society)', url: 'https://stoughtonhistory.com/' }
+        { label: 'Suffolk County / Boston Marriage Records (Genealogy Trails)', url: 'https://www.genealogytrails.com/' }
       ]
     },
     {
       id: 'oriann-lawrence',
       nextLookups: [
-        "Inspect the Chelsea birth register for George Pratt in 1843 and the parents’ Massachusetts marriage return."
+        "Inspect the Chelsea birth register for George Pratt in 1843, the 1843 Pratt–Lawrence marriage return, and the 1900 Chelsea census to resolve Oriann’s 1823 vs. 1814 age conflict and 1910 survivor list."
       ],
-      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
+      chartNotes: 'Dec. 5, 1910 Boston Globe (with portrait) and Evening Transcript obituaries verify her Dec. 4, 1910 death at 20 John St., Chelsea (age 87, born Epping, NH in 1823, dau. of Josiah Lawrence, widow of Chelsea’s first undertaker Allen Pratt, 67 yrs in Chelsea since 1843). Conflict flagged: both 1910 obits give age 87 (b. 1823) and name only daughter Mrs. Frederick F. Marshall (Revere) & granddaughter Mrs. William E. Hixon (Chelsea)—conflicting with George W. Pratt’s 1903 Globe profile (mother aged 89 in Chelsea) and his 1927 obit ("William and Phebe (Clark) Pratt").',
       name: 'Oriann Lawrence',
       maidenName: 'Lawrence',
-      nicknames: ['Oriana'],
-      dates: 'b. c. 1814 – living Mar. 1903',
-      birthYear: 1814,
-      birthPlace: 'Massachusetts',
+      nicknames: ['Oriana', 'Oriann L. Pratt'],
+      dates: '1823? – Dec. 4, 1910',
+      birthYear: 1823,
+      deathYear: 1910,
+      birthPlace: 'Epping, NH',
+      deathPlace: 'Chelsea, MA',
       branch: 'wormelle',
       generation: 5,
-      status: 'strong-lead',
-      tagline: 'Married Allen Pratt in 1843; living in Chelsea at age 89 in the 1903 Boston Globe',
-      summary: 'Born circa 1814 (also recorded as Oriana Lawrence). Married Chelsea real-estate owner Allen Pratt on February 25, 1843 in Boston/Chelsea; mother of Civil War veteran and Stoughton Selectmen Chair George William Pratt. reported still living in Chelsea at age 89 in the March 1903 Boston Globe feature on her son’s twelve surviving children.',
+      status: 'conflict',
+      tagline: 'Epping, NH native (dau. of Josiah Lawrence), 67-yr Chelsea settler & widow of Allen Pratt (1910 Globe portrait obit)',
+      summary: 'Born in Epping, New Hampshire in 1823 (last surviving of 10 children of Mr. and Mrs. Josiah Lawrence of Epping, per her illustrated Dec. 5, 1910 Boston Globe and Evening Transcript obituaries). Moved to Chelsea, Massachusetts 67 years before her death (1843, when there were "but very few houses in the city") as wife of Chelsea’s first undertaker, Allen Pratt. Died of pleuropneumonia on Sunday, December 4, 1910 at 20 John Street, Chelsea, aged 87—raising an important genealogical conflict with George W. Pratt’s 1903 Globe profile ("aged 89") and 1927 obituary.',
       tidbits: [
         {
-          title: 'Reported residence in Chelsea',
-          text: 'Check the March 1903 Boston Globe family profile and compare the Chelsea household with the 1900 census before using an age or death date.',
-          confidence: 'strong-lead'
+          title: 'Dec. 5, 1910 Boston Globe Portrait Obituary & Evening Transcript Tribute',
+          text: 'Features a halftone portrait of Mrs. Oriann L. Pratt (d. Dec. 4, 1910 at 20 John St., Chelsea of pleuropneumonia, age 87), identifying her Epping, NH birth (1823), parents Mr. & Mrs. Josiah Lawrence (10 children), 67-year Chelsea residency since 1843, late husband Allen Pratt ("the first undertaker in Chelsea"), and survivors Mrs. Frederick F. Marshall (Revere) and granddaughter Mrs. William E. Hixon (Chelsea).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Key Genealogical Conflict With George W. Pratt’s 1903 & 1927 Obituaries',
+          text: 'Both 1910 obituaries state Oriann was born in 1823 (age 87) and survived by one daughter (Mrs. Marshall), omitting Stoughton’s George W. Pratt—whose 1903 Globe feature claimed his Chelsea mother was aged 89 and whose 1927 Globe obituary named "William and Phebe (Clark) Pratt" as his parents. Inspect Chelsea 1843 vital registers to settle whether George was Oriann’s son or from a parallel Chelsea Pratt family.',
+          confidence: 'conflict'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/oriann-lawrence-1910-globe-obit.jpg',
+          thumb: 'sources/thumbs/oriann-lawrence-1910-globe-obit.jpg',
+          title: '"Old Resident of Chelsea Is Dead" (Portrait Obituary) — Dec. 5, 1910 Boston Globe',
+          year: 1910,
+          type: 'newspaper',
+          citation: 'The Boston Globe, Monday, December 5, 1910, p. 13 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/430873208/',
+          notes: 'Illustrated halftone portrait obituary confirming Dec. 4, 1910 death at 20 John St., Chelsea (age 87, pleuropneumonia), 1823 Epping NH birth, parents Josiah Lawrence, widow of Allen Pratt (first undertaker in Chelsea), and 67-year Chelsea residency.',
+          transcript: TR['oriann-lawrence-1910-globe-obit.jpg']
+        },
+        {
+          file: 'sources/oriann-lawrence-1910-transcript-obit.jpg',
+          thumb: 'sources/thumbs/oriann-lawrence-1910-transcript-obit.jpg',
+          title: '"Old-Time Resident of Chelsea" — Dec. 5, 1910 Boston Evening Transcript',
+          year: 1910,
+          type: 'newspaper',
+          citation: 'Boston Evening Transcript, Monday, December 5, 1910, p. 3 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/735630815/',
+          notes: 'Corroborating obituary detailing Epping, NH birth (1823), Josiah Lawrence parentage, widowhood of Chelsea’s first undertaker Allen Pratt, and survivors Mrs. Frederick F. Marshall & Mrs. William E. Hixon.',
+          transcript: TR['oriann-lawrence-1910-transcript-obit.jpg']
         }
       ],
       sources: [
+        { label: 'The Boston Globe — Oriann L. Pratt Portrait Obituary (Dec. 5, 1910, p. 13 via Newspapers.com)', url: 'https://www.newspapers.com/image/430873208/' },
+        { label: 'Boston Evening Transcript — Mrs. O. L. Pratt Obituary (Dec. 5, 1910, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/735630815/' },
         { label: 'Suffolk County / Boston Marriage Records (Genealogy Trails)', url: 'https://www.genealogytrails.com/' },
-        { label: 'George W. Pratt Family & 1903 Boston Globe (Stoughton Historical Society)', url: 'https://stoughtonhistory.com/' },
         { label: 'Phinehas Pratt and Some of His Descendants (1897 / archive.org)', url: 'https://archive.org/' }
       ]
     },
@@ -2471,10 +2566,22 @@ Headline: Theresa Baran, Throop, Is Dead
     { from: 'william-bradbury', to: 'emma-bradbury', type: 'parent' },
     { from: 'emma-beasley', to: 'emma-bradbury', type: 'parent' },
 
-    // Gen 5 Pink -> Gen 4 (Allen Pratt & Oriann Lawrence -> George William Pratt)
+    // Gen 5 Pink -> Gen 4 (Allen Pratt & Oriann Lawrence -> George William Pratt; disputed parent link)
     { from: 'allen-pratt', to: 'oriann-lawrence', type: 'spouse', label: 'm. Feb. 25, 1843' },
-    { from: 'allen-pratt', to: 'george-pratt', type: 'parent' },
-    { from: 'oriann-lawrence', to: 'george-pratt', type: 'parent' },
+    {
+      from: 'allen-pratt',
+      to: 'george-pratt',
+      type: 'candidate-parent',
+      label: 'Disputed parent (1897 genealogy vs. 1903/1910/1927 obits)',
+      note: '1897 Phinehas Pratt genealogy names Allen Pratt & Oriann Lawrence, but George’s 1903 Globe profile gives his living Chelsea mother as age 89 (b. ~1814), Oriann’s 1910 obits give b. 1823 and name only daughter Mrs. Frederick F. Marshall + granddaughter Mrs. William E. Hixon, and George’s 1927 obit names "William and Phebe (Clark) Pratt".'
+    },
+    {
+      from: 'oriann-lawrence',
+      to: 'george-pratt',
+      type: 'candidate-parent',
+      label: 'Disputed parent (1897 genealogy vs. 1903/1910/1927 obits)',
+      note: '1897 Phinehas Pratt genealogy names Allen Pratt & Oriann Lawrence, but George’s 1903 Globe profile gives his living Chelsea mother as age 89 (b. ~1814), Oriann’s 1910 obits give b. 1823 and name only daughter Mrs. Frederick F. Marshall + granddaughter Mrs. William E. Hixon, and George’s 1927 obit names "William and Phebe (Clark) Pratt".'
+    },
 
     // Gen 6 Pink -> Gen 5 (Michael Kelly & Elizabeth Musgrave -> Isabella Kelly)
     { from: 'michael-kelly', to: 'elizabeth-musgrave', type: 'spouse', label: 'm. 1800' },

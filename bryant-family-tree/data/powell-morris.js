@@ -2141,24 +2141,31 @@
     {
       id: 'thomas-owen-morris-sr',
       name: 'Thomas Owen Morris Sr.',
-      dates: 'c. 1846 – bef. Oct. 1930',
-      birthYear: 1846,
-      birthPlace: 'Tennessee',
+      dates: 'c. 1845 – Nov. 8, 1924',
+      birthYear: 1845,
+      deathYear: 1924,
+      birthPlace: 'Near Saundersville, Sumner County, TN',
+      deathPlace: 'Nashville, TN',
       branch: 'morris',
       generation: 5,
       status: 'verified',
-      tagline: 'Former Mayor of Nashville, produce merchant (1910) & magistrate (1920) at 605 Demonbreun St.',
+      tagline: 'Mayor of Nashville (1905–1907), TN legislator, Board of Education president, County Court magistrate & Mason',
       summary:
-        'Former Mayor of Nashville, Tennessee (documented in both his daughter-in-law Addie’s 1910 Tennessean obituary and son Thomas O. Morris Jr.’s Oct. 13, 1930 Nashville Banner obituary). Enumerated at 605 Demonbreun Street in Nashville as a produce merchant in 1910 and as a 74-year-old magistrate ("Own Office") in 1920 alongside wife Mary Snow Morris, widowed son Thomas O. Jr., and grandsons Glenn and Owen. Died between 1920 and October 1930.',
+        'Mayor of Nashville (1905–1907), Tennessee state legislator, Board of Education president, Davidson County Court magistrate, and prominent Nashville wholesale grocer (Morris & Stratton; Morris, Grantland & ...). Born near Saundersville, Sumner County, TN to prominent Nashville merchant Henry Morris; educated in Nashville public schools and Crocker School near Nashville; raised Master Mason in Cumberland Lodge No. 8 on March 4, 1867. Died suddenly at 7 a.m. on November 8, 1924 at his 605 Demonbreun Street residence, age 79, survived by widow Mary Snow Morris, daughter Miss Katherine Morris, and four sons (Dr. Henry S., E. L., K. J., and T. O. Morris Jr.).',
       tidbits: [
         {
-          title: 'Former Mayor of Nashville (Verified in 1910 & 1930 Nashville Obituaries)',
-          text: 'Both The Nashville Tennessean (Jan. 10, 1910, calling Thomas O. Jr. "a son of ex-Mayor T. O. Morris") and The Nashville Banner (Oct. 13, 1930, "son of the late T. O. Morris, former mayor here") identify Thomas Owen Morris Sr. as a former Mayor of Nashville.',
+          title: 'Mayor of Nashville (1905–07), Legislator & County Court Magistrate (Nov. 1924 Obituaries)',
+          text: 'Both his Nov. 8, 1924 Nashville Banner front-page obituary and Nov. 9, 1924 Tennessean obituary confirm his exact death (Nov. 8, 1924, ~7 a.m. at 605 Demonbreun St., age 79; Banner cites angina pectoris, Tennessean acute indigestion), 1905–1907 mayoral term, one term in the Tennessee Legislature, presidency of the Board of Education, and 6-year Davidson County Court tenure.',
           confidence: 'verified'
         },
         {
-          title: 'Produce Merchant (1910) & Nashville Magistrate (1920) at 605 Demonbreun St.',
-          text: 'The 1910 Nashville schedule lists T. O. Morris Sr. as a produce merchant (“Merchant / produce”), while the 1920 schedule (ED 30, Dwelling 138, Family 249, Sheet 9A) records 74-year-old Thomas O. Morris Sr. as “Magistrate / Own Office” heading a three-generation household with wife Mary, widowed produce-merchant son Thomas O. Jr. (48), and grandsons Glenn S. (17) and Owen T. (15) on Sheet 9B.',
+          title: 'Born Near Saundersville to Merchant Henry Morris & 57-Year Mason (Cumberland Lodge No. 8)',
+          text: 'Born near Saundersville, Sumner County, TN (where parents were residing temporarily), son of prominent Nashville merchant Henry Morris; raised to Master Mason in Cumberland Lodge No. 8 on March 4, 1867. Honorary pallbearers included Maxwell House Coffee founder Joel O. Cheek and Judge Litton Hickman.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Produce Merchant (1910) & Magistrate (1920) at 605 Demonbreun St.',
+          text: 'Enumerated at 605 Demonbreun St. as a produce merchant in 1910 and as a 74-year-old magistrate ("Own Office") in 1920 alongside wife Mary, widowed son Thomas O. Jr., and grandsons Glenn S. and Owen T.',
           confidence: 'verified'
         }
       ],
@@ -2191,16 +2198,36 @@
           notes: 'The grandsons appear on sheet 9B.'
         },
         {
+          file: 'sources/thomas-owen-morris-sr-1924-banner-obit.jpg',
+          thumb: 'sources/thumbs/thomas-owen-morris-sr-1924-banner-obit.jpg',
+          title: '"T. O. Morris, Sr., Dies Suddenly" (Mayor 1905–07, Father Henry Morris) — Nov. 8, 1924 Nashville Banner',
+          year: 1924,
+          type: 'newspaper',
+          citation: 'Nashville Banner, Saturday, November 8, 1924, p. 1 (Newspapers.com)',
+          notes: 'Front-page obituary confirming Nov. 8, 1924 death at 605 Demonbreun St. (age 79, angina pectoris), Mayor 1905–07, birth near Saundersville, father Henry Morris, Morris & Stratton firm, widow Mary Snow Morris, and five children.'
+        },
+        {
+          file: 'sources/thomas-owen-morris-sr-1924-tennessean-obit.jpg',
+          thumb: 'sources/thumbs/thomas-owen-morris-sr-1924-tennessean-obit.jpg',
+          title: '"Former Mayor’s Funeral Today" (Masonry & Pallbearers) — Nov. 9, 1924 The Tennessean',
+          year: 1924,
+          type: 'newspaper',
+          citation: 'The Tennessean (Nashville, TN), Sunday, November 9, 1924, p. 9 (Newspapers.com)',
+          notes: 'Details 1905 mayoral election, Board of Education presidency, state legislature term, Master Mason Cumberland Lodge No. 8 (Mar. 4, 1867), widow & five children, and honorary/active pallbearers including Joel O. Cheek.'
+        },
+        {
           file: 'sources/thomas-owen-morris-jr-1930-banner-obit.jpg',
           thumb: 'sources/thumbs/thomas-owen-morris-jr-1930-banner-obit.jpg',
           title: '"Services Held for Thomas O. Morris" — Oct. 13, 1930 Nashville Banner (Front Page)',
           year: 1930,
           type: 'newspaper',
           citation: 'Nashville Banner, Monday, October 13, 1930, p. 1 (Newspapers.com)',
-          notes: 'Identifies Thomas Owen Morris Jr. as "son of the late T. O. Morris, former mayor here," confirming both mayoral service and death prior to Oct. 1930.'
+          notes: 'Identifies Thomas Owen Morris Jr. as "son of the late T. O. Morris, former mayor here."'
         }
       ],
       sources: [
+        { label: 'Nashville Banner — Ex-Mayor T. O. Morris Sr. Front-Page Obituary (Nov. 8, 1924, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/604892949/' },
+        { label: 'The Tennessean — Former Mayor’s Funeral & Masonry Sketch (Nov. 9, 1924, p. 9 via Newspapers.com)', url: 'https://www.newspapers.com/image/178421831/' },
         { label: 'Nashville Banner — Thomas O. Morris Jr. Obituary (Oct. 13, 1930, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/604851837/' },
         { label: '1910 & 1920 U.S. Federal Censuses (Nashville, Davidson County, TN)', url: 'https://www.ancestry.com/' }
       ]
@@ -2210,19 +2237,21 @@
       id: 'mary-ann-morris',
       name: 'Mary Ann "Mary" (Snow) Morris',
       maidenName: 'Snow',
-      dates: 'c. 1847 – post-Oct. 1930',
+      dates: 'c. 1847 – Mar. 28, 1934',
       birthYear: 1847,
-      birthPlace: 'Tennessee',
+      deathYear: 1934,
+      birthPlace: 'Nashville, TN',
+      deathPlace: 'Nashville, TN',
       branch: 'morris',
       generation: 5,
       status: 'verified',
-      tagline: 'Wife of former Nashville Mayor T. O. Morris Sr.; maiden surname Snow revealed in 1930 Banner',
+      tagline: 'Widow of Nashville Mayor T. O. Morris Sr., dau. of Anthony & Catherine Stratton Snow; lived & died at 605 Demonbreun St.',
       summary:
-        'Enumerated as Mary Ann in 1910 and Mary (age 72) in 1920 at 605 Demonbreun Street in Nashville alongside husband Thomas Owen Morris Sr. (former Mayor of Nashville), son Thomas O. Jr., and grandsons Glenn S. and Owen T. Her maiden surname Snow—and survival past October 1930—are established by son Thomas O. Morris Jr.’s Oct. 13, 1930 Nashville Banner obituary, which names his surviving mother "Mrs. Mary Snow Morris."',
+        'Lifelong Nashville resident born circa 1847 to Anthony Snow and Catherine Stratton Snow; educated at Elliot Female Academy and longtime active member of Hillsboro Presbyterian Church. Married future Nashville Mayor Thomas Owen Morris Sr. and remarkably died on March 28, 1934 (at 5:50 p.m., age 87, after a Tuesday-night stroke of paralysis) inside the very 605 Demonbreun Street house where she spent her childhood. Buried in Mount Olivet Cemetery; her March 29, 1934 Tennessean obituary explicitly names grandson Owen Morris of Richmond, Va.',
       tidbits: [
         {
-          title: 'Maiden Surname "Snow" Revealed in Oct. 13, 1930 Nashville Banner',
-          text: 'Son Thomas O. Morris Jr.’s Oct. 13, 1930 Nashville Banner front-page obituary explicitly names his surviving mother as "Mrs. Mary Snow Morris," establishing both her maiden surname and her survival into October 1930.',
+          title: 'Mar. 29, 1934 Tennessean Obituary: Parents Anthony & Catherine Stratton Snow + Childhood Home',
+          text: 'Her Mar. 29, 1934 Tennessean obituary (p. 3) locks her death date (Wed., Mar. 28, 1934, 5:50 p.m., age 87), names her parents Anthony Snow and Catherine Stratton Snow, notes she died in the 605 Demonbreun St. house of her childhood (after 15 years as an invalid), cites Elliot Female Academy and Hillsboro Presbyterian Church, burial at Mount Olivet Cemetery, and names surviving daughter Miss Katherine Morris (Y.W.C.A. secretary), sons Dr. Henry S. & E. L. Morris, and five grandsons including Owen Morris of Richmond, Va.',
           confidence: 'verified'
         },
         {
@@ -2266,10 +2295,20 @@
           year: 1930,
           type: 'newspaper',
           citation: 'Nashville Banner, Monday, October 13, 1930, p. 1 (Newspapers.com)',
-          notes: 'Names surviving mother "Mrs. Mary Snow Morris," supplying maiden surname Snow and confirming she was living in October 1930.'
+          notes: 'Names surviving mother "Mrs. Mary Snow Morris," supplying maiden surname Snow.'
+        },
+        {
+          file: 'sources/mary-ann-morris-1934-tennessean-obit.jpg',
+          thumb: 'sources/thumbs/mary-ann-morris-1934-tennessean-obit.jpg',
+          title: '"Mrs. Morris, Widow Of Former Mayor T. O. Morris, Dies" — Mar. 29, 1934 The Tennessean',
+          year: 1934,
+          type: 'newspaper',
+          citation: 'The Tennessean (Nashville, TN), Thursday, March 29, 1934, p. 3 (Newspapers.com)',
+          notes: 'Confirms Mar. 28, 1934 death at age 87 in her childhood home (605 Demonbreun St.), parents Anthony Snow & Catherine Stratton Snow, Mount Olivet burial, and grandson Owen Morris of Richmond, Va.'
         }
       ],
       sources: [
+        { label: 'The Tennessean — Mrs. Mary Snow Morris Obituary (Mar. 29, 1934, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/168072485/' },
         { label: 'Nashville Banner — Thomas O. Morris Jr. Obituary (Oct. 13, 1930, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/604851837/' },
         { label: '1910 & 1920 U.S. Federal Censuses (Nashville, Davidson County, TN)', url: 'https://www.ancestry.com/' }
       ]
@@ -2284,10 +2323,15 @@
       deathPlace: 'Lowndesboro, AL',
       branch: 'powell',
       generation: 5,
-      status: 'strong-lead',
-      tagline: 'Seymour H. Powell and Josephine Rice in the 1852 marriage return',
-      summary: 'The couple married on August 24, 1852. Their 1900 household reports 48 years of marriage. Saved 1860, 1870, 1880, and 1910 Lowndesboro returns triangulate his paternity of Benjamin Shelley Powell.',
+      status: 'verified',
+      tagline: 'Lowndesboro pioneer planter since 1819 (83 yrs in AL); 1852 marriage & 1902 Montgomery Advertiser obit',
+      summary: 'Born in Oglethorpe County, Georgia in January 1817 and brought by his parents in 1819 to the dense woodland site of Lowndesboro, Alabama, where he spent the remaining 83 years of his life as a respected planter. Married Josephine Rice on August 24, 1852 (48 years married in 1900; 7 surviving children) and died at Lowndesboro on Sunday, March 16, 1902 (corroborated by his March 18, 1902 Montgomery Advertiser obituary).',
       tidbits: [
+        {
+          title: 'Mar. 18, 1902 Montgomery Advertiser Obituary: 83 Years in Lowndesboro Since 1819',
+          text: 'Reports his Sunday, Mar. 16, 1902 death at home in Lowndesboro—born in Oglethorpe Co., GA in 1817, brought to Alabama by his parents in 1819 to the wooded site of Lowndesboro, where he spent 83 years as a planter—survived by widow, five sons and two daughters (including Gaston Powell and Mrs. Arthur Tyson of Montgomery), with Methodist funeral by Rev. A. Hood.',
+          confidence: 'verified'
+        },
         {
           title: 'Aug. 24, 1852 Lowndes County Marriage & 48-Year Partnership (1900 Census)',
           text: 'Lowndes County Marriage Book p. 138 records the Aug. 19 license and Aug. 24, 1852 wedding of Seymour H. Powell and Josephine Rice (officiated by David B. Smedley, M.G.); the 1900 Lowndesboro census confirms 48 years married (Seymour 83, b. Jan. 1817 GA; Josephine 66, 8 children born, 7 living).',
@@ -2326,10 +2370,20 @@
           type: 'census',
           citation: '1900 U.S. Federal Census, Lowndesboro, Lowndes County, Alabama',
           notes: 'The census records eight births and seven surviving children.'
+        },
+        {
+          file: 'sources/seymour-h-powell-1902-advertiser-obit.jpg',
+          thumb: 'sources/thumbs/seymour-h-powell-1902-advertiser-obit.jpg',
+          title: '"Death of Mr. Powell — Venerable Citizen of Lowndes County" — Mar. 18, 1902 Montgomery Advertiser',
+          year: 1902,
+          type: 'newspaper',
+          citation: 'The Montgomery Advertiser, Tuesday, March 18, 1902, p. 5 (Newspapers.com)',
+          notes: 'Confirms Mar. 16, 1902 death at Lowndesboro, 1817 Oglethorpe Co. GA birth, 1819 arrival in Alabama, widow, five sons & two daughters (incl. Gaston Powell & Mrs. Arthur Tyson of Montgomery), and Methodist funeral.'
         }
       ],
-      chartNotes: 'Keep this man separate from the proposed older Seymour. Obtain the original estate division, compare the land descriptions and verify Benjamin’s parents on his death certificate.',
+      chartNotes: 'Mar. 18, 1902 Montgomery Advertiser obituary corroborates Oglethorpe Co. GA birth (1817), 1819 migration to Lowndesboro, Mar. 16, 1902 death, and son Gaston Powell (brother of Benjamin Shelley Powell); keep separate from Seymour Powell Jr. via Lowndes probate.',
       sources: [
+        { label: 'The Montgomery Advertiser — Seymour Powell Obituary (Mar. 18, 1902, p. 5 via Newspapers.com)', url: 'https://www.newspapers.com/image/412297890/' },
         { label: '1852 Lowndes Co. Marriage & 1860, 1870, 1880, 1900 Lowndes Co. Censuses', url: 'https://www.ancestry.com/' },
         { label: 'Lowndes County, AL Probate — Estate of Slaughter Cowling (1837/38)', url: 'https://www.familysearch.org/' },
         { label: 'Oakview Cemetery, Lowndesboro, AL Gravestone (1817–1902)', url: 'https://www.findagrave.com/' }
@@ -2452,13 +2506,23 @@
           type: 'census',
           citation: '1860 U.S. Federal Census, Lowndes County, Alabama',
           notes: 'The child’s identification as Mamie needs another record.'
+        },
+        {
+          file: 'sources/james-kast-whitman-1880-greenville-obit.jpg',
+          thumb: 'sources/thumbs/james-kast-whitman-1880-greenville-obit.jpg',
+          title: 'James K. Whitman Death Notice (Lowndesboro) — Apr. 1, 1880 Greenville Advocate',
+          year: 1880,
+          type: 'newspaper',
+          citation: 'The Greenville Advocate (Greenville, AL), Thursday, April 1, 1880, p. 3 (Newspapers.com)',
+          notes: 'Lowndes County News brief: "Mr. James K. Whitman died at Lowndesboro last week, aged 68" (corroborating late-March 1880 death in Lowndesboro; prints age 68 vs. Dec. 1813 birth).'
         }
       ],
       sources: [
+        { label: 'The Greenville Advocate — Lowndes County News Death Brief (Apr. 1, 1880, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/244614479/' },
         { label: 'Charles H. Farnam, History of the Descendants of John Whitman of Weymouth, Mass. (1889)', url: 'https://archive.org/' },
         { label: 'Lowndes County, AL 1860 Census & Mamie Powell 1942 AL Death Record', url: 'https://www.ancestry.com/' }
       ],
-      chartNotes: 'The 1860 schedule supplies initials and no relationships. Verify the identification with a marriage record and probate distribution.',
+      chartNotes: 'The Apr. 1, 1880 Greenville Advocate confirms James K. Whitman died at Lowndesboro in late March 1880 (printing age 68 vs. 1813 birth). The 1860 schedule supplies initials and no relationships; verify parentage and children via probate distribution.',
     },
 
     {
@@ -2679,10 +2743,15 @@
       deathPlace: 'Haverhill, MA',
       branch: 'rustin',
       generation: 5,
-      status: 'strong-lead',
-      tagline: 'George C. How in his daughter’s marriage and death records',
-      summary: 'Grace’s 1898 marriage and 1943 death records identify her parents as George C. How and Frances Seeley.',
+      status: 'verified',
+      tagline: '40-year Haverhill, MA shoe manufacturer (Main St.) & father of Grace Frances (How) Rustin',
+      summary: 'Veteran Haverhill, Massachusetts shoe manufacturer for 40 years (verified by his Dec. 14, 1912 Boston Globe obituary, which spells the surname "Howe" and reports his sudden death at his Main Street residence after returning from a New York business trip). Named George C. How on daughter Grace’s 1898 Haverhill marriage register and 1943 Charlottesville death certificate.',
       tidbits: [
+        {
+          title: 'Dec. 14, 1912 Boston Globe Obituary: 40 Years in Haverhill Shoe Manufacturing',
+          text: 'The Dec. 14, 1912 Boston Globe ("Death of George C. Howe", p. 3) identifies him as one of Haverhill’s oldest active shoe manufacturers (40 years in the business), taken ill at his Main St. home after returning from a New York business trip and dying 10 hours later.',
+          confidence: 'verified'
+        },
         {
           title: 'Father of Grace Frances (How) Rustin in 1898 & 1943 Primary Records',
           text: 'Named “George C. How” on daughter Grace’s June 14, 1898 Haverhill marriage register (#195) and again as “George C. How” (birthplace Haverhill, Massachusetts) on Grace’s Jan. 12, 1943 Charlottesville death certificate. (An unrelated 1880 census page formerly linked here has been quarantined.)',
@@ -2700,6 +2769,15 @@
           notes: 'Names George C. How and Frances (Seeley) as parents of bride Grace F. How.'
         },
         {
+          file: 'sources/george-calvin-how-1912-globe-obit.jpg',
+          thumb: 'sources/thumbs/george-calvin-how-1912-globe-obit.jpg',
+          title: '"Death of George C. Howe [How]" (40-Year Haverhill Shoe Manufacturer) — Dec. 14, 1912 Boston Globe',
+          year: 1912,
+          type: 'newspaper',
+          citation: 'The Boston Globe, Saturday, December 14, 1912, p. 3 (Newspapers.com)',
+          notes: 'Confirms Dec. 14, 1912 death at Main St., Haverhill and 40-year career as a Haverhill shoe manufacturer (prints surname as "Howe").'
+        },
+        {
           file: 'sources/grace-rustin-1943-va-death-cert.jpg',
           thumb: 'sources/thumbs/grace-rustin-1943-va-death-cert.jpg',
           title: 'Grace How Rustin — 1943 VA Certificate of Death (Names Parents)',
@@ -2710,11 +2788,12 @@
         }
       ],
       sources: [
+        { label: 'The Boston Globe — Death of George C. How(e) (Dec. 14, 1912, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/430647847/' },
         { label: '1898 MA Marriage Register & 1943 VA Death Cert', url: 'https://www.ancestry.com/' },
         { label: 'Massachusetts Vital Records (Haverhill Births 1846 & Deaths 1912)', url: 'https://www.familysearch.org/' },
         { label: 'Daniel Wait Howe, Howe Genealogies (1929)', url: 'https://archive.org/' }
       ],
-      chartNotes: 'The saved page once attributed to this household is unrelated. Confirm George’s parents from his own marriage return.',
+      chartNotes: 'Dec. 14, 1912 Boston Globe obituary confirms death date, Main St. Haverhill residence, and 40-year shoe-manufacturing career (spelling "Howe"). Confirm George’s parents from his own marriage return.',
     },
 
     {
@@ -2728,13 +2807,18 @@
       deathPlace: 'Haverhill, MA',
       branch: 'rustin',
       generation: 5,
-      status: 'strong-lead',
-      tagline: 'Frances Seeley, named on Grace’s marriage and death records',
-      summary: 'Grace’s marriage return and death certificate name Frances Seeley. The death certificate reports Farmington, Connecticut as her birthplace.',
+      status: 'verified',
+      tagline: 'Daughter of Rev. Raymond H. Seeley & widow of George C. How; died Jan. 1, 1913 in Haverhill',
+      summary: 'Born in Farmington, Connecticut (per daughter Grace’s 1943 death certificate) and married Haverhill shoe manufacturer George Calvin How. Her January 1, 1913 Boston Globe obituary confirms her death at the Main Street home just over two weeks after her husband, explicitly identifying "Mrs. Frances H. How" as daughter of the late Rev. Raymond H. Seeley (pastor of North Congregational Church) and mother of two daughters — Mrs. [Grace, misprinted Mary] Rustin of Omaha (then living in Paris) and Mrs. Albert Douglas of Columbia, S.C.',
       tidbits: [
         {
+          title: 'Jan. 1, 1913 Boston Globe Obituary Proves Paternity of Rev. Raymond H. Seeley',
+          text: 'The Jan. 1, 1913 Boston Globe ("Mrs. George C. How Dead", p. 4) directly links Mrs. Frances H. How (widow of George C. How, died Main St. after 10 hours’ illness of heart trouble) as daughter of the late Rev. Raymond H. Seeley of North Congregational Church, survived by daughters Mrs. [Grace, misprinted Mary] Rustin of Omaha (then residing in Paris) and Mrs. Albert Douglas of Columbia, S.C.',
+          confidence: 'verified'
+        },
+        {
           title: 'Named on Grace’s 1898 Marriage & 1943 Death Certificate (Farmington, CT)',
-          text: 'Recorded as “Frances (Seeley)” on daughter Grace’s June 14, 1898 Haverhill marriage register (#195) and as “Frances Seeley” (birthplace Farmington, Connecticut) on Grace’s Jan. 12, 1943 Virginia death certificate; her middle name “Hooker” and descent from Rev. Raymond Hoyt Seeley & Catharine Cowles await the original How–Seeley marriage return.',
+          text: 'Recorded as “Frances (Seeley)” on daughter Grace’s June 14, 1898 Haverhill marriage register (#195) and as “Frances Seeley” (birthplace Farmington, Connecticut) on Grace’s Jan. 12, 1943 Virginia death certificate.',
           confidence: 'verified'
         }
       ],
@@ -2749,6 +2833,15 @@
           notes: 'Confirms Frances (Seeley) as mother of bride Grace F. How.'
         },
         {
+          file: 'sources/frances-hooker-seeley-1913-globe-obit.jpg',
+          thumb: 'sources/thumbs/frances-hooker-seeley-1913-globe-obit.jpg',
+          title: '"Mrs. George C. How Dead" (Dau. of Rev. Raymond H. Seeley) — Jan. 1, 1913 Boston Globe',
+          year: 1913,
+          type: 'newspaper',
+          citation: 'The Boston Globe, Wednesday, January 1, 1913, p. 4 (Newspapers.com)',
+          notes: 'Proves Mrs. Frances H. How (d. Jan. 1, 1913 at Main St., Haverhill) was daughter of the late Rev. Raymond H. Seeley; notes daughter Mrs. [Grace, misprinted Mary] Rustin of Omaha was then living in Paris.'
+        },
+        {
           file: 'sources/grace-rustin-1943-va-death-cert.jpg',
           thumb: 'sources/thumbs/grace-rustin-1943-va-death-cert.jpg',
           title: 'Grace How Rustin — 1943 VA Certificate of Death (Names Parents)',
@@ -2759,11 +2852,12 @@
         }
       ],
       sources: [
+        { label: 'The Boston Globe — Mrs. George C. How Obituary (Jan. 1, 1913, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/430621758/' },
         { label: '1898 MA Marriage Register & 1943 VA Death Cert', url: 'https://www.ancestry.com/' },
         { label: 'Calvin Duvall Cowles, Genealogy of the Cowles Families in America (1929)', url: 'https://archive.org/' },
         { label: 'Massachusetts Vital Records (Deaths 1913)', url: 'https://www.familysearch.org/' }
       ],
-      chartNotes: 'Her middle name and the link to Raymond Hoyt Seeley and Catharine Cowles remain provisional. Obtain the How–Seeley marriage return and Frances’s birth record.',
+      chartNotes: 'Jan. 1, 1913 Boston Globe obituary directly confirms middle initial H., Jan. 1, 1913 death in Haverhill, and paternity of Rev. Raymond H. Seeley; obtain the How–Seeley marriage return and Farmington birth entry to verify full middle name "Hooker" and maternal link to Catharine Cowles.',
     },
 
     // -----------------------------------------------------------------------
@@ -2918,6 +3012,11 @@
         'Proposed family history pending verification. Born March 7, 1765 in Stow, Massachusetts to Revolutionary War patriot Pvt. Zachariah Whitman II and Elizabeth Gates. Married Sarah Kast on May 6, 1792 in Henniker, New Hampshire. In a dramatic post-Revolutionary migration, Daniel and Sarah left New England, living in Virginia (where son James Kast Whitman Sr. was born in 1813) before settling in Bedford County, Tennessee, where Daniel died in 1834.',
       tidbits: [
         {
+          title: 'Oct. 1, 1834 Nashville Death Notice ("Captain Daniel Whitman")',
+          text: 'The October 1, 1834 National Banner and Daily Advertiser (Nashville, TN, p. 3) carries a brief contemporary death notice: "In Bedford county, Captain Daniel Whitman"—corroborating his September 1834 death in Bedford County, Tennessee and preserving his title Captain.',
+          confidence: 'verified'
+        },
+        {
           title: 'Uniting Rebel & Loyalist Households (1792)',
           text: 'Son of Massachusetts Revolutionary War militia patriot Zachariah Whitman II, Daniel married Sarah Kast—daughter of Salem Loyalist apothecary Dr. Philip Godfrid Kast—in Henniker, New Hampshire on May 6, 1792, symbolically healing the Revolution’s divide within one family.',
           confidence: 'strong-lead'
@@ -2928,11 +3027,23 @@
           confidence: 'strong-lead'
         }
       ],
+      documents: [
+        {
+          file: 'sources/daniel-whitman-1834-nashville-obit.jpg',
+          thumb: 'sources/thumbs/daniel-whitman-1834-nashville-obit.jpg',
+          title: 'Captain Daniel Whitman (Bedford County, TN) — Oct. 1, 1834 National Banner & Daily Advertiser',
+          year: 1834,
+          type: 'newspaper',
+          citation: 'National Banner and Daily Advertiser (Nashville, TN), Wednesday, October 1, 1834, p. 3 (Newspapers.com)',
+          notes: 'Contemporary Tennessee death listing: "In Bedford county, Captain Daniel Whitman."'
+        }
+      ],
       sources: [
+        { label: 'National Banner & Daily Advertiser — Capt. Daniel Whitman Notice (Oct. 1, 1834, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/603624843/' },
         { label: 'Charles H. Farnam, History of the Descendants of John Whitman of Weymouth, Mass. (1889)', url: 'https://archive.org/' },
         { label: 'New Hampshire Marriage Records (Henniker, May 6, 1792)', url: 'https://www.familysearch.org/' }
       ],
-      chartNotes: 'The proposed link to James Kast Whitman Sr. lacks a local primary record. Compare original town births and probate distributions. Distinguish the repeated John and Zachariah names by spouse and residence.',
+      chartNotes: 'Oct. 1, 1834 Nashville notice corroborates Captain Daniel Whitman’s death in Bedford County, TN; the proposed link to James Kast Whitman Sr. still awaits probate distribution and town records.',
     },
 
     {
@@ -2974,21 +3085,38 @@
       branch: 'rustin',
       generation: 6,
       status: 'strong-lead',
-      tagline: 'Wallingford, Vermont patriarch & father of Omaha industrialist Charles Bradley Rustin',
+      tagline: 'Wallingford, VT hatter & landowner (1848 Rutland Probate Court notice); proposed father of Capt. C. B. Rustin',
       summary:
-        'Proposed family history pending verification. Born in 1783 and settled in Wallingford, Rutland County, Vermont, where he married Sarah Louise Dickerman (granddaughter of Revolutionary War patriot Lt. Isaac Dickerman). Father of Omaha industrialist and Civil War officer Charles Bradley Rustin. Died June 17, 1848 in Wallingford, Vermont.',
+        'Settled in Wallingford, Rutland County, Vermont, where a July 12, 1848 Rutland Weekly Herald probate notice (Special Probate Court, July 8, 1848, Judge Wm. Hall) documents "James Rustin, late of Wallingford, in said District, deceased intestate," with administrator Harvey Button petitioning to convey the 16-acre Hulett Lot and the north part of his house lot "with the hatter’s shop, barns and other buildings thereon." Married Sarah Louise Dickerman; father of Omaha industrialist Charles Bradley Rustin.',
       tidbits: [
+        {
+          title: 'July 12, 1848 Rutland Weekly Herald Probate Notice: Wallingford Hatter’s Shop',
+          text: 'Special Probate Court notice of July 8, 1848 (published July 12, 1848, p. 3) establishes James Rustin, late of Wallingford, deceased intestate, with administrator Harvey Button conveying the 16-acre Hulett Lot and house lot with "the hatter’s shop, barns and other buildings thereon" to Abraham and Warren Adams of Ludlow, Vt.',
+          confidence: 'verified'
+        },
         {
           title: 'Wallingford, Vermont Origin of the Omaha Rustins',
           text: 'Anchored the Rustin surname in Rutland County, Vermont in the early 1800s before son Charles Bradley Rustin carried the name westward to Iowa, Omaha, and Cape Nome, Alaska.',
           confidence: 'strong-lead'
         }
       ],
+      documents: [
+        {
+          file: 'sources/james-rustin-1848-rutland-probate.jpg',
+          thumb: 'sources/thumbs/james-rustin-1848-rutland-probate.jpg',
+          title: 'Estate of James Rustin (Wallingford Hatter’s Shop) — July 12, 1848 Rutland Weekly Herald',
+          year: 1848,
+          type: 'newspaper',
+          citation: 'Rutland Weekly Herald (VT), Wednesday, July 12, 1848, p. 3 (Newspapers.com)',
+          notes: 'Rutland District Probate Court notice (July 8, 1848) for James Rustin, late of Wallingford, deceased intestate, describing his 16-acre Hulett Lot and house lot with hatter’s shop, barns, and other buildings.'
+        }
+      ],
       sources: [
+        { label: 'Rutland Weekly Herald — Estate of James Rustin Probate Notice (July 12, 1848, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/533693313/' },
         { label: 'Vermont Vital Records & Wallingford Cemetery Inscriptions (1848)', url: 'https://www.familysearch.org/' },
         { label: 'Edward Dwight Dickerman & George Sherwood Dickerman, Families of Dickerman Ancestry (1897)', url: 'https://archive.org/' }
       ],
-      chartNotes: 'The proposed link to Charles Bradley Rustin lacks a local primary record. Check town births, marriage intentions and probate distributions for the couple and the named child.',
+      chartNotes: 'July 12, 1848 Rutland probate notice verifies his death intestate in Wallingford by July 8, 1848 and hatter’s shop property; verify his direct link to Charles Bradley Rustin via Rutland probate distribution and Wallingford town records.',
     },
 
     {
@@ -2999,25 +3127,42 @@
       birthYear: 1801,
       deathYear: 1890,
       birthPlace: 'Vermont',
-      deathPlace: 'Wallingford, VT',
+      deathPlace: 'Omaha, NE',
       branch: 'rustin',
       generation: 6,
-      status: 'strong-lead',
-      tagline: 'Daughter of Simeon Dickerman & granddaughter of Revolutionary War patriot Lt. Isaac Dickerman',
+      status: 'verified',
+      tagline: 'Mother of Capt. C. B. & Gilbert Rustin; died Mar. 9, 1890 at 1622 Harney St., Omaha, age 88',
       summary:
-        'Proposed family history pending verification. Born December 3, 1801, daughter of Simeon Dickerman and granddaughter of Connecticut Revolutionary War officer Lt. Isaac Dickerman. Married James Rustin of Wallingford, Vermont, and lived to age 88 (d. March 9, 1890), surviving long enough to see her son Charles Bradley Rustin rise to industrial prominence in Omaha.',
+        'Born December 3, 1801 in Vermont (daughter of Simeon Dickerman and granddaughter of Revolutionary War officer Lt. Isaac Dickerman per Dickerman Ancestry) and married James Rustin of Wallingford, Vermont. Moved west to live with her son in Omaha, Nebraska (enumerated as 79-year-old mother Sarah in Charles B. Rustin’s 1880 household). Her March 10, 1890 Omaha Daily World-Herald front-page notice proves she died Sunday morning, March 9, 1890 at age 88 at Capt. C. B. Rustin’s home, 1622 Harney Street, having attended Omaha’s First Baptist Church regularly until a week before her death.',
       tidbits: [
         {
+          title: 'Mar. 10, 1890 Omaha World-Herald Proves Omaha Death & Motherhood of Capt. C. B. Rustin',
+          text: 'Front-page notice reports "Mrs. Sarah L. Rustin, mother of Captain C. B. Rustin and Gilbert Rustin, died yesterday morning [Mar. 9, 1890] at the captain’s residence, 1622 Harney street," age 88, regular attendee of First Baptist Church—correcting secondary claims of a Wallingford, VT death place and corroborating the 1880 Omaha census.',
+          confidence: 'verified'
+        },
+        {
           title: 'Documented in Families of Dickerman Ancestry (1897)',
-          text: 'Connects the Vermont–Omaha Rustin line cleanly to New Haven/Hamden’s colonial Dickerman family and Revolutionary War veteran Lt. Isaac Dickerman.',
+          text: 'Connects the Vermont–Omaha Rustin line to New Haven/Hamden’s colonial Dickerman family and Revolutionary War veteran Lt. Isaac Dickerman.',
           confidence: 'strong-lead'
         }
       ],
-      sources: [
-        { label: 'Families of Dickerman Ancestry (New Haven, 1897)', url: 'https://archive.org/' },
-        { label: 'Vermont Vital Records (Wallingford, Mar. 9, 1890)', url: 'https://www.familysearch.org/' }
+      documents: [
+        {
+          file: 'sources/sarah-louise-dickerman-1890-omaha-obit.jpg',
+          thumb: 'sources/thumbs/sarah-louise-dickerman-1890-omaha-obit.jpg',
+          title: 'Mrs. Sarah L. Rustin (Mother of Capt. C. B. & Gilbert Rustin) — Mar. 10, 1890 Omaha World-Herald',
+          year: 1890,
+          type: 'newspaper',
+          citation: 'Omaha Daily World-Herald, Monday, March 10, 1890, p. 1 (Newspapers.com)',
+          notes: 'Proves March 9, 1890 death at Capt. C. B. Rustin’s home (1622 Harney St., Omaha) at age 88, First Baptist Church membership, and motherhood of Capt. C. B. Rustin and Gilbert Rustin.'
+        }
       ],
-      chartNotes: 'The proposed link to Charles Bradley Rustin lacks a local primary record. Check town births, marriage intentions and probate distributions for the couple and the named child.',
+      sources: [
+        { label: 'Omaha Daily World-Herald — Mrs. Sarah L. Rustin Death Notice (Mar. 10, 1890, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/857828444/' },
+        { label: 'Families of Dickerman Ancestry (New Haven, 1897)', url: 'https://archive.org/' },
+        { label: 'Vermont Vital Records & 1880 Omaha Federal Census', url: 'https://www.familysearch.org/' }
+      ],
+      chartNotes: 'Mar. 10, 1890 Omaha World-Herald directly proves her death in Omaha (correcting Wallingford, VT) and confirms her as mother of Capt. C. B. Rustin; check Vermont marriage/town records for maiden surname Dickerman.',
     },
 
     {
@@ -3030,27 +3175,54 @@
       deathPlace: 'Haverhill, MA',
       branch: 'rustin',
       generation: 6,
-      status: 'strong-lead',
-      tagline: 'Pastor of the American Chapel in Paris (1858–60) & founding pastor of North Congregational Church, Haverhill',
+      status: 'verified',
+      tagline: 'Founding pastor of North Church, Haverhill (1859–85), American Chapel in Paris & father of Frances H. How',
       summary:
-        'Proposed family history pending verification. Born February 19, 1812 in South Norwalk, Connecticut. Educated at Yale (1839), New York University, and Union Theological Seminary, earning an honorary D.D. Married Catharine Lucina Cowles of Farmington, Connecticut on October 9, 1843. After leading congregations in Connecticut and Springfield, Massachusetts, he served in Europe as pastor of the American Chapel in Paris, France (1858–60) during the Second Empire, before returning home to serve 25 years (1860–85) as founding pastor of North Congregational Church in Haverhill, Massachusetts.',
+        'Born February 19, 1812 in Norwalk, Connecticut, son of Rufus and Mary Seeley and direct descendant of early colonist Capt. Robert Seeley (confirmed by his Sept. 8, 1885 Boston Evening Transcript obituary). Educated at Yale, NYU, and Union Theological Seminary (D.D.); married Catharine Lucina Cowles of Farmington, CT (1843). Preached at North Congregational Church in Springfield, MA, served as pastor of the American Chapel in Paris (1858–60), and in 1859/60 became founding pastor of North Congregational Church in Haverhill, MA until his death on September 7, 1885. Confirmed father of Mrs. Frances H. How in her 1913 Boston Globe obituary.',
       tidbits: [
+        {
+          title: 'Sept. 8, 1885 Boston Evening Transcript Obituary: Norwalk Birth, Parents & Haverhill Pastorate',
+          text: 'Reports the death of Rev. Raymond H. Seeley, D.D. on Sept. 7, 1885 at his Haverhill residence; formerly preached at Springfield, became first pastor of North Church, Haverhill upon its 1859 formation (assisted in his final year by Rev. Nehemiah Boynton); born in Norwalk, CT, son of Rufus and Mary Seeley, direct descendant of Capt. Robert Seeley.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Confirmed Father of Mrs. Frances H. (Seeley) How (1913 Boston Globe)',
+          text: 'Daughter Frances H. How’s Jan. 1, 1913 Boston Globe obituary explicitly identifies her as "a daughter of the late Rev. Raymond H. Seeley, who for many years served as pastor of the North Congregational Church."',
+          confidence: 'verified'
+        },
         {
           title: 'Pastor of the American Chapel in Paris (1858–60)',
           text: 'Ministered to the American expatriate community in Napoleon III’s Paris from 1858 to 1860—an extraordinary nineteenth-century transatlantic chapter later echoed in the family’s cosmopolitan ministry.',
           confidence: 'strong-lead'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/raymond-hoyt-seeley-1885-transcript-obit.jpg',
+          thumb: 'sources/thumbs/raymond-hoyt-seeley-1885-transcript-obit.jpg',
+          title: 'Rev. Raymond H. Seeley, D.D. — Sept. 8, 1885 Boston Evening Transcript Obituary',
+          year: 1885,
+          type: 'newspaper',
+          citation: 'Boston Evening Transcript, Tuesday, September 8, 1885, p. 4 (Newspapers.com)',
+          notes: 'Confirms Sept. 7, 1885 death in Haverhill, MA, former Springfield ministry, founding 1859 pastorate of North Church Haverhill, Norwalk CT birth, parents Rufus & Mary Seeley, and descent from Capt. Robert Seeley.'
         },
         {
-          title: '25-Year Founding Pastor of North Congregational Church, Haverhill',
-          text: 'Upon returning from Paris in 1860, he became the founding pastor of North Congregational Church in Haverhill, Massachusetts, leading the congregation until his death in 1885.',
-          confidence: 'strong-lead'
+          file: 'sources/frances-hooker-seeley-1913-globe-obit.jpg',
+          thumb: 'sources/thumbs/frances-hooker-seeley-1913-globe-obit.jpg',
+          title: '"Mrs. George C. How Dead" (Names Father Rev. Raymond H. Seeley) — Jan. 1, 1913 Boston Globe',
+          year: 1913,
+          type: 'newspaper',
+          citation: 'The Boston Globe, Wednesday, January 1, 1913, p. 4 (Newspapers.com)',
+          notes: 'Explicitly identifies Mrs. Frances H. How (widow of George C. How) as daughter of the late Rev. Raymond H. Seeley.'
         }
       ],
       sources: [
+        { label: 'Boston Evening Transcript — Rev. Raymond H. Seeley Obituary (Sept. 8, 1885, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/735331327/' },
+        { label: 'The Boston Globe — Daughter Mrs. George C. How Obituary (Jan. 1, 1913, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/430621758/' },
         { label: 'Union Theological Seminary Alumni Catalogue & Yale Biographical Sketches', url: 'https://archive.org/' },
         { label: 'North Congregational Church, Haverhill, MA — Memorial Discourse for Rev. R. H. Seeley (1885)', url: 'https://archive.org/' }
       ],
-      chartNotes: 'The proposed link to Frances Hooker (Seeley) How lacks a local primary record. Compare the town birth entry with the family named in the original will or distribution. A shared surname or public office cannot establish this connection.',
+      chartNotes: '1885 Boston Evening Transcript and 1913 Boston Globe obituaries confirm his death, parents Rufus & Mary Seeley, Haverhill pastorate, and paternity of Frances H. (Seeley) How.',
     },
 
     {
@@ -3064,22 +3236,39 @@
       deathPlace: 'Springfield, MA',
       branch: 'rustin',
       generation: 6,
-      status: 'strong-lead',
-      tagline: 'Daughter of Amistad host Maj. Timothy Cowles; married Rev. Raymond Hoyt Seeley in Farmington (1843)',
+      status: 'verified',
+      tagline: 'Wife of Rev. R. H. Seeley (d. May 19, 1854, age 37, Springfield, MA) & dau. of Amistad host Maj. Timothy Cowles',
       summary:
-        'Proposed family history pending verification. Born March 21, 1817 in Farmington, Connecticut to Maj. Timothy Cowles and Catherine Deming—growing up inside Farmington’s iconic 1815 Timothy Cowles House on Main Street. Married Rev. Raymond Hoyt Seeley on October 9, 1843 in Farmington, just two years after her father’s house sheltered freed Amistad captive Kagne. Mother of Frances Hooker (Seeley) How; died young at age 37 in Springfield, Massachusetts.',
+        'Born March 21, 1817 in Farmington, Connecticut to Maj. Timothy Cowles and Catherine Deming, growing up inside Farmington’s 1815 Timothy Cowles House on Main Street. Married Rev. Raymond Hoyt Seeley on October 9, 1843 in Farmington and accompanied him to Springfield, Massachusetts, where the May 20, 1854 Springfield Daily Republican confirms her death on May 19, 1854 at age 37 as wife of Rev. R. H. Seeley, pastor of the North Congregational Church.',
       tidbits: [
+        {
+          title: 'May 20, 1854 Springfield Daily Republican Death Notice',
+          text: 'Verifies exact death date (May 19, 1854 in Springfield, MA), age 37, name "Catharine L.", marriage to Rev. R. H. Seeley (pastor of the North Congregational church), and Sabbath funeral from North Church at 3:30 p.m.',
+          confidence: 'verified'
+        },
         {
           title: 'Raised in Farmington’s 1815 Timothy Cowles House',
           text: 'Spent her young adulthood at 87 Main Street in Farmington (today part of Miss Porter’s School), during the very years her father Maj. Timothy Cowles welcomed the freed Mende child Kagne from the Amistad.',
           confidence: 'strong-lead'
         }
       ],
+      documents: [
+        {
+          file: 'sources/catharine-lucina-cowles-1854-republican-obit.jpg',
+          thumb: 'sources/thumbs/catharine-lucina-cowles-1854-republican-obit.jpg',
+          title: 'Catharine L. Seeley (Age 37, Wife of Rev. R. H. Seeley) — May 20, 1854 Springfield Daily Republican',
+          year: 1854,
+          type: 'newspaper',
+          citation: 'Springfield Daily Republican (Springfield, MA), Saturday, May 20, 1854, p. 2 (Newspapers.com)',
+          notes: 'Confirms May 19, 1854 death in Springfield, MA at age 37 as wife of Rev. R. H. Seeley, pastor of the North Congregational Church.'
+        }
+      ],
       sources: [
+        { label: 'Springfield Daily Republican — Catharine L. Seeley Death Notice (May 20, 1854, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/1061587633/' },
         { label: 'Calvin Duvall Cowles, Genealogy of the Cowles Families in America (1929)', url: 'https://archive.org/' },
         { label: 'Farmington, Connecticut Vital Records (Marriage, Oct. 9, 1843)', url: 'https://www.familysearch.org/' }
       ],
-      chartNotes: 'The proposed link to Frances Hooker (Seeley) How lacks a local primary record. Compare the town birth entry with the family named in the original will or distribution. A shared surname or public office cannot establish this connection.',
+      chartNotes: 'May 20, 1854 Springfield Daily Republican confirms her death date, age 37, and marriage to Rev. R. H. Seeley; obtain Farmington birth/marriage records to lock maternity of Frances H. (Seeley) How and parentage to Maj. Timothy Cowles.',
     },
 
     // -----------------------------------------------------------------------
@@ -3242,87 +3431,143 @@
       birthYear: 1766,
       deathYear: 1841,
       birthPlace: 'Mt. Carmel / Hamden, CT',
-      deathPlace: 'Vermont',
+      deathPlace: 'Norton, Summit County, OH (res. Mt. Holly, VT)',
       branch: 'rustin',
       generation: 7,
-      status: 'strong-lead',
-      tagline: 'Son of Revolutionary War patriot Lt. Isaac Dickerman who carried the Dickerman line to Vermont',
+      status: 'verified',
+      tagline: 'Mt. Holly, VT resident who died of typhus in Norton, OH (Sept. 27, 1841); son of Lt. Isaac Dickerman',
       summary:
-        'Proposed family history pending verification. Born July 20, 1766 in Mount Carmel (Hamden), Connecticut to Revolutionary War officer Lt. Isaac Dickerman and Sybil Sperry. Migrated north to Vermont, becoming the father of Sarah Louise (Dickerman) Rustin and grandfather of Omaha pioneer Charles Bradley Rustin.',
+        'Born July 20, 1766 in Mount Carmel (Hamden), Connecticut to Revolutionary War officer Lt. Isaac Dickerman and Sybil Sperry; resided in Mount Holly, Rutland County, Vermont. Contemporary Ohio and Vermont notices verify his death of typhus fever on September 27, 1841 in his 77th year in Norton, Summit County, Ohio (while still a resident of Mt. Holly, Vt.), followed 17 days later by second wife Mrs. Lydia Dickerman dying of chill fever in Norton on October 14, 1841.',
       tidbits: [
+        {
+          title: '1841 Akron & Rutland Notices: Died of Typhus in Norton, Ohio (Sept. 27, 1841)',
+          text: 'The Sept. 29, 1841 Summit County Beacon (Akron, OH, p. 2) reports Simeon Dickerman died of typhus fever in Norton, Summit Co. on Sept. 27, 1841 in his 77th year ("a resident of Mt. Holly Vt."); the Nov. 2, 1841 Rutland Weekly Herald confirms his consort Mrs. Lydia Dickerman died in Norton 17 days later (Oct. 14, 1841, 57th year) of chill fever.',
+          confidence: 'verified'
+        },
         {
           title: 'Connecticut-to-Vermont Pioneer Link',
           text: 'Carried the colonial New Haven Dickerman line northward into Rutland County, Vermont, where daughter Sarah Louise married James Rustin.',
           confidence: 'strong-lead'
         }
       ],
+      documents: [
+        {
+          file: 'sources/simeon-dickerman-1841-beacon-obit.jpg',
+          thumb: 'sources/thumbs/simeon-dickerman-1841-beacon-obit.jpg',
+          title: 'Simeon Dickerman Death Notice (Typhus, Norton, OH / Mt. Holly, VT) — Sept. 29, 1841 Summit County Beacon',
+          year: 1841,
+          type: 'newspaper',
+          citation: 'The Summit County Beacon (Akron, OH), Wednesday, September 29, 1841, p. 2 (Newspapers.com)',
+          notes: 'Verifies death of typhus fever on Sept. 27, 1841 in Norton, Summit Co., OH, in 77th year, while a resident of Mt. Holly, Vt.'
+        },
+        {
+          file: 'sources/simeon-dickerman-1841-rutland-wife-obit.jpg',
+          thumb: 'sources/thumbs/simeon-dickerman-1841-rutland-wife-obit.jpg',
+          title: 'Mrs. Lydia Dickerman ("Consort of the Late Simeon Dickerman") — Nov. 2, 1841 Rutland Weekly Herald',
+          year: 1841,
+          type: 'newspaper',
+          citation: 'Rutland Weekly Herald (Rutland, VT), Tuesday, November 2, 1841, p. 3 (Newspapers.com)',
+          notes: 'Records death of wife Mrs. Lydia Dickerman in Norton, Summit Co., OH on Oct. 14, 1841 (57th year), consort of the late Simeon Dickerman, late of Mt. Holly, Vt.'
+        }
+      ],
       sources: [
+        { label: 'The Summit County Beacon — Simeon Dickerman Death Notice (Sept. 29, 1841, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/228843403/' },
+        { label: 'Rutland Weekly Herald — Mrs. Lydia Dickerman Notice (Nov. 2, 1841, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/534063917/' },
         { label: 'Edward Dwight Dickerman, Families of Dickerman Ancestry (1897)', url: 'https://archive.org/' }
       ],
-      chartNotes: 'The proposed link to Sarah Louise (Dickerman) Rustin lacks a local primary record. Check town births, marriage intentions and probate distributions for the couple and the named child.',
+      chartNotes: '1841 Summit County Beacon and Rutland Weekly Herald lock his exact death date (Sept. 27, 1841), typhus cause, Norton OH death location, and Mt. Holly VT residence (note 1-year age gap: Beacon prints "in the 77th year of his age" vs. secondary July 20, 1766 birth date, age 75 / 76th yr; Rutland Herald calls Lydia his "consort," without specifying second wife); check town/probate records for link to Sarah Louise (Dickerman) Rustin.',
     },
 
     {
       id: 'timothy-cowles',
       name: 'Maj. Timothy Cowles',
-      dates: 'Apr. 24, 1784 – 1858',
+      dates: 'Apr. 24, 1784 – Apr. 26, 1858',
       birthYear: 1784,
       deathYear: 1858,
       birthPlace: 'Farmington, CT',
       deathPlace: 'Farmington, CT',
       branch: 'rustin',
       generation: 7,
-      status: 'strong-lead',
-      tagline: 'Builder of Farmington’s 1815 Cowles House who sheltered freed Amistad survivor Kagne (1841)',
+      status: 'verified',
+      tagline: 'Builder of Farmington’s 1815 Cowles House (d. Apr. 26, 1858, age 74) who sheltered freed Amistad survivor Kagne',
       summary:
-        'Proposed family history pending verification. Born April 24, 1784 in Farmington, Connecticut to Lt. Col. Isaac Cowles and Lucina Hooker. A leading merchant, militia Major, and civic pillar of Farmington, he built the landmark 1815 Timothy Cowles House at 87 Main Street (today part of Miss Porter’s School). In 1841—following the U.S. Supreme Court’s historic ruling freeing the African captives of the schooner La Amistad—Maj. Timothy Cowles opened his home to shelter Kagne, one of the three young Mende girls among the survivors, while his brother Horace Cowles sheltered Teme, documented by both the National Park Service and Connecticut Heritage records.',
+        'Born April 24, 1784 in Farmington, Connecticut to Lt. Col. Isaac Cowles and Lucina Hooker; died April 26, 1858 in Farmington at age 74 (verified by the April 29, 1858 Hartford Courant). A leading merchant, militia Major, and civic pillar of Farmington, he built the landmark 1815 Timothy Cowles House at 87 Main Street (today part of Miss Porter’s School). In 1841—following the U.S. Supreme Court’s ruling freeing the African captives of La Amistad—Maj. Timothy Cowles sheltered Kagne, one of the three young Mende girls among the survivors, while brother Horace sheltered Teme.',
       tidbits: [
         {
-          title: 'Sheltered Freed Amistad Child Kagne (1841)',
-          text: 'After John Quincy Adams argued the Amistad captives’ freedom before the U.S. Supreme Court in March 1841, abolitionist Farmington became their refuge before their return voyage to Sierra Leone. Maj. Timothy Cowles sheltered Kagne—one of the three Mende girls—in his Main Street home while brother Horace sheltered Teme.',
-          confidence: 'strong-lead'
+          title: 'Apr. 29, 1858 Hartford Courant Death Notice (Age 74, Farmington)',
+          text: 'Verifies his exact death date (April 26, 1858 in Farmington, Æ 74) and funeral at his late residence on Thursday, April 29, 1858 at 1 p.m. (family/Cowles genealogy places his birth on April 24, 1784).',
+          confidence: 'verified'
         },
         {
-          title: 'The 1815 Timothy Cowles House (Miss Porter’s School)',
-          text: 'Constructed in 1815 at 87 Main Street in Farmington’s National Historic District, his elegant Federal residence still stands today as part of Miss Porter’s School and a designated Amistad Freedom Trail landmark.',
+          title: 'Sheltered Freed Amistad Child Kagne (1841) & 1815 Cowles House',
+          text: 'After John Quincy Adams argued the Amistad captives’ freedom before the U.S. Supreme Court in March 1841, abolitionist Farmington became their refuge before returning to Sierra Leone; his 1815 residence at 87 Main Street still stands as part of Miss Porter’s School and the Amistad Freedom Trail.',
           confidence: 'strong-lead'
         }
       ],
+      documents: [
+        {
+          file: 'sources/timothy-cowles-1858-courant-obit.jpg',
+          thumb: 'sources/thumbs/timothy-cowles-1858-courant-obit.jpg',
+          title: 'Timothy Cowles (Farmington, Apr. 26, Æ 74) — Apr. 29, 1858 Hartford Courant',
+          year: 1858,
+          type: 'newspaper',
+          citation: 'Hartford Courant (Hartford, CT), Thursday, April 29, 1858, p. 2 (Newspapers.com)',
+          notes: 'Verifies April 26, 1858 death in Farmington, CT at age 74, with funeral at his late residence April 29 at 1 p.m.'
+        }
+      ],
       sources: [
+        { label: 'Hartford Courant — Timothy Cowles Death Notice (Apr. 29, 1858, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/369034190/' },
         { label: 'National Park Service — Amistad: Farmington, Connecticut (Timothy Cowles House)', url: 'https://www.nps.gov/' },
         { label: 'Connecticut Freedom Trail (CT.gov) — Farmington Amistad Sites', url: 'https://portal.ct.gov/' },
         { label: 'Calvin Duvall Cowles, Genealogy of the Cowles Families in America (1929)', url: 'https://archive.org/' }
       ],
-      chartNotes: 'The proposed link to Catharine Lucina (Cowles) Seeley lacks a local primary record. Compare the town birth entry with the family named in the original will or distribution. A shared surname or public office cannot establish this connection.',
+      chartNotes: 'Apr. 29, 1858 Hartford Courant locks exact death date (Apr. 26, 1858, Æ 74, Farmington); compare Farmington town birth and probate distributions for direct link to Catharine Lucina (Cowles) Seeley.',
     },
 
     {
       id: 'catherine-deming',
       name: 'Catherine (Deming) Cowles',
       maidenName: 'Deming',
-      dates: 'Feb. 5, 1787 – 1859',
+      dates: 'Feb. 5, 1787 – Oct. 30, 1859',
       birthYear: 1787,
       deathYear: 1859,
       birthPlace: 'Connecticut',
       deathPlace: 'Farmington, CT',
       branch: 'rustin',
       generation: 7,
-      status: 'strong-lead',
-      tagline: 'Mistress of Farmington’s Timothy Cowles House during the 1841 Amistad refuge',
+      status: 'verified',
+      tagline: 'Widow of Timothy Cowles, Esq. (d. Oct. 30, 1859, age 73, Farmington) & 1841 Amistad refuge hostess',
       summary:
-        'Proposed family history pending verification. Born February 5, 1787 in Connecticut. Married Maj. Timothy Cowles on November 5, 1809, presiding over the 1815 Timothy Cowles House on Main Street in Farmington—including the 1841 months when the household cared for freed Amistad child Kagne. Mother of Catharine Lucina (Cowles) Seeley.',
+        'Born February 5, 1787 in Connecticut; married Maj. Timothy Cowles on November 5, 1809, presiding over the 1815 Timothy Cowles House on Main Street in Farmington—including the 1841 months when the household cared for freed Amistad child Kagne. Her November 1, 1859 Hartford Courant death notice confirms her exact death date as October 30, 1859 in Farmington at age 73 ("Catharine, widow of the late Timothy Cowles, Esq.").',
       tidbits: [
+        {
+          title: 'Nov. 1, 1859 Hartford Courant Confirms Exact Death Date (Oct. 30, 1859, Æ 73)',
+          text: 'Verifies death in Farmington on Oct. 30, 1859 at age 73 ("Catharine, widow of the late Timothy Cowles, Esq.") with funeral Wednesday, Nov. 2 at 1 p.m.',
+          confidence: 'verified'
+        },
         {
           title: 'Hostess of the 1841 Farmington Refuge',
           text: 'Alongside husband Maj. Timothy Cowles, welcomed and cared for young Mende survivor Kagne at 87 Main Street while the Amistad Africans studied and raised funds for their return to Sierra Leone.',
           confidence: 'strong-lead'
         }
       ],
+      documents: [
+        {
+          file: 'sources/catherine-deming-1859-courant-obit.jpg',
+          thumb: 'sources/thumbs/catherine-deming-1859-courant-obit.jpg',
+          title: 'Catharine, Widow of Timothy Cowles, Esq. (Oct. 30, Æ 73) — Nov. 1, 1859 Hartford Courant',
+          year: 1859,
+          type: 'newspaper',
+          citation: 'Hartford Courant (Hartford, CT), Tuesday, November 1, 1859, p. 2 (Newspapers.com)',
+          notes: 'Locks exact death date Oct. 30, 1859 in Farmington, CT at age 73 as widow of Timothy Cowles, Esq.'
+        }
+      ],
       sources: [
+        { label: 'Hartford Courant — Catharine Cowles Death Notice (Nov. 1, 1859, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/367416329/' },
         { label: 'Calvin Duvall Cowles, Genealogy of the Cowles Families in America (1929)', url: 'https://archive.org/' },
         { label: 'Connecticut Vital Records (Marriage, Nov. 5, 1809)', url: 'https://www.familysearch.org/' }
       ],
-      chartNotes: 'The proposed link to Catharine Lucina (Cowles) Seeley lacks a local primary record. Compare the town birth entry with the family named in the original will or distribution. A shared surname or public office cannot establish this connection.',
+      chartNotes: 'Nov. 1, 1859 Hartford Courant confirms Oct. 30, 1859 death in Farmington (Æ 73) as widow of Timothy Cowles, Esq.; check Farmington vital/probate entries for maiden surname Deming and daughter Catharine Seeley.',
     },
 
     // -----------------------------------------------------------------------
@@ -3455,22 +3700,39 @@
       deathPlace: 'Farmington, CT',
       branch: 'rustin',
       generation: 8,
-      status: 'strong-lead',
-      tagline: 'Connecticut militia Lieutenant Colonel, Farmington farmer & tavern keeper; father of Amistad host Maj. Timothy Cowles',
+      status: 'verified',
+      tagline: 'Connecticut militia Colonel (d. June 1837, age 81, Farmington) & father of Amistad host Maj. Timothy Cowles',
       summary:
-        'Proposed family history pending verification. Born July 29, 1756 in Farmington, Connecticut, where he spent his entire 80-year life as a prosperous farmer, tavern keeper, and Lieutenant Colonel in the Connecticut militia. Married Lucina Hooker on December 27, 1781, joining two of Farmington’s foremost founding families; parents of Amistad host Maj. Timothy Cowles.',
+        'Born July 29, 1756 in Farmington, Connecticut, where he spent his 80-year life as a farmer, tavern keeper, and Connecticut militia Lieutenant Colonel ("Col. Isaac Cowles, aged 81" in his June 15, 1837 Litchfield Enquirer death notice). Married Lucina Hooker on December 27, 1781, joining two of Farmington’s foremost founding families; parents of Amistad host Maj. Timothy Cowles.',
       tidbits: [
+        {
+          title: 'June 15, 1837 Litchfield Enquirer Death Notice ("Col. Isaac Cowles, aged 81")',
+          text: 'Contemporary Connecticut death listing confirms "In Farmington, ... Col. Isaac Cowles, aged 81," corroborating his June 1837 death and militia colonel rank.',
+          confidence: 'verified'
+        },
         {
           title: 'Farmington Militia Commander & Tavern Keeper',
           text: 'Rose to Lieutenant Colonel in the Connecticut militia while running a respected Farmington farm and tavern—passing both civic stature and abolitionist independence to his sons Timothy and Horace Cowles.',
           confidence: 'strong-lead'
         }
       ],
+      documents: [
+        {
+          file: 'sources/isaac-cowles-1837-litchfield-obit.jpg',
+          thumb: 'sources/thumbs/isaac-cowles-1837-litchfield-obit.jpg',
+          title: 'Col. Isaac Cowles (Farmington, Aged 81) — June 15, 1837 Litchfield Enquirer',
+          year: 1837,
+          type: 'newspaper',
+          citation: 'Litchfield Enquirer (Litchfield, CT), Thursday, June 15, 1837, p. 3 (Newspapers.com)',
+          notes: 'Contemporary Farmington death listing: "Col. Isaac Cowles, aged 81."'
+        }
+      ],
       sources: [
+        { label: 'Litchfield Enquirer — Col. Isaac Cowles Death Notice (June 15, 1837, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/884030329/' },
         { label: 'Calvin Duvall Cowles, Genealogy of the Cowles Families in America (1929)', url: 'https://archive.org/' },
         { label: 'Farmington, Connecticut Vital Records (Marriage, Dec. 27, 1781)', url: 'https://www.familysearch.org/' }
       ],
-      chartNotes: 'The proposed link to Maj. Timothy Cowles lacks a local primary record. Compare the town birth entry with the family named in the original will or distribution. A shared surname or public office cannot establish this connection.',
+      chartNotes: 'June 15, 1837 Litchfield Enquirer confirms death in Farmington at age 81 and militia title Col.; compare town birth and probate distribution for direct link to Maj. Timothy Cowles.',
     },
 
     {
@@ -3734,6 +3996,11 @@
         'Proposed family history pending verification. Born in 1633, son of Connecticut founder Rev. Thomas Hooker. Graduated from Harvard College in the Class of 1653 (also serving as a Fellow of Harvard College) and was ordained in 1661 as the second settled minister of Farmington, Connecticut, where he served 36 years until his death in 1697. Married Mary Willett—daughter of Plymouth magistrate and future New York City Mayor Capt. Thomas Willett—on September 22, 1658; parents of Superior Court Judge John Hooker.',
       tidbits: [
         {
+          title: '1908 Marble Memorial Tablet in Farmington Congregational Church (Hartford Courant)',
+          text: 'The March 4, 1908 Hartford Courant (p. 6) reports descendants placing a marble tablet (designed by Charles O. Whitmore) on the south wall of Farmington Congregational Church beside Noah Porter’s tablet, quoting Cotton Mather’s tribute: "An able, faithful, useful minister" (note: the tablet inscribes "Born in 1635" vs. 1633 in secondary sketches).',
+          confidence: 'verified'
+        },
+        {
           title: 'Harvard College Class of 1653 & Fellow',
           text: 'One of Harvard’s earliest graduates (Class of 1653, just 17 years after the college’s founding) and elected a Fellow of Harvard College before succeeding his brother-in-law Roger Newton in the Farmington pulpit.',
           confidence: 'strong-lead'
@@ -3744,7 +4011,19 @@
           confidence: 'strong-lead'
         }
       ],
+      documents: [
+        {
+          file: 'sources/rev-samuel-hooker-1908-courant-tablet.jpg',
+          thumb: 'sources/thumbs/rev-samuel-hooker-1908-courant-tablet.jpg',
+          title: '"Marble Memorial to Rev. Samuel Hooker" (Farmington Church Tablet) — Mar. 4, 1908 Hartford Courant',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'Hartford Courant (Hartford, CT), Wednesday, March 4, 1908, p. 6 (Newspapers.com)',
+          notes: 'Reports placement of marble tablet in Farmington Congregational Church by descendants, reproducing the full inscription and Cotton Mather tribute (note: tablet states "Born in 1635" vs. 1633).'
+        }
+      ],
       sources: [
+        { label: 'Hartford Courant — Marble Memorial to Rev. Samuel Hooker (Mar. 4, 1908, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/369447423/' },
         { label: 'John Langdon Sibley, Biographical Sketches of Graduates of Harvard University (Vol. 1, Class of 1653)', url: 'https://archive.org/' },
         { label: 'Edward Hooker, The Descendants of Rev. Thomas Hooker (1909)', url: 'https://archive.org/' }
       ],
@@ -3799,6 +4078,11 @@
         'Proposed family history pending verification. Born July 5, 1586 in Marfield, Leicestershire, England and educated at Emmanuel College, Cambridge. A towering Puritan theologian exiled to the Netherlands before sailing to Massachusetts Bay aboard the Griffin in 1633, Hooker led his Newtown (Cambridge) congregation overland through the wilderness in 1636 to co-found Hartford and the Colony of Connecticut. His electrifying May 31, 1638 sermon declaring that “the foundation of authority is laid, firstly, in the free consent of the people” directly inspired the Fundamental Orders of Connecticut (January 1639)—widely hailed as one of history’s earliest written constitutional frameworks.',
       tidbits: [
         {
+          title: '1949 Bronze Statue Commissioned by Descendants of the Founders of Hartford',
+          text: 'The August 8, 1949 Hartford Courant (p. 4) reports completion of the 8-foot bronze Thomas Hooker statue sculpted by Mrs. Robert H. Wadsworth of Simsbury (commissioned 1941, delayed by WWII) for placement at Hartford’s Old State House.',
+          confidence: 'verified'
+        },
+        {
           title: 'The May 1638 Sermon & Fundamental Orders of Connecticut (1639)',
           text: 'Preached on May 31, 1638 before the Connecticut General Court that “the foundation of authority is laid, firstly, in the free consent of the people” and that those who appoint magistrates also hold power to set their bounds—shaping the Fundamental Orders of 1639.',
           confidence: 'strong-lead'
@@ -3814,7 +4098,19 @@
           confidence: 'strong-lead'
         }
       ],
+      documents: [
+        {
+          file: 'sources/rev-thomas-hooker-1949-courant-statue.jpg',
+          thumb: 'sources/thumbs/rev-thomas-hooker-1949-courant-statue.jpg',
+          title: '"Cast Statue Of Hooker Is Finished" (Old State House Memorial) — Aug. 8, 1949 Hartford Courant',
+          year: 1949,
+          type: 'newspaper',
+          citation: 'Hartford Courant (Hartford, CT), Monday, August 8, 1949, p. 4 (Newspapers.com)',
+          notes: 'Reports completion of the 8-foot bronze statue of Hartford founder Thomas Hooker sculpted by Mrs. Robert H. Wadsworth for the Society of the Descendants of the Founders of Hartford.'
+        }
+      ],
       sources: [
+        { label: 'Hartford Courant — Cast Statue of Thomas Hooker Finished (Aug. 8, 1949, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/370038224/' },
         { label: 'ConnecticutHistory.org — Thomas Hooker, "Father of Connecticut"', url: 'https://connecticuthistory.org/' },
         { label: 'Edward Hooker, The Descendants of Rev. Thomas Hooker (1909)', url: 'https://archive.org/' },
         { label: 'Fundamental Orders of Connecticut (1639, Avalon Project — Yale Law School)', url: 'https://avalon.law.yale.edu/' }
@@ -3838,6 +4134,11 @@
         'Proposed family history pending verification. Born c. 1605 in Barley, Hertfordshire, England, raised among the Pilgrim congregation in Leiden, Netherlands (where he became fluent in Dutch), and sailed to Plymouth Colony around 1630. A prosperous transatlantic merchant, Plymouth Assistant (magistrate), and military captain who replaced Myles Standish as commander of Plymouth’s militia. Following England’s peaceful 1664 takeover of New Amsterdam, Governor Richard Nicolls appointed Willett as the First English Mayor of New York City (serving 1665–66 and 1667–68) specifically because his fluency in Dutch and trusted character united Dutch burghers and English newcomers. Later co-founded Swansea, Massachusetts, where he is buried at Little Neck Cemetery (East Providence, RI).',
       tidbits: [
         {
+          title: '1913 New York Times Monument Unveiling & NYC City Hall Tablet (Henry Bacon)',
+          text: 'Two major 1913 New York Times features chronicle the City Club of New York’s Oct. 18, 1913 Westerly granite boulder dedication at Bullock’s Cove, East Providence (with halftone photos of both the monument and his original 1674 slate headstone!) and Mayor Gaynor’s committee commissioning Lincoln Memorial architect Henry Bacon to design a City Hall memorial tablet in Willett’s honor.',
+          confidence: 'verified'
+        },
+        {
           title: 'First English Mayor of New York City (1665 & 1667)',
           text: 'Selected by Royal Governor Richard Nicolls in June 1665 to inaugurate English municipal government in newly renamed New York City—winning over Dutch New Amsterdammers through his Leiden upbringing, fluent Dutch, and reputation for fair dealing.',
           confidence: 'strong-lead'
@@ -3849,11 +4150,33 @@
         },
         {
           title: 'Willett Memorial Boulder at Little Neck Cemetery',
-          text: 'Co-founded Swansea, Plymouth Colony; his famous boulder grave marker in East Providence, Rhode Island still reads: “Here lies the body of the worthy Thomas Willett, Esq., who died August ye 4th in ye 64th year of his age, Anno 1674—who was the first Mayor of New York and twice did sustain ye place.”',
+          text: 'Co-founded Swansea, Plymouth Colony; his 1674 slate headstone and 1913 boulder grave marker in East Providence, Rhode Island read: “Here lyeth ye body of ye wor Thomas Willett esq who died August ye 4 in ye 64th year of his age, 1674 — Ye First Mayor of New York and Twice Did Sustain ye Place.”',
           confidence: 'strong-lead'
         }
       ],
+      documents: [
+        {
+          file: 'sources/capt-thomas-willett-1913-nyt-monument.jpg',
+          thumb: 'sources/thumbs/capt-thomas-willett-1913-nyt-monument.jpg',
+          title: '"City Club Honors Thomas Willett, First Mayor of NYC" (Monument & 1674 Headstone Photos) — Oct. 19, 1913 NYT',
+          year: 1913,
+          type: 'newspaper',
+          citation: 'The New York Times, Sunday, October 19, 1913, p. 34 (Newspapers.com)',
+          notes: 'Illustrated feature covering the Oct. 18, 1913 Westerly granite boulder unveiling at East Providence, RI by the City Club of New York, with halftone photos of both the boulder (inscribed 1610–1674) and the original 1674 slate headstone.'
+        },
+        {
+          file: 'sources/capt-thomas-willett-1913-nyt-tablet.jpg',
+          thumb: 'sources/thumbs/capt-thomas-willett-1913-nyt-tablet.jpg',
+          title: '"City Hall Tablet to First Mayor" (Designed by Henry Bacon) — Nov. 17, 1913 New York Times',
+          year: 1913,
+          type: 'newspaper',
+          citation: 'The New York Times, Monday, November 17, 1913, p. 3 (Newspapers.com)',
+          notes: 'Reports Mayor Gaynor’s committee commissioning Lincoln Memorial architect Henry Bacon to design a City Hall memorial tablet honoring Thomas Willett, recounting his peacemaking role across English, Dutch, French, and Indigenous communities.'
+        }
+      ],
       sources: [
+        { label: 'The New York Times — City Club Monument Unveiling & 1674 Headstone Photo (Oct. 19, 1913, p. 34 via Newspapers.com)', url: 'https://www.newspapers.com/image/20327198/' },
+        { label: 'The New York Times — City Hall Memorial Tablet by Henry Bacon (Nov. 17, 1913, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/20320120/' },
         { label: 'NYC Department of Records — Mayors of New York City (Thomas Willett, 1665 & 1667)', url: 'https://www.nyc.gov/' },
         { label: 'Robert Charles Anderson, The Great Migration Begins (NEHGS — Thomas Willett)', url: 'https://www.americanancestors.org/' },
         { label: 'Little Neck Cemetery, East Providence, RI — Capt. Thomas Willett Gravestone', url: 'https://www.findagrave.com/' }
@@ -3987,10 +4310,10 @@
 
     { from: 'james-rustin', to: 'sarah-louise-dickerman', type: 'spouse' },
     { from: 'james-rustin', to: 'charles-bradley-rustin', type: 'candidate-parent' },
-    { from: 'sarah-louise-dickerman', to: 'charles-bradley-rustin', type: 'candidate-parent' },
+    { from: 'sarah-louise-dickerman', to: 'charles-bradley-rustin', type: 'parent' },
 
     { from: 'raymond-hoyt-seeley', to: 'catharine-lucina-cowles', type: 'spouse' },
-    { from: 'raymond-hoyt-seeley', to: 'frances-hooker-seeley', type: 'candidate-parent' },
+    { from: 'raymond-hoyt-seeley', to: 'frances-hooker-seeley', type: 'parent' },
     { from: 'catharine-lucina-cowles', to: 'frances-hooker-seeley', type: 'candidate-parent' },
 
     // --- Gen 7 -> Gen 6 ---
@@ -4320,7 +4643,7 @@
   ]);
 
   // =========================================================================
-  // 4. STRUCTURED TYPED PRINT TRANSCRIPTS (71/71 POWELL, RUSTIN & MORRIS SCANS)
+  // 4. STRUCTURED TYPED PRINT TRANSCRIPTS (92/92 POWELL, RUSTIN & MORRIS SCANS)
   // =========================================================================
   const DOC_PRINTS = {
     'sources/powell-rice-1852-al-marriage.jpg': {
@@ -5130,6 +5453,200 @@
         '### THE BALTIMORE SUN • WEDNESDAY, APRIL 22, 1942, P. 4',
         'Headline: Bishop N. C. Powell At Mother’s Rites',
         'Summary: Reports Rt. Rev. Noble C. Powell (Bishop Coadjutor of Maryland) attended funeral services yesterday [Apr. 21, 1942] at Lowndesboro, Ala., for his mother, longtime resident Mrs. Mary Whitman Powell, age 85, who died Sunday [Apr. 19, 1942]; widow of Benjamin S. Powell'
+      ].join('\n')
+    },
+    'sources/thomas-owen-morris-sr-1924-banner-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/604892949/',
+      transcript: [
+        '### NASHVILLE BANNER • SATURDAY, NOVEMBER 8, 1924, P. 1',
+        'Headline: T. O. MORRIS, SR., DIES SUDDENLY / Member of County Court Succumbs From Attack of Heart Trouble. / Served One Term as Mayor of Nashville From 1905 to 1907—Record for Quarter Century. / PROMINENT IN MASONRY / WAS HIGHLY RESPECTED',
+        '### VERBATIM EXTRACT',
+        '> "Esquire T. O. Morris, former mayor of Nashville and member of the Davidson County Court for a number of years, died suddenly of angina pectoris about 7 o’clock this morning at his home, 605 Demonbreun street. He was 79 years old. After arising he complained of suffering a sharp pain and fifteen minutes later he was dead, the end coming while he was seated in his chair."',
+        '> "He is survived by his widow, Mrs. Mary Snow Morris; a daughter, Miss Katherine Morris, and four sons, Dr. Henry S., E. L., K. J. and T. O. Morris, Jr."',
+        '> "Squire Morris was one of the best-known and most highly-respected men in Nashville, where he had filled various public offices throughout the past quarter century or more. His term as mayor of Nashville was from 1905 to 1907."',
+        '> "MASONIC RECORD. Squire Morris was born near Saundersville in Sumner county, where his parents were residing temporarily. His father, Henry Morris, was a prominent merchant of Nashville. He was educated in the public schools of Nashville and at the Crocker school near this city. His first business connection was with the firm of Morris & Stratton, later entering business as a partner in the firm of Morris, Grantland &..." [column continues below].'
+      ].join('\n')
+    },
+    'sources/thomas-owen-morris-sr-1924-tennessean-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/178421831/',
+      transcript: [
+        '### THE TENNESSEAN (NASHVILLE, TN) • SUNDAY, NOVEMBER 9, 1924, P. 9',
+        'Headline: FORMER MAYOR’S FUNERAL TODAY / T. O. Morris, Sr., Ranked High in Tennessee Masonry.',
+        '### VERBATIM TEXT',
+        '> "Funeral services for Esquire T. O. Morris, Sr., 79, prominent in local and state politics and an influential leader in Masonic activities of Tennessee, who died suddenly from an attack of acute indigestion at his home, 605 Demonbreun street, Saturday at 7 a. m., will be at the residence Sunday at 3 p. m., in charge of the Rev. L. C. Kirks."',
+        '> "Mr. Morris had been a resident of Nashville practically all of his life and had been closely identified with the public life of the city. He entered business here soon after his graduation from school. In 1905 he was elected mayor, retiring from the office at the end of his first term to serve as a justice of the peace. Mr. Morris was also a member of the board of education for several years and was at one [printed once] time president of the board. He served one term in the state legislature and was serving a term of six years as a member of the county court at the time of his death."',
+        '> "Ranks High As Mason. Aside from occupying a prominent place in politics Mr. Morris was a power in Tennessee Masonry. He enjoyed a long and enviable record of success and service in the order since he was raised to the degree of Master Mason in Cumberland Lodge No. 8 of Nashville on March 4, 1867."',
+        '> "He is survived by his widow, Mary Snow Morris; a daughter, Miss Katherine Morris, and four sons, Dr. Henry S., E. L., K. J., and T. O. Morris, Jr."',
+        'Pallbearers: Honorary—H. C. Weber, Judge Litton Hickman, Edward Buford Sr., Charles M. Eastman, Joel O. Cheek, Duncan McKay, Jordon Stokes Sr., Hamilton Parks, B. F. Cornelius Sr., E. R. Burr, C. H. Smartt, John Bell Keeble. Active—Fred J. Fuller, W. C. Pollard, Sheffield Clark, John H. DeWitt, George Dibrell, Arch Trawick, Henry Benagh Jr., Gilbert Lackey.'
+      ].join('\n')
+    },
+    'sources/mary-ann-morris-1934-tennessean-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/168072485/',
+      transcript: [
+        '### THE TENNESSEAN (NASHVILLE, TN) • THURSDAY, MARCH 29, 1934, P. 3',
+        'Headline: Mrs. Morris, Widow Of Former Mayor T. O. Morris, Dies',
+        'Vital Details: Mrs. Mary Snow Morris, 87, widow of former Nashville Mayor T. O. Morris (d. 1924), died Wednesday [Mar. 28, 1934] at 5:50 p.m. at her lifelong/childhood home, 605 Demonbreun St., following a Tuesday-night stroke of paralysis (invalid 15 years)',
+        'Parents & Background: Daughter of Anthony Snow and Catherine Stratton Snow; educated at Elliot Female Academy; active member of Hillsboro Presbyterian Church; late husband served one term as mayor, chaired Board of Education, sat in state legislature, and was long connected with wholesale grocery firm Morris and Stratton',
+        'Survivors: Daughter Miss Katherine Morris (Y.W.C.A. business & professional dept. secretary); two sons Dr. Henry S. Morris and E. L. Morris; five grandsons — T. O., James M., Glenn S., and E. L. Morris Jr. (all of Nashville) and Owen Morris (Richmond, Va.); four great-grandchildren',
+        'Services & Burial: Friday 10 a.m. at residence by Rev. Howard I. Kerr and Dr. E. P. Dandridge; burial Mount Olivet Cemetery; pallbearers grandsons T. O., E. L., and James Morris, Springfield Mayor John Erwin Garner, Henry Benagh, and John L. Kennedy'
+      ].join('\n')
+    },
+    'sources/seymour-h-powell-1902-advertiser-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/412297890/',
+      transcript: [
+        '### THE MONTGOMERY ADVERTISER • TUESDAY, MARCH 18, 1902, P. 5',
+        'Headline: DEATH OF MR. POWELL. / Venerable Citizen of Lowndes County Passes Away.',
+        '### VERBATIM TEXT',
+        '> "Seymour Powell, an aged citizen of Lowndes County died at his home in Lowndesboro Sunday [Mar. 16, 1902]. He was one of the first settlers of Lowndes County, a county in which he had lived since 1819."',
+        '> "Mr. Powell was born in Oglethorpe County, Georgia, in 1817, but he was brought to Alabama by his parents two years later. His parents settled on the ground now occupied by Lowndesboro, but which was then a dense wood. This section of Alabama was then overrun with Indians and Mr. Powell’s early life was spent among them. He lived eighty-three years in Alabama and all that time was spent in the neighborhood in which he died."',
+        '> "He was a planter and he was universally esteemed by those who knew him for his integrity and upright bearing among his fellow men. He leaves a widow and five sons and two daughters. One son, Gaston Powell, and one daughter, Mrs. Arthur Tyson live in Montgomery."',
+        '> "The funeral took place yesterday. The services were conducted by Rev. A. Hood of the Methodist Church who spoke eloquently of the life of the deceased. The following gentlemen served as pall bearers: W. H. Whetstone, L. H. McCurdy, Frank Gordon, R. Meadows, J. F. Dickson, C. M. Smith, E. H. Dickson and C. E. Reese. The funeral cortege was one of the largest ever seen in Lowndesboro."'
+      ].join('\n')
+    },
+    'sources/james-kast-whitman-1880-greenville-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/244614479/',
+      transcript: [
+        '### THE GREENVILLE ADVOCATE (GREENVILLE, AL) • THURSDAY, APRIL 1, 1880, P. 3',
+        'Heading: LOWNDES COUNTY NEWS.',
+        '### VERBATIM ITEM',
+        '> "Mr. James K. Whitman died at Lowndesboro last week, aged 68."'
+      ].join('\n')
+    },
+    'sources/george-calvin-how-1912-globe-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/430647847/',
+      transcript: [
+        '### THE BOSTON GLOBE • SATURDAY, DECEMBER 14, 1912, P. 3',
+        'Heading: Death of George C. Howe. [sic: How]',
+        '### VERBATIM DISPATCH',
+        '> "HAVERHILL, Dec 14—George C. Howe, one of the oldest active shoe manufacturers of this city, died today at his home on Main st. Mr Howe, who had been engaged in the shoe business for the past 40 years, returned yesterday from a business trip to New York and was taken ill during the night. He seemed to revive after a physician was called this morning, but later gradually failed, death taking place 10 hours after he was stricken."'
+      ].join('\n')
+    },
+    'sources/frances-hooker-seeley-1913-globe-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/430621758/',
+      transcript: [
+        '### THE BOSTON GLOBE • WEDNESDAY, JANUARY 1, 1913, P. 4',
+        'Headline: MRS GEORGE C. HOW DEAD. / Haverhill Woman, Grieving Over Recent Death of Her Husband, Is Stricken With Heart Disease.',
+        '### VERBATIM DISPATCH',
+        '> "HAVERHILL, Jan 1—Mrs Frances H. How, the widow of George C. How, who died two weeks ago, died this morning at the family home on Main st, after 10 hours’ illness of heart trouble."',
+        '> "Mrs How was a daughter of the late Rev Raymond H. Seeley, who for many years served as pastor of the North Congregational Church, and she had always been prominent in social, charitable and religious circles."',
+        '> "Since the death of her husband, who also died after a brief illness, Mrs How had been ailing, having grieved over the affliction. After she retired last evening she was stricken with an attack of heart trouble. She had apparently recovered, and her death this morning was sudden. She left two daughters, Mrs Mary [sic: Grace] Rustin of Omaha, Neb, who is at present living in Paris, and Mrs Albert Douglas of Columbia, S C."'
+      ].join('\n')
+    },
+    'sources/raymond-hoyt-seeley-1885-transcript-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/735331327/',
+      transcript: [
+        '### BOSTON EVENING TRANSCRIPT • TUESDAY, SEPTEMBER 8, 1885, P. 4 (RECENT DEATHS)',
+        '### VERBATIM NOTICE',
+        '> "Rev. Raymond H. Seeley, D. D., died at his residence in Haverhill, Mass., last night [Sept. 7, 1885]. Deceased was a leading minister in the Congregational denomination in that section. He formerly preached at Springfield, but upon the formation of the North Church, in 1859, removed to Haverhill and became the first pastor of that sanctuary, continuing in that relation until about one year ago, when Rev. Nehemiah Boynton became associate pastor with him. He was a prominent man in the community. Dr. Seeley was born in Norwalk, Conn., and was a son of Rufus and Mary Seeley, and a direct descendant of Captain Robert Seeley, [o]ne of the early colonists."'
+      ].join('\n')
+    },
+    'sources/catharine-lucina-cowles-1854-republican-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/1061587633/',
+      transcript: [
+        '### SPRINGFIELD DAILY REPUBLICAN (SPRINGFIELD, MA) • SATURDAY, MAY 20, 1854, P. 2 (DIED)',
+        '### VERBATIM NOTICE',
+        '> "In this city, 19th [May 19, 1854], CATHARINE L., 37, wife of Rev R. H. Seeley, pastor of the North Congregational church. Funeral [printed Fune al] from the North church to-morrow (Sabbath) afternoon, at half past three."'
+      ].join('\n')
+    },
+    'sources/sarah-louise-dickerman-1890-omaha-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/857828444/',
+      transcript: [
+        '### OMAHA DAILY WORLD-HERALD • MONDAY, MARCH 10, 1890, P. 1',
+        '### VERBATIM NOTICE',
+        '> "Mrs. Sarah L. Rustin, mother of Captain C. B. Rustin and Gilbert Rustin, died yesterday morning [Mar. 9, 1890] at the captain’s residence, 1622 Harney street. Mrs. Rustin was 88 years of age, and up to within one week of her death attended the First Baptist church regularly."'
+      ].join('\n')
+    },
+    'sources/james-rustin-1848-rutland-probate.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/533693313/',
+      transcript: [
+        '### RUTLAND WEEKLY HERALD (RUTLAND, VT) • WEDNESDAY, JULY 12, 1848, P. 3 (PROBATE NOTICE)',
+        '### VERBATIM EXTRACT',
+        '> "STATE OF VERMONT, District of Rutland:—ss. BE it remembered that at a special Probate Court holden at Rutland within and for the District of Rutland aforesaid on the 8th day of July, A. D. 1848. Present WM. HALL, Judge."',
+        '> "Whereas, Harvey Button, administrator of the estate of James Rustin, late of Wallingford, in said District, deceased intestate, has this day made application to said Court, in writing, representing that the said deceased in his life time entered into a contract binding in law and equity to deed certain real estate to Abraham Adams and Warren Adams both of Ludlow, Vt., for certain considerations mentioned in said contract, & that said real estate so contracted to be conveyed consists of the following described tracts viz:—one tract of land situated in said Wallingford, containing about 16 acres of land called the Hulett Lot, bounded on the North by land of David Holden, West and South by lands of Thomas Hulett and East by lands of Lydia G. Moon—also one other tract, being the North part of the house lot beginning three feet North of the Northeast corner of the dwelling house thence Westerly to a butternut stump, thence Westerly to land of J. Parker, so as to divide the land West of the butternut stump into two equal parts, thence Northerly on land of said Parker to land of H. Button, thence Easterly on said Button’s lot to the road, thence Southerly on the road to the place began at with the hatter’s shop, barns and other buildings thereon—and therefore praying said court to..." [notice continues below].'
+      ].join('\n')
+    },
+    'sources/daniel-whitman-1834-nashville-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/603624843/',
+      transcript: [
+        '### NATIONAL BANNER AND DAILY ADVERTISER (NASHVILLE, TN) • WEDNESDAY, OCTOBER 1, 1834, P. 3 (DIED)',
+        '### VERBATIM LINE',
+        '> "DIED, ... In Bedford county, Captain Daniel Whitman."'
+      ].join('\n')
+    },
+    'sources/timothy-cowles-1858-courant-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/369034190/',
+      transcript: [
+        '### HARTFORD COURANT (HARTFORD, CT) • THURSDAY, APRIL 29, 1858, P. 2 (DEATHS)',
+        '### VERBATIM NOTICE',
+        '> "In Farmington, April 26, Timothy Cowles, Æ 74. [Funeral services at his late residence, on Thursday, 29th inst., at 1 o’clock P. M ]"'
+      ].join('\n')
+    },
+    'sources/catherine-deming-1859-courant-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/367416329/',
+      transcript: [
+        '### HARTFORD COURANT (HARTFORD, CT) • TUESDAY, NOVEMBER 1, 1859, P. 2 (DEATHS)',
+        '### VERBATIM NOTICE',
+        '> "In Farmington, Oct. 30, Catharine, widow of the late Timothy Cowles, Esq., Æ 73. [Funeral services on Wednesday, Nov. 2, at 1 o’clock P. M.]"'
+      ].join('\n')
+    },
+    'sources/simeon-dickerman-1841-beacon-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/228843403/',
+      transcript: [
+        '### THE SUMMIT COUNTY BEACON (AKRON, OH) • WEDNESDAY, SEPTEMBER 29, 1841, P. 2 (DIED)',
+        '### VERBATIM NOTICE',
+        '> "Of Typhus fever, in Norton, Summit Co. Sept. 27th, Simeon Dickerman, in the 77th year of his age, a resident of Mt. Holly Vt. Rutland Herald will please notice the above."'
+      ].join('\n')
+    },
+    'sources/simeon-dickerman-1841-rutland-wife-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/534063917/',
+      transcript: [
+        '### RUTLAND WEEKLY HERALD (RUTLAND, VT) • TUESDAY, NOVEMBER 2, 1841, P. 3 (DIED)',
+        '### VERBATIM NOTICE',
+        '> "Of chill fever, in Norton, Summit county, Ohio, Oct. 14, Mrs. Lydia Dickerman, in the 57th year of her age, consort of the late Simeon Dickerman, late of Mt. Holly, Vt."'
+      ].join('\n')
+    },
+    'sources/isaac-cowles-1837-litchfield-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/884030329/',
+      transcript: [
+        '### LITCHFIELD ENQUIRER (LITCHFIELD, CT) • THURSDAY, JUNE 15, 1837, P. 3 (DIED)',
+        '### VERBATIM EXTRACT',
+        '> "In Farmington, Martha H. daughter of the late John Mix, Esq. aged 44; Mr. Artemas Root, aged 63; Col. Isaac Cowles, aged 81."'
+      ].join('\n')
+    },
+    'sources/rev-thomas-hooker-1949-courant-statue.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/370038224/',
+      transcript: [
+        '### HARTFORD COURANT • MONDAY, AUGUST 8, 1949, P. 4',
+        'Headline: Cast Statue Of Hooker Is Finished / Memorial Will Stay Temporarily at Least In Old State House',
+        'Commission & Sculptor: Reports completion of an 8-foot bronze statue of Thomas Hooker commissioned in 1941 by the Society of the Descendants of the Founders of Hartford (formed before the 1935 tercentenary; statue chosen 1938), sculpted by Mrs. Robert H. Wadsworth [printed Wasdworth in para. 3] of Simsbury',
+        'Status & Proposed Sites: After WWII interrupted work on the plasticene model, the statue was cast in plaster of paris and finally in bronze for temporary placement in the Old State House while permanent placement (Green east of Old State House or Old Burying Ground at Center Church) is funded'
+      ].join('\n')
+    },
+    'sources/rev-samuel-hooker-1908-courant-tablet.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/369447423/',
+      transcript: [
+        '### HARTFORD COURANT • WEDNESDAY, MARCH 4, 1908, P. 6',
+        'Headline: MARBLE MEMORIAL TO REV. SAMUEL HOOKER. / Tablet Put in Farmington Congregational Church By Descendants.',
+        'Summary: Reports placement of a marble tablet (2 ft × 3 ft 6 in, pavanazza border and sienna center, designed by architect Charles O. Whitmore and made by White & Whitmore) on the south wall of Farmington Congregational Church beside the Noah Porter tablet through the efforts of descendants of Rev. Samuel Hooker.',
+        '### VERBATIM TABLET INSCRIPTION',
+        '> "In Memory of the Reverend Samuel Hooker, second son of the Reverend Thomas Hooker of Hartford. Born in 1635. Graduated from Harvard College in 1653 and Fellow of Harvard College 1650–1656 [sic; 1654–1656]. Minister of the Church in Farmington from 1661 until his death in November, 1697. \'An able, faithful, useful minister.\' — Cotton Mather."'
+      ].join('\n')
+    },
+    'sources/capt-thomas-willett-1913-nyt-monument.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/20327198/',
+      transcript: [
+        '### THE NEW YORK TIMES • SUNDAY, OCTOBER 19, 1913, P. 34 (ILLUSTRATED FEATURE)',
+        'Headline: CITY CLUB HONORS THOMAS WILLETT, FIRST MAYOR OF NEW YORK CITY / After 239 Years a Monument Marks His Rhode Island Tomb. / LIES WHERE HE ONCE LIVED / Twice New York’s Executive, He Was Also Farmer, Shipbuilder, Soldier, and Diplomat.',
+        'Photographs: "Monument Over Thomas Willett’s Grave" (Westerly granite boulder enclosed in granite posts and chains) with inset photograph of original 1674 slate headstone ("1674 / Here lyeth ye body / of ye wor Thomas / Willett esq who died / [August ye 4 ...; cropped in scan]").',
+        'Key Details: Datelined Riverside, R.I., Oct. 18 — dedication by the City Club of New York (President Charles H. Strong; Willett Memorial Committee Chairman John Harsen Rhoades; closing address by Manhattan Borough President George McAneny; unveiled by Mrs. Lewis E. White; remarks by Prof. Wilfred H. Munro [printed Munroe] of RI Historical Society). Boulder inscription: "THOMAS WILLETT, 1610–1674. First Mayor of New York. Served 1665 and 1667. Erected by the City Club of New York." Footstone quoted: "Ye First Mayor of New York and Twice Did Sustain ye Place."'
+      ].join('\n')
+    },
+    'sources/capt-thomas-willett-1913-nyt-tablet.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/20320120/',
+      transcript: [
+        '### THE NEW YORK TIMES • MONDAY, NOVEMBER 17, 1913, P. 3',
+        'Headline: CITY HALL TABLET TO FIRST MAYOR / Thomas Willett, Appointed by English Governor in 1664, to be Honored Now. / MAYOR GAYNOR’S PROPOSAL / His Committee Sought in Vain for a Picture—The Tablet Designed by Henry Bacon.',
+        'Summary: Chairman Alexander H. Spencer reports to Mayor Kline on the City Hall memorial tablet honoring New York’s first English Mayor Thomas Willett (funded largely through lineal descendant Andrew A. Bonton, designed by [Lincoln Memorial architect] Henry Bacon, with Art Commission members R. T. H. Halsey and John Quincy Adams). Recounts [Col. Richard] Nicolls’s 1664 peaceful takeover from Gov. Peter Stuyvesant and Willett’s command of English, Dutch, French, and "not improbably" some Indigenous dialects as peacemaker and diplomat.'
       ].join('\n')
     }
   };

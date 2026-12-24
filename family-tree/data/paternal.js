@@ -3000,34 +3000,56 @@
     {
       id: 'christian-muhly',
       name: 'Christian Muhly',
-      dates: '1841 – 1887',
+      dates: 'Feb. 9, 1841 – Nov. 27, 1887',
       birthYear: 1841,
       deathYear: 1887,
       birthPlace: 'Baltimore, Maryland',
       deathPlace: 'Baltimore, Maryland',
       branch: 'muhly',
       generation: 5,
-      status: 'strong-lead',
-      tagline: 'Eldest Baltimore-born son of Eberhard Muhly & Louisa Eitel who took over Muhly\'s Bakery post–Civil War',
-      summary: 'Born in 1841 in Baltimore, Maryland (disproving secondary claims that Eberhard Muhly immigrated as late as 1852), and died in 1887. Younger half-brother of Caroline Muhly Lang. Inherited day-to-day operations of Muhly\'s Bakery on S. Charles Street after the Civil War when Eberhard pivoted to homeopathic medicine, launching a Baltimore bakery dynasty that lasted ~165 years.',
+      status: 'verified',
+      tagline: 'Muhly’s Bakery successor at 1115 S. Charles St. (d. Nov. 27, 1887, age 46y 9m 18d; Martini Lutheran)',
+      summary: 'Eldest Baltimore-born son of Eberhard Muhly and Louisa Eitel, and younger half-brother of Caroline Muhly Lang. His Nov. 29, 1887 Baltimore Sun death notice locks his exact death date (Nov. 27, 1887 at 7:50 p.m.), computed birthdate (Feb. 9, 1841 from age 46 years 9 months 18 days), wife Sarah Muhly, residence at 1115 South Charles Street (the Muhly Bakery flagship), and funeral at Martini Evangelical Lutheran Church; his Orphans’ Court estate inventory was filed Feb. 1888.',
       tidbits: [
         {
-          title: 'Proof of Pre-1841 Muhly Immigration',
-          text: 'Christian\'s 1841 birth in Baltimore (alongside eight younger Baltimore-born siblings through 1858) proves Eberhard Muhly settled in Maryland by early 1840—more than a decade earlier than German Marylanders\' erroneous "~1852" date.',
-          confidence: 'strong-lead'
+          title: 'Nov. 29, 1887 Sun Notice Locks 1115 S. Charles St., Wife Sarah & Exact DOB (Feb. 9, 1841)',
+          text: 'The Nov. 29, 1887 Baltimore Sun records Christian Muhly dying Nov. 27, 1887 at 7:50 p.m. aged 46 years, 9 months, and 18 days (Feb. 9, 1841), husband of Sarah Muhly, with funeral from No. 1115 South Charles Street to Martini Evangelical Lutheran Church (Sharp & Henrietta Sts.). His Orphans’ Court inventory was noted Feb. 2, 1888.',
+          confidence: 'verified'
         },
         {
-          title: 'Successor to Federal Hill\'s Muhly Bakery',
-          text: 'Took over his father\'s 1115 S. Charles Street bakery after the Civil War, keeping the family name on Baltimore loaves, cakes, and pastries across four generations.',
-          confidence: 'strong-lead'
+          title: 'Proof of Pre-1841 Muhly Immigration & Federal Hill Bakery Succession',
+          text: 'Christian’s Feb. 9, 1841 Baltimore birth proves Eberhard Muhly settled in Maryland by early 1840 (more than a decade earlier than German Marylanders’ "~1852" claim), and his 1115 South Charles Street address links him directly to the family bakery dynasty.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/christian-muhly-1887-sun-obit.jpg',
+          thumb: 'sources/thumbs/christian-muhly-1887-sun-obit.jpg',
+          title: 'Christian Muhly (1115 S. Charles St., Martini Lutheran) — Nov. 29, 1887 Baltimore Sun',
+          year: 1887,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Tuesday, November 29, 1887, p. 2 (Newspapers.com)',
+          notes: 'Confirms Nov. 27, 1887 death at 7:50 p.m., exact age 46y 9m 18d (Feb. 9, 1841), wife Sarah Muhly, residence 1115 S. Charles St., and funeral at Martini Evangelical Lutheran Church.'
+        },
+        {
+          file: 'sources/christian-muhly-1888-sun-estate.jpg',
+          thumb: 'sources/thumbs/christian-muhly-1888-sun-estate.jpg',
+          title: 'Christian Muhly Estate Inventory (Orphans’ Court) — Feb. 2, 1888 Baltimore Sun',
+          year: 1888,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Thursday, February 2, 1888, p. 3 (Newspapers.com)',
+          notes: 'Reports filing of estate inventory for Christian Muhly in Baltimore Orphans’ Court.'
         }
       ],
       sources: [
+        { label: 'The Baltimore Sun — Christian Muhly Death Notice (Nov. 29, 1887, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/371101420/' },
+        { label: 'The Baltimore Sun — Orphans’ Court Estate Inventory (Feb. 2, 1888, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/371729839/' },
         { label: 'FamilySearch — Christian Muhly (1841–1887)', url: 'https://www.familysearch.org/' },
         { label: 'WikiTree — Muhly Family of Baltimore', url: 'https://www.wikitree.com/' },
         { label: 'German Marylanders — Eberhard Muhly', url: 'https://www.germanmarylanders.org/' }
       ],
-      chartNotes: 'No attached scan establishes these life dates and relationships. Confirm the proposed family with the relevant civil, church or estate records.',
+      chartNotes: 'Exact death date (Nov. 27, 1887), age (46y 9m 18d -> Feb. 9, 1841), wife Sarah, 1115 S. Charles St. residence, Martini Lutheran funeral, and Feb. 1888 Orphans’ Court inventory are verified by Baltimore Sun scans; verify direct parentage to Eberhard Muhly & Louisa Eitel via Baltimore baptismal/estate records.',
     },
 
     // =========================================================================
@@ -4338,6 +4360,23 @@
         '### THE BALTIMORE SUN • MONDAY, DECEMBER 13, 1880, P. 2 (DIED)',
         '### VERBATIM NOTICE',
         '> "LANG.—December 11, after a long and painful illness, J. CHAS. LANG, aged 50 years and 10 months. [Chicago papers please copy.] His funeral will take place this afternoon, at 1½ o’clock, from his late residence, No. 294 Light street. Funeral services in German and English, at Martini German Lutheran Church, corner of Sharp and Henrietta streets. [No flowers.]"'
+      ].join('\n')
+    },
+    'christian-muhly-1887-sun-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/371101420/',
+      transcript: [
+        '### THE BALTIMORE SUN • TUESDAY, NOVEMBER 29, 1887, P. 2 (DIED)',
+        '### VERBATIM NOTICE',
+        '> "MUHLY.—On November 27, 1887, at 7.50 P. M., after a long and painful illness, which he bore with Christian fortitude and resignation, CHRISTIAN MUHLY, aged 46 years 9 months and 18 days, the beloved husband of Sarah Muhly."',
+        '> "The funeral will take place from his late residence, No. 1115 South Charles street, Wednesday afternoon, at one o’clock sharp, thence to Martini Evangelical Lutheran Church, corner of Sharp and Henrietta streets."'
+      ].join('\n')
+    },
+    'christian-muhly-1888-sun-estate.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/371729839/',
+      transcript: [
+        '### THE BALTIMORE SUN • THURSDAY, FEBRUARY 2, 1888, P. 3 (ORPHANS’ COURT)',
+        '### VERBATIM EXTRACT',
+        '> "ORPHANS’ COURT—Judges Lindsay, Gans and Jenkins.—... In the estates of Dominick Schillenberg, Christian Muhly, Jacob Kessler, Benjamin Davis, Annie E. Frederick, inventories were filed..."'
       ].join('\n')
     }
   };
