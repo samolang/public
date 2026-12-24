@@ -155,10 +155,15 @@
       deathPlace: 'Sparks / Monkton, Maryland',
       branch: 'lang',
       generation: 1,
-      status: 'strong-lead',
-      tagline: 'Enterprise data & semantic-web pioneer: co-founder of MetaMatrix (Red Hat) & Revelytix (Teradata), W3C PROV contributor',
-      summary: 'Born April 4, 1952, in Baltimore, Maryland, and died September 22, 2021, at age 69 in Sparks/Monkton, Maryland. Son of Robert A. Lang and Mara Donovan. Co-founded two landmark enterprise data-integration companies—MetaMatrix (acquired by Red Hat in 2007) and Revelytix (acquired by Teradata in 2014)—and helped shape W3C data-provenance standards.',
+      status: 'verified',
+      tagline: 'Baltimore tech entrepreneur: co-founder of Micro Systems Solutions (MSSI), MetaMatrix (Red Hat) & Revelytix (Teradata); W3C PROV contributor',
+      summary: 'Born April 4, 1952, in Baltimore, Maryland, and died September 22, 2021, at age 69 in Sparks/Monkton, Maryland. Son of Robert A. Lang and Mara Donovan. Worked at Kidder Peabody, Alex. Brown & Sons, and Bridge Information Systems before co-founding computer-networking systems integrator Micro Systems Solutions Inc. (MSSI, 1987; featured in the August 27, 1990 Baltimore Sun Maryland Business Weekly cover story while he also led a New York financial-systems project for Reuters), and later co-founded enterprise data-integration pioneer MetaMatrix (acquired by Red Hat in 2007) and semantic-web firm Revelytix (acquired by Teradata in 2014), helping shape W3C data-provenance standards.',
       tidbits: [
+        {
+          title: 'Micro Systems Solutions Inc. (MSSI) — 1990 Baltimore Sun Cover Story',
+          text: 'After a 1978 inquiry to open a Maryland ComputerLand franchise stalled over the $50,000 franchise fee while he was a 26-year-old Kidder Peabody stockbroker, Michael Lang worked at Alex. Brown & Sons and Bridge Information Systems before financing Micro Systems Solutions Inc. in 1987 ($50,000 personal savings plus a $150,000 home-backed credit line) with brother Doug Lang (CFO) and Brad Clemmons (SVP of Engineering). Profiled in the August 27, 1990 Baltimore Sun Maryland Business Weekly cover story "Striving and Surviving," the Timonium-based systems integrator (operating outside Maryland as NSI Inc.) had grown to about 150 clients—including BG&E, T. Rowe Price, and Westinghouse—16 employees, and profitable offices in Timonium, Philadelphia, and Washington while Michael commuted between Sparks and a Reuters financial-systems project in Manhattan.',
+          confidence: 'verified'
+        },
         {
           title: 'MetaMatrix → Red Hat Teiid & ModeShape (1998–2007)',
           text: 'Co-founder and EVP of Development at MetaMatrix (~1998), pioneering Enterprise Information Integration (EII) and model-driven virtual databases widely adopted across the U.S. DoD and intelligence community. Acquired by Red Hat in June 2007, where the codebase became open-source Teiid and ModeShape.',
@@ -181,8 +186,47 @@
         }
       ],
       dnaLinks: ['journey-hesse', 'journey-munster', 'dna-nw-germany', 'dna-bavaria-austria', 'dna-central-east', 'dna-netherlands', 'dna-munster'],
-      chartNotes: 'No attached scan establishes these life dates and relationships. Confirm the proposed family with the relevant civil, church or estate records.',
+      chartNotes: 'The four attached August 27, 1990 Baltimore Sun scans confirm Michael Lang’s identity, 1952 birth year (age 26 in 1978, age 38 in August 1990), Sparks household (wife and five children), brother Doug, and Micro Systems Solutions Inc. Exact birth/death dates (Apr. 4, 1952 – Sept. 22, 2021) and parentage rest on his 2021 obituary and family records.',
+      documents: [
+        {
+          file: 'sources/michael-allen-lang-1990-sun-mbw-p1-cover.jpg',
+          thumb: 'sources/thumbs/michael-allen-lang-1990-sun-mbw-p1-cover.jpg',
+          title: 'Michael & Doug Lang — Aug. 27, 1990 Baltimore Sun (MBW Cover: "Risk and Reward")',
+          year: 1990,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Maryland Business Weekly, August 27, 1990, p. 1 (Sun p. 37, Newspapers.com)',
+          notes: 'Cover portrait of brothers Doug Lang (left) and Michael Lang (right) for the "Entrepreneurs and Venture Capital" issue.'
+        },
+        {
+          file: 'sources/michael-allen-lang-1990-sun-mbw-p12-spread.jpg',
+          thumb: 'sources/thumbs/michael-allen-lang-1990-sun-mbw-p12-spread.jpg',
+          title: 'Michael & Doug Lang — Aug. 27, 1990 Baltimore Sun (MBW p. 12: Summary & Bethany Beach Photo)',
+          year: 1990,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Maryland Business Weekly, August 27, 1990, p. 12 (Sun p. 48, Newspapers.com)',
+          notes: 'Left half of the "Striving and Surviving" cover spread with article summary box and Jed Kirschbaum photograph of Michael and Doug Lang working on MSSI projections at Bethany Beach, Del.'
+        },
+        {
+          file: 'sources/michael-allen-lang-1990-sun-mbw-p13-article.jpg',
+          thumb: 'sources/thumbs/michael-allen-lang-1990-sun-mbw-p13-article.jpg',
+          title: 'Michael Lang & Micro Systems Solutions — Aug. 27, 1990 Baltimore Sun (MBW p. 13: "Striving and Surviving")',
+          year: 1990,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Maryland Business Weekly, August 27, 1990, p. 13 (Sun p. 49, Newspapers.com)',
+          notes: 'Opening text of Leslie Cauley’s cover profile detailing Michael Lang’s path from Kidder Peabody (1978), Alex. Brown & Sons, and Bridge Information Systems to financing Micro Systems Solutions Inc. in 1987 with brother Doug Lang and Brad Clemmons.'
+        },
+        {
+          file: 'sources/michael-allen-lang-1990-sun-mbw-p14-cont.jpg',
+          thumb: 'sources/thumbs/michael-allen-lang-1990-sun-mbw-p14-cont.jpg',
+          title: 'Michael Lang & Micro Systems Solutions — Aug. 27, 1990 Baltimore Sun (MBW p. 14 Continuation)',
+          year: 1990,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Maryland Business Weekly, August 27, 1990, p. 14 (Sun p. 50, Newspapers.com)',
+          notes: 'Conclusion of the profile documenting Michael Lang at age 38 splitting time between Sparks (wife and five children) and a Reuters project in Manhattan, MSSI’s ~150 clients, NSI Inc. expansion to Philadelphia and Washington, and venture-capital plans.'
+        }
+      ],
       sources: [
+        { label: 'The Baltimore Sun (Maryland Business Weekly) — "Striving and Surviving" by Leslie Cauley (Aug. 27, 1990, pp. 1, 12–14)', url: 'https://www.newspapers.com/image/376303821/' },
         { label: 'Evans Funeral Chapel — Michael Allen Lang (2021)', url: 'https://www.evansfuneralchapel.com/' },
         { label: 'Tribute Archive — Michael Allen Lang', url: 'https://www.tributearchive.com/' },
         { label: 'W3C PROV-DM Specification Credits', url: 'https://www.w3.org/TR/prov-dm/' },
@@ -3072,6 +3116,61 @@
         'Memorial service: Emmanuel Church, Weston'
       ].join('\n')
     },
+    'michael-allen-lang-1990-sun-mbw-p1-cover.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/376303577/',
+      transcript: [
+        '### THE BALTIMORE SUN • MARYLAND BUSINESS WEEKLY (MBW) • AUGUST 27, 1990',
+        'Section & Page: Maryland Business Weekly, Cover (p. 1 / Sun p. 37)',
+        'Issue Corner Banner: INSIDE — MBW Report: Entrepreneurs and Venture Capital',
+        'Cover Headline: RISK AND REWARD',
+        'Cover Subhead: Entrepreneurs Doug and Michael Lang put it all on the line',
+        'Photograph: Brothers Doug Lang (left) and Michael Lang (right) leaning on a wooden deck railing [uncredited on cover; feature beach photography by Jed Kirschbaum]',
+        'Cover Contents: Strategies (p. 6), What’s New (p. 8), Travel (p. 10), Calendar (p. 22)'
+      ].join('\n')
+    },
+    'michael-allen-lang-1990-sun-mbw-p12-spread.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/376303802/',
+      transcript: [
+        '### THE BALTIMORE SUN • MARYLAND BUSINESS WEEKLY • AUGUST 27, 1990, P. 12 (SUN P. 48)',
+        'Section Banner: MBW · COVER STORY',
+        'Spread Headline (left half): STRIVING AN[D SURVIVING]',
+        'Summary Sidebar: Notes that after failing to raise funds for a computer franchise, Michael Lang founded profitable computer-networking firm Micro Systems Solutions Inc., now serving about 150 clients.',
+        'Photograph (The Sun/Jed Kirschbaum): Michael Lang (left) and brother Doug Lang on Bethany Beach, Del., working on revenue projections for MSSI on a portable computer during a family vacation [caption spans pp. 12–13].'
+      ].join('\n')
+    },
+    'michael-allen-lang-1990-sun-mbw-p13-article.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/376303821/',
+      transcript: [
+        '### THE BALTIMORE SUN • MARYLAND BUSINESS WEEKLY • AUGUST 27, 1990, P. 13 (SUN P. 49)',
+        'Headline: STRIVING AND SURVIVING',
+        'Subheadline: Mountains of debt, 70-hour weeks, working vacations — at Micro Systems, they’re all part of the entrepreneurial life',
+        'Byline: By Leslie Cauley',
+        'Inset Portrait (The Sun/Paul Hutchins): Brad Clemmons, Micro Systems’ senior vice president of engineering',
+        '### STRUCTURED ARCHIVAL EXTRACT (PAGE 13)',
+        '1978 Origin: At age 26, while a stockbroker with Kidder Peabody and Co. Inc., Michael Lang inquired about a Maryland ComputerLand franchise but lacked the $50,000 fee due to college debt and began saving to start his own firm.',
+        'Prior Career: Scouted investments for Alex. Brown & Sons Inc. in Baltimore; by the mid-1980s served out of Baltimore as director of technical marketing for St. Louis networking firm Bridge Information Systems Inc., spotting customer demand to move mainframe tasks onto desktop PCs.',
+        '1987 Founding: Founded systems integrator Micro Systems Solutions Inc. (MSSI) to assemble off-the-shelf computer networks with local support.',
+        'Co-Founders: Younger brother Doug Lang (civil engineer & CAD/drafting expert from Kidde Consultants Inc., Baltimore) joined as CFO; Doug recruited colleague Brad Clemmons (CAD/drafting & field engineer from Intergraph Corp.).',
+        'Initial Financing & Sacrifices: Michael kept his Bridge job while investing $50,000 of personal savings and pledging his house for a $150,000 credit line, managing MSSI by phone over three years; Doug left his $50,000+ Kidde job, drew no salary for ~1 year, and also pledged his house; Clemmons took a $20,000 salary cut as the sole salaried founder from day one.',
+        '[Article continues on MBW p. 14 ("See MICRO, Page 14").]'
+      ].join('\n')
+    },
+    'michael-allen-lang-1990-sun-mbw-p14-cont.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/376303853/',
+      transcript: [
+        '### THE BALTIMORE SUN • MARYLAND BUSINESS WEEKLY • AUGUST 27, 1990, P. 14 (SUN P. 50)',
+        'Section Banner: ENTREPRENEURSHIP AND VENTURE CAPITAL',
+        'Jump Heading: MICRO, from Page 13',
+        'Pull Quote: Plans to open five more offices by the end of 1991 and a dozen offices worldwide by the end of 1992',
+        '### STRUCTURED ARCHIVAL EXTRACT (PAGE 14 CONCLUSION)',
+        'Ages & Roles (Aug. 1990): Michael Lang, 38 (president & absentia marketing lead); brother Doug Lang, 31 (CFO); Brad Clemmons, 33 (SVP of engineering).',
+        'Timonium Launch & Clients: Launched in a Timonium office building, broke even in ~9 months, and grew to ~150 clients—including Baltimore Gas & Electric Co., T. Rowe Price, and Westinghouse Electric Corp.—and 16 employees (~1 hire/month, interviewing ~12 candidates per hire).',
+        'Expansion & NSI Name Change: Opened satellite offices in Philadelphia (Jan. 1990, broke even in ~6 months) and Washington (within 2 months, profitable almost immediately) after the Lang brothers overrode Clemmons’s veto. Because the MSSI name was taken in Pennsylvania, incorporated as NSI Inc. and formally renamed the firm NSI while continuing to operate in Maryland as MSSI.',
+        'Reuters & Sparks–Manhattan Commute: Over the prior year Michael implemented a multi-million-dollar New York-based financial information system for Reuters (expected to run another year), dividing time between Sparks, Baltimore County (wife and five children) and an apartment overlooking Central Park in Manhattan; planned to work at MSSI several days weekly starting in October.',
+        'Bethany Beach & Venture Capital Plan: During a two-week family vacation at Bethany Beach, Del. (six children between the two brothers), Michael and Doug built five-year revenue projections targeting ~$2 million in venture capital to open four U.S. offices plus Paris by end of 1991 and 12 offices worldwide by end of 1992.',
+        'Investor Commentary: Features commentary on systems-integration scaling (contrasted with Businessland) from Barbara Plantholt (Zero Stage, Baltimore), Pete Welles (Emerging Growth Partners, Baltimore), Arthur Marks (New Enterprise Associates, $700M VC fund), and Federal Engineering Inc. (Fairfax, VA) projecting a $15 billion market by 1993.'
+      ].join('\n')
+    },
     'robert-a-lang-1946-draft.jpg': {
       transcript: [
         '### SELECTIVE SERVICE REGISTRATION',
@@ -3745,6 +3844,15 @@
       text: 'On November 7, 1969, police investigating the disappearance of Sister Cathy Cesnik recover a box of buns from the Edmondson Village branch of Muhly\'s Bakery inside her abandoned car.',
       branch: 'muhly',
       personIds: ['eberhard-muhly', 'sonny-muhly']
+    },
+    {
+      id: 'tl-pat-1990-micro-systems-mbw',
+      year: '1987–90',
+      sortYear: 1990,
+      title: 'Micro Systems Solutions Inc. Profiled in Baltimore Sun Cover Story',
+      text: 'In 1987 Michael Lang co-founds computer-networking systems integrator Micro Systems Solutions Inc. (MSSI) in Timonium with brother Doug Lang and Brad Clemmons; by the August 27, 1990 Maryland Business Weekly cover story ("Striving and Surviving"), the profitable firm serves about 150 clients across offices in Timonium, Philadelphia, and Washington.',
+      branch: 'lang',
+      personIds: ['michael-allen-lang']
     },
     {
       id: 'tl-pat-2007-metamatrix-redhat',
