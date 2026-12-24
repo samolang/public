@@ -20,6 +20,7 @@
       id: 'margaret-powell-bryant',
       name: 'Margaret (Powell) Bryant',
       maidenName: 'Powell',
+      nicknames: ['Margaret Cannon Rustin Powell'],
       dates: 'Living',
       birthPlace: 'Baltimore, Maryland',
       branch: 'powell',
@@ -27,8 +28,13 @@
       status: 'verified',
       tagline: 'Mother of Carter, Rustin & Freddy Bryant; co-host of White Hall’s 3 Blessings Christmas Tree Farm',
       summary:
-        'Daughter of Philip Noble Powell and Margaret Glenn "Margie" Morris, raised in Baltimore’s Towson/Ruxton community. Married Frederic Morse "Ric" Bryant IV; mother of Caroline "Carter" Bryant, Rustin Bryant, and Frederic Jackson "Freddy" Bryant. Together with Ric she co-hosts White Hall’s 3 Blessings Christmas Tree Farm in northern Baltimore County, bridging the Powell–Rustin–Morris episcopal and colonial-heritage lines with the Bryant–Herring family.',
+        'Daughter of Philip Noble Powell and Margaret Glenn "Margie" Morris (full maiden name Margaret Cannon Rustin Powell per her July 1985 Baltimore Sun engagement notice), raised in Baltimore’s Towson/Ruxton community. As a young girl she was photographed by Richard Stacks in The Baltimore Sun’s Easter Sunday 1963 feature hugging a woolly sheep named "Lambchop." Married Frederic Morse "Ric" Bryant IV; mother of Caroline "Carter" Bryant, Rustin Bryant, and Frederic Jackson "Freddy" Bryant. Together with Ric she co-hosts White Hall’s 3 Blessings Christmas Tree Farm in northern Baltimore County, bridging the Powell–Rustin–Morris episcopal and colonial-heritage lines with the Bryant–Herring family.',
       tidbits: [
+        {
+          title: 'Easter Sunday 1963 Baltimore Sun Photo With "Lambchop"',
+          text: 'Featured on April 14, 1963 in The Baltimore Sun’s "Children’s Fun At Easter" photo spread (by Richard Stacks), beaming in an Easter dress while hugging a large woolly sheep: "Margaret Powell, daughter of Mr. and Mrs. Philip Noble Powell, of Towson, gives playful hug to Lambchop."',
+          confidence: 'verified'
+        },
         {
           title: 'White Hall’s 3 Blessings Christmas Tree Farm',
           text: 'Co-hosts the family’s 3 Blessings Christmas Tree Farm in White Hall, Maryland alongside husband Ric M. Bryant, carrying forward her mother Margie Powell’s lifelong love of Maryland horticulture and hospitality.',
@@ -36,11 +42,24 @@
         },
         {
           title: 'Carrying Forward Ancestral Names',
-          text: 'Son Rustin Bryant’s given name honors Margaret’s grandmother Mary Wilkins (Rustin) Powell and the Omaha–Farmington Rustin lineage.',
+          text: 'Her full maiden name Margaret Cannon Rustin Powell honors great-grandmother Margaret Cannon and grandmother Mary Wilkins (Rustin) Powell, while son Rustin Bryant carries the Rustin name forward another generation.',
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/margaret-powell-1963-sun-lambchop.jpg',
+          thumb: 'sources/thumbs/margaret-powell-1963-sun-lambchop.jpg',
+          title: 'Margaret Powell Hugging "Lambchop" — Apr. 14, 1963 Baltimore Sun Easter Photo',
+          year: 1963,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, April 14, 1963, Sec. B, p. 12 / p. 64 (Sunpapers photo by Richard Stacks, Newspapers.com)',
+          notes: 'Easter Sunday feature photograph showing young Margaret Powell of Towson smiling and wrapping her arms around a woolly sheep named Lambchop.'
+        }
+      ],
       sources: [
+        { label: 'The Baltimore Sun — "Children’s Fun At Easter" Photo with Lambchop (Apr. 14, 1963, p. 64)', url: 'https://www.newspapers.com/image/376366108/' },
+        { label: 'The Baltimore Sun — Bryant–Powell Engagement Notice (July 14, 1985, p. 118)', url: 'https://www.newspapers.com/image/377784721/' },
         { label: 'Margaret Glenn "Margie" Morris Powell Obituary (2026)', url: 'https://www.legacy.com/' },
         { label: 'Priscilla "Missy" Powell Adams Obituary (Apr. 2026)', url: 'https://www.legacy.com/' }
       ]
@@ -3932,7 +3951,7 @@
   ]);
 
   // =========================================================================
-  // 4. VERBATIM TYPED PRINT TRANSCRIPTS (42/42 POWELL, RUSTIN & MORRIS SCANS)
+  // 4. VERBATIM TYPED PRINT TRANSCRIPTS (43/43 POWELL, RUSTIN & MORRIS SCANS)
   // =========================================================================
   const DOC_PRINTS = {
     'sources/powell-rice-1852-al-marriage.jpg': {
@@ -4470,6 +4489,15 @@
         'Brother: Dr. Thomas Hooker Powell',
         'Grandchildren: Seven',
         'Service announced: October 19, 3 p.m., Episcopal Church of the Good Shepherd, Ruxton'
+      ].join('\n')
+    },
+    'sources/margaret-powell-1963-sun-lambchop.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/376366108/',
+      transcript: [
+        '### THE BALTIMORE SUN • APRIL 14, 1963 (EASTER SUNDAY), SEC. B, P. 12 (P. 64)',
+        'Feature: [Children’s Fun At Easter — Sunpapers photos by Richard Stacks]',
+        'Caption: "Margaret Powell, daughter of Mr. and Mrs. Philip Noble Powell, of Towson, gives playful hug to Lambchop."',
+        'Scene: Young Margaret Powell in an Easter dress smiling broadly while wrapping her arms around a woolly sheep.'
       ].join('\n')
     }
   };

@@ -1049,6 +1049,142 @@
         'Vital Details: Josephine A. (née Plattner) Swanson died September 20, 1988; Mass of Christian Burial at the Lady Chapel, Cathedral of Mary Our Queen; interment Dulaney Valley Memorial Gardens.',
         'Survivors Named: Daughter Joan C. Moag, son-in-law John A. Moag Sr., six grandchildren (John Moag Jr., Beth Lang, Jennifer Black, Tony Moag, Gavin Moag, and Brandan [Brendan] Moag), and nine great-grandchildren.'
       ].join('\n')
+    },
+    johnMoagKofC1931: {
+      file: 'sources/john-andrew-moag-1931-detroitnews-kofc.jpg',
+      thumb: 'sources/thumbs/john-andrew-moag-1931-detroitnews-kofc.jpg',
+      title: 'Jack Moag (Dearborn K. of C. Portrait Photo) — Feb. 8, 1931 Detroit News',
+      year: 1931,
+      type: 'newspaper',
+      citation: 'The Detroit News, February 8, 1931, Home & Society p. 14 / p. 48 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/1379047640/',
+      notes: 'Rare contemporary posed group photograph picturing Jack Moag (far left) among five standing men and one circular inset (six total) — four end men Jack Moag, Charles Gordon [brother-in-law], Carroll Murphy, and Jack V. Kahoun, musical director & soloist Charles W. Wiggle, and inset interlocutor & monologist Alvin D. Fry, Sr. — for Dearborn Council No. 2401, Knights of Columbus ("Ye Olde Tyme Minstrels" at Sacred Heart Auditorium, Military & Michigan Aves.).',
+      transcript: [
+        '### THE DETROIT NEWS • FEBRUARY 8, 1931, P. 48',
+        'Headline: SOME OF THE K. OF C. MINSTREL MEN',
+        'Photograph Identification: Pictures six principals (five standing + one circular inset) for Dearborn Council No. 2401, Knights of Columbus ("Ye Olde Tyme Minstrels" at Sacred Heart Auditorium, Military & Michigan Aves.): standing from left, four end men Jack Moag, Charles Gordon [brother-in-law via Beatrice Flemming’s sister], Carroll Murphy, and Jack V. Kahoun, plus fifth standing figure Charles W. Wiggle (musical director & soloist); circular inset Alvin D. Fry, Sr. (interlocutor & monologist).'
+      ].join('\n')
+    },
+    beatriceFlemmingObit1927: {
+      file: 'sources/beatrice-flemming-1927-detroitnews-obit.jpg',
+      thumb: 'sources/thumbs/beatrice-flemming-1927-detroitnews-obit.jpg',
+      title: 'Beatrice (Flemming) Moag — Apr. 22, 1927 Detroit News Death Notice',
+      year: 1927,
+      type: 'newspaper',
+      citation: 'The Detroit News, April 22, 1927, p. 52 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/1378899210/',
+      notes: 'Contemporary death notice naming husband Jack, parents Mr. and Mrs. A. W. Flemming, sister Mrs. Charles Gordon, brothers Albert E. and Arthur Flemming, and aunt’s residence at 12024 Cheyenne Ave.',
+      transcript: [
+        '### THE DETROIT NEWS • APRIL 22, 1927, P. 52',
+        'Heading: MOAG (nee Flemming)',
+        'Notice: Beatrice, beloved wife of Jack, darling daughter of Mr. and Mrs. A. W. Flemming, beloved sister of Mrs. Charles Gordon, Albert E., and Arthur Flemming. Funeral from aunt’s residence, 12024 Cheyenne Ave. Time of funeral later.'
+      ].join('\n')
+    },
+    edwinMoagMarriage1935: {
+      file: 'sources/edwin-stewart-moag-1935-freepress-marriage-license.jpg',
+      thumb: 'sources/thumbs/edwin-stewart-moag-1935-freepress-marriage-license.jpg',
+      title: 'Edwin S. Moag & Catherine Walsh Marriage License — May 10, 1935 Detroit Free Press',
+      year: 1935,
+      type: 'newspaper',
+      citation: 'Detroit Free Press, May 10, 1935, p. 26 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/97829214/',
+      notes: 'Detroit vital statistics column recording marriage license issued to Edwin S. Moag (age 28) and Catherine Walsh (age 26).',
+      transcript: [
+        '### DETROIT FREE PRESS • MAY 10, 1935, P. 26',
+        'Section: Vital Statistics of Detroit — Marriage Licenses',
+        'Entry: Edwin S. Moag, 28; Catherine Walsh, 26.'
+      ].join('\n')
+    },
+    edwinMoagCatherineObit1960: {
+      file: 'sources/edwin-stewart-moag-1960-detroitnews-catherine-obit.jpg',
+      thumb: 'sources/thumbs/edwin-stewart-moag-1960-detroitnews-catherine-obit.jpg',
+      title: 'Catherine (Walsh) Moag (Wife of Edwin S. Moag) — Mar. 23, 1960 Detroit News Death Notice',
+      year: 1960,
+      type: 'newspaper',
+      citation: 'The Detroit News, March 23, 1960, p. 7-D / p. 51 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/1409443182/',
+      notes: 'Death notice confirming Catherine Moag’s March 22, 1960 passing, husband Edwin S. Moag, children Dennis S., Mrs. Anthony Fonte (Mary Ann), Maureen, and Sally, and siblings Leon J. Walsh and Mrs. Walter J. Dunne.',
+      transcript: [
+        '### THE DETROIT NEWS • MARCH 23, 1960, P. 7-D (P. 51)',
+        'Heading: MOAG—Catherine',
+        'Notice: March 22 [1960], beloved wife of Edwin S., dear mother of Dennis S., Mrs. Anthony Fonte (Mary Ann), Maureen, and Sally; sister of Leon J. Walsh and Mrs. Walter J. Dunne. Funeral from Ted C. Sullivan Funeral Home to Precious Blood Church.'
+      ].join('\n')
+    },
+    edwinMoagObit1994: {
+      file: 'sources/edwin-stewart-moag-1994-freepress-obit.jpg',
+      thumb: 'sources/thumbs/edwin-stewart-moag-1994-freepress-obit.jpg',
+      title: 'Edwin S. Moag — Mar. 23, 1994 Detroit Free Press Death Notice',
+      year: 1994,
+      type: 'newspaper',
+      citation: 'Detroit Free Press, March 23, 1994, p. 2B / p. 16 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/97751152/',
+      notes: 'Death notice confirming Edwin S. Moag’s March 18, 1994 passing at age 87, late wife Catherine, children Mary (Tony) Fonte, Maureen, Sally, and late Dennis, grandchildren, great-grandchildren, and Memorial Mass at St. Collette Church, Livonia.',
+      transcript: [
+        '### DETROIT FREE PRESS • MARCH 23, 1994, P. 2B (P. 16)',
+        'Heading: MOAG — EDWIN S.',
+        'Vital Details: Age 87, died March 18, 1994; beloved husband of the late Catherine.',
+        'Survivors & Service: Children Mary (Tony) Fonte, Maureen, Sally, and the late Dennis; grandchildren Mark, Sandy, Kevin, Chris, Kristin, Sue, and Teri; great-grandfather of Callee and Patrick Kelly; Memorial Mass at St. Collette Church, Livonia.'
+      ].join('\n')
+    },
+    marieWeberObit1994: {
+      file: 'sources/marie-weber-1994-tribune-obit.jpg',
+      thumb: 'sources/thumbs/marie-weber-1994-tribune-obit.jpg',
+      title: 'Marie W. (Weber) Moag — Oct. 2, 1994 Chicago Tribune Death Notice',
+      year: 1994,
+      type: 'newspaper',
+      citation: 'Chicago Tribune, October 2, 1994, Sec. 2, p. 7 / p. 111 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/167146695/',
+      notes: 'Chicago Tribune death notice confirming Marie W. Moag, age 94, of Chicago and Evanston, sons Joseph (Helen), John (Joan), and James (Linda) Moag, 12 grandchildren, 17 great-grandchildren, and surviving sister Isabel Christensen.',
+      transcript: [
+        '### CHICAGO TRIBUNE • OCTOBER 2, 1994, SEC. 2, P. 7 (P. 111)',
+        'Heading: MOAG',
+        'Notice: Marie W. Moag, age 94, of Chicago and Evanston; beloved mother of Joseph (Helen), John (Joan), and James (Linda) Moag; loving grandmother of 12 and great-grandmother of 17; dear sister of Isabel Christensen. Funeral Mass and interment private.'
+      ].join('\n')
+    },
+    josephWeberObit1942: {
+      file: 'sources/joseph-weber-1942-tribune-obit.jpg',
+      thumb: 'sources/thumbs/joseph-weber-1942-tribune-obit.jpg',
+      title: 'Joseph B. Weber (Master Plumber & Chicago Zouaves Captain) — Dec. 9, 1942 Chicago Tribune',
+      year: 1942,
+      type: 'newspaper',
+      citation: 'Chicago Tribune, December 9, 1942, p. 26 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/370748612/',
+      notes: 'Editorial obituary revealing that lifelong Chicago resident Joseph B. Weber (age 76, 2916 Burling St.) was a captain in the old Chicago Zouaves and a master plumber since 1905.',
+      transcript: [
+        '### CHICAGO TRIBUNE • DECEMBER 9, 1942, P. 26 (OBITUARIES)',
+        'Heading: Joseph B. Weber.',
+        'Summary: Died Monday [Dec. 7, 1942] at his home, 2916 Burling St., age 76; lifetime Chicago resident, captain in the old Chicago Zouaves, and master plumber since 1905; services at St. Sebastian’s Church; survived by widow Ida, five daughters, and two sons.'
+      ].join('\n')
+    },
+    josephWeberNotice1942: {
+      file: 'sources/joseph-weber-1942-tribune-notice.jpg',
+      thumb: 'sources/thumbs/joseph-weber-1942-tribune-notice.jpg',
+      title: 'Joseph B. Weber — Dec. 9, 1942 Chicago Tribune Death Notice',
+      year: 1942,
+      type: 'newspaper',
+      citation: 'Chicago Tribune, December 9, 1942, p. 26 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/370748612/',
+      notes: 'Paid death notice confirming Dec. 7, 1942 death, wife Ida Louise née Bies, all seven children (Dorothy Donovan, Edith Myers, Marie Moag, Joseph G., Isabel Christensen, Angela Schmidt, Robert L.), Plumbing Contractors Association membership, and St. Boniface Cemetery interment.',
+      transcript: [
+        '### CHICAGO TRIBUNE • DECEMBER 9, 1942, P. 26 (DEATH NOTICES)',
+        'Heading: WEBER',
+        'Notice: Joseph B. Weber, Dec. 7, 1942, of 2916 Burling St., beloved husband of Ida Louise née Bies; father of Dorothy Donovan, Edith Myers, Marie Moag, Joseph G., Isabel Christensen, Angela Schmidt, and Robert L.; member of Plumbing Contractors Association; St. Sebastian’s Church; interment St. Boniface Cemetery.'
+      ].join('\n')
+    },
+    idaBiesObit1943: {
+      file: 'sources/ida-bies-1943-tribune-obit.jpg',
+      thumb: 'sources/thumbs/ida-bies-1943-tribune-obit.jpg',
+      title: 'Ida (Bies) Weber — July 6, 1943 Chicago Tribune Death Notice',
+      year: 1943,
+      type: 'newspaper',
+      citation: 'Chicago Tribune, July 6, 1943, p. 24 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/372158298/',
+      notes: 'Death notice confirming July 4, 1943 death, maiden name Bies, late husband Joseph B. Weber, all seven children with residences (Dorothy M. Donovan of Oak Park, Edith Myers of Bedford OH, Marie Moag, Joseph G. of Lake Bluff, Isabel Christensen, Angela Schmidt of Mount Prospect, Robert L.), 15 grandchildren, and St. Boniface Cemetery burial.',
+      transcript: [
+        '### CHICAGO TRIBUNE • JULY 6, 1943, P. 24 (DEATH NOTICES)',
+        'Heading: WEBER',
+        'Notice: Ida Weber née Bies, July 4, 1943, of 2916 Burling St., beloved wife of the late Joseph B.; mother of Mrs. Dorothy M. Donovan (Oak Park, IL), Mrs. Edith Myers (Bedford, OH), Mrs. Marie Moag, Joseph G. (Lake Bluff, IL), Mrs. Isabel Christensen, Mrs. Angela Schmidt (Mount Prospect, IL), and Robert L.; 15 grandchildren; St. Sebastian’s Church; interment St. Boniface Cemetery.'
+      ].join('\n')
     }
   };
 
@@ -1529,9 +1665,11 @@
         doc('johnMoagBirth1900'),
         doc('stewartMoagCensus1910'),
         doc('moagFlemmingMarriage1923'),
-        doc('johnMoagCensus1930')
+        doc('johnMoagCensus1930'),
+        doc('johnMoagKofC1931')
       ],
       sources: [
+        { label: 'The Detroit News — Dearborn K. of C. Portrait Photo of Jack Moag (Feb. 8, 1931, p. 48)', url: 'https://www.newspapers.com/image/1379047640/' },
         { label: 'Michigan Birth Register #4615 (Mar. 11, 1900, Detroit, MI)', url: 'https://www.ancestry.com/' },
         { label: 'Michigan Marriage Return (July 10, 1923) & 1910/1930 U.S. Censuses', url: 'https://www.ancestry.com/' },
         { label: 'Alabama Deaths, 1908–1974 — John Andrew Moag, Cert #22354 (FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/1:1:JDTM-3XS' }
@@ -1566,9 +1704,11 @@
       ],
       documents: [
         doc('moagFlemmingMarriage1923'),
-        doc('beatriceDeath1927')
+        doc('beatriceDeath1927'),
+        doc('beatriceFlemmingObit1927')
       ],
       sources: [
+        { label: 'The Detroit News — Beatrice (Flemming) Moag Death Notice (Apr. 22, 1927, p. 52)', url: 'https://www.newspapers.com/image/1378899210/' },
         { label: 'Michigan Certificate of Death, File #58281495 (Apr. 21, 1927, Detroit)', url: 'https://www.ancestry.com/' },
         { label: 'Michigan Marriage Return (July 10, 1923, Detroit)', url: 'https://www.ancestry.com/' },
         { label: 'Rosie’s Genealogy World — Flemming / Deimel Family (Detroit)', url: 'https://www.rosiesgenealogyworld.com/' }
@@ -1603,10 +1743,16 @@
       documents: [
         doc('stewartMoagCensus1910'),
         doc('stewartMoagObit1926'),
+        doc('edwinMoagMarriage1935'),
         doc('edwinMoagDraft1940'),
-        doc('maryClancyObit1954')
+        doc('maryClancyObit1954'),
+        doc('edwinMoagCatherineObit1960'),
+        doc('edwinMoagObit1994')
       ],
       sources: [
+        { label: 'Detroit Free Press — Marriage License: Edwin S. Moag & Catherine Walsh (May 10, 1935, p. 26)', url: 'https://www.newspapers.com/image/97829214/' },
+        { label: 'The Detroit News — Catherine Moag Death Notice (Mar. 23, 1960, p. 7-D)', url: 'https://www.newspapers.com/image/1409443182/' },
+        { label: 'Detroit Free Press — Edwin S. Moag Death Notice (Mar. 23, 1994, p. 2B)', url: 'https://www.newspapers.com/image/97751152/' },
         { label: 'U.S. WWII Draft Registration Card — Edwin Stewart Moag (1940, Detroit)', url: 'https://www.ancestry.com/' },
         { label: 'Detroit Free Press — Mother Mary Ann Moag Obituary (Sept. 13, 1954, p. 32)', url: 'https://www.newspapers.com/image/98298987/?article=d8fc0b83-ad33-4dad-bad6-b31b6f39aa3c' },
         { label: 'Condon Family Outline (scondon.net) — Edwin Stewart Moag & Catherine Walsh', url: 'https://www.scondon.net/' },
@@ -1659,9 +1805,11 @@
         doc('josephWeberCensus1920'),
         doc('johnMoagCensus1930'),
         doc('josephWeberCensus1940'),
-        doc('marieMoagCensus1950')
+        doc('marieMoagCensus1950'),
+        doc('marieWeberObit1994')
       ],
       sources: [
+        { label: 'Chicago Tribune — Marie W. Moag Death Notice (Oct. 2, 1994, Sec. 2, p. 7)', url: 'https://www.newspapers.com/image/167146695/' },
         { label: '1900, 1920, 1930, 1940 & 1950 U.S. Federal Censuses (Chicago & Detroit)', url: 'https://www.ancestry.com/' },
         { label: 'All Saints Catholic Cemetery Burial Record (Des Plaines, IL, Sept. 29, 1994)', url: 'https://www.ancestry.com/' },
         { label: 'Harvey Tribune (March 15, 1962, p. 17) — Mrs. Marie Moag of Chicago', url: 'https://newspaperarchive.com/' }
@@ -1780,10 +1928,15 @@
       branch: 'weber',
       generation: 4,
       status: 'verified',
-      tagline: 'Chicago plumber who married Ida Bies in 1894',
+      tagline: 'Chicago master plumber (since 1905) & captain in the old Chicago Zouaves; married Ida Bies in 1894',
       summary:
-        'The Chicago marriage license names Joseph B. Weber and Ida Bies. Their household included daughter Marie in 1920 and again in 1940. Joseph is listed as a plumber in both schedules.',
+        'The Chicago marriage license names Joseph B. Weber and Ida Bies. Their household included daughter Marie in 1920 and again in 1940. His December 9, 1942 Chicago Tribune editorial obituary and death notice identify him as a master plumber since 1905, a captain in the old Chicago Zouaves, and father of seven children.',
       tidbits: [
+        {
+          title: 'Captain in the Old Chicago Zouaves & Master Plumber Since 1905',
+          text: 'His Dec. 9, 1942 Chicago Tribune editorial obituary and companion death notice record that the lifelong Chicago resident served as a captain in the old Chicago Zouaves, worked in plumbing throughout his adult life (master plumber since 1905; Plumbing Contractors Association member), and was survived by widow Ida and seven children (Dorothy Donovan, Edith Myers, Marie Moag, Joseph G., Isabel Christensen, Angela Schmidt, and Robert L.).',
+          confidence: 'verified'
+        },
         {
           title: 'Evidence for the earlier Weber generation',
           text: 'The 1870 census places Joseph with Mathias and Ann Webber. The Bierfeld birth record identifies Anna Maria Simon’s parents. A marriage record is needed to connect the two records independently.',
@@ -1808,9 +1961,12 @@
         doc('matthewWeberCensus1880'),
         doc('weberBiesMarriage1894'),
         doc('josephWeberCensus1920'),
-        doc('josephWeberCensus1940')
+        doc('josephWeberCensus1940'),
+        doc('josephWeberObit1942'),
+        doc('josephWeberNotice1942')
       ],
       sources: [
+        { label: 'Chicago Tribune — Joseph B. Weber Obituary & Death Notice (Dec. 9, 1942, p. 26)', url: 'https://www.newspapers.com/image/370748612/' },
         { label: 'Cook County Marriage Certificate — Joseph B. Weber & Ida Bies (Sept. 18, 1894)', url: 'https://www.ancestry.com/' },
         { label: '1870, 1880, 1900, 1920 & 1940 U.S. Federal Censuses (Chicago, IL)', url: 'https://www.ancestry.com/' },
         { label: 'St. Boniface Catholic Cemetery Burial Record (Chicago, Dec. 7, 1942)', url: 'https://www.ancestry.com/' }
@@ -1844,9 +2000,11 @@
       documents: [
         doc('weberBiesMarriage1894'),
         doc('josephWeberCensus1920'),
-        doc('josephWeberCensus1940')
+        doc('josephWeberCensus1940'),
+        doc('idaBiesObit1943')
       ],
       sources: [
+        { label: 'Chicago Tribune — Ida (Bies) Weber Death Notice (July 6, 1943, p. 24)', url: 'https://www.newspapers.com/image/372158298/' },
         { label: 'Cook County Marriage Certificate (Sept. 18, 1894) & 1900/1920/1940 Censuses', url: 'https://www.ancestry.com/' },
         { label: 'Illinois Death Record & St. Boniface Cemetery Burial (July 4, 1943, Chicago)', url: 'https://www.ancestry.com/' },
         { label: 'Vereinigung für die Heimatkunde im Landkreis Saarlouis (Nalbacher Tal / Roden)', url: 'https://www.vfh-saarlouis.de/' },

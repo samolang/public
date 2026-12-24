@@ -82,7 +82,7 @@
     {
       id: 'vernon-swanson',
       name: 'Vernon Swanson',
-      dates: 'Dec. 13, 1898 – Aug. 1973',
+      dates: 'Dec. 13, 1898 – Aug. 30, 1973',
       birthYear: 1898,
       deathYear: 1973,
       birthPlace: 'Chicago, Illinois',
@@ -166,11 +166,21 @@
           type: 'census',
           citation: '1950 U.S. Federal Census, Chicago, Cook County, Illinois (7946 Ingleside Ave.)',
           notes: 'Vernon, Josephine and Joan lived at 7946 Ingleside Avenue in 1950. Compare the Moag household at 7926 in the same district.'
+        },
+        {
+          file: 'sources/vernon-swanson-1973-sun-obit.jpg',
+          thumb: 'sources/thumbs/vernon-swanson-1973-sun-obit.jpg',
+          title: 'Vernon Swanson — Aug. 31, 1973 Baltimore Sun Death Notice',
+          year: 1973,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, August 31, 1973, p. C14 / p. 34 (Newspapers.com)',
+          notes: 'Verifies exact death date August 30, 1973, wife Josephine Swanson (née Plattner), daughter Mrs. John Moag, all six Moag grandchildren, Mitchell-Wiedefeld service, and Dulaney Valley Memorial Cemetery interment.'
         }
       ],
       chartNotes:
-        'December 13, 1898 is the self-reported date. Obtain the 1920 schedule preceding Clara’s entry before assigning her household to Vernon.',
+        'December 13, 1898 is the self-reported date, and his Aug. 31, 1973 Baltimore Sun death notice verifies his August 30, 1973 passing and Dulaney Valley Memorial Cemetery burial.',
       sources: [
+        { label: 'The Baltimore Sun — Vernon Swanson Death Notice (Aug. 31, 1973, p. C14)', url: 'https://www.newspapers.com/image/377344374/' },
         { label: '1918 WWI Draft Registration Card (Chicago, IL)', url: 'https://www.ancestry.com/' },
         { label: '1900, 1910, 1920 & 1950 U.S. Federal Censuses (Chicago, IL) & 1930 Census (San Francisco, CA)', url: 'https://www.ancestry.com/' },
         { label: 'AncestryDNA Pro Tools ThruLines (Bygland, Aust-Agder / Bode, IA Shared Match Cluster)', url: 'https://www.ancestry.com/' },
@@ -639,11 +649,21 @@
           type: 'death',
           citation: 'Indiana State Board of Health Certificate of Death (DeMotte, Jasper County, IN, Aug. 2, 1947)',
           notes: 'The certificate records death on August 2, 1947 in DeMotte. The informant reported May 17, 1870 in Germany and named Phillipp Plattner and Amelia Schlussel as the parents.'
+        },
+        {
+          file: 'sources/henry-plattner-1947-tribune-obit.jpg',
+          thumb: 'sources/thumbs/henry-plattner-1947-tribune-obit.jpg',
+          title: 'Henry Plattner — Aug. 4, 1947 Chicago Tribune Death Notice',
+          year: 1947,
+          type: 'newspaper',
+          citation: 'Chicago Tribune, August 4, 1947, p. 24 (Newspapers.com)',
+          notes: 'Death notice linking DeMotte, IN back to 5234 S. Maplewood Ave., Chicago, naming wife Frieda, children Martin R., Josephine Swanson, late Henry, stepson Arthur E., St. Clare of Montefalco Church, and St. Mary’s Cemetery.'
         }
       ],
       chartNotes:
         'Seek Henry’s May 1870 baptism and the marriage of his parents. Zornheim and Nieder-Olm are search leads only.',
       sources: [
+        { label: 'Chicago Tribune — Henry Plattner Death Notice (Aug. 4, 1947, p. 24)', url: 'https://www.newspapers.com/image/370459533/' },
         { label: 'Indiana Certificate of Death (DeMotte, Jasper Co., IN, Aug. 2, 1947)', url: 'https://www.ancestry.com/' },
         { label: 'Cook County Naturalization Index (Oct. 6, 1892) & 1900/1910/1920 Chicago Censuses', url: 'https://www.ancestry.com/' },
         { label: 'FamilySearch Ancestors (Henricus Plattner / Martin Robert Plattner)', url: 'https://ancestors.familysearch.org/' }
@@ -885,8 +905,8 @@
           confidence: 'strong-lead'
         },
         {
-          title: 'Family & Forest Park Burial',
-          text: 'Married Alice Bertha Rempet (1898–1986) on Nov. 23, 1921 in Cook County, Illinois; father of Robert Martin Plattner (1923–2010). Died July 12, 1963 at age 68 and was buried in the Forest Park, Illinois cemetery corridor. Distinct from elder German-born Martin Plattner (b. ~1872) at 6107 S. Artesian Ave.',
+          title: 'Family & Concordia Cemetery Burial',
+          text: 'Married Alice Bertha Rempet (1898–1986) on Nov. 23, 1921 in Cook County, Illinois; father of Robert Martin Plattner (1923–2010) and Marilyn Jane (Edward) Riebow (per his July 14, 1963 Chicago Tribune death notice). Died July 12, 1963 at age 68 with interment at Concordia Cemetery [Forest Park, Illinois]. Distinct from elder German-born Martin Plattner (b. ~1872) at 6107 S. Artesian Ave.',
           confidence: 'strong-lead'
         }
       ],
@@ -954,11 +974,21 @@
           type: 'military',
           citation: 'U.S. Army Transport Service Incoming Passenger Lists (USS Maui, St. Nazaire Apr. 21 → Philadelphia May 3, 1919)',
           notes: 'Lists Wagoner Martin R. Plattner (#2095962), Supply Co., 109th Infantry, 28th Division returning home from France aboard USS Maui.'
+        },
+        {
+          file: 'sources/martin-robert-plattner-1963-tribune-obit.jpg',
+          thumb: 'sources/thumbs/martin-robert-plattner-1963-tribune-obit.jpg',
+          title: 'Martin R. Plattner — July 14, 1963 Chicago Tribune Death Notice',
+          year: 1963,
+          type: 'newspaper',
+          citation: 'Chicago Tribune, July 14, 1963, p. 48 (Newspapers.com)',
+          notes: 'Confirms wife Alice née Rempet, children Robert M. (Lila) and Marilyn Jane (Edward) Riebow, sister Josephine (Vernon) Swanson, late brother Henry, stepmother Frieda Plattner, stepbrother Arthur Plattner, and Concordia Cemetery [Forest Park] burial.'
         }
       ],
       chartNotes:
         'Both manifests identify Martin. Use January 15 as the date he reported, pending comparison with the original Chicago birth register.',
       sources: [
+        { label: 'Chicago Tribune — Martin R. Plattner Death Notice (July 14, 1963, p. 48)', url: 'https://www.newspapers.com/image/374667227/' },
         { label: 'Fold3 — SS Euripides Outgoing Army Transport Manifest (June 20, 1918)', url: 'https://www.fold3.com/sub-image/623220491' },
         { label: '1917 WWI Draft Card & 1919 USS Maui Return Manifest (Ancestry/NARA)', url: 'https://www.ancestry.com/' },
         { label: 'The Twenty-Eighth Division: Pennsylvania’s Guard in the World War (Internet Archive)', url: 'https://archive.org/' },
@@ -1048,11 +1078,31 @@
           type: 'military',
           citation: 'U.S. Army WWI Burial Case File Card (Back), Service #4246159 (Fold3)',
           notes: 'The card traces shipment via Antwerp and Hoboken to Chicago. Joseph A. Kowske is the consignee. The reburial and cemetery fields are blank.'
+        },
+        {
+          file: 'sources/henry-john-plattner-1919-minneapolis-casualties.jpg',
+          thumb: 'sources/thumbs/henry-john-plattner-1919-minneapolis-casualties.jpg',
+          title: 'Pvt. Henry J. Plattner (Official Army Casualty List) — July 14, 1919 Minneapolis Journal',
+          year: 1919,
+          type: 'newspaper',
+          citation: 'The Minneapolis Journal (MN), July 14, 1919, p. 6 (Newspapers.com)',
+          notes: 'Official U.S. Army WWI casualty release listing "Private Henry J. Plattner, Chicago" under "DIED FROM ACCIDENT, OTHER CAUSES."'
+        },
+        {
+          file: 'sources/henry-john-plattner-1919-comeback-missing.jpg',
+          thumb: 'sources/thumbs/henry-john-plattner-1919-comeback-missing.jpg',
+          title: 'Pvt. Henry J. Plattner ("Port of Missing Men" Inquiry) — Aug. 6, 1919 Walter Reed Come-Back',
+          year: 1919,
+          type: 'newspaper',
+          citation: 'The Come-Back (Walter Reed General Hospital, Washington, D.C.), August 6, 1919, p. 10 (Newspapers.com)',
+          notes: 'Inquiry filed by across-the-street neighbor Miss Louise C. Hummel (5233 S. Maplewood Ave., Chicago) noting Henry’s captain unofficially reported June 2, 1919 that he drowned at Hönningen, Germany on May 14, 1919.'
         }
       ],
       chartNotes:
         'Obtain the cemetery interment register or Chicago burial permit for the final resting place.',
       sources: [
+        { label: 'The Minneapolis Journal — U.S. Army Casualty List (July 14, 1919, p. 6)', url: 'https://www.newspapers.com/image/810807495/' },
+        { label: 'The Come-Back (Walter Reed) — "The Port of Missing Men" Inquiry (Aug. 6, 1919, p. 10)', url: 'https://www.newspapers.com/image/1141880026/' },
         { label: 'Fold3 — WWI Burial Card Front (#4246159, Drowned in Ahr River, May 14, 1919)', url: 'https://www.fold3.com/image/705196847' },
         { label: 'Fold3 — WWI Burial Card Back (Disinterred Aug. 9, 1920; USAT Princess Matoika)', url: 'https://www.fold3.com/image/705196848' },
         { label: '1918 WWI Draft Card (Chicago, IL, DOB Nov. 22, 1896)', url: 'https://www.ancestry.com/' },
@@ -1688,6 +1738,46 @@
         'Received at Destination: 9-24-20 (Sept. 24, 1920) by Above.',
         '### REBURIAL',
         'Reburial date and cemetery number: [blank]. Receipt in Chicago is the last completed step.'
+      ].join('\n')
+    },
+    'sources/vernon-swanson-1973-sun-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/377344374/',
+      transcript: [
+        '### THE BALTIMORE SUN • AUGUST 31, 1973, P. C14 (P. 34)',
+        'Heading: SWANSON',
+        'Notice: On August 30, 1973, Vernon, beloved husband of Josephine Swanson (née Plattner), devoted father of Mrs. John Moag, grandfather of Johnny, Beth, Jennifer, Tony, Gavin, and Brendan Moag. Services at Mitchell-Wiedefeld Home, 6500 York Rd.; interment in Dulaney Valley Memorial Cemetery.'
+      ].join('\n')
+    },
+    'sources/martin-robert-plattner-1963-tribune-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/374667227/',
+      transcript: [
+        '### CHICAGO TRIBUNE • JULY 14, 1963, P. 48 (DEATH NOTICES)',
+        'Heading: Plattner',
+        'Notice: Martin R. Plattner, beloved husband of Alice née Rempet; fond father of Robert M. (Lila) and Marilyn Jane (Edward) Riebow; grandfather of four; dear brother of Josephine (Vernon) Swanson and the late Henry; stepson of Frieda Plattner; stepbrother of Arthur Plattner. Service Monday at Bourne Chapel, Kedzie Ave. at 65th Pl.; interment Concordia Cemetery.'
+      ].join('\n')
+    },
+    'sources/henry-john-plattner-1919-minneapolis-casualties.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/810807495/',
+      transcript: [
+        '### THE MINNEAPOLIS JOURNAL • JULY 14, 1919, P. 6',
+        'Headline: ARMY CASUALTIES — DIED FROM ACCIDENT, OTHER CAUSES',
+        'Entry: Private Henry J. Plattner, Chicago.'
+      ].join('\n')
+    },
+    'sources/henry-john-plattner-1919-comeback-missing.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/1141880026/',
+      transcript: [
+        '### THE COME-BACK (WALTER REED GENERAL HOSPITAL, D.C.) • AUGUST 6, 1919, P. 10',
+        'Feature: THE PORT OF MISSING MEN',
+        'Entry: Private Henry J. Plattner, Company C, 54th Infantry, 6th Division (4246159). Unofficially reported June 2, 1919, by his captain to have been drowned while at Honningen, Germany, May 14, 1919. No official information received to date. Inquiry made by Miss Louise C. Hummel, 5233 S. Maplewood Avenue, Chicago, Ill.'
+      ].join('\n')
+    },
+    'sources/henry-plattner-1947-tribune-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/370459533/',
+      transcript: [
+        '### CHICAGO TRIBUNE • AUGUST 4, 1947, P. 24 (DEATH NOTICES)',
+        'Heading: PLATTNER',
+        'Notice: Henry Plattner, late of DeMotte, Ind., formerly of 5234 S. Maplewood Ave., loving husband of Frieda Plattner, beloved father of Martin R., Josephine Swanson, and the late Henry, stepfather of Arthur E. Funeral Tuesday, Aug. 5, from chapel at 5112 S. Western Ave. to St. Clare of Montefalco Church; interment St. Mary’s Cemetery.'
       ].join('\n')
     }
   };
