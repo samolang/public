@@ -48,6 +48,17 @@
     '-1': 'Gen −1 · Next Generation'
   };
 
+  const DOC_TYPE_META = {
+    death:    { id: 'death',    label: 'Death',    colorDark: '#fb7185', colorLight: '#be123c' },
+    birth:    { id: 'birth',    label: 'Birth',    colorDark: '#34d399', colorLight: '#0f7653' },
+    marriage: { id: 'marriage', label: 'Marriage', colorDark: '#f472b6', colorLight: '#a63e6c' },
+    census:   { id: 'census',   label: 'Census',   colorDark: '#60a5fa', colorLight: '#2563eb' },
+    military: { id: 'military', label: 'Military', colorDark: '#fbbf24', colorLight: '#b45309' },
+    deed:     { id: 'deed',     label: 'Deed',     colorDark: '#a78bfa', colorLight: '#6d28d9' },
+    photo:    { id: 'photo',    label: 'Photo',    colorDark: '#38bdf8', colorLight: '#0284c7' },
+    vital:    { id: 'vital',    label: 'Vital',    colorDark: '#2dd4bf', colorLight: '#0f766e' }
+  };
+
   const FAMILY_DATA = {
     people: {},
     edges: [],
@@ -57,7 +68,8 @@
     meta: {
       branches: BRANCH_META,
       statuses: STATUS_META,
-      generations: GENERATION_LABELS
+      generations: GENERATION_LABELS,
+      docTypes: DOC_TYPE_META
     },
     addPeople(list) {
       if (!Array.isArray(list)) return;

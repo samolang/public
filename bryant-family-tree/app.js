@@ -24,6 +24,16 @@
   const BRANCH_META = META.branches || {};
   const STATUS_META = META.statuses || {};
   const GEN_LABELS = META.generations || {};
+  const DOC_TYPE_META = META.docTypes || {
+    death:    { id: 'death',    label: 'Death',    colorDark: '#fb7185', colorLight: '#be123c' },
+    birth:    { id: 'birth',    label: 'Birth',    colorDark: '#34d399', colorLight: '#0f7653' },
+    marriage: { id: 'marriage', label: 'Marriage', colorDark: '#f472b6', colorLight: '#a63e6c' },
+    census:   { id: 'census',   label: 'Census',   colorDark: '#60a5fa', colorLight: '#2563eb' },
+    military: { id: 'military', label: 'Military', colorDark: '#fbbf24', colorLight: '#b45309' },
+    deed:     { id: 'deed',     label: 'Deed',     colorDark: '#a78bfa', colorLight: '#6d28d9' },
+    photo:    { id: 'photo',    label: 'Photo',    colorDark: '#38bdf8', colorLight: '#0284c7' },
+    vital:    { id: 'vital',    label: 'Vital',    colorDark: '#2dd4bf', colorLight: '#0f766e' }
+  };
 
   // Layout Geometry Constants (sync with styles.css .person-card)
   const CARD_W = 228;
@@ -57,6 +67,59 @@
     const trimmed = url.trim();
     if (/^https?:\/\//i.test(trimmed)) return trimmed;
     return null;
+  }
+
+  function safeAssetPath(p) {
+    if (typeof p !== 'string') return null;
+    const trimmed = p.trim();
+    if (!trimmed) return null;
+    if (/^https?:\/\//i.test(trimmed)) return trimmed;
+    if (/^[a-zA-Z0-9_\-./]+$/.test(trimmed) && !trimmed.includes('..') && !trimmed.startsWith('/')) {
+      return trimmed;
+    }
+    return null;
+  }
+
+  function deriveThumbPath(filePath) {
+    const clean = safeAssetPath(filePath);
+    if (!clean) return null;
+    if (clean.startsWith('sources/') && !clean.startsWith('sources/thumbs/')) {
+      return 'sources/thumbs/' + clean.slice('sources/'.length);
+    }
+    return clean;
+  }
+
+  function getDocTypeInfo(typeId) {
+    const key = String(typeId || 'vital').toLowerCase();
+    return DOC_TYPE_META[key] || { id: key, label: key.charAt(0).toUpperCase() + key.slice(1), colorDark: '#e2b857', colorLight: '#a67c1e' };
+  }
+
+  function getDocTypeColor(typeId) {
+    const info = getDocTypeInfo(typeId);
+    const theme = document.documentElement.getAttribute('data-theme') || 'dark';
+    return theme === 'light' ? info.colorLight : info.colorDark;
+  }
+
+  function getPersonDocuments(person) {
+    if (!person || !Array.isArray(person.documents)) return [];
+    const list = [];
+    for (const raw of person.documents) {
+      if (!raw || typeof raw !== 'object') continue;
+      const file = safeAssetPath(raw.file);
+      if (!file) continue;
+      const thumb = safeAssetPath(raw.thumb) || deriveThumbPath(file);
+      list.push({
+        file,
+        thumb,
+        title: raw.title || file.split('/').pop(),
+        year: raw.year || '',
+        type: String(raw.type || 'vital').toLowerCase(),
+        citation: raw.citation || '',
+        notes: raw.notes || '',
+        personIds: [person.id]
+      });
+    }
+    return list;
   }
 
   function truncate(str, max) {
@@ -184,6 +247,8 @@
   const PERSON_DNA = {}; // personId -> [dnaId, ...]
   const TIMELINE_ITEMS = [];
   const PRESETS = [];
+  const ARCHIVE_DOCS = [];
+  const ARCHIVE_DOC_BY_FILE = new Map();
 
   function initIndexes() {
     for (const id of Object.keys(PEOPLE)) {
@@ -415,6 +480,40 @@
         }
       );
     }
+    // 7. Build deduplicated Primary Sources Archive index across all loaded people
+    ARCHIVE_DOCS.length = 0;
+    ARCHIVE_DOC_BY_FILE.clear();
+    for (const p of Object.values(PEOPLE)) {
+      const docs = getPersonDocuments(p);
+      for (const doc of docs) {
+        if (ARCHIVE_DOC_BY_FILE.has(doc.file)) {
+          const existing = ARCHIVE_DOC_BY_FILE.get(doc.file);
+          if (!existing.personIds.includes(p.id)) existing.personIds.push(p.id);
+          if (!existing.citation && doc.citation) existing.citation = doc.citation;
+          if (!existing.notes && doc.notes) existing.notes = doc.notes;
+          if (!existing.year && doc.year) existing.year = doc.year;
+        } else {
+          const entry = {
+            file: doc.file,
+            thumb: doc.thumb,
+            title: doc.title,
+            year: doc.year,
+            type: doc.type,
+            citation: doc.citation,
+            notes: doc.notes,
+            personIds: [p.id]
+          };
+          ARCHIVE_DOC_BY_FILE.set(doc.file, entry);
+          ARCHIVE_DOCS.push(entry);
+        }
+      }
+    }
+    ARCHIVE_DOCS.sort((a, b) => {
+      const ya = parseNumericYear(a.year) ?? 9999;
+      const yb = parseNumericYear(b.year) ?? 9999;
+      if (ya !== yb) return ya - yb;
+      return String(a.title).localeCompare(String(b.title));
+    });
   }
 
   function shortenPresetLabel(id, label) {
@@ -454,6 +553,17 @@
     selectedId: null,
     activeDnaId: null,
     timelineBranch: 'all',
+    sourcesType: 'all',
+    sourcesQuery: '',
+    lightbox: {
+      open: false,
+      list: [],
+      index: 0,
+      scale: 1,
+      panX: 0,
+      panY: 0,
+      rotation: 0
+    },
     expandedByNode: new Map(), // nodeId -> Set of IDs added by clicking +N on nodeId
     recentlyRevealed: new Set(),
     layout: {
@@ -478,6 +588,7 @@
     dom.searchResults = document.getElementById('search-results');
     dom.btnDna = document.getElementById('btn-dna');
     dom.btnTimeline = document.getElementById('btn-timeline');
+    dom.btnSources = document.getElementById('btn-sources');
     dom.btnTheme = document.getElementById('btn-theme');
 
     dom.workspace = document.getElementById('workspace');
@@ -498,6 +609,37 @@
     dom.timelineTitle = document.getElementById('timeline-title');
     dom.timelineFilters = document.getElementById('timeline-filters');
     dom.timelineContent = document.getElementById('timeline-content');
+
+    dom.sourcesPanel = document.getElementById('sources-panel');
+    dom.sourcesClose = document.getElementById('sources-close');
+    dom.sourcesTitle = document.getElementById('sources-title');
+    dom.sourcesFilterInput = document.getElementById('sources-filter-input');
+    dom.sourcesFilters = document.getElementById('sources-filters');
+    dom.sourcesContent = document.getElementById('sources-content');
+
+    dom.lightbox = document.getElementById('lightbox');
+    dom.lbCounter = document.getElementById('lb-counter');
+    dom.lbType = document.getElementById('lb-type');
+    dom.lbYear = document.getElementById('lb-year');
+    dom.lbTitle = document.getElementById('lb-title');
+    dom.lbZoomOut = document.getElementById('lb-zoom-out');
+    dom.lbZoomIn = document.getElementById('lb-zoom-in');
+    dom.lbZoomReadout = document.getElementById('lb-zoom-readout');
+    dom.lbZoomReset = document.getElementById('lb-zoom-reset');
+    dom.lbRotate = document.getElementById('lb-rotate');
+    dom.lbDownload = document.getElementById('lb-download');
+    dom.lbClose = document.getElementById('lb-close');
+    dom.lbPrev = document.getElementById('lb-prev');
+    dom.lbNext = document.getElementById('lb-next');
+    dom.lbCanvas = document.getElementById('lb-canvas');
+    dom.lbImg = document.getElementById('lb-img');
+    dom.lbFallback = document.getElementById('lb-fallback');
+    dom.lbFallbackPath = document.getElementById('lb-fallback-path');
+    dom.lbCitationRow = document.getElementById('lb-citation-row');
+    dom.lbCitation = document.getElementById('lb-citation');
+    dom.lbNotesRow = document.getElementById('lb-notes-row');
+    dom.lbNotes = document.getElementById('lb-notes');
+    dom.lbPeople = document.getElementById('lb-people');
 
     dom.dossierDrawer = document.getElementById('dossier-drawer');
     dom.dossierContent = document.getElementById('dossier-content');
@@ -1620,6 +1762,8 @@
       const hiddenIds = getExpandableHiddenIds(id);
       const collapsibleIds = hiddenIds.length === 0 ? getCollapsibleIds(id) : [];
       const dnaCount = (PERSON_DNA[id] || []).length;
+      const docs = getPersonDocuments(p);
+      const portraitThumb = p.portrait ? deriveThumbPath(p.portrait) : null;
 
       const card = document.createElement('article');
       card.className = 'person-card';
@@ -1643,6 +1787,25 @@
         expandBtnHtml = `<button type="button" class="card-expand-btn collapse-mode" data-expand-id="${escapeHtml(id)}" title="Collapse ${collapsibleIds.length} expanded relative${collapsibleIds.length === 1 ? '' : 's'}">&minus;</button>`;
       }
 
+      const docPipHtml = docs.length > 0
+        ? `<span class="card-doc-pip" title="${docs.length} primary source scan${docs.length === 1 ? '' : 's'}"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>${docs.length}</span>`
+        : '';
+
+      const bodyHtml = portraitThumb
+        ? `<div class="card-body has-portrait">
+            <span class="card-portrait-wrap">
+              <img class="card-portrait" src="${escapeHtml(portraitThumb)}" alt="" loading="lazy">
+            </span>
+            <div class="card-body-text">
+              <h3 class="card-name" title="${escapeHtml(p.name)}">${escapeHtml(p.name)}</h3>
+              <p class="card-tagline">${escapeHtml(p.tagline || p.summary || '')}</p>
+            </div>
+          </div>`
+        : `<div class="card-body">
+            <h3 class="card-name" title="${escapeHtml(p.name)}">${escapeHtml(p.name)}</h3>
+            <p class="card-tagline">${escapeHtml(p.tagline || p.summary || '')}</p>
+          </div>`;
+
       card.innerHTML = `
         <div class="card-meta-row">
           <span class="card-branch-pill" title="${escapeHtml(branch.label)} · ${escapeHtml(status.label)}">
@@ -1651,18 +1814,28 @@
           </span>
           <span class="card-dates" title="${escapeHtml(fullDates)}">${escapeHtml(cardDates)}</span>
         </div>
-        <div class="card-body">
-          <h3 class="card-name" title="${escapeHtml(p.name)}">${escapeHtml(p.name)}</h3>
-          <p class="card-tagline">${escapeHtml(p.tagline || p.summary || '')}</p>
-        </div>
+        ${bodyHtml}
         <div class="card-footer">
           <span class="card-place" title="${escapeHtml(placeText)}">
             ${dnaCount > 0 ? `<span class="card-dna-pip" title="${dnaCount} AncestryDNA link${dnaCount === 1 ? '' : 's'}">DNA</span>` : ''}
             <span>${escapeHtml(placeText)}</span>
           </span>
-          ${expandBtnHtml}
+          <span class="card-footer-right">
+            ${docPipHtml}
+            ${expandBtnHtml}
+          </span>
         </div>
       `;
+
+      if (portraitThumb) {
+        const imgEl = card.querySelector('.card-portrait');
+        if (imgEl) {
+          imgEl.addEventListener('error', () => {
+            const wrap = imgEl.closest('.card-portrait-wrap');
+            if (wrap) wrap.style.display = 'none';
+          });
+        }
+      }
 
       frag.appendChild(card);
     }
@@ -1801,7 +1974,11 @@
     if (!dom.dossierDrawer.classList.contains('hidden') && rect.width > 900) {
       rightInset = dom.dossierDrawer.offsetWidth + 16;
     }
-    if ((!dom.dnaPanel.classList.contains('hidden') || !dom.timelinePanel.classList.contains('hidden')) && rect.width > 960) {
+    const leftPanelOpen =
+      (dom.dnaPanel && !dom.dnaPanel.classList.contains('hidden')) ||
+      (dom.timelinePanel && !dom.timelinePanel.classList.contains('hidden')) ||
+      (dom.sourcesPanel && !dom.sourcesPanel.classList.contains('hidden'));
+    if (leftPanelOpen && rect.width > 960) {
       leftInset = 404;
     }
     return {
@@ -2062,6 +2239,9 @@
     const rel = REL[personId];
     const hiddenIds = getExpandableHiddenIds(personId);
     const dnaIds = PERSON_DNA[personId] || [];
+    const docs = getPersonDocuments(p);
+    const portraitFile = safeAssetPath(p.portrait);
+    const portraitThumb = portraitFile ? deriveThumbPath(portraitFile) : null;
 
     const akaParts = [];
     if (p.maidenName) akaParts.push(`née ${p.maidenName}`);
@@ -2099,6 +2279,43 @@
           </section>
         `;
       }
+    }
+
+    // Primary Sources Gallery (Scans & Archival Photographs)
+    let docsGalleryHtml = '';
+    if (docs.length > 0) {
+      const cards = docs.map((doc, idx) => {
+        const dt = getDocTypeInfo(doc.type);
+        const dtColor = getDocTypeColor(doc.type);
+        return `
+          <button type="button" class="doc-card" data-doc-idx="${idx}" title="Open high-resolution scan: ${escapeHtml(doc.title)}">
+            <span class="doc-thumb-wrap">
+              <img class="doc-thumb-img" src="${escapeHtml(doc.thumb || doc.file)}" alt="${escapeHtml(doc.title)}" loading="lazy">
+              <span class="doc-thumb-fallback hidden">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                </svg>
+                <span>${escapeHtml(dt.label)}</span>
+              </span>
+              <span class="doc-thumb-overlay">
+                <span class="doc-type-badge" style="--doc-color: ${escapeHtml(dtColor)};">${escapeHtml(dt.label)}</span>
+                ${doc.year ? `<span class="doc-year-pill">${escapeHtml(doc.year)}</span>` : ''}
+              </span>
+            </span>
+            <span class="doc-card-body">
+              <span class="doc-card-title">${escapeHtml(doc.title)}</span>
+              ${doc.notes ? `<span class="doc-card-note">${escapeHtml(doc.notes)}</span>` : ''}
+            </span>
+          </button>
+        `;
+      }).join('');
+      docsGalleryHtml = `
+        <section class="dossier-section">
+          <h3 class="section-heading">Primary Sources (${docs.length})</h3>
+          <div class="doc-grid">${cards}</div>
+        </section>
+      `;
     }
 
     // Tidbits HTML
@@ -2200,6 +2417,12 @@
       ? `Expand Connected (+${hiddenIds.length})`
       : 'All Links Visible';
 
+    const portraitBtnHtml = portraitFile
+      ? `<button type="button" class="dossier-portrait-btn" id="dossier-portrait-btn" title="View archival portrait in lightbox">
+           <img class="dossier-portrait-img" src="${escapeHtml(portraitThumb || portraitFile)}" alt="${escapeHtml(p.name)} portrait" loading="lazy">
+         </button>`
+      : '';
+
     dom.dossierContent.innerHTML = `
       <div class="dossier-header" style="--branch-color: ${escapeHtml(branchColor)};">
         <div class="dossier-badges">
@@ -2212,13 +2435,18 @@
           </div>
           <button type="button" class="close-btn" id="dossier-close-btn" aria-label="Close dossier">&times;</button>
         </div>
-        <h2 class="dossier-name">${escapeHtml(p.name)}</h2>
-        ${akaParts.length > 0 ? `<div class="dossier-aka">${escapeHtml(akaParts.join(' · '))}</div>` : ''}
-        <div class="dossier-vitals">
-          ${vitals.map(v => `
-            <span class="vital-label">${escapeHtml(v.label)}</span>
-            <span class="vital-value${v.mono ? ' mono' : ''}">${escapeHtml(v.value)}</span>
-          `).join('')}
+        <div class="dossier-identity">
+          ${portraitBtnHtml}
+          <div class="dossier-identity-text">
+            <h2 class="dossier-name">${escapeHtml(p.name)}</h2>
+            ${akaParts.length > 0 ? `<div class="dossier-aka">${escapeHtml(akaParts.join(' · '))}</div>` : ''}
+            <div class="dossier-vitals">
+              ${vitals.map(v => `
+                <span class="vital-label">${escapeHtml(v.label)}</span>
+                <span class="vital-value${v.mono ? ' mono' : ''}">${escapeHtml(v.value)}</span>
+              `).join('')}
+            </div>
+          </div>
         </div>
       </div>
 
@@ -2238,6 +2466,7 @@
         ` : ''}
 
         ${dnaHtml}
+        ${docsGalleryHtml}
         ${tidbitsHtml}
         ${familyGroupsHtml}
         ${chartNotesHtml}
@@ -2251,6 +2480,48 @@
     // Bind interactive controls inside freshly rendered dossier
     const closeBtn = document.getElementById('dossier-close-btn');
     if (closeBtn) closeBtn.addEventListener('click', closeDossier);
+
+    const portraitBtn = document.getElementById('dossier-portrait-btn');
+    if (portraitBtn && portraitFile) {
+      const pImg = portraitBtn.querySelector('.dossier-portrait-img');
+      if (pImg) {
+        pImg.addEventListener('error', () => { portraitBtn.style.display = 'none'; });
+      }
+      portraitBtn.addEventListener('click', () => {
+        const matchIdx = docs.findIndex(d => d.file === portraitFile);
+        if (matchIdx >= 0) {
+          openLightbox(docs, matchIdx);
+        } else {
+          openLightbox([{
+            file: portraitFile,
+            thumb: portraitThumb || portraitFile,
+            title: `${p.name} — Archival Portrait`,
+            year: p.birthYear || '',
+            type: 'photo',
+            citation: '',
+            notes: p.tagline || '',
+            personIds: [p.id]
+          }], 0);
+        }
+      });
+    }
+
+    dom.dossierContent.querySelectorAll('.doc-thumb-img').forEach(img => {
+      img.addEventListener('error', () => {
+        img.classList.add('hidden');
+        const fb = img.parentElement && img.parentElement.querySelector('.doc-thumb-fallback');
+        if (fb) fb.classList.remove('hidden');
+      });
+    });
+
+    dom.dossierContent.querySelectorAll('[data-doc-idx]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const idx = parseInt(btn.dataset.docIdx, 10);
+        if (!Number.isNaN(idx) && docs[idx]) {
+          openLightbox(docs, idx);
+        }
+      });
+    });
 
     dom.dossierContent.querySelectorAll('[data-dossier-action]').forEach(btn => {
       btn.addEventListener('click', () => {
@@ -2427,6 +2698,15 @@
             fields.push({ text: tb.title || '', weight: 62 });
             fields.push({ text: tb.text || '', weight: 48 });
           }
+        }
+      }
+
+      if (Array.isArray(p.documents)) {
+        for (const doc of p.documents) {
+          if (!doc) continue;
+          if (doc.title) fields.push({ text: doc.title, weight: 52 });
+          if (doc.notes) fields.push({ text: doc.notes, weight: 42 });
+          if (doc.citation) fields.push({ text: doc.citation, weight: 32 });
         }
       }
 
@@ -2808,6 +3088,329 @@
   }
 
   // =========================================================================
+  // Primary Sources Archive Drawer & Interactive Full-Screen Lightbox
+  // =========================================================================
+
+  function renderSourcesDrawer() {
+    if (!dom.sourcesContent) return;
+
+    if (ARCHIVE_DOCS.length === 0) {
+      if (dom.sourcesTitle) dom.sourcesTitle.textContent = 'Sources Archive';
+      if (dom.sourcesFilters) dom.sourcesFilters.innerHTML = '';
+      dom.sourcesContent.innerHTML = '<p class="dna-intro">No primary source scans attached to currently loaded people.</p>';
+      return;
+    }
+
+    if (dom.sourcesTitle) {
+      dom.sourcesTitle.textContent = `Primary Sources (${ARCHIVE_DOCS.length})`;
+    }
+
+    // Count documents per category
+    const typeCounts = new Map();
+    for (const doc of ARCHIVE_DOCS) {
+      const t = doc.type || 'vital';
+      typeCounts.set(t, (typeCounts.get(t) || 0) + 1);
+    }
+
+    const categoryOrder = ['death', 'census', 'marriage', 'military', 'birth', 'deed', 'photo', 'vital'];
+    const presentTypes = Array.from(typeCounts.keys()).sort((a, b) => {
+      const ia = categoryOrder.indexOf(a);
+      const ib = categoryOrder.indexOf(b);
+      return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+    });
+
+    if (dom.sourcesFilters) {
+      dom.sourcesFilters.innerHTML = [
+        `<button type="button" class="tl-filter-btn${state.sourcesType === 'all' ? ' active' : ''}" data-src-type="all">All (${ARCHIVE_DOCS.length})</button>`,
+        ...presentTypes.map(t => {
+          const info = getDocTypeInfo(t);
+          return `<button type="button" class="tl-filter-btn${state.sourcesType === t ? ' active' : ''}" data-src-type="${escapeHtml(t)}">${escapeHtml(info.label)} (${typeCounts.get(t)})</button>`;
+        })
+      ].join('');
+
+      dom.sourcesFilters.querySelectorAll('[data-src-type]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.sourcesType = btn.dataset.srcType;
+          renderSourcesDrawer();
+        });
+      });
+    }
+
+    const q = (state.sourcesQuery || '').trim().toLowerCase();
+    const terms = q ? q.split(/\s+/).filter(Boolean) : [];
+
+    const filtered = ARCHIVE_DOCS.filter(doc => {
+      if (state.sourcesType !== 'all' && doc.type !== state.sourcesType) return false;
+      if (terms.length === 0) return true;
+      const names = doc.personIds.map(pid => (PEOPLE[pid] && PEOPLE[pid].name) || '').join(' ');
+      const blob = `${doc.title} ${doc.year} ${doc.type} ${doc.citation} ${doc.notes} ${names}`.toLowerCase();
+      return terms.every(t => blob.includes(t));
+    });
+
+    if (filtered.length === 0) {
+      dom.sourcesContent.innerHTML = '<p class="dna-intro">No primary sources match the current filter.</p>';
+      return;
+    }
+
+    dom.sourcesContent.innerHTML = `
+      <div class="sources-archive-list">
+        ${filtered.map((doc, idx) => {
+          const dt = getDocTypeInfo(doc.type);
+          const dtColor = getDocTypeColor(doc.type);
+          const chips = doc.personIds.map(pid => {
+            const p = PEOPLE[pid];
+            if (!p) return '';
+            return `
+              <button type="button" class="person-jump-chip" data-src-jump="${escapeHtml(pid)}">
+                <span class="branch-dot" style="background: ${escapeHtml(getBranchColor(p.branch))};"></span>
+                <span>${escapeHtml(p.name)}</span>
+              </button>
+            `;
+          }).join('');
+          return `
+            <article class="source-archive-card">
+              <button type="button" class="source-archive-main" data-src-open="${idx}" title="Inspect full-resolution scan">
+                <span class="source-archive-thumb">
+                  <img class="src-thumb-img" src="${escapeHtml(doc.thumb || doc.file)}" alt="${escapeHtml(doc.title)}" loading="lazy">
+                  <span class="doc-thumb-fallback hidden">${escapeHtml(dt.label)}</span>
+                </span>
+                <span class="source-archive-info">
+                  <span class="source-archive-meta">
+                    <span class="doc-type-badge" style="--doc-color: ${escapeHtml(dtColor)};">${escapeHtml(dt.label)}</span>
+                    ${doc.year ? `<span class="source-archive-year">${escapeHtml(doc.year)}</span>` : ''}
+                  </span>
+                  <h3 class="source-archive-title">${escapeHtml(doc.title)}</h3>
+                  ${doc.notes ? `<p class="source-archive-note">${escapeHtml(doc.notes)}</p>` : ''}
+                </span>
+              </button>
+              ${chips ? `<div class="timeline-people">${chips}</div>` : ''}
+            </article>
+          `;
+        }).join('')}
+      </div>
+    `;
+
+    dom.sourcesContent.querySelectorAll('.src-thumb-img').forEach(img => {
+      img.addEventListener('error', () => {
+        img.classList.add('hidden');
+        const fb = img.parentElement && img.parentElement.querySelector('.doc-thumb-fallback');
+        if (fb) fb.classList.remove('hidden');
+      });
+    });
+
+    dom.sourcesContent.querySelectorAll('[data-src-open]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const idx = parseInt(btn.dataset.srcOpen, 10);
+        if (!Number.isNaN(idx) && filtered[idx]) {
+          openLightbox(filtered, idx);
+        }
+      });
+    });
+
+    dom.sourcesContent.querySelectorAll('[data-src-jump]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const pid = btn.dataset.srcJump;
+        if (pid) jumpToPerson(pid);
+      });
+    });
+  }
+
+  function openLightbox(docList, startIndex) {
+    if (!dom.lightbox || !Array.isArray(docList) || docList.length === 0) return;
+    const idx = Math.max(0, Math.min(docList.length - 1, startIndex || 0));
+    state.lightbox.open = true;
+    state.lightbox.list = docList;
+    state.lightbox.index = idx;
+    resetLightboxTransform(false);
+    dom.lightbox.classList.remove('hidden');
+    renderLightbox();
+  }
+
+  function closeLightbox() {
+    if (!state.lightbox.open) return;
+    state.lightbox.open = false;
+    if (dom.lightbox) dom.lightbox.classList.add('hidden');
+    if (dom.lbImg) dom.lbImg.removeAttribute('src');
+  }
+
+  function stepLightbox(delta) {
+    const len = state.lightbox.list.length;
+    if (len <= 1) return;
+    state.lightbox.index = (state.lightbox.index + delta + len) % len;
+    resetLightboxTransform(false);
+    renderLightbox();
+  }
+
+  function resetLightboxTransform(applyNow) {
+    state.lightbox.scale = 1;
+    state.lightbox.panX = 0;
+    state.lightbox.panY = 0;
+    state.lightbox.rotation = 0;
+    if (applyNow !== false) applyLightboxTransform();
+  }
+
+  function zoomLightbox(factor) {
+    const next = Math.max(0.5, Math.min(5.0, state.lightbox.scale * factor));
+    state.lightbox.scale = next;
+    if (next <= 1.01) {
+      state.lightbox.panX = 0;
+      state.lightbox.panY = 0;
+    }
+    applyLightboxTransform();
+  }
+
+  function rotateLightbox() {
+    state.lightbox.rotation = (state.lightbox.rotation + 90) % 360;
+    applyLightboxTransform();
+  }
+
+  function applyLightboxTransform() {
+    const { scale, panX, panY, rotation } = state.lightbox;
+    if (dom.lbImg) {
+      dom.lbImg.style.transform = `translate3d(${panX}px, ${panY}px, 0) scale(${scale}) rotate(${rotation}deg)`;
+    }
+    if (dom.lbZoomReadout) {
+      dom.lbZoomReadout.textContent = `${Math.round(scale * 100)}%`;
+    }
+    if (dom.lbCanvas) {
+      dom.lbCanvas.classList.toggle('zoomed', scale > 1.02);
+    }
+  }
+
+  function renderLightbox() {
+    const doc = state.lightbox.list[state.lightbox.index];
+    if (!doc) return;
+
+    const total = state.lightbox.list.length;
+    const dt = getDocTypeInfo(doc.type);
+    const dtColor = dt.colorDark || '#e2b857';
+
+    dom.lbCounter.textContent = `${state.lightbox.index + 1} / ${total}`;
+    dom.lbType.textContent = dt.label;
+    dom.lbType.style.setProperty('--doc-color', dtColor);
+    dom.lbYear.textContent = doc.year ? String(doc.year) : '';
+    dom.lbYear.classList.toggle('hidden', !doc.year);
+    dom.lbTitle.textContent = doc.title || 'Primary Source';
+
+    dom.lbPrev.disabled = total <= 1;
+    dom.lbNext.disabled = total <= 1;
+    dom.lbPrev.classList.toggle('hidden', total <= 1);
+    dom.lbNext.classList.toggle('hidden', total <= 1);
+
+    const fileUrl = safeAssetPath(doc.file) || '';
+    dom.lbDownload.href = fileUrl || '#';
+    dom.lbDownload.setAttribute('download', fileUrl ? fileUrl.split('/').pop() : 'source.jpg');
+    dom.lbDownload.classList.toggle('hidden', !fileUrl);
+
+    // Show image with graceful fallback if local sources/ folder is missing
+    dom.lbFallback.classList.add('hidden');
+    dom.lbImg.classList.remove('hidden');
+    dom.lbImg.alt = doc.title || 'Primary source scan';
+    dom.lbFallbackPath.textContent = fileUrl;
+    dom.lbImg.src = fileUrl;
+
+    // Metadata footer
+    dom.lbCitation.textContent = doc.citation || '';
+    dom.lbCitationRow.classList.toggle('hidden', !doc.citation);
+    dom.lbNotes.textContent = doc.notes || '';
+    dom.lbNotesRow.classList.toggle('hidden', !doc.notes);
+
+    // Linked ancestor chips (prefer full archive merge so shared scans list every linked ancestor)
+    const archiveMatch = ARCHIVE_DOC_BY_FILE.get(doc.file);
+    const linkedIds = (archiveMatch && archiveMatch.personIds) || doc.personIds || [];
+    dom.lbPeople.innerHTML = linkedIds.map(pid => {
+      const p = PEOPLE[pid];
+      if (!p) return '';
+      return `
+        <button type="button" class="person-jump-chip" data-lb-jump="${escapeHtml(pid)}">
+          <span class="branch-dot" style="background: ${escapeHtml(getBranchColor(p.branch))};"></span>
+          <span>${escapeHtml(p.name)}</span>
+        </button>
+      `;
+    }).join('');
+
+    dom.lbPeople.querySelectorAll('[data-lb-jump]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const pid = btn.dataset.lbJump;
+        closeLightbox();
+        if (pid) jumpToPerson(pid);
+      });
+    });
+
+    applyLightboxTransform();
+  }
+
+  function setupLightbox() {
+    if (!dom.lightbox) return;
+
+    dom.lbClose.addEventListener('click', closeLightbox);
+    dom.lbPrev.addEventListener('click', () => stepLightbox(-1));
+    dom.lbNext.addEventListener('click', () => stepLightbox(1));
+    dom.lbZoomIn.addEventListener('click', () => zoomLightbox(1.3));
+    dom.lbZoomOut.addEventListener('click', () => zoomLightbox(1 / 1.3));
+    dom.lbZoomReset.addEventListener('click', () => resetLightboxTransform(true));
+    dom.lbRotate.addEventListener('click', rotateLightbox);
+
+    dom.lbImg.addEventListener('error', () => {
+      if (!state.lightbox.open) return;
+      dom.lbImg.classList.add('hidden');
+      dom.lbFallback.classList.remove('hidden');
+    });
+
+    // Wheel zoom on lightbox stage
+    dom.lbCanvas.addEventListener('wheel', (e) => {
+      if (!state.lightbox.open) return;
+      e.preventDefault();
+      zoomLightbox(e.deltaY < 0 ? 1.18 : 1 / 1.18);
+    }, { passive: false });
+
+    // Double-click quick zoom toggle
+    dom.lbCanvas.addEventListener('dblclick', (e) => {
+      if (!state.lightbox.open || dom.lbImg.classList.contains('hidden')) return;
+      e.preventDefault();
+      if (state.lightbox.scale > 1.2) {
+        resetLightboxTransform(true);
+      } else {
+        state.lightbox.scale = 2.2;
+        applyLightboxTransform();
+      }
+    });
+
+    // Pointer drag-to-pan when zoomed
+    let lbDown = false;
+    let lbPointerId = null;
+    let lbStartX = 0;
+    let lbStartY = 0;
+    let lbPanStartX = 0;
+    let lbPanStartY = 0;
+
+    dom.lbCanvas.addEventListener('pointerdown', (e) => {
+      if (!state.lightbox.open || e.button !== 0 || state.lightbox.scale <= 1.02) return;
+      lbDown = true;
+      lbPointerId = e.pointerId;
+      lbStartX = e.clientX;
+      lbStartY = e.clientY;
+      lbPanStartX = state.lightbox.panX;
+      lbPanStartY = state.lightbox.panY;
+      dom.lbCanvas.classList.add('dragging');
+    });
+
+    window.addEventListener('pointermove', (e) => {
+      if (!lbDown || e.pointerId !== lbPointerId) return;
+      state.lightbox.panX = lbPanStartX + (e.clientX - lbStartX);
+      state.lightbox.panY = lbPanStartY + (e.clientY - lbStartY);
+      applyLightboxTransform();
+    });
+
+    window.addEventListener('pointerup', (e) => {
+      if (!lbDown || e.pointerId !== lbPointerId) return;
+      lbDown = false;
+      lbPointerId = null;
+      dom.lbCanvas.classList.remove('dragging');
+    });
+  }
+
+  // =========================================================================
   // Legend & Theme Management
   // =========================================================================
 
@@ -2845,6 +3448,7 @@
     applyHighlightClasses();
     if (state.selectedId) renderDossier(state.selectedId);
     if (!dom.timelinePanel.classList.contains('hidden')) renderTimelineDrawer();
+    if (dom.sourcesPanel && !dom.sourcesPanel.classList.contains('hidden')) renderSourcesDrawer();
   }
 
   function initTheme() {
@@ -2865,14 +3469,19 @@
   function toggleLeftPanel(panelName) {
     const openDna = panelName === 'dna' && dom.dnaPanel.classList.contains('hidden');
     const openTimeline = panelName === 'timeline' && dom.timelinePanel.classList.contains('hidden');
+    const openSources = panelName === 'sources' && dom.sourcesPanel && dom.sourcesPanel.classList.contains('hidden');
 
     dom.dnaPanel.classList.toggle('hidden', !openDna);
     dom.timelinePanel.classList.toggle('hidden', !openTimeline);
+    if (dom.sourcesPanel) dom.sourcesPanel.classList.toggle('hidden', !openSources);
+
     dom.btnDna.setAttribute('aria-pressed', String(openDna));
     dom.btnTimeline.setAttribute('aria-pressed', String(openTimeline));
+    if (dom.btnSources) dom.btnSources.setAttribute('aria-pressed', String(openSources));
 
     if (openDna) renderDnaPanel();
     if (openTimeline) renderTimelineDrawer();
+    if (openSources) renderSourcesDrawer();
   }
 
   function setupControlsAndShortcuts() {
@@ -2881,6 +3490,15 @@
 
     dom.btnTimeline.addEventListener('click', () => toggleLeftPanel('timeline'));
     dom.timelineClose.addEventListener('click', () => toggleLeftPanel(null));
+
+    if (dom.btnSources) dom.btnSources.addEventListener('click', () => toggleLeftPanel('sources'));
+    if (dom.sourcesClose) dom.sourcesClose.addEventListener('click', () => toggleLeftPanel(null));
+    if (dom.sourcesFilterInput) {
+      dom.sourcesFilterInput.addEventListener('input', (e) => {
+        state.sourcesQuery = e.target.value;
+        renderSourcesDrawer();
+      });
+    }
 
     dom.btnTheme.addEventListener('click', () => {
       const cur = document.documentElement.getAttribute('data-theme') || 'dark';
@@ -2946,8 +3564,34 @@
       }
     });
 
-    // Global Keyboard Shortcuts (/, Escape, +, -, F)
+    // Global Keyboard Shortcuts (Lightbox first; then /, Escape, +, -, F)
     document.addEventListener('keydown', (e) => {
+      if (state.lightbox.open) {
+        if (e.key === 'Escape') {
+          e.preventDefault();
+          closeLightbox();
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          stepLightbox(-1);
+        } else if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          stepLightbox(1);
+        } else if (e.key === '+' || e.key === '=') {
+          e.preventDefault();
+          zoomLightbox(1.25);
+        } else if (e.key === '-' || e.key === '_') {
+          e.preventDefault();
+          zoomLightbox(1 / 1.25);
+        } else if (e.key === '0') {
+          e.preventDefault();
+          resetLightboxTransform(true);
+        } else if (e.key === 'r' || e.key === 'R') {
+          e.preventDefault();
+          rotateLightbox();
+        }
+        return;
+      }
+
       const inInput = document.activeElement && (
         document.activeElement.tagName === 'INPUT' ||
         document.activeElement.tagName === 'TEXTAREA'
@@ -2965,7 +3609,11 @@
           closeDossier();
         } else if (state.activeDnaId) {
           clearDnaHighlight();
-        } else if (!dom.dnaPanel.classList.contains('hidden') || !dom.timelinePanel.classList.contains('hidden')) {
+        } else if (
+          !dom.dnaPanel.classList.contains('hidden') ||
+          !dom.timelinePanel.classList.contains('hidden') ||
+          (dom.sourcesPanel && !dom.sourcesPanel.classList.contains('hidden'))
+        ) {
           toggleLeftPanel(null);
         }
         return;
@@ -3017,7 +3665,9 @@
     renderPresets();
     renderDnaPanel();
     renderTimelineDrawer();
+    renderSourcesDrawer();
     setupPointerPanZoom();
+    setupLightbox();
     setupControlsAndShortcuts();
 
     // Collapse legend automatically on narrow viewports
@@ -3041,6 +3691,8 @@
         activePresetId: state.activePresetId,
         selectedId: state.selectedId,
         activeDnaId: state.activeDnaId,
+        archiveDocCount: ARCHIVE_DOCS.length,
+        lightboxOpen: state.lightbox.open,
         nodes: state.layout.nodes
       }),
       activatePreset: (id) => activatePreset(id, { animate: false }),
@@ -3048,6 +3700,9 @@
       expandFromNode,
       toggleDnaHighlight,
       clearDnaHighlight,
+      toggleLeftPanel,
+      openLightbox,
+      closeLightbox,
       fitToViewport: () => fitToViewport({ animate: false })
     };
   }

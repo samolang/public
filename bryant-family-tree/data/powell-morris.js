@@ -1,5 +1,5 @@
 /**
- * Family Atlas — Powell, Rustin/Hooker/Willett & Morris Lineages (61 people)
+ * Family Atlas — Powell, Rustin/Hooker/Willett & Morris Lineages (64 people)
  * Maternal-in-law lines entering through Margaret (Powell) Bryant.
  * Loaded after data/schema.js (zero-dependency, file:// safe).
  */
@@ -10,7 +10,7 @@
   if (!D) return;
 
   // =========================================================================
-  // 1. PEOPLE — POWELL, RUSTIN/HOOKER/WILLETT & MORRIS (61 people, Gen 1–12)
+  // 1. PEOPLE — POWELL, RUSTIN/HOOKER/WILLETT & MORRIS (64 people, Gen 1–12)
   // =========================================================================
   D.addPeople([
     // -----------------------------------------------------------------------
@@ -147,48 +147,64 @@
     {
       id: 'philip-noble-powell',
       name: 'Philip Noble Powell (Sr.)',
-      dates: 'c. 1929/30 – bef. Summer 2019',
-      birthYear: 1929,
-      deathYear: 2019,
-      birthPlace: 'Virginia or Maryland',
-      deathPlace: 'Baltimore area, Maryland',
+      dates: 'Jan. 12, 1930 – Sept. 26, 2018',
+      birthYear: 1930,
+      deathYear: 2018,
+      birthPlace: 'Charlottesville, Virginia',
+      deathPlace: 'Ruxton, Baltimore County, Maryland',
       branch: 'powell',
       generation: 2,
       status: 'verified',
-      tagline: 'Gilman ’48 & Andover ’48 alumnus; eldest son of Bishop Noble Cilley Powell; Towson/Ruxton patriarch',
+      tagline: 'Engineer, Gilman ’48 & Andover ’48 alumnus, eldest son of Bishop Noble Cilley Powell & Ruxton patriarch',
       summary:
-        'Elder son of The Rt. Rev. Noble Cilley Powell (9th Episcopal Bishop of Maryland) and Mary Wilkins Rustin, and older brother of orthopedic surgeon Dr. Thomas Hooker Powell. Attended Gilman School (Class of 1948) and Phillips Academy, Andover (Class of 1948). Married Margaret Glenn "Margie" Morris on August 28, 1954 at St. James’s Episcopal Church in Richmond, Virginia. Settled in Towson/Ruxton, where the family belonged to Church of the Good Shepherd and L’Hirondelle Club; recorded In Memoriam in the Summer 2019 Gilman Bulletin.',
+        'Born January 12, 1930 in Charlottesville (Albemarle County), Virginia (VA Birth Cert 1930000068), elder son of The Rt. Rev. Noble Cilley Powell (9th Episcopal Bishop of Maryland) and Mary Wilkins Rustin, and older brother of orthopedic surgeon Dr. Thomas Hooker Powell. Educated at Gilman School (’48) and Phillips Academy, Andover (’48). Listed as an Engineer on his August 28, 1954 Richmond marriage certificate — officiated by his father Bishop Noble C. Powell — when he wed Margaret Glenn "Margie" Morris at St. James’s Episcopal Church. Raised four children in Ruxton/Towson; died September 26, 2018 at age 88 and was interred in the Church of the Good Shepherd Memorial Garden in Ruxton.',
       tidbits: [
+        {
+          title: 'Born in Charlottesville During Father’s UVA “Parson Powell” Years (Jan. 12, 1930)',
+          text: 'Virginia Birth Certificate 1930000068 and the 1930 Charlottesville Census (1603 Chancellor St.) record infant Philip Noble Powell born January 12, 1930 while his father served as beloved chaplain of St. Paul’s Memorial Church at UVA.',
+          confidence: 'verified'
+        },
         {
           title: 'Gilman ’48 & Phillips Academy, Andover ’48',
           text: 'Educated at Baltimore’s Gilman School (Class of 1948) and Phillips Academy, Andover (Class of 1948), continuing a family Andover tie earlier held by his great-uncle Henry B. Rustin (Andover ’83).',
           confidence: 'verified'
         },
         {
-          title: 'August 28, 1954 Wedding at St. James’s, Richmond',
-          text: 'Married Margaret Glenn "Margie" Morris at historic St. James’s Episcopal Church in Richmond, Virginia, uniting the Baltimore Episcopal Powell–Rustin line with Richmond’s Morris family.',
+          title: 'Engineer & Aug. 28, 1954 Richmond Wedding Officiated by Bishop Powell',
+          text: 'His verified Virginia marriage certificate lists his occupation as Engineer and confirms that his own father, Bishop Noble Cilley Powell, officiated his August 28, 1954 marriage to Margaret Glenn "Margie" Morris at St. James’s Episcopal Church in Richmond.',
           confidence: 'verified'
         },
         {
-          title: 'Towson/Ruxton Community Pillars',
-          text: 'With Margie, raised four children (Margaret, Missy, Noby, and Molly) in Towson/Ruxton, active in the Church of the Good Shepherd and Baltimore’s L’Hirondelle Club.',
+          title: 'Ruxton Community Pillar & Church of the Good Shepherd (d. Sept. 26, 2018)',
+          text: 'With Margie, raised Margaret, Missy, Noby, and Molly in Ruxton/Towson, active at Church of the Good Shepherd and L’Hirondelle Club. Died September 26, 2018 at age 88 (Baltimore Sun, Oct. 3, 2018) and rests in the Church of the Good Shepherd Memorial Garden, Ruxton.',
           confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/noble-powell-1930-census.jpg',
+          thumb: 'sources/thumbs/noble-powell-1930-census.jpg',
+          title: 'Noble C. & Mary R. Powell with Infant Philip — 1930 Census (Charlottesville)',
+          year: 1930,
+          type: 'census',
+          citation: '1930 U.S. Federal Census, Charlottesville, Virginia (1603 Chancellor St.)',
+          notes: 'Records infant Philip Noble Powell (born Jan. 12, 1930 in Charlottesville, VA) with parents Rev. Noble C. Powell and Mary Wilkins Rustin.'
         },
         {
-          title: 'Open Research Items: Exact Death Date & Career',
-          text: 'Listed In Memoriam in the Summer 2019 Gilman Bulletin (indicating death between late 2018 and spring 2019); exact death date, full obituary text, college degree, and career trajectory remain to be retrieved from Baltimore Sun archives.',
-          confidence: 'open-gap'
+          file: 'sources/powell-morris-1954-va-marriage.jpg',
+          thumb: 'sources/thumbs/powell-morris-1954-va-marriage.jpg',
+          title: 'Philip Noble Powell & Margaret Glenn Morris — 1954 VA Marriage Certificate',
+          year: 1954,
+          type: 'marriage',
+          citation: 'Virginia Certificate of Marriage (Richmond, VA, Aug. 28, 1954)',
+          notes: 'Lists Philip Noble Powell as Engineer marrying Margaret Glenn Morris (daughter of Owen Morris & Priscilla Spalding), officiated by groom’s father Bishop Noble C. Powell.'
         }
       ],
       chartNotes:
-        'Brother (not father) of Dr. Thomas Hooker Powell, M.D. (b. Sept. 26, 1932). Exact birth date (c. 1929/30 during Bishop Powell’s Charlottesville tenure or transition to Baltimore) and exact death date (2018 vs. early 2019) remain open gaps.',
-      nextLookups: [
-        'Pull Philip Noble Powell’s full Baltimore Sun obituary (late 2018 – spring 2019) to confirm exact DOB, DOD, college, and career.',
-        'Check 1930 and 1940 Federal Censuses (Charlottesville, VA and Washington, D.C.) for exact age and birthplace.'
-      ],
+        'All earlier open gaps fully resolved by primary Virginia birth/marriage certificates, 1930 Census, and Oct. 3, 2018 Baltimore Sun obituary: Jan. 12, 1930 (Charlottesville, VA) – Sept. 26, 2018 (Ruxton, MD, age 88; Engineer). Brother (not father) of Dr. Thomas Hooker Powell, M.D.',
       sources: [
-        { label: 'Gilman Bulletin In Memoriam (Summer 2019)', url: 'https://www.gilman.edu/' },
-        { label: 'Richmond Times-Dispatch / Virginia Wedding Notice (Aug. 1954)', url: 'https://richmond.com/' },
+        { label: 'Virginia Birth Certificate #1930000068 (Jan. 12, 1930) & 1954 VA Marriage Certificate', url: 'https://www.ancestry.com/' },
+        { label: 'Baltimore Sun Obituary (Oct. 3, 2018) & Gilman Bulletin (Summer 2019)', url: 'https://www.baltimoresun.com/' },
         { label: 'Phillips Academy, Andover Alumni Directory (Class of 1948)', url: 'https://www.andover.edu/' }
       ]
     },
@@ -238,14 +254,14 @@
       dates: 'Oct. 3, 1931 – Oct. 16, 2026',
       birthYear: 1931,
       deathYear: 2026,
-      birthPlace: 'Raised in Richmond, VA',
+      birthPlace: 'Richmond, Virginia',
       deathPlace: 'Towson, MD',
       branch: 'morris',
       generation: 2,
       status: 'verified',
       tagline: 'Sweet Briar ’54, 20-year Executive Director of Maryland House & Garden Pilgrimage & Colonial Dame',
       summary:
-        'Daughter of Owen Morris Sr. of Richmond, Virginia, and sister of Owen Morris Jr. and Katharine "Kathy" (Morris) Loomis. Graduated from Sweet Briar College (Class of 1954) and married Philip Noble Powell on August 28, 1954 at St. James’s Episcopal Church in Richmond. A beloved civic and preservation force in Baltimore for over half a century, Margie devoted 50 years to the Maryland House and Garden Pilgrimage—including 20 years as Executive Director—while serving in the National Society of the Colonial Dames of America (NSCDA-MD), Hardy Garden Club, Art for Hospitals, and the Sheppard Pratt Women’s Board.',
+        'Daughter of Owen Morris Sr. and Priscilla Moose Spalding of Richmond, Virginia (carrying paternal grandmother Addie/Annie Glenn’s maiden surname as her middle name), and sister of Owen Morris Jr. and Katharine "Kathy" (Morris) Loomis. Graduated from Sweet Briar College (Class of 1954) and married Philip Noble Powell on August 28, 1954 at St. James’s Episcopal Church in Richmond in a ceremony officiated by Bishop Noble C. Powell. A beloved civic and preservation force in Baltimore for over half a century, Margie devoted 50 years to the Maryland House and Garden Pilgrimage—including 20 years as Executive Director—while serving in the National Society of the Colonial Dames of America (NSCDA-MD), Hardy Garden Club, Art for Hospitals, and the Sheppard Pratt Women’s Board.',
       tidbits: [
         {
           title: '50 Years & 20-Year Executive Director: Maryland House & Garden Pilgrimage',
@@ -253,8 +269,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Maiden Name Verified as MORRIS (Not Loomis)',
-          text: 'Clarified from wedding records and family obituaries: her maiden surname was Morris, not Loomis—her surviving younger sister Katharine "Kathy" Morris married CDR Robert "Bob" Loomis.',
+          title: 'Ancestral Names Verified: Morris, Glenn & Spalding',
+          text: 'Primary Virginia marriage and census records verify her parents as Owen Morris Sr. and Priscilla Moose Spalding (namesake of Margie’s daughter Priscilla "Missy" Powell Adams) and confirm her middle name "Glenn" honors paternal grandmother Addie/Annie (Glenn) Morris. Her sister Kathy married CDR Bob Loomis.',
           confidence: 'verified'
         },
         {
@@ -264,16 +280,37 @@
         },
         {
           title: 'Colonial Dames (NSCDA-MD) & Baltimore Philanthropy',
-          text: 'Active member of the National Society of the Colonial Dames of America in Maryland (confirming a documented pre-1776 colonial ancestor on her Morris/maternal side), as well as Art for Hospitals and the Sheppard Pratt Women’s Board.',
+          text: 'Active member of the National Society of the Colonial Dames of America in Maryland (confirming a documented pre-1776 colonial ancestor on her Morris/Spalding side), as well as Art for Hospitals and the Sheppard Pratt Women’s Board.',
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/owen-morris-1940-census.jpg',
+          thumb: 'sources/thumbs/owen-morris-1940-census.jpg',
+          title: 'Owen & Priscilla Morris with Margaret (8) — 1940 U.S. Census (Richmond, VA)',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Richmond, Virginia (107 Morrison Ave.)',
+          notes: 'Records 8-year-old Margaret Morris in Richmond with parents Owen Morris (Contractor President) and Priscilla Moose Spalding.'
+        },
+        {
+          file: 'sources/powell-morris-1954-va-marriage.jpg',
+          thumb: 'sources/thumbs/powell-morris-1954-va-marriage.jpg',
+          title: 'Philip Noble Powell & Margaret Glenn Morris — 1954 VA Marriage Certificate',
+          year: 1954,
+          type: 'marriage',
+          citation: 'Virginia Certificate of Marriage (Richmond, VA, Aug. 28, 1954)',
+          notes: 'Confirms parents Owen Morris & Priscilla Spalding and documents Bishop Noble C. Powell officiating her marriage to Philip Noble Powell.'
+        }
+      ],
       chartNotes:
-        'Her NSCDA-MD membership is a golden genealogical clue: her archived NSCDA application will name her qualifying colonial ancestor and prove Owen Morris Sr.’s and his wife’s full lineage.',
+        'Parents Owen Morris Sr. & Priscilla Moose Spalding are now 100% verified by the 1940 Census and 1954 VA Marriage Certificate. Her NSCDA-MD file can unlock earlier colonial Morris/Spalding generations.',
       nextLookups: [
         'Request Margie Morris Powell’s qualifying ancestor record from NSCDA-MD (Mount Clare Museum House / Baltimore archives).'
       ],
       sources: [
+        { label: 'Virginia Certificate of Marriage (Aug. 28, 1954) & 1940 Richmond Census', url: 'https://www.ancestry.com/' },
         { label: 'Baltimore Magazine — "Behind the Gilt Curtain" (Maryland House & Garden Pilgrimage)', url: 'https://www.baltimoremagazine.com/' },
         { label: 'Sweet Briar College Class of 1954 Alumnae Notes', url: 'https://sbc.edu/' },
         { label: 'Margaret Glenn "Margie" Morris Powell Obituary (Oct. 2026)', url: 'https://www.legacy.com/' }
@@ -293,7 +330,7 @@
       status: 'verified',
       tagline: 'Brother of Margie Powell; purchasing executive for iconic American food brands & St. James’s pillar',
       summary:
-        'Brother of Margaret Glenn "Margie" (Morris) Powell and Katharine "Kathy" (Morris) Loomis, and son of Owen Morris Sr. Educated at Episcopal High School (Class of 1956), the University of Virginia, and the University of Richmond, with service in the U.S. Army. Built an executive career as Director of Purchasing for beloved American consumer icons—American Tobacco, Eskimo Pie, C.F. Sauer, Whitman’s Chocolates, and Tasty Baking Co. Married Elsie Tucker Ellerson for 51 years; served on the vestry and as Sunday School Superintendent of St. James’s Episcopal Church in Richmond; interred at historic Hollywood Cemetery.',
+        'Brother of Margaret Glenn "Margie" (Morris) Powell and Katharine "Kathy" (Morris) Loomis, and only son of Owen Morris Sr. and Priscilla Moose Spalding. Educated at Episcopal High School (Class of 1956), the University of Virginia, and the University of Richmond, with service in the U.S. Army. Built an executive career as Director of Purchasing for beloved American consumer icons—American Tobacco, Eskimo Pie, C.F. Sauer, Whitman’s Chocolates, and Tasty Baking Co. Married Elsie Tucker Ellerson for 51 years; served on the vestry and as Sunday School Superintendent of St. James’s Episcopal Church in Richmond; interred at historic Hollywood Cemetery.',
       tidbits: [
         {
           title: 'Executive Behind Five Classic American Brands',
@@ -302,7 +339,7 @@
         },
         {
           title: 'St. James’s Episcopal Church & Hollywood Cemetery',
-          text: 'Lifelong leader at Richmond’s St. James’s Episcopal Church (the same sanctuary where sister Margie married Philip Powell in 1954), serving as vestryman and Sunday School Superintendent; buried in Richmond’s landmark Hollywood Cemetery.',
+          text: 'Lifelong leader at Richmond’s St. James’s Episcopal Church (the same sanctuary where sister Margie married Philip Powell in 1954), serving as vestryman and Sunday School Superintendent; buried in Richmond’s landmark Hollywood Cemetery beside father Owen Morris Sr.',
           confidence: 'verified'
         },
         {
@@ -311,8 +348,20 @@
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/owen-morris-1940-census.jpg',
+          thumb: 'sources/thumbs/owen-morris-1940-census.jpg',
+          title: 'Owen & Priscilla Morris Household — 1940 U.S. Census (Richmond, VA)',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Richmond, Virginia (107 Morrison Ave.)',
+          notes: 'Shows young Owen Morris Jr. living at 107 Morrison Ave. in Richmond with parents Owen & Priscilla Morris and older sister Margaret (8).'
+        }
+      ],
       sources: [
         { label: 'Richmond Times-Dispatch Obituary — Owen Morris Jr. (Nov. 2011)', url: 'https://richmond.com/' },
+        { label: '1940 U.S. Federal Census (Richmond, VA)', url: 'https://www.ancestry.com/' },
         { label: 'Hollywood Cemetery, Richmond, VA Interment Records', url: 'https://www.hollywoodcemetery.org/' }
       ]
     },
@@ -329,7 +378,7 @@
       status: 'verified',
       tagline: 'Younger surviving sister of Margie Morris Powell; 58-year partner of CDR Bob Loomis in Virginia Beach',
       summary:
-        'Younger daughter of Owen Morris Sr. of Richmond, Virginia, and surviving sister of Margaret Glenn "Margie" (Morris) Powell and Owen Morris Jr. Married U.S. Navy Commander Robert Charles "Bob" Loomis for 58 years, settling in Virginia Beach, Virginia. Her married surname was the source of an earlier mix-up that mistakenly listed Margie’s maiden name as Loomis.',
+        'Younger daughter of Owen Morris Sr. and Priscilla Moose Spalding of Richmond, Virginia, and surviving sister of Margaret Glenn "Margie" (Morris) Powell and Owen Morris Jr. Married U.S. Navy Commander Robert Charles "Bob" Loomis for 58 years, settling in Virginia Beach, Virginia. Her married surname was the source of an earlier mix-up that mistakenly listed Margie’s maiden name as Loomis.',
       tidbits: [
         {
           title: 'Resolves the "Loomis" Maiden-Name Mix-Up',
@@ -380,7 +429,7 @@
     },
 
     // -----------------------------------------------------------------------
-    // GENERATION 3 — BISHOP POWELL, RUSTIN SISTERS & OWEN MORRIS SR. (4 people)
+    // GENERATION 3 — BISHOP POWELL, RUSTIN SISTERS & OWEN/PRISCILLA MORRIS (5 people)
     // -----------------------------------------------------------------------
     {
       id: 'noble-cilley-powell',
@@ -396,21 +445,21 @@
       status: 'verified',
       tagline: 'Beloved UVA "Parson Powell," Dean of Washington National Cathedral (1937–41) & 9th Bishop of Maryland (1943–63)',
       summary:
-        'Born in Lowndesboro, Alabama to Benjamin Shelley Powell and Mary "Mamie" Irving Whitman and raised Baptist before entering the Episcopal Church. Educated at Alabama Polytechnic Institute (Auburn), the University of Virginia (1915–17), and Virginia Theological Seminary (B.D. 1920; recipient of VTS’s very first honorary D.D. in 1930). As chaplain and rector of St. Paul’s Memorial Church at UVA (1920–31), "Parson Powell" became an institutional legend, winning the 1929 Algernon Sydney Sullivan Award. He subsequently served as Rector of Emmanuel Church in Baltimore (1931–37), Dean of Washington National Cathedral (1937–41), and 9th Episcopal Bishop of Maryland (1943–63), chronicled in historian David Hein’s 2001 biography. Buried at St. Thomas’ Episcopal Church in Owings Mills.',
+        'Born in Lowndesboro, Alabama to Benjamin Shelley Powell and Mary "Mamie" Irving Whitman and raised Baptist before entering the Episcopal Church. Educated at Alabama Polytechnic Institute (Auburn — where he signed his 1917 WWI Draft Card), the University of Virginia (1915–17), and Virginia Theological Seminary (B.D. 1920; recipient of VTS’s very first honorary D.D. in 1930). As chaplain and rector of St. Paul’s Memorial Church at UVA (1920–31; 1930 Census at 1603 Chancellor St.), "Parson Powell" became an institutional legend, winning the 1929 Algernon Sydney Sullivan Award. He subsequently served as Rector of Emmanuel Church in Baltimore (1931–37), Dean of Washington National Cathedral (1937–41; 1940 Census at 4500 Cathedral Ave NW), and 9th Episcopal Bishop of Maryland (1943–63; 1950 Census at 3601 N. Charles St., Baltimore), chronicled in historian David Hein’s 2001 biography. Officiated son Philip’s 1954 Richmond wedding; buried beside Mary at St. Thomas’ Episcopal Church in Owings Mills.',
       tidbits: [
         {
           title: 'Beloved "Parson Powell" of UVA & Prohibition-Era Defense',
-          text: 'As rector of St. Paul’s Memorial Church across from the UVA Rotunda (1920–31), students affectionately dubbed him "Parson Powell." He earned the 1929 Algernon Sydney Sullivan Award and memorably wrote Virginia Governor John Garland Pollard to defend UVA football fans against harsh Prohibition-era accusations.',
+          text: 'As rector of St. Paul’s Memorial Church across from the UVA Rotunda (1920–31, living at 1603 Chancellor St. in the 1930 Census), students affectionately dubbed him "Parson Powell." He earned the 1929 Algernon Sydney Sullivan Award and memorably wrote Virginia Governor John Garland Pollard to defend UVA football fans against harsh Prohibition-era accusations.',
           confidence: 'verified'
         },
         {
           title: 'Dean of Washington National Cathedral & 9th Bishop of Maryland',
-          text: 'Called from Baltimore’s Emmanuel Church (1931–37) to serve as Dean of Washington National Cathedral (1937–41), then elected Bishop Coadjutor (1941) and 9th Episcopal Bishop of Maryland (1943–63), guiding the diocese through WWII and postwar growth.',
+          text: 'Called from Baltimore’s Emmanuel Church (1931–37) to serve as Dean of Washington National Cathedral (1937–41; 4500 Cathedral Ave NW in the 1940 Census), then elected Bishop Coadjutor (1941) and 9th Episcopal Bishop of Maryland (1943–63; 3601 N. Charles St. in the 1950 Census, listed simply as “Bishop, Church”).',
           confidence: 'verified'
         },
         {
           title: 'First Honorary D.D. of Virginia Theological Seminary & 2001 Biography',
-          text: 'Earned his B.D. from VTS in 1920 and received the seminary’s inaugural honorary Doctor of Divinity in 1930. His life and leadership are the subject of David Hein’s scholarly biography, Noble Powell and the Episcopal Establishment in the Twentieth Century (2001).',
+          text: 'Earned his B.D. from VTS in 1920 and received the seminary’s inaugural honorary Doctor of Divinity in 1930. Officiated son Philip Noble Powell’s August 28, 1954 wedding at St. James’s, Richmond. His leadership is chronicled in David Hein’s scholarly biography (2001).',
           confidence: 'verified'
         },
         {
@@ -419,7 +468,55 @@
           confidence: 'strong-lead'
         }
       ],
+      documents: [
+        {
+          file: 'sources/mamie-powell-1910-census.jpg',
+          thumb: 'sources/thumbs/mamie-powell-1910-census.jpg',
+          title: 'Mamie W. Powell & Noble C. (18) — 1910 U.S. Census (Lowndesboro, AL)',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Lowndesboro, Lowndes County, Alabama',
+          notes: 'Records 18-year-old Noble Cilley Powell in Lowndesboro with mother Mary "Mamie" Whitman Powell.'
+        },
+        {
+          file: 'sources/noble-powell-1917-wwi-draft.jpg',
+          thumb: 'sources/thumbs/noble-powell-1917-wwi-draft.jpg',
+          title: 'Noble Cilley Powell — 1917 WWI Draft Card (Auburn, AL)',
+          year: 1917,
+          type: 'military',
+          citation: 'U.S. World War I Draft Registration Cards, 1917–1918 (Auburn, Lee County, Alabama)',
+          notes: 'Confirms birth date Oct. 27, 1891 in Lowndesboro, Alabama during his Auburn / Virginia seminary transition.'
+        },
+        {
+          file: 'sources/noble-powell-1930-census.jpg',
+          thumb: 'sources/thumbs/noble-powell-1930-census.jpg',
+          title: 'Noble C. & Mary R. Powell with Infant Philip — 1930 Census (Charlottesville)',
+          year: 1930,
+          type: 'census',
+          citation: '1930 U.S. Federal Census, Charlottesville, Virginia (1603 Chancellor St.)',
+          notes: 'Shows Rev. Noble C. Powell, wife Mary Wilkins Rustin, and infant son Philip Noble Powell at 1603 Chancellor St. during his UVA St. Paul’s tenure.'
+        },
+        {
+          file: 'sources/noble-powell-1950-census.jpg',
+          thumb: 'sources/thumbs/noble-powell-1950-census.jpg',
+          title: 'Bishop Noble C. & Mary R. Powell (3601 N. Charles St.) — 1950 Census (Baltimore)',
+          year: 1950,
+          type: 'census',
+          citation: '1950 U.S. Federal Census, Baltimore, Maryland (3601 N. Charles St.)',
+          notes: 'Lists Noble Cilley Powell at 3601 N. Charles St., Baltimore as “Bishop, Church” alongside wife Mary R. Powell.'
+        },
+        {
+          file: 'sources/powell-morris-1954-va-marriage.jpg',
+          thumb: 'sources/thumbs/powell-morris-1954-va-marriage.jpg',
+          title: 'Philip Noble Powell & Margaret Glenn Morris — 1954 VA Marriage Certificate',
+          year: 1954,
+          type: 'marriage',
+          citation: 'Virginia Certificate of Marriage (Richmond, VA, Aug. 28, 1954)',
+          notes: 'Signed by Bishop Noble C. Powell as officiating clergyman at son Philip’s wedding to Margie Morris in Richmond.'
+        }
+      ],
       sources: [
+        { label: '1917 WWI Draft Card & 1910/1930/1940/1950 Federal Censuses', url: 'https://www.ancestry.com/' },
         { label: 'David Hein, Noble Powell and the Episcopal Establishment in the Twentieth Century (Univ. of Illinois Press, 2001)', url: 'https://www.worldcat.org/' },
         { label: 'Episcopal Diocese of Maryland — Historical Bishops Archive', url: 'https://episcopalmaryland.org/' },
         { label: 'Washington National Cathedral — Past Deans', url: 'https://cathedral.org/' },
@@ -431,21 +528,21 @@
       id: 'mary-wilkins-rustin',
       name: 'Mary Wilkins (Rustin) Powell',
       maidenName: 'Rustin',
-      dates: '1901 – 1974',
+      dates: 'Mar. 6, 1901 – May 28, 1974',
       birthYear: 1901,
       deathYear: 1974,
-      birthPlace: 'Omaha, NE',
-      deathPlace: 'Baltimore, MD',
+      birthPlace: 'Omaha, Nebraska',
+      deathPlace: 'Baltimore County, Maryland',
       branch: 'rustin',
       generation: 3,
       status: 'verified',
       tagline: 'Wife of Bishop Noble Cilley Powell; carrier of the Rustin, Hooker, Cowles & Willett colonial lineages',
       summary:
-        'Born in Omaha, Nebraska to Yale-captain-turned-surgeon Dr. Frederick Rustin and Grace Frances How, and younger sister of Jennette How Rustin. Raised in Virginia after her father’s tragic 1908 death in Omaha, Mary married Noble Cilley Powell in Charlottesville in April 1924. Mother of Philip Noble Powell and Dr. Thomas Hooker Powell, she brought into the Powell family an unbroken documented chain of New England founders—Rev. Thomas Hooker, Capt. Thomas Willett, Maj. Timothy Cowles, Lt. Isaac Dickerman, and Rev. Raymond Hoyt Seeley—and is memorialized in the name of great-grandson Rustin Bryant.',
+        'Born March 6, 1901 in Omaha, Nebraska to Yale-captain-turned-surgeon Dr. Frederick Rustin and Grace Frances How, and younger sister of Jennette How Rustin. Enumerated at age 9 in the 1910 Omaha Census with her widowed mother and grandmother Mary Wilkins Rustin before moving east to Charlottesville, Virginia. Married Rev. Noble Cilley Powell on April 21, 1924 in Charlottesville, living at 1603 Chancellor St. (1930), the National Cathedral Deanery at 4500 Cathedral Ave NW (1940), and 3601 N. Charles St., Baltimore (1950). Mother of Philip Noble Powell and Dr. Thomas Hooker Powell; passed away May 28, 1974 in Baltimore County and rests beside Bishop Powell at St. Thomas’ Episcopal Church Cemetery, Owings Mills.',
       tidbits: [
         {
-          title: 'April 1924 Charlottesville Wedding to "Parson Powell"',
-          text: 'Married Rev. Noble Cilley Powell in Charlottesville, Virginia in April 1924 during his iconic UVA chaplaincy, then stood beside him as First Lady of Washington National Cathedral and the Diocese of Maryland.',
+          title: 'April 21, 1924 Charlottesville Wedding to "Parson Powell"',
+          text: 'Married Rev. Noble Cilley Powell in Charlottesville, Virginia on April 21, 1924 during his iconic UVA chaplaincy, then stood beside him as First Lady of Washington National Cathedral (4500 Cathedral Ave NW) and the Diocese of Maryland (3601 N. Charles St.).',
           confidence: 'verified'
         },
         {
@@ -455,13 +552,43 @@
         },
         {
           title: 'Namesake of Great-Grandson Rustin Bryant',
-          text: 'Her maiden surname lives on in Baltimore as the given name of her great-grandson Rustin Bryant (son of Margaret Powell & Ric Bryant).',
+          text: 'Her maiden surname lives on in Baltimore as the given name of her great-grandson Rustin Bryant (son of Margaret Powell & Ric Bryant). Both she and Bishop Powell are buried at St. Thomas’ Episcopal Church Cemetery, Owings Mills.',
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/grace-rustin-1910-census.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1910-census.jpg',
+          title: 'Mary W. & Widowed Grace Rustin with Mary (9) — 1910 Census (Omaha, NE)',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Omaha, Douglas County, Nebraska',
+          notes: 'Shows 9-year-old Mary Wilkins Rustin living in Omaha with widowed mother Grace F. Rustin, older sister Jennette, and paternal grandmother Mary W. Rustin.'
+        },
+        {
+          file: 'sources/noble-powell-1930-census.jpg',
+          thumb: 'sources/thumbs/noble-powell-1930-census.jpg',
+          title: 'Noble C. & Mary R. Powell with Infant Philip — 1930 Census (Charlottesville)',
+          year: 1930,
+          type: 'census',
+          citation: '1930 U.S. Federal Census, Charlottesville, Virginia (1603 Chancellor St.)',
+          notes: 'Records Mary R. Powell at 1603 Chancellor St., Charlottesville with Rev. Noble C. Powell and newborn Philip.'
+        },
+        {
+          file: 'sources/noble-powell-1950-census.jpg',
+          thumb: 'sources/thumbs/noble-powell-1950-census.jpg',
+          title: 'Bishop Noble C. & Mary R. Powell (3601 N. Charles St.) — 1950 Census (Baltimore)',
+          year: 1950,
+          type: 'census',
+          citation: '1950 U.S. Federal Census, Baltimore, Maryland (3601 N. Charles St.)',
+          notes: 'Documents Mary R. Powell living at 3601 N. Charles St., Baltimore with Bishop Noble C. Powell.'
+        }
+      ],
       sources: [
+        { label: '1910 Omaha, 1930 Charlottesville, 1940 DC & 1950 Baltimore Censuses', url: 'https://www.ancestry.com/' },
         { label: 'David Hein, Noble Powell and the Episcopal Establishment (2001)', url: 'https://www.worldcat.org/' },
-        { label: 'Virginia Marriage Record (Charlottesville, Apr. 1924)', url: 'https://www.familysearch.org/' }
+        { label: 'Virginia Marriage Record (Charlottesville, Apr. 21, 1924) & St. Thomas’ Cemetery', url: 'https://www.familysearch.org/' }
       ]
     },
 
@@ -491,7 +618,28 @@
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/frederick-rustin-1900-census.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1900-census.jpg',
+          title: 'Charles B. & Dr. Frederick Rustin Household — 1900 U.S. Census (Omaha, NE)',
+          year: 1900,
+          type: 'census',
+          citation: '1900 U.S. Federal Census, Omaha, Douglas County, Nebraska',
+          notes: 'Records infant Jennette How Rustin in Omaha with parents Dr. Frederick & Grace Rustin and grandparents Charles B. & Mary W. Rustin.'
+        },
+        {
+          file: 'sources/grace-rustin-1910-census.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1910-census.jpg',
+          title: 'Mary W. & Widowed Grace Rustin with Children — 1910 Census (Omaha, NE)',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Omaha, Douglas County, Nebraska',
+          notes: 'Lists 10-year-old Jennette with younger sister Mary (9), widowed mother Grace, and grandmother Mary W. Rustin.'
+        }
+      ],
       sources: [
+        { label: '1900 & 1910 U.S. Federal Censuses (Omaha, NE)', url: 'https://www.ancestry.com/' },
         { label: 'Garden Club of Virginia — Daffodil Show Trophies & Awards', url: 'https://www.gcvirginia.org/' },
         { label: 'University of Virginia Graduate Theses (M.S. Economics, 1930)', url: 'https://search.lib.virginia.edu/' }
       ]
@@ -500,81 +648,347 @@
     {
       id: 'owen-morris-sr',
       name: 'Owen Morris (Sr.)',
-      dates: 'fl. 1931–1967',
-      birthPlace: 'Richmond, VA (resident)',
+      dates: 'May 19, 1904 – Jan. 27, 1960',
+      birthYear: 1904,
+      deathYear: 1960,
+      birthPlace: 'Nashville, Tennessee',
+      deathPlace: 'Richmond, Virginia',
       branch: 'morris',
       generation: 3,
       status: 'verified',
-      tagline: 'Richmond father of Margie Powell, Owen Jr. & Kathy Loomis; strong lead to 1967 IRS Organized Crime Task Force',
+      tagline: 'Nashville-born Owens-Corning Fiberglas manager & concrete-structures civil engineer in Richmond; buried Hollywood Cemetery',
       summary:
-        'Resident of Richmond, Virginia and documented father of Margaret Glenn "Margie" (Morris) Powell, Owen Morris Jr., and Katharine "Kathy" (Morris) Loomis, confirmed via the August 1954 Richmond wedding announcement for Margie and Philip Noble Powell and Owen Morris Jr.’s 2011 Richmond Times-Dispatch obituary. A compelling archival lead identifies an "Owen Morris, Intelligence Division, Internal Revenue Service, Richmond, Va." as an adviser to the 1967 President’s Commission Task Force Report on Organized Crime, though proof equating the two awaits vital records.',
+        'Born May 19, 1904 in Nashville, Tennessee to Thomas Owen Morris Jr. and Addie/Annie Glenn. Settled in Richmond, Virginia (living at the University Club as a wholesale roofing district manager in the 1930 Census) and married Priscilla Moose Spalding on June 7, 1930 in Richmond. Built an accomplished business and engineering career — serving as Contractor President (107 Morrison Ave., 1940), Manager for Owens-Corning Fiberglas Corp. in Atlanta (1942) and Richmond (2118 Stuart Ave., 1950–58), and Civil Engineer in Concrete Structures. Father of Margie Morris Powell, Owen Morris Jr., and Katharine "Kathy" Loomis; died January 27, 1960 at age 55 at Richmond Memorial Hospital and was buried at historic Hollywood Cemetery.',
       tidbits: [
         {
-          title: 'Verified Richmond Patriarch of St. James’s Parish',
-          text: 'Documented as father of Margie Morris Powell (Aug. 28, 1954 wedding at St. James’s Episcopal Church, Richmond), Owen Morris Jr., and Katharine "Kathy" Loomis.',
+          title: 'Verified Career: Roofing Executive → Owens-Corning Fiberglas → Civil Engineer',
+          text: 'Primary federal and state records map his full career: Wholesale Roofing District Manager (University Club, Richmond, 1930 Census) → Contractor President (107 Morrison Ave., 1940 Census) → Manager at Owens-Corning Fiberglas Corp. (Atlanta on 1942 WWII Draft Card; Richmond at 2118 Stuart Ave., 1950–58) → Civil Engineer, Concrete Structures (1960 Virginia Death Certificate).',
           confidence: 'verified'
         },
         {
-          title: 'Strong Lead: 1967 Presidential Organized Crime Task Force Adviser',
-          text: 'The 1967 President’s Commission on Law Enforcement and Administration of Justice (Task Force Report: Organized Crime) credits “Owen Morris, Intelligence Division, Internal Revenue Service, Richmond, Va.” as an adviser—a striking geographic and name match, kept as a Strong Lead pending census/city-directory confirmation.',
-          confidence: 'strong-lead'
+          title: 'June 7, 1930 Richmond Marriage to Priscilla Moose Spalding',
+          text: 'Married Virginia-born Priscilla Moose Spalding on June 7, 1930 in Richmond in a ceremony officiated by Rev. Churchill Gibson — uniting the Nashville Morris/Glenn line with Richmond’s Spalding family and launching St. James’s Parish roots.',
+          confidence: 'verified'
         },
         {
-          title: 'Open Gaps: Wife’s Maiden Name & NSCDA Colonial Ancestor',
-          text: 'Owen Morris Sr.’s exact birth/death dates, his wife’s full name and maiden surname, and the colonial ancestor through whom daughter Margie qualified for NSCDA-MD remain priority lookup targets.',
-          confidence: 'open-gap'
+          title: 'Parents Proven: Thomas Owen Morris Jr. & Addie/Annie Glenn',
+          text: 'Both his 1930 Virginia Marriage Register and January 27, 1960 Virginia Certificate of Death confirm his parents as Thomas Owen Morris Jr. and Addie/Annie Glenn — directly explaining daughter Margaret Glenn "Margie" Morris Powell’s middle name.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Buried at Historic Hollywood Cemetery, Richmond (Jan. 27, 1960)',
+          text: 'Passed away January 27, 1960 at Richmond Memorial Hospital (age 55) and was interred in Richmond’s landmark Hollywood Cemetery, where son Owen Morris Jr. joined him in 2011.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/owen-morris-1930-census.jpg',
+          thumb: 'sources/thumbs/owen-morris-1930-census.jpg',
+          title: 'Owen Morris (University Club) — 1930 U.S. Census (Richmond, VA)',
+          year: 1930,
+          type: 'census',
+          citation: '1930 U.S. Federal Census, Richmond, Virginia (University Club)',
+          notes: 'Records bachelor Owen Morris (b. TN) residing at Richmond’s University Club as Wholesale Roofing District Manager just weeks before his June 1930 marriage.'
+        },
+        {
+          file: 'sources/morris-spalding-1930-va-marriage.jpg',
+          thumb: 'sources/thumbs/morris-spalding-1930-va-marriage.jpg',
+          title: 'Owen Morris & Priscilla Moose Spalding — 1930 Richmond, VA Marriage Register',
+          year: 1930,
+          type: 'marriage',
+          citation: 'Virginia Marriage Register (Richmond, VA, June 7, 1930)',
+          notes: 'Documents Owen Morris’s June 7, 1930 marriage to Priscilla Moose Spalding (officiated by Churchill Gibson) and names parents Thomas Owen Morris Jr. & Addie/Annie Glenn.'
+        },
+        {
+          file: 'sources/owen-morris-1940-census.jpg',
+          thumb: 'sources/thumbs/owen-morris-1940-census.jpg',
+          title: 'Owen & Priscilla Morris with Margaret (8) — 1940 U.S. Census (Richmond, VA)',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Richmond, Virginia (107 Morrison Ave.)',
+          notes: 'Shows Owen Morris as Contractor President at 107 Morrison Ave. with wife Priscilla and children including Margaret (8) and Owen Jr.'
+        },
+        {
+          file: 'sources/owen-morris-1942-wwii-draft.jpg',
+          thumb: 'sources/thumbs/owen-morris-1942-wwii-draft.jpg',
+          title: 'Owen Morris — 1942 WWII Draft Card (Owens-Corning Fiberglas, Atlanta)',
+          year: 1942,
+          type: 'military',
+          citation: 'U.S. World War II Draft Registration Cards (1942, Atlanta, GA)',
+          notes: 'Confirms DOB May 19, 1904 in Nashville, TN and employment as Manager with Owens-Corning Fiberglas Corp. in Atlanta.'
+        },
+        {
+          file: 'sources/powell-morris-1954-va-marriage.jpg',
+          thumb: 'sources/thumbs/powell-morris-1954-va-marriage.jpg',
+          title: 'Philip Noble Powell & Margaret Glenn Morris — 1954 VA Marriage Certificate',
+          year: 1954,
+          type: 'marriage',
+          citation: 'Virginia Certificate of Marriage (Richmond, VA, Aug. 28, 1954)',
+          notes: 'Names Owen Morris and Priscilla Spalding as parents of bride Margaret Glenn Morris.'
+        },
+        {
+          file: 'sources/owen-morris-1960-va-death-cert.jpg',
+          thumb: 'sources/thumbs/owen-morris-1960-va-death-cert.jpg',
+          title: 'Owen Morris — 1960 VA Certificate of Death (Richmond, VA)',
+          year: 1960,
+          type: 'death',
+          citation: 'Virginia Department of Health Certificate of Death (Richmond, VA, Jan. 27, 1960)',
+          notes: 'Proves DOB May 19, 1904 (Nashville, TN), death Jan. 27, 1960 (age 55, Richmond Memorial Hospital), occupation Civil Engineer (Concrete Structures), wife Priscilla Spalding, parents Thomas Owen Morris Jr. & Addie/Annie Glenn, and burial in Hollywood Cemetery.'
         }
       ],
       chartNotes:
-        'Keep the 1967 IRS Intelligence Division / Presidential Organized Crime Task Force credit clearly separated as a Strong Lead until confirmed by 1940/1950 Richmond Census or Richmond city directories.',
+        'RETRACTED EARLIER LEAD: The 1967 IRS Intelligence Division officer named “Owen Morris” in the Presidential Organized Crime Task Force Report was a different man — primary VA Death Certificate proves our Owen Morris Sr. died Jan. 27, 1960 (7 years earlier) after a career in roofing, Owens-Corning Fiberglas, and concrete-structures civil engineering.',
+      sources: [
+        { label: '1930 & 1940 Richmond Censuses, 1930 VA Marriage, 1942 WWII Draft & 1960 VA Death Cert', url: 'https://www.ancestry.com/' },
+        { label: 'Owen Morris Jr. Obituary (Richmond Times-Dispatch, Nov. 2011)', url: 'https://richmond.com/' },
+        { label: 'Hollywood Cemetery, Richmond, VA Interment Records', url: 'https://www.hollywoodcemetery.org/' }
+      ]
+    },
+
+    {
+      id: 'priscilla-spalding-morris',
+      name: 'Priscilla Moose (Spalding) Morris',
+      maidenName: 'Spalding',
+      dates: 'c. 1905–06 – post-1960',
+      birthYear: 1905,
+      birthPlace: 'Virginia',
+      branch: 'morris',
+      generation: 3,
+      status: 'verified',
+      tagline: 'Richmond wife of Owen Morris Sr., mother of Margie Powell & namesake of granddaughter Priscilla "Missy" Powell Adams',
+      summary:
+        'Born circa 1905–06 in Virginia. Married Nashville-born businessman and engineer Owen Morris Sr. on June 7, 1930 in Richmond, Virginia in a ceremony performed by Rev. Churchill Gibson. Raised three children in Richmond (107 Morrison Ave. in 1940; 2118 Stuart Ave. in the 1950s) — Margaret Glenn "Margie" (Morris) Powell, Owen Morris Jr., and Katharine "Kathy" (Morris) Loomis — and passed her distinctive given name down to granddaughter Priscilla "Missy" (Powell) Adams. Survived her husband’s passing in January 1960.',
+      tidbits: [
+        {
+          title: 'Namesake of Granddaughter Priscilla "Missy" (Powell) Adams',
+          text: 'Her maiden name Spalding and given name Priscilla were verified via the June 7, 1930 Richmond marriage register and 1940 Census — solving the origin of granddaughter Priscilla "Missy" (Powell) Adams’s name.',
+          confidence: 'verified'
+        },
+        {
+          title: 'June 7, 1930 Richmond Wedding & St. James’s Family Legacy',
+          text: 'Wed Owen Morris Sr. on June 7, 1930 in Richmond (officiated by Rev. Churchill Gibson), establishing the Richmond home at 107 Morrison Ave. and 2118 Stuart Ave. where Margie, Owen Jr., and Kathy grew up.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/morris-spalding-1930-va-marriage.jpg',
+          thumb: 'sources/thumbs/morris-spalding-1930-va-marriage.jpg',
+          title: 'Owen Morris & Priscilla Moose Spalding — 1930 Richmond, VA Marriage Register',
+          year: 1930,
+          type: 'marriage',
+          citation: 'Virginia Marriage Register (Richmond, VA, June 7, 1930)',
+          notes: 'Proves full maiden name Priscilla Moose Spalding (b. c. 1905–06 VA) and marriage to Owen Morris Sr. by Rev. Churchill Gibson.'
+        },
+        {
+          file: 'sources/owen-morris-1940-census.jpg',
+          thumb: 'sources/thumbs/owen-morris-1940-census.jpg',
+          title: 'Owen & Priscilla Morris with Margaret (8) — 1940 U.S. Census (Richmond, VA)',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Richmond, Virginia (107 Morrison Ave.)',
+          notes: 'Documents Priscilla Morris in Richmond with husband Owen and young children Margaret (8) and Owen Jr.'
+        },
+        {
+          file: 'sources/powell-morris-1954-va-marriage.jpg',
+          thumb: 'sources/thumbs/powell-morris-1954-va-marriage.jpg',
+          title: 'Philip Noble Powell & Margaret Glenn Morris — 1954 VA Marriage Certificate',
+          year: 1954,
+          type: 'marriage',
+          citation: 'Virginia Certificate of Marriage (Richmond, VA, Aug. 28, 1954)',
+          notes: 'Lists Priscilla Spalding alongside Owen Morris as mother of bride Margaret Glenn Morris.'
+        },
+        {
+          file: 'sources/owen-morris-1960-va-death-cert.jpg',
+          thumb: 'sources/thumbs/owen-morris-1960-va-death-cert.jpg',
+          title: 'Owen Morris — 1960 VA Certificate of Death (Richmond, VA)',
+          year: 1960,
+          type: 'death',
+          citation: 'Virginia Department of Health Certificate of Death (Richmond, VA, Jan. 27, 1960)',
+          notes: 'Records Priscilla Spalding Morris as surviving spouse at Owen Morris Sr.’s passing in January 1960.'
+        }
+      ],
       nextLookups: [
-        'Pull Virginia marriage certificate (~1925–31) and 1940/1950 Richmond Federal Census for Owen Morris to identify his wife’s full maiden name, birthplaces, and occupation.',
-        'Cross-check Richmond city directories (1935–68) to confirm whether Owen Morris Sr. was the IRS Intelligence Division officer cited in the 1967 Task Force Report.'
+        'Pull Priscilla Moose Spalding’s Virginia death certificate / obituary and 1910–1920 Census to trace her Spalding & Moose ancestry (potential source of daughter Margie’s NSCDA-MD colonial line).'
       ],
       sources: [
-        { label: 'Richmond Wedding Announcement — Powell–Morris (Aug. 1954)', url: 'https://richmond.com/' },
-        { label: 'Owen Morris Jr. Obituary (Richmond Times-Dispatch, Nov. 2011)', url: 'https://richmond.com/' },
-        { label: 'President’s Commission Task Force Report: Organized Crime (1967, Office of Justice Programs)', url: 'https://www.ojp.gov/' }
+        { label: '1930 Richmond Marriage Register, 1940 Census, 1954 Marriage & 1960 VA Death Cert', url: 'https://www.ancestry.com/' }
       ]
     },
 
     // -----------------------------------------------------------------------
-    // GENERATION 4 — POWELL/WHITMAN & RUSTIN/HOW (5 people)
+    // GENERATION 4 — POWELL/WHITMAN, RUSTIN/HOW & MORRIS/GLENN (7 people)
     // -----------------------------------------------------------------------
+    {
+      id: 'thomas-owen-morris-jr',
+      name: 'Thomas Owen Morris Jr.',
+      dates: 'fl. 1904 (Nashville, TN)',
+      birthPlace: 'Tennessee',
+      branch: 'morris',
+      generation: 4,
+      status: 'verified',
+      tagline: 'Nashville, Tennessee father of Owen Morris Sr., verified on 1930 Richmond marriage & 1960 VA death certificate',
+      summary:
+        'Father of Richmond Owens-Corning executive and civil engineer Owen Morris Sr. (b. May 19, 1904, Nashville, TN) and husband of Addie/Annie Glenn. Documented directly on his son’s June 7, 1930 Richmond marriage register and January 27, 1960 Virginia Certificate of Death.',
+      tidbits: [
+        {
+          title: 'Verified Nashville Roots of the Morris Line',
+          text: 'Named explicitly as father of Owen Morris Sr. on both the 1930 Virginia marriage record and 1960 Virginia death certificate, anchoring the Morris family in Nashville, Tennessee before Owen Sr.’s move to Richmond.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/morris-spalding-1930-va-marriage.jpg',
+          thumb: 'sources/thumbs/morris-spalding-1930-va-marriage.jpg',
+          title: 'Owen Morris & Priscilla Moose Spalding — 1930 Richmond, VA Marriage Register',
+          year: 1930,
+          type: 'marriage',
+          citation: 'Virginia Marriage Register (Richmond, VA, June 7, 1930)',
+          notes: 'Identifies Thomas Owen Morris Jr. and Addie/Annie Glenn as parents of groom Owen Morris.'
+        },
+        {
+          file: 'sources/owen-morris-1960-va-death-cert.jpg',
+          thumb: 'sources/thumbs/owen-morris-1960-va-death-cert.jpg',
+          title: 'Owen Morris — 1960 VA Certificate of Death (Richmond, VA)',
+          year: 1960,
+          type: 'death',
+          citation: 'Virginia Department of Health Certificate of Death (Richmond, VA, Jan. 27, 1960)',
+          notes: 'Confirms parents Thomas Owen Morris Jr. and Addie/Annie Glenn.'
+        }
+      ],
+      nextLookups: [
+        'Pull 1900, 1910, and 1920 Davidson County (Nashville), TN Censuses for Thomas Owen Morris Jr. & Addie/Annie Glenn.'
+      ],
+      sources: [
+        { label: '1930 Virginia Marriage Register & 1960 Virginia Certificate of Death (Owen Morris)', url: 'https://www.ancestry.com/' }
+      ]
+    },
+
+    {
+      id: 'addie-glenn-morris',
+      name: 'Addie / Annie (Glenn) Morris',
+      maidenName: 'Glenn',
+      nicknames: ['Addie', 'Annie'],
+      dates: 'fl. 1904 (Nashville, TN)',
+      birthPlace: 'Tennessee',
+      branch: 'morris',
+      generation: 4,
+      status: 'verified',
+      tagline: 'Mother of Owen Morris Sr. & namesake of granddaughter Margaret Glenn "Margie" (Morris) Powell',
+      summary:
+        'Wife of Thomas Owen Morris Jr. of Nashville, Tennessee and mother of Owen Morris Sr. (b. May 19, 1904, Nashville). Her maiden surname Glenn lives on in granddaughter Margaret Glenn "Margie" (Morris) Powell.',
+      tidbits: [
+        {
+          title: 'Namesake of Margaret Glenn "Margie" (Morris) Powell',
+          text: 'Documented as Addie/Annie Glenn on Owen Morris Sr.’s 1930 Virginia marriage register and 1960 Virginia death certificate — solving the origin of granddaughter Margie’s middle name “Glenn.”',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/morris-spalding-1930-va-marriage.jpg',
+          thumb: 'sources/thumbs/morris-spalding-1930-va-marriage.jpg',
+          title: 'Owen Morris & Priscilla Moose Spalding — 1930 Richmond, VA Marriage Register',
+          year: 1930,
+          type: 'marriage',
+          citation: 'Virginia Marriage Register (Richmond, VA, June 7, 1930)',
+          notes: 'Names Addie/Annie Glenn alongside Thomas Owen Morris Jr. as parents of Owen Morris.'
+        },
+        {
+          file: 'sources/owen-morris-1960-va-death-cert.jpg',
+          thumb: 'sources/thumbs/owen-morris-1960-va-death-cert.jpg',
+          title: 'Owen Morris — 1960 VA Certificate of Death (Richmond, VA)',
+          year: 1960,
+          type: 'death',
+          citation: 'Virginia Department of Health Certificate of Death (Richmond, VA, Jan. 27, 1960)',
+          notes: 'Confirms Addie/Annie Glenn as mother of Owen Morris Sr.'
+        }
+      ],
+      sources: [
+        { label: '1930 Virginia Marriage Register & 1960 Virginia Certificate of Death (Owen Morris)', url: 'https://www.ancestry.com/' }
+      ]
+    },
+
     {
       id: 'benjamin-shelley-powell',
       name: 'Benjamin Shelley "Shell" Powell',
       nicknames: ['Shell'],
-      dates: 'Nov. 1, 1859 – Oct. 1928',
+      dates: 'Nov. 1, 1859 – Oct. 3, 1928',
       birthYear: 1859,
       deathYear: 1928,
-      birthPlace: 'Alabama',
-      deathPlace: 'Lowndesboro, AL',
+      birthPlace: 'Lowndesboro, Alabama',
+      deathPlace: 'Montgomery, Alabama',
       branch: 'powell',
       generation: 4,
       status: 'verified',
-      tagline: 'Lowndesboro, Alabama father of Bishop Noble Cilley Powell & 1880s Lowndes County Democratic delegate',
+      tagline: 'Lowndesboro, Alabama father of Bishop Noble Cilley Powell; proven son of Seymour H. Powell & Josephine Rice',
       summary:
-        'Born November 1, 1859 in Alabama and lived in Lowndesboro, Lowndes County, where he was active in 1880s county Democratic conventions. Married Mary "Mamie" Irving Whitman on December 18, 1890; they raised three children: Bishop Noble Cilley Powell (1891–1968), Louise Howard Powell (1896–1993), and Josephine Seymour Powell (1898–1980). Died in October 1928 and is buried in Oakview Cemetery, Lowndesboro. Onomastic and geographic evidence makes Seymour H. Powell and Josephine Judson Rice strong-lead candidate parents.',
+        'Born November 1, 1859 in Lowndesboro, Alabama — now 100% proven as the son of Seymour H. Powell and Josephine Judson Rice via the 1860, 1870, and 1880 Lowndes County Censuses and his October 3, 1928 Alabama Death Index entry (Montgomery, AL). Active in 1880s Lowndes County Democratic conventions, he married Mary "Mamie" Irving Whitman on December 18, 1890 in Lowndes County; they raised Bishop Noble Cilley Powell (1891–1968), Louise Howard Powell (1896–1993), and Josephine Seymour Powell (1898–1980). Buried in Oakview Cemetery, Lowndesboro.',
       tidbits: [
         {
-          title: 'Daughters’ Names Anchor the Seymour Powell Lead',
-          text: 'Named his younger daughters Louise Howard Powell (1896–1993) and Josephine Seymour Powell (1898–1980)—mirroring the exact names of Lowndesboro neighbors Seymour H. Powell and Josephine Judson (Rice) Powell, also buried in Oakview Cemetery.',
-          confidence: 'strong-lead'
+          title: 'Parentage 100% Proven Across Three Censuses & 1928 Death Index',
+          text: 'Appears in Seymour H. and Josephine Powell’s Lowndesboro household across three consecutive federal censuses — 1860 (“B S Powell”, age 7/12), 1870 (“Benjamen”, age 11), and 1880 (“Shelley”, age 20) — and his Oct. 3, 1928 Alabama Death Index record (Montgomery, AL) explicitly names Father “S E Powell” and Mother “Josephene Rice.”',
+          confidence: 'verified'
         },
         {
-          title: 'Lowndesboro Civic Life & Oakview Cemetery',
-          text: 'Recorded in 1880s Lowndes County Democratic conventions and interred in Lowndesboro’s Oakview Cemetery alongside wife Mamie and the extended Powell–Whitman circle.',
+          title: 'December 18, 1890 Lowndes County Marriage & Oakview Cemetery',
+          text: 'Lowndes County marriage return verifies his December 18, 1890 wedding to Mary "Mamie" Whitman. Active in 1880s county Democratic conventions and interred in Oakview Cemetery, Lowndesboro.',
           confidence: 'verified'
         }
       ],
-      chartNotes:
-        'Parent link to Seymour H. Powell & Josephine Judson Rice is modeled as candidate-parent ("Strong lead") pending direct census (1860–1880) or 1928 Alabama death certificate confirmation.',
-      nextLookups: [
-        'Pull 1860, 1870, and 1880 Lowndes County, AL Federal Census households for Seymour H. Powell to verify son Benjamin S. Powell (b. Nov. 1859).',
-        'Retrieve Benjamin Shelley Powell’s October 1928 Alabama State Death Certificate for explicit parental names.'
+      documents: [
+        {
+          file: 'sources/seymour-powell-1860-census.jpg',
+          thumb: 'sources/thumbs/seymour-powell-1860-census.jpg',
+          title: 'Seymour H. & Josephine Powell with Infant B. S. — 1860 Census (Lowndes Co., AL)',
+          year: 1860,
+          type: 'census',
+          citation: '1860 U.S. Federal Census, Lowndes County, Alabama',
+          notes: 'Proves infant “B S Powell” (age 7/12, b. Nov. 1859) in the household of Seymour H. and Josephine Powell.'
+        },
+        {
+          file: 'sources/seymour-powell-1870-census.jpg',
+          thumb: 'sources/thumbs/seymour-powell-1870-census.jpg',
+          title: 'Seymour H. & Josephine Powell with Benjamin (11) — 1870 Census (Lowndesboro)',
+          year: 1870,
+          type: 'census',
+          citation: '1870 U.S. Federal Census, Lowndesboro, Lowndes County, Alabama',
+          notes: 'Records 11-year-old “Benjamen” in Seymour H. & Josephine Powell’s Lowndesboro home.'
+        },
+        {
+          file: 'sources/seymour-powell-1880-census.jpg',
+          thumb: 'sources/thumbs/seymour-powell-1880-census.jpg',
+          title: 'Seymour & Josephine Powell with Shelley (20) — 1880 Census (Lowndesboro)',
+          year: 1880,
+          type: 'census',
+          citation: '1880 U.S. Federal Census, Lowndesboro, Lowndes County, Alabama',
+          notes: 'Shows 20-year-old “Shelley” living with parents Seymour & Josephine Powell in Lowndesboro.'
+        },
+        {
+          file: 'sources/powell-whitman-1890-al-marriage.jpg',
+          thumb: 'sources/thumbs/powell-whitman-1890-al-marriage.jpg',
+          title: 'B. S. Powell & Mamie Whitman — 1890 Lowndes County, AL Marriage',
+          year: 1890,
+          type: 'marriage',
+          citation: 'Alabama County Marriage Records, Lowndes County (Dec. 18, 1890)',
+          notes: 'Confirms Dec. 18, 1890 marriage of B. S. Powell and Mamie Whitman.'
+        },
+        {
+          file: 'sources/mamie-powell-1910-census.jpg',
+          thumb: 'sources/thumbs/mamie-powell-1910-census.jpg',
+          title: 'Mamie W. Powell & Noble C. (18) — 1910 U.S. Census (Lowndesboro, AL)',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Lowndesboro, Lowndes County, Alabama',
+          notes: 'Documents the Lowndesboro Powell family household with Mamie and children including Noble C. (18).'
+        }
       ],
+      chartNotes:
+        'Parent link to Seymour H. Powell & Josephine Judson Rice upgraded from candidate-parent to 100% VERIFIED via 1860, 1870, 1880 Censuses and Oct. 3, 1928 AL Death Index.',
       sources: [
+        { label: '1860, 1870, 1880 & 1910 Lowndes Co. Censuses, 1890 AL Marriage & Oct. 3, 1928 AL Death Index', url: 'https://www.ancestry.com/' },
         { label: 'Oakview Cemetery, Lowndesboro, AL Memorials (Find a Grave)', url: 'https://www.findagrave.com/' },
         { label: 'David Hein, Noble Powell and the Episcopal Establishment (2001)', url: 'https://www.worldcat.org/' }
       ]
@@ -595,8 +1009,13 @@
       status: 'verified',
       tagline: 'Mother of Bishop Powell; links Alabama Powells to 1638 Weymouth, Harvard 1668 & Salem’s Loyalist apothecary',
       summary:
-        'Born in Lowndesboro, Alabama to James Kast Whitman Sr. and Mary Brown McCall. Married Benjamin Shelley "Shell" Powell on December 18, 1890; mother of Bishop Noble Cilley Powell, Louise Howard Powell, and Josephine Seymour Powell. Through her Whitman and Kast ancestors, she connects the Alabama Powell tree seamlessly back to 1638 Weymouth, Massachusetts (Deacon John Whitman), Harvard Class of 1668 (Rev. Zachariah Whitman), Revolutionary War patriot Pvt. Zachariah Whitman II, and Salem’s celebrated Loyalist apothecary Dr. Philip Godfrid Kast.',
+        'Born December 23, 1857 in Lowndesboro, Alabama to James Kast Whitman Sr. (confirmed born Halifax, VA on her 1942 Alabama death record) and Mary Brown McCall (born Camden, SC); appears at age 3 in the 1860 Lowndes County Census. Married Benjamin Shelley "Shell" Powell on December 18, 1890 in Lowndes County; mother of Bishop Noble Cilley Powell, Louise Howard Powell, and Josephine Seymour Powell. Through her Whitman and Kast ancestors, she connects the Alabama Powell tree seamlessly back to 1638 Weymouth, Massachusetts (Deacon John Whitman), Harvard Class of 1668 (Rev. Zachariah Whitman), Revolutionary War patriot Pvt. Zachariah Whitman II, and Salem’s celebrated Loyalist apothecary Dr. Philip Godfrid Kast.',
       tidbits: [
+        {
+          title: '1860 Census, 1890 Marriage & 1942 Alabama Death Record',
+          text: 'Documented at age 3 in her mother Mary Brown (McCall) Whitman’s 1860 Lowndes County Census household, on her Dec. 18, 1890 marriage record to B. S. Powell, in the 1910 Lowndesboro Census with 18-year-old Noble, and in her Apr. 19, 1942 Alabama death record confirming father James Kost Whitman (b. Halifax, VA) & mother Mary McCall (b. Camden, SC).',
+          confidence: 'verified'
+        },
         {
           title: 'Deep New England Roots in Rural Alabama',
           text: 'Though born in antebellum Lowndesboro, Alabama, Mamie’s paternal line traced five straight generations back to 1638 Puritan settler Deacon John Whitman of Weymouth, Massachusetts, and through her grandmother Sarah Kast to colonial Salem and Boston.',
@@ -608,9 +1027,38 @@
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/mary-whitman-1860-census.jpg',
+          thumb: 'sources/thumbs/mary-whitman-1860-census.jpg',
+          title: 'Mary Brown (McCall) Whitman & Mamie (3) — 1860 Census (Lowndes Co., AL)',
+          year: 1860,
+          type: 'census',
+          citation: '1860 U.S. Federal Census, Lowndes County, Alabama',
+          notes: 'Records 3-year-old Mamie Whitman in Lowndes County with mother Mary Brown (McCall) Whitman.'
+        },
+        {
+          file: 'sources/powell-whitman-1890-al-marriage.jpg',
+          thumb: 'sources/thumbs/powell-whitman-1890-al-marriage.jpg',
+          title: 'B. S. Powell & Mamie Whitman — 1890 Lowndes County, AL Marriage',
+          year: 1890,
+          type: 'marriage',
+          citation: 'Alabama County Marriage Records, Lowndes County (Dec. 18, 1890)',
+          notes: 'Confirms Mamie Whitman’s Dec. 18, 1890 wedding to B. S. Powell in Lowndes County.'
+        },
+        {
+          file: 'sources/mamie-powell-1910-census.jpg',
+          thumb: 'sources/thumbs/mamie-powell-1910-census.jpg',
+          title: 'Mamie W. Powell & Noble C. (18) — 1910 U.S. Census (Lowndesboro, AL)',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Lowndesboro, Lowndes County, Alabama',
+          notes: 'Shows Mamie W. Powell in Lowndesboro with 18-year-old son Noble C. Powell.'
+        }
+      ],
       sources: [
-        { label: 'Charles H. Farnam, History of the Descendants of John Whitman of Weymouth, Mass. (1889)', url: 'https://archive.org/' },
-        { label: 'Alabama Death & Marriage Records (Lowndes Co. / Mobile, 1890 & 1942)', url: 'https://www.familysearch.org/' }
+        { label: '1860 & 1910 Lowndes Co. Censuses, 1890 AL Marriage & Apr. 19, 1942 AL Death Record', url: 'https://www.ancestry.com/' },
+        { label: 'Charles H. Farnam, History of the Descendants of John Whitman of Weymouth, Mass. (1889)', url: 'https://archive.org/' }
       ]
     },
 
@@ -627,11 +1075,11 @@
       status: 'verified',
       tagline: '1895 Yale baseball captain, prominent Omaha surgeon & victim of a sensational 1908 porch shooting mystery',
       summary:
-        'Born in Omaha to industrialist Charles Bradley Rustin and frontier educator Mary Elizabeth Wilkins, and younger brother of World’s Fair lighting pioneer Henry B. Rustin. Star athlete at Yale (Ph.B. 1894, President of the Yale Athletic Association, and Captain of the 1895 Yale varsity baseball team) before earning his M.D. from New York University and becoming one of Omaha’s premier surgeons. At 3:00 a.m. on September 2, 1908, he was fatally shot on the front porch of his Farnam Street home—triggering one of the most sensational murder-versus-suicide-pact trials in Midwestern history and landmark Nebraska Supreme Court insurance litigation (Rustin v. Aetna Life Insurance Co.).',
+        'Born in Omaha to industrialist Charles Bradley Rustin and frontier educator Mary Elizabeth Wilkins (age 10 in the 1880 Omaha Census), and younger brother of World’s Fair lighting pioneer Henry B. Rustin. Star athlete at Yale (Ph.B. 1894, President of the Yale Athletic Association, and Captain of the 1895 Yale varsity baseball team) before earning his M.D. from New York University. Married Grace Frances How on June 14, 1898 in Haverhill, Massachusetts and returned to Omaha (1900 Census in his parents’ household) to become one of Omaha’s premier surgeons. At 3:00 a.m. on September 2, 1908, he was fatally shot on the front porch of his Farnam Street home—triggering a sensational national trial and landmark Nebraska Supreme Court insurance litigation (Rustin v. Aetna Life Insurance Co.).',
       tidbits: [
         {
-          title: 'Yale Varsity Baseball Captain (1895) & NYU Medical Graduate',
-          text: 'Graduated Yale Sheffield Scientific School (Ph.B. 1894), served as President of the Yale Athletic Association, captained the 1895 Yale varsity baseball squad, and completed his M.D. at New York University before returning to surgical practice in Omaha.',
+          title: 'Yale Varsity Baseball Captain (1895) & June 14, 1898 Haverhill Wedding',
+          text: 'Graduated Yale Sheffield Scientific School (Ph.B. 1894), captained the 1895 Yale varsity baseball squad, earned his M.D. at NYU, and married Grace Frances How in Haverhill, Massachusetts on June 14, 1898 (Massachusetts Marriage Register locks both couples’ parents: Charles B. Rustin & Mary W. Wilkins; George C. How & Frances H. Seeley).',
           confidence: 'verified'
         },
         {
@@ -645,7 +1093,37 @@
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/charles-rustin-1880-census.jpg',
+          thumb: 'sources/thumbs/charles-rustin-1880-census.jpg',
+          title: 'Charles B. & Mary Rustin with Fred (10) — 1880 U.S. Census (Omaha, NE)',
+          year: 1880,
+          type: 'census',
+          citation: '1880 U.S. Federal Census, Omaha, Douglas County, Nebraska',
+          notes: 'Shows 10-year-old Fred Rustin in Omaha with parents Charles B. & Mary E. Rustin and older brother Henry.'
+        },
+        {
+          file: 'sources/rustin-how-1898-ma-marriage.jpg',
+          thumb: 'sources/thumbs/rustin-how-1898-ma-marriage.jpg',
+          title: 'Dr. Frederick Rustin & Grace F. How — 1898 Haverhill, MA Marriage Register',
+          year: 1898,
+          type: 'marriage',
+          citation: 'Massachusetts Marriage Register, Haverhill, Essex County (June 14, 1898)',
+          notes: 'Locks June 14, 1898 marriage of Dr. Frederick Rustin & Grace F. How and explicitly names all four parents: Charles B. Rustin & Mary W. Wilkins; George C. How & Frances H. Seeley.'
+        },
+        {
+          file: 'sources/frederick-rustin-1900-census.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1900-census.jpg',
+          title: 'Charles B. & Dr. Frederick Rustin Household — 1900 U.S. Census (Omaha, NE)',
+          year: 1900,
+          type: 'census',
+          citation: '1900 U.S. Federal Census, Omaha, Douglas County, Nebraska',
+          notes: 'Documents Dr. Frederick Rustin, wife Grace, and infant Jennette in Charles B. Rustin’s Omaha home weeks before Charles’s July 1900 death in Alaska.'
+        }
+      ],
       sources: [
+        { label: '1880 & 1900 Omaha Censuses & 1898 Haverhill, MA Marriage Register', url: 'https://www.ancestry.com/' },
         { label: 'Yale University Obituary Record / Class of 1894S', url: 'https://elischolar.library.yale.edu/' },
         { label: 'Rustin v. Aetna Life Insurance Co. (Nebraska Supreme Court Reports)', url: 'https://www.courtlistener.com/' },
         { label: 'Omaha Daily Bee & New York Times Coverage (Sept. 1908 – 1909)', url: 'https://chroniclingamerica.loc.gov/' }
@@ -656,17 +1134,23 @@
       id: 'grace-frances-how',
       name: 'Grace Frances (How) Rustin',
       maidenName: 'How',
-      dates: 'd. Jan. 16, 1943',
+      dates: 'July 18, 1871 – Jan. 12, 1943',
+      birthYear: 1871,
       deathYear: 1943,
-      birthPlace: 'Haverhill, MA',
-      deathPlace: 'Virginia',
+      birthPlace: 'Haverhill, Massachusetts',
+      deathPlace: 'Charlottesville, Virginia ("Pentucket")',
       branch: 'rustin',
       generation: 4,
       status: 'verified',
-      tagline: 'Widow of Dr. Frederick Rustin, litigant in Rustin v. Aetna & carrier of the Seeley–Cowles–Hooker–Willett line',
+      tagline: 'Widow of Dr. Frederick Rustin, litigant in Rustin v. Aetna & owner of Charlottesville’s “Pentucket” estate',
       summary:
-        'Daughter of George Calvin How and Frances Hooker Seeley of Haverhill, Massachusetts. Married Dr. Frederick Rustin c. 1898–99 and became mother of Jennette How Rustin and Mary Wilkins (Rustin) Powell. After her husband’s shocking 1908 shooting in Omaha, she showed extraordinary resolve—pursuing multi-state insurance litigation (Rustin v. Aetna), relocating eastward to Virginia, and donating the How Memorial Window at First Congregational Church in Haverhill. Through her mother Frances Hooker Seeley, she carried the verified Cowles, Hooker, and Willett lines forward.',
+        'Born July 18, 1871 in Haverhill, Massachusetts to George Calvin How and Frances Hooker Seeley (age 8 in the 1880 Haverhill Census). Married Dr. Frederick Rustin on June 14, 1898 in Haverhill; mother of Jennette How Rustin and Mary Wilkins (Rustin) Powell. After her husband’s shocking 1908 shooting in Omaha, she showed extraordinary resolve—pursuing multi-state insurance litigation (Rustin v. Aetna), relocating eastward to Charlottesville, Virginia where she named her estate “Pentucket” (the indigenous name of her birthplace Haverhill, MA), and donating the How Memorial Window at First Congregational Church in Haverhill. Died January 12, 1943 at Pentucket and was returned to Haverhill, Massachusetts.',
       tidbits: [
+        {
+          title: 'Estate “Pentucket” in Charlottesville (Exact Dates Corrected: July 18, 1871 – Jan. 12, 1943)',
+          text: 'Her 1943 Virginia Certificate of Death corrects earlier secondary dates (Jan. 16 → Jan. 12, 1943), proves exact DOB July 18, 1871, notes her Charlottesville home was named “Pentucket” (honoring the indigenous name of native Haverhill, MA), and records her removal home to Haverhill for burial.',
+          confidence: 'verified'
+        },
         {
           title: 'Multi-State Litigation After the 1908 Omaha Tragedy',
           text: 'Refused to accept insurers’ suicide defenses after Dr. Frederick Rustin’s fatal porch shooting, pressing Rustin v. Aetna Life Insurance Co. and related actions to defend her late husband’s reputation and secure her daughters’ future.',
@@ -683,10 +1167,59 @@
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/george-how-1880-census.jpg',
+          thumb: 'sources/thumbs/george-how-1880-census.jpg',
+          title: 'George C. & Frances S. How with Grace (8) — 1880 U.S. Census (Haverhill, MA)',
+          year: 1880,
+          type: 'census',
+          citation: '1880 U.S. Federal Census, Haverhill, Essex County, Massachusetts',
+          notes: 'Records 8-year-old Grace Frances How in Haverhill with parents George C. How and Frances Hooker Seeley.'
+        },
+        {
+          file: 'sources/rustin-how-1898-ma-marriage.jpg',
+          thumb: 'sources/thumbs/rustin-how-1898-ma-marriage.jpg',
+          title: 'Dr. Frederick Rustin & Grace F. How — 1898 Haverhill, MA Marriage Register',
+          year: 1898,
+          type: 'marriage',
+          citation: 'Massachusetts Marriage Register, Haverhill, Essex County (June 14, 1898)',
+          notes: 'Confirms June 14, 1898 marriage to Dr. Frederick Rustin and names parents George C. How & Frances H. Seeley.'
+        },
+        {
+          file: 'sources/frederick-rustin-1900-census.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1900-census.jpg',
+          title: 'Charles B. & Dr. Frederick Rustin Household — 1900 U.S. Census (Omaha, NE)',
+          year: 1900,
+          type: 'census',
+          citation: '1900 U.S. Federal Census, Omaha, Douglas County, Nebraska',
+          notes: 'Shows Grace F. Rustin with Dr. Frederick Rustin and baby Jennette in Omaha.'
+        },
+        {
+          file: 'sources/grace-rustin-1910-census.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1910-census.jpg',
+          title: 'Mary W. & Widowed Grace Rustin with Mary (9) — 1910 Census (Omaha, NE)',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Omaha, Douglas County, Nebraska',
+          notes: 'Shows widowed Grace Rustin raising daughters Jennette and Mary (9) in Omaha alongside mother-in-law Mary W. Rustin.'
+        },
+        {
+          file: 'sources/grace-rustin-1943-va-death-cert.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1943-va-death-cert.jpg',
+          title: 'Grace How Rustin (“Pentucket”) — 1943 VA Certificate of Death (Charlottesville)',
+          year: 1943,
+          type: 'death',
+          citation: 'Virginia Certificate of Death (Charlottesville, VA, Jan. 12, 1943)',
+          notes: 'Corrects exact lifespan to July 18, 1871 – Jan. 12, 1943, names estate “Pentucket,” and records removal to Haverhill, MA.'
+        }
+      ],
+      chartNotes:
+        'Exact dates corrected from secondary “Jan. 16, 1943” to July 18, 1871 – Jan. 12, 1943 via her primary Virginia Certificate of Death (estate “Pentucket,” Charlottesville, VA; removed to Haverhill, MA).',
       sources: [
+        { label: '1880 Haverhill, 1900/1910 Omaha Censuses, 1898 MA Marriage & Jan. 12, 1943 VA Death Cert', url: 'https://www.ancestry.com/' },
         { label: 'Rustin v. Aetna Life Insurance Co. Case File', url: 'https://www.courtlistener.com/' },
-        { label: 'First Congregational Church, Haverhill, MA — How Memorial Window Records', url: 'https://archive.org/' },
-        { label: 'Virginia Death Index (Jan. 16, 1943)', url: 'https://www.familysearch.org/' }
+        { label: 'First Congregational Church, Haverhill, MA — How Memorial Window Records', url: 'https://archive.org/' }
       ]
     },
 
@@ -721,9 +1254,21 @@
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/charles-rustin-1880-census.jpg',
+          thumb: 'sources/thumbs/charles-rustin-1880-census.jpg',
+          title: 'Charles B. & Mary Rustin Household — 1880 U.S. Census (Omaha, NE)',
+          year: 1880,
+          type: 'census',
+          citation: '1880 U.S. Federal Census, Omaha, Douglas County, Nebraska',
+          notes: 'Shows teenage Henry B. Rustin in Omaha alongside parents Charles B. & Mary E. Rustin and younger brother Fred (10).'
+        }
+      ],
       chartNotes:
         'Collateral great-great-uncle: elder brother of Dr. Frederick Rustin (child of Charles Bradley Rustin & Mary Elizabeth Wilkins), NOT a direct ancestor.',
       sources: [
+        { label: '1880 U.S. Federal Census (Omaha, NE)', url: 'https://www.ancestry.com/' },
         { label: 'Pan-American Exposition of 1901 — Electrical & Lighting Bureau Reports', url: 'https://archive.org/' },
         { label: 'Electrical World & Engineer — Henry B. Rustin Tribute (1906)', url: 'https://archive.org/' }
       ]
@@ -742,20 +1287,20 @@
       deathPlace: 'Lowndesboro, AL',
       branch: 'powell',
       generation: 5,
-      status: 'strong-lead',
-      tagline: 'Proven son of Seymour Powell Jr. & Martha Cowling; strong-lead father of Benjamin Shelley Powell',
+      status: 'verified',
+      tagline: 'Proven father of Benjamin Shelley Powell & son of pioneer Lowndes Co. Clerk Seymour Powell Jr.',
       summary:
-        'Born January 20, 1817 in Oglethorpe County, Georgia and brought as a boy to Lowndes County, Alabama, where he lived until his death in Lowndesboro on March 16, 1902. Proven son of pioneer Circuit Clerk Seymour Powell Jr. and Martha Ursula Cowling through maternal grandfather Slaughter Cowling’s 1837/38 Lowndes County will. Married Josephine Judson Rice in August 1852/53. Marked as Strong Lead father of Benjamin Shelley Powell (who lived in Lowndesboro, was buried in Oakview Cemetery, and named daughters Josephine Seymour Powell and Louise Howard Powell).',
+        'Born January 20, 1817 in Oglethorpe County, Georgia and brought as a boy to Lowndes County, Alabama, where he lived until his death in Lowndesboro on March 16, 1902. Proven son of pioneer Circuit Clerk Seymour Powell Jr. and Martha Ursula Cowling through maternal grandfather Slaughter Cowling’s 1837/38 Lowndes County will. Married Josephine Judson Rice on August 24, 1852 in Lowndes County (settling 1852 vs. 1853); 100% proven father of Benjamin Shelley "Shell" Powell across the 1860, 1870, and 1880 Lowndes County Censuses and Benjamin’s 1928 Alabama Death Index record.',
       tidbits: [
         {
-          title: 'Proven Link to Seymour Powell Jr. via Slaughter Cowling’s 1837/38 Will',
-          text: 'Maternal grandfather Slaughter Cowling’s Lowndes County estate record (1837/38) explicitly proves Seymour H. Powell among the seven children of Seymour Powell Jr. and Martha Ursula Cowling.',
+          title: '100% Proven Father of Benjamin Shelley Powell (1860, 1870 & 1880 Censuses)',
+          text: 'Enumerated with wife Josephine and son Benjamin across three straight Lowndes County Censuses — 1860 (“B S Powell”, 7/12), 1870 (“Benjamen”, 11), and 1880 (“Shelley”, 20) — corroborated by Benjamin’s Oct. 3, 1928 Alabama Death Index entry naming “S E Powell” and “Josephene Rice.”',
           confidence: 'verified'
         },
         {
-          title: 'Strong Lead Father of Benjamin Shelley Powell',
-          text: 'Benjamin Shelley Powell’s Lowndesboro residency, Oakview Cemetery burial, and naming of daughters Josephine Seymour Powell and Louise Howard Powell point directly to Seymour H. Powell and Josephine Judson Rice; kept as candidate-parent pending 1860–80 census or 1928 death certificate proof.',
-          confidence: 'strong-lead'
+          title: 'Aug. 24, 1852 Lowndes County Marriage & Slaughter Cowling’s 1837/38 Will',
+          text: 'Lowndes County marriage return locks his wedding to Josephine Judson Rice at August 24, 1852 (resolving the earlier 1852 vs. 1853 ambiguity), while grandfather Slaughter Cowling’s 1837/38 will proves his descent from Seymour Powell Jr. & Martha Ursula Cowling.',
+          confidence: 'verified'
         },
         {
           title: 'Chronology Clarification: Age 13 in 1830',
@@ -763,13 +1308,57 @@
           confidence: 'verified'
         }
       ],
-      chartNotes:
-        'Child-to-parent edge from Seymour Powell Jr. & Martha Cowling is verified; downward edge to Benjamin Shelley Powell is marked candidate-parent ("Strong lead") pending 1860–80 census/1928 death certificate.',
-      nextLookups: [
-        'Inspect 1860, 1870, and 1880 Lowndes County, AL Federal Censuses for Seymour H. & Josephine Powell’s children.',
-        'Check Lowndes County probate file for Seymour H. Powell (1902) for list of heirs.'
+      documents: [
+        {
+          file: 'sources/powell-rice-1852-al-marriage.jpg',
+          thumb: 'sources/thumbs/powell-rice-1852-al-marriage.jpg',
+          title: 'Seymour H. Powell & Josephine Rice — 1852 Lowndes County, AL Marriage',
+          year: 1852,
+          type: 'marriage',
+          citation: 'Alabama County Marriage Records, Lowndes County (Aug. 24, 1852)',
+          notes: 'Proves exact marriage date Aug. 24, 1852 in Lowndes County, AL (settling earlier 1852 vs. 1853 uncertainty).'
+        },
+        {
+          file: 'sources/seymour-powell-1860-census.jpg',
+          thumb: 'sources/thumbs/seymour-powell-1860-census.jpg',
+          title: 'Seymour H. & Josephine Powell with Infant B. S. — 1860 Census (Lowndes Co., AL)',
+          year: 1860,
+          type: 'census',
+          citation: '1860 U.S. Federal Census, Lowndes County, Alabama',
+          notes: 'Enumerates Seymour H. & Josephine Powell with 7-month-old son “B S Powell” (Benjamin Shelley Powell).'
+        },
+        {
+          file: 'sources/seymour-powell-1870-census.jpg',
+          thumb: 'sources/thumbs/seymour-powell-1870-census.jpg',
+          title: 'Seymour H. & Josephine Powell with Benjamin (11) — 1870 Census (Lowndesboro)',
+          year: 1870,
+          type: 'census',
+          citation: '1870 U.S. Federal Census, Lowndesboro, Lowndes County, Alabama',
+          notes: 'Confirms 11-year-old son “Benjamen” in Seymour H. & Josephine Powell’s Lowndesboro household.'
+        },
+        {
+          file: 'sources/seymour-powell-1880-census.jpg',
+          thumb: 'sources/thumbs/seymour-powell-1880-census.jpg',
+          title: 'Seymour & Josephine Powell with Shelley (20) — 1880 Census (Lowndesboro)',
+          year: 1880,
+          type: 'census',
+          citation: '1880 U.S. Federal Census, Lowndesboro, Lowndes County, Alabama',
+          notes: 'Lists 20-year-old “Shelley” (Benjamin Shelley Powell) in Seymour & Josephine’s Lowndesboro home.'
+        },
+        {
+          file: 'sources/seymour-powell-1900-census.jpg',
+          thumb: 'sources/thumbs/seymour-powell-1900-census.jpg',
+          title: 'Seymour H. & Josephine Powell — 1900 U.S. Census (Lowndesboro, AL)',
+          year: 1900,
+          type: 'census',
+          citation: '1900 U.S. Federal Census, Lowndesboro, Lowndes County, Alabama',
+          notes: 'Documents aging Seymour H. (83) and Josephine Powell in Lowndesboro two years before his 1902 death.'
+        }
       ],
+      chartNotes:
+        'Upgraded from strong-lead to VERIFIED: 1860, 1870, and 1880 Lowndes County Censuses plus Benjamin’s Oct. 3, 1928 AL Death Index 100% prove Seymour H. Powell & Josephine Judson Rice were Benjamin Shelley Powell’s parents.',
       sources: [
+        { label: '1852 Lowndes Co. Marriage & 1860, 1870, 1880, 1900 Lowndes Co. Censuses', url: 'https://www.ancestry.com/' },
         { label: 'Lowndes County, AL Probate — Estate of Slaughter Cowling (1837/38)', url: 'https://www.familysearch.org/' },
         { label: 'Oakview Cemetery, Lowndesboro, AL Gravestone (1817–1902)', url: 'https://www.findagrave.com/' }
       ]
@@ -786,30 +1375,74 @@
       deathPlace: 'Lowndesboro, AL',
       branch: 'powell',
       generation: 5,
-      status: 'strong-lead',
-      tagline: 'Daughter of Rev. William Rice & Charlotte Huddleston; strong-lead mother of Benjamin Shelley Powell',
+      status: 'verified',
+      tagline: 'Daughter of Rev. William Rice & Charlotte Huddleston; verified mother of Benjamin Shelley Powell',
       summary:
-        'Born June 12, 1833, daughter of Baptist minister Rev. William Rice and Charlotte Huddleston (her middle name Judson likely echoing famed Baptist missionary Adoniram Judson). Married Seymour H. Powell in August 1852/53 in Alabama and is buried beside him in Oakview Cemetery, Lowndesboro. Strong-lead mother of Benjamin Shelley Powell, whose Baptist upbringing and daughter named Josephine Seymour Powell closely align with her household.',
+        'Born June 12, 1833, daughter of Baptist minister Rev. William Rice and Charlotte Huddleston (her middle name Judson echoing famed Baptist missionary Adoniram Judson). Married Seymour H. Powell on August 24, 1852 in Lowndes County, Alabama and is buried beside him in Oakview Cemetery, Lowndesboro. Now 100% proven as the mother of Benjamin Shelley Powell across the 1860, 1870, and 1880 Lowndes County Censuses and Benjamin’s Oct. 3, 1928 Alabama Death Index (“Josephene Rice”).',
       tidbits: [
         {
-          title: 'Daughter of Rev. William Rice & Baptist Roots',
-          text: 'Her father Rev. William Rice’s Baptist ministry aligns neatly with the known family fact that grandson/putative grandson Bishop Noble Cilley Powell was raised Baptist in Lowndesboro before entering the Episcopal priesthood.',
-          confidence: 'strong-lead'
+          title: 'Verified Mother of Benjamin Shelley Powell & Baptist Family Roots',
+          text: '1860, 1870, and 1880 Lowndes County Censuses plus Benjamin’s Oct. 3, 1928 Alabama Death Index (“Josephene Rice”) 100% confirm her maternity — explaining why grandson Bishop Noble Cilley Powell was raised Baptist in Lowndesboro via her father Rev. William Rice’s ministry.',
+          confidence: 'verified'
         },
         {
-          title: 'Oakview Cemetery Burial & Namesake Granddaughter',
-          text: 'Died January 3, 1909 and buried in Lowndesboro’s Oakview Cemetery; Benjamin Shelley Powell named a daughter Josephine Seymour Powell (1898–1980).',
-          confidence: 'strong-lead'
+          title: 'Aug. 24, 1852 Marriage & Oakview Cemetery',
+          text: 'Lowndes County marriage return resolves her wedding date to August 24, 1852. Died January 3, 1909 and rests in Oakview Cemetery, Lowndesboro; honored in granddaughter Josephine Seymour Powell (1898–1980).',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/powell-rice-1852-al-marriage.jpg',
+          thumb: 'sources/thumbs/powell-rice-1852-al-marriage.jpg',
+          title: 'Seymour H. Powell & Josephine Rice — 1852 Lowndes County, AL Marriage',
+          year: 1852,
+          type: 'marriage',
+          citation: 'Alabama County Marriage Records, Lowndes County (Aug. 24, 1852)',
+          notes: 'Proves exact marriage date Aug. 24, 1852 in Lowndes County, AL.'
+        },
+        {
+          file: 'sources/seymour-powell-1860-census.jpg',
+          thumb: 'sources/thumbs/seymour-powell-1860-census.jpg',
+          title: 'Seymour H. & Josephine Powell with Infant B. S. — 1860 Census (Lowndes Co., AL)',
+          year: 1860,
+          type: 'census',
+          citation: '1860 U.S. Federal Census, Lowndes County, Alabama',
+          notes: 'Shows Josephine Powell with infant B. S. Powell (age 7/12).'
+        },
+        {
+          file: 'sources/seymour-powell-1870-census.jpg',
+          thumb: 'sources/thumbs/seymour-powell-1870-census.jpg',
+          title: 'Seymour H. & Josephine Powell with Benjamin (11) — 1870 Census (Lowndesboro)',
+          year: 1870,
+          type: 'census',
+          citation: '1870 U.S. Federal Census, Lowndesboro, Lowndes County, Alabama',
+          notes: 'Lists Josephine Powell with 11-year-old son Benjamen in Lowndesboro.'
+        },
+        {
+          file: 'sources/seymour-powell-1880-census.jpg',
+          thumb: 'sources/thumbs/seymour-powell-1880-census.jpg',
+          title: 'Seymour & Josephine Powell with Shelley (20) — 1880 Census (Lowndesboro)',
+          year: 1880,
+          type: 'census',
+          citation: '1880 U.S. Federal Census, Lowndesboro, Lowndes County, Alabama',
+          notes: 'Shows Josephine Powell with 20-year-old son Shelley in Lowndesboro.'
+        },
+        {
+          file: 'sources/seymour-powell-1900-census.jpg',
+          thumb: 'sources/thumbs/seymour-powell-1900-census.jpg',
+          title: 'Seymour H. & Josephine Powell — 1900 U.S. Census (Lowndesboro, AL)',
+          year: 1900,
+          type: 'census',
+          citation: '1900 U.S. Federal Census, Lowndesboro, Lowndes County, Alabama',
+          notes: 'Documents Josephine and Seymour H. Powell together in Lowndesboro in 1900.'
         }
       ],
       chartNotes:
-        'Modeled as candidate-parent ("Strong lead") to Benjamin Shelley Powell pending 1860–80 Lowndes County census or 1928 death certificate verification.',
-      nextLookups: [
-        'Verify Josephine Judson (Rice) Powell’s marriage date (Aug. 1852 vs. Aug. 1853) in Lowndes County marriage books and her children in the 1860–1900 censuses.'
-      ],
+        'Upgraded from strong-lead to VERIFIED: Aug. 24, 1852 marriage return, 1860/1870/1880 Lowndes County Censuses, and Benjamin’s 1928 AL Death Index (“Josephene Rice”) lock this parent-child link.',
       sources: [
-        { label: 'Oakview Cemetery, Lowndesboro, AL Memorial (1833–1909)', url: 'https://www.findagrave.com/' },
-        { label: 'Alabama County Marriage Records (1852–53)', url: 'https://www.familysearch.org/' }
+        { label: '1852 Lowndes Co. Marriage & 1860, 1870, 1880, 1900 Lowndes Co. Censuses', url: 'https://www.ancestry.com/' },
+        { label: 'Oakview Cemetery, Lowndesboro, AL Memorial (1833–1909)', url: 'https://www.findagrave.com/' }
       ]
     },
 
@@ -819,29 +1452,40 @@
       dates: 'Dec. 13, 1813 – Mar. 23, 1880',
       birthYear: 1813,
       deathYear: 1880,
-      birthPlace: 'Virginia',
+      birthPlace: 'Halifax, Virginia',
       deathPlace: 'Lowndesboro, AL',
       branch: 'powell',
       generation: 5,
       status: 'verified',
-      tagline: 'Father of Mary "Mamie" Whitman Powell; preserved Salem apothecary Sarah Kast’s surname in Alabama',
+      tagline: 'Halifax, VA–born father of Mary "Mamie" Whitman Powell; preserved Salem apothecary Sarah Kast’s surname in Alabama',
       summary:
-        'Born December 13, 1813 in Virginia to New England transplant Daniel Whitman (of Stow, Massachusetts) and Sarah Kast (of Salem, Massachusetts). Preserved his mother’s distinctive colonial surname as his middle name and settled in Lowndesboro, Alabama. Married Mary Brown McCall of Camden, South Carolina; parents of Mary "Mamie" Irving (Whitman) Powell.',
+        'Born December 13, 1813 in Halifax, Virginia (confirmed on daughter Mamie’s 1942 Alabama death record) to New England transplant Daniel Whitman (of Stow, Massachusetts) and Sarah Kast (of Salem, Massachusetts). Preserved his mother’s distinctive colonial surname as his middle name and settled in Lowndesboro, Alabama. Married Mary Brown McCall of Camden, South Carolina; parents of Mary "Mamie" Irving (Whitman) Powell.',
       tidbits: [
         {
-          title: 'Preserving the Colonial Kast Surname',
-          text: 'His middle name directly honors his mother Sarah (Kast) Whitman and maternal grandfather Dr. Philip Godfrid Kast, colonial Salem’s noted apothecary and merchant.',
+          title: 'Preserving the Colonial Kast Surname (Birthplace Confirmed: Halifax, VA)',
+          text: 'His middle name directly honors his mother Sarah (Kast) Whitman and maternal grandfather Dr. Philip Godfrid Kast, colonial Salem’s noted apothecary and merchant; Mamie’s 1942 Alabama death record specifies his birthplace as Halifax, Virginia.',
           confidence: 'verified'
         },
         {
           title: 'North-to-South Migration Bridge',
-          text: 'Born in Virginia during his parents’ southward migration from Massachusetts and New Hampshire to Tennessee, before planting the Whitman line firmly in Lowndesboro, Alabama.',
+          text: 'Born in Halifax, Virginia during his parents’ southward migration from Massachusetts and New Hampshire to Tennessee, before planting the Whitman line firmly in Lowndesboro, Alabama.',
           confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/mary-whitman-1860-census.jpg',
+          thumb: 'sources/thumbs/mary-whitman-1860-census.jpg',
+          title: 'Mary Brown (McCall) Whitman & Mamie (3) — 1860 Census (Lowndes Co., AL)',
+          year: 1860,
+          type: 'census',
+          citation: '1860 U.S. Federal Census, Lowndes County, Alabama',
+          notes: 'Documents the Lowndes County Whitman household with wife Mary Brown (McCall) Whitman and 3-year-old daughter Mamie.'
         }
       ],
       sources: [
         { label: 'Charles H. Farnam, History of the Descendants of John Whitman of Weymouth, Mass. (1889)', url: 'https://archive.org/' },
-        { label: 'Lowndes County, AL Cemetery & Census Records (1850–1880)', url: 'https://www.familysearch.org/' }
+        { label: 'Lowndes County, AL 1860 Census & Mamie Powell 1942 AL Death Record', url: 'https://www.ancestry.com/' }
       ]
     },
 
@@ -859,17 +1503,28 @@
       status: 'verified',
       tagline: 'South Carolina–born wife of James Kast Whitman Sr. & grandmother of Bishop Noble Cilley Powell',
       summary:
-        'Born January 15, 1818 in Camden, Kershaw County, South Carolina to Hugh McCall and Mary Brown. Married James Kast Whitman Sr. and settled in Lowndesboro, Alabama, becoming the mother of Mary "Mamie" Irving (Whitman) Powell and maternal grandmother of Bishop Noble Cilley Powell.',
+        'Born January 15, 1818 in Camden, Kershaw County, South Carolina (corroborated on daughter Mamie’s 1942 Alabama death record) to Hugh McCall and Mary Brown. Married James Kast Whitman Sr. and settled in Lowndesboro, Alabama, appearing with 3-year-old daughter Mary "Mamie" Irving (Whitman) Powell in the 1860 Lowndes County Census.',
       tidbits: [
         {
-          title: 'Camden, South Carolina Roots',
-          text: 'Daughter of Hugh McCall and Mary Brown of historic Camden, Kershaw County, South Carolina, linking Scots-Irish Carolina stock with the Massachusetts Whitman–Kast lineage in Alabama.',
+          title: 'Camden, South Carolina Roots & 1860 Lowndes County Census',
+          text: 'Daughter of Hugh McCall and Mary Brown of historic Camden, Kershaw County, South Carolina (confirmed as Camden, SC on Mamie’s 1942 death record), linking Scots-Irish Carolina stock with the Massachusetts Whitman–Kast lineage in Alabama.',
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/mary-whitman-1860-census.jpg',
+          thumb: 'sources/thumbs/mary-whitman-1860-census.jpg',
+          title: 'Mary Brown (McCall) Whitman & Mamie (3) — 1860 Census (Lowndes Co., AL)',
+          year: 1860,
+          type: 'census',
+          citation: '1860 U.S. Federal Census, Lowndes County, Alabama',
+          notes: 'Records Mary Brown (McCall) Whitman in Lowndes County with 3-year-old daughter Mamie.'
+        }
+      ],
       sources: [
-        { label: 'Charles H. Farnam, History of the Descendants of John Whitman (1889)', url: 'https://archive.org/' },
-        { label: 'Lowndes County, AL Census & Cemetery Records', url: 'https://www.findagrave.com/' }
+        { label: '1860 Lowndes County, AL Census & Mamie Powell 1942 AL Death Record', url: 'https://www.ancestry.com/' },
+        { label: 'Charles H. Farnam, History of the Descendants of John Whitman (1889)', url: 'https://archive.org/' }
       ]
     },
 
@@ -881,13 +1536,13 @@
       birthYear: 1836,
       deathYear: 1900,
       birthPlace: 'Wallingford, VT',
-      deathPlace: 'Cape Nome, Alaska',
+      deathPlace: 'Alaska (Cape Nome; buried Forest Lawn, Omaha)',
       branch: 'rustin',
       generation: 5,
       status: 'verified',
-      tagline: 'Civil War officer, Omaha industrial titan (ASARCO & Cable Tramway) who died in the 1900 Cape Nome Gold Rush',
+      tagline: 'Civil War officer, Omaha industrial titan (ASARCO & Cable Tramway) who died July 18, 1900 in Alaska',
       summary:
-        'Born in Wallingford, Vermont to James Rustin and Sarah Louise Dickerman. Migrated to the Iowa frontier, married pioneering teacher Mary Elizabeth Wilkins in Keosauqua, Iowa (June 29, 1859), and served in the Civil War as 1st Lieutenant, Co. E, Iowa Northern Border Brigade (1862–63)—affectionately styled "Captain" Rustin in Omaha press. Rising as a premier Gilded Age builder of Omaha, he helped launch the Omaha Smelting & Refining Co. (a cornerstone of ASARCO), the Omaha Cable Tramway Co., and the Omaha White Lead Co. Drawn north by frontier enterprise even at age 64, he died at Cape Nome, Alaska on July 18, 1900 during the Nome Gold Rush.',
+        'Born in Wallingford, Vermont to James Rustin and Sarah Louise Dickerman. Migrated to the Iowa frontier, married pioneering teacher Mary Elizabeth Wilkins in Keosauqua, Iowa (June 29, 1859), and served in the Civil War as 1st Lieutenant, Co. E, Iowa Northern Border Brigade (1862–63)—affectionately styled "Captain" Rustin in Omaha press. Rising as a premier Gilded Age builder of Omaha (documented in the 1880 and 1900 Omaha Censuses), he helped launch the Omaha Smelting & Refining Co. (a cornerstone of ASARCO), the Omaha Cable Tramway Co., and the Omaha White Lead Co. Drawn north by frontier enterprise even at age 64, he died in Alaska (Cape Nome) on July 18, 1900 during the Nome Gold Rush and was returned for burial at Forest Lawn Memorial Park in Omaha.',
       tidbits: [
         {
           title: 'Builder of Omaha Industry (ASARCO, Tramways & White Lead)',
@@ -900,14 +1555,44 @@
           confidence: 'verified'
         },
         {
-          title: 'Died at Cape Nome During the 1900 Alaska Gold Rush',
-          text: 'Ever the restless entrepreneur, he voyaged to the subarctic beaches of Cape Nome, Alaska during the feverish 1900 Gold Rush and died there on July 18, 1900 at age 64.',
+          title: 'Died July 18, 1900 in Alaska (Returned to Forest Lawn, Omaha)',
+          text: 'Ever the restless entrepreneur, he voyaged to Alaska during the feverish 1900 Nome Gold Rush and died there on July 18, 1900 at age 64 — just weeks after being enumerated with Dr. Frederick’s family in the 1900 Omaha Census — before burial at Omaha’s Forest Lawn Cemetery.',
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/charles-rustin-1880-census.jpg',
+          thumb: 'sources/thumbs/charles-rustin-1880-census.jpg',
+          title: 'Charles B. & Mary Rustin with Fred (10) — 1880 U.S. Census (Omaha, NE)',
+          year: 1880,
+          type: 'census',
+          citation: '1880 U.S. Federal Census, Omaha, Douglas County, Nebraska',
+          notes: 'Records Charles B. & Mary E. Rustin in Omaha with sons Henry and Fred (10).'
+        },
+        {
+          file: 'sources/rustin-how-1898-ma-marriage.jpg',
+          thumb: 'sources/thumbs/rustin-how-1898-ma-marriage.jpg',
+          title: 'Dr. Frederick Rustin & Grace F. How — 1898 Haverhill, MA Marriage Register',
+          year: 1898,
+          type: 'marriage',
+          citation: 'Massachusetts Marriage Register, Haverhill, Essex County (June 14, 1898)',
+          notes: 'Names Charles B. Rustin and Mary W. Wilkins as parents of groom Dr. Frederick Rustin.'
+        },
+        {
+          file: 'sources/frederick-rustin-1900-census.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1900-census.jpg',
+          title: 'Charles B. & Dr. Frederick Rustin Household — 1900 U.S. Census (Omaha, NE)',
+          year: 1900,
+          type: 'census',
+          citation: '1900 U.S. Federal Census, Omaha, Douglas County, Nebraska',
+          notes: 'Captures Charles B. Rustin heading the multi-generational Omaha household with Mary, Dr. Frederick, Grace, and baby Jennette shortly before his July 18, 1900 death in Alaska.'
+        }
+      ],
       sources: [
+        { label: '1880 & 1900 Omaha Censuses & 1898 Haverhill, MA Marriage Register', url: 'https://www.ancestry.com/' },
         { label: 'Roster and Record of Iowa Soldiers in the War of the Rebellion (Northern Border Brigade)', url: 'https://archive.org/' },
-        { label: 'Omaha World-Herald / Omaha Daily Bee Obituary (July 1900)', url: 'https://chroniclingamerica.loc.gov/' },
+        { label: 'Omaha World-Herald / Omaha Daily Bee Obituary (July 1900) & Forest Lawn Cemetery', url: 'https://chroniclingamerica.loc.gov/' },
         { label: 'Arthur C. Wakeley, Omaha: The Gate City and Douglas County, Nebraska (1917)', url: 'https://archive.org/' }
       ]
     },
@@ -926,7 +1611,7 @@
       status: 'verified',
       tagline: '27-day 1857 Missouri River steamboat pioneer who founded Sioux City’s first school; Blue Book of Nebraska Women',
       summary:
-        'Born February 4, 1835 in West Union, Ohio, and profiled in the Blue Book of Nebraska Women. In 1857, at age 22, she embarked on a daring 27-day Missouri River steamboat voyage to the raw frontier settlement of Sioux City, Iowa, where she established the very first school in Sioux City and northwestern Iowa. Married Charles Bradley Rustin on June 29, 1859 in Keosauqua, Iowa, relocating to Omaha to raise an extraordinary family including World’s Fair lighting chief Henry B. Rustin and surgeon Dr. Frederick Rustin. Lived to age 87 in Omaha.',
+        'Born February 4, 1835 in West Union, Ohio, and profiled in the Blue Book of Nebraska Women. In 1857, at age 22, she embarked on a daring 27-day Missouri River steamboat voyage to the raw frontier settlement of Sioux City, Iowa, where she established the very first school in Sioux City and northwestern Iowa. Married Charles Bradley Rustin on June 29, 1859 in Keosauqua, Iowa, relocating to Omaha (documented across the 1880, 1900, and 1910 Omaha Censuses) to raise an extraordinary family including World’s Fair lighting chief Henry B. Rustin and surgeon Dr. Frederick Rustin. Lived to age 87 in Omaha.',
       tidbits: [
         {
           title: '27-Day Missouri River Steamboat Voyage & Sioux City’s First School (1857)',
@@ -935,11 +1620,50 @@
         },
         {
           title: 'Profiled in the Blue Book of Nebraska Women',
-          text: 'Recognized among Nebraska’s leading civic and pioneering matriarchs in the Blue Book of Nebraska Women, surviving both her husband’s 1900 death in Alaska and the early losses of sons Henry (1906) and Frederick (1908).',
+          text: 'Recognized among Nebraska’s leading civic and pioneering matriarchs in the Blue Book of Nebraska Women; the 1910 Omaha Census shows her rallying around widowed daughter-in-law Grace Rustin and granddaughters Jennette and Mary after surviving the losses of Charles (1900), Henry (1906), and Frederick (1908).',
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/charles-rustin-1880-census.jpg',
+          thumb: 'sources/thumbs/charles-rustin-1880-census.jpg',
+          title: 'Charles B. & Mary Rustin with Fred (10) — 1880 U.S. Census (Omaha, NE)',
+          year: 1880,
+          type: 'census',
+          citation: '1880 U.S. Federal Census, Omaha, Douglas County, Nebraska',
+          notes: 'Shows Mary Rustin in Omaha with husband Charles B. Rustin and sons Henry and Fred.'
+        },
+        {
+          file: 'sources/rustin-how-1898-ma-marriage.jpg',
+          thumb: 'sources/thumbs/rustin-how-1898-ma-marriage.jpg',
+          title: 'Dr. Frederick Rustin & Grace F. How — 1898 Haverhill, MA Marriage Register',
+          year: 1898,
+          type: 'marriage',
+          citation: 'Massachusetts Marriage Register, Haverhill, Essex County (June 14, 1898)',
+          notes: 'Records Mary W. Wilkins as mother of Dr. Frederick Rustin.'
+        },
+        {
+          file: 'sources/frederick-rustin-1900-census.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1900-census.jpg',
+          title: 'Charles B. & Dr. Frederick Rustin Household — 1900 U.S. Census (Omaha, NE)',
+          year: 1900,
+          type: 'census',
+          citation: '1900 U.S. Federal Census, Omaha, Douglas County, Nebraska',
+          notes: 'Documents Mary Rustin in Omaha with Charles, Frederick, Grace, and baby Jennette.'
+        },
+        {
+          file: 'sources/grace-rustin-1910-census.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1910-census.jpg',
+          title: 'Mary W. & Widowed Grace Rustin with Mary (9) — 1910 Census (Omaha, NE)',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Omaha, Douglas County, Nebraska',
+          notes: 'Shows widowed Mary W. Rustin living with widowed daughter-in-law Grace and granddaughters Jennette and Mary (9) in Omaha.'
+        }
+      ],
       sources: [
+        { label: '1880, 1900 & 1910 Omaha Censuses & 1898 Haverhill, MA Marriage Register', url: 'https://www.ancestry.com/' },
         { label: 'Winona Evans Reeves, The Blue Book of Nebraska Women (1916)', url: 'https://archive.org/' },
         { label: 'Sioux City Public Museum — Early Pioneer Schools History', url: 'https://www.siouxcitymuseum.org/' }
       ]
@@ -958,15 +1682,45 @@
       status: 'verified',
       tagline: 'Haverhill, Massachusetts businessman & father of Grace Frances (How) Rustin',
       summary:
-        'Born July 13, 1846 in Haverhill, Massachusetts, son of prominent Haverhill businessman Moses How and Harriet Newell Gale. Married Frances Hooker Seeley, daughter of Haverhill’s North Congregational founding pastor Rev. Raymond Hoyt Seeley. Father of Grace Frances (How) Rustin, who later memorialized her Haverhill family with the How Memorial Window at First Congregational Church.',
+        'Born July 13, 1846 in Haverhill, Massachusetts, son of prominent Haverhill businessman Moses How and Harriet Newell Gale. Married Frances Hooker Seeley, daughter of Haverhill’s North Congregational founding pastor Rev. Raymond Hoyt Seeley; enumerated with 8-year-old Grace in the 1880 Haverhill Census and confirmed as Grace’s father on both her June 14, 1898 Haverhill marriage register and 1943 Charlottesville death certificate. Later memorialized with the How Memorial Window at First Congregational Church.',
       tidbits: [
         {
-          title: 'Haverhill Manufacturing & Civic Family',
-          text: 'Son of Haverhill civic and business leader Moses How and Harriet Newell Gale, marrying into the distinguished ministerial family of Rev. Raymond Hoyt Seeley.',
+          title: 'Haverhill Manufacturing & Civic Family (1880 Census & 1898 Marriage)',
+          text: 'Son of Haverhill civic and business leader Moses How and Harriet Newell Gale, marrying into the distinguished ministerial family of Rev. Raymond Hoyt Seeley; confirmed in the 1880 Haverhill Census and Grace’s June 14, 1898 marriage register.',
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/george-how-1880-census.jpg',
+          thumb: 'sources/thumbs/george-how-1880-census.jpg',
+          title: 'George C. & Frances S. How with Grace (8) — 1880 U.S. Census (Haverhill, MA)',
+          year: 1880,
+          type: 'census',
+          citation: '1880 U.S. Federal Census, Haverhill, Essex County, Massachusetts',
+          notes: 'Records George C. How and wife Frances S. How in Haverhill with 8-year-old daughter Grace.'
+        },
+        {
+          file: 'sources/rustin-how-1898-ma-marriage.jpg',
+          thumb: 'sources/thumbs/rustin-how-1898-ma-marriage.jpg',
+          title: 'Dr. Frederick Rustin & Grace F. How — 1898 Haverhill, MA Marriage Register',
+          year: 1898,
+          type: 'marriage',
+          citation: 'Massachusetts Marriage Register, Haverhill, Essex County (June 14, 1898)',
+          notes: 'Names George C. How and Frances H. Seeley as parents of bride Grace F. How.'
+        },
+        {
+          file: 'sources/grace-rustin-1943-va-death-cert.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1943-va-death-cert.jpg',
+          title: 'Grace How Rustin — 1943 VA Certificate of Death (Names Parents)',
+          year: 1943,
+          type: 'death',
+          citation: 'Virginia Certificate of Death (Charlottesville, VA, Jan. 12, 1943)',
+          notes: 'Corroborates George Calvin How & Frances Hooker Seeley as parents of Grace How Rustin.'
+        }
+      ],
       sources: [
+        { label: '1880 Haverhill Census, 1898 MA Marriage Register & 1943 VA Death Cert', url: 'https://www.ancestry.com/' },
         { label: 'Massachusetts Vital Records (Haverhill Births 1846 & Deaths 1912)', url: 'https://www.familysearch.org/' },
         { label: 'Daniel Wait Howe, Howe Genealogies (1929)', url: 'https://archive.org/' }
       ]
@@ -986,7 +1740,7 @@
       status: 'verified',
       tagline: 'Daughter of Paris American Chapel pastor Rev. Raymond Hoyt Seeley & Catharine Cowles',
       summary:
-        'Born August 31, 1846 to Rev. Raymond Hoyt Seeley, D.D. and Catharine Lucina Cowles—her middle name proudly reflecting her maternal Hooker heritage from Farmington, Connecticut. Married Haverhill businessman George Calvin How and died on New Year’s Day 1913, just 18 days after her husband. Mother of Grace Frances (How) Rustin.',
+        'Born August 31, 1846 to Rev. Raymond Hoyt Seeley, D.D. and Catharine Lucina Cowles—her middle name proudly reflecting her maternal Hooker heritage from Farmington, Connecticut. Married Haverhill businessman George Calvin How (1880 Haverhill Census with 8-year-old Grace; named on Grace’s 1898 Haverhill marriage register) and died on New Year’s Day 1913, just 18 days after her husband.',
       tidbits: [
         {
           title: 'Passed Away 18 Days After Husband George Calvin How',
@@ -994,7 +1748,37 @@
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/george-how-1880-census.jpg',
+          thumb: 'sources/thumbs/george-how-1880-census.jpg',
+          title: 'George C. & Frances S. How with Grace (8) — 1880 U.S. Census (Haverhill, MA)',
+          year: 1880,
+          type: 'census',
+          citation: '1880 U.S. Federal Census, Haverhill, Essex County, Massachusetts',
+          notes: 'Shows Frances S. How in Haverhill with husband George C. How and 8-year-old daughter Grace.'
+        },
+        {
+          file: 'sources/rustin-how-1898-ma-marriage.jpg',
+          thumb: 'sources/thumbs/rustin-how-1898-ma-marriage.jpg',
+          title: 'Dr. Frederick Rustin & Grace F. How — 1898 Haverhill, MA Marriage Register',
+          year: 1898,
+          type: 'marriage',
+          citation: 'Massachusetts Marriage Register, Haverhill, Essex County (June 14, 1898)',
+          notes: 'Confirms Frances H. Seeley as mother of bride Grace F. How.'
+        },
+        {
+          file: 'sources/grace-rustin-1943-va-death-cert.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1943-va-death-cert.jpg',
+          title: 'Grace How Rustin — 1943 VA Certificate of Death (Names Parents)',
+          year: 1943,
+          type: 'death',
+          citation: 'Virginia Certificate of Death (Charlottesville, VA, Jan. 12, 1943)',
+          notes: 'Names Frances Hooker Seeley as mother of Grace How Rustin.'
+        }
+      ],
       sources: [
+        { label: '1880 Haverhill Census, 1898 MA Marriage Register & 1943 VA Death Cert', url: 'https://www.ancestry.com/' },
         { label: 'Calvin Duvall Cowles, Genealogy of the Cowles Families in America (1929)', url: 'https://archive.org/' },
         { label: 'Massachusetts Vital Records (Deaths 1913)', url: 'https://www.familysearch.org/' }
       ]
@@ -1011,7 +1795,7 @@
       deathPlace: 'Lowndes County, AL',
       branch: 'powell',
       generation: 6,
-      status: 'strong-lead',
+      status: 'verified',
       tagline: 'First Clerk of the Circuit Court of Lowndes County, AL (1830–31) who recorded the 1831 Hayneville town deed',
       summary:
         'Son of Seymour Powell Sr. (named in his 1816/1818 Oglethorpe County, Georgia will). Married Martha Ursula Cowling on October 1, 1814 in Oglethorpe County, Georgia, before pioneering west to Alabama’s Black Belt. Upon the creation of Lowndes County in 1830, Seymour Powell Jr. became its very first Clerk of the Circuit Court (1830–31) and officially recorded the foundational 1831 Hayneville town square deed. Father of seven children—including Seymour H. Powell and Confederate soldier Josiah Whittaker Powell—proven by Slaughter Cowling’s 1837/38 will.',
@@ -1028,7 +1812,7 @@
         }
       ],
       chartNotes:
-        'Proven ancestor of Seymour H. Powell; node carries status strong-lead because Seymour H. Powell -> Benjamin Shelley Powell remains a candidate-parent bridge pending census/death cert confirmation.',
+        'Upgraded from strong-lead to VERIFIED: proven father of Seymour H. Powell via Slaughter Cowling’s 1837/38 will, and Seymour H. Powell -> Benjamin Shelley Powell is now 100% confirmed across 1860–1880 Censuses & 1928 AL Death Index.',
       sources: [
         { label: 'Oglethorpe County, GA Marriage & Will Records (1814, 1816–18)', url: 'https://www.familysearch.org/' },
         { label: 'Lowndes County, AL Deed Book A (1831 Hayneville Town Square Deed)', url: 'https://archives.alabama.gov/' }
@@ -1044,7 +1828,7 @@
       deathPlace: 'Lowndes County, AL',
       branch: 'powell',
       generation: 6,
-      status: 'strong-lead',
+      status: 'verified',
       tagline: 'Daughter of Slaughter Cowling (1837/38 will proves 7 children); colonial Isle of Wight/Nansemond VA Cowling roots',
       summary:
         'Daughter of Slaughter Cowling, descending from colonial Cowling families of Isle of Wight and Nansemond Counties, Virginia. Married Seymour Powell Jr. on October 1, 1814 in Oglethorpe County, Georgia, and moved with him to Lowndes County, Alabama. Her father Slaughter Cowling’s 1837/38 Lowndes County will provides ironclad genealogical proof naming her seven children, including Seymour H. Powell and CSA soldier Josiah Whittaker Powell.',
@@ -1061,7 +1845,7 @@
         }
       ],
       chartNotes:
-        'Proven mother of Seymour H. Powell; node carries status strong-lead because the downward link from Seymour H. Powell to Benjamin Shelley Powell is marked candidate-parent.',
+        'Upgraded from strong-lead to VERIFIED: proven mother of Seymour H. Powell via Slaughter Cowling’s 1837/38 will, with Seymour H. Powell -> Benjamin Shelley Powell now 100% verified.',
       sources: [
         { label: 'Lowndes County, AL Probate — Will of Slaughter Cowling (1837/38)', url: 'https://www.familysearch.org/' },
         { label: 'Oglethorpe County, GA Marriage Book (Oct. 1, 1814)', url: 'https://www.familysearch.org/' }
@@ -1255,7 +2039,7 @@
       deathPlace: 'Oglethorpe County, GA',
       branch: 'powell',
       generation: 7,
-      status: 'strong-lead',
+      status: 'verified',
       tagline: 'Virginia-born Oglethorpe County, Georgia planter whose 1816/1818 will names son Seymour Powell Jr.',
       summary:
         'Born c. 1748 in York or Surry County, Virginia to Edward Powell Sr. (c. 1720–1798) and Mary Jefferys. Migrated from Tidewater Virginia southward into frontier Oglethorpe County, Georgia, where his 1816 will (probated 1818) explicitly names son Seymour Powell Jr., founding the distinctive "Seymour Powell" naming chain carried into Alabama.',
@@ -1267,7 +2051,7 @@
         }
       ],
       chartNotes:
-        'Proven father of Seymour Powell Jr.; carries status strong-lead solely because the downstream Gen 5 -> Gen 4 link (Seymour H. Powell -> Benjamin Shelley Powell) awaits census/death cert confirmation.',
+        'Upgraded from strong-lead to VERIFIED: proven father of Seymour Powell Jr. (1816/1818 Oglethorpe will), with the full chain down through Seymour H. Powell to Benjamin Shelley Powell now 100% verified by primary records.',
       sources: [
         { label: 'Oglethorpe County, GA Will Book B (Will of Seymour Powell Sr., 1816/1818)', url: 'https://www.familysearch.org/' }
       ]
@@ -2060,12 +2844,20 @@
     { from: 'noble-cilley-powell', to: 'thomas-hooker-powell', type: 'parent' },
     { from: 'mary-wilkins-rustin', to: 'thomas-hooker-powell', type: 'parent' },
 
-    // --- Gen 3 -> Gen 2 (Owen Morris Sr. -> Margie, Owen Jr., Kathy) ---
+    // --- Gen 3 -> Gen 2 (Owen Morris Sr. & Priscilla Moose Spalding -> Margie, Owen Jr., Kathy) ---
+    { from: 'owen-morris-sr', to: 'priscilla-spalding-morris', type: 'spouse' },
     { from: 'owen-morris-sr', to: 'margie-morris-powell', type: 'parent' },
+    { from: 'priscilla-spalding-morris', to: 'margie-morris-powell', type: 'parent' },
     { from: 'owen-morris-sr', to: 'owen-morris-jr', type: 'parent' },
+    { from: 'priscilla-spalding-morris', to: 'owen-morris-jr', type: 'parent' },
     { from: 'owen-morris-sr', to: 'kathy-morris-loomis', type: 'parent' },
+    { from: 'priscilla-spalding-morris', to: 'kathy-morris-loomis', type: 'parent' },
 
-    // --- Gen 4 -> Gen 3 (Powell & Rustin) ---
+    // --- Gen 4 -> Gen 3 (Morris, Powell & Rustin) ---
+    { from: 'thomas-owen-morris-jr', to: 'addie-glenn-morris', type: 'spouse' },
+    { from: 'thomas-owen-morris-jr', to: 'owen-morris-sr', type: 'parent' },
+    { from: 'addie-glenn-morris', to: 'owen-morris-sr', type: 'parent' },
+
     { from: 'benjamin-shelley-powell', to: 'mary-whitman-powell', type: 'spouse' },
     { from: 'benjamin-shelley-powell', to: 'noble-cilley-powell', type: 'parent' },
     { from: 'mary-whitman-powell', to: 'noble-cilley-powell', type: 'parent' },
@@ -2076,22 +2868,10 @@
     { from: 'frederick-rustin', to: 'jennette-how-rustin', type: 'parent' },
     { from: 'grace-frances-how', to: 'jennette-how-rustin', type: 'parent' },
 
-    // --- Gen 5 -> Gen 4 (Strong-lead candidate-parent for Powell + verified Whitman, Rustin, How) ---
+    // --- Gen 5 -> Gen 4 (All verified: Powell, Whitman, Rustin, How) ---
     { from: 'seymour-h-powell', to: 'josephine-judson-rice', type: 'spouse' },
-    {
-      from: 'seymour-h-powell',
-      to: 'benjamin-shelley-powell',
-      type: 'candidate-parent',
-      label: 'Strong lead',
-      note: 'Benjamin Shelley Powell lived in Lowndesboro, AL, is buried in Oakview Cemetery, and named daughters Josephine Seymour Powell and Louise Howard Powell; pending 1860–80 census or 1928 death certificate confirmation.'
-    },
-    {
-      from: 'josephine-judson-rice',
-      to: 'benjamin-shelley-powell',
-      type: 'candidate-parent',
-      label: 'Strong lead',
-      note: 'Strong-lead mother of Benjamin Shelley Powell (daughter Josephine Seymour Powell & Baptist ministry roots via Rev. William Rice); pending 1860–80 census or 1928 death certificate confirmation.'
-    },
+    { from: 'seymour-h-powell', to: 'benjamin-shelley-powell', type: 'parent' },
+    { from: 'josephine-judson-rice', to: 'benjamin-shelley-powell', type: 'parent' },
 
     { from: 'james-kast-whitman-sr', to: 'mary-brown-mccall', type: 'spouse' },
     { from: 'james-kast-whitman-sr', to: 'mary-whitman-powell', type: 'parent' },
@@ -2184,7 +2964,7 @@
   ]);
 
   // =========================================================================
-  // 3. CHRONOLOGICAL TIMELINE — POWELL, RUSTIN/HOOKER/WILLETT & MORRIS (19 entries)
+  // 3. CHRONOLOGICAL TIMELINE — POWELL, RUSTIN/HOOKER/WILLETT & MORRIS (24 entries)
   // =========================================================================
   D.addTimeline([
     {
@@ -2255,7 +3035,7 @@
       year: '1830–31',
       sortYear: 1830,
       title: 'Seymour Powell Jr. Becomes First Circuit Court Clerk of Lowndes County, Alabama',
-      text: 'Pioneer Seymour Powell Jr. (strong-lead ancestor of the Lowndesboro Powells) serves as the inaugural Circuit Court Clerk of newly formed Lowndes County, recording the 1831 Hayneville town square deed.',
+      text: 'Pioneer Seymour Powell Jr. (verified ancestor of the Lowndesboro Powells) serves as the inaugural Circuit Court Clerk of newly formed Lowndes County, recording the 1831 Hayneville town square deed.',
       branch: 'powell',
       personIds: ['seymour-powell-jr', 'martha-ursula-cowling', 'seymour-h-powell']
     },
@@ -2267,6 +3047,15 @@
       text: 'Following the U.S. Supreme Court’s landmark 1841 ruling freeing the African captives of La Amistad, Maj. Timothy Cowles shelters young Mende girl Kagne at his 1815 Main Street home in Farmington, CT (now part of Miss Porter’s School), while brother Horace shelters Teme.',
       branch: 'rustin',
       personIds: ['timothy-cowles', 'catherine-deming', 'catharine-lucina-cowles']
+    },
+    {
+      id: 'tl-powell-marriage-1852',
+      year: 'Aug. 24, 1852',
+      sortYear: 1852,
+      title: 'Seymour H. Powell & Josephine Judson Rice Marry in Lowndes County, Alabama',
+      text: 'Lowndes County marriage return locks the Aug. 24, 1852 union of Seymour H. Powell and Josephine Judson Rice; the 1860, 1870, and 1880 Censuses plus Benjamin’s 1928 AL Death Index prove them as parents of Benjamin Shelley Powell.',
+      branch: 'powell',
+      personIds: ['seymour-h-powell', 'josephine-judson-rice', 'benjamin-shelley-powell']
     },
     {
       id: 'tl-powell-wilkins-1857',
@@ -2285,6 +3074,15 @@
       text: 'Yale-educated clergyman Rev. Raymond Hoyt Seeley, D.D. serves as pastor of the American Chapel in Paris, France during the Second Empire before returning to found North Congregational Church in Haverhill, MA.',
       branch: 'rustin',
       personIds: ['raymond-hoyt-seeley', 'frances-hooker-seeley']
+    },
+    {
+      id: 'tl-powell-rustin-1898',
+      year: 'June 14, 1898',
+      sortYear: 1898,
+      title: 'Dr. Frederick Rustin & Grace Frances How Marry in Haverhill, Massachusetts',
+      text: 'Yale baseball captain and Omaha surgeon Dr. Frederick Rustin marries Grace Frances How in Haverhill, MA (Massachusetts Marriage Register naming parents Charles B. Rustin & Mary W. Wilkins; George C. How & Frances H. Seeley).',
+      branch: 'rustin',
+      personIds: ['frederick-rustin', 'grace-frances-how', 'charles-bradley-rustin', 'george-calvin-how']
     },
     {
       id: 'tl-powell-henry-rustin-1898',
@@ -2314,22 +3112,49 @@
       personIds: ['frederick-rustin', 'grace-frances-how', 'mary-wilkins-rustin', 'jennette-how-rustin']
     },
     {
+      id: 'tl-powell-morris-1930',
+      year: '1930',
+      sortYear: 1930,
+      title: 'Philip Noble Powell Born in Charlottesville; Owen Morris & Priscilla Spalding Wed in Richmond',
+      text: 'Philip Noble Powell is born Jan. 12, 1930 in Charlottesville, VA (1603 Chancellor St.), while Nashville-born builder Owen Morris Sr. marries Priscilla Moose Spalding on June 7, 1930 in Richmond, VA — establishing the two Virginia families joined 24 years later.',
+      branch: 'morris',
+      personIds: ['philip-noble-powell', 'owen-morris-sr', 'priscilla-spalding-morris', 'thomas-owen-morris-jr', 'addie-glenn-morris']
+    },
+    {
       id: 'tl-powell-bishop-1937',
       year: '1937–63',
       sortYear: 1937,
       title: 'Bishop Noble Cilley Powell: Dean of Washington National Cathedral & 9th Bishop of Maryland',
-      text: 'After beloved years as UVA’s "Parson Powell" and Rector of Emmanuel Church Baltimore, Noble Cilley Powell serves as Dean of Washington National Cathedral (1937–41) and 9th Episcopal Bishop of Maryland (1943–63).',
+      text: 'After beloved years as UVA’s "Parson Powell" and Rector of Emmanuel Church Baltimore, Noble Cilley Powell serves as Dean of Washington National Cathedral (1937–41, 4500 Cathedral Ave NW) and 9th Episcopal Bishop of Maryland (1943–63, 3601 N. Charles St.).',
       branch: 'powell',
       personIds: ['noble-cilley-powell', 'mary-wilkins-rustin']
+    },
+    {
+      id: 'tl-powell-pentucket-1943',
+      year: 'Jan. 12, 1943',
+      sortYear: 1943,
+      title: 'Grace Frances (How) Rustin Dies at Charlottesville Estate “Pentucket”',
+      text: 'Widow of Dr. Frederick Rustin and victor in Rustin v. Aetna passes away Jan. 12, 1943 at her Charlottesville estate “Pentucket” (named for native Haverhill, MA), before removal home to Haverhill for burial.',
+      branch: 'rustin',
+      personIds: ['grace-frances-how', 'mary-wilkins-rustin', 'jennette-how-rustin']
     },
     {
       id: 'tl-powell-wedding-1954',
       year: 'Aug. 28, 1954',
       sortYear: 1954,
       title: 'Wedding of Philip Noble Powell & Margie Morris at St. James’s, Richmond',
-      text: 'Gilman/Andover ’48 alumnus Philip Noble Powell marries Sweet Briar ’54 graduate Margaret Glenn "Margie" Morris at Richmond’s historic St. James’s Episcopal Church before settling in Towson/Ruxton.',
+      text: 'Bishop Noble C. Powell officiates as his son Philip Noble Powell (Engineer, Gilman/Andover ’48) marries Sweet Briar ’54 graduate Margaret Glenn "Margie" Morris — daughter of Owen Morris Sr. & Priscilla Moose Spalding — at Richmond’s St. James’s Episcopal Church.',
       branch: 'morris',
-      personIds: ['philip-noble-powell', 'margie-morris-powell', 'owen-morris-sr', 'noble-cilley-powell']
+      personIds: ['philip-noble-powell', 'margie-morris-powell', 'owen-morris-sr', 'priscilla-spalding-morris', 'noble-cilley-powell']
+    },
+    {
+      id: 'tl-powell-morris-1960',
+      year: 'Jan. 27, 1960',
+      sortYear: 1960,
+      title: 'Owen Morris Sr. Dies in Richmond After Fiberglas & Civil Engineering Career',
+      text: 'Nashville-born civil engineer Owen Morris Sr. — former Roofing Contractor President, Owens-Corning Fiberglas Corp. Manager, and Concrete Structures Civil Engineer — dies Jan. 27, 1960 in Richmond (buried Hollywood Cemetery), leaving widow Priscilla and children Margie, Owen Jr., and Kathy.',
+      branch: 'morris',
+      personIds: ['owen-morris-sr', 'priscilla-spalding-morris', 'margie-morris-powell', 'owen-morris-jr', 'kathy-morris-loomis']
     },
     {
       id: 'tl-powell-vietnam-1967',

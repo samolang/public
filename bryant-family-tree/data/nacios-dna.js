@@ -1375,31 +1375,39 @@
             id: 'dna-bavaria-austria',
             name: 'Bavaria & Western Austria',
             pct: 15,
+            note: 'Anchored by Austrian-born Josephina Dorigelie (b. Nov. 1, 1863 Austria — Historic Austrian Tyrol/Trentino) & Zornheim/Nieder-Olm Plattner lines, plus paternal German roots via Mathias J. Fischer Sr. (Germany) and Ella Amelia Haas.',
             personIds: [
               'samuel-lang', 'michael-allen-lang', 'mara-donovan', 'muriel-fischer',
-              'mathias-fischer', 'ella-haas', 'beth-moag', 'joan-swanson-moag',
-              'josephine-plattner', 'henry-plattner', 'josephine-dorigalie'
+              'mathias-fischer', 'mathias-fischer-sr', 'ella-haas', 'beth-moag', 'joan-swanson-moag',
+              'josephine-plattner', 'henry-plattner', 'josephine-dorigalie',
+              'phillip-plattner-ii', 'amalia-schlussel-plattner'
             ]
           },
           {
             id: 'dna-nw-germany',
             name: 'Northwestern Germany',
             pct: 15,
+            note: 'Backed by Allendorf an der Lumda (Hesse) Muhly & Lang lines, Elberfeld (Wuppertal) Johanna Carolina Klotz, Bierfeld/Trier Weber–Simon & Bies lines, Zornheim/Nieder-Olm Plattners, and Mathias J. Fischer Sr. (Germany).',
             personIds: [
               'samuel-lang', 'michael-allen-lang', 'robert-a-lang', 'charles-g-lang',
               'charles-conrad-lang', 'j-carl-lang', 'caroline-muhly-lang', 'eberhard-muhly',
               'johanna-carolina-klotz', 'johann-christoph-muhly', 'anna-catharina-stroh',
               'johann-anton-muhly', 'anna-sabine-pickhardt',
               'elizabeth-kratz', 'genevieve-koenig', 'frederick-koenig', 'genevieve-koenig-sr',
-              'beth-moag', 'john-a-moag-sr', 'marie-weber', 'joseph-weber', 'ida-bies'
+              'mara-donovan', 'muriel-fischer', 'mathias-fischer', 'mathias-fischer-sr', 'ella-haas',
+              'beth-moag', 'john-a-moag-sr', 'marie-weber', 'joseph-weber', 'ida-bies',
+              'matthew-weber', 'anna-maria-simon', 'jacob-simon-bierfeld', 'gertrudis-reisdorf',
+              'peter-bies', 'henry-plattner', 'phillip-plattner-ii', 'amalia-schlussel-plattner'
             ]
           },
           {
             id: 'dna-belgium',
             name: 'Belgium',
             pct: 5,
+            note: 'Border-region overlap with Trier (Matthew S. Weber), Bierfeld/Saarland (Anna Maria Simon), and Saarlouis/Alsace-Lorraine (Ida Louise Bies & mother Mary Sturzel).',
             personIds: [
-              'samuel-lang', 'beth-moag', 'john-a-moag-sr', 'marie-weber', 'ida-bies', 'joseph-weber'
+              'samuel-lang', 'beth-moag', 'john-a-moag-sr', 'marie-weber', 'ida-bies', 'joseph-weber',
+              'matthew-weber', 'anna-maria-simon', 'peter-bies', 'mary-sturzel-bies'
             ]
           },
           {
@@ -1414,16 +1422,19 @@
           },
           {
             id: 'dna-france',
-            name: 'France',
+            name: 'France · Alsace-Lorraine (Mary Sturzel)',
             pct: 2,
+            note: 'Corroborated by primary 1943 Illinois death record naming Alsace-Lorraine-born Mary Sturzel (mother of Ida Louise Bies), alongside adjacent Saarland/Trier border roots.',
             personIds: [
-              'samuel-lang', 'beth-moag', 'john-a-moag-sr', 'marie-weber', 'ida-bies', 'joseph-weber'
+              'samuel-lang', 'beth-moag', 'john-a-moag-sr', 'marie-weber', 'ida-bies', 'joseph-weber',
+              'peter-bies', 'mary-sturzel-bies', 'matthew-weber', 'anna-maria-simon'
             ]
           },
           {
             id: 'dna-switzerland',
             name: 'Switzerland',
             pct: 2,
+            note: 'Alpine overlap via Austrian-born Josephina Dorigelie (Nov. 1, 1863 – June 21, 1916; Historic Austrian Tyrol/Trentino).',
             personIds: [
               'samuel-lang', 'beth-moag', 'joan-swanson-moag', 'josephine-plattner',
               'henry-plattner', 'josephine-dorigalie'
@@ -1433,8 +1444,12 @@
             id: 'dna-netherlands',
             name: 'The Netherlands',
             pct: 2,
+            note: 'Low-Countries / Rhineland border overlap across Elberfeld (Wuppertal), Hesse, and Trier–Saarland German lines (earlier Naomi DeGraw lead ruled out by 1910 Manhattan Census).',
             personIds: [
-              'samuel-lang', 'michael-allen-lang', 'mara-donovan', 'frank-robert-donovan', 'naomi-degraw'
+              'samuel-lang', 'michael-allen-lang', 'robert-a-lang', 'charles-g-lang',
+              'charles-conrad-lang', 'caroline-muhly-lang', 'johanna-carolina-klotz',
+              'beth-moag', 'john-a-moag-sr', 'marie-weber', 'joseph-weber', 'ida-bies',
+              'matthew-weber', 'anna-maria-simon'
             ]
           }
         ]
@@ -1447,18 +1462,23 @@
             id: 'dna-munster',
             name: 'Munster, Ireland',
             pct: 6,
+            note: 'Dual-sided Munster heritage via confirmed Frank Timothy Donovan (b. 1884 MA) × Margaret Charlotte "Lottie" O’Donnell (daughter of Irish-born Robert O’Donnell) and maternal Mary Ann Clancy (daughter of Irish-born John Clancy & Ann McFarlane).',
             personIds: [
               'samuel-lang', 'michael-allen-lang', 'mara-donovan', 'frank-robert-donovan',
-              'john-q-donovan', 'frank-donovan-1884', 'beth-moag', 'john-a-moag-sr',
-              'john-andrew-moag', 'mary-clancy'
+              'frank-donovan-1884', 'lotti-odonnell', 'robert-odonnell',
+              'beth-moag', 'john-a-moag-sr', 'john-andrew-moag', 'mary-clancy',
+              'john-clancy', 'ann-mcfarlane-clancy', 'thomas-clancy', 'ann-dolan-clancy',
+              'john-mcfarlane', 'mary-mchugh-mcfarlane'
             ]
           },
           {
             id: 'dna-wales',
-            name: 'Southern Wales',
+            name: 'Southern Wales · Proven (Jones & Phillips)',
             pct: 5,
+            note: '100% proven by primary record: Isobelle Rachel (Jones) Moag’s Aug. 25, 1930 Michigan Death Certificate names both parents as born in Wales — Benjamin Jones (Wales) & Phoebe Phillips (Wales)!',
             personIds: [
-              'samuel-lang', 'beth-moag', 'john-a-moag-sr', 'john-andrew-moag', 'stewart-moag-1871'
+              'samuel-lang', 'beth-moag', 'john-a-moag-sr', 'john-andrew-moag', 'stewart-moag-1871',
+              'isobelle-jones-moag', 'benjamin-jones-wales', 'phoebe-phillips-wales'
             ]
           },
           {
@@ -1467,7 +1487,8 @@
             pct: 5,
             personIds: [
               'samuel-lang', 'beth-moag', 'john-a-moag-sr', 'john-andrew-moag',
-              'stewart-moag-1871', 'stewart-moag-1823', 'john-moag-ballycrune',
+              'stewart-moag-1871', 'andrew-moag', 'stuart-moag-ireland', 'margaret-smith-moag',
+              'stewart-moag-1823', 'john-moag-ballycrune',
               'stewart-moag-1783', 'john-moag-1747', 'mary-petticrew', 'john-moak-carr'
             ]
           },
@@ -1477,7 +1498,9 @@
             pct: 3,
             personIds: [
               'samuel-lang', 'michael-allen-lang', 'mara-donovan', 'frank-robert-donovan',
-              'john-q-donovan', 'beth-moag', 'john-a-moag-sr', 'john-andrew-moag', 'mary-clancy'
+              'frank-donovan-1884', 'lotti-odonnell', 'robert-odonnell',
+              'beth-moag', 'john-a-moag-sr', 'john-andrew-moag', 'mary-clancy',
+              'john-clancy', 'ann-mcfarlane-clancy'
             ]
           },
           {
@@ -1486,7 +1509,8 @@
             pct: 4,
             personIds: [
               'samuel-lang', 'beth-moag', 'john-a-moag-sr', 'john-andrew-moag',
-              'stewart-moag-1871', 'stewart-moag-1823', 'john-moag-ballycrune',
+              'stewart-moag-1871', 'andrew-moag', 'stuart-moag-ireland', 'margaret-smith-moag',
+              'stewart-moag-1823', 'john-moag-ballycrune',
               'stewart-moag-1783', 'john-moag-1747', 'mary-petticrew', 'john-moak-carr'
             ]
           }
@@ -1539,8 +1563,12 @@
             id: 'dna-england',
             name: 'England (SE England 4% · N. England 1%)',
             pct: 5,
+            note: 'British Isles heritage across Sarah J. Mayfield (mother of Lottie O’Donnell), Maryland-born Louise Draeger (mother of Mathias J. Fischer), and Anglo-Welsh border overlap from Welsh-born Benjamin Jones & Phoebe Phillips.',
             personIds: [
-              'samuel-lang', 'michael-allen-lang', 'mara-donovan', 'frank-robert-donovan', 'naomi-degraw'
+              'samuel-lang', 'michael-allen-lang', 'mara-donovan', 'frank-robert-donovan',
+              'lotti-odonnell', 'sarah-mayfield', 'mathias-fischer', 'louise-draeger',
+              'beth-moag', 'john-a-moag-sr', 'john-andrew-moag', 'stewart-moag-1871',
+              'isobelle-jones-moag', 'benjamin-jones-wales', 'phoebe-phillips-wales'
             ]
           }
         ]
@@ -1553,9 +1581,11 @@
             id: 'dna-central-east',
             name: 'W. Carpathian Basin 2% · W. Czechia 2%',
             pct: 4,
+            note: 'Central European overlap across Austrian-born Josephina Dorigelie (1863–1916) and paternal German-American Fischer/Haas lines (note: primary NYC/PA records proved Mathias J. Fischer was NYC-born to Mathias J. Fischer Sr. [Germany] & Louise Draeger [MD], retracting earlier Vienna speculation).',
             personIds: [
               'samuel-lang', 'michael-allen-lang', 'mara-donovan', 'muriel-fischer',
-              'mathias-fischer', 'ella-haas'
+              'mathias-fischer', 'mathias-fischer-sr', 'ella-haas', 'beth-moag', 'joan-swanson-moag',
+              'josephine-plattner', 'josephine-dorigalie'
             ]
           }
         ]
@@ -1569,12 +1599,13 @@
           'Southern Rhineland-Palatinate, Hesse & Western Thuringia'
         ],
         branchOwner: 'Paternal · Muhly & Lang (Baltimore Lutheran)',
-        summary: 'Verified directly via Eberhard Muhly (b. 1801, Allendorf an der Lumda, Hesse-Darmstadt; traced back to 1748 Johann Anton Muhly via OFB Rabenau & OFB Baltimore) and strongly supported by the 1870 Baltimore Ward 17 census lead for Charles/J. Carl Lang (HDAR, Hesse-Darmstadt) plus adjacent 15th Ward Koenig father candidate Frederic Koenig (HCAS, Hesse-Cassel).',
+        summary: 'Verified directly via Eberhard Muhly (b. 1801, Allendorf an der Lumda, Hesse-Darmstadt; traced back to 1748 Johann Anton Muhly via OFB Rabenau & OFB Baltimore) and Charles John Lang (1830–1880, Hesse-Darmstadt, confirmed by 1860 & 1880 Baltimore Censuses with Eberhard Muhly age 79 in household), alongside Baltimore Koenig–Kummer roots and Zornheim/Nieder-Olm Rheinhessen Plattners.',
         personIds: [
           'samuel-lang', 'michael-allen-lang', 'robert-a-lang', 'charles-g-lang',
           'charles-conrad-lang', 'j-carl-lang', 'caroline-muhly-lang', 'eberhard-muhly',
           'johann-christoph-muhly', 'anna-catharina-stroh', 'johann-anton-muhly',
-          'anna-sabine-pickhardt', 'elizabeth-kratz', 'genevieve-koenig', 'frederick-koenig'
+          'anna-sabine-pickhardt', 'elizabeth-kratz', 'genevieve-koenig', 'frederick-koenig',
+          'henry-plattner', 'phillip-plattner-ii', 'amalia-schlussel-plattner'
         ]
       },
       {
@@ -1583,12 +1614,14 @@
         subregions: [
           'North Kerry & North Cork'
         ],
-        branchOwner: 'Paternal Donovan & Maternal Mary Clancy',
-        summary: 'Dual-sided Munster heritage: paternal Donovan (West Cork Ó Donnabháin sept) via Frank Robert Donovan & Mara Donovan, plus maternal Mary Clancy (Clare/Thomond sept spilling into N. Kerry & N. Cork). Zero Donegal DNA weakens Lotti O’Donnell while 2% Netherlands + 5% England supports colonial NY/NJ Dutch Naomi DeGraw.',
+        branchOwner: 'Paternal Donovan & Maternal Mary Ann Clancy',
+        summary: 'Dual-sided Munster heritage: paternal Donovan (West Cork Ó Donnabháin sept) via verified Pathé News VP / American Heritage author Frank Robert Donovan (1906–1975) and his 1910 Manhattan Census-proven parents Frank Timothy Donovan (b. 1884 MA) & Margaret Charlotte "Lottie" O’Donnell (daughter of Irish-born Robert O’Donnell & Sarah J. Mayfield — definitively ruling out the earlier John Q. Donovan × Naomi DeGraw lead), plus maternal Mary Ann Clancy (1874–1954, daughter of Irish-born John Clancy & Ann McFarlane).',
         personIds: [
           'samuel-lang', 'michael-allen-lang', 'mara-donovan', 'frank-robert-donovan',
-          'john-q-donovan', 'frank-donovan-1884', 'beth-moag', 'john-a-moag-sr',
-          'john-andrew-moag', 'mary-clancy'
+          'frank-donovan-1884', 'lotti-odonnell', 'robert-odonnell', 'sarah-mayfield',
+          'beth-moag', 'john-a-moag-sr', 'john-andrew-moag', 'mary-clancy',
+          'john-clancy', 'ann-mcfarlane-clancy', 'thomas-clancy', 'ann-dolan-clancy',
+          'john-mcfarlane', 'mary-mchugh-mcfarlane'
         ]
       },
       {
@@ -1600,7 +1633,7 @@
           'Vest-Agder & Aust-Agder'
         ],
         branchOwner: 'Maternal · Swanson / Svenson (Chicago)',
-        summary: '15% Norway + 2% Denmark (classic Skagerrak overlap) fits one fully Southern Norwegian great-grandfather — Vernon Swanson, son of Svenson & Carrie (b. ~1866 Norway, peak year of Setesdal’s Amerikafeber migration from Bygland & Valle to Chicago).',
+        summary: '15% Norway + 2% Denmark (classic Skagerrak overlap) fits one fully Southern Norwegian great-grandfather — Vernon Swanson (1898–1973), son of Norwegian-born Carrie Svenson/Swenson (b. Feb. 1866 Norway, immig. 1882; verified in 1900 & 1910 Chicago Censuses).',
         personIds: [
           'samuel-lang', 'beth-moag', 'joan-swanson-moag', 'vernon-swanson',
           'svenson-norway', 'carrie-norway'
@@ -1614,10 +1647,12 @@
           'Trier to Saarlouis, Germany',
           'Gusenburg to Hemmersdorf, Germany'
         ],
-        branchOwner: 'Maternal · Ida Bies & Joseph Weber (Chicago Catholic)',
-        summary: 'All paternal Baltimore Lutheran lines checked negative in Saarland/Hochwald OFBs. Instead, Ida Bies’s uncommon surname peaks in Landkreis Saarlouis (Nalbach, Piesbach, Bilsdorf, Roden) — ~7 mi E of Hemmersdorf and ~17 mi SW of Gusenburg, dead-center inside this Catholic border corridor (also explaining Belgium 5% & France 2%).',
+        branchOwner: 'Maternal · Anna Maria Simon (Bierfeld), Matthew Weber (Trier) & Ida Bies',
+        summary: '100% primary-source bullseye! The 1826 civil birth register of Otzenhausen (Kreis Trier, Act #130) proves maternal ancestor Anna Maria Simon was born Nov. 21, 1826 in Bierfeld, Saarland — just 3 miles from Gusenburg, dead-center inside this Gusenburg-to-Hemmersdorf corridor! Daughter of nail smith (Nagelschmied) Jacob Simon & Gertrudis Reisdorf, she married Trier-born Matthew S. Weber (1824–1892). Their son Joseph B. Weber married Ida Louise Bies (daughter of Peter Bies [Germany] & Alsace-Lorraine-born Mary Sturzel, corroborating 2% France & 5% Belgium) — while on the adjacent Moag branch, Isobelle Rachel (Jones) Moag’s 1930 MI Death Cert 100% proves 5% Southern Wales via Welsh-born parents Benjamin Jones & Phoebe Phillips.',
         personIds: [
-          'samuel-lang', 'beth-moag', 'john-a-moag-sr', 'marie-weber', 'ida-bies', 'joseph-weber'
+          'samuel-lang', 'beth-moag', 'john-a-moag-sr', 'marie-weber', 'ida-bies', 'joseph-weber',
+          'matthew-weber', 'anna-maria-simon', 'jacob-simon-bierfeld', 'gertrudis-reisdorf',
+          'peter-bies', 'mary-sturzel-bies'
         ]
       }
     ]
@@ -1654,8 +1689,9 @@
         'charles-g-lang', 'genevieve-koenig', 'frank-robert-donovan',
         'gwendolyn-joan-orner', 'muriel-fischer', 'don-richard-dayhoff',
         'charles-conrad-lang', 'elizabeth-kratz', 'frederick-koenig', 'genevieve-koenig-sr',
-        'john-q-donovan', 'naomi-degraw', 'frank-donovan-1884', 'lotti-odonnell',
+        'frank-donovan-1884', 'lotti-odonnell',
         'mathias-fischer', 'ella-haas',
+        'robert-odonnell', 'sarah-mayfield', 'mathias-fischer-sr', 'louise-draeger',
         'j-carl-lang', 'caroline-muhly-lang', 'christian-muhly', 'sonny-muhly',
         'eberhard-muhly', 'johanna-carolina-klotz', 'louisa-eitel',
         'johann-christoph-muhly', 'anna-catharina-stroh',
@@ -1665,7 +1701,7 @@
     {
       id: 'maternal',
       label: 'Maternal Deep (Moag · Weber · Swanson · Plattner)',
-      description: 'Full maternal ancestry to pre-1738 Carr & 1747 Ballymurphy Co. Down, Setesdal Norway, Saarlouis Ida Bies, Tyrol Plattner/Dorigalie, Baltimore Moag siblings, Prof. Joseph Moag & WWI Plattners.',
+      description: 'Full maternal ancestry to 1826 Bierfeld Saarland (Anna Maria Simon), Welsh-born Jones/Phillips (5% Wales), Alsace-Lorraine Mary Sturzel (2% France), Zornheim/Nieder-Olm Plattners, Setesdal Norway & pre-1738 Co. Down.',
       focusId: 'beth-moag',
       visibleIds: [
         'brooke-lang', 'cara-lang', 'meaghy-lang', 'michael-lang-jr', 'samuel-lang',
@@ -1676,6 +1712,12 @@
         'vernon-swanson', 'josephine-plattner', 'martin-robert-plattner', 'henry-john-plattner',
         'stewart-moag-1871', 'mary-clancy', 'joseph-weber', 'ida-bies',
         'svenson-norway', 'carrie-norway', 'henry-plattner', 'josephine-dorigalie', 'elder-martin-plattner',
+        'andrew-moag', 'isobelle-jones-moag', 'john-clancy', 'ann-mcfarlane-clancy',
+        'matthew-weber', 'anna-maria-simon', 'peter-bies', 'mary-sturzel-bies',
+        'phillip-plattner-ii', 'amalia-schlussel-plattner',
+        'stuart-moag-ireland', 'margaret-smith-moag', 'benjamin-jones-wales', 'phoebe-phillips-wales',
+        'thomas-clancy', 'ann-dolan-clancy', 'john-mcfarlane', 'mary-mchugh-mcfarlane',
+        'jacob-simon-bierfeld', 'gertrudis-reisdorf',
         'stewart-moag-1823',
         'stewart-moag-1783', 'john-moag-ballycrune',
         'john-moag-1747', 'mary-petticrew',
@@ -1711,27 +1753,30 @@
         'samuel-lang', 'caroline-bryant', 'rustin-bryant', 'jack-bryant',
         'ric-bryant', 'margaret-powell-bryant',
         'fred-bryant-iii', 'mary-herring-bryant', 'philip-noble-powell', 'margie-morris-powell',
-        'fred-bryant-jr', 'odie-boone-herring', 'noble-cilley-powell', 'mary-wilkins-rustin', 'owen-morris-sr'
+        'fred-bryant-jr', 'martha-wooten-bryant', 'odie-boone-herring', 'mary-pride-harris-herring',
+        'noble-cilley-powell', 'mary-wilkins-rustin', 'owen-morris-sr', 'priscilla-spalding-morris'
       ]
     },
     {
       id: 'bryant-deep',
       label: 'Bryant & Powell Deep (to 1630s CT & NYC Founders)',
-      description: 'Full Caroline Bryant heritage — 3 Blessings Tree Farm, Marion SC aviators, Sampson County NC Revolutionary gun factory & Civil War POW, Bishop Noble C. Powell, 1908 Omaha Rustin mystery, Amistad shelterer Maj. Timothy Cowles, Rev. Thomas Hooker & Capt. Thomas Willett.',
+      description: 'Full Caroline Bryant heritage — 3 Blessings Tree Farm, Marion SC aviators (Glenn L. Martin Chief Test Pilot), Sampson County NC Revolutionary gun factory & Civil War POW, Bishop Noble C. Powell, 1908 Omaha Rustin mystery, Amistad shelterer Maj. Timothy Cowles, Rev. Thomas Hooker & Capt. Thomas Willett.',
       focusId: 'caroline-bryant',
       visibleIds: [
         'samuel-lang', 'caroline-bryant', 'rustin-bryant', 'jack-bryant',
         'ric-bryant', 'margaret-powell-bryant', 'missy-powell-adams', 'noby-powell', 'molly-powell-finney',
         'fred-bryant-iii', 'mary-herring-bryant', 'abbie-herring-rose', 'alan-m-rose', 'bud-herring', 'barbara-herring-thompson',
         'philip-noble-powell', 'thomas-hooker-powell', 'margie-morris-powell', 'owen-morris-jr', 'kathy-morris-loomis', 'bob-loomis',
-        'fred-bryant-jr', 'ralph-sherwood-bryant', 'malcolm-m-bryant',
-        'odie-boone-herring', 'janie-herring-fisher', 'isoline-herring-griffin',
-        'noble-cilley-powell', 'mary-wilkins-rustin', 'jennette-how-rustin', 'owen-morris-sr',
+        'fred-bryant-jr', 'martha-wooten-bryant', 'ralph-sherwood-bryant', 'malcolm-m-bryant',
+        'odie-boone-herring', 'mary-pride-harris-herring', 'janie-herring-fisher', 'isoline-herring-griffin',
+        'noble-cilley-powell', 'mary-wilkins-rustin', 'jennette-how-rustin', 'owen-morris-sr', 'priscilla-spalding-morris',
         'frederick-morse-bryant-i', 'lillie-stokes-mcmillan',
         'adrian-herring', 'rosa-myrtle-herring',
         'benjamin-shelley-powell', 'mary-whitman-powell',
         'frederick-rustin', 'grace-frances-how', 'henry-b-rustin',
-        'ferdinand-davis-bryant', 'mary-glenn-morse',
+        'thomas-owen-morris-jr', 'addie-glenn-morris',
+        'ferdinand-davis-bryant', 'mary-glenn-morse', 'sidney-e-mcmillan', 'adelaide-sherwood-mcmillan',
+        'owen-lafayette-herring', 'sarah-caroline-boykin',
         'joseph-boon-herring', 'emily-jane-underwood', 'rufus-king-herring-i', 'troy-isaiah-herring', 'rufus-geddie-herring',
         'seymour-h-powell', 'josephine-judson-rice', 'james-kast-whitman-sr', 'mary-brown-mccall',
         'charles-bradley-rustin', 'mary-elizabeth-wilkins', 'george-calvin-how', 'frances-hooker-seeley',
