@@ -300,12 +300,18 @@
           title: 'Poignant Mirror of the Maternal Grandparents',
           text: 'Passed away July 31, 2023, fewer than six months after her husband of 43 years, Lou Dudrow (d. Feb. 2, 2023)—echoing maternal grandparents Joan Swanson Moag and John A. Moag Sr. dying 57 days apart in 2011.',
           confidence: 'verified'
+        },
+        {
+          title: 'Walpole, NH Estate Co-Heir Deed With Siblings',
+          text: 'Primary Cheshire County, NH deeds record her as "MARA D. LANG, now Mara Dudrow, married, of Baltimore, Baltimore County, Maryland" co-signing the final joint warranty deed for her mother Muriel E. Dayhoff\'s remaining 20.4-acre Ramsay Hill tract alongside brother Robert F. Donovan (who also lived in Baltimore in 1965–66 before moving to Big Sky, MT) and sister Muriel D. Nicholas (Ridgefield, CT).',
+          confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-munster', 'dna-munster', 'dna-netherlands', 'dna-england', 'dna-bavaria-austria', 'dna-central-east'],
-      chartNotes: 'PDF tree DOB 09/23/1932 is 100% verbatim verified by A History of Walpole, New Hampshire (1963), which also confirms her marriage to Robert A. Lang and older siblings Robert (1928) and Muriel (1929). New Jersey birthplace is consistent with her family\'s NY/NJ/Baltimore trajectory (1940 NJ census image login-gated).',
+      chartNotes: 'PDF tree DOB 09/23/1932 is 100% verbatim verified by A History of Walpole, New Hampshire (1963), which also confirms her marriage to Robert A. Lang and older siblings Robert (1928) and Muriel (1929). Primary Cheshire County, NH deeds independently confirm her marriage transition ("Mara D. Lang, now Mara Dudrow") in Baltimore alongside both siblings.',
       sources: [
         { label: 'Mara Dudrow Obituary — Frederick News-Post / Legacy (2023)', url: 'https://www.legacy.com/us/obituaries/fredericknewspost/name/mara-dudrow-obituary-1263764' },
+        { label: 'Cheshire County Registry of Deeds (NH) — Muriel E. Dayhoff Estate Deeds', url: 'https://www.nhdeeds.org/' },
         { label: 'A History of Walpole, New Hampshire, Vol. II (1963)', url: 'https://archive.org/' },
         { label: 'Friends School of Baltimore Collection & In Memoriam (Issuu)', url: 'https://issuu.com/' },
         { label: 'First & Franklin Presbyterian Church Bulletins (2023)', url: 'https://www.firstfranklin.org/' },
@@ -435,24 +441,34 @@
     },
     {
       id: 'robert-donovan-1928',
-      name: 'Robert Donovan',
-      dates: 'b. May 25, 1928',
+      name: 'Robert F. "Bob" Donovan',
+      nicknames: ['Bob Donovan', 'Robert Donovan'],
+      dates: 'May 25, 1928 – June 9, 2020',
       birthYear: 1928,
+      deathYear: 2020,
       birthPlace: 'New York / New Jersey area',
+      deathPlace: 'Bozeman, Montana',
       branch: 'donovan',
       generation: 2,
       status: 'verified',
-      tagline: 'Eldest brother of Mara Donovan (documented in 1963 Walpole, NH genealogy)',
-      summary: 'Born May 25, 1928, eldest child of Frank Robert Donovan and Muriel Ethel Fischer. Newly uncovered via the 1963 Dayhoff family entry in A History of Walpole, New Hampshire.',
+      tagline: 'Eldest brother of Mara Donovan; Baltimore-based executor of mother Muriel E. Dayhoff\'s 1965–66 NH estate who later settled in Big Sky / Bozeman, MT',
+      summary: 'Born May 25, 1928, eldest child of Frank Robert Donovan and Muriel Ethel Fischer; died June 9, 2020, at age 92 in Bozeman, Montana (Dokken-Nelson Funeral Service). Primary Cheshire County, NH probate and land deeds document him living in Baltimore County, Maryland in 1965–66 while serving as executor under his mother Muriel E. Dayhoff\'s will, and later residing in Big Sky, Gallatin County, Montana when co-signing the final joint warranty deed with sisters Mara and Muriel.',
       tidbits: [
         {
-          title: 'Uncovered via Mother\'s 1951 Walpole, NH Remarriage',
-          text: 'Recorded alongside sisters Muriel (1929) and Mara (1932) in Martha McDanolds Frizzell\'s 1963 genealogy following his mother Muriel\'s 1951 marriage to Don Richard Dayhoff.',
+          title: 'Executor of Mother Muriel E. Dayhoff\'s Walpole Estate (1965–66)',
+          text: 'Named in Cheshire County Probate Court licenses (Oct. 1, 1965 & Mar. 18, 1966) as "Robert F. Donovan, of Baltimore, Baltimore County, Maryland, executor under the will of Muriel E. Dayhoff, late of Walpole, New Hampshire," conveying Sparhawk Hill Farm ($30,000) and a 9.15-acre Ramsay Hill parcel ($14,000).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Joint Warranty Deed Locks Big Sky / Bozeman, Montana Identity',
+          text: 'The later joint warranty deed conveying the remaining 20.4 Walpole acres identifies him verbatim as "ROBERT F. DONOVAN, married, of Big Sky, Gallatin County, Montana"—100% confirming the exact-DOB (May 25, 1928 – June 9, 2020) Bozeman, Gallatin County obituary.',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-munster', 'dna-bavaria-austria'],
       sources: [
+        { label: 'Cheshire County Registry of Deeds (NH) — Vol. 748 p. 98 & Fiduciary/Warranty Deeds', url: 'https://www.nhdeeds.org/' },
+        { label: 'Dokken-Nelson Funeral Service / Tribute Archive — Robert F. Donovan (2020)', url: 'https://www.tributearchive.com/' },
         { label: 'A History of Walpole, New Hampshire, Vol. II (1963)', url: 'https://archive.org/' }
       ]
     },
@@ -466,17 +482,24 @@
       branch: 'donovan',
       generation: 2,
       status: 'verified',
-      tagline: 'Older sister of Mara Donovan; married Bayard Nicholas',
-      summary: 'Born July 2, 1929, second child of Frank Robert Donovan and Muriel Ethel Fischer. Named for her mother Muriel Ethel Fischer; married Bayard Nicholas as recorded in A History of Walpole, New Hampshire (1963).',
+      tagline: 'Older sister of Mara Donovan; married Bayard Nicholas (Orange, NJ) & later resided in Ridgefield, CT',
+      summary: 'Born July 2, 1929, second child of Frank Robert Donovan and Muriel Ethel Fischer. Named after her mother; married Bayard Nicholas and resided in Orange, New Jersey (where son Christopher B. Nicholas was born Feb. 18, 1955; d. Nov. 14, 2018, Hinesburg, VT). Primary Cheshire County, NH estate deeds later identify her as a co-heir living in Ridgefield, Fairfield County, Connecticut.',
       tidbits: [
         {
-          title: 'Named After Her Mother',
-          text: 'Born just 13 months after brother Robert and three years before younger sister Mara; married Bayard Nicholas.',
+          title: 'Orange, NJ Family & Hinesburg, VT Son',
+          text: 'Son Christopher B. Nicholas\'s November 2018 Legacy obituary (Hinesburg, VT, formerly of Orange, NJ) names his parents as "Bayard and Muriel (née Donavan) Nicholas."',
+          confidence: 'verified'
+        },
+        {
+          title: 'Ridgefield, CT Co-Heir on Mother\'s Walpole Estate Deed',
+          text: 'Co-signed the final Cheshire County, NH joint warranty deed for Muriel E. Dayhoff\'s remaining 20.4 Ramsay Hill acres as "MURIEL D. NICHOLAS, single [crossed out \'married\'], of Ridgefield, Fairfield County, Connecticut" alongside siblings Robert F. Donovan and Mara Dudrow.',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-munster', 'dna-bavaria-austria'],
       sources: [
+        { label: 'Cheshire County Registry of Deeds (NH) — Joint Estate Warranty Deed', url: 'https://www.nhdeeds.org/' },
+        { label: 'Legacy.com — Christopher B. Nicholas Obituary (Nov. 2018)', url: 'https://www.legacy.com/' },
         { label: 'A History of Walpole, New Hampshire, Vol. II (1963)', url: 'https://archive.org/' }
       ]
     },
@@ -698,18 +721,35 @@
       name: 'Muriel Ethel Fischer',
       maidenName: 'Fischer',
       nicknames: ['Muriel Fisher', 'Muriel E. Donovan', 'Muriel E. Dayhoff'],
-      dates: 'b. May 9, 1909',
+      dates: 'May 9, 1909 – c. 1964–1965',
       birthYear: 1909,
+      deathYear: 1965,
       birthPlace: 'New York, New York',
+      deathPlace: 'Walpole, New Hampshire (late of)',
       branch: 'fischer',
       generation: 3,
       status: 'verified',
-      tagline: 'Mother of Mara Donovan; born Fischer in NYC to Mathias Fischer & Ella Haas, remarried Don Richard Dayhoff in Walpole, NH',
-      summary: 'Born May 9, 1909, in New York City to Mathias Fischer and Ella Haas (surname spelled Fischer at birth and anglicized to Fisher on the family chart). Married Frank Robert Donovan on December 25, 1925, at age 16, bearing Robert (1928), Muriel (1929), and Mara (1932). Later divorced and married Don Richard Dayhoff on July 26, 1951, settling in Walpole, New Hampshire.',
+      tagline: 'Mother of Mara Donovan; NYC-born Fischer who remarried Don Richard Dayhoff (1951), acquired Sparhawk Hill Farm & Ramsay Hill in Walpole, NH (1961–64), and passed away 1964–1965',
+      summary: 'Born May 9, 1909, in New York City to Mathias Fischer and Ella Haas (surname spelled Fischer at birth and anglicized to Fisher on the family chart). Married Frank Robert Donovan on December 25, 1925, at age 16, bearing Robert (1928), Muriel (1929), and Mara (1932). Later divorced and married Don Richard Dayhoff on July 26, 1951 (widowed Mar. 25, 1958). Primary Cheshire County, NH deeds trace her from Saxtons River, VT to Sparhawk Hill Farm (Sept. 7, 1961) and Ramsay Hill Road (May 1, 1964) in Walpole, NH, before her passing between May 1, 1964 and October 1, 1965 (age 54–56), with son Robert F. Donovan serving as executor of her will.',
       tidbits: [
         {
+          title: 'Primary Deeds Trace Saxtons River, VT → Walpole, NH (1961–1964)',
+          text: 'On Sept. 7, 1961 (recorded Sept. 12, 1961, Cheshire Co. Vol. 686, p. 34), Guy H. & Marion K. Bemis conveyed the 5.9-acre Sparhawk Hill Farm tract (from the Dec. 9, 1958 Sherwin tract, Vol. 651, p. 438) to "Muriel E. Dayhoff" of Saxtons River, Town of Rockingham, Windham County, VT. On May 1, 1964 (recorded May 4, 1964, Vol. 719, p. 226), Ethel O./R. Selkirk conveyed a second ~29.55-acre Walpole parcel on Ramsay Hill Road to Muriel E. Dayhoff—proving she was alive at age 54.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Death Window Locked (May 1964 – Sept. 1965) & Estate Settlement',
+          text: 'Licensed by Cheshire County Probate Court on Oct. 1, 1965, son "Robert F. Donovan, of Baltimore, Baltimore County, Maryland, executor under the will of Muriel E. Dayhoff, late of Walpole, New Hampshire" sold Sparhawk Hill Farm for $30,000 (Oct. 15, 1965; rec. May 10, 1966) to Reginald F. & Marion S. Cahalane (Albuquerque, NM) and 9.15 acres of Ramsay Hill for $14,000 (Mar. 18, 1966, Vol. 748, p. 98) to Penelope R. Otis. All three heirs—Robert F. Donovan (Big Sky, MT), Mara D. Lang now Mara Dudrow (Baltimore, MD), and Muriel D. Nicholas (Ridgefield, CT)—later jointly conveyed the remaining 20.4 acres (surveyed Mar. 1966 by Heman Chase) to Alexander E. & Barbara K. Breckwoldt of Keene, NH.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Reconciling Family Memory With Primary Records',
+          text: 'While later family memory placed Muriel\'s loss earlier during Mara\'s teen years, primary Cheshire County deeds and the 1963 Walpole town history prove she lived to age 54–56 and remained active in Walpole real estate through at least May 1, 1964. Her exact death date and medical cause await the public 1964/1965 Walpole Annual Town Report and NH/VT death certificate.',
+          confidence: 'verified'
+        },
+        {
           title: 'Her 1951 Remarriage Unlocked Three Generations',
-          text: 'Because she married Don Richard Dayhoff in 1951 and moved to Walpole, New Hampshire, town historian Martha McDanolds Frizzell recorded her full 1909 NYC birthdate, both parents (Mathias Fischer & Ella Haas), her 1925 marriage to Frank Robert Donovan, and all three Donovan children—including Mara\'s marriage to Robert A. Lang!',
+          text: 'Because she married Don Richard Dayhoff in 1951 and settled in Walpole, New Hampshire, Martha McDanolds Frizzell\'s 1963 town history preserved her May 9, 1909 NYC birthdate, both parents (Mathias Fischer & Ella Haas), her 1925 marriage to Frank Robert Donovan, and all three Donovan children—including Mara\'s marriage to Robert A. Lang.',
           confidence: 'verified'
         },
         {
@@ -719,12 +759,17 @@
         }
       ],
       dnaLinks: ['dna-bavaria-austria', 'dna-central-east'],
-      chartNotes: 'PDF tree correctly shows New York, NY and 1909; maiden spelling at birth was Fischer (anglicized to Fisher). Her exact death date post-1958 has not surfaced in open indexes.',
+      chartNotes: 'PDF tree correctly shows New York, NY and 1909; birth spelling was Fischer (anglicized to Fisher). Primary Cheshire County deeds lock her passing to between May 1, 1964 and Oct. 1, 1965 (age 54–56) as "Muriel E. Dayhoff, late of Walpole, New Hampshire."',
       nextLookups: [
+        'Check the 1964 & 1965 Walpole Annual Town Reports (vital-statistics death tables at scholars.unh.edu/walpole_nh_reports/) for exact date & place of death',
+        'Pull her public pre-1976 death certificate (open under NH\'s 50-year rule) via NH DVRA / Walpole Town Clerk (NHVRINplus) or Vermont Vital Records (Bellows Falls/Rockingham Hospital)',
+        'Search FamilySearch NUMIDENT (familysearch.org/search/collection/5000016) by DOB May 9, 1909 + Mathias Fischer / Ella Haas for exact death month/ZIP',
         'Pull Muriel Ethel Fischer\'s May 9, 1909 NYC birth certificate free on NYC DORIS (a860-historicalvitalrecords.nyc.gov) for parents\' exact birthplaces, ages, and address'
       ],
       sources: [
-        { label: 'A History of Walpole, New Hampshire, Vol. II (1963)', url: 'https://archive.org/' },
+        { label: 'Cheshire County Registry of Deeds (NH) — Vols. 686 p. 34, 719 p. 226, 748 p. 98 & Estate Deeds', url: 'https://www.nhdeeds.org/' },
+        { label: 'UNH Scholars\' Repository — Walpole, NH Annual Town Reports (1964–1965 Vital Stats)', url: 'https://scholars.unh.edu/walpole_nh_reports/' },
+        { label: 'A History of Walpole, New Hampshire, Vols. I–II (1963)', url: 'https://archive.org/' },
         { label: 'LDSGenealogy — Walpole NH Dayhoff Entry', url: 'https://www.ldsgenealogy.com/' }
       ]
     },
@@ -739,9 +784,14 @@
       branch: 'fischer',
       generation: 3,
       status: 'verified',
-      tagline: 'Second husband of Muriel Ethel Fischer (m. July 26, 1951); his Walpole, NH biography preserved the Donovan–Fischer link',
-      summary: 'Born January 3, 1898, in Hutchinson, Kansas, son of Lamar Dayhoff and Almeda Mossman; died March 25, 1958, in Walpole, New Hampshire. Married Muriel E. (Fischer) Donovan on July 26, 1951.',
+      tagline: 'Second husband of Muriel Ethel Fischer (m. July 26, 1951); son of two-term Kansas State Supt. Insley LeYantis Dayhoff',
+      summary: 'Born January 3, 1898, in Hutchinson, Kansas, son of Insley LeYantis Dayhoff (two-term Kansas State Superintendent of Public Instruction, 1903–1907) and Lydia Almira Mossman; died March 25, 1958. Married Muriel E. (Fischer) Donovan on July 26, 1951.',
       tidbits: [
+        {
+          title: 'Son of Kansas State Superintendent Insley LeYantis Dayhoff',
+          text: 'His father, Insley LeYantis Dayhoff, served two terms as Kansas State Superintendent of Public Instruction (1903–1907) before his family\'s later New York and New England ties.',
+          confidence: 'verified'
+        },
         {
           title: 'Key Genealogical Rosetta Stone',
           text: 'His biographical sketch in Volume II of A History of Walpole, New Hampshire (1963) provided the single printed primary link tying together Ella Haas, Mathias Fischer, Muriel Ethel Fischer, Frank Robert Donovan, Mara Donovan, and Robert A. Lang.',
@@ -1672,6 +1722,14 @@
       text: 'In May 1956, Advertising Age highlights VP Robert A. Lang\'s push-button aerosol soda Real Kool (7 flavors, 39¢/18 glasses, $500k–$2M campaign). Just three months later, president Charles Gottlieb Lang dies August 27, 1956, at age 66.',
       branch: 'lang',
       personIds: ['robert-a-lang', 'charles-g-lang']
+    },
+    {
+      year: '1961–65',
+      sortYear: 1965,
+      title: 'Muriel E. Dayhoff\'s Walpole, NH Estate & 1964–1965 Passing',
+      text: 'Primary Cheshire County deeds trace Muriel E. Dayhoff from Saxtons River, VT to Sparhawk Hill Farm (Sept. 7, 1961) and Ramsay Hill Road (May 1, 1964) in Walpole, NH before her passing between May 1964 and Oct. 1965 (age 54–56). Son Robert F. Donovan (then in Baltimore, MD, later Big Sky, MT) administered her estate alongside co-heir sisters Mara Dudrow (Baltimore, MD) and Muriel D. Nicholas (Ridgefield, CT).',
+      branch: 'fischer',
+      personIds: ['muriel-fischer', 'robert-donovan-1928', 'mara-donovan', 'muriel-donovan-1929']
     },
     {
       year: '1969',
