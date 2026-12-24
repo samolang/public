@@ -203,6 +203,15 @@
           notes: 'Childhood newspaper photograph showing Michael Allen Lang, age 2, riding the carousel at Baltimore’s Flower Mart (residence listed as 908 Southerly Rd.).'
         },
         {
+          file: 'sources/beth-moag-1980-sun-realty-transfers.jpg',
+          thumb: 'sources/thumbs/beth-moag-1980-sun-realty-transfers.jpg',
+          title: 'Baltimore Realty Transfers (Michael A. & M. Elizabeth Lang) — Feb. 17, 1980 Baltimore Sun',
+          year: 1980,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, February 17, 1980, p. F6 / p. 116 (Newspapers.com)',
+          notes: 'Records two February 1980 Baltimore realty transfers naming Michael A. Lang, M. Elizabeth Lang, and John H. Elliott (714 St. Johns Rd. in Roland Park and 914 Saint Dunstans Rd. in Homeland).'
+        },
+        {
           file: 'sources/michael-allen-lang-1982-sun-alexbrown.jpg',
           thumb: 'sources/thumbs/michael-allen-lang-1982-sun-alexbrown.jpg',
           title: 'Michael A. Lang — July 1, 1982 Baltimore Sun Alex. Brown & Sons Announcement',
@@ -286,6 +295,7 @@
       ],
       sources: [
         { label: 'The Evening Sun — Flower Mart Carousel Photo, Age 2 (May 12, 1954, p. 40)', url: 'https://www.newspapers.com/image/370047625/' },
+        { label: 'The Baltimore Sun — Baltimore Realty Transfers (Feb. 17, 1980, p. F6)', url: 'https://www.newspapers.com/image/377517989/' },
         { label: 'The Baltimore Sun — Alex. Brown & Sons Announcement (July 1, 1982, p. 34)', url: 'https://www.newspapers.com/image/225711672/' },
         { label: 'The Baltimore Sun (MBW) — "Striving and Surviving" by Leslie Cauley (Aug. 27, 1990, pp. 1, 12–14)', url: 'https://www.newspapers.com/image/376303821/' },
         { label: 'The Baltimore Sun (MBW) — "Reaching for Credit" (Sept. 16, 1991, pp. 10–11)', url: 'https://www.newspapers.com/image/375928489/' },
@@ -328,7 +338,7 @@
     {
       id: 'robert-a-lang',
       name: 'Robert Allen Lang',
-      nicknames: ['Robert A. Lang'],
+      nicknames: ['Robert A. Lang', 'Bob Lang'],
       dates: 'Sept. 30, 1928 – Aug. 12, 2011',
       birthYear: 1928,
       deathYear: 2011,
@@ -337,9 +347,14 @@
       branch: 'lang',
       generation: 2,
       status: 'verified',
-      tagline: 'McDonogh School alumnus & VP of C.C. Lang & Son who conceived "Real Kool"—America\'s 1956 push-button aerosol soda concentrate',
-      summary: 'Robert’s registration records September 30, 1928 in Baltimore and names his father C. G. Lang. He is 11 in 1940 and recorded as co-owner of a packing company in 1950.',
+      tagline: '1947 M.S.A. 165-lb & 1948 Hopkins Mason-Dixon 155-lb wrestling champion; C.C. Lang & Son VP who conceived 1956 push-button "Real Kool"',
+      summary: 'Robert’s registration records September 30, 1928 in Baltimore and names his father C. G. Lang. A championship wrestler at McDonogh School (1947 M.S.A. 165-lb champion & Co-Most Valuable Wrestler) and Johns Hopkins University (1948 Mason-Dixon 155-lb champion who also entered the 1948 South Atlantic AAU meet alongside the U.S. Navy Olympic squad), he is recorded as co-owner of a packing company in 1950.',
       tidbits: [
+        {
+          title: 'M.S.A. 165-lb Champion (1947), Hopkins Mason-Dixon Champ & 1948 South Atlantic AAU Meet',
+          text: 'At McDonogh School, Bob Lang won the 1947 Maryland Scholastic Association 165-lb wrestling championship by pinning all three opponents—including Evans of Gilman in 1:26 in the final—sharing Co-Most Valuable Grappler honors with Jack Shanahan (145 lb, St. Joe) as McDonogh repeated its team title; he also shot on McDonogh’s 1946 rifle team alongside future brother-in-law Robert Donovan. At Johns Hopkins in February 1948, he won the Mason-Dixon Conference 155-lb title (defeating Towson’s Baummler in the preliminaries and Loyola’s F. Bower by decision in the final) and entered the March 19–20, 1948 South Atlantic AAU Championships (listed as Robert A. Lang, Hopkins) alongside the 26-man U.S. Navy Olympic wrestling squad.',
+          confidence: 'verified'
+        },
         {
           title: 'September 30, 1928 on the draft card',
           text: 'He signed Robert Allen Lang at age 18. His residence was Glen Arm, Maryland. The typed school entry reads McDonough.',
@@ -415,6 +430,42 @@
           notes: 'Lines 29–34 include the four children.'
         },
         {
+          file: 'sources/robert-a-lang-1946-eveningsun-rifle.jpg',
+          thumb: 'sources/thumbs/robert-a-lang-1946-eveningsun-rifle.jpg',
+          title: 'McDonogh School Rifle Team (Robert Lang & Robert Donovan) — Apr. 12, 1946 Evening Sun',
+          year: 1946,
+          type: 'newspaper',
+          citation: 'The Evening Sun (Baltimore), April 12, 1946, p. 39 (Newspapers.com)',
+          notes: 'Prep roundup naming both Robert Lang and future brother-in-law Robert Donovan on McDonogh School’s 1946 six-man interscholastic rifle squad.'
+        },
+        {
+          file: 'sources/robert-a-lang-1947-sun-msa-wrestling.jpg',
+          thumb: 'sources/thumbs/robert-a-lang-1947-sun-msa-wrestling.jpg',
+          title: 'Bob Lang Wins 1947 M.S.A. 165-lb Title & Co-Most Valuable Wrestler — Mar. 2, 1947 Baltimore Sun',
+          year: 1947,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, March 2, 1947, Sports p. 7 / p. 31 (Newspapers.com)',
+          notes: 'Banner sports report on McDonogh repeating its M.S.A. team title, noting Bob Lang won all three 165-lb bouts by fall (pinning Gilman’s Evans in 1:26 in the final) to share Co-Most Valuable Grappler honors with Jack Shanahan of St. Joe.'
+        },
+        {
+          file: 'sources/robert-a-lang-1948-sun-hopkins-wrestling.jpg',
+          thumb: 'sources/thumbs/robert-a-lang-1948-sun-hopkins-wrestling.jpg',
+          title: 'Bob Lang (Johns Hopkins) Wins 1948 Mason-Dixon 155-lb Crown — Feb. 29, 1948 Baltimore Sun',
+          year: 1948,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, February 29, 1948, Sports p. 2 / p. 30 (Newspapers.com)',
+          notes: 'Reports Johns Hopkins winning its fourth straight Mason-Dixon Conference wrestling title, with Bob Lang defeating Towson’s Baummler in the preliminaries and Loyola’s F. Bower by decision in the 155-lb final.'
+        },
+        {
+          file: 'sources/robert-a-lang-1948-eveningsun-aau-navy.jpg',
+          thumb: 'sources/thumbs/robert-a-lang-1948-eveningsun-aau-navy.jpg',
+          title: 'Bob Lang Enters 1948 South Atlantic AAU Meet vs. U.S. Navy Olympic Squad — Mar. 19, 1948 Evening Sun',
+          year: 1948,
+          type: 'newspaper',
+          citation: 'The Evening Sun (Baltimore), March 19, 1948, p. 47 (Newspapers.com)',
+          notes: 'Previews the South Atlantic AAU Wrestling Championships at Central Y.M.C.A. pitting Johns Hopkins’ four Mason-Dixon champs—including 155-lb entrant Robert A. Lang ("Bob Lang")—against Baltimore Y.M.C.A. and the 26-man U.S. Navy Olympic squad.'
+        },
+        {
           file: 'sources/charles-g-lang-1950-census.jpg',
           thumb: 'sources/thumbs/charles-g-lang-1950-census.jpg',
           title: 'Charles G., Jennie & Robert A. Lang (Glen Arm Rd.) — 1950 U.S. Census',
@@ -425,6 +476,10 @@
         }
       ],
       sources: [
+        { label: 'The Evening Sun — McDonogh Rifle Team: Robert Lang & Robert Donovan (Apr. 12, 1946, p. 39)', url: 'https://www.newspapers.com/image/369691233/' },
+        { label: 'The Baltimore Sun — M.S.A. 165-lb Champion & Co-Outstanding Wrestler (Mar. 2, 1947, p. 31)', url: 'https://www.newspapers.com/image/374270247/' },
+        { label: 'The Baltimore Sun — Hopkins Mason-Dixon 155-lb Champion (Feb. 29, 1948, p. 30)', url: 'https://www.newspapers.com/image/373608745/' },
+        { label: 'The Evening Sun — South Atlantic AAU Meet vs. U.S. Navy Olympic Squad (Mar. 19, 1948, p. 47)', url: 'https://www.newspapers.com/image/369973342/' },
         { label: 'Ancestry U.S. Obituary Collection — Robert Allen Lang (Aug. 12, 2011)', url: 'https://www.ancestry.com/search/collections/7545/records/314305233' },
         { label: 'Selective Service Registration Card — Robert Allen Lang (1946)', url: 'https://www.ancestry.com/' },
         { label: 'Advertising Age, May 21, 1956 (Internet Archive)', url: 'https://archive.org/' },
@@ -454,9 +509,14 @@
           confidence: 'verified'
         },
         {
+          title: '1977 Evening Sun Feature: Foster Mother, School for the Blind & White House Delegate',
+          text: 'Featured on the front page of The Evening Sun’s Accent section on May 17, 1977 ("If Mara Lang Dies, What Of Wayne?"), chronicling her devoted care in Roland Park for her blind, severely disabled foster son Wayne, her work as a parent liaison at the Maryland School for the Blind, and her selection as one of Maryland’s 24 delegates to the White House Conference on Handicapped Individuals.',
+          confidence: 'verified'
+        },
+        {
           title: 'Friends School of Baltimore Class of 1950 Secretary',
-          text: 'Served for decades as Class Secretary for the Class of 1950 in Friends School\'s Collection magazine and supported alumni philanthropy including the Setting the Stage campaign.',
-          confidence: 'strong-lead'
+          text: 'Confirmed among the Friends School Class of 1950 graduates in The Baltimore Sun (June 12, 1950, p. 7); served for decades as Class Secretary in Friends School\'s Collection magazine and supported alumni philanthropy including the Setting the Stage campaign.',
+          confidence: 'verified'
         },
         {
           title: 'Heart of Homewood\'s "Treasure Corner"',
@@ -508,9 +568,48 @@
           type: 'census',
           citation: '1950 U.S. Federal Census, Baltimore, Maryland (4 Upland Rd., Apt. 57, Roland Park, June 1, 1950)',
           notes: 'Lines 15–17 start a new street at 4 Upland Rd., Apt. 57 (Park Lynn Apartments), enumerated June 1, 1950.'
+        },
+        {
+          file: 'sources/mara-donovan-1950-sun-friends-grad.jpg',
+          thumb: 'sources/thumbs/mara-donovan-1950-sun-friends-grad.jpg',
+          title: 'Mara Donovan — June 12, 1950 Baltimore Sun Friends School Graduation List',
+          year: 1950,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, June 12, 1950, p. 7 (Newspapers.com)',
+          notes: 'Lists Mara Donovan among the graduating seniors of Friends School of Baltimore, Class of 1950.'
+        },
+        {
+          file: 'sources/muriel-donovan-1951-sun-wedding.jpg',
+          thumb: 'sources/thumbs/muriel-donovan-1951-sun-wedding.jpg',
+          title: 'Muriel Donovan Wedding Naming Matron of Honor Mrs. Robert A. Lang — May 6, 1951 Baltimore Sun',
+          year: 1951,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, May 6, 1951, Sec. B, p. 14 / p. 110 (Newspapers.com)',
+          notes: 'Reports sister Muriel Fischer Donovan’s Apr. 28, 1951 wedding to Bayard Nicholas, naming Mrs. Robert A. Lang [Mara Donovan] as matron of honor—establishing Mara’s marriage to Robert A. Lang prior to April 28, 1951.'
+        },
+        {
+          file: 'sources/mara-donovan-1977-eveningsun-p1-profile.jpg',
+          thumb: 'sources/thumbs/mara-donovan-1977-eveningsun-p1-profile.jpg',
+          title: '"If Mara Lang Dies, What Of Wayne?" — May 17, 1977 Evening Sun Front-Page Profile (p. B1)',
+          year: 1977,
+          type: 'newspaper',
+          citation: 'The Evening Sun (Baltimore), May 17, 1977, p. B1 / p. 11 (Newspapers.com)',
+          notes: 'Accent section front-page feature and portrait photograph of Mara Lang of Roland Park with her foster son Wayne.'
+        },
+        {
+          file: 'sources/mara-donovan-1977-eveningsun-p2-cont.jpg',
+          thumb: 'sources/thumbs/mara-donovan-1977-eveningsun-p2-cont.jpg',
+          title: '"But What Then Would Become Of Wayne?" — May 17, 1977 Evening Sun Continuation (p. B2)',
+          year: 1977,
+          type: 'newspaper',
+          citation: 'The Evening Sun (Baltimore), May 17, 1977, p. B2 / p. 12 (Newspapers.com)',
+          notes: 'Continuation detailing Mara Lang’s service as parent liaison at the Maryland School for the Blind and as a Maryland delegate to the White House Conference on Handicapped Individuals.'
         }
       ],
       sources: [
+        { label: 'The Baltimore Sun — Friends School Graduation List (June 12, 1950, p. 7)', url: 'https://www.newspapers.com/image/373205719/' },
+        { label: 'The Baltimore Sun — Muriel Donovan Wedding (May 6, 1951, p. 110)', url: 'https://www.newspapers.com/image/373967238/' },
+        { label: 'The Evening Sun — "If Mara Lang Dies, What Of Wayne?" (May 17, 1977, pp. B1–B2)', url: 'https://www.newspapers.com/image/372059734/' },
         { label: 'Mara Dudrow Obituary — Frederick News-Post / Legacy (2023)', url: 'https://www.legacy.com/us/obituaries/fredericknewspost/name/mara-dudrow-obituary-1263764' },
         { label: '1940 South Orange, NJ & 1950 Baltimore, MD Federal Censuses', url: 'https://www.ancestry.com/' },
         { label: 'Cheshire County Registry of Deeds (NH) — Muriel E. Dayhoff Estate Deeds', url: 'https://www.nhdeeds.org/' },
@@ -536,23 +635,54 @@
       summary: 'Born in 1924 in Granville, Ohio, and died February 2, 2023, at age 98 in Frederick, Maryland. Married Mara Donovan c. 1979–80 and shared 43 years of marriage with her across Baltimore\'s First & Franklin Presbyterian community and Homewood at Frederick.',
       tidbits: [
         {
-          title: 'Granville High School Science Whiz to Denison \'45',
-          text: 'Earned Ohio state scholarship honors in chemistry and physics at Granville High School (Class of 1941), ran photoelectric demonstrations, led Hi-Y, and graduated from Denison University (Class of 1945, Lambda Chi Alpha fraternity).',
-          confidence: 'strong-lead'
+          title: 'Granville High School to Denison ’45 & Navy V-12 Blue Key Honorary',
+          text: 'Earned Ohio state scholarship honors in chemistry and physics at Granville High School (Class of 1941), graduated from Denison University (Class of 1945, Lambda Chi Alpha), and was elected to the Blue Key national honorary fraternity in April 1944 while serving as an Apprentice Seaman in Denison’s Navy V-12 unit (Newark Advocate, Apr. 4, 1944).',
+          confidence: 'verified'
         },
         {
-          title: 'Naval Reserve Officer & Maryland Banker',
-          text: 'Served as a U.S. Naval Reserve officer before building a corporate banking career in Maryland, appearing in late-1960s bank condition reports as a Maryland bank Secretary-Treasurer.',
-          confidence: 'strong-lead'
+          title: 'Vice President & Treasurer of Union Trust Company of Maryland',
+          text: 'Joined Union Trust Company of Maryland in 1948, was elected Vice President in July 1969 while continuing as corporate secretary (Evening Sun, July 2, 1969), and served as Vice President & Treasurer and public trustee on Baltimore’s Employees Retirement System board (Baltimore Sun, May 31, 1973).',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/lou-dudrow-1944-newark-bluekey.jpg',
+          thumb: 'sources/thumbs/lou-dudrow-1944-newark-bluekey.jpg',
+          title: 'Apprentice Seaman Louis A. Dudrow (Navy V-12 / Blue Key) — Apr. 4, 1944 Newark Advocate',
+          year: 1944,
+          type: 'newspaper',
+          citation: 'The Newark Advocate and American Tribune (Newark, OH), April 4, 1944, p. 7 (Newspapers.com)',
+          notes: 'Reports Navy V-12 trainee Louis A. Dudrow, son of Mr. and Mrs. L. A. Dudrow of Granville, elected to Blue Key junior men’s honorary society at Denison University.'
+        },
+        {
+          file: 'sources/lou-dudrow-1969-eveningsun-vp.jpg',
+          thumb: 'sources/thumbs/lou-dudrow-1969-eveningsun-vp.jpg',
+          title: 'Louis A. Dudrow Elected VP of Union Trust Co. — July 2, 1969 Evening Sun',
+          year: 1969,
+          type: 'newspaper',
+          citation: 'The Evening Sun (Baltimore), July 2, 1969, p. D9 / p. 65 (Newspapers.com)',
+          notes: 'Announces election of Louis A. Dudrow (with Union Trust Company of Maryland since 1948) as Vice President while continuing as corporate secretary.'
+        },
+        {
+          file: 'sources/lou-dudrow-1973-sun-letter.jpg',
+          thumb: 'sources/thumbs/lou-dudrow-1973-sun-letter.jpg',
+          title: 'Louis A. Dudrow (VP & Treasurer, Union Trust Co.) Letter — May 31, 1973 Baltimore Sun',
+          year: 1973,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, May 31, 1973, p. A18 / p. 18 (Newspapers.com)',
+          notes: 'Published letter to the editor signed by Louis A. Dudrow as Vice President & Treasurer of Union Trust Company of Maryland and public trustee of Baltimore’s Employees Retirement System.'
         }
       ],
       sources: [
+        { label: 'The Newark Advocate — Navy V-12 & Blue Key Honorary (Apr. 4, 1944, p. 7)', url: 'https://www.newspapers.com/image/287614496/' },
+        { label: 'The Evening Sun — Elected VP, Union Trust Co. of Maryland (July 2, 1969, p. D9)', url: 'https://www.newspapers.com/image/372137823/' },
+        { label: 'The Baltimore Sun — Letter as VP & Treasurer, Union Trust Co. (May 31, 1973, p. A18)', url: 'https://www.newspapers.com/image/377047412/' },
         { label: 'First & Franklin Presbyterian Church Memorial Notice (Feb. 2023)', url: 'https://www.firstfranklin.org/' },
         { label: 'Denison Magazine Alumni Notes (Issuu)', url: 'https://issuu.com/' },
-        { label: 'Granville & Maryland Historical Clips (NewspaperArchive)', url: 'https://newspaperarchive.com/' },
         { label: 'Homewood Living Ministries — The Fireside', url: 'https://www.homewoodlivingministries.com/' }
       ],
-      chartNotes: 'No attached scan establishes these life dates and relationships. Confirm the proposed family with the relevant civil, church or estate records.',
+      chartNotes: 'Attached 1944, 1969, and 1973 scans verify his Granville origin, Denison Navy V-12 service, and Union Trust executive career; exact life dates and marriage to Mara Donovan rely on church and obituary leads.',
     },
     {
       id: 'charles-e-lang',
@@ -567,7 +697,7 @@
       generation: 2,
       status: 'verified',
       tagline: 'Older brother of Robert A. Lang & patented inventor of the 1942 "Pickle pricker" (US2302701A)',
-      summary: 'Born July 9, 1917, in Baltimore, Maryland, and died January 7, 2011, at age 93 in Easton on Maryland\'s Eastern Shore. Son of Charles Gottlieb Lang and Genevieve Koenig. Married Gertrude "Trudy" Garman (1920–2019) on August 29, 1942, celebrating 69 years of marriage and raising five children (Jane, Charlie, Mary, Peter, and late Richard). Buried at Loudon Park Cemetery.',
+      summary: 'Born July 9, 1917, in Baltimore, Maryland, and died January 7, 2011, at age 93 in Easton on Maryland\'s Eastern Shore. Son of Charles Gottlieb Lang and Genevieve Koenig. Married Gertrude "Trudy" Garman (1920–2019) in 1942 (betrothal announced Apr. 5, 1942 in The Baltimore Sun), celebrating 68 years of marriage and raising five children (Jane, Charlie, Mary, Peter, and late Richard) after relocating to the Eastern Shore in 1970.',
       tidbits: [
         {
           title: 'Patented Inventor of the "Pickle Pricker" (1942)',
@@ -575,9 +705,9 @@
           confidence: 'strong-lead'
         },
         {
-          title: '69-Year Marriage & Eastern Shore Retirement',
-          text: 'Raised his family in Baltimore County before retiring to Maryland\'s Eastern Shore with wife Trudy; laid to rest in the Lang family burial grounds at Loudon Park Cemetery.',
-          confidence: 'strong-lead'
+          title: '68-Year Marriage & Eastern Shore Retirement (1970–2011)',
+          text: 'Owned and operated the family food-packing business before relocating to Maryland’s Eastern Shore in 1970 with wife Gertrude Garman "Trudy" Lang; survived by Trudy, four children, and brother Robert Lang of Sarasota, FL (Star-Democrat, Jan. 12, 2011).',
+          confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
@@ -618,11 +748,30 @@
           type: 'census',
           citation: '1930 U.S. Federal Census, Baltimore, Maryland (309 Pontiac Ave.)',
           notes: 'Enumerates Charles E. "Bud" Lang in the 309 Pontiac Ave. Baltimore household of Charles G. and Jennie Lang.'
+        },
+        {
+          file: 'sources/charles-e-lang-1942-sun-engagement.jpg',
+          thumb: 'sources/thumbs/charles-e-lang-1942-sun-engagement.jpg',
+          title: 'Charles E. Lang & Gertrude Garman Betrothal — Apr. 5, 1942 Baltimore Sun',
+          year: 1942,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, April 5, 1942, Sec. 2, p. 12 / p. 62 (Newspapers.com)',
+          notes: 'Engagement announcement for Gertrude Garman (Hood College senior, daughter of Mr. and Mrs. Guy Garman) and Charles E. Lang (son of Mr. and Mrs. Charles G. Lang of Northfield Place).'
+        },
+        {
+          file: 'sources/charles-e-lang-2011-stardemocrat-obit.jpg',
+          thumb: 'sources/thumbs/charles-e-lang-2011-stardemocrat-obit.jpg',
+          title: 'Charles E. "Bud" Lang — Jan. 12, 2011 Easton Star-Democrat Obituary',
+          year: 2011,
+          type: 'newspaper',
+          citation: 'The Star-Democrat (Easton, MD), January 12, 2011, p. 11 (Newspapers.com)',
+          notes: 'Full obituary with portrait confirming July 9, 1917 Baltimore birth, Jan. 7, 2011 death at age 93 in Easton, 68-year marriage to Gertrude "Trudy" Garman Lang, and surviving brother Robert Lang of Sarasota, FL.'
         }
       ],
       sources: [
+        { label: 'The Baltimore Sun — Lang–Garman Betrothal (Apr. 5, 1942, p. 62)', url: 'https://www.newspapers.com/image/373596058/' },
+        { label: 'The Star-Democrat (Easton, MD) — Charles E. Lang Obituary (Jan. 12, 2011, p. 11)', url: 'https://www.newspapers.com/image/116049906/' },
         { label: 'U.S. Patent US2302701A — Pickle Pricker (Google Patents)', url: 'https://patents.google.com/patent/US2302701A/en' },
-        { label: 'Eastern Shore Records — Charles Edwin Lang (Jan. 2011)', url: 'https://www.easternshorerecords.com/' },
         { label: 'Gertrude "Trudy" Garman Lang Obituary (Legacy, 2019)', url: 'https://www.legacy.com/' },
         { label: 'FamilySearch — Charles Edwin Lang', url: 'https://www.familysearch.org/' }
       ]
@@ -630,7 +779,7 @@
     {
       id: 'elizabeth-mary-lang',
       name: 'Elizabeth Mary Lang',
-      dates: '1915 – 1963',
+      dates: '1915 – Apr. 29, 1963',
       birthYear: 1915,
       deathYear: 1963,
       birthPlace: 'Baltimore, Maryland',
@@ -638,12 +787,12 @@
       branch: 'lang',
       generation: 2,
       status: 'verified',
-      tagline: 'Eldest child of Charles Gottlieb Lang & Genevieve Koenig',
-      summary: 'Born in 1915 in Baltimore, Maryland, and died in 1963 at age ~48. Eldest of the four children of pickle magnate Charles Gottlieb Lang and Genevieve I. "Jennie" Koenig.',
+      tagline: 'Eldest child of Charles Gottlieb Lang & Genevieve Koenig; wife of Harold W. Stewart of Lang Valley Farm',
+      summary: 'Born in 1915 in Baltimore, Maryland, and died April 29, 1963, at age ~48 (verified in her April 30, 1963 Baltimore Sun death notice). Eldest of the four children of pickle magnate Charles Gottlieb Lang and Genevieve I. "Jennie" Koenig; married Harold W. Stewart of Lang Valley Farm, Glen Arm, MD, mother of Virginia L. Stewart, and buried at Loudon Park Cemetery.',
       tidbits: [
         {
-          title: 'Eldest Sister of the C.C. Lang Generation',
-          text: 'Enumerated alongside parents Charles Gottlieb Lang and Genevieve Koenig in the 1930 and 1940 Baltimore Federal Censuses.',
+          title: 'Apr. 29, 1963 Death Notice & Lang Valley Farm Ties',
+          text: 'Her April 30, 1963 Baltimore Sun death notice identifies Elizabeth M. Stewart (née Lang) as beloved wife of Harold W. Stewart of Lang Valley Farm, Glen Arm, MD, mother of Virginia L. Stewart, daughter of Jennie and the late Charles G. Lang, and sister of Charlotte Downey, Charles E., and Robert A. Lang, with interment at Loudon Park Cemetery.',
           confidence: 'verified'
         }
       ],
@@ -684,9 +833,19 @@
           type: 'census',
           citation: '1930 U.S. Federal Census, Baltimore, Maryland (309 Pontiac Ave.)',
           notes: 'Enumerates eldest daughter Elizabeth Mary Lang with parents Charles G. and Jennie Lang at 309 Pontiac Ave.'
+        },
+        {
+          file: 'sources/elizabeth-mary-lang-1963-sun-obit.jpg',
+          thumb: 'sources/thumbs/elizabeth-mary-lang-1963-sun-obit.jpg',
+          title: 'Elizabeth M. (Lang) Stewart — Apr. 30, 1963 Baltimore Sun Death Notice',
+          year: 1963,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, April 30, 1963, p. 36 (Newspapers.com)',
+          notes: 'Confirms exact death date April 29, 1963, husband Harold W. Stewart of Lang Valley Farm, Glen Arm, MD, daughter Virginia L. Stewart, siblings Charlotte Downey, Charles E., and Robert A. Lang, and Loudon Park Cemetery burial.'
         }
       ],
       sources: [
+        { label: 'The Baltimore Sun — Elizabeth M. (Lang) Stewart Death Notice (Apr. 30, 1963, p. 36)', url: 'https://www.newspapers.com/image/376385421/' },
         { label: 'FamilySearch — Charles Gottlieb Lang Family', url: 'https://www.familysearch.org/' },
         { label: 'German Marylanders — Charles Gottlieb Lang', url: 'https://www.germanmarylanders.org/' }
       ]
@@ -710,7 +869,12 @@
         {
           title: '1922 Baltimore Birth Certificate & NUMIDENT',
           text: 'Her 1922 Baltimore Birth Certificate verifies her full name as Charlotte Emma Lang, daughter of Charles Gottlieb Lang and Genevieve Koenig; she later appears as Charlotte Lang Downey in federal NUMIDENT vital records.',
-          confidence: 'strong-lead'
+          confidence: 'verified'
+        },
+        {
+          title: 'Husband William F. Downey Jr.: Manor House, St. Thomas & Homestead, FL',
+          text: 'Her husband William Frank Downey Jr.’s Sept. 20, 1983 Baltimore Sun obituary (d. Sept. 11, 1983, age 63, in Homestead, FL) notes he owned Frank Downey’s Manor House restaurant in Texas, MD, lived 12 years in St. Thomas, USVI, and was survived by wife "the former Charlotte Lang," son William R. Downey of Washington, and daughter Anne Horn of Tucson, AZ.',
+          confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-hesse'],
@@ -759,9 +923,19 @@
           type: 'census',
           citation: '1930 U.S. Federal Census, Baltimore, Maryland (309 Pontiac Ave.)',
           notes: 'Enumerates Charlotte Lang in the 309 Pontiac Ave. Baltimore household of Charles G. and Jennie Lang.'
+        },
+        {
+          file: 'sources/charlotte-lang-downey-1983-sun-husband-obit.jpg',
+          thumb: 'sources/thumbs/charlotte-lang-downey-1983-sun-husband-obit.jpg',
+          title: 'William F. Downey Jr. Obituary (Names Wife Charlotte Lang) — Sept. 20, 1983 Baltimore Sun',
+          year: 1983,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, September 20, 1983, p. B5 / p. 13 (Newspapers.com)',
+          notes: 'Obituary of husband William Frank Downey Jr. (d. Sept. 11, 1983 in Homestead, FL, age 63), naming surviving wife the former Charlotte Lang, son William R. Downey, and daughter Anne Horn.'
         }
       ],
       sources: [
+        { label: 'The Baltimore Sun — William F. Downey Jr. Obituary (Sept. 20, 1983, p. B5)', url: 'https://www.newspapers.com/image/369808674/' },
         { label: 'Baltimore City Birth Certificate — Charlotte Emma Lang (1922)', url: 'https://www.ancestry.com/' },
         { label: 'FamilySearch — Charlotte E. Lang Downey', url: 'https://www.familysearch.org/' },
         { label: 'German Marylanders — Charles Gottlieb Lang', url: 'https://www.germanmarylanders.org/' }
@@ -794,7 +968,17 @@
         }
       ],
       dnaLinks: ['journey-munster', 'dna-bavaria-austria'],
+      chartNotes: 'The June 11, 2020 Bozeman Daily Chronicle death notice is a 2-line Dokken-Nelson announcement naming no relatives or origin; linking Bozeman 2020 to Baltimore 1975 rests on name, May 1928 age match, and the external Dokken-Nelson/Tribute Archive listing.',
       documents: [
+        {
+          file: 'sources/robert-a-lang-1946-eveningsun-rifle.jpg',
+          thumb: 'sources/thumbs/robert-a-lang-1946-eveningsun-rifle.jpg',
+          title: 'McDonogh School Rifle Team (Robert Lang & Robert Donovan) — Apr. 12, 1946 Evening Sun',
+          year: 1946,
+          type: 'newspaper',
+          citation: 'The Evening Sun (Baltimore), April 12, 1946, p. 39 (Newspapers.com)',
+          notes: 'Prep roundup naming both Robert Donovan and future brother-in-law Robert Lang on McDonogh School’s 1946 interscholastic rifle squad.'
+        },
         {
           file: 'sources/frank-donovan-1975-ridgefield-obit.jpg',
           thumb: 'sources/thumbs/frank-donovan-1975-ridgefield-obit.jpg',
@@ -848,9 +1032,29 @@
           type: 'deed',
           citation: 'Cheshire County Registry of Deeds, NH (Vol. 748, p. 98, Mar. 1966)',
           notes: 'The saved portion records the executor’s transfer for $14,000.'
+        },
+        {
+          file: 'sources/muriel-donovan-1951-sun-wedding.jpg',
+          thumb: 'sources/thumbs/muriel-donovan-1951-sun-wedding.jpg',
+          title: 'Muriel Donovan Wedding Naming Best Man Robert Donovan — May 6, 1951 Baltimore Sun',
+          year: 1951,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, May 6, 1951, Sec. B, p. 14 / p. 110 (Newspapers.com)',
+          notes: 'Names brother Mr. Robert Donovan as best man at sister Muriel Fischer Donovan’s Apr. 28, 1951 Baltimore wedding to Bayard Nicholas.'
+        },
+        {
+          file: 'sources/robert-donovan-2020-bozeman-obit.jpg',
+          thumb: 'sources/thumbs/robert-donovan-2020-bozeman-obit.jpg',
+          title: 'Robert Donovan — June 11, 2020 Bozeman Daily Chronicle Death Notice',
+          year: 2020,
+          type: 'newspaper',
+          citation: 'Bozeman Daily Chronicle (Bozeman, MT), June 11, 2020, p. A7 / p. 7 (Newspapers.com)',
+          notes: 'Dokken-Nelson death notice confirming Robert Donovan, 92, of Bozeman passed away Tuesday, June 9, 2020.'
         }
       ],
       sources: [
+        { label: 'The Baltimore Sun — Muriel Donovan Wedding (May 6, 1951, p. 110)', url: 'https://www.newspapers.com/image/373967238/' },
+        { label: 'Bozeman Daily Chronicle — Robert Donovan Death Notice (June 11, 2020, p. A7)', url: 'https://www.newspapers.com/image/956561550/' },
         { label: 'Cheshire County Registry of Deeds (NH) — Vol. 748 p. 98 & Fiduciary/Warranty Deeds', url: 'https://www.nhdeeds.org/' },
         { label: 'Dokken-Nelson Funeral Service / Tribute Archive — Robert F. Donovan (2020)', url: 'https://www.tributearchive.com/' },
         { label: 'A History of Walpole, New Hampshire, Vol. II (1963)', url: 'https://archive.org/' }
@@ -860,20 +1064,22 @@
       id: 'muriel-donovan-1929',
       name: 'Muriel Donovan Nicholas',
       maidenName: 'Donovan',
-      dates: 'b. July 2, 1929',
+      dates: 'July 2, 1929 – Feb. 25, 1998',
       birthYear: 1929,
-      birthPlace: 'New Jersey (1940 census)',
+      deathYear: 1998,
+      birthPlace: 'Orange, New Jersey',
+      deathPlace: 'New Milford, Connecticut',
       branch: 'donovan',
       generation: 2,
-      chartNotes: 'Don R. Dayhoff’s March 26, 1958 Brattleboro Daily Reformer obituary (sources/don-dayhoff-1958-brattleboro-obit.jpg) explicitly names stepdaughter Mrs. Bayard Nicholas alongside Mrs. Robert Lang and Robert Donovan, corroborated by Frank R. Donovan’s 1975 Ridgefield Press notice (Mrs. Muriel Nicholas). No scans are attached directly to this profile because no death date is verified; exact birth date requires a primary birth record.',
-      status: 'strong-lead',
-      tagline: 'Sister of Mara Donovan; named as Mrs. Bayard Nicholas (1958) & Mrs. Muriel Nicholas (1975)',
-      summary: 'The 1940 South Orange census lists Muriel, ten, born in New Jersey, between Robert and Mara. Stepfather Don R. Dayhoff’s March 26, 1958 Brattleboro Daily Reformer obituary explicitly names stepdaughter Mrs. Bayard Nicholas alongside Mrs. Robert Lang and Robert Donovan, and the 1975 Ridgefield Press identifies Mrs. Muriel Nicholas of Jefferson Road as Frank R. Donovan’s daughter. The saved 1966 probate deed excerpt gives no list of heirs.',
+      chartNotes: 'Exact vital dates (b. July 2, 1929 in Orange, NJ; d. Feb. 25, 1998 at New Milford Hospital, age 68) and Apr. 28, 1951 Baltimore wedding to Bayard Nicholas are verified across her 1951 Baltimore Sun wedding report and Feb. 27, 1998 Danbury News-Times obituary.',
+      status: 'verified',
+      tagline: 'Sister of Mara Donovan; Ridgefield resident (1962–96) & proprietor of Washington, CT’s Sugar and Spice ice cream store',
+      summary: 'Born July 2, 1929 in Orange, New Jersey to Frank Robert Donovan and Muriel Ethel Fischer, and died February 25, 1998 at New Milford Hospital, Connecticut at age 68 (buried Ridgebury Cemetery, Ridgefield). Married Bayard Nicholas at Baltimore’s Church of the Redeemer on April 28, 1951 (with sister Mara as matron of honor and brother Robert as best man), lived in Ridgefield from 1962 to 1996, and owned and operated the Sugar and Spice ice cream store in Washington, CT.',
       tidbits: [
         {
-          title: 'Orange, NJ Family & Hinesburg, VT Son',
-          text: 'Son Christopher B. Nicholas\'s November 2018 Legacy obituary (Hinesburg, VT, formerly of Orange, NJ) names his parents as "Bayard and Muriel (née Donavan) Nicholas."',
-          confidence: 'strong-lead'
+          title: 'Apr. 28, 1951 Church of the Redeemer Wedding & Feb. 25, 1998 Obituary',
+          text: 'The May 6, 1951 Baltimore Sun details her April 28 marriage to Bayard Nicholas of Princeton, NJ (given in marriage by father Frank R. Donovan, with sister Mrs. Robert A. Lang as matron of honor and brother Robert Donovan as best man). Her Feb. 27, 1998 Danbury News-Times obituary records her 1962–96 Ridgefield years, Sugar and Spice ice cream store in Washington, CT, and four children: Peter Pfeifer, Christopher Nicholas, Susan Retter, and Kathy Weiser.',
+          confidence: 'verified'
         },
         {
           title: 'Walpole probate file',
@@ -882,7 +1088,29 @@
         }
       ],
       dnaLinks: ['journey-munster', 'dna-bavaria-austria'],
+      documents: [
+        {
+          file: 'sources/muriel-donovan-1951-sun-wedding.jpg',
+          thumb: 'sources/thumbs/muriel-donovan-1951-sun-wedding.jpg',
+          title: 'Muriel Fischer Donovan & Bayard Nicholas Wedding — May 6, 1951 Baltimore Sun',
+          year: 1951,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, May 6, 1951, Sec. B, p. 14 / p. 110 (Newspapers.com)',
+          notes: 'Reports April 28, 1951 marriage of Muriel Fischer Donovan (daughter of Mrs. Muriel Donovan of Buck Hill Falls, PA and Frank Robert Donovan of NY) to Bayard Nicholas, with sister Mrs. Robert A. Lang and brother Robert Donovan.'
+        },
+        {
+          file: 'sources/muriel-donovan-1998-newstimes-obit.jpg',
+          thumb: 'sources/thumbs/muriel-donovan-1998-newstimes-obit.jpg',
+          title: 'Muriel Donovan Nicholas — Feb. 27, 1998 Danbury News-Times Obituary',
+          year: 1998,
+          type: 'newspaper',
+          citation: 'The News-Times (Danbury, CT), February 27, 1998, p. B-2 / p. 10 (Newspapers.com)',
+          notes: 'Confirms birth July 2, 1929 in Orange, NJ to Frank and Muriel (Fischer) Donovan, death Wednesday Feb. 25, 1998 at New Milford Hospital (age 68), Sugar and Spice ice cream store ownership, and Ridgebury Cemetery burial.'
+        }
+      ],
       sources: [
+        { label: 'The Baltimore Sun — "Miss Donovan Married" (May 6, 1951, p. 110)', url: 'https://www.newspapers.com/image/373967238/' },
+        { label: 'The News-Times (Danbury, CT) — Muriel Donovan Nicholas Obituary (Feb. 27, 1998, p. B-2)', url: 'https://www.newspapers.com/image/1318257494/' },
         { label: 'Cheshire County Registry of Deeds (NH) — research lead', url: 'https://www.nhdeeds.org/' },
         { label: 'Legacy.com — Christopher B. Nicholas Obituary (Nov. 2018)', url: 'https://www.legacy.com/' },
         { label: 'A History of Walpole, New Hampshire, Vol. II (1963)', url: 'https://archive.org/' }
@@ -892,29 +1120,64 @@
       id: 'sonny-muhly',
       name: 'Edwin C. "Sonny" Muhly Jr.',
       nicknames: ['Sonny'],
-      dates: '20th – 21st c.',
+      dates: 'c. 1930 – Nov. 17, 2012',
+      birthYear: 1930,
+      deathYear: 2012,
       birthPlace: 'Baltimore, Maryland',
+      deathPlace: 'Arnold, Maryland',
       branch: 'muhly',
       generation: 2,
-      status: 'strong-lead',
-      tagline: 'Late-era operator of Muhly\'s Gem Bakery at Lexington Market—carrying the 1855 bakery to ~165 years',
-      summary: 'Later-generation Muhly descendant who, alongside wife Kathleen L. Muhly (d. January 2021), operated Muhly\'s Bakery Lexington Market, Inc. long after the 1113–1115 S. Charles Street flagship closed in the 1990s.',
+      status: 'verified',
+      tagline: 'President of Muhly’s Gem Bakery who led the 1855 Baltimore institution past its 125th year',
+      summary: 'Born circa 1930 in Baltimore and died November 17, 2012, at age 82 in Arnold, Maryland (verified in his Nov. 20, 2012 Baltimore Sun obituary). Served as President of Muhly’s Bakery on South Charles Street—profiled in The Evening Sun’s 1977 125th-anniversary feature alongside son Edwin Christian Muhly III (who was later quoted in Rafael Alvarez’s 1987 Baltimore Sun story on closing the North Charles St. eatery)—while Sonny’s wife of 40 years, Kathleen (d. Jan. 2021), and family carried Muhly’s Lexington Market stall forward into 2020–21.',
       tidbits: [
         {
-          title: 'Kept the 1855 Bakery Alive Into the 2020s (~165 Years!)',
-          text: 'While Federal Hill\'s flagship became Mother\'s Federal Hill Grille in 1997, the Lexington Market stall (est. mid-1930s) survived 25+ extra years—receiving a Maryland Small Business COVID-19 Emergency Relief Grant in July 2020 before permanently closing c. 2020–21 ahead of the market\'s 2022 rebuild.',
-          confidence: 'strong-lead'
+          title: '1977 "125 Years For Muhly’s" & Son Chris’s 1987 Charles St. Feature',
+          text: 'Profiled alongside son Edwin C. "Christian" Muhly III in The Evening Sun (Aug. 18, 1977, "A Long Line Of Floury Hands") running production in white work suit and flour-dusted cap at 1115 S. Charles St.; a decade later, The Baltimore Sun (Jan. 9, 1987, by Rafael Alvarez) quoted sixth-generation VP Edwin Christian Muhly III when quadrupled rent forced the closure of the downtown 334 N. Charles St. coffee shop after 15 years.',
+          confidence: 'verified'
         },
         {
-          title: 'Iconic Baltimore Cakes',
-          text: 'Famous across generations for Federal Hill Cake (crumb-topped sheet cake with cream/custard middle layer) and Baltimore Peach Cake (yeasted sheet cake with sliced peaches and cinnamon sugar).',
-          confidence: 'strong-lead'
+          title: 'Family Legacy Carried Past 160 Years at Lexington Market',
+          text: 'Died Nov. 17, 2012 at age 82 in Arnold, MD (survived by wife Kathleen, sons Chris and Chuck, and daughters Sonya and Dale Hall). After Federal Hill’s flagship became Mother’s Grille in 1997, Kathleen and the family kept the Lexington Market stall (est. mid-1930s) baking Federal Hill Cake and Baltimore Peach Cake until c. 2020–21.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/sonny-muhly-1977-eveningsun-bakery.jpg',
+          thumb: 'sources/thumbs/sonny-muhly-1977-eveningsun-bakery.jpg',
+          title: '"125 Years For Muhly’s — A Long Line Of Floury Hands" — Aug. 18, 1977 Evening Sun',
+          year: 1977,
+          type: 'newspaper',
+          citation: 'The Evening Sun (Baltimore), August 18, 1977, p. C10 / p. 42 (Newspapers.com)',
+          notes: 'Anniversary financial-section profile with 4-column photograph featuring bakery president Edwin C. "Sonny" Muhly Jr. and son Christian Muhly at 1115 S. Charles St.'
+        },
+        {
+          file: 'sources/sonny-muhly-1987-sun-charles-st.jpg',
+          thumb: 'sources/thumbs/sonny-muhly-1987-sun-charles-st.jpg',
+          title: 'Muhly’s Closing Charles Street Eatery — Jan. 9, 1987 Baltimore Sun (Rafael Alvarez)',
+          year: 1987,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, January 9, 1987, p. C1 / p. 35 (Newspapers.com)',
+          notes: 'Metro-front feature and storefront photograph by Rafael Alvarez on the closure of Muhly’s 334 N. Charles St. coffee shop after quadrupled rent, quoting sixth-generation VP Edwin Christian Muhly III.'
+        },
+        {
+          file: 'sources/sonny-muhly-2012-sun-obit.jpg',
+          thumb: 'sources/thumbs/sonny-muhly-2012-sun-obit.jpg',
+          title: 'Edwin C. "Sonny" Muhly Jr. — Nov. 20, 2012 Baltimore Sun Obituary',
+          year: 2012,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, November 20, 2012, p. A15 (Newspapers.com)',
+          notes: 'Verifies death on Nov. 17, 2012 at age 82 in Arnold, MD, naming wife Kathleen (40 years), sons Chris and Chuck, daughters Sonya and Dale Hall, and late sister Carol Allen.'
         }
       ],
       sources: [
+        { label: 'The Evening Sun — "125 Years For Muhly’s" (Aug. 18, 1977, p. C10)', url: 'https://www.newspapers.com/image/371944784/' },
+        { label: 'The Baltimore Sun — Muhly’s Closing Charles St. Eatery (Jan. 9, 1987, p. C1)', url: 'https://www.newspapers.com/image/378137054/' },
+        { label: 'The Baltimore Sun — Edwin C. "Sonny" Muhly Jr. Obituary (Nov. 20, 2012, p. A15)', url: 'https://www.newspapers.com/image/263590302/' },
         { label: 'Barranco Funeral Home — Kathleen L. Muhly Obituary (Jan. 2021)', url: 'https://www.barrancofuneralhome.com/' },
-        { label: 'CBS Baltimore — Muhly\'s Bakery & Baltimore Peach Cake', url: 'https://www.cbsnews.com/baltimore/' },
-        { label: 'SouthBMore — Former Muhly\'s / Mother\'s Federal Hill Site', url: 'https://www.southbmore.com/' }
+        { label: 'CBS Baltimore — Muhly’s Bakery & Baltimore Peach Cake', url: 'https://www.cbsnews.com/baltimore/' },
+        { label: 'SouthBMore — Former Muhly’s / Mother’s Federal Hill Site', url: 'https://www.southbmore.com/' }
       ]
     },
 
@@ -1385,9 +1648,29 @@
           type: 'military',
           citation: 'U.S., World War II Draft Registration Cards (Oct. 1940), South Orange, NJ',
           notes: 'The card gives his wife and employer. The vice presidency appears in the census.'
+        },
+        {
+          file: 'sources/frank-robert-donovan-1938-eagle-pathe.jpg',
+          thumb: 'sources/thumbs/frank-robert-donovan-1938-eagle-pathe.jpg',
+          title: 'Frank R. Donovan (RKO Pathé News Production Manager) — Apr. 8, 1938 Brooklyn Eagle',
+          year: 1938,
+          type: 'newspaper',
+          citation: 'Brooklyn Eagle, April 8, 1938, p. 19 (Newspapers.com)',
+          notes: 'Screen News item quoting RKO Pathé News production manager Frank R. Donovan on filming the first motion pictures inside a French munitions factory.'
+        },
+        {
+          file: 'sources/frank-robert-donovan-1962-ctpost-author.jpg',
+          thumb: 'sources/thumbs/frank-robert-donovan-1962-ctpost-author.jpg',
+          title: 'Frank Donovan Featured Among 5 Connecticut Authors — Oct. 28, 1962 Bridgeport Sunday Post',
+          year: 1962,
+          type: 'newspaper',
+          citation: 'The Bridgeport Sunday Post (Connecticut Post), October 28, 1962, p. C-7 / p. 49 (Newspapers.com)',
+          notes: 'Author biography noting he left his film company Frank Donovan Associates in 1960 to write full-time after forming it in 1941 and earlier serving as Pathé News VP and filming the "Information Please" series and notable newsreels.'
         }
       ],
       sources: [
+        { label: 'Brooklyn Eagle — RKO Pathé News Production Manager (Apr. 8, 1938, p. 19)', url: 'https://www.newspapers.com/image/686098919/' },
+        { label: 'Bridgeport Sunday Post — "5 Area Authors to Speak At YW Book Luncheon" (Oct. 28, 1962, p. C-7)', url: 'https://www.newspapers.com/image/1249996370/' },
         { label: 'Baltimore Sun Feature — Frank Donovan Filming Dionne Quints at −20°F (Jan. 30, 1938, p. 40)', url: 'https://www.newspapers.com/image/374038827/' },
         { label: 'Danbury News-Times Obituary — Frank R. Donovan (Sept. 27, 1975, p. 8)', url: 'https://www.newspapers.com/image/1316572472/?article=924d0404-4bd6-4be7-a0bb-fac7883a6db1' },
         { label: 'Ridgefield Press Obituary — Frank R. Donovan (Oct. 2, 1975, p. 2)', url: 'https://www.newspapers.com/image/1301263645/?article=bd14df12-3a4e-4c8f-9ddd-bdeca7bca5b6' },
@@ -1478,7 +1761,7 @@
         }
       ],
       dnaLinks: ['dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: 'Identity locked across 12 scans (1910–1950 censuses, 1940 draft, 1951 marriage, 1958 obituary/death cert, 1961/1966 deeds, 1965 death cert). Clerical variants noted: NH 65-2421 spells her name Murial and enters Brookline, New Hampshire (conflicting with New York on censuses and 1951 marriage); middle name appears as Elinor (1951 marriage) and Eleanor (1940 draft). Obtain Brooklyn birth entry 14183 to confirm the original middle spelling.',
+      chartNotes: 'Identity locked across 13 scans (1910–1950 censuses, 1940 draft, 1951 marriage, 1958 obituary/death cert, 1961/1966 deeds, 1965 NH death cert & Ridgefield Press obituary). Clerical variants noted: NH 65-2421 spells her name Murial and enters Brookline, New Hampshire (conflicting with New York on censuses and 1951 marriage); middle name appears as Elinor (1951 marriage) and Eleanor (1940 draft). Obtain Brooklyn birth entry 14183 to confirm the original middle spelling.',
       documents: [
         {
           file: 'sources/frank-donovan-1940-wwii-draft.jpg',
@@ -1587,9 +1870,19 @@
           type: 'census',
           citation: '1920 U.S. Federal Census, Bloomfield, Essex County, New Jersey',
           notes: 'Both are listed as boarders. Compare Mathias’s parental birthplaces in 1910.'
+        },
+        {
+          file: 'sources/muriel-fischer-1965-ridgefield-obit.jpg',
+          thumb: 'sources/thumbs/muriel-fischer-1965-ridgefield-obit.jpg',
+          title: 'Muriel E. Dayhoff ("Resident’s Mother") — Apr. 29, 1965 Ridgefield Press Obituary',
+          year: 1965,
+          type: 'newspaper',
+          citation: 'The Ridgefield Press (Ridgefield, CT), April 29, 1965, p. 6 (Newspapers.com)',
+          notes: 'Obituary naming daughters Mrs. Bayard Nicholas (Ridgefield) and Mrs. Mara Lang (Baltimore), son Robert Donovan (Baltimore), father Mathias Fischer (Buck Hill Falls, PA), and brothers Robert Fischer (Morristown, NJ) and Richard Fischer (Langhorne, PA); prints Wednesday, April 21 (one day after NH Death Cert 65-2421).'
         }
       ],
       sources: [
+        { label: 'The Ridgefield Press — "Mrs. Dayhoff Dies, Resident’s Mother" (Apr. 29, 1965, p. 6)', url: 'https://www.newspapers.com/image/1301241936/' },
         { label: 'New Hampshire Certificate of Death — State File 65-2421 (Apr. 20, 1965)', url: 'https://www.ancestry.com/' },
         { label: 'New York City Birth Certificate #14183 — Muriel Elenor Fischer (May 9, 1909)', url: 'https://a860-historicalvitalrecords.nyc.gov/' },
         { label: 'Cheshire County Registry of Deeds (NH) — Vols. 686 p. 34, 719 p. 226, 748 p. 98 & Estate Deeds', url: 'https://www.nhdeeds.org/' },
@@ -1782,8 +2075,8 @@
       branch: 'lang',
       generation: 4,
       status: 'strong-lead',
-      tagline: 'Elizabeth in the 1900 Lang household',
-      summary: 'The 1900 return records July 1848, age 51, and 11 children born, eight living. The 1926 death notice of Charles C. names Elizabeth.',
+      tagline: 'Elizabeth in the 1900 Lang household & May 8, 1917 Baltimore Sun death notice',
+      summary: 'The 1900 return records July 1848, age 51, and 11 children born, eight living. Her May 8, 1917 Baltimore Sun death notice records her death on May 7, 1917 in her 70th year at 1215 Hanover Street as wife of Charles C. Lang (interment Loudon Park Cemetery), and Charles C.’s 1926 death notice also names Elizabeth.',
       tidbits: [
         {
           title: '1900 Baltimore Census: 11 Children Born, 8 Living',
@@ -1817,8 +2110,18 @@
           citation: '1900 U.S. Federal Census, Baltimore, Maryland (1213 Hanover St.)',
           notes: 'The birth year differs from the headstone. Charles G. is outside the visible portion.'
         },
+        {
+          file: 'sources/elizabeth-kratz-1917-sun-obit.jpg',
+          thumb: 'sources/thumbs/elizabeth-kratz-1917-sun-obit.jpg',
+          title: 'Elizabeth Lang (Wife of Charles C. Lang) — May 8, 1917 Baltimore Sun Death Notice',
+          year: 1917,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, May 8, 1917, p. 6 (Newspapers.com)',
+          notes: 'Verifies death May 7, 1917 in her 70th year [age 69, matching 1847 birth], beloved wife of Charles C. Lang, residence 1215 Hanover St., and private interment at Loudon Park Cemetery.'
+        }
       ],
       sources: [
+        { label: 'The Baltimore Sun — Elizabeth Lang Death Notice (May 8, 1917, p. 6)', url: 'https://www.newspapers.com/image/373399857/' },
         { label: '1900 & 1910 Baltimore Federal Censuses (1213–1216 Hanover St.)', url: 'https://www.ancestry.com/' },
         { label: 'FamilySearch — Elizabeth Kratz & Charles Conrad Lang', url: 'https://www.familysearch.org/' },
         { label: 'Univ. of Washington Pietsch Genealogy (Conflation Check)', url: 'https://www.washington.edu/' }
@@ -1970,8 +2273,8 @@
       branch: 'donovan',
       generation: 4,
       status: 'strong-lead',
-      tagline: 'Massachusetts-born Frank Donovan (Garage Manager) in the 1910 Manhattan census',
-      summary: 'The 474 West 146th Street household (ED 609, Sheet 4B, lines 73–76) includes Donovan, Frank (26, born in Massachusetts, Garage Manager—no middle initial written), wife Lottie J. (30, Garage Bookkeeper), son Frank (4), and mother-in-law Sarah J. O’Donnell (59).',
+      tagline: 'Massachusetts-born Frank / Francis T. Donovan (Garage Manager) in 1910 Manhattan & 1940 Brooklyn Eagle',
+      summary: 'The 474 West 146th Street household (ED 609, Sheet 4B, lines 73–76) includes Donovan, Frank (26, born in Massachusetts, Garage Manager—no middle initial written), wife Lottie J. (30, Garage Bookkeeper), son Frank (4), and mother-in-law Sarah J. O’Donnell (59). Wife Lottie J. Donovan’s February 21, 1940 Brooklyn Eagle death notice names surviving husband Francis T. Donovan and son Frank R. Donovan, confirming the middle initial T.',
       tidbits: [
         {
           title: '1910 Manhattan Census: Garage Manager on West 146th St.',
@@ -1979,13 +2282,13 @@
           confidence: 'verified'
         },
         {
-          title: 'Middle Name & Wilbraham Birth Lead',
-          text: 'Line 73 writes plain Frank without a middle initial; the Wilbraham, Massachusetts birth register (July 6, 1884) and New York marriage return remain needed to verify the full name Frank Timothy Donovan.',
+          title: 'Francis T. Confirmed in 1940 Notice & Wilbraham Birth Lead',
+          text: 'While 1910 census line 73 writes plain Frank, wife Lottie J. Donovan’s Feb. 21, 1940 Brooklyn Eagle death notice explicitly names husband Francis T. Donovan and son Frank R. Donovan; the Wilbraham, Massachusetts birth register (July 6, 1884) and New York marriage return remain needed to confirm full middle name Timothy and exact dates.',
           confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-munster', 'dna-munster'],
-      chartNotes: 'Line 73 of the 1910 schedule reads plain Donovan, Frank with no middle initial. Check Massachusetts births and the New York marriage return for the full name and exact dates.',
+      chartNotes: 'Line 73 of the 1910 schedule reads plain Donovan, Frank, while wife Lottie J. Donovan’s Feb. 21, 1940 Brooklyn Eagle death notice confirms Francis T. Check Massachusetts births and the New York marriage return for full middle name Timothy and exact dates.',
       documents: [
         {
           file: 'sources/frank-donovan-1910-census.jpg',
@@ -1995,9 +2298,19 @@
           type: 'census',
           citation: '1910 U.S. Federal Census, Manhattan, New York (474 West 146th St.)',
           notes: 'Lines 73–76 list Donovan, Frank (26, no middle initial, Garage Manager), wife Lottie J. (30, Garage Bookkeeper), son Frank (4), and mother-in-law Sarah J. O’Donnell (59).'
+        },
+        {
+          file: 'sources/lotti-odonnell-1940-eagle-obit.jpg',
+          thumb: 'sources/thumbs/lotti-odonnell-1940-eagle-obit.jpg',
+          title: 'Lottie J. Donovan Death Notice (Names Husband Francis T.) — Feb. 21, 1940 Brooklyn Eagle',
+          year: 1940,
+          type: 'newspaper',
+          citation: 'Brooklyn Eagle, February 21, 1940, p. 11 (Newspapers.com)',
+          notes: 'Names surviving husband Francis T. [Frank] Donovan and son Frank R. Donovan upon Lottie J. Donovan’s Feb. 20, 1940 passing, corroborating the middle initial T.'
         }
       ],
       sources: [
+        { label: 'Brooklyn Eagle — Lottie J. Donovan Death Notice (Feb. 21, 1940, p. 11)', url: 'https://www.newspapers.com/image/685900319/' },
         { label: '1910 U.S. Federal Census — Manhattan, NY (West 146th St.)', url: 'https://www.ancestry.com/' },
         { label: 'Massachusetts Vital Records — Wilbraham Birth (July 6, 1884)', url: 'https://www.ancestry.com/' }
       ],
@@ -2016,8 +2329,8 @@
       branch: 'donovan',
       generation: 4,
       status: 'conflict',
-      tagline: 'Lottie J. Donovan (Garage Bookkeeper) in the 1910 Manhattan household',
-      summary: 'Lottie J. (age 30, Garage Bookkeeper) is the wife in household 98 at 474 West 146th St., with husband Frank (26) and son Frank (4). Sarah J. O’Donnell (59) is recorded as mother-in-law.',
+      tagline: 'Lottie J. Donovan (Garage Bookkeeper) in the 1910 Manhattan household; buried Green-Wood Cemetery (1940)',
+      summary: 'Lottie J. (age 30, Garage Bookkeeper) is the wife in household 98 at 474 West 146th St., with husband Frank (26) and son Frank (4). Sarah J. O’Donnell (59) is recorded as mother-in-law. Her February 21, 1940 Brooklyn Eagle death notice confirms her passing on February 20, 1940, naming husband Francis T. Donovan, son Frank R. Donovan, and interment at Green-Wood Cemetery.',
       tidbits: [
         {
           title: 'Three-Generation 1910 Household on West 146th St.',
@@ -2031,7 +2344,7 @@
         }
       ],
       dnaLinks: ['journey-munster', 'dna-munster', 'dna-england'],
-      chartNotes: 'Line 74 writes Lottie J., age 30 (implying ~1880). The proposed 1876 birth date and Margaret Charlotte expansion need a New York birth or marriage record.',
+      chartNotes: 'Line 74 writes Lottie J., age 30 (implying ~1880). The Feb. 21, 1940 Brooklyn Eagle confirms death Feb. 20, 1940, husband Francis T., son Frank R., and Green-Wood Cemetery burial; Margaret Charlotte expansion needs a NY vital record.',
       documents: [
         {
           file: 'sources/frank-donovan-1910-census.jpg',
@@ -2041,9 +2354,19 @@
           type: 'census',
           citation: '1910 U.S. Federal Census, Manhattan, New York (474 West 146th St.)',
           notes: 'Lines 73–76 list Donovan, Frank (26, no middle initial, Garage Manager), wife Lottie J. (30, Garage Bookkeeper), son Frank (4), and mother-in-law Sarah J. O’Donnell (59).'
+        },
+        {
+          file: 'sources/lotti-odonnell-1940-eagle-obit.jpg',
+          thumb: 'sources/thumbs/lotti-odonnell-1940-eagle-obit.jpg',
+          title: 'Lottie J. Donovan — Feb. 21, 1940 Brooklyn Eagle Death Notice',
+          year: 1940,
+          type: 'newspaper',
+          citation: 'Brooklyn Eagle, February 21, 1940, p. 11 (Newspapers.com)',
+          notes: 'Confirms death Feb. 20, 1940, husband Francis T. Donovan, son Frank R. Donovan, funeral at Walter B. Cooke (117 W. 72nd St., Manhattan), and Green-Wood Cemetery burial.'
         }
       ],
       sources: [
+        { label: 'Brooklyn Eagle — Lottie J. Donovan Death Notice (Feb. 21, 1940, p. 11)', url: 'https://www.newspapers.com/image/685900319/' },
         { label: '1910 U.S. Federal Census — Manhattan, NY (West 146th St.)', url: 'https://www.ancestry.com/' },
         { label: 'NYC Vital Death Index — Margaret Charlotte Donovan (Feb. 20, 1940)', url: 'https://a860-historicalvitalrecords.nyc.gov/' }
       ]
@@ -2060,12 +2383,12 @@
       branch: 'fischer',
       generation: 4,
       status: 'conflict',
-      tagline: 'New York City banker and father of Muriel; died July 30, 1965 in Buck Hill Falls, PA',
-      summary: 'The death return records April 23, 1886 in New York City and July 30, 1965 in Buck Hill Falls, Pennsylvania. It names Mathias J. Fischer Sr. and Louies Draeger. In 1910 Mathias was a bank clerk with wife Ella and daughter Muriel. In 1920 he and Muriel were boarders.',
+      tagline: 'Retired VP & Controller of Chemical Corn Exchange Bank (NYC); died July 30, 1965 in Buck Hill Falls, PA',
+      summary: 'The death return records April 23, 1886 in New York City and July 30, 1965 in Buck Hill Falls, Pennsylvania. It names Mathias J. Fischer Sr. and Louies Draeger. Starting as a bank clerk in 1910, he rose to Vice President and Controller of Chemical Corn Exchange Bank in New York (confirmed by his Aug. 1, 1965 Albany Times-Union obituary).',
       tidbits: [
         {
-          title: 'NYC-Born Bank Clerk & Banker (1910–1965 Primary Scans)',
-          text: 'Six primary scans—1910 Brooklyn census (390 Crescent St., bank clerk with Ella A. and 11-month-old Muriel), Sept. 10, 1918 WWI draft card (63 Essex Ave., Orange, NJ, wife Ella Amelia Fischer), 1920 Bloomfield, NJ census (widowed boarder with 10-year-old Muriel), Muriel’s 1951 NH marriage (Buck Hill Falls, Pa.), and PA Death Cert #070409-65—confirm his April 23, 1886 New York City birth, overturning the earlier chart’s Austrian birthplace assumption.',
+          title: 'From Brooklyn Bank Clerk to VP & Controller of Chemical Corn Exchange Bank',
+          text: 'Seven primary scans—1910 Brooklyn census (390 Crescent St., bank clerk with Ella A. and 11-month-old Muriel), Sept. 10, 1918 WWI draft card (63 Essex Ave., Orange, NJ), 1920 Bloomfield census, Muriel’s 1951 NH marriage, PA Death Cert #070409-65, and his Aug. 1, 1965 Albany Times-Union obituary—confirm his April 23, 1886 NYC birth and executive career as Vice President and Controller of Chemical Corn Exchange Bank in New York.',
           confidence: 'verified'
         },
         {
@@ -2135,9 +2458,19 @@
           type: 'death',
           citation: 'Pennsylvania Certificate of Death #070409-65 (July 30, 1965, Buck Hill Falls, Monroe County, PA)',
           notes: 'The certificate names both parents without reporting their birthplaces. Compare the 1910 and 1920 schedules.'
+        },
+        {
+          file: 'sources/mathias-fischer-1965-timesunion-obit.jpg',
+          thumb: 'sources/thumbs/mathias-fischer-1965-timesunion-obit.jpg',
+          title: 'Mathias J. Fischer (Retired Chemical Corn Exchange Bank VP) — Aug. 1, 1965 Albany Times-Union',
+          year: 1965,
+          type: 'newspaper',
+          citation: 'The Times-Union (Albany, NY), August 1, 1965, p. B-6 / p. 18 (Newspapers.com)',
+          notes: 'Obituary datelined Buck Hill Falls, PA identifying Mathias J. Fischer, 79, as retired Vice President and Controller of Chemical Corn Exchange Bank in New York.'
         }
       ],
       sources: [
+        { label: 'The Times-Union (Albany, NY) — Mathias J. Fischer Obituary (Aug. 1, 1965, p. B-6)', url: 'https://www.newspapers.com/image/1400960709/' },
         { label: 'Pennsylvania Certificate of Death #070409-65 — Mathias J. Fischer (July 30, 1965)', url: 'https://www.ancestry.com/' },
         { label: '1910 Brooklyn, 1918 WWI Draft & 1920 Bloomfield Censuses', url: 'https://www.ancestry.com/' },
         { label: 'A History of Walpole, New Hampshire, Vol. II (1963)', url: 'https://archive.org/' }
@@ -3660,6 +3993,236 @@
         'Medical Career: Practiced continuously as a homeopathic physician in South Baltimore from 1855 until his death in 1885',
         'Funeral & Burial: Services at St. Paul\'s German Lutheran Church; interment at German Lutheran Cemetery in Druid Hill Park',
       ].join('\n')
+    },
+    'robert-a-lang-1946-eveningsun-rifle.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/369691233/',
+      transcript: [
+        '### THE EVENING SUN (BALTIMORE) • APRIL 12, 1946, P. 39',
+        'Section: Prep Schools — "Cadet Marksmen"',
+        'Event: National Interscholastic shoulder-to-shoulder rifle matches at the University of Maryland.',
+        'McDonogh Squad Named: Selected from Allan Sharrett, Robert Lang, William Deale, Paul Griffiths, Douglas Woolley, Charles Richards, Danny Hoag, Robert Donovan, John McKaye, and Rodman Montgomery, under the direction of John N. Alexander, commandant at McDonogh.'
+      ].join('\n')
+    },
+    'robert-a-lang-1947-sun-msa-wrestling.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/374270247/',
+      transcript: [
+        '### THE BALTIMORE SUN • MARCH 2, 1947, SPORTS P. 7 (P. 31)',
+        'Headline: McDonogh Takes Scholastic Wrestling Championship, Scoring 41½ Points',
+        'Byline: By Louis M. Hatter (27th Annual M.S.A. Tournament at Homewood)',
+        'Performance: McDonogh’s Bob Lang won all three of his matches by fall in the 165-lb division—pinning Evans of Gilman in 1:26 in the championship match—to share Co-Most Valuable Grappler honors with Jack Shanahan (145 lb, St. Joe) as McDonogh repeated its team title.'
+      ].join('\n')
+    },
+    'robert-a-lang-1948-sun-hopkins-wrestling.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/373608745/',
+      transcript: [
+        '### THE BALTIMORE SUN • FEBRUARY 29, 1948, SPORTS P. 2 (P. 30)',
+        'Headline: HOPKINS WINS MAT TOURNEY / Loyola College Places Second In Mason-Dixon Meet',
+        'Event: Mason-Dixon Conference Wrestling Tournament at Towson State Teachers College (Hopkins 42 pts, fourth straight title).',
+        '155-Pound Class Results: Preliminaries — Lang (Hopkins) defeated Baummler (Towson). Final — Bob Lang (Hopkins) defeated F. Bower (Loyola) by decision.'
+      ].join('\n')
+    },
+    'robert-a-lang-1948-eveningsun-aau-navy.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/369973342/',
+      transcript: [
+        '### THE EVENING SUN (BALTIMORE) • MARCH 19, 1948, P. 47',
+        'Headline: South Atlantics — 3-Way Battle Seen For Mat Laurels',
+        'Event: South Atlantic Association A.A.U. Wrestling Championships at Central Y.M.C.A., Baltimore, pitting Johns Hopkins’ four Mason-Dixon champs against Baltimore Y.M.C.A. and the 26-man U.S. Navy Olympic wrestling squad.',
+        'Entry Listed: Lists Bob Lang (Johns Hopkins, 155 lb) among the four Hopkins collegiate aces and in the 155-Pound Class entry list as Hopkins: Robert A. Lang.'
+      ].join('\n')
+    },
+    'mara-donovan-1950-sun-friends-grad.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/373205719/',
+      transcript: [
+        '### THE BALTIMORE SUN • JUNE 12, 1950, P. 7',
+        'Headline: Friends School Graduation Set',
+        'Details: Announces commencement exercises at Friends School gymnasium with address by Rev. Don Frank Fenn and diplomas presented by Headmaster Bliss Forbush.',
+        'Graduate Named: Lists Mara Donovan among the Class of 1950 graduating seniors.'
+      ].join('\n')
+    },
+    'mara-donovan-1977-eveningsun-p1-profile.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/372059734/',
+      transcript: [
+        '### THE EVENING SUN (BALTIMORE) • MAY 17, 1977, P. B1 (P. 11)',
+        'Section & Headline: [Accent] — "If Mara Lang Dies, What Of Wayne?" (with Ralph L. Robinson photo of Mara Lang and foster son Wayne on a swing)',
+        'Profile Extract: Features 45-year-old Roland Park foster mother Mara Lang caring for Wayne, a blind, severely disabled 14-year-old boy, and raising the urgent question of non-institutional care for disabled youth when foster parents can no longer care for them.'
+      ].join('\n')
+    },
+    'mara-donovan-1977-eveningsun-p2-cont.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/372059749/',
+      transcript: [
+        '### THE EVENING SUN (BALTIMORE) • MAY 17, 1977, P. B2 (P. 12)',
+        'Headline: But What Then Would Become Of Wayne? (Continued from Page B1)',
+        'Profile Continuation: Recounts how Mara Lang—mother of six children and parent liaison worker at the Maryland School for the Blind—became Wayne’s foster mother after ten months navigating state social services, helped him flourish in her Roland Park home, and was selected as one of Maryland’s 24 delegates to the White House Conference on Handicapped Individuals to advocate for group homes and family-based care.'
+      ].join('\n')
+    },
+    'lou-dudrow-1944-newark-bluekey.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/287614496/',
+      transcript: [
+        '### THE NEWARK ADVOCATE AND AMERICAN TRIBUNE (OH) • APRIL 4, 1944, P. 7',
+        'Section: [Granville Campus / Social Notes]',
+        'Notice: Reports Apprentice Seaman Louis A. Dudrow—trainee in the Navy V-12 unit [at Denison University] and son of Mr. and Mrs. L. A. Dudrow of Granville—was elected to Blue Key junior men’s honorary society for leadership and activities.'
+      ].join('\n')
+    },
+    'lou-dudrow-1969-eveningsun-vp.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/372137823/',
+      transcript: [
+        '### THE EVENING SUN (BALTIMORE) • JULY 2, 1969, P. D9 (P. 65)',
+        'Headline: Banking Officers',
+        'Appointment: Reports Louis A. Dudrow and James F. McLaughlin Jr. were elected Vice Presidents of Union Trust Company (announced by Chairman John E. Weyer); notes Mr. Dudrow joined the bank in 1948 and will continue as corporate secretary.'
+      ].join('\n')
+    },
+    'lou-dudrow-1973-sun-letter.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/377047412/',
+      transcript: [
+        '### THE BALTIMORE SUN • MAY 31, 1973, P. A18 (P. 18)',
+        'Section & Headline: Letters to the Editor — "Retirement System Records"',
+        'Author & Title: Signed by Louis A. Dudrow, Vice President and Treasurer, Union Trust Company of Maryland, Baltimore.',
+        'Summary: Defends the administration and financial reporting of Baltimore City’s Employees Retirement System in his capacity as one of the board’s two public representative trustees.'
+      ].join('\n')
+    },
+    'charles-e-lang-1942-sun-engagement.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/373596058/',
+      transcript: [
+        '### THE BALTIMORE SUN • APRIL 5, 1942, SEC. 2, P. 12 (P. 62)',
+        'Section & Heading: Betrothals Announced In Baltimore — "Lang—Garman"',
+        'Announcement: Mr. and Mrs. Guy Garman of Pilgrim Road announce the engagement of their daughter Gertrude Garman (senior at Hood College) to Charles E. Lang, son of Mr. and Mrs. Charles G. Lang of Northfield Place.'
+      ].join('\n')
+    },
+    'charles-e-lang-2011-stardemocrat-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/116049906/',
+      transcript: [
+        '### THE STAR-DEMOCRAT (EASTON, MD) • JANUARY 12, 2011, P. 11',
+        'Heading: Charles E. Lang (with portrait photograph)',
+        'Vital Details: Charles "Bud" Edwin Lang of Easton died Jan. 7, 2011 at home, age 93; born July 9, 1917 in Baltimore to the late Charles and Jennie Lang.',
+        'Career & Survivors: Owned and operated a food-packing business before relocating to the Eastern Shore in 1970. Survived by wife of 68 years Gertrude Garman "Trudy" Lang, four children (Jane Fincher, Charles Lang, Mary Logan, Peter Lang), brother Robert Lang of Sarasota, FL, four grandchildren, and five great-grandchildren; predeceased by son Richard Lang. Memorial service at Immanuel Lutheran Church, Easton.'
+      ].join('\n')
+    },
+    'elizabeth-mary-lang-1963-sun-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/376385421/',
+      transcript: [
+        '### THE BALTIMORE SUN • APRIL 30, 1963, P. 36',
+        'Heading: STEWART',
+        'Vital Details: On April 29, 1963, Elizabeth M. Stewart (née Lang), beloved wife of Harold W. Stewart of Lang Valley Farm, Glen Arm, MD, mother of Virginia L. Stewart, daughter of Mrs. Jennie Lang and the late Charles G. Lang, and sister of Mrs. Charlotte Downey, Charles E., and Robert A. Lang.',
+        'Funeral & Burial: Services at H. Sander & Sons (North Ave. & Broadway); interment in Louden [sic] Park Cemetery.'
+      ].join('\n')
+    },
+    'charlotte-lang-downey-1983-sun-husband-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/369808674/',
+      transcript: [
+        '### THE BALTIMORE SUN • SEPTEMBER 20, 1983, P. B5 (P. 13)',
+        'Headline: William F. Downey',
+        'Vital Details: William Frank Downey Jr., 63, former Baltimore-area businessman (Poly graduate; WWII Army Air Corps), died September 11, 1983 of cancer at a hospital in Homestead, FL.',
+        'Career & Survivors: Owned Frank Downey’s Manor House restaurant in Texas, MD in the early 1960s, operated a Towson business, and lived 12 years in St. Thomas, U.S. Virgin Islands before moving to Florida. Survived by wife the former Charlotte Lang, son William R. Downey (Washington), daughter Anne Horn (Tucson, AZ), and brother Robert R. Downey (Pasadena).'
+      ].join('\n')
+    },
+    'sonny-muhly-1977-eveningsun-bakery.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/371944784/',
+      transcript: [
+        '### THE EVENING SUN (BALTIMORE) • AUGUST 18, 1977, P. C10 (P. 42)',
+        'Headline: 125 Years For Muhly’s — A Long Line Of Floury Hands (by Tom James, with 4-column bakery photo)',
+        'Profile Extract: Chronicles Muhly’s Bakery at 1115 S. Charles St. (founded by Christian Muhly, son of Eberhardt Muhly) as president Edwin C. ["Sonny"] Muhly Jr. leads daily production for 14 Muhly shops while Syracuse graduate son Christian Muhly joins as secretary and sales manager.'
+      ].join('\n')
+    },
+    'sonny-muhly-1987-sun-charles-st.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/378137054/',
+      transcript: [
+        '### THE BALTIMORE SUN • JANUARY 9, 1987, P. C1 (P. 35)',
+        'Headline: Muhly’s, blaming high rent, is closing its "friendly" eatery on Charles Street (by Rafael Alvarez, with storefront photo)',
+        'Summary: Reports the closure of Muhly’s 334 N. Charles St. bakery and lunchroom after 15 years following a fourfold rent increase by new building owners, quoting sixth-generation vice president Edwin Christian Muhly III while noting six other family-owned Muhly’s bake shops remained open.'
+      ].join('\n')
+    },
+    'sonny-muhly-2012-sun-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/263590302/',
+      transcript: [
+        '### THE BALTIMORE SUN • NOVEMBER 20, 2012, P. A15',
+        'Heading: MUHLY, JR., Edwin C.',
+        'Vital Details: Edwin C. Muhly Jr. ("Sonny"), 82, of Arnold, MD, died November 17, 2012.',
+        'Survivors & Services: Survived by wife of 40 years Kathleen, sons Chris and Chuck, daughters Sonya and Dale Hall, daughter-in-law Missy Muhly, son-in-law Len Hall, and three grandchildren; predeceased by sister Carol Allen of Pittsburgh. Visitation and memorial service at Barranco & Sons Funeral Home, Severna Park.'
+      ].join('\n')
+    },
+    'robert-donovan-2020-bozeman-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/956561550/',
+      transcript: [
+        '### BOZEMAN DAILY CHRONICLE (MT) • JUNE 11, 2020, P. A7 (P. 7)',
+        'Section: DEATHS — [Dokken-Nelson Funeral Service]',
+        'Notice: DONOVAN — Robert Donovan, 92, of Bozeman, passed away Tuesday, June 9 [2020]. Celebration of Life will be announced at a later date.'
+      ].join('\n')
+    },
+    'muriel-donovan-1951-sun-wedding.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/373967238/',
+      transcript: [
+        '### THE BALTIMORE SUN • MAY 6, 1951, SEC. B, P. 14 (P. 110)',
+        'Headline: Miss Donovan Married',
+        'Couple & Ceremony: Muriel Fischer Donovan (daughter of Mrs. Muriel Donovan of Buck Hill Falls, PA and Frank Robert Donovan of New York) married Bayard Nicholas (son of Mr. and Mrs. George Lawrence Nicholas of Princeton, NJ) on April 28 [1951] at [Baltimore’s] Church of the Redeemer.',
+        'Family Participants: Bride given in marriage by her father; sister Mrs. Robert A. Lang [Mara Donovan] served as matron of honor; brother Mr. Robert Donovan served as best man.'
+      ].join('\n')
+    },
+    'muriel-donovan-1998-newstimes-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/1318257494/',
+      transcript: [
+        '### THE NEWS-TIMES (DANBURY, CT) • FEBRUARY 27, 1998, P. B-2 (P. 10)',
+        'Headline: Muriel Nicholas',
+        'Vital Details: Muriel Donovan Nicholas of Washington, CT died Wednesday [Feb. 25, 1998] at New Milford Hospital, age 68; born July 2, 1929 in Orange, NJ to the late Frank and Muriel (Fischer) Donovan.',
+        'Life & Survivors: Lived in Ridgefield from 1962 to 1996 before moving to Washington, CT, where she owned and operated the Sugar and Spice ice cream store. Survived by sons Peter Pfeifer and Christopher Nicholas, daughters Susan Retter and Kathy Weiser, and five grandchildren; burial in Ridgebury Cemetery, Ridgefield.'
+      ].join('\n')
+    },
+    'frank-robert-donovan-1938-eagle-pathe.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/686098919/',
+      transcript: [
+        '### BROOKLYN EAGLE • APRIL 8, 1938, P. 19',
+        'Section: Screen News',
+        'Notice: Reports RKO Pathé News production manager Frank R. Donovan announcing the first motion pictures ever filmed inside a French munitions factory, showing tank and shell assembly lines for an upcoming newsreel release.'
+      ].join('\n')
+    },
+    'frank-robert-donovan-1962-ctpost-author.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/1249996370/',
+      transcript: [
+        '### THE BRIDGEPORT SUNDAY POST (CT) • OCTOBER 28, 1962, P. C-7 (P. 49)',
+        'Headline: 5 Area Authors to Speak At YW Book Luncheon',
+        'Frank Donovan Biography: Notes Frank Donovan left his film company Frank Donovan Associates in 1960 to write books full-time (having authored at least seven books by 1962 including "Benjamin Franklin Papers", "Early Eagles", "The Tall Frigates", and "The Medal"); earlier formed his own film company in 1941 after serving as script writer, Pathé News VP in charge of production, and being affiliated with filming the "Information Please" series and notable newsreels.'
+      ].join('\n')
+    },
+    'muriel-fischer-1965-ridgefield-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/1301241936/',
+      transcript: [
+        '### THE RIDGEFIELD PRESS (CT) • APRIL 29, 1965, P. 6',
+        'Headline: Mrs. Dayhoff Dies, Resident’s Mother',
+        'Vital Details: Mrs. Muriel E. Dayhoff, mother of Mrs. Bayard Nicholas of North Salem Road, Ridgefield, died at her home in Keene, NH on Wednesday, April 21 [one day after the April 20 date recorded on NH Death Cert 65-2421]; private funeral and cremation in Keene on April 23.',
+        'Survivors Named: Daughters Mrs. Bayard Nicholas (Ridgefield) and Mrs. Mara Lang (Baltimore), son Robert Donovan (Baltimore), father Mathias Fischer (Buck Hill Falls, PA), and brothers Robert Fischer (Morristown, NJ) and Richard Fischer (Langhorne, PA).'
+      ].join('\n')
+    },
+    'mathias-fischer-1965-timesunion-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/1400960709/',
+      transcript: [
+        '### THE TIMES-UNION (ALBANY, NY) • AUGUST 1, 1965, P. B-6 (P. 18)',
+        'Section & Heading: Deaths Elsewhere — Mathias J. Fischer',
+        'Notice: Datelined Buck Hill Falls, PA — Mathias J. Fischer, 79, retired Vice President and Controller of the Chemical Corn Exchange Bank in New York, died Friday [July 30, 1965] at his home of cancer.'
+      ].join('\n')
+    },
+    'elizabeth-kratz-1917-sun-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/373399857/',
+      transcript: [
+        '### THE BALTIMORE SUN • MAY 8, 1917, P. 6',
+        'Heading: LANG.',
+        'Notice: On May 7, 1917, after a short illness, Elizabeth, in her 70th year, beloved wife of Charles C. Lang. Funeral from her late residence, 1215 Hanover Street, May 10 at 2:30 p.m.; private interment in Loudon Park Cemetery.'
+      ].join('\n')
+    },
+    'lotti-odonnell-1940-eagle-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/685900319/',
+      transcript: [
+        '### BROOKLYN EAGLE • FEBRUARY 21, 1940, P. 11',
+        'Heading: DONOVAN',
+        'Notice: Feb. 20, 1940, Lottie J., beloved wife of Francis T. [Frank] Donovan and mother of Frank R. Donovan. Funeral from Walter B. Cooke Inc., 117 W. 72nd St., Manhattan, Thursday at 2 p.m.; interment Green-Wood Cemetery.'
+      ].join('\n')
+    },
+    'beth-moag-1980-sun-realty-transfers.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/377517989/',
+      transcript: [
+        '### THE BALTIMORE SUN • FEBRUARY 17, 1980, P. F6 (P. 116)',
+        'Heading: Realty transfers (O’Conor and Flynn, Realtors)',
+        'Entry 1 (Col. 3): 714 St. Johns road for Judith L. Raynor to Michael A. Lang, M. Elizabeth Lang, and John H. Elliott.',
+        'Entry 2 (Col. 4): 914 Saint Dunstans road for Mr. and Mrs. Michael A. Lang and John Elliott.'
+      ].join('\n')
     }
   };
 
@@ -3764,7 +4327,7 @@
     { from: 'louisa-eitel', to: 'christian-muhly', type: 'parent' },
 
     // Gen 5 -> Gen 2 (Late-era Muhly bakery descendant link)
-    { from: 'christian-muhly', to: 'sonny-muhly', type: 'candidate-parent', label: 'Later-generation Muhly bakery line' },
+    { from: 'christian-muhly', to: 'sonny-muhly', type: 'candidate-parent', label: 'Later-generation Muhly bakery descendant (multi-gen)' },
 
     // Gen 7 -> Gen 6 (Muhly)
     { from: 'johann-christoph-muhly', to: 'anna-catharina-stroh', type: 'spouse' },
@@ -3920,8 +4483,8 @@
       id: 'tl-pat-1946-robert-lang-draft',
       year: '1946–49',
       sortYear: 1946,
-      title: 'Robert Allen Lang’s registration and a possible art loan',
-      text: 'Robert’s card identifies his father C. G. Lang. A 1949 exhibition list includes a Charles G. Lang, without enough detail to identify the lender or object.',
+      title: 'Robert Allen Lang’s Wrestling Titles & Registration',
+      text: 'At McDonogh School, Bob Lang captures back-to-back M.S.A. wrestling titles (1946 & 1947, earning 1947 Co-Outstanding Wrestler honors) and wins the 1948 Mason-Dixon 155-lb crown at Johns Hopkins before facing the U.S. Navy Olympic squad in the March 1948 South Atlantic AAU Championships. A 1949 exhibition list also includes a Charles G. Lang without enough detail to identify the lender.',
       branch: 'lang',
       personIds: ['charles-g-lang', 'robert-a-lang', 'frank-robert-donovan', 'gwendolyn-joan-orner']
     },
@@ -4002,7 +4565,7 @@
       year: '2020',
       sortYear: 2020,
       title: 'Research lead · Muhly\'s Lexington Market Stall Wins COVID Grant Before Closing',
-      text: 'After ~165 years of Baltimore baking, Muhly\'s Bakery Lexington Market (run by Sonny & Kathleen Muhly) receives a July 2020 Maryland COVID-19 grant before closing c. 2020–21 ahead of the market\'s 2022 rebuild.',
+      text: 'Eight years after Edwin C. "Sonny" Muhly Jr.’s Nov. 2012 passing, Muhly\'s Bakery Lexington Market (carried forward by wife Kathleen Muhly and the Muhly family) receives a July 2020 Maryland COVID-19 grant before closing c. 2020–21 ahead of the market\'s 2022 rebuild.',
       branch: 'muhly',
       personIds: ['sonny-muhly', 'eberhard-muhly']
     },

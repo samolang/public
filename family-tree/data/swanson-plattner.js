@@ -387,11 +387,21 @@
           type: 'census',
           citation: '1950 U.S. Federal Census, Chicago, Cook County, Illinois (7946 Ingleside Ave.)',
           notes: 'Vernon, Josephine and Joan lived at 7946 Ingleside Avenue in 1950. Compare the Moag household at 7926 in the same district.'
+        },
+        {
+          file: 'sources/josephine-plattner-1988-sun-obit.jpg',
+          thumb: 'sources/thumbs/josephine-plattner-1988-sun-obit.jpg',
+          title: 'Josephine A. (Plattner) Swanson — Sept. 23, 1988 Baltimore Sun Death Notice',
+          year: 1988,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, September 23, 1988, p. C13 / p. 37 (Newspapers.com)',
+          notes: 'Verifies Sept. 20, 1988 passing, maiden name Plattner, Cathedral of Mary Our Queen Mass, Dulaney Valley Memorial Gardens burial, daughter Joan C. Moag, son-in-law John A. Moag Sr., and all six Moag grandchildren.'
         }
       ],
       chartNotes:
-        'The 1900 household gives October 1898 in Illinois. Confirm the day from a birth register and check the reported death in a Maryland death record.',
+        'The 1900 household gives October 1898 in Illinois, and her Sept. 23, 1988 Baltimore Sun death notice verifies her Sept. 20, 1988 death, maiden name Plattner, and Dulaney Valley Memorial Gardens interment.',
       sources: [
+        { label: 'The Baltimore Sun — Josephine A. Swanson Death Notice (Sept. 23, 1988, p. C13)', url: 'https://www.newspapers.com/image/378183895/' },
         { label: '1900, 1910, 1920 & 1950 Chicago Censuses & 1930 San Francisco Census', url: 'https://www.ancestry.com/' },
         { label: 'FamilySearch Ancestors (Plattner–Dorigalie Family Group)', url: 'https://ancestors.familysearch.org/' }
       ]
@@ -1655,6 +1665,15 @@
         'Vital Details: Died April 18, 2011, age 78, at Blakehurst retirement community after cancer and Alzheimer’s disease.',
         'Early Life & Family: Born Joan Swanson in Chicago (Aquinas High School & Loyola University Chicago); married neighborhood friend John Andrew Moag in 1953, spent Army years in Heidelberg, Germany, and moved to Baltimore in 1963.',
         'Entrepreneurship & Service: Co-founded The Paper People wallpapering business with Barbara D. Effinger to help rent a Bethany Beach summer house; took classes at the Renaissance Institute, chaired the St. Ignatius Church booth at Flowermart, volunteered for Meals on Wheels of Central Maryland, supported St. Ignatius Academy on Calvert Street, and donated her body to Johns Hopkins medical research. Survived by husband of 57 years, six children (John Jr., Tony, Gavin, Brendan, Elizabeth, and Jennifer), 18 grandchildren, and five great-grandchildren.'
+      ].join('\n')
+    },
+    'sources/josephine-plattner-1988-sun-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/378183895/',
+      transcript: [
+        '### THE BALTIMORE SUN • SEPTEMBER 23, 1988, P. C13 (P. 37)',
+        'Heading: SWANSON',
+        'Vital Details: Josephine A. (née Plattner) Swanson died September 20, 1988; Mass of Christian Burial at the Lady Chapel, Cathedral of Mary Our Queen; interment Dulaney Valley Memorial Gardens.',
+        'Survivors Named: Daughter Joan C. Moag, son-in-law John A. Moag Sr., six grandchildren (John Moag Jr., Beth Lang, Jennifer Black, Tony Moag, Gavin Moag, and Brandan [Brendan] Moag), and nine great-grandchildren.'
       ].join('\n')
     },
     'sources/henry-j-plattner-1920-burial-back.jpg': {

@@ -1002,6 +1002,53 @@
         'Vital Details: Linda Marie Moag, née Volkers, of Northbrook, died Oct. 24, 2025.',
         'Family & Leo Burnett Note: Loving wife of 63 years to James Moag; notes Linda met him while both worked at Leo Burnett Advertising Agency; mother of Andrew and Christopher (Tracy) and grandmother of four. Services handled by Smith-Corcoran Funeral Homes.'
       ].join('\n')
+    },
+    bethMoagSenateRes1979: {
+      file: 'sources/beth-moag-1979-sun-senate-resolution.jpg',
+      thumb: 'sources/thumbs/beth-moag-1979-sun-senate-resolution.jpg',
+      title: 'Maryland Senate Resolution SR 475 to Michael & Beth Lang — Apr. 6, 1979 Baltimore Sun',
+      year: 1979,
+      type: 'newspaper',
+      citation: 'The Baltimore Sun, April 6, 1979, p. D5 / p. 53 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/372938665/',
+      notes: 'General Assembly summary recording passage of Maryland Senate Resolution SR 475 congratulating Michael and Beth Lang (sponsored by Sen. Crawford during the era when brother John A. Moag Jr. worked in Annapolis).',
+      transcript: [
+        '### THE BALTIMORE SUN • APRIL 6, 1979, P. D5 (P. 53)',
+        'Section: [Legislative actions of the General Assembly —] SENATE / Resolutions adopted',
+        'Entry: SR 475—CONGRATULATIONS—by Crawford—To Michael and Beth Lang.'
+      ].join('\n')
+    },
+    bethMoagWeddingParty1979: {
+      file: 'sources/beth-moag-1979-sun-moag-wedding.jpg',
+      thumb: 'sources/thumbs/beth-moag-1979-sun-moag-wedding.jpg',
+      title: 'John A. Moag Jr. Wedding Naming Bridesmaid Mrs. Michael Lang — Sept. 30, 1979 Baltimore Sun',
+      year: 1979,
+      type: 'newspaper',
+      citation: 'The Baltimore Sun, September 30, 1979, p. E10 / p. 76 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/377555895/',
+      notes: 'Wedding notice and bridal portrait for brother John Andrew Moag Jr. and Margaret Ann McManus at Loyola College Chapel naming sister Mrs. Michael Lang [Elizabeth "Beth" Moag] as bridesmaid alongside sister Jennifer Moag and brothers Anthony G. and Gavin G. Moag as ushers.',
+      transcript: [
+        '### THE BALTIMORE SUN • SEPTEMBER 30, 1979, P. E10 (P. 76)',
+        'Headline: Miss McManus wed (with bridal portrait of Mrs. John Andrew Moag, Jr.)',
+        'Couple: Margaret Ann McManus (daughter of Mr. and Mrs. George W. McManus, Jr., of Greenway) and John Andrew Moag, Jr. (son of Mr. and Mrs. John A. Moag, of Rodgers Forge), married at Loyola College Chapel.',
+        'Wedding Party: Lists sisters of the bridegroom Mrs. Michael Lang [Beth Moag] and Miss Jennifer Moag as bridesmaids, and brothers Anthony G. Moag and Gavin G. Moag alongside bride’s brother George W. McManus 3d among the ushers. Also names grandmothers Mrs. George W. McManus of Arbutus, Mrs. Vernon Swanson of Chicago, and Mrs. John Moag of Chicago.'
+      ].join('\n')
+    },
+    josephinePlattnerObit1988: {
+      file: 'sources/josephine-plattner-1988-sun-obit.jpg',
+      thumb: 'sources/thumbs/josephine-plattner-1988-sun-obit.jpg',
+      title: 'Josephine A. (Plattner) Swanson Death Notice (Names Beth Lang) — Sept. 23, 1988 Baltimore Sun',
+      year: 1988,
+      type: 'newspaper',
+      citation: 'The Baltimore Sun, September 23, 1988, p. C13 / p. 37 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/378183895/',
+      notes: 'Death notice of maternal grandmother Josephine A. Swanson (née Plattner, d. Sept. 20, 1988), naming daughter Joan C. Moag, son-in-law John A. Moag Sr., and grandchildren John Moag Jr., Beth Lang, Jennifer Black, Tony Moag, Gavin Moag, and Brandan [Brendan] Moag.',
+      transcript: [
+        '### THE BALTIMORE SUN • SEPTEMBER 23, 1988, P. C13 (P. 37)',
+        'Heading: SWANSON',
+        'Vital Details: Josephine A. (née Plattner) Swanson died September 20, 1988; Mass of Christian Burial at the Lady Chapel, Cathedral of Mary Our Queen; interment Dulaney Valley Memorial Gardens.',
+        'Survivors Named: Daughter Joan C. Moag, son-in-law John A. Moag Sr., six grandchildren (John Moag Jr., Beth Lang, Jennifer Black, Tony Moag, Gavin Moag, and Brandan [Brendan] Moag), and nine great-grandchildren.'
+      ].join('\n')
     }
   };
 
@@ -1018,7 +1065,7 @@
       id: 'beth-moag',
       name: 'Elizabeth "Beth" Moag',
       maidenName: 'Moag',
-      nicknames: ['Beth'],
+      nicknames: ['Beth', 'M. Elizabeth Lang', 'Beth Lang'],
       dates: 'b. Dec. 16, 1955',
       birthYear: 1955,
       birthPlace: 'Chicago, Illinois',
@@ -1027,7 +1074,7 @@
       status: 'verified',
       tagline: 'Maryvale Prep ’73 alumna & registered nurse; mother of Brooke, Cara, Meaghy, Michael Jr. & Samuel',
       summary:
-        'Second of the six children of John A. Moag Sr. and Joan C. Swanson Moag, born in Chicago before the family relocated to Baltimore in 1963. Educated at Maryvale Preparatory School (Class of 1973), she built a career as a nurse and raised her family in the Baltimore area.',
+        'Second of the six children of John A. Moag Sr. and Joan C. Swanson Moag, born in Chicago before the family relocated to Baltimore in 1963. Educated at Maryvale Preparatory School (Class of 1973), she built a career as a nurse and raised her family in the Baltimore area. Contemporary Baltimore Sun records confirm her formal name M. Elizabeth Lang (1980 Roland Park/Homeland real-estate transaction), a congratulatory 1979 Maryland Senate resolution (SR 475) to Michael and Beth Lang, and her appearance as bridesmaid Mrs. Michael Lang at brother John Jr.’s September 1979 wedding.',
       tidbits: [
         {
           title: 'Maryvale Prep ’73 Healthcare Alumna',
@@ -1035,8 +1082,13 @@
           confidence: 'verified'
         },
         {
+          title: '1979–80 Baltimore Sun Records: Senate Resolution SR 475 & Baltimore Property Purchase',
+          text: 'On April 6, 1979, The Baltimore Sun recorded passage of Maryland Senate Resolution SR 475 congratulating "Michael and Beth Lang." She served as a bridesmaid ("Mrs. Michael Lang") at brother John A. Moag Jr.’s Sept. 1979 Loyola College Chapel wedding, and Feb. 17, 1980 Sun realty transfers record her formal name ("M. Elizabeth Lang") in a Roland Park/Homeland residential property transaction with Michael A. Lang.',
+          confidence: 'verified'
+        },
+        {
           title: 'Exact Chronological Match Across All Six Moag Siblings',
-          text: 'Her sister-in-law Elizabeth "Liz" Macsherry Moag ’79 notes having "three sisters-in-law who are Maryvale graduates" — matching Peggy McManus Moag ’72 (John Jr.’s wife), Beth Moag ’73, and Jennifer Moag Black ’75. Together with Loyola Blakefield brothers John Jr. (’72), Tony (’78), Gavin (~1962), and Brendan (’91), the six siblings appear in exact birth order in both 2011 parent obituaries.',
+          text: 'Her sister-in-law Elizabeth "Liz" Macsherry Moag ’79 notes having "three sisters-in-law who are Maryvale graduates" — matching Peggy McManus Moag ’72 (John Jr.’s wife), Beth Moag ’73, and Jennifer Moag Black ’75. Together with Loyola Blakefield brothers John Jr. (’72), Tony (’78), Gavin (~1962), and Brendan (’91), the six siblings appear in exact birth order in grandmother Josephine Swanson’s 1988 notice and both 2011 parent obituaries.',
           confidence: 'verified'
         }
       ],
@@ -1052,10 +1104,19 @@
         'dna-france'
       ],
       chartNotes:
-        'Family chart gives Chicago, IL, 12/16/1955 — aligns cleanly with Maryvale Prep Class of 1973 (age 17½ at June 1973 graduation) and the family’s Chicago/Hazel Crest residency prior to the 1963 move to Baltimore. Listed simply as "Elizabeth \'Beth\' Moag" in her parents’ 2011 obituaries.',
+        'Family chart gives Chicago, IL, 12/16/1955 — aligns cleanly with Maryvale Prep Class of 1973 (age 17½ at June 1973 graduation) and the family’s Chicago/Hazel Crest residency prior to the 1963 move to Baltimore. Contemporary Baltimore Sun records list her as "Beth Lang" (Apr. 1979 SR 475; Sept. 1988 Swanson notice), "Mrs. Michael Lang" (Sept. 1979), and "M. Elizabeth Lang" (Feb. 1980 realty transfers).',
+      documents: [
+        doc('bethMoagSenateRes1979'),
+        doc('bethMoagWeddingParty1979'),
+        doc('josephinePlattnerObit1988')
+      ],
       sources: [
+        { label: 'The Baltimore Sun — Maryland Senate Resolution SR 475 (Apr. 6, 1979, p. D5)', url: 'https://www.newspapers.com/image/372938665/' },
+        { label: 'The Baltimore Sun — Moag–McManus Wedding (Sept. 30, 1979, p. E10)', url: 'https://www.newspapers.com/image/377555895/' },
+        { label: 'The Baltimore Sun — Baltimore Realty Transfers (Feb. 17, 1980, p. F6)', url: 'https://www.newspapers.com/image/377517989/' },
+        { label: 'The Baltimore Sun — Josephine A. Swanson Death Notice (Sept. 23, 1988, p. C13)', url: 'https://www.newspapers.com/image/378183895/' },
         { label: 'Maryvale Preparatory School Alumnae Directory (Beth Moag ’73, Nurse)', url: 'https://www.maryvale.com/' },
-        { label: 'The Baltimore Sun — Joan C. Moag & John A. Moag Sr. Obituaries (2011)', url: 'https://www.legacy.com/' }
+        { label: 'The Baltimore Sun — Joan C. Moag & John A. Moag Sr. Obituaries (2011)', url: 'https://www.newspapers.com/image/252776537/' }
       ]
     },
     {
