@@ -126,6 +126,7 @@
         citation: raw.citation || '',
         notes: raw.notes || '',
         transcript: raw.transcript || '',
+        sourceUrl: safeUrl(raw.sourceUrl) || '',
         personIds: [person.id]
       });
     }
@@ -503,6 +504,7 @@
           if (!existing.citation && doc.citation) existing.citation = doc.citation;
           if (!existing.notes && doc.notes) existing.notes = doc.notes;
           if (!existing.transcript && doc.transcript) existing.transcript = doc.transcript;
+          if (!existing.sourceUrl && doc.sourceUrl) existing.sourceUrl = doc.sourceUrl;
           if (!existing.year && doc.year) existing.year = doc.year;
         } else {
           const entry = {
@@ -515,6 +517,7 @@
             citation: doc.citation,
             notes: doc.notes,
             transcript: doc.transcript,
+            sourceUrl: doc.sourceUrl,
             personIds: [p.id]
           };
           ARCHIVE_DOC_BY_FILE.set(doc.file, entry);
@@ -571,6 +574,8 @@
     sourcesQuery: '',
     lightbox: {
       open: false,
+      mode: 'scan', // 'scan' | 'print'
+      printScale: 1,
       list: [],
       index: 0,
       scale: 1,
@@ -636,7 +641,13 @@
     dom.lbType = document.getElementById('lb-type');
     dom.lbYear = document.getElementById('lb-year');
     dom.lbTitle = document.getElementById('lb-title');
+    dom.lbModeScan = document.getElementById('lb-mode-scan');
+    dom.lbModePrint = document.getElementById('lb-mode-print');
     dom.lbRasterTools = document.getElementById('lb-raster-tools');
+    dom.lbPrintTools = document.getElementById('lb-print-tools');
+    dom.lbFontDown = document.getElementById('lb-font-down');
+    dom.lbFontUp = document.getElementById('lb-font-up');
+    dom.lbCopyText = document.getElementById('lb-copy-text');
     dom.lbZoomOut = document.getElementById('lb-zoom-out');
     dom.lbZoomIn = document.getElementById('lb-zoom-in');
     dom.lbZoomReadout = document.getElementById('lb-zoom-readout');
@@ -654,6 +665,9 @@
     dom.lbPdfPath = document.getElementById('lb-pdf-path');
     dom.lbFallback = document.getElementById('lb-fallback');
     dom.lbFallbackPath = document.getElementById('lb-fallback-path');
+    dom.lbPrintView = document.getElementById('lb-print-view');
+    dom.lbPrintSheet = document.getElementById('lb-print-sheet');
+    dom.lbFooter = document.getElementById('lb-footer');
     dom.lbCitationRow = document.getElementById('lb-citation-row');
     dom.lbCitation = document.getElementById('lb-citation');
     dom.lbNotesRow = document.getElementById('lb-notes-row');
@@ -2326,19 +2340,32 @@
              </span>
              ${doc.isPdf ? '<span class="doc-pdf-corner">PDF</span>' : ''}`;
         return `
-          <button type="button" class="doc-card" data-doc-idx="${idx}" title="Open ${doc.isPdf ? 'PDF document' : 'high-resolution scan'}: ${escapeHtml(doc.title)}">
-            <span class="doc-thumb-wrap">
-              ${previewHtml}
-              <span class="doc-thumb-overlay">
-                <span class="doc-type-badge doc-type-${escapeHtml(dt.id)}" style="--doc-color: ${escapeHtml(dtColor)};">${escapeHtml(dt.label)}</span>
-                ${doc.year ? `<span class="doc-year-pill">${escapeHtml(doc.year)}</span>` : ''}
+          <div class="doc-card">
+            <button type="button" class="doc-card-open" data-doc-idx="${idx}" title="Open ${doc.isPdf ? 'PDF document' : 'high-resolution scan'}: ${escapeHtml(doc.title)}">
+              <span class="doc-thumb-wrap">
+                ${previewHtml}
+                <span class="doc-thumb-overlay">
+                  <span class="doc-type-badge doc-type-${escapeHtml(dt.id)}" style="--doc-color: ${escapeHtml(dtColor)};">${escapeHtml(dt.label)}</span>
+                  ${doc.year ? `<span class="doc-year-pill">${escapeHtml(doc.year)}</span>` : ''}
+                </span>
               </span>
-            </span>
-            <span class="doc-card-body">
-              <span class="doc-card-title">${escapeHtml(doc.title)}</span>
-              ${doc.notes ? `<span class="doc-card-note">${escapeHtml(doc.notes)}</span>` : ''}
-            </span>
-          </button>
+              <span class="doc-card-body">
+                <span class="doc-card-title">${escapeHtml(doc.title)}</span>
+                ${doc.notes ? `<span class="doc-card-note">${escapeHtml(doc.notes)}</span>` : ''}
+              </span>
+            </button>
+            <div class="doc-card-actions">
+              <button type="button" class="doc-print-btn" data-doc-print-idx="${idx}" title="Open crisp computer-printed version (Typed Print)">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="8" y1="13" x2="16" y2="13"></line>
+                  <line x1="8" y1="17" x2="14" y2="17"></line>
+                </svg>
+                <span>Print View</span>
+              </button>
+            </div>
+          </div>
         `;
       }).join('');
       docsGalleryHtml = `
@@ -2549,7 +2576,16 @@
       btn.addEventListener('click', () => {
         const idx = parseInt(btn.dataset.docIdx, 10);
         if (!Number.isNaN(idx) && docs[idx]) {
-          openLightbox(docs, idx);
+          openLightbox(docs, idx, 'scan');
+        }
+      });
+    });
+
+    dom.dossierContent.querySelectorAll('[data-doc-print-idx]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const idx = parseInt(btn.dataset.docPrintIdx, 10);
+        if (!Number.isNaN(idx) && docs[idx]) {
+          openLightbox(docs, idx, 'print');
         }
       });
     });
@@ -3225,7 +3261,18 @@
                   ${doc.notes ? `<p class="source-archive-note">${escapeHtml(doc.notes)}</p>` : ''}
                 </span>
               </button>
-              ${chips ? `<div class="timeline-people">${chips}</div>` : ''}
+              <div class="source-archive-footer">
+                ${chips ? `<div class="timeline-people">${chips}</div>` : '<span></span>'}
+                <button type="button" class="doc-print-btn" data-src-print="${idx}" title="Open computer-printed version (Typed Print)">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="8" y1="13" x2="16" y2="13"></line>
+                    <line x1="8" y1="17" x2="14" y2="17"></line>
+                  </svg>
+                  <span>Print View</span>
+                </button>
+              </div>
             </article>
           `;
         }).join('')}
@@ -3244,7 +3291,16 @@
       btn.addEventListener('click', () => {
         const idx = parseInt(btn.dataset.srcOpen, 10);
         if (!Number.isNaN(idx) && filtered[idx]) {
-          openLightbox(filtered, idx);
+          openLightbox(filtered, idx, 'scan');
+        }
+      });
+    });
+
+    dom.sourcesContent.querySelectorAll('[data-src-print]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const idx = parseInt(btn.dataset.srcPrint, 10);
+        if (!Number.isNaN(idx) && filtered[idx]) {
+          openLightbox(filtered, idx, 'print');
         }
       });
     });
@@ -3257,10 +3313,358 @@
     });
   }
 
-  function openLightbox(docList, startIndex) {
+  const PRINT_DOC_STAMPS = {
+    death:     'CERTIFICATE OF DEATH',
+    census:    'U.S. FEDERAL CENSUS',
+    newspaper: 'NEWSPAPER ARTICLE',
+    military:  'MILITARY RECORD',
+    marriage:  'MARRIAGE RECORD',
+    probate:   'PROBATE / WILL',
+    deed:      'LAND DEED',
+    birth:     'BIRTH REGISTER',
+    photo:     'ARCHIVAL PHOTOGRAPH',
+    vital:     'VITAL RECORD'
+  };
+
+  function getDocPrintStamp(typeId) {
+    const key = String(typeId || 'vital').toLowerCase();
+    return PRINT_DOC_STAMPS[key] || `${getDocTypeInfo(key).label.toUpperCase()} RECORD`;
+  }
+
+  const KV_LINE_RE = /^([A-Za-z0-9 &/'().#\-]{2,36}):\s+(.+)$/;
+
+  function isKeyValueMatch(line) {
+    const m = KV_LINE_RE.exec(line);
+    if (!m) return null;
+    if (/^https?$/i.test(m[1].trim())) return null;
+    return { key: m[1].trim(), val: m[2].trim() };
+  }
+
+  function renderStructuredPrintHtml(rawText) {
+    const clean = String(rawText || '').replace(/\r\n/g, '\n').trim();
+    if (!clean) return '';
+
+    // Case A: Single-line / dense semicolon-delimited notes (no explicit newlines)
+    if (!clean.includes('\n')) {
+      const semiParts = clean.split(/;\s+/).map(s => s.trim()).filter(Boolean);
+      if (semiParts.length >= 2) {
+        const kvCount = semiParts.filter(s => Boolean(isKeyValueMatch(s))).length;
+        if (kvCount >= 2) {
+          let html = '';
+          let kvRows = [];
+          const flushKv = () => {
+            if (kvRows.length > 0) {
+              html += `<dl class="print-kv-grid">${kvRows.map(r => `<div class="print-kv-row"><dt>${escapeHtml(r.key)}</dt><dd>${escapeHtml(r.val)}</dd></div>`).join('')}</dl>`;
+              kvRows = [];
+            }
+          };
+          for (const part of semiParts) {
+            const kv = isKeyValueMatch(part);
+            if (kv) {
+              kvRows.push(kv);
+            } else {
+              flushKv();
+              html += `<p class="print-para">${escapeHtml(part)}</p>`;
+            }
+          }
+          flushKv();
+          return html;
+        }
+        // Multiple narrative clauses separated by semicolons -> scannable archival list
+        const itemsHtml = semiParts.map(part => {
+          const kv = isKeyValueMatch(part);
+          if (kv) {
+            return `<li><span class="print-bullet-key">${escapeHtml(kv.key)}:</span> ${escapeHtml(kv.val)}</li>`;
+          }
+          return `<li>${escapeHtml(part)}</li>`;
+        }).join('');
+        return `<ul class="print-bullets">${itemsHtml}</ul>`;
+      }
+
+      // Single dense multi-sentence paragraph -> split gently into readable 2-sentence paragraphs if long
+      if (clean.length > 260) {
+        const sentences = clean.split(/(?<=[.!?])\s+(?=[A-Z"“])/).filter(Boolean);
+        if (sentences.length >= 3) {
+          const paras = [];
+          for (let i = 0; i < sentences.length; i += 2) {
+            paras.push(sentences.slice(i, i + 2).join(' '));
+          }
+          return paras.map(p => `<p class="print-para">${escapeHtml(p)}</p>`).join('');
+        }
+      }
+      return `<p class="print-para">${escapeHtml(clean)}</p>`;
+    }
+
+    // Case B: Structured multi-line transcript (headings, key-value grids, blockquotes, bullets, paragraphs)
+    const lines = clean.split('\n');
+    const out = [];
+    let kvRows = [];
+    let quoteLines = [];
+    let bulletItems = [];
+
+    const flushKv = () => {
+      if (kvRows.length === 0) return;
+      out.push(`<dl class="print-kv-grid">${kvRows.map(r => `<div class="print-kv-row"><dt>${escapeHtml(r.key)}</dt><dd>${escapeHtml(r.val)}</dd></div>`).join('')}</dl>`);
+      kvRows = [];
+    };
+    const flushQuotes = () => {
+      if (quoteLines.length === 0) return;
+      out.push(`<blockquote class="print-quote">${quoteLines.map(q => `<p>${escapeHtml(q)}</p>`).join('')}</blockquote>`);
+      quoteLines = [];
+    };
+    const flushBullets = () => {
+      if (bulletItems.length === 0) return;
+      out.push(`<ul class="print-bullets">${bulletItems.map(item => {
+        const kv = isKeyValueMatch(item);
+        return kv
+          ? `<li><span class="print-bullet-key">${escapeHtml(kv.key)}:</span> ${escapeHtml(kv.val)}</li>`
+          : `<li>${escapeHtml(item)}</li>`;
+      }).join('')}</ul>`);
+      bulletItems = [];
+    };
+    const flushAll = () => { flushKv(); flushQuotes(); flushBullets(); };
+
+    for (const rawLine of lines) {
+      const line = rawLine.trim();
+      if (!line) {
+        flushAll();
+        continue;
+      }
+      if (/^---+$/.test(line)) {
+        flushAll();
+        out.push('<hr class="print-rule">');
+        continue;
+      }
+      const headMatch = /^#{2,3}\s+(.+)$/.exec(line);
+      if (headMatch) {
+        flushAll();
+        out.push(`<h4 class="print-subheading">${escapeHtml(headMatch[1].trim())}</h4>`);
+        continue;
+      }
+      const quoteMatch = /^>\s?(.*)$/.exec(line);
+      if (quoteMatch) {
+        flushKv();
+        flushBullets();
+        if (quoteMatch[1].trim()) quoteLines.push(quoteMatch[1].trim());
+        continue;
+      }
+      const bulletMatch = /^[-•*]\s+(.+)$/.exec(line);
+      if (bulletMatch) {
+        flushKv();
+        flushQuotes();
+        bulletItems.push(bulletMatch[1].trim());
+        continue;
+      }
+      const kv = isKeyValueMatch(line);
+      if (kv) {
+        flushQuotes();
+        flushBullets();
+        kvRows.push(kv);
+        continue;
+      }
+      flushAll();
+      out.push(`<p class="print-para">${escapeHtml(line)}</p>`);
+    }
+    flushAll();
+    return out.join('');
+  }
+
+  function buildPlainPrintText(doc, linkedIds) {
+    const lines = [];
+    lines.push(`${getDocPrintStamp(doc.type)}${doc.year ? ` (${doc.year})` : ''}`);
+    lines.push(doc.title || 'Primary Source');
+    if (doc.citation) lines.push(`Citation: ${doc.citation}`);
+    lines.push('');
+    const tr = (doc.transcript || '').trim();
+    const nt = (doc.notes || '').trim();
+    if (tr) {
+      lines.push('VERBATIM TRANSCRIPT');
+      lines.push(tr);
+      if (nt && nt !== tr) {
+        lines.push('');
+        lines.push('ARCHIVAL SUMMARY & CONTEXT');
+        lines.push(nt);
+      }
+    } else if (nt) {
+      lines.push(nt);
+    }
+    if (linkedIds && linkedIds.length > 0) {
+      const names = linkedIds.map(id => PEOPLE[id] && PEOPLE[id].name).filter(Boolean);
+      if (names.length > 0) {
+        lines.push('');
+        lines.push(`People Referenced: ${names.join(', ')}`);
+      }
+    }
+    if (doc.sourceUrl) lines.push(`Original Online Record: ${doc.sourceUrl}`);
+    return lines.join('\n');
+  }
+
+  function renderLightboxPrintSheet(doc, linkedIds) {
+    if (!dom.lbPrintSheet) return;
+    const dt = getDocTypeInfo(doc.type);
+    const dtColor = getDocTypeColor(doc.type);
+    const stamp = getDocPrintStamp(doc.type);
+    const tr = (doc.transcript || '').trim();
+    const nt = (doc.notes || '').trim();
+    const editionLabel = tr ? 'Verbatim Transcript' : 'Typed Print Edition';
+
+    let bodyHtml = '';
+    if (tr && nt && tr !== nt) {
+      bodyHtml = `
+        <section class="print-section">
+          <h4 class="print-section-title">Verbatim Transcript</h4>
+          ${renderStructuredPrintHtml(tr)}
+        </section>
+        <section class="print-section">
+          <h4 class="print-section-title">Archival Summary &amp; Context</h4>
+          ${renderStructuredPrintHtml(nt)}
+        </section>
+      `;
+    } else if (tr) {
+      bodyHtml = `
+        <section class="print-section">
+          <h4 class="print-section-title">Verbatim Transcript</h4>
+          ${renderStructuredPrintHtml(tr)}
+        </section>
+      `;
+    } else if (nt) {
+      bodyHtml = `
+        <section class="print-section">
+          <h4 class="print-section-title">Document Transcription &amp; Verified Notes</h4>
+          ${renderStructuredPrintHtml(nt)}
+        </section>
+      `;
+    } else {
+      bodyHtml = '<p class="print-para">No written transcription has been added for this primary source yet.</p>';
+    }
+
+    const peopleHtml = linkedIds.map(pid => {
+      const p = PEOPLE[pid];
+      if (!p) return '';
+      return `
+        <button type="button" class="person-jump-chip" data-print-jump="${escapeHtml(pid)}">
+          <span class="branch-dot" style="background: ${escapeHtml(getBranchColor(p.branch))};"></span>
+          <span>${escapeHtml(p.name)}</span>
+        </button>
+      `;
+    }).join('');
+
+    const sourceLink = safeUrl(doc.sourceUrl);
+
+    dom.lbPrintSheet.innerHTML = `
+      <header class="print-sheet-header">
+        <div class="print-stamp-row">
+          <span class="print-stamp" style="--doc-color: ${escapeHtml(dtColor)};">${escapeHtml(stamp)}</span>
+          <span class="print-stamp-meta">
+            ${doc.year ? `<span class="print-year-tag">${escapeHtml(doc.year)}</span>` : ''}
+            <span class="print-edition-tag">${escapeHtml(editionLabel)}</span>
+          </span>
+        </div>
+        <h3 class="print-doc-title">${escapeHtml(doc.title || 'Primary Source')}</h3>
+        ${doc.citation ? `
+          <div class="print-citation-box">
+            <span class="print-citation-text"><span class="print-citation-label">Citation</span>${escapeHtml(doc.citation)}</span>
+          </div>
+        ` : ''}
+      </header>
+
+      ${bodyHtml}
+
+      <footer class="print-sheet-footer">
+        ${peopleHtml ? `
+          <div class="print-people-row">
+            <span class="print-citation-label">People Referenced</span>
+            ${peopleHtml}
+          </div>
+        ` : ''}
+        <div class="print-footer-actions">
+          ${sourceLink ? `<a class="print-action-btn" href="${escapeHtml(sourceLink)}" target="_blank" rel="noopener noreferrer">Original Online Record &#8599;</a>` : '<span></span>'}
+          <button type="button" class="print-action-btn primary" id="lb-switch-to-scan">Switch to Original Scan (T)</button>
+        </div>
+      </footer>
+    `;
+
+    dom.lbPrintSheet.style.setProperty('--print-scale', String(state.lightbox.printScale));
+
+    dom.lbPrintSheet.querySelectorAll('[data-print-jump]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const pid = btn.dataset.printJump;
+        closeLightbox();
+        if (pid) jumpToPerson(pid);
+      });
+    });
+
+    const switchBtn = document.getElementById('lb-switch-to-scan');
+    if (switchBtn) {
+      switchBtn.addEventListener('click', () => setLightboxMode('scan'));
+    }
+  }
+
+  function setLightboxMode(mode) {
+    const next = mode === 'print' ? 'print' : 'scan';
+    if (state.lightbox.mode === next && state.lightbox.open) return;
+    state.lightbox.mode = next;
+    if (state.lightbox.open) {
+      renderLightbox();
+    }
+  }
+
+  function adjustPrintScale(delta) {
+    const next = Math.max(0.85, Math.min(1.5, Math.round((state.lightbox.printScale + delta) * 100) / 100));
+    state.lightbox.printScale = next;
+    if (dom.lbPrintSheet) {
+      dom.lbPrintSheet.style.setProperty('--print-scale', String(next));
+    }
+  }
+
+  function copyActivePrintText() {
+    const doc = state.lightbox.list[state.lightbox.index];
+    if (!doc) return;
+    const archiveMatch = ARCHIVE_DOC_BY_FILE.get(doc.file);
+    const linkedIds = (archiveMatch && archiveMatch.personIds) || doc.personIds || [];
+    const text = buildPlainPrintText(doc, linkedIds);
+
+    const flashCopied = () => {
+      if (!dom.lbCopyText) return;
+      dom.lbCopyText.textContent = 'Copied';
+      dom.lbCopyText.classList.add('copied');
+      window.setTimeout(() => {
+        if (dom.lbCopyText) {
+          dom.lbCopyText.textContent = 'Copy Text';
+          dom.lbCopyText.classList.remove('copied');
+        }
+      }, 1500);
+    };
+
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      navigator.clipboard.writeText(text).then(flashCopied).catch(() => fallbackCopyText(text, flashCopied));
+    } else {
+      fallbackCopyText(text, flashCopied);
+    }
+  }
+
+  function fallbackCopyText(text, onSuccess) {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      if (onSuccess) onSuccess();
+    } catch (_) {
+      // Ignore copy failure under locked contexts
+    }
+  }
+
+  function openLightbox(docList, startIndex, initialMode) {
     if (!dom.lightbox || !Array.isArray(docList) || docList.length === 0) return;
     const idx = Math.max(0, Math.min(docList.length - 1, startIndex || 0));
     state.lightbox.open = true;
+    state.lightbox.mode = initialMode === 'print' ? 'print' : 'scan';
     state.lightbox.list = docList;
     state.lightbox.index = idx;
     resetLightboxTransform(false);
@@ -3281,6 +3685,7 @@
     if (len <= 1) return;
     state.lightbox.index = (state.lightbox.index + delta + len) % len;
     resetLightboxTransform(false);
+    if (dom.lbPrintView) dom.lbPrintView.scrollTop = 0;
     renderLightbox();
   }
 
@@ -3327,6 +3732,15 @@
     const total = state.lightbox.list.length;
     const dt = getDocTypeInfo(doc.type);
     const dtColor = dt.colorDark || '#e2b857';
+    const isPrint = state.lightbox.mode === 'print';
+
+    // Update segmented Scan | Typed Print tabs
+    if (dom.lbModeScan && dom.lbModePrint) {
+      dom.lbModeScan.classList.toggle('active', !isPrint);
+      dom.lbModeScan.setAttribute('aria-selected', String(!isPrint));
+      dom.lbModePrint.classList.toggle('active', isPrint);
+      dom.lbModePrint.setAttribute('aria-selected', String(isPrint));
+    }
 
     dom.lbCounter.textContent = `${state.lightbox.index + 1} / ${total}`;
     dom.lbType.textContent = dt.label;
@@ -3352,16 +3766,33 @@
 
     if (dom.lbOpenTab) {
       dom.lbOpenTab.href = fileUrl || '#';
-      dom.lbOpenTab.classList.toggle('hidden', !pdfMode || !fileUrl);
+      dom.lbOpenTab.classList.toggle('hidden', isPrint || !pdfMode || !fileUrl);
     }
     if (dom.lbRasterTools) {
-      dom.lbRasterTools.classList.toggle('hidden', pdfMode);
+      dom.lbRasterTools.classList.toggle('hidden', isPrint || pdfMode);
+    }
+    if (dom.lbPrintTools) {
+      dom.lbPrintTools.classList.toggle('hidden', !isPrint);
     }
     if (dom.lbCanvas) {
-      dom.lbCanvas.classList.toggle('pdf-mode', pdfMode);
+      dom.lbCanvas.classList.toggle('hidden', isPrint);
+      dom.lbCanvas.classList.toggle('pdf-mode', !isPrint && pdfMode);
+    }
+    if (dom.lbPrintView) {
+      dom.lbPrintView.classList.toggle('hidden', !isPrint);
+    }
+    if (dom.lbFooter) {
+      dom.lbFooter.classList.toggle('hidden', isPrint);
     }
 
-    if (pdfMode) {
+    // Linked ancestor chips (prefer full archive merge so shared scans list every linked ancestor)
+    const archiveMatch = ARCHIVE_DOC_BY_FILE.get(doc.file);
+    const linkedIds = (archiveMatch && archiveMatch.personIds) || doc.personIds || [];
+
+    if (isPrint) {
+      if (dom.lbPdfFrame) dom.lbPdfFrame.removeAttribute('src');
+      renderLightboxPrintSheet(doc, linkedIds);
+    } else if (pdfMode) {
       dom.lbFallback.classList.add('hidden');
       dom.lbImg.classList.add('hidden');
       dom.lbImg.removeAttribute('src');
@@ -3381,15 +3812,12 @@
       dom.lbImg.src = fileUrl;
     }
 
-    // Metadata footer
+    // Metadata footer (shown in Scan mode)
     dom.lbCitation.textContent = doc.citation || '';
     dom.lbCitationRow.classList.toggle('hidden', !doc.citation);
     dom.lbNotes.textContent = doc.notes || '';
     dom.lbNotesRow.classList.toggle('hidden', !doc.notes);
 
-    // Linked ancestor chips (prefer full archive merge so shared scans list every linked ancestor)
-    const archiveMatch = ARCHIVE_DOC_BY_FILE.get(doc.file);
-    const linkedIds = (archiveMatch && archiveMatch.personIds) || doc.personIds || [];
     dom.lbPeople.innerHTML = linkedIds.map(pid => {
       const p = PEOPLE[pid];
       if (!p) return '';
@@ -3422,23 +3850,28 @@
     dom.lbZoomOut.addEventListener('click', () => zoomLightbox(1 / 1.3));
     dom.lbZoomReset.addEventListener('click', () => resetLightboxTransform(true));
     dom.lbRotate.addEventListener('click', rotateLightbox);
+    if (dom.lbModeScan) dom.lbModeScan.addEventListener('click', () => setLightboxMode('scan'));
+    if (dom.lbModePrint) dom.lbModePrint.addEventListener('click', () => setLightboxMode('print'));
+    if (dom.lbFontDown) dom.lbFontDown.addEventListener('click', () => adjustPrintScale(-0.1));
+    if (dom.lbFontUp) dom.lbFontUp.addEventListener('click', () => adjustPrintScale(0.1));
+    if (dom.lbCopyText) dom.lbCopyText.addEventListener('click', copyActivePrintText);
 
     dom.lbImg.addEventListener('error', () => {
-      if (!state.lightbox.open) return;
+      if (!state.lightbox.open || state.lightbox.mode !== 'scan') return;
       dom.lbImg.classList.add('hidden');
       dom.lbFallback.classList.remove('hidden');
     });
 
     // Wheel zoom on lightbox stage (raster scans only)
     dom.lbCanvas.addEventListener('wheel', (e) => {
-      if (!state.lightbox.open || state.lightbox.isPdf) return;
+      if (!state.lightbox.open || state.lightbox.mode !== 'scan' || state.lightbox.isPdf) return;
       e.preventDefault();
       zoomLightbox(e.deltaY < 0 ? 1.18 : 1 / 1.18);
     }, { passive: false });
 
     // Double-click quick zoom toggle (raster scans only)
     dom.lbCanvas.addEventListener('dblclick', (e) => {
-      if (!state.lightbox.open || state.lightbox.isPdf || dom.lbImg.classList.contains('hidden')) return;
+      if (!state.lightbox.open || state.lightbox.mode !== 'scan' || state.lightbox.isPdf || dom.lbImg.classList.contains('hidden')) return;
       e.preventDefault();
       if (state.lightbox.scale > 1.2) {
         resetLightboxTransform(true);
@@ -3457,7 +3890,7 @@
     let lbPanStartY = 0;
 
     dom.lbCanvas.addEventListener('pointerdown', (e) => {
-      if (!state.lightbox.open || state.lightbox.isPdf || e.button !== 0 || state.lightbox.scale <= 1.02) return;
+      if (!state.lightbox.open || state.lightbox.mode !== 'scan' || state.lightbox.isPdf || e.button !== 0 || state.lightbox.scale <= 1.02) return;
       lbDown = true;
       lbPointerId = e.pointerId;
       lbStartX = e.clientX;
@@ -3521,6 +3954,7 @@
     if (state.selectedId) renderDossier(state.selectedId);
     if (!dom.timelinePanel.classList.contains('hidden')) renderTimelineDrawer();
     if (dom.sourcesPanel && !dom.sourcesPanel.classList.contains('hidden')) renderSourcesDrawer();
+    if (state.lightbox.open && state.lightbox.mode === 'print') renderLightbox();
   }
 
   function initTheme() {
@@ -3639,25 +4073,39 @@
     // Global Keyboard Shortcuts (Lightbox first; then /, Escape, +, -, F)
     document.addEventListener('keydown', (e) => {
       if (state.lightbox.open) {
+        const inPrint = state.lightbox.mode === 'print';
         if (e.key === 'Escape') {
           e.preventDefault();
           closeLightbox();
+        } else if (e.key === 't' || e.key === 'T') {
+          e.preventDefault();
+          setLightboxMode(inPrint ? 'scan' : 'print');
         } else if (e.key === 'ArrowLeft') {
           e.preventDefault();
           stepLightbox(-1);
         } else if (e.key === 'ArrowRight') {
           e.preventDefault();
           stepLightbox(1);
-        } else if (!state.lightbox.isPdf && (e.key === '+' || e.key === '=')) {
+        } else if (inPrint && (e.key === '+' || e.key === '=')) {
+          e.preventDefault();
+          adjustPrintScale(0.1);
+        } else if (inPrint && (e.key === '-' || e.key === '_')) {
+          e.preventDefault();
+          adjustPrintScale(-0.1);
+        } else if (inPrint && e.key === '0') {
+          e.preventDefault();
+          state.lightbox.printScale = 1;
+          if (dom.lbPrintSheet) dom.lbPrintSheet.style.setProperty('--print-scale', '1');
+        } else if (!inPrint && !state.lightbox.isPdf && (e.key === '+' || e.key === '=')) {
           e.preventDefault();
           zoomLightbox(1.25);
-        } else if (!state.lightbox.isPdf && (e.key === '-' || e.key === '_')) {
+        } else if (!inPrint && !state.lightbox.isPdf && (e.key === '-' || e.key === '_')) {
           e.preventDefault();
           zoomLightbox(1 / 1.25);
-        } else if (!state.lightbox.isPdf && e.key === '0') {
+        } else if (!inPrint && !state.lightbox.isPdf && e.key === '0') {
           e.preventDefault();
           resetLightboxTransform(true);
-        } else if (!state.lightbox.isPdf && (e.key === 'r' || e.key === 'R')) {
+        } else if (!inPrint && !state.lightbox.isPdf && (e.key === 'r' || e.key === 'R')) {
           e.preventDefault();
           rotateLightbox();
         }
@@ -3765,6 +4213,7 @@
         activeDnaId: state.activeDnaId,
         archiveDocCount: ARCHIVE_DOCS.length,
         lightboxOpen: state.lightbox.open,
+        lightboxMode: state.lightbox.mode,
         nodes: state.layout.nodes
       }),
       activatePreset: (id) => activatePreset(id, { animate: false }),
@@ -3774,6 +4223,7 @@
       clearDnaHighlight,
       toggleLeftPanel,
       openLightbox,
+      setLightboxMode,
       closeLightbox,
       fitToViewport: () => fitToViewport({ animate: false })
     };

@@ -208,6 +208,11 @@
           <h2 id="lb-title" class="lb-title">Primary Source</h2>
         </div>
         <div class="lb-tools" role="toolbar" aria-label="Document viewer controls">
+          <div id="lb-view-toggle" class="lb-view-toggle" role="tablist" aria-label="Document display mode">
+            <button id="lb-mode-scan" class="lb-seg-btn active" type="button" role="tab" aria-selected="true" title="View original archival scan (T)">Scan</button>
+            <button id="lb-mode-print" class="lb-seg-btn" type="button" role="tab" aria-selected="false" title="View computer-printed transcript (T)">Typed Print</button>
+          </div>
+          <span class="lb-tool-sep" aria-hidden="true"></span>
           <span id="lb-raster-tools" class="lb-raster-tools">
             <button id="lb-zoom-out" class="lb-tool-btn" type="button" title="Zoom out (-)" aria-label="Zoom out">&minus;</button>
             <span id="lb-zoom-readout" class="lb-zoom-readout">100%</span>
@@ -215,6 +220,12 @@
             <button id="lb-zoom-reset" class="lb-tool-btn lb-tool-text" type="button" title="Reset view (0)">Reset</button>
             <span class="lb-tool-sep" aria-hidden="true"></span>
             <button id="lb-rotate" class="lb-tool-btn lb-tool-text" type="button" title="Rotate 90° clockwise (R)" aria-label="Rotate 90 degrees">&#8635; 90&deg;</button>
+            <span class="lb-tool-sep" aria-hidden="true"></span>
+          </span>
+          <span id="lb-print-tools" class="lb-print-tools hidden">
+            <button id="lb-font-down" class="lb-tool-btn lb-tool-text" type="button" title="Decrease print text size (-)" aria-label="Decrease text size">A&minus;</button>
+            <button id="lb-font-up" class="lb-tool-btn lb-tool-text" type="button" title="Increase print text size (+)" aria-label="Increase text size">A+</button>
+            <button id="lb-copy-text" class="lb-tool-btn lb-tool-text" type="button" title="Copy computer print text">Copy Text</button>
             <span class="lb-tool-sep" aria-hidden="true"></span>
           </span>
           <a id="lb-open-tab" class="lb-tool-btn lb-tool-text lb-tool-accent hidden" href="#" target="_blank" rel="noopener noreferrer" title="Open PDF in a new browser tab">Open PDF &#8599;</a>
@@ -242,14 +253,17 @@
               <line x1="9" y1="15" x2="15" y2="15"></line>
             </svg>
             <p class="lb-fallback-title">High-resolution scan image not found at relative path</p>
-            <p class="lb-fallback-text">To inspect primary source images when sharing the standalone HTML file, keep the <code>sources/</code> folder alongside it (or open <code>index.html</code> in the archive folder). Full citation and verified transcription notes remain below.</p>
+            <p class="lb-fallback-text">To inspect primary source images when sharing the standalone HTML file, keep the <code>sources/</code> folder alongside it (or open <code>index.html</code> in the archive folder). Full citation and verified transcription notes remain below, or press <strong>T</strong> for Typed Print.</p>
             <code id="lb-fallback-path" class="lb-fallback-path"></code>
           </div>
+        </div>
+        <div id="lb-print-view" class="lb-print-view hidden" role="tabpanel" aria-label="Computer-printed document transcript">
+          <article id="lb-print-sheet" class="lb-print-sheet"></article>
         </div>
         <button id="lb-next" class="lb-nav-btn lb-next" type="button" title="Next document (Right Arrow)" aria-label="Next document">&#8250;</button>
       </div>
 
-      <div class="lb-footer">
+      <div id="lb-footer" class="lb-footer">
         <div class="lb-meta-main">
           <div id="lb-citation-row" class="lb-citation-row">
             <span class="lb-meta-label">Citation</span>

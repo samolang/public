@@ -3,7 +3,7 @@
   const DATA = global.FAMILY_DATA;
   if (!DATA) return;
 
-  DATA.addPeople([
+  const PATERNAL_PEOPLE = [
     // =========================================================================
     // GENERATION 0 — CORE SUBJECT & PATERNAL SIBLINGS
     // =========================================================================
@@ -696,38 +696,133 @@
       branch: 'lang',
       generation: 3,
       status: 'verified',
-      tagline: 'Pickle magnate (~700 employees rivaling Heinz), owner of Eakins\'s "Baby at Play" & Glen Arm\'s $37,000 Guernsey bull',
-      summary: 'Born February 6, 1890, in Baltimore, Maryland, to Charles Conrad Lang and Elizabeth Kratz; died August 27, 1956, at age 66 (Baltimore Sun obit Aug. 28, 1956; buried Loudon Park Cemetery). Transformed C.C. Lang & Son (725 N. Haven St.) into a multi-state pickle and sauerkraut empire across MD, VA, NC, SC, NY, MI, and WI rivaling H.J. Heinz, while collecting fine art and champion Guernsey cattle at Langvalley Farm in Glen Arm.',
+      tagline: 'Head of "the world\'s largest packers of pickles and sauerkraut" (~700 staff), Eakins art patron, $37,000 Guernsey breeder & Orioles box holder',
+      summary: 'Born February 6, 1890, in Baltimore, Maryland, to Charles Conrad Lang and Elizabeth Kratz; died August 27, 1956, at Union Memorial Hospital, Baltimore, at age 66 (Baltimore Sun & Evening Sun obituaries Aug. 28, 1956; buried Loudon Park Cemetery; honored by Maryland House Resolution H.R. 63 on Mar. 13, 1957). Built his father\'s 1881 South Baltimore backyard pickle-wagon business into C.C. Lang & Son, Inc. (725 N. Haven St., incorporated 1934 for $300,000)—"the world\'s largest packers of pickles and sauerkraut," employing ~700 across MD, VA, SC, NC, NY, MI, and WI. Known for modesty and reserve, he was an active Lutheran, former youth baseball player with a Memorial Stadium Orioles box, fine-art collector lending to a $2.5M museum loan show alongside the Met and National Gallery, and champion Guernsey cattle breeder at Langvalley Farm (Glen Arm) with a second summer farm on the Choptank River near Cambridge, MD.',
       tidbits: [
         {
-          title: 'Multi-State Pickle & Kraut Empire (~700 Employees)',
-          text: 'Operated Baltimore HQ at 725 N. Haven St. (installed a Vincent Corp. pickle-waste press in 1955; still active in Aug. 1958 ICC Docket MC 117466; Leonard Paper moved into 725 N. Haven St. by 1979), a Black Creek, WI kraut plant (built c. 1946–48, sold 1956 to Frank Pure Food Co.), Midwest Division HQ in Fremont, MI, Virginia receiving stations (Crewe/Burkeville/Amelia/Blackstone/Church Road, 1946), and North Carolina plants (Washington 1931, Plymouth, Elizabeth City). Brands: Lang\'s Pickles, Real Kraut, Real Kool.',
+          title: '1930 Plant Acquisition → 1934 $300K Incorporation → 700-Employee Empire',
+          text: 'Before buying the former Gelfand Manufacturing Co. 2-story, 20,000-sq-ft concrete plant with rail siding at 725 Haven St. (Orangeville) in Dec. 1930 (from Kraft-Phoenix Cheese Corp.), the firm operated at 28 E. Wheeling St. & 1122–26 Race St. with branches in Hall, NY, Preston, MD, and Milford, VA. Incorporated C.C. Lang & Son, Inc. on Apr. 4, 1934 ($300,000 capital: 3,000 shares @ $100 par) with brother-in-law Henry Wittich and George H. Myers—scaling to ~700 employees across MD, VA, SC, NC, NY, MI, and WI before its corporate charter was forfeited in Oct. 1969.',
           confidence: 'verified'
         },
         {
-          title: 'Federal Labor Law Precedent: NLRB v. C.C. Lang & Son (1954)',
-          text: 'In NLRB v. C.C. Lang & Son, Inc., 102 N.L.R.B. 1667 (1953), enforced 212 F.2d 436 (6th Cir. Apr. 21, 1954)—arising in Michigan—the Sixth Circuit ruled Lang unlawfully refused to bargain under NLRA § 8(a) by claiming permanent impasse after the union dropped its wage demand. Still cited in labor-law scholarship.',
+          title: 'Jan. 7, 1953 Six-Alarm Fire at Monument & Haven Sts. ("Fire and Snow")',
+          text: 'Around 8:30 p.m. on Jan. 7, 1953 during a winter storm, a dramatic 6-alarm fire drew 36 Baltimore fire companies for 90 minutes, gutting one wing of the Monument & Haven Sts. pickle plant and slightly injuring three firemen—immortalized on page 34 of the Jan. 8, 1953 Baltimore Sun ("FIRE AND SNOW" / "PICKLE PLANT IS GUTTED BY 6-ALARM FIRE").',
           confidence: 'verified'
         },
         {
-          title: 'Record $37,000 Guernsey Bull (Dec. 1945 — Date Corrected!)',
-          text: 'Purchased the world-record $37,000 two-year-old Guernsey bull Curtiss Franchester Levity Ace in December 1945 (not 1948 as often cited) for Glen Arm\'s Langvalley Farm (now inside the 6,000+ acre Long Green Valley Historic District; MHT BA-1920 Lang-Dietz Farm sits at 5606 Glen Arm Rd).',
+          title: '1953 Fremont, MI 87-Day Strike & Sixth Circuit Precedent (1954)',
+          text: 'Following RWDSU-CIO Local 530\'s July 6, 1950 election and a 2.5-year NLRB ruling, workers struck the Fremont, MI plant on Aug. 11, 1953 (chronicled in the Nov. 5, 1953 Muskegon Chronicle). In NLRB v. C.C. Lang & Son, Inc., 102 N.L.R.B. 1667 (1953), enforced 212 F.2d 436 (6th Cir. Apr. 21, 1954), the Sixth Circuit established a frequently cited federal labor-law precedent on collective-bargaining impasse.',
           confidence: 'verified'
         },
         {
-          title: 'Thomas Eakins\'s "Baby at Play" Provenance Twist',
-          text: 'Per the National Gallery of Art (nga.gov), Lang bought Eakins\'s masterpiece from M. Knoedler & Co. in April 1946, consigned it back to Knoedler in 1950, and Knoedler sold it to John Hay Whitney in May 1954—meaning it hung in the Lang home from 1946 to 1950.',
+          title: 'World-Record $37,000 Guernsey Bull (Dec. 13, 1945 Evening Sun)',
+          text: 'Per The Evening Sun (Dec. 13, 1945, p. 39), Charles G. Lang of Langvalley Farms, Glen Arm paid a world-record $37,000 (breaking the prior $35,000 Guernsey record) for the 2-year-old Guernsey bull Curtiss Franchester Levity Ace from Otto Schnering (Curtiss Candy Co., Chicago) and Charles B. Bolton (Franchester Farms, Cleveland). Also kept a second summer farm on the Choptank River near Cambridge, MD.',
           confidence: 'verified'
         },
         {
-          title: '1951 Corporate Patent, 1940 FDA Seizure & 1950 Glen Arm Household',
-          text: 'C.C. Lang & Son held corporate patent US2536507A ("Agricultural picker and assorter", filed 1947, granted Jan. 2, 1951; inventor unnamed in open snippets) and a longitudinal cucumber slicer preserved at the Baltimore Museum of Industry. Earlier, FDA Notice of Judgment No. 30933 (Mar. 1940, U.S. v. 49 Cases of Peas) resulted in a misbranding condemnation decree. The 1950 Census on Glenarm Rd. documents Charles, Jennie, and Robert employing two Latvian Displaced Persons (D.P.) household workers.',
+          title: 'Fine Art Patronage: Eakins\'s "Baby at Play" & 1949 $2.5M Loan Exhibition',
+          text: 'Per the National Gallery of Art (nga.gov), Lang owned Thomas Eakins\'s masterpiece Baby at Play (bought Apr. 1946 from M. Knoedler & Co.; consigned back 1950). The March 12, 1949 Fort Worth Star-Telegram (p. 3) lists Charles G. Lang as a private lender to a $2,500,000 loan exhibition alongside the Metropolitan Museum, Boston MFA, National Gallery of Art, and Walters Art Gallery.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Orioles Box, Lutheran Faith, 1950 Latvian D.P. Staff & MD House Resolution H.R. 63',
+          text: 'His Aug. 28, 1956 Sun & Evening Sun obituaries recall his lifelong modesty, active Lutheran membership, youth baseball days, and Memorial Stadium Orioles box. Chairman of the Board at his death (sons Charles E. Lang President, Robert A. Lang VP), he was honored posthumously by Maryland House Resolution H.R. 63 (Mar. 13, 1957). The 1950 Census on Glenarm Rd. also records two Latvian Displaced Persons (D.P.) household workers; C.C. Lang & Son held 1951 corporate patent US2536507A ("Agricultural picker and assorter").',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: 'PDF tree correctly lists Baltimore, MD and 1890. Corrected bull purchase date from 1948 to Dec. 1945 and clarified MHT BA-1920 Lang-Dietz Farm address as 5606 Glen Arm Rd. Verified primary residential sequence: 309 Pontiac Ave. (1930) → 305 Northfield Pl. (1940) → Glen Arm Rd. (1942 draft & 1950 census).',
+      chartNotes: 'PDF tree correctly lists Baltimore, MD and 1890. Dec. 13, 1945 Evening Sun verifies the $37,000 bull was a 2-year-old Guernsey bull (breaking the prior $35,000 Guernsey record) bought from Otto Schnering & Charles B. Bolton. Residential sequence: 309 Potomac/Pontiac Ave. (1926–30) → 305 Northfield Pl. (1940) → Langvalley Farm, Glen Arm Rd. (1942–56) + Choptank River farm near Cambridge, MD.',
       documents: [
+        {
+          file: 'sources/charles-g-lang-1956-sun-p34-obit.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1956-sun-p34-obit.jpg',
+          title: 'Charles G. Lang — Aug. 28, 1956 Baltimore Sun Obituary (Page 34)',
+          year: 1956,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, August 28, 1956, p. 34 (Newspapers.com)',
+          notes: 'Front obituary detailing his death at Union Memorial Hospital (age 66), rise of C.C. Lang & Son into "the world\'s largest packers of pickles and sauerkraut" (~700 staff across 6 states), Orioles box, and farms in Glen Arm & on the Choptank River.'
+        },
+        {
+          file: 'sources/charles-g-lang-1956-sun-p13-obit.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1956-sun-p13-obit.jpg',
+          title: 'Charles G. Lang — Aug. 28, 1956 Baltimore Sun Obituary (Page 13 Continuation)',
+          year: 1956,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, August 28, 1956, p. 13 (Newspapers.com)',
+          notes: 'Continuation detailing surviving family (wife Jennie, sons Charles E. Lang President & Robert A. Lang VP, daughters), Lutheran faith, and Loudon Park Cemetery burial.'
+        },
+        {
+          file: 'sources/charles-g-lang-1956-eveningsun-obit.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1956-eveningsun-obit.jpg',
+          title: 'Charles Gottlieb Lang — Aug. 28, 1956 Baltimore Evening Sun Obituary',
+          year: 1956,
+          type: 'newspaper',
+          citation: 'The Evening Sun (Baltimore), August 28, 1956, p. 4 (Newspapers.com)',
+          notes: 'Evening Sun tribute noting his modest, reserved temperament, transition from Chairman of the Board, prize purebred cattle at Langvalley Farm, and summer farm on the Choptank River near Cambridge, MD.'
+        },
+        {
+          file: 'sources/cc-lang-1930-gelfand-plant-purchase.jpg',
+          thumb: 'sources/thumbs/cc-lang-1930-gelfand-plant-purchase.jpg',
+          title: 'C. C. Lang & Son Buys 725 Haven St. Plant — Dec. 5, 1930 Baltimore Sun',
+          year: 1930,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, December 5, 1930, p. 19 (Newspapers.com)',
+          notes: 'Reports acquisition of the former Gelfand Manufacturing Co. 2-story, 20,000-sq-ft concrete plant at 725 Haven St. (Orangeville) with railroad siding from Kraft-Phoenix Cheese Corp.; lists earlier sites (28 E. Wheeling St., 1122–26 Race St.) and branches in Hall, NY, Preston, MD, and Milford, VA.'
+        },
+        {
+          file: 'sources/cc-lang-1934-incorporation.jpg',
+          thumb: 'sources/thumbs/cc-lang-1934-incorporation.jpg',
+          title: 'C. C. Lang & Son, Inc. ($300,000 Incorporation) — April 4, 1934 Baltimore Sun',
+          year: 1934,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, April 4, 1934, p. 20 (Newspapers.com)',
+          notes: 'Incorporation notice for C. C. Lang & Son, Inc. by Charles G. Lang, brother-in-law Henry Wittich, and George H. Myers with $300,000 capital stock (3,000 shares @ $100 par).'
+        },
+        {
+          file: 'sources/charles-g-lang-1945-guernsey-bull.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1945-guernsey-bull.jpg',
+          title: 'Charles G. Lang Buys World-Record $37,000 Guernsey Bull — Dec. 13, 1945 Evening Sun',
+          year: 1945,
+          type: 'newspaper',
+          citation: 'The Evening Sun (Baltimore), December 13, 1945, p. 39 (Newspapers.com)',
+          notes: 'Confirms Langvalley Farms (Glen Arm) paid a world-record $37,000 for a 2-year-old Guernsey bull (beating prior $35,000 Guernsey mark) from Otto Schnering (Curtiss Candy Co.) and Charles B. Bolton (Franchester Farms).'
+        },
+        {
+          file: 'sources/charles-g-lang-1949-art-loan.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1949-art-loan.jpg',
+          title: 'Charles G. Lang Private Art Lender ($2.5M Loan Show) — March 12, 1949 Star-Telegram',
+          year: 1949,
+          type: 'newspaper',
+          citation: 'Fort Worth Star-Telegram, March 12, 1949, p. 3 (Newspapers.com)',
+          notes: 'Lists Charles G. Lang as private fine-art lender to a $2,500,000 loan exhibition alongside the Metropolitan Museum, Boston MFA, National Gallery of Art, and Walters Art Gallery.'
+        },
+        {
+          file: 'sources/cc-lang-1953-fire-photo.jpg',
+          thumb: 'sources/thumbs/cc-lang-1953-fire-photo.jpg',
+          title: '\'Fire and Snow\' — Jan. 8, 1953 C. C. Lang & Son Pickle Plant Fire Photo',
+          year: 1953,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, January 8, 1953, p. 34 (Newspapers.com)',
+          notes: 'Dramatic press photograph titled "FIRE AND SNOW" showing firemen battling the Jan. 7, 1953 six-alarm winter blaze at C.C. Lang & Son\'s Monument & Haven Sts. plant.'
+        },
+        {
+          file: 'sources/cc-lang-1953-six-alarm-fire.jpg',
+          thumb: 'sources/thumbs/cc-lang-1953-six-alarm-fire.jpg',
+          title: 'C. C. Lang Pickle Plant Gutted by 6-Alarm Fire — Jan. 8, 1953 Baltimore Sun',
+          year: 1953,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, January 8, 1953, p. 34 (Newspapers.com)',
+          notes: 'Full report ("PICKLE PLANT IS GUTTED BY 6-ALARM FIRE"): 36 fire companies fought 1.5 hours starting ~8:30 p.m. Jan. 7, 1953; one wing gutted, 3 firemen slightly injured.'
+        },
+        {
+          file: 'sources/cc-lang-1953-fremont-strike.jpg',
+          thumb: 'sources/thumbs/cc-lang-1953-fremont-strike.jpg',
+          title: 'C. C. Lang Fremont, MI Plant Strike & NLRB History — Nov. 5, 1953 Muskegon Chronicle',
+          year: 1953,
+          type: 'newspaper',
+          citation: 'The Muskegon Chronicle (MI), November 5, 1953, p. 45 (Newspapers.com)',
+          notes: 'Details RWDSU-CIO Local 530\'s July 6, 1950 NLRB election, 2.5-year NLRB ruling, and Aug. 11, 1953 strike at C.C. Lang & Son\'s Fremont, Michigan plant.'
+        },
         {
           file: 'sources/charles-g-lang-headstone.jpg',
           thumb: 'sources/thumbs/charles-g-lang-headstone.jpg',
@@ -784,12 +879,16 @@
         }
       ],
       sources: [
-        { label: 'German Marylanders — Charles Gottlieb Lang', url: 'https://www.germanmarylanders.org/' },
+        { label: 'Baltimore Sun — 725 Haven St. Plant Purchase (Dec. 5, 1930, p. 19)', url: 'https://www.newspapers.com/image/373478135/' },
+        { label: 'Baltimore Sun — C. C. Lang & Son $300K Incorporation (Apr. 4, 1934, p. 20)', url: 'https://www.newspapers.com/image/373828184/' },
+        { label: 'Evening Sun — World-Record $37,000 Guernsey Bull (Dec. 13, 1945, p. 39)', url: 'https://www.newspapers.com/image/369688565/' },
+        { label: 'Fort Worth Star-Telegram — $2.5M Loan Art Collection (Mar. 12, 1949, p. 3)', url: 'https://www.newspapers.com/image/637922621/' },
+        { label: 'Baltimore Sun — 6-Alarm Pickle Plant Fire Photo & Report (Jan. 8, 1953, p. 34)', url: 'https://www.newspapers.com/image/373684529/' },
+        { label: 'Muskegon Chronicle — Fremont, MI Plant Strike & NLRB (Nov. 5, 1953, p. 45)', url: 'https://www.newspapers.com/image/1078402080/' },
         { label: 'National Gallery of Art — Baby at Play Provenance', url: 'https://www.nga.gov/' },
         { label: 'NLRB v. C.C. Lang & Son, 212 F.2d 436 (Justia)', url: 'https://law.justia.com/' },
         { label: 'Baltimore Museum of Industry — C.C. Lang & Son', url: 'https://www.thebmi.org/' },
         { label: 'Maryland Historical Trust — BA-1920 (5606 Glen Arm Rd)', url: 'https://mht.maryland.gov/' },
-        { label: 'NIH/NLM — FDA Notice of Judgment No. 30933 (1940)', url: 'https://fdanj.nlm.nih.gov/' },
         { label: 'Google Patents — US2536507A (Corporate Assignee)', url: 'https://patents.google.com/patent/US2536507A/en' }
       ]
     },
@@ -925,6 +1024,11 @@
           confidence: 'verified'
         },
         {
+          title: 'Filming the Dionne Quintuplets at −20°F (Jan. 30, 1938 Baltimore Sun)',
+          text: 'The January 30, 1938 Baltimore Sun (p. 40) profiled his sub-zero RKO Pathé News shoot in Ontario: "First the cameras froze, then the microphones and finally the film. Production Manager Frank Donovan learned that even ink in a fountain pen can turn to black ice."',
+          confidence: 'verified'
+        },
+        {
           title: 'Pathé News Inc. VP Confirmed on 1940 WWII Draft Card',
           text: 'His primary October 1940 WWII Draft Registration Card lists employer "Pathé News Inc., 35 West 45th St., NYC" (confirming his role co-producing 1939\'s Television: An RCA Presentation and newsreel specials), while the April 1940 South Orange, NJ Census (240 Thorndon St.) lists him as Vice President earning $5,000/year.',
           confidence: 'verified'
@@ -1018,6 +1122,7 @@
         }
       ],
       sources: [
+        { label: 'Baltimore Sun Feature — Frank Donovan Filming Dionne Quints at −20°F (Jan. 30, 1938, p. 40)', url: 'https://www.newspapers.com/image/374038827/' },
         { label: 'Danbury News-Times Obituary — Frank R. Donovan (Sept. 27, 1975, p. 8)', url: 'https://www.newspapers.com/image/1316572472/?article=924d0404-4bd6-4be7-a0bb-fac7883a6db1' },
         { label: 'Ridgefield Press Obituary — Frank R. Donovan (Oct. 2, 1975, p. 2)', url: 'https://www.newspapers.com/image/1301263645/?article=bd14df12-3a4e-4c8f-9ddd-bdeca7bca5b6' },
         { label: '1910 Manhattan, 1930 Maplewood & 1940 South Orange Censuses + 1940 WWII Draft Card', url: 'https://www.ancestry.com/' },
@@ -1134,6 +1239,15 @@
           type: 'marriage',
           citation: 'New Hampshire Marriage Record (July 26, 1951, Nashua, NH)',
           notes: 'Documents 2nd marriage of Muriel Elinor (Fischer) Donovan (res. Buck Hill Falls, PA with father Mathias J. Fischer) to Don Richard Dayhoff on July 26, 1951.'
+        },
+        {
+          file: 'sources/don-dayhoff-1958-brattleboro-obit.jpg',
+          thumb: 'sources/thumbs/don-dayhoff-1958-brattleboro-obit.jpg',
+          title: 'Don R. Dayhoff — March 26, 1958 Brattleboro Reformer Obituary',
+          year: 1958,
+          type: 'newspaper',
+          citation: 'The Brattleboro Reformer (VT), March 26, 1958, p. 12 (Newspapers.com)',
+          notes: 'Obituary of husband Don R. Dayhoff (retired Parker Pen sales manager), naming widow Muriel and stepchildren Robert Donovan, Mrs. Robert Lang (Mara), and Mrs. Bayard Nicholas.'
         },
         {
           file: 'sources/muriel-donovan-1950-census.jpg',
@@ -1257,6 +1371,15 @@
           notes: 'Records death Mar. 25, 1958 (age 60) at Rockingham Memorial Hospital (res. Leach Rd., Saxtons River, VT), Parker Pen Co. Sales Manager, brain metastasis from primary lung carcinoma; informant Mrs. Muriel Dayhoff; cremated Mar. 27, 1958 at Gardner Earl Crematory, Troy, NY.'
         },
         {
+          file: 'sources/don-dayhoff-1958-brattleboro-obit.jpg',
+          thumb: 'sources/thumbs/don-dayhoff-1958-brattleboro-obit.jpg',
+          title: 'Don R. Dayhoff — March 26, 1958 Brattleboro Reformer Obituary',
+          year: 1958,
+          type: 'newspaper',
+          citation: 'The Brattleboro Reformer (VT), March 26, 1958, p. 12 (Newspapers.com)',
+          notes: 'Reports death of retired Parker Pen Co. sales manager Don R. Dayhoff, naming widow Muriel, stepson Robert Donovan, and stepdaughters Mrs. Robert Lang (Mara) and Mrs. Bayard Nicholas.'
+        },
+        {
           file: 'sources/dayhoff-donovan-1951-nh-marriage.jpg',
           thumb: 'sources/thumbs/dayhoff-donovan-1951-nh-marriage.jpg',
           title: 'Don Richard Dayhoff & Muriel Elinor Donovan — 1951 NH Marriage',
@@ -1267,6 +1390,7 @@
         }
       ],
       sources: [
+        { label: 'Brattleboro Reformer Obituary — Don R. Dayhoff (Mar. 26, 1958, p. 12)', url: 'https://www.newspapers.com/image/547980143/' },
         { label: 'Vermont Certificate of Death — State File #0798 (Mar. 25, 1958)', url: 'https://www.ancestry.com/' },
         { label: 'New Hampshire Marriage Record — Nashua, NH (July 26, 1951)', url: 'https://www.ancestry.com/' },
         { label: 'A History of Walpole, New Hampshire, Vol. II (1963)', url: 'https://archive.org/' }
@@ -1288,23 +1412,32 @@
       branch: 'lang',
       generation: 4,
       status: 'verified',
-      tagline: 'Founder of C.C. Lang & Son (1881) in Baltimore; 1910 Census lists "Pickles & Sour Kraut" at 1216 Hanover St.',
-      summary: 'Born July 29, 1853, in Baltimore, Maryland (exact dates verified on headstone), son of Hesse-Darmstadt immigrant baker Charles John Lang and Caroline Lisette Maria Muhly; died March 14, 1926, in Baltimore at age 72. Founded Baltimore pickle and sauerkraut manufacturer C.C. Lang & Son in 1881 at age ~27. Married German-born widow Elizabeth Kratz (formerly Eckhardt) and resided at 1213 and 1216 Hanover Street ("Pickles & Sour Kraut," 1900 & 1910 Censuses), outliving Elizabeth by nearly nine years.',
+      tagline: 'Founder of C.C. Lang & Son (1881) in Baltimore; Mar. 16, 1926 Sun notice & 1910 Census ("Pickles & Sour Kraut")',
+      summary: 'Born July 29, 1853, in Baltimore, Maryland (exact dates verified on headstone), son of Hesse-Darmstadt immigrant baker Charles John Lang and Caroline Lisette Maria Muhly; died March 14, 1926, in Baltimore at age 72 (Baltimore Sun notice Mar. 16, 1926, p. 24: funeral from son Charles G. Lang\'s home at 309 Potomac St., Brooklyn; interment Loudon Park Cemetery). Founded Baltimore pickle and sauerkraut manufacturer C.C. Lang & Son in 1881 at age ~27. Married German-born widow Elizabeth Kratz (formerly Eckhardt) and resided at 1213 and 1216 Hanover Street ("Pickles & Sour Kraut," 1900 & 1910 Censuses), outliving Elizabeth by nearly nine years.',
       tidbits: [
         {
-          title: 'Founded C.C. Lang & Son in 1881',
-          text: 'Matches the iconic initials "C.C. Lang" at age ~27 in 1881, launching the Baltimore pickle and sauerkraut business (explicitly recorded as "Pickles & Sour Kraut" on the 1910 Census at 1216 Hanover St.) that his son Charles Gottlieb Lang scaled to rival H.J. Heinz.',
+          title: 'Founded C.C. Lang & Son in 1881 (Confirmed in 1926 Sun Notice)',
+          text: 'Both the March 16, 1926 Baltimore Sun notice (p. 24) and the 1910 Census at 1216 Hanover St. ("Pickles & Sour Kraut") confirm he launched his Baltimore pickle and sauerkraut business in 1881—before his son Charles Gottlieb Lang scaled it into the world\'s largest pickle packer.',
           confidence: 'verified'
         },
         {
-          title: 'Primary Censuses & Headstone Correct Death Date to 1926',
-          text: 'The 1880, 1900 (1213 Hanover St.), and 1910 (1216 Hanover St.) Baltimore censuses confirm his Maryland birth to German-immigrant father Charles John Lang, while his headstone locks exact vital dates (July 29, 1853 – March 14, 1926).',
+          title: 'Primary Censuses, 1926 Sun Notice & Headstone Lock 1926 Passing',
+          text: 'The 1880, 1900 (1213 Hanover St.), and 1910 (1216 Hanover St.) Baltimore censuses confirm his Maryland birth to Hesse-Darmstadt father Charles John Lang; his headstone and Mar. 16, 1926 Baltimore Sun death notice (funeral from son Charles G. Lang\'s residence, 309 Potomac St., Brooklyn) lock his lifespan as July 29, 1853 – March 14, 1926.',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
-      chartNotes: 'Exact vital dates (July 29, 1853 – Mar. 14, 1926) and Maryland nativity now verified via primary headstone photograph and 1880/1900/1910 Baltimore censuses.',
+      chartNotes: 'Exact vital dates (July 29, 1853 – Mar. 14, 1926), 1881 pickle founding, and Loudon Park Cemetery burial verified via Mar. 16, 1926 Baltimore Sun notice, headstone photograph, and 1880/1900/1910 Baltimore censuses.',
       documents: [
+        {
+          file: 'sources/charles-c-lang-1926-sun-obit.jpg',
+          thumb: 'sources/thumbs/charles-c-lang-1926-sun-obit.jpg',
+          title: 'Charles Conrad Lang — March 16, 1926 Baltimore Sun Death Notice',
+          year: 1926,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, March 16, 1926, p. 24 (Newspapers.com)',
+          notes: 'Reports March 14, 1926 death, 1881 start of pickle business, funeral from son Charles G. Lang\'s residence at 309 Potomac St., Brooklyn, and Loudon Park Cemetery interment.'
+        },
         {
           file: 'sources/charles-c-lang-headstone.jpg',
           thumb: 'sources/thumbs/charles-c-lang-headstone.jpg',
@@ -1343,6 +1476,7 @@
         }
       ],
       sources: [
+        { label: 'Baltimore Sun Death Notice — Charles Conrad Lang (Mar. 16, 1926, p. 24)', url: 'https://www.newspapers.com/article/the-baltimore-sun-obituary-for-charles-c/212790974/' },
         { label: '1880, 1900 & 1910 Baltimore Federal Censuses + Headstone Photo', url: 'https://www.ancestry.com/' },
         { label: 'FamilySearch — Charles Conrad Lang & Elizabeth Kratz', url: 'https://www.familysearch.org/' },
         { label: 'German Marylanders — C.C. Lang & Son', url: 'https://www.germanmarylanders.org/' }
@@ -2178,8 +2312,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Homeopathic Physician & Martini Lutheran Founder',
-          text: 'After handing the bakery to son Christian post-war, Eberhard practiced homeopathic medicine on Light Street until his death in 1885. Elected 1st president of Martini German Evangelical Lutheran Church (org. May 1867), where descendants donated a "Christ Healing the Sick" stained-glass window and hung his portrait. Buried in Martini Lutheran\'s St. Paul\'s Cemetery inside Druid Hill Park (some FamilySearch indexes misattribute this to Kingsville, MD).',
+          title: 'Dr. Eberhard Muhly: 30 Years as a South Baltimore Homeopathic Physician (1885 Sun Notice!)',
+          text: 'His August 25, 1885 Baltimore Sun career & funeral notice (p. 4) reveals he was styled "Dr. Eberhard Muhly" (296 Light St.), having practiced as a homeopathic physician in South Baltimore continuously from 1855 until his death on August 22, 1885 (in his 84th year). Elected 1st president of Martini German Evangelical Lutheran Church (org. May 1867), where descendants donated a "Christ Healing the Sick" stained-glass window; funeral held at St. Paul\'s German Lutheran Church with interment in German Lutheran Cemetery inside Druid Hill Park.',
           confidence: 'verified'
         },
         {
@@ -2188,13 +2322,22 @@
           confidence: 'verified'
         },
         {
-          title: 'Birth & Immigration Dates Corrected',
-          text: 'German Marylanders erroneously prints "June 8, 1804 / immigrated ~1852." Primary CompGen OFB Rabenau (113 Muhly entries in Allendorf an der Lumda) and FamilySearch records confirm June 8, 1801, and Baltimore residence by March 1840 (marriage to Louisa Eitel & 1841–1858 Baltimore-born children).',
+          title: 'Birth & Immigration Dates Verified (June 1801; Baltimore 1836–1840)',
+          text: 'German Marylanders erroneously prints "June 8, 1804 / immigrated ~1852." Primary CompGen OFB Rabenau (113 Muhly entries in Allendorf an der Lumda) and the Aug. 25, 1885 Baltimore Sun confirm June 1801 birth; the 1885 Sun states he came to Baltimore in 1836, while Baltimore marriage records confirm his Mar. 29, 1840 wedding to Louisa Eitel and 1841–1858 Baltimore-born children.',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
       documents: [
+        {
+          file: 'sources/eberhard-muhly-1885-sun-obit.jpg',
+          thumb: 'sources/thumbs/eberhard-muhly-1885-sun-obit.jpg',
+          title: 'Dr. Eberhard Muhly — Aug. 25, 1885 Baltimore Sun Funeral & Career Notice',
+          year: 1885,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, August 25, 1885, p. 4 (Newspapers.com)',
+          notes: 'Major career notice for "Dr. Eberhard Muhly" (296 Light St.): born June 1801 in Germany, came to Baltimore in 1836, practiced as a South Baltimore homeopathic physician from 1855 until his death Aug. 22, 1885 (in his 84th year); funeral at St. Paul\'s German Lutheran Church, interment German Lutheran Cemetery (Druid Hill Park).'
+        },
         {
           file: 'sources/charles-j-lang-1880-census.jpg',
           thumb: 'sources/thumbs/charles-j-lang-1880-census.jpg',
@@ -2206,6 +2349,7 @@
         }
       ],
       sources: [
+        { label: 'Baltimore Sun — Dr. Eberhard Muhly Career & Funeral Notice (Aug. 25, 1885, p. 4)', url: 'https://www.newspapers.com/image/371778415/' },
         { label: '1880 Baltimore Federal Census (294 Light St.)', url: 'https://www.ancestry.com/' },
         { label: 'CompGen OFB Rabenau — Allendorf an der Lumda (113 Muhly Entries)', url: 'https://www.online-ofb.de/rabenau/' },
         { label: 'CompGen OFB Baltimore — Sister Christina Muhly (b. 1812 Allendorf)', url: 'https://www.online-ofb.de/baltimore/' },
@@ -2418,7 +2562,614 @@
         { label: 'CompGen OFB Rabenau — Lumda Valley Families', url: 'https://www.online-ofb.de/rabenau/' }
       ]
     }
-  ]);
+  ];
+
+  // ===========================================================================
+  // ARCHIVAL COMPUTER-PRINT TRANSCRIPTS & SOURCE URLS (All 53 Paternal Scans)
+  // Hydrated onto every paternal document for the Lightbox Scan | Typed Print toggle
+  // ===========================================================================
+  const PATERNAL_TRANSCRIPTS = {
+    'muriel-dayhoff-1965-nh-death-cert.jpg': {
+      transcript: [
+        '### STATE OF NEW HAMPSHIRE — CERTIFICATE OF DEATH',
+        'State File No.: 65-2421',
+        'Name of Deceased: Murial E. Dayhoff',
+        'Date of Death: April 20, 1965',
+        'Place of Death: Chesterfield Road, Keene, Cheshire County, New Hampshire',
+        'Length of Stay at Place: 15 Hours',
+        'Usual Residence: Walpole, Cheshire County, New Hampshire',
+        'Sex / Marital Status: Female — WIDOWED (Husband: Donald Dayhoff)',
+        'Date of Birth / Age: May 9, 1909 — Age 55 years, 11 months, 11 days',
+        'Birthplace (as typed): Brookline, New Hampshire [clerical mishearing of Brooklyn, New York]',
+        'Father: Mathaias J. Fischer',
+        'Mother: Unknown [verified elsewhere as Ella Amelia Haas]',
+        'Informant: Robert Donovan (son), Baltimore, Maryland',
+        '### MEDICAL CERTIFICATION',
+        'Cause of Death: Ingestion Monoxide Gas',
+        'ICD-7 Classification: W 973.1 (Self-inflicted poisoning by motor vehicle exhaust gas)',
+        'Manner of Death: SUICIDE',
+        'Autopsy Performed: YES',
+        'Certifying Medical Referee: James M. Ballou, M.D. ("* Seen after death"), dated April 23, 1965',
+        '### DISPOSITION',
+        'Method & Date: Cremation — April 27, 1965',
+        'Crematory: Springfield Cemetery, Springfield, Massachusetts',
+        'Funeral Director: Frank J. Foley',
+        '> Printed in the 1965 Walpole Annual Town Report (p. 110): "Apr. 20 | Keene | Murial E. Dayhoff | 55."'
+      ].join('\n')
+    },
+    'dayhoff-donovan-1951-nh-marriage.jpg': {
+      transcript: [
+        '### STATE OF NEW HAMPSHIRE — MARRIAGE RECORD',
+        'Date & Place of Marriage: July 26, 1951 — Nashua, Hillsborough County, New Hampshire',
+        'Groom: Don Richard Dayhoff',
+        'Bride: Muriel Elinor (Fischer) Donovan',
+        'Bride Residence: Buck Hill Falls, Monroe County, Pennsylvania (with father Mathias J. Fischer)',
+        'Bride Parents: Mathias J. Fischer & Ella Amelia Haas (last residence noted: Orange, New Jersey)',
+        'Prior Marital Status: Bride divorced from Frank Robert Donovan (1st marriage Dec. 25, 1925)'
+      ].join('\n')
+    },
+    'don-dayhoff-1958-vt-death-cert.jpg': {
+      transcript: [
+        '### STATE OF VERMONT — CERTIFICATE OF DEATH',
+        'State File No.: 0798',
+        'Name of Deceased: Don Richard Dayhoff',
+        'Date of Death: March 25, 1958',
+        'Place of Death: Rockingham Memorial Hospital, Bellows Falls, Windham County, Vermont',
+        'Usual Residence: Leach Road, Saxtons River, Town of Rockingham, Vermont',
+        'Date of Birth / Age: January 3, 1898 (Hutchinson, Kansas) — Age 60',
+        'Occupation: Sales Manager, Parker Pen Co. (formerly Lees Hill Rd., New Vernon, NJ)',
+        'Father: Insley Leyantis Dayhoff (born Indiana)',
+        'Mother: Almira Mossman / Bordeaux (born Indiana / Kansas)',
+        'Informant: Mrs. Muriel Dayhoff (wife)',
+        '### MEDICAL CERTIFICATION & DISPOSITION',
+        'Cause of Death: Brain metastasis secondary to primary bronchogenic (lung) carcinoma (onset 1954) & heart disease',
+        'Disposition: Cremated March 27, 1958 at Gardner Earl Crematory, Troy, New York'
+      ].join('\n')
+    },
+    'don-dayhoff-1958-brattleboro-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/547980143/',
+      transcript: [
+        '### THE BRATTLEBORO REFORMER — MARCH 26, 1958 (PAGE 12)',
+        'Subject: Don R. Dayhoff (1898–1958)',
+        'Residence: Saxtons River, Vermont',
+        'Career: Retired Sales Manager, Parker Pen Company',
+        'Date & Place of Death: March 25, 1958, Rockingham Memorial Hospital, Bellows Falls, Vermont',
+        '### SURVIVING FAMILY NAMED',
+        'Widow: Mrs. Muriel Dayhoff',
+        'Stepson: Robert Donovan',
+        'Stepdaughters: Mrs. Robert Lang [Mara Donovan Lang] and Mrs. Bayard Nicholas [Muriel Donovan Nicholas]',
+        '> Contemporary Vermont press confirmation linking Don R. Dayhoff directly to Muriel and all three Donovan children.'
+      ].join('\n')
+    },
+    'muriel-dayhoff-1961-walpole-deed.jpg': {
+      sourceUrl: 'https://www.nhdeeds.org/',
+      transcript: [
+        '### CHESHIRE COUNTY REGISTRY OF DEEDS — WARRANTY DEED',
+        'Book & Page: Volume 686, Page 34',
+        'Date Executed: September 7, 1961 (Recorded September 12, 1961)',
+        'Grantors: Guy H. Bemis & Marion K. Bemis, of Walpole, Cheshire County, New Hampshire',
+        'Grantee: Muriel E. Dayhoff, of Saxtons River, Town of Rockingham, Windham County, Vermont',
+        'Property Conveyed: 5.9 acres — Sparhawk Hill Farm (North Road, East End, Walpole, NH), part of the Dec. 9, 1958 Sherwin tract (Vol. 651, p. 438)',
+        '> Establishes Muriel E. Dayhoff\'s exact move from Saxtons River, VT to Sparhawk Hill Farm in Walpole, NH.'
+      ].join('\n')
+    },
+    'muriel-dayhoff-1966-estate-deed.jpg': {
+      sourceUrl: 'https://www.nhdeeds.org/',
+      transcript: [
+        '### CHESHIRE COUNTY REGISTRY OF DEEDS — EXECUTOR FIDUCIARY DEED',
+        'Book & Page: Volume 748, Page 98 (Recorded March 21, 1966)',
+        'Probate License: Cheshire County Probate Court License dated March 18, 1966 (following Oct. 1, 1965 license for Sparhawk Hill)',
+        'Grantor: Robert F. Donovan, of Baltimore, Baltimore County, Maryland, executor under the will of Muriel E. Dayhoff, late of Walpole, New Hampshire',
+        'Grantee: Penelope R. Otis',
+        'Consideration: $14,000.00',
+        'Property Conveyed: 9.15 acres of the Ramsay Hill Road tract (acquired by Muriel E. Dayhoff from Ethel O./R. Selkirk on May 1, 1964, Vol. 719, p. 226)',
+        '### RELATED ESTATE CONVEYANCES',
+        'Oct. 15, 1965 Fiduciary Deed: Executor Robert F. Donovan sold 5.9-acre Sparhawk Hill Farm for $30,000.00 to Reginald F. & Marion S. Cahalane (Albuquerque, NM)',
+        'Joint Heirs Warranty Deed: Remaining 20.4 acres (surveyed Mar. 1966 by Heman Chase) conveyed to Alexander E. & Barbara K. Breckwoldt (Keene, NH) jointly by Robert F. Donovan (married, Big Sky, Gallatin Co., MT), Mara D. Lang now Mara Dudrow (married, Baltimore, MD), and Muriel D. Nicholas (single, Ridgefield, Fairfield Co., CT)'
+      ].join('\n')
+    },
+    'muriel-donovan-1950-census.jpg': {
+      transcript: [
+        '### 1950 UNITED STATES FEDERAL CENSUS — BALTIMORE, MARYLAND',
+        'Address: 37 Club Road, Roland Park, Baltimore, Maryland (steps from Friends School of Baltimore)',
+        '### HOUSEHOLD ENUMERATION',
+        '- Muriel E. Donovan — Head, Female, Divorced (age ~40, born New York)',
+        '- Robert Donovan — Son, Age 22',
+        '- Mara Donovan — Daughter, Age 17 (Friends School of Baltimore Class of 1950)',
+        '> Captures Muriel living in Roland Park with Robert and Mara just before Mara\'s marriage to Robert A. Lang and Muriel\'s 1951 marriage to Don Dayhoff.'
+      ].join('\n')
+    },
+    'mathias-fischer-1910-census.jpg': {
+      transcript: [
+        '### 1910 UNITED STATES FEDERAL CENSUS — BROOKLYN, NEW YORK',
+        'Location: 390 Crescent Street, Brooklyn, Kings County, New York',
+        '### HOUSEHOLD ENUMERATION',
+        '- Mathias J. Fischer — Head, born Apr. 1886, New York; Occupation: Bank Clerk (Corn Exchange Bank)',
+        '- Ella Amelia (Haas) Fischer — Wife, born Dec. 1888, New York (married Apr. 2, 1907)',
+        '- Muriel Fischer — Daughter, infant (born May 9, 1909 at 775 Washington Ave., Brooklyn, Cert #14183)',
+        '> Primary proof refuting earlier Vienna assumptions and establishing Mathias J. Fischer & Ella Haas as Muriel\'s NYC-born parents.'
+      ].join('\n')
+    },
+    'mathias-fischer-1918-wwi-draft.jpg': {
+      transcript: [
+        '### WORLD WAR I DRAFT REGISTRATION CARD — SEPTEMBER 10, 1918',
+        'Full Name: Mathias Joseph Fischer',
+        'Date of Birth: April 23, 1886 (Age 32)',
+        'Residence: 63 Essex Avenue, Orange, Essex County, New Jersey',
+        'Employer: Corn Exchange Bank, 13 William Street, New York City',
+        'Nearest Relative: Ella Fischer (wife), 63 Essex Avenue, Orange, New Jersey',
+        '> Proves Ella Amelia (Haas) Fischer was alive on Sept. 10, 1918—six months before her March 4, 1919 death at 63 Essex Ave.'
+      ].join('\n')
+    },
+    'mathias-fischer-1920-census.jpg': {
+      transcript: [
+        '### 1920 UNITED STATES FEDERAL CENSUS — BLOOMFIELD, NEW JERSEY',
+        'Location: Bloomfield, Essex County, New Jersey',
+        '### HOUSEHOLD ENUMERATION',
+        '- Mathias J. Fischer — Head, Age 33, WIDOWED, born New York; Banker',
+        '- Muriel Fischer — Daughter, Age 10, born New York',
+        '> Confirms Mathias raising 10-year-old Muriel alone following Ella Amelia Haas\'s March 4, 1919 passing.'
+      ].join('\n')
+    },
+    'mathias-fischer-1965-pa-death-cert.jpg': {
+      transcript: [
+        '### COMMONWEALTH OF PENNSYLVANIA — CERTIFICATE OF DEATH',
+        'Certificate No.: 070409-65',
+        'Name of Deceased: Mathias Joseph Fischer',
+        'Date of Death: July 30, 1965 (just 101 days after daughter Muriel\'s Apr. 20, 1965 death)',
+        'Place of Death: Buck Hill Falls, Monroe County, Pennsylvania',
+        'Date of Birth / Age: April 23, 1886 (New York City) — Age 79',
+        'Occupation: Retired Banker (Corn Exchange Bank)',
+        'Surviving Spouse: Laura Mervin Fischer (2nd wife)',
+        'Father: Mathias J. Fischer Sr. (born Germany)',
+        'Mother: Louise Draeger (born Maryland)',
+        '### MEDICAL & DISPOSITION',
+        'Cause of Death: Myocardial failure due to metastatic carcinoma',
+        'Disposition: Cremated July 31, 1965 at Rosedale Crematory, Orange, New Jersey'
+      ].join('\n')
+    },
+    'ella-haas-fischer-1919-nyt-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/20480242/?article=51b6df37-8523-4567-a10d-662414a6deb8',
+      transcript: [
+        '### THE NEW YORK TIMES — MARCH 6, 1919 (PAGE 11)',
+        'Subject: Ella Amelia (Haas) Fischer',
+        'Date of Death: March 4, 1919',
+        'Residence: 63 Essex Avenue, Orange, Essex County, New Jersey',
+        'Age: In her 31st year (born Dec. 28, 1888, Brooklyn — age 30; daughter Muriel was 9)',
+        '> Locks the exact date of Ella\'s passing right inside the 1918–1919 Spanish Flu pandemic window recalled on the family chart.'
+      ].join('\n')
+    },
+    'ella-haas-fischer-1919-nj-death-index.jpg': {
+      transcript: [
+        '### NEW JERSEY STATE DEATH INDEX — MARCH 1919',
+        'Name: Ella A. Fischer',
+        'Month & Year of Death: March 1919 (March 4, 1919 per NYT notice)',
+        'Place of Death: Orange, Essex County, New Jersey'
+      ].join('\n')
+    },
+    'frank-donovan-1910-census.jpg': {
+      transcript: [
+        '### 1910 UNITED STATES FEDERAL CENSUS — MANHATTAN, NEW YORK',
+        'Location: West 146th Street, Manhattan, New York',
+        '### HOUSEHOLD ENUMERATION',
+        '- Frank T. Donovan — Head, Age 26, born Massachusetts [Frank Timothy Donovan, b. July 6, 1884, Wilbraham, MA]',
+        '- Lottie Donovan — Wife, Age 30, born New York [Margaret Charlotte "Lottie" O\'Donnell, 1876–1940]',
+        '- Frank Donovan — Son, Age 4, born New York [Frank Robert Donovan, b. June 6, 1906]',
+        '- Sarah J. O\'Donnell — Mother-in-law, Age 59, Widowed, born New York [Sarah J. Mayfield, c. 1851–1915]',
+        '> Definitively resolves the Donovan parent conflict and rules out FamilySearch\'s unrelated John Q. Donovan × Naomi DeGraw pair.'
+      ].join('\n')
+    },
+    'donovan-fischer-1925-nyc-marriage-index.jpg': {
+      transcript: [
+        '### NEW YORK CITY MARRIAGE LICENSE INDEX — DECEMBER 1925',
+        'Groom: Frank Robert Donovan (born June 6, 1906)',
+        'Bride: Muriel Ethel Fischer (born May 9, 1909, Brooklyn)',
+        'Wedding Date: December 25, 1925 (Christmas Day)'
+      ].join('\n')
+    },
+    'frank-donovan-1930-census.jpg': {
+      transcript: [
+        '### 1930 UNITED STATES FEDERAL CENSUS — MAPLEWOOD, NEW JERSEY',
+        'Location: Maplewood, Essex County, New Jersey',
+        '### HOUSEHOLD ENUMERATION',
+        '- Frank R. Donovan — Head, Age 23, born New York; Occupation: Advertising Salesman',
+        '- Muriel Donovan — Wife, Age 20, born New York',
+        '- Robert Donovan — Son (born May 25, 1928)',
+        '- Muriel Donovan — Daughter (born July 2, 1929)'
+      ].join('\n')
+    },
+    'frank-donovan-1940-census.jpg': {
+      transcript: [
+        '### 1940 UNITED STATES FEDERAL CENSUS — SOUTH ORANGE, NEW JERSEY',
+        'Address: 240 Thorndon Street, South Orange, Essex County, New Jersey',
+        '### HOUSEHOLD ENUMERATION',
+        '- Frank R. Donovan — Head, Age 33, born New York; Occupation: Vice President; 1939 Income: $5,000',
+        '- Muriel E. Donovan — Wife, Age 30, born New York',
+        '- Robert Donovan — Son, Age 11',
+        '- Muriel Donovan — Daughter, Age 10',
+        '- Mara Donovan — Daughter, Age 7, born New Jersey'
+      ].join('\n')
+    },
+    'frank-donovan-1940-wwii-draft.jpg': {
+      transcript: [
+        '### WORLD WAR II DRAFT REGISTRATION CARD — OCTOBER 1940',
+        'Full Name: Frank Robert Donovan',
+        'Date & Place of Birth: June 6, 1906 — New York, New York',
+        'Residence: 240 Thorndon Street, South Orange, Essex County, New Jersey',
+        'Employer: Pathé News Inc., 35 West 45th Street, New York City',
+        '> Primary federal proof linking Mara Donovan\'s father directly to Pathé News Inc. in Manhattan.'
+      ].join('\n')
+    },
+    'frank-donovan-1975-danbury-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/1316572472/?article=924d0404-4bd6-4be7-a0bb-fac7883a6db1',
+      transcript: [
+        '### THE NEWS-TIMES (DANBURY, CT) — SEPTEMBER 27, 1975 (PAGE 8)',
+        'Subject: Frank R. Donovan (June 6, 1906 – Sept. 26, 1975)',
+        'Residence: 15 Glory Road, Weston, Connecticut',
+        'Place of Death: Norwalk Hospital, Norwalk, Connecticut (CT Death File #18344)',
+        '### CAREER HIGHLIGHTS REPORTED',
+        '- New York advertising copywriter who became an agency Vice President at age 20',
+        '- Business Manager of Wall Street Magazine',
+        '- Vice President of Pathé News Inc.',
+        '- Producer of short subjects for RKO, winning TWO Academy Awards in one year (Dionne Quintuplets & Information Please)',
+        '- Producer of industrial and public-relations films for General Motors and Chrysler',
+        '- Full-time freelance author starting in 1958, writing 32 published books (American Heritage, Horizon, Dodd, Mead)'
+      ].join('\n')
+    },
+    'frank-donovan-1975-ridgefield-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/1301263645/?article=bd14df12-3a4e-4c8f-9ddd-bdeca7bca5b6',
+      transcript: [
+        '### THE RIDGEFIELD PRESS (CT) — OCTOBER 2, 1975 (PAGE 2)',
+        'Subject: Frank R. Donovan, Author & Film Executive',
+        'Date & Place of Death: September 26, 1975, Norwalk Hospital (res. 15 Glory Rd., Weston, CT)',
+        '### SURVIVING FAMILY NAMED',
+        'Wife: Joan Douglas (Gwendolyn Joan Orner, m. Nov. 15, 1947)',
+        'Daughters: Mrs. Muriel Nicholas and Mrs. Mara Lang (Baltimore, Maryland)',
+        'Sons: Robert Donovan (Baltimore, Maryland), Lt. Michael Donovan (U.S. Navy), and Kevin Donovan (Weston, Connecticut)',
+        '> Locks 100% identity between Mara Donovan Lang\'s father and the two-time Oscar-winning RKO / Pathé News executive and 32-book historian.'
+      ].join('\n')
+    },
+    'robert-a-lang-1946-draft.jpg': {
+      transcript: [
+        '### SELECTIVE SERVICE REGISTRATION CARD — OCTOBER 1946',
+        'Full Name: Robert Allen Lang',
+        'Date & Place of Birth: September 30, 1928 — Baltimore, Maryland (corrects PDF chart\'s 1929)',
+        'Residence: Glen Arm, Baltimore County, Maryland',
+        'School / Employer: Student, McDonogh School',
+        'Contact Person: Charles G. Lang (father), Glen Arm, Maryland'
+      ].join('\n')
+    },
+    'charles-g-lang-1956-sun-p34-obit.jpg': {
+      transcript: [
+        '### THE BALTIMORE SUN — AUGUST 28, 1956 (PAGE 34)',
+        'Headline: Charles G. Lang, Pickle Packer, Dies at 66',
+        'Date & Place of Death: August 27, 1956 — Union Memorial Hospital, Baltimore, Maryland',
+        'Corporate Role: Chairman of the Board, C. C. Lang & Son, Inc. (725 N. Haven St.)',
+        'Scale of Business: Expanded his father\'s 1881 South Baltimore backyard pickle-wagon trade into "the world\'s largest packers of pickles and sauerkraut," employing ~700 across plants in Maryland, Virginia, South Carolina, North Carolina, New York, and Michigan',
+        'Estates & Recreation: Purebred Guernsey cattle breeder at Langvalley / Long Valley Farm in Glen Arm; second summer farm on the Choptank River near Cambridge, MD; youth baseball player who maintained a Memorial Stadium Orioles box',
+        '> Posthumously honored by Maryland House of Delegates Resolution H.R. 63 (March 13, 1957).'
+      ].join('\n')
+    },
+    'charles-g-lang-1956-sun-p13-obit.jpg': {
+      transcript: [
+        '### THE BALTIMORE SUN — AUGUST 28, 1956 (PAGE 13 CONTINUATION)',
+        'Subject: Charles Gottlieb Lang (1890–1956)',
+        'Company Succession: Sons Charles E. Lang (President) and Robert A. Lang (Vice President) of C. C. Lang & Son, Inc.',
+        'Survivors: Wife Genevieve "Jennie" (Koenig) Lang, sons Charles E. and Robert A., and daughters Elizabeth and Charlotte Downey',
+        'Faith & Burial: Active Lutheran layman; interment at Loudon Park Cemetery, Baltimore',
+        'Note: C. C. Lang & Son, Inc. corporate charter was later forfeited in October 1969.'
+      ].join('\n')
+    },
+    'charles-g-lang-1956-eveningsun-obit.jpg': {
+      transcript: [
+        '### THE EVENING SUN (BALTIMORE) — AUGUST 28, 1956 (PAGE 4)',
+        'Subject: Charles Gottlieb Lang (Feb. 6, 1890 – Aug. 27, 1956)',
+        'Character & Civic Life: Remembered across Baltimore industry for modesty and quiet reserve despite leading the world\'s largest pickle and sauerkraut packing operation',
+        'Farms: Raised champion purebred cattle at Langvalley Farm in Glen Arm and summered on his Choptank River farm near Cambridge, Maryland',
+        'Interment: Loudon Park Cemetery, Baltimore, Maryland'
+      ].join('\n')
+    },
+    'cc-lang-1930-gelfand-plant-purchase.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/373478135/',
+      transcript: [
+        '### THE BALTIMORE SUN — DECEMBER 5, 1930 (PAGE 19)',
+        'Transaction: C. C. Lang & Son purchases the former Gelfand Manufacturing Company plant',
+        'New Headquarters: 725 Haven Street (Orangeville), Baltimore — 2-story concrete building, 20,000 sq. ft., private railroad siding, on a 2-acre tract',
+        'Seller Background: Gelfand Manufacturing Co. had previously been acquired by Kraft-Phoenix Cheese Corp.',
+        'Prior Baltimore Quarters: 28 East Wheeling Street & 1122–26 Race Street',
+        'Early Out-of-State Branches: Hall, New York; Preston, Maryland; and Milford, Virginia'
+      ].join('\n')
+    },
+    'cc-lang-1934-incorporation.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/373828184/',
+      transcript: [
+        '### THE BALTIMORE SUN — APRIL 4, 1934 (PAGE 20)',
+        'Corporate Filing: Incorporation of C. C. Lang & Son, Inc.',
+        'Incorporators: Charles G. Lang, Henry Wittich (brother-in-law), and George H. Myers',
+        'Authorized Capital Stock: $300,000 (3,000 shares at $100 par value)'
+      ].join('\n')
+    },
+    'charles-g-lang-1945-guernsey-bull.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/369688565/',
+      transcript: [
+        '### THE EVENING SUN (BALTIMORE) — DECEMBER 13, 1945 (PAGE 39)',
+        'Buyer: Charles G. Lang, Langvalley Farms, Glen Arm, Maryland',
+        'Purchase Price: $37,000 — breaking the prior $35,000 world record for the Guernsey breed',
+        'Animal: 2-year-old purebred Guernsey bull (Curtiss Franchester Levity Ace)',
+        'Sellers: Otto Schnering (Curtiss Candy Co., Chicago) and Charles B. Bolton (Franchester Farms, Cleveland)',
+        '> Primary contemporary press confirmation correcting later misreadings: the record $37,000 bull was a 2-year-old Guernsey.'
+      ].join('\n')
+    },
+    'charles-g-lang-1949-art-loan.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/637922621/',
+      transcript: [
+        '### FORT WORTH STAR-TELEGRAM — MARCH 12, 1949 (PAGE 3)',
+        'Headline: "Art Lovers Crowd Library to View $2,500,000 Loan Collection Opening"',
+        'Private Lender Named: Charles G. Lang (Baltimore / Glen Arm, Maryland)',
+        'Institutional Co-Lenders: Metropolitan Museum of Art, Museum of Fine Arts Boston, National Gallery of Art, and Walters Art Gallery',
+        '> Places Charles G. Lang\'s private art collection directly alongside America\'s foremost museums during the years he owned Thomas Eakins\'s "Baby at Play" (1946–1950).'
+      ].join('\n')
+    },
+    'cc-lang-1953-fire-photo.jpg': {
+      sourceUrl: 'https://www.newspapers.com/article/the-baltimore-sun-january-8-1953-lpc/145324171/',
+      transcript: [
+        '### THE BALTIMORE SUN — JANUARY 8, 1953 (PAGE 34 PHOTOGRAPH)',
+        'Caption: "FIRE AND SNOW"',
+        'Scene: Baltimore firefighters directing heavy hose streams into the snow-swept, blazing C. C. Lang & Son pickle plant at Monument & Haven Streets on the night of January 7, 1953.'
+      ].join('\n')
+    },
+    'cc-lang-1953-six-alarm-fire.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/373684529/',
+      transcript: [
+        '### THE BALTIMORE SUN — JANUARY 8, 1953 (PAGE 34)',
+        'Headline: "PICKLE PLANT IS GUTTED BY 6-ALARM FIRE"',
+        'Date & Time: January 7, 1953, beginning ~8:30 p.m. during snow',
+        'Location: C. C. Lang & Son, Inc., Monument & Haven Streets, East Baltimore',
+        'Response & Damage: 36 fire companies fought the blaze for 1.5 hours; one wing of the plant was gutted and three firemen suffered minor injuries.'
+      ].join('\n')
+    },
+    'cc-lang-1953-fremont-strike.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/1078402080/',
+      transcript: [
+        '### THE MUSKEGON CHRONICLE (MI) — NOVEMBER 5, 1953 (PAGE 45)',
+        'Subject: 87-Day Strike & NLRB History at C. C. Lang & Son\'s Fremont, Michigan Plant',
+        'Union: RWDSU-CIO Local 530',
+        'Chronology: July 6, 1950 NLRB union election → 2.5-year NLRB administrative ruling (102 N.L.R.B. 1667) → August 11, 1953 plant strike → preceded the landmark Sixth Circuit enforcement decision NLRB v. C.C. Lang & Son, Inc., 212 F.2d 436 (Apr. 21, 1954).'
+      ].join('\n')
+    },
+    'charles-g-lang-headstone.jpg': {
+      transcript: [
+        '### LOUDON PARK CEMETERY — HEADSTONE INSCRIPTION',
+        'Name: Charles Gottlieb Lang',
+        'Dates: February 6, 1890 – August 27, 1956',
+        'Location: Loudon Park Cemetery, Baltimore, Maryland'
+      ].join('\n')
+    },
+    'jennie-koenig-lang-headstone.jpg': {
+      transcript: [
+        '### LOUDON PARK CEMETERY — HEADSTONE INSCRIPTION',
+        'Name: Genevieve I. "Jennie" (Koenig) Lang',
+        'Dates: May 1, 1891 – April 25, 1983',
+        'Location: Loudon Park Cemetery, Baltimore, Maryland'
+      ].join('\n')
+    },
+    'jennie-koenig-lang-1983-sun-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/377525163/?article=8432d5bd-2cb6-44e8-b7b0-cc91c8fbefa3',
+      transcript: [
+        '### THE BALTIMORE SUN — APRIL 27, 1983 (PAGE 47)',
+        'Subject: Jennie (Koenig) Lang (May 1, 1891 – Apr. 25, 1983)',
+        'Widow of: Charles Gottlieb Lang (d. Aug. 27, 1956)',
+        'Surviving Children: Charles E. Lang, Charlotte Downey, and Robert A. Lang',
+        'Surviving Sisters: Alverta Narer and Lillian Braun',
+        'Interment: Loudon Park Cemetery, Baltimore, Maryland'
+      ].join('\n')
+    },
+    'charlotte-lang-1922-birth-cert.jpg': {
+      transcript: [
+        '### BALTIMORE CITY — CERTIFICATE OF BIRTH (1922)',
+        'Child: Charlotte Emma Lang',
+        'Year & Place: 1922 — Baltimore, Maryland',
+        'Father: Charles Gottlieb Lang',
+        'Mother: Genevieve "Jennie" Koenig'
+      ].join('\n')
+    },
+    'charles-g-lang-1930-census.jpg': {
+      transcript: [
+        '### 1930 UNITED STATES FEDERAL CENSUS — BALTIMORE, MARYLAND',
+        'Address: 309 Pontiac Avenue, Baltimore, Maryland',
+        '### HOUSEHOLD ENUMERATION',
+        '- Charles G. Lang — Head, Age 40, born Maryland; Pickle Manufacturer',
+        '- Jennie (Koenig) Lang — Wife, Age 38, born Maryland',
+        '- Elizabeth Mary Lang — Daughter (b. 1915)',
+        '- Charles E. "Bud" Lang — Son (b. 1917)',
+        '- Charlotte Emma Lang — Daughter (b. 1922)',
+        '- Robert Allen Lang — Son (b. Sept. 30, 1928)'
+      ].join('\n')
+    },
+    'charles-g-lang-1940-census.jpg': {
+      transcript: [
+        '### 1940 UNITED STATES FEDERAL CENSUS — BALTIMORE, MARYLAND',
+        'Address: 305 Northfield Place, Baltimore, Maryland',
+        '### HOUSEHOLD ENUMERATION',
+        '- Charles G. Lang — Head, Age 50, Executive, C. C. Lang & Son',
+        '- Jennie Lang — Wife, Age 48',
+        '- Robert A. Lang — Son, Age 11'
+      ].join('\n')
+    },
+    'charles-g-lang-1942-wwii-draft.jpg': {
+      transcript: [
+        '### WORLD WAR II DRAFT REGISTRATION CARD ("OLD MAN\'S DRAFT") — 1942',
+        'Full Name: Charles Gottlieb Lang',
+        'Date & Place of Birth: February 6, 1890 — Baltimore, Maryland',
+        'Residence: Glenarm, Baltimore County, Maryland',
+        'Employer: C. C. Lang & Son, Inc., 725 N. Haven Street, Baltimore'
+      ].join('\n')
+    },
+    'charles-g-lang-1950-census.jpg': {
+      transcript: [
+        '### 1950 UNITED STATES FEDERAL CENSUS — BALTIMORE COUNTY, MARYLAND',
+        'Address: Glenarm Road, Glen Arm, Baltimore County, Maryland',
+        '### HOUSEHOLD ENUMERATION',
+        '- Charles G. Lang — Head, Age 60, President / Pickle Packing',
+        '- Jennie Lang — Wife, Age 58',
+        '- Robert A. Lang — Son, Age 21',
+        '- Household Staff: Two post-WWII Latvian Displaced Persons (D.P.) household workers'
+      ].join('\n')
+    },
+    'charles-c-lang-1926-sun-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/article/the-baltimore-sun-obituary-for-charles-c/212790974/',
+      transcript: [
+        '### THE BALTIMORE SUN — MARCH 16, 1926 (PAGE 24)',
+        'Subject: Charles Conrad Lang (July 29, 1853 – March 14, 1926)',
+        'Business Legacy: Noted as having started making pickles in Baltimore in 1881 (founder of C. C. Lang & Son)',
+        'Funeral Location: Residence of son Charles G. Lang, 309 Potomac Street, Brooklyn (Baltimore)',
+        'Interment: Loudon Park Cemetery, Baltimore, Maryland'
+      ].join('\n')
+    },
+    'charles-c-lang-headstone.jpg': {
+      transcript: [
+        '### BALTIMORE CEMETERY — HEADSTONE INSCRIPTION',
+        'Name: Charles Conrad Lang',
+        'Dates: July 29, 1853 – March 14, 1926',
+        'Spouse: Elizabeth (Kratz) Lang (July 30, 1847 – May 7, 1917)'
+      ].join('\n')
+    },
+    'charles-c-lang-1900-census.jpg': {
+      transcript: [
+        '### 1900 UNITED STATES FEDERAL CENSUS — BALTIMORE, MARYLAND',
+        'Address: 1213 Hanover Street, South Baltimore, Maryland',
+        '### HOUSEHOLD ENUMERATION',
+        '- Charles C. Lang — Head, born July 1853, Maryland (parents born Germany)',
+        '- Elizabeth (Kratz) Lang — Wife, born July 1847, Germany; Immigrated 1865; 11 children born / 8 living',
+        '- Children: Including 9-year-old Charles Gottlieb Lang (born Feb. 1890, Maryland)'
+      ].join('\n')
+    },
+    'charles-c-lang-1910-census.jpg': {
+      transcript: [
+        '### 1910 UNITED STATES FEDERAL CENSUS — BALTIMORE, MARYLAND',
+        'Address: 1216 Hanover Street, South Baltimore, Maryland',
+        '### HOUSEHOLD ENUMERATION',
+        '- Charles C. Lang — Head, Age 56, born Maryland; Occupation / Industry: "Pickles & Sour Kraut"',
+        '- Elizabeth Lang — Wife, Age 62, born Germany (immigrated 1865)',
+        '> Directly records C.C. Lang\'s South Baltimore pickle and sauerkraut manufacturing trade.'
+      ].join('\n')
+    },
+    'william-koenig-1880-census.jpg': {
+      transcript: [
+        '### 1880 UNITED STATES FEDERAL CENSUS — BALTIMORE, MARYLAND',
+        'Address: 25 North Caroline Street, Baltimore, Maryland',
+        '### HOUSEHOLD ENUMERATION (STRONG-LEAD PARENTS)',
+        '- George Koenig — Head, born c. 1823, Württemberg, Germany',
+        '- Margaret Koenig — Wife, born c. 1832, Bavaria, Germany',
+        '- William Koenig — Son, Age 16, born Maryland; Occupation: Cooper (strong-lead match for William Frederick Koenig, b. Feb. 1865)'
+      ].join('\n')
+    },
+    'william-koenig-1900-census.jpg': {
+      transcript: [
+        '### 1900 UNITED STATES FEDERAL CENSUS — BALTIMORE, MARYLAND',
+        '### HOUSEHOLD ENUMERATION',
+        '- William F. Koenig — Head, born February 1865, Maryland',
+        '- Mary J. (Kummer) Koenig — Wife, born January 1870, Maryland',
+        '- Jennie (Genevieve I.) Koenig — Daughter, born May 1891, Maryland'
+      ].join('\n')
+    },
+    'william-koenig-1910-census.jpg': {
+      transcript: [
+        '### 1910 UNITED STATES FEDERAL CENSUS — BALTIMORE, MARYLAND',
+        '### HOUSEHOLD ENUMERATION',
+        '- William F. Koenig — Head, Age 45, born Maryland; Occupation: Watchman / Ladies\' Garment Tailor',
+        '- Mary J. (Kummer) Koenig — Wife, Age 40, born Maryland',
+        '- Jennie Koenig — Daughter, Age 18, born Maryland (shortly before marrying Charles G. Lang)'
+      ].join('\n')
+    },
+    'mary-kummer-koenig-1927-sun-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/373106161/?article=bd45b688-fbdb-45f5-bfe3-fdbe1fd34be3',
+      transcript: [
+        '### THE BALTIMORE SUN — MARCH 20, 1927 (PAGE 29)',
+        'Name as Printed: Mary J. Koenig (née Kummer)',
+        'Date of Death: March 19, 1927',
+        'Residence: 1120 Eighth Street, Morrell Park, Baltimore',
+        'Interment: Loudon Park Cemetery, Baltimore, Maryland',
+        '> Primary death notice solving the PDF chart\'s missing maiden name ("Genevieve") for Jennie Koenig Lang\'s mother.'
+      ].join('\n')
+    },
+    'caroline-muhly-lang-portrait.jpg': {
+      transcript: [
+        '### ARCHIVAL STUDIO PORTRAIT — c. 1895',
+        'Subject: Caroline Lisette Maria (Muhly) Lang (Mar. 7, 1830 – Nov. 21, 1908)',
+        'Lineage: Daughter of Dr. Eberhard Muhly & Johanna Carolina Klotz; wife of Charles John Lang; mother of C. C. Lang founder Charles Conrad Lang; sparked Baltimore\'s Augsburg Lutheran Home (1892).'
+      ].join('\n')
+    },
+    'caroline-muhly-lang-1908-sun-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/372970689/?article=a80a2759-5039-4569-8414-09b0fce415fc',
+      transcript: [
+        '### THE BALTIMORE SUN — NOVEMBER 22, 1908 (PAGE 4)',
+        'Subject: Caroline L. (Muhly) Lang (Mar. 7, 1830 – Nov. 21, 1908)',
+        'Residence at Death: 916 Light Street, South Baltimore, Maryland',
+        'Funeral Church: Martini German Lutheran Church, Sharp & Henrietta Streets, Baltimore',
+        '> Confirms her lifelong anchor in South Baltimore\'s Light Street and Martini Lutheran community.'
+      ].join('\n')
+    },
+    'charles-j-lang-1860-census.jpg': {
+      transcript: [
+        '### 1860 UNITED STATES FEDERAL CENSUS — BALTIMORE, MARYLAND',
+        '### HOUSEHOLD ENUMERATION',
+        '- Charles J. Lang — Head, Age 30, born Germany; Confectioner / Baker',
+        '- Caroline (Muhly) Lang — Wife, Age 30, born Prussia (Elberfeld)',
+        '- Charles Conrad Lang — Son, Age 6, born Maryland'
+      ].join('\n')
+    },
+    'charles-j-lang-1870-census.jpg': {
+      transcript: [
+        '### 1870 UNITED STATES FEDERAL CENSUS — BALTIMORE WARD 17, MARYLAND',
+        'Location: Ward 17, Page 154, Dwelling 1228, South Baltimore',
+        '### HOUSEHOLD ENUMERATION',
+        '- Charles J. Lang — Head, Age 40; Occupation: Confectioner; Birthplace explicitly recorded: "Hesse Darmstadt"',
+        '- Caroline (Muhly) Lang — Wife, Age 40',
+        '- Children: Including teenage Charles Conrad Lang',
+        '> Direct federal birthplace proof anchoring the Lang paternal line inside Samuel Lang\'s Hesse AncestryDNA Journey.'
+      ].join('\n')
+    },
+    'charles-j-lang-1880-census.jpg': {
+      transcript: [
+        '### 1880 UNITED STATES FEDERAL CENSUS — BALTIMORE, MARYLAND',
+        'Address: 294 Light Street, South Baltimore, Maryland',
+        '### HOUSEHOLD ENUMERATION',
+        '- John C. ("Charles") Lang — Head, Age 50, born Hesse-Darmstadt; Baker / Confectioner (died Dec. 11, 1880)',
+        '- Caroline (Muhly) Lang — Wife, Age 50, born Prussia',
+        '- Charles Conrad Lang — Son, Age 26, born Maryland (launched C. C. Lang & Son the next year, 1881)',
+        '- Eberhardt Muhley — Father-in-law, Age 79, born Hesse-Darmstadt (living directly in his daughter\'s home)',
+        '> Links three foundational Baltimore German-American generations under one Light Street roof.'
+      ].join('\n')
+    },
+    'eberhard-muhly-1885-sun-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/371778415/',
+      transcript: [
+        '### THE BALTIMORE SUN — AUGUST 25, 1885 (PAGE 4)',
+        'Subject: Dr. Eberhard Muhly (June 1801 – August 22, 1885)',
+        'Residence: 296 Light Street, South Baltimore, Maryland',
+        'Age & Birth: Died August 22, 1885 in his 84th year; born June 1801 in Germany (Allendorf an der Lumda, Hesse-Darmstadt)',
+        'Arrival in Baltimore: Noted as coming to Baltimore in 1836',
+        'Medical Career: Practiced continuously as a homeopathic physician in South Baltimore from 1855 until his death in 1885',
+        'Funeral & Burial: Services at St. Paul\'s German Lutheran Church; interment at German Lutheran Cemetery in Druid Hill Park',
+        '> Major contemporary press confirmation of his 30-year South Baltimore medical practice alongside his famous Muhly bakery legacy.'
+      ].join('\n')
+    }
+  };
+
+  for (const person of PATERNAL_PEOPLE) {
+    if (!Array.isArray(person.documents)) continue;
+    for (const doc of person.documents) {
+      if (!doc || !doc.file) continue;
+      const slug = doc.file.replace(/^sources\//, '');
+      const meta = PATERNAL_TRANSCRIPTS[slug];
+      if (!meta) continue;
+      if (meta.transcript && !doc.transcript) doc.transcript = meta.transcript;
+      if (meta.sourceUrl && !doc.sourceUrl) doc.sourceUrl = meta.sourceUrl;
+    }
+  }
+
+  DATA.addPeople(PATERNAL_PEOPLE);
 
   // ===========================================================================
   // PATERNAL EDGES (Cross-file Moag & Nacios edges live in moag-weber.js & nacios-dna.js)
@@ -2613,10 +3364,18 @@
       personIds: ['frank-robert-donovan', 'muriel-fischer', 'mara-donovan']
     },
     {
-      year: '1940',
+      year: '1930–34',
+      sortYear: 1930,
+      title: 'C.C. Lang & Son Buys 725 Haven St. & Incorporates for $300,000',
+      text: 'In Dec. 1930, C.C. Lang & Son acquires the 20,000-sq-ft Gelfand concrete plant with rail siding at 725 Haven St. (Orangeville) from Kraft-Phoenix Cheese Corp., then incorporates on Apr. 4, 1934 for $300,000 with Charles G. Lang, Henry Wittich, and George H. Myers.',
+      branch: 'lang',
+      personIds: ['charles-g-lang']
+    },
+    {
+      year: '1938–40',
       sortYear: 1940,
-      title: 'Frank Robert Donovan: Pathé News VP & Two RKO Academy Awards',
-      text: 'His Oct. 1940 WWII Draft Card confirms employer Pathé News Inc. (35 W. 45th St., NYC), while 1975 Connecticut obituaries document his RKO short-subjects run winning TWO Academy Awards in one year (Dionne Quintuplets & Information Please) before authoring 32 books.',
+      title: 'Frank Robert Donovan: −20°F Dionne Quints, Pathé News VP & Two Oscars',
+      text: 'In Jan. 1938 The Baltimore Sun profiled RKO Pathé News Production Manager Frank Donovan filming the Dionne Quintuplets at −20°F as cameras and fountain pens froze; his RKO short subjects (Dionne Quintuplets & Information Please) won TWO Academy Awards in one year before he authored 32 books.',
       branch: 'donovan',
       personIds: ['frank-robert-donovan', 'muriel-fischer', 'mara-donovan']
     },
@@ -2632,15 +3391,15 @@
       year: '1945',
       sortYear: 1945,
       title: '$37,000 World-Record Guernsey Bull at Langvalley Farm',
-      text: 'In December 1945, Charles Gottlieb Lang buys champion Guernsey bull Curtiss Franchester Levity Ace for a world-record $37,000 for his Glen Arm farm (MHT BA-1920, 5606 Glen Arm Rd).',
+      text: 'On Dec. 13, 1945, The Evening Sun reports Charles Gottlieb Lang paid a world-record $37,000 (breaking the prior $35,000 Guernsey record) for the 2-year-old Guernsey bull Curtiss Franchester Levity Ace for his Glen Arm farm.',
       branch: 'lang',
       personIds: ['charles-g-lang', 'genevieve-koenig']
     },
     {
-      year: '1946–47',
+      year: '1946–49',
       sortYear: 1946,
-      title: 'Eakins\'s "Baby at Play," McDonogh Draft Card & Rockette Remarriage',
-      text: 'In April 1946, Charles G. Lang acquires Thomas Eakins\'s Baby at Play from Knoedler & Co., and Robert Allen Lang (b. Sept. 30, 1928) registers for the draft at McDonogh School. On Nov. 15, 1947 in Stamford, CT, Frank R. Donovan marries Radio City Rockette Gwendolyn "Joan" Orner.',
+      title: 'Eakins\'s "Baby at Play," $2.5M Loan Show, McDonogh Draft & Rockette Wedding',
+      text: 'Charles G. Lang acquires Thomas Eakins\'s Baby at Play (Apr. 1946) and lends to a $2.5M museum show alongside the Met and National Gallery (Mar. 1949); Robert Allen Lang registers at McDonogh School (1946); Frank R. Donovan marries Radio City Rockette Gwendolyn "Joan" Orner (Nov. 15, 1947).',
       branch: 'lang',
       personIds: ['charles-g-lang', 'robert-a-lang', 'frank-robert-donovan', 'gwendolyn-joan-orner']
     },
@@ -2653,18 +3412,18 @@
       personIds: ['muriel-fischer', 'mara-donovan', 'robert-donovan-1928', 'don-richard-dayhoff']
     },
     {
-      year: '1954',
-      sortYear: 1954,
-      title: 'NLRB v. C.C. Lang & Son Reaches the Sixth Circuit',
-      text: 'The U.S. Sixth Circuit enforces 102 N.L.R.B. 1667 in NLRB v. C.C. Lang & Son, Inc. (212 F.2d 436), establishing a frequently cited federal labor-law precedent on collective-bargaining impasse.',
+      year: '1953–54',
+      sortYear: 1953,
+      title: 'Six-Alarm Pickle Plant Fire, Fremont Strike & Sixth Circuit Precedent',
+      text: 'On Jan. 7, 1953, 36 Baltimore fire companies battle a snow-swept 6-alarm fire at Monument & Haven Sts.; an Aug. 1953 Fremont, MI strike leads to NLRB v. C.C. Lang & Son, Inc. (212 F.2d 436, Apr. 1954), a lasting federal labor-law precedent.',
       branch: 'lang',
       personIds: ['charles-g-lang']
     },
     {
       year: '1956',
       sortYear: 1956,
-      title: 'Robert A. Lang Launches "Real Kool"; Charles G. Lang Passes',
-      text: 'In May 1956, Advertising Age highlights VP Robert A. Lang\'s push-button aerosol soda Real Kool (7 flavors, 39¢/18 glasses, $500k–$2M campaign). Just three months later, president Charles Gottlieb Lang dies August 27, 1956, at age 66.',
+      title: 'Robert A. Lang Launches "Real Kool"; Charles G. Lang Passes (H.R. 63)',
+      text: 'In May 1956, Advertising Age highlights VP Robert A. Lang\'s push-button aerosol soda Real Kool (7 flavors, 39¢/18 glasses). Just three months later, Chairman Charles Gottlieb Lang dies Aug. 27, 1956 at Union Memorial Hospital (honored by Maryland House Resolution H.R. 63 in Mar. 1957).',
       branch: 'lang',
       personIds: ['robert-a-lang', 'charles-g-lang']
     },

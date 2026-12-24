@@ -9,7 +9,7 @@
   const D = global.FAMILY_DATA;
   if (!D) return;
 
-  D.addPeople([
+  const BRYANT_HERRING_PEOPLE = [
     // =========================================================================
     // GEN 0 — Subject & Siblings
     // =========================================================================
@@ -461,13 +461,13 @@
         'Born April 4, 1904 in Wilmington, New Hanover County, North Carolina, eldest of the seven sons of Frederick Morse Bryant (I) and Lillie Stokes McMillan of Marion, South Carolina, and died October 20, 1990 in Murrells Inlet, Georgetown County, South Carolina (buried Rose Hill Cemetery, Marion, SC). Graduated/attended Clemson (Class of 1923 / 1923–25), married Martha Inez Wooten on November 9, 1929 in Kershaw, SC, and raised Frederic M. Bryant III and Karen A. Bryant in Camden, SC before moving to 908 Kingston Road in Towson, Maryland by 1950. Flew vintage biplanes during aviation’s Golden Age (NC820H & NC5487), instructed at Northumberland Air Observer School in New Brunswick, Canada, authored "Memoirs of a Test Pilot," and — as proven by BOTH his June 9, 1943 WWII Draft Card annotation and his October 21, 1990 obituary in The State ("Frederick M. Bryant Jr., pilot, tested Enola Gay") — served as Flight Operations Manager & Chief Test Pilot at Glenn L. Martin Nebraska Co. in Omaha, flight-testing B-29 bombers including the Enola Gay.',
       tidbits: [
         {
-          title: 'DOUBLE PROOF: Chief Test Pilot Who Tested the Enola Gay (1943 Draft Card + 1990 The State Obit)!',
-          text: 'His 1942 WWII Draft Card (originally listing Northumberland Air Observer School, Chatham, NB, Canada) carries a verbatim handwritten margin update dated 6-9-43: "Flight Operations Mgr. & Chief Test Pilot. c/o Glenn L. Martin Neb. Co., Omaha, Nebraska 6-9-43." Independently, his October 21, 1990 obituary in Columbia’s The State (p. 4-B) ran under the headline "Frederick M. Bryant Jr., pilot, tested Enola Gay," confirming his B-29 test-flying career, Clemson ’23 ties, authorship of "Memoirs of a Test Pilot," and burial at Rose Hill Cemetery in Marion, SC.',
+          title: 'DOUBLE PROOF: Chief Test Pilot Who Tested the Enola Gay (1943 Draft Card + 1985–90 Features)',
+          text: 'His 1942 WWII Draft Card carries a handwritten update dated 6-9-43 naming him Flight Operations Manager and Chief Test Pilot at Glenn L. Martin Nebraska Co. in Omaha (confirmed at 5113½ Cuming St. in the July 25, 1944 Omaha World-Herald). Later South Carolina features (1985 Myrtle Beach Sun-News with a 1945 crew photograph in front of the Enola Gay; 1988 Florence Morning News; Oct. 21, 1990 obituaries in The State and Sun-News) detail how he personally flew the smoke-filled maiden bomb-bay heater test flight of the Enola Gay, cleared it on flight two, and quipped about the Smithsonian’s five-year restoration: "We built the plane in 90 days."',
           confidence: 'verified'
         },
         {
-          title: 'Golden Age Aviator: Two Registered Vintage Biplanes',
-          text: 'Federal civil aircraft registries independently corroborate his early flying career in South Carolina, documenting two classic open-cockpit biplanes registered to Frederic Morse Bryant Jr.: a WWI-era Standard J-1 trainer (NC820H) and a Fairchild KR-31 sport biplane (NC5487).',
+          title: 'Self-Taught Camden Biplane Pilot, Brooks Field & $500/Mo. Canadian Trainer',
+          text: 'According to his June 19, 1988 Florence Morning News profile, Bryant gained entry to Brooks Field, Texas by fudging two-year Clemson paperwork until caught just prior to soloing, then traded for a vintage WWI biplane in Camden, SC and taught himself to fly (later registering Standard J-1 NC820H and Fairchild KR-31 NC5487). Before Omaha, he served as a $500/month bomber flight instructor in Toronto (Apr. 12, 1941 Toronto Telegram) and at Northumberland Air Observer School in Chatham, New Brunswick.',
           confidence: 'verified'
         },
         {
@@ -482,6 +482,51 @@
         }
       ],
       documents: [
+        {
+          file: 'sources/fred-bryant-jr-1985-enola-gay-reunion.jpg',
+          thumb: 'sources/thumbs/fred-bryant-jr-1985-enola-gay-reunion.jpg',
+          title: 'Enola Gay Flight Test Crew Photo & Reunion — June 20, 1985 Myrtle Beach Sun-News',
+          year: 1985,
+          type: 'newspaper',
+          citation: 'The Sun-News (Myrtle Beach, SC), June 20, 1985, p. 4 (Newspapers.com)',
+          notes: 'Features the 1945 archival photograph of the Martin-Nebraska flight test crew standing before the Enola Gay along with Bryant’s reunion recollections.'
+        },
+        {
+          file: 'sources/fred-bryant-jr-1988-florence-feature.jpg',
+          thumb: 'sources/thumbs/fred-bryant-jr-1988-florence-feature.jpg',
+          title: '\'Ex-Pilot, 82, Doesn\'t Have Feet on Ground\' (B-29 Photo) — June 19, 1988 Florence Morning News',
+          year: 1988,
+          type: 'newspaper',
+          citation: 'Florence Morning News (Florence, SC), June 19, 1988, p. 1 (cont. p. 3, Newspapers.com)',
+          notes: 'Front-page B-29 museum portrait and career profile covering Brooks Field, self-taught Camden WWI biplane flying, Canadian bomber training ($500/mo.), the smoky Enola Gay heater flight, and the 90-day build.'
+        },
+        {
+          file: 'sources/fred-bryant-jr-1944-omaha-crash.jpg',
+          thumb: 'sources/thumbs/fred-bryant-jr-1944-omaha-crash.jpg',
+          title: 'Martin-Nebraska Chief Test Pilot Fred M. Bryant Jr. — July 25, 1944 Omaha World-Herald',
+          year: 1944,
+          type: 'newspaper',
+          citation: 'Omaha World-Herald, July 25, 1944, p. 10 (Newspapers.com)',
+          notes: 'Contemporary Omaha press report confirming address 5113½ Cuming St., Omaha and his wartime role as chief test pilot at the Martin-Nebraska plant.'
+        },
+        {
+          file: 'sources/fred-bryant-jr-1941-toronto-telegram.jpg',
+          thumb: 'sources/thumbs/fred-bryant-jr-1941-toronto-telegram.jpg',
+          title: 'Fred Bryant Jr. in Toronto (RCAF Training Years) — April 12, 1941 Toronto Telegram',
+          year: 1941,
+          type: 'newspaper',
+          citation: 'The Toronto Telegram (Ontario), April 12, 1941, p. 9 (Newspapers.com)',
+          notes: 'Contemporary Toronto social notice documenting his April 1941 birthday dinner in Canada during his pre-war RCAF bomber-training tenure.'
+        },
+        {
+          file: 'sources/fred-bryant-jr-1990-sunnews-obit.jpg',
+          thumb: 'sources/thumbs/fred-bryant-jr-1990-sunnews-obit.jpg',
+          title: 'Frederic M. Bryant Jr. — Oct. 21, 1990 Myrtle Beach Sun-News Obituary',
+          year: 1990,
+          type: 'newspaper',
+          citation: 'The Sun-News (Myrtle Beach, SC), Oct. 21, 1990, p. 38 (Newspapers.com)',
+          notes: 'Local Grand Strand obituary following his October 20, 1990 passing in Murrells Inlet, SC, confirming Marion burial and aviation career.'
+        },
         {
           file: 'sources/fred-bryant-jr-1990-state-obit.jpg',
           thumb: 'sources/thumbs/fred-bryant-jr-1990-state-obit.jpg',
@@ -538,11 +583,13 @@
         }
       ],
       chartNotes:
-        'All milestones verified by primary scans: Apr. 4, 1904 Wilmington NC birth, Nov. 9, 1929 Kershaw SC marriage to Martha Inez Wooten, June 9, 1943 Glenn L. Martin Omaha Chief Test Pilot draft-card annotation, 1930/1940 Camden SC & 1950 Towson MD censuses, and Oct. 21, 1990 The State obituary ("pilot, tested Enola Gay," Rose Hill Cemetery, Marion, SC).',
+        'All milestones verified by primary scans: Apr. 4, 1904 Wilmington NC birth, Nov. 9, 1929 Kershaw SC marriage, 1941 Toronto training, June 9, 1943 Glenn L. Martin Omaha draft annotation, July 25, 1944 Omaha World-Herald (5113½ Cuming St.), 1985 Enola Gay crew photo, 1988 Florence feature, and Oct. 21, 1990 obituaries.',
       nextLookups: [
         'Archive a scanned copy of his book "Memoirs of a Test Pilot" alongside Glenn L. Martin Maryland Aviation Museum flight-test records (Middle River, MD).'
       ],
       sources: [
+        { label: 'Florence Morning News Feature — B-29 Test Pilot Profile (June 19, 1988, p. 1 & p. 3)', url: 'https://www.newspapers.com/image/985337243/' },
+        { label: 'Myrtle Beach Sun-News — Enola Gay Flight Test Profile (May 16, 1988)', url: 'https://www.newspapers.com/image/807779242/' },
         { label: 'The State Obituary — "Frederick M. Bryant Jr., pilot, tested Enola Gay" (Oct. 21, 1990, p. 4-B)', url: 'https://www.newspapers.com/image/751987847/?article=de1910aa-1f04-4557-9745-db717759e38b' },
         { label: 'WWII Draft Card (1942 / June 9, 1943 Glenn L. Martin Omaha Annotation)', url: 'https://www.ancestry.com/' },
         { label: 'Kershaw County, SC Marriage Record (Nov. 9, 1929) & 1930–1950 U.S. Censuses', url: 'https://www.ancestry.com/' },
@@ -651,9 +698,9 @@
       branch: 'bryant',
       generation: 3,
       status: 'verified',
-      tagline: 'Wofford ’39 scholar, GMC professor & Silver Star B-24 Pathfinder commander KIA ditching in high seas off England after leading the Apr. 29, 1944 Berlin raid',
+      tagline: 'Wofford ’37 scholar, GMC professor & Silver Star B-24 Pathfinder commander KIA ditching in high seas off England after leading the Apr. 29, 1944 Berlin raid',
       summary:
-        'Younger brother of test pilot Frederic Morse Bryant Jr. (and Caroline Bryant’s collateral great-great-uncle), carrying his maternal grandmother Adelaide "Addie" Sherwood’s maiden surname as his middle name. Graduated from Wofford College (1939), earned his M.A. at Southern Methodist University, taught at Georgia Military College (1940 Census), and married Mary Gleaves Fields on August 17, 1943 — just eight months before his loss. Serving as USAAF Captain (Service #O-437192) and Deputy Squadron Commander / Operations Officer of the 786th Bomb Squadron (466th BG), he flew aboard Pathfinder B-24H Liberator #41-28784 (564th Bomb Squadron PFF, 389th BG) leading the 96th Combat Wing and 466th Bomb Group over Berlin on April 29, 1944 (MACR 5473). Despite electrical and suit-heating failures after takeoff and a flak-damaged engine over Berlin, the Pathfinder crew stayed on target; critically low on fuel returning across the North Sea, the crippled bomber ditched in high seas 30 miles off the English coast. Royal Marine Launch #498 rescued 7 of the 12 aboard, while Capt. Bryant and 4 crewmen perished — posthumously honored with the Silver Star, Air Medal, and Purple Heart at Cambridge American Cemetery.',
+        'Younger brother of test pilot Frederic Morse Bryant Jr. (and Caroline Bryant’s collateral great-great-uncle), carrying his maternal grandmother Adelaide "Addie" Sherwood’s maiden surname as his middle name. Graduated from Wofford College (Class of 1937 — corrected from ’39 per Wofford’s Feb. 1946 WWII honor roll), earned his M.A. at Southern Methodist University, taught at Georgia Military College (1940 Census), and married Mary Gleaves Fields on August 17, 1943 — just eight months before his loss. Serving as USAAF Captain (Service #O-437192) and Deputy Squadron Commander / Operations Officer of the 786th Bomb Squadron (466th BG), he flew aboard Pathfinder B-24H Liberator #41-28784 (564th Bomb Squadron PFF, 389th BG) leading the 96th Combat Wing and 466th Bomb Group over Berlin on April 29, 1944 (MACR 5473). Despite electrical and suit-heating failures after takeoff and a flak-damaged engine over Berlin, the Pathfinder crew stayed on target; critically low on fuel returning across the North Sea, the crippled bomber ditched in high seas 30 miles off the English coast. Royal Marine Launch #498 rescued 7 of the 12 aboard, while Capt. Bryant and 4 crewmen perished — honored at Marion Methodist Church (May 1944), on Wofford’s WWII Honor Roll (Feb. 1946), and with the Silver Star, Air Medal, and Purple Heart at Cambridge American Cemetery.',
       tidbits: [
         {
           title: 'MACR 5473 Full Story: Leading the Berlin Raid in Pathfinder B-24H #41-28784 (Apr. 29, 1944)',
@@ -671,8 +718,8 @@
           confidence: 'verified'
         },
         {
-          title: 'From Wofford ’39 & Georgia Military College (1940 Census) to Combat Leader',
-          text: 'Before the war, Ralph graduated from Wofford College (Class of 1939), earned an M.A. at Southern Methodist University (SMU), and appears in the 1940 Census serving on the faculty at Georgia Military College in Milledgeville.',
+          title: 'Wofford Class of 1937 (Corrected!) & Marion / Wofford WWII Memorials',
+          text: 'Both Fold3 memorial filings and the February 23, 1946 Florence Morning News report of Wofford College’s WWII honor roll correct his graduation year to Class of 1937 (not ’39). He earned his M.A. at Southern Methodist University, taught at Georgia Military College (1940 Census), and was honored at Marion Methodist Church on May 27, 1944 (The State).',
           confidence: 'verified'
         }
       ],
@@ -685,6 +732,24 @@
           type: 'photo',
           citation: 'Archival USAAF Officer Portrait — Capt. Ralph Sherwood Bryant (Fold3 / Family Archive)',
           notes: 'Wartime portrait of Capt. Ralph Sherwood Bryant, USAAF (1915–1944), awarded Silver Star, Air Medal, and Purple Heart.'
+        },
+        {
+          file: 'sources/ralph-bryant-1944-state-memorial.jpg',
+          thumb: 'sources/thumbs/ralph-bryant-1944-state-memorial.jpg',
+          title: 'Capt. Ralph S. Bryant Memorial Rites at Marion — May 27, 1944 The State',
+          year: 1944,
+          type: 'newspaper',
+          citation: 'The State (Columbia, SC), May 27, 1944, p. 7 (Newspapers.com)',
+          notes: 'Announces memorial rites at Marion Methodist Church honoring Capt. Ralph Sherwood Bryant following the April 29, 1944 Berlin mission.'
+        },
+        {
+          file: 'sources/ralph-bryant-1946-wofford-memorial.jpg',
+          thumb: 'sources/thumbs/ralph-bryant-1946-wofford-memorial.jpg',
+          title: 'Wofford College Honors WWII Dead (Class of \'37) — Feb. 23, 1946 Florence Morning News',
+          year: 1946,
+          type: 'newspaper',
+          citation: 'Florence Morning News (Florence, SC), Feb. 23, 1946, p. 4 (Newspapers.com)',
+          notes: 'Wofford College WWII memorial roll naming Capt. Ralph S. Bryant as Class of ’37 — correcting earlier secondary references to ’39.'
         },
         {
           file: 'sources/ralph-bryant-macr5473-p2-cover.jpg',
@@ -1076,12 +1141,25 @@
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/rufus-herring-1945-moh-portrait.jpg',
+          thumb: 'sources/thumbs/rufus-herring-1945-moh-portrait.jpg',
+          title: 'Lt. Rufus G. Herring Receives Medal of Honor (Portrait) — Sept. 6, 1945 News & Observer',
+          year: 1945,
+          type: 'newspaper',
+          citation: 'The News & Observer (Raleigh, NC), Sept. 6, 1945, p. 12 (Newspapers.com)',
+          notes: 'Contemporary North Carolina press portrait and feature covering his Medal of Honor presentation for heroic command of USS LCI(G)-449 off Iwo Jima.'
+        }
+      ],
       chartNotes:
         'Verified collateral kinsman in Gen 3 (2nd cousin to Odie Boone Herring; 2nd cousin once removed to Mary Herring Bryant). Exact lineage branch: Joseph Herring & Elizabeth Ann McPhail → Rufus King Herring I → Troy Isaiah Herring → Rufus Geddie Herring.',
       nextLookups: [
         'Archive full official Medal of Honor citation and Naval History and Heritage Command photos of USS LCI(G)-449.'
       ],
       sources: [
+        { label: 'The News & Observer — Lt. Rufus G. Herring Medal of Honor Portrait (Sept. 6, 1945, p. 12)', url: 'https://www.newspapers.com/' },
+        { label: 'Fayetteville Observer — Front-Page Medal of Honor Coverage (Sept. 1945, p. 1)', url: 'https://www.newspapers.com/image/1385726460/' },
         { label: 'Congressional Medal of Honor Society — Rufus Geddie Herring Citation', url: 'https://www.cmohs.org/' },
         { label: 'Naval History and Heritage Command (USS LCI(G)-449 at Iwo Jima)', url: 'https://www.history.navy.mil/' },
         { label: 'NCpedia / North Carolina Highway Historical Marker — Rufus G. Herring', url: 'https://www.ncpedia.org/' }
@@ -1665,7 +1743,7 @@
       tidbits: [
         {
           title: 'Namesake of Capt. Ralph Sherwood Bryant (KIA 1944)',
-          text: 'Her 1967 verification as Adelaide Sherwood explains why daughter Lillie gave grandson Ralph Sherwood Bryant — the Wofford ’39 scholar and Silver Star B-24 pilot lost over Berlin — the middle name "Sherwood."',
+          text: 'Her 1967 verification as Adelaide Sherwood explains why daughter Lillie gave grandson Ralph Sherwood Bryant — the Wofford ’37 scholar and Silver Star B-24 pilot lost over Berlin — the middle name "Sherwood."',
           confidence: 'verified'
         }
       ],
@@ -2970,7 +3048,618 @@
         { label: 'Documenting the American South — State Records of NC (1784 Act Establishing Sampson County)', url: 'https://docsouth.unc.edu/csr/' }
       ]
     }
-  ]);
+  ];
+
+  // ===========================================================================
+  // ARCHIVAL COMPUTER-PRINT TRANSCRIPTS & SOURCE URLS (All 57 Bryant/Herring Scans)
+  // Structured field abstracts & government-record transcriptions for Typed Print
+  // ===========================================================================
+  const BRYANT_HERRING_TRANSCRIPTS = {
+    'fred-bryant-jr-1941-toronto-telegram.jpg': {
+      transcript: [
+        '### ARCHIVAL PRESS ABSTRACT — THE TORONTO TELEGRAM',
+        'Publication: The Toronto Telegram (Toronto, Ontario)',
+        'Date & Page: April 12, 1941 — Page 9',
+        'Subject: Frederic Morse Bryant Jr. (1904–1990)',
+        '### RECORDED FACTS',
+        '- Documents a birthday dinner hosted for Fred Bryant Jr. in Toronto during April 1941 (around his 37th birthday, April 4).',
+        '- Corroborates his pre-U.S.-entry aviation training years in Canada (Toronto and Chatham, New Brunswick) alongside wife Inez prior to joining Glenn L. Martin Nebraska Co. in Omaha.'
+      ].join('\n')
+    },
+    'fred-bryant-jr-1944-omaha-crash.jpg': {
+      transcript: [
+        '### ARCHIVAL PRESS ABSTRACT — OMAHA WORLD-HERALD',
+        'Publication: Omaha World-Herald (Omaha, Nebraska)',
+        'Date & Page: July 25, 1944 — Page 10',
+        'Subject: Frederic M. Bryant Jr., Chief Test Pilot',
+        'Residence Listed: 5113½ Cuming Street, Omaha, Nebraska',
+        '### RECORDED FACTS',
+        '- Contemporaneously identifies Fred M. Bryant Jr. as "chief test pilot at the Martin-Nebraska plant" during peak B-29 Superfortress production.',
+        '- Confirms his exact wartime Omaha residential street address (5113½ Cuming St.).'
+      ].join('\n')
+    },
+    'fred-bryant-jr-1985-enola-gay-reunion.jpg': {
+      transcript: [
+        '### ARCHIVAL PRESS ABSTRACT — THE SUN-NEWS (MYRTLE BEACH, SC)',
+        'Publication: The Sun-News (Myrtle Beach, South Carolina)',
+        'Date & Page: June 20, 1985 — Page 4',
+        'Subject: Enola Gay Flight Test Crew Photo & 40th-Year Reunion',
+        '### VISUAL & BIOGRAPHICAL HIGHLIGHTS',
+        '- Reproduces a historic 1945 photograph of the Martin-Nebraska flight test crew standing in front of the B-29 Enola Gay in Omaha.',
+        '- Captures Chief Test Pilot Frederic M. Bryant Jr.’s reunion remarks recalling the secrecy around the Silverplate B-29 modifications ("We knew it was something super-dooper").'
+      ].join('\n')
+    },
+    'fred-bryant-jr-1988-florence-feature.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/985337243/',
+      transcript: [
+        '### ARCHIVAL PRESS ABSTRACT — FLORENCE MORNING NEWS',
+        'Publication: Florence Morning News (Florence, South Carolina)',
+        'Date & Pages: June 19, 1988 — Page 1 (continued Page 3)',
+        'Subject: Frederic Morse Bryant Jr. (B-29 Museum Feature Profile)',
+        '### CAREER MILESTONES SUMMARIZED',
+        '- Photograph depicts Fred Bryant Jr. beside a preserved B-29 Superfortress.',
+        '- Early aviation: entered Brooks Field, Texas by stretching two years of Clemson coursework until discovered right before soloing; traded for an old WWI biplane in Camden, SC and taught himself to fly.',
+        '- Pre-war Canada: earned $500/month instructing bomber pilots in Canada before leading flight operations at Martin-Nebraska in Omaha.',
+        '- Enola Gay test flight: after warnings that an experimental bomb-bay heater posed a blast hazard, Bryant flew the mission himself; smoke filled the bomber on test flight one, he landed safely, and cleared the aircraft on test flight two.',
+        '- On the Smithsonian’s multi-year restoration of the Enola Gay, Bryant quipped: "We built the plane in 90 days."'
+      ].join('\n')
+    },
+    'fred-bryant-jr-1990-sunnews-obit.jpg': {
+      transcript: [
+        '### ARCHIVAL OBITUARY ABSTRACT — THE SUN-NEWS (MYRTLE BEACH, SC)',
+        'Publication: The Sun-News (Myrtle Beach, South Carolina)',
+        'Date & Page: October 21, 1990 — Page 38',
+        'Deceased: Frederic Morse Bryant Jr. (Apr. 4, 1904 – Oct. 20, 1990)',
+        'Place of Death: Murrells Inlet, Georgetown County, South Carolina',
+        'Interment: Rose Hill Cemetery, Marion, South Carolina',
+        '### RECORDED FACTS',
+        '- Summarizes his Murrells Inlet retirement, WWII test-pilot career at Glenn L. Martin Co., and family survivors across Maryland and South Carolina.'
+      ].join('\n')
+    },
+    'fred-bryant-jr-1990-state-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/751987847/?article=de1910aa-1f04-4557-9745-db717759e38b',
+      transcript: [
+        '### ARCHIVAL OBITUARY ABSTRACT — THE STATE (COLUMBIA, SC)',
+        'Publication: The State (Columbia, South Carolina)',
+        'Date & Page: October 21, 1990 — Page 4-B',
+        'Headline Reference: "Frederick M. Bryant Jr., pilot, tested Enola Gay"',
+        'Deceased: Frederic Morse Bryant Jr. (born Wilmington, NC; died Oct. 20, 1990, Murrells Inlet, SC)',
+        '### KEY FACTS RECORDED',
+        '- Education & Book: Clemson Class of 1923; author of "Memoirs of a Test Pilot."',
+        '- Aviation Career: Test pilot for Glenn L. Martin Co. who flight-tested B-29 bombers including the Enola Gay.',
+        '- Burial: Rose Hill Cemetery, Marion, South Carolina.'
+      ].join('\n')
+    },
+    'fred-bryant-jr-1942-wwii-draft.jpg': {
+      transcript: [
+        '### WORLD WAR II DRAFT REGISTRATION CARD (NARA)',
+        'Full Name: Frederic Morse Bryant Jr.',
+        'Date & Place of Birth: April 4, 1904 — Wilmington, New Hanover County, North Carolina',
+        'Initial Employer Listed: Northumberland Air Observer School, Chatham, New Brunswick, Canada',
+        '### HANDWRITTEN MARGIN ANNOTATION (JUNE 9, 1943)',
+        '> "Flight Operations Mgr. & Chief Test Pilot. c/o Glenn L. Martin Neb. Co., Omaha, Nebraska 6-9-43"',
+        'Significance: Federal primary-source confirmation of his exact wartime leadership title at the Omaha B-29 factory.'
+      ].join('\n')
+    },
+    'bryant-wooten-1929-sc-marriage.jpg': {
+      transcript: [
+        '### SOUTH CAROLINA MARRIAGE LICENSE — KERSHAW COUNTY',
+        'Date of Marriage: November 9, 1929',
+        'County: Kershaw County, South Carolina',
+        'Groom: Frederic Morse Bryant Jr.',
+        'Bride: Martha Inez Wooten'
+      ].join('\n')
+    },
+    'fred-bryant-jr-1930-census.jpg': {
+      transcript: [
+        '### 1930 UNITED STATES FEDERAL CENSUS — CAMDEN, SOUTH CAROLINA',
+        'Location: Camden, Kershaw County, South Carolina',
+        '### HOUSEHOLD ENUMERATION',
+        '- Frederic M. Bryant Jr. — Head, born North Carolina',
+        '- Martha I. (Wooten) Bryant — Wife, born North Carolina (married Nov. 1929)'
+      ].join('\n')
+    },
+    'fred-bryant-jr-1940-census.jpg': {
+      transcript: [
+        '### 1940 UNITED STATES FEDERAL CENSUS — CAMDEN, SOUTH CAROLINA',
+        'Location: Camden, Kershaw County, South Carolina',
+        '### HOUSEHOLD ENUMERATION',
+        '- Fred Bryant — Head',
+        '- Inez Bryant — Wife',
+        '- Frederic M. Bryant III — Son, Age 7, born South Carolina'
+      ].join('\n')
+    },
+    'fred-bryant-jr-1950-census.jpg': {
+      transcript: [
+        '### 1950 UNITED STATES FEDERAL CENSUS — TOWSON, MARYLAND',
+        'Address: 908 Kingston Road, Towson, Baltimore County, Maryland',
+        '### HOUSEHOLD ENUMERATION',
+        '- Frederic M. Bryant Jr. — Head, born North Carolina',
+        '- Inez W. Bryant — Wife, Age 43, born North Carolina',
+        '- Frederic M. Bryant III — Son, Age 17, born South Carolina',
+        '- Karen A. Bryant — Daughter, Age 11, born South Carolina'
+      ].join('\n')
+    },
+    'inez-wooten-bryant-1998-sun-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/172691248/?article=799ac4d2-e473-407d-ba72-c174700a1bd0',
+      transcript: [
+        '### ARCHIVAL OBITUARY ABSTRACT — THE BALTIMORE SUN',
+        'Publication: The Baltimore Sun',
+        'Date & Page: February 18, 1998 — Page 24',
+        'Deceased: Martha Inez "Inez" (Wooten) Bryant (1906 – Jan. 30, 1998)',
+        'Birthplace: Clarkton, Bladen County, North Carolina',
+        'Place of Death: Pickersgill Retirement Home, Towson, Maryland (Age 91)',
+        '### KEY BIOGRAPHICAL FACTS',
+        '- Widow of WWII test pilot Frederic Morse Bryant Jr.',
+        '- Resided in Toronto and New Brunswick during Fred Jr.’s Canadian flight-instruction years before settling in Towson, Maryland.'
+      ].join('\n')
+    },
+    'ralph-sherwood-bryant-portrait.jpg': {
+      transcript: [
+        '### ARCHIVAL MILITARY PORTRAIT — c. 1943',
+        'Subject: Capt. Ralph Sherwood Bryant, U.S. Army Air Forces (1915 – Apr. 29, 1944)',
+        'Service Number: O-437192',
+        'Decorations: Silver Star, Air Medal, Purple Heart',
+        'Unit: 786th Bomb Squadron (466th BG) / attached to 564th Bomb Squadron (Pathfinder, 389th BG)'
+      ].join('\n')
+    },
+    'ralph-bryant-1944-state-memorial.jpg': {
+      transcript: [
+        '### ARCHIVAL PRESS ABSTRACT — THE STATE (COLUMBIA, SC)',
+        'Publication: The State (Columbia, South Carolina)',
+        'Date & Page: May 27, 1944 — Page 7',
+        'Subject: Memorial Service for Capt. Ralph Sherwood Bryant, USAAF',
+        '### RECORDED FACTS',
+        '- Announces memorial rites held at Marion Methodist Church (Marion, SC) honoring Capt. Ralph Sherwood Bryant after his April 29, 1944 loss on the Berlin Pathfinder mission.'
+      ].join('\n')
+    },
+    'ralph-bryant-1946-wofford-memorial.jpg': {
+      transcript: [
+        '### ARCHIVAL PRESS ABSTRACT — FLORENCE MORNING NEWS',
+        'Publication: Florence Morning News (Florence, South Carolina)',
+        'Date & Page: February 23, 1946 — Page 4',
+        'Subject: Wofford College World War II Memorial Honor Roll',
+        '### RECORDED FACTS',
+        '- Honors Wofford alumni killed in World War II, explicitly listing Capt. Ralph Sherwood Bryant as Class of ’37 (correcting earlier secondary citations of ’39).'
+      ].join('\n')
+    },
+    'ralph-bryant-macr5473-p2-cover.jpg': {
+      sourceUrl: 'https://www.fold3.com/',
+      transcript: [
+        '### USAAF MISSING AIR CREW REPORT (MACR) 5473 — PAGE 2',
+        'Date of Loss: April 29, 1944',
+        'Aircraft: Consolidated B-24H Liberator, Serial No. 41-28784',
+        'Target: Berlin, Germany',
+        'Mission Role: Pathfinder Force (PFF) lead bomber',
+        'Location of Loss: Ditched in North Sea approximately 30 miles off the English coast'
+      ].join('\n')
+    },
+    'ralph-bryant-macr5473-p3-crew.jpg': {
+      sourceUrl: 'https://www.fold3.com/',
+      transcript: [
+        '### USAAF MISSING AIR CREW REPORT (MACR) 5473 — PAGE 3 (CREW ROSTER)',
+        'Aircraft: B-24H #41-28784 (12-man Pathfinder crew)',
+        'Officer Listed: Capt. Ralph Sherwood Bryant, Service No. O-437192 (KIA)',
+        'Outcome: 7 crewmen rescued from high seas; Capt. Bryant and 4 crewmen killed in action'
+      ].join('\n')
+    },
+    'ralph-bryant-macr5473-p4-eyewitness.jpg': {
+      sourceUrl: 'https://www.fold3.com/',
+      transcript: [
+        '### USAAF MISSING AIR CREW REPORT (MACR) 5473 — PAGE 4 (EYEWITNESS STATEMENT)',
+        'Eyewitness: 1st Lt. John W. Hortenstine (surviving crew member)',
+        '### SEQUENCE OF EVENTS',
+        '- Electrical and flight-suit heating systems failed shortly after takeoff.',
+        '- Heavy anti-aircraft flak over Berlin knocked out an engine while the bomber stayed on its lead run.',
+        '- Critically low on fuel returning across the North Sea, B-24H #41-28784 ditched in heavy swells 30 miles off England.'
+      ].join('\n')
+    },
+    'ralph-bryant-macr5473-p14-pathfinder.jpg': {
+      sourceUrl: 'https://www.fold3.com/',
+      transcript: [
+        '### USAAF MISSING AIR CREW REPORT (MACR) 5473 — PAGE 14 (UNIT & RESCUE)',
+        'Pathfinder Unit: 564th Bomb Squadron (PFF), 389th Bombardment Group',
+        'Formations Led: 96th Combat Wing & 466th Bombardment Group over Berlin',
+        'Rescue Vessel: Royal Marine Launch #498 (recovered 7 of 12 crewmen from the North Sea)'
+      ].join('\n')
+    },
+    'ralph-bryant-1944-abmc-interment.jpg': {
+      sourceUrl: 'https://www.abmc.gov/',
+      transcript: [
+        '### ABMC HEADSTONE & INTERMENT RECORD (NARA)',
+        'Name: Capt. Ralph Sherwood Bryant, USAAF',
+        'Service Number: O-437192',
+        'Date of Death: April 29, 1944 (KIA)',
+        'Decorations: Silver Star, Air Medal, Purple Heart',
+        'Cemetery: Cambridge American Cemetery, Madingley, England — Plot A, Row 5, Grave 32',
+        'Next of Kin: Mrs. Gleaves F. Bryant (Mary Gleaves Fields, m. Aug. 17, 1943), Arlington, Virginia'
+      ].join('\n')
+    },
+    'ralph-bryant-1940-census.jpg': {
+      transcript: [
+        '### 1940 UNITED STATES FEDERAL CENSUS — MILLEDGEVILLE, GEORGIA',
+        'Institution: Georgia Military College, Milledgeville, Baldwin County, Georgia',
+        'Entry: Ralph S. Bryant — Teacher / Faculty member (prior to WWII USAAF commissioning)'
+      ].join('\n')
+    },
+    'odie-boone-herring-1982-sun-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/225729252/?article=cc9eedcb-c170-41ad-a739-fe6e35107ef4',
+      transcript: [
+        '### ARCHIVAL OBITUARY ABSTRACT — THE BALTIMORE SUN',
+        'Publication: The Baltimore Sun',
+        'Date & Page: August 1, 1982 — Page 16',
+        'Deceased: Odie Boone Herring (Apr. 6, 1904 – July 28, 1982)',
+        'Residence: Autumn Leaf Road, Towson, Maryland (Sleepy Acres)',
+        'Interment: Dulaney Valley Memorial Gardens, Timonium, Maryland',
+        '### KEY CAREER & FAMILY FACTS',
+        '- First came to Baltimore from North Carolina in 1924 working as a watermelon truck helper.',
+        '- Married childhood sweetheart Mary Pride Harris in 1929.',
+        '- Operated "Herring Jeep" in the 2700 block of Remington Avenue for 34 years until retiring in 1980.',
+        '- Charter member of the Towson Lions Club; active in the Masons and Shriners.'
+      ].join('\n')
+    },
+    'odie-herring-1930-census.jpg': {
+      transcript: [
+        '### 1930 UNITED STATES FEDERAL CENSUS — ROSEBORO, NORTH CAROLINA',
+        'Location: Roseboro, Sampson County, North Carolina',
+        '### HOUSEHOLD ENUMERATION',
+        '- Odie B. Herring — Head, born North Carolina',
+        '- Mary Pride (Harris) Herring — Wife, born North Carolina (married 1929)'
+      ].join('\n')
+    },
+    'odie-herring-1940-census.jpg': {
+      transcript: [
+        '### 1940 UNITED STATES FEDERAL CENSUS — TOWSON, MARYLAND',
+        'Address: Providence Road Box 26, Towson, Baltimore County, Maryland',
+        '### HOUSEHOLD ENUMERATION',
+        '- Odie B. Herring — Head, Auto Sales Manager',
+        '- Mary P. Herring — Wife',
+        '- Children (all born Maryland): Abbie R., Mary M., and Adrian D. ("Bud") Herring'
+      ].join('\n')
+    },
+    'odie-herring-1942-wwii-draft.jpg': {
+      transcript: [
+        '### WORLD WAR II DRAFT REGISTRATION CARD — 1942',
+        'Full Name: Odie Boone Herring',
+        'Date & Place of Birth: April 6, 1904 — Clinton, Sampson County, North Carolina',
+        'Residence: Providence Road Box 26 ("next to Guy’s Store"), Towson, Baltimore County, Maryland',
+        'Employer: Jarman Motors Inc., Baltimore, Maryland',
+        'Contact Person: Mary Pride Herring (wife)'
+      ].join('\n')
+    },
+    'odie-herring-1950-census.jpg': {
+      transcript: [
+        '### 1950 UNITED STATES FEDERAL CENSUS — TOWSON, MARYLAND',
+        'Address: Providence Road, Towson, Baltimore County, Maryland',
+        '### HOUSEHOLD ENUMERATION',
+        '- Odie B. Herring — Head, Auto Dealer',
+        '- Mary P. Herring — Wife',
+        '- Children (all born Maryland): Abbie R., Mary M., Adrian D., and Barbara J. Herring'
+      ].join('\n')
+    },
+    'mary-pride-harris-1907-nc-birth.jpg': {
+      transcript: [
+        '### NORTH CAROLINA BIRTH INDEX — SAMPSON COUNTY',
+        'Child: Mary Pride Harris',
+        'Date of Birth: October 6, 1907',
+        'Place of Birth: Roseboro, Sampson County, North Carolina',
+        'Father Listed: Avner Rose Harris'
+      ].join('\n')
+    },
+    'rufus-herring-1945-moh-portrait.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/1385726460/',
+      transcript: [
+        '### ARCHIVAL PRESS ABSTRACT — THE NEWS & OBSERVER (RALEIGH, NC)',
+        'Publication: The News & Observer (Raleigh, North Carolina)',
+        'Date & Page: September 6, 1945 — Page 12 (paired with Fayetteville Observer p. 1 coverage)',
+        'Subject: Lt. (j.g.) Rufus Geddie Herring, USNR (1921–1996)',
+        '### RECORDED FACTS',
+        '- Publishes a wartime portrait alongside coverage of his Medal of Honor presentation.',
+        '- Honors his February 17, 1945 command of gunboat USS LCI(G)-449 off Iwo Jima, where he kept his battered vessel on station despite grave wounds to protect underwater demolition teams.'
+      ].join('\n')
+    },
+    'fred-bryant-i-1965-ajc-obit.jpg': {
+      transcript: [
+        '### ARCHIVAL DEATH NOTICE ABSTRACT — THE ATLANTA CONSTITUTION',
+        'Publication: The Atlanta Constitution',
+        'Date & Page: March 29, 1965 — Page 23',
+        'Deceased: Frederick Morse Bryant (I) (Nov. 17, 1879 – Mar. 28, 1965)',
+        'Place of Death: Luthersville, Meriwether County, Georgia',
+        'Interment: Luthersville Cemetery, Georgia'
+      ].join('\n')
+    },
+    'fred-bryant-i-1965-newnan-obit.jpg': {
+      transcript: [
+        '### ARCHIVAL OBITUARY ABSTRACT — THE TIMES-HERALD (NEWNAN, GA)',
+        'Publication: The Times-Herald (Newnan, Georgia)',
+        'Date & Page: April 1, 1965 — Page 8',
+        'Deceased: Frederick Morse Bryant (I) (1879–1965)',
+        '### KEY FACTS RECORDED',
+        '- Career: Retired school teacher residing in Luthersville, Georgia.',
+        '- Georgia Family Named: Second wife Virginia Haynes Bryant and son Glenn Bryant.',
+        '- Burial: Luthersville Cemetery.'
+      ].join('\n')
+    },
+    'fred-bryant-i-1900-census.jpg': {
+      transcript: [
+        '### 1900 UNITED STATES FEDERAL CENSUS — MARION, SOUTH CAROLINA',
+        'Location: Marion, Marion County, South Carolina',
+        'Entry: Frederick Morse Bryant (I), born November 1879, South Carolina (prior to his May 7, 1903 marriage to Lillie Stokes McMillan)'
+      ].join('\n')
+    },
+    'fred-bryant-i-1910-census.jpg': {
+      transcript: [
+        '### 1910 UNITED STATES FEDERAL CENSUS — MARION, SOUTH CAROLINA',
+        'Location: Marion, Marion County, South Carolina',
+        '### HOUSEHOLD ENUMERATION',
+        '- Frederick M. Bryant (I) — Head, born South Carolina',
+        '- Lillie Stokes (McMillan) Bryant — Wife, born South Carolina (married 1903)',
+        '- Young sons including Frederic Jr. and Malcolm'
+      ].join('\n')
+    },
+    'fred-bryant-i-1918-wwi-draft.jpg': {
+      transcript: [
+        '### WORLD WAR I DRAFT REGISTRATION CARD — 1918',
+        'Full Name: Frederick Morse Bryant',
+        'Date of Birth: November 17, 1879',
+        'Residence: Horry County (Conway area), South Carolina'
+      ].join('\n')
+    },
+    'fred-bryant-i-1920-census.jpg': {
+      transcript: [
+        '### 1920 UNITED STATES FEDERAL CENSUS — CONWAY, SOUTH CAROLINA',
+        'Location: Conway, Horry County, South Carolina',
+        '### HOUSEHOLD ENUMERATION',
+        '- Frederick M. Bryant (I) — Head',
+        '- Lillie S. Bryant — Wife',
+        '- Sons including Frederic Jr., Malcolm, and young Ralph Sherwood Bryant'
+      ].join('\n')
+    },
+    'lillie-mcmillan-bryant-1967-florence-obit.jpg': {
+      transcript: [
+        '### ARCHIVAL OBITUARY ABSTRACT — FLORENCE MORNING NEWS',
+        'Publication: Florence Morning News (Florence, South Carolina)',
+        'Date & Page: June 28, 1967 — Page 2',
+        'Deceased: Lillie Stokes (McMillan) Bryant (Dec. 31, 1876 – June 27, 1967)',
+        'Interment: Rose Hill Cemetery, Marion, South Carolina',
+        '### SIX SURVIVING SONS NAMED (WITH 1967 CITIES)',
+        '- Frederick M. Bryant Jr. (Baltimore, Maryland)',
+        '- Malcolm M. Bryant (Murrells Inlet, South Carolina)',
+        '- J. Edward Bryant (Marion, South Carolina)',
+        '- John S. Bryant (Charlotte, North Carolina)',
+        '- Richard E. Bryant (Marion, South Carolina)',
+        '- Cmdr. Frank E. Bryant (NAS Alameda, California)'
+      ].join('\n')
+    },
+    'lillie-bryant-1967-sc-death-cert.jpg': {
+      transcript: [
+        '### STATE OF SOUTH CAROLINA — CERTIFICATE OF DEATH',
+        'Name of Deceased: Lillie Stokes (McMillan) Bryant',
+        'Date & Place of Birth: December 31, 1876 — Marion County, South Carolina',
+        'Date & Place of Death: June 27, 1967 — Marion, South Carolina (Age 90)',
+        'Father: Major Sidney E. McMillan (born South Carolina)',
+        'Mother: Adelaide Sherwood (born North Carolina)',
+        'Burial: Rose Hill Cemetery, Marion, South Carolina'
+      ].join('\n')
+    },
+    'lillie-mcmillan-1880-census.jpg': {
+      transcript: [
+        '### 1880 UNITED STATES FEDERAL CENSUS — MARION COUNTY, SOUTH CAROLINA',
+        'Location: Marion County, South Carolina',
+        '### HOUSEHOLD ENUMERATION',
+        '- Sidney E. McMillan — Head, born South Carolina',
+        '- Addie (Sherwood) McMillan — Wife, born North Carolina',
+        '- Lillie Stokes McMillan — Daughter, Age 3, born South Carolina'
+      ].join('\n')
+    },
+    'lillie-bryant-1930-census.jpg': {
+      transcript: [
+        '### 1930 UNITED STATES FEDERAL CENSUS — MARION, SOUTH CAROLINA',
+        'Location: Marion, Marion County, South Carolina',
+        'Entry: Lillie Stokes Bryant residing in Marion, South Carolina with younger members of the Bryant family'
+      ].join('\n')
+    },
+    'adrian-herring-1880-census.jpg': {
+      transcript: [
+        '### 1880 UNITED STATES FEDERAL CENSUS — CLINTON, NORTH CAROLINA',
+        'Location: Clinton, Sampson County, North Carolina',
+        '### HOUSEHOLD ENUMERATION',
+        '- Owen L. Herring — Head [Owen Lafayette Herring, m. Oct. 5, 1865]',
+        '- Caroline Herring — Wife [Sarah Caroline Boykin]',
+        '- Adrian Herring — Son, Age 4, born North Carolina (June 28, 1876 – Jan. 14, 1907)',
+        '> Primary proof identifying Adrian Herring’s parents as Owen Lafayette Herring & Sarah Caroline Boykin.'
+      ].join('\n')
+    },
+    'herring-herring-1900-nc-marriage.jpg': {
+      transcript: [
+        '### SAMPSON COUNTY, NORTH CAROLINA — MARRIAGE REGISTER',
+        'Date of Marriage: September 19, 1900',
+        'County: Sampson County, North Carolina',
+        'Groom: Adrian Herring (son of Owen Lafayette Herring & Sarah Caroline Boykin)',
+        'Bride: Rosa Myrtle Herring (daughter of Pvt. Joseph "Boon" Herring & Emily Jane Underwood)'
+      ].join('\n')
+    },
+    'rosa-myrtle-herring-1966-nc-death-cert.jpg': {
+      transcript: [
+        '### STATE OF NORTH CAROLINA — CERTIFICATE OF DEATH',
+        'Name of Deceased: Rosa Myrtle Herring',
+        'Date of Birth: October 26, 1876 (Sampson County, North Carolina)',
+        'Date of Death: December 11, 1966 — Sampson County, North Carolina (Age 90)',
+        'Father: Joseph Boon Herring',
+        'Mother: Emily Jane Underwood'
+      ].join('\n')
+    },
+    'troy-isaiah-herring-1935-nc-death-cert.jpg': {
+      transcript: [
+        '### STATE OF NORTH CAROLINA — CERTIFICATE OF DEATH',
+        'Name of Deceased: Troy Isaiah Herring',
+        'Date of Birth: February 2, 1883 (Roseboro, Sampson County, North Carolina)',
+        'Date & Place of Death: October 22, 1935 — Memorial Hospital, Reidsville, Rockingham County, North Carolina (Age 52)',
+        'Cause of Death: Coronary thrombosis',
+        '> Corrects secondary 1945 death claims: died 10 years before son Rufus Geddie Herring’s Iwo Jima Medal of Honor action.'
+      ].join('\n')
+    },
+    'marion-county-history-bryants-1902.jpg': {
+      sourceUrl: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-99DX-4ZY',
+      transcript: [
+        '### HISTORICAL COUNTY SKETCH — W. W. SELLERS (1902)',
+        'Work: A History of Marion County, South Carolina (1902), Pages 198–199',
+        'Lineage Documented: William H. Bryant → Stephen D. Bryant → Ferdinand Davis Bryant, Esq. (Marion County Bar)',
+        '### HIGHLIGHTS SUMMARIZED',
+        '- Traces the Marion District Bryant line across three 19th-century generations.',
+        '- Recounts the celebrated folk anecdote of Constable William Bryant chasing a yearling calf by the tail around a cowpen to execute a legal levy in the name of the State of South Carolina.'
+      ].join('\n')
+    },
+    'ferdinand-bryant-1880-census.jpg': {
+      transcript: [
+        '### 1880 UNITED STATES FEDERAL CENSUS — MARION COUNTY, SOUTH CAROLINA',
+        'Location: Marion County, South Carolina',
+        '### HOUSEHOLD ENUMERATION',
+        '- Ferdinand Davis Bryant — Head, Attorney at Law, born South Carolina',
+        '- Mary Glenn (Morse) Bryant — Wife, born North Carolina',
+        '- Frederick Morse Bryant (I) — Infant son (born Nov. 17, 1879)'
+      ].join('\n')
+    },
+    'mary-morse-1870-census.jpg': {
+      transcript: [
+        '### 1870 UNITED STATES FEDERAL CENSUS — HORRY COUNTY, SOUTH CAROLINA',
+        'Location: Horry County, South Carolina',
+        'Entry: Mary Glenn Morse enumerated at age 8 (indexed phonetically as "Glendora Moss") prior to her marriage to Ferdinand Davis Bryant'
+      ].join('\n')
+    },
+    'mary-morse-bryant-1948-sc-death-cert.jpg': {
+      transcript: [
+        '### STATE OF SOUTH CAROLINA — CERTIFICATE OF DEATH',
+        'Name of Deceased: Mary Glenn (Morse) Bryant Foxworth',
+        'Date & Place of Birth: April 17, 1861 — Louisburg, Franklin County, North Carolina',
+        'Date & Place of Death: February 5, 1948 — Clio, Marlboro County, South Carolina (Age 86)',
+        'Second Husband: William S. Foxworth',
+        'Father: Thomas Morse',
+        'Mother: Mary Zimmerman'
+      ].join('\n')
+    },
+    'joseph-boon-herring-cmsr-p2-muster.jpg': {
+      sourceUrl: 'https://www.fold3.com/',
+      transcript: [
+        '### CIVIL WAR COMPILED MILITARY SERVICE RECORD (CMSR) — PAGE 2',
+        'Soldier: Pvt. Joseph "Boon" Herring (signed "J. B. Hering")',
+        'Unit: Company F ("Holmes Riflemen"), 20th North Carolina Infantry',
+        'Enrollment: May 9, 1861 at Clinton, Sampson County, North Carolina (Age 18)',
+        'Muster Roll: June 26, 1861 at Fort Johnson, North Carolina'
+      ].join('\n')
+    },
+    'joseph-boon-herring-cmsr-p20-gettysburg.jpg': {
+      sourceUrl: 'https://www.fold3.com/',
+      transcript: [
+        '### CIVIL WAR COMPILED MILITARY SERVICE RECORD (CMSR) — PAGE 20',
+        'Soldier: Pvt. Joseph B. Herring, Co. F, 20th NC Infantry',
+        'Earlier Wound: Wounded at Gaines’ Mill, Virginia (June 27, 1862)',
+        'Gettysburg Wound & Capture: Gunshot wound to the heel ("G. S. Heel"), captured at Gettysburg on July 5, 1863',
+        'Hospitalization & Exchange: De Camp General Hospital, Davids Island, New York Harbor; paroled/exchanged September 16, 1863'
+      ].join('\n')
+    },
+    'joseph-boon-herring-cmsr-p19-elmira-oath.jpg': {
+      sourceUrl: 'https://www.fold3.com/',
+      transcript: [
+        '### CIVIL WAR COMPILED MILITARY SERVICE RECORD (CMSR) — PAGE 19',
+        'Document: Oath of Allegiance to the United States (Prisoner of War Release)',
+        'Date & Place: June 23, 1865 — Elmira, New York POW Camp',
+        'Capture History: Recaptured May 12, 1864 at Spotsylvania Court House → Point Lookout, MD → survived 10 months at Elmira Prison',
+        'Physical Description: Height 6 ft. 1½ in.; Hair: Dark; Eyes: Hazel'
+      ].join('\n')
+    },
+    'joseph-boon-herring-1922-nc-death-cert.jpg': {
+      transcript: [
+        '### STATE OF NORTH CAROLINA — CERTIFICATE OF DEATH',
+        'Name of Deceased: Joseph "Boon" Herring',
+        'Date of Birth: March 30, 1843 (Sampson County, North Carolina)',
+        'Date of Death: July 17, 1922 — Sampson County, North Carolina (Age 79)',
+        'Father: Joseph Herring',
+        'Mother: Elizabeth Ann McPhail',
+        'Burial: McGee United Methodist Church Cemetery, Sampson County, NC'
+      ].join('\n')
+    },
+    'emily-underwood-herring-1925-nc-death-cert.jpg': {
+      transcript: [
+        '### STATE OF NORTH CAROLINA — CERTIFICATE OF DEATH',
+        'Name of Deceased: Emily Jane (Underwood) Herring',
+        'Date of Birth: March 18, 1850 (Sampson County, North Carolina)',
+        'Date of Death: November 8, 1925 — Sampson County, North Carolina (Age 75)',
+        'Father: Jacob Underwood',
+        'Mother: Mary Jane Parker',
+        'Burial: McGee United Methodist Church Cemetery, Sampson County, NC'
+      ].join('\n')
+    },
+    'elizabeth-mcphail-herring-1913-obit.jpg': {
+      transcript: [
+        '### THE MORNING STAR (WILMINGTON, NC) — OCTOBER 16, 1913 (PAGE 4)',
+        'Headline: "AT THE AGE OF 102"',
+        'Deceased: Elizabeth Ann (McPhail) Herring (Sept. 3, 1812 – Oct. 15, 1913)',
+        'Location: Sampson County, North Carolina',
+        'Note: Passed away in her 102nd year (age 101 years, 42 days) — centerpiece of the family’s five-generation longevity line.'
+      ].join('\n')
+    },
+    'elizabeth-mcphail-herring-1910-census.jpg': {
+      transcript: [
+        '### 1910 UNITED STATES FEDERAL CENSUS — SAMPSON COUNTY, NORTH CAROLINA',
+        'Location: Sampson County, North Carolina',
+        'Entry: Elizabeth Ann (McPhail) Herring enumerated at age 98, three years prior to her October 1913 death at age 101.'
+      ].join('\n')
+    },
+    'john-herring-1773-nc-will.jpg': {
+      sourceUrl: 'https://www.familysearch.org/ark:/61903/3:1:3QHJ-1QMB-X99M',
+      transcript: [
+        '### COLONIAL LAST WILL & TESTAMENT — NEW HANOVER COUNTY, NC',
+        'Testator: John Herring Jr. (c. 1701 Isle of Wight Co., VA – Apr. 1774 New Hanover Co., NC)',
+        'Date Written: October 23, 1773',
+        'Date Probated: April 1774, New Hanover County, North Carolina',
+        'Family Anchored: Wife Rebecca (Loftin) Herring and children including Revolutionary gunmaker and 1784 Sampson County co-founder Richard Herring.'
+      ].join('\n')
+    },
+    'thomas-underwood-1937-cemetery-survey.jpg': {
+      sourceUrl: 'https://www.familysearch.org/ark:/61903/3:1:3QHV-13RK-Y35H',
+      transcript: [
+        '### NORTH CAROLINA HISTORICAL RECORDS SURVEY — CEMETERY RECORD (1937)',
+        'Cemetery: Underwood Cemetery, Sampson County, North Carolina',
+        '### GRAVE INSCRIPTIONS RECORDED',
+        '- Thomas Underwood (born 1743, Virginia — died April 4, 1803; Revolutionary War patriot)',
+        '- Sarah "Sally" (Thornton) Underwood (born c. 1767 — died 1849; daughter of 1784 Sampson Co. co-founder Thomas Thornton II)'
+      ].join('\n')
+    },
+    'thomas-thornton-1806-probate-minute.jpg': {
+      sourceUrl: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-TS1X-F',
+      transcript: [
+        '### SAMPSON COUNTY COURT OF PLEAS & QUARTER SESSIONS — PROBATE MINUTE',
+        'Court Term: August Term 1806 — Sampson County, North Carolina',
+        'Estate: Last Will & Testament of Thomas Thornton II (written 1801; naming daughter "Sally Underwood")',
+        'Executor Qualified: Benjamin Thornton'
+      ].join('\n')
+    },
+    'thomas-thornton-1798-sampson-deed.jpg': {
+      sourceUrl: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-L98P-FS4T',
+      transcript: [
+        '### SAMPSON COUNTY, NORTH CAROLINA — RECORDED LAND DEED',
+        'Date: January 16, 1798',
+        'Grantor: Joseph Blackman',
+        'Grantee: Thomas Thornton Jr. (Thomas Thornton II, 1784 Sampson County Founding Commissioner)',
+        'County: Sampson County, North Carolina'
+      ].join('\n')
+    }
+  };
+
+  for (const person of BRYANT_HERRING_PEOPLE) {
+    if (!Array.isArray(person.documents)) continue;
+    for (const doc of person.documents) {
+      if (!doc || !doc.file) continue;
+      const slug = doc.file.replace(/^sources\//, '');
+      const meta = BRYANT_HERRING_TRANSCRIPTS[slug];
+      if (!meta) continue;
+      if (meta.transcript && !doc.transcript) doc.transcript = meta.transcript;
+      if (meta.sourceUrl && !doc.sourceUrl) doc.sourceUrl = meta.sourceUrl;
+    }
+  }
+
+  D.addPeople(BRYANT_HERRING_PEOPLE);
 
   D.addEdges([
     // Cross-file marriage to Samuel Lang (defined in paternal.js)
@@ -3163,10 +3852,10 @@
     },
     {
       id: 'tl-bh-1931-biplanes',
-      year: '1931–43',
+      year: '1931–45',
       sortYear: 1943,
-      title: 'Frederic Morse Bryant Jr.: Chief Test Pilot Who Tested the Enola Gay',
-      text: 'After flying Golden Age biplanes (NC820H & NC5487) in South Carolina and instructing in Toronto and New Brunswick, Frederic Morse Bryant Jr.’s WWII Draft Card logs his June 9, 1943 appointment as "Flight Operations Mgr. & Chief Test Pilot, c/o Glenn L. Martin Neb. Co., Omaha, Nebraska" — corroborated by his 1990 obituary ("pilot, tested Enola Gay") and book "Memoirs of a Test Pilot."',
+      title: 'Frederic Morse Bryant Jr.: Self-Taught Aviator & Chief Test Pilot of the Enola Gay',
+      text: 'After teaching himself to fly a WWI biplane in Camden, SC, flying NC820H & NC5487, and instructing bomber pilots in Toronto and New Brunswick ($500/mo.), Frederic Morse Bryant Jr.’s WWII Draft Card logs his June 9, 1943 appointment as Flight Operations Mgr. & Chief Test Pilot at Glenn L. Martin Omaha (5113½ Cuming St.) — where he flew the smoke-filled maiden bomb-bay heater test flight of the Enola Gay and later authored "Memoirs of a Test Pilot."',
       branch: 'bryant',
       personIds: ['fred-bryant-jr', 'martha-wooten-bryant', 'fred-bryant-iii', 'frederick-morse-bryant-i']
     },

@@ -7,6 +7,188 @@
   }
 
   // =========================================================================
+  // 0. VERBATIM TYPED-PRINT TRANSCRIPTS (11 / 11 Nacios & Wormelle Scans)
+  // =========================================================================
+  const TR = {
+    'william-nacios-sr-1960-scranton-obit.jpg': `### HEADLINE & PUBLICATION
+Publication: The Scrantonian Tribune (Scranton, Pennsylvania)
+Date & Page: Sunday, February 21, 1960, p. 19
+Headline: Wm. Nacios Sr., Former Throop Resident, Dies
+
+### VERBATIM ARTICLE TEXT
+> William Nacios Sr., 1258 Watson St., a former resident of Throop, died Saturday night at home after a brief illness.
+> Born in Poland, he resided in Throop more than 54 years before moving to Scranton a year ago. He lived with his son, William Nacios Jr., a superintendent of the United States Fidelity & Guaranty Co., at the Watson St. address.
+> Mr. Nacios was one of the oldest members of St. Anthony's Church, Throop.
+> Survivors besides his son include two grandchildren; one sister, Mrs. Julie Ann Sienkiewicz, Poland, and several nieces and nephews.
+> The funeral will be held from the John F. Glinsky & Son Funeral Home, 445 Sanderson St., Throop, at a time to be announced. Interment, parish cemetery, Dickson City.`,
+
+    'william-nacios-sr-1960-pa-death-cert.jpg': `### CERTIFICATE HEADER
+Issuer: Commonwealth of Pennsylvania — Department of Health, Vital Statistics
+File No.: 16244 (Local Reg. No. 340; Primary Dist. No. 350-327)
+Place of Death: 1258 Watson St., Scranton, Lackawanna County, PA (Length of stay: 1½ yrs.)
+
+### PERSONAL PARTICULARS
+Name of Deceased: William Nacios Sr.
+Date of Death: February 20, 1960, at 5:45 P.M. E.S.T.
+Sex / Race / Status: Male · White · Widowed
+Date of Birth / Age: 1883 (recorded) · Age 77 years
+Birthplace / Citizenship: Poland · U.S.A.
+Usual Occupation: Retired mineworker
+Full Name of Spouse: Mary Metupski Nacios [informant's spelling; wife's own 1930 cert proves father Joseph Domislawski]
+Father's Name: William Nacios
+Mother's Maiden Name: Don't Know
+Informant: William Nacios Jr., 1258 Watson St., Scranton, Pa.
+
+### MEDICAL CERTIFICATION & BURIAL
+Immediate Cause (a): Influenza (10 days)
+Due To (b): Cardiac failure and Edema (2 days)
+Autopsy: No
+Attending Physician: Emil F. Lombar, M.D., Dickson City, Pa. (signed 2/22/60)
+Burial: February 24, 1960 — St. Anthony's Cemetery, Dickson City, Lackawanna Co., Pa.
+Funeral Director: John F. Glinsky, Throop, Pa. (Filed Feb. 23, 1960; Registrar Mary I. Nooney)`,
+
+    'mary-domislawska-nacios-1930-pa-death-cert.jpg': `### CERTIFICATE HEADER
+Issuer: Commonwealth of Pennsylvania — Department of Health, Bureau of Vital Statistics
+File No.: 104064 (Registered No. 65; Primary Registration Dist. No. 35-21-21)
+Place of Death: 110 Bellman St., 3rd Ward, Borough of Throop, Lackawanna County, PA
+
+### PERSONAL PARTICULARS
+Full Name: Mary Nacios
+Sex / Race / Status: Female · White · Married
+Wife Of: Vincenty Nacios [original Polish form of William Nacios Sr.]
+Date of Birth / Age: August 1882 · Age 48 years
+Occupation: Housewife
+Birthplace: Poland
+Name of Father: Joseph Domislawski (Birthplace: Poland)
+Maiden Name of Mother: Unknown (?)
+Informant: Vincenty Nacios, 110 Bellman St., Throop, Pa.
+
+### MEDICAL CERTIFICATION & BURIAL
+Date & Time of Death: November 11, 1930, at 10:30 A.M. (died unattended)
+Cause of Death: Carcinoma of uterus (duration: 6 mos.)
+Operation / Autopsy: No / No (diagnosis confirmed by history)
+Place & Date of Burial: St. Anthony's Cemetery, Dickson [City], Nov. 15, 1930
+Undertaker: John Mirkowski, Dickson, Pa. (Filed Nov. 13, 1930; Registrar Arthur E. Jones)`,
+
+    'anna-nacios-1914-pa-birth-cert.jpg': `### CERTIFICATE HEADER
+Issuer: Commonwealth of Pennsylvania — Bureau of Vital Statistics (Certificate of Birth)
+File No.: 225487 (Reg. Dist. No. 5-95-6; Registered No. 5)
+Place of Birth: No. 110 Bellman St., Borough of Throop, Lackawanna County, PA
+
+### CHILD & PARENTS
+Full Name of Child: Anna Nacios
+Sex / Date of Birth: Female · December 26, 1914 (2nd child in order of birth)
+Father: William Nacios · Residence: Throop, Pa. · Age: 34 · Birthplace: Russia [Russian Partition of Poland] · Occupation: Miner
+Mother: Mary Nacios · Residence: Throop, Pa. · Age: 30 · Birthplace: Russia · Occupation: House Wife
+
+### CERTIFICATION
+Attending Midwife: Mary Kovalek
+Filed: January 12, 1915 · Registrar: M. J. McGowan`,
+
+    'william-nacios-jr-1940-wwii-draft.jpg': `### WWII DRAFT REGISTRATION CARD (D.S.S. FORM 1)
+Serial / Order No.: Serial 2494 · Order 1759
+Registrant Name: William Anthony Nacios
+Permanent Address: 110 Bellman St., Throop, Lackawanna County, PA
+Age / Date of Birth: Age 28 · July 11, 1912
+Place of Birth / Citizenship: Throop, Pa. · U.S.A.
+
+### CONTACT & EDUCATION / EMPLOYER
+Person Always Knowing Address: Mrs. Juel L. Nacios (Wife), 110 Bellman St., Throop, Lackawanna, PA
+Employer's Name: Dickinson School of Law, Student
+Place of Employment / School: College & South Sts., Carlisle, Cumberland County, PA
+Signature: William Anthony Nacios`,
+
+    'william-nacios-1930-census.jpg': `### CENSUS SCHEDULE HEADER
+Census: 1930 U.S. Federal Census (15th Census — Population Schedule)
+Location: Borough of Throop, 3rd Ward, Lackawanna County, Pennsylvania
+Enumeration: ED 35-207 · Sheet 11A · Enumerated April 8, 1930 by Ben Machnofsky
+Address: 110 Bellman Street (Dwelling 161 · Family 185 · Home Owned, Value $2,500)
+
+### HOUSEHOLD MEMBERS (LINES 33–35)
+- Nacios, William (Head): Male · White · Age 50 · Married (age at 1st marriage: 31) · Born Poland (parents Poland) · Mother tongue Polish · Immigrated 1906 (Naturalized) · Miner, Coal Mine
+- Nacios, Mary (Wife): Female · White · Age 53 · Married (age at 1st marriage: 34) · Born Poland (parents Poland) · Mother tongue Polish · Immigrated 1908 (Naturalized) · None
+- Nacios, William Jr. (Son): Male · White · Age 17 · Single · Attended school · Born Pennsylvania (parents Poland)`,
+
+    'william-nacios-1940-census.jpg': `### CENSUS SCHEDULE HEADER
+Census: 1940 U.S. Federal Census (16th Census — Population Schedule)
+Location: Borough of Throop, Ward 3, Lackawanna County, Pennsylvania
+Enumeration: ED 35-145 · Sheet 11A · Enumerated April 10, 1940 by Stephen Washenko
+Address: 110 Bellman Street (Household 180 · Home Owned, Value $1,000 · Same house in 1935)
+
+### HOUSEHOLD MEMBERS (LINES 16–18)
+- Nacios, William (Head): Male · White · Age 59 · Widowed · Born Poland (Naturalized) · Laborer, Coal Mine
+- Nacios, William Jr. (Son): Male · White · Age 29 · Married · Education C-3 (3 yrs. college/law; attending school) · Born Pennsylvania · Waiter, Public Restaurant (19 wks. worked, $380 in 1939)
+- Nacios, Julia (Daughter-in-law): Female · White · Age 29 · Married · Education H-4 · Born Pennsylvania · File Clerk, Dept. of Public Assistance (52 wks. worked, $1,140 in 1939)`,
+
+    'wormelle-dalton-1904-ma-marriage.jpg': `### MASSACHUSETTS MARRIAGE REGISTER
+Registry: Marriages Registered in the City of Brockton for the Year 1904 (Page 20, Entry No. 347)
+Date & Place of Marriage: August 30, 1904, Brockton, Plymouth County, Massachusetts
+Date of Record: September 2, 1904
+
+### GROOM
+Full Name: Frederick W. Wormelle
+Age / Marriage No.: Age 23 · Second (Widowed)
+Residence: 5 Warren Ave., Brockton
+Occupation: Optician
+Birthplace: Boston, Massachusetts
+Parents: William C. Wormelle & Elizabeth R. Lawley
+
+### BRIDE & OFFICIANT
+Full Name: Edith Emily Dalton
+Age / Marriage No.: Age 21 · First
+Residence: 150 No. Warren Ave., Brockton
+Birthplace: Leicester, England
+Parents: Walter Dalton & Emma Bradbury
+Officiant: Julian S. Wadsworth, Clergyman, 102 High St., Brockton`,
+
+    'frederick-wormelle-1918-wwi-draft.jpg': `### WWI DRAFT REGISTRATION CARD (P.M.G.O. FORM NO. 1)
+Serial / Order No.: Serial 4078 · Order A2621
+Local Board: Local Board for Division 2, City Hall, Brockton, Massachusetts
+Date of Registration: September 12, 1918
+
+### REGISTRANT PARTICULARS
+Full Name: Frederick William Wormelle
+Permanent Address: 15 Oakdale St., Brockton, Plymouth County, Massachusetts
+Age / Date of Birth: Age 37 · January 7, 1881 (Native Born, White)
+Occupation & Employer: Optometrist · Self-employed
+Place of Business: 126 Main St., Brockton, Plymouth County, Massachusetts
+Nearest Relative: Edith D. Wormelle (Wife), 15 Oakdale St., Brockton, Mass.
+
+### REGISTRAR'S PHYSICAL DESCRIPTION
+Height / Build: Tall · Medium build
+Eyes / Hair: Gray eyes · Brown hair
+Disqualifications: No`,
+
+    'edith-dalton-1900-census.jpg': `### CENSUS SCHEDULE HEADER
+Census: 1900 U.S. Federal Census (12th Census — Population Schedule)
+Location: City of Brockton, Part of Ward 7, Plymouth County, Massachusetts
+Enumeration: ED 1118 · Sheet 10B · Enumerated June 11–12, 1900 by Chas. E. Russell
+Address: 150 North Warren Avenue (Dwelling 168 · Family 246 · Owned Mortgaged)
+
+### HOUSEHOLD MEMBERS (LINES 74–79)
+- Dalton, Walter (Head): Male · White · Born Oct. 1855 (Age 44) · Married 19 yrs. · Born England · Immigrated 1882 (Naturalized) · Goring Mill Weaver
+- Dalton, Emma (Wife): Female · White · Born Nov. 1859 (Age 40) · Married 19 yrs. · 3 children born, 3 living · Born England · Immigrated 1884
+- Dalton, Edith E. (Daughter): Female · White · Born May 1883 (Age 17) · Single · Born England · Immigrated 1884 (16 yrs. in U.S.) · Saleslady, Dry Goods
+- Dalton, William W. (Son): Male · White · Born Jan. 1887 (Age 13) · Born Massachusetts · At School
+- Dalton, Verna G. (Daughter): Female · White · Born Oct. 1898 (Age 1) · Born Massachusetts
+- Bradbury, Wm. (Boarder): Male · White · Born Dec. 1876 (Age 23) · Born England · Immigrated 1899 · Salesman, Hats`,
+
+    'william-wormell-1900-census.jpg': `### CENSUS SCHEDULE HEADER
+Census: 1900 U.S. Federal Census (12th Census — Population Schedule)
+Location: City of Boston, Ward 1 (East Boston), Suffolk County, Massachusetts
+Enumeration: ED 1158 · Sheet 5B · Enumerated June 4, 1900 by Thomas H. Dalton
+Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
+
+### HOUSEHOLD MEMBERS (LINES 60–65)
+- Wormell, William C. (Head): Male · White · Born Feb. 1839 (Age 61) · Married 33 yrs. · Born Germany (parents Germany) · Immigrated 1860 (Naturalized) · Mariner
+- Wormell, Elizabeth (Wife): Female · White · Born June 1841 [1848] (Age 58) · Married 33 yrs. · 6 children born, 6 living · Born Canada Eng. (Father England, Mother Canada Eng.) · Immigrated 1865
+- Wormell, Isabelle H. (Daughter): Female · White · Born May 1872 (Age 28) · Born Massachusetts
+- Wormell, Maud E. (Daughter): Female · White · Born Apr. 1875 (Age 25) · Born Massachusetts
+- Wormell, Avard L. (Son): Male · White · Born May 1879 (Age 21) · Born Massachusetts · Brass Polisher
+- Wormell, Frederick W. (Son): Male · White · Born Jan. 1882 [Jan. 7, 1881] (Age 18) · Born Massachusetts · Messenger`
+  };
+
+  // =========================================================================
   // 1. NACIOS & WORMELLE / PHILLIPS / DALTON / PRATT PEOPLE (45 people)
   // =========================================================================
   D.addPeople([
@@ -204,12 +386,12 @@
       branch: 'nacios',
       generation: 2,
       status: 'verified',
-      tagline: 'Dickinson School of Law student (1940 WWII Draft Card) & Scranton Watson St. patriarch',
-      summary: 'Born July 11, 1912 in Throop, Lackawanna County, Pennsylvania, son of Polish-born anthracite miner William "Vincenty" Nacios Sr. and Mary Domislawska (verified across the 1930 and 1940 Throop Censuses). Attended the Dickinson School of Law in Carlisle, Pennsylvania (confirmed on his 1940 WWII Draft Registration Card), married Julia "Jule L." Sakosky, lived on Watson Street in Scranton (St. Ann’s Basilica Parish) raising sons William P. and Edward P. Nacios, and passed away December 26, 1993.',
+      tagline: 'Dickinson School of Law student (1940 WWII Draft Card), USF&G Superintendent & Scranton Watson St. patriarch',
+      summary: 'Born July 11, 1912 in Throop, Lackawanna County, Pennsylvania, son of Polish-born anthracite miner William "Vincenty" Nacios Sr. and Mary Domislawska (verified across the 1930 and 1940 Throop Censuses). Attended the Dickinson School of Law in Carlisle, Pennsylvania (confirmed on his 1940 WWII Draft Registration Card while working as a waiter alongside wife Julia, a PA Dept. of Public Assistance file clerk), rose to serve as a Superintendent of the United States Fidelity & Guaranty Co. (USF&G — verified by his father’s Feb. 21, 1960 Scrantonian Tribune obituary), lived at 1258 Watson Street in Scranton (St. Ann’s Basilica Parish) raising sons William P. and Edward P. Nacios, and passed away December 26, 1993.',
       tidbits: [
         {
-          title: 'Dickinson School of Law & Exact DOB Confirmed (1940 WWII Draft Card)',
-          text: 'His 1940 WWII Draft Registration Card conclusively proves both his exact birth date and birthplace (July 11, 1912, Throop, PA) and a vivid educational breakthrough: while registered at home in Lackawanna County, he was enrolled as a law student at the prestigious Dickinson School of Law in Carlisle, Pennsylvania!',
+          title: 'Dickinson School of Law (1940 Draft Card) & USF&G Superintendent (1960 Obit)',
+          text: 'His 1940 WWII Draft Registration Card proves both his exact birth date (July 11, 1912, Throop, PA) and enrollment at the Dickinson School of Law in Carlisle, PA (while working as a restaurant waiter in the 1940 Census as wife Julia worked as a PA Dept. of Public Assistance file clerk). His father’s February 21, 1960 Scrantonian Tribune obituary reveals his adult career: Superintendent of the United States Fidelity & Guaranty Co. (USF&G) residing at 1258 Watson Street in Scranton.',
           confidence: 'verified'
         },
         {
@@ -226,7 +408,19 @@
           year: 1940,
           type: 'military',
           citation: 'U.S., WWII Draft Registration Cards for Young Men, 1940–1947 — Pennsylvania (NARA / Ancestry)',
-          notes: 'Proves exact July 11, 1912 birth in Throop, PA, middle name Anthony, and enrollment as a student at Dickinson School of Law in Carlisle, PA.'
+          notes: 'Proves exact July 11, 1912 birth in Throop, PA, middle name Anthony, and enrollment as a student at Dickinson School of Law in Carlisle, PA.',
+          transcript: TR['william-nacios-jr-1940-wwii-draft.jpg']
+        },
+        {
+          file: 'sources/william-nacios-sr-1960-scranton-obit.jpg',
+          thumb: 'sources/thumbs/william-nacios-sr-1960-scranton-obit.jpg',
+          title: 'William Nacios Sr. — Feb. 21, 1960 Scrantonian Tribune Obituary',
+          year: 1960,
+          type: 'newspaper',
+          citation: 'The Scrantonian Tribune (Scranton, PA), Feb. 21, 1960, p. 19 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/529356087/?article=411f247e-26fb-4a97-b8d7-a021d5c3cbf5',
+          notes: 'Identifies son William Nacios Jr. at 1258 Watson St., Scranton as a Superintendent of the United States Fidelity & Guaranty Co. (USF&G).',
+          transcript: TR['william-nacios-sr-1960-scranton-obit.jpg']
         },
         {
           file: 'sources/william-nacios-1930-census.jpg',
@@ -235,7 +429,8 @@
           year: 1930,
           type: 'census',
           citation: '1930 U.S. Federal Census, Throop, Lackawanna County, Pennsylvania (NARA)',
-          notes: 'Enumerates teenaged William Nacios Jr. at 110 Bellman St., Throop with parents William Sr. and Mary (Domislawska) Nacios.'
+          notes: 'Enumerates teenaged William Nacios Jr. at 110 Bellman St., Throop with parents William Sr. and Mary (Domislawska) Nacios.',
+          transcript: TR['william-nacios-1930-census.jpg']
         },
         {
           file: 'sources/william-nacios-1940-census.jpg',
@@ -244,14 +439,16 @@
           year: 1940,
           type: 'census',
           citation: '1940 U.S. Federal Census, Throop, Lackawanna County, Pennsylvania (NARA T627)',
-          notes: 'Documents William Nacios Jr. and wife Julia residing alongside widowed father William Nacios Sr. in Throop, PA.'
+          notes: 'Documents William Nacios Jr. and wife Julia residing alongside widowed father William Nacios Sr. in Throop, PA.',
+          transcript: TR['william-nacios-1940-census.jpg']
         }
       ],
-      chartNotes: 'All former gaps RESOLVED: exact July 11, 1912 Throop, PA DOB, Dickinson School of Law attendance, parents William "Vincenty" Nacios Sr. & Mary Domislawska, spouse Julia Sakosky, and Dec. 26, 1993 death all verified via 1930–1940 censuses, 1940 WWII Draft Card, and Jule’s 2008 obituary.',
+      chartNotes: 'All former gaps RESOLVED: exact July 11, 1912 Throop, PA DOB, Dickinson School of Law attendance, USF&G Superintendent career, parents William "Vincenty" Nacios Sr. & Mary Domislawska, spouse Julia Sakosky, and Dec. 26, 1993 death all verified via 1930–1940 censuses, 1940 WWII Draft Card, 1960 Scrantonian Tribune obit, and Jule’s 2008 obituary.',
       nextLookups: [
-        'Archive Dickinson School of Law (Penn State Dickinson Law) alumni directory entry and Scranton legal/civic career notes.'
+        'Archive Dickinson School of Law (Penn State Dickinson Law) alumni directory entry and USF&G career notices.'
       ],
       sources: [
+        { label: 'The Scrantonian Tribune — William Nacios Sr. Obituary (Feb. 21, 1960, p. 19)', url: 'https://www.newspapers.com/image/529356087/?article=411f247e-26fb-4a97-b8d7-a021d5c3cbf5' },
         { label: '1940 WWII Draft Card & 1930–1940 U.S. Censuses (Throop, Lackawanna Co., PA)', url: 'https://www.ancestry.com/' },
         { label: 'Jule L. Nacios Obituary (Scranton Times / Legacy.com, Mar. 2008)', url: 'https://www.legacy.com/' }
       ]
@@ -270,7 +467,7 @@
       generation: 2,
       status: 'verified',
       tagline: 'PA Commonwealth bookkeeper; chart misspelled maiden name as "Sukovsky"',
-      summary: 'Daughter of Michael Sakosky (1872–1926) and Theresa Pendel (1883–1955), one of eight children raised in Throop/Scranton, PA. Educated at St. Anthony’s School in Throop, married William Anthony Nacios Jr. (1940 Throop Census), member of St. Ann’s Basilica Parish on Watson Street in Scranton, and bookkeeper for the Commonwealth of Pennsylvania before retiring. Died March 16, 2008 at Sacred Heart Manor in Philadelphia at age 95; interred at St. John the Baptist Cemetery in Throop.',
+      summary: 'Daughter of Michael Sakosky (1872–1926) and Theresa Pendel (1883–1955), one of eight children raised in Throop/Scranton, PA. Educated at St. Anthony’s School in Throop, married William Anthony Nacios Jr. (1940 Throop Census — working as a File Clerk for the PA Dept. of Public Assistance while William attended law school), member of St. Ann’s Basilica Parish on Watson Street in Scranton, and bookkeeper for the Commonwealth of Pennsylvania before retiring. Died March 16, 2008 at Sacred Heart Manor in Philadelphia at age 95; interred at St. John the Baptist Cemetery in Throop.',
       tidbits: [
         {
           title: 'Two Chart Errors Fixed (Maiden Name & Likely Copied Birthday)',
@@ -291,7 +488,8 @@
           year: 1940,
           type: 'census',
           citation: '1940 U.S. Federal Census, Throop, Lackawanna County, Pennsylvania (NARA T627)',
-          notes: 'Enumerates Julia alongside husband William Anthony Nacios Jr. and father-in-law William Nacios Sr. in Throop, PA.'
+          notes: 'Enumerates Julia (File Clerk, PA Dept. of Public Assistance) alongside husband William Anthony Nacios Jr. and father-in-law William Nacios Sr. in Throop, PA.',
+          transcript: TR['william-nacios-1940-census.jpg']
         }
       ],
       chartNotes: 'Chart misspelled maiden name as "Julianne Sukovsky" (verified as Julia Sakosky / Jule L. Nacios). Flag 06/23 birthday for check against mother Theresa Pendel’s June 23, 1883 DOB.',
@@ -376,7 +574,8 @@
           year: 1904,
           type: 'marriage',
           citation: 'Massachusetts, Marriage Records, 1840–1915 — Brockton, Plymouth County (Aug. 30, 1904)',
-          notes: 'Primary Massachusetts marriage return uniting Frederick W. Wormelle and Edith Emily Dalton on Aug. 30, 1904 in Brockton, confirming parents on both sides.'
+          notes: 'Primary Massachusetts marriage return uniting Frederick W. Wormelle and Edith Emily Dalton on Aug. 30, 1904 in Brockton, confirming parents on both sides.',
+          transcript: TR['wormelle-dalton-1904-ma-marriage.jpg']
         },
         {
           file: 'sources/frederick-wormelle-1918-wwi-draft.jpg',
@@ -385,7 +584,8 @@
           year: 1918,
           type: 'military',
           citation: 'U.S., World War I Draft Registration Cards, 1917–1918 — Brockton, MA (NARA)',
-          notes: 'Documents Jan. 7, 1881 birth and career as an Optometrist practicing at 126 Main St., Brockton, MA.'
+          notes: 'Documents Jan. 7, 1881 birth and career as an Optometrist practicing at 126 Main St., Brockton, MA.',
+          transcript: TR['frederick-wormelle-1918-wwi-draft.jpg']
         }
       ],
       chartNotes: 'Chart entry (East Boston, MA, 1881) verified via Jan. 7, 1881 birth, Aug. 30, 1904 Brockton marriage to Edith Emily Dalton, and 1918 WWI Draft Card (Optometrist, 126 Main St., Brockton).',
@@ -425,7 +625,8 @@
           year: 1904,
           type: 'marriage',
           citation: 'Massachusetts, Marriage Records, 1840–1915 — Brockton, Plymouth County (Aug. 30, 1904)',
-          notes: 'Primary Massachusetts marriage return uniting Edith Emily Dalton (parents Walter Dalton & Emma Bradbury) and Frederick W. Wormelle on Aug. 30, 1904.'
+          notes: 'Primary Massachusetts marriage return uniting Edith Emily Dalton (parents Walter Dalton & Emma Bradbury) and Frederick W. Wormelle on Aug. 30, 1904.',
+          transcript: TR['wormelle-dalton-1904-ma-marriage.jpg']
         },
         {
           file: 'sources/edith-dalton-1900-census.jpg',
@@ -434,7 +635,8 @@
           year: 1900,
           type: 'census',
           citation: '1900 U.S. Federal Census, Brockton, Plymouth County, Massachusetts (NARA)',
-          notes: 'Records Edith Dalton born May 1883 in England, immigrated 1884, living with parents Walter & Emma Dalton in Brockton — matching GRO Q2 1883 Leicester Vol. 7a p. 234.'
+          notes: 'Records Edith Dalton born May 1883 in England, immigrated 1884, living with parents Walter & Emma Dalton in Brockton — matching GRO Q2 1883 Leicester Vol. 7a p. 234.',
+          transcript: TR['edith-dalton-1900-census.jpg']
         }
       ],
       chartNotes: 'Former 1883 vs. 1884 conflict RESOLVED: GRO Birth Index (Q2 1883, Leicester, Vol. 7a, p. 234), 1900 Census (May 1883, immig. 1884), and Aug. 30, 1904 Brockton marriage return all confirm May 1883.',
@@ -514,9 +716,14 @@
       branch: 'nacios',
       generation: 3,
       status: 'verified',
-      tagline: 'Polish-born anthracite mineworker ("Vincenty Nacios" on wife Mary’s 1930 PA Death Cert); died Feb. 20, 1960 at 1258 Watson St., Scranton',
-      summary: 'Born circa December 20, 1878 in partitioned Poland as Vincenty / Wincenty Nacios (anglicized in Pennsylvania as William Nacios). Settled in Throop, Lackawanna County, Pennsylvania at 110 Bellman Street with Polish-born wife Mary Domislawska (1914 PA birth cert of daughter Anna, 1930 & 1940 Throop Censuses), worked his career as an anthracite mineworker, later lived at 1258 Watson Street in Scranton, passed away February 20, 1960 (PA Certificate of Death), and is buried at St. Anthony’s Cemetery in Dickson City.',
+      tagline: 'Polish-born anthracite mineworker (>54 yrs. in Throop, oldest member of St. Anthony’s Church); died Feb. 20, 1960 in Scranton',
+      summary: 'Born circa December 20, 1878 in partitioned Poland as Vincenty / Wincenty Nacios (anglicized in Pennsylvania as William Nacios; emigrated c. 1906). Resided in Throop, Lackawanna County, Pennsylvania for more than 54 years (110 Bellman Street) with Polish-born wife Mary Domislawska (1914 PA birth cert of daughter Anna, 1930 & 1940 Throop Censuses), worked his career as an anthracite mineworker, and became one of the oldest members of St. Anthony’s Church in Throop. Moved a year before his death to live with son William Nacios Jr. (USF&G Superintendent) at 1258 Watson Street in Scranton, passed away February 20, 1960 (survived by son William Jr., two grandchildren, and sister Mrs. Julie Ann Sienkiewicz in Poland), and rests at St. Anthony’s Cemetery in Dickson City.',
       tidbits: [
+        {
+          title: '1960 Scrantonian Tribune Obit: >54 Years in Throop & Sister Julie Ann Sienkiewicz in Poland!',
+          text: 'His February 21, 1960 Scrantonian Tribune obituary (p. 19) adds extraordinary new family clues: he lived over 54 years in Throop (matching his 1906 immigration year in the 1930 Census!), was one of the oldest members of St. Anthony’s Church in Throop, lived his final year with son William Jr. (a superintendent of the United States Fidelity & Guaranty Co.), and was survived by a sister still living in Poland — Mrs. Julie Ann Sienkiewicz!',
+          confidence: 'verified'
+        },
         {
           title: 'SOLVED: "Vincenty Nacios" = William Nacios Sr. (1930 & 1960 PA Death Certs)!',
           text: 'Primary Pennsylvania vital certificates crack the Polish given-name mystery wide open: wife Mary’s November 11, 1930 PA Death Certificate explicitly names her husband as "Vincenty Nacios," while his own February 20, 1960 PA Certificate of Death records William Nacios Sr. (retired mineworker, 1258 Watson St., Scranton; buried St. Anthony’s Cemetery, Dickson City).',
@@ -530,13 +737,25 @@
       ],
       documents: [
         {
+          file: 'sources/william-nacios-sr-1960-scranton-obit.jpg',
+          thumb: 'sources/thumbs/william-nacios-sr-1960-scranton-obit.jpg',
+          title: 'William Nacios Sr. — Feb. 21, 1960 Scrantonian Tribune Obituary',
+          year: 1960,
+          type: 'newspaper',
+          citation: 'The Scrantonian Tribune (Scranton, PA), Feb. 21, 1960, p. 19 (Newspapers.com)',
+          sourceUrl: 'https://www.newspapers.com/image/529356087/?article=411f247e-26fb-4a97-b8d7-a021d5c3cbf5',
+          notes: 'Confirms >54 years in Throop, oldest member of St. Anthony’s Church, son William Jr. (USF&G superintendent), and surviving sister Mrs. Julie Ann Sienkiewicz in Poland.',
+          transcript: TR['william-nacios-sr-1960-scranton-obit.jpg']
+        },
+        {
           file: 'sources/william-nacios-sr-1960-pa-death-cert.jpg',
           thumb: 'sources/thumbs/william-nacios-sr-1960-pa-death-cert.jpg',
           title: 'William Nacios Sr. — Feb. 20, 1960 Pennsylvania Certificate of Death',
           year: 1960,
           type: 'death',
           citation: 'Pennsylvania, Death Certificates, 1906–1970 — Scranton, Lackawanna County (Feb. 20, 1960)',
-          notes: 'Proves exact Feb. 20, 1960 death in Scranton, PA (1258 Watson St.), occupation retired mineworker, and burial at St. Anthony’s Cemetery, Dickson City.'
+          notes: 'Proves exact Feb. 20, 1960 death in Scranton, PA (1258 Watson St.), occupation retired mineworker, and burial at St. Anthony’s Cemetery, Dickson City.',
+          transcript: TR['william-nacios-sr-1960-pa-death-cert.jpg']
         },
         {
           file: 'sources/mary-domislawska-nacios-1930-pa-death-cert.jpg',
@@ -545,7 +764,8 @@
           year: 1930,
           type: 'death',
           citation: 'Pennsylvania, Death Certificates, 1906–1970 — Throop, Lackawanna County (Nov. 11, 1930)',
-          notes: 'Names husband using his original Polish given name "Vincenty Nacios" at 110 Bellman St., Throop, PA.'
+          notes: 'Names husband using his original Polish given name "Vincenty Nacios" at 110 Bellman St., Throop, PA.',
+          transcript: TR['mary-domislawska-nacios-1930-pa-death-cert.jpg']
         },
         {
           file: 'sources/william-nacios-1930-census.jpg',
@@ -554,7 +774,8 @@
           year: 1930,
           type: 'census',
           citation: '1930 U.S. Federal Census, Throop, Lackawanna County, Pennsylvania (NARA)',
-          notes: 'Head of household at 110 Bellman St., Throop with wife Mary and son William Jr.'
+          notes: 'Head of household at 110 Bellman St., Throop with wife Mary and son William Jr.',
+          transcript: TR['william-nacios-1930-census.jpg']
         },
         {
           file: 'sources/william-nacios-1940-census.jpg',
@@ -563,7 +784,8 @@
           year: 1940,
           type: 'census',
           citation: '1940 U.S. Federal Census, Throop, Lackawanna County, Pennsylvania (NARA T627)',
-          notes: 'Widowed William Nacios Sr. residing in Throop with son William Jr. and daughter-in-law Julia (Sakosky) Nacios.'
+          notes: 'Widowed William Nacios Sr. residing in Throop with son William Jr. and daughter-in-law Julia (Sakosky) Nacios.',
+          transcript: TR['william-nacios-1940-census.jpg']
         },
         {
           file: 'sources/anna-nacios-1914-pa-birth-cert.jpg',
@@ -572,14 +794,16 @@
           year: 1914,
           type: 'birth',
           citation: 'Pennsylvania, Birth Certificates, 1906–1914 — Throop, Lackawanna County (Dec. 26, 1914)',
-          notes: 'Primary PA birth certificate of daughter Anna Nacios documenting the Polish-born Nacios parents in Throop.'
+          notes: 'Primary PA birth certificate of daughter Anna Nacios documenting the Polish-born Nacios parents in Throop.',
+          transcript: TR['anna-nacios-1914-pa-birth-cert.jpg']
         }
       ],
-      chartNotes: 'Former open gap 100% RESOLVED via 1960 & 1930 PA Death Certificates, 1914 PA Birth Certificate, and 1930–1940 Throop Censuses: Polish given name Vincenty/Wincenty Nacios, retired mineworker, 1258 Watson St. Scranton, died Feb. 20, 1960, buried St. Anthony’s Cem. Dickson City.',
+      chartNotes: 'Former open gap 100% RESOLVED via Feb. 21, 1960 Scrantonian Tribune obituary, 1960 & 1930 PA Death Certificates, 1914 PA Birth Certificate, and 1930–1940 Throop Censuses: Polish given name Vincenty/Wincenty Nacios, immigrated 1906, >54 yrs in Throop, surviving sister Mrs. Julie Ann Sienkiewicz (Poland), died Feb. 20, 1960, buried St. Anthony’s Cem. Dickson City.',
       nextLookups: [
-        'Locate passenger arrival manifest or naturalization petition for Wincenty/Vincenty Nacios to pinpoint his exact home village in partitioned Poland.'
+        'Locate 1906 passenger arrival manifest or naturalization petition for Wincenty/Vincenty Nacios (and sister Julie Ann Sienkiewicz) to pinpoint his exact home village in Russian-partitioned Poland.'
       ],
       sources: [
+        { label: 'The Scrantonian Tribune Obituary — William Nacios Sr. (Feb. 21, 1960, p. 19)', url: 'https://www.newspapers.com/image/529356087/?article=411f247e-26fb-4a97-b8d7-a021d5c3cbf5' },
         { label: 'Pennsylvania Certificates of Death (Feb. 20, 1960 & Nov. 11, 1930) & 1914 Birth Cert', url: 'https://www.ancestry.com/' },
         { label: '1930 & 1940 U.S. Federal Censuses (Throop, Lackawanna Co., PA)', url: 'https://www.ancestry.com/' }
       ]
@@ -613,7 +837,8 @@
           year: 1930,
           type: 'death',
           citation: 'Pennsylvania, Death Certificates, 1906–1970 — Throop, Lackawanna County (Nov. 11, 1930)',
-          notes: 'Proves Aug. 1882 Poland birth, Nov. 11, 1930 death at 110 Bellman St. Throop (age 48), burial at St. Anthony’s Cemetery, husband Vincenty Nacios, and father Joseph Domislawski.'
+          notes: 'Proves Aug. 1882 Poland birth, Nov. 11, 1930 death at 110 Bellman St. Throop (age 48), burial at St. Anthony’s Cemetery, husband Vincenty Nacios, and father Joseph Domislawski.',
+          transcript: TR['mary-domislawska-nacios-1930-pa-death-cert.jpg']
         },
         {
           file: 'sources/william-nacios-1930-census.jpg',
@@ -622,7 +847,8 @@
           year: 1930,
           type: 'census',
           citation: '1930 U.S. Federal Census, Throop, Lackawanna County, Pennsylvania (NARA)',
-          notes: 'Enumerated at 110 Bellman St., Throop with husband William Sr. and son William Jr. months before her Nov. 11, 1930 passing.'
+          notes: 'Enumerated at 110 Bellman St., Throop with husband William Sr. and son William Jr. months before her Nov. 11, 1930 passing.',
+          transcript: TR['william-nacios-1930-census.jpg']
         },
         {
           file: 'sources/anna-nacios-1914-pa-birth-cert.jpg',
@@ -631,7 +857,8 @@
           year: 1914,
           type: 'birth',
           citation: 'Pennsylvania, Birth Certificates, 1906–1914 — Throop, Lackawanna County (Dec. 26, 1914)',
-          notes: 'Documents Mary as mother on daughter Anna Nacios’s Dec. 26, 1914 Throop birth certificate.'
+          notes: 'Documents Mary as mother on daughter Anna Nacios’s Dec. 26, 1914 Throop birth certificate.',
+          transcript: TR['anna-nacios-1914-pa-birth-cert.jpg']
         }
       ],
       chartNotes: 'Former open gap 100% RESOLVED: Nov. 11, 1930 PA Death Certificate proves exact dates (Aug. 1882 Poland – Nov. 11, 1930, 110 Bellman St. Throop, age 48, St. Anthony’s Cem.), husband Vincenty Nacios, and father Joseph Domislawski.',
@@ -730,7 +957,8 @@
           year: 1900,
           type: 'census',
           citation: '1900 U.S. Federal Census, Boston Ward 1 (East Boston), Suffolk County, MA (NARA)',
-          notes: 'Documents German-born William C. Wormell and Nova Scotia-born wife Elizabeth (Lawley) Wormell in East Boston.'
+          notes: 'Documents German-born William C. Wormell and Nova Scotia-born wife Elizabeth (Lawley) Wormell in East Boston.',
+          transcript: TR['william-wormell-1900-census.jpg']
         }
       ],
       sources: [
@@ -772,7 +1000,8 @@
           year: 1900,
           type: 'census',
           citation: '1900 U.S. Federal Census, Boston Ward 1 (East Boston), Suffolk County, MA (NARA)',
-          notes: 'Enumerates Elizabeth (Lawley) Wormell with husband William C. Wormell in East Boston.'
+          notes: 'Enumerates Elizabeth (Lawley) Wormell with husband William C. Wormell in East Boston.',
+          transcript: TR['william-wormell-1900-census.jpg']
         }
       ],
       sources: [
@@ -807,7 +1036,8 @@
           year: 1900,
           type: 'census',
           citation: '1900 U.S. Federal Census, Brockton, Plymouth County, Massachusetts (NARA)',
-          notes: 'Documents Walter and Emma Dalton in Brockton with daughter Edith (b. May 1883, England; immig. 1884).'
+          notes: 'Documents Walter and Emma Dalton in Brockton with daughter Edith (b. May 1883, England; immig. 1884).',
+          transcript: TR['edith-dalton-1900-census.jpg']
         }
       ],
       sources: [
@@ -845,7 +1075,8 @@
           year: 1900,
           type: 'census',
           citation: '1900 U.S. Federal Census, Brockton, Plymouth County, Massachusetts (NARA)',
-          notes: 'Enumerates Emma (Bradbury) Dalton in Brockton alongside husband Walter and English-born daughter Edith (b. May 1883, immig. 1884).'
+          notes: 'Enumerates Emma (Bradbury) Dalton in Brockton alongside husband Walter and English-born daughter Edith (b. May 1883, immig. 1884).',
+          transcript: TR['edith-dalton-1900-census.jpg']
         }
       ],
       chartNotes: 'Chart says "Warwick, England"; verified as Bedworth, Warwickshire, England.',

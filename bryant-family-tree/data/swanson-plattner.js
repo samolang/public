@@ -195,7 +195,7 @@
       tidbits: [
         {
           title: 'Born in Bode, Iowa — America’s Famed Bygland / Setesdal Colony (Feb. 11, 1895)',
-          text: 'Herbert’s 1917 WWI Draft Card (5050 Glenwood Ave., Chicago — the exact same address Vernon gave in 1918!) proves he was born February 11, 1895 in Bode, Humboldt County, Iowa, a famous pioneer colony founded directly by emigrants from Bygland and Valle in Setesdal, Norway.',
+          text: 'Herbert’s June 5, 1917 WWI Draft Card (5050 Glenwood Ave., Chicago — the exact same address Vernon gave in 1918 — working as a furniture salesman at Spiegel’s House Furnishing Co., 115 S. Wabash Ave.) proves he was born February 11, 1895 in Bode, Humboldt County, Iowa, a famous pioneer colony founded directly by emigrants from Bygland and Valle in Setesdal, Norway.',
           confidence: 'verified'
         },
         {
@@ -811,8 +811,8 @@
         'Eldest child of Henry (Henricus) Plattner and Josephina Dorigelie, born January 15, 1895 in Chicago (1917 WWI Draft Card; Jan. 16 on Cook Co. register). Raised in Gage Park alongside grandmother Amalia Plattner, he served overseas in World War I as Wagoner (Service #2095962) in Supply Company, 109th Infantry Regiment, 28th “Keystone” Division — sailing from Hoboken June 20, 1918 aboard SS Euripides and returning from St. Nazaire April 21, 1919 aboard USS Maui (arriving Philadelphia May 3, 1919). Returned to Chicago, married Alice Bertha Rempet (1898–1986) in Nov. 1921, raised son Robert Martin Plattner (1923–2010), and led Three Links American Legion Post No. 361 before passing away in 1963.',
       tidbits: [
         {
-          title: 'Exact WWI Troopships & Service Number (#2095962): SS Euripides → USS Maui',
-          text: 'Verified Fold3 and NARA Army Transport Service passenger manifests document Martin R. Plattner (#2095962, Wagoner, Supply Co., 109th Infantry, 28th Division) sailing overseas from Hoboken on June 20, 1918 aboard SS Euripides and returning home from St. Nazaire, France on April 21, 1919 aboard USS Maui (arriving Philadelphia May 3, 1919) — matching Col. Edward Martin’s 28th Division history listing 5234 S. Maplewood Ave., Chicago.',
+          title: 'Exact WWI Troopships & Service Number (#2095962): Camp Pike → SS Euripides → USS Maui',
+          text: 'Before induction, Martin’s June 5, 1917 WWI Draft Card shows him working as an iron worker for Ralph H. Simpson & Co. at Western Electric Co. Verified Fold3 and NARA Army Transport Service manifests track Pvt./Wagoner Martin R. Plattner (#2095962) training in the Camp Pike June Automatic Replacement Draft (Co. 10), sailing overseas from Hoboken June 20, 1918 aboard SS Euripides alongside Gage Park neighbor Joe Nowaczewski (5204 S. Maplewood Ave.), and returning with Supply Co., 109th Infantry (28th Division) from St. Nazaire April 21, 1919 aboard USS Maui (arriving Philadelphia May 3, 1919, routed to Camp Dix, NJ).',
           confidence: 'verified'
         },
         {
@@ -920,8 +920,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Regimental Roll of Honor & 5338 S. Maplewood Ave.',
-          text: 'Inscribed as “HENRY J. PLATTNER, Private” on “OUR ROLL OF HONOR” (p. 150) of Chaplain Gregory Mabry’s 1919 regimental history, Recollections of a Recruit, with Chicago address 5338 S. Maplewood Ave. — literally one block south of father Henry’s home at 5234 S. Maplewood Ave.',
+          title: 'Regimental Roll of Honor, Lake Superior Fish Co. & Both Maplewood Addresses',
+          text: 'His June 5, 1918 WWI Draft Card lists his own address at 5338 S. Maplewood Ave., his employer as Lake Superior Fish Co. (203 N. Union Ave., Chicago), and nearest relative father Henry Plattner one block north at 5234 S. Maplewood Ave. — permanently confirming both Gage Park addresses and his inscription on “OUR ROLL OF HONOR” (p. 150) of Chaplain Gregory Mabry’s 1919 regimental history, Recollections of a Recruit.',
           confidence: 'verified'
         }
       ],
@@ -1237,4 +1237,372 @@
       personIds: ['joan-swanson-moag']
     }
   ]);
+
+  // =========================================================================
+  // VERBATIM TYPED PRINT TRANSCRIPTS (20/20 SWANSON & PLATTNER SCANS)
+  // =========================================================================
+  const DOC_PRINTS = {
+    'sources/carrie-svenson-1900-census.jpg': {
+      transcript: [
+        '### TWELFTH CENSUS OF THE UNITED STATES — 1900',
+        'Location: Chicago, Cook County, Illinois',
+        'Street Address: 56 S. Ann Street',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Carr Svenson — Female, White, Born Feb. 1866 (Age 34), Divorced (D)',
+        'Birthplace & Parentage: Born Norway; Father Norway; Mother Norway',
+        'Immigration Year: 1882 (18 years in U.S.)',
+        'Occupation: Washwoman',
+        'Daughter: Clara Svenson — Female, White, Born c. 1891 (Age 9), Single',
+        'Son: Vernon Svenson — Male, White, Born Dec. 1898 (Age 1), Illinois',
+        '### ARCHIVAL NOTE',
+        '> Key Breakthrough: Carrie is explicitly marked Divorced ("D") rather than Widowed, explaining why husband Svenson’s given name vanished from family records while she supported her children as a Chicago washwoman.'
+      ].join('\n')
+    },
+    'sources/carrie-swenson-1910-census.jpg': {
+      transcript: [
+        '### THIRTEENTH CENSUS OF THE UNITED STATES — 1910',
+        'Location: Chicago, Cook County, Illinois',
+        'Street Address: 411 Campbell Avenue',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Carrie Swenson — Female, White, Born Norway (immig. 1882)',
+        'Daughter: Clara Swenson — Female, Age 19, Single',
+        'Son: Herbert Swenson — Male, Age 15, Single (b. Iowa)',
+        'Son: Vernon Swenson — Male, Age 11, Single (b. Illinois)',
+        '### ARCHIVAL NOTE',
+        '> Reunited Sibling: This census brings older son Herbert Leo Swanson (age 15, born Bode, Iowa) into view alongside Clara (19) and Vernon (11).'
+      ].join('\n')
+    },
+    'sources/herbert-swanson-1917-wwi-draft.jpg': {
+      transcript: [
+        '### U.S. WORLD WAR I DRAFT REGISTRATION CARD (FORM 1)',
+        'Registration Date: June 5, 1917 (Ward 25, Precinct 54, Chicago, Illinois)',
+        'Registration No.: 98 (Stamp: 12-2-27-A)',
+        'Full Name: Herbert Leo Swanson (Age 22)',
+        'Home Address: 5050 Glenwood Ave., Chicago, Ill.',
+        'Date of Birth: February 11, 1895',
+        'Citizenship: Natural Born',
+        'Place of Birth: Bode, Iowa, U.S.A.',
+        'Present Occupation: Salesman, Furniture',
+        'Employer: Spiegels House Furnishing Co., 115 So. Wabash Ave., Chicago',
+        'Marital Status & Race: Single — Caucasian',
+        'Dependents / Exemption: No / No',
+        'Signature: H. L. Swanson',
+        '### REGISTRAR’S PHYSICAL DESCRIPTION',
+        'Height & Build: Medium height, Medium build',
+        'Eyes & Hair: Blue eyes, Light hair (Not bald; no physical disability)',
+        'Registrar: Thomas H. Fergus',
+        '### GEOGRAPHIC BREAKTHROUGH',
+        '> Born in Bode, Humboldt County, Iowa — America’s landmark Setesdal/Bygland pioneer colony — matching Samuel Lang’s AncestryDNA Journey and Pro Tools ThruLines to Bygland, Aust-Agder, Norway.'
+      ].join('\n')
+    },
+    'sources/vernon-swanson-1918-wwi-draft.jpg': {
+      transcript: [
+        '### U.S. WORLD WAR I DRAFT REGISTRATION CARD (P.M.G.O. FORM 1)',
+        'Registration Date: Sept. 12, 1918',
+        'Local Board: Division No. 56, City of Chicago (Clarendon Bathing Beach, Chicago, Ill.)',
+        'Serial / Order No.: Serial 3804 / Order 3433 (Stamp: 12-2-27-C)',
+        'Full Name: Vernon Swanson (Age 19)',
+        'Permanent Home Address: 5050 Glenwood Ave., Chicago, Cook, Ill.',
+        'Date of Birth: December 13, 1898',
+        'Race & Citizenship: White — Native Born U.S. Citizen',
+        'Present Occupation: Clerk',
+        'Employer: Amer. Railway Co. [American Railway Express Co.]',
+        'Place of Employment: 817 S. Wells St., Chicago, Cook, Ill.',
+        'Nearest Relative: Clara Swanson (Sister), 5050 Glenwood Ave., Chicago, Cook, Ill.',
+        'Signature: Vernon Swanson',
+        '### REGISTRAR’S PHYSICAL DESCRIPTION',
+        'Height & Build: Medium height, Slender build',
+        'Eyes & Hair: Blue eyes, Blond hair (No physical disqualifications)',
+        'Registrar: Stella Reichman'
+      ].join('\n')
+    },
+    'sources/vernon-swanson-1920-census.jpg': {
+      transcript: [
+        '### FOURTEENTH CENSUS OF THE UNITED STATES — 1920',
+        'Location: Chicago, Cook County, Illinois',
+        'Street Address: 1432 Argyle Street',
+        '### HOUSEHOLD SCHEDULE',
+        'Clara Swanson: Female, White, Age 28, Single',
+        'Vernon Swanson: Male, White, Age 21, Single (b. Illinois; Parents b. Norway)',
+        '### ARCHIVAL NOTE',
+        '> Captures unmarried Vernon Swanson at age 21 sharing an apartment on Chicago’s North Side with older sister Clara Swanson prior to his marriage to Josephine Anna Plattner.'
+      ].join('\n')
+    },
+    'sources/vernon-swanson-1930-sf-census.jpg': {
+      transcript: [
+        '### FIFTEENTH CENSUS OF THE UNITED STATES — 1930',
+        'Location: San Francisco, San Francisco County, California',
+        'Street Address: 2136 California Street',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Vernon Swanson — Male, White, Married, b. Illinois (Parents b. Norway)',
+        'Occupation: Accountant — Express Company',
+        'Wife: Josephine Swanson — Female, White, Married, b. Illinois (Father b. Germany; Mother b. Austria)',
+        '### ARCHIVAL NOTE',
+        '> Unexpected California chapter: shows Vernon and Josephine living in Pacific Heights/Lower Pacific Heights, San Francisco three years before returning to Chicago for daughter Joan’s March 1933 birth.'
+      ].join('\n')
+    },
+    'sources/vernon-swanson-1950-census.jpg': {
+      transcript: [
+        '### SEVENTEENTH CENSUS OF THE UNITED STATES — 1950',
+        'Location: Chicago, Cook County, Illinois (ED 103-1952)',
+        'Street Address: 7946 Ingleside Avenue',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Vernon Swanson — Male, White, Age 51, Married, b. Illinois (Express / Accounting)',
+        'Wife: Josephine Swanson — Female, White, Age 51, Married, b. Illinois',
+        'Daughter: Joan C. Swanson — Female, White, Age 17, Never Married, b. Illinois',
+        '### NEIGHBORHOOD NOTE',
+        '> Five Doors From the Moags: On the very same block in this 1950 census, widowed Marie (Weber) Moag and her 19-year-old son John A. Moag Sr. (Joan’s future husband!) lived five doors north at 7926 Ingleside Ave.'
+      ].join('\n')
+    },
+    'sources/josephine-dorighelli-1889-arrival.jpg': {
+      transcript: [
+        '### NEW YORK PASSENGER ARRIVAL LIST — SS LA BOURGOGNE',
+        'Vessel: SS La Bourgogne (Compagnie Générale Transatlantique)',
+        'Port of Departure: Le Havre, France',
+        'Port & Date of Arrival: New York, July 29, 1889',
+        '### PASSENGER ENTRY (LINE 397)',
+        'Name: Dorighelli, Josephine',
+        'Age & Sex: Adult Female (recorded age 30 / c. 26)',
+        'Country of Origin: Austria (Historic Austro-Hungarian Tyrol / Trentino)',
+        'Intended Destination: New York',
+        'Compartment & Baggage: Steerage (Aft) — 1 piece of baggage',
+        'Status: Immigrant',
+        'Ship Recapitulation: 716 Total Passengers (210 1st Class, 77 2nd Class, 429 Steerage)',
+        '### ARCHIVAL NOTE',
+        '> Matches Josephina’s 1900 U.S. Census immigration year (1889) exactly and preserves the Northern Italian / Trentino spelling "Dorighelli" — aligning directly with Samuel Lang’s 6% Northern Italy + 2% Switzerland DNA.'
+      ].join('\n')
+    },
+    'sources/henry-plattner-1892-naturalization.jpg': {
+      transcript: [
+        '### U.S. NATURALIZATION INDEX CARD (SOUNDEX P 435)',
+        'Form: U.S. Dept. of Labor, Immigration & Naturalization Service, Form No. 1-IP',
+        'Family Name: Plattner',
+        'Given Name: Henry',
+        'Address: 4805 Justine St., Chicago, Ill.',
+        'Court: Criminal Court, Cook Co., Ill.',
+        'Certificate No.: Minor-4828',
+        'Country of Birth / Allegiance: Germany',
+        'Date of Naturalization: Oct. 6, 1892',
+        'Witness: Rudolph Plattner — 4736 Frazer St.',
+        '### ARCHIVAL NOTE',
+        '> Naturalized as a minor-arrival immigrant (arrived 1884 at age 14) just three weeks after his Sept. 17, 1892 Chicago marriage to Josephina Dorigelie.'
+      ].join('\n')
+    },
+    'sources/henry-plattner-1900-census.jpg': {
+      transcript: [
+        '### TWELFTH CENSUS OF THE UNITED STATES — 1900',
+        'Location: Chicago, Cook County, Illinois',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Henry Plattner — b. May 1870 Germany (immig. 1884, Naturalized), Married 1892, Sheet Metal / Tinsmith',
+        'Wife: Josephine Plattner — b. Nov. 1863 Austria (immig. 1889), Married 1892',
+        'Son: Martin Plattner — b. Jan. 1895 Illinois (Age 5)',
+        'Son: Henry Plattner — b. Nov. 1896 Illinois (Age 3)',
+        'Daughter: Josephine Plattner — b. Oct. 1898 Illinois (Age 1)',
+        'Mother: Amelia Plattner — b. Oct. 1834 Germany (Age 65, Widowed, immig. 1884)'
+      ].join('\n')
+    },
+    'sources/henry-plattner-1910-census.jpg': {
+      transcript: [
+        '### THIRTEENTH CENSUS OF THE UNITED STATES — 1910',
+        'Location: Chicago, Cook County, Illinois (Gage Park)',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Henry Plattner — Age 39, b. Germany, Sheet Metal Worker / Tinsmith',
+        'Wife: Josephine Plattner — Age 46, b. Austria',
+        'Son: Martin R. Plattner — Age 15, b. Illinois',
+        'Son: Henry J. Plattner — Age 13, b. Illinois',
+        'Daughter: Josephine A. Plattner — Age 11, b. Illinois',
+        'Mother: Amelia Plattner — Age 75, Widowed, b. Germany'
+      ].join('\n')
+    },
+    'sources/josephine-plattner-1916-il-death-cert.jpg': {
+      sourceUrl: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-89GX-BKD1',
+      transcript: [
+        '### STATE OF ILLINOIS — STANDARD CERTIFICATE OF DEATH',
+        'Registration Dist. No.: 3104 — Registered No.: 17831',
+        'Place of Death: Cook County, City of Chicago, 5234 Maplewood Ave., 29th Ward',
+        'Full Name: Josephine Plattner',
+        'Sex / Race / Status: Female — White — Married',
+        'Date of Birth: November 1st, 1863',
+        'Age: 52 years, 7 months, 20 days',
+        'Occupation: Housewife',
+        'Birthplace: Austria',
+        '### PARENTAGE & INFORMANT',
+        'Name of Father: Dorigelie (Birthplace: Austria)',
+        'Maiden Name of Mother: Unknown (Birthplace: Austria)',
+        'Informant: Henry Plattner — 5234 S. Maplewood',
+        '### MEDICAL CERTIFICATION',
+        'Date of Death: June 21st, 1916 at 4:55 P.M.',
+        'Medical Attendance: Attended June 15, 1916 to June 21, 1916 (last seen alive June 21, 1916)',
+        'Cause of Death: Apoplexy',
+        'Contributory (Secondary): Mitral regurgitation (Duration: 3 yrs, 2 mos)',
+        'Attending Physician: O. B. Rensch, M.D., 4725 S. Western Blvd. (Signed June 22, 1916)',
+        '### BURIAL',
+        'Place & Date of Burial: St. Mary’s [Cemetery], June 24, 1916',
+        'Undertaker: Joseph A. Kowske, 1501 W. 51st St.',
+        'Filed: June 22, 1916, 5:07 P.M. (Registrar: M. O. Heckard)',
+        '### POIGNANT FAMILY LINK',
+        '> Undertaker Joseph A. Kowske (1501 W. 51st St.) buried Josephina in June 1916 — and four years later received her son Pvt. Henry John Plattner’s repatriated WWI remains from Germany on Sept. 24, 1920.'
+      ].join('\n')
+    },
+    'sources/henry-plattner-1920-census.jpg': {
+      transcript: [
+        '### FOURTEENTH CENSUS OF THE UNITED STATES — 1920',
+        'Location: Chicago, Cook County, Illinois',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Henry Plattner — Age 49, b. Germany, Married, Sheet Metal Worker',
+        'Wife: Frieda Plattner — Second wife (married after Josephina’s June 1916 death)',
+        'Daughter: Josephine Plattner — Age 21, Single, b. Illinois (living at home prior to marrying Vernon Swanson)'
+      ].join('\n')
+    },
+    'sources/henry-plattner-1947-in-death-cert.jpg': {
+      transcript: [
+        '### INDIANA STATE BOARD OF HEALTH — CERTIFICATE OF DEATH',
+        'Local No.: 327 (p. 325) — Registered No.: 24925',
+        'Place of Death & Residence: DeMotte (Rural Route), Jasper County, Indiana (11 years in community)',
+        'Full Name: Henry Plattner',
+        'Sex / Race / Status: Male — White — Married',
+        'Spouse: Freida Plattner (Age 59 years)',
+        'Date of Birth: 17-May-1870 (Age: 77 years, 2 months, 15 days)',
+        'Birthplace: Germany',
+        'Usual Occupation: Sheet Metal Worker',
+        '### PARENTAGE & INFORMANT',
+        'Father: Phillipp Plattner (Birthplace: Germany)',
+        'Mother (Maiden Name): Amelia Schlussel (Birthplace: Germany)',
+        'Informant: Martin R. Plattner — 5617 S. Homan Ave., Chicago',
+        '### ATTENDING PHYSICIAN’S CERTIFICATION',
+        'Date of Death: Aug. 2, 1947 at 5:00 A.M.',
+        'Attended: July 24, 1947 to Aug. 2, 1947',
+        'Immediate Cause of Death: Cerebral Hemorrhage due to Arteriosclerotic Heart Disease',
+        'Other Conditions: Hemiplegia due to previous cerebral hemorrhage',
+        'Attending Physician: Martin J. O’Neill, M.D., DeMotte, Ind. (Signed Aug. 2, 1947)',
+        '### BURIAL',
+        'Burial Date: Aug. 5, 1947',
+        'Cemetery: St. Mary’s Cem., Evergreen Park, Ill.',
+        'Filed: Aug. 8, 1947 (Health Officer: C. E. Johnson, M.D.)'
+      ].join('\n')
+    },
+    'sources/martin-plattner-1917-wwi-draft.jpg': {
+      transcript: [
+        '### U.S. WORLD WAR I DRAFT REGISTRATION CARD (FORM 1)',
+        'Registration Date: June 5, 1917 (Precinct 32, Chicago, Cook County, Illinois)',
+        'Registration No.: 183 (Stamp: 12-1-32-A)',
+        'Full Name: Martin Robert Plattner (Age 22)',
+        'Home Address: 5234 S. Maplewood Ave., Chicago',
+        'Date of Birth: Jan. 15, 1895',
+        'Citizenship & Birthplace: American — Chicago, Ill., U.S.A.',
+        'Present Occupation: Iron worker',
+        'Employer: Ralph H. Simpson & Co. (Place: Western Electric Co.)',
+        'Marital Status & Race: Single — White',
+        'Prior Military / Exemption: None / No',
+        'Signature: Martin Robert Plattner',
+        '### REGISTRAR’S PHYSICAL DESCRIPTION',
+        'Height & Build: Medium height, Medium build',
+        'Eyes & Hair: Brown eyes, Brown hair (Not bald; no disability)',
+        'Registrar: Lucy A. Benson'
+      ].join('\n')
+    },
+    'sources/martin-plattner-1918-euripides-outgoing.jpg': {
+      sourceUrl: 'https://www.fold3.com/sub-image/623220491',
+      transcript: [
+        '### U.S. ARMY TRANSPORT SERVICE — OUTGOING PASSENGER LIST',
+        'Port of Embarkation: Hoboken, New Jersey (New York, N.Y.)',
+        'Vessel: SS Euripides (Third Class, Sheet No. 5)',
+        'Date of Sailing: June 20, 1918',
+        'Organization: Camp Pike June Automatic Replacement Draft — Infantry Company No. 10',
+        '### ENTRY (LINE 158)',
+        'Name: PLATTNER, MARTIN R.',
+        'Army Serial No.: 2095962',
+        'Rank & Branch: Pvt., Infantry',
+        'Emergency Contact: Henry Plattner (Father)',
+        'Address: 5234 S. Maplewood Ave., Chicago, Ill.',
+        'Company Commander: Russell T. Lafferty, 2nd Lt., Inf., N.A.',
+        '### NEIGHBORHOOD NOTE',
+        '> Solves Camp Pike training origin! Just ten lines above Martin (Line 148) sailed his Gage Park neighbor Joe Nowaczewski of 5204 S. Maplewood Ave., Chicago.'
+      ].join('\n')
+    },
+    'sources/martin-plattner-1919-maui-return.jpg': {
+      transcript: [
+        '### U.S. ARMY TRANSPORT SERVICE — RETURNING PASSENGER LIST',
+        'Organization: Supply Company, 109th Infantry (28th Division)',
+        'Vessel: U.S.S. Maui (Third Class, Sheet No. 7)',
+        'Port & Date of Sailing: St. Nazaire, France — April 21, 1919',
+        'Port & Date of Arrival: Philadelphia, Pa. — May 3, 1919 (Stamped: Camp Dix, N.J.)',
+        'Authority: Troop Movement Order 36, Hdqrs. A.E.F., April 10, 1919',
+        '### ENTRY (LINE 86)',
+        'Name: PLATTNER, MARTIN R.',
+        'Army Serial No.: 2095962',
+        'Rank & Organization: Wagoner (WAG INF), Supply Co., 109th Infantry',
+        'Emergency Contact: Henry Plattner (Father)',
+        'Address: 5234 South Maplewood Avenue, Chicago, Illinois',
+        'Commanding Officer: Noah F. Frailey, Capt., Personnel Adjutant'
+      ].join('\n')
+    },
+    'sources/henry-j-plattner-1918-wwi-draft.jpg': {
+      transcript: [
+        '### U.S. WORLD WAR I DRAFT REGISTRATION CARD (P.M.G.O. FORM 1)',
+        'Registration Date: June 5, 1918',
+        'Local Board: Division No. 68, 6311 S. St. Louis Ave., Chicago, Ill.',
+        'Serial No.: 44 (Stamp: 12-1-32-B)',
+        'Full Name: Henry John Plattner (Age 21)',
+        'Home Address: 5338 S. Maplewood Ave., Chicago, Ill.',
+        'Date & Place of Birth: Nov. 22, 1896 — Chicago, Ill., U.S.A. (Native Citizen)',
+        'Father’s Birthplace: Germany',
+        'Employer: Lake Superior Fish Co., 203 N. Union Ave., Chicago, Ill.',
+        'Nearest Relative: Henry Plattner, 5234 S. Maplewood Ave., Chicago, Ill.',
+        'Race: White',
+        'Signature: Henry John Plattner',
+        '### REGISTRAR’S PHYSICAL DESCRIPTION',
+        'Height & Build: Medium height, Medium build',
+        'Eyes & Hair: Dark brown eyes, Dark brown hair (No disability)',
+        'Registrar: A. E. Perkins'
+      ].join('\n')
+    },
+    'sources/henry-j-plattner-1919-burial-front.jpg': {
+      sourceUrl: 'https://www.fold3.com/image/705196847',
+      transcript: [
+        '### U.S. ARMY GRAVES REGISTRATION SERVICE — WWI BURIAL CARD (FRONT)',
+        'Form: G.R.S. Form 13 (Revised Jan. 25, 1920) — File No.: 109991',
+        'Name: PLATTNER, Henry J.',
+        'Army Serial No.: 4246159',
+        'Cablegram No.: 580 - 47',
+        'Rank & Organization: Pvt., Co. C, 54th Inf. (6th Division)',
+        'Cause of Death: Rep’d drowned in Ahr River',
+        'Date of Death: 5/14/19 (May 14, 1919)',
+        'Date of Burial: 5/15/19 (May 15, 1919)',
+        '### CONFIRMED INITIAL OVERSEAS BURIAL',
+        'Authority File No. D: 9745',
+        'Place of Burial: Grave #500, German Communal Cty., Adenau, Germany',
+        'Cemetery Commune No.: 1734',
+        'Grave Marker: Cross (Yes) — Ident. Tags on grave marker (Yes)',
+        'R.B. Sketch / Photo No.: Sketch 5872 / Photograph J-1109',
+        'Emergency Address: Mr. Henry Plattner (Father), 5234 S. Maplewood Ave., Chicago, Ill.',
+        'Notified: 6/14/20 - F. 107',
+        'Remarks: Form 8-W sent 11/14/19 for CC number. 4/2/20 - F. 115 — [Stamped: OVER]'
+      ].join('\n')
+    },
+    'sources/henry-j-plattner-1920-burial-back.jpg': {
+      sourceUrl: 'https://www.fold3.com/image/705196848',
+      transcript: [
+        '### U.S. ARMY GRAVES REGISTRATION SERVICE — REMOVAL PROJECT INFORMATION (BACK)',
+        'Body Disinterred: 8-9-20 (Aug. 9, 1920) for preparation and shipment',
+        'Arrived at European Port: Antwerp — 8-16-20 (Aug. 16, 1920)',
+        'Shipped to U.S. Port: Hoboken — 8-18-20 aboard Prss Matoika [USAT Princess Matoika]',
+        'Arrived at U.S. Port: Hoboken — 9-5-20 (Sept. 5, 1920)',
+        'Shipped to Consignee: 9-22-20 to Joseph A. Kowske, Und., Chicago, Ill.',
+        'Received at Destination: 9-24-20 (Sept. 24, 1920) by Above.',
+        '### HISTORICAL NOTE',
+        '> Joseph A. Kowske — the exact same Gage Park undertaker who buried Henry John’s mother Josephina in June 1916 — received his flag-draped casket in Chicago and laid him to rest beside her in St. Mary’s Cemetery, Evergreen Park, IL.'
+      ].join('\n')
+    }
+  };
+
+  for (const person of Object.values(FAMILY_DATA.people)) {
+    if (!Array.isArray(person.documents)) continue;
+    for (const doc of person.documents) {
+      const print = DOC_PRINTS[doc.file];
+      if (!print) continue;
+      if (print.transcript && !doc.transcript) doc.transcript = print.transcript;
+      if (print.sourceUrl && !doc.sourceUrl) doc.sourceUrl = print.sourceUrl;
+    }
+  }
 })(typeof window !== 'undefined' ? window : globalThis);

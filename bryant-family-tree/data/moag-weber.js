@@ -8,6 +8,11 @@
   // PRIMARY SOURCE SCANS — Canonical Paths from primary-sources-manifest
   // (All 27 verified Moag / Clancy / Weber / Bies / Simon archival records)
   // ===========================================================================
+  // ===========================================================================
+  // PRIMARY SOURCE SCANS — Canonical Paths from primary-sources-manifest
+  // (All 28 verified Moag / Clancy / Weber / Bies / Simon archival records,
+  //  complete with structured verbatim transcripts for Scan | Typed Print view)
+  // ===========================================================================
   const DOC_CATALOG = {
     beatriceDeath1927: {
       file: 'sources/beatrice-moag-1927-mi-death-cert.jpg',
@@ -15,8 +20,35 @@
       title: 'Beatrice Annette (Flemming) Moag — 1927 MI Certificate of Death',
       year: 1927,
       type: 'death',
-      citation: 'Michigan Department of Health, Certificate of Death, File No. 58281495 (Detroit, Wayne Co., MI, Apr. 21, 1927).',
-      notes: 'Natural death from Pulmonary Tuberculosis (duration 2 yrs 2 mos, confirmed by sputum exam; attended by Dr. R. A. Shankwiler from Sept. 10, 1926 to Apr. 21, 1927). Born July 29, 1902 to Albert Flemming & Ida Deimel (both b. Detroit); informant husband Jack A. Moag; buried Mt. Olivet Cemetery, Detroit.'
+      citation: 'Michigan Department of Health, Division of Vital Statistics, Certificate of Death, State File No. 58281495, Register No. 5419 (Detroit, Wayne Co., MI, Apr. 21, 1927).',
+      notes: 'Natural death from Pulmonary Tuberculosis (duration 2 yrs 2 mos, confirmed by sputum exam; attended by Dr. R. A. Shankwiler from Sept. 10, 1926 to Apr. 21, 1927). Born July 29, 1902 to Albert Flemming & Ida Deimel (both b. Detroit); informant husband Jack A. Moag (12155 Manor); buried Mt. Olivet Cemetery, Detroit.',
+      transcript: [
+        '### MICHIGAN DEPARTMENT OF HEALTH — CERTIFICATE OF DEATH',
+        'State File No.: 58281495 (Register No. 5419)',
+        'Place of Death: Detroit, Wayne County, Michigan',
+        'Full Name: Beatrice Annette Moag',
+        'Residence: 12024 Cheyenne Ave., Detroit',
+        '### PERSONAL AND STATISTICAL PARTICULARS',
+        'Sex / Color / Marital Status: Female, White, Married (Wife of Jack A. Moag)',
+        'Date of Birth: July 29, 1902',
+        'Age at Death: 24 years, 8 months, 23 days',
+        'Occupation: Housewife',
+        'Birthplace: Detroit, Mich.',
+        'Father: Albert Flemming (Birthplace: Detroit, Mich.)',
+        'Mother: Ida Deimel (Birthplace: Detroit, Mich.)',
+        'Informant: Jack A. Moag, 12155 Manor',
+        '### MEDICAL CERTIFICATE OF DEATH',
+        'Date of Death: April 21, 1927, at 9:30 P.M.',
+        'Medical Attendance: Sept. 10, 1926 to Apr. 21, 1927 (last seen alive Apr. 20, 1927)',
+        'Cause of Death: Pulmonary Tuberculosis (Duration: 2 yrs., 2 mos.)',
+        'Operation / Autopsy: No / No',
+        'Diagnostic Confirmation: Sputum Exam',
+        'Attending Physician: R. A. Shankwiler, M.D., 67 W. Adams (signed Apr. 22, 1927)',
+        '### BURIAL & FILING',
+        'Place of Burial: Mt. Olivet Cemetery (Date: April 25, 1927)',
+        'Undertaker: John Brodel’s Sons, 1529 Maple St., Detroit',
+        'Date Filed: Apr. 24, 1927'
+      ].join('\n')
     },
     moagFlemmingMarriage1923: {
       file: 'sources/moag-flemming-1923-mi-marriage.jpg',
@@ -24,8 +56,30 @@
       title: 'Jack A. Moag & Beatrice A. Flemming — 1923 Detroit Marriage Return',
       year: 1923,
       type: 'marriage',
-      citation: 'Michigan, County Marriages & State Marriage Return (Detroit, Wayne Co., MI, July 10, 1923).',
-      notes: 'Confirms July 10, 1923 Detroit marriage of Jack A. (John Andrew) Moag and Beatrice Annette Flemming, explicitly recording Jack’s WWI military service ("In war against Germany").'
+      citation: 'State of Michigan, Return of Marriages in the County of Wayne, Record No. 251023 (License July 2, 1923; Married July 10, 1923, Detroit, MI).',
+      notes: 'Confirms July 10, 1923 Detroit Catholic marriage of Jack A. (John Andrew) Moag and Beatrice Annette Flemming by Fr. John J. Hunt, explicitly recording Jack’s WWI military service ("In war against Germany").',
+      transcript: [
+        '### RETURN OF MARRIAGES — WAYNE COUNTY, MICHIGAN',
+        'Record Number: 251023',
+        'Date of License: July 2, 1923',
+        'Date & Place of Marriage: July 10, 1923, Detroit, Mich.',
+        '### BRIDEGROOM',
+        'Full Name: Jack A. Moag',
+        'Age / Color: 23, White (Previously married: no)',
+        'Residence / Birthplace: Detroit, Mich. / Mich.',
+        'Occupation: Salesman',
+        'Parents: Stewart Moag & Mary Clancy',
+        'Military Notation: "In war against Germany"',
+        '### BRIDE',
+        'Full Name: Beatrice A. Flemming',
+        'Age / Color: 20, White (Previously married: no)',
+        'Residence / Birthplace: Detroit, Mich. / Mich.',
+        'Occupation: Clk (Clerk)',
+        'Parents: Albert Flemming & Ida Deimel',
+        '### OFFICIANT & WITNESSES',
+        'Officiant: John J. Hunt, Priest',
+        'Witnesses: Mary Foley (Detroit, Mich.) & Alfred Flemming (Detroit, Mich.)'
+      ].join('\n')
     },
     johnMoagBirth1900: {
       file: 'sources/john-a-moag-1900-mi-birth.jpg',
@@ -33,8 +87,22 @@
       title: 'John Andrew Moag — 1900 Detroit Birth Register',
       year: 1900,
       type: 'birth',
-      citation: 'Michigan, Detroit Birth Register, Entry #4615 (Wayne Co., MI, Mar. 11, 1900).',
-      notes: 'Records birth of John Andrew Moag on March 11, 1900 in Detroit, Michigan; father Stuart Moag (pattern maker, born Canada) and mother Mary Clancy (born Michigan).'
+      citation: 'State of Michigan, Return of Births in the County of Wayne for the Year Ending Dec. 31, 1900, p. 308, Tenth Ward, Record No. 4615 (Recorded Apr. 27, 1901).',
+      notes: 'Records birth of John Andrew Moag on March 11, 1900 in Detroit’s Tenth Ward; father Stuart Moag (pattern maker, born Canada) and mother Mary Clancy (born Michigan).',
+      transcript: [
+        '### RETURN OF BIRTHS — WAYNE COUNTY, MICHIGAN (1900)',
+        'Page / Ward: Page 308, Tenth Ward, Detroit',
+        'Record Number: 4615',
+        'Date of Birth: Mar. 11, 1900',
+        'Child’s Name: John A. Moag',
+        'Sex / Color: Male, White',
+        'Birthplace: Detroit',
+        '### PARENTS',
+        'Father: Stuart Moag (Birthplace: Canada; Occupation: Pattern Mkr)',
+        'Mother: Mary Moag (Birthplace: Michigan)',
+        'Residence: Detroit',
+        'Date of Record: April 27, 1901'
+      ].join('\n')
     },
     johnMoagCensus1930: {
       file: 'sources/john-a-moag-1930-census.jpg',
@@ -42,8 +110,18 @@
       title: 'John A. & Marie J. Moag — 1930 U.S. Census (Detroit, MI)',
       year: 1930,
       type: 'census',
-      citation: '1930 United States Federal Census, Detroit, Wayne County, Michigan (13415 Lauder Ave.).',
-      notes: 'John A. Moag (salesman, legal supplies; WWI veteran "Yes WW") and wife Marie J. (Weber) Moag residing at 13415 Lauder Ave., Detroit, with infant son Joseph S. Moag (age 3 months).'
+      citation: '1930 U.S. Federal Census, City of Detroit, Ward 22, Block 2203, Wayne County, MI, ED 82-839, Sheet 10B (Enumerated May 1930 by Anne Simmons; Lines 51–53).',
+      notes: 'John A. Moag (salesman, legal supplies; WWI veteran "Yes WW") and wife Marie J. (Weber) Moag renting at 13415 Lauder Ave., Detroit ($50/mo, with radio), with 3-month-old son Joseph S. Moag.',
+      transcript: [
+        '### 1930 U.S. CENSUS — DETROIT WARD 22, MICHIGAN',
+        'Address: 13415 Lauder Avenue (Dwelling 37, Family 40)',
+        'Housing: Rented, $50/month; Radio Set: Yes (R)',
+        'Enumeration: ED 82-839, Sheet 10B, May 1930',
+        '### HOUSEHOLD MEMBERS (LINES 51–53)',
+        '- Moag, John A. (Head): Male, White, age 30, Married; b. Michigan (Parents: Canada-English); Salesman, Legal Supplies; Veteran: Yes, WW (World War I)',
+        '- Moag, Marie J. (Wife): Female, White, age 30, Married (age at 1st marriage: 28); b. Illinois (Parents: Illinois); Occupation: None',
+        '- Moag, Joseph S. (Son): Male, White, age 3/12 (3 months); b. Michigan (Father: Michigan, Mother: Illinois)'
+      ].join('\n')
     },
     marieMoagCensus1950: {
       file: 'sources/marie-moag-1950-census.jpg',
@@ -51,8 +129,19 @@
       title: 'Marie Moag & Sons (7926 Ingleside Ave.) — 1950 U.S. Census (Chicago)',
       year: 1950,
       type: 'census',
-      citation: '1950 United States Federal Census, Chicago, Cook County, Illinois (7926 Ingleside Ave.).',
-      notes: 'Widowed Marie Moag (bookkeeper, wholesale liquor) living at 7926 Ingleside Ave., Chicago with sons Joseph S. (20, railroad clerk), John A. (19, railroad clerk), and James R. (16) — literally five doors down from Vernon, Josephine & Joan Swanson (17) at 7946 Ingleside Ave.'
+      citation: '1950 U.S. Federal Census, Chicago, Cook County, Illinois, ED 103-948, Sheet 3 (Started Apr. 1, 1950 by Evelyn Baumbach; Lines 5–8).',
+      notes: 'Widowed Marie Moag (bookkeeper, wholesale liquor) living at 7926 Ingleside Ave. (3rd floor), Chicago with sons Joseph S. (20, railroad clerk), John A. (19, railroad clerk), and James R. (16) — literally five doors down from Vernon, Josephine & Joan Swanson (17) at 7946 Ingleside Ave.',
+      transcript: [
+        '### 1950 U.S. CENSUS — CHICAGO, COOK COUNTY, ILLINOIS',
+        'Address: 7926 Ingleside Ave., 3rd Floor (Serial No. 32)',
+        'Enumeration: ED 103-948, Sheet 3, April 1, 1950',
+        'Neighborhood Note: Five doors down from Vernon, Josephine & 17-yr-old Joan Swanson at 7946 Ingleside Ave.',
+        '### HOUSEHOLD MEMBERS (LINES 5–8)',
+        '- Moag, Marie (Head): White, Female, age 50, Widowed (WD); b. Illinois; Working 40 hrs/wk — Bookkeeper, Wholesale Liquor (Private employer)',
+        '- Moag, Joseph S. (Son): White, Male, age 20, Never married; b. Michigan; Working 40 hrs/wk — Railroad Clerk, Railroad (Private employer)',
+        '- Moag, John A. (Son): White, Male, age 19, Never married; b. Michigan; Working 40 hrs/wk — Railroad Clerk, Railroad (Private employer)',
+        '- Moag, James R. (Son): White, Male, age 16, Never married; b. Michigan; Other (student)'
+      ].join('\n')
     },
     stewartMoagDeath1926: {
       file: 'sources/stewart-moag-1926-mi-death-cert.jpg',
@@ -60,8 +149,51 @@
       title: 'Stewart Moag — 1926 MI Certificate of Death',
       year: 1926,
       type: 'death',
-      citation: 'Michigan Department of Health, Certificate of Death (Grace Hospital, Detroit, Wayne Co., MI, Sept. 11, 1926).',
-      notes: 'Proves exact death date Sept. 11, 1926 (correcting earlier 1927 estimates). Born Dec. 11, 1871 in Hamilton, Ontario; U.S. Postal Clerk residing at 12155 Manor, Detroit; died at Grace Hospital of acute gangrenous appendicitis & general peritonitis; buried Mt. Olivet Cemetery.'
+      citation: 'Michigan Department of Health, Division of Vital Statistics, Certificate of Death, State No. 58272922, Register No. 12824 (Grace Hospital, Detroit, MI, Sept. 11, 1926).',
+      notes: 'Proves exact death date Sept. 11, 1926 (correcting earlier 1927 estimates). Born Dec. 11, 1871 in Hamilton, Ontario; U.S. Postal Clerk residing at 12155 Manor, Detroit; died at Grace Hospital of acute gangrenous appendicitis & general peritonitis following Sept. 1 surgery; buried Mt. Olivet Cemetery.',
+      transcript: [
+        '### MICHIGAN DEPARTMENT OF HEALTH — CERTIFICATE OF DEATH',
+        'State No. / Register No.: 58272922 / 12824',
+        'Place of Death: Grace Hospital, Detroit, Wayne County, Michigan',
+        'Full Name: Stewart Moag',
+        'Usual Residence: 12155 Manor, Detroit (40 yrs in Detroit & U.S.)',
+        '### PERSONAL AND STATISTICAL PARTICULARS',
+        'Sex / Color / Marital Status: Male, White, Married (Husband of Mary Clancy)',
+        'Date of Birth: Dec. 11, 1871 (Age: 54 yrs., 9 mos.)',
+        'Occupation: Postal Clerk, U.S. Gov’t',
+        'Birthplace: Hamilton, Ontario',
+        'Father: Andrew Moag (Birthplace: Armagh, County Ireland)',
+        'Mother: Isabelle Jones (Birthplace: Brantford, Ontario)',
+        'Informant: Mrs. Mary Moag, 12155 Manor Ave.',
+        '### MEDICAL CERTIFICATE OF DEATH',
+        'Date of Death: Sept. 11, 1926, at 4:50 P.M.',
+        'Medical Attendance: Sept. 1, 1926 to Sept. 11, 1926',
+        'Cause of Death: Acute Gangrenous Appendicitis',
+        'Contributory Cause: General Peritonitis (Duration: 11 days)',
+        'Operation / Autopsy: Yes (Date of operation: Sept. 1) / No',
+        'Diagnostic Confirmation: Clinical Signs and Operation',
+        'Attending Physician: Signed Sept. 13, 1926, 10 Peterboro, Detroit',
+        '### BURIAL & FILING',
+        'Place of Burial: Mt. Olivet (Date: Sept. 14, 1926)',
+        'Undertaker: John Brodel’s Sons, Detroit (Filed: Sept. 13, 1926)'
+      ].join('\n')
+    },
+    stewartMoagObit1926: {
+      file: 'sources/stewart-moag-1926-freepress-obit.jpg',
+      thumb: 'sources/thumbs/stewart-moag-1926-freepress-obit.jpg',
+      title: 'Stewart Moag — Sept. 13, 1926 Detroit Free Press Death Notice',
+      year: 1926,
+      type: 'newspaper',
+      citation: 'Detroit Free Press, Sept. 13, 1926, p. 20 (Newspapers.com clipping).',
+      sourceUrl: 'https://www.newspapers.com/image/97459759/?article=92964648-280d-4e33-96bd-27e95f512d3e',
+      notes: 'Death notice published two days after Stewart Moag’s Sept. 11, 1926 passing at age 54, naming wife Mary and sons Edwin and Jack, with funeral from 12155 Manor and Church of the Epiphany.',
+      transcript: [
+        '### DETROIT FREE PRESS — DEATH NOTICE',
+        'Publication: Detroit Free Press (Detroit, Michigan)',
+        'Date / Page: Monday, September 13, 1926, Page 20',
+        '### VERBATIM TEXT',
+        '> MOAG—Stewart, aged 54, beloved husband of Mary and father of Edwin and Jack. Funeral Tuesday at 8:30 a. m. from 12155 Manor and at the Church of the Epiphany at 9 a. m.'
+      ].join('\n')
     },
     moagClancyMarriage1899: {
       file: 'sources/moag-clancy-1899-mi-marriage.jpg',
@@ -69,8 +201,25 @@
       title: 'Stewart Moag & Mary Clancy — 1899 Detroit Marriage Return',
       year: 1899,
       type: 'marriage',
-      citation: 'Michigan, County Marriages & State Marriage Return (Detroit, Wayne Co., MI, July 12, 1899).',
-      notes: 'Verifies July 12, 1899 Detroit marriage of Hamilton, Ontario–born Stewart Moag and Detroit-born Mary Ann Clancy.'
+      citation: 'State of Michigan, Return of Marriages in the County of Wayne for the Quarter Ending Sept. 30, 1899, p. 489, Record No. 28514 (July 12, 1899).',
+      notes: 'Verifies July 12, 1899 Detroit marriage of Hamilton-born pattern maker Stewart Moag (son of A. Moag) and Detroit-born Mary Clancy (daughter of John Clancy), officiated by Rev. Michael Corbett with Mary’s sister Ann Clancy as witness.',
+      transcript: [
+        '### RETURN OF MARRIAGES — WAYNE COUNTY, MICHIGAN (1899)',
+        'Record Number / Page: 28514 / Page 489',
+        'Date of License & Marriage: July 12, 1899, Detroit, Michigan',
+        '### BRIDEGROOM',
+        'Full Name: Stewart Moag (Age 27, White, Previously married: no)',
+        'Residence / Birthplace: Detroit / Canada',
+        'Occupation: Pattern Maker',
+        'Parents: A. Moag (Mother: Not Known)',
+        '### BRIDE',
+        'Full Name: Mary Clancy (Age 24, White, Previously married: no)',
+        'Residence / Birthplace: Detroit / Detroit',
+        'Parents: John Clancy (Mother: Not Known)',
+        '### OFFICIANT & WITNESSES',
+        'Officiant: Rev. Michael Corbett',
+        'Witnesses: A. Brohl & Ann Clancy (both of Detroit)'
+      ].join('\n')
     },
     stewartMoagCensus1910: {
       file: 'sources/stewart-moag-1910-census.jpg',
@@ -78,8 +227,20 @@
       title: 'Stewart & Mary Moag — 1910 U.S. Census (Detroit, MI)',
       year: 1910,
       type: 'census',
-      citation: '1910 United States Federal Census, Detroit, Wayne County, Michigan.',
-      notes: 'Documents Stewart Moag (b. Canada) and wife Mary Ann (Clancy) Moag (b. Michigan) raising son John Andrew Moag in Detroit.'
+      citation: '1910 U.S. Federal Census, City of Detroit, Ward 1, Wayne County, MI, ED 21, Sheet 6B (Enumerated Apr. 21, 1910 by Emil A. Mistersky; Lines 70–74).',
+      notes: 'Enumerates U.S. Post Office mail carrier Stewart Moag (immig. 1886, naturalized, owning home free & clear at 101 Leicester Court), wife Mary (3 children born, 2 living), sons John A. (10) & Edwin S. (3), and sister-in-law Ann Clancy (30, laboratory finisher).',
+      transcript: [
+        '### 1910 U.S. CENSUS — DETROIT WARD 1, MICHIGAN',
+        'Address: 101 Leicester Court (Dwelling 108, Family 123)',
+        'Home Ownership: Owned Free of Mortgage (O F H)',
+        'Enumeration: ED 21, Sheet 6B, April 21, 1910',
+        '### HOUSEHOLD MEMBERS (LINES 70–74)',
+        '- Moag, Stewart (Head): Male, White, age 38, Married 11 yrs; b. Canada-English (Father: Ire.-English, Mother: Can.-English); Immig. 1886, Naturalized; Mail Carrier, Post Office',
+        '- Moag, Mary (Wife): Female, White, age 36, Married 11 yrs (3 children born, 2 living); b. Michigan (Father: Ire.-English, Mother: Can.-English)',
+        '- Moag, John A. (Son): Male, White, age 10; b. Michigan (attending school)',
+        '- Moag, Edwin S. (Son): Male, White, age 3; b. Michigan',
+        '- Clancy, Ann (Sister-in-law): Female, White, age 30, Single; b. Michigan (Father: Ire.-English, Mother: Can.-English); Finisher, Laboratory'
+      ].join('\n')
     },
     andrewMoagDeath1916: {
       file: 'sources/andrew-moag-1916-mi-death-cert.jpg',
@@ -87,8 +248,30 @@
       title: 'Andrew Moag — 1916 MI Certificate of Death',
       year: 1916,
       type: 'death',
-      citation: 'Michigan Department of State, Certificate of Death (Detroit, Wayne Co., MI, Mar. 22, 1916).',
-      notes: 'Born Mar. 4, 1851 in Armagh, Ireland; died Mar. 22, 1916 in Detroit of lobar pneumonia; salesman; buried Evergreen Cemetery. Explicitly proves parents Stuart Moag (Ireland) and Margaret Smith (Ireland).'
+      citation: 'State of Michigan, Department of State — Division of Vital Statistics, Transcript of Certificate of Death, Registered No. 2747 (Detroit, Wayne Co., MI, Mar. 22, 1916).',
+      notes: 'Born Mar. 4, 1851 in Ireland; lived at 188 Owen Ave., Detroit; died Mar. 22, 1916 of lobar pneumonia (5 days); salesman; informant daughter Mrs. Katherine Hutton; buried Evergreen Cemetery. Explicitly proves parents Stuart Moag (Ireland) and Margaret Smith (Ireland).',
+      transcript: [
+        '### STATE OF MICHIGAN — CERTIFICATE OF DEATH',
+        'Registered No.: 2747 (Filed: Mar. 24, 1916)',
+        'Place of Death: Detroit, Wayne County, Michigan (188 Owen Ave.)',
+        'Full Name: Andrew Moag',
+        '### PERSONAL AND STATISTICAL PARTICULARS',
+        'Sex / Color / Marital Status: Male, White, Married',
+        'Date of Birth: March 4, 1851',
+        'Age at Death: 65 years, 18 days',
+        'Occupation: Salesman, local',
+        'Birthplace: Ireland',
+        'Father: Stuart Moag (Birthplace: Ireland)',
+        'Mother: Margaret Smith (Birthplace: Ireland)',
+        'Informant: Mrs. Katherine Hutton',
+        '### MEDICAL CERTIFICATE & BURIAL',
+        'Date of Death: March 22, 1916, at 5:00 A.M.',
+        'Medical Attendance: Mar. 17, 1916 to Mar. 22, 1916 (last seen alive Mar. 21)',
+        'Cause of Death: Lobar Pneumonia (Duration: 5 days)',
+        'Attending Physician: Frank B. Tibbals, M.D., 1212 Kresge Bldg. (signed Mar. 23, 1916)',
+        'Place of Burial: Evergreen Cemetery (Date: Mar. 24, 1916)',
+        'Undertaker: C. E. Bird, 27 W. Hancock, Detroit'
+      ].join('\n')
     },
     isobelleMoagDeath1930: {
       file: 'sources/isobelle-jones-moag-1930-mi-death-cert.jpg',
@@ -96,8 +279,32 @@
       title: 'Isobelle Rachel (Jones) Moag — 1930 MI Death Cert (Welsh Parents Proof)',
       year: 1930,
       type: 'death',
-      citation: 'Michigan Department of Health, Certificate of Death (Detroit, Wayne Co., MI, Aug. 25, 1930).',
-      notes: 'Born Aug. 23, 1852 in Hamilton, Ontario; died Aug. 25, 1930 (res. 13398 Terry Ave., Detroit; buried Woodlawn Cemetery). Proves maiden name Jones and Welsh-born parents Benjamin Jones (Wales) & Phoebe Phillips (Wales) — directly solving Samuel Lang’s 5% Southern Wales DNA!'
+      citation: 'Michigan Department of Health, Division of Vital Statistics, Certificate of Death, State Office No. 134542, Register No. 10946 (Detroit, Wayne Co., MI, Aug. 25, 1930).',
+      notes: 'Born Aug. 23, 1852 in Hamilton, Ontario; died Aug. 25, 1930 at 13398 Terry Ave., Detroit (lobar pneumonia & myocarditis; informant daughter Miss Margaret Moag; buried Woodlawn Cemetery). Proves maiden name Jones and Welsh-born parents Benjamin Jones (Wales) & Phoebe Phillips (Wales) — directly solving Samuel Lang’s 5% Southern Wales DNA!',
+      transcript: [
+        '### MICHIGAN DEPARTMENT OF HEALTH — CERTIFICATE OF DEATH',
+        'State Office No. / Register No.: 134542 / 10946',
+        'Place of Death: Detroit, Wayne County, Michigan',
+        'Full Name: Isobelle Rachel Moag',
+        'Residence: 13398 Terry Av., Detroit (40 yrs in Detroit & U.S.)',
+        '### PERSONAL AND STATISTICAL PARTICULARS',
+        'Sex / Color / Marital Status: Female, White, Widowed (Wife of Andrew Moag)',
+        'Date of Birth: Aug. 23, 1852 (Age: 78 yrs., 0 mos., 2 days)',
+        'Occupation: At home',
+        'Birthplace: Hamilton, Ontario',
+        'Father: Benjamin Jones (Birthplace: Wales)',
+        'Mother: Phoebe Phillips (Birthplace: Wales)',
+        'Informant: Miss Margaret Moag, 13398 Terry Av.',
+        '### MEDICAL CERTIFICATE OF DEATH',
+        'Date of Death: Aug. 25, 1930, at 8:30 P.M.',
+        'Medical Attendance: Aug. 22, 1930 to Aug. 25, 1930',
+        'Principal Cause of Death: Lobar Pneumonia (Duration: 3 days)',
+        'Contributory Cause: Myocarditis (Duration: 4 yrs.)',
+        'Attending Physician: R. Warner, M.D., 14035 Terry Ave., Detroit',
+        '### BURIAL & FILING',
+        'Place of Burial: Woodlawn (Date: Aug. 28, 1930)',
+        'Undertaker: S. O. Wylie Bell, Birmingham, Michigan (Filed: Aug. 28, 1930)'
+      ].join('\n')
     },
     clancyMcFarlaneMarriage1867: {
       file: 'sources/clancy-mcfarlane-1867-ontario-marriage.jpg',
@@ -105,8 +312,25 @@
       title: 'John Clancy & Ann McFarlane — 1867 Maidstone, Ontario Marriage Register',
       year: 1867,
       type: 'marriage',
-      citation: 'Ontario, Canada, Roman Catholic Parish & County Marriage Register (Maidstone, Essex Co., ON, Feb. 5, 1867).',
-      notes: 'Catholic marriage of John Clancy and Ann McFarlane (McPharlin) on Feb. 5, 1867 in Maidstone, Essex County, Ontario — explicitly naming all four parents: Thomas Clancy × Ann Dolan and John McFarlane × Mary McHugh.'
+      citation: 'Ontario, Canada, County & Roman Catholic Marriage Register, Essex County (Maidstone, Ontario, Feb. 5, 1867).',
+      notes: 'Catholic marriage of Detroit resident John Clancy (25, b. Ireland) and Maidstone resident Ann McFarlane (24, b. Ireland) on Feb. 5, 1867 — explicitly naming all four Gen 6 Irish parents: Thomas Clancy × Ann Dolan and John McFarlane × Mary McHugh (witnesses Bernard McHugh & Catherine Gallagher).',
+      transcript: [
+        '### ESSEX COUNTY, ONTARIO — MARRIAGE REGISTER (1867)',
+        'Date of Marriage: Feby. 5th, 1867',
+        'Parish / Place: Maidstone, Essex County, Ontario',
+        '### BRIDEGROOM',
+        'Name: John Clancy (Age: 25)',
+        'Residence: Detroit',
+        'Place of Birth: Ireland',
+        'Parents: Thomas Clancy & Ann Dolan',
+        '### BRIDE',
+        'Name: Ann McFarlane (Age: 24)',
+        'Residence: Maidstone',
+        'Place of Birth: Ireland',
+        'Parents: John McFarlane & Mary McHugh',
+        '### WITNESSES',
+        'Names: Bernard McHugh & Catherine Gallagher (Residence: Maidstone)'
+      ].join('\n')
     },
     johnClancyCensus1880: {
       file: 'sources/john-clancy-1880-census.jpg',
@@ -114,8 +338,21 @@
       title: 'John & Ann Clancy — 1880 U.S. Census (Detroit, MI)',
       year: 1880,
       type: 'census',
-      citation: '1880 United States Federal Census, Detroit, Wayne County, Michigan.',
-      notes: 'Documents Irish-born carpenter John Clancy and wife Ann (McFarlane) Clancy raising their family in Detroit, Michigan, including daughter Mary Ann Clancy (b. Mar. 12, 1874).'
+      citation: '1880 U.S. Federal Census, Detroit, Wayne County, Michigan, ED 297, Page 39 (Enumerated June 17, 1880 by Herbert Loughborough; Lines 29–35).',
+      notes: 'Documents Irish-born carpenter John Clancy (36) and wife Ann (35) at 249 17th Street, Detroit with five Michigan-born children: Thomas (12), Catharine (11), Mary (8), James (4), and Anne (2).',
+      transcript: [
+        '### 1880 U.S. CENSUS — DETROIT, WAYNE COUNTY, MICHIGAN',
+        'Address: 249 17th Street (Dwelling 372, Family 386)',
+        'Enumeration: ED 297, Page 39, June 17, 1880',
+        '### HOUSEHOLD MEMBERS (LINES 29–35)',
+        '- Clancy, John (Head): White, Male, age 36, Married; Carpenter; b. Ireland (Parents: Ireland)',
+        '- Clancy, Ann (Wife): White, Female, age 35, Married; Keeping House; b. Canada (Parents: Ireland)',
+        '- Clancy, Thomas (Son): White, Male, age 12; At School; b. Michigan',
+        '- Clancy, Catharine (Daughter): White, Female, age 11; At School; b. Michigan',
+        '- Clancy, Mary (Daughter): White, Female, age 8; At School; b. Michigan',
+        '- Clancy, James (Son): White, Male, age 4; b. Michigan',
+        '- Clancy, Anne (Daughter): White, Female, age 2; b. Michigan'
+      ].join('\n')
     },
     johnClancyCensus1900: {
       file: 'sources/john-clancy-1900-census.jpg',
@@ -123,8 +360,19 @@
       title: 'John Clancy (Widowed) — 1900 U.S. Census (Detroit, MI)',
       year: 1900,
       type: 'census',
-      citation: '1900 United States Federal Census, Detroit, Wayne County, Michigan.',
-      notes: 'Enumerates widowed Irish-born carpenter John Clancy (immigrated 1860) in Detroit six years after wife Ann’s Jan. 19, 1894 death.'
+      citation: '1900 U.S. Federal Census, Detroit, Wayne County, Michigan, ED 105, Sheet 10B (Enumerated June 8, 1900 by Thos. H. Caffrey; Lines 56–59).',
+      notes: 'Enumerates widowed Irish-born carpenter John Clancy (immigrated 1860, naturalized, owning home free & clear at 61 17th St., Detroit) with adult children Thomas (32, commercial traveler), Catherine (23), and Anna (21, office clerk).',
+      transcript: [
+        '### 1900 U.S. CENSUS — DETROIT, WAYNE COUNTY, MICHIGAN',
+        'Address: 61 17th Street (Dwelling 206, Family 215)',
+        'Home Ownership: Owned Free of Mortgage (O F H)',
+        'Enumeration: ED 105, Sheet 10B, June 8, 1900',
+        '### HOUSEHOLD MEMBERS (LINES 56–59)',
+        '- Clancy, John (Head): White, Male, Widowed, age 51 (b. June 1848/45, Ireland; Parents: Ireland); Immig. 1860 (40 yrs in U.S., Naturalized); Carpenter',
+        '- Clancy, Thomas (Son): White, Male, age 32 (b. Aug. 1867, Michigan), Single; Commercial Traveler',
+        '- Clancy, Catherine (Daughter): White, Female, age 23 (b. Nov. 1876, Michigan), Single',
+        '- Clancy, Anna (Daughter): White, Female, age 21 (b. Dec. 1878, Michigan), Single; Office Clerk'
+      ].join('\n')
     },
     weberBiesMarriage1894: {
       file: 'sources/weber-bies-1894-cook-marriage.jpg',
@@ -132,8 +380,18 @@
       title: 'Joseph B. Weber & Ida Bies — 1894 Cook County Marriage Certificate',
       year: 1894,
       type: 'marriage',
-      citation: 'Illinois, Cook County Marriage Certificate (Chicago, Cook Co., IL, Sept. 18, 1894).',
-      notes: 'Primary marriage certificate uniting Chicago natives Joseph Baptist Weber and Ida Louise Bies on September 18, 1894.'
+      citation: 'State of Illinois, Cook County Marriage License & Return, License No. 222942 (Issued Sept. 17, 1894; Married Sept. 18, 1894, Chicago, IL; Certified copy by County Clerk Edward J. Barrett).',
+      notes: 'Primary marriage license #222942 & clergyman’s return uniting Chicago natives Joseph B. Weber (age 28) and Ida Bies (age 23) on September 18, 1894.',
+      transcript: [
+        '### STATE OF ILLINOIS, COOK COUNTY — MARRIAGE LICENSE',
+        'License Number: 222942',
+        'Date Issued: 17th day of Sept., A.D. 1894 (Clerk: Henry Wulff)',
+        'Groom: Mr. Joseph B. Weber, of Chicago, Cook County, Illinois, age 28 years',
+        'Bride: Miss Ida Bies, of Chicago, Cook County, Illinois, age 23 years',
+        '### CERTIFICATE OF MARRIAGE RETURN',
+        '> State of Illinois, County of Cook — I, Rev. Wm. Hein, Clergyman, hereby certify that Mr. Joseph B. Weber and Miss Ida Bies were united in Marriage by me at Chicago in the County of Cook and State of Illinois, on the 18th day of September 1894.',
+        'Certified Copy Attestation: Edward J. Barrett, County Clerk of Cook County, Bureau of Vital Statistics, 130 North Wells Street, Chicago'
+      ].join('\n')
     },
     josephWeberCensus1900: {
       file: 'sources/joseph-weber-1900-census.jpg',
@@ -141,8 +399,19 @@
       title: 'Joseph B. & Ida Weber with Annie Weber — 1900 U.S. Census (Chicago)',
       year: 1900,
       type: 'census',
-      citation: '1900 United States Federal Census, Chicago, Cook County, Illinois.',
-      notes: 'Enumerates Joseph Baptist Weber and Ida Louise (Bies) Weber in Chicago with infant daughter Marie J. Weber (b. Dec. 22, 1899) and Joseph’s widowed Saarland-born mother Annie (Anna Maria Simon) Weber.'
+      citation: '1900 U.S. Federal Census, Town of Lake View, Chicago Ward 25, Cook County, IL, ED 755, Sheet 13B (Enumerated June 9, 1900 by William T. Little; Lines 51–55).',
+      notes: 'Continuation sheet at 849 Burling Street (pre-1909 renumbering of 2916 Burling St.) enumerating Joseph & Ida Weber’s daughters Edith (2) & infant Marie (b. Dec. 1899, age 5/12), widowed mother Annie (Anna Maria Simon, b. Nov. 1826 Germany, age 73), and nephews Joseph & John Franz.',
+      transcript: [
+        '### 1900 U.S. CENSUS — LAKE VIEW / CHICAGO WARD 25, ILLINOIS',
+        'Address: 849 Burling Street (Dwelling 168, Family 309 — continuation from Sheet 13A)',
+        'Enumeration: ED 755, Sheet 13B, June 9, 1900',
+        '### HOUSEHOLD CONTINUATION (LINES 51–55)',
+        '- Weber, Edith (Daughter): White, Female, b. June 1897 (age 2); b. Illinois (Parents: Illinois)',
+        '- Weber, Marie (Daughter): White, Female, b. Dec. 1899 (age 5/12); b. Illinois (Parents: Illinois)',
+        '- Weber, Annie (Mother): White, Female, b. Nov. 1826 (age 73), Widowed (4 children born, 1 living); b. Germany (Parents: Germany); speaks German',
+        '- Franz, Joseph (Nephew): White, Male, b. Nov. 1890 (age 9); b. Illinois; at school',
+        '- Franz, John (Nephew): White, Male, b. Nov. 1893 (age 6); b. Illinois'
+      ].join('\n')
     },
     josephWeberCensus1920: {
       file: 'sources/joseph-weber-1920-census.jpg',
@@ -150,8 +419,23 @@
       title: 'Joseph B. & Ida Weber with Mary Bies — 1920 U.S. Census (Chicago)',
       year: 1920,
       type: 'census',
-      citation: '1920 United States Federal Census, Chicago, Cook County, Illinois.',
-      notes: 'Joseph B. Weber (plumbing contractor), wife Ida Louise (Bies), daughter Marie J. Weber, and Ida’s Alsace-Lorraine–born mother Mary (Sturzel) Bies residing together in Chicago.'
+      citation: '1920 U.S. Federal Census, City of Chicago, Ward 23, Cook County, IL, ED 2299, Sheet 3A (Enumerated Jan. 23, 1920 by Frances H. Hounshell; Lines 38–46).',
+      notes: 'Joseph B. Weber (53, plumber, own account, owning mortgaged home at 2916 Burling St.), wife Ida Louise (49), six children — including 20-year-old Marie doing office work at Marshall Field & Co.! — and Ida’s widowed mother Mary (Sturzel) Bies (73, immig. 1852, naturalized).',
+      transcript: [
+        '### 1920 U.S. CENSUS — CHICAGO WARD 23, ILLINOIS',
+        'Address: 2916 Burling Street (Dwelling 63, Family 66; Owned Mortgaged)',
+        'Enumeration: ED 2299, Sheet 3A, January 23, 1920',
+        '### HOUSEHOLD MEMBERS (LINES 38–46)',
+        '- Weber, Joseph B. (Head): Male, White, age 53, Married; b. Illinois (Parents: Germany); Plumber (Own Account)',
+        '- Weber, Ida Louise (Wife): Female, White, age 49, Married; b. Illinois (Parents: Germany)',
+        '- Weber, Edith (Daughter): Female, age 21, Single; Bookkeeper in Plumber’s Office',
+        '- Weber, Marie (Daughter): Female, age 20, Single; Office Work, Marshall Field & Co.',
+        '- Weber, Joseph (Son): Male, age 18, Single; Apprentice, Edison Electric Co.',
+        '- Weber, Isabelle (Daughter): Female, age 15, Single; attending school',
+        '- Weber, Angela (Daughter): Female, age 12, Single; attending school',
+        '- Weber, Robert (Son): Male, age 9; attending school',
+        '- Bies, Mary (Mother-in-law): Female, White, age 73, Widowed; Immig. 1852, Naturalized; b. Germany (German mother tongue; Alsace-Lorraine on Ida’s 1943 death cert)'
+      ].join('\n')
     },
     josephWeberCensus1940: {
       file: 'sources/joseph-weber-1940-census.jpg',
@@ -159,8 +443,21 @@
       title: 'Joseph B. & Ida Weber with Widowed Marie — 1940 U.S. Census (Chicago)',
       year: 1940,
       type: 'census',
-      citation: '1940 United States Federal Census, Chicago, Cook County, Illinois (2916 Burling St.).',
-      notes: 'Joseph B. & Ida Weber at 2916 Burling St., Chicago, sheltering widowed daughter Marie J. (Weber) Moag (working as bookkeeper, Ford & Retail Auto) three years after Jack Moag’s 1937 death.'
+      citation: '1940 U.S. Federal Census, City of Chicago, Ward 44, Cook County, IL, ED 103-2774, Sheet 62A (Enumerated Apr. 15, 1940 by Helen Shoaf; Lines 1–7).',
+      notes: 'Joseph B. (73, plumbing & sewerage) & Ida Louise Weber (69) owning 2916 Burling St. ($2,950), sheltering widowed daughter Marie J. Moag (40, bookkeeper at Ford Retail Company, $1,981 income), children Angela (33), Robert (29), Isabel Christensen (35), and grandson James C. (4).',
+      transcript: [
+        '### 1940 U.S. CENSUS — CHICAGO WARD 44, ILLINOIS',
+        'Address: 2916 Burling Street (Household 205; Owned, Value $2,950)',
+        'Enumeration: ED 103-2774, Sheet 62A, April 15, 1940',
+        '### HOUSEHOLD MEMBERS (LINES 1–7)',
+        '- Weber, Joseph B. (Head): Male, age 73, Married; b. Illinois; Plumber, Plumbing & Sewerage (Own Account; lived in same house 1935)',
+        '- Weber, Ida Louise (Wife): Female, age 69, Married; b. Illinois (Informant)',
+        '- Weber [Moag], Marie (Daughter): Female, age 40, Widowed; High School 4 yrs; Bookkeeper, Ford Retail Company (52 wks, $1,981 in 1939)',
+        '- Weber, Angela (Daughter): Female, age 33, Single; Dictaphone Operator, Advertising ($965)',
+        '- Weber, Robert (Son): Male, age 29, Single; Ad Solicitor, Newspaper ($1,031)',
+        '- Christensen, Isabel (Daughter): Female, age 35, Married; Bookkeeper, Plumbing & Sewerage ($624)',
+        '- Christensen, James C. (Grandson): Male, age 4; b. Illinois'
+      ].join('\n')
     },
     matthewWeberCensus1870: {
       file: 'sources/matthew-weber-1870-census.jpg',
@@ -168,8 +465,24 @@
       title: 'Mathias S. & Ann Weber — 1870 U.S. Census (Chicago, IL)',
       year: 1870,
       type: 'census',
-      citation: '1870 United States Federal Census, Chicago, Cook County, Illinois.',
-      notes: 'Enumerates German-born Mathias (Matthew) S. Weber and wife Ann (Anna Maria Simon) Weber in Chicago with young son Joseph Baptist Weber (b. June 24, 1866).'
+      citation: '1870 U.S. Federal Census, 19th Ward, Chicago, Cook County, Illinois, Page 124 (Enumerated June 24, 1870; Dwelling 827, Family 932; Lines 26–35).',
+      notes: 'Prussia-born carpenter Mathias (Matthew) S. Weber (45, owning $12,000 real estate & $500 personal estate!) and wife Ann (42) with 8 children — four older boys born Prussia (John 17, Peter 16, Jacob 13, Nicholas 11) and four younger children born Illinois (Henry 8, Gertrude 7, Joseph 4, Ann 2), pinpointing their emigration to c. 1859–62.',
+      transcript: [
+        '### 1870 U.S. CENSUS — CHICAGO 19TH WARD, ILLINOIS',
+        'Page / Household: Page 124, Dwelling 827, Family 932 (June 24, 1870)',
+        'Real / Personal Estate: $12,000 Real Estate · $500 Personal Estate',
+        '### HOUSEHOLD MEMBERS (LINES 26–35)',
+        '- Webber, Mathias: Age 45, Male, White; Carpenter; b. Prussia (U.S. voting citizen)',
+        '- Webber, Ann: Age 42, Female, White; Keeping house; b. Prussia',
+        '- Webber, John: Age 17, Male; Collector for Piano House; b. Prussia',
+        '- Webber, Peter: Age 16, Male; Painter; b. Prussia',
+        '- Webber, Jacob: Age 13, Male; At School; b. Prussia',
+        '- Webber, Nicholas: Age 11, Male; At School; b. Prussia',
+        '- Webber, Henry: Age 8, Male; At School; b. Illinois',
+        '- Webber, Gertrude: Age 7, Female; At School; b. Illinois',
+        '- Webber, Joseph: Age 4, Male; b. Illinois',
+        '- Webber, Ann: Age 2, Female; b. Illinois'
+      ].join('\n')
     },
     matthewWeberCensus1880: {
       file: 'sources/matthew-weber-1880-census.jpg',
@@ -177,8 +490,19 @@
       title: 'Matt & Anna Weber — 1880 U.S. Census (Chicago, IL)',
       year: 1880,
       type: 'census',
-      citation: '1880 United States Federal Census, Chicago, Cook County, Illinois.',
-      notes: 'Documents Matt (Matthew S.) Weber and wife Anna (Anna Maria Simon) Weber with teenage son Joseph Baptist Weber in Chicago.'
+      citation: '1880 U.S. Federal Census, Chicago, Cook County, Illinois, ED 184, Page 5 (Enumerated June 3, 1880 by Jno. W. Kramer; 335 N. Franklin St., Lines 1–5).',
+      notes: 'Continuation sheet at 335 N. Franklin Street, Chicago listing five Weber children with German-born parents: Nick (20, seed-store clerk), Henry (18, seed-store clerk), Gertrude (16, housekeeping), Joseph (13, laborer), and Anna (11, at school).',
+      transcript: [
+        '### 1880 U.S. CENSUS — CHICAGO, COOK COUNTY, ILLINOIS',
+        'Address: 335 N. Franklin St. (Dwelling 28, Family 35 — continuation from Page 4)',
+        'Enumeration: ED 184, Page 5, June 3, 1880',
+        '### CHILDREN OF MATT & ANNA WEBER (LINES 1–5)',
+        '- Weber, Nick (Son): Male, age 20; Clerk, seed store; b. Illinois (Parents: Germany)',
+        '- Weber, Henry (Son): Male, age 18; Clerk, seed store; b. Illinois (Parents: Germany)',
+        '- Weber, Gertrude (Daughter): Female, age 16; Housekeeping; b. Illinois (Parents: Germany)',
+        '- Weber, Joseph (Son): Male, age 13; Laborer; b. Illinois (Parents: Germany)',
+        '- Weber, Anna (Daughter): Female, age 11; At school; b. Illinois (Parents: Germany)'
+      ].join('\n')
     },
     annaSimonBirth1826: {
       file: 'sources/anna-maria-simon-1826-bierfeld-birth.jpg',
@@ -186,8 +510,25 @@
       title: 'Anna Maria Simon — 1826 Civil Birth Register (Bierfeld / Otzenhausen, Saarland)',
       year: 1826,
       type: 'birth',
-      citation: 'Standesamt Otzenhausen (Kreis Trier / Saarland), Civil Birth Register, Act #130 (Nov. 21, 1826).',
-      notes: 'Proves Anna Maria Simon was born Nov. 21, 1826 in Bierfeld (just 3 miles from Gusenburg — dead-center inside Samuel Lang’s Gusenburg-to-Hemmersdorf Saarland DNA Journey!) to Nagelschmied (nail smith) Jacob Simon and Gertrudis Reisdorf.'
+      citation: 'Bürgermeisterei Otzenhausen, Kreis Trier, Friedensgerichts-Bezirk Hermeskeil (Saarland), Geburts-Akt (Civil Birth Register) No. 130, p. 33 (Nov. 21, 1826).',
+      notes: 'Proves Anna Maria Simon was born Nov. 21, 1826 at 3:00 a.m. in Bierfeld (just 3 miles from Gusenburg — dead-center inside Samuel Lang’s Gusenburg-to-Hemmersdorf Saarland DNA Journey!) to Nagelschmied (nail smith) Jacob Simon and Gertrudis Reisdorf, with witnesses from historic Mariahütte ironworks.',
+      transcript: [
+        '### GEBURTS-AKT (CIVIL BIRTH ACT) — Nº 130 (ENGLISH TRANSLATION & GERMAN KEY TERMS)',
+        'Civil District: Bürgermeisterei Otzenhausen, Kreis Trier, Friedensgerichts-Bezirk Hermeskeil',
+        'Record Date & Time: November 21, 1826, at 12:00 noon ("ein und zwanzigsten des Monats November ... Mittags um zwölf Uhr")',
+        'Child: Anna Maria Simon of Bierfeld ("von Bierfeld")',
+        'Birth Date & Time: November 21, 1826, at 3:00 A.M. ("um drei Uhr des Morgens zu Bierfeld")',
+        'Sex Recognized: Female ("weiblich"; "männlich" crossed out)',
+        'Father: Jacob Simon, Nagelschmied (nail smith) of Bierfeld',
+        'Mother: His wife Gertrudis Reisdorf ("seiner Ehefrau Gertrudis Reisdorf")',
+        '### WITNESSES & CIVIL OFFICIAL',
+        'Declarant: Jacob Simon, father of the child ("dem Anzeiger und Vater des Kindes")',
+        'First Witness: Theodor Grund, Schreiber (clerk), age 49, residing at Marienhuette (Mariahütte ironworks)',
+        'Second Witness: Philipp Schali (signed Schaly), Taglöhner (day laborer), age 38, residing at Marienhuette',
+        'Registrar: Christoph Gottbill, Bürgermeister (Mayor) of Otzenhausen, acting as Civil Status Officer',
+        '### ORIGINAL HANDWRITTEN SIGNATURES AT FOOT',
+        '> "So geschehen zu Otzenhausen am Tage, Monat und Jahre wie oben." — Signed: Jakob Simon · Philipp Schaly · Th: Grund · Ch Gottbill'
+      ].join('\n')
     },
     annaSimonPortrait: {
       file: 'sources/anna-maria-simon-portrait.jpg',
@@ -196,7 +537,15 @@
       year: 1890,
       type: 'photo',
       citation: 'Family archival studio portrait of Anna Maria (Simon) Weber (1826–1903), Chicago, Illinois.',
-      notes: 'Surviving archival portrait of Saarland-born matriarch Anna Maria (Simon) Weber (Nov. 21, 1826 Bierfeld – Sept. 27, 1903 Chicago; buried St. Boniface Cemetery).'
+      notes: 'Surviving archival studio portrait of Saarland-born matriarch Anna Maria (Simon) Weber (Nov. 21, 1826 Bierfeld – Sept. 27, 1903 Chicago; buried St. Boniface Cemetery).',
+      transcript: [
+        '### ARCHIVAL PORTRAIT IDENTIFICATION',
+        'Subject: Anna Maria (Simon) Weber ("Annie Weber")',
+        'Life Dates: Nov. 21, 1826 (Bierfeld, Saarland) – Sept. 27, 1903 (Chicago, Illinois)',
+        'Parents: Jacob Simon (Nagelschmied) & Gertrudis Reisdorf',
+        'Spouse: Matthew S. Weber (1824 Trier – 1892 Chicago)',
+        'Burial: St. Boniface Catholic Cemetery, Chicago, Illinois'
+      ].join('\n')
     },
     benjaminJonesCensus1871: {
       file: 'sources/benjamin-jones-1871-hamilton-census.jpg',
@@ -204,8 +553,19 @@
       title: 'Benjamin & Isabella Jones (Hamilton, Ontario) — 1871 Census of Canada',
       year: 1871,
       type: 'census',
-      citation: '1871 Census of Canada, St. Lawrence Ward, Hamilton, Ontario.',
-      notes: 'Enumerates widowed carpenter Benjamin Jones (age 55, b. c. 1816 Wales) with daughters Isabella Jones (age 18, shortly before her 1871 marriage to Andrew Moag) and Louisa (age 17) — two doors down from Edward Jones (age 57, born Wales, Origin: Welsh).'
+      citation: '1871 Census of Canada, Province of Ontario, District No. 24 Hamilton, Sub-District D (St. Lawrence Ward), Page 21, Dwelling 76, Family 76.',
+      notes: 'Enumerates widowed carpenter Benjamin Jones (age 55, Baptist) with Ontario-born daughters Isabella (18, shortly before her 1871 marriage to Andrew Moag) and Louisa (17), living two doors down from Welsh-born merchant tailor Daniel Evans (age 57, b. Wales, Origin: Welsh).',
+      transcript: [
+        '### 1871 CENSUS OF CANADA — HAMILTON, ONTARIO (ST. LAWRENCE WARD)',
+        'District / Page: District No. 24 Hamilton, Sub-District D, Page 21',
+        'Dwelling / Family: No. 76 / No. 76 (Lines 1–3)',
+        '### JONES HOUSEHOLD',
+        '- Jones, Benjamin: Male, age 55, Widowed; Carpenter; Religion: Baptist; Listed birthplace/origin: England/English (note: daughter Isobelle’s 1930 MI Death Cert proves Wales, and her 1881 Owen Sound Census lists Origin: Welsh)',
+        '- Jones, Isabella: Female, age 18; b. Ontario; Baptist',
+        '- Jones, Louisa: Female, age 17; b. Ontario; Baptist',
+        '### WELSH NEIGHBOR TWO DOORS DOWN (DWELLING 78, LINES 6–8)',
+        '- Evans, Daniel: Male, age 57, Married; Merchant Tailor; Birthplace: Wales; Origin: Welsh (with wife Hannah, 54, b. England, and son John, 5, Origin: Welsh)'
+      ].join('\n')
     },
     stewartMoagLanark1871: {
       file: 'sources/stewart-moag-1871-lanark-census.jpg',
@@ -213,8 +573,21 @@
       title: 'Stewart Moag (School Teacher) & Andrew (20) — 1871 Census of Canada (Lanark, ON)',
       year: 1871,
       type: 'census',
-      citation: '1871 Census of Canada, Montague Township, Lanark South, Ontario, p. 7.',
-      notes: '100% proves Lanark/Smiths Falls school teacher Stewart Moag is the father of Andrew Moag! Lists Stewart Moag (age 46, b. c. 1825 Ireland, School Teacher), wife Margaret (age 50, b. Ireland), and children Mary (24), James (22), Andrew Moag (age 20, b. 1851 Ireland, Cabinet Maker), Stewart (18), and John (16).'
+      citation: '1871 Census of Canada, Province of Ontario, District No. 79 South Lanark, Sub-District a (Montague, 1st Division), Page 7, Dwelling 21, Family 22 (Lines 10–16).',
+      notes: '100% proves Lanark/Smiths Falls school teacher Stewart Moag is the exact father of Andrew Moag! Lists Stewart Moag (46, b. Ireland, School Teacher), wife Margaret (50), Mary (24, School Teacher), James (22, Cabinet Maker), Andrew (20, Cabinet Maker), Stewart (18, Machinist), and John (16, Machinist).',
+      transcript: [
+        '### 1871 CENSUS OF CANADA — MONTAGUE, SOUTH LANARK, ONTARIO',
+        'District / Sub-District: District No. 79 South Lanark, Sub-District a. Montague (1st Division)',
+        'Page / Household: Page 7, Dwelling 21, Family 22 (Lines 10–16)',
+        '### MOAG HOUSEHOLD (ALL LISTED B. IRELAND, ORIGIN: IRISH, C. OF ENGLAND)',
+        '- Moag, Stewart: Male, age 46, Married; Occupation: S. Teacher (School Teacher)',
+        '- Moag, Margaret: Female, age 50, Married',
+        '- Moag, Mary: Female, age 24; Occupation: S. Teacher (School Teacher)',
+        '- Moag, James: Male, age 22; Occupation: Cabinet Maker',
+        '- Moag, Andrew: Male, age 20; Occupation: Cabinet Maker',
+        '- Moag, Stewart: Male, age 18; Occupation: Machinist',
+        '- Moag, John: Male, age 16; Occupation: Machinist'
+      ].join('\n')
     },
     stewartMoagNewry1852: {
       file: 'sources/stewart-moag-1852-newry-freemasons.jpg',
@@ -222,8 +595,17 @@
       title: 'Stewart Moag — May 10, 1852 Grand Lodge of Freemasons (Lodge No. 77, Newry, Co. Down)',
       year: 1852,
       type: 'vital',
-      citation: 'Grand Lodge of Freemasons of Ireland, Membership Register, Lodge No. 77, Newry, County Down (May 10, 1852).',
-      notes: 'Records Stewart Moag in Lodge No. 77 at Newry, County Down on May 10, 1852 — 14 months after son Andrew’s March 4, 1851 birth. Newry straddles the County Down / County Armagh border, directly bridging the County Down Moags, Andrew’s "Armagh" birthplace, and Stewart’s later Masonic secretaryship in Smiths Falls, Ontario.'
+      citation: 'Grand Lodge of Freemasons of Ireland, Membership Register, Lodge No. 77, Newry, County Down (Entry dated 10 May 1852; Certificate issued 24 June 1853).',
+      notes: 'Records Stewart Moag in Lodge No. 77 at Newry, County Down on May 10, 1852 (certificate issued June 24, 1853, shortly before emigrating to Ontario!) — bridging County Down, Newry’s Down/Armagh border, and Stewart’s later Masonic secretaryship in Smiths Falls.',
+      transcript: [
+        '### GRAND LODGE OF FREEMASONS OF IRELAND — MEMBERSHIP REGISTER',
+        'Lodge Heading: Nº 77 Newry — Co. Down',
+        'Member Name (Line 2): Stewart Moag',
+        'Date of Registration: 10 May 1852 (registered alongside John Murdoch & Sam’l Moore)',
+        'Certificate Issued: 24 June 1853',
+        '### HISTORICAL SIGNIFICANCE',
+        'Newry straddles the County Down / County Armagh border. Stewart’s May 10, 1852 registration occurs 14 months after son Andrew’s March 4, 1851 birth ("Armagh, Ireland" on Andrew’s 1916 Detroit death cert), and his June 24, 1853 Masonic certificate marks his departure era before resurfacing as Freemason Lodge Secretary & School Teacher in Smiths Falls / Montague, Ontario.'
+      ].join('\n')
     },
     andrewMoagOwenSound1881: {
       file: 'sources/andrew-moag-1881-owen-sound-census.jpg',
@@ -231,8 +613,21 @@
       title: 'Andrew & Isabella Moag (Owen Sound, Ontario) — 1881 Census of Canada',
       year: 1881,
       type: 'census',
-      citation: '1881 Census of Canada, Owen Sound, Grey North, Ontario.',
-      notes: 'Enumerates cabinet maker Andrew Moag (age 31, b. Ireland), wife Isabella (age 28, b. Ontario), and children Stewart (9), James (7), Benjamin (5 — named for Welsh grandfather Benjamin Jones), Catherine (3), and Mary (1).'
+      citation: '1881 Census of Canada, Province of Ontario, District No. 156 Grey North, Sub-District Town of Owen Sound, Division 2, Page 21, Dwelling 94, Family 96 (Lines 14–20).',
+      notes: 'Enumerates cabinet maker Andrew Moag (31, b. Ireland, Irish) and wife Isabella (28, b. Ontario — Origin column literally written "Welsh"!), with five Ontario-born children: Stewart (9), James (7), Benjamin (5 — named for Welsh grandfather Benjamin Jones), Catherine (3), and Mary (1).',
+      transcript: [
+        '### 1881 CENSUS OF CANADA — OWEN SOUND, GREY NORTH, ONTARIO',
+        'District / Sub-District: District No. 156 Grey North, Town of Owen Sound (Division 2)',
+        'Page / Household: Page 21, Dwelling 94, Family 96 (Lines 14–20)',
+        '### HOUSEHOLD MEMBERS',
+        '- Moag, Andrew: Male, age 31, Married; b. Ireland; Church of England; Origin: Irish; Cabinet Maker',
+        '- Moag, Isabella: Female, age 28, Married; b. Ontario; Church of England; Origin: Welsh',
+        '- Moag, Stewart: Male, age 9; b. Ontario; Origin: Irish (attending school)',
+        '- Moag, James: Male, age 7; b. Ontario; Origin: Irish (attending school)',
+        '- Moag, Benjamin: Male, age 5; b. Ontario; Origin: Irish',
+        '- Moag, Catherine: Female, age 3; b. Ontario; Origin: Irish',
+        '- Moag, Mary: Female, age 1; b. Ontario; Origin: Irish'
+      ].join('\n')
     },
     edwinMoagDraft1940: {
       file: 'sources/edwin-stewart-moag-1940-wwii-draft.jpg',
@@ -240,8 +635,21 @@
       title: 'Edwin Stewart Moag — 1940 WWII Draft Card (Detroit, MI)',
       year: 1940,
       type: 'military',
-      citation: 'U.S. World War II Draft Registration Cards, 1940 (Detroit, Wayne County, Michigan).',
-      notes: 'Verifies Edwin Stewart Moag’s exact DOB Dec. 2, 1906 in Detroit, wife Catherine (Walsh) Moag (m. May 9, 1935), and Detroit legal practice at Bernstein & Bernstein, 1634 National Bank Building.'
+      citation: 'U.S. Selective Service Registration Card (D.S.S. Form 1), Oct. 1940, Serial No. 1520, Order No. 2023 (Detroit, Wayne County, Michigan).',
+      notes: 'Verifies Edwin Stewart Moag’s exact DOB Dec. 2, 1906 in Detroit, residences at 12265 Washburn & 16840 Littlefield, wife Catherine Moag, and Detroit legal practice with Bernstein & Bernstein, 1634 National Bank Building.',
+      transcript: [
+        '### U.S. WWII DRAFT REGISTRATION CARD (D.S.S. FORM 1)',
+        'Serial / Order Number: 1520 / 2023',
+        'Full Name: Edwin Stewart Moag',
+        'Address: 16840 Littlefield (updated from 12265 Washburn), Detroit, Wayne, Mich.',
+        'Telephone: Da. 9869',
+        'Age / Date of Birth: Age 33 · Dec. 2, 1906 (12 / 2 / 06)',
+        'Place of Birth / Citizenship: Detroit, Mich. / U.S.',
+        'Contact Person: Mrs. Catherine (none) Moag (Relationship: Wife; 12265 Washburn, Detroit)',
+        'Employer: Bernstein & Bernstein (Phone: CH 2340)',
+        'Place of Employment: 1634 National Bank, Detroit, Wayne, Mich.',
+        'Signature: Edwin S. Moag'
+      ].join('\n')
     },
     maryClancyObit1954: {
       file: 'sources/mary-clancy-moag-1954-freepress-obit.jpg',
@@ -250,7 +658,15 @@
       year: 1954,
       type: 'newspaper',
       citation: 'Detroit Free Press, Sept. 13, 1954, p. 32 (Newspapers.com clipping).',
-      notes: 'Obituary of Mary Ann (Clancy) Moag (d. Sept. 12, 1954), widow of Stewart Moag, naming surviving son Edwin S. Moag, late son John A. Moag, and sister Mrs. Ann LaMere; funeral Mass at Visitation Church, burial at Mount Olivet Cemetery.'
+      sourceUrl: 'https://www.newspapers.com/image/98298987/?article=d8fc0b83-ad33-4dad-bad6-b31b6f39aa3c',
+      notes: 'Obituary of Mary Ann (Clancy) Moag (d. Sept. 12, 1954), widow of Stewart Moag, naming surviving son Edwin S. Moag, late son John A. Moag, sister Mrs. Ann LaMere, 7 grandchildren & 1 great-grandchild; funeral at Thos. P. Lahey Funeral Home (8316 Dexter) & Visitation Church, burial at Mount Olivet Cemetery.',
+      transcript: [
+        '### DETROIT FREE PRESS — DEATH NOTICE',
+        'Publication: Detroit Free Press (Detroit, Michigan)',
+        'Date / Page: Monday, September 13, 1954, Page 32',
+        '### VERBATIM TEXT',
+        '> MOAG—Mary, beloved wife of the late Stewart; dear mother of Edwin S. and the late John A. Moag; dear sister of Mrs. Ann LaMere; grandmother of seven, and one great-grandchild. Funeral from Thos. P. Lahey Funeral Home, 8316 Dexter, Wednesday morning at 9, and Visitation Church at 9:30. Interment Mt. Olivet.'
+      ].join('\n')
     }
   };
 
@@ -736,6 +1152,8 @@
         }
       ],
       documents: [
+        doc('stewartMoagCensus1910'),
+        doc('stewartMoagObit1926'),
         doc('edwinMoagDraft1940'),
         doc('maryClancyObit1954')
       ],
@@ -765,8 +1183,8 @@
         'Maternal great-grandmother of Samuel Lang. Born December 22, 1899 in Chicago to plumbing contractor Joseph Baptist Weber and Ida Louise Bies, she married WWI veteran John Andrew "Jack" Moag around 1929 and lived in Detroit (13415 Lauder Ave.) before returning to Chicago with her three young sons (Joseph, John Sr., and James). Supporting her family as a bookkeeper for decades, she lived five doors down from the Swansons on Ingleside Ave. in 1950 and lived nearly 95 years before passing away September 29, 1994 in Evanston (buried All Saints Catholic Cemetery, Des Plaines, IL).',
       tidbits: [
         {
-          title: '1940 Burling St. Shelter & Bookkeeping Grit',
-          text: 'The 1940 U.S. Census finds widowed Marie back under her parents Joseph & Ida Weber’s roof at 2916 Burling St., Chicago, working as a bookkeeper for a Ford & Retail Auto dealership to support her boys after Jack’s 1937 death.',
+          title: 'From Marshall Field & Co. (1920) to 1940 Burling St. Grit',
+          text: 'At age 20 on the 1920 Chicago Census (2916 Burling St.), Marie worked in the offices of Marshall Field & Co.; twenty years later, the 1940 Census finds widowed Marie back under her parents Joseph & Ida Weber’s roof at 2916 Burling St., working as a bookkeeper for Ford Retail Company ($1,981/yr) to support her boys after Jack’s 1937 death.',
           confidence: 'verified'
         },
         {
@@ -838,15 +1256,17 @@
       ],
       dnaLinks: ['dna-ulster', 'dna-scotland', 'dna-wales'],
       chartNotes:
-        'Verified via 1881 Owen Sound Census (age 9 with parents Andrew & Isabella and siblings James, Benjamin, Catherine & Mary), July 12, 1899 Detroit marriage return, Mar. 11, 1900 son’s birth register, 1910 Detroit Census, and Sept. 11, 1926 MI Death Cert (correcting 1927 death-year typo).',
+        'Verified via 1881 Owen Sound Census (age 9 with parents Andrew & Isabella and siblings James, Benjamin, Catherine & Mary), July 12, 1899 Detroit marriage return, Mar. 11, 1900 son’s birth register, 1910 Detroit Census, Sept. 11, 1926 MI Death Cert (correcting 1927 typo), and Sept. 13, 1926 Detroit Free Press death notice (Church of the Epiphany).',
       documents: [
         doc('andrewMoagOwenSound1881'),
         doc('moagClancyMarriage1899'),
         doc('johnMoagBirth1900'),
         doc('stewartMoagCensus1910'),
-        doc('stewartMoagDeath1926')
+        doc('stewartMoagDeath1926'),
+        doc('stewartMoagObit1926')
       ],
       sources: [
+        { label: 'Detroit Free Press — Stewart Moag Death Notice (Sept. 13, 1926, p. 20)', url: 'https://www.newspapers.com/image/97459759/?article=92964648-280d-4e33-96bd-27e95f512d3e' },
         { label: '1881 Census of Canada — Owen Sound, Grey North, Ontario', url: 'https://www.ancestry.com/' },
         { label: 'Michigan Certificate of Death — Stewart Moag (Sept. 11, 1926, Grace Hospital, Detroit)', url: 'https://www.ancestry.com/' },
         { label: 'Michigan Marriage Return — Stewart Moag & Mary Clancy (July 12, 1899, Detroit)', url: 'https://www.ancestry.com/' },
@@ -1056,8 +1476,8 @@
         'Mother of Stewart Moag (1871–1926) and the definitive genealogical solution to Samuel Lang’s 5% Southern Wales AncestryDNA. Born August 23, 1852 in Hamilton, Ontario to Welsh-born parents Benjamin Jones and Phoebe Phillips (enumerated age 18 with widowed father Benjamin & sister Louisa in Hamilton’s St. Lawrence Ward in 1871), she married Ulster-born cabinet maker Andrew Moag in Hamilton in 1871, raised five children in Owen Sound (1881 Census), and lived in Detroit (13398 Terry Ave.) until her death August 25, 1930 (buried Woodlawn Cemetery).',
       tidbits: [
         {
-          title: '1930 MI Death Cert & 1871 Hamilton Census Solve 5% Southern Wales DNA',
-          text: 'Isobelle’s Aug. 25, 1930 Michigan Death Certificate proves her maiden name Jones and Welsh-born parents Benjamin Jones (Wales) & Phoebe Phillips (Wales) — and the 1871 Hamilton Census confirms 18-year-old Isabella living with widowed carpenter Benjamin Jones (55, b. Wales) just two doors down from Welsh neighbor Edward Jones (57, Origin: Welsh), making Isobelle a 100% Welsh 3× great-grandmother!',
+          title: '1930 MI Death Cert, 1881 "Welsh" Origin & 1871 Hamilton Census Solve 5% Wales DNA',
+          text: 'Isobelle’s Aug. 25, 1930 Michigan Death Certificate proves her maiden name Jones and Welsh-born parents Benjamin Jones (Wales) & Phoebe Phillips (Wales); her own 1881 Owen Sound Census literally writes "Welsh" in her Origin column; and the 1871 Hamilton Census confirms 18-year-old Isabella with widowed carpenter Benjamin Jones (55) two doors down from Welsh-born tailor Daniel Evans (57, Origin: Welsh) — making Isobelle a 100% Welsh 3× great-grandmother!',
           confidence: 'verified'
         },
         {
@@ -1162,6 +1582,11 @@
         {
           title: 'Direct Geographic Match to Samuel’s Rhineland DNA Journey',
           text: 'Born in Trier (1824) and married to Bierfeld-born Anna Maria Simon (1826, ~20 miles southeast of Trier and 3 miles from Gusenburg), Matthew & Anna Maria’s union literally traces the exact "Trier to Saarlouis / Gusenburg to Hemmersdorf" corridor identified by AncestryDNA!',
+          confidence: 'verified'
+        },
+        {
+          title: '1870 Chicago Ward 19 Census: $12,000 Real Estate & c. 1859–62 Emigration',
+          text: 'Enumerated on June 24, 1870 as a Chicago carpenter holding $12,000 in real estate (one year before the Great Chicago Fire!), with older sons John (17), Peter (16), Jacob (13), and Nicholas (11) born in Prussia and younger children Henry (8), Gertrude (7), Joseph (4), and Ann (2) born in Illinois — dating the family’s Atlantic crossing to c. 1859–62 and honoring Anna Maria’s Bierfeld parents Jacob Simon & Gertrudis Reisdorf!',
           confidence: 'verified'
         }
       ],
@@ -1359,11 +1784,11 @@
       status: 'verified',
       tagline: 'Welsh-born Hamilton carpenter (1871 Census) — directly solving Samuel’s 5% Southern Wales DNA',
       summary:
-        'Welsh immigrant carpenter and father of Hamilton, Ontario–born Isobelle Rachel (Jones) Moag (1852–1930). Proven as born in Wales (married to Welsh-born Phoebe Phillips) on daughter Isobelle’s August 25, 1930 Michigan Death Certificate and corroborated in the 1871 Canada Census of St. Lawrence Ward, Hamilton, Ontario (widowed carpenter, age 55, b. c. 1816 Wales, with daughters Isabella 18 & Louisa 17 — two doors from Welsh-born neighbor Edward Jones, age 57).',
+        'Welsh immigrant carpenter and father of Hamilton, Ontario–born Isobelle Rachel (Jones) Moag (1852–1930). Proven as born in Wales (married to Welsh-born Phoebe Phillips) on daughter Isobelle’s August 25, 1930 Michigan Death Certificate (corroborated by Isobelle’s handwritten "Welsh" Origin on the 1881 Owen Sound Census) and documented in the 1871 Canada Census of St. Lawrence Ward, Hamilton, Ontario (widowed carpenter, age 55, with daughters Isabella 18 & Louisa 17 — two doors from Welsh-born tailor Daniel Evans, age 57).',
       tidbits: [
         {
-          title: '1871 Hamilton St. Lawrence Ward Census Confirms Welsh Cluster',
-          text: 'The 1871 Census of Canada captures widowed carpenter Benjamin Jones (55, b. Wales) raising daughters Isabella (18, shortly before her 1871 marriage to Andrew Moag) and Louisa (17) just two doors down from Edward Jones (57, b. Wales, Origin: Welsh) — sealing the primary-source proof for Samuel Lang’s 5% Southern Wales DNA.',
+          title: '1871 Hamilton St. Lawrence Ward Census Confirms Family & Welsh Neighborhood',
+          text: 'The 1871 Census of Canada captures widowed carpenter Benjamin Jones (55, Baptist) raising daughters Isabella (18, shortly before her 1871 marriage to Andrew Moag) and Louisa (17) just two doors down from Welsh-born tailor Daniel Evans (57, b. Wales, Origin: Welsh) — sealing the primary-source proof for Samuel Lang’s 5% Southern Wales DNA.',
           confidence: 'verified'
         }
       ],

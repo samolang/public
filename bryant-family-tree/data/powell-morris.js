@@ -175,8 +175,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Ruxton Home on L’Hirondelle Club Rd. (d. Sept. 29, 2018, Age 88)',
-          text: 'With Margie, raised Margaret, Missy, Noby, and Molly at their Ruxton home on L’Hirondelle Club Rd., active at Church of the Good Shepherd and L’Hirondelle Club. Died in his sleep Saturday, September 29, 2018 at age 88 and rests in the Church of the Good Shepherd Memorial Garden, Ruxton.',
+          title: 'Ruxton Home on L’Hirondelle Club Rd., Blue Ridge Cabin & Missy’s Quote (d. Sept. 29, 2018)',
+          text: 'With Margie, raised Margaret, Missy, Noby, and Molly on L’Hirondelle Club Rd., volunteering each spring for the Maryland House and Garden Pilgrimage, hiking the Blue Ridge Mountains, and retreating to a Virginia family cabin built by Bishop Powell. Daughter Missy Adams recalled with a laugh in his Baltimore Sun obituary: “He liked projects that he could only improve himself.” Former president of the Churchman’s Club and member of the Bachelors’ Cotillon; died in his sleep Sept. 29, 2018 (age 88) and rests at Church of the Good Shepherd.',
           confidence: 'verified'
         }
       ],
@@ -189,6 +189,15 @@
           type: 'census',
           citation: '1930 U.S. Federal Census, Charlottesville, Virginia (1603 Chancellor St.)',
           notes: 'Records infant Philip Noble Powell (born Jan. 12, 1930 in Charlottesville, VA) with parents Rev. Noble C. Powell and Mary Wilkins Rustin.'
+        },
+        {
+          file: 'sources/noble-powell-1941-consecration-family.jpg',
+          thumb: 'sources/thumbs/noble-powell-1941-consecration-family.jpg',
+          title: 'Dean Powell Consecrated Bishop (Family Photo) — Oct. 17, 1941 Baltimore Sun',
+          year: 1941,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Oct. 17, 1941, p. 32',
+          notes: 'Features a family portrait of 11-year-old Philip N. Powell alongside Bishop Noble C. Powell, Mary Rustin Powell, and brother Thomas H. Powell on consecration morning.'
         },
         {
           file: 'sources/powell-morris-1954-va-marriage.jpg',
@@ -213,6 +222,7 @@
         'Exact death date corrected from Sept. 26 to Saturday, Sept. 29, 2018 via Frederick N. Rasmussen’s Oct. 3, 2018 Baltimore Sun obituary (p. A14). Brother (not father) of Dr. Thomas Hooker Powell, M.D.',
       sources: [
         { label: 'The Baltimore Sun Obituary (Oct. 3, 2018, p. A14 via Newspapers.com)', url: 'https://www.newspapers.com/image/491319266/?article=53174b35-87da-4572-8f09-a14ec6593da2' },
+        { label: 'Richmond Times-Dispatch Wedding Report (Aug. 30, 1954 via Newspapers.com)', url: 'https://www.newspapers.com/image/828637025/' },
         { label: 'Virginia Birth Certificate #1930000068 (Jan. 12, 1930) & 1954 VA Marriage Certificate', url: 'https://www.ancestry.com/' },
         { label: 'Phillips Academy, Andover Alumni Directory (Class of 1948)', url: 'https://www.andover.edu/' }
       ]
@@ -319,6 +329,7 @@
         'Request Margie Morris Powell’s qualifying ancestor record from NSCDA-MD (Mount Clare Museum House / Baltimore archives).'
       ],
       sources: [
+        { label: 'Richmond Times-Dispatch Wedding Report (Aug. 30, 1954 via Newspapers.com)', url: 'https://www.newspapers.com/image/828637025/' },
         { label: 'Virginia Certificate of Marriage (Aug. 28, 1954) & 1940 Richmond Census', url: 'https://www.ancestry.com/' },
         { label: 'Baltimore Magazine — "Behind the Gilt Curtain" (Maryland House & Garden Pilgrimage)', url: 'https://www.baltimoremagazine.com/' },
         { label: 'Sweet Briar College Class of 1954 Alumnae Notes', url: 'https://sbc.edu/' },
@@ -467,6 +478,11 @@
           confidence: 'verified'
         },
         {
+          title: 'Oct. 17, 1941 Consecration at Emmanuel Church With 85-Year-Old Mother in Front Pew',
+          text: 'The Baltimore Sun (Oct. 17, 1941, p. 32) ran a proud family portrait of incoming Bishop Coadjutor Noble C. Powell, wife Mary, and sons Philip and Thomas, reporting that his 85-year-old mother Mrs. Benjamin S. Powell had traveled north from Lowndesboro, Alabama with his sister Mrs. J. M. Richardson to occupy the front pew at Emmanuel Church alongside two presenting bishops from Alabama.',
+          confidence: 'verified'
+        },
+        {
           title: 'First Honorary D.D. of Virginia Theological Seminary & 2001 Biography',
           text: 'Earned his B.D. from VTS in 1920 and received the seminary’s inaugural honorary Doctor of Divinity in 1930. Officiated son Philip Noble Powell’s August 28, 1954 wedding at St. James’s, Richmond. His leadership is chronicled in David Hein’s scholarly biography (2001).',
           confidence: 'verified'
@@ -506,6 +522,15 @@
           notes: 'Shows Rev. Noble C. Powell, wife Mary Wilkins Rustin, and infant son Philip Noble Powell at 1603 Chancellor St. during his UVA St. Paul’s tenure.'
         },
         {
+          file: 'sources/noble-powell-1941-consecration-family.jpg',
+          thumb: 'sources/thumbs/noble-powell-1941-consecration-family.jpg',
+          title: 'Dean Powell Consecrated Bishop (Family Photo) — Oct. 17, 1941 Baltimore Sun',
+          year: 1941,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Oct. 17, 1941, p. 32',
+          notes: 'Front-page/metro feature with portrait of Mary, Noble, Philip & Thomas Powell and report of 85-year-old mother Mrs. Benjamin S. Powell traveling from Lowndesboro, AL for Emmanuel Church consecration.'
+        },
+        {
           file: 'sources/noble-powell-1950-census.jpg',
           thumb: 'sources/thumbs/noble-powell-1950-census.jpg',
           title: 'Bishop Noble C. & Mary R. Powell (3601 N. Charles St.) — 1950 Census (Baltimore)',
@@ -525,11 +550,11 @@
         }
       ],
       sources: [
+        { label: 'The Baltimore Sun Obituary (Nov. 30, 1968 via Newspapers.com)', url: 'https://www.newspapers.com/image/377351138/' },
+        { label: 'The Baltimore Sun Consecration Feature & Portrait (Oct. 17, 1941, p. 32)', url: 'https://www.newspapers.com/' },
         { label: '1917 WWI Draft Card & 1910/1930/1940/1950 Federal Censuses', url: 'https://www.ancestry.com/' },
         { label: 'David Hein, Noble Powell and the Episcopal Establishment in the Twentieth Century (Univ. of Illinois Press, 2001)', url: 'https://www.worldcat.org/' },
-        { label: 'Episcopal Diocese of Maryland — Historical Bishops Archive', url: 'https://episcopalmaryland.org/' },
-        { label: 'Washington National Cathedral — Past Deans', url: 'https://cathedral.org/' },
-        { label: 'St. Thomas’ Episcopal Church, Owings Mills Cemetery Records', url: 'https://www.findagrave.com/' }
+        { label: 'Episcopal Diocese of Maryland — Historical Bishops Archive', url: 'https://episcopalmaryland.org/' }
       ]
     },
 
@@ -583,6 +608,15 @@
           type: 'census',
           citation: '1930 U.S. Federal Census, Charlottesville, Virginia (1603 Chancellor St.)',
           notes: 'Records Mary R. Powell at 1603 Chancellor St., Charlottesville with Rev. Noble C. Powell and newborn Philip.'
+        },
+        {
+          file: 'sources/noble-powell-1941-consecration-family.jpg',
+          thumb: 'sources/thumbs/noble-powell-1941-consecration-family.jpg',
+          title: 'Dean Powell Consecrated Bishop (Family Photo) — Oct. 17, 1941 Baltimore Sun',
+          year: 1941,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Oct. 17, 1941, p. 32',
+          notes: 'Portrait of Mary Rustin Powell beside husband Noble C. Powell and sons Philip and Thomas on his consecration day at Emmanuel Church.'
         },
         {
           file: 'sources/noble-powell-1950-census.jpg',
@@ -675,8 +709,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Verified Career: Roofing Executive → Owens-Corning Fiberglas → Civil Engineer',
-          text: 'Primary federal and state records map his full career: Wholesale Roofing District Manager (University Club, Richmond, 1930 Census) → Contractor President (107 Morrison Ave., 1940 Census) → Manager at Owens-Corning Fiberglas Corp. (Atlanta on 1942 WWII Draft Card; Richmond at 2118 Stuart Ave., 1950–58) → Civil Engineer, Concrete Structures (1960 Virginia Death Certificate).',
+          title: 'Vanderbilt University, Commonwealth Club & Owens-Corning Engineering Career',
+          text: 'Educated at Vanderbilt University (Sigma Alpha Epsilon fraternity) and member of Richmond’s Commonwealth Club (Richmond Times-Dispatch, Jan. 28, 1960, p. 8). Primary records trace his full career: Wholesale Roofing District Manager (University Club, 1930) → Contractor President (107 Morrison Ave., 1940) → Manager, Owens-Corning Fiberglas Corp. (Atlanta 1942; Richmond 2118 Stuart Ave. 1950–58) → Civil Engineer, Concrete Structures (1960 VA Death Certificate).',
           confidence: 'verified'
         },
         {
@@ -767,6 +801,7 @@
       chartNotes:
         'RETRACTED EARLIER LEAD: The 1967 IRS Intelligence Division officer named “Owen Morris” in the Presidential Organized Crime Task Force Report was a different man — primary VA Death Certificate proves our Owen Morris Sr. died Jan. 27, 1960 (7 years earlier) after a career in roofing, Owens-Corning Fiberglas, and concrete-structures civil engineering.',
       sources: [
+        { label: 'Richmond Times-Dispatch Obituary (Jan. 28, 1960, p. 8 via Newspapers.com)', url: 'https://www.newspapers.com/image/828749469/' },
         { label: '1930 & 1940 Richmond Censuses, 1930 VA Marriage, 1942 WWII Draft & 1960 VA Death Cert', url: 'https://www.ancestry.com/' },
         { label: 'Owen Morris Jr. Obituary (Richmond Times-Dispatch, Nov. 2011)', url: 'https://richmond.com/' },
         { label: 'Hollywood Cemetery, Richmond, VA Interment Records', url: 'https://www.hollywoodcemetery.org/' }
@@ -878,6 +913,15 @@
           type: 'death',
           citation: 'Virginia Department of Health Certificate of Death (Richmond, VA, Dec. 14, 1978)',
           notes: 'Confirms exact death date Dec. 14, 1978 in Richmond (age 72, 2118 Stuart Ave.), parents Basil D. Spalding & Margaret Cannon, and burial at Hollywood Cemetery.'
+        },
+        {
+          file: 'sources/priscilla-morris-1978-timesdispatch-obit.jpg',
+          thumb: 'sources/thumbs/priscilla-morris-1978-timesdispatch-obit.jpg',
+          title: 'Priscilla Spalding Morris — Dec. 15, 1978 Richmond Times-Dispatch Obituary',
+          year: 1978,
+          type: 'newspaper',
+          citation: 'Richmond Times-Dispatch, Dec. 15, 1978, p. 18 (Area Obituaries)',
+          notes: 'Lists “Mrs. Priscilla Spalding Morris, of 2118 Stuart Ave., widow of Owen Morris.”'
         }
       ],
       chartNotes:
@@ -1280,6 +1324,15 @@
           type: 'census',
           citation: '1910 U.S. Federal Census, Lowndesboro, Lowndes County, Alabama',
           notes: 'Shows Mamie W. Powell in Lowndesboro with 18-year-old son Noble C. Powell.'
+        },
+        {
+          file: 'sources/noble-powell-1941-consecration-family.jpg',
+          thumb: 'sources/thumbs/noble-powell-1941-consecration-family.jpg',
+          title: 'Dean Powell Consecrated Bishop (85-Year-Old Mother Arrives) — Oct. 17, 1941 Baltimore Sun',
+          year: 1941,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Oct. 17, 1941, p. 32',
+          notes: 'Reports that 85-year-old Mrs. Benjamin S. Powell traveled from Lowndesboro, AL with daughter Mrs. J. M. Richardson to sit in the front pew at son Noble’s consecration as Bishop Coadjutor of Maryland.'
         }
       ],
       sources: [
@@ -1309,13 +1362,18 @@
           confidence: 'verified'
         },
         {
-          title: 'The 3:00 a.m. Farnam Street Porch Shooting Mystery (Sept. 2, 1908)',
-          text: 'The Omaha Evening Bee’s Sept. 2, 1908 front page blared “BULLET KILLS DR. RUSTIN / POLICE DOUBT SUICIDE THEORY,” reporting he was shot with a .38 pistol around 3:00 a.m. on the porch of 4106 Farnam St. and died at 7:00 a.m. at Clarkson Memorial Hospital. The case captivated national newspapers with rival theories of assassination, romantic intrigue, and an alleged suicide pact; suspect Charles E. Davis was sensationally acquitted.',
+          title: 'Last of Three Brothers to Meet Untimely Death (Wilkins’s Yale Hazing Tragedy)',
+          text: 'The Omaha Daily News (Sept. 2, 1908) noted he was the last of Capt. Charles B. Rustin’s three sons to die tragically: eldest brother Henry (World’s Fair lighting pioneer) died of quick consumption in 1906, brother Wilkins Rustin died after being blindfolded during a Yale hazing and running into a wagon tongue that penetrated his abdomen, and Frederick fell to a .38 bullet in 1908.',
           confidence: 'verified'
         },
         {
-          title: 'Landmark Insurance Litigation: Rustin v. Aetna Life Ins. Co.',
-          text: 'His widow Grace Frances (How) Rustin battled insurers across multiple jurisdictions to establish accidental/homicidal death rather than suicide, producing the widely cited precedent Rustin v. Aetna Life Insurance Co. (Nebraska Supreme Court).',
+          title: 'The 3:00 a.m. Farnam Street Shooting, “Suicide by Proxy” Inquest & Davis Acquittal (1908)',
+          text: 'Front-page Omaha papers (Sept.–Dec. 1908) chronicled the sensation: shot ~3:00 a.m. Sept. 2 at 4106/4108 Farnam St. (dying 7 a.m. at Clarkson Memorial Hospital); at the Sept. 8 coroner’s inquest, Mrs. Abbie C. Rice (alias Leona Bunnell) testified to a bizarre triple death pact in which her nerve failed three times before banker’s brother Charles Edward Davis was implicated. Davis was arrested Sept. 9 ($5,000 bond), tried before Judge Sears, and acquitted unanimously at 6:14 a.m. Dec. 10, 1908 after 13 hours of deliberation.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Widow’s $31,200 Louisville Verdict & Rustin v. Aetna Life Ins. Co.',
+          text: 'Filing five consolidated accident-insurance suits in Louisville, KY ($33,170 total) away from Omaha publicity, Grace Frances (How) Rustin won a full $31,200 jury verdict on Nov. 15, 1910 and fought landmark appellate litigation (Rustin v. Aetna Life Insurance Co., Nebraska Supreme Court).',
           confidence: 'verified'
         }
       ],
@@ -1355,10 +1413,74 @@
           type: 'newspaper',
           citation: 'The Omaha Evening Bee, Sept. 2, 1908, Front Page (p. 1)',
           notes: 'Headlined “BULLET KILLS DR. RUSTIN / POLICE DOUBT SUICIDE THEORY” — reports the ~3 a.m. .38 pistol shooting at 4106 Farnam St. and death at 7 a.m. at Clarkson Memorial Hospital.'
+        },
+        {
+          file: 'sources/frederick-rustin-1908-shot-frontpage.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1908-shot-frontpage.jpg',
+          title: 'Eight Detectives Investigate Rustin Mystery — Sept. 2, 1908 Omaha Daily News',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Omaha Daily News, Sept. 2, 1908, p. 1',
+          notes: 'Reports eight city detectives assigned under Chief of Detectives Savage calling for a coroner’s inquest into murder vs. suicide.'
+        },
+        {
+          file: 'sources/frederick-rustin-1908-three-brothers.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1908-three-brothers.jpg',
+          title: '“Last of Three Brothers to Meet Untimely Death” — Sept. 2, 1908 Omaha Daily News',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Omaha Daily News, Sept. 2, 1908, p. 1',
+          notes: 'Recalls the tragic deaths of all three Rustin sons (Henry of consumption, Wilkins in a blindfolded Yale hazing wagon-tongue accident, and Frederick) plus father C. B. Rustin in Alaska.'
+        },
+        {
+          file: 'sources/frederick-rustin-1908-suicide-pact.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1908-suicide-pact.jpg',
+          title: '“Case of Suicide by Proxy” (Mrs. Rice Inquest Testimony) — Sept. 9, 1908 Omaha Daily News',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Omaha Daily News, Sept. 9, 1908, p. 1',
+          notes: 'Front-page account of Mrs. Abbie C. Rice (alias Leona Bunnell) testifying at the coroner’s inquest to an alleged murder-suicide pact and naming Charles Edward Davis.'
+        },
+        {
+          file: 'sources/frederick-rustin-1908-davis-arrested.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1908-davis-arrested.jpg',
+          title: 'Charles E. Davis Arrested After Coroner’s Verdict — Sept. 10, 1908 Omaha World-Herald',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'Morning World-Herald (Omaha), Sept. 10, 1908, Front Page (p. 1)',
+          notes: 'Prints full coroner’s jury verdict, Charles E. Davis’s arrest and $5,000 bond, Grace Rustin’s dignified reaction, and Mrs. Rice’s insistence Dr. Rustin did not commit suicide.'
+        },
+        {
+          file: 'sources/frederick-rustin-1908-davis-acquitted.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1908-davis-acquitted.jpg',
+          title: '“Charles E. Davis Not Guilty” (Verbatim Verdict) — Dec. 10, 1908 Omaha Evening Bee',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Omaha Daily Bee (Evening), Dec. 10, 1908, Front Page (p. 1)',
+          notes: 'Prints verbatim jury acquittal signed by Foreman G. W. Barber at 6:14 a.m. after 13 hours of deliberation.'
+        },
+        {
+          file: 'sources/grace-rustin-1909-insurance-suits.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1909-insurance-suits.jpg',
+          title: 'Mrs. Grace Rustin Files $33,170 Insurance Suits — March 17, 1909 Evening World-Herald',
+          year: 1909,
+          type: 'newspaper',
+          citation: 'Evening World-Herald (Omaha), March 17, 1909, p. 4',
+          notes: 'Details Grace Rustin’s Louisville, KY circuit court actions totaling $33,170 across five insurers contesting the suicide defense.'
+        },
+        {
+          file: 'sources/grace-rustin-1910-verdict-31200.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1910-verdict-31200.jpg',
+          title: '“Mrs. Rustin Gets $31,200 Insurance” (Louisville Verdict) — Nov. 15, 1910 Omaha Daily News',
+          year: 1910,
+          type: 'newspaper',
+          citation: 'The Omaha Daily News, Nov. 15, 1910, Front Page (p. 1)',
+          notes: 'Front-page announcement of widow Grace Rustin winning the full $31,200 accident-indemnity verdict after an eight-day Louisville trial.'
         }
       ],
       sources: [
         { label: 'The Omaha Evening Bee Front-Page Report (Sept. 2, 1908 via Newspapers.com)', url: 'https://www.newspapers.com/image/743890110/?match=1&terms=%22Frederick%20Rustin%22' },
+        { label: 'Hartford Courant — Rustin v. Aetna Nebraska Supreme Court Appeal (1915 via Newspapers.com)', url: 'https://www.newspapers.com/image/369091910/' },
         { label: '1880 & 1900 Omaha Censuses & 1898 Haverhill, MA Marriage Register', url: 'https://www.ancestry.com/' },
         { label: 'Yale University Obituary Record / Class of 1894S', url: 'https://elischolar.library.yale.edu/' },
         { label: 'Rustin v. Aetna Life Insurance Co. (Nebraska Supreme Court Reports)', url: 'https://www.courtlistener.com/' }
@@ -1387,8 +1509,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Multi-State Litigation After the 1908 Omaha Tragedy',
-          text: 'Refused to accept insurers’ suicide defenses after Dr. Frederick Rustin’s fatal porch shooting, pressing Rustin v. Aetna Life Insurance Co. and related actions to defend her late husband’s reputation and secure her daughters’ future.',
+          title: 'Multi-State Litigation & Full $31,200 Louisville Jury Victory (Nov. 15, 1910)',
+          text: 'Refusing to accept insurers’ suicide defenses after Dr. Frederick Rustin’s 1908 shooting, Grace strategically filed five accident-indemnity suits totaling $33,170 in Louisville, Kentucky away from Omaha’s press frenzy — sitting composed throughout an eight-day trial to win the full $31,200 jury verdict on Nov. 15, 1910, and pressing Rustin v. Aetna Life Insurance Co. all the way to the Nebraska Supreme Court.',
           confidence: 'verified'
         },
         {
@@ -1431,6 +1553,69 @@
           notes: 'Shows Grace F. Rustin with Dr. Frederick Rustin and baby Jennette in Omaha.'
         },
         {
+          file: 'sources/frederick-rustin-1908-shot-frontpage.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1908-shot-frontpage.jpg',
+          title: 'Eight Detectives Investigate Rustin Mystery — Sept. 2, 1908 Omaha Daily News',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Omaha Daily News, Sept. 2, 1908, p. 1',
+          notes: 'Initial police investigation into Dr. Frederick Rustin’s porch shooting.'
+        },
+        {
+          file: 'sources/frederick-rustin-1908-three-brothers.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1908-three-brothers.jpg',
+          title: '“Last of Three Brothers to Meet Untimely Death” — Sept. 2, 1908 Omaha Daily News',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Omaha Daily News, Sept. 2, 1908, p. 1',
+          notes: 'Notes Grace How of Haverhill, Mass. met Dr. Rustin while visiting Omaha relatives twelve years earlier before wedding in Haverhill.'
+        },
+        {
+          file: 'sources/frederick-rustin-1908-suicide-pact.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1908-suicide-pact.jpg',
+          title: '“Case of Suicide by Proxy” (Mrs. Rice Inquest Testimony) — Sept. 9, 1908 Omaha Daily News',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Omaha Daily News, Sept. 9, 1908, p. 1',
+          notes: 'Inquest testimony of Mrs. Abbie C. Rice alleging a murder-suicide scheme.'
+        },
+        {
+          file: 'sources/frederick-rustin-1908-davis-arrested.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1908-davis-arrested.jpg',
+          title: 'Charles E. Davis Arrested After Coroner’s Verdict — Sept. 10, 1908 Omaha World-Herald',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'Morning World-Herald (Omaha), Sept. 10, 1908, Front Page (p. 1)',
+          notes: 'Quotes Grace Rustin’s measured reaction to the coroner’s jury verdict.'
+        },
+        {
+          file: 'sources/frederick-rustin-1908-davis-acquitted.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1908-davis-acquitted.jpg',
+          title: '“Charles E. Davis Not Guilty” (Verbatim Verdict) — Dec. 10, 1908 Omaha Evening Bee',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Omaha Daily Bee (Evening), Dec. 10, 1908, Front Page (p. 1)',
+          notes: 'Reports the jury’s acquittal of Charles E. Davis in the Rustin murder trial.'
+        },
+        {
+          file: 'sources/grace-rustin-1909-insurance-suits.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1909-insurance-suits.jpg',
+          title: 'Mrs. Grace Rustin Files $33,170 Insurance Suits — March 17, 1909 Evening World-Herald',
+          year: 1909,
+          type: 'newspaper',
+          citation: 'Evening World-Herald (Omaha), March 17, 1909, p. 4',
+          notes: 'Documents Grace Rustin’s strategic filing of insurance actions in Louisville, Kentucky totaling $33,170 across five companies.'
+        },
+        {
+          file: 'sources/grace-rustin-1910-verdict-31200.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1910-verdict-31200.jpg',
+          title: '“Mrs. Rustin Gets $31,200 Insurance” (Louisville Verdict) — Nov. 15, 1910 Omaha Daily News',
+          year: 1910,
+          type: 'newspaper',
+          citation: 'The Omaha Daily News, Nov. 15, 1910, Front Page (p. 1)',
+          notes: 'Front-page report of Grace Rustin winning the full $31,200 accident indemnity verdict after an 8-day Louisville trial.'
+        },
+        {
           file: 'sources/grace-rustin-1910-census.jpg',
           thumb: 'sources/thumbs/grace-rustin-1910-census.jpg',
           title: 'Mary W. & Widowed Grace Rustin with Mary (9) — 1910 Census (Omaha, NE)',
@@ -1452,6 +1637,7 @@
       chartNotes:
         'Exact dates corrected from secondary “Jan. 16, 1943” to July 18, 1871 – Jan. 12, 1943 via her primary Virginia Certificate of Death (estate “Pentucket,” Charlottesville, VA; removed to Haverhill, MA).',
       sources: [
+        { label: 'Hartford Courant — Rustin v. Aetna Nebraska Supreme Court Appeal (1915 via Newspapers.com)', url: 'https://www.newspapers.com/image/369091910/' },
         { label: '1880 Haverhill, 1900/1910 Omaha Censuses, 1898 MA Marriage & Jan. 12, 1943 VA Death Cert', url: 'https://www.ancestry.com/' },
         { label: 'Rustin v. Aetna Life Insurance Co. Case File', url: 'https://www.courtlistener.com/' },
         { label: 'First Congregational Church, Haverhill, MA — How Memorial Window Records', url: 'https://archive.org/' }
@@ -1479,13 +1665,13 @@
           confidence: 'verified'
         },
         {
-          title: 'Three World’s Fairs in Six Years (1898, 1901, 1904)',
-          text: 'Trained under lighting pioneer Luther Stieringer at Omaha’s 1898 Trans-Mississippi Exposition, took top command at Buffalo (1901), and was tapped as Chief Electrical Engineer of the colossal 1904 Louisiana Purchase Exposition (St. Louis World’s Fair).',
+          title: 'Three World’s Fairs (1898, 1901, 1904) — 460,000 Lamps at St. Louis!',
+          text: 'Trained under Luther Stieringer at Omaha’s 1898 Trans-Mississippi Exposition, commanded Buffalo’s 1901 Electric Tower, and served as Chief Mechanical & Electrical Engineer of the 1904 St. Louis World’s Fair — designing an astonishing spectacle of 300,000 white incandescent bulbs, 80,000 colored bulbs, and 80,000 arc lamps (Omaha World-Herald, 1901 & 1906).',
           confidence: 'verified'
         },
         {
-          title: 'Andover ’83 & Yale Engineering Roots',
-          text: 'Graduated Phillips Academy, Andover in 1883 and attended Yale; his early death in 1906 at 41 cut short one of the most inventive careers in early American electrical engineering.',
+          title: 'Andover ’83, Yale Sheffield ’86, Marriage to Lola Goodwin & Early Death (Feb. 1906)',
+          text: 'Graduated Phillips Academy, Andover (1883) and Yale Sheffield Scientific School (1886); married Lola Goodwin in 1894. Contracted tuberculosis (“quick consumption”) and died in February 1906 at age 41 — the second of Capt. Charles B. Rustin’s three sons (alongside Wilkins and Dr. Frederick) to meet an untimely end.',
           confidence: 'verified'
         }
       ],
@@ -1498,13 +1684,23 @@
           type: 'census',
           citation: '1880 U.S. Federal Census, Omaha, Douglas County, Nebraska',
           notes: 'Shows teenage Henry B. Rustin in Omaha alongside parents Charles B. & Mary E. Rustin and younger brother Fred (10).'
+        },
+        {
+          file: 'sources/frederick-rustin-1908-three-brothers.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1908-three-brothers.jpg',
+          title: '“Last of Three Brothers to Meet Untimely Death” — Sept. 2, 1908 Omaha Daily News',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Omaha Daily News, Sept. 2, 1908, p. 1',
+          notes: 'Recalls electrical engineer Henry Rustin’s death from quick consumption alongside brothers Wilkins (Yale hazing tragedy) and Dr. Frederick Rustin.'
         }
       ],
       chartNotes:
         'Collateral great-great-uncle: elder brother of Dr. Frederick Rustin (child of Charles Bradley Rustin & Mary Elizabeth Wilkins), NOT a direct ancestor.',
       sources: [
+        { label: 'Omaha World-Herald — St. Louis World’s Fair Chief Engineer Feature (1901 via Newspapers.com)', url: 'https://www.newspapers.com/image/859691343/' },
+        { label: 'Omaha World-Herald — Henry B. Rustin Obituary (Feb. 1906 via Newspapers.com)', url: 'https://www.newspapers.com/image/860061541/' },
         { label: '1880 U.S. Federal Census (Omaha, NE)', url: 'https://www.ancestry.com/' },
-        { label: 'Pan-American Exposition of 1901 — Electrical & Lighting Bureau Reports', url: 'https://archive.org/' },
         { label: 'Electrical World & Engineer — Henry B. Rustin Tribute (1906)', url: 'https://archive.org/' }
       ]
     },
@@ -1905,8 +2101,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Died July 18, 1900 in Alaska (Returned to Forest Lawn, Omaha)',
-          text: 'Ever the restless entrepreneur, he voyaged to Alaska during the feverish 1900 Nome Gold Rush and died there on July 18, 1900 at age 64 — just weeks after being enumerated with Dr. Frederick’s family in the 1900 Omaha Census — before burial at Omaha’s Forest Lawn Cemetery.',
+          title: '“Back From Frozen North” — Died of Pneumonia in Nome City (July 18, 1900)',
+          text: 'The Omaha Daily Bee (Aug. 6, 1900, p. 1) recounted his dramatic final voyage: sailing north in May 1900 as adviser to three Omaha prospectors (John Coad, Ned French, and A. K. Lipe), quarantined 8–10 days offshore during a smallpox scare, trekking to Anvil Creek for mining claims, falling ill July 13, and dying of pneumonia July 18 in Nome City before his three companions escorted his embalmed remains home to 205 S. 37th St., Omaha (Forest Lawn Cemetery).',
           confidence: 'verified'
         }
       ],
@@ -1937,6 +2133,24 @@
           type: 'census',
           citation: '1900 U.S. Federal Census, Omaha, Douglas County, Nebraska',
           notes: 'Captures Charles B. Rustin heading the multi-generational Omaha household with Mary, Dr. Frederick, Grace, and baby Jennette shortly before his July 18, 1900 death in Alaska.'
+        },
+        {
+          file: 'sources/charles-rustin-1900-nome-alaska.jpg',
+          thumb: 'sources/thumbs/charles-rustin-1900-nome-alaska.jpg',
+          title: '“Back From Frozen North” — Capt. Charles B. Rustin Dies in Nome Gold Rush (Aug. 6, 1900)',
+          year: 1900,
+          type: 'newspaper',
+          citation: 'The Omaha Daily Bee, Aug. 6, 1900, Front Page (p. 1)',
+          notes: 'Front-page dispatch describing his May 1900 Nome Gold Rush voyage, smallpox quarantine, Anvil Creek visit, July 18 death of pneumonia, and escort back to 205 S. 37th St., Omaha.'
+        },
+        {
+          file: 'sources/frederick-rustin-1908-three-brothers.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1908-three-brothers.jpg',
+          title: '“Last of Three Brothers to Meet Untimely Death” — Sept. 2, 1908 Omaha Daily News',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Omaha Daily News, Sept. 2, 1908, p. 1',
+          notes: 'Summarizes the passing of Col./Capt. C. B. Rustin in Alaska and all three of his sons (Henry, Wilkins, and Frederick).'
         }
       ],
       sources: [
@@ -2010,6 +2224,24 @@
           type: 'census',
           citation: '1910 U.S. Federal Census, Omaha, Douglas County, Nebraska',
           notes: 'Shows widowed Mary W. Rustin living with widowed daughter-in-law Grace and granddaughters Jennette and Mary (9) in Omaha.'
+        },
+        {
+          file: 'sources/charles-rustin-1900-nome-alaska.jpg',
+          thumb: 'sources/thumbs/charles-rustin-1900-nome-alaska.jpg',
+          title: '“Back From Frozen North” — Return of Capt. Charles B. Rustin’s Remains (Aug. 6, 1900)',
+          year: 1900,
+          type: 'newspaper',
+          citation: 'The Omaha Daily Bee, Aug. 6, 1900, Front Page (p. 1)',
+          notes: 'Reports the return of Capt. Charles B. Rustin’s remains from Nome, Alaska to the family home at 205 S. 37th St., Omaha.'
+        },
+        {
+          file: 'sources/frederick-rustin-1908-three-brothers.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1908-three-brothers.jpg',
+          title: '“Last of Three Brothers to Meet Untimely Death” — Sept. 2, 1908 Omaha Daily News',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Omaha Daily News, Sept. 2, 1908, p. 1',
+          notes: 'Names Mrs. C. B. Rustin and daughter Mrs. J. M. McIntosh as surviving mother and sister after the deaths of all three Rustin sons.'
         }
       ],
       sources: [
@@ -2083,7 +2315,7 @@
       dates: 'Aug. 31, 1846 – Jan. 1, 1913',
       birthYear: 1846,
       deathYear: 1913,
-      birthPlace: 'Connecticut or Massachusetts',
+      birthPlace: 'Farmington, Connecticut',
       deathPlace: 'Haverhill, MA',
       branch: 'rustin',
       generation: 5,
@@ -3394,7 +3626,7 @@
   ]);
 
   // =========================================================================
-  // 3. CHRONOLOGICAL TIMELINE — POWELL, RUSTIN/HOOKER/WILLETT & MORRIS (27 entries)
+  // 3. CHRONOLOGICAL TIMELINE — POWELL, RUSTIN/HOOKER/WILLETT & MORRIS (29 entries)
   // =========================================================================
   D.addTimeline([
     {
@@ -3552,12 +3784,21 @@
     },
     {
       id: 'tl-powell-rustin-shooting-1908',
-      year: 'Sept. 2, 1908',
+      year: 'Sept.–Dec. 1908',
       sortYear: 1908,
-      title: 'Omaha Porch Shooting Mystery of Dr. Frederick Rustin & Rustin v. Aetna',
-      text: 'Omaha Evening Bee front page (“BULLET KILLS DR. RUSTIN / POLICE DOUBT SUICIDE THEORY”) reports Yale baseball captain and surgeon Dr. Frederick Rustin’s fatal 3:00 a.m. .38 pistol shooting at 4106 Farnam St., sparking a national trial and widow Grace’s landmark litigation, Rustin v. Aetna Life Ins. Co.',
+      title: 'Omaha Porch Shooting of Dr. Frederick Rustin, “Suicide by Proxy” Inquest & Davis Acquittal',
+      text: 'Omaha front pages chronicle Dr. Frederick Rustin’s Sept. 2 shooting at 4106/4108 Farnam St., Mrs. Abbie C. Rice’s Sept. 8 inquest testimony, Charles E. Davis’s arrest ($5,000 bond), and unanimous Dec. 10 acquittal after 13 hours.',
       branch: 'rustin',
       personIds: ['frederick-rustin', 'grace-frances-how', 'mary-wilkins-rustin', 'jennette-how-rustin']
+    },
+    {
+      id: 'tl-powell-louisville-1910',
+      year: 'Nov. 15, 1910',
+      sortYear: 1910,
+      title: 'Widow Grace Rustin Wins Full $31,200 Accident Indemnity Verdict in Louisville',
+      text: 'After strategically filing five suits totaling $33,170 in Louisville, KY away from Omaha publicity, Grace Frances (How) Rustin wins the full $31,200 jury verdict after an eight-day trial, later culminating in Rustin v. Aetna Life Ins. Co.',
+      branch: 'rustin',
+      personIds: ['grace-frances-how', 'frederick-rustin']
     },
     {
       id: 'tl-powell-morris-1930',
@@ -3576,6 +3817,15 @@
       text: 'After beloved years as UVA’s "Parson Powell" and Rector of Emmanuel Church Baltimore, Noble Cilley Powell serves as Dean of Washington National Cathedral (1937–41, 4500 Cathedral Ave NW) and 9th Episcopal Bishop of Maryland (1943–63, 3601 N. Charles St.).',
       branch: 'powell',
       personIds: ['noble-cilley-powell', 'mary-wilkins-rustin']
+    },
+    {
+      id: 'tl-powell-consecration-1941',
+      year: 'Oct. 17, 1941',
+      sortYear: 1941,
+      title: 'Bishop Noble C. Powell Consecrated at Emmanuel Church With 85-Year-Old Mother in Front Pew',
+      text: 'The Baltimore Sun runs a family portrait of Noble, Mary, Philip & Thomas Powell as 85-year-old mother Mary “Mamie” (Whitman) Powell arrives from Lowndesboro, AL to witness her son’s consecration as Bishop Coadjutor of Maryland.',
+      branch: 'powell',
+      personIds: ['noble-cilley-powell', 'mary-wilkins-rustin', 'philip-noble-powell', 'mary-whitman-powell']
     },
     {
       id: 'tl-powell-pentucket-1943',
@@ -3641,4 +3891,609 @@
       personIds: ['philip-noble-powell', 'margie-morris-powell']
     }
   ]);
+
+  // =========================================================================
+  // 4. VERBATIM TYPED PRINT TRANSCRIPTS (43/43 POWELL, RUSTIN & MORRIS SCANS)
+  // =========================================================================
+  const DOC_PRINTS = {
+    'sources/powell-rice-1852-al-marriage.jpg': {
+      transcript: [
+        '### LOWNDES COUNTY, ALABAMA — MARRIAGE LICENSE & RETURN (PAGE 138)',
+        'State & County: The State of Alabama, Lowndes County',
+        'License Issued: 19th day of August, A.D. 1852 (77th Year of American Independence)',
+        'Probate Judge: E. H. Cook [Seal], J.P.L.C.',
+        '### VERBATIM LICENSE TEXT',
+        '> "To any ordained or licensed Minister of the Gospel, Judge of the Circuit or County Court, or Justice of the Peace — Greeting: You are hereby authorized to celebrate the rites of Matrimony between Seymour H. Powell and Josephine Rice, and this shall be your sufficient authority for so doing."',
+        '### CERTIFICATE OF EXECUTION',
+        'Date Executed: 24th day of August, 1852',
+        'Officiant: David B. Smedley, M.G. [Minister of the Gospel]'
+      ].join('\n')
+    },
+    'sources/seymour-powell-1860-census.jpg': {
+      transcript: [
+        '### EIGHTH CENSUS OF THE UNITED STATES — 1860',
+        'Location: Lowndes County, Alabama',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Seymour H. Powell — Male, White, b. Georgia (c. 1817)',
+        'Wife: Josephine Powell — Female, White, b. Alabama (c. 1833)',
+        'Infant Son: B. S. Powell — Male, Age 7/12 (7 months, born Nov. 1859, Alabama)',
+        '### GENEALOGICAL PROOF',
+        '> Primary census proof linking infant Benjamin Shelley ("B. S.") Powell directly to parents Seymour H. Powell and Josephine Judson (Rice) Powell.'
+      ].join('\n')
+    },
+    'sources/mary-whitman-1860-census.jpg': {
+      transcript: [
+        '### EIGHTH CENSUS OF THE UNITED STATES — 1860',
+        'Location: Lowndes County, Alabama',
+        '### HOUSEHOLD SCHEDULE',
+        'Parent: Mary Brown (McCall) Whitman — Female, White, b. South Carolina (Camden)',
+        'Daughter: Mary "Mamie" Irving Whitman — Female, Age 3 (b. Dec. 1857, Alabama)',
+        '### ARCHIVAL NOTE',
+        '> Captures 3-year-old Mamie Whitman (future mother of Bishop Noble Cilley Powell) in antebellum Lowndes County alongside her Carolina-born mother.'
+      ].join('\n')
+    },
+    'sources/seymour-powell-1870-census.jpg': {
+      transcript: [
+        '### NINTH CENSUS OF THE UNITED STATES — 1870',
+        'Location: Lowndesboro, Lowndes County, Alabama',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Seymour H. Powell — Male, White, b. Georgia',
+        'Wife: Josephine Powell — Female, White, b. Alabama',
+        'Son: Benjamen [Benjamin Shelley] Powell — Male, Age 11, b. Alabama'
+      ].join('\n')
+    },
+    'sources/seymour-powell-1880-census.jpg': {
+      transcript: [
+        '### TENTH CENSUS OF THE UNITED STATES — 1880',
+        'Location: Lowndesboro, Lowndes County, Alabama',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Seymour Powell — Male, White, Married, b. Georgia',
+        'Wife: Josephine Powell — Female, White, Married, b. Alabama',
+        'Son: Shelley [Benjamin Shelley] Powell — Male, Age 20, Single, b. Alabama'
+      ].join('\n')
+    },
+    'sources/charles-rustin-1880-census.jpg': {
+      transcript: [
+        '### TENTH CENSUS OF THE UNITED STATES — 1880',
+        'Location: Omaha, Douglas County, Nebraska',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Charles B. Rustin — Male, White, Age 44, Married, b. Vermont',
+        'Wife: Mary E. Rustin — Female, White, Age 45, Married, b. Ohio',
+        'Son: Henry B. Rustin — Male, Teenage (future World’s Fair lighting pioneer)',
+        'Son: Fred [Frederick] Rustin — Male, Age 10, b. Nebraska'
+      ].join('\n')
+    },
+    'sources/george-how-1880-census.jpg': {
+      transcript: [
+        '### TENTH CENSUS OF THE UNITED STATES — 1880',
+        'Location: Haverhill, Essex County, Massachusetts',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: George C. How — Male, White, Age 33, Married, b. Massachusetts',
+        'Wife: Frances S. How — Female, White, Age 33, Married, b. Connecticut',
+        'Daughter: Grace F. How — Female, Age 8, b. Massachusetts'
+      ].join('\n')
+    },
+    'sources/powell-whitman-1890-al-marriage.jpg': {
+      transcript: [
+        '### LOWNDES COUNTY, ALABAMA — MARRIAGE LICENSE & RETURN (PAGE 393)',
+        'State & County: The State of Alabama, Lowndes County',
+        'License Issued: 17th day of December, A.D. 1890',
+        'Probate Judge: A. E. Caffee, Judge of Probate',
+        '### VERBATIM MARRIAGE ENTRY',
+        '> "You are hereby Authorized To celebrate the Rites of Matrimony between B. S. Powell and Mamie Whitman and this shall be your sufficient authority for so doing."',
+        '### CERTIFICATE OF MARRIAGE',
+        'Place & Date: Married at Lowndesboro on the 18th day of December, A.D. 1890',
+        'Officiant: G. L. Anderson'
+      ].join('\n')
+    },
+    'sources/rustin-how-1898-ma-marriage.jpg': {
+      transcript: [
+        '### MASSACHUSETTS MARRIAGE REGISTER — CITY OF HAVERHILL (1898, PAGE 12 / 350)',
+        'Entry Number: 195',
+        'Date & Place of Marriage: June 14, 1898 — Haverhill, Mass. (Recorded June 17, 1898)',
+        '### GROOM',
+        'Name: Frederick Rustin (First Marriage)',
+        'Residence & Age: Omaha, Neb. — Age 28',
+        'Occupation & Birthplace: Doctor — Omaha, Neb.',
+        'Parents: Charles B. Rustin & Mary W. (Wilkins)',
+        '### BRIDE',
+        'Name: Grace F. How (First Marriage)',
+        'Residence & Age: Haverhill — Age 26',
+        'Occupation & Birthplace: Home — Haverhill',
+        'Parents: George C. How & Frances (Seeley)',
+        '### OFFICIANT',
+        'Clergyman: C. H. Reed, Clergyman, Haverhill'
+      ].join('\n')
+    },
+    'sources/seymour-powell-1900-census.jpg': {
+      transcript: [
+        '### TWELFTH CENSUS OF THE UNITED STATES — 1900',
+        'Location: Lowndesboro, Lowndes County, Alabama',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Seymour H. Powell — b. Jan. 1817 Georgia (Age 83), Married 48 years',
+        'Wife: Josephine Powell — b. June 1833 Alabama (Age 66), Married 48 years'
+      ].join('\n')
+    },
+    'sources/frederick-rustin-1900-census.jpg': {
+      transcript: [
+        '### TWELFTH CENSUS OF THE UNITED STATES — 1900',
+        'Location: Omaha, Douglas County, Nebraska',
+        '### MULTI-GENERATIONAL HOUSEHOLD',
+        'Head: Charles B. Rustin — b. Mar. 1836 Vermont (captured weeks before his July 18, 1900 death in Nome, Alaska)',
+        'Wife: Mary E. Rustin — b. Feb. 1835 Ohio',
+        'Son: Dr. Frederick Rustin — b. Jan. 1870 Nebraska, Surgeon',
+        'Daughter-in-Law: Grace F. Rustin — b. July 1871 Massachusetts',
+        'Granddaughter: Jennette How Rustin — Infant (b. Aug. 1899 Nebraska)'
+      ].join('\n')
+    },
+    'sources/charles-rustin-1900-nome-alaska.jpg': {
+      transcript: [
+        '### THE OMAHA DAILY BEE — AUGUST 6, 1900 (FRONT PAGE, P. 1)',
+        'Headline: BACK FROM FROZEN NORTH — Omaha Man Returns With Body of Captain Charles B. Rustin',
+        'Subhead: CAPE NOME NO PLACE FOR A POOR MAN — Ground for Miles Staked Out and Claims Involved in All Sorts of Litigation',
+        '### VERBATIM OPENING EXCERPT',
+        '> "Three young men who left Omaha for the gold fields of Alaska last May, buoyed up by the hope of a successful crowning of their search for the yellow metal, reached home Sunday afternoon with spirits downcast. They returned as an escort for the remains of one who had served them during their short stay in the Alaska gold fields as friend and adviser—Captain Charles B. Rustin, whose death in Nome City July 18 came as a shock to his host of friends and acquaintances in this city. The escort consisted of John Coad, Ned French, and A. K. Lipe."',
+        '### CAPTAIN RUSTIN’S ALASKA EXPERIENCE & FUNERAL',
+        'Residence & Funeral: Remains embalmed in Nome City and brought to the family home at 205 South Thirty-seventh Street; funeral led by Rev. Hubert C. Herring (First Congregational Church).',
+        '> "Captain Rustin arrived in Nome City," said Mr. French, "about ten days after Mr. Coad, Mr. Lipe and myself had landed. He was not in good health and the ship on which he took passage being quarantined he was forced to stay on board for eight or ten days because of a smallpox scare. After landing he went to Anvil Creek, and after looking over the situation and making quest for promising mining claims. On Friday, July 13, he complained of a slight indisposition and the next day was confined to his bed at the hotel... It shortly developed that he had pneumonia and the end came Wednesday, July 18."'
+      ].join('\n')
+    },
+    'sources/priscilla-spalding-1906-va-birth.jpg': {
+      transcript: [
+        '### CITY OF RICHMOND, VIRGINIA — BIRTH REGISTER CARD',
+        'Registered Number: 764',
+        'Child’s Name: Spalding, Priscilla Moore',
+        'Name of Parents: B. D. & M. C. Spalding [Basil D. Spalding & Margaret Cannon]',
+        'Color & Sex: White — Female',
+        'Date of Birth: Oct. 16, 1906',
+        '### ARCHIVAL CORRECTION',
+        '> Proves Priscilla’s true middle name was "Moore" — correcting the 1930 marriage-register clerk transcription "Moose."'
+      ].join('\n')
+    },
+    'sources/frederick-rustin-1908-omaha-bee.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/743890110/?match=1&terms=%22Frederick%20Rustin%22',
+      transcript: [
+        '### THE OMAHA EVENING BEE — SEPTEMBER 2, 1908 (FRONT PAGE, P. 1)',
+        'Headline: BULLET KILLS DR. RUSTIN — POLICE DOUBT SUICIDE THEORY',
+        'Location of Shooting: Front porch of 4106 Farnam Street, Omaha, Nebraska',
+        'Time & Weapon: Shot with a .38-caliber pistol around 3:00 a.m.',
+        'Hospital & Death: Taken to Clarkson Memorial Hospital; died at 7:00 a.m., Sept. 2, 1908',
+        '### SUMMARY',
+        '> Front-page breaking report detailing Omaha police skepticism toward suicide in the fatal early-morning porch shooting of prominent Omaha surgeon and former Yale baseball captain Dr. Frederick Rustin.'
+      ].join('\n')
+    },
+    'sources/frederick-rustin-1908-shot-frontpage.jpg': {
+      transcript: [
+        '### THE OMAHA DAILY NEWS — SEPTEMBER 2, 1908 (FRONT PAGE SIDEBAR)',
+        'Headline: Eight of Them Are Trying to Solve Mystery of the Tragedy',
+        '### VERBATIM TEXT',
+        '> "Eight of the city detectives are working on the Rustin case."',
+        '> "Chief of Detectives Savage says that it is his intention to call for an inquest and let the jury decide the question whether Dr. Rustin was killed or committed sicide [sic]."',
+        '> "Coroner Brewer has not been notified of the death of Dr. Rustin and cannot say if an inquest will be held."'
+      ].join('\n')
+    },
+    'sources/frederick-rustin-1908-three-brothers.jpg': {
+      transcript: [
+        '### THE OMAHA DAILY NEWS — SEPTEMBER 2, 1908 (PAGE 1 BOXED FEATURE)',
+        'Headline: LAST OF THREE BROTHERS TO MEET UNTIMELY DEATH',
+        '### VERBATIM TEXT',
+        '> "Dr. Rustin was the last of three sons of the late Captain C. B. Rustin, and his tragic death this morning recalls the fact that all of them met untimely deaths."',
+        '> "Henry Rustin, an elder brother, an electrical engineer, contracted quick consumption and died a few years ago."',
+        '> "Wilkins Rustin, another brother, died of injuries sustained while being hazed at Yale college. He had been blindfolded and ran into a wagon tongue, which penetrated his abdomen."',
+        '> "Dr. Rustin’s mother, Mrs. C. B. Rustin, and one sister, Mrs. J. M. McIntosh, wife of a prominent New York attorney, are the only surviving relatives besides his wife and two daughters."',
+        '> "Mrs. Frederick Rustin was Miss Grace Howe [How] of Haverhill, Mass., and it was while visiting relatives in this city about twelve years ago that she met Dr. Rustin. The wedding was held in the Massachusetts city."',
+        '> "Colonel C. B. Rustin, father of the dead physician, met his death in Alaska. While on the way there he contracted pneumonia and died soon after landing. His body was brought to Omaha for burial."'
+      ].join('\n')
+    },
+    'sources/frederick-rustin-1908-suicide-pact.jpg': {
+      transcript: [
+        '### THE OMAHA DAILY NEWS — SEPTEMBER 9, 1908 (FRONT PAGE, P. 1)',
+        'Headline: CASE OF SUICIDE BY PROXY',
+        '### VERBATIM TEXT',
+        '> "An astounding, amazing and almost incredible tale of a cunning murder and suicide compact between Dr. Frederick Rustin and Mrs. Abbie C. Rice, alias Leona Bunnell, was told by Mrs. Rice at the coroner’s inquest Tuesday afternoon."',
+        '> "Dr. Rustin bargained with the woman to shoot and kill him. She was to use the same revolver to commit suicide after murdering him, the double tragedy to be covered up by a cunning plan."',
+        '> "Dr. Rustin’s cunning scheme to avoid her suicide being connected with his murder, almost the creation of a disordered brain, was as follows: She was to shoot him through the abdomen. The empty cartridge was then to be removed. She was to reload the weapon, take it away with her and commit suicide. This would leave only one—not two—empty cartridges in the revolver. Her death and his murder could not then be connected to the disgrace of his family, which would, however, secure his life insurance money."',
+        '> "He was to be shot through the abdomen so that it would not be considered a case of suicide. They plotted the murder and suicide pact two weeks ago. Three times the woman held the revolver at Dr. Rustin’s body with her finger on the trigger to fire the fatal shot and keep the murderous pact. Three times her nerve failed her."',
+        '### GOT A MAN TO DO IT',
+        '> "Angered at her failure to kill him and keep their ghoulish bargain, Mrs. Rice said Dr. Rustin secured Charles Edward Davis, brother of F. H. Davis, vice president of the First National bank, as her substitute in the murder-suicidal pact."'
+      ].join('\n')
+    },
+    'sources/frederick-rustin-1908-davis-arrested.jpg': {
+      transcript: [
+        '### MORNING WORLD-HERALD (OMAHA) — THURSDAY, SEPTEMBER 10, 1908 (FRONT PAGE)',
+        'Headline: CHARLES E. DAVIS ARRESTED AND RELEASED ON BOND',
+        'Subhead: After Verdict of Coroner’s Jury in Rustin Case County Attorney Directs Arrest — Mrs. Rice Is Also Held as a Witness',
+        '### VERBATIM CORONER’S JURY VERDICT',
+        '> "We find that the late Frederick Rustin came to his death by a gunshot wound about 3:30 o’clock on Wednesday, September 2, at or near his residence, 4108 Farnam street. We are clearly of the opinion that the shot was fired by some man with the intention of producing death. Also as to the manner of how or by whom the shot was fired, it is our opinion that the evidence is too indefinite to ascertain, but we recommend that the authorities continue to make a thorough investigation as to the conduct of Charles Davis in connection with the circumstances pertaining to the death of Frederick Rustin, and particularly about the time of the shooting."',
+        'Coroner’s Jury: Edwin Haney (Foreman), W. L. Selby, A. I. Creigh, Frank Barrett, Charles E. Black, Victor White',
+        '### ARREST, BOND & REACTIONS',
+        'Bond: Charles E. Davis arrested Wednesday afternoon by Chief Donahue; released on $5,000 bond signed by brother Frederick H. Davis (VP, First National Bank).',
+        'Mrs. Grace Rustin’s Statement: "It is not all that I had anticipated, yet it is a relief to know that it is over and has gone as far as it has."',
+        'Mrs. Abbie Rice’s Interview: Emphatically denied Dr. Rustin could have committed suicide: "He never talked of suicide but once, and that was when my nerve failed me and I could not shoot him. Then he threatened to first shoot me and kill himself afterwards."'
+      ].join('\n')
+    },
+    'sources/frederick-rustin-1908-davis-acquitted.jpg': {
+      transcript: [
+        '### THE OMAHA DAILY BEE (EVENING) — THURSDAY, DECEMBER 10, 1908 (FRONT PAGE)',
+        'Headline: CHARLES E. DAVIS NOT GUILTY — Acquitted on Charge of Murdering Dr. Fred Rustin',
+        'Subhead: AT WORK IN BANK LADIES’ OFFICE — Mrs. Rice Is Released From Custody, but Chooses to Remain With Matron at City Jail for the Present',
+        '### VERBATIM JURY VERDICT',
+        '> "We, the jury duly empanelled and sworn to well and truly try and true deliverance make, between the state of Nebraska and Charles E. Davis, the prisoner at the bar, do find the defendant not guilty. — G. W. BARBER, Foreman."',
+        '### TRIAL CHRONOLOGY & QUOTES',
+        'Deliberations: 13 hours of deliberation ending at 6:14 a.m. Thursday (Judge Sears presiding); first ballot stood 10 to 2 for acquittal, reaching unanimous acquittal on the 18th/19th ballot.',
+        'Davis Statement: "I was confident of an acquittal all the time. I knew I didn’t kill Dr. Rustin and I never thought for a minute that the jury would say I did."',
+        'County Attorney English: "Well, it was a case that I thought called for the most vigorous prosecution and I exhausted the resources of my office. I did my best to make a vigorous prosecution and now it is not for me to comment on the verdict of the jury."'
+      ].join('\n')
+    },
+    'sources/josephine-rice-powell-1909-advocate-abstract.jpg': {
+      sourceUrl: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SH-W367-6',
+      transcript: [
+        '### ALABAMA CHRISTIAN ADVOCATE — FEBRUARY 18, 1909 (ARCHIVAL ABSTRACT, P. 9)',
+        'Publication Date: Feb. 18, 1909 ("2.18.09 CONT’D")',
+        '### VERBATIM TRANSCRIPTION',
+        '> "Powell, Mrs. Josephine Judson, b. 6.__.33 Autauga Co. nr Prattville, d. 1.3.09 Lowndesboro, Ala., m. 8.24.52 Seymour H. Powell, 7 children, all living. (dau. of Rev. Wm Rice & 1st wife Charlotte Huddleston.) — REV. G. K. WILLIAMS"',
+        '### GENEALOGICAL VALUE',
+        'Birthplace Solved: Near Prattville, Autauga County, Alabama (June 1833)',
+        'Parents Verified: Rev. William Rice & 1st wife Charlotte Huddleston',
+        'Marriage & Death Verified: Married Aug. 24, 1852 to Seymour H. Powell; died Jan. 3, 1909 in Lowndesboro, Ala. (all 7 children living).'
+      ].join('\n')
+    },
+    'sources/grace-rustin-1909-insurance-suits.jpg': {
+      transcript: [
+        '### EVENING WORLD-HERALD (OMAHA) — WEDNESDAY, MARCH 17, 1909 (PAGE 4)',
+        'Headline: MRS. RUSTIN FILES SUIT FOR INSURANCE',
+        'Subhead: Four Actions Are Brought for an Aggregate of $33,170 on Life of Her Late Husband — Suits Were Brought in Louisville, Ky.',
+        'Dateline: Louisville, Ky., March 16 (Jefferson Circuit Court)',
+        'Counsel: T. J. Mahoney of Omaha and W. Marshall Bullitt of Louisville',
+        '### INSURERS & AMOUNTS SUED',
+        'Employers’ Liability Assurance Corp., Ltd. (London, Eng.): $5,680',
+        'The Travelers’ Insurance Co. of Hartford, Conn.: $5,190',
+        'Casualty Company of America: $5,250',
+        'Aetna Life Insurance Co.: $11,950',
+        'The Fidelity and Casualty Company of New York: $5,100',
+        '### VERBATIM STRATEGY NOTE',
+        '> "A peculiar feature of the suits is that none of the companies concerned have home offices in the southern city. It is supposed that Mrs. Rustin felt more secure in bringing the suits where excitement of local interest would be far less than in Omaha."'
+      ].join('\n')
+    },
+    'sources/grace-rustin-1910-verdict-31200.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/369091910/',
+      transcript: [
+        '### THE OMAHA DAILY NEWS — TUESDAY, NOVEMBER 15, 1910 (FRONT PAGE, P. 1)',
+        'Headline: MRS. RUSTIN GETS $31,200 INSURANCE',
+        'Subhead: Widow of Dr. Frederick Rustin Awarded Accident Indemnity — GIVEN FULL AMOUNT — Trial at Louisville, Lasting Eight Days, Ended This Morning',
+        'Dateline: Louisville, Ky., Nov. 15',
+        '### VERBATIM SUMMARY',
+        '> "Mrs. Grace Rustin, widow of Dr. Frederick T. Rustin, who was found dying from a bullet wound on the porch of his home in Omaha two years ago, will receive the full amount of accident insurance, $31,200, carried by her husband, according to the verdict of a jury this morning."',
+        '> "Mrs. Rustin was in the courtroom during the whole of the arguments and appeared composed."',
+        '### CONSOLIDATED POLICIES AWARDED',
+        'Aetna Life Insurance Company: $11,200',
+        'Employers’ Liability Assurance Corp.: $5,000',
+        'Fidelity and Casualty Company: $5,000',
+        'Travelers’ Insurance Company: $5,000',
+        'Casualty Company of America: $5,000'
+      ].join('\n')
+    },
+    'sources/mamie-powell-1910-census.jpg': {
+      transcript: [
+        '### THIRTEENTH CENSUS OF THE UNITED STATES — 1910',
+        'Location: Lowndesboro, Lowndes County, Alabama',
+        '### HOUSEHOLD SCHEDULE',
+        'Mother: Mary "Mamie" W. Powell — b. Alabama (Father b. Virginia; Mother b. South Carolina)',
+        'Son: Noble C. Powell — Age 18, Single, b. Alabama (future Bishop of Maryland)',
+        'Family: Enumerated in Lowndesboro alongside daughters Louise Howard & Josephine Seymour Powell.'
+      ].join('\n')
+    },
+    'sources/grace-rustin-1910-census.jpg': {
+      transcript: [
+        '### THIRTEENTH CENSUS OF THE UNITED STATES — 1910',
+        'Location: Omaha, Douglas County, Nebraska',
+        '### HOUSEHOLD SCHEDULE',
+        'Matriarch: Mary W. Rustin — Widowed, Age 75, b. Ohio',
+        'Daughter-in-Law: Grace F. Rustin — Widowed (following Dr. Frederick’s 1908 shooting), Age 38, b. Massachusetts',
+        'Granddaughter: Jennette H. Rustin — Age 10, b. Nebraska',
+        'Granddaughter: Mary W. Rustin — Age 9, b. Nebraska (future wife of Bishop Noble C. Powell)'
+      ].join('\n')
+    },
+    'sources/basil-spalding-1910-richmond-census.jpg': {
+      transcript: [
+        '### THIRTEENTH CENSUS OF THE UNITED STATES — 1910',
+        'Location: Richmond, Virginia',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Basil D. Spalding — Male, White, Married, Born Maryland (c. 1864–67)',
+        'Wife: Margaret C. Spalding — Female, White, Married, Born Virginia (c. 1878)',
+        'Daughter: Priscilla M. Spalding — Female, Age 3, Born Virginia (Oct. 16, 1906)'
+      ].join('\n')
+    },
+    'sources/thomas-owen-morris-1910-nashville-census.jpg': {
+      transcript: [
+        '### THIRTEENTH CENSUS OF THE UNITED STATES — 1910',
+        'Location: Nashville, Davidson County, Tennessee',
+        'Street Address: 605 Demonbreun Street',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Thomas Owen Morris Sr. — Age c. 64, b. Tennessee, General Merchant',
+        'Wife: Mary Ann Morris — Age c. 63, b. Tennessee',
+        'Son: Thomas Owen Morris Jr. — Age c. 38, Widowed, b. Tennessee, Produce Merchant',
+        'Grandson: Owen Morris — Age 5, b. Tennessee (May 19, 1904)',
+        '### ARCHIVAL NOTE',
+        '> Proves mother Addie/Annie (Glenn) Morris passed away between Owen’s May 1904 birth and April 1910, leaving grandparents Thomas Sr. & Mary Ann to help raise young Owen at 605 Demonbreun St.'
+      ].join('\n')
+    },
+    'sources/noble-powell-1917-wwi-draft.jpg': {
+      transcript: [
+        '### U.S. WORLD WAR I DRAFT REGISTRATION CARD (FORM 1)',
+        'Registration Date: June 5, 1917 (Precinct 6, Lee County, Alabama)',
+        'Registration No.: 167 (Stamp: 1-1-16-A)',
+        'Full Name: Noble Cilley Powell (Age 25)',
+        'Home Address: Auburn, Ala.',
+        'Date & Place of Birth: Oct. 27, 1891 — Lowndesboro, Ala., U.S.A. (Natural Born)',
+        'Present Occupation: Theological Student',
+        'Marital Status & Race: Single — Caucasian',
+        'Prior Military Service: 30 days — Student training, U. of Va.',
+        'Claim Exemption: No',
+        'Signature: Noble Cilley Powell',
+        '### REGISTRAR’S PHYSICAL DESCRIPTION',
+        'Height & Build: Tall, Slender',
+        'Eyes & Hair: Gray eyes, Dark brown hair (Not bald; no disability)',
+        'Registrar: P. P. Powell'
+      ].join('\n')
+    },
+    'sources/basil-spalding-1920-bel-air-census.jpg': {
+      transcript: [
+        '### FOURTEENTH CENSUS OF THE UNITED STATES — 1920',
+        'Location: Bel Air, Harford County, Maryland',
+        'Street Address: Creek Road',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Basil D. Spalding — Born Maryland',
+        'Wife: Margaret C. Spalding — Born Virginia',
+        'Daughter: Priscilla M. Spalding — Age 13, Born Virginia',
+        '### MARYLAND CONNECTION',
+        '> Shows Priscilla Moore Spalding spending her teenage years on Creek Road in Bel Air, Harford County — just miles from White Hall where great-granddaughter Margaret (Powell) Bryant lives today.'
+      ].join('\n')
+    },
+    'sources/thomas-owen-morris-1920-nashville-census-p1.jpg': {
+      transcript: [
+        '### FOURTEENTH CENSUS OF THE UNITED STATES — 1920 (SHEET 9A)',
+        'Location: Nashville, Davidson County, Tennessee (605 Demonbreun St.)',
+        '### HOUSEHOLD SCHEDULE (CONTINUED ON SHEET 9B)',
+        'Head: Thomas O. Morris Sr. — b. Tennessee, Merchant',
+        'Wife: Mary Ann Morris — b. Tennessee',
+        'Son: Thomas O. Morris Jr. — Widowed, b. Tennessee, Produce Merchant'
+      ].join('\n')
+    },
+    'sources/thomas-owen-morris-1920-nashville-census-p2.jpg': {
+      transcript: [
+        '### FOURTEENTH CENSUS OF THE UNITED STATES — 1920 (SHEET 9B CONTINUATION)',
+        'Location: Nashville, Davidson County, Tennessee',
+        '### HOUSEHOLD SCHEDULE (GRANDSONS)',
+        'Grandson: Glenn S. Morris — Male, Single, b. Tennessee (carrying mother Addie Glenn’s surname)',
+        'Grandson: Owen T. Morris — Male, Age 15, Single, b. Tennessee (future Richmond Owens-Corning executive & civil engineer)'
+      ].join('\n')
+    },
+    'sources/noble-powell-1930-census.jpg': {
+      transcript: [
+        '### FIFTEENTH CENSUS OF THE UNITED STATES — 1930',
+        'Location: Charlottesville, Virginia',
+        'Street Address: 1603 Chancellor Street',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Rev. Noble C. Powell — Age 38, b. Alabama, Clergyman (St. Paul’s Memorial Church, UVA)',
+        'Wife: Mary R. Powell — Age 29, b. Nebraska',
+        'Son: Philip Noble Powell — Infant (born Jan. 12, 1930, Virginia)'
+      ].join('\n')
+    },
+    'sources/owen-morris-1930-census.jpg': {
+      transcript: [
+        '### FIFTEENTH CENSUS OF THE UNITED STATES — 1930',
+        'Location: Richmond, Virginia',
+        'Residence: University Club (Bachelor Quarters)',
+        '### ENTRY',
+        'Resident: Owen Morris — Male, White, Age 25, Single, b. Tennessee',
+        'Occupation: District Manager — Wholesale Roofing',
+        '### ARCHIVAL NOTE',
+        '> Enumerated at Richmond’s University Club just weeks before his June 7, 1930 marriage to Priscilla Moore Spalding.'
+      ].join('\n')
+    },
+    'sources/morris-spalding-1930-va-marriage.jpg': {
+      transcript: [
+        '### CITY OF RICHMOND, VIRGINIA — REGISTER OF MARRIAGES (1930, LINE 695)',
+        'Date & Place of Marriage: June 7, 1930 — Richmond, Va.',
+        '### GROOM',
+        'Name: Owen Morris — Age 26, Single, White',
+        'Birthplace: Nashville, Tenn.',
+        'Occupation: Manager',
+        'Parents: T. O. Morris Jr. & Annie Glenn',
+        '### BRIDE',
+        'Name: Priscilla Moore Spalding — Age 23, Single, White (cursive "Moore" later misindexed as "Moose")',
+        'Birthplace: Richmond',
+        'Residence: 1108 Grove Ave.',
+        'Parents: B. D. Spalding & Margaret Cannon',
+        '### OFFICIANT',
+        'Clergyman: Churchill Gibson'
+      ].join('\n')
+    },
+    'sources/owen-morris-1940-census.jpg': {
+      transcript: [
+        '### SIXTEENTH CENSUS OF THE UNITED STATES — 1940',
+        'Location: Richmond, Virginia',
+        'Street Address: 107 Morrison Avenue',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Owen Morris — Age 35, b. Tennessee, President (Contracting / Construction)',
+        'Wife: Priscilla Morris — Age 33, b. Virginia',
+        'Daughter: Margaret [Margie] Morris — Age 8, b. Virginia',
+        'Son: Owen Morris Jr. — Young child, b. Virginia'
+      ].join('\n')
+    },
+    'sources/noble-powell-1941-consecration-family.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/377351138/',
+      transcript: [
+        '### THE SUN (BALTIMORE) — FRIDAY MORNING, OCTOBER 17, 1941 (PAGE 32)',
+        'Photo Caption: Incoming Coadjutor Bishop And Family — MRS. POWELL, DEAN NOBLE C. POWELL, PHILIP N. POWELL, THOMAS H. POWELL',
+        'Headline: DEAN POWELL WILL BECOME BISHOP TODAY',
+        'Subhead: To Be Consecrated At Emmanuel Church, Where He Served As Rector — His 85-Year-Old Mother And Many Friends Will Witness Ceremonies',
+        '### VERBATIM EXCERPTS',
+        '> "The Very Reverend Noble C. Powell, dean of the Washington Cathedral, in the presence of his 85-year-old mother and hosts of friends in Washington and Baltimore, will be consecrated bishop coadjutor of the Protestant Episcopal diocese of Maryland today."',
+        '> "Dean Powell’s mother, Mrs. Benjamin S. Powell, of Lowndesboro, Ala., accompanied by Mrs. J. M. Richardson, the dean’s sister, arrived in Baltimore yesterday. Mrs. Powell, together with the dean’s wife and children, will occupy the front pew in Emmanuel Church for the ceremony."',
+        'Consecrator & Co-Consecrators: Presiding Bishop Henry St. George Tucker, Bishop Edward T. Helfenstein, and Bishop James E. Freeman.',
+        'Preacher: Bishop Beverly Dandridge Tucker (Ohio), Dean Powell’s predecessor at St. Paul’s Memorial Church, Charlottesville.',
+        'Presenting Bishops: Bishop Thomas Campbell Darst (East Carolina) and Bishop John James Gravatt (Upper South Carolina) — "Both are from Alabama," Dean Powell noted.'
+      ].join('\n')
+    },
+    'sources/owen-morris-1942-wwii-draft.jpg': {
+      transcript: [
+        '### U.S. WORLD WAR II DRAFT REGISTRATION CARD (D.S.S. FORM 1)',
+        'Serial / Order No.: Serial T 776 / Order T 10,217',
+        'Full Name: Owen (None) Morris',
+        'Place of Residence: 3754 Peachtree Road, Atlanta, Fulton County, Georgia',
+        'Telephone: Ch. 8121',
+        'Age & Date of Birth: Age 37 — May 19, 1904',
+        'Place of Birth: Nashville, Tenn.',
+        'Person Who Will Always Know Address: Mrs. Priscilla S. Morris, 3754 Peachtree Rd., Atlanta, Ga.',
+        'Employer: Owens-Corning Fiberglas Corp., Toledo, Ohio',
+        'Place of Employment: Owens-Corning Fiberglas Corp., 1007 Norris Bldg., Atlanta, Ga.',
+        'Signature: Owen Morris'
+      ].join('\n')
+    },
+    'sources/grace-rustin-1943-va-death-cert.jpg': {
+      transcript: [
+        '### COMMONWEALTH OF VIRGINIA — CERTIFICATE OF DEATH',
+        'Registration Dist. No.: 2010 — State File No.: 45 — Registered No.: 9',
+        'Place of Death: Charlottesville, Albemarle County, Virginia (within corporate limits)',
+        'Usual Residence: "Pentucket", Charlottesville, Albemarle County, Virginia',
+        'Full Name: Grace How Rustin',
+        'Sex / Race / Status: Female — White — Widowed (Husband: Dr. Frederick Rustin)',
+        'Date of Birth: July 18, 1871 (Age: 71 years, 5 months, 24 days)',
+        'Birthplace: Haverhill, Massachusetts',
+        'Usual Occupation: Home',
+        '### PARENTAGE & INFORMANT',
+        'Father: George C. How (Birthplace: Haverhill, Massachusetts)',
+        'Mother (Maiden Name): Frances Seeley (Birthplace: Farmington, Connecticut)',
+        'Informant: Miss Jeanette Rustin — "Pentucket", City',
+        '### MEDICAL CERTIFICATION',
+        'Date of Death: January 12, 1943 at 10:00 A.M.',
+        'Medical Attendance: Attended Dec. 16, 1942 to Jan. 12, 1943',
+        'Immediate Cause: Cerebral Accident (Duration: 17 days)',
+        'Due To: Generalized Arteriosclerosis (Duration: yrs)',
+        'Attending Physician: John F. McGavock, M.D., Charlottesville, Va. (Signed Jan. 13, 1943)',
+        '### REMOVAL & BURIAL',
+        'Disposition: Removal to Haverhill, Mass. — Date: January 14, 1943',
+        'Funeral Director: Hill & Irving, Inc., Charlottesville, Va.'
+      ].join('\n')
+    },
+    'sources/noble-powell-1950-census.jpg': {
+      transcript: [
+        '### SEVENTEENTH CENSUS OF THE UNITED STATES — 1950',
+        'Location: Baltimore, Maryland',
+        'Street Address: 3601 North Charles Street (Episcopal Bishop’s Residence)',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Noble C. Powell — Age 58, b. Alabama, Occupation: "Bishop, Church"',
+        'Wife: Mary R. Powell — Age 49, b. Nebraska'
+      ].join('\n')
+    },
+    'sources/powell-morris-1954-va-marriage.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/828637025/',
+      transcript: [
+        '### COMMONWEALTH OF VIRGINIA — CERTIFICATE OF MARRIAGE',
+        'Jurisdiction: City of Richmond — Clerk’s No.: 21682 (A-COPY)',
+        'License Issued: August 17, 1954 (Thos. R. Miller, Clerk of Hustings Court)',
+        '### GROOM',
+        'Full Name: Philip Noble Powell — Age 24, White, Single',
+        'Occupation: Engineer',
+        'Birthplace: Charlottesville, Va.',
+        'Residence: Baltimore, Maryland',
+        'Parents: Noble C. Powell & Mary Rustin',
+        '### BRIDE',
+        'Full Name: Margaret Glenn Morris — Age 22, White, Single',
+        'Birthplace: Richmond, Va.',
+        'Residence: 2118 A Stuart Ave., Richmond, Va.',
+        'Parents: Owen Morris & Priscilla Spalding',
+        '### CELEBRANT’S CERTIFICATE (OFFICIATED BY GROOM’S FATHER)',
+        '> "I, Noble C. Powell, a Bishop of the Protestant Episcopal Church, do certify that on the 28th day of August, 1954, City of Richmond, Virginia, under authority of this license, I joined together in the Holy State of Matrimony the persons named and described therein... Given under my hand this 28th day of August, 1954. — Address of celebrant: Baltimore, Md. — Signed: Noble C. Powell."'
+      ].join('\n')
+    },
+    'sources/owen-morris-1960-va-death-cert.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/828749469/',
+      transcript: [
+        '### COMMONWEALTH OF VIRGINIA — CERTIFICATE OF DEATH',
+        'Registration Dist. No.: 2430 — Registered No.: 316 — State File No.: 1289',
+        'Place of Death: Richmond Memorial Hospital, Richmond, Virginia',
+        'Usual Residence: 2118 Stuart Ave., Richmond, Virginia',
+        'Full Name: Owen Morris',
+        'Date of Death: Jan. 27, 1960 at 7:30 A.M.',
+        'Date of Birth: May 19, 1904 (Age: 55 years)',
+        'Sex / Race / Status: Male — White — Married (Spouse: Priscilla Spalding Morris)',
+        'Occupation & Industry: Civil Engineer — Concrete Structures',
+        'Birthplace: Tennessee',
+        '### PARENTAGE & INFORMANT',
+        'Father: Thomas Owen Morris',
+        'Mother (Maiden Name): Addie Glenn',
+        'Informant: Owen Morris, Jr. — 2118 Stuart Ave., Richmond, Va.',
+        '### MEDICAL CERTIFICATION',
+        'Immediate Cause (a): Exsanguination',
+        'Due To (b): Lacerated esophageal vein or varix',
+        'Due To (c): Cirrhosis of liver',
+        'Autopsy Performed: Yes (Attended Dec. 18, 1959 to Jan. 26, 1960)',
+        '### BURIAL',
+        'Burial Date & Cemetery: Jan. 29, 1960 — Hollywood Cemetery, Richmond, Va.',
+        'Funeral Director: L. T. Christian, Richmond, Va.'
+      ].join('\n')
+    },
+    'sources/priscilla-spalding-morris-1978-va-death-cert.jpg': {
+      transcript: [
+        '### COMMONWEALTH OF VIRGINIA — CERTIFICATE OF DEATH',
+        'Registration Area: 222 — Cert. No.: 3943 — State File No.: 78 037235',
+        'Full Name: Priscilla Spalding Morris',
+        'Sex / Race / Status: Female — White — Widowed (Spouse: Owen Morris)',
+        'Date of Death: Dec. 14, 1978 at 3:00 A.M. (Age: 72 years)',
+        'Date & Place of Birth: Oct. 16, 1906 — Richmond, Va.',
+        'Place of Death: Richmond Memorial Hospital, 1300 Westwood Ave., Richmond, Va.',
+        'Usual Residence: 2118 Stuart Ave., Richmond, Va. 23220',
+        'Usual Occupation: Homemaker',
+        '### PARENTAGE & INFORMANT',
+        'Father: Bosie [Basil] Spalding',
+        'Mother (Maiden Name): Margaret Cannon',
+        'Informant: Owen Morris, Jr. (son)',
+        '### MEDICAL CERTIFICATION',
+        'Immediate Cause (a): Myocardial Infarction (Interval: 2 days)',
+        'Due To (b): Gastrointestinal Bleeding (Interval: 2 weeks)',
+        'Due To (c): Ovarian Cancer (Interval: 2 yrs)',
+        'Autopsy: No — Attending Physician: M. C. Schwarz, M.D., 1400 Westwood (Signed Dec. 15, 1978)',
+        '### BURIAL',
+        'Cemetery: Hollywood Cemetery, Richmond, Virginia',
+        'Funeral Home: Joseph W. Bliley, Richmond, Va.'
+      ].join('\n')
+    },
+    'sources/priscilla-morris-1978-timesdispatch-obit.jpg': {
+      transcript: [
+        '### RICHMOND TIMES-DISPATCH — DECEMBER 15, 1978 (PAGE 18, AREA OBITUARIES)',
+        '### VERBATIM ENTRY',
+        '> "Mrs. Priscilla Spalding Morris, of 2118 Stuart Ave., widow of Owen Morris."'
+      ].join('\n')
+    },
+    'sources/philip-noble-powell-2018-sun-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/491319266/?article=53174b35-87da-4572-8f09-a14ec6593da2',
+      transcript: [
+        '### THE BALTIMORE SUN — OCTOBER 3, 2018 (PAGE A14)',
+        'Headline: Philip N. Powell, retired engineer',
+        'Byline: Frederick N. Rasmussen',
+        '### VERBATIM OBITUARY',
+        '> "Philip N. Powell, a retired mechanical engineer and an active member of the Episcopal Church, died in his sleep Saturday [Sept. 29, 2018] at his home in Ruxton. He was 88."',
+        '> "Philip Noble Powell was born in Charlottesville, Va., the son of the Rev. Noble C. Powell, the Episcopal Bishop of Maryland from 1943 to 1963, and Mary Rustin Powell, a homemaker."',
+        '> "In 1931, he moved with his family from Charlottesville to a home on East Eager Street, then to Washington in 1937 when his father was named dean of the Washington National Cathedral. He returned to Baltimore in 1943. He attended Gilman School, and graduated in 1948 from Phillips Academy Andover in Andover, Mass."',
+        '> "He received a bachelor’s degree in 1952 from the University of Virginia, and in 1960 graduated from the Johns Hopkins University with a degree in mechanical engineering. Mr. Powell’s engineering expertise was concentrated on hydraulic and pneumatic engineering. He retired from Walter Rankin & Co."',
+        '> "A longtime communicant of the Episcopal Church of the Good Shepherd in Ruxton, he was a former president of the Churchman’s Club. Mr. Powell enjoyed working on home improvement projects at his home on L’Hirondelle Club Road, and also liked reading history. ‘He liked projects that he could only improve himself,’ said a daughter, Missy Adams of Ruxton, with a laugh."',
+        '> "Mr. Powell spent spring weekends volunteering with the annual Maryland House and Garden Pilgrimage. He also liked hiking though [through] the Blue Ridge Mountains and staying in a family cabin that had been built by his father in Virginia. He was a member of the L’Hirondelle Club and the Bachelors’ Cotillon."',
+        'Memorial Service: 3 p.m. Oct. 19 at Church of the Good Shepherd, 1401 Carrollton Ave., Ruxton.',
+        'Survivors: Wife of 64 years, the former Margaret Morris; son Noble Powell (Phoenix); daughters Missy Adams (Ruxton), Molly Finney (Reisterstown), and Margaret Bryant (White Hall); brother Dr. Thomas Hooker Powell (Baltimore); and seven grandchildren.'
+      ].join('\n')
+    }
+  };
+
+  for (const person of Object.values(D.people)) {
+    if (!Array.isArray(person.documents)) continue;
+    for (const doc of person.documents) {
+      const print = DOC_PRINTS[doc.file];
+      if (!print) continue;
+      if (print.transcript && !doc.transcript) doc.transcript = print.transcript;
+      if (print.sourceUrl && !doc.sourceUrl) doc.sourceUrl = print.sourceUrl;
+    }
+  }
 })(typeof window !== 'undefined' ? window : globalThis);
