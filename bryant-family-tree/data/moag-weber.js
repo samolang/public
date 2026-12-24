@@ -658,6 +658,350 @@
         '### VERBATIM TEXT',
         '> MOAG—Mary, beloved wife of the late Stewart; dear mother of Edwin S. and the late John A. Moag; dear sister of Mrs. Ann LaMere; grandmother of seven, and one great-grandchild. Funeral from Thos. P. Lahey Funeral Home, 8316 Dexter, Wednesday morning at 9, and Visitation Church at 9:30. Interment Mt. Olivet.'
       ].join('\n')
+    },
+    johnMoagJrTeamQuest1995: {
+      file: 'sources/john-a-moag-jr-1995-sun-team-quest.jpg',
+      thumb: 'sources/thumbs/john-a-moag-jr-1995-sun-team-quest.jpg',
+      title: 'John A. Moag Jr. — Apr. 25, 1995 Baltimore Sun ("Heating Up Team Quest")',
+      year: 1995,
+      type: 'newspaper',
+      citation: 'The Baltimore Sun, April 25, 1995, p. 1C / p. 35 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/373622135/',
+      notes: 'Sports front-page profile with office photograph introducing newly appointed Maryland Stadium Authority chair John A. Moag Jr., 40, fast-tracking Baltimore’s bid for an NFL franchise six months before the Ravens deal.',
+      transcript: [
+        '### THE BALTIMORE SUN • APRIL 25, 1995, P. 1C (P. 35)',
+        'Headline: HEATING UP TEAM QUEST — New stadium authority head puts bid for football franchise on fast track',
+        'Byline: By Jon Morgan (Photo: Amy Deputy / Sun Staff)',
+        'Subject: John A. Moag Jr., 40, newly appointed Chairman of the Maryland Stadium Authority',
+        'Key Details: Recommended to Gov. Parris Glendening by mentor Rep. Steny Hoyer to succeed Herbert J. Belgrad; publicly declares he is exploring a lawsuit against the NFL (drawing criticism from NY Giants co-owner Robert Tisch) and vows a tougher, fast-track departure from Belgrad’s patient approach.'
+      ].join('\n')
+    },
+    johnMoagJrBrownsProfile1995: {
+      file: 'sources/john-a-moag-jr-1995-sun-browns-profile.jpg',
+      thumb: 'sources/thumbs/john-a-moag-jr-1995-sun-browns-profile.jpg',
+      title: 'John A. Moag Jr. — Nov. 7, 1995 Baltimore Sun ("Mover Moag comes out of hiding, with a team")',
+      year: 1995,
+      type: 'newspaper',
+      citation: 'The Baltimore Sun, November 7, 1995, p. 6A / p. 6 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/172286558/',
+      notes: 'Signature profile published the morning after the Browns-to-Baltimore announcement, detailing his secret talks with Art Modell, childhood near Memorial Stadium, Loyola HS, Washington College, Hoyer aide years, UB Law, Patton Boggs partnership, and quoting father John A. Moag Sr. ("Tenacious").',
+      transcript: [
+        '### THE BALTIMORE SUN • NOVEMBER 7, 1995, P. 6A (P. 6)',
+        'Headline: Mover Moag comes out of hiding, with a team — Stadium Authority chief sees behind-scenes work, risky strategy pay off',
+        'Byline: By Jon Morgan and William F. Zorzi Jr.',
+        'Subject: John A. Moag Jr., 41, Chairman of the Maryland Stadium Authority',
+        'Biographical Extract: Born in Chicago, oldest of six children; moved young to Baltimore near Memorial Stadium (attended St. Bernard’s School, parked cars at Colts games), moved to Pittsburgh at age 9, returned 4½ years later to North Baltimore (at the beginning of 1969) and Loyola HS (’72); Washington College SGA president; $25-a-day driver for then-gubernatorial candidate Steny Hoyer in 1978 and chief legislative aide to Rep. Steny Hoyer; UB Law (1981); youngest partner in Patton, Boggs & Blow (1987). Married to Peggy McManus (McDonogh pre-first teacher); father John A. Moag Sr. (retired Chessie System marketing exec) summed up his success in one word: "Tenacious."'
+      ].join('\n')
+    },
+    johnMoagJrReappointed1998: {
+      file: 'sources/john-a-moag-jr-1998-sun-reappointed.jpg',
+      thumb: 'sources/thumbs/john-a-moag-jr-1998-sun-reappointed.jpg',
+      title: 'John A. Moag Jr. — Feb. 20, 1998 Baltimore Sun ("Glendening reappointing Moag")',
+      year: 1998,
+      type: 'newspaper',
+      citation: 'The Baltimore Sun, February 20, 1998, p. 12D / p. 52 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/172768645/',
+      notes: 'Portrait feature covering Gov. Glendening reappointing Moag to his first full four-year term as Maryland Stadium Authority chair (after completing the final two years of retired chair Herbert Belgrad’s term), with Art Modell’s backing despite Orioles owner Peter Angelos’s opposition.',
+      transcript: [
+        '### THE BALTIMORE SUN • FEBRUARY 20, 1998, P. 12D (P. 52)',
+        'Headline: Glendening reappointing Moag — Orioles aren’t thrilled with governor’s decision',
+        'Byline: By Jon Morgan (Photo: Algerina Perna / Sun Staff)',
+        'Key Details: Reports Gov. Parris N. Glendening’s reappointment of Patton Boggs LLP partner John A. Moag Jr. to his first full four-year term chairing the Maryland Stadium Authority (after completing the final two years of retired chair Herbert Belgrad’s term); credits Moag with landing the Ravens and quotes Ravens owner Art Modell praising his leadership.'
+      ].join('\n')
+    },
+    johnMoagJrLeggMason1998: {
+      file: 'sources/john-a-moag-jr-1998-sun-legg-mason.jpg',
+      thumb: 'sources/thumbs/john-a-moag-jr-1998-sun-legg-mason.jpg',
+      title: 'John A. Moag Jr. — May 29, 1998 Baltimore Sun ("Moag joining Legg Mason")',
+      year: 1998,
+      type: 'newspaper',
+      citation: 'The Baltimore Sun, May 29, 1998, p. 1C / p. 39 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/173569874/',
+      notes: 'Business section front-page feature announcing John A. Moag Jr., 43, leaving Patton Boggs to serve as first head (based in Baltimore) of Legg Mason Wood Walker’s professional sports industry group, which had existed for several years out of its Philadelphia real-estate department.',
+      transcript: [
+        '### THE BALTIMORE SUN • MAY 29, 1998, P. 1C (P. 39)',
+        'Headline: Moag joining Legg Mason — He’ll head group servicing the sports industry',
+        'Byline: By Mark Guidera',
+        'Key Details: Reports John A. Moag Jr., 43, departing Patton Boggs LLP to serve as managing director and first head (based in Baltimore) of Legg Mason Wood Walker Inc.’s professional sports industry group — which had operated "for several years" out of its Philadelphia real-estate department — praised by Chairman/CEO Raymond A. "Chip" Mason.'
+      ].join('\n')
+    },
+    tonyMoagPennLax1981: {
+      file: 'sources/tony-moag-1981-sun-penn-lacrosse.jpg',
+      thumb: 'sources/thumbs/tony-moag-1981-sun-penn-lacrosse.jpg',
+      title: 'Tony Moag (UPenn Hat Trick vs. Yale) — Mar. 29, 1981 Baltimore Sun',
+      year: 1981,
+      type: 'newspaper',
+      citation: 'The Baltimore Sun, March 29, 1981, p. 22 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/377506087/',
+      notes: 'College lacrosse roundup and box score recording Tony Moag’s 3 goals (hat trick) in undefeated University of Pennsylvania’s 13–5 victory over Yale.',
+      transcript: [
+        '### THE BALTIMORE SUN • MARCH 29, 1981, P. 22',
+        'Section: Sports — College Lacrosse Roundup & Summaries',
+        'Game: Pennsylvania 13, Yale 5 (Penn improves to 4–0)',
+        'Highlight: Tony Moag scored 3 goals (listed in summary box as "P—Moag 3") as Pennsylvania defeated Yale 13–5.'
+      ].join('\n')
+    },
+    tonyMoagEngagement1985: {
+      file: 'sources/tony-moag-1985-sun-engagement.jpg',
+      thumb: 'sources/thumbs/tony-moag-1985-sun-engagement.jpg',
+      title: 'Anthony Gerard Moag & Elizabeth Macsherry — Sept. 8, 1985 Baltimore Sun Engagement',
+      year: 1985,
+      type: 'newspaper',
+      citation: 'The Baltimore Sun, September 8, 1985, p. 10H / p. 130 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/377607553/',
+      notes: 'Engagement announcement confirming middle name Gerard, Loyola High School, University of Pennsylvania degree, Greenwich CT residence, and marriage to Elizabeth Kilty Macsherry.',
+      transcript: [
+        '### THE BALTIMORE SUN • SEPTEMBER 8, 1985, P. 10H (P. 130)',
+        'Heading: Moag–Macsherry (People / Engagements)',
+        'Bride: Elizabeth Kilty Macsherry, daughter of Mr. and Mrs. John H. Macsherry of Roland Park (Maryvale Preparatory School & Western Maryland College)',
+        'Groom: Anthony Gerard Moag of Greenwich, Conn., son of Mr. and Mrs. John A. Moag of Cleveland (Loyola High School & University of Pennsylvania)',
+        'Wedding: Planned for November 1985.'
+      ].join('\n')
+    },
+    tonyMoagIbm1986: {
+      file: 'sources/tony-moag-1986-journal-news-ibm.jpg',
+      thumb: 'sources/thumbs/tony-moag-1986-journal-news-ibm.jpg',
+      title: 'Tony Moag (Whiting-Turner, IBM Palisades) — Aug. 9, 1986 Journal News (NY)',
+      year: 1986,
+      type: 'newspaper',
+      citation: 'The Journal News (White Plains / Rockland County, NY), August 9, 1986, p. A3 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/163288659/',
+      notes: 'Early Whiting-Turner Contracting Co. project press mention identifying Tony Moag on-site at the $58.9M IBM Palisades education center project in Rockland County, NY.',
+      transcript: [
+        '### THE JOURNAL NEWS (ROCKLAND COUNTY, NY) • AUGUST 9, 1986, P. A3',
+        'Headline: Dirt from IBM Palisades site not credited to Orangetown',
+        'Byline: By Alan Snel',
+        'Mention: Identifies Tony Moag as a Whiting-Turner Contracting Co. spokesman reached at the firm’s trailer office on the $58.9 million, 462,000-sq-ft IBM education center construction site in Palisades, NY.'
+      ].join('\n')
+    },
+    gavinMoagAllMetro1980: {
+      file: 'sources/gavin-moag-1980-sun-all-metro.jpg',
+      thumb: 'sources/thumbs/gavin-moag-1980-sun-all-metro.jpg',
+      title: 'Gavin Moag (All-Metro First Team Goalie, Loyola) — June 1, 1980 Baltimore Sun',
+      year: 1980,
+      type: 'newspaper',
+      citation: 'The Baltimore Sun, June 1, 1980, p. C20 / p. 40 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/377546230/',
+      notes: 'Full-page 1980 All-Metro Lacrosse First Team spread featuring Gavin Moag’s Loyola portrait photograph and praising his clutch MSA championship goaltending.',
+      transcript: [
+        '### THE BALTIMORE SUN • JUNE 1, 1980, P. C20 (P. 40)',
+        'Headline: Andy Smith heads lacrosse stars — Loyola, St. Mary’s each place 3 players on All-Metro',
+        'Byline: By Bill Glauber',
+        'Honor: First-Team All-Metro Goalie — Gavin Moag, Loyola, senior (with uniform portrait photo)',
+        'Highlight: Praises his standout postseason goaltending during Loyola’s MSA championship run, noting several important saves in Loyola’s two victories over St. Paul’s, stymieing Gilman in the fourth quarter of both contests, and frustrating Calvert Hall in the 8–3 championship game.'
+      ].join('\n')
+    },
+    gavinMoagTowson1984: {
+      file: 'sources/gavin-moag-1984-eveningsun-towson.jpg',
+      thumb: 'sources/thumbs/gavin-moag-1984-eveningsun-towson.jpg',
+      title: 'Gavin Moag — Apr. 20, 1984 Evening Sun ("Moag beats painful wait for Towson")',
+      year: 1984,
+      type: 'newspaper',
+      citation: 'The Evening Sun (Baltimore), April 20, 1984, p. C4 / p. 22 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/371728656/',
+      notes: 'Signature biographical sports profile with action photo recounting Gavin Moag’s path from Chicago, Pittsburgh, and Baltimore and Loyola All-Metro honors through injuries and two years as 3rd-stringer to First-Team All-ECC and Towson senior tri-captain.',
+      transcript: [
+        '### THE EVENING SUN (BALTIMORE) • APRIL 20, 1984, P. C4 (P. 22)',
+        'Column & Headline: COLLEGES / Doug Brown — Moag beats painful wait for Towson',
+        'Subject: Gavin Moag, Towson State University senior tri-captain goalkeeper (with action photo)',
+        'Biographical Extract: Born in Chicago, moved to Pittsburgh, then settled in Baltimore; tried midfielder for one week in second grade and switched to goalie because "They needed a goalie"; earned All-Metro honors at Loyola despite weighing 120 lbs; waited two seasons at Towson under Coach Carl Runk while overcoming broken bones in both hands, wrenched knees, a separated shoulder, ankle sprains, and arthroscopic knee surgery before recording 216 saves and First-Team All-ECC honors in 1983 (10–4) and leading No. 8 Towson to a 7–1 start in 1984.'
+      ].join('\n')
+    },
+    gavinMoagThunder1987: {
+      file: 'sources/gavin-moag-1987-sun-thunder-debut.jpg',
+      thumb: 'sources/thumbs/gavin-moag-1987-sun-thunder-debut.jpg',
+      title: 'Gavin Moag (20 Saves in Baltimore Thunder Debut) — Jan. 25, 1987 Baltimore Sun',
+      year: 1987,
+      type: 'newspaper',
+      citation: 'The Baltimore Sun, January 25, 1987, p. 21C / p. 49 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/377773829/',
+      notes: 'Banner game story and box score from the inaugural Baltimore Thunder home debut (20–19 OT win over Philadelphia Wings before 6,593 fans), where Cornell alum Dave Sheain made 17 first-half saves and Gavin Moag recorded 20 saves during his stint in goal.',
+      transcript: [
+        '### THE BALTIMORE SUN • JANUARY 25, 1987, P. 21C (P. 49)',
+        'Headline: Thunder clips Wings, 20–19, before 6,593 in Baltimore debut',
+        'Byline: By James H. Jackson',
+        'Event: Inaugural Eagle Pro Box Lacrosse League home opener at Baltimore Arena (Baltimore Thunder 20, Philadelphia Wings 19, OT)',
+        'Performance: Dave Sheain (Cornell) made 17 first-half saves and Gavin Moag (Towson) recorded 20 saves during his stint in goal as Baltimore sealed its first home victory in overtime.'
+      ].join('\n')
+    },
+    brendanMoagMount1995: {
+      file: 'sources/brendan-moag-1995-gettysburg-mount.jpg',
+      thumb: 'sources/thumbs/brendan-moag-1995-gettysburg-mount.jpg',
+      title: 'Brendan Moag (Mount St. Mary’s Lacrosse) — Mar. 24, 1995 Gettysburg Times',
+      year: 1995,
+      type: 'newspaper',
+      citation: 'The Gettysburg Times (Gettysburg, PA), March 24, 1995, p. B2 / p. 16 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/55663216/',
+      notes: 'Mount St. Mary’s game report and box score recording Brendan Moag scoring the Mountaineers’ opening goal against Stony Brook.',
+      transcript: [
+        '### THE GETTYSBURG TIMES (PA) • MARCH 24, 1995, P. B2 (P. 16)',
+        'Headline: Mount laxers fall to Stony Brook',
+        'Game: Stony Brook 13, Mount St. Mary’s 3',
+        'Highlight: Notes Brendan Moag scored Mount St. Mary’s first goal at 6:06 of the first half (confirmed in official box score).'
+      ].join('\n')
+    },
+    brendanMoagPreview1996: {
+      file: 'sources/brendan-moag-1996-sun-lacrosse-preview.jpg',
+      thumb: 'sources/thumbs/brendan-moag-1996-sun-lacrosse-preview.jpg',
+      title: 'Brendan Moag (Mount St. Mary’s Top Returnee) — Feb. 23, 1996 Baltimore Sun',
+      year: 1996,
+      type: 'newspaper',
+      citation: 'The Baltimore Sun, February 23, 1996, p. 4D / p. 40 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/171322938/',
+      notes: 'Baltimore Sun 1996 Division I College Lacrosse Preview naming midfielder Brendan Moag among Mount St. Mary’s five top returnees.',
+      transcript: [
+        '### THE BALTIMORE SUN • FEBRUARY 23, 1996, P. 4D (P. 40)',
+        'Section: Lacrosse Preview — Select Division I teams at a glance (Mount St. Mary’s)',
+        'Coach: Tom Gravante (entering inaugural provisional MAAC season)',
+        'Top Returnees Listed: Matt Moran (Sr., A), Todd Sauer (Sr., A), Brendan Moag (Sr., M), Ed Grant (Sr., D), Jon Conrey (Sr., G).'
+      ].join('\n')
+    },
+    brendanMoagFourGoals1997: {
+      file: 'sources/brendan-moag-1997-sun-four-goals.jpg',
+      thumb: 'sources/thumbs/brendan-moag-1997-sun-four-goals.jpg',
+      title: 'Brendan Moag (Career-High 4 Goals for Mount St. Mary’s) — Mar. 16, 1997 Baltimore Sun',
+      year: 1997,
+      type: 'newspaper',
+      citation: 'The Baltimore Sun, March 16, 1997, p. 12C / p. 44 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/172828997/',
+      notes: 'College lacrosse state roundup highlighting Brendan Moag’s career-high four-goal performance for Mount St. Mary’s against Radford.',
+      transcript: [
+        '### THE BALTIMORE SUN • MARCH 16, 1997, P. 12C (P. 44)',
+        'Headline: Towson rolls by Vermont; Mount falls to Radford (State Roundup)',
+        'Game: Radford 12, Mount St. Mary’s 10',
+        'Highlight: Reports Brendan Moag finished with a career-high four goals for Mount St. Mary’s (2–3).'
+      ].join('\n')
+    },
+    jenniferMoagEngagement1980: {
+      file: 'sources/jennifer-moag-1980-sun-engagement.jpg',
+      thumb: 'sources/thumbs/jennifer-moag-1980-sun-engagement.jpg',
+      title: 'Jennifer Ann Moag & Charles Foster Black — Feb. 24, 1980 Baltimore Sun Engagement',
+      year: 1980,
+      type: 'newspaper',
+      citation: 'The Baltimore Sun, February 24, 1980, p. E8 / p. 62 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/377525736/',
+      notes: 'Featured engagement portrait and announcement [left edge of article column clipped] naming Jennifer Ann Moag (Pinehurst; [Maryvale Preparatory] School & attending [Villa Julie] College), groom Charles Foster Black (Poplar Hill; [Gilman] School & Washington [College]), and both grandmothers ([Mrs. Vernon] Swanson & Mrs. John [Andrew Moag]).',
+      transcript: [
+        '### THE BALTIMORE SUN • FEBRUARY 24, 1980, P. E8 (P. 62)',
+        'Headline: [Miss] Moag to marry Mr. Black (with intact portrait photograph and caption; [left edge of column clipped])',
+        'Bride: Jennifer Ann Moag, daughter of [Mr. and Mrs.] John Andrew Moag of Pinehurst (graduate of [Maryvale Preparatory] School; attending [Villa Julie Coll]ege)',
+        'Grandmothers Named: [Mrs. Vernon Sw]anson of Rodgers Forge, [the late Mr.] Swanson, and Mrs. John [Andrew Moag, of] Chicago',
+        'Groom: Charles Foster Black, son of Mr. [and Mrs. Walter] Evan Black Jr. of Poplar Hill (graduate of [Gilman] School & Washington [College, Chest]ertown)',
+        'Wedding: [September] wedding planned.'
+      ].join('\n')
+    },
+    johnMoagSrCapitalHolding1989: {
+      file: 'sources/john-a-moag-sr-1989-eveningsun-capital-holding.jpg',
+      thumb: 'sources/thumbs/john-a-moag-sr-1989-eveningsun-capital-holding.jpg',
+      title: 'John A. Moag Sr. (Capital Holding Corp. / ex-CSX AVP) — Apr. 10, 1989 Evening Sun',
+      year: 1989,
+      type: 'newspaper',
+      citation: 'The Evening Sun (Baltimore), April 10, 1989, p. C2 / p. 16 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/372717487/',
+      notes: 'Business people portrait blurb noting his post-CSX appointment with Capital Holding Corp. and adult education consulting at the College of Notre Dame of Maryland.',
+      transcript: [
+        '### THE EVENING SUN (BALTIMORE) • APRIL 10, 1989, P. C2 (P. 16)',
+        'Section: ...on business people (with portrait headshot)',
+        'Headline: Capital Holding Corp.',
+        'Career Details: Reports John A. Moag Sr.’s appointment as Baltimore-area marketing representative for Capital Holding Corp.’s Home Income Security Plan (reverse mortgages); notes his prior service as assistant vice president for CSX Transportation and adult-education consulting at the College of Notre Dame of Maryland.'
+      ].join('\n')
+    },
+    johnMoagSrObit2011: {
+      file: 'sources/john-a-moag-sr-2011-sun-obit.jpg',
+      thumb: 'sources/thumbs/john-a-moag-sr-2011-sun-obit.jpg',
+      title: 'John A. Moag Sr. — June 20, 2011 Baltimore Sun Feature Obituary',
+      year: 2011,
+      type: 'newspaper',
+      citation: 'The Baltimore Sun, June 20, 2011, p. A12 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/252776537/',
+      notes: 'Full staff obituary by Frederick N. Rasmussen documenting his death ("died Tuesday" [June 14, 2011]) at age 80, U.S. Army service in Heidelberg, railroad rise from Illinois Central mailroom (1954) to CSX marketing executive, becoming the first male graduate of the College of Notre Dame of Maryland at age 50, and St. Ignatius Academy philanthropy.',
+      transcript: [
+        '### THE BALTIMORE SUN • JUNE 20, 2011, P. A12',
+        'Headline: John A. Moag Sr. — CSX marketing executive got his start in a Central Illinois mailroom; volunteer for St. Ignatius, Franciscan Sisters',
+        'Byline: By Frederick N. Rasmussen (with portrait photo)',
+        'Vital Details: Died Tuesday [June 14, 2011] from complications of a stroke, age 80, at Gilchrist Hospice Care in Towson (Blakehurst resident); born Detroit, raised Chicago (St. Norbert HS ’49); U.S. Army service in Heidelberg, Germany.',
+        'Career & Education: Started in Illinois Central Railroad mailroom (1954), joined B&O (1962), moved to Baltimore (1963), led Auto-Trans marketing for C&O/B&O, Chessie System, and CSX until retiring in 1986. Enrolled at the College of Notre Dame of Maryland at age 50 and became its first male graduate.',
+        'Philanthropy & Family: Endowed a $100,000 scholarship at St. Ignatius Academy and served on the Franciscan Center board. Survived by six children (John A. Moag Jr., Anthony "Tony" Moag, Gavin Moag, Brendan Moag, Elizabeth Moag, and Jennifer Moag Black), 18 grandchildren, and five great-grandchildren; predeceased in April [57 days earlier] by wife Joan.'
+      ].join('\n')
+    },
+    josephMoagNorthwestern1960: {
+      file: 'sources/joseph-moag-1960-tribune-northwestern.jpg',
+      thumb: 'sources/thumbs/joseph-moag-1960-tribune-northwestern.jpg',
+      title: 'Joseph S. Moag (Northwestern Business Faculty Appointment) — Sept. 25, 1960 Chicago Tribune',
+      year: 1960,
+      type: 'newspaper',
+      citation: 'Chicago Sunday Tribune, September 25, 1960, Part 3, p. 9 / p. 23 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/374686992/',
+      notes: 'Announces Joseph S. Moag’s appointment as instructor in business writing at Northwestern University’s School of Business (later Kellogg School of Management).',
+      transcript: [
+        '### CHICAGO SUNDAY TRIBUNE • SEPTEMBER 25, 1960, PART 3, P. 9 (P. 23)',
+        'Headline: NORTHWESTERN NAMES SIX TO SCHOOL STAFF',
+        'Appointment: Dean Richard H. Donham announced Joseph S. Moag (1719 Touhy Ave.) as instructor in the business writing department of Northwestern University’s School of Business, following his M.A. in English from Northwestern and service as departmental research assistant.'
+      ].join('\n')
+    },
+    josephMoagWorkshop1966: {
+      file: 'sources/joseph-moag-1966-alton-workshop.jpg',
+      thumb: 'sources/thumbs/joseph-moag-1966-alton-workshop.jpg',
+      title: 'Dr. Joseph Moag (Northwestern Business Professor) — May 21, 1966 Alton Evening Telegraph',
+      year: 1966,
+      type: 'newspaper',
+      citation: 'Alton Evening Telegraph (Alton, IL), May 21, 1966, p. A-5 / p. 5 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/14793083/',
+      notes: 'Features Dr. Joseph Moag, professor in Northwestern’s School of Business, headlining a statewide Illinois communications workshop at Alton State Hospital.',
+      transcript: [
+        '### ALTON EVENING TELEGRAPH (IL) • MAY 21, 1966, P. A-5 (P. 5)',
+        'Headline: 2-Day Workshop Opens Monday at Alton State',
+        'Speaker: Dr. Joseph Moag, professor in the School of Business at Northwestern University, featured speaker for volunteer supervisors from 14 Illinois mental health institutions on effective oral communication and report preparation.'
+      ].join('\n')
+    },
+    josephMoagObit2010: {
+      file: 'sources/joseph-moag-2010-tribune-obit.jpg',
+      thumb: 'sources/thumbs/joseph-moag-2010-tribune-obit.jpg',
+      title: 'Prof. Joseph S. Moag — Oct. 31, 2010 Chicago Tribune Death Notice',
+      year: 2010,
+      type: 'newspaper',
+      citation: 'Chicago Tribune, October 31, 2010, Section 1, p. 32 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/233325682/',
+      notes: 'Chicago Tribune obituary confirming Oct. 27, 2010 death at age 80 in Evanston, military veteran flag emblem, Kellogg Professor Emeritus status, wife Helen (née Thorn), children, and brothers John (Joan) and James (Linda).',
+      transcript: [
+        '### CHICAGO TRIBUNE • OCTOBER 31, 2010, SECTION 1, P. 32',
+        'Heading: MOAG, JOSEPH S. [with U.S. veteran flag emblem]',
+        'Vital Details: Age 80, of Evanston, passed away Oct. 27, 2010.',
+        'Career: Professor Emeritus, Kellogg School of Management, Northwestern University.',
+        'Survivors: Wife Helen (née Thorn); children Alicia (Scott) Stahlberg, Peter, Joseph, and the late David Moag; four grandchildren and one great-grandson; brothers John (Joan) and James (Linda) Moag.',
+        'Services: Wm. H. Scott Funeral Home, Wilmette; Memorial Mass at St. Mary Church, Evanston.'
+      ].join('\n')
+    },
+    jamesMoagLeoBurnett1982: {
+      file: 'sources/james-moag-1982-tribune-leo-burnett.jpg',
+      thumb: 'sources/thumbs/james-moag-1982-tribune-leo-burnett.jpg',
+      title: 'James Moag Elected VP of Leo Burnett Co. — May 20, 1982 Chicago Tribune',
+      year: 1982,
+      type: 'newspaper',
+      citation: 'Chicago Tribune, May 20, 1982, Section 2, p. 5 / p. 29 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/387906447/',
+      notes: 'George Lazarus advertising column ("On the move") announcing James Moag’s election as Vice President at Chicago advertising agency Leo Burnett Co.',
+      transcript: [
+        '### CHICAGO TRIBUNE • MAY 20, 1982, SECTION 2, P. 5 (P. 29)',
+        'Column: George Lazarus ("On the move")',
+        'Notice: Reports Robert Blumer, James Moag, and Linda Reynolds were elected Vice Presidents at Leo Burnett Co.'
+      ].join('\n')
+    },
+    jamesMoagLindaObit2025: {
+      file: 'sources/james-moag-2025-tribune-linda-obit.jpg',
+      thumb: 'sources/thumbs/james-moag-2025-tribune-linda-obit.jpg',
+      title: 'Linda M. Moag (Wife of James Moag, 63 Years) — Nov. 9, 2025 Chicago Tribune Obituary',
+      year: 2025,
+      type: 'newspaper',
+      citation: 'Chicago Tribune, November 9, 2025, Section 1, p. 21 (Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/1270899336/',
+      notes: 'Chicago Tribune obituary of Linda Marie Moag (née Volkers, d. Oct. 24, 2025, Northbrook) confirming 63 years of marriage to James Moag and noting they met while both worked at Leo Burnett Advertising Agency.',
+      transcript: [
+        '### CHICAGO TRIBUNE • NOVEMBER 9, 2025, SECTION 1, P. 21',
+        'Heading: Moag, Linda M. (with portrait photo)',
+        'Vital Details: Linda Marie Moag, née Volkers, of Northbrook, died Oct. 24, 2025.',
+        'Family & Leo Burnett Note: Loving wife of 63 years to James Moag; notes Linda met him while both worked at Leo Burnett Advertising Agency; mother of Andrew and Christopher (Tracy) and grandmother of four. Services handled by Smith-Corcoran Funeral Homes.'
+      ].join('\n')
     }
   };
 
@@ -668,7 +1012,7 @@
   FD.addPeople([
     // =========================================================================
     // GENERATION 1 — Beth Moag & Siblings (Children of John Sr. & Joan Moag)
-    // (Living relatives: zero primary-source scans attached per privacy rule)
+    // (Living relatives: public newspaper clippings allowed; private scans blocked)
     // =========================================================================
     {
       id: 'beth-moag',
@@ -683,7 +1027,7 @@
       status: 'verified',
       tagline: 'Maryvale Prep ’73 alumna & registered nurse; mother of Brooke, Cara, Meaghy, Michael Jr. & Samuel',
       summary:
-        'Second of the six children of John A. Moag Sr. and Joan C. Swanson Moag, born in Chicago before the family relocated to Baltimore in 1965. Educated at Maryvale Preparatory School (Class of 1973), she built a career as a nurse and raised her family in the Baltimore area.',
+        'Second of the six children of John A. Moag Sr. and Joan C. Swanson Moag, born in Chicago before the family relocated to Baltimore in 1963. Educated at Maryvale Preparatory School (Class of 1973), she built a career as a nurse and raised her family in the Baltimore area.',
       tidbits: [
         {
           title: 'Maryvale Prep ’73 Healthcare Alumna',
@@ -708,7 +1052,7 @@
         'dna-france'
       ],
       chartNotes:
-        'Family chart gives Chicago, IL, 12/16/1955 — aligns cleanly with Maryvale Prep Class of 1973 (age 17½ at June 1973 graduation) and the family’s Chicago/Hazel Crest residency prior to 1965. Listed simply as "Elizabeth \'Beth\' Moag" in her parents’ 2011 obituaries.',
+        'Family chart gives Chicago, IL, 12/16/1955 — aligns cleanly with Maryvale Prep Class of 1973 (age 17½ at June 1973 graduation) and the family’s Chicago/Hazel Crest residency prior to the 1963 move to Baltimore. Listed simply as "Elizabeth \'Beth\' Moag" in her parents’ 2011 obituaries.',
       sources: [
         { label: 'Maryvale Preparatory School Alumnae Directory (Beth Moag ’73, Nurse)', url: 'https://www.maryvale.com/' },
         { label: 'The Baltimore Sun — Joan C. Moag & John A. Moag Sr. Obituaries (2011)', url: 'https://www.legacy.com/' }
@@ -730,7 +1074,7 @@
       tidbits: [
         {
           title: 'Early Hustle: Raffle Tickets, Colts Cars & "The Loyola Don"',
-          text: 'In March 1962, the Harvey Tribune noted second-grader John Moag at St. Anne’s School (Hazel Crest, IL) sold a parish contest ticket won by his grandmother Marie Moag. After moving to Baltimore’s Pinehurst neighborhood in 1965, he parked Colts fans’ cars near Memorial Stadium, performed as Loyola High School’s costumed "Loyola Don" mascot (Class of ’72), and served as Student Body President at Washington College (’77; later Board Vice Chair & 2016 Honorary LL.D.).',
+          text: 'In March 1962, the Harvey Tribune noted second-grader John Moag at St. Anne’s School (Hazel Crest, IL) sold a parish contest ticket won by his grandmother Marie Moag. After moving to Baltimore in 1963 (living near Memorial Stadium, spending 4½ years in Pittsburgh, and returning to North Baltimore/Pinehurst), he parked Colts fans’ cars near Memorial Stadium, performed as Loyola High School’s costumed "Loyola Don" mascot (Class of ’72), and served as Student Body President at Washington College (’77; later Board Vice Chair & 2016 Honorary LL.D.).',
           confidence: 'verified'
         },
         {
@@ -754,7 +1098,17 @@
           confidence: 'verified'
         }
       ],
+      documents: [
+        doc('johnMoagJrTeamQuest1995'),
+        doc('johnMoagJrBrownsProfile1995'),
+        doc('johnMoagJrReappointed1998'),
+        doc('johnMoagJrLeggMason1998')
+      ],
       sources: [
+        { label: 'The Baltimore Sun — "Heating Up Team Quest" (Apr. 25, 1995, p. 1C)', url: 'https://www.newspapers.com/image/373622135/' },
+        { label: 'The Baltimore Sun — "Mover Moag comes out of hiding, with a team" (Nov. 7, 1995, p. 6A)', url: 'https://www.newspapers.com/image/172286558/' },
+        { label: 'The Baltimore Sun — "Glendening reappointing Moag" (Feb. 20, 1998, p. 12D)', url: 'https://www.newspapers.com/image/172768645/' },
+        { label: 'The Baltimore Sun — "Moag joining Legg Mason" (May 29, 1998, p. 1C)', url: 'https://www.newspapers.com/image/173569874/' },
         { label: 'Baltimore Magazine — "How The Deal Went Down" (Jan. 1996)', url: 'https://www.baltimoremagazine.com/' },
         { label: 'Moag & Company — Firm & Transaction History', url: 'https://www.moagandcompany.com/' },
         { label: 'Maryland Manual On-Line — Maryland State Archives', url: 'https://msa.maryland.gov/' },
@@ -774,7 +1128,7 @@
       status: 'verified',
       tagline: 'Maryvale Prep ’75 alumna & Baltimore community supporter',
       summary:
-        'Third child of John A. Moag Sr. and Joan C. Swanson Moag, listed between sister Beth and brother Tony in both 2011 parent obituaries. A 1975 graduate of Maryvale Preparatory School, she married Charles "Charlie" Black and maintains long-standing ties to Baltimore’s Catholic and educational community.',
+        'Third child of John A. Moag Sr. and Joan C. Swanson Moag, listed between sister Beth and brother Tony in both 2011 parent obituaries. A 1975 graduate of Maryvale Preparatory School who was attending Villa Julie College in February 1980, she married Charles Foster "Charlie" Black in 1980 and maintains long-standing ties to Baltimore’s Catholic and educational community.',
       tidbits: [
         {
           title: 'Maryvale Preparatory School Class of 1975',
@@ -782,9 +1136,13 @@
           confidence: 'verified'
         }
       ],
+      documents: [
+        doc('jenniferMoagEngagement1980')
+      ],
       sources: [
+        { label: 'The Baltimore Sun — "Miss Moag to marry Mr. Black" (Feb. 24, 1980, p. E8)', url: 'https://www.newspapers.com/image/377525736/' },
         { label: 'Maryvale Preparatory School Report on Giving (Issuu)', url: 'https://issuu.com/' },
-        { label: 'The Baltimore Sun — Joan C. & John A. Moag Sr. Obituaries (2011)', url: 'https://www.legacy.com/' }
+        { label: 'The Baltimore Sun — Joan C. & John A. Moag Sr. Obituaries (2011)', url: 'https://www.newspapers.com/image/252776537/' }
       ]
     },
     {
@@ -799,7 +1157,7 @@
       status: 'verified',
       tagline: 'Senior EVP & COO of The Whiting-Turner Contracting Company',
       summary:
-        'Fourth child of John Sr. and Joan Moag. A Loyola Blakefield ’78, Bucknell civil engineering, and UMD College Park construction management graduate who has spent his entire 40+ year career at The Whiting-Turner Contracting Company, rising from co-founding its technical MEP group in 1982 to serving as Senior Executive Vice President and Chief Operating Officer since 2014.',
+        'Fourth child of John Sr. and Joan Moag. A Loyola Blakefield ’78 and University of Pennsylvania graduate (where he played varsity lacrosse, scoring a hat trick against Yale in 1981) who has spent his entire 40+ year career at The Whiting-Turner Contracting Company, rising from co-founding its technical MEP group in 1982 and managing major Northeast builds like IBM Palisades to serving as Senior Executive Vice President and Chief Operating Officer since 2014.',
       tidbits: [
         {
           title: 'Co-Founder of Whiting-Turner’s In-House MEP Group',
@@ -813,11 +1171,19 @@
         },
         {
           title: 'Deep Baltimore Civic & Maryvale Leadership',
-          text: 'Married Elizabeth "Liz" Macsherry Moag ’79 (first family to graduate three generations from Maryvale; lived in CT, VT, and Cleveland raising four children before returning to Baltimore in 2008). Served as Chair of the Maryvale Board of Trustees, Treasurer & Board of Governors of The Center Club, Board Member of Baltimore Homecoming, former Board Member of St. Ignatius Loyola Academy, Loyola’s Sellinger Leadership Council, and Leadership Maryland Class of 2010.',
+          text: 'Married Elizabeth Kilty "Liz" Macsherry Moag ’79 in November 1985 (first family to graduate three generations from Maryvale; lived in CT, VT, and Cleveland raising four children before returning to Baltimore in 2008). Served as Chair of the Maryvale Board of Trustees, Treasurer & Board of Governors of The Center Club, Board Member of Baltimore Homecoming, former Board Member of St. Ignatius Loyola Academy, Loyola’s Sellinger Leadership Council, and Leadership Maryland Class of 2010.',
           confidence: 'verified'
         }
       ],
+      documents: [
+        doc('tonyMoagPennLax1981'),
+        doc('tonyMoagEngagement1985'),
+        doc('tonyMoagIbm1986')
+      ],
       sources: [
+        { label: 'The Baltimore Sun — UPenn Lacrosse Hat Trick vs. Yale (Mar. 29, 1981, p. 22)', url: 'https://www.newspapers.com/image/377506087/' },
+        { label: 'The Baltimore Sun — Moag–Macsherry Engagement (Sept. 8, 1985, p. 10H)', url: 'https://www.newspapers.com/image/377607553/' },
+        { label: 'The Journal News (NY) — Whiting-Turner IBM Palisades Project (Aug. 9, 1986, p. A3)', url: 'https://www.newspapers.com/image/163288659/' },
         { label: 'The Whiting-Turner Contracting Company — Leadership', url: 'https://www.whiting-turner.com/' },
         { label: 'GovCon Wire & ExecutiveBiz — Anthony G. Moag Executive Profile', url: 'https://www.govconwire.com/' },
         { label: 'Maryvale Preparatory School — Liz Macsherry Moag ’79 Profile', url: 'https://www.maryvale.com/' }
@@ -832,18 +1198,18 @@
       branch: 'moag',
       generation: 1,
       status: 'verified',
-      tagline: 'Towson All-ECC & pro Baltimore Thunder box lacrosse goalie; insurance VP',
+      tagline: 'Loyola All-Metro, Towson All-ECC & pro Baltimore Thunder box lacrosse goalie; insurance VP',
       summary:
-        'Fifth child of John Sr. and Joan Moag. Starred in goal for Towson University lacrosse before playing professional indoor box lacrosse for the Baltimore Thunder, later building a long executive career in Maryland commercial insurance.',
+        'Fifth child of John Sr. and Joan Moag. Earned First-Team All-Metro honors at Loyola (1980), starred in goal as senior tri-captain and First-Team All-ECC goalkeeper at Towson University (216 saves in 1983), and made 20 saves during his stint in goal in the 1987 Baltimore Thunder’s inaugural home OT win before building a long executive career in Maryland commercial insurance.',
       tidbits: [
         {
           title: 'Two-Time All-ECC Goalkeeper at Towson University',
-          text: 'Competed for the Towson Tigers from 1981 to 1984, earning All-East Coast Conference honors (1983–84) and ranking in the program’s record books for career minutes and save percentage.',
+          text: 'Competed for the Towson Tigers from 1981 to 1984 after winning First-Team All-Metro honors at Loyola (1980), earning All-East Coast Conference honors (1983–84; 216 saves in 1983) and ranking in the program’s record books for career minutes and save percentage.',
           confidence: 'verified'
         },
         {
-          title: 'Pro Box Lacrosse — 1987 Baltimore Thunder (1–0 Record)',
-          text: 'Suited up as a professional goaltender in the Eagle Pro Box League (EPBL, forerunner of the NLL) for the inaugural 1987 Baltimore Thunder season, posting an undefeated 1–0 career record.',
+          title: 'Pro Box Lacrosse — 1987 Baltimore Thunder Debut (20 Saves in OT Win)',
+          text: 'Suited up as a professional goaltender in the Eagle Pro Box League (EPBL, forerunner of the NLL) for the inaugural 1987 Baltimore Thunder season, recording 20 saves during his stint in goal in the Jan. 24, 1987 home debut 20–19 OT win over the Philadelphia Wings before 6,593 fans.',
           confidence: 'verified'
         },
         {
@@ -852,7 +1218,15 @@
           confidence: 'verified'
         }
       ],
+      documents: [
+        doc('gavinMoagAllMetro1980'),
+        doc('gavinMoagTowson1984'),
+        doc('gavinMoagThunder1987')
+      ],
       sources: [
+        { label: 'The Baltimore Sun — 1980 All-Metro First Team Lacrosse (June 1, 1980, p. C20)', url: 'https://www.newspapers.com/image/377546230/' },
+        { label: 'The Evening Sun — "Moag beats painful wait for Towson" (Apr. 20, 1984, p. C4)', url: 'https://www.newspapers.com/image/371728656/' },
+        { label: 'The Baltimore Sun — Baltimore Thunder Home Debut (Jan. 25, 1987, p. 21C)', url: 'https://www.newspapers.com/image/377773829/' },
         { label: 'StatsCrew — Gavin Moag 1987 Baltimore Thunder EPBL Stats', url: 'https://www.statscrew.com/' },
         { label: 'Towson University Men’s Lacrosse Media Guide (Issuu)', url: 'https://issuu.com/' },
         { label: 'The Org / Insurance Journal — HMS Insurance Associates', url: 'https://theorg.com/' }
@@ -869,11 +1243,11 @@
       status: 'verified',
       tagline: 'Mount St. Mary’s dual-sport lacrosse/golf standout; Under Armour alum & insurance executive',
       summary:
-        'Youngest of the six children of John Sr. and Joan Moag, born in Baltimore after the 1965 move. A Loyola Blakefield ’91 and Mount St. Mary’s University ’96 graduate who set collegiate lacrosse records, worked for Under Armour, and transitioned into commercial insurance at historic Baltimore agency Maury, Donnelly & Parr.',
+        'Youngest of the six children of John Sr. and Joan Moag, born in Baltimore. A Loyola Blakefield ’91 and Mount St. Mary’s University standout who played both varsity lacrosse (named among the Mount’s top D-I returnees in 1996 and scoring a career-high four goals against Radford in 1997) and golf before working at Under Armour and Maury, Donnelly & Parr.',
       tidbits: [
         {
           title: 'Dual-Sport Collegiate Athlete & Loyola Golf Coach',
-          text: 'Played both collegiate lacrosse (setting individual season records in the mid-1990s) and golf at Mount St. Mary’s University (’96), and later returned to Loyola Blakefield as an assistant high school golf coach.',
+          text: 'Played both collegiate lacrosse (named among Mount St. Mary’s top Division I returnees in The Baltimore Sun’s 1996 preview and posting a career-high four-goal game against Radford in 1997) and golf at Mount St. Mary’s University, later returning to Loyola Blakefield as an assistant high school golf coach.',
           confidence: 'verified'
         },
         {
@@ -882,7 +1256,15 @@
           confidence: 'verified'
         }
       ],
+      documents: [
+        doc('brendanMoagMount1995'),
+        doc('brendanMoagPreview1996'),
+        doc('brendanMoagFourGoals1997')
+      ],
       sources: [
+        { label: 'The Gettysburg Times — Mount St. Mary’s vs. Stony Brook (Mar. 24, 1995, p. B2)', url: 'https://www.newspapers.com/image/55663216/' },
+        { label: 'The Baltimore Sun — Division I Lacrosse Preview (Feb. 23, 1996, p. 4D)', url: 'https://www.newspapers.com/image/171322938/' },
+        { label: 'The Baltimore Sun — 4-Goal Game vs. Radford (Mar. 16, 1997, p. 12C)', url: 'https://www.newspapers.com/image/172828997/' },
         { label: 'Maury, Donnelly & Parr — National Trust Insurance Services', url: 'https://www.mdpins.com/' },
         { label: 'Mount St. Mary’s University & Loyola Blakefield Publications', url: 'https://www.msmary.edu/' }
       ]
@@ -903,13 +1285,18 @@
       branch: 'moag',
       generation: 2,
       status: 'verified',
-      tagline: 'Railroad clerk living on Ingleside Avenue in 1950',
+      tagline: 'CSX marketing executive & first male graduate of the College of Notre Dame of Maryland',
       summary:
-        'In April 1950 John lived with his widowed mother Marie and brothers Joseph and James in Chicago. John and Joseph each reported 40 hours of railroad work that week.',
+        'Born in Detroit and raised in Chicago (enumerated at age 19 as a railroad clerk on Ingleside Avenue in 1950). After U.S. Army service in Heidelberg, rose from the Illinois Central mailroom (1954) through B&O/C&O and Chessie System to CSX Transportation assistant VP, enrolled at the College of Notre Dame of Maryland at age 50 to become its first male graduate, and died June 14, 2011 in Towson at age 80 — 57 days after wife Joan.',
       tidbits: [
         {
           title: 'Two families on the same block',
           text: 'John, 19, appears at 7926 Ingleside, while Joan, 17, appears at 7946. These records do not give the circumstances of their meeting.',
+          confidence: 'verified'
+        },
+        {
+          title: 'First Male Graduate of the College of Notre Dame of Maryland',
+          text: 'Per his June 20, 2011 Baltimore Sun obituary, after rising from the Illinois Central mailroom (1954) to CSX Transportation Auto-Trans marketing executive (retiring 1986), he enrolled at the College of Notre Dame of Maryland at age 50, became its first male graduate, and later consulted for its adult education program.',
           confidence: 'verified'
         },
         {
@@ -918,14 +1305,9 @@
           confidence: 'strong-lead'
         },
         {
-          title: 'CSXT Railroad Career & 1965 Move to Baltimore',
-          text: 'Rising from a 19-year-old Chicago railroad clerk in 1950 to railroad management, he relocated his growing family from Hazel Crest to Baltimore in 1965 (settled in Pinehurst near Memorial Stadium). A colleague’s 2011 Baltimore Sun guestbook tribute recalled: "It was my pleasure to know and work with John Moag at CSXT in Baltimore."',
-          confidence: 'strong-lead'
-        },
-        {
           title: 'Passed 57 Days After Joan; Deep Jesuit Ties',
-          text: 'Died June 14, 2011 — just 57 days after Joan (April 18, 2011) — survived by 6 children, 18 grandchildren, and 5 great-grandchildren. His funeral Mass was held at St. Ignatius Church (740 N. Calvert St.) with a reception at L’Hirondelle Club in Ruxton and memorial gifts to the Franciscan Center, St. Ignatius Loyola Academy, and Cristo Rey Jesuit High School.',
-          confidence: 'strong-lead'
+          text: 'Died June 14, 2011 — just 57 days after Joan (April 18, 2011) — survived by 6 children, 18 grandchildren, and 5 great-grandchildren. Endowed a $100,000 scholarship at St. Ignatius Academy and served on the Franciscan Center board.',
+          confidence: 'verified'
         }
       ],
       dnaLinks: [
@@ -940,13 +1322,16 @@
         'dna-france'
       ],
       chartNotes:
-        'The Chicago schedule confirms age, state of birth and railroad employment. It contains no exact birth date or later career history.',
+        'The 1950 Chicago schedule and 2011 Baltimore Sun obituary confirm Detroit birth, Chicago youth, CSX career, and June 14, 2011 passing at age 80.',
       documents: [
-        doc('marieMoagCensus1950')
+        doc('marieMoagCensus1950'),
+        doc('johnMoagSrCapitalHolding1989'),
+        doc('johnMoagSrObit2011')
       ],
       sources: [
         { label: '1950 U.S. Federal Census — 7926 Ingleside Ave., Chicago, IL', url: 'https://www.ancestry.com/' },
-        { label: 'The Baltimore Sun — John A. Moag Sr. Obituary (June 16, 2011)', url: 'https://www.legacy.com/' },
+        { label: 'The Evening Sun — Capital Holding Corp. Appointment (Apr. 10, 1989, p. C2)', url: 'https://www.newspapers.com/image/372717487/' },
+        { label: 'The Baltimore Sun — John A. Moag Sr. Feature Obituary (June 20, 2011, p. A12)', url: 'https://www.newspapers.com/image/252776537/' },
         { label: 'Homewood-Flossmoor Star (Sept. 22, 1959, p. 2) — Boy Scout Troop 302', url: 'https://newspaperarchive.com/' },
         { label: 'South Holland Tribune (July 12, 1960) & Harvey Tribune (Mar. 15, 1962)', url: 'https://newspaperarchive.com/' }
       ]
@@ -965,12 +1350,12 @@
       status: 'verified',
       tagline: 'Northwestern Kellogg professor who coined "Interactional Justice" (7,000–9,000+ citations)',
       summary:
-        'Elder brother of John A. Moag Sr. (enumerated age 3 months in the April 1930 Detroit Census, age 20 railroad clerk in the 1950 Chicago Census, and confirmed in his Oct. 2010 Chicago Tribune obituary naming brothers "John (Joan) Moag and James (Linda) Moag"). Trained first as a John Milton literary scholar before pivoting to Northwestern’s Kellogg School of Management, where he co-authored one of the most cited foundational papers in modern organizational psychology.',
+        'Elder brother of John A. Moag Sr. (enumerated age 3 months in the April 1930 Detroit Census, age 20 railroad clerk in the 1950 Chicago Census, and confirmed in his Oct. 31, 2010 Chicago Tribune obituary naming brothers "John (Joan) and James (Linda) Moag"). Appointed to Northwestern’s School of Business faculty in Sept. 1960, he became Professor Emeritus at the Kellogg School of Management and co-authored the landmark "Interactional Justice" paper.',
       tidbits: [
         {
           title: 'From Railroad Clerk & John Milton Scholar to Business School Legend',
-          text: 'At age 20 on the 1950 Chicago Census (7926 Ingleside Ave.), Joseph worked as a railroad clerk alongside brother John A. (19) before earning his A.B. in English from Loyola University Chicago (1953), M.A. (1957), and Ph.D. in English from Northwestern (1963) with dissertation "Traditional Patterns of Dialogue and Debate in Milton’s Poetry" — then pivoting to become Professor Emeritus of Management & Organizations (MOR) at Kellogg.',
-          confidence: 'strong-lead'
+          text: 'At age 20 on the 1950 Chicago Census (7926 Ingleside Ave.), Joseph worked as a railroad clerk alongside brother John A. (19) before earning his M.A. and Ph.D. from Northwestern, joining Northwestern’s School of Business faculty in September 1960, and serving as Professor Emeritus at the Kellogg School of Management.',
+          confidence: 'verified'
         },
         {
           title: 'Co-Creator of "Interactional Justice" (Bies & Moag, 1986)',
@@ -979,18 +1364,22 @@
         },
         {
           title: 'A Double-Grandfather Name Bridging Both Maternal Lines',
-          text: 'His full name — Joseph Stewart Moag — directly combines maternal grandfather Joseph Baptist Weber with paternal grandfather Stewart Moag! He and wife Helen (née Thorn) raised four children in Evanston: nutrition researcher Alicia Marie Moag-Stahlberg (RDN, MS — middle name Marie for grandmother Marie Weber), Peter, Kellogg MBA nonprofit leader Joseph S. "Joe" Moag Jr. (1964–2023), and late David C. Moag. Colleagues recalled him teaching abroad in Bangkok and stopping by Ph.D. students’ offices just to check in.',
-          confidence: 'strong-lead'
+          text: 'His full name — Joseph Stewart Moag — directly combines maternal grandfather Joseph Baptist Weber with paternal grandfather Stewart Moag! He and wife Helen (née Thorn) raised four children in Evanston: Alicia (Scott) Stahlberg, Peter, Joseph, and late David Moag.',
+          confidence: 'verified'
         }
       ],
       documents: [
         doc('johnMoagCensus1930'),
-        doc('marieMoagCensus1950')
+        doc('marieMoagCensus1950'),
+        doc('josephMoagNorthwestern1960'),
+        doc('josephMoagWorkshop1966'),
+        doc('josephMoagObit2010')
       ],
       sources: [
         { label: '1930 & 1950 U.S. Federal Censuses (Detroit, MI & Chicago, IL)', url: 'https://www.ancestry.com/' },
-        { label: 'Chicago Tribune — Prof. Joseph S. Moag Obituary (Oct. 2010)', url: 'https://www.legacy.com/' },
-        { label: 'Northwestern University Annual Commencement Programs (1957, 1963)', url: 'https://archive.org/' },
+        { label: 'Chicago Tribune — Northwestern Business Faculty Appointment (Sept. 25, 1960, p. 23)', url: 'https://www.newspapers.com/image/374686992/' },
+        { label: 'Alton Evening Telegraph — Dr. Joseph Moag Workshop (May 21, 1966, p. A-5)', url: 'https://www.newspapers.com/image/14793083/' },
+        { label: 'Chicago Tribune — Prof. Joseph S. Moag Obituary (Oct. 31, 2010, Sec. 1, p. 32)', url: 'https://www.newspapers.com/image/233325682/' },
         { label: 'Bies & Moag (1986) — Interactional Justice (MIT / ResearchGate)', url: 'https://www.researchgate.net/' },
         { label: 'Haben Funeral Home — Joseph S. "Joe" Moag Jr. Obituary (Dec. 2023)', url: 'https://www.habenfuneral.com/' }
       ]
@@ -1005,13 +1394,13 @@
       branch: 'moag',
       generation: 2,
       status: 'verified',
-      tagline: 'Chicago ad man who met his wife of 63 years at Leo Burnett Advertising',
+      tagline: 'Vice President at Leo Burnett Advertising who met his wife of 63 years at the agency',
       summary:
-        'Younger brother of John A. Moag Sr. and Prof. Joseph Stewart Moag (enumerated as James R., age 16, on the 1950 Ingleside Ave. Census and named as "James (Linda) Moag" in Joseph’s 2010 Chicago Tribune obituary). Settled in Northbrook, Illinois, where he and his wife Linda raised sons Andrew and Christopher.',
+        'Younger brother of John A. Moag Sr. and Prof. Joseph Stewart Moag (enumerated as James R., age 16, on the 1950 Ingleside Ave. Census and named as "James (Linda) Moag" in Joseph’s 2010 Chicago Tribune obituary). Elected Vice President at Leo Burnett Co. in May 1982 (after a 25+ year career there) and settled in Northbrook, Illinois, with wife Linda (married 63 years, 1962–2025) and sons Andrew and Christopher.',
       tidbits: [
         {
-          title: 'A "Mad Men"-Era Romance at Leo Burnett Advertising',
-          text: 'Per his wife Linda Marie (née Volkers) Moag’s October 2025 obituary (Smith-Corcoran Funeral Home), James and Linda met while both worked at Chicago’s legendary Leo Burnett Advertising Agency and were married for 63 years (c. 1962–2025).',
+          title: 'Vice President & 63-Year Romance at Leo Burnett Advertising',
+          text: 'Elected Vice President at Chicago advertising powerhouse Leo Burnett Co. in May 1982 (Chicago Tribune, May 20, 1982). Per wife Linda Marie (née Volkers) Moag’s Nov. 9, 2025 Chicago Tribune obituary, they met while both worked at Leo Burnett and were married for 63 years.',
           confidence: 'verified'
         },
         {
@@ -1020,9 +1409,14 @@
           confidence: 'verified'
         }
       ],
+      documents: [
+        doc('jamesMoagLeoBurnett1982'),
+        doc('jamesMoagLindaObit2025')
+      ],
       sources: [
-        { label: 'Smith-Corcoran Funeral Home — Linda Marie Moag Obituary (Oct. 2025)', url: 'https://www.smithcorcoran.com/' },
-        { label: 'Chicago Tribune — Prof. Joseph S. Moag Obituary (Oct. 2010)', url: 'https://www.legacy.com/' }
+        { label: 'Chicago Tribune — Elected VP, Leo Burnett Co. (May 20, 1982, Sec. 2, p. 5)', url: 'https://www.newspapers.com/image/387906447/' },
+        { label: 'Chicago Tribune — Linda M. Moag Obituary (Nov. 9, 2025, Sec. 1, p. 21)', url: 'https://www.newspapers.com/image/1270899336/' },
+        { label: 'Chicago Tribune — Prof. Joseph S. Moag Obituary (Oct. 31, 2010, Sec. 1, p. 32)', url: 'https://www.newspapers.com/image/233325682/' }
       ]
     },
 
@@ -2481,11 +2875,11 @@
     },
     {
       id: 'tl-baltimore-move-1965',
-      year: '1965',
-      date: '1965',
-      sortYear: 1965,
-      title: 'Research lead · Moag Family Moves from Chicago Suburbs to Baltimore',
-      text: 'Railroad executive John A. Moag Sr. (CSXT) relocates Joan and their children from Hazel Crest, Illinois, to Baltimore’s Pinehurst neighborhood near Memorial Stadium.',
+      year: '1963',
+      date: '1963',
+      sortYear: 1963,
+      title: 'Moag Family Moves from Chicago Suburbs to Baltimore',
+      text: 'Per both parents’ 2011 Baltimore Sun obituaries, B&O/C&O (later CSX) railroad executive John A. Moag Sr. relocates Joan and their children from Hazel Crest, Illinois, to Baltimore in 1963 (living in Lakeside, Pinehurst, and later Cloverhill Road).',
       branch: 'moag',
       personIds: ['john-a-moag-sr', 'joan-swanson-moag', 'beth-moag', 'john-a-moag-jr', 'tony-moag']
     },
@@ -2534,7 +2928,7 @@
       year: '2011',
       date: 'Apr. 18 & June 14, 2011',
       sortYear: 2011,
-      title: 'Research lead · Joan & John A. Moag Sr. Pass Away 57 Days Apart in Baltimore',
+      title: 'Joan & John A. Moag Sr. Pass Away 57 Days Apart in Baltimore',
       text: 'Matriarch Joan C. Moag (age 78) and patriarch John A. Moag Sr. die 57 days apart in spring 2011, leaving 6 children, 18 grandchildren, and 5 great-grandchildren.',
       branch: 'moag',
       personIds: ['john-a-moag-sr', 'joan-swanson-moag']

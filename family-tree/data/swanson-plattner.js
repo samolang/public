@@ -17,9 +17,9 @@
       branch: 'swanson',
       generation: 2,
       status: 'verified',
-      tagline: 'Joan appears with her parents in the 1950 Chicago census',
+      tagline: 'Matriarch & co-founder of "The Paper People" wallpapering business in Baltimore',
       summary:
-        'The 1950 census places Joan, 17, with Vernon and Josephine on Ingleside Avenue. John A. Moag appears with his mother on another sheet in the same enumeration district.',
+        'Born in Chicago (enumerated age 17 on Ingleside Avenue in 1950 next door to future husband John A. Moag Sr.), educated at Aquinas HS and Loyola University Chicago. Married John in 1953, lived in Heidelberg during his Army service, moved to Baltimore in 1963, and co-founded The Paper People wallpapering business while raising six children. Died April 18, 2011 at age 78, 57 days before John.',
       tidbits: [
         {
           title: 'Two addresses on Ingleside Avenue',
@@ -28,18 +28,18 @@
         },
         {
           title: 'Lone National Honor Society Inductee at Aquinas',
-          text: 'Attended Aquinas Dominican High School on Chicago’s South Shore; classmates writing in her 2011 Legacy.com guestbook remembered her as smart, fun, and the only member of her friend group inducted into the National Honor Society.',
+          text: 'Attended Aquinas Dominican High School on Chicago’s South Shore and Loyola University Chicago; classmates writing in her 2011 Legacy.com guestbook remembered her as smart, fun, and the only member of her friend group inducted into the National Honor Society.',
           confidence: 'strong-lead'
         },
         {
           title: '1961 Hazel Crest Academy Awards Contest Winner',
-          text: 'While living at 3119 W. 172nd St. in Hazel Crest, Illinois (1959–65), the Homewood-Flossmoor Star (Apr. 23, 1961) recorded her winning a 30-day family movie pass in a local Academy Awards contest, alongside neighborhood hosting notes (Sept. 22, 1959).',
+          text: 'While living at 3119 W. 172nd St. in Hazel Crest, Illinois (1959–63), the Homewood-Flossmoor Star (Apr. 23, 1961) recorded her winning a 30-day family movie pass in a local Academy Awards contest, alongside neighborhood hosting notes (Sept. 22, 1959).',
           confidence: 'strong-lead'
         },
         {
-          title: 'Home Wallpapering Business & Departing 57 Days Before John Sr.',
-          text: 'In Baltimore, Joan launched a home wallpapering business “on a whim” while raising six children; Pinehurst Avenue neighbors remembered her as “the most fun and smart too… beautiful inside and out.” Died April 18, 2011 at age 78 (services at Loyola Blakefield Chapel & St. Ignatius Church), 57 days before John A. Moag Sr. died June 14, 2011.',
-          confidence: 'strong-lead'
+          title: '"The Paper People" Wallpapering Business & Departing 57 Days Before John Sr.',
+          text: 'Per Jacques Kelly’s April 23, 2011 Baltimore Sun feature obituary, Joan co-founded The Paper People wallpapering business with Barbara D. Effinger to help rent a summer house at Bethany Beach while raising six children, taking classes at the Renaissance Institute, chairing the St. Ignatius Church booth at Flowermart, volunteering for Meals on Wheels of Central Maryland, supporting St. Ignatius Academy on Calvert Street, and donating her body to Johns Hopkins medical research. Died April 18, 2011 at age 78 at Blakehurst, 57 days before John A. Moag Sr.',
+          confidence: 'verified'
         }
       ],
       dnaLinks: [
@@ -59,13 +59,22 @@
           type: 'census',
           citation: '1950 U.S. Federal Census, Chicago, Cook County, Illinois (ED 103-1952, 7946 Ingleside Ave.)',
           notes: 'Vernon, Josephine and Joan lived at 7946 Ingleside Avenue in 1950. Compare the Moag household at 7926 in the same district.'
+        },
+        {
+          file: 'sources/joan-swanson-moag-2011-sun-obit.jpg',
+          thumb: 'sources/thumbs/joan-swanson-moag-2011-sun-obit.jpg',
+          title: 'Joan C. (Swanson) Moag — Apr. 23, 2011 Baltimore Sun Feature Obituary',
+          year: 2011,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, April 23, 2011, p. A14 (Newspapers.com)',
+          notes: 'Full feature obituary by Jacques Kelly detailing her Chicago upbringing, 1953 marriage to neighbor John A. Moag, Heidelberg Army years, Baltimore move, co-founding of The Paper People wallpapering business, and April 18, 2011 passing at age 78.'
         }
       ],
       chartNotes:
-        'Chart DOB 03/19/1933 matches both the 1950 Census (age 17 in April 1950) and her Baltimore Sun obituary (died Apr. 18, 2011, age 78 — exactly 78 years, 30 days). Conflation alert: distinct from St. Joseph, MO’s Nora “Joan” Swanson (also born Mar. 19, 1933; d. Nov. 2, 2023).',
+        'Chart DOB 03/19/1933 matches both the 1950 Census (age 17 in April 1950) and her attached April 23, 2011 Baltimore Sun obituary (died Apr. 18, 2011, age 78). Conflation alert: distinct from St. Joseph, MO’s Nora “Joan” Swanson (also born Mar. 19, 1933; d. Nov. 2, 2023).',
       sources: [
         { label: '1950 U.S. Federal Census (7946 Ingleside Ave., Chicago, IL)', url: 'https://www.ancestry.com/' },
-        { label: 'Baltimore Sun Obituary & Guestbook (Legacy.com, Apr. 2011)', url: 'https://www.legacy.com/' },
+        { label: 'The Baltimore Sun — Joan C. Moag Feature Obituary (Apr. 23, 2011, p. A14)', url: 'https://www.newspapers.com/image/252931327/' },
         { label: 'Homewood-Flossmoor Star (Sept. 22, 1959 & Apr. 23, 1961 via NewspaperArchive)', url: 'https://newspaperarchive.com/' }
       ]
     },
@@ -1280,7 +1289,7 @@
       year: '1973–88',
       sortYear: 1973,
       title: 'Research lead · Vernon & Josephine Swanson Retire to Towson, Maryland',
-      text: 'Following daughter Joan’s 1965 move to Baltimore, Vernon dies in Towson/Baltimore in Aug. 1973 and Josephine passes away Sept. 20, 1988 in Towson at age 89.',
+      text: 'Following daughter Joan’s 1963 move to Baltimore, Vernon dies in Towson/Baltimore in Aug. 1973 and Josephine passes away Sept. 20, 1988 in Towson at age 89.',
       branch: 'swanson',
       personIds: ['vernon-swanson', 'josephine-plattner']
     },
@@ -1288,7 +1297,7 @@
       id: 'tl-sp-joan-2011',
       year: '2011',
       sortYear: 2011,
-      title: 'Research lead · Passing of Joan C. Swanson Moag in Baltimore',
+      title: 'Passing of Joan C. Swanson Moag in Baltimore',
       text: 'Dies April 18, 2011 in Baltimore at age 78 — just 57 days before husband John A. Moag Sr. — remembered by Pinehurst neighbors and Aquinas classmates as bright, warm, and deeply loved.',
       branch: 'swanson',
       personIds: ['joan-swanson-moag']
@@ -1635,6 +1644,17 @@
         'Emergency Address: Mr. Henry Plattner (Father), 5234 S. Maplewood Ave., Chicago, Ill.',
         'Notified: 6/14/20 - F. 107',
         'Remarks: Form 8-W sent 11/14/19 for CC number. 4/2/20 - F. 115 — [Stamped: OVER]'
+      ].join('\n')
+    },
+    'sources/joan-swanson-moag-2011-sun-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/252931327/',
+      transcript: [
+        '### THE BALTIMORE SUN • APRIL 23, 2011, P. A14',
+        'Headline: Joan C. Moag — Matriarch started a wallpapering business on a whim and led her family by example',
+        'Byline: By Jacques Kelly (with portrait photo)',
+        'Vital Details: Died April 18, 2011, age 78, at Blakehurst retirement community after cancer and Alzheimer’s disease.',
+        'Early Life & Family: Born Joan Swanson in Chicago (Aquinas High School & Loyola University Chicago); married neighborhood friend John Andrew Moag in 1953, spent Army years in Heidelberg, Germany, and moved to Baltimore in 1963.',
+        'Entrepreneurship & Service: Co-founded The Paper People wallpapering business with Barbara D. Effinger to help rent a Bethany Beach summer house; took classes at the Renaissance Institute, chaired the St. Ignatius Church booth at Flowermart, volunteered for Meals on Wheels of Central Maryland, supported St. Ignatius Academy on Calvert Street, and donated her body to Johns Hopkins medical research. Survived by husband of 57 years, six children (John Jr., Tony, Gavin, Brendan, Elizabeth, and Jennifer), 18 grandchildren, and five great-grandchildren.'
       ].join('\n')
     },
     'sources/henry-j-plattner-1920-burial-back.jpg': {
