@@ -83,11 +83,23 @@
         }
       ],
       chartNotes:
-        'Official umterps.com Terrapins athletic bio explicitly names parents Ric and Margaret Bryant and siblings Carter and Jack (Frederic Jackson "Freddy" Bryant), corroborating all three Gen 0 siblings.',
+        'Official umterps.com Terrapins athletic bio explicitly names parents Ric and Margaret Bryant and siblings Carter and Jack (Frederic Jackson "Freddy" Bryant); June 10, 2010 Baltimore Sun feature documents his All-Metro Boys Lacrosse Player of the Year honor and three straight Hereford HS state titles.',
+      documents: [
+        {
+          file: 'sources/rustin-bryant-2010-sun-lacrosse.jpg',
+          thumb: 'sources/thumbs/rustin-bryant-2010-sun-lacrosse.jpg',
+          title: 'All-Metro Boys Lacrosse Player of the Year (Portrait) — June 10, 2010 Baltimore Sun',
+          year: 2010,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Thursday, June 10, 2010, p. D6 / Varsity Spring All-Metro (Newspapers.com)',
+          notes: 'Portrait profile naming Hereford senior attack Rustin Bryant 2010 Baltimore Sun All-Metro Boys Lacrosse Player of the Year after a state-record 7 goals in the 3A-2A title win and a 54–4 varsity run with 3 state championships.'
+        }
+      ],
       nextLookups: [
-        'Document Hereford HS state championship and All-Metro lacrosse press clippings in the family archive.'
+        'Archive University of Maryland Terrapins lacrosse career highlights.'
       ],
       sources: [
+        { label: 'The Baltimore Sun — 2010 All-Metro Boys Lacrosse Player of the Year (June 10, 2010, p. D6)', url: 'https://www.newspapers.com/image/252375884/' },
         { label: 'University of Maryland Athletics (umterps.com — Rustin Bryant Bio)', url: 'https://umterps.com/' },
         { label: 'RCR Wealth Advisors / Janney Montgomery Scott (Towson, MD)', url: 'https://www.janney.com/' }
       ]
@@ -166,11 +178,33 @@
         }
       ],
       chartNotes:
-        'The family chart supplies the relationships to Fred, Mary, Margaret and the children. No personal documents are attached.',
+        'July 14 and October 20, 1985 Baltimore Sun engagement and wedding reports independently verify parents Frederic M. Bryant 3rd & Mary Bryant of Ruxton, Washington College degree, and marriage to Margaret Cannon Rustin Powell at Episcopal Church of the Good Shepherd.',
+      documents: [
+        {
+          file: 'sources/ric-bryant-1985-sun-engagement.jpg',
+          thumb: 'sources/thumbs/ric-bryant-1985-sun-engagement.jpg',
+          title: 'Bryant–Powell Engagement (with Portrait of Margaret Powell) — July 14, 1985 Baltimore Sun',
+          year: 1985,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Sunday, July 14, 1985, p. 118 / 10G (Newspapers.com)',
+          notes: 'Announces engagement of Margaret Cannon Rustin Powell and Frederic Morse Bryant 4th (Washington College graduate, son of Mr. & Mrs. Frederic M. Bryant 3rd of Ruxton).'
+        },
+        {
+          file: 'sources/ric-bryant-1985-sun-wedding.jpg',
+          thumb: 'sources/thumbs/ric-bryant-1985-sun-wedding.jpg',
+          title: 'Bryant–Powell Wedding Announcement — Oct. 20, 1985 Baltimore Sun',
+          year: 1985,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Sunday, October 20, 1985, p. 138 / 14G (Newspapers.com)',
+          notes: 'Reports the marriage of Margaret Cannon Rustin Powell and Frederic Morse Bryant 4th at the Episcopal Church of the Good Shepherd.'
+        }
+      ],
       nextLookups: [
         'Confirm Washington College graduation year and earliest Alex. Brown & Sons tenure dates for biographical completeness.'
       ],
       sources: [
+        { label: 'The Baltimore Sun — Bryant–Powell Engagement (July 14, 1985, p. 10G)', url: 'https://www.newspapers.com/image/377784721/' },
+        { label: 'The Baltimore Sun — Bryant–Powell Wedding (Oct. 20, 1985, p. 14G)', url: 'https://www.newspapers.com/image/377758480/' },
         { label: 'RCR Wealth Advisors / Janney Montgomery Scott (Leadership Profile)', url: 'https://www.janney.com/' },
         { label: 'Forbes Best-in-State Wealth Management Teams', url: 'https://www.forbes.com/' },
         { label: '3 Blessings Christmas Tree Farm (2605 Hunter Mill Rd., White Hall, MD)', url: 'https://www.3blessingstreefarm.com/' },
@@ -217,12 +251,24 @@
         }
       ],
       chartNotes:
-        'The son’s suffix varies between the family chart and the Camden entry. Consult the original birth record to establish the full name. The educational, marriage and donation leads require separate documentation.',
+        'July 17, 1955 Baltimore Sun engagement notice verifies parents Frederic M. Bryant Jr. of Stoneleigh, Washington & Lee (Phi Gamma Delta), University of Maryland study, and betrothal to Mary Herring. His 1985 son’s wedding notices place them in Ruxton.',
+      documents: [
+        {
+          file: 'sources/fred-bryant-iii-1955-sun-engagement.jpg',
+          thumb: 'sources/thumbs/fred-bryant-iii-1955-sun-engagement.jpg',
+          title: 'Betrothed To Mr. Bryant (Engagement to Mary Herring) — July 17, 1955 Baltimore Sun',
+          year: 1955,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Sunday, July 17, 1955, Sec. B, p. 16 / p. 106 (Newspapers.com)',
+          notes: 'Announces engagement of Miss Mary Herring (Woman’s College UNC, Phi Beta Kappa) to Frederic Morse Bryant 3d (son of Mr. & Mrs. Frederic M. Bryant Jr. of Stoneleigh; Washington & Lee, Phi Gamma Delta; Univ. of Maryland).'
+        }
+      ],
       nextLookups: [
         'Archive a copy of Frederic Morse Bryant Jr.’s test-pilot memoir to pair with his 1942/1943 Glenn L. Martin Omaha draft card.',
         'Verify Preservation Maryland donor/board listings and Baltimore County land records for Yeoho Rd., Sparks, MD before upgrading that lead.'
       ],
       sources: [
+        { label: 'The Baltimore Sun — Herring–Bryant Engagement (July 17, 1955, p. 106)', url: 'https://www.newspapers.com/image/374904576/' },
         { label: '1940 U.S. Census (Camden, Kershaw Co., SC) & 1950 U.S. Census (Kingston Rd., Towson, MD)', url: 'https://www.ancestry.com/' },
         { label: 'Washington and Lee University Donor Honor Roll (Class of 1955 / 1749 Circle & Doremus Society)', url: 'https://www.wlu.edu/' },
         { label: 'Johns Hopkins Medicine — Fisher Center for Environmental Infectious Diseases', url: 'https://www.hopkinsmedicine.org/' },
@@ -267,15 +313,27 @@
         }
       ],
       chartNotes:
-        'The 1940 schedule records the children’s relationship to Odie. The 1950 sheet is marked as a practice schedule. Neither supplies a complete ancestral line.',
+        'July 17, 1955 Baltimore Sun engagement notice verifies Woman’s College of UNC (Phi Beta Kappa), parents Mr. & Mrs. Odie B. Herring of Towson, and betrothal to Frederic Morse Bryant 3d.',
+      documents: [
+        {
+          file: 'sources/fred-bryant-iii-1955-sun-engagement.jpg',
+          thumb: 'sources/thumbs/fred-bryant-iii-1955-sun-engagement.jpg',
+          title: 'Betrothed To Mr. Bryant (Mary Herring Engagement) — July 17, 1955 Baltimore Sun',
+          year: 1955,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Sunday, July 17, 1955, Sec. B, p. 16 / p. 106 (Newspapers.com)',
+          notes: 'Verifies Mary Herring (dau. of Mr. & Mrs. Odie B. Herring of Towson, Phi Beta Kappa at Woman’s College of UNC) engaged to Frederic Morse Bryant 3d.'
+        }
+      ],
       nextLookups: [
         'Trace maternal Harris ancestors in Sampson County, NC back beyond grandfather Avner Rose Harris.'
       ],
       sources: [
+        { label: 'The Baltimore Sun — Herring–Bryant Engagement (July 17, 1955, p. 106)', url: 'https://www.newspapers.com/image/374904576/' },
         { label: '1940 & 1950 U.S. Federal Censuses (Providence Rd. Box 26, Towson, MD)', url: 'https://www.ancestry.com/' },
         { label: 'UNC Greensboro (Woman’s College Class of 1955 Alumni Records)', url: 'https://www.uncg.edu/' },
         { label: 'Berkeley Township, NJ Tax Roll ("HERRING, ODIE B ET AL C/O M. BRYANT")', url: 'https://www.njactb.org/' },
-        { label: 'Adrian "Bud" Deams Herring Obituary (Dec. 2015)', url: 'https://www.legacy.com/' },
+        { label: 'Adrian "Bud" Deams Herring Obituary (The Baltimore Sun, Dec. 18, 2015, p. A16)', url: 'https://www.newspapers.com/image/263024783/' },
         { label: 'Johns Hopkins Medicine — Fisher Center for Environmental Infectious Diseases', url: 'https://www.hopkinsmedicine.org/' }
       ]
     },
@@ -306,15 +364,26 @@
         }
       ],
       chartNotes:
-        'The 1940 census records Abbie, nine, as the oldest child present. Her married surname and the later family history require separate records.',
+        'Husband Alan M. Rose’s Apr. 20, 2019 Baltimore Sun obituary verifies their 66-year marriage, their Autumn Leaf Rd. Towson home ("lived at Sleepy Acres, once the home of Odie Boone Herring, on Autumn Leaf Road in Towson, that dates to 1903"), and surviving sons Scott Rose (Frederick, also a deacon) and Dean Rose (Pocatello, Idaho).',
+      documents: [
+        {
+          file: 'sources/alan-m-rose-2019-sun-obit.jpg',
+          thumb: 'sources/thumbs/alan-m-rose-2019-sun-obit.jpg',
+          title: 'Deacon Alan M. Rose Obituary (Names Wife Abbie Herring Rose) — Apr. 20, 2019 Baltimore Sun',
+          year: 2019,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Saturday, April 20, 2019, p. A8 (by Frederick N. Rasmussen, Newspapers.com)',
+          notes: 'Documents 66-year marriage to Abbie Herring Rose and their home ("lived at Sleepy Acres, once the home of Odie Boone Herring, on Autumn Leaf Road in Towson, that dates to 1903").'
+        }
+      ],
       nextLookups: [
         'Archive full Frostburg State scholarship announcement and Sleepy Acres farmhouse history notes.'
       ],
       sources: [
+        { label: 'The Baltimore Sun — Deacon Alan M. Rose Obituary (Apr. 20, 2019, p. A8)', url: 'https://www.newspapers.com/image/555842658/' },
         { label: '1940 & 1950 U.S. Censuses (Towson, MD — Odie B. & Mary P. Herring Household)', url: 'https://www.ancestry.com/' },
-        { label: 'Deacon / Dr. Alan M. Rose Obituary (Apr. 2019, Archdiocese of Baltimore / Catholic Review)', url: 'https://catholicreview.org/' },
         { label: 'Frostburg State University Foundation (Al and Abbie Rose Memorial Scholarship)', url: 'https://www.frostburg.edu/' },
-        { label: 'Adrian "Bud" Deams Herring Obituary (Dec. 2015)', url: 'https://www.legacy.com/' }
+        { label: 'The Baltimore Sun — Adrian "Bud" Deams Herring Obituary (Dec. 18, 2015, p. A16)', url: 'https://www.newspapers.com/image/263024783/' }
       ]
     },
 
@@ -322,41 +391,53 @@
       id: 'alan-m-rose',
       name: 'Deacon / Dr. Alan M. "Al" Rose',
       nicknames: ['Al'],
-      dates: 'c. 1930 – Apr. 14, 2019',
+      dates: '1930 – Apr. 14, 2019',
       birthYear: 1930,
       deathYear: 2019,
-      deathPlace: 'Maryland',
+      birthPlace: 'Chicago, Illinois',
+      deathPlace: 'Towson, Maryland',
       branch: 'herring',
       generation: 2,
-      status: 'strong-lead',
+      status: 'verified',
       tagline: 'Naval Academy & Frostburg State English professor, permanent deacon & death-row chaplain to DNA exoneree Kirk Bloodsworth',
       summary:
-        'Husband of Abbie H. (Herring) Rose for nearly 66 years (m. 1953) and great-uncle by marriage to Caroline "Carter" Bryant. A U.S. Navy veteran and Johns Hopkins University alumnus (Class of 1956), Dr. Rose taught English at both the U.S. Naval Academy and Frostburg State University before serving as an Archdiocese of Baltimore permanent deacon and prison/hospice chaplain — earning enduring renown for befriending and ministering to wrongfully convicted death-row inmate Kirk Bloodsworth.',
+        'Born in Chicago (son of Alvin & Anita Rose); husband of Abbie H. (Herring) Rose for 66 years and great-uncle by marriage to Caroline "Carter" Bryant. A U.S. Navy veteran (1950–54), Johns Hopkins University alumnus (B.A. 1956, Phi Beta Kappa), and Columbia University Ph.D. in English, Dr. Rose served on the U.S. Naval Academy faculty (1958–68) while coaching fencing at St. John’s College in Annapolis and taught at Frostburg State University (1968–89) before ordination as a permanent deacon in 1989 and serving as prison chaplain — earning enduring renown for ministering on death row to DNA exoneree Kirk N. Bloodsworth. Died April 14, 2019 of cancer at Gilchrist Center Towson, age 88 (resided at Oak Crest Retirement Community in Parkville since 2015).',
       tidbits: [
         {
           title: 'Death-Row Ministry to Kirk Bloodsworth — First U.S. DNA Exoneree',
-          text: 'As a Maryland prison chaplain, Deacon Al Rose ministered on death row to Kirk Bloodsworth — the first person in American history sentenced to death and later exonerated by DNA evidence (1993). Rose believed in Bloodsworth’s innocence from the beginning, received him into the Catholic Church in 1989, and remained a lifelong mentor; Bloodsworth delivered the eulogy at Rose’s funeral Mass in 2019.',
-          confidence: 'strong-lead'
+          text: 'His April 20, 2019 Baltimore Sun obituary by Frederick N. Rasmussen details how Deacon Rose ministered on death row to Kirk N. Bloodsworth (exonerated by DNA in 1993), received him into the Catholic Church, accompanied him to his mother’s viewing in Cambridge, and remained a lifelong mentor.',
+          confidence: 'verified'
         },
         {
-          title: 'Navy Veteran, Johns Hopkins ’56 & English Professor',
-          text: 'Served in the U.S. Navy, graduated from Johns Hopkins University (1956), and spent his academic career teaching English at the U.S. Naval Academy in Annapolis and Frostburg State University, where the Al and Abbie Rose Memorial Scholarship honors his and Abbie’s legacy.',
-          confidence: 'strong-lead'
+          title: 'Navy Veteran, Johns Hopkins ’56 (Phi Beta Kappa), Columbia Ph.D. & USNA/Frostburg Professor',
+          text: 'Served in the Navy (1950–54), graduated Phi Beta Kappa from Johns Hopkins (1956), earned his M.A. and Ph.D. from Columbia, served on the U.S. Naval Academy faculty (1958–68) while coaching fencing at St. John’s College in Annapolis, and taught at Frostburg State (1968–89; where the Al and Abbie Rose Memorial Scholarship honors them).',
+          confidence: 'verified'
         },
         {
-          title: 'Nearly 66 Years With Abbie at Sleepy Acres',
-          text: 'Married Abbie H. Herring in 1953 and made their longtime home at the Herring family’s 1903 Towson farmhouse, Sleepy Acres, on Autumn Leaf Road.',
-          confidence: 'strong-lead'
+          title: '66 Years With Abbie at Sleepy Acres on Autumn Leaf Road, Towson',
+          text: 'Shared 66 years of marriage with Abbie Herring Rose ("lived at Sleepy Acres, once the home of Odie Boone Herring, on Autumn Leaf Road in Towson, that dates to 1903") before moving to Oak Crest Retirement Community in Parkville in 2015; survived by wife Abbie, son Scott Rose of Frederick (also a deacon), son Dean Rose of Pocatello, Idaho, brother Peter Rose of Durham, N.H., and four grandchildren.',
+          confidence: 'verified'
         }
       ],
-      chartNotes: 'The reported biographical details need independent records. A relative’s notice may establish a name without confirming the dates.',
+      documents: [
+        {
+          file: 'sources/alan-m-rose-2019-sun-obit.jpg',
+          thumb: 'sources/thumbs/alan-m-rose-2019-sun-obit.jpg',
+          title: 'Alan M. Rose (1930–2019) Portrait Obituary — Apr. 20, 2019 Baltimore Sun',
+          year: 2019,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Saturday, April 20, 2019, p. A8 (by Frederick N. Rasmussen, Newspapers.com)',
+          notes: 'Full staff portrait obituary documenting Chicago birth, Navy/Hopkins/Columbia credentials, USNA faculty & St. John’s College fencing coach, Frostburg State professorship, 1989 diaconal ordination, death-row ministry to Kirk N. Bloodsworth, and 66-year marriage to Abbie Herring Rose.'
+        }
+      ],
+      chartNotes: 'Verified by Frederick N. Rasmussen’s Apr. 20, 2019 Baltimore Sun staff obituary (p. A8), confirming death at Gilchrist Center Towson (residence: Oak Crest Retirement Community, Parkville), Sleepy Acres on Autumn Leaf Rd., and survivors.',
       nextLookups: [
-        'Archive the Catholic Review 2019 tribute article and Kirk Bloodsworth’s funeral eulogy remarks.'
+        'Archive Kirk Bloodsworth’s 2019 funeral eulogy remarks.'
       ],
       sources: [
+        { label: 'The Baltimore Sun — Alan M. Rose Obituary (Apr. 20, 2019, p. A8)', url: 'https://www.newspapers.com/image/555842658/' },
         { label: 'Catholic Review Obituary — Deacon Alan M. Rose (Apr. 2019)', url: 'https://catholicreview.org/' },
-        { label: 'Frostburg State University — Al and Abbie Rose Memorial Scholarship', url: 'https://www.frostburg.edu/' },
-        { label: 'Innocence Project — Kirk Bloodsworth Case Profile', url: 'https://innocenceproject.org/' }
+        { label: 'Frostburg State University — Al and Abbie Rose Memorial Scholarship', url: 'https://www.frostburg.edu/' }
       ]
     },
 
@@ -371,15 +452,15 @@
       deathPlace: 'White Hall, Maryland',
       branch: 'herring',
       generation: 2,
-      status: 'strong-lead',
-      tagline: 'Towson HS ’55 & East Carolina alumnus whose middle name honors North Carolina great-uncle Deems Nicholson Herring',
+      status: 'verified',
+      tagline: 'Towson HS ’55 & East Carolina alumnus; White Hall patriarch linking all four Towson Herring siblings',
       summary:
-        'Only brother of Mary (Herring) Bryant, Abbie Rose, and Barbara Thompson, and son of Odie Boone Herring and Mary Pride (Harris) Herring (verified in the 1940 & 1950 Towson Censuses). Graduated from Towson High School (Class of 1955) and attended East Carolina College before marrying Ann Belz around 1959 — a 56-year marriage that produced five children. Passed away in White Hall, Maryland on December 16, 2015; his obituary is a keystone genealogical document naming all three surviving Herring sisters and Mary’s husband Fredric.',
+        'Only brother of Mary (Herring) Bryant, Abbie Rose, and Barbara Thompson, and son of Odie Boone Herring and Mary Pride (Harris) Herring. Graduated from Towson High School (Class of 1955) and attended East Carolina College before marrying Ann Belz for 56 years and raising five children in White Hall, Maryland. Died December 16, 2015; his December 18, 2015 Baltimore Sun obituary names all three surviving Herring sisters and their husbands.',
       tidbits: [
         {
-          title: 'Keystone 2015 Obituary Linking the Towson Herring Siblings',
-          text: 'His December 2015 obituary in Baltimore County explicitly lists all three surviving sisters — Abbie Rose, Mary Bryant (with husband Fredric), and Barbara Thompson — locking together Gen 2 of the Herring family tree.',
-          confidence: 'strong-lead'
+          title: 'Keystone Dec. 18, 2015 Baltimore Sun Obituary Linking the Towson Herring Siblings',
+          text: 'His December 18, 2015 Baltimore Sun death notice (p. A16) explicitly names wife Ann (née Belz) Herring (56 yrs), all five children (Jennifer Beeker, John, David, Christopher, Timothy), and all three surviving sisters — Abbie Rose (& Alan), Mary Bryant (& Fredric), and Barbara Thompson (& Richard).',
+          confidence: 'verified'
         },
         {
           title: 'Double Ancestral Name: Adrian + "Deams"',
@@ -388,55 +469,77 @@
         },
         {
           title: '56-Year Marriage & White Hall Connection',
-          text: 'Married Ann Belz circa 1959 and raised five children; lived in White Hall, Maryland — the same northern Baltimore County countryside where nephew Ric Bryant established 3 Blessings Christmas Tree Farm.',
-          confidence: 'strong-lead'
+          text: 'Married Ann Belz for 56 years and resided in White Hall, Maryland — the same northern Baltimore County countryside where nephew Ric Bryant established 3 Blessings Christmas Tree Farm; memorials directed to St. James’ Episcopal Church, Parkton, MD.',
+          confidence: 'verified'
         }
       ],
-      chartNotes: 'The reported biographical details need independent records. A relative’s notice may establish a name without confirming the dates.',
+      documents: [
+        {
+          file: 'sources/bud-herring-2015-sun-obit.jpg',
+          thumb: 'sources/thumbs/bud-herring-2015-sun-obit.jpg',
+          title: 'Adrian "Bud" Deams Herring Death Notice — Dec. 18, 2015 Baltimore Sun',
+          year: 2015,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Friday, December 18, 2015, p. A16 (Newspapers.com)',
+          notes: 'Verifies Dec. 16, 2015 death, White Hall residence, 56-year marriage to Ann (née Belz) [misprinted "beloved wife"], five children, and sisters Abbie Rose, Mary Bryant & Barbara Thompson.'
+        }
+      ],
+      chartNotes: 'Death date, White Hall residence, wife Ann Belz, five children, and all three sisters verified by his Dec. 18, 2015 Baltimore Sun notice (p. A16).',
       nextLookups: [
         'Check East Carolina College yearbooks (c. 1955–59) for additional collegiate details.'
       ],
       sources: [
+        { label: 'The Baltimore Sun — Adrian "Bud" Deams Herring Notice (Dec. 18, 2015, p. A16)', url: 'https://www.newspapers.com/image/263024783/' },
         { label: '1940 & 1950 U.S. Censuses (Towson, MD — Odie B. & Mary P. Herring Household)', url: 'https://www.ancestry.com/' },
-        { label: 'Adrian "Bud" Deams Herring Obituary (Dec. 2015, Legacy.com)', url: 'https://www.legacy.com/' },
         { label: 'Towson High School Yearbook Archive (Class of 1955)', url: 'https://www.classmates.com/' }
       ]
     },
 
     {
       id: 'barbara-herring-thompson',
-      name: 'Barbara J. (Herring) Thompson',
+      name: 'Barbara Jane (Herring) Thompson',
       maidenName: 'Herring',
       dates: 'b. c. 1941',
       birthYear: 1941,
       birthPlace: 'Baltimore County, Maryland',
       branch: 'herring',
       generation: 2,
-      status: 'strong-lead',
-      tagline: 'Youngest Herring sibling (Towson HS ’59) who returned to the Autumn Leaf Rd. homestead during her husband’s military service',
+      status: 'verified',
+      tagline: 'Youngest Herring sibling (Towson HS ’59); married Owen Richard Thompson Sept. 23, 1961',
       summary:
-        'Youngest of the four children of Odie Boone Herring and Mary Pride (Harris) Herring, and sister of Abbie Rose, Mary Bryant, and Bud Herring. Graduated from Towson High School in 1959 and married Richard "Dick" Thompson (Bucknell University Class of 1961). Following a U.S. military tour in Germany, Barbara resided at the family’s Towson homestead on Autumn Leaf Road in 1967 ahead of Dick’s deployment to Vietnam.',
+        'Youngest of the four children of Odie Boone Herring and Mary Pride (Harris) Herring, and sister of Abbie Rose, Mary Bryant, and Bud Herring. Graduated from Towson High School in 1959 and married Owen Richard "Dick" Thompson (son of Mr. & Mrs. Owen P. Thompson of Canton, Mass.) on September 23, 1961 at Providence Methodist Church in Towson, with sister Mary Bryant as matron of honor and brother Adrian Herring as usher; resided in Tucson, Arizona by 1971.',
       tidbits: [
         {
-          title: '1967 Return to Autumn Leaf Road Before Vietnam Deployment',
-          text: 'Local Towson press and family records place Barbara and husband Richard "Dick" Thompson (Bucknell ’61) back at the Herring family’s Autumn Leaf Road homestead in 1967 following an overseas military tour in Germany and immediately prior to Dick’s Vietnam deployment.',
-          confidence: 'strong-lead'
+          title: 'September 23, 1961 Providence Methodist Church Wedding (Baltimore Sun)',
+          text: 'The October 15, 1961 Baltimore Sun ("Miss Herring Is Wed", p. 90) verifies her full maiden name Barbara Jane Herring, her September 23, 1961 marriage to Owen Richard Thompson of Canton, Mass., sister Mrs. Frederick M. Bryant as matron of honor, and brother Adrian Herring as usher.',
+          confidence: 'verified'
         },
         {
-          title: 'Towson High School Class of 1959',
-          text: 'Fourth Herring sibling to graduate from Towson High School (following Abbie, Mary ’51, and Bud ’55), confirming the family’s continuous multi-decade anchor in Towson.',
-          confidence: 'strong-lead'
+          title: 'Towson High School Class of 1959 & 1971 Tucson Residence',
+          text: 'Fourth Herring sibling to graduate from Towson High School (following Abbie, Mary ’51, and Bud ’55); named "Mrs. Owen R. Thompson, of Tucson, Ariz." in her mother’s March 30, 1971 Baltimore Sun obituary.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/barbara-herring-1961-sun-wedding.jpg',
+          thumb: 'sources/thumbs/barbara-herring-1961-sun-wedding.jpg',
+          title: 'Miss Barbara Jane Herring Wedding to Owen Richard Thompson — Oct. 15, 1961 Baltimore Sun',
+          year: 1961,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Sunday, October 15, 1961, Sec. B, p. 26 / p. 90 (Newspapers.com)',
+          notes: 'Verifies Sept. 23, 1961 wedding at Providence Methodist Church, parents Mr. & Mrs. Odie B. Herring, groom Owen Richard Thompson of Canton, MA, matron of honor Mrs. Frederick M. Bryant, and usher Adrian Herring.'
         }
       ],
       chartNotes:
-        'The 1950 crew leader’s practice sheet shows four children at Providence Road. Compare the original population schedule and a marriage entry to confirm the married surname.',
+        'Sept. 23, 1961 marriage to Owen Richard Thompson verified by Oct. 15, 1961 Baltimore Sun wedding report (p. 90) and corroborated by mother Mary Pride Herring’s Mar. 30, 1971 Baltimore Sun notice.',
       nextLookups: [
         'Archive Towson High School Class of 1959 yearbook entries.'
       ],
       sources: [
-        { label: '1950 U.S. Census (Providence Rd. Box 26, Towson, MD — Odie B. & Mary P. Herring)', url: 'https://www.ancestry.com/' },
-        { label: 'Adrian "Bud" Deams Herring Obituary (Dec. 2015, Legacy.com)', url: 'https://www.legacy.com/' },
-        { label: 'Bucknell University Alumni Records (Richard Thompson ’61)', url: 'https://www.bucknell.edu/' }
+        { label: 'The Baltimore Sun — "Miss Herring Is Wed" (Oct. 15, 1961, p. 90)', url: 'https://www.newspapers.com/image/377631289/' },
+        { label: 'The Baltimore Sun — Mary P. Herring Notice (Mar. 30, 1971, p. C10)', url: 'https://www.newspapers.com/image/377249561/' },
+        { label: 'The Baltimore Sun — Adrian "Bud" Deams Herring Notice (Dec. 18, 2015, p. A16)', url: 'https://www.newspapers.com/image/263024783/' }
       ]
     },
 
@@ -571,6 +674,15 @@
           notes: 'The register gives initials for the groom and the bride’s middle name.'
         },
         {
+          file: 'sources/martha-wooten-bryant-1929-state-wedding.jpg',
+          thumb: 'sources/thumbs/martha-wooten-bryant-1929-state-wedding.jpg',
+          title: 'Wooten–Bryant Wedding Report (Kershaw, SC) — Nov. 18, 1929 The State',
+          year: 1929,
+          type: 'newspaper',
+          citation: 'The State (Columbia, SC), Monday, November 18, 1929, p. 3 (Newspapers.com)',
+          notes: 'Details Kershaw wedding officiated by Rev. G. P. Watson at Dr. & Mrs. W. C. McDowell’s home, naming mother Mrs. F. M. Bryant Sr., grandmother Mrs. W. M. Foxworth, aunt Mrs. S. C. Miles, and [brothers] J. Edward & Ralph Bryant.'
+        },
+        {
           file: 'sources/fred-bryant-jr-1930-census.jpg',
           thumb: 'sources/thumbs/fred-bryant-jr-1930-census.jpg',
           title: 'Frederic M. & Martha I. Bryant — 1930 U.S. Census (Camden, SC)',
@@ -604,6 +716,7 @@
         'Archive a scanned copy of his book "Memoirs of a Test Pilot" alongside Glenn L. Martin Maryland Aviation Museum flight-test records (Middle River, MD).'
       ],
       sources: [
+        { label: 'The State (Columbia, SC) — Wooten–Bryant Wedding Report (Nov. 18, 1929, p. 3)', url: 'https://www.newspapers.com/image/748540172/' },
         { label: 'Florence Morning News Feature — B-29 Test Pilot Profile (June 19, 1988, p. 1 & p. 3)', url: 'https://www.newspapers.com/image/985337243/' },
         { label: 'Myrtle Beach Sun-News — Enola Gay Flight Test Profile (May 16, 1988)', url: 'https://www.newspapers.com/image/807779242/' },
         { label: 'The State Obituary — "Frederick M. Bryant Jr., pilot, tested Enola Gay" (Oct. 21, 1990, p. 4-B)', url: 'https://www.newspapers.com/image/751987847/?article=de1910aa-1f04-4557-9745-db717759e38b' },
@@ -637,12 +750,21 @@
           confidence: 'verified'
         },
         {
-          title: 'Clarkton NC Birth, Canadian Wartime Years & 1998 Baltimore Sun Tribute',
-          text: 'Her February 18, 1998 Baltimore Sun obituary clipping (which ends mid-sentence in the saved scan) records her 1906 birth in Clarkton, N.C., wartime years in Toronto and New Brunswick hosting younger couples, daughter-in-law Mary Bryant’s tribute to their Southern hospitality, and death on January 30 at age 91 at Pickersgill Retirement Home in Towson.',
+          title: 'Clarkton NC Birth, Canadian Wartime Years & Complete 1998 Baltimore Sun Obituary',
+          text: 'Her complete February 18, 1998 Baltimore Sun obituary (p. 24) records her 1906 birth in Clarkton, N.C., two years at USC and teaching prior to marriage, wartime years in Toronto and New Brunswick hosting younger couples, Stoneleigh home, Murrells Inlet retirement, DAR / Colonial Dames XVII Century / Magna Carta Dames / Waccamaw Garden Club memberships, and surviving son Frederic M. Bryant III (Ruxton), daughter Karen Prelip (Murrells Inlet, SC), sister Sara W. Knight (Raleigh, NC), brother ret. Lt. Col. John H. Wooten III (Port Republic, MD), 5 grandchildren, and 11 great-grandchildren.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/martha-wooten-bryant-1929-state-wedding.jpg',
+          thumb: 'sources/thumbs/martha-wooten-bryant-1929-state-wedding.jpg',
+          title: 'Wooten–Bryant Wedding Report (Kershaw, SC) — Nov. 18, 1929 The State',
+          year: 1929,
+          type: 'newspaper',
+          citation: 'The State (Columbia, SC), Monday, November 18, 1929, p. 3 (Newspapers.com)',
+          notes: 'Kershaw dispatch reporting Saturday wedding (Nov. 16 vs. Nov. 9 license return) at aunt & uncle Dr. and Mrs. W. C. McDowell’s home, naming [sister] Miss Sara Wooten of Guyton, GA and groom’s family.'
+        },
         {
           file: 'sources/fred-bryant-jr-1990-state-obit.jpg',
           thumb: 'sources/thumbs/fred-bryant-jr-1990-state-obit.jpg',
@@ -664,11 +786,11 @@
         {
           file: 'sources/inez-wooten-bryant-1998-sun-obit.jpg',
           thumb: 'sources/thumbs/inez-wooten-bryant-1998-sun-obit.jpg',
-          title: 'Inez (Wooten) Bryant — Feb. 18, 1998 Baltimore Sun Obituary',
+          title: 'Inez W. Bryant, 91, Homemaker — Complete Feb. 18, 1998 Baltimore Sun Obituary',
           year: 1998,
           type: 'newspaper',
           citation: 'The Baltimore Sun, Feb. 18, 1998, p. 24 (Newspapers.com)',
-          notes: 'The printed name is Inez W. Bryant. The clipping is incomplete.'
+          notes: 'Complete two-column obituary recording Jan. 30, 1998 death at Pickersgill Retirement Home, Clarkton NC birth, USC, wartime Canada, Stoneleigh & Murrells Inlet years, son Frederic M. Bryant III, daughter Karen Prelip, sister Sara W. Knight, and brother Lt. Col. John H. Wooten III.'
         },
         {
           file: 'sources/bryant-wooten-1929-sc-marriage.jpg',
@@ -707,12 +829,13 @@
           notes: 'Lines 5–8. The house number is overwritten.'
         }
       ],
-      chartNotes: 'The 1930 schedule gives North Carolina. The 1940 schedule gives South Carolina. The 1998 notice is incomplete.',
+      chartNotes: 'Complete Feb. 18, 1998 Baltimore Sun obituary and Nov. 18, 1929 State wedding report now archived. Note minor date discrepancy between Nov. 9 marriage return and Nov. 18 State dispatch ("high noon Saturday" = Nov. 16).',
       nextLookups: [
         'Trace Martha Inez Wooten’s parents in 1910–1920 Clarkton, Bladen County, North Carolina censuses.'
       ],
       sources: [
-        { label: 'The Baltimore Sun Obituary — Inez (Wooten) Bryant (Feb. 18, 1998, p. 24)', url: 'https://www.newspapers.com/image/172691248/?article=799ac4d2-e473-407d-ba72-c174700a1bd0' },
+        { label: 'The Baltimore Sun Obituary — Inez W. Bryant (Feb. 18, 1998, p. 24)', url: 'https://www.newspapers.com/image/172691248/' },
+        { label: 'The State — Wooten–Bryant Wedding Report (Nov. 18, 1929, p. 3)', url: 'https://www.newspapers.com/image/748540172/' },
         { label: 'Kershaw County, SC Marriage Record (Nov. 9, 1929)', url: 'https://www.ancestry.com/' },
         { label: '1930, 1940 & 1950 U.S. Federal Censuses (Camden, SC & Towson, MD)', url: 'https://www.ancestry.com/' }
       ]
@@ -865,35 +988,45 @@
 
     {
       id: 'malcolm-m-bryant',
-      name: 'Maj. Malcolm McMillan Bryant Sr., U.S. Army',
+      name: 'Maj. Malcolm McMillan "Mac" Bryant Sr., U.S. Army',
+      nicknames: ['Mac'],
       dates: 'July 14, 1905 – Dec. 9, 2000',
       birthYear: 1905,
       deathYear: 2000,
-      birthPlace: 'South Carolina',
+      birthPlace: 'Wilmington, North Carolina',
       deathPlace: 'Murrells Inlet, South Carolina',
       branch: 'bryant',
       generation: 3,
-      status: 'strong-lead',
-      tagline: 'U.S. Army Major, brother of Frederic Jr. & correspondent in Winthrop Archives Accession 546',
+      status: 'verified',
+      tagline: 'Retired U.S. Army Major (WWII & Korea), brother of Frederic Jr. & correspondent in Winthrop Archives Accession 546',
       summary:
-        'Second son of Frederick Morse Bryant (I) and Lillie Stokes McMillan, born just a year after brother Frederic Morse Bryant Jr., carrying his mother’s maiden name as his middle name. Served as a Major in the U.S. Army, corresponded with brother Frederic Jr. in family letters preserved at Winthrop University Archives (Accession 546), lived to age 95 in Murrells Inlet, South Carolina, and is buried at Belin Memorial Cemetery.',
+        'Second son of Frederick Morse Bryant (I) and Lillie Stokes McMillan, born July 14, 1905 in Wilmington, North Carolina. Retired as a Major from the U.S. Army in 1959 after service in North Africa, Italy, Germany, and Korea. Married Catherine DeLoache of Camden for 56 years (sons Malcolm M. Jr. & Benjamin D.) and later Margaret McKenzie Harris for 15 years; died December 9, 2000 at age 95 in Murrells Inlet, South Carolina, with graveside inurnment at Belin Cemetery.',
       tidbits: [
+        {
+          title: 'WWII & Korea Army Career (Retired 1959) & Dec. 11, 2000 Sun News Obituary',
+          text: 'His December 11, 2000 Myrtle Beach Sun News obituary verifies his July 14, 1905 Wilmington, N.C. birth, parents Fred M. and Lillie McMillan Bryant, U.S. Army service in North Africa, Italy, Germany, and Korea (retiring 1959), VFW Post 1042, Belin UMC, surviving sons Malcolm M. Jr. & Benjamin D., brother Franklin D. Bryant, and Belin Cemetery inurnment.',
+          confidence: 'verified'
+        },
         {
           title: 'Brother & Correspondent in Winthrop Accession 546',
           text: 'Family letters exchanged with elder brother Frederic Morse Bryant Jr. survive in Winthrop University’s Louise Pettus Archives (Accession 546), anchoring the brotherhood of the seven Bryant sons.',
-          confidence: 'strong-lead'
-        },
-        {
-          title: 'Lived to Age 95 & Buried at Belin Cemetery',
-          text: 'Born July 14, 1905 and died December 9, 2000 in Murrells Inlet, South Carolina; interred at Belin Cemetery.',
-          confidence: 'strong-lead'
+          confidence: 'verified'
         }
       ],
-      chartNotes: 'The reported biographical details need independent records. A relative’s notice may establish a name without confirming the dates.',
+      chartNotes: 'Birthplace (Wilmington, NC), dates, military theaters, marriages, and Belin Cemetery inurnment verified by his Dec. 11, 2000 Myrtle Beach Sun News obituary (p. 9C).',
       nextLookups: [
-        'Review Maj. Malcolm McMillan Bryant Sr.’s December 2000 South Carolina obituary and Winthrop Accession 546 letters for any mention of nephew Fred III in Maryland.'
+        'Review Winthrop Accession 546 letters for additional family correspondence.'
       ],
       documents: [
+        {
+          file: 'sources/malcolm-m-bryant-2000-sunnews-obit.jpg',
+          thumb: 'sources/thumbs/malcolm-m-bryant-2000-sunnews-obit.jpg',
+          title: 'Maj. Malcolm M. "Mac" Bryant Obituary — Dec. 11, 2000 Myrtle Beach Sun News',
+          year: 2000,
+          type: 'newspaper',
+          citation: 'The Sun News (Myrtle Beach, SC), Monday, December 11, 2000, p. 29 / 9C (Newspapers.com)',
+          notes: 'Full obituary confirming July 14, 1905 Wilmington NC birth, Dec. 9, 2000 Murrells Inlet death (age 95), parents Fred M. & Lillie McMillan Bryant, Army service in WWII & Korea, wives Catherine DeLoache & Margaret McKenzie Harris, and Belin Cemetery burial.'
+        },
         {
           file: 'sources/fred-bryant-i-1920-census.jpg',
           thumb: 'sources/thumbs/fred-bryant-i-1920-census.jpg',
@@ -932,6 +1065,7 @@
         }
       ],
       sources: [
+        { label: 'The Sun News (Myrtle Beach) — Malcolm M. Bryant Obituary (Dec. 11, 2000, p. 9C)', url: 'https://www.newspapers.com/image/809165937/' },
         { label: 'Winthrop University Louise Pettus Archives — Accession 546 (Bryant Papers)', url: 'https://www.winthrop.edu/dacus/archives/' },
         { label: 'Find a Grave — Belin Memorial Cemetery (Murrells Inlet, SC)', url: 'https://www.findagrave.com/' }
       ]
@@ -1063,6 +1197,15 @@
       ],
       documents: [
         {
+          file: 'sources/mary-pride-herring-1971-sun-obit.jpg',
+          thumb: 'sources/thumbs/mary-pride-herring-1971-sun-obit.jpg',
+          title: 'Mary P. Herring Death Notice — Mar. 30, 1971 Baltimore Sun',
+          year: 1971,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Tuesday, March 30, 1971, p. C10 / p. 34 (Newspapers.com)',
+          notes: 'Verifies Mar. 28, 1971 death, husband Odie B. Herring, children Mrs. Abbie Rose (Frostburg), Mrs. Fred M. Bryant 3d (Ruxton), Adrian D. Herring (White Hall), and Mrs. Owen R. Thompson (Tucson, AZ), Providence UMC service, and Dulaney Valley Memorial Gardens interment.'
+        },
+        {
           file: 'sources/mary-pride-harris-1907-nc-birth.jpg',
           thumb: 'sources/thumbs/mary-pride-harris-1907-nc-birth.jpg',
           title: 'Mary Pride Harris and Odie Boone Herring — delayed birth index, book 13',
@@ -1104,6 +1247,7 @@
         'Trace father Avner Rose Harris and mother’s maiden name in 1900–1920 Sampson County, NC censuses.'
       ],
       sources: [
+        { label: 'The Baltimore Sun — Mary P. Herring Death Notice (Mar. 30, 1971, p. C10)', url: 'https://www.newspapers.com/image/377249561/' },
         { label: 'North Carolina Birth Indexes — Sampson County (Oct. 6, 1907, Avner Rose Harris)', url: 'https://www.ancestry.com/' },
         { label: '1930, 1940 & 1950 U.S. Federal Censuses (Roseboro, NC & Towson, MD)', url: 'https://www.ancestry.com/' },
         { label: 'Find a Grave — Dulaney Valley Memorial Gardens, Timonium, MD', url: 'https://www.findagrave.com/' }
@@ -1118,30 +1262,39 @@
       birthYear: 1902,
       deathYear: 1999,
       birthPlace: 'Roseboro, NC',
-      deathPlace: 'North Carolina',
+      deathPlace: 'Clinton, North Carolina',
       branch: 'herring',
       generation: 3,
-      status: 'strong-lead',
+      status: 'verified',
       tagline: 'Sister of Odie Boone Herring who lived to age 96, extending the five-generation Herring longevity streak',
       summary:
-        'Elder sister of Isoline and younger sister of Odie Boone Herring, born July 3, 1902 in Roseboro, Sampson County, North Carolina to Adrian and Rosa Myrtle Herring. Married Bryon Lenon Fisher and lived to age 96, passing away April 13, 1999 — part of the extraordinary five-generation centenarian and near-centenarian streak running down from Isaiah Warren I.',
+        'Elder sister of Odie Boone Herring and Isoline Herring Griffin, born July 3, 1902 in Roseboro, Sampson County, North Carolina to Adrian and Rosa Myrtle Herring. Married Bryon Lenon Fisher, worked in real estate and farming in Roseboro, and died April 13, 1999 at Sampson Regional Medical Center in Clinton at age 96 (buried Roseboro Cemetery).',
       tidbits: [
         {
           title: 'Lived to Age 96 in the Herring Longevity Dynasty',
-          text: 'Reaching age 96 alongside younger sister Isoline (age 104) and mother Rosa Myrtle (age 90), Janie exemplifies the remarkable five-generation Sampson County longevity run stretching back to Elizabeth Ann McPhail (reported age 102), Pheroba Warren (~99), and Isaiah Warren I (~99).',
-          confidence: 'strong-lead'
+          text: 'Her April 14, 1999 Fayetteville Observer-Times obituary confirms her death at age 96 on April 13, 1999, Roseboro UMC membership, real-estate and farming career, daughter Iris F. Goodwin, son Lenon H. Fisher, surviving sister Isoline H. Griffin, five grandchildren, six great-grandchildren, and Roseboro Cemetery burial.',
+          confidence: 'verified'
         },
         {
           title: 'Married Bryon Lenon Fisher',
-          text: 'Remained rooted in North Carolina after marrying Bryon Lenon Fisher while brother Odie relocated north to Towson, Maryland.',
-          confidence: 'strong-lead'
+          text: 'Remained rooted in Roseboro, North Carolina at 313 E. Roseboro St. while brother Odie relocated north to Towson, Maryland.',
+          confidence: 'verified'
         }
       ],
-      chartNotes: 'The reported biographical details need independent records. A relative’s notice may establish a name without confirming the dates.',
+      chartNotes: 'Death date, age 96, residence (313 E. Roseboro St.), surviving children, sister Isoline H. Griffin, and Roseboro Cemetery burial verified by her Apr. 14, 1999 Fayetteville Observer-Times obituary.',
       nextLookups: [
-        'Record cemetery and surviving Fisher descendants from Janie’s April 1999 North Carolina obituary.'
+        'Obtain Sampson County birth return for July 3, 1902 if desired.'
       ],
       documents: [
+        {
+          file: 'sources/janie-herring-fisher-1999-fayetteville-obit.jpg',
+          thumb: 'sources/thumbs/janie-herring-fisher-1999-fayetteville-obit.jpg',
+          title: 'Mrs. Janie H. Fisher Obituary — Apr. 14, 1999 Fayetteville Observer-Times',
+          year: 1999,
+          type: 'newspaper',
+          citation: 'The Fayetteville Observer-Times (NC), Wednesday, April 14, 1999, p. 4B / p. 18 (Newspapers.com)',
+          notes: 'Verifies Apr. 13, 1999 death at age 96 in Clinton, Roseboro UMC, daughter Iris F. Goodwin, son Lenon H. Fisher, sister Isoline H. Griffin, and Roseboro Cemetery burial.'
+        },
         {
           file: 'sources/rosa-myrtle-herring-1966-nc-death-cert.jpg',
           thumb: 'sources/thumbs/rosa-myrtle-herring-1966-nc-death-cert.jpg',
@@ -1153,6 +1306,7 @@
         }
       ],
       sources: [
+        { label: 'The Fayetteville Observer-Times — Mrs. Janie H. Fisher Obituary (Apr. 14, 1999, p. 4B)', url: 'https://www.newspapers.com/image/1390462086/' },
         { label: 'Find a Grave / North Carolina Vital Records (Janie Carolyn Herring Fisher)', url: 'https://www.findagrave.com/' },
         { label: 'FamilySearch — Sampson County, NC Records', url: 'https://www.familysearch.org/' }
       ]
@@ -1169,22 +1323,34 @@
       deathPlace: 'Clinton, NC',
       branch: 'herring',
       generation: 3,
-      status: 'strong-lead',
-      tagline: 'Proposed daughter of Adrian and Myrtle Herring',
-      summary: 'Verify the birth and family connection in the Sampson County registers before comparing ages across generations.',
+      status: 'verified',
+      tagline: 'Centenarian sister of Odie Boone Herring (age 104, d. Mar. 6, 2011)',
+      summary: 'Youngest daughter of Adrian and Rosa Myrtle Herring of Roseboro, North Carolina, named in mother Myrtle’s 1966 obituary, brother Odie’s 1982 Baltimore Sun obituary, and sister Janie’s 1999 obituary. Died March 6, 2011 in Clinton, North Carolina at age 104; buried at Clinton Cemetery.',
       tidbits: [
         {
-          title: 'Named Surviving Sister in Odie Boone Herring’s 1982 Baltimore Sun Obituary',
-          text: 'Odie Boone Herring’s August 1, 1982 Baltimore Sun obituary names surviving sister "Isolene Griffin" of Roseboro, N.C. (alongside sister Jane Fisher); exact 1906–2011 birth and age-104 death records await Sampson County vital documentation.',
-          confidence: 'strong-lead'
+          title: 'Centenarian Verified Across Four Family Obituaries (1966–2011)',
+          text: 'Named as surviving daughter/sister across Myrtle H. Herring’s 1966 obituary, Odie Boone Herring’s 1982 Baltimore Sun obituary, and Janie H. Fisher’s 1999 obituary; her own March 7, 2011 Fayetteville Observer obituary confirms her death at age 104 on March 6, 2011 (2550 Roseboro Highway, Clinton), surviving son Jack, four grandchildren, and four great-grandchildren.',
+          confidence: 'verified'
         }
       ],
-      chartNotes: 'The reported biographical details need independent records. A relative’s notice may establish a name without confirming the dates.',
+      documents: [
+        {
+          file: 'sources/isoline-herring-griffin-2011-fayetteville-obit.jpg',
+          thumb: 'sources/thumbs/isoline-herring-griffin-2011-fayetteville-obit.jpg',
+          title: 'Mrs. Adrian Isoline Herring Griffin (Age 104) Obituary — Mar. 7, 2011 Fayetteville Observer',
+          year: 2011,
+          type: 'newspaper',
+          citation: 'The Fayetteville Observer (NC), Monday, March 7, 2011, p. 5B / p. 13 (Newspapers.com)',
+          notes: 'Verifies Mar. 6, 2011 death at age 104 in Clinton, NC (2550 Roseboro Highway), surviving son Jack, four grandchildren, four great-grandchildren, and Clinton Cemetery burial.'
+        }
+      ],
+      chartNotes: 'Verified by Mar. 7, 2011 Fayetteville Observer obituary (age 104) and corroborated as daughter/sister across 1966, 1982, and 1999 family obituaries.',
       nextLookups: [
-        'Archive full Clinton, NC obituary (March 2011) for complete family and civic details.'
+        'Obtain Sampson County birth return for exact 1906 birthday.'
       ],
       sources: [
-        { label: 'Sampson Independent / Legacy.com Obituary (Mar. 2011, Clinton, NC)', url: 'https://www.legacy.com/' },
+        { label: 'The Fayetteville Observer — Adrian H. Griffin Obituary (Mar. 7, 2011, p. 5B)', url: 'https://www.newspapers.com/image/1393692826/' },
+        { label: 'The Fayetteville Observer — Myrtle H. Herring Obituary (Dec. 12, 1966, p. 10B)', url: 'https://www.newspapers.com/image/1390829570/' },
         { label: 'Find a Grave — Sampson County, NC (Adrian Isoline Herring Griffin)', url: 'https://www.findagrave.com/' }
       ]
     },
@@ -1199,19 +1365,19 @@
       deathPlace: 'Roseboro, North Carolina',
       branch: 'herring',
       generation: 3,
-      status: 'strong-lead',
-      tagline: 'Naval officer with a proposed Sampson County family connection',
+      status: 'verified',
+      tagline: 'North Carolina’s only WWII Naval Medal of Honor recipient (LCI(G) 449 at Iwo Jima)',
       summary:
-        'The family connection depends on the proposed father of Troy Herring. His certificate gives initials that do not match Rufus King Herring.',
+        'Born June 11, 1921 in Roseboro, North Carolina, son of Troy I. Herring and Susan Geddie Herring (Davidson College B.S. ’42). Awarded the Congressional Medal of Honor by President Truman in 1945 for commanding rocket gunboat LCI(G) 449 off Iwo Jima on Feb. 17, 1945 despite critical wounds; died January 31, 1996 at age 74 in Roseboro. Collateral Sampson County kinship to Odie Boone Herring rests on resolving Troy I. Herring’s father ("R-T. Herring" vs. Rufus King Herring Sr.).',
       tidbits: [
         {
-          title: 'Medal of Honor Action Off Iwo Jima Aboard LCI(G) 449 (Sept. 6, 1945 News & Observer)',
-          text: 'The September 6, 1945 Raleigh News & Observer (p. 12, AP dispatch from Washington) documents Lt. Rufus G. Herring of Roseboro receiving the Medal of Honor for commanding rocket gunboat LCI(G) 449 two days before the Iwo Jima landings — critically wounded twice yet returning to the helm and rallying his crew from empty shell cases to keep firing.',
+          title: 'Medal of Honor Action Off Iwo Jima Aboard LCI(G) 449 (1945 Press & 1996 Obituary)',
+          text: 'Documented across both the September 6, 1945 Fayetteville Observer front page and Raleigh News & Observer (p. 12), plus his Feb. 1, 1996 News & Observer portrait obituary: North Carolina’s only Naval Medal of Honor recipient (one of 35 Navy WWII recipients and the only officer at Iwo Jima), who propped himself against empty shell cases at the helm of LCI(G) 449 while critically wounded to keep firing.',
           confidence: 'verified'
         },
         {
-          title: 'Proposed Sampson County Collateral Kinship Pending Troy Herring Parentage Proof',
-          text: 'Connecting Lt. Cmdr. Rufus Geddie Herring as 2nd cousin to Odie Boone Herring depends on confirming Rufus King Herring I as father of Troy Isaiah Herring — currently conflicted by "R-T. Herring" on Troy’s 1935 death certificate.',
+          title: 'Proposed Sampson County Collateral Kinship & 1931 R. K. Herring Link',
+          text: 'Brother R. K. Herring’s March 1931 obituary proves Troy I. Herring had a brother Rufus King Herring, supporting (though not yet formally proving via civil/estate record) father Rufus King Herring Sr. against the typed "R-T. Herring" on Troy’s 1935 death certificate.',
           confidence: 'strong-lead'
         }
       ],
@@ -1224,19 +1390,36 @@
           type: 'newspaper',
           citation: 'The News & Observer (Raleigh, NC), Sept. 6, 1945, p. 12 (Newspapers.com)',
           notes: 'The caption names the lieutenant and his vessel. It supplies no genealogical connection.'
+        },
+        {
+          file: 'sources/rufus-herring-1945-fayetteville-moh.jpg',
+          thumb: 'sources/thumbs/rufus-herring-1945-fayetteville-moh.jpg',
+          title: 'Navy Awards Rufus Herring Medal Of Honor (Front Page) — Sept. 6, 1945 Fayetteville Observer',
+          year: 1945,
+          type: 'newspaper',
+          citation: 'The Fayetteville Observer (NC), Thursday, September 6, 1945, p. 1 (Newspapers.com)',
+          notes: 'Front-page dispatch recounting Lt. (jg) Rufus G. Herring’s Feb. 17, 1945 pre-invasion Iwo Jima action aboard LCI(G) 449 and Presidential Unit Citation to LCI(G) Group 8.'
+        },
+        {
+          file: 'sources/rufus-herring-1996-newsobserver-obit.jpg',
+          thumb: 'sources/thumbs/rufus-herring-1996-newsobserver-obit.jpg',
+          title: 'R. Geddie Herring Portrait Obituary — Feb. 1, 1996 News & Observer',
+          year: 1996,
+          type: 'newspaper',
+          citation: 'The News and Observer (Raleigh, NC), Thursday, February 1, 1996, p. 6B / p. 20 (Newspapers.com)',
+          notes: 'Full portrait obituary confirming June 11, 1921 birth, Jan. 31, 1996 death (age 74), parents Troy I. & Susan Geddie Herring, Davidson ’42, Medal of Honor, wife Lt. Virginia Lee Higgs, children, and Order of the Long Leaf Pine.'
         }
       ],
       chartNotes:
-        'The portrait does not document a cousin relationship. Verify parentage through marriage and probate records.',
+        'Identity, parents Troy I. & Susan Geddie Herring, and Medal of Honor career verified by 1945 and 1996 NC press scans; exact cousin degree to Odie Boone Herring awaits formal proof of Troy I. Herring’s father.',
       nextLookups: [
         'Archive full official Medal of Honor citation and Naval History and Heritage Command photos of USS LCI(G)-449.'
       ],
       sources: [
+        { label: 'The Fayetteville Observer — Front-Page Medal of Honor Coverage (Sept. 6, 1945, p. 1)', url: 'https://www.newspapers.com/image/1385726460/' },
+        { label: 'The News & Observer — R. Geddie Herring Portrait Obituary (Feb. 1, 1996, p. 6B)', url: 'https://www.newspapers.com/image/656863173/' },
         { label: 'The News & Observer — Lt. Rufus G. Herring Medal of Honor Portrait (Sept. 6, 1945, p. 12)', url: 'https://www.newspapers.com/' },
-        { label: 'Fayetteville Observer — Front-Page Medal of Honor Coverage (Sept. 1945, p. 1)', url: 'https://www.newspapers.com/image/1385726460/' },
-        { label: 'Congressional Medal of Honor Society — Rufus Geddie Herring Citation', url: 'https://www.cmohs.org/' },
-        { label: 'Naval History and Heritage Command (USS LCI(G)-449 at Iwo Jima)', url: 'https://www.history.navy.mil/' },
-        { label: 'NCpedia / North Carolina Highway Historical Marker — Rufus G. Herring', url: 'https://www.ncpedia.org/' }
+        { label: 'Congressional Medal of Honor Society — Rufus Geddie Herring Citation', url: 'https://www.cmohs.org/' }
       ]
     },
 
@@ -1591,6 +1774,15 @@
       ],
       documents: [
         {
+          file: 'sources/rosa-myrtle-herring-1966-fayetteville-obit.jpg',
+          thumb: 'sources/thumbs/rosa-myrtle-herring-1966-fayetteville-obit.jpg',
+          title: 'Mrs. Myrtle H. Herring Obituary — Dec. 12, 1966 Fayetteville Observer',
+          year: 1966,
+          type: 'newspaper',
+          citation: 'The Fayetteville Observer (NC), Monday, December 12, 1966, p. 10B / p. 26 (Newspapers.com)',
+          notes: 'Verifies Dec. 11, 1966 death at age 90, Roseboro Methodist Church funeral & Roseboro Cemetery burial, daughters Janie Fisher & Isolene Griffin, son Oddie Boone Herring (Towson, MD), sisters Anna Matthews & Lossie Fisher, and brother Hannibal Herring.'
+        },
+        {
           file: 'sources/joseph-boon-herring-1922-nc-death-cert.jpg',
           thumb: 'sources/thumbs/joseph-boon-herring-1922-nc-death-cert.jpg',
           title: 'Pvt. Joseph "Boon" Herring — 1922 NC Certificate of Death',
@@ -1623,6 +1815,7 @@
         'Archive any surviving 1966 Sampson Independent obituary listing Towson, MD son Odie Boone Herring.'
       ],
       sources: [
+        { label: 'The Fayetteville Observer — Mrs. Myrtle H. Herring Obituary (Dec. 12, 1966, p. 10B)', url: 'https://www.newspapers.com/image/1390829570/' },
         { label: 'North Carolina Certificate of Death — Rosa Myrtle Herring (Dec. 11, 1966)', url: 'https://www.ancestry.com/' },
         { label: 'Sampson County, NC Marriage Register (Sept. 19, 1900)', url: 'https://www.ancestry.com/' },
         { label: 'Find a Grave — Sampson County, NC (Rosa Myrtle Herring, 1876–1966)', url: 'https://www.findagrave.com/' }
@@ -1640,22 +1833,49 @@
       branch: 'herring',
       generation: 4,
       status: 'conflict',
-      tagline: 'Roseboro mill owner whose father’s initials require further research',
+      tagline: 'Roseboro cotton mill manufacturer & brother of R. K. Herring Jr. (father "R-T." vs. Rufus King Sr. unresolved)',
       summary:
-        'Troy’s death certificate gives Roseboro as his home, Sampson County as his birthplace and age 52. He died of coronary thrombosis on October 22, 1935 at Memorial Hospital in Reidsville.',
+        'Educated at Newton Grove Academy and State College (NC State), Troy I. Herring was a prominent Roseboro banker, lumberman, cotton ginner, and mill owner. Died of coronary thrombosis on October 22, 1935 at Memorial Hospital in Reidsville, age 52. Brother R. K. Herring’s March 1931 obituary links Troy to brother Rufus King Herring and five identical sisters — supporting Rufus King Herring Sr. as father against the typed "R-T. Herring" on Troy’s 1935 death certificate.',
       tidbits: [
         {
-          title: '1935 NC Certificate of Death Corrects Secondary 1945 Claims',
-          text: 'North Carolina Death Certificate #110 ("Mr Troy Isiah Herring") documents his occupation as mill owner in Roseboro and confirms death at age 52 from coronary thrombosis on October 22, 1935 at Memorial Hospital in Reidsville (buried Roseboro) — nearly a decade earlier than secondary "1945" estimates.',
+          title: '1935 Obituaries & Death Certificate Correct Secondary "1945" Claims',
+          text: 'Both the Oct. 23, 1935 Fayetteville Observer (p. 1) and Oct. 24, 1935 Raleigh News & Observer (p. 2) corroborate NC Death Certificate #110: Troy I. Herring, 52, died Oct. 22, 1935 at Memorial Hospital in Reidsville following a heart attack while visiting relatives, leaving widow, sons Troy Marvin & Rufus Geddie Herring, and five sisters (Mrs. J. Henry Highsmith, Vara, Eugenia, Mary Belle Herring of Raleigh, and Mrs. James B. Sloo of Memphis).',
           confidence: 'verified'
         },
         {
-          title: 'Father Field "R-T. Herring" Leaves Collateral MOH Kinship Open',
-          text: 'Field 13 of his 1935 death certificate types his father as "R-T. Herring" (mother "D-Know"), conflicting with the proposed identification of Rufus King Herring I and requiring a marriage or census record to verify the collateral cousin link.',
+          title: 'Breakthrough: Brother R. K. Herring’s 1931 Obituary Points Toward Father Rufus King Herring Sr.',
+          text: 'The March 28, 1931 Fayetteville Observer obituary of R. K. Herring (d. San Francisco, CA) names "one brother, Troy I. Herring of Roseboro" and the exact same five sisters — explaining how "R. K. Herring" was likely misread as "R-T. Herring" on Troy’s 1935 death certificate while still awaiting a primary Sampson County census/estate record naming parents.',
           confidence: 'strong-lead'
         }
       ],
       documents: [
+        {
+          file: 'sources/troy-isaiah-herring-1935-fayetteville-obit.jpg',
+          thumb: 'sources/thumbs/troy-isaiah-herring-1935-fayetteville-obit.jpg',
+          title: 'Troy I. Herring Dies Reidsville (Front Page) — Oct. 23, 1935 Fayetteville Observer',
+          year: 1935,
+          type: 'newspaper',
+          citation: 'The Fayetteville Observer (NC), Wednesday, October 23, 1935, p. 1 (Newspapers.com)',
+          notes: 'Front-page obituary noting Roseboro Masonic Lodge No. 585, Rotary Club, farming, cotton ginning and other businesses, widow, sons Troy Marvin & Geddie Herring, and five sisters.'
+        },
+        {
+          file: 'sources/troy-isaiah-herring-1935-newsobserver-obit.jpg',
+          thumb: 'sources/thumbs/troy-isaiah-herring-1935-newsobserver-obit.jpg',
+          title: 'Troy I. Herring Obituary — Oct. 24, 1935 Raleigh News & Observer',
+          year: 1935,
+          type: 'newspaper',
+          citation: 'The News and Observer (Raleigh, NC), Thursday, October 24, 1935, p. 2 (Newspapers.com)',
+          notes: 'Records Newton Grove Academy & State College education, banking/lumber career, sons Troy Marvin & Rufus Geddie Herring, five sisters, and active/honorary pallbearers.'
+        },
+        {
+          file: 'sources/rufus-k-herring-1931-fayetteville-obit.jpg',
+          thumb: 'sources/thumbs/rufus-k-herring-1931-fayetteville-obit.jpg',
+          title: 'Brother R. K. Herring Obituary (Names Troy I. Herring & 5 Sisters) — Mar. 28, 1931 Fayetteville Observer',
+          year: 1931,
+          type: 'newspaper',
+          citation: 'The Fayetteville Observer (NC), Saturday, March 28, 1931, p. 2 (Newspapers.com)',
+          notes: 'Genealogical bridge proving Rufus K. Herring (d. Mar. 19, 1931 in San Francisco) was Troy I. Herring’s brother alongside the exact same five sisters — pointing toward father Rufus King Herring Sr.'
+        },
         {
           file: 'sources/troy-isaiah-herring-1935-nc-death-cert.jpg',
           thumb: 'sources/thumbs/troy-isaiah-herring-1935-nc-death-cert.jpg',
@@ -1667,11 +1887,13 @@
         }
       ],
       chartNotes:
-        'Field 13 reads R-T. Herring. The chart’s proposed father, Rufus King Herring I, has different initials. This relationship and the resulting cousin links remain unresolved.',
-      nextLookups: ['Check Troy’s original marriage return and the Sampson County estate of Rufus King Herring for a named son Troy.'],
+        'Brother R. K. Herring’s Mar. 1931 obituary links Troy I. Herring and all five sisters to Rufus K. Herring, strongly suggesting Field 13 "R-T. Herring" on Troy’s 1935 death cert is a misreading of R. K. Herring Sr.; primary 1900 Sampson County census / estate verification remains open.',
+      nextLookups: ['Check 1900 Sampson County census (with Mrs. Mary F. Herring) and the estate of Rufus King Herring for named sons Troy and Rufus Jr.'],
       sources: [
-        { label: 'North Carolina Certificate of Death — Troy Isaiah Herring (Oct. 22, 1935)', url: 'https://www.ancestry.com/' },
-        { label: 'FamilySearch — Sampson County, NC Census & Vital Records', url: 'https://www.familysearch.org/' }
+        { label: 'The Fayetteville Observer — Troy I. Herring Obituary (Oct. 23, 1935, p. 1)', url: 'https://www.newspapers.com/image/1387887424/' },
+        { label: 'The News & Observer — Troy I. Herring Obituary (Oct. 24, 1935, p. 2)', url: 'https://www.newspapers.com/image/651300710/' },
+        { label: 'The Fayetteville Observer — Brother R. K. Herring Obituary (Mar. 28, 1931, p. 2)', url: 'https://www.newspapers.com/image/1389252312/' },
+        { label: 'North Carolina Certificate of Death — Troy Isaiah Herring (Oct. 22, 1935)', url: 'https://www.ancestry.com/' }
       ]
     },
 
@@ -3272,11 +3494,169 @@
       ].join('\n')
     },
     'inez-wooten-bryant-1998-sun-obit.jpg': {
-      sourceUrl: 'https://www.newspapers.com/image/172691248/?article=799ac4d2-e473-407d-ba72-c174700a1bd0',
+      sourceUrl: 'https://www.newspapers.com/image/172691248/',
       transcript: [
-        '### BALTIMORE SUN • 1998',
-        'Name: Inez W. Bryant',
-        '[The saved clipping ends mid-sentence. The marriage record supplies Wooten.]'
+        '### THE BALTIMORE SUN • FEBRUARY 18, 1998, P. 24',
+        'Headline: Inez W. Bryant, 91, homemaker',
+        'Death: Jan. 30, 1998, of cancer at Pickersgill Retirement Home, Towson, age 91 (memorial service Feb. 3)',
+        'Background: Born 1906 in Clarkton, N.C.; attended Univ. of South Carolina 2 yrs and taught 2 yrs before marrying Frederic M. Bryant Jr.',
+        'Residences: Wartime Canada (Toronto & New Brunswick), Stoneleigh (Baltimore), retired in 1970s to Murrells Inlet, S.C., returned to Baltimore after husband died in 1990',
+        'Societies: DAR, Chicora Chapter Colonial Dames XVII Century, Magna Carta Dames, Waccamaw Garden Club; painted landscapes',
+        'Survivors: Son Frederic M. Bryant III (Ruxton), daughter Karen Prelip (Murrells Inlet, S.C.), sister Sara W. Knight (Raleigh, N.C.), brother ret. Lt. Col. John H. Wooten III (Port Republic), 5 grandchildren, 11 great-grandchildren'
+      ].join('\n')
+    },
+    'martha-wooten-bryant-1929-state-wedding.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/748540172/',
+      transcript: [
+        '### THE STATE (COLUMBIA, SC) • MONDAY, NOVEMBER 18, 1929, P. 3',
+        'Headline: Wooten—Bryant. (Special to The State — Kershaw, Nov. 17)',
+        'Couple: Miss Martha Inez Wooten of Florence & Frederick Morse Bryant, Jr., of Marion and Camden',
+        'Ceremony: High noon Saturday [Nov. 16, 1929; compare Nov. 9 marriage return], Rev. G. P. Watson of Camden officiating, at the home of Dr. and Mrs. W. C. McDowell (bride’s aunt and uncle)',
+        'Honeymoon & home: Motor trip to Asheville, N.C., returning to live at Camden',
+        'Out-of-town guests named: Mrs. F. M. Bryant, Sr. (mother of the bridegroom), Mrs. W. M. Foxworth (grandmother of the bridegroom), Mrs. S. C. Miles (aunt of the bridegroom), J. Edward and Ralph Bryant (all of Marion), Miss Sara Wooten (Guyton, Ga.), Miss Esther DeLoache (Camden), Mrs. T. B. McDowell (Augusta, Ga.), Mrs. Noel Johnson (Florence)'
+      ].join('\n')
+    },
+    'rustin-bryant-2010-sun-lacrosse.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/252375884/',
+      transcript: [
+        '### THE BALTIMORE SUN • THURSDAY, JUNE 10, 2010, P. D6 (VARSITY SPRING ALL-METRO)',
+        'Headline: Boys lacrosse — PLAYER OF THE YEAR: Rustin Bryant (Hereford, senior, attack)',
+        'Photo: Portrait by Gene Sweeney Jr. / Baltimore Sun',
+        'Highlights: State-record 7 goals in Hereford’s 13–9 win over River Hill for its 3rd straight Class 3A-2A state title; 72 goals & 44 assists senior year (129 goals, 72 assists career); 54–4 varsity record with 3 state championships (13 goals in state title wins); committed to play lacrosse at the University of Maryland'
+      ].join('\n')
+    },
+    'fred-bryant-iii-1955-sun-engagement.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/374904576/',
+      transcript: [
+        '### THE BALTIMORE SUN • SUNDAY, JULY 17, 1955, SEC. B, P. 16 (P. 106)',
+        'Headline: Betrothed To Mr. Bryant',
+        'Announcement: Mr. and Mrs. Odie B. Herring of Towson announce the engagement of daughter Miss Mary Herring to Frederic Morse Bryant 3d, son of Mr. and Mrs. Frederic M. Bryant, Jr. of Stoneleigh',
+        'Education: Miss Herring graduated from Woman’s College of the University of North Carolina (Phi Beta Kappa); Mr. Bryant attended Washington and Lee University (Phi Gamma Delta) and is studying at the University of Maryland'
+      ].join('\n')
+    },
+    'alan-m-rose-2019-sun-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/555842658/',
+      transcript: [
+        '### THE BALTIMORE SUN • SATURDAY, APRIL 20, 2019, P. A8',
+        'Headline: Alan M. Rose — Roman Catholic deacon and prison chaplain brought hope to the incarcerated, also was a college English professor (By Frederick N. Rasmussen; includes portrait photo)',
+        'Death: Sunday [Apr. 14, 2019] of cancer at Gilchrist Center Towson, age 88 (resident of Oak Crest Retirement Community, Parkville, since 2015); born Chicago (parents Alvin & Anita Rose)',
+        'Career: U.S. Navy (1950–54), Johns Hopkins B.A. 1956 (Phi Beta Kappa), Columbia M.A./Ph.D.; U.S. Naval Academy faculty (1958–68) and fencing coach at St. John’s College in Annapolis; Frostburg State prof (1968–89)',
+        'Ministry: Ordained permanent deacon 1989; prison chaplain at Md. State Penitentiary & Patuxent; mentored death-row inmate and future DNA exoneree Kirk N. Bloodsworth and brought him into the Catholic Church',
+        'Family: Married 66 years to Abbie Herring Rose ("lived at Sleepy Acres, once the home of Odie Boone Herring, on Autumn Leaf Road in Towson, that dates to 1903"); survived by wife Abbie, son Scott Rose (Frederick, also a deacon), son Dean Rose (Pocatello, Idaho), brother Peter Rose (Durham, N.H.), and four grandchildren'
+      ].join('\n')
+    },
+    'bud-herring-2015-sun-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/263024783/',
+      transcript: [
+        '### THE BALTIMORE SUN • FRIDAY, DECEMBER 18, 2015, P. A16',
+        'Headline: HERRING, Adrian "Bud" Deams',
+        'Death: Dec. 16, 2015, of Whitehall; married 56 years to Ann (née Belz) Herring [newspaper misprints "beloved wife"]',
+        'Survivors: Children Jennifer Herring Beeker (& Jeffrey), John (& Denise), David (& Mary), Christopher & Timothy Herring; sisters Abbie Rose (& Alan), Mary Bryant (& Fredric), Barbara Thompson (& Richard); six grandchildren & one great-grandchild',
+        'Memorials: St. James’ Episcopal Church, 19200 York Road, Parkton, MD 21120'
+      ].join('\n')
+    },
+    'barbara-herring-1961-sun-wedding.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/377631289/',
+      transcript: [
+        '### THE BALTIMORE SUN • SUNDAY, OCTOBER 15, 1961, SEC. B, P. 26 (P. 90)',
+        'Headline: Miss Herring Is Wed',
+        'Couple: Miss Barbara Jane Herring (dau. of Mr. & Mrs. Odie B. Herring, Towson) & Owen Richard Thompson (son of Mr. & Mrs. Owen P. Thompson, Canton, Mass.)',
+        'Ceremony: Sept. 23 [1961], Providence Methodist Church, Rev. James P. Archibald officiating',
+        'Bridal party: Sister Mrs. Frederick M. Bryant (matron of honor), Alfred Woodward (best man), brother Adrian Herring & John Goodyear (ushers)'
+      ].join('\n')
+    },
+    'malcolm-m-bryant-2000-sunnews-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/809165937/',
+      transcript: [
+        '### THE SUN NEWS (MYRTLE BEACH, SC) • MONDAY, DECEMBER 11, 2000, P. 29 (9C)',
+        'Headline: MURRELLS INLET — Malcolm M. Bryant',
+        'Subject: Retired Army Maj. Malcolm McMillan "Mac" Bryant, 95, died Saturday Dec. 9, 2000 at home',
+        'Birth & parents: Born July 14, 1905 in Wilmington, N.C., son of late Fred M. & Lillie McMillan Bryant',
+        'Military: Retired from U.S. Army in 1959 after service in North Africa, Italy, Germany, and Korea; VFW Post 1042, past president Retired Officers Assn., Belin UMC',
+        'Survivors: Sons Malcolm M. Jr. (Albuquerque) & Benjamin D. (West Palm Beach) from 56-yr marriage to late Catherine DeLoache of Camden; 2nd wife of 15 yrs Margaret McKenzie Harris Bryant; [5 stepchildren, listed as a daughter & four sons]; brother Franklin D. Bryant (Murrells Inlet); graveside inurnment Belin Cemetery'
+      ].join('\n')
+    },
+    'mary-pride-herring-1971-sun-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/377249561/',
+      transcript: [
+        '### THE BALTIMORE SUN • TUESDAY, MARCH 30, 1971, P. C10 (P. 34)',
+        'Headline: HERRING',
+        'Subject: Mary P. Herring, died March 28, 1971; beloved wife of Odie B. Herring',
+        'Children: Mrs. Abbie Rose (Frostburg, Md.), Mrs. Fred M. Bryant, 3d (Ruxton, Md.), Mr. Adrian D. Herring (White Hall, Md.), and Mrs. Owen R. Thompson (Tucson, Ariz.)',
+        'Service & burial: Providence United Methodist Church (Providence Rd. at Seminary Ave.), Tuesday 1 p.m.; interment Dulaney Valley Memorial Gardens'
+      ].join('\n')
+    },
+    'janie-herring-fisher-1999-fayetteville-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/1390462086/',
+      transcript: [
+        '### THE FAYETTEVILLE OBSERVER-TIMES (NC) • WEDNESDAY, APRIL 14, 1999, P. 4B (P. 18)',
+        'Headline: Mrs. Janie H. Fisher',
+        'Subject: Mrs. Janie Herring Fisher, 96, of 313 E. Roseboro St., Roseboro, died Tuesday [Apr. 13, 1999] at Sampson Regional Medical Center, Clinton',
+        'Career & church: Roseboro United Methodist Church; worked in real estate and farming',
+        'Survivors: Daughter Iris F. Goodwin (Roseboro), son Lenon H. Fisher (Roseboro), sister Isoline H. Griffin (Clinton), 5 grandchildren, 6 great-grandchildren; burial Roseboro Cemetery'
+      ].join('\n')
+    },
+    'isoline-herring-griffin-2011-fayetteville-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/1393692826/',
+      transcript: [
+        '### THE FAYETTEVILLE OBSERVER (NC) • MONDAY, MARCH 7, 2011, P. 5B (P. 13)',
+        'Headline: Adrian H. Griffin',
+        'Subject: Mrs. Adrian Isoline Herring Griffin, 104, of 2550 Roseboro Highway, Clinton, died Sunday March 6, 2011',
+        'Survivors & burial: Son Jack, 4 grandchildren, 4 great-grandchildren; Royal-Hall Funeral Home, private graveside service at Clinton Cemetery'
+      ].join('\n')
+    },
+    'rufus-herring-1945-fayetteville-moh.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/1385726460/',
+      transcript: [
+        '### THE FAYETTEVILLE OBSERVER (NC) • THURSDAY, SEPTEMBER 6, 1945, P. 1',
+        'Headline: Navy Awards Rufus Herring Medal Of Honor (AP dispatch, Washington, Sept. 6)',
+        'Action: Lieut. Rufus G. Herring of Roseboro, N.C., commanding rocket gunboat LCI(G) 449 two days before the Iwo Jima landings, held his disabled, burning vessel in position despite critical wounds — propping himself against empty shell cases at the helm to rally his crew; Presidential Unit Citation also awarded to LCI(G) Group 8'
+      ].join('\n')
+    },
+    'rufus-herring-1996-newsobserver-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/656863173/',
+      transcript: [
+        '### THE NEWS AND OBSERVER (RALEIGH, NC) • THURSDAY, FEBRUARY 1, 1996, P. 6B (P. 20)',
+        'Headline: R. GEDDIE HERRING (with portrait photo)',
+        'Subject: R. Geddie Herring, 74, of Roseboro — North Carolina’s only Naval Medal of Honor recipient — died Jan. 31, 1996; born June 11, 1921 in Roseboro, son of late Susan Geddie Herring and Troy I. Herring',
+        'Military & career: Roseboro HS, Davidson College B.S. ’42, Ensign commanding LCI 449 in Central Pacific; awarded Medal of Honor by President Truman in 1945 (1 of 35 WWII Navy recipients, only officer at Iwo Jima); married Navy Nurse Lt. Virginia Lee Higgs while convalescing; disability discharge 1947; Roseboro business & civic leader, Sampson County Board of Education chair, National Guard Armory named in his honor Oct. 1995, Order of the Long Leaf Pine Jan. 1996',
+        'Survivors: Wife Virginia Lee, daughter Martha Susan (Kinston), sons Geddie Maxwell & Stanley Bruce (Raleigh), grandson Geddie Maxwell II, five nephews (preceded by infant daughter Virginia Elaine)'
+      ].join('\n')
+    },
+    'rosa-myrtle-herring-1966-fayetteville-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/1390829570/',
+      transcript: [
+        '### THE FAYETTEVILLE OBSERVER (NC) • MONDAY, DECEMBER 12, 1966, P. 10B (P. 26)',
+        'Dateline: ROSEBORO [MRS. MYRTLE H. HERRING]',
+        'Subject: Mrs. Myrtle H. Herring, 90, of Roseboro, died Sunday [Dec. 11, 1966]; Roseboro Methodist Church, Order of Eastern Star; burial Roseboro Cemetery',
+        'Survivors: Daughters Mrs. Janie Fisher (Roseboro) & Mrs. Isolene Griffin (Rt. 1, Clinton); son Oddie Boone Herring (Towson, Md.); sisters Mrs. Anna Matthews (Roseboro) & Mrs. Lossie Fisher (Clinton); brother Hannibal Herring (Monroe); eight grandchildren'
+      ].join('\n')
+    },
+    'troy-isaiah-herring-1935-fayetteville-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/1387887424/',
+      transcript: [
+        '### THE FAYETTEVILLE OBSERVER (NC) • WEDNESDAY, OCTOBER 23, 1935, P. 1',
+        'Headline: TROY I. HERRING DIES REIDSVILLE — Was One of Sampson County’s Most Prominent Citizens',
+        'Subject: Died around midnight [Oct. 22, 1935] in a Reidsville hospital after a heart attack while visiting relatives; Roseboro Masonic Lodge No. 585, Rotary Club, farming, cotton ginning and other businesses',
+        'Survivors: Widow, two sons Troy Marvin and Geddie Herring, and five sisters — Misses Vera [Vara], Jean [Eugenia] and Mary Bell Herring and Mrs. J. Henry Highsmith (Raleigh), and Mrs. Jim Sloo (Memphis, Tenn.)'
+      ].join('\n')
+    },
+    'troy-isaiah-herring-1935-newsobserver-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/651300710/',
+      transcript: [
+        '### THE NEWS AND OBSERVER (RALEIGH, NC) • THURSDAY, OCTOBER 24, 1935, P. 2',
+        'Headline: DEATHS and FUNERALS — TROY I. HERRING.',
+        'Subject: Troy I. Herring, 52, of Roseboro, died in Memorial Hospital, Reidsville after a heart attack; Sampson County native educated at Newton Grove Academy and State College; successful banker, lumberman, civic leader, Roseboro Methodist Church',
+        'Survivors: Widow, two sons Troy Marvin and Rufus Geddie Herring, and five sisters (Mrs. J. Henry Highsmith, Miss Vara Herring, Miss Eugenia Herring, Miss Mary Belle Herring of Raleigh, and Mrs. Jame [James] B. Sloo of Memphis)'
+      ].join('\n')
+    },
+    'rufus-k-herring-1931-fayetteville-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/1389252312/',
+      transcript: [
+        '### THE FAYETTEVILLE OBSERVER (NC) • SATURDAY, MARCH 28, 1931, P. 2 (ROSEBORO NEWS)',
+        'Headline: R. K. Herring Dies In California',
+        'Subject: R. K. [Rufus King] Herring died Thursday [Mar. 19, 1931] in a government hospital in San Francisco, Calif. after a two-year battle with cancer; funeral Roseboro Methodist Church, burial Roseboro Cemetery',
+        'Genealogical bridge: Survived by wife Gladys Jerome, son Rufus Jr., "one brother, Troy I. Herring of Roseboro," and the exact same five sisters — Misses Vara, Eugenia, and Mary Bell Herring, Mrs. J. H. Highsmith (Raleigh), and Mrs. Jim Sloo (Memphis, Tenn.)'
       ].join('\n')
     },
     'ralph-sherwood-bryant-portrait.jpg': {

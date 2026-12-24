@@ -55,11 +55,30 @@
           type: 'newspaper',
           citation: 'The Baltimore Sun, April 14, 1963, Sec. B, p. 12 / p. 64 (Sunpapers photo by Richard Stacks, Newspapers.com)',
           notes: 'Easter Sunday feature photograph showing young Margaret Powell of Towson smiling and wrapping her arms around a woolly sheep named Lambchop.'
+        },
+        {
+          file: 'sources/ric-bryant-1985-sun-engagement.jpg',
+          thumb: 'sources/thumbs/ric-bryant-1985-sun-engagement.jpg',
+          title: 'Bryant–Powell Engagement (Portrait) — July 14, 1985 Baltimore Sun',
+          year: 1985,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Sunday, July 14, 1985, p. 118 / 10G (Newspapers.com)',
+          notes: 'Engagement portrait and announcement naming Margaret Cannon Rustin Powell (Bachelors Cotillon, Johns Hopkins master’s candidate) and Frederic Morse Bryant 4th.'
+        },
+        {
+          file: 'sources/ric-bryant-1985-sun-wedding.jpg',
+          thumb: 'sources/thumbs/ric-bryant-1985-sun-wedding.jpg',
+          title: 'Bryant–Powell Wedding Announcement — Oct. 20, 1985 Baltimore Sun',
+          year: 1985,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Sunday, October 20, 1985, p. 138 / 14G (Newspapers.com)',
+          notes: 'Announces marriage at Episcopal Church of the Good Shepherd with sisters Mrs. J. McDonnell Finney and Mrs. W. Ross Adams as honor attendants.'
         }
       ],
       sources: [
         { label: 'The Baltimore Sun — "Children’s Fun At Easter" Photo with Lambchop (Apr. 14, 1963, p. 64)', url: 'https://www.newspapers.com/image/376366108/' },
-        { label: 'The Baltimore Sun — Bryant–Powell Engagement Notice (July 14, 1985, p. 118)', url: 'https://www.newspapers.com/image/377784721/' },
+        { label: 'The Baltimore Sun — Bryant–Powell Engagement (July 14, 1985, p. 10G)', url: 'https://www.newspapers.com/image/377784721/' },
+        { label: 'The Baltimore Sun — Bryant–Powell Wedding (Oct. 20, 1985, p. 14G)', url: 'https://www.newspapers.com/image/377758480/' },
         { label: 'Margaret Glenn "Margie" Morris Powell Obituary (2026)', url: 'https://www.legacy.com/' },
         { label: 'Priscilla "Missy" Powell Adams Obituary (Apr. 2026)', url: 'https://www.legacy.com/' }
       ]
@@ -4498,6 +4517,24 @@
         'Feature: [Children’s Fun At Easter — Sunpapers photos by Richard Stacks]',
         'Caption: "Margaret Powell, daughter of Mr. and Mrs. Philip Noble Powell, of Towson, gives playful hug to Lambchop."',
         'Scene: Young Margaret Powell in an Easter dress smiling broadly while wrapping her arms around a woolly sheep.'
+      ].join('\n')
+    },
+    'sources/ric-bryant-1985-sun-engagement.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/377784721/',
+      transcript: [
+        '### THE BALTIMORE SUN • SUNDAY, JULY 14, 1985, P. 10G (P. 118)',
+        'Headline: Bryant–Powell (with portrait of Margaret Powell)',
+        'Announcement: Mr. and Mrs. Philip N. Powell of Ruxton announce the engagement of daughter Margaret Cannon Rustin Powell to Frederic Morse Bryant 4th of Falls Road, son of Mr. and Mrs. Frederic M. Bryant 3rd of Ruxton',
+        'Details: Bride-elect presented to society at Bachelors Cotillon and master’s candidate at Johns Hopkins University; prospective bridegroom is a graduate of Washington College; September wedding planned'
+      ].join('\n')
+    },
+    'sources/ric-bryant-1985-sun-wedding.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/377758480/',
+      transcript: [
+        '### THE BALTIMORE SUN • SUNDAY, OCTOBER 20, 1985, P. 14G (P. 138)',
+        'Headline: Bryant–Powell',
+        'Announcement: Marriage of Margaret Cannon Rustin Powell (dau. of Mr. & Mrs. Philip N. Powell of Ruxton) and Frederic Morse Bryant 4th (son of Mr. & Mrs. Frederic M. Bryant 3rd of Ruxton) performed at the Episcopal Church of the Good Shepherd',
+        'Honor attendants: Mrs. J. McDonnell Finney, Mrs. W. Ross Adams (sisters of the bride), and Stephen Carney'
       ].join('\n')
     }
   };
