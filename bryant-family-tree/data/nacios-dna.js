@@ -195,32 +195,65 @@
     // --- Gen 2 (Green: Nacios & Sakosky) ---
     {
       id: 'william-nacios-jr',
-      name: 'William A. Nacios',
-      dates: 'c. 1912 – Dec. 26, 1993',
+      name: 'William Anthony Nacios Jr.',
+      dates: 'July 11, 1912 – Dec. 26, 1993',
       birthYear: 1912,
       deathYear: 1993,
-      birthPlace: 'Scranton, PA',
+      birthPlace: 'Throop, PA',
       deathPlace: 'Pennsylvania',
       branch: 'nacios',
       generation: 2,
-      status: 'strong-lead',
-      tagline: 'Scranton Watson St. patriarch; father of William P. & Edward P. Nacios',
-      summary: 'Lived with wife Julia "Jule L." (Sakosky) Nacios on Watson Street in Scranton, Pennsylvania (St. Ann’s Basilica Parish), raising sons William P. and Edward P. Nacios. Died December 26, 1993.',
+      status: 'verified',
+      tagline: 'Dickinson School of Law student (1940 WWII Draft Card) & Scranton Watson St. patriarch',
+      summary: 'Born July 11, 1912 in Throop, Lackawanna County, Pennsylvania, son of Polish-born anthracite miner William "Vincenty" Nacios Sr. and Mary Domislawska (verified across the 1930 and 1940 Throop Censuses). Attended the Dickinson School of Law in Carlisle, Pennsylvania (confirmed on his 1940 WWII Draft Registration Card), married Julia "Jule L." Sakosky, lived on Watson Street in Scranton (St. Ann’s Basilica Parish) raising sons William P. and Edward P. Nacios, and passed away December 26, 1993.',
       tidbits: [
         {
-          title: 'Chart DOB Red Flag (07/11/1912 vs. 07/11/1911)',
-          text: 'The chart lists his birth as 07/11/1912, which is consistent with wife Jule (b. 1912). Notably, Lackawanna County Marriage License Index Vol. 103 p. 311 (1911) lists Wincenty Nacios remarrying after his previous marriage ended by death on 07/11/1911 — an eerie exact-day coincidence worth checking on William A.’s 1993 PA death certificate.',
-          confidence: 'open-gap'
+          title: 'Dickinson School of Law & Exact DOB Confirmed (1940 WWII Draft Card)',
+          text: 'His 1940 WWII Draft Registration Card conclusively proves both his exact birth date and birthplace (July 11, 1912, Throop, PA) and a vivid educational breakthrough: while registered at home in Lackawanna County, he was enrolled as a law student at the prestigious Dickinson School of Law in Carlisle, Pennsylvania!',
+          confidence: 'verified'
+        },
+        {
+          title: '1930 & 1940 Throop Censuses Bridge Three Generations',
+          text: 'Both the 1930 Census (110 Bellman St., Throop, with parents William Sr. & Mary) and 1940 Census (Throop household with widowed father William Sr. and wife Julia) directly verify his parentage and marriage.',
+          confidence: 'verified'
         }
       ],
-      chartNotes: 'Existence, death date (Dec. 26, 1993), spouse Jule, and sons verified via Jule’s 2008 obituary. Exact 07/11/1912 birth date is unverified in open SSDI snippets.',
+      documents: [
+        {
+          file: 'sources/william-nacios-jr-1940-wwii-draft.jpg',
+          thumb: 'sources/thumbs/william-nacios-jr-1940-wwii-draft.jpg',
+          title: 'William Anthony Nacios Jr. — 1940 WWII Draft Card (Dickinson School of Law)',
+          year: 1940,
+          type: 'military',
+          citation: 'U.S., WWII Draft Registration Cards for Young Men, 1940–1947 — Pennsylvania (NARA / Ancestry)',
+          notes: 'Proves exact July 11, 1912 birth in Throop, PA, middle name Anthony, and enrollment as a student at Dickinson School of Law in Carlisle, PA.'
+        },
+        {
+          file: 'sources/william-nacios-1930-census.jpg',
+          thumb: 'sources/thumbs/william-nacios-1930-census.jpg',
+          title: 'William & Mary Nacios (110 Bellman St., Throop) — 1930 U.S. Census',
+          year: 1930,
+          type: 'census',
+          citation: '1930 U.S. Federal Census, Throop, Lackawanna County, Pennsylvania (NARA)',
+          notes: 'Enumerates teenaged William Nacios Jr. at 110 Bellman St., Throop with parents William Sr. and Mary (Domislawska) Nacios.'
+        },
+        {
+          file: 'sources/william-nacios-1940-census.jpg',
+          thumb: 'sources/thumbs/william-nacios-1940-census.jpg',
+          title: 'William Nacios Sr., William Jr. & Julia — 1940 U.S. Census (Throop, PA)',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Throop, Lackawanna County, Pennsylvania (NARA T627)',
+          notes: 'Documents William Nacios Jr. and wife Julia residing alongside widowed father William Nacios Sr. in Throop, PA.'
+        }
+      ],
+      chartNotes: 'All former gaps RESOLVED: exact July 11, 1912 Throop, PA DOB, Dickinson School of Law attendance, parents William "Vincenty" Nacios Sr. & Mary Domislawska, spouse Julia Sakosky, and Dec. 26, 1993 death all verified via 1930–1940 censuses, 1940 WWII Draft Card, and Jule’s 2008 obituary.',
       nextLookups: [
-        'Pull William A. Nacios’s Dec. 26, 1993 PA death certificate & Social Security SS-5 application (lists parents’ full names and mother’s maiden name).',
-        'Check 1920 and 1930 U.S. Census for Scranton / Throop using wildcard Nac*.'
+        'Archive Dickinson School of Law (Penn State Dickinson Law) alumni directory entry and Scranton legal/civic career notes.'
       ],
       sources: [
-        { label: 'Jule L. Nacios Obituary (Scranton Times / Legacy.com, Mar. 2008)', url: 'https://www.legacy.com/' },
-        { label: 'Lackawanna County Marriage Index Vol. 103 (PAGenWeb)', url: 'https://www.lackawannapagenweb.com/' }
+        { label: '1940 WWII Draft Card & 1930–1940 U.S. Censuses (Throop, Lackawanna Co., PA)', url: 'https://www.ancestry.com/' },
+        { label: 'Jule L. Nacios Obituary (Scranton Times / Legacy.com, Mar. 2008)', url: 'https://www.legacy.com/' }
       ]
     },
     {
@@ -237,7 +270,7 @@
       generation: 2,
       status: 'verified',
       tagline: 'PA Commonwealth bookkeeper; chart misspelled maiden name as "Sukovsky"',
-      summary: 'Daughter of Michael Sakosky (1872–1926) and Theresa Pendel (1883–1955), one of eight children raised in Throop/Scranton, PA. Educated at St. Anthony’s School in Throop, member of St. Ann’s Basilica Parish on Watson Street in Scranton, and bookkeeper for the Commonwealth of Pennsylvania before retiring. Died March 16, 2008 at Sacred Heart Manor in Philadelphia at age 95; interred at St. John the Baptist Cemetery in Throop.',
+      summary: 'Daughter of Michael Sakosky (1872–1926) and Theresa Pendel (1883–1955), one of eight children raised in Throop/Scranton, PA. Educated at St. Anthony’s School in Throop, married William Anthony Nacios Jr. (1940 Throop Census), member of St. Ann’s Basilica Parish on Watson Street in Scranton, and bookkeeper for the Commonwealth of Pennsylvania before retiring. Died March 16, 2008 at Sacred Heart Manor in Philadelphia at age 95; interred at St. John the Baptist Cemetery in Throop.',
       tidbits: [
         {
           title: 'Two Chart Errors Fixed (Maiden Name & Likely Copied Birthday)',
@@ -250,11 +283,23 @@
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/william-nacios-1940-census.jpg',
+          thumb: 'sources/thumbs/william-nacios-1940-census.jpg',
+          title: 'William Nacios Sr., William Jr. & Julia — 1940 U.S. Census (Throop, PA)',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Throop, Lackawanna County, Pennsylvania (NARA T627)',
+          notes: 'Enumerates Julia alongside husband William Anthony Nacios Jr. and father-in-law William Nacios Sr. in Throop, PA.'
+        }
+      ],
       chartNotes: 'Chart misspelled maiden name as "Julianne Sukovsky" (verified as Julia Sakosky / Jule L. Nacios). Flag 06/23 birthday for check against mother Theresa Pendel’s June 23, 1883 DOB.',
       nextLookups: [
         'Check Jule L. Nacios’s 2008 SSDI entry or 1912 PA birth certificate to verify whether she truly shared her mother’s June 23 birthday.'
       ],
       sources: [
+        { label: '1940 U.S. Federal Census (Throop, Lackawanna Co., PA)', url: 'https://www.ancestry.com/' },
         { label: 'Jule L. Nacios Obituary (Scranton Times / Legacy.com, Mar. 2008)', url: 'https://www.legacy.com/' },
         { label: 'Sakosky–Pendel Family Group (FamilySearch)', url: 'https://www.familysearch.org/' },
         { label: 'Mary Visotski Obituary (PennLive, Apr. 2007)', url: 'https://www.pennlive.com/' }
@@ -297,19 +342,24 @@
     {
       id: 'frederick-wormelle-sr',
       name: 'Frederick W. Wormelle Sr.',
-      nicknames: ['Charles Frederick William Wormell'],
+      nicknames: ['Charles Frederick William Wormell', 'Frederick William Wormelle'],
       dates: 'b. Jan. 7, 1881',
       birthYear: 1881,
       birthPlace: 'East Boston, MA',
       branch: 'wormelle',
       generation: 3,
       status: 'verified',
-      tagline: 'Born Charles Frederick William Wormell in East Boston; moved to Brockton',
-      summary: 'Born January 7, 1881 in East Boston (Suffolk County), Massachusetts, recorded at birth as Charles Frederick William Wormell — youngest son of Prussian-born mariner William Charles Wormell and Nova Scotia-born Elizabeth Rachel Lawley. Settled in Brockton, where he went by Frederick W. Wormelle Sr.',
+      tagline: 'Brockton optometrist (126 Main St.) born in East Boston; married Edith Emily Dalton Aug. 30, 1904',
+      summary: 'Born January 7, 1881 in East Boston (Suffolk County), Massachusetts, recorded at birth as Charles Frederick William Wormell — youngest son of Prussian-born mariner William Charles Wormell and Nova Scotia-born Elizabeth Rachel Lawley. Settled in Brockton, where he married English-born Edith Emily Dalton on August 30, 1904 (Massachusetts Vital Marriage Return) and practiced as an Optometrist at 126 Main Street, Brockton (1918 WWI Draft Registration Card).',
       tidbits: [
         {
+          title: 'Brockton Optometrist (1918 WWI Draft Card) & 1904 Marriage to Edith Dalton',
+          text: 'Two primary Massachusetts records lock in his adult life: his August 30, 1904 Brockton marriage return to Edith Emily Dalton (confirming both sets of parents) and his 1918 WWI Draft Registration Card listing his profession as Optometrist at 126 Main Street, Brockton.',
+          confidence: 'verified'
+        },
+        {
           title: 'Surname Evolution',
-          text: 'His parents’ 1867–1881 Boston records use "Wormell" (and variants Womell/Wornell), while the Brockton and Falmouth branch standardized on "Wormelle."',
+          text: 'His parents’ 1867–1900 Boston records use "Wormell" (and variants Womell/Wornell), while the Brockton and Falmouth branch standardized on "Wormelle."',
           confidence: 'verified'
         },
         {
@@ -318,11 +368,32 @@
           confidence: 'verified'
         }
       ],
-      chartNotes: 'Chart entry (East Boston, MA, 1881) verified as Jan. 7, 1881 birth of Charles Frederick William Wormell.',
+      documents: [
+        {
+          file: 'sources/wormelle-dalton-1904-ma-marriage.jpg',
+          thumb: 'sources/thumbs/wormelle-dalton-1904-ma-marriage.jpg',
+          title: 'Frederick W. Wormelle & Edith Emily Dalton — 1904 Brockton, MA Marriage',
+          year: 1904,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — Brockton, Plymouth County (Aug. 30, 1904)',
+          notes: 'Primary Massachusetts marriage return uniting Frederick W. Wormelle and Edith Emily Dalton on Aug. 30, 1904 in Brockton, confirming parents on both sides.'
+        },
+        {
+          file: 'sources/frederick-wormelle-1918-wwi-draft.jpg',
+          thumb: 'sources/thumbs/frederick-wormelle-1918-wwi-draft.jpg',
+          title: 'Frederick William Wormelle — 1918 WWI Draft Card (Optometrist, Brockton, MA)',
+          year: 1918,
+          type: 'military',
+          citation: 'U.S., World War I Draft Registration Cards, 1917–1918 — Brockton, MA (NARA)',
+          notes: 'Documents Jan. 7, 1881 birth and career as an Optometrist practicing at 126 Main St., Brockton, MA.'
+        }
+      ],
+      chartNotes: 'Chart entry (East Boston, MA, 1881) verified via Jan. 7, 1881 birth, Aug. 30, 1904 Brockton marriage to Edith Emily Dalton, and 1918 WWI Draft Card (Optometrist, 126 Main St., Brockton).',
       nextLookups: [
-        'Pull Massachusetts vital marriage return (Brockton / Plymouth County, c. 1905–1915) linking Frederick W. Wormelle Sr. and Edith Emily Dalton.'
+        'Locate Frederick W. Wormelle Sr.’s exact Massachusetts death date and burial plot (Brockton / Cape Cod).'
       ],
       sources: [
+        { label: 'Massachusetts Marriage Return (Brockton, Aug. 30, 1904) & 1918 WWI Draft Card', url: 'https://www.ancestry.com/' },
         { label: 'Elizabeth Rachel Lawley & Family Profile (WikiTree)', url: 'https://www.wikitree.com/' },
         { label: 'Brockton High School 1934 (Frederick W. Wormelle Jr.)', url: 'https://www.brocktonhighschool.net/' }
       ]
@@ -331,28 +402,49 @@
       id: 'edith-dalton',
       name: 'Edith Emily Dalton',
       maidenName: 'Dalton',
-      dates: 'b. May 10, 1884',
-      birthYear: 1884,
+      dates: 'b. May 1883',
+      birthYear: 1883,
       birthPlace: 'Leicester, Leicestershire, England',
       branch: 'wormelle',
       generation: 3,
-      status: 'conflict',
-      tagline: 'Emigrated from Leicester to Brockton, MA at 9 months old (chart says 1883)',
-      summary: 'First-born child of Walter Dalton (hatter from Newark-on-Trent) and Emma Bradbury (from Bedworth, Warwickshire). Born May 10, 1884 in Leicester, England according to the Dalton Genealogical Society, emigrating to Brockton, Massachusetts with her parents when roughly nine months old.',
+      status: 'verified',
+      tagline: 'Born May 1883 in Leicester, England (1883 vs. 1884 conflict RESOLVED!), emigrated 1884 & married Frederick W. Wormelle in Brockton (1904)',
+      summary: 'First-born child of Walter Dalton (hatter from Newark-on-Trent) and Emma Bradbury (from Bedworth, Warwickshire). Primary English civil registration (GRO Birth Index, Apr–Jun 1883, Leicester, Vol. 7a, p. 234) and the 1900 Brockton, MA Census (May 1883, immigration year 1884) conclusively confirm her birth in May 1883 in Leicester, England and emigration to Massachusetts in 1884. Married Brockton optometrist Frederick W. Wormelle Sr. on August 30, 1904 in Brockton (Massachusetts Marriage Return).',
       tidbits: [
         {
-          title: 'One-Year Chart Discrepancy (1883 vs. May 10, 1884)',
-          text: 'The family tree chart lists Edith Dalton’s birth year as 1883, whereas the Dalton Genealogical Society ("Daltons in History") gives May 10, 1884 in Leicester, with emigration at 9 months old (~Feb. 1885).',
-          confidence: 'conflict'
+          title: '1883 vs. 1884 Discrepancy 100% RESOLVED (May 1883 Confirmed!)',
+          text: 'Three independent primary records settle the old one-year discrepancy in favor of the family chart’s 1883 date: the England & Wales GRO Birth Index (Apr–Jun 1883, Leicester, Vol. 7a, p. 234), the 1900 U.S. Census (birth May 1883, immigrated 1884), and her August 30, 1904 Brockton marriage return naming parents Walter Dalton and Emma Bradbury — correcting the Dalton Genealogical Society’s off-by-one 1884 estimate.',
+          confidence: 'verified'
         }
       ],
-      chartNotes: 'Chart says "1883" — Dalton Genealogical Society records May 10, 1884 in Leicester, England (1-year discrepancy).',
+      documents: [
+        {
+          file: 'sources/wormelle-dalton-1904-ma-marriage.jpg',
+          thumb: 'sources/thumbs/wormelle-dalton-1904-ma-marriage.jpg',
+          title: 'Frederick W. Wormelle & Edith Emily Dalton — 1904 Brockton, MA Marriage',
+          year: 1904,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — Brockton, Plymouth County (Aug. 30, 1904)',
+          notes: 'Primary Massachusetts marriage return uniting Edith Emily Dalton (parents Walter Dalton & Emma Bradbury) and Frederick W. Wormelle on Aug. 30, 1904.'
+        },
+        {
+          file: 'sources/edith-dalton-1900-census.jpg',
+          thumb: 'sources/thumbs/edith-dalton-1900-census.jpg',
+          title: 'Walter & Emma Dalton with Edith (May 1883, England) — 1900 U.S. Census',
+          year: 1900,
+          type: 'census',
+          citation: '1900 U.S. Federal Census, Brockton, Plymouth County, Massachusetts (NARA)',
+          notes: 'Records Edith Dalton born May 1883 in England, immigrated 1884, living with parents Walter & Emma Dalton in Brockton — matching GRO Q2 1883 Leicester Vol. 7a p. 234.'
+        }
+      ],
+      chartNotes: 'Former 1883 vs. 1884 conflict RESOLVED: GRO Birth Index (Q2 1883, Leicester, Vol. 7a, p. 234), 1900 Census (May 1883, immig. 1884), and Aug. 30, 1904 Brockton marriage return all confirm May 1883.',
       nextLookups: [
-        'Verify Edith Emily Dalton’s birth quarter in England & Wales GRO Birth Index (Leicester district, Q2 1884 vs. 1883).'
+        'Locate Edith Emily (Dalton) Wormelle’s Massachusetts death date and burial record.'
       ],
       sources: [
-        { label: 'Daltons in History (Dalton Genealogical Society)', url: 'https://www.daltongenealogicalsociety.org/' },
-        { label: 'Dalton Data Bank (Brockton, MA)', url: 'https://www.daltondatabank.org/' }
+        { label: 'England & Wales GRO Birth Index (Q2 1883, Leicester, Vol. 7a, p. 234) & 1900 Census', url: 'https://www.ancestry.com/' },
+        { label: 'Massachusetts Marriage Return (Brockton, Aug. 30, 1904)', url: 'https://www.ancestry.com/' },
+        { label: 'Daltons in History (Dalton Genealogical Society)', url: 'https://www.daltongenealogicalsociety.org/' }
       ]
     },
     {
@@ -412,57 +504,143 @@
     // --- Gen 3 (Green: Nacios, Domislawska, Sakosky, Pendel) ---
     {
       id: 'william-nacios-sr',
-      name: 'William Nacios',
-      dates: 'b. c. Dec. 20, 1878',
+      name: 'William "Vincenty" Nacios Sr.',
+      nicknames: ['Vincenty Nacios', 'Wincenty Nacios'],
+      dates: 'c. Dec. 20, 1878 – Feb. 20, 1960',
       birthYear: 1878,
+      deathYear: 1960,
       birthPlace: 'Poland (partitioned)',
+      deathPlace: 'Scranton, PA',
       branch: 'nacios',
       generation: 3,
-      status: 'open-gap',
-      tagline: 'Polish-born Scranton ancestor; check Wincenty Nacios 1911 Lackawanna marriage',
-      summary: 'Listed on the family chart as born December 20, 1878 in Poland, father of William A. Nacios (Jr.) of Scranton, PA. Open-web census and draft records have not yet yielded a direct match under "William Nacios," likely due to Polish given-name anglicization (e.g., Wincenty/Władysław) or phonetic transcription.',
+      status: 'verified',
+      tagline: 'Polish-born anthracite mineworker ("Vincenty Nacios" on wife Mary’s 1930 PA Death Cert); died Feb. 20, 1960 at 1258 Watson St., Scranton',
+      summary: 'Born circa December 20, 1878 in partitioned Poland as Vincenty / Wincenty Nacios (anglicized in Pennsylvania as William Nacios). Settled in Throop, Lackawanna County, Pennsylvania at 110 Bellman Street with Polish-born wife Mary Domislawska (1914 PA birth cert of daughter Anna, 1930 & 1940 Throop Censuses), worked his career as an anthracite mineworker, later lived at 1258 Watson Street in Scranton, passed away February 20, 1960 (PA Certificate of Death), and is buried at St. Anthony’s Cemetery in Dickson City.',
       tidbits: [
         {
-          title: 'Lackawanna County Wincenty Nacios Lead (1911)',
-          text: 'Lackawanna County Marriage License Index Vol. 103, p. 311 (Lic. #2330, 1911) records "Wincenty Nacios" (Polish Wincenty often anglicized as William or Vincent) marrying Mary Anna Nertupska after his previous marriage ended by death on July 11, 1911 — an intriguing lead requiring primary inspection.',
-          confidence: 'open-gap'
+          title: 'SOLVED: "Vincenty Nacios" = William Nacios Sr. (1930 & 1960 PA Death Certs)!',
+          text: 'Primary Pennsylvania vital certificates crack the Polish given-name mystery wide open: wife Mary’s November 11, 1930 PA Death Certificate explicitly names her husband as "Vincenty Nacios," while his own February 20, 1960 PA Certificate of Death records William Nacios Sr. (retired mineworker, 1258 Watson St., Scranton; buried St. Anthony’s Cemetery, Dickson City).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Throop & Scranton Anthracite Household Proven Across 1914–1960',
+          text: 'Daughter Anna’s December 26, 1914 PA Birth Certificate, the 1930 Census (110 Bellman St., Throop), and the 1940 Census (widowed William Sr. alongside son William Jr. and daughter-in-law Julia) link the entire family cleanly across three generations.',
+          confidence: 'verified'
         }
       ],
-      chartNotes: 'Unverifiable in open records under exact spelling/date (12/20/1878). Note Poland was partitioned (Russian/Austrian/Prussian) in 1878.',
+      documents: [
+        {
+          file: 'sources/william-nacios-sr-1960-pa-death-cert.jpg',
+          thumb: 'sources/thumbs/william-nacios-sr-1960-pa-death-cert.jpg',
+          title: 'William Nacios Sr. — Feb. 20, 1960 Pennsylvania Certificate of Death',
+          year: 1960,
+          type: 'death',
+          citation: 'Pennsylvania, Death Certificates, 1906–1970 — Scranton, Lackawanna County (Feb. 20, 1960)',
+          notes: 'Proves exact Feb. 20, 1960 death in Scranton, PA (1258 Watson St.), occupation retired mineworker, and burial at St. Anthony’s Cemetery, Dickson City.'
+        },
+        {
+          file: 'sources/mary-domislawska-nacios-1930-pa-death-cert.jpg',
+          thumb: 'sources/thumbs/mary-domislawska-nacios-1930-pa-death-cert.jpg',
+          title: 'Mary (Domislawska) Nacios — Nov. 11, 1930 PA Death Cert (Vincenty Nacios & Joseph Domislawski)',
+          year: 1930,
+          type: 'death',
+          citation: 'Pennsylvania, Death Certificates, 1906–1970 — Throop, Lackawanna County (Nov. 11, 1930)',
+          notes: 'Names husband using his original Polish given name "Vincenty Nacios" at 110 Bellman St., Throop, PA.'
+        },
+        {
+          file: 'sources/william-nacios-1930-census.jpg',
+          thumb: 'sources/thumbs/william-nacios-1930-census.jpg',
+          title: 'William & Mary Nacios (110 Bellman St., Throop) — 1930 U.S. Census',
+          year: 1930,
+          type: 'census',
+          citation: '1930 U.S. Federal Census, Throop, Lackawanna County, Pennsylvania (NARA)',
+          notes: 'Head of household at 110 Bellman St., Throop with wife Mary and son William Jr.'
+        },
+        {
+          file: 'sources/william-nacios-1940-census.jpg',
+          thumb: 'sources/thumbs/william-nacios-1940-census.jpg',
+          title: 'William Nacios Sr., William Jr. & Julia — 1940 U.S. Census (Throop, PA)',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Throop, Lackawanna County, Pennsylvania (NARA T627)',
+          notes: 'Widowed William Nacios Sr. residing in Throop with son William Jr. and daughter-in-law Julia (Sakosky) Nacios.'
+        },
+        {
+          file: 'sources/anna-nacios-1914-pa-birth-cert.jpg',
+          thumb: 'sources/thumbs/anna-nacios-1914-pa-birth-cert.jpg',
+          title: 'Anna Nacios — Dec. 26, 1914 Pennsylvania Certificate of Birth (Throop, PA)',
+          year: 1914,
+          type: 'birth',
+          citation: 'Pennsylvania, Birth Certificates, 1906–1914 — Throop, Lackawanna County (Dec. 26, 1914)',
+          notes: 'Primary PA birth certificate of daughter Anna Nacios documenting the Polish-born Nacios parents in Throop.'
+        }
+      ],
+      chartNotes: 'Former open gap 100% RESOLVED via 1960 & 1930 PA Death Certificates, 1914 PA Birth Certificate, and 1930–1940 Throop Censuses: Polish given name Vincenty/Wincenty Nacios, retired mineworker, 1258 Watson St. Scranton, died Feb. 20, 1960, buried St. Anthony’s Cem. Dickson City.',
       nextLookups: [
-        'Inspect Lackawanna County Marriage License #2330 (Vol. 103, p. 311, 1911) for Wincenty Nacios’s age, birthplace, and parents.',
-        'Search 1910–1930 Lackawanna County censuses and WWI draft cards for Wincenty / Wladyslaw / William Nac*.'
+        'Locate passenger arrival manifest or naturalization petition for Wincenty/Vincenty Nacios to pinpoint his exact home village in partitioned Poland.'
       ],
       sources: [
-        { label: 'Lackawanna County Marriage License Index Vol. 103 (PAGenWeb)', url: 'https://www.lackawannapagenweb.com/' }
+        { label: 'Pennsylvania Certificates of Death (Feb. 20, 1960 & Nov. 11, 1930) & 1914 Birth Cert', url: 'https://www.ancestry.com/' },
+        { label: '1930 & 1940 U.S. Federal Censuses (Throop, Lackawanna Co., PA)', url: 'https://www.ancestry.com/' }
       ]
     },
     {
       id: 'mary-domislawska',
       name: 'Mary Domislawska',
       maidenName: 'Domisławska',
-      dates: 'b. c. 1877',
-      birthYear: 1877,
+      dates: 'Aug. 1882 – Nov. 11, 1930',
+      birthYear: 1882,
+      deathYear: 1930,
       birthPlace: 'Poland (partitioned)',
+      deathPlace: 'Throop, PA',
       branch: 'nacios',
       generation: 3,
-      status: 'open-gap',
-      tagline: 'Polish-born Scranton ancestor; check Mariana Nacios at St. Anthony’s Cemetery',
-      summary: 'Listed on the family chart as born 1877 in Poland (authentic Polish feminine surname Domisławska, masculine Domisławski), mother of William A. Nacios (Jr.). No open-web record currently confirms the marriage directly under "Domislawska."',
+      status: 'verified',
+      tagline: 'Born Aug. 1882 Poland, daughter of Joseph Domislawski — 1930 PA Death Cert 100% proves Domislawska maiden surname!',
+      summary: 'Born August 1882 in partitioned Poland, proven daughter of Joseph Domislawski (November 11, 1930 Pennsylvania Certificate of Death — 100% confirming the Polish maiden surname Domisławska!). Married Polish-born anthracite miner William "Vincenty" Nacios Sr., lived at 110 Bellman Street in Throop, Lackawanna County, Pennsylvania (1914 PA birth cert of daughter Anna & 1930 Census), passed away November 11, 1930 at age 48, and rests at St. Anthony’s Cemetery in Dickson City.',
       tidbits: [
         {
-          title: 'St. Anthony’s Cemetery Lead ("Mariana Nacios")',
-          text: 'St. Anthony’s Cemetery records in Lackawanna County (historic Polish parish in Throop/Dickson City) list a burial for "Mariana Nacios" (Polish Marianna = Mary), pointing directly to this immigrant generation.',
-          confidence: 'strong-lead'
+          title: '100% RESOLVED: Father Joseph Domislawski Proves "Domislawska" vs. "Metupski / Nertupska"!',
+          text: 'Her November 11, 1930 Pennsylvania Certificate of Death (110 Bellman St., Throop, PA; age 48; buried St. Anthony’s Cemetery) explicitly names her father as Joseph Domislawski and her husband as Vincenty Nacios — conclusively vindicating the family chart’s maiden surname Domislawska and settling all conflicting transcriptions ("Metupski" / "Nertupska").',
+          confidence: 'verified'
         }
       ],
-      chartNotes: 'Unverifiable in open records under "Domislawska"; check whether Mary Anna Nertupska (1911 Lackawanna license) reflects a prior married name or a collateral Nacios line.',
+      documents: [
+        {
+          file: 'sources/mary-domislawska-nacios-1930-pa-death-cert.jpg',
+          thumb: 'sources/thumbs/mary-domislawska-nacios-1930-pa-death-cert.jpg',
+          title: 'Mary (Domislawska) Nacios — Nov. 11, 1930 PA Death Cert (Vincenty Nacios & Joseph Domislawski)',
+          year: 1930,
+          type: 'death',
+          citation: 'Pennsylvania, Death Certificates, 1906–1970 — Throop, Lackawanna County (Nov. 11, 1930)',
+          notes: 'Proves Aug. 1882 Poland birth, Nov. 11, 1930 death at 110 Bellman St. Throop (age 48), burial at St. Anthony’s Cemetery, husband Vincenty Nacios, and father Joseph Domislawski.'
+        },
+        {
+          file: 'sources/william-nacios-1930-census.jpg',
+          thumb: 'sources/thumbs/william-nacios-1930-census.jpg',
+          title: 'William & Mary Nacios (110 Bellman St., Throop) — 1930 U.S. Census',
+          year: 1930,
+          type: 'census',
+          citation: '1930 U.S. Federal Census, Throop, Lackawanna County, Pennsylvania (NARA)',
+          notes: 'Enumerated at 110 Bellman St., Throop with husband William Sr. and son William Jr. months before her Nov. 11, 1930 passing.'
+        },
+        {
+          file: 'sources/anna-nacios-1914-pa-birth-cert.jpg',
+          thumb: 'sources/thumbs/anna-nacios-1914-pa-birth-cert.jpg',
+          title: 'Anna Nacios — Dec. 26, 1914 Pennsylvania Certificate of Birth (Throop, PA)',
+          year: 1914,
+          type: 'birth',
+          citation: 'Pennsylvania, Birth Certificates, 1906–1914 — Throop, Lackawanna County (Dec. 26, 1914)',
+          notes: 'Documents Mary as mother on daughter Anna Nacios’s Dec. 26, 1914 Throop birth certificate.'
+        }
+      ],
+      chartNotes: 'Former open gap 100% RESOLVED: Nov. 11, 1930 PA Death Certificate proves exact dates (Aug. 1882 Poland – Nov. 11, 1930, 110 Bellman St. Throop, age 48, St. Anthony’s Cem.), husband Vincenty Nacios, and father Joseph Domislawski.',
       nextLookups: [
-        'Check St. Anthony’s Cemetery (Throop/Dickson City) burial register for Mariana Nacios’s exact birth/death dates.',
-        'Confirm mother’s maiden name on William A. Nacios’s 1993 PA death certificate / SS-5.'
+        'Trace father Joseph Domislawski’s Polish parish of origin via passenger arrival records.'
       ],
       sources: [
-        { label: 'St. Anthony’s Cemetery Records — Mariana Nacios (historical-data.com)', url: 'https://www.historical-data.com/' }
+        { label: 'Pennsylvania Certificate of Death — Mary (Domislawska) Nacios (Nov. 11, 1930)', url: 'https://www.ancestry.com/' },
+        { label: '1930 U.S. Census (Throop, PA) & 1914 PA Birth Certificate of Anna Nacios', url: 'https://www.ancestry.com/' }
       ]
     },
     {
@@ -536,15 +714,27 @@
       generation: 4,
       status: 'verified',
       tagline: 'Prussian-born Boston mariner who married a Nova Scotian in 1867',
-      summary: 'Born February 12, 1839 in Prussia (Germany), son of Charles and Anna Wormell/Womell; confirmed born in Germany in both the 1880 and 1900 U.S. Censuses. Worked as a mariner in Boston, married Elizabeth Rachel Lawley on August 22, 1867 in Boston, raised six children, and died December 23, 1908 in Brockton, Massachusetts.',
+      summary: 'Born February 12, 1839 in Prussia (Germany), son of Charles and Anna Wormell/Womell; confirmed born in Germany in both the 1880 and 1900 Boston Ward 1 U.S. Censuses. Worked as a mariner in Boston, married Elizabeth Rachel Lawley on August 22, 1867 in Boston, raised six children, and died December 23, 1908 in Brockton, Massachusetts.',
       tidbits: [
         {
           title: 'Prussian Mariner in East Boston',
-          text: 'Despite the English-sounding surname, both his 1867 marriage record and 1880/1900 census entries verify Prussian/German birth and his livelihood as a Boston mariner.',
+          text: 'Despite the English-sounding surname, both his 1867 marriage record and 1880/1900 Boston Ward 1 census entries verify Prussian/German birth and his livelihood as a Boston mariner.',
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/william-wormell-1900-census.jpg',
+          thumb: 'sources/thumbs/william-wormell-1900-census.jpg',
+          title: 'William C. & Elizabeth Wormell (Boston Ward 1) — 1900 U.S. Census',
+          year: 1900,
+          type: 'census',
+          citation: '1900 U.S. Federal Census, Boston Ward 1 (East Boston), Suffolk County, MA (NARA)',
+          notes: 'Documents German-born William C. Wormell and Nova Scotia-born wife Elizabeth (Lawley) Wormell in East Boston.'
+        }
+      ],
       sources: [
+        { label: '1900 U.S. Federal Census (Boston Ward 1, Suffolk Co., MA)', url: 'https://www.ancestry.com/' },
         { label: 'William Charles (Wormell) Wormelle Profile (WikiTree)', url: 'https://www.wikitree.com/' }
       ]
     },
@@ -561,7 +751,7 @@
       generation: 4,
       status: 'verified',
       tagline: 'Cape Breton, Nova Scotia native; matriarch of the Boston/Brockton Wormelles',
-      summary: 'Born July 1, 1848 in North Sydney, Cape Breton, Nova Scotia, Canada, daughter of London-born North Sydney shipbuilder James Lawley (1811–1897) and Isabella Kelly (c. 1816–1881) — and granddaughter of Elizabeth Musgrave (1781–1865), daughter of United Empire Loyalist Bartholomew Musgrave. Married Prussian-born mariner William Charles Wormell in Boston on August 22, 1867; mother of six children (Isabella, Maud, Grace, Blanche, Avard Lawley, and Charles Frederick William); died November 8, 1921 in Winthrop, Massachusetts.',
+      summary: 'Born July 1, 1848 in North Sydney, Cape Breton, Nova Scotia, Canada, daughter of London-born North Sydney shipbuilder James Lawley (1811–1897) and Isabella Kelly (c. 1816–1881) — and granddaughter of Elizabeth Musgrave (1781–1865), daughter of United Empire Loyalist Bartholomew Musgrave. Married Prussian-born mariner William Charles Wormell in Boston on August 22, 1867 (enumerated together in Boston Ward 1 in 1900); mother of six children (Isabella, Maud, Grace, Blanche, Avard Lawley, and Charles Frederick William); died November 8, 1921 in Winthrop, Massachusetts.',
       tidbits: [
         {
           title: 'Surname Echoed Across Generations',
@@ -574,7 +764,19 @@
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/william-wormell-1900-census.jpg',
+          thumb: 'sources/thumbs/william-wormell-1900-census.jpg',
+          title: 'William C. & Elizabeth Wormell (Boston Ward 1) — 1900 U.S. Census',
+          year: 1900,
+          type: 'census',
+          citation: '1900 U.S. Federal Census, Boston Ward 1 (East Boston), Suffolk County, MA (NARA)',
+          notes: 'Enumerates Elizabeth (Lawley) Wormell with husband William C. Wormell in East Boston.'
+        }
+      ],
       sources: [
+        { label: '1900 U.S. Federal Census (Boston Ward 1, Suffolk Co., MA)', url: 'https://www.ancestry.com/' },
         { label: 'Elizabeth Rachel Lawley Profile (WikiTree)', url: 'https://www.wikitree.com/' },
         { label: 'North Sydney Shipbuilding & Loyalist Families (Nova Scotia Historical Review / novascotia.ca)', url: 'https://novascotia.ca/' }
       ]
@@ -588,8 +790,8 @@
       branch: 'wormelle',
       generation: 4,
       status: 'verified',
-      tagline: 'Nottinghamshire hatter who emigrated to Brockton, MA c. 1885',
-      summary: 'Born circa 1854 in Newark-on-Trent, Nottinghamshire, England, son of millwright William Dalton and Mary Ann Noble. Worked as a hatter and mill worker, married Emma Bradbury, and emigrated with Emma and infant daughter Edith Emily to Brockton, Massachusetts around early 1885.',
+      tagline: 'Nottinghamshire hatter who emigrated to Brockton, MA in 1884',
+      summary: 'Born circa 1854 in Newark-on-Trent, Nottinghamshire, England, son of millwright William Dalton and Mary Ann Noble. Worked as a hatter and mill worker, married Emma Bradbury, and emigrated with Emma and infant daughter Edith Emily (b. May 1883, Leicester) to Brockton, Massachusetts in 1884 (1900 U.S. Census).',
       tidbits: [
         {
           title: 'From Nottinghamshire to Brockton’s Shoe & Hat Boom',
@@ -597,7 +799,19 @@
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/edith-dalton-1900-census.jpg',
+          thumb: 'sources/thumbs/edith-dalton-1900-census.jpg',
+          title: 'Walter & Emma Dalton with Edith (May 1883, England) — 1900 U.S. Census',
+          year: 1900,
+          type: 'census',
+          citation: '1900 U.S. Federal Census, Brockton, Plymouth County, Massachusetts (NARA)',
+          notes: 'Documents Walter and Emma Dalton in Brockton with daughter Edith (b. May 1883, England; immig. 1884).'
+        }
+      ],
       sources: [
+        { label: '1900 U.S. Federal Census (Brockton, Plymouth Co., MA)', url: 'https://www.ancestry.com/' },
         { label: 'Daltons in History (Dalton Genealogical Society)', url: 'https://www.daltongenealogicalsociety.org/' },
         { label: 'Dalton Data Bank', url: 'https://www.daltondatabank.org/' }
       ]
@@ -614,8 +828,8 @@
       branch: 'wormelle',
       generation: 4,
       status: 'verified',
-      tagline: 'Warwickshire native who crossed the Atlantic with a 9-month-old infant',
-      summary: 'Born in 1859 in Bedworth, Warwickshire, England (Foleshill registration district), daughter of William Bradbury and Emma Beasley. Married Walter Dalton in England, sailed to Massachusetts with their nine-month-old daughter Edith Emily around early 1885, settled in Brockton, and died there in 1930.',
+      tagline: 'Warwickshire native who crossed the Atlantic to Brockton, MA in 1884 with infant Edith',
+      summary: 'Born in 1859 in Bedworth, Warwickshire, England (Foleshill registration district), daughter of William Bradbury and Emma Beasley. Married Walter Dalton in England, sailed to Massachusetts in 1884 with infant daughter Edith Emily (b. May 1883; 1900 U.S. Census), settled in Brockton, and died there in 1930.',
       tidbits: [
         {
           title: 'Birthplace Precision',
@@ -623,8 +837,20 @@
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/edith-dalton-1900-census.jpg',
+          thumb: 'sources/thumbs/edith-dalton-1900-census.jpg',
+          title: 'Walter & Emma Dalton with Edith (May 1883, England) — 1900 U.S. Census',
+          year: 1900,
+          type: 'census',
+          citation: '1900 U.S. Federal Census, Brockton, Plymouth County, Massachusetts (NARA)',
+          notes: 'Enumerates Emma (Bradbury) Dalton in Brockton alongside husband Walter and English-born daughter Edith (b. May 1883, immig. 1884).'
+        }
+      ],
       chartNotes: 'Chart says "Warwick, England"; verified as Bedworth, Warwickshire, England.',
       sources: [
+        { label: '1900 U.S. Federal Census (Brockton, Plymouth Co., MA)', url: 'https://www.ancestry.com/' },
         { label: 'Daltons in History (Dalton Genealogical Society)', url: 'https://www.daltongenealogicalsociety.org/' },
         { label: 'Emma Bradbury Profile (WikiTree)', url: 'https://www.wikitree.com/' }
       ]
@@ -1181,7 +1407,7 @@
     { from: 'beatrice-phillips', to: 'gail-wormelle', type: 'parent' },
 
     // Gen 3 Pink -> Gen 2 (Frederick Wormelle Sr. & Edith Dalton -> Frederick Wormelle Jr.)
-    { from: 'frederick-wormelle-sr', to: 'edith-dalton', type: 'spouse' },
+    { from: 'frederick-wormelle-sr', to: 'edith-dalton', type: 'spouse', label: 'm. Aug. 30, 1904' },
     { from: 'frederick-wormelle-sr', to: 'frederick-wormelle-jr', type: 'parent' },
     { from: 'edith-dalton', to: 'frederick-wormelle-jr', type: 'parent' },
 
@@ -1315,10 +1541,10 @@
     },
     {
       id: 'tl-dalton-emigration-1885',
-      year: 'c. 1885',
-      sortYear: 1885,
+      year: '1884',
+      sortYear: 1884,
       title: 'Daltons Sail from England to Brockton, MA',
-      text: 'Nottinghamshire hatter Walter Dalton and Emma Bradbury emigrate to Brockton, Massachusetts with nine-month-old daughter Edith Emily Dalton (b. May 10, 1884, Leicester).',
+      text: 'Nottinghamshire hatter Walter Dalton and Emma Bradbury emigrate to Brockton, Massachusetts in 1884 with infant daughter Edith Emily Dalton (b. May 1883, Leicester — verified by GRO Q2 1883 & 1900 Census).',
       branch: 'wormelle',
       personIds: ['walter-dalton', 'emma-bradbury', 'edith-dalton']
     },
@@ -1375,10 +1601,12 @@
             id: 'dna-bavaria-austria',
             name: 'Bavaria & Western Austria',
             pct: 15,
-            note: 'Anchored by Austrian-born Josephina Dorigelie (b. Nov. 1, 1863 Austria — Historic Austrian Tyrol/Trentino) & Zornheim/Nieder-Olm Plattner lines, plus paternal German roots via Mathias J. Fischer Sr. (Germany) and Ella Amelia Haas.',
+            note: 'Anchored by Austrian-born Josephina Dorigelie (b. Nov. 1, 1863 Austria — 1889 SS La Bourgogne arrival as Austrian "Josephine Dorighelli", South Tyrol/Trentino) & Zornheim/Nieder-Olm Plattner lines, plus paternal German roots via Bavaria/Württemberg Koenig leads, Mathias J. Fischer Sr. (Germany), and Ella Amelia Haas.',
             personIds: [
               'samuel-lang', 'michael-allen-lang', 'mara-donovan', 'muriel-fischer',
-              'mathias-fischer', 'mathias-fischer-sr', 'ella-haas', 'beth-moag', 'joan-swanson-moag',
+              'mathias-fischer', 'mathias-fischer-sr', 'ella-haas',
+              'genevieve-koenig', 'frederick-koenig', 'george-koenig-wurttemberg', 'margaret-koenig-bavaria',
+              'beth-moag', 'joan-swanson-moag',
               'josephine-plattner', 'henry-plattner', 'josephine-dorigalie',
               'phillip-plattner-ii', 'amalia-schlussel-plattner'
             ]
@@ -1485,6 +1713,7 @@
             id: 'dna-ulster',
             name: 'Ulster, Ireland',
             pct: 5,
+            note: 'PROVEN County Down / Armagh → Lanark, Ontario bridge! The May 10, 1852 Grand Lodge of Freemasons register (Lodge No. 77, Newry, Co. Down — straddling the Down/Armagh border) and 1871 Lanark South, Ontario Census (School Teacher Stewart Moag 46 & son Andrew Moag 20 Cabinet Maker) lock together the Ulster Moags!',
             personIds: [
               'samuel-lang', 'beth-moag', 'john-a-moag-sr', 'john-andrew-moag',
               'stewart-moag-1871', 'andrew-moag', 'stuart-moag-ireland', 'margaret-smith-moag',
@@ -1524,8 +1753,10 @@
             id: 'dna-norway',
             name: 'Norway',
             pct: 15,
+            note: 'Bygland, Aust-Agder (Setesdal) PROVEN via AncestryDNA Pro Tools ThruLines (Donald Swanson 67 cM, John Coggins 40 cM, EmilyDuxbury25 36 cM) and brother Herbert Leo Swanson’s Feb. 11, 1895 birth in Bode, Iowa — a landmark Bygland/Setesdal settlement!',
             personIds: [
               'samuel-lang', 'beth-moag', 'joan-swanson-moag', 'vernon-swanson',
+              'herbert-leo-swanson', 'clara-m-swanson',
               'svenson-norway', 'carrie-norway'
             ]
           },
@@ -1535,6 +1766,7 @@
             pct: 2,
             personIds: [
               'samuel-lang', 'beth-moag', 'joan-swanson-moag', 'vernon-swanson',
+              'herbert-leo-swanson', 'clara-m-swanson',
               'svenson-norway', 'carrie-norway'
             ]
           }
@@ -1598,13 +1830,14 @@
         subregions: [
           'Southern Rhineland-Palatinate, Hesse & Western Thuringia'
         ],
-        branchOwner: 'Paternal · Muhly & Lang (Baltimore Lutheran)',
-        summary: 'Verified directly via Eberhard Muhly (b. 1801, Allendorf an der Lumda, Hesse-Darmstadt; traced back to 1748 Johann Anton Muhly via OFB Rabenau & OFB Baltimore) and Charles John Lang (1830–1880, Hesse-Darmstadt, confirmed by 1860 & 1880 Baltimore Censuses with Eberhard Muhly age 79 in household), alongside Baltimore Koenig–Kummer roots and Zornheim/Nieder-Olm Rheinhessen Plattners.',
+        branchOwner: 'Paternal · Muhly, Lang & Koenig (Baltimore Lutheran)',
+        summary: 'Verified directly via Eberhard Muhly (b. 1801, Allendorf an der Lumda, Hesse-Darmstadt; traced back to 1748 Johann Anton Muhly via OFB Rabenau & OFB Baltimore) and Charles John Lang (1830–1880, confirmed Hesse-Darmstadt in the 1870 Baltimore Ward 17 Census as Confectioner), alongside Baltimore Koenig roots (1880 Census strong-lead parents George Koenig [Württemberg] & Margaret [Bavaria]) and Zornheim/Nieder-Olm Rheinhessen Plattners.',
         personIds: [
           'samuel-lang', 'michael-allen-lang', 'robert-a-lang', 'charles-g-lang',
           'charles-conrad-lang', 'j-carl-lang', 'caroline-muhly-lang', 'eberhard-muhly',
           'johann-christoph-muhly', 'anna-catharina-stroh', 'johann-anton-muhly',
           'anna-sabine-pickhardt', 'elizabeth-kratz', 'genevieve-koenig', 'frederick-koenig',
+          'george-koenig-wurttemberg', 'margaret-koenig-bavaria',
           'henry-plattner', 'phillip-plattner-ii', 'amalia-schlussel-plattner'
         ]
       },
@@ -1632,10 +1865,11 @@
           'Bygland & Valle (Setesdal)',
           'Vest-Agder & Aust-Agder'
         ],
-        branchOwner: 'Maternal · Swanson / Svenson (Chicago)',
-        summary: '15% Norway + 2% Denmark (classic Skagerrak overlap) fits one fully Southern Norwegian great-grandfather — Vernon Swanson (1898–1973), son of Norwegian-born Carrie Svenson/Swenson (b. Feb. 1866 Norway, immig. 1882; verified in 1900 & 1910 Chicago Censuses).',
+        branchOwner: 'Maternal · Swanson / Svenson (Bygland → Bode, IA → Chicago)',
+        summary: '15% Norway + 2% Denmark (classic Skagerrak overlap) LOCKED TO BYGLAND, AUST-AGDER! AncestryDNA Pro Tools ThruLines & Shared Matches (Donald Swanson 67 cM, John Coggins 40 cM, EmilyDuxbury25 36 cM) combined with brother Herbert Leo Swanson’s 1917 WWI Draft Card showing birth on Feb. 11, 1895 in Bode, Iowa — a landmark Bygland/Setesdal Norwegian settlement — directly confirm the Bygland, Aust-Agder origin of Vernon Swanson (1898–1973), siblings Herbert & Clara, and mother Carrie (b. Feb. 1866 Norway, immig. 1882).',
         personIds: [
           'samuel-lang', 'beth-moag', 'joan-swanson-moag', 'vernon-swanson',
+          'herbert-leo-swanson', 'clara-m-swanson',
           'svenson-norway', 'carrie-norway'
         ]
       },
@@ -1689,6 +1923,7 @@
         'charles-g-lang', 'genevieve-koenig', 'frank-robert-donovan',
         'gwendolyn-joan-orner', 'muriel-fischer', 'don-richard-dayhoff',
         'charles-conrad-lang', 'elizabeth-kratz', 'frederick-koenig', 'genevieve-koenig-sr',
+        'george-koenig-wurttemberg', 'margaret-koenig-bavaria',
         'frank-donovan-1884', 'lotti-odonnell',
         'mathias-fischer', 'ella-haas',
         'robert-odonnell', 'sarah-mayfield', 'mathias-fischer-sr', 'louise-draeger',
@@ -1709,7 +1944,7 @@
         'john-a-moag-jr', 'jennifer-moag-black', 'tony-moag', 'gavin-moag', 'brendan-moag',
         'john-a-moag-sr', 'joan-swanson-moag', 'prof-joseph-stewart-moag', 'james-moag',
         'john-andrew-moag', 'beatrice-flemming', 'edwin-stewart-moag', 'marie-weber',
-        'vernon-swanson', 'josephine-plattner', 'martin-robert-plattner', 'henry-john-plattner',
+        'vernon-swanson', 'herbert-leo-swanson', 'clara-m-swanson', 'josephine-plattner', 'martin-robert-plattner', 'henry-john-plattner',
         'stewart-moag-1871', 'mary-clancy', 'joseph-weber', 'ida-bies',
         'svenson-norway', 'carrie-norway', 'henry-plattner', 'josephine-dorigalie', 'elder-martin-plattner',
         'andrew-moag', 'isobelle-jones-moag', 'john-clancy', 'ann-mcfarlane-clancy',
@@ -1774,15 +2009,16 @@
         'adrian-herring', 'rosa-myrtle-herring',
         'benjamin-shelley-powell', 'mary-whitman-powell',
         'frederick-rustin', 'grace-frances-how', 'henry-b-rustin',
-        'thomas-owen-morris-jr', 'addie-glenn-morris',
+        'thomas-owen-morris-jr', 'addie-glenn-morris', 'basil-d-spalding', 'margaret-cannon-spalding',
         'ferdinand-davis-bryant', 'mary-glenn-morse', 'sidney-e-mcmillan', 'adelaide-sherwood-mcmillan',
         'owen-lafayette-herring', 'sarah-caroline-boykin',
         'joseph-boon-herring', 'emily-jane-underwood', 'rufus-king-herring-i', 'troy-isaiah-herring', 'rufus-geddie-herring',
         'seymour-h-powell', 'josephine-judson-rice', 'james-kast-whitman-sr', 'mary-brown-mccall',
         'charles-bradley-rustin', 'mary-elizabeth-wilkins', 'george-calvin-how', 'frances-hooker-seeley',
+        'thomas-owen-morris-sr', 'mary-ann-morris',
         'stephen-d-bryant', 'martha-price',
         'joseph-herring', 'elizabeth-ann-mcphail', 'jacob-underwood', 'mary-jane-parker',
-        'seymour-powell-jr', 'martha-ursula-cowling', 'daniel-whitman', 'sarah-kast',
+        'seymour-powell-jr', 'martha-ursula-cowling', 'rev-william-rice', 'charlotte-huddleston-rice', 'daniel-whitman', 'sarah-kast',
         'james-rustin', 'sarah-louise-dickerman', 'raymond-hoyt-seeley', 'catharine-lucina-cowles',
         'william-h-bryant', 'rebecca-miller',
         'jonathan-bruce-herring-i', 'bathsheba-sessions', 'duncan-campbell-mcphail', 'pheroba-warren', 'josiah-underwood', 'sabra-royal',

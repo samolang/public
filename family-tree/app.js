@@ -25,14 +25,16 @@
   const STATUS_META = META.statuses || {};
   const GEN_LABELS = META.generations || {};
   const DOC_TYPE_META = META.docTypes || {
-    death:    { id: 'death',    label: 'Death',    colorDark: '#fb7185', colorLight: '#be123c' },
-    birth:    { id: 'birth',    label: 'Birth',    colorDark: '#34d399', colorLight: '#0f7653' },
-    marriage: { id: 'marriage', label: 'Marriage', colorDark: '#f472b6', colorLight: '#a63e6c' },
-    census:   { id: 'census',   label: 'Census',   colorDark: '#60a5fa', colorLight: '#2563eb' },
-    military: { id: 'military', label: 'Military', colorDark: '#fbbf24', colorLight: '#b45309' },
-    deed:     { id: 'deed',     label: 'Deed',     colorDark: '#a78bfa', colorLight: '#6d28d9' },
-    photo:    { id: 'photo',    label: 'Photo',    colorDark: '#38bdf8', colorLight: '#0284c7' },
-    vital:    { id: 'vital',    label: 'Vital',    colorDark: '#2dd4bf', colorLight: '#0f766e' }
+    death:     { id: 'death',     label: 'Death',     colorDark: '#fb7185', colorLight: '#be123c' },
+    birth:     { id: 'birth',     label: 'Birth',     colorDark: '#34d399', colorLight: '#0f7653' },
+    marriage:  { id: 'marriage',  label: 'Marriage',  colorDark: '#f472b6', colorLight: '#a63e6c' },
+    census:    { id: 'census',    label: 'Census',    colorDark: '#60a5fa', colorLight: '#2563eb' },
+    military:  { id: 'military',  label: 'Military',  colorDark: '#fbbf24', colorLight: '#b45309' },
+    newspaper: { id: 'newspaper', label: 'Newspaper', colorDark: '#fb923c', colorLight: '#c2410c' },
+    deed:      { id: 'deed',      label: 'Deed',      colorDark: '#a78bfa', colorLight: '#6d28d9' },
+    probate:   { id: 'probate',   label: 'Probate',   colorDark: '#c084fc', colorLight: '#7e22ce' },
+    photo:     { id: 'photo',     label: 'Photo',     colorDark: '#38bdf8', colorLight: '#0284c7' },
+    vital:     { id: 'vital',     label: 'Vital',     colorDark: '#2dd4bf', colorLight: '#0f766e' }
   };
 
   // Layout Geometry Constants (sync with styles.css .person-card)
@@ -69,12 +71,16 @@
     return null;
   }
 
+  function isPdfPath(p) {
+    return typeof p === 'string' && /\.pdf(?:[?#].*)?$/i.test(p.trim());
+  }
+
   function safeAssetPath(p) {
     if (typeof p !== 'string') return null;
     const trimmed = p.trim();
-    if (!trimmed) return null;
+    if (!trimmed || trimmed.includes('..') || trimmed.includes('\\')) return null;
     if (/^https?:\/\//i.test(trimmed)) return trimmed;
-    if (/^[a-zA-Z0-9_\-./]+$/.test(trimmed) && !trimmed.includes('..') && !trimmed.startsWith('/')) {
+    if (/^[a-zA-Z0-9_\-./]+\.(?:jpe?g|png|webp|pdf)$/i.test(trimmed) && !trimmed.startsWith('/')) {
       return trimmed;
     }
     return null;
@@ -82,7 +88,7 @@
 
   function deriveThumbPath(filePath) {
     const clean = safeAssetPath(filePath);
-    if (!clean) return null;
+    if (!clean || isPdfPath(clean)) return null;
     if (clean.startsWith('sources/') && !clean.startsWith('sources/thumbs/')) {
       return 'sources/thumbs/' + clean.slice('sources/'.length);
     }
@@ -107,15 +113,19 @@
       if (!raw || typeof raw !== 'object') continue;
       const file = safeAssetPath(raw.file);
       if (!file) continue;
-      const thumb = safeAssetPath(raw.thumb) || deriveThumbPath(file);
+      const pdf = isPdfPath(file);
+      const rawThumb = safeAssetPath(raw.thumb);
+      const thumb = (rawThumb && !isPdfPath(rawThumb)) ? rawThumb : deriveThumbPath(file);
       list.push({
         file,
         thumb,
+        isPdf: pdf,
         title: raw.title || file.split('/').pop(),
         year: raw.year || '',
         type: String(raw.type || 'vital').toLowerCase(),
         citation: raw.citation || '',
         notes: raw.notes || '',
+        transcript: raw.transcript || '',
         personIds: [person.id]
       });
     }
@@ -489,18 +499,22 @@
         if (ARCHIVE_DOC_BY_FILE.has(doc.file)) {
           const existing = ARCHIVE_DOC_BY_FILE.get(doc.file);
           if (!existing.personIds.includes(p.id)) existing.personIds.push(p.id);
+          if (!existing.thumb && doc.thumb) existing.thumb = doc.thumb;
           if (!existing.citation && doc.citation) existing.citation = doc.citation;
           if (!existing.notes && doc.notes) existing.notes = doc.notes;
+          if (!existing.transcript && doc.transcript) existing.transcript = doc.transcript;
           if (!existing.year && doc.year) existing.year = doc.year;
         } else {
           const entry = {
             file: doc.file,
             thumb: doc.thumb,
+            isPdf: doc.isPdf,
             title: doc.title,
             year: doc.year,
             type: doc.type,
             citation: doc.citation,
             notes: doc.notes,
+            transcript: doc.transcript,
             personIds: [p.id]
           };
           ARCHIVE_DOC_BY_FILE.set(doc.file, entry);
@@ -622,17 +636,22 @@
     dom.lbType = document.getElementById('lb-type');
     dom.lbYear = document.getElementById('lb-year');
     dom.lbTitle = document.getElementById('lb-title');
+    dom.lbRasterTools = document.getElementById('lb-raster-tools');
     dom.lbZoomOut = document.getElementById('lb-zoom-out');
     dom.lbZoomIn = document.getElementById('lb-zoom-in');
     dom.lbZoomReadout = document.getElementById('lb-zoom-readout');
     dom.lbZoomReset = document.getElementById('lb-zoom-reset');
     dom.lbRotate = document.getElementById('lb-rotate');
+    dom.lbOpenTab = document.getElementById('lb-open-tab');
     dom.lbDownload = document.getElementById('lb-download');
     dom.lbClose = document.getElementById('lb-close');
     dom.lbPrev = document.getElementById('lb-prev');
     dom.lbNext = document.getElementById('lb-next');
     dom.lbCanvas = document.getElementById('lb-canvas');
     dom.lbImg = document.getElementById('lb-img');
+    dom.lbPdfWrap = document.getElementById('lb-pdf-wrap');
+    dom.lbPdfFrame = document.getElementById('lb-pdf-frame');
+    dom.lbPdfPath = document.getElementById('lb-pdf-path');
     dom.lbFallback = document.getElementById('lb-fallback');
     dom.lbFallbackPath = document.getElementById('lb-fallback-path');
     dom.lbCitationRow = document.getElementById('lb-citation-row');
@@ -2281,25 +2300,37 @@
       }
     }
 
-    // Primary Sources Gallery (Scans & Archival Photographs)
+    // Primary Sources Gallery (Scans, PDFs & Archival Photographs)
     let docsGalleryHtml = '';
     if (docs.length > 0) {
       const cards = docs.map((doc, idx) => {
         const dt = getDocTypeInfo(doc.type);
         const dtColor = getDocTypeColor(doc.type);
+        const previewHtml = (doc.isPdf && !doc.thumb)
+          ? `<span class="doc-pdf-cover">
+               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                 <polyline points="14 2 14 8 20 8"></polyline>
+                 <line x1="8" y1="13" x2="16" y2="13"></line>
+                 <line x1="8" y1="17" x2="13" y2="17"></line>
+               </svg>
+               <span class="doc-pdf-chip">PDF Document</span>
+             </span>`
+          : `<img class="doc-thumb-img" src="${escapeHtml(doc.thumb || doc.file)}" alt="${escapeHtml(doc.title)}" loading="lazy">
+             <span class="doc-thumb-fallback hidden">
+               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                 <polyline points="14 2 14 8 20 8"></polyline>
+               </svg>
+               <span>${escapeHtml(dt.label)}</span>
+             </span>
+             ${doc.isPdf ? '<span class="doc-pdf-corner">PDF</span>' : ''}`;
         return `
-          <button type="button" class="doc-card" data-doc-idx="${idx}" title="Open high-resolution scan: ${escapeHtml(doc.title)}">
+          <button type="button" class="doc-card" data-doc-idx="${idx}" title="Open ${doc.isPdf ? 'PDF document' : 'high-resolution scan'}: ${escapeHtml(doc.title)}">
             <span class="doc-thumb-wrap">
-              <img class="doc-thumb-img" src="${escapeHtml(doc.thumb || doc.file)}" alt="${escapeHtml(doc.title)}" loading="lazy">
-              <span class="doc-thumb-fallback hidden">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                  <polyline points="14 2 14 8 20 8"></polyline>
-                </svg>
-                <span>${escapeHtml(dt.label)}</span>
-              </span>
+              ${previewHtml}
               <span class="doc-thumb-overlay">
-                <span class="doc-type-badge" style="--doc-color: ${escapeHtml(dtColor)};">${escapeHtml(dt.label)}</span>
+                <span class="doc-type-badge doc-type-${escapeHtml(dt.id)}" style="--doc-color: ${escapeHtml(dtColor)};">${escapeHtml(dt.label)}</span>
                 ${doc.year ? `<span class="doc-year-pill">${escapeHtml(doc.year)}</span>` : ''}
               </span>
             </span>
@@ -2707,6 +2738,7 @@
           if (doc.title) fields.push({ text: doc.title, weight: 52 });
           if (doc.notes) fields.push({ text: doc.notes, weight: 42 });
           if (doc.citation) fields.push({ text: doc.citation, weight: 32 });
+          if (doc.transcript) fields.push({ text: doc.transcript, weight: 38 });
         }
       }
 
@@ -3112,7 +3144,7 @@
       typeCounts.set(t, (typeCounts.get(t) || 0) + 1);
     }
 
-    const categoryOrder = ['death', 'census', 'marriage', 'military', 'birth', 'deed', 'photo', 'vital'];
+    const categoryOrder = ['death', 'census', 'marriage', 'military', 'newspaper', 'birth', 'deed', 'probate', 'photo', 'vital'];
     const presentTypes = Array.from(typeCounts.keys()).sort((a, b) => {
       const ia = categoryOrder.indexOf(a);
       const ib = categoryOrder.indexOf(b);
@@ -3143,7 +3175,7 @@
       if (state.sourcesType !== 'all' && doc.type !== state.sourcesType) return false;
       if (terms.length === 0) return true;
       const names = doc.personIds.map(pid => (PEOPLE[pid] && PEOPLE[pid].name) || '').join(' ');
-      const blob = `${doc.title} ${doc.year} ${doc.type} ${doc.citation} ${doc.notes} ${names}`.toLowerCase();
+      const blob = `${doc.title} ${doc.year} ${doc.type} ${doc.citation} ${doc.notes} ${doc.transcript || ''} ${names}`.toLowerCase();
       return terms.every(t => blob.includes(t));
     });
 
@@ -3157,6 +3189,17 @@
         ${filtered.map((doc, idx) => {
           const dt = getDocTypeInfo(doc.type);
           const dtColor = getDocTypeColor(doc.type);
+          const thumbInner = (doc.isPdf && !doc.thumb)
+            ? `<span class="doc-pdf-cover">
+                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                   <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                   <polyline points="14 2 14 8 20 8"></polyline>
+                 </svg>
+                 <span class="doc-pdf-chip">PDF</span>
+               </span>`
+            : `<img class="src-thumb-img" src="${escapeHtml(doc.thumb || doc.file)}" alt="${escapeHtml(doc.title)}" loading="lazy">
+               <span class="doc-thumb-fallback hidden">${escapeHtml(dt.label)}</span>
+               ${doc.isPdf ? '<span class="doc-pdf-corner">PDF</span>' : ''}`;
           const chips = doc.personIds.map(pid => {
             const p = PEOPLE[pid];
             if (!p) return '';
@@ -3169,14 +3212,13 @@
           }).join('');
           return `
             <article class="source-archive-card">
-              <button type="button" class="source-archive-main" data-src-open="${idx}" title="Inspect full-resolution scan">
+              <button type="button" class="source-archive-main" data-src-open="${idx}" title="Inspect ${doc.isPdf ? 'PDF document' : 'full-resolution scan'}">
                 <span class="source-archive-thumb">
-                  <img class="src-thumb-img" src="${escapeHtml(doc.thumb || doc.file)}" alt="${escapeHtml(doc.title)}" loading="lazy">
-                  <span class="doc-thumb-fallback hidden">${escapeHtml(dt.label)}</span>
+                  ${thumbInner}
                 </span>
                 <span class="source-archive-info">
                   <span class="source-archive-meta">
-                    <span class="doc-type-badge" style="--doc-color: ${escapeHtml(dtColor)};">${escapeHtml(dt.label)}</span>
+                    <span class="doc-type-badge doc-type-${escapeHtml(dt.id)}" style="--doc-color: ${escapeHtml(dtColor)};">${escapeHtml(dt.label)}</span>
                     ${doc.year ? `<span class="source-archive-year">${escapeHtml(doc.year)}</span>` : ''}
                   </span>
                   <h3 class="source-archive-title">${escapeHtml(doc.title)}</h3>
@@ -3231,6 +3273,7 @@
     state.lightbox.open = false;
     if (dom.lightbox) dom.lightbox.classList.add('hidden');
     if (dom.lbImg) dom.lbImg.removeAttribute('src');
+    if (dom.lbPdfFrame) dom.lbPdfFrame.removeAttribute('src');
   }
 
   function stepLightbox(delta) {
@@ -3287,6 +3330,7 @@
 
     dom.lbCounter.textContent = `${state.lightbox.index + 1} / ${total}`;
     dom.lbType.textContent = dt.label;
+    dom.lbType.className = `doc-type-badge doc-type-${dt.id}`;
     dom.lbType.style.setProperty('--doc-color', dtColor);
     dom.lbYear.textContent = doc.year ? String(doc.year) : '';
     dom.lbYear.classList.toggle('hidden', !doc.year);
@@ -3298,16 +3342,44 @@
     dom.lbNext.classList.toggle('hidden', total <= 1);
 
     const fileUrl = safeAssetPath(doc.file) || '';
+    const pdfMode = Boolean(doc.isPdf || isPdfPath(fileUrl));
+    state.lightbox.isPdf = pdfMode;
+
     dom.lbDownload.href = fileUrl || '#';
-    dom.lbDownload.setAttribute('download', fileUrl ? fileUrl.split('/').pop() : 'source.jpg');
+    dom.lbDownload.textContent = pdfMode ? 'Download PDF' : 'Download';
+    dom.lbDownload.setAttribute('download', fileUrl ? fileUrl.split('/').pop() : (pdfMode ? 'document.pdf' : 'source.jpg'));
     dom.lbDownload.classList.toggle('hidden', !fileUrl);
 
-    // Show image with graceful fallback if local sources/ folder is missing
-    dom.lbFallback.classList.add('hidden');
-    dom.lbImg.classList.remove('hidden');
-    dom.lbImg.alt = doc.title || 'Primary source scan';
-    dom.lbFallbackPath.textContent = fileUrl;
-    dom.lbImg.src = fileUrl;
+    if (dom.lbOpenTab) {
+      dom.lbOpenTab.href = fileUrl || '#';
+      dom.lbOpenTab.classList.toggle('hidden', !pdfMode || !fileUrl);
+    }
+    if (dom.lbRasterTools) {
+      dom.lbRasterTools.classList.toggle('hidden', pdfMode);
+    }
+    if (dom.lbCanvas) {
+      dom.lbCanvas.classList.toggle('pdf-mode', pdfMode);
+    }
+
+    if (pdfMode) {
+      dom.lbFallback.classList.add('hidden');
+      dom.lbImg.classList.add('hidden');
+      dom.lbImg.removeAttribute('src');
+      if (dom.lbPdfWrap && dom.lbPdfFrame) {
+        dom.lbPdfWrap.classList.remove('hidden');
+        dom.lbPdfFrame.src = fileUrl;
+        if (dom.lbPdfPath) dom.lbPdfPath.textContent = fileUrl;
+      }
+    } else {
+      if (dom.lbPdfWrap) dom.lbPdfWrap.classList.add('hidden');
+      if (dom.lbPdfFrame) dom.lbPdfFrame.removeAttribute('src');
+      // Show image with graceful fallback if local sources/ folder is missing
+      dom.lbFallback.classList.add('hidden');
+      dom.lbImg.classList.remove('hidden');
+      dom.lbImg.alt = doc.title || 'Primary source scan';
+      dom.lbFallbackPath.textContent = fileUrl;
+      dom.lbImg.src = fileUrl;
+    }
 
     // Metadata footer
     dom.lbCitation.textContent = doc.citation || '';
@@ -3357,16 +3429,16 @@
       dom.lbFallback.classList.remove('hidden');
     });
 
-    // Wheel zoom on lightbox stage
+    // Wheel zoom on lightbox stage (raster scans only)
     dom.lbCanvas.addEventListener('wheel', (e) => {
-      if (!state.lightbox.open) return;
+      if (!state.lightbox.open || state.lightbox.isPdf) return;
       e.preventDefault();
       zoomLightbox(e.deltaY < 0 ? 1.18 : 1 / 1.18);
     }, { passive: false });
 
-    // Double-click quick zoom toggle
+    // Double-click quick zoom toggle (raster scans only)
     dom.lbCanvas.addEventListener('dblclick', (e) => {
-      if (!state.lightbox.open || dom.lbImg.classList.contains('hidden')) return;
+      if (!state.lightbox.open || state.lightbox.isPdf || dom.lbImg.classList.contains('hidden')) return;
       e.preventDefault();
       if (state.lightbox.scale > 1.2) {
         resetLightboxTransform(true);
@@ -3376,7 +3448,7 @@
       }
     });
 
-    // Pointer drag-to-pan when zoomed
+    // Pointer drag-to-pan when zoomed (raster scans only)
     let lbDown = false;
     let lbPointerId = null;
     let lbStartX = 0;
@@ -3385,7 +3457,7 @@
     let lbPanStartY = 0;
 
     dom.lbCanvas.addEventListener('pointerdown', (e) => {
-      if (!state.lightbox.open || e.button !== 0 || state.lightbox.scale <= 1.02) return;
+      if (!state.lightbox.open || state.lightbox.isPdf || e.button !== 0 || state.lightbox.scale <= 1.02) return;
       lbDown = true;
       lbPointerId = e.pointerId;
       lbStartX = e.clientX;
@@ -3576,16 +3648,16 @@
         } else if (e.key === 'ArrowRight') {
           e.preventDefault();
           stepLightbox(1);
-        } else if (e.key === '+' || e.key === '=') {
+        } else if (!state.lightbox.isPdf && (e.key === '+' || e.key === '=')) {
           e.preventDefault();
           zoomLightbox(1.25);
-        } else if (e.key === '-' || e.key === '_') {
+        } else if (!state.lightbox.isPdf && (e.key === '-' || e.key === '_')) {
           e.preventDefault();
           zoomLightbox(1 / 1.25);
-        } else if (e.key === '0') {
+        } else if (!state.lightbox.isPdf && e.key === '0') {
           e.preventDefault();
           resetLightboxTransform(true);
-        } else if (e.key === 'r' || e.key === 'R') {
+        } else if (!state.lightbox.isPdf && (e.key === 'r' || e.key === 'R')) {
           e.preventDefault();
           rotateLightbox();
         }

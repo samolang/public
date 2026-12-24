@@ -299,6 +299,7 @@
         }
       ],
       sources: [
+        { label: 'Ancestry U.S. Obituary Collection — Robert Allen Lang (Aug. 12, 2011)', url: 'https://www.ancestry.com/search/collections/7545/records/314305233' },
         { label: 'Selective Service Registration Card — Robert Allen Lang (1946)', url: 'https://www.ancestry.com/' },
         { label: 'Advertising Age, May 21, 1956 (Internet Archive)', url: 'https://archive.org/' },
         { label: 'German Marylanders — Charles Gottlieb Lang Family', url: 'https://www.germanmarylanders.org/' },
@@ -814,14 +815,23 @@
           confidence: 'verified'
         },
         {
-          title: 'Buried at Loudon Park Cemetery',
-          text: 'Headstone at Loudon Park Cemetery confirms exact vital dates (May 1, 1891 – April 25, 1983) alongside husband Charles Gottlieb Lang and son Bud Lang.',
+          title: 'Buried at Loudon Park Cemetery & Sisters Confirmed (1983 Sun Obit)',
+          text: 'Her April 27, 1983 Baltimore Sun obituary (p. 47) and headstone at Loudon Park Cemetery confirm exact vital dates (May 1, 1891 – April 25, 1983), surviving children Charles, Charlotte Downey, and Robert, and surviving sisters Alverta Narer and Lillian Braun.',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
-      chartNotes: 'Exact vital dates (May 1, 1891 – Apr. 25, 1983) now locked via headstone photograph, and parents verified via 1900 & 1910 Baltimore Censuses as William Frederick Koenig & Mary Jenny Kummer.',
+      chartNotes: 'Exact vital dates (May 1, 1891 – Apr. 25, 1983) locked via headstone photograph and April 27, 1983 Baltimore Sun obituary; parents verified via 1900 & 1910 Baltimore Censuses as William Frederick Koenig & Mary Jenny Kummer.',
       documents: [
+        {
+          file: 'sources/jennie-koenig-lang-1983-sun-obit.jpg',
+          thumb: 'sources/thumbs/jennie-koenig-lang-1983-sun-obit.jpg',
+          title: 'Jennie (Koenig) Lang — April 27, 1983 Baltimore Sun Obituary',
+          year: 1983,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, April 27, 1983, p. 47 (Newspapers.com)',
+          notes: 'Confirms death April 25, 1983, interment at Loudon Park Cemetery, children Charles, Charlotte Downey, and Robert, and sisters Alverta Narer and Lillian Braun.'
+        },
         {
           file: 'sources/jennie-koenig-lang-headstone.jpg',
           thumb: 'sources/thumbs/jennie-koenig-lang-headstone.jpg',
@@ -887,6 +897,7 @@
         }
       ],
       sources: [
+        { label: 'Baltimore Sun Obituary — Jennie (Koenig) Lang (Apr. 27, 1983, p. 47)', url: 'https://www.newspapers.com/image/377525163/?article=8432d5bd-2cb6-44e8-b7b0-cc91c8fbefa3' },
         { label: 'Loudon Park Cemetery Headstone — Genevieve Koenig Lang (1891–1983)', url: 'https://www.ancestry.com/' },
         { label: '1900 & 1910 Baltimore Federal Censuses (William F. Koenig)', url: 'https://www.ancestry.com/' },
         { label: 'FamilySearch — Genevieve I. "Jennie" Koenig Lang', url: 'https://www.familysearch.org/' },
@@ -905,17 +916,22 @@
       branch: 'donovan',
       generation: 3,
       status: 'verified',
-      tagline: 'VERIFIED: Pathé News VP & prolific American Heritage historian (30+ books), father of Mara Donovan & son of Frank T. Donovan × Lottie O\'Donnell',
-      summary: 'Born June 6, 1906, in New York City, son of Frank Timothy Donovan (b. MA) and Margaret Charlotte "Lottie" O\'Donnell (b. NY)—100% proven by the 1910 Manhattan Census (West 146th St.). Died September 26, 1975, in Norwalk, Connecticut (res. Weston, CT; CT Death File #18344). Married Muriel Ethel Fischer on Christmas Day, December 25, 1925 (NYC Marriage License Index), fathering Robert (1928), Muriel (1929), and Mara (1932) while working as an advertising salesman in Maplewood, NJ (1930) and Vice President of Pathé News Inc. in NYC/South Orange, NJ (1940 draft card & census). Married 2nd wife Gwendolyn "Joan" Orner on November 15, 1947 in Stamford, CT, authored 30+ American Heritage & Horizon history books, and named Mara Lang alongside all four siblings/half-siblings in his Sept. 28, 1975 Hartford Courant obituary.',
+      tagline: 'Two-time Oscar-winning RKO short-subjects producer, Pathé News VP & author of 32 history books; father of Mara Donovan',
+      summary: 'Born June 6, 1906, in New York City, son of Frank Timothy Donovan (b. MA) and Margaret Charlotte "Lottie" O\'Donnell (b. NY)—proven by the 1910 Manhattan Census (West 146th St.). Died September 26, 1975, at Norwalk Hospital (res. 15 Glory Rd., Weston, CT; CT Death File #18344). Began as a New York ad copywriter (VP at age 20) and Wall Street Magazine business manager before becoming Vice President of Pathé News Inc. and an RKO short-subjects producer who won TWO Academy Awards in a single year (Dionne Quintuplets & Information Please), later producing GM and Chrysler PR films and freelancing from 1958 as the author of 32 books. Married Muriel Ethel Fischer Dec. 25, 1925 (bearing Robert, Muriel, and Mara) and 2nd wife Gwendolyn "Joan" Orner Nov. 15, 1947 in Stamford, CT (bearing Lt. Michael, USN, and Kevin).',
       tidbits: [
+        {
+          title: 'Two Academy Awards in One Year at RKO & 32 Published Books',
+          text: 'His Sept. 27, 1975 Danbury News-Times (p. 8) and Oct. 2, 1975 Ridgefield Press (p. 2) obituaries chronicle a dazzling media arc: NY ad copywriter → agency VP at age 20 → Wall Street Magazine business manager → Pathé News VP → RKO short-subjects producer winning TWO Academy Awards in a single year (Dionne Quintuplets & Information Please) → GM/Chrysler PR film producer → full-time freelance writer from 1958, authoring 32 books across American Heritage, Horizon, and Dodd, Mead (The Vikings, Ironclads of the Civil War, Mr. Lincoln\'s Proclamation, Never on a Broomstick).',
+          confidence: 'verified'
+        },
         {
           title: 'Pathé News Inc. VP Confirmed on 1940 WWII Draft Card',
           text: 'His primary October 1940 WWII Draft Registration Card lists employer "Pathé News Inc., 35 West 45th St., NYC" (confirming his role co-producing 1939\'s Television: An RCA Presentation and newsreel specials), while the April 1940 South Orange, NJ Census (240 Thorndon St.) lists him as Vice President earning $5,000/year.',
           confidence: 'verified'
         },
         {
-          title: '1975 Hartford Courant Obituary Locks American Heritage Author Identity',
-          text: 'His September 28, 1975 Hartford Courant obituary and Biography Index entry 100% prove he was the prolific author of 30+ history books (The Vikings, Ironclads of the Civil War, Mr. Lincoln\'s Proclamation, Never on a Broomstick)—naming wife "Joan Douglas-Donovan" and children Robert, Michael, Kevin, Muriel Nicholas, and "Mara Lang."',
+          title: '1975 Danbury, Ridgefield & Hartford Obituaries Lock Family Roster',
+          text: 'Died Sept. 26, 1975 at Norwalk Hospital (res. 15 Glory Rd., Weston, CT); his 1975 Connecticut obituaries explicitly name wife "Joan Douglas" (Joan Douglas-Donovan), daughters "Mrs. Muriel Nicholas" and "Mrs. Mara Lang" (Baltimore), and sons Robert (Baltimore), Lt. Michael (USN), and Kevin (Weston).',
           confidence: 'verified'
         },
         {
@@ -925,7 +941,7 @@
         },
         {
           title: 'Christmas Day Wedding (1925) & 1947 Remarriage to a Rockette',
-          text: 'Married Muriel Ethel Fischer on December 25, 1925 (NYC Marriage License Index), then married former Radio City Music Hall Rockette & Follies-Bergere dancer Gwendolyn "Joan" Orner on November 15, 1947 in Stamford, CT, fathering half-brothers Michael and Kevin Donovan.',
+          text: 'Married Muriel Ethel Fischer on December 25, 1925 (NYC Marriage License Index), then married former Radio City Music Hall Rockette & Follies-Bergere dancer Gwendolyn "Joan" Orner on November 15, 1947 in Stamford, CT.',
           confidence: 'verified'
         },
         {
@@ -935,8 +951,26 @@
         }
       ],
       dnaLinks: ['journey-munster', 'dna-munster', 'dna-england'],
-      chartNotes: 'Both prior open mysteries are 100% resolved by primary records: (1) the 1910 Manhattan Census confirms the PDF chart\'s Frank Timothy Donovan × Lottie O\'Donnell parents (ruling out John Q. Donovan × Naomi DeGraw); (2) his 1940 WWII Draft Card (Pathé News Inc.) and Sept. 28, 1975 Hartford Courant obituary (naming "Mara Lang") lock his identity as the Pathé News VP and American Heritage historian.',
+      chartNotes: 'Both prior open mysteries are 100% resolved by primary records: (1) the 1910 Manhattan Census confirms the PDF chart\'s Frank Timothy Donovan × Lottie O\'Donnell parents (ruling out John Q. Donovan × Naomi DeGraw); (2) his 1940 WWII Draft Card (Pathé News Inc.) and Sept.–Oct. 1975 Danbury News-Times / Ridgefield Press / Hartford Courant obituaries (naming "Mrs. Mara Lang" of Baltimore, two Academy Awards at RKO, and 32 books) lock his full biography.',
       documents: [
+        {
+          file: 'sources/frank-donovan-1975-danbury-obit.jpg',
+          thumb: 'sources/thumbs/frank-donovan-1975-danbury-obit.jpg',
+          title: 'Frank R. Donovan — Sept. 27, 1975 Danbury News-Times Obituary (2 Academy Awards)',
+          year: 1975,
+          type: 'newspaper',
+          citation: 'The News-Times (Danbury, CT), Sept. 27, 1975, p. 8 (Newspapers.com)',
+          notes: 'Chronicles his full career from NY ad copywriter (VP at 20) & Wall Street Magazine mgr. to Pathé News VP, two-time Academy Award-winning RKO short-subjects producer (Dionne Quintuplets & Information Please), GM/Chrysler PR films, and author of 32 books.'
+        },
+        {
+          file: 'sources/frank-donovan-1975-ridgefield-obit.jpg',
+          thumb: 'sources/thumbs/frank-donovan-1975-ridgefield-obit.jpg',
+          title: 'Frank R. Donovan — Oct. 2, 1975 Ridgefield Press Obituary (Names Mara Lang)',
+          year: 1975,
+          type: 'newspaper',
+          citation: 'The Ridgefield Press (CT), Oct. 2, 1975, p. 2 (Newspapers.com)',
+          notes: 'Reports Sept. 26, 1975 death at Norwalk Hospital (res. 15 Glory Rd., Weston) and lists wife Joan Douglas, daughters Mrs. Muriel Nicholas & Mrs. Mara Lang (Baltimore), and sons Robert (Baltimore), Lt. Michael (USN), and Kevin (Weston).'
+        },
         {
           file: 'sources/frank-donovan-1910-census.jpg',
           thumb: 'sources/thumbs/frank-donovan-1910-census.jpg',
@@ -984,7 +1018,8 @@
         }
       ],
       sources: [
-        { label: 'Hartford Courant Obituary — Frank R. Donovan (Sept. 28, 1975)', url: 'https://www.newspapers.com/' },
+        { label: 'Danbury News-Times Obituary — Frank R. Donovan (Sept. 27, 1975, p. 8)', url: 'https://www.newspapers.com/image/1316572472/?article=924d0404-4bd6-4be7-a0bb-fac7883a6db1' },
+        { label: 'Ridgefield Press Obituary — Frank R. Donovan (Oct. 2, 1975, p. 2)', url: 'https://www.newspapers.com/image/1301263645/?article=bd14df12-3a4e-4c8f-9ddd-bdeca7bca5b6' },
         { label: '1910 Manhattan, 1930 Maplewood & 1940 South Orange Censuses + 1940 WWII Draft Card', url: 'https://www.ancestry.com/' },
         { label: 'A History of Walpole, New Hampshire, Vol. II (1963)', url: 'https://archive.org/' },
         { label: 'National Film Preservation Foundation — Pathé News', url: 'https://www.filmpreservation.org/' },
@@ -1006,7 +1041,7 @@
       generation: 3,
       status: 'verified',
       tagline: 'Radio City Music Hall Rockette & Follies-Bergere dancer; verified 2nd wife of Frank Robert Donovan (m. Nov. 15, 1947, Stamford, CT)',
-      summary: 'Born June 3, 1914, in Garden City, Kansas, to Willis Byron Orner and Lillian Grace Hutchison; died May 24, 2003, at age 88 in Dawsonville, Georgia. Verified second wife of Frank Robert Donovan (1906–1975)—married November 15, 1947, in Stamford, Connecticut—living in Hempstead, Nassau County, NY (1950 Census) and Weston, CT, and raising sons Michael Donovan (Key Largo, FL) and Kevin Donovan (Dawsonville, GA).',
+      summary: 'Born June 3, 1914, in Garden City, Kansas, to Willis Byron Orner and Lillian Grace Hutchison; died May 24, 2003, at age 88 in Dawsonville, Georgia. Verified second wife of Frank Robert Donovan (1906–1975)—married November 15, 1947, in Stamford, Connecticut—living in Hempstead, Nassau County, NY (1950 Census) and 15 Glory Rd., Weston, CT, and raising sons Lt. Michael Donovan (USN; later Key Largo, FL) and Kevin Donovan (Dawsonville, GA).',
       tidbits: [
         {
           title: 'Rockettes, Paris Follies-Bergere & WWII Egypt',
@@ -1015,13 +1050,24 @@
         },
         {
           title: 'Verified Half-Uncles of Michael Allen Lang',
-          text: 'Frank R. Donovan\'s Sept. 28, 1975 Hartford Courant obituary confirms her marriage ("Joan Douglas-Donovan") and names all five children together: Robert, Muriel Nicholas, Mara Lang, Michael, and Kevin—locking Michael and Kevin Donovan as Mara\'s younger half-brothers.',
+          text: 'Frank R. Donovan\'s 1975 Danbury News-Times and Ridgefield Press obituaries confirm her marriage ("Joan Douglas") and name all five children together: Robert, Mrs. Muriel Nicholas, Mrs. Mara Lang, Lt. Michael (USN), and Kevin—locking Michael and Kevin Donovan as Mara\'s younger half-brothers.',
           confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/frank-donovan-1975-ridgefield-obit.jpg',
+          thumb: 'sources/thumbs/frank-donovan-1975-ridgefield-obit.jpg',
+          title: 'Frank R. Donovan — Oct. 2, 1975 Ridgefield Press Obituary (Names Joan Douglas)',
+          year: 1975,
+          type: 'newspaper',
+          citation: 'The Ridgefield Press (CT), Oct. 2, 1975, p. 2 (Newspapers.com)',
+          notes: 'Names surviving wife Joan Douglas at 15 Glory Rd., Weston, CT alongside sons Lt. Michael (USN) and Kevin and stepchildren Robert, Muriel Nicholas, and Mara Lang.'
+        }
+      ],
       sources: [
+        { label: 'Ridgefield Press — Frank R. Donovan Obituary (Oct. 2, 1975, p. 2)', url: 'https://www.newspapers.com/image/1301263645/?article=bd14df12-3a4e-4c8f-9ddd-bdeca7bca5b6' },
         { label: 'Connecticut Marriage Index — Stamford, CT (Nov. 15, 1947)', url: 'https://www.ancestry.com/' },
-        { label: 'Hartford Courant — Frank R. Donovan Obituary (Sept. 28, 1975)', url: 'https://www.newspapers.com/' },
         { label: 'GenealogyBuff — Gwendolyn Joan Donovan Obituary (May 2003)', url: 'https://www.genealogybuff.com/' },
         { label: 'Legacy / Atlanta Journal-Constitution (May 28, 2003)', url: 'https://www.legacy.com/' }
       ]
@@ -1378,23 +1424,32 @@
       branch: 'lang',
       generation: 4,
       status: 'verified',
-      tagline: 'Baltimore watchman & ladies\' garment tailor (1900 & 1910 Censuses); father of Genevieve "Jennie" Koenig Lang',
-      summary: 'Born in February 1865 in Maryland and died before March 1927 in Baltimore (wife Mary Jenny Kummer\'s March 20, 1927 Baltimore Sun obituary). Verified across the 1900 and 1910 Baltimore Federal Censuses as William Frederick Koenig—working as a watchman and ladies\' garment tailor—husband of Mary Jenny Kummer and father of Genevieve I. "Jennie" Koenig Lang (1891–1983).',
+      tagline: 'Baltimore cooper (1880), watchman & ladies\' garment tailor (1900–1910); father of Genevieve "Jennie" Koenig Lang',
+      summary: 'Born in February 1865 in Maryland and died before March 1927 in Baltimore (wife Mary Jenny Kummer\'s March 20, 1927 Baltimore Sun notice). Verified across the 1900 and 1910 Baltimore Federal Censuses as William Frederick Koenig—working as a watchman and ladies\' garment tailor—husband of Mary Jenny Kummer and father of Genevieve I. "Jennie" Koenig Lang (1891–1983). The 1880 Baltimore Census (25 N. Caroline St.) points strongly to Württemberg-born George Koenig and Bavaria-born Margaret as his parents (enumerating 16-year-old Maryland-born cooper William Koenig).',
       tidbits: [
         {
-          title: 'Full Name & Trades Verified (1900 & 1910 Baltimore Censuses)',
-          text: 'Primary 1900 and 1910 Baltimore Census schedules confirm the PDF chart\'s "Fredrick Koenig (1865)" was William Frederick Koenig (b. Feb. 1865, MD), employed as a watchman and ladies\' garment tailor.',
+          title: 'Full Name & Trades Verified (1880, 1900 & 1910 Baltimore Censuses)',
+          text: 'Primary 1900 and 1910 Baltimore Census schedules confirm the PDF chart\'s "Fredrick Koenig (1865)" was William Frederick Koenig (b. Feb. 1865, MD), employed as a watchman and ladies\' garment tailor, matching 16-year-old cooper William Koenig in the 1880 census at 25 N. Caroline St.',
           confidence: 'verified'
         },
         {
-          title: 'Prime 1870 Father Candidate: Hesse-Cassel (HCAS)',
-          text: 'Maryland State Archives 1870 Census Index (MSA S 453-1-57682) lists KOENIG, FREDERIC, age 32 (b. c. 1838), birthplace HCAS (Hesse-Cassel / Kurhessen), in Baltimore\'s 15th Ward—adjacent to the Lang/Muhly 17th Ward.',
+          title: 'Strong-Lead Parents in 1880 Census: George (Württemberg) & Margaret (Bavaria)',
+          text: 'The 1880 Baltimore Census at 25 N. Caroline St. lists George Koenig (b. c. 1823 Württemberg) and Margaret (b. c. 1832 Bavaria) with Maryland-born son William (age 16, Cooper)—fitting William Frederick Koenig\'s Feb. 1865 DOB closely (tagged Strong Lead pending a Baltimore marriage certificate).',
           confidence: 'strong-lead'
         }
       ],
-      dnaLinks: ['journey-hesse', 'dna-nw-germany'],
-      chartNotes: 'Chart spelled given name "Fredrick" (1865). Primary 1900 & 1910 Baltimore censuses lock his full name as William Frederick Koenig (b. Feb. 1865 MD) and identify his wife as Mary Jenny Kummer.',
+      dnaLinks: ['journey-hesse', 'dna-nw-germany', 'dna-bavaria-austria'],
+      chartNotes: 'Chart spelled given name "Fredrick" (1865). Primary 1900 & 1910 Baltimore censuses lock his full name as William Frederick Koenig (b. Feb. 1865 MD) and identify his wife as Mary Jenny Kummer; 1880 Baltimore Census (25 N. Caroline St.) provides strong-lead parents George (Württemberg) & Margaret (Bavaria).',
       documents: [
+        {
+          file: 'sources/william-koenig-1880-census.jpg',
+          thumb: 'sources/thumbs/william-koenig-1880-census.jpg',
+          title: 'George & Margaret Koenig with William (16) — 1880 U.S. Census (Baltimore)',
+          year: 1880,
+          type: 'census',
+          citation: '1880 U.S. Federal Census, Baltimore, Maryland (25 N. Caroline St.)',
+          notes: 'Strong-lead parental household: enumerates 16-year-old MD-born cooper William Koenig with German-born parents George (Württemberg) and Margaret (Bavaria).'
+        },
         {
           file: 'sources/william-koenig-1900-census.jpg',
           thumb: 'sources/thumbs/william-koenig-1900-census.jpg',
@@ -1415,8 +1470,7 @@
         }
       ],
       sources: [
-        { label: '1900 & 1910 Baltimore Federal Censuses — William F. Koenig', url: 'https://www.ancestry.com/' },
-        { label: 'Maryland State Archives — 1870 Baltimore Census Index (MSA S 453)', url: 'https://msa.maryland.gov/msa/speccol/sc5800/sc5881/000001/html/s453.html' },
+        { label: '1880, 1900 & 1910 Baltimore Federal Censuses — Koenig Households', url: 'https://www.ancestry.com/' },
         { label: 'FamilySearch — Genevieve I. Koenig Lang', url: 'https://www.familysearch.org/' }
       ]
     },
@@ -1425,7 +1479,7 @@
       name: 'Mary Jenny Kummer',
       maidenName: 'Kummer',
       nicknames: ['Mary J. Koenig', 'Jenny Kummer', 'Genevieve Koenig'],
-      dates: 'Jan. 1870 – Mar. 1927',
+      dates: 'Jan. 1870 – Mar. 19, 1927',
       birthYear: 1870,
       deathYear: 1927,
       birthPlace: 'Maryland',
@@ -1433,18 +1487,27 @@
       branch: 'lang',
       generation: 4,
       status: 'verified',
-      tagline: 'Solved! Maiden name Kummer (1900/1910 Censuses & Mar. 20, 1927 Baltimore Sun obit); mother of Genevieve "Jennie" Koenig Lang',
-      summary: 'Born in January 1870 in Maryland and died in March 1927 in Baltimore (Baltimore Sun obituary March 20, 1927). Previously listed on the PDF chart only as "Genevieve (1870, MD)" without a maiden surname; primary 1900 & 1910 Baltimore Censuses and her 1927 obituary identify her as Mary Jenny Kummer, wife of William Frederick Koenig and mother of Genevieve "Jennie" I. Koenig Lang (1891–1983).',
+      tagline: 'Solved! Maiden name Kummer (1900/1910 Censuses & Mar. 20, 1927 Baltimore Sun notice); died Mar. 19, 1927, Loudon Park Cem.',
+      summary: 'Born in January 1870 in Maryland and died March 19, 1927, at 1120 Eighth St., Morrell Park, Baltimore (Baltimore Sun death notice March 20, 1927, p. 29; buried Loudon Park Cemetery). Previously listed on the PDF chart only as "Genevieve (1870, MD)" without a maiden surname; primary 1900 & 1910 Baltimore Censuses and her 1927 Baltimore Sun notice ("Mary J. Koenig nee Kummer") identify her as Mary Jenny Kummer, wife of William Frederick Koenig and mother of Genevieve "Jennie" I. Koenig Lang (1891–1983).',
       tidbits: [
         {
-          title: 'Chart Mystery Solved: "Genevieve" Was Mary Jenny Kummer',
-          text: 'The PDF tree copied daughter Genevieve "Jennie"\'s first name onto her mother; the 1900 & 1910 Baltimore Censuses and the March 20, 1927 Baltimore Sun restore her true name: Mary Jenny (Kummer) Koenig.',
+          title: 'Chart Mystery Solved: "Mary J. Koenig nee Kummer" (d. Mar. 19, 1927)',
+          text: 'The PDF tree copied daughter Genevieve "Jennie"\'s first name onto her mother; the 1900 & 1910 Baltimore Censuses and the March 20, 1927 Baltimore Sun (p. 29, 1120 Eighth St., Morrell Park, interment Loudon Park Cemetery) lock her exact maiden name and death date.',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
-      chartNotes: 'Chart listed her only as "Genevieve (1870)" with no maiden name; 1900/1910 Baltimore censuses & Mar. 20, 1927 Baltimore Sun obit verify Mary Jenny Kummer (Jan. 1870 – Mar. 1927).',
+      chartNotes: 'Chart listed her only as "Genevieve (1870)" with no maiden name; 1900/1910 Baltimore censuses & Mar. 20, 1927 Baltimore Sun notice verify Mary Jenny Kummer (Jan. 1870 – Mar. 19, 1927, Loudon Park Cemetery).',
       documents: [
+        {
+          file: 'sources/mary-kummer-koenig-1927-sun-obit.jpg',
+          thumb: 'sources/thumbs/mary-kummer-koenig-1927-sun-obit.jpg',
+          title: 'Mary J. (Kummer) Koenig — March 20, 1927 Baltimore Sun Death Notice',
+          year: 1927,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, March 20, 1927, p. 29 (Newspapers.com)',
+          notes: 'Primary death notice for "Mary J. Koenig nee Kummer," died March 19, 1927 at 1120 Eighth St., Morrell Park, with interment at Loudon Park Cemetery.'
+        },
         {
           file: 'sources/william-koenig-1900-census.jpg',
           thumb: 'sources/thumbs/william-koenig-1900-census.jpg',
@@ -1465,7 +1528,7 @@
         }
       ],
       sources: [
-        { label: 'Baltimore Sun Obituary — Mary Jenny (Kummer) Koenig (Mar. 20, 1927)', url: 'https://www.newspapers.com/' },
+        { label: 'Baltimore Sun Death Notice — Mary J. Koenig nee Kummer (Mar. 20, 1927, p. 29)', url: 'https://www.newspapers.com/image/373106161/?article=bd45b688-fbdb-45f5-bfe3-fdbe1fd34be3' },
         { label: '1900 & 1910 Baltimore Federal Censuses — William F. Koenig', url: 'https://www.ancestry.com/' }
       ]
     },
@@ -1628,20 +1691,20 @@
       name: 'Ella Amelia Haas',
       maidenName: 'Haas',
       nicknames: ['Ella Fischer'],
-      dates: 'Dec. 28, 1888 – c. 1918–1920',
+      dates: 'Dec. 28, 1888 – Mar. 4, 1919',
       birthYear: 1888,
       deathYear: 1919,
       birthPlace: 'Brooklyn, New York',
-      deathPlace: 'Orange, New Jersey (probable)',
+      deathPlace: 'Orange, Essex County, New Jersey',
       branch: 'fischer',
       generation: 4,
       status: 'verified',
-      tagline: 'Brooklyn-born mother of Muriel Ethel Fischer (m. Apr. 2, 1907); alive Sept. 10, 1918 & deceased before Jan. 1920 (Spanish Flu window!)',
-      summary: 'Born December 28, 1888, in Brooklyn, New York; married Corn Exchange Bank banker Mathias Joseph Fischer on April 2, 1907, in Kings County, New York (NYC Marriage Index), bearing Muriel Elenor/Ethel Fischer on May 9, 1909 at 775 Washington Ave., Brooklyn. Confirmed alive on September 10, 1918 at 63 Essex Ave., Orange, NJ (Mathias\'s WWI draft card) and deceased prior to the January 1920 Bloomfield, NJ Census (where Mathias is listed Widowed with 10-year-old Muriel)—tightly corroborating the family tradition of her passing during the 1918–1919 Spanish Flu pandemic (Muriel\'s 1951 NH marriage record notes Ella\'s last residence as Orange, NJ).',
+      tagline: 'EXACT DEATH DATE SOLVED: Died Mar. 4, 1919 at 63 Essex Ave., Orange, NJ (age 30, NYT Mar. 6, 1919 & NJ Death Index) during the Spanish Flu era',
+      summary: 'Born December 28, 1888, in Brooklyn, New York; married Corn Exchange Bank banker Mathias Joseph Fischer on April 2, 1907, in Kings County, New York (NYC Marriage Index), bearing Muriel Elenor/Ethel Fischer on May 9, 1909 at 775 Washington Ave., Brooklyn. Died March 4, 1919, at home at 63 Essex Ave., Orange, Essex County, New Jersey, in her 31st year (age 30, when daughter Muriel was 9)—verified by her March 6, 1919 New York Times death notice (p. 11) and the New Jersey Death Index, locking her passing squarely inside the 1918–1919 Spanish Flu pandemic.',
       tidbits: [
         {
-          title: 'Primary Records Narrow Her Passing Right Into the 1918–19 Spanish Flu Window!',
-          text: 'Mathias\'s Sept. 10, 1918 WWI draft card lists Ella alive at 63 Essex Ave., Orange, NJ, while the Jan. 1920 Bloomfield Census records Mathias as Widowed—bracketing her death to late 1918–1919, directly matching the PDF chart\'s "Died during Spanish Flu" family memory.',
+          title: 'March 4, 1919 Death Solved via New York Times & NJ Death Index!',
+          text: 'The March 6, 1919 New York Times (p. 11) and March 1919 New Jersey Death Index confirm Ella Amelia (Haas) Fischer died March 4, 1919 at her home, 63 Essex Ave., Orange, NJ, in her 31st year (age 30, leaving 9-year-old Muriel)—validating the family chart\'s 1918–19 Spanish Flu memory to the exact day.',
           confidence: 'verified'
         },
         {
@@ -1651,11 +1714,26 @@
         }
       ],
       dnaLinks: ['dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: 'PDF chart left her box blank with "(Austrian?) Died during Spanish Flu." Primary records restore full name Ella Amelia Haas (b. Dec. 28, 1888, Brooklyn, NY; m. Apr. 2, 1907) and bracket her death tightly between Sept. 10, 1918 (Orange, NJ) and Jan. 1920.',
-      nextLookups: [
-        'Pull Ella Amelia (Haas) Fischer\'s NJ Death Certificate (Oct. 1918 – Dec. 1919, Orange / Essex County, NJ) via NJ State Archives to confirm exact death date & Spanish Flu / influenza cause'
-      ],
+      chartNotes: 'PDF chart left her box blank with "(Austrian?) Died during Spanish Flu." Primary records restore full name Ella Amelia Haas (b. Dec. 28, 1888, Brooklyn, NY; m. Apr. 2, 1907) and lock her exact death date to March 4, 1919 at 63 Essex Ave., Orange, NJ (age 30).',
       documents: [
+        {
+          file: 'sources/ella-haas-fischer-1919-nyt-obit.jpg',
+          thumb: 'sources/thumbs/ella-haas-fischer-1919-nyt-obit.jpg',
+          title: 'Ella A. (Haas) Fischer — March 6, 1919 New York Times Death Notice',
+          year: 1919,
+          type: 'newspaper',
+          citation: 'The New York Times, March 6, 1919, p. 11 (Newspapers.com)',
+          notes: 'Reports her death on March 4, 1919 at her residence, 63 Essex Ave., Orange, NJ, in her 31st year (age 30), when daughter Muriel was 9.'
+        },
+        {
+          file: 'sources/ella-haas-fischer-1919-nj-death-index.jpg',
+          thumb: 'sources/thumbs/ella-haas-fischer-1919-nj-death-index.jpg',
+          title: 'Ella A. Fischer — 1919 New Jersey Death Index (Orange, Essex Co., NJ)',
+          year: 1919,
+          type: 'death',
+          citation: 'New Jersey State Death Index (March 1919, Orange, Essex County, NJ)',
+          notes: 'State vital index confirming Ella A. Fischer\'s March 1919 death in Orange, Essex County, New Jersey.'
+        },
         {
           file: 'sources/mathias-fischer-1910-census.jpg',
           thumb: 'sources/thumbs/mathias-fischer-1910-census.jpg',
@@ -1672,10 +1750,12 @@
           year: 1918,
           type: 'military',
           citation: 'U.S., World War I Draft Registration Cards (Sept. 10, 1918), Orange, Essex County, NJ',
-          notes: 'Names wife Ella Fischer as nearest relative at 63 Essex Ave., Orange, NJ—proving she was still alive on Sept. 10, 1918 just before the fall 1918 Spanish Flu wave.'
+          notes: 'Names wife Ella Fischer as nearest relative at 63 Essex Ave., Orange, NJ—just six months before her March 4, 1919 death.'
         }
       ],
       sources: [
+        { label: 'New York Times Death Notice — Ella A. (Haas) Fischer (Mar. 6, 1919, p. 11)', url: 'https://www.newspapers.com/image/20480242/?article=51b6df37-8523-4567-a10d-662414a6deb8' },
+        { label: 'New Jersey Death Index — Ella A. Fischer (Mar. 1919, Orange, NJ)', url: 'https://www.ancestry.com/' },
         { label: 'NYC Marriage Index (Apr. 2, 1907) & Birth Cert #14183 (May 9, 1909)', url: 'https://a860-historicalvitalrecords.nyc.gov/' },
         { label: '1910 Brooklyn Census & 1918 Orange, NJ WWI Draft Card', url: 'https://www.ancestry.com/' },
         { label: 'A History of Walpole, New Hampshire, Vol. II (1963)', url: 'https://archive.org/' }
@@ -1683,8 +1763,80 @@
     },
 
     // =========================================================================
-    // GENERATION 5 — LANG, MUHLY, O'DONNELL/MAYFIELD & FISCHER/DRAEGER
+    // GENERATION 5 — LANG, MUHLY, KOENIG, O'DONNELL/MAYFIELD & FISCHER/DRAEGER
     // =========================================================================
+    {
+      id: 'george-koenig-wurttemberg',
+      name: 'George Koenig',
+      dates: 'b. c. 1823',
+      birthYear: 1823,
+      birthPlace: 'Württemberg, Germany',
+      deathPlace: 'Baltimore, Maryland',
+      branch: 'lang',
+      generation: 5,
+      status: 'strong-lead',
+      tagline: 'Strong-lead Württemberg-born father of William Frederick Koenig (1880 Baltimore Census, 25 N. Caroline St.)',
+      summary: 'Born circa 1823 in Württemberg, Germany; enumerated in the 1880 Baltimore Federal Census at 25 N. Caroline St. with Bavarian-born wife Margaret (b. c. 1832) and Maryland-born son William Koenig (age 16, Cooper)—closely matching William Frederick Koenig\'s February 1865 Maryland birth. Classified Strong Lead pending direct marriage-record confirmation.',
+      tidbits: [
+        {
+          title: '1880 Baltimore Census Match (25 N. Caroline St.)',
+          text: 'Enumerates George Koenig (Württemberg) and wife Margaret (Bavaria) raising 16-year-old cooper William Koenig in Baltimore—aligning seamlessly with Samuel Lang\'s Baden-Württemberg & Hesse Journey and Bavaria & Western Austria DNA.',
+          confidence: 'strong-lead'
+        }
+      ],
+      dnaLinks: ['journey-hesse', 'dna-nw-germany'],
+      chartNotes: 'Strong-lead Gen 5 father of William Frederick Koenig via the 1880 Baltimore Census (25 N. Caroline St.); verify via Baltimore marriage/church records.',
+      documents: [
+        {
+          file: 'sources/william-koenig-1880-census.jpg',
+          thumb: 'sources/thumbs/william-koenig-1880-census.jpg',
+          title: 'George & Margaret Koenig with William (16) — 1880 U.S. Census (Baltimore)',
+          year: 1880,
+          type: 'census',
+          citation: '1880 U.S. Federal Census, Baltimore, Maryland (25 N. Caroline St.)',
+          notes: 'Enumerates Württemberg-born George Koenig (b. c. 1823) and Bavarian-born Margaret with 16-year-old cooper son William Koenig.'
+        }
+      ],
+      sources: [
+        { label: '1880 U.S. Federal Census — Baltimore, MD (25 N. Caroline St.)', url: 'https://www.ancestry.com/' }
+      ]
+    },
+    {
+      id: 'margaret-koenig-bavaria',
+      name: 'Margaret Koenig',
+      dates: 'b. c. 1832',
+      birthYear: 1832,
+      birthPlace: 'Bavaria, Germany',
+      deathPlace: 'Baltimore, Maryland',
+      branch: 'lang',
+      generation: 5,
+      status: 'strong-lead',
+      tagline: 'Strong-lead Bavaria-born mother of William Frederick Koenig (1880 Baltimore Census, 25 N. Caroline St.)',
+      summary: 'Born circa 1832 in Bavaria, Germany; enumerated in the 1880 Baltimore Federal Census at 25 N. Caroline St. with Württemberg-born husband George Koenig (b. c. 1823) and 16-year-old Maryland-born son William Koenig (Cooper). Classified Strong Lead pending direct marriage-record confirmation.',
+      tidbits: [
+        {
+          title: 'Bavarian Root in 1880 Baltimore Census',
+          text: 'Her Bavarian birth alongside husband George Koenig\'s Württemberg origin adds a compelling southern German anchor on the Koenig branch behind Jennie Koenig Lang.',
+          confidence: 'strong-lead'
+        }
+      ],
+      dnaLinks: ['dna-bavaria-austria', 'journey-hesse'],
+      chartNotes: 'Strong-lead Gen 5 mother of William Frederick Koenig via 1880 Baltimore Census; maiden surname awaits marriage/church record.',
+      documents: [
+        {
+          file: 'sources/william-koenig-1880-census.jpg',
+          thumb: 'sources/thumbs/william-koenig-1880-census.jpg',
+          title: 'George & Margaret Koenig with William (16) — 1880 U.S. Census (Baltimore)',
+          year: 1880,
+          type: 'census',
+          citation: '1880 U.S. Federal Census, Baltimore, Maryland (25 N. Caroline St.)',
+          notes: 'Enumerates Bavaria-born Margaret Koenig (b. c. 1832) with husband George Koenig and son William (16, Cooper).'
+        }
+      ],
+      sources: [
+        { label: '1880 U.S. Federal Census — Baltimore, MD (25 N. Caroline St.)', url: 'https://www.ancestry.com/' }
+      ]
+    },
     {
       id: 'robert-odonnell',
       name: 'Robert O\'Donnell',
@@ -1835,13 +1987,13 @@
       summary: 'Born February 12, 1830, in Hesse-Darmstadt, Germany, and died December 11, 1880, in Baltimore, Maryland, at age 50. Operated as a confectioner and baker at 294 Light Street in South Baltimore. Married Caroline Lisette Maria Muhly (daughter of bakery founder Eberhard Muhly) and fathered C.C. Lang & Son founder Charles Conrad Lang. Both the 1870 and 1880 Baltimore censuses show father-in-law Eberhard Muhly living directly in their household.',
       tidbits: [
         {
-          title: 'Confectioner & Baker at 294 Light St. (1860 & 1880 Censuses)',
-          text: 'Verified across the 1860, 1870 (Ward 17, HDAR = Hesse-Darmstadt), and 1880 (294 Light St.) Baltimore Federal Censuses as a South Baltimore confectioner/baker—directly anchoring Samuel\'s Hesse DNA Journey alongside father-in-law Eberhard Muhly (age 79 in their 1880 home).',
+          title: 'Confectioner & Baker at 294 Light St. (1860, 1870 & 1880 Censuses)',
+          text: 'Verified across the 1860, 1870 (Ward 17, p. 154, Dwelling 1228 — Confectioner, birthplace explicitly recorded "Hesse Darmstadt"), and 1880 (294 Light St.) Baltimore Federal Censuses as a South Baltimore confectioner/baker—directly anchoring Samuel\'s Hesse DNA Journey alongside father-in-law Eberhard Muhly (age 79 in their 1880 home).',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
-      chartNotes: 'Exact vital dates (Feb. 12, 1830 – Dec. 11, 1880), 294 Light St. bakery/confectionery trade, and Hesse-Darmstadt origin verified across primary 1860, 1870, and 1880 Baltimore censuses.',
+      chartNotes: 'Exact vital dates (Feb. 12, 1830 – Dec. 11, 1880), 294 Light St. bakery/confectionery trade, and Hesse-Darmstadt birthplace verified across primary 1860, 1870 (Ward 17, Dwelling 1228), and 1880 Baltimore censuses.',
       documents: [
         {
           file: 'sources/charles-j-lang-1860-census.jpg',
@@ -1851,6 +2003,15 @@
           type: 'census',
           citation: '1860 U.S. Federal Census, Baltimore, Maryland',
           notes: 'Enumerates Charles J. Lang and wife Caroline (Muhly) Lang with young son Charles Conrad Lang in Baltimore.'
+        },
+        {
+          file: 'sources/charles-j-lang-1870-census.jpg',
+          thumb: 'sources/thumbs/charles-j-lang-1870-census.jpg',
+          title: 'Charles J. & Caroline Lang (Hesse-Darmstadt) — 1870 U.S. Census (Baltimore Ward 17)',
+          year: 1870,
+          type: 'census',
+          citation: '1870 U.S. Federal Census, Baltimore Ward 17, Maryland (p. 154, Dwelling 1228)',
+          notes: 'Records Confectioner Charles J. Lang with explicit birthplace "Hesse Darmstadt" alongside wife Caroline and household.'
         },
         {
           file: 'sources/charles-j-lang-1880-census.jpg',
@@ -1863,7 +2024,7 @@
         }
       ],
       sources: [
-        { label: '1860 & 1880 Baltimore Federal Censuses (294 Light St.)', url: 'https://www.ancestry.com/' },
+        { label: '1860, 1870 (Ward 17) & 1880 (294 Light St.) Baltimore Federal Censuses', url: 'https://www.ancestry.com/' },
         { label: 'Maryland State Archives — 1870 Baltimore Census Index (MSA S 453)', url: 'https://msa.maryland.gov/msa/speccol/sc5800/sc5881/000001/html/s453.html' },
         { label: 'FamilySearch — 1870 Baltimore Census (Charles Lang & Everhart Muhley)', url: 'https://www.familysearch.org/' }
       ]
@@ -1883,7 +2044,7 @@
       status: 'verified',
       portrait: 'sources/caroline-muhly-lang-portrait.jpg',
       tagline: 'Sparked Baltimore\'s Augsburg Lutheran Home on her 1892 birthday with a $3.00 "Augsburg Acorn" collection; archival portrait preserved',
-      summary: 'Born March 7, 1830, in Elberfeld (modern Wuppertal, Prussia), biological daughter of Eberhard Muhly and his first wife Johanna Carolina Klotz (d. 1839), and raised in Baltimore by stepmother Louisa Eitel; died November 21, 1908, in Baltimore at age 78 (Baltimore Sun obituary Nov. 23, 1908). Married Light Street confectioner/baker Charles John ("J. Carl") Lang and became the mother of C.C. Lang & Son founder Charles Conrad Lang. A pillar of Martini German Evangelical Lutheran Church, she sparked the founding of the Augsburg Home in 1892.',
+      summary: 'Born March 7, 1830, in Elberfeld (modern Wuppertal, Prussia), biological daughter of Eberhard Muhly and his first wife Johanna Carolina Klotz (d. 1839), and raised in Baltimore by stepmother Louisa Eitel; died November 21, 1908, at 916 Light St., Baltimore at age 78 (Baltimore Sun death notice Nov. 22, 1908, p. 4; funeral at Martini German Lutheran Church, Sharp & Henrietta Sts.). Married Light Street confectioner/baker Charles John ("J. Carl") Lang and became the mother of C.C. Lang & Son founder Charles Conrad Lang. A pillar of Martini German Evangelical Lutheran Church, she sparked the founding of the Augsburg Home in 1892.',
       tidbits: [
         {
           title: 'The $3.00 "Augsburg Acorn" (1892)',
@@ -1913,6 +2074,15 @@
           notes: 'Preserved archival studio portrait of Caroline Muhly Lang, daughter of Eberhard Muhly and mother of C.C. Lang founder Charles Conrad Lang.'
         },
         {
+          file: 'sources/caroline-muhly-lang-1908-sun-obit.jpg',
+          thumb: 'sources/thumbs/caroline-muhly-lang-1908-sun-obit.jpg',
+          title: 'Caroline L. (Muhly) Lang — Nov. 22, 1908 Baltimore Sun Death Notice',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Nov. 22, 1908, p. 4 (Newspapers.com)',
+          notes: 'Reports her death Nov. 21, 1908 at 916 Light St., Baltimore, with funeral services at Martini German Lutheran Church (Sharp & Henrietta Sts.).'
+        },
+        {
           file: 'sources/charles-j-lang-1860-census.jpg',
           thumb: 'sources/thumbs/charles-j-lang-1860-census.jpg',
           title: 'Charles J. & Caroline Lang — 1860 U.S. Census (Baltimore, MD)',
@@ -1920,6 +2090,15 @@
           type: 'census',
           citation: '1860 U.S. Federal Census, Baltimore, Maryland',
           notes: 'Enumerates Caroline (Muhly) Lang with husband Charles J. Lang and son Charles Conrad Lang in Baltimore.'
+        },
+        {
+          file: 'sources/charles-j-lang-1870-census.jpg',
+          thumb: 'sources/thumbs/charles-j-lang-1870-census.jpg',
+          title: 'Charles J. & Caroline Lang (Hesse-Darmstadt) — 1870 U.S. Census (Baltimore Ward 17)',
+          year: 1870,
+          type: 'census',
+          citation: '1870 U.S. Federal Census, Baltimore Ward 17, Maryland (p. 154, Dwelling 1228)',
+          notes: 'Enumerates Caroline Lang in Ward 17 alongside Hesse-Darmstadt confectioner husband Charles J. Lang.'
         },
         {
           file: 'sources/charles-j-lang-1880-census.jpg',
@@ -1932,8 +2111,8 @@
         }
       ],
       sources: [
-        { label: 'Baltimore Sun Obituary — Caroline Muhly Lang (Nov. 23, 1908)', url: 'https://www.newspapers.com/' },
-        { label: '1860 & 1880 Baltimore Federal Censuses + Archival Portrait', url: 'https://www.ancestry.com/' },
+        { label: 'Baltimore Sun Death Notice — Caroline L. (Muhly) Lang (Nov. 22, 1908, p. 4)', url: 'https://www.newspapers.com/image/372970689/?article=a80a2759-5039-4569-8414-09b0fce415fc' },
+        { label: '1860, 1870 & 1880 Baltimore Federal Censuses + Archival Portrait', url: 'https://www.ancestry.com/' },
         { label: 'German Marylanders — Augsburg Home & C.C. Lang', url: 'https://www.germanmarylanders.org/' },
         { label: 'FamilySearch — Eberhard Muhly & Johanna Carolina Klotz', url: 'https://www.familysearch.org/' }
       ]
@@ -2301,6 +2480,11 @@
     { from: 'mathias-fischer', to: 'muriel-fischer', type: 'parent' },
     { from: 'ella-haas', to: 'muriel-fischer', type: 'parent' },
 
+    // Gen 5 -> Gen 4 (Koenig Strong Lead via 1880 Baltimore Census)
+    { from: 'george-koenig-wurttemberg', to: 'margaret-koenig-bavaria', type: 'candidate-spouse', label: '1880 Baltimore Census (25 N. Caroline St.)' },
+    { from: 'george-koenig-wurttemberg', to: 'frederick-koenig', type: 'candidate-parent', label: 'Strong lead (1880 Census: William, 16, Cooper)' },
+    { from: 'margaret-koenig-bavaria', to: 'frederick-koenig', type: 'candidate-parent', label: 'Strong lead (1880 Census: Bavaria)' },
+
     // Gen 5 -> Gen 4 (O'Donnell / Mayfield & Fischer / Draeger)
     { from: 'robert-odonnell', to: 'sarah-mayfield', type: 'spouse' },
     { from: 'robert-odonnell', to: 'lotti-odonnell', type: 'parent' },
@@ -2416,7 +2600,7 @@
       year: '1909',
       sortYear: 1909,
       title: 'Muriel Ethel Fischer Born in Brooklyn, New York',
-      text: 'Born May 9, 1909, at 775 Washington Ave., Brooklyn (NYC Birth Cert #14183) to NYC Corn Exchange Bank banker Mathias Joseph Fischer and Brooklyn-born Ella Amelia Haas (who passed away c. 1918–1920 during the Spanish Flu window).',
+      text: 'Born May 9, 1909, at 775 Washington Ave., Brooklyn (NYC Birth Cert #14183) to NYC Corn Exchange Bank banker Mathias Joseph Fischer and Brooklyn-born Ella Amelia Haas (who passed away March 4, 1919 at 63 Essex Ave., Orange, NJ at age 30 during the Spanish Flu era).',
       branch: 'fischer',
       personIds: ['muriel-fischer', 'mathias-fischer', 'ella-haas']
     },
@@ -2431,8 +2615,8 @@
     {
       year: '1940',
       sortYear: 1940,
-      title: 'Frank Robert Donovan Serves as Pathé News Inc. Vice President',
-      text: 'His Oct. 1940 WWII Draft Card verifies employer Pathé News Inc. (35 W. 45th St., NYC), while the 1940 South Orange, NJ Census (240 Thorndon St.) lists him as Vice President ($5,000 income) with Muriel, Robert, Muriel, and Mara (7).',
+      title: 'Frank Robert Donovan: Pathé News VP & Two RKO Academy Awards',
+      text: 'His Oct. 1940 WWII Draft Card confirms employer Pathé News Inc. (35 W. 45th St., NYC), while 1975 Connecticut obituaries document his RKO short-subjects run winning TWO Academy Awards in one year (Dionne Quintuplets & Information Please) before authoring 32 books.',
       branch: 'donovan',
       personIds: ['frank-robert-donovan', 'muriel-fischer', 'mara-donovan']
     },

@@ -101,8 +101,8 @@
           confidence: 'verified'
         },
         {
-          title: '100% Southern Norwegian DNA Anchor (15% Norway + 2% Denmark)',
-          text: 'Samuel Lang’s 17% Nordic total (15% Norway + 2% Denmark) maps cleanly to Vernon as a 100% Southern Norwegian great-grandfather (expected avg. 12.5%, range ~4%–23%), narrowed by AncestryDNA to Telemark & Aust-Agder → Bygland & Valle → Vest-Agder & Aust-Agder; the 2% Denmark tail reflects centuries of Skagerrak maritime exchange.',
+          title: '100% Southern Norwegian DNA Anchor (15% Norway + 2% Denmark) — Bygland Proven!',
+          text: 'Samuel Lang’s 17% Nordic total (15% Norway + 2% Denmark) maps cleanly to Vernon as a 100% Southern Norwegian great-grandfather (expected avg. 12.5%, range ~4%–23%). AncestryDNA Pro Tools ThruLines and Shared Matches (Donald Swanson 67 cM, John Coggins 40 cM, EmilyDuxbury25 36 cM) now directly link Vernon and brother Herbert Leo Swanson (born Feb. 11, 1895 in Bode, Humboldt Co., Iowa — a landmark Setesdal settlement!) to Bygland, Aust-Agder, Norway (Breland / Rogland / Torsland / Nesland / Fidjeland farm cluster).',
           confidence: 'verified'
         },
         {
@@ -141,6 +141,15 @@
           notes: 'Confirms DOB Dec. 13, 1898, address 5050 Glenwood Ave., occupation Clerk at American Railway Express Co., and nearest relative sister Clara Swanson.'
         },
         {
+          file: 'sources/vernon-swanson-1920-census.jpg',
+          thumb: 'sources/thumbs/vernon-swanson-1920-census.jpg',
+          title: 'Vernon & Clara Swanson (1432 Argyle St.) — 1920 U.S. Census (Chicago)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Chicago, Cook County, Illinois (1432 Argyle St.)',
+          notes: 'Shows 21-year-old Vernon Swanson living at 1432 Argyle St. in Chicago alongside older sister Clara Swanson (age 28) prior to his marriage to Josephine Plattner.'
+        },
+        {
           file: 'sources/vernon-swanson-1930-sf-census.jpg',
           thumb: 'sources/thumbs/vernon-swanson-1930-sf-census.jpg',
           title: 'Vernon & Josephine Swanson — 1930 U.S. Census (San Francisco, CA)',
@@ -163,8 +172,135 @@
         'Earlier birth-year discrepancy (1896 vs. 1898) is now 100% resolved to Dec. 13, 1898 by the 1900 Census and 1918 WWI Draft Card. Death verified as Aug. 1973 in Towson/Baltimore, MD.',
       sources: [
         { label: '1918 WWI Draft Registration Card (Chicago, IL)', url: 'https://www.ancestry.com/' },
-        { label: '1900, 1910 & 1950 U.S. Federal Censuses (Chicago, IL) & 1930 Census (San Francisco, CA)', url: 'https://www.ancestry.com/' },
+        { label: '1900, 1910, 1920 & 1950 U.S. Federal Censuses (Chicago, IL) & 1930 Census (San Francisco, CA)', url: 'https://www.ancestry.com/' },
+        { label: 'AncestryDNA Pro Tools ThruLines (Bygland, Aust-Agder / Bode, IA Shared Match Cluster)', url: 'https://www.ancestry.com/' },
         { label: 'Donnellan Funeral Home (Elimination of Evanston’s Vernon Salem Swanson, 1926–2014)', url: 'https://www.donnellanfuneral.com/' }
+      ]
+    },
+
+    {
+      id: 'herbert-leo-swanson',
+      name: 'Herbert Leo Swanson',
+      dates: 'Feb. 11, 1895 – 1968',
+      birthYear: 1895,
+      deathYear: 1968,
+      birthPlace: 'Bode, Humboldt County, Iowa',
+      deathPlace: 'Illinois (prob.)',
+      branch: 'swanson',
+      generation: 3,
+      status: 'verified',
+      tagline: 'Older brother of Vernon Swanson, born in Setesdal settlement Bode, Iowa — key DNA & geographic link to Bygland, Norway',
+      summary:
+        'Older brother of Vernon Swanson and son of Carrie Svenson/Swenson and her Norwegian-born husband Svenson. Born February 11, 1895 in Bode, Humboldt County, Iowa — one of America’s most celebrated Setesdal/Bygland Norwegian immigrant settlements — before moving to Chicago, where he appears at age 15 with Carrie, Clara, and Vernon at 411 Campbell Ave. (1910 Census) and at 5050 Glenwood Ave. on his 1917 WWI Draft Card. Married Lillian Bulkey in 1923 at Augustana Lutheran Church; his verified descendants share strong AncestryDNA Pro Tools matches linking the Swanson brothers squarely to Bygland, Aust-Agder, Norway.',
+      tidbits: [
+        {
+          title: 'Born in Bode, Iowa — America’s Famed Bygland / Setesdal Colony (Feb. 11, 1895)',
+          text: 'Herbert’s 1917 WWI Draft Card (5050 Glenwood Ave., Chicago — the exact same address Vernon gave in 1918!) proves he was born February 11, 1895 in Bode, Humboldt County, Iowa, a famous pioneer colony founded directly by emigrants from Bygland and Valle in Setesdal, Norway.',
+          confidence: 'verified'
+        },
+        {
+          title: 'AncestryDNA Pro Tools ThruLines Proof (Bygland, Aust-Agder)',
+          text: 'Shared AncestryDNA Pro Tools matches through Herbert’s and Vernon’s branches (Donald Swanson 67 cM, John Coggins 40 cM, EmilyDuxbury25 36 cM) converge directly on Bygland, Aust-Agder, Norway (the Breland / Rogland / Torsland / Nesland / Fidjeland farm cluster).',
+          confidence: 'verified'
+        },
+        {
+          title: '1923 Augustana Lutheran Marriage & Family',
+          text: 'Married Lillian Bulkey in 1923 at Augustana Lutheran Church; lived until 1968.',
+          confidence: 'verified'
+        }
+      ],
+      dnaLinks: ['journey-norway', 'dna-norway', 'dna-denmark'],
+      documents: [
+        {
+          file: 'sources/carrie-swenson-1910-census.jpg',
+          thumb: 'sources/thumbs/carrie-swenson-1910-census.jpg',
+          title: 'Carrie Swenson & Children — 1910 U.S. Census (Chicago, IL)',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Chicago, Cook County, Illinois (411 Campbell Ave.)',
+          notes: 'Records 15-year-old Herbert Swenson living in Chicago with mother Carrie and siblings Clara (19) and Vernon (11).'
+        },
+        {
+          file: 'sources/herbert-swanson-1917-wwi-draft.jpg',
+          thumb: 'sources/thumbs/herbert-swanson-1917-wwi-draft.jpg',
+          title: 'Herbert Leo Swanson — 1917 WWI Draft Card (Born Bode, Iowa)',
+          year: 1917,
+          type: 'military',
+          citation: 'U.S. World War I Draft Registration Cards, 1917–1918 (5050 Glenwood Ave., Chicago, IL)',
+          notes: 'Smoking-gun geographic clue: confirms DOB Feb. 11, 1895 in Bode, Iowa (famed Bygland/Setesdal Norwegian settlement) and shared 5050 Glenwood Ave. Chicago home with brother Vernon.'
+        }
+      ],
+      chartNotes:
+        'Collateral great-uncle (older brother of Vernon Swanson). His Feb. 11, 1895 birthplace in Bode, Humboldt County, Iowa provides the crucial geographic bridge between Chicago and Bygland, Aust-Agder, Norway.',
+      sources: [
+        { label: '1917 WWI Draft Registration Card (Herbert Leo Swanson, b. Bode, IA)', url: 'https://www.ancestry.com/' },
+        { label: '1910 U.S. Federal Census (411 Campbell Ave., Chicago, IL)', url: 'https://www.ancestry.com/' },
+        { label: 'AncestryDNA Pro Tools ThruLines & Augustana Lutheran Marriage Record (1923)', url: 'https://www.ancestry.com/' }
+      ]
+    },
+
+    {
+      id: 'clara-m-swanson',
+      name: 'Clara M. Swanson',
+      dates: 'c. 1891 – post-1920',
+      birthYear: 1891,
+      birthPlace: 'Illinois or Iowa',
+      branch: 'swanson',
+      generation: 3,
+      status: 'verified',
+      tagline: 'Eldest sister of Herbert & Vernon Swanson; Vernon’s 1918 WWI nearest relative & 1920 Argyle St. housemate',
+      summary:
+        'Eldest documented child of Carrie Svenson/Swenson and Svenson, born circa 1891. Enumerated at age 9 with divorced mother Carrie and toddler Vernon at 56 S. Ann St. (1900 Census) and at age 19 with Carrie, Herbert, and Vernon at 411 Campbell Ave. (1910 Census). Acted as family anchor for her younger brothers in Chicago — named as Vernon’s nearest relative on his 1918 WWI Draft Card (5050 Glenwood Ave.) and sharing a home with 21-year-old Vernon at 1432 Argyle St. in the 1920 Census.',
+      tidbits: [
+        {
+          title: 'Anchor Sister Across Three Decades of Chicago Censuses (1900–1920)',
+          text: 'Documented at age 9 (1900, 56 S. Ann St.), age 19 (1910, 411 Campbell Ave.), as Vernon’s nearest relative on his September 1918 WWI Draft Card (5050 Glenwood Ave.), and at age 28 heading or sharing the 1432 Argyle St. household with 21-year-old Vernon in 1920.',
+          confidence: 'verified'
+        }
+      ],
+      dnaLinks: ['journey-norway', 'dna-norway', 'dna-denmark'],
+      documents: [
+        {
+          file: 'sources/carrie-svenson-1900-census.jpg',
+          thumb: 'sources/thumbs/carrie-svenson-1900-census.jpg',
+          title: 'Carr Svenson (Divorced) & Children — 1900 U.S. Census (Chicago)',
+          year: 1900,
+          type: 'census',
+          citation: '1900 U.S. Federal Census, Chicago, Cook County, Illinois (56 S. Ann St.)',
+          notes: 'Records 9-year-old Clara living with divorced Norwegian-born mother Carr Svenson and baby brother Vernon (1).'
+        },
+        {
+          file: 'sources/carrie-swenson-1910-census.jpg',
+          thumb: 'sources/thumbs/carrie-swenson-1910-census.jpg',
+          title: 'Carrie Swenson & Children — 1910 U.S. Census (Chicago, IL)',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Chicago, Cook County, Illinois (411 Campbell Ave.)',
+          notes: 'Shows 19-year-old Clara Swenson with mother Carrie and younger brothers Herbert (15) and Vernon (11).'
+        },
+        {
+          file: 'sources/vernon-swanson-1918-wwi-draft.jpg',
+          thumb: 'sources/thumbs/vernon-swanson-1918-wwi-draft.jpg',
+          title: 'Vernon Swanson — 1918 WWI Draft Card (Names Sister Clara)',
+          year: 1918,
+          type: 'military',
+          citation: 'U.S. World War I Draft Registration Cards, 1917–1918 (5050 Glenwood Ave., Chicago, IL)',
+          notes: 'Vernon Swanson names sister Clara Swanson as his nearest relative.'
+        },
+        {
+          file: 'sources/vernon-swanson-1920-census.jpg',
+          thumb: 'sources/thumbs/vernon-swanson-1920-census.jpg',
+          title: 'Vernon & Clara Swanson (1432 Argyle St.) — 1920 U.S. Census (Chicago)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Chicago, Cook County, Illinois (1432 Argyle St.)',
+          notes: 'Documents 28-year-old Clara Swanson residing with 21-year-old brother Vernon at 1432 Argyle St., Chicago.'
+        }
+      ],
+      chartNotes:
+        'Collateral great-aunt (elder sister of Vernon and Herbert Leo Swanson).',
+      sources: [
+        { label: '1900, 1910 & 1920 U.S. Federal Censuses (Chicago, IL) & 1918 WWI Draft Card', url: 'https://www.ancestry.com/' }
       ]
     },
 
@@ -279,8 +415,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Pinpointed by DNA to Setesdal (Bygland & Valle)',
-          text: 'Samuel Lang’s AncestryDNA Journey narrows this branch to Telemark & Aust-Agder → Bygland & Valle → Vest-Agder & Aust-Agder. Bygland and Valle form the heart of Setesdal, renowned for Hardanger fiddle music, kveding/stev vocal ballads, ornate silver bunad jewelry, and setesdalsdialekt.',
+          title: 'Pinpointed by DNA & Bode, Iowa to Setesdal (Bygland & Valle)',
+          text: 'Samuel Lang’s AncestryDNA Journey and AncestryDNA Pro Tools ThruLines (Donald Swanson 67 cM, John Coggins 40 cM, EmilyDuxbury25 36 cM) converge with son Herbert Leo Swanson’s Feb. 11, 1895 birthplace in Bode, Humboldt County, Iowa — America’s famed Bygland/Setesdal pioneer colony — locking this line squarely to Bygland, Aust-Agder, Norway (Breland / Rogland / Torsland / Nesland / Fidjeland farm cluster).',
           confidence: 'verified'
         },
         {
@@ -293,8 +429,8 @@
       chartNotes:
         'Given name remains open following the 1900 Census discovery that Carrie was divorced rather than widowed. Check Cook County marriage records (c. 1885–1890), Cook County Chancery divorce files (c. 1898–1900), and birth/baptism records for Clara (~1890), Herbert (~1895), and Vernon (Dec. 13, 1898) to uncover his full name.',
       nextLookups: [
-        'Pull Cook County marriage record (c. 1885–90) or Chicago Norwegian Lutheran baptism records for Clara (~1890), Herbert (~1895), and Vernon (Dec. 13, 1898) to capture Svenson’s given name.',
-        'Search Cook County Circuit/Superior Court divorce dockets (c. 1898–1900) for Svenson / Swenson v. Svenson / Swenson.'
+        'Search Bode / Humboldt County, Iowa Norwegian Lutheran church records (1891–1896) and 1895 Iowa State Census for Svenson & Carrie at Herbert Leo Swanson’s Feb. 11, 1895 birth to recover Svenson’s full given name and Bygland farm name.',
+        'Search Cook County Circuit/Superior Court divorce dockets (c. 1898–1900) and Chicago Norwegian Lutheran baptisms for Vernon (Dec. 13, 1898).'
       ],
       sources: [
         { label: '1900 U.S. Federal Census (Carrie Svenson marked Divorced, Chicago, IL)', url: 'https://www.ancestry.com/' },
@@ -329,8 +465,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Born Feb. 1866 & Immigrated 1882 — Setesdal Amerikafeber Era',
-          text: 'Born in February 1866 during Norway’s post-Civil War emigration surge and arrived in America in 1882 during the peak decade of Setesdal/Aust-Agder migration to Chicago. Under pre-1923 Norwegian naming rules, she was almost certainly baptized Kari, Karine, or Karoline with her father’s patronymic (-datter/-dotter) and farm name (gårdsnavn).',
+          title: 'Born Feb. 1866 & Immigrated 1882 — Bode, Iowa & Bygland Setesdal Bridge',
+          text: 'Born in February 1866 and immigrated to America in 1882 during peak Setesdal migration. Son Herbert Leo Swanson’s Feb. 11, 1895 birth in Bode, Humboldt County, Iowa (a landmark Bygland/Setesdal settlement) plus AncestryDNA Pro Tools matches (Breland / Rogland / Torsland / Nesland / Fidjeland cluster) tie her directly to Bygland, Aust-Agder, Norway. Under pre-1923 Norwegian naming rules, she was likely baptized Kari, Karine, or Karoline.',
           confidence: 'verified'
         }
       ],
@@ -358,7 +494,7 @@
       chartNotes:
         'Birth month/year (Feb. 1866 Norway), immigration year (1882), divorced status, occupation (Washwoman), and children Clara, Herbert & Vernon are now verified by primary 1900 & 1910 Chicago Censuses. Maiden/farm name and Gen 5 Norwegian parents await her Cook County death/marriage record.',
       nextLookups: [
-        'Pull Carrie Svenson/Swenson/Swanson’s Cook County death certificate and 1920/1930 Census entries to recover her exact birth day and Norwegian maiden/farm name, then match in Digitalarkivet.no (Bygland & Valle Feb. 1866 baptisms & 1882 emigration lists).'
+        'Check Bode / Humboldt County, Iowa Lutheran church registers (1895) and Carrie’s Cook County death certificate for her maiden/farm name, then match in Digitalarkivet.no (Bygland Feb. 1866 baptisms & 1882 emigration lists).'
       ],
       sources: [
         { label: '1900 & 1910 U.S. Federal Censuses (Chicago, Cook Co., IL)', url: 'https://www.ancestry.com/' },
@@ -464,7 +600,7 @@
     {
       id: 'josephine-dorigalie',
       name: 'Josephina (Dorigelie) Plattner',
-      maidenName: 'Dorigelie (also Dorigalie / Dorigell)',
+      maidenName: 'Dorigelie (also Dorighelli / Dorigalie / Dorigell)',
       dates: 'Nov. 1, 1863 – June 21, 1916',
       birthYear: 1863,
       deathYear: 1916,
@@ -473,33 +609,42 @@
       branch: 'plattner',
       generation: 4,
       status: 'verified',
-      tagline: 'Austrian-born immigrant (1889), Degree of Honor member & proven source of Samuel’s 6% Northern Italy + 2% Switzerland DNA',
+      tagline: '1889 SS La Bourgogne Austrian immigrant (“Dorighelli”), Degree of Honor member & proven source of Samuel’s 6% Northern Italy + 2% Switzerland DNA',
       summary:
-        'Born November 1, 1863 in Austria (correcting the family chart’s “Illinois” birthplace!) and immigrated to the United States in 1889. Married Zornheim-born tinsmith Henry Plattner on September 17, 1892 in Chicago, raising Martin Robert, Henry John, and Josephine Anna at 5234 S. Maplewood Ave. in Gage Park. Died of heart trouble on June 21, 1916 in Chicago at age 52 as a member of the Degree of Honor women’s benefit society and was buried at St. Mary’s Cemetery, Evergreen Park, Illinois. Her Austrian birth coupled with the rare Northern Italian/Trentino surname Dorigelie/Dorigalie directly explains Samuel Lang’s 6% Northern Italy + 2% Switzerland DNA.',
+        'Born November 1, 1863 in Austria (correcting the family chart’s “Illinois” birthplace!) and arrived in New York on July 29, 1889 aboard the French liner SS La Bourgogne from Le Havre as Austrian passenger “Josephine Dorighelli.” Married Zornheim-born tinsmith Henry Plattner on September 17, 1892 in Chicago, raising Martin Robert, Henry John, and Josephine Anna at 5234 S. Maplewood Ave. in Gage Park. Died at home on June 21, 1916 (Illinois Death Cert #17831: apoplexy and mitral regurgitation of 3 yrs 2 mos) at age 52 as a member of the Degree of Honor women’s benefit society, and was buried at St. Mary’s Cemetery, Evergreen Park, Illinois by undertaker Joseph A. Kowske — the very same undertaker who handled son Henry John’s repatriated WWI burial four years later.',
       tidbits: [
         {
-          title: 'Primary Records Prove Birth in Austria (Nov. 1, 1863) & 1889 Immigration',
-          text: 'The 1900 & 1910 Chicago Censuses and Cook County/Illinois death indexes overturn the PDF chart’s “Illinois” birthplace, proving Josephina was born November 1, 1863 in Austria, emigrated in 1889, married Henry Plattner September 17, 1892, and died June 21, 1916 (buried St. Mary’s Cemetery, Evergreen Park, IL).',
+          title: 'July 29, 1889 Arrival Aboard SS La Bourgogne as “Josephine Dorighelli”',
+          text: 'The July 29, 1889 New York passenger manifest of SS La Bourgogne (departing Le Havre) records Austrian immigrant “Josephine Dorighelli” — matching her 1900 Census immigration year (1889) to the exact year and revealing the classic Italian/Trentino spelling Dorighelli!',
+          confidence: 'verified'
+        },
+        {
+          title: 'June 21, 1916 Illinois Death Certificate #17831 & Undertaker Joseph A. Kowske',
+          text: 'Her scanned Illinois Certificate of Death (#17831, 5234 S. Maplewood Ave.; informant Henry Plattner) confirms cause of death as Apoplexy and Mitral regurgitation (duration 3 years, 2 months), lists Father “Dorigelie” (Austria) and Mother “Unknown” (Austria), and records burial at St. Mary’s Cemetery via undertaker Joseph A. Kowske — the same Gage Park undertaker who received her son Pvt. Henry John Plattner’s repatriated WWI remains in Sept. 1920.',
           confidence: 'verified'
         },
         {
           title: 'Austrian Tyrol / Trentino Bullseye for 6% Northern Italy + 2% Switzerland DNA',
-          text: 'Before 1919, Italian-speaking Trentino and bilingual South Tyrol belonged to the Austro-Hungarian Empire — so immigrants recorded their birthplace as “Austria.” As Samuel Lang’s 2× great-grandmother (expected share 6.25%), Austrian-born Josephina Dorigelie (echoing Trentino surnames Dorigelli / Dorighelli / Dorigatti / Dorigo) maps directly onto Samuel’s 6% Northern Italy (3% NE + 3% NW) and 2% Switzerland.',
+          text: 'Before 1919, Italian-speaking Trentino and bilingual South Tyrol belonged to the Austro-Hungarian Empire — so immigrants recorded nationality as “Austria.” As Samuel Lang’s 2× great-grandmother (expected share 6.25%), Austrian-born Josephine Dorighelli / Dorigelie maps directly onto Samuel’s 6% Northern Italy (3% NE + 3% NW) and 2% Switzerland.',
           confidence: 'verified'
         },
         {
-          title: 'Degree of Honor Protective Association (Independent Women’s Society, 1910)',
-          text: 'Died of heart trouble on June 21, 1916 at age 52 while belonging to the Degree of Honor — founded in 1873 as the women’s auxiliary of the AOUW, which broke away in 1910 (just six years before her death) as an independent, women-governed fraternal life-insurance society (merged into Catholic Financial Life in 2017).',
-          confidence: 'verified'
-        },
-        {
-          title: 'Three Record Spellings: Dorigelie / Dorigalie / Dorigell',
-          text: 'Recorded as Dorigell on the Sept. 17, 1892 Chicago marriage & family PDF, Dorigalie (also Dorigalli) on son Martin’s 1895 Cook County birth register, and Dorigelie in 1916 family/obituary records — classic American phonetic/cursive variants of a Trentino/Alpine Dorig- surname.',
+          title: 'Degree of Honor Protective Association & Four Surname Spellings',
+          text: 'Belonged to the Degree of Honor (independent women-governed fraternal life-insurance society since 1910). Primary records capture four phonetic/cursive variants of her Alpine surname: Dorighelli (1889 ship manifest), Dorigell (1892 marriage), Dorigalie (1895 birth register), and Dorigelie (1916 death cert).',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['dna-n-italy', 'dna-switzerland', 'dna-bavaria-austria'],
       documents: [
+        {
+          file: 'sources/josephine-dorighelli-1889-arrival.jpg',
+          thumb: 'sources/thumbs/josephine-dorighelli-1889-arrival.jpg',
+          title: 'Josephine Dorighelli — July 29, 1889 SS La Bourgogne NY Passenger Arrival',
+          year: 1889,
+          type: 'vital',
+          citation: 'New York Passenger Arrival Lists, SS La Bourgogne from Le Havre (July 29, 1889)',
+          notes: 'Records Austrian immigrant “Josephine Dorighelli” arriving New York July 29, 1889 — matching her 1900 Census 1889 immigration year and Trentino/South Tyrol surname spelling.'
+        },
         {
           file: 'sources/henry-plattner-1900-census.jpg',
           thumb: 'sources/thumbs/henry-plattner-1900-census.jpg',
@@ -517,17 +662,26 @@
           type: 'census',
           citation: '1910 U.S. Federal Census, Chicago, Cook County, Illinois',
           notes: 'Confirms Austrian birthplace and Gage Park household with Henry, three children, and mother-in-law Amelia Plattner six years before Josephina’s 1916 death.'
+        },
+        {
+          file: 'sources/josephine-plattner-1916-il-death-cert.jpg',
+          thumb: 'sources/thumbs/josephine-plattner-1916-il-death-cert.jpg',
+          title: 'Josephine (Dorigelie) Plattner — June 21, 1916 Illinois Certificate of Death',
+          year: 1916,
+          type: 'death',
+          citation: 'Illinois Certificate of Death #17831 (5234 S. Maplewood Ave., Chicago, June 21, 1916; FamilySearch ARK)',
+          notes: 'Confirms cause of death (Apoplexy & Mitral regurgitation, 3 yrs 2 mos), Father Dorigelie (Austria), Mother Unknown (Austria), informant Henry Plattner, and St. Mary’s Cemetery burial via undertaker Joseph A. Kowske.'
         }
       ],
       chartNotes:
-        'Birthplace corrected from “Illinois (German)” on the PDF chart to Austria (Nov. 1, 1863 – June 21, 1916; immig. 1889; m. Sept. 17, 1892; buried St. Mary’s Cemetery, Evergreen Park, IL), completely harmonizing the paper trail with Samuel’s 6% Northern Italy + 2% Switzerland DNA.',
+        'Birthplace corrected from “Illinois (German)” to Austria (Nov. 1, 1863 – June 21, 1916; arrived July 29, 1889 on SS La Bourgogne as Josephine Dorighelli; IL Death Cert #17831; buried St. Mary’s Cemetery, Evergreen Park, IL).',
       nextLookups: [
-        'Pull the full image of Josephina Plattner’s June 21, 1916 Illinois Death Certificate and Sept. 17, 1892 Cook County marriage license to read her parents’ names and exact Austrian Tyrol/Trentino village.'
+        'Search Trentino / South Tyrol parish baptism registers (Nov. 1, 1863) for Giuseppina / Josephina Dorighelli to identify her exact Alpine village and parents’ given names.'
       ],
       sources: [
-        { label: '1900 & 1910 U.S. Federal Censuses (Chicago, IL) & Illinois Death Index (June 21, 1916)', url: 'https://www.ancestry.com/' },
-        { label: 'FamilySearch Ancestors (Josephine Dorigalie Plattner)', url: 'https://ancestors.familysearch.org/' },
-        { label: 'Trentino Genealogy (Dorigatti / Dorigelli / Dorigo Surname Origins)', url: 'https://trentinogenealogy.com/' },
+        { label: 'Illinois Certificate of Death #17831 (June 21, 1916, FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-89GX-BKD1' },
+        { label: 'SS La Bourgogne NY Passenger Arrival (July 29, 1889) & 1900/1910 Chicago Censuses', url: 'https://www.ancestry.com/' },
+        { label: 'Trentino Genealogy (Dorighelli / Dorigatti / Dorigo Surname Origins)', url: 'https://trentinogenealogy.com/' },
         { label: 'Degree of Honor Protective Association History', url: 'https://www.degreeofhonor.com/' }
       ]
     },
@@ -644,7 +798,7 @@
     {
       id: 'martin-robert-plattner',
       name: 'Martin Robert Plattner',
-      dates: 'Jan. 16, 1895 – July 12, 1963',
+      dates: 'Jan. 15, 1895 – July 12, 1963',
       birthYear: 1895,
       deathYear: 1963,
       birthPlace: 'Chicago, Illinois',
@@ -652,18 +806,18 @@
       branch: 'plattner',
       generation: 3,
       status: 'verified',
-      tagline: 'WWI Wagoner (#2095962), 109th Infantry Supply Co. (28th “Keystone” Division) & Three Links American Legion leader',
+      tagline: 'WWI Wagoner (#2095962), Supply Co., 109th Inf. (28th Div.; SS Euripides & USS Maui) & Three Links American Legion leader',
       summary:
-        'Eldest child of Henry (Henricus) Plattner and Josephina Dorigelie, born Jan. 16, 1895 in Chicago. Raised in Gage Park alongside grandmother Amalia Plattner, he served overseas in World War I as Wagoner (ASN 2095962) in Supply Company, 109th Infantry Regiment, 28th Division. Returned to Chicago, married Alice Bertha Rempet (1898–1986) in Nov. 1921, raised son Robert Martin Plattner (1923–2010), and became an active Gage Park leader of Three Links American Legion Post No. 361 before passing away in 1963.',
+        'Eldest child of Henry (Henricus) Plattner and Josephina Dorigelie, born January 15, 1895 in Chicago (1917 WWI Draft Card; Jan. 16 on Cook Co. register). Raised in Gage Park alongside grandmother Amalia Plattner, he served overseas in World War I as Wagoner (Service #2095962) in Supply Company, 109th Infantry Regiment, 28th “Keystone” Division — sailing from Hoboken June 20, 1918 aboard SS Euripides and returning from St. Nazaire April 21, 1919 aboard USS Maui (arriving Philadelphia May 3, 1919). Returned to Chicago, married Alice Bertha Rempet (1898–1986) in Nov. 1921, raised son Robert Martin Plattner (1923–2010), and led Three Links American Legion Post No. 361 before passing away in 1963.',
       tidbits: [
         {
-          title: 'Exact WWI Roster & Army Serial Number (ASN 2095962)',
-          text: 'Recorded verbatim in Col. Edward Martin’s The Twenty-Eighth Division: Pennsylvania’s Guard in the World War (Internet Archive): “Plattner, Martin R. (2095962) Wagoner, 5234 S. Maplewood Ave., Chicago, Ill. Transferred to Transfer Unit, Camp Dix, N. J.” — assigned to Supply Company, 109th Infantry Regiment.',
+          title: 'Exact WWI Troopships & Service Number (#2095962): SS Euripides → USS Maui',
+          text: 'Verified Fold3 and NARA Army Transport Service passenger manifests document Martin R. Plattner (#2095962, Wagoner, Supply Co., 109th Infantry, 28th Division) sailing overseas from Hoboken on June 20, 1918 aboard SS Euripides and returning home from St. Nazaire, France on April 21, 1919 aboard USS Maui (arriving Philadelphia May 3, 1919) — matching Col. Edward Martin’s 28th Division history listing 5234 S. Maplewood Ave., Chicago.',
           confidence: 'verified'
         },
         {
           title: 'Hauling Supplies Under Fire With the 28th “Keystone” Division',
-          text: 'The 109th Infantry Regiment fought across Champagne-Marne, Aisne-Marne, Oise-Aisne, and Meuse-Argonne (where the 28th aided in relieving the Lost Battalion). Supply Company wagoners drove horse- and mule-drawn combat wagons carrying ammunition, rations, and water up to front lines under artillery fire before demobilizing at Camp Dix, NJ on May 17–20, 1919.',
+          text: 'The 109th Infantry Regiment fought across Champagne-Marne, Aisne-Marne, Oise-Aisne, and Meuse-Argonne (where the 28th aided in relieving the Lost Battalion). Supply Company wagoners drove horse- and mule-drawn combat wagons carrying ammunition, rations, and water up to front lines under artillery fire before demobilizing at Camp Dix, NJ in May 1919.',
           confidence: 'verified'
         },
         {
@@ -673,7 +827,7 @@
         },
         {
           title: 'Family & Forest Park Burial',
-          text: 'Married Alice Bertha Rempet (1898–1986) on Nov. 23, 1921 in Cook County, Illinois; father of Robert Martin Plattner (1923–2010). Died July 12, 1963 at age 68 and was buried in the Forest Park, Illinois cemetery corridor (Forest Home / Concordia / Woodlawn). Distinct from elder German-born Martin Plattner (b. ~1872) at 6107 S. Artesian Ave.',
+          text: 'Married Alice Bertha Rempet (1898–1986) on Nov. 23, 1921 in Cook County, Illinois; father of Robert Martin Plattner (1923–2010). Died July 12, 1963 at age 68 and was buried in the Forest Park, Illinois cemetery corridor. Distinct from elder German-born Martin Plattner (b. ~1872) at 6107 S. Artesian Ave.',
           confidence: 'verified'
         }
       ],
@@ -696,46 +850,79 @@
           type: 'census',
           citation: '1910 U.S. Federal Census, Chicago, Cook County, Illinois',
           notes: 'Lists 15-year-old Martin Plattner in his parents’ Chicago household prior to WWI service.'
+        },
+        {
+          file: 'sources/martin-plattner-1917-wwi-draft.jpg',
+          thumb: 'sources/thumbs/martin-plattner-1917-wwi-draft.jpg',
+          title: 'Martin Robert Plattner — 1917 WWI Draft Card (Chicago, IL)',
+          year: 1917,
+          type: 'military',
+          citation: 'U.S. World War I Draft Registration Cards, 1917–1918 (Chicago, Cook County, Illinois)',
+          notes: 'Confirms DOB Jan. 15, 1895 in Chicago and Gage Park residence prior to 28th Division service.'
+        },
+        {
+          file: 'sources/martin-plattner-1918-euripides-outgoing.jpg',
+          thumb: 'sources/thumbs/martin-plattner-1918-euripides-outgoing.jpg',
+          title: 'Pvt. Martin R. Plattner — June 20, 1918 SS Euripides Outgoing Transport (Fold3)',
+          year: 1918,
+          type: 'military',
+          citation: 'U.S. Army Transport Service Outgoing Passenger Lists (SS Euripides, Hoboken, June 20, 1918; Fold3)',
+          notes: 'Documents Martin R. Plattner (#2095962) departing Hoboken for France aboard SS Euripides on June 20, 1918.'
+        },
+        {
+          file: 'sources/martin-plattner-1919-maui-return.jpg',
+          thumb: 'sources/thumbs/martin-plattner-1919-maui-return.jpg',
+          title: 'Wagoner Martin R. Plattner (109th Inf., 28th Div.) — 1919 USS Maui Return Manifest',
+          year: 1919,
+          type: 'military',
+          citation: 'U.S. Army Transport Service Incoming Passenger Lists (USS Maui, St. Nazaire Apr. 21 → Philadelphia May 3, 1919)',
+          notes: 'Lists Wagoner Martin R. Plattner (#2095962), Supply Co., 109th Infantry, 28th Division returning home from France aboard USS Maui.'
         }
       ],
       chartNotes:
-        'Collateral great-uncle (elder brother of Josephine Anna Plattner). Online WWI serial-block tables show a 1-row Camp Dodge, IA vs. Camp Pike, AR ambiguity for ASN 2095962 (2,095,001–2,135,000); verify exact initial training camp on Illinois WWI Service Card.',
+        'Collateral great-uncle (elder brother of Josephine Anna Plattner). WWI draft card records DOB Jan. 15, 1895 (Cook Co. birth register records Jan. 16, 1895). Full outgoing/return troopship trail verified via Fold3 & NARA.',
       sources: [
+        { label: 'Fold3 — SS Euripides Outgoing Army Transport Manifest (June 20, 1918)', url: 'https://www.fold3.com/sub-image/623220491' },
+        { label: '1917 WWI Draft Card & 1919 USS Maui Return Manifest (Ancestry/NARA)', url: 'https://www.ancestry.com/' },
         { label: 'The Twenty-Eighth Division: Pennsylvania’s Guard in the World War (Internet Archive)', url: 'https://archive.org/' },
-        { label: 'FamilySearch Ancestors (Martin Robert Plattner, 1895–1963)', url: 'https://ancestors.familysearch.org/' },
-        { label: 'Southtown Economist (Sept. 15, 1938) & Suburbanite Economist (Sept. 24, 1941, p. 24) via NewspaperArchive', url: 'https://newspaperarchive.com/' },
-        { label: 'U.S. Army Center of Military History (28th Division Demobilization)', url: 'https://www.army.mil/' }
+        { label: 'Southtown Economist (Sept. 15, 1938) & Suburbanite Economist (Sept. 24, 1941, p. 24) via NewspaperArchive', url: 'https://newspaperarchive.com/' }
       ]
     },
 
     {
       id: 'henry-john-plattner',
       name: 'Henry John Plattner',
-      dates: 'c. 1896–97 – c. 1918–19',
+      dates: 'Nov. 22, 1896 – May 14, 1919',
       birthYear: 1896,
       deathYear: 1919,
       birthPlace: 'Chicago, Illinois',
+      deathPlace: 'Adenau, Germany (Ahr River; buried St. Mary’s Cem., Evergreen Park, IL)',
       branch: 'plattner',
       generation: 3,
       status: 'verified',
-      tagline: 'Pvt., Headquarters Co., 54th U.S. Infantry (6th Division) — memorialized on the regiment’s 1919 WWI Roll of Honor',
+      tagline: 'Pvt. (#4246159), Co. C, 54th Inf. (6th Div.) — drowned in the Ahr River during Rhineland occupation; repatriated 1920',
       summary:
-        'Second son of Henry (Henricus) Plattner and Josephina Dorigelie, documented in the 1900 and 1910 Chicago Censuses and listed one block south of the family home at 5338 S. Maplewood Ave. Served as a Private in Headquarters Company, 54th U.S. Infantry Regiment (6th “Sight-Seeing” Division) during World War I and is inscribed on “Our Roll of Honor” in the regiment’s official 1919 history as having died in the line of duty.',
+        'Second son of Henry (Henricus) Plattner and Josephina Dorigelie, born November 22, 1896 in Chicago. Served overseas in World War I as Private (Service #4246159) in the 54th U.S. Infantry Regiment (6th “Sight-Seeing” Division; official Army Burial Card records Company C, while the regimental roster lists him with Headquarters Company). A century-old family mystery is now 100% solved by his scanned Fold3 U.S. Army WWI Burial Card: on May 14, 1919 — six months after the Armistice during Allied Occupation of the Rhineland — Pvt. Henry John Plattner was “Rep’d drowned in Ahr River” near Adenau, Germany. Initially buried in Grave #500 of the German Communal Cemetery in Adenau, he was disinterred August 9, 1920, repatriated from Antwerp aboard USAT Princess Matoika (arriving Hoboken Sept. 4–5, 1920), and delivered September 24, 1920 to Gage Park undertaker Joseph A. Kowske — the same undertaker who buried his mother Josephina in 1916 — for final burial at St. Mary’s Cemetery, Evergreen Park, Illinois.',
       tidbits: [
         {
-          title: 'Headquarters Company & “Our Roll of Honor” (p. 150)',
-          text: 'Chaplain Gregory Mabry’s official regimental history, Recollections of a Recruit (1919, Internet Archive), lists “Plattner, Henry J., Pvt.” in the Headquarters Company roster (p. 205) and honors “HENRY J. PLATTNER, Private” on “OUR ROLL OF HONOR” (p. 150, between Frank McIntyre and Alonzo Pullela).',
+          title: 'Century-Old WWI Mystery Solved: Drowned in the Ahr River (May 14, 1919)',
+          text: 'Official U.S. Army WWI Burial Cards (Fold3) finally answer how Pvt. Henry John Plattner (#4246159, Co. C, 54th Infantry, 6th Division) died in the line of duty: “Rep’d drowned in Ahr River” on May 14, 1919 while stationed in the Rhineland during Allied Occupation of Germany, overturning earlier speculation of Spanish influenza or combat wounds.',
           confidence: 'verified'
         },
         {
-          title: 'OCR Column-Shift Mystery Solved (5338 S. Maplewood Ave.)',
-          text: 'The Archive.org djvu OCR scrambles p. 205’s multi-column layout (pairing Henry J. Plattner with “Idaville, Ind.” in one parse and “5338 S. Maplewood Ave., Chicago” with Joseph Usitale in another). Cross-checks find zero Plattners in Idaville/White County, IN and zero Usitales on Maplewood — while 5338 S. Maplewood Ave. is a Gage Park 2-flat literally one block south of the Plattner home at 5234 S. Maplewood Ave.',
+          title: 'From Grave #500 in Adenau, Germany Home Aboard USAT Princess Matoika (1920)',
+          text: 'Buried first in Grave #500 at the German Communal Cemetery in Adenau (Eifel/Ahr Valley, Germany). At his family’s request, Army Graves Registration disinterred his remains on August 9, 1920 and sailed him home from Antwerp aboard USAT Princess Matoika, docking at Hoboken, NJ on Sept. 4–5, 1920.',
           confidence: 'verified'
         },
         {
-          title: '6th Division Service & High Probability of 1918–19 Flu/Pneumonia',
-          text: 'The 54th Infantry sailed to France July 1918, held defensive lines in Alsace/Vosges (Sept. 1918; HQ Co.’s One-Pounder Platoon relieved French trench mortars Sept. 7), made grueling muddy forced marches as Meuse-Argonne reserve (Nov. 1918), relieved the 26th Division near Fort Douaumont/Verdun Nov. 14, and wintered at Aignay-le-Duc (Côte-d’Or). Because the entire 6th Division suffered just 97 battle deaths (Col. Ayres) while 1918–19 Spanish influenza and pneumonia deaths far exceeded combat losses — and Henry is absent from overseas ABMC cemeteries — disease/pneumonia (stateside or repatriated from France) is statistically far more likely than front-line KIA.',
-          confidence: 'strong-lead'
+          title: 'Poignant Link: Undertaker Joseph A. Kowske Buried Both Mother & Son',
+          text: 'On September 24, 1920, Henry John’s flag-draped casket was delivered in Chicago to undertaker Joseph A. Kowske — the exact same undertaker named on mother Josephina (Dorigelie) Plattner’s June 21, 1916 Illinois Death Certificate — reuniting mother and son in St. Mary’s Cemetery, Evergreen Park, Illinois.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Regimental Roll of Honor & 5338 S. Maplewood Ave.',
+          text: 'Inscribed as “HENRY J. PLATTNER, Private” on “OUR ROLL OF HONOR” (p. 150) of Chaplain Gregory Mabry’s 1919 regimental history, Recollections of a Recruit, with Chicago address 5338 S. Maplewood Ave. — literally one block south of father Henry’s home at 5234 S. Maplewood Ave.',
+          confidence: 'verified'
         }
       ],
       dnaLinks: ['dna-n-italy', 'dna-switzerland', 'dna-bavaria-austria'],
@@ -757,18 +944,42 @@
           type: 'census',
           citation: '1910 U.S. Federal Census, Chicago, Cook County, Illinois',
           notes: 'Shows teenage Henry John Plattner in Chicago eight years before his WWI service with the 54th U.S. Infantry.'
+        },
+        {
+          file: 'sources/henry-j-plattner-1918-wwi-draft.jpg',
+          thumb: 'sources/thumbs/henry-j-plattner-1918-wwi-draft.jpg',
+          title: 'Henry John Plattner — 1918 WWI Draft Card (Chicago, IL)',
+          year: 1918,
+          type: 'military',
+          citation: 'U.S. World War I Draft Registration Cards, 1917–1918 (Chicago, Cook County, Illinois)',
+          notes: 'Confirms exact birth date Nov. 22, 1896 in Chicago prior to his induction into the 54th U.S. Infantry.'
+        },
+        {
+          file: 'sources/henry-j-plattner-1919-burial-front.jpg',
+          thumb: 'sources/thumbs/henry-j-plattner-1919-burial-front.jpg',
+          title: 'Pvt. Henry John Plattner — 1919 WWI Burial Card Front (Drowned in Ahr River, Germany)',
+          year: 1919,
+          type: 'military',
+          citation: 'U.S. Army WWI Burial Case File Card (Front), Service #4246159, Co. C, 54th Inf. (Fold3)',
+          notes: 'Solves the WWI mystery: records Pvt. Henry J. Plattner (#4246159, Co. C, 54th Inf.) “Rep’d drowned in Ahr River” May 14, 1919 and buried Grave #500, German Communal Cemetery, Adenau, Germany.'
+        },
+        {
+          file: 'sources/henry-j-plattner-1920-burial-back.jpg',
+          thumb: 'sources/thumbs/henry-j-plattner-1920-burial-back.jpg',
+          title: 'Pvt. Henry John Plattner — 1920 WWI Burial Card Back (Repatriated USAT Princess Matoika)',
+          year: 1920,
+          type: 'military',
+          citation: 'U.S. Army WWI Burial Case File Card (Back), Service #4246159 (Fold3)',
+          notes: 'Tracks disinterment Aug. 9, 1920, repatriation from Antwerp aboard USAT Princess Matoika (arr. Hoboken Sept. 4–5, 1920), and Sept. 24, 1920 delivery to undertaker Joseph A. Kowske for St. Mary’s Cemetery, Evergreen Park, IL.'
         }
       ],
       chartNotes:
-        'Collateral great-uncle (brother of Josephine Anna Plattner). Recollections of a Recruit pp. 148–150 prints a unified memorial roll (NAME, RANK only) without exact death dates or KIA/disease subdivisions.',
-      nextLookups: [
-        'Request or search Henry John Plattner’s NARA WWI Burial Case File / VA BIRLS Death File / Illinois WWI Service Card for exact date of death, medical cause, and burial cemetery.'
-      ],
+        'Collateral great-uncle (brother of Josephine Anna Plattner). Exact dates (Nov. 22, 1896 – May 14, 1919), Service #4246159, cause of death (drowned in the Ahr River near Adenau, Germany during Rhineland occupation), and Sept. 1920 repatriation via USAT Princess Matoika to St. Mary’s Cemetery are now 100% verified.',
       sources: [
-        { label: 'Recollections of a Recruit: Official History of the 54th U.S. Infantry (Internet Archive, 1919)', url: 'https://archive.org/stream/recollectionsofr00mabr/recollectionsofr00mabr_djvu.txt' },
-        { label: '6th Infantry Division WWI History (6thinfantry.com)', url: 'https://www.6thinfantry.com/' },
-        { label: 'American Battle Monuments Commission (Negative Overseas Burial Check)', url: 'https://www.abmc.gov/' },
-        { label: 'FamilySearch Ancestors (Plattner–Dorigalie Family Group)', url: 'https://ancestors.familysearch.org/' }
+        { label: 'Fold3 — WWI Burial Card Front (#4246159, Drowned in Ahr River, May 14, 1919)', url: 'https://www.fold3.com/image/705196847' },
+        { label: 'Fold3 — WWI Burial Card Back (Disinterred Aug. 9, 1920; USAT Princess Matoika)', url: 'https://www.fold3.com/image/705196848' },
+        { label: '1918 WWI Draft Card (Chicago, IL, DOB Nov. 22, 1896)', url: 'https://www.ancestry.com/' },
+        { label: 'Recollections of a Recruit: Official History of the 54th U.S. Infantry (Internet Archive, 1919)', url: 'https://archive.org/stream/recollectionsofr00mabr/recollectionsofr00mabr_djvu.txt' }
       ]
     },
 
@@ -819,6 +1030,10 @@
     { from: 'josephine-plattner', to: 'joan-swanson-moag', type: 'parent' },
     { from: 'svenson-norway', to: 'vernon-swanson', type: 'parent' },
     { from: 'carrie-norway', to: 'vernon-swanson', type: 'parent' },
+    { from: 'svenson-norway', to: 'herbert-leo-swanson', type: 'parent' },
+    { from: 'carrie-norway', to: 'herbert-leo-swanson', type: 'parent' },
+    { from: 'svenson-norway', to: 'clara-m-swanson', type: 'parent' },
+    { from: 'carrie-norway', to: 'clara-m-swanson', type: 'parent' },
     { from: 'henry-plattner', to: 'josephine-plattner', type: 'parent' },
     { from: 'josephine-dorigalie', to: 'josephine-plattner', type: 'parent' },
     { from: 'henry-plattner', to: 'martin-robert-plattner', type: 'parent' },
@@ -878,6 +1093,15 @@
       personIds: ['henry-plattner', 'phillip-plattner-ii', 'amalia-schlussel-plattner']
     },
     {
+      id: 'tl-sp-dorighelli-1889',
+      year: 'July 29, 1889',
+      sortYear: 1889,
+      title: 'Josephine Dorighelli Arrives in New York Aboard SS La Bourgogne',
+      text: 'Austrian immigrant “Josephine Dorighelli” arrives in New York from Le Havre aboard the French liner SS La Bourgogne — confirming her 1889 immigration year and Trentino/South Tyrol surname spelling.',
+      branch: 'plattner',
+      personIds: ['josephine-dorigalie']
+    },
+    {
       id: 'tl-sp-marriage-1892',
       year: 'Sept.–Oct. 1892',
       sortYear: 1892,
@@ -887,11 +1111,20 @@
       personIds: ['henry-plattner', 'josephine-dorigalie']
     },
     {
+      id: 'tl-sp-bode-1895',
+      year: 'Feb. 11, 1895',
+      sortYear: 1895,
+      title: 'Herbert Leo Swanson Born in Bode, Iowa (Bygland / Setesdal Settlement)',
+      text: 'Vernon’s older brother Herbert Leo Swanson is born in Bode, Humboldt County, Iowa — America’s landmark Setesdal/Bygland Norwegian colony — cementing the family’s AncestryDNA Pro Tools link to Bygland, Aust-Agder, Norway.',
+      branch: 'swanson',
+      personIds: ['herbert-leo-swanson', 'carrie-norway', 'svenson-norway']
+    },
+    {
       id: 'tl-sp-gagepark-1895',
       year: '1893–95',
       sortYear: 1895,
       title: 'Gage Park Home Built (1893), Birth of Martin Robert Plattner & Death of Phillip II (1895)',
-      text: '5234 S. Maplewood Ave. is built in 1893; Martin Robert Plattner is born Jan. 16, 1895 in Chicago; grandfather Phillip Plattner II passes away July 4, 1895 (buried Mount Greenwood Cemetery).',
+      text: '5234 S. Maplewood Ave. is built in 1893; Martin Robert Plattner is born Jan. 15, 1895 in Chicago; grandfather Phillip Plattner II passes away July 4, 1895 (buried Mount Greenwood Cemetery).',
       branch: 'plattner',
       personIds: ['martin-robert-plattner', 'henry-plattner', 'josephine-dorigalie', 'phillip-plattner-ii']
     },
@@ -911,14 +1144,14 @@
       title: 'Divorced Washwoman Carrie Svenson/Swenson Raises Clara, Herbert & Vernon',
       text: '1900 Chicago Census (56 S. Ann St.) records Carrie Svenson as Divorced, working as a washwoman with Clara (9) & Vernon (1); 1910 Census (411 Campbell Ave.) adds older son Herbert (15).',
       branch: 'swanson',
-      personIds: ['carrie-norway', 'vernon-swanson']
+      personIds: ['carrie-norway', 'clara-m-swanson', 'herbert-leo-swanson', 'vernon-swanson']
     },
     {
       id: 'tl-sp-josephina-1916',
       year: 'June 21, 1916',
       sortYear: 1916,
-      title: 'Death of Josephina Dorigelie Plattner (Age 52)',
-      text: 'Dies of heart trouble on June 21, 1916 in Chicago as a member of the Degree of Honor women’s fraternal society; buried at St. Mary’s Cemetery, Evergreen Park, IL. Henry remarries Frieda by 1920.',
+      title: 'Death of Josephina Dorigelie Plattner (Age 52, IL Death Cert #17831)',
+      text: 'Dies at 5234 S. Maplewood Ave. of apoplexy and mitral regurgitation (Degree of Honor member); buried at St. Mary’s Cemetery, Evergreen Park, IL by undertaker Joseph A. Kowske. Henry remarries Frieda by 1920.',
       branch: 'plattner',
       personIds: ['josephine-dorigalie', 'henry-plattner', 'josephine-plattner']
     },
@@ -926,10 +1159,19 @@
       id: 'tl-sp-wwi-1918',
       year: '1918–19',
       sortYear: 1918,
-      title: 'WWI Service: Vernon’s Draft Card & Plattner Brothers in the 28th & 6th Divisions',
-      text: 'Vernon Swanson registers for WWI draft (Clerk, American Railway Express, nearest relative sister Clara); Martin Robert Plattner (#2095962) serves in 109th Inf. Supply Co. (28th Div.); Pvt. Henry John Plattner (54th Inf., 6th Div.) dies in line of duty; grandmother Amalia Plattner dies June 12, 1919.',
+      title: 'WWI Service: Vernon’s Draft Card & Martin Plattner Sails Aboard SS Euripides / USS Maui',
+      text: 'Vernon Swanson registers for WWI draft (Clerk, American Railway Express, nearest relative sister Clara); Wagoner Martin R. Plattner (#2095962, 109th Inf., 28th Div.) sails overseas aboard SS Euripides (June 1918) and returns aboard USS Maui (Apr.–May 1919); grandmother Amalia Plattner dies June 12, 1919.',
       branch: 'plattner',
-      personIds: ['vernon-swanson', 'martin-robert-plattner', 'henry-john-plattner', 'amalia-schlussel-plattner']
+      personIds: ['vernon-swanson', 'clara-m-swanson', 'martin-robert-plattner', 'amalia-schlussel-plattner']
+    },
+    {
+      id: 'tl-sp-henry-john-1919',
+      year: 'May 14, 1919',
+      sortYear: 1919,
+      title: 'Pvt. Henry John Plattner Drowns in the Ahr River (Adenau, Germany); Repatriated 1920',
+      text: 'Pvt. Henry John Plattner (#4246159, Co. C, 54th Inf., 6th Div.) drowns in the Ahr River during Allied Occupation of the Rhineland (buried Grave #500, Adenau); disinterred Aug. 9, 1920, returned aboard USAT Princess Matoika, and buried via undertaker Joseph A. Kowske beside his mother at St. Mary’s Cemetery.',
+      branch: 'plattner',
+      personIds: ['henry-john-plattner', 'henry-plattner', 'josephine-dorigalie']
     },
     {
       id: 'tl-sp-sf-1930',

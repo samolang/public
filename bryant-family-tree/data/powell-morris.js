@@ -1,5 +1,5 @@
 /**
- * Family Atlas — Powell, Rustin/Hooker/Willett & Morris Lineages (64 people)
+ * Family Atlas — Powell, Rustin/Hooker/Willett & Morris Lineages (70 people)
  * Maternal-in-law lines entering through Margaret (Powell) Bryant.
  * Loaded after data/schema.js (zero-dependency, file:// safe).
  */
@@ -10,7 +10,7 @@
   if (!D) return;
 
   // =========================================================================
-  // 1. PEOPLE — POWELL, RUSTIN/HOOKER/WILLETT & MORRIS (64 people, Gen 1–12)
+  // 1. PEOPLE — POWELL, RUSTIN/HOOKER/WILLETT & MORRIS (70 people, Gen 1–12)
   // =========================================================================
   D.addPeople([
     // -----------------------------------------------------------------------
@@ -147,7 +147,7 @@
     {
       id: 'philip-noble-powell',
       name: 'Philip Noble Powell (Sr.)',
-      dates: 'Jan. 12, 1930 – Sept. 26, 2018',
+      dates: 'Jan. 12, 1930 – Sept. 29, 2018',
       birthYear: 1930,
       deathYear: 2018,
       birthPlace: 'Charlottesville, Virginia',
@@ -155,9 +155,9 @@
       branch: 'powell',
       generation: 2,
       status: 'verified',
-      tagline: 'Engineer, Gilman ’48 & Andover ’48 alumnus, eldest son of Bishop Noble Cilley Powell & Ruxton patriarch',
+      tagline: 'UVA ’52 & Johns Hopkins ’60 mechanical engineer (Walter Rankin & Co.), Gilman/Andover ’48 & Ruxton patriarch',
       summary:
-        'Born January 12, 1930 in Charlottesville (Albemarle County), Virginia (VA Birth Cert 1930000068), elder son of The Rt. Rev. Noble Cilley Powell (9th Episcopal Bishop of Maryland) and Mary Wilkins Rustin, and older brother of orthopedic surgeon Dr. Thomas Hooker Powell. Educated at Gilman School (’48) and Phillips Academy, Andover (’48). Listed as an Engineer on his August 28, 1954 Richmond marriage certificate — officiated by his father Bishop Noble C. Powell — when he wed Margaret Glenn "Margie" Morris at St. James’s Episcopal Church. Raised four children in Ruxton/Towson; died September 26, 2018 at age 88 and was interred in the Church of the Good Shepherd Memorial Garden in Ruxton.',
+        'Born January 12, 1930 in Charlottesville (Albemarle County), Virginia (VA Birth Cert 1930000068), elder son of The Rt. Rev. Noble Cilley Powell (9th Episcopal Bishop of Maryland) and Mary Wilkins Rustin, and older brother of orthopedic surgeon Dr. Thomas Hooker Powell. Educated at Gilman School, Phillips Academy Andover (1948), the University of Virginia (B.A. 1952), and Johns Hopkins University (1960, Mechanical Engineering), building his career in hydraulic and pneumatic engineering before retiring from Walter Rankin & Co. Married Margaret Glenn "Margie" Morris on August 28, 1954 at St. James’s Episcopal Church in Richmond (officiated by his father Bishop Noble C. Powell) and shared a 64-year marriage raising four children on L’Hirondelle Club Rd. in Ruxton. Died peacefully in his sleep on Saturday, September 29, 2018 at age 88 and rests in the Church of the Good Shepherd Memorial Garden in Ruxton.',
       tidbits: [
         {
           title: 'Born in Charlottesville During Father’s UVA “Parson Powell” Years (Jan. 12, 1930)',
@@ -165,18 +165,18 @@
           confidence: 'verified'
         },
         {
-          title: 'Gilman ’48 & Phillips Academy, Andover ’48',
-          text: 'Educated at Baltimore’s Gilman School (Class of 1948) and Phillips Academy, Andover (Class of 1948), continuing a family Andover tie earlier held by his great-uncle Henry B. Rustin (Andover ’83).',
+          title: 'Gilman, Andover ’48, UVA ’52 & Johns Hopkins ’60 Mechanical Engineering',
+          text: 'Frederick N. Rasmussen’s Oct. 3, 2018 Baltimore Sun obituary (p. A14) traces his complete academic and engineering path: Gilman School, Phillips Academy Andover (1948), University of Virginia (B.A. 1952), and Johns Hopkins University (1960, Mechanical Engineering), followed by a long career in hydraulic and pneumatic engineering retiring from Walter Rankin & Co.',
           confidence: 'verified'
         },
         {
-          title: 'Engineer & Aug. 28, 1954 Richmond Wedding Officiated by Bishop Powell',
-          text: 'His verified Virginia marriage certificate lists his occupation as Engineer and confirms that his own father, Bishop Noble Cilley Powell, officiated his August 28, 1954 marriage to Margaret Glenn "Margie" Morris at St. James’s Episcopal Church in Richmond.',
+          title: '64-Year Marriage Officiated by Bishop Powell (Aug. 28, 1954)',
+          text: 'His verified Virginia marriage certificate lists his occupation as Engineer and confirms that his own father, Bishop Noble Cilley Powell, officiated his August 28, 1954 marriage to Margaret Glenn "Margie" Morris at St. James’s Episcopal Church in Richmond — launching a 64-year partnership.',
           confidence: 'verified'
         },
         {
-          title: 'Ruxton Community Pillar & Church of the Good Shepherd (d. Sept. 26, 2018)',
-          text: 'With Margie, raised Margaret, Missy, Noby, and Molly in Ruxton/Towson, active at Church of the Good Shepherd and L’Hirondelle Club. Died September 26, 2018 at age 88 (Baltimore Sun, Oct. 3, 2018) and rests in the Church of the Good Shepherd Memorial Garden, Ruxton.',
+          title: 'Ruxton Home on L’Hirondelle Club Rd. (d. Sept. 29, 2018, Age 88)',
+          text: 'With Margie, raised Margaret, Missy, Noby, and Molly at their Ruxton home on L’Hirondelle Club Rd., active at Church of the Good Shepherd and L’Hirondelle Club. Died in his sleep Saturday, September 29, 2018 at age 88 and rests in the Church of the Good Shepherd Memorial Garden, Ruxton.',
           confidence: 'verified'
         }
       ],
@@ -197,14 +197,23 @@
           year: 1954,
           type: 'marriage',
           citation: 'Virginia Certificate of Marriage (Richmond, VA, Aug. 28, 1954)',
-          notes: 'Lists Philip Noble Powell as Engineer marrying Margaret Glenn Morris (daughter of Owen Morris & Priscilla Spalding), officiated by groom’s father Bishop Noble C. Powell.'
+          notes: 'Lists Philip Noble Powell as Engineer marrying Margaret Glenn Morris (daughter of Owen Morris & Priscilla Moore Spalding), officiated by groom’s father Bishop Noble C. Powell.'
+        },
+        {
+          file: 'sources/philip-noble-powell-2018-sun-obit.jpg',
+          thumb: 'sources/thumbs/philip-noble-powell-2018-sun-obit.jpg',
+          title: 'Philip Noble Powell — Oct. 3, 2018 Baltimore Sun Obituary (with Portrait)',
+          year: 2018,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Oct. 3, 2018, p. A14 (by Frederick N. Rasmussen)',
+          notes: 'Confirms exact death date Saturday, Sept. 29, 2018 at home on L’Hirondelle Club Rd. in Ruxton (age 88), UVA ’52, Johns Hopkins ’60 (Mechanical Engineering), Walter Rankin & Co., and 64-year marriage to Margaret Morris.'
         }
       ],
       chartNotes:
-        'All earlier open gaps fully resolved by primary Virginia birth/marriage certificates, 1930 Census, and Oct. 3, 2018 Baltimore Sun obituary: Jan. 12, 1930 (Charlottesville, VA) – Sept. 26, 2018 (Ruxton, MD, age 88; Engineer). Brother (not father) of Dr. Thomas Hooker Powell, M.D.',
+        'Exact death date corrected from Sept. 26 to Saturday, Sept. 29, 2018 via Frederick N. Rasmussen’s Oct. 3, 2018 Baltimore Sun obituary (p. A14). Brother (not father) of Dr. Thomas Hooker Powell, M.D.',
       sources: [
+        { label: 'The Baltimore Sun Obituary (Oct. 3, 2018, p. A14 via Newspapers.com)', url: 'https://www.newspapers.com/image/491319266/?article=53174b35-87da-4572-8f09-a14ec6593da2' },
         { label: 'Virginia Birth Certificate #1930000068 (Jan. 12, 1930) & 1954 VA Marriage Certificate', url: 'https://www.ancestry.com/' },
-        { label: 'Baltimore Sun Obituary (Oct. 3, 2018) & Gilman Bulletin (Summer 2019)', url: 'https://www.baltimoresun.com/' },
         { label: 'Phillips Academy, Andover Alumni Directory (Class of 1948)', url: 'https://www.andover.edu/' }
       ]
     },
@@ -261,7 +270,7 @@
       status: 'verified',
       tagline: 'Sweet Briar ’54, 20-year Executive Director of Maryland House & Garden Pilgrimage & Colonial Dame',
       summary:
-        'Daughter of Owen Morris Sr. and Priscilla Moose Spalding of Richmond, Virginia (carrying paternal grandmother Addie/Annie Glenn’s maiden surname as her middle name), and sister of Owen Morris Jr. and Katharine "Kathy" (Morris) Loomis. Graduated from Sweet Briar College (Class of 1954) and married Philip Noble Powell on August 28, 1954 at St. James’s Episcopal Church in Richmond in a ceremony officiated by Bishop Noble C. Powell. A beloved civic and preservation force in Baltimore for over half a century, Margie devoted 50 years to the Maryland House and Garden Pilgrimage—including 20 years as Executive Director—while serving in the National Society of the Colonial Dames of America (NSCDA-MD), Hardy Garden Club, Art for Hospitals, and the Sheppard Pratt Women’s Board.',
+        'Daughter of Owen Morris Sr. and Priscilla Moore Spalding of Richmond, Virginia (carrying paternal grandmother Addie/Annie Glenn’s maiden surname as her middle name), and sister of Owen Morris Jr. and Katharine "Kathy" (Morris) Loomis. Graduated from Sweet Briar College (Class of 1954) and married Philip Noble Powell on August 28, 1954 at St. James’s Episcopal Church in Richmond in a ceremony officiated by Bishop Noble C. Powell. A beloved civic and preservation force in Baltimore for over half a century, Margie devoted 50 years to the Maryland House and Garden Pilgrimage—including 20 years as Executive Director—while serving in the National Society of the Colonial Dames of America (NSCDA-MD), Hardy Garden Club, Art for Hospitals, and the Sheppard Pratt Women’s Board.',
       tidbits: [
         {
           title: '50 Years & 20-Year Executive Director: Maryland House & Garden Pilgrimage',
@@ -269,8 +278,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Ancestral Names Verified: Morris, Glenn & Spalding',
-          text: 'Primary Virginia marriage and census records verify her parents as Owen Morris Sr. and Priscilla Moose Spalding (namesake of Margie’s daughter Priscilla "Missy" Powell Adams) and confirm her middle name "Glenn" honors paternal grandmother Addie/Annie (Glenn) Morris. Her sister Kathy married CDR Bob Loomis.',
+          title: 'Ancestral Names Verified: Morris, Glenn & Maryland-Rooted Spaldings',
+          text: 'Primary Virginia birth, marriage, and census records verify her parents as Owen Morris Sr. and Priscilla Moore Spalding (whose father Basil D. Spalding was Maryland-born and lived in Bel Air, Harford County, MD in 1920!) and confirm her middle name "Glenn" honors paternal grandmother Addie/Annie (Glenn) Morris. Her sister Kathy married CDR Bob Loomis.',
           confidence: 'verified'
         },
         {
@@ -292,7 +301,7 @@
           year: 1940,
           type: 'census',
           citation: '1940 U.S. Federal Census, Richmond, Virginia (107 Morrison Ave.)',
-          notes: 'Records 8-year-old Margaret Morris in Richmond with parents Owen Morris (Contractor President) and Priscilla Moose Spalding.'
+          notes: 'Records 8-year-old Margaret Morris in Richmond with parents Owen Morris (Contractor President) and Priscilla Moore Spalding.'
         },
         {
           file: 'sources/powell-morris-1954-va-marriage.jpg',
@@ -305,7 +314,7 @@
         }
       ],
       chartNotes:
-        'Parents Owen Morris Sr. & Priscilla Moose Spalding are now 100% verified by the 1940 Census and 1954 VA Marriage Certificate. Her NSCDA-MD file can unlock earlier colonial Morris/Spalding generations.',
+        'Parents Owen Morris Sr. & Priscilla Moore Spalding (and grandparents Basil D. Spalding, Margaret Cannon, Thomas Owen Morris Jr. & Addie Glenn) are now 100% verified. Her NSCDA-MD file can unlock earlier colonial Morris/Spalding generations.',
       nextLookups: [
         'Request Margie Morris Powell’s qualifying ancestor record from NSCDA-MD (Mount Clare Museum House / Baltimore archives).'
       ],
@@ -330,7 +339,7 @@
       status: 'verified',
       tagline: 'Brother of Margie Powell; purchasing executive for iconic American food brands & St. James’s pillar',
       summary:
-        'Brother of Margaret Glenn "Margie" (Morris) Powell and Katharine "Kathy" (Morris) Loomis, and only son of Owen Morris Sr. and Priscilla Moose Spalding. Educated at Episcopal High School (Class of 1956), the University of Virginia, and the University of Richmond, with service in the U.S. Army. Built an executive career as Director of Purchasing for beloved American consumer icons—American Tobacco, Eskimo Pie, C.F. Sauer, Whitman’s Chocolates, and Tasty Baking Co. Married Elsie Tucker Ellerson for 51 years; served on the vestry and as Sunday School Superintendent of St. James’s Episcopal Church in Richmond; interred at historic Hollywood Cemetery.',
+        'Brother of Margaret Glenn "Margie" (Morris) Powell and Katharine "Kathy" (Morris) Loomis, and only son of Owen Morris Sr. and Priscilla Moore Spalding. Educated at Episcopal High School (Class of 1956), the University of Virginia, and the University of Richmond, with service in the U.S. Army. Built an executive career as Director of Purchasing for beloved American consumer icons—American Tobacco, Eskimo Pie, C.F. Sauer, Whitman’s Chocolates, and Tasty Baking Co. Married Elsie Tucker Ellerson for 51 years; served on the vestry and as Sunday School Superintendent of St. James’s Episcopal Church in Richmond; interred at historic Hollywood Cemetery.',
       tidbits: [
         {
           title: 'Executive Behind Five Classic American Brands',
@@ -378,7 +387,7 @@
       status: 'verified',
       tagline: 'Younger surviving sister of Margie Morris Powell; 58-year partner of CDR Bob Loomis in Virginia Beach',
       summary:
-        'Younger daughter of Owen Morris Sr. and Priscilla Moose Spalding of Richmond, Virginia, and surviving sister of Margaret Glenn "Margie" (Morris) Powell and Owen Morris Jr. Married U.S. Navy Commander Robert Charles "Bob" Loomis for 58 years, settling in Virginia Beach, Virginia. Her married surname was the source of an earlier mix-up that mistakenly listed Margie’s maiden name as Loomis.',
+        'Younger daughter of Owen Morris Sr. and Priscilla Moore Spalding of Richmond, Virginia, and surviving sister of Margaret Glenn "Margie" (Morris) Powell and Owen Morris Jr. Married U.S. Navy Commander Robert Charles "Bob" Loomis for 58 years, settling in Virginia Beach, Virginia. Her married surname was the source of an earlier mix-up that mistakenly listed Margie’s maiden name as Loomis.',
       tidbits: [
         {
           title: 'Resolves the "Loomis" Maiden-Name Mix-Up',
@@ -658,30 +667,48 @@
       status: 'verified',
       tagline: 'Nashville-born Owens-Corning Fiberglas manager & concrete-structures civil engineer in Richmond; buried Hollywood Cemetery',
       summary:
-        'Born May 19, 1904 in Nashville, Tennessee to Thomas Owen Morris Jr. and Addie/Annie Glenn. Settled in Richmond, Virginia (living at the University Club as a wholesale roofing district manager in the 1930 Census) and married Priscilla Moose Spalding on June 7, 1930 in Richmond. Built an accomplished business and engineering career — serving as Contractor President (107 Morrison Ave., 1940), Manager for Owens-Corning Fiberglas Corp. in Atlanta (1942) and Richmond (2118 Stuart Ave., 1950–58), and Civil Engineer in Concrete Structures. Father of Margie Morris Powell, Owen Morris Jr., and Katharine "Kathy" Loomis; died January 27, 1960 at age 55 at Richmond Memorial Hospital and was buried at historic Hollywood Cemetery.',
+        'Born May 19, 1904 in Nashville, Tennessee to produce merchant Thomas Owen Morris Jr. and Addie/Annie Glenn (who died before April 1910, leaving young Owen and brother Glenn S. Morris to grow up in grandparents Thomas Owen Morris Sr. & Mary Ann’s household at 605 Demonbreun St., Nashville). Settled in Richmond, Virginia (living at the University Club as a wholesale roofing district manager in the 1930 Census) and married Priscilla Moore Spalding on June 7, 1930 in Richmond. Built an accomplished business and engineering career — serving as Contractor President (107 Morrison Ave., 1940), Manager for Owens-Corning Fiberglas Corp. in Atlanta (1942) and Richmond (2118 Stuart Ave., 1950–58), and Civil Engineer in Concrete Structures. Father of Margie Morris Powell, Owen Morris Jr., and Katharine "Kathy" Loomis; died January 27, 1960 at age 55 at Richmond Memorial Hospital and was buried at historic Hollywood Cemetery.',
       tidbits: [
+        {
+          title: 'Nashville Boyhood at 605 Demonbreun St. (1910 & 1920 Censuses)',
+          text: 'After mother Addie/Annie Glenn passed away before April 1910, 5-year-old Owen and brother Glenn S. Morris grew up with widowed father Thomas Owen Morris Jr. inside grandparents Thomas Owen Morris Sr. & Mary Ann Morris’s Nashville home at 605 Demonbreun St. (1910 & 1920 Censuses).',
+          confidence: 'verified'
+        },
         {
           title: 'Verified Career: Roofing Executive → Owens-Corning Fiberglas → Civil Engineer',
           text: 'Primary federal and state records map his full career: Wholesale Roofing District Manager (University Club, Richmond, 1930 Census) → Contractor President (107 Morrison Ave., 1940 Census) → Manager at Owens-Corning Fiberglas Corp. (Atlanta on 1942 WWII Draft Card; Richmond at 2118 Stuart Ave., 1950–58) → Civil Engineer, Concrete Structures (1960 Virginia Death Certificate).',
           confidence: 'verified'
         },
         {
-          title: 'June 7, 1930 Richmond Marriage to Priscilla Moose Spalding',
-          text: 'Married Virginia-born Priscilla Moose Spalding on June 7, 1930 in Richmond in a ceremony officiated by Rev. Churchill Gibson — uniting the Nashville Morris/Glenn line with Richmond’s Spalding family and launching St. James’s Parish roots.',
-          confidence: 'verified'
-        },
-        {
-          title: 'Parents Proven: Thomas Owen Morris Jr. & Addie/Annie Glenn',
-          text: 'Both his 1930 Virginia Marriage Register and January 27, 1960 Virginia Certificate of Death confirm his parents as Thomas Owen Morris Jr. and Addie/Annie Glenn — directly explaining daughter Margaret Glenn "Margie" Morris Powell’s middle name.',
+          title: 'June 7, 1930 Richmond Marriage to Priscilla Moore Spalding',
+          text: 'Married Richmond-born Priscilla Moore Spalding on June 7, 1930 in Richmond in a ceremony officiated by Rev. Churchill Gibson (marriage clerk mistyped Moore as “Moose”) — uniting the Nashville Morris/Glenn line with Richmond and Harford County, Maryland’s Spalding family.',
           confidence: 'verified'
         },
         {
           title: 'Buried at Historic Hollywood Cemetery, Richmond (Jan. 27, 1960)',
-          text: 'Passed away January 27, 1960 at Richmond Memorial Hospital (age 55) and was interred in Richmond’s landmark Hollywood Cemetery, where son Owen Morris Jr. joined him in 2011.',
+          text: 'Passed away January 27, 1960 at Richmond Memorial Hospital (age 55) and was interred in Richmond’s landmark Hollywood Cemetery, where widow Priscilla (1978) and son Owen Morris Jr. (2011) later joined him.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/thomas-owen-morris-1910-nashville-census.jpg',
+          thumb: 'sources/thumbs/thomas-owen-morris-1910-nashville-census.jpg',
+          title: 'T. O. Morris Sr. & Jr. with Owen (5) (605 Demonbreun) — 1910 Census (Nashville)',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Nashville, Davidson County, Tennessee (605 Demonbreun St.)',
+          notes: 'Records 5-year-old Owen Morris living at 605 Demonbreun St. in Nashville with widowed father Thomas Owen Morris Jr. and grandparents Thomas Owen Morris Sr. & Mary Ann.'
+        },
+        {
+          file: 'sources/thomas-owen-morris-1920-nashville-census-p2.jpg',
+          thumb: 'sources/thumbs/thomas-owen-morris-1920-nashville-census-p2.jpg',
+          title: 'Glenn S. & Owen T. Morris (15) (Sheet 9B) — 1920 U.S. Census (Nashville, TN)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Nashville, Davidson County, Tennessee (Sheet 9B)',
+          notes: 'Shows 15-year-old Owen T. Morris alongside brother Glenn S. Morris in the extended Nashville household.'
+        },
         {
           file: 'sources/owen-morris-1930-census.jpg',
           thumb: 'sources/thumbs/owen-morris-1930-census.jpg',
@@ -694,11 +721,11 @@
         {
           file: 'sources/morris-spalding-1930-va-marriage.jpg',
           thumb: 'sources/thumbs/morris-spalding-1930-va-marriage.jpg',
-          title: 'Owen Morris & Priscilla Moose Spalding — 1930 Richmond, VA Marriage Register',
+          title: 'Owen Morris & Priscilla Moore Spalding — 1930 Richmond, VA Marriage Register',
           year: 1930,
           type: 'marriage',
           citation: 'Virginia Marriage Register (Richmond, VA, June 7, 1930)',
-          notes: 'Documents Owen Morris’s June 7, 1930 marriage to Priscilla Moose Spalding (officiated by Churchill Gibson) and names parents Thomas Owen Morris Jr. & Addie/Annie Glenn.'
+          notes: 'Documents Owen Morris’s June 7, 1930 marriage to Priscilla Moore Spalding (typed “Moose” by clerk; officiated by Churchill Gibson) and names parents Thomas Owen Morris Jr. & Addie/Annie Glenn.'
         },
         {
           file: 'sources/owen-morris-1940-census.jpg',
@@ -748,38 +775,73 @@
 
     {
       id: 'priscilla-spalding-morris',
-      name: 'Priscilla Moose (Spalding) Morris',
+      name: 'Priscilla Moore (Spalding) Morris',
       maidenName: 'Spalding',
-      dates: 'c. 1905–06 – post-1960',
-      birthYear: 1905,
-      birthPlace: 'Virginia',
+      nicknames: ['Priscilla Moose Spalding (1930 clerk typo)'],
+      dates: 'Oct. 16, 1906 – Dec. 14, 1978',
+      birthYear: 1906,
+      deathYear: 1978,
+      birthPlace: 'Richmond, Virginia',
+      deathPlace: 'Richmond, Virginia',
       branch: 'morris',
       generation: 3,
       status: 'verified',
-      tagline: 'Richmond wife of Owen Morris Sr., mother of Margie Powell & namesake of granddaughter Priscilla "Missy" Powell Adams',
+      tagline: 'Richmond-born daughter of Maryland’s Basil D. Spalding & Margaret Cannon; grew up in Bel Air, MD before Richmond marriage',
       summary:
-        'Born circa 1905–06 in Virginia. Married Nashville-born businessman and engineer Owen Morris Sr. on June 7, 1930 in Richmond, Virginia in a ceremony performed by Rev. Churchill Gibson. Raised three children in Richmond (107 Morrison Ave. in 1940; 2118 Stuart Ave. in the 1950s) — Margaret Glenn "Margie" (Morris) Powell, Owen Morris Jr., and Katharine "Kathy" (Morris) Loomis — and passed her distinctive given name down to granddaughter Priscilla "Missy" (Powell) Adams. Survived her husband’s passing in January 1960.',
+        'Born October 16, 1906 in Richmond, Virginia (VA Birth Register #764, proving her true middle name was Moore — not “Moose,” which was a 1930 marriage-register clerk typo!) to Maryland-born Basil D. Spalding and Virginia-born Margaret Cannon. Raised in Richmond (1910 Census) and along Creek Road in Bel Air, Harford County, Maryland (1920 Census) — giving the Morris side its own deep Maryland roots generations before daughter Margie moved to Baltimore. Married Owen Morris Sr. on June 7, 1930 in Richmond (by Rev. Churchill Gibson), raising Margaret Glenn "Margie" Powell, Owen Morris Jr., and Katharine "Kathy" Loomis at 107 Morrison Ave. and 2118 Stuart Ave., and inspiring granddaughter Priscilla "Missy" (Powell) Adams’s name. Died December 14, 1978 in Richmond at age 72 and rests in Hollywood Cemetery.',
       tidbits: [
         {
-          title: 'Namesake of Granddaughter Priscilla "Missy" (Powell) Adams',
-          text: 'Her maiden name Spalding and given name Priscilla were verified via the June 7, 1930 Richmond marriage register and 1940 Census — solving the origin of granddaughter Priscilla "Missy" (Powell) Adams’s name.',
+          title: '1906 Virginia Birth Register #764 Corrects “Moose” → Priscilla Moore Spalding',
+          text: 'Her primary Oct. 16, 1906 Richmond birth registration (#764) proves her middle name was “Moore” — resolving the 1930 marriage register clerk’s typo “Moose” — and names parents Basil D. Spalding (b. Maryland) and Margaret Cannon (b. Virginia).',
           confidence: 'verified'
         },
         {
-          title: 'June 7, 1930 Richmond Wedding & St. James’s Family Legacy',
-          text: 'Wed Owen Morris Sr. on June 7, 1930 in Richmond (officiated by Rev. Churchill Gibson), establishing the Richmond home at 107 Morrison Ave. and 2118 Stuart Ave. where Margie, Owen Jr., and Kathy grew up.',
+          title: 'Harford County, Maryland Childhood (Creek Rd., Bel Air — 1920 Census)',
+          text: 'Between the 1910 Richmond Census (age 3) and her 1930 Richmond wedding, the 1920 Federal Census places teenage Priscilla in Bel Air, Harford County, Maryland (Creek Road) with her Maryland-born father Basil D. Spalding — an extraordinary precursor to Margie’s Maryland life and Margaret Bryant’s White Hall farm just miles away!',
+          confidence: 'verified'
+        },
+        {
+          title: '2118 Stuart Ave., Richmond & Hollywood Cemetery (Dec. 14, 1978)',
+          text: 'Outlived husband Owen Morris Sr. by nearly 19 years from their long-time home at 2118 Stuart Ave., Richmond; died Dec. 14, 1978 at age 72 and was interred in historic Hollywood Cemetery.',
           confidence: 'verified'
         }
       ],
       documents: [
         {
+          file: 'sources/priscilla-spalding-1906-va-birth.jpg',
+          thumb: 'sources/thumbs/priscilla-spalding-1906-va-birth.jpg',
+          title: 'Priscilla Moore Spalding — Oct. 16, 1906 Virginia Birth Register (#764)',
+          year: 1906,
+          type: 'birth',
+          citation: 'Virginia Register of Births, Richmond (#764, Oct. 16, 1906)',
+          notes: 'Proves exact DOB Oct. 16, 1906 in Richmond, true middle name Moore (not “Moose”), and parents Basil D. Spalding & Margaret Cannon.'
+        },
+        {
+          file: 'sources/basil-spalding-1910-richmond-census.jpg',
+          thumb: 'sources/thumbs/basil-spalding-1910-richmond-census.jpg',
+          title: 'Basil D. & Margaret C. Spalding with Priscilla (3) — 1910 Census (Richmond, VA)',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Richmond, Virginia',
+          notes: 'Records 3-year-old Priscilla Spalding in Richmond with parents Basil D. Spalding (b. MD) and Margaret C. Spalding (b. VA).'
+        },
+        {
+          file: 'sources/basil-spalding-1920-bel-air-census.jpg',
+          thumb: 'sources/thumbs/basil-spalding-1920-bel-air-census.jpg',
+          title: 'Basil D. & Margaret C. Spalding (Creek Rd., Bel Air, MD) — 1920 U.S. Census',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Bel Air, Harford County, Maryland (Creek Road)',
+          notes: 'Reveals teenage Priscilla living with parents Basil D. & Margaret C. Spalding on Creek Road in Bel Air, Harford County, Maryland.'
+        },
+        {
           file: 'sources/morris-spalding-1930-va-marriage.jpg',
           thumb: 'sources/thumbs/morris-spalding-1930-va-marriage.jpg',
-          title: 'Owen Morris & Priscilla Moose Spalding — 1930 Richmond, VA Marriage Register',
+          title: 'Owen Morris & Priscilla Moore Spalding — 1930 Richmond, VA Marriage Register',
           year: 1930,
           type: 'marriage',
           citation: 'Virginia Marriage Register (Richmond, VA, June 7, 1930)',
-          notes: 'Proves full maiden name Priscilla Moose Spalding (b. c. 1905–06 VA) and marriage to Owen Morris Sr. by Rev. Churchill Gibson.'
+          notes: 'Documents June 7, 1930 marriage to Owen Morris Sr. by Rev. Churchill Gibson (middle name Moore mistyped “Moose” by marriage clerk).'
         },
         {
           file: 'sources/owen-morris-1940-census.jpg',
@@ -807,42 +869,204 @@
           type: 'death',
           citation: 'Virginia Department of Health Certificate of Death (Richmond, VA, Jan. 27, 1960)',
           notes: 'Records Priscilla Spalding Morris as surviving spouse at Owen Morris Sr.’s passing in January 1960.'
+        },
+        {
+          file: 'sources/priscilla-spalding-morris-1978-va-death-cert.jpg',
+          thumb: 'sources/thumbs/priscilla-spalding-morris-1978-va-death-cert.jpg',
+          title: 'Priscilla Spalding Morris — Dec. 14, 1978 Virginia Certificate of Death',
+          year: 1978,
+          type: 'death',
+          citation: 'Virginia Department of Health Certificate of Death (Richmond, VA, Dec. 14, 1978)',
+          notes: 'Confirms exact death date Dec. 14, 1978 in Richmond (age 72, 2118 Stuart Ave.), parents Basil D. Spalding & Margaret Cannon, and burial at Hollywood Cemetery.'
         }
       ],
-      nextLookups: [
-        'Pull Priscilla Moose Spalding’s Virginia death certificate / obituary and 1910–1920 Census to trace her Spalding & Moose ancestry (potential source of daughter Margie’s NSCDA-MD colonial line).'
-      ],
+      chartNotes:
+        'Middle name corrected from “Moose” (1930 clerk typo) to Moore via Oct. 16, 1906 VA Birth Register #764; full lifespan Oct. 16, 1906 – Dec. 14, 1978 and parents Basil D. Spalding & Margaret Cannon verified.',
       sources: [
-        { label: '1930 Richmond Marriage Register, 1940 Census, 1954 Marriage & 1960 VA Death Cert', url: 'https://www.ancestry.com/' }
+        { label: '1906 VA Birth Reg #764, 1910 Richmond & 1920 Bel Air MD Censuses, 1930 Marriage & 1978 VA Death Cert', url: 'https://www.ancestry.com/' },
+        { label: 'Hollywood Cemetery, Richmond, VA Interment Records', url: 'https://www.hollywoodcemetery.org/' }
       ]
     },
 
     // -----------------------------------------------------------------------
-    // GENERATION 4 — POWELL/WHITMAN, RUSTIN/HOW & MORRIS/GLENN (7 people)
+    // GENERATION 4 — POWELL/WHITMAN, RUSTIN/HOW, MORRIS/GLENN & SPALDING/CANNON (9 people)
     // -----------------------------------------------------------------------
     {
-      id: 'thomas-owen-morris-jr',
-      name: 'Thomas Owen Morris Jr.',
-      dates: 'fl. 1904 (Nashville, TN)',
-      birthPlace: 'Tennessee',
+      id: 'basil-d-spalding',
+      name: 'Basil D. Spalding',
+      dates: 'c. 1864–67 – post-1920',
+      birthYear: 1864,
+      birthPlace: 'Maryland',
       branch: 'morris',
       generation: 4,
       status: 'verified',
-      tagline: 'Nashville, Tennessee father of Owen Morris Sr., verified on 1930 Richmond marriage & 1960 VA death certificate',
+      tagline: 'Maryland-born father of Priscilla Moore Spalding; lived in Richmond (1910) & Bel Air, Harford County, MD (1920)',
       summary:
-        'Father of Richmond Owens-Corning executive and civil engineer Owen Morris Sr. (b. May 19, 1904, Nashville, TN) and husband of Addie/Annie Glenn. Documented directly on his son’s June 7, 1930 Richmond marriage register and January 27, 1960 Virginia Certificate of Death.',
+        'Born circa 1864–67 in Maryland — bringing an old Maryland surname (historically rooted in St. Mary’s, Charles, and Harford Counties) directly into the Morris–Powell lineage. Married Virginia-born Margaret Cannon; living in Richmond, Virginia at daughter Priscilla Moore Spalding’s October 16, 1906 birth and the 1910 Census before relocating north to Creek Road in Bel Air, Harford County, Maryland by 1920.',
       tidbits: [
         {
-          title: 'Verified Nashville Roots of the Morris Line',
-          text: 'Named explicitly as father of Owen Morris Sr. on both the 1930 Virginia marriage record and 1960 Virginia death certificate, anchoring the Morris family in Nashville, Tennessee before Owen Sr.’s move to Richmond.',
+          title: 'Harford County, Maryland Roots Just Miles From White Hall',
+          text: 'The 1920 Federal Census places Maryland-born Basil D. Spalding and wife Margaret Cannon on Creek Road in Bel Air, Harford County, Maryland — right next door to northern Baltimore County, where his great-granddaughter Margaret (Powell) Bryant later established White Hall’s 3 Blessings Christmas Tree Farm.',
           confidence: 'verified'
         }
       ],
       documents: [
         {
+          file: 'sources/priscilla-spalding-1906-va-birth.jpg',
+          thumb: 'sources/thumbs/priscilla-spalding-1906-va-birth.jpg',
+          title: 'Priscilla Moore Spalding — Oct. 16, 1906 Virginia Birth Register (#764)',
+          year: 1906,
+          type: 'birth',
+          citation: 'Virginia Register of Births, Richmond (#764, Oct. 16, 1906)',
+          notes: 'Names Basil D. Spalding and Margaret Cannon as parents of newborn Priscilla Moore Spalding.'
+        },
+        {
+          file: 'sources/basil-spalding-1910-richmond-census.jpg',
+          thumb: 'sources/thumbs/basil-spalding-1910-richmond-census.jpg',
+          title: 'Basil D. & Margaret C. Spalding with Priscilla (3) — 1910 Census (Richmond, VA)',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Richmond, Virginia',
+          notes: 'Enumerates Maryland-born Basil D. Spalding in Richmond with wife Margaret C. and 3-year-old Priscilla.'
+        },
+        {
+          file: 'sources/basil-spalding-1920-bel-air-census.jpg',
+          thumb: 'sources/thumbs/basil-spalding-1920-bel-air-census.jpg',
+          title: 'Basil D. & Margaret C. Spalding (Creek Rd., Bel Air, MD) — 1920 U.S. Census',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Bel Air, Harford County, Maryland (Creek Road)',
+          notes: 'Documents Basil D. Spalding and family residing on Creek Road in Bel Air, Harford County, Maryland.'
+        },
+        {
+          file: 'sources/priscilla-spalding-morris-1978-va-death-cert.jpg',
+          thumb: 'sources/thumbs/priscilla-spalding-morris-1978-va-death-cert.jpg',
+          title: 'Priscilla Spalding Morris — Dec. 14, 1978 Virginia Certificate of Death',
+          year: 1978,
+          type: 'death',
+          citation: 'Virginia Department of Health Certificate of Death (Richmond, VA, Dec. 14, 1978)',
+          notes: 'Confirms Basil D. Spalding and Margaret Cannon as parents of Priscilla Spalding Morris.'
+        }
+      ],
+      sources: [
+        { label: '1906 VA Birth Reg #764, 1910 Richmond & 1920 Bel Air MD Censuses & 1978 VA Death Cert', url: 'https://www.ancestry.com/' }
+      ]
+    },
+
+    {
+      id: 'margaret-cannon-spalding',
+      name: 'Margaret (Cannon) Spalding',
+      maidenName: 'Cannon',
+      dates: 'c. 1878 – post-1920',
+      birthYear: 1878,
+      birthPlace: 'Virginia',
+      branch: 'morris',
+      generation: 4,
+      status: 'verified',
+      tagline: 'Virginia-born mother of Priscilla Moore Spalding & namesake of granddaughter Margaret Glenn "Margie" Morris Powell',
+      summary:
+        'Born circa 1878 in Virginia. Married Maryland-born Basil D. Spalding; mother of Priscilla Moore (Spalding) Morris (born Oct. 16, 1906, Richmond). Enumerated with Basil and young Priscilla in Richmond (1910) and on Creek Road in Bel Air, Harford County, Maryland (1920), and named on both Priscilla’s 1906 birth register and 1978 Virginia death certificate.',
+      tidbits: [
+        {
+          title: 'Namesake of Granddaughter Margaret Glenn "Margie" Powell',
+          text: 'Her given name Margaret passed directly down to granddaughter Margaret Glenn "Margie" (Morris) Powell and great-granddaughter Margaret (Powell) Bryant.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/priscilla-spalding-1906-va-birth.jpg',
+          thumb: 'sources/thumbs/priscilla-spalding-1906-va-birth.jpg',
+          title: 'Priscilla Moore Spalding — Oct. 16, 1906 Virginia Birth Register (#764)',
+          year: 1906,
+          type: 'birth',
+          citation: 'Virginia Register of Births, Richmond (#764, Oct. 16, 1906)',
+          notes: 'Confirms Margaret Cannon as mother of Priscilla Moore Spalding.'
+        },
+        {
+          file: 'sources/basil-spalding-1910-richmond-census.jpg',
+          thumb: 'sources/thumbs/basil-spalding-1910-richmond-census.jpg',
+          title: 'Basil D. & Margaret C. Spalding with Priscilla (3) — 1910 Census (Richmond, VA)',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Richmond, Virginia',
+          notes: 'Shows Virginia-born Margaret C. Spalding in Richmond with husband Basil and daughter Priscilla (3).'
+        },
+        {
+          file: 'sources/basil-spalding-1920-bel-air-census.jpg',
+          thumb: 'sources/thumbs/basil-spalding-1920-bel-air-census.jpg',
+          title: 'Basil D. & Margaret C. Spalding (Creek Rd., Bel Air, MD) — 1920 U.S. Census',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Bel Air, Harford County, Maryland (Creek Road)',
+          notes: 'Records Margaret C. Spalding with Basil and Priscilla on Creek Road in Bel Air, Harford County, Maryland.'
+        },
+        {
+          file: 'sources/priscilla-spalding-morris-1978-va-death-cert.jpg',
+          thumb: 'sources/thumbs/priscilla-spalding-morris-1978-va-death-cert.jpg',
+          title: 'Priscilla Spalding Morris — Dec. 14, 1978 Virginia Certificate of Death',
+          year: 1978,
+          type: 'death',
+          citation: 'Virginia Department of Health Certificate of Death (Richmond, VA, Dec. 14, 1978)',
+          notes: 'Corroborates Margaret Cannon as mother of Priscilla Spalding Morris.'
+        }
+      ],
+      sources: [
+        { label: '1906 VA Birth Reg #764, 1910 Richmond & 1920 Bel Air MD Censuses & 1978 VA Death Cert', url: 'https://www.ancestry.com/' }
+      ]
+    },
+
+    {
+      id: 'thomas-owen-morris-jr',
+      name: 'Thomas Owen Morris Jr.',
+      dates: 'c. 1872 – post-1920',
+      birthYear: 1872,
+      birthPlace: 'Nashville, Tennessee',
+      branch: 'morris',
+      generation: 4,
+      status: 'verified',
+      tagline: 'Widowed Nashville produce merchant (605 Demonbreun St.) & father of Owen Morris Sr. and Glenn S. Morris',
+      summary:
+        'Born circa 1872 in Tennessee to Nashville general merchant Thomas Owen Morris Sr. and Mary Ann Morris. Worked as a Produce Merchant in Nashville and married Addie/Annie Glenn; widowed early (between son Owen’s May 1904 birth and April 1910), he raised young sons Glenn S. Morris and Owen T. Morris inside his parents’ household at 605 Demonbreun St., Nashville across both the 1910 and 1920 U.S. Federal Censuses.',
+      tidbits: [
+        {
+          title: 'Multi-Generational Nashville Merchant Household (605 Demonbreun St., 1910–1920)',
+          text: 'The 1910 and 1920 Nashville Censuses show widowed produce merchant Thomas Owen Morris Jr. residing with parents Thomas Owen Morris Sr. (General Merchant) and Mary Ann Morris at 605 Demonbreun St., raising young sons Glenn S. and Owen T. Morris.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/thomas-owen-morris-1910-nashville-census.jpg',
+          thumb: 'sources/thumbs/thomas-owen-morris-1910-nashville-census.jpg',
+          title: 'T. O. Morris Sr. & Jr. with Owen (5) (605 Demonbreun) — 1910 Census (Nashville)',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Nashville, Davidson County, Tennessee (605 Demonbreun St.)',
+          notes: 'Records widowed Produce Merchant Thomas Owen Morris Jr. (b. c. 1872 TN) living with parents T. O. Morris Sr. & Mary Ann and 5-year-old son Owen.'
+        },
+        {
+          file: 'sources/thomas-owen-morris-1920-nashville-census-p1.jpg',
+          thumb: 'sources/thumbs/thomas-owen-morris-1920-nashville-census-p1.jpg',
+          title: 'Thomas O. Morris Sr. & Jr. (Sheet 9A) — 1920 U.S. Census (Nashville, TN)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Nashville, Davidson County, Tennessee (Sheet 9A)',
+          notes: 'Documents Thomas O. Morris Sr., Mary Ann, and son Thomas O. Morris Jr. in Nashville.'
+        },
+        {
+          file: 'sources/thomas-owen-morris-1920-nashville-census-p2.jpg',
+          thumb: 'sources/thumbs/thomas-owen-morris-1920-nashville-census-p2.jpg',
+          title: 'Glenn S. & Owen T. Morris (15) (Sheet 9B) — 1920 U.S. Census (Nashville, TN)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Nashville, Davidson County, Tennessee (Sheet 9B)',
+          notes: 'Continues the Morris household onto Sheet 9B with sons Glenn S. Morris and 15-year-old Owen T. Morris.'
+        },
+        {
           file: 'sources/morris-spalding-1930-va-marriage.jpg',
           thumb: 'sources/thumbs/morris-spalding-1930-va-marriage.jpg',
-          title: 'Owen Morris & Priscilla Moose Spalding — 1930 Richmond, VA Marriage Register',
+          title: 'Owen Morris & Priscilla Moore Spalding — 1930 Richmond, VA Marriage Register',
           year: 1930,
           type: 'marriage',
           citation: 'Virginia Marriage Register (Richmond, VA, June 7, 1930)',
@@ -858,11 +1082,8 @@
           notes: 'Confirms parents Thomas Owen Morris Jr. and Addie/Annie Glenn.'
         }
       ],
-      nextLookups: [
-        'Pull 1900, 1910, and 1920 Davidson County (Nashville), TN Censuses for Thomas Owen Morris Jr. & Addie/Annie Glenn.'
-      ],
       sources: [
-        { label: '1930 Virginia Marriage Register & 1960 Virginia Certificate of Death (Owen Morris)', url: 'https://www.ancestry.com/' }
+        { label: '1910 & 1920 Nashville Censuses (605 Demonbreun St.), 1930 VA Marriage & 1960 VA Death Cert', url: 'https://www.ancestry.com/' }
       ]
     },
 
@@ -871,18 +1092,19 @@
       name: 'Addie / Annie (Glenn) Morris',
       maidenName: 'Glenn',
       nicknames: ['Addie', 'Annie'],
-      dates: 'fl. 1904 (Nashville, TN)',
+      dates: 'fl. 1904 – d. bef. Apr. 1910',
       birthPlace: 'Tennessee',
+      deathPlace: 'Nashville, Tennessee (prob.)',
       branch: 'morris',
       generation: 4,
       status: 'verified',
-      tagline: 'Mother of Owen Morris Sr. & namesake of granddaughter Margaret Glenn "Margie" (Morris) Powell',
+      tagline: 'Mother of Glenn S. & Owen Morris Sr. who died young (1904–10); namesake of Margaret Glenn "Margie" Powell',
       summary:
-        'Wife of Thomas Owen Morris Jr. of Nashville, Tennessee and mother of Owen Morris Sr. (b. May 19, 1904, Nashville). Her maiden surname Glenn lives on in granddaughter Margaret Glenn "Margie" (Morris) Powell.',
+        'Wife of Nashville produce merchant Thomas Owen Morris Jr. and mother of Glenn S. Morris and Owen Morris Sr. (b. May 19, 1904, Nashville). Because the April 1910 Nashville Census already enumerates Thomas Owen Morris Jr. as Widowed living at 605 Demonbreun St. with 5-year-old Owen, Addie/Annie passed away tragically young between May 1904 and April 1910. Her maiden surname Glenn lived on in both her son Glenn S. Morris and granddaughter Margaret Glenn "Margie" (Morris) Powell.',
       tidbits: [
         {
-          title: 'Namesake of Margaret Glenn "Margie" (Morris) Powell',
-          text: 'Documented as Addie/Annie Glenn on Owen Morris Sr.’s 1930 Virginia marriage register and 1960 Virginia death certificate — solving the origin of granddaughter Margie’s middle name “Glenn.”',
+          title: 'Early Passing Between May 1904 & April 1910',
+          text: 'Husband Thomas Owen Morris Jr. appears as Widowed in the April 1910 Nashville Census (605 Demonbreun St.), bracketing Addie/Annie’s death to between May 19, 1904 and April 1910; her maiden name Glenn was honored in son Glenn S. Morris and granddaughter Margaret Glenn "Margie" (Morris) Powell.',
           confidence: 'verified'
         }
       ],
@@ -890,7 +1112,7 @@
         {
           file: 'sources/morris-spalding-1930-va-marriage.jpg',
           thumb: 'sources/thumbs/morris-spalding-1930-va-marriage.jpg',
-          title: 'Owen Morris & Priscilla Moose Spalding — 1930 Richmond, VA Marriage Register',
+          title: 'Owen Morris & Priscilla Moore Spalding — 1930 Richmond, VA Marriage Register',
           year: 1930,
           type: 'marriage',
           citation: 'Virginia Marriage Register (Richmond, VA, June 7, 1930)',
@@ -907,7 +1129,7 @@
         }
       ],
       sources: [
-        { label: '1930 Virginia Marriage Register & 1960 Virginia Certificate of Death (Owen Morris)', url: 'https://www.ancestry.com/' }
+        { label: '1910 Nashville Census (Husband Widowed), 1930 VA Marriage & 1960 VA Death Cert', url: 'https://www.ancestry.com/' }
       ]
     },
 
@@ -987,8 +1209,12 @@
       ],
       chartNotes:
         'Parent link to Seymour H. Powell & Josephine Judson Rice upgraded from candidate-parent to 100% VERIFIED via 1860, 1870, 1880 Censuses and Oct. 3, 1928 AL Death Index.',
+      nextLookups: [
+        '[FSC/Affiliate Lookup] View scanned Oct. 3, 1928 Alabama Certificate of Death (FHL Film 1908458, DGS 004025729, Image 2780, Cert #25130, ARK https://www.familysearch.org/ark:/61903/1:1:JDNM-9R9) for medical cause of death and informant.'
+      ],
       sources: [
-        { label: '1860, 1870, 1880 & 1910 Lowndes Co. Censuses, 1890 AL Marriage & Oct. 3, 1928 AL Death Index', url: 'https://www.ancestry.com/' },
+        { label: 'Alabama Deaths Index (Oct. 3, 1928, Cert #25130, FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/1:1:JDNM-9R9' },
+        { label: '1860, 1870, 1880 & 1910 Lowndes Co. Censuses & 1890 AL Marriage', url: 'https://www.ancestry.com/' },
         { label: 'Oakview Cemetery, Lowndesboro, AL Memorials (Find a Grave)', url: 'https://www.findagrave.com/' },
         { label: 'David Hein, Noble Powell and the Episcopal Establishment (2001)', url: 'https://www.worldcat.org/' }
       ]
@@ -1084,7 +1310,7 @@
         },
         {
           title: 'The 3:00 a.m. Farnam Street Porch Shooting Mystery (Sept. 2, 1908)',
-          text: 'Shot fatally on his Omaha porch at 3:00 a.m. on September 2, 1908. The case captivated national newspapers with rival theories of assassination, romantic intrigue, and an alleged suicide pact; suspect Charles E. Davis was sensationally acquitted.',
+          text: 'The Omaha Evening Bee’s Sept. 2, 1908 front page blared “BULLET KILLS DR. RUSTIN / POLICE DOUBT SUICIDE THEORY,” reporting he was shot with a .38 pistol around 3:00 a.m. on the porch of 4106 Farnam St. and died at 7:00 a.m. at Clarkson Memorial Hospital. The case captivated national newspapers with rival theories of assassination, romantic intrigue, and an alleged suicide pact; suspect Charles E. Davis was sensationally acquitted.',
           confidence: 'verified'
         },
         {
@@ -1120,13 +1346,22 @@
           type: 'census',
           citation: '1900 U.S. Federal Census, Omaha, Douglas County, Nebraska',
           notes: 'Documents Dr. Frederick Rustin, wife Grace, and infant Jennette in Charles B. Rustin’s Omaha home weeks before Charles’s July 1900 death in Alaska.'
+        },
+        {
+          file: 'sources/frederick-rustin-1908-omaha-bee.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1908-omaha-bee.jpg',
+          title: 'Dr. Frederick Rustin — Sept. 2, 1908 Omaha Evening Bee Front-Page Report',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Omaha Evening Bee, Sept. 2, 1908, Front Page (p. 1)',
+          notes: 'Headlined “BULLET KILLS DR. RUSTIN / POLICE DOUBT SUICIDE THEORY” — reports the ~3 a.m. .38 pistol shooting at 4106 Farnam St. and death at 7 a.m. at Clarkson Memorial Hospital.'
         }
       ],
       sources: [
+        { label: 'The Omaha Evening Bee Front-Page Report (Sept. 2, 1908 via Newspapers.com)', url: 'https://www.newspapers.com/image/743890110/?match=1&terms=%22Frederick%20Rustin%22' },
         { label: '1880 & 1900 Omaha Censuses & 1898 Haverhill, MA Marriage Register', url: 'https://www.ancestry.com/' },
         { label: 'Yale University Obituary Record / Class of 1894S', url: 'https://elischolar.library.yale.edu/' },
-        { label: 'Rustin v. Aetna Life Insurance Co. (Nebraska Supreme Court Reports)', url: 'https://www.courtlistener.com/' },
-        { label: 'Omaha Daily Bee & New York Times Coverage (Sept. 1908 – 1909)', url: 'https://chroniclingamerica.loc.gov/' }
+        { label: 'Rustin v. Aetna Life Insurance Co. (Nebraska Supreme Court Reports)', url: 'https://www.courtlistener.com/' }
       ]
     },
 
@@ -1275,8 +1510,113 @@
     },
 
     // -----------------------------------------------------------------------
-    // GENERATION 5 — ALABAMA POWELLS, WHITMANS, OMAHA RUSTINS & HOW/SEELEY (8 people)
+    // GENERATION 5 — ALABAMA POWELLS, WHITMANS, OMAHA RUSTINS, HOW/SEELEY & NASHVILLE MORRIS (10 people)
     // -----------------------------------------------------------------------
+    {
+      id: 'thomas-owen-morris-sr',
+      name: 'Thomas Owen Morris Sr.',
+      dates: 'c. 1846 – post-1920',
+      birthYear: 1846,
+      birthPlace: 'Tennessee',
+      branch: 'morris',
+      generation: 5,
+      status: 'verified',
+      tagline: 'Nashville general merchant (605 Demonbreun St.) who sheltered widowed son Thomas Jr. & young grandson Owen Morris Sr.',
+      summary:
+        'Born circa 1846 in Tennessee. Established as a General Merchant residing at 605 Demonbreun Street in Nashville across the 1910 and 1920 U.S. Federal Censuses alongside wife Mary Ann Morris. Opened his home to widowed son Thomas Owen Morris Jr. and grandsons Glenn S. Morris and Owen T. Morris (ages 5 in 1910 and 15 in 1920) following Addie Glenn Morris’s early passing.',
+      tidbits: [
+        {
+          title: 'Nashville Merchant Patriarch at 605 Demonbreun St. (1910–1920)',
+          text: 'Documented as General Merchant at 605 Demonbreun St., Nashville in 1910 and 1920, anchoring three generations of the Morris family in downtown Nashville.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/thomas-owen-morris-1910-nashville-census.jpg',
+          thumb: 'sources/thumbs/thomas-owen-morris-1910-nashville-census.jpg',
+          title: 'T. O. Morris Sr. & Jr. with Owen (5) (605 Demonbreun) — 1910 Census (Nashville)',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Nashville, Davidson County, Tennessee (605 Demonbreun St.)',
+          notes: 'Records General Merchant Thomas Owen Morris Sr. (b. c. 1846 TN) heading the 605 Demonbreun St. household with wife Mary Ann, widowed son Thomas Jr., and 5-year-old grandson Owen.'
+        },
+        {
+          file: 'sources/thomas-owen-morris-1920-nashville-census-p1.jpg',
+          thumb: 'sources/thumbs/thomas-owen-morris-1920-nashville-census-p1.jpg',
+          title: 'Thomas O. Morris Sr. & Jr. (Sheet 9A) — 1920 U.S. Census (Nashville, TN)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Nashville, Davidson County, Tennessee (Sheet 9A)',
+          notes: 'Shows Thomas O. Morris Sr., wife Mary Ann, and son Thomas O. Morris Jr. together in Nashville.'
+        },
+        {
+          file: 'sources/thomas-owen-morris-1920-nashville-census-p2.jpg',
+          thumb: 'sources/thumbs/thomas-owen-morris-1920-nashville-census-p2.jpg',
+          title: 'Glenn S. & Owen T. Morris (15) (Sheet 9B) — 1920 U.S. Census (Nashville, TN)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Nashville, Davidson County, Tennessee (Sheet 9B)',
+          notes: 'Lists grandsons Glenn S. Morris and Owen T. Morris (15) continuing Thomas O. Morris Sr.’s 1920 Nashville household.'
+        }
+      ],
+      sources: [
+        { label: '1910 & 1920 U.S. Federal Censuses (Nashville, Davidson County, TN)', url: 'https://www.ancestry.com/' }
+      ]
+    },
+
+    {
+      id: 'mary-ann-morris',
+      name: 'Mary Ann Morris',
+      dates: 'c. 1847 – post-1920',
+      birthYear: 1847,
+      birthPlace: 'Tennessee',
+      branch: 'morris',
+      generation: 5,
+      status: 'verified',
+      tagline: 'Wife of Nashville merchant Thomas Owen Morris Sr. who helped raise motherless grandsons Glenn & Owen Morris',
+      summary:
+        'Born circa 1847 in Tennessee. Wife of Nashville general merchant Thomas Owen Morris Sr. at 605 Demonbreun Street across the 1910 and 1920 U.S. Federal Censuses, where she helped raise grandsons Glenn S. and Owen T. Morris after daughter-in-law Addie/Annie (Glenn) Morris’s untimely death.',
+      tidbits: [
+        {
+          title: 'Steadfast Nashville Grandmother (1910–1920)',
+          text: 'Presided over the multi-generational Morris household at 605 Demonbreun St., stepping in as grandmother-caregiver for young Owen Morris (ages 5 and 15) and brother Glenn S. Morris.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/thomas-owen-morris-1910-nashville-census.jpg',
+          thumb: 'sources/thumbs/thomas-owen-morris-1910-nashville-census.jpg',
+          title: 'T. O. Morris Sr. & Jr. with Owen (5) (605 Demonbreun) — 1910 Census (Nashville)',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Nashville, Davidson County, Tennessee (605 Demonbreun St.)',
+          notes: 'Shows Mary Ann Morris (b. c. 1847 TN) at 605 Demonbreun St. with husband Thomas Sr., son Thomas Jr., and grandson Owen (5).'
+        },
+        {
+          file: 'sources/thomas-owen-morris-1920-nashville-census-p1.jpg',
+          thumb: 'sources/thumbs/thomas-owen-morris-1920-nashville-census-p1.jpg',
+          title: 'Thomas O. Morris Sr. & Jr. (Sheet 9A) — 1920 U.S. Census (Nashville, TN)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Nashville, Davidson County, Tennessee (Sheet 9A)',
+          notes: 'Documents Mary Ann Morris in Nashville with Thomas Sr. and Thomas Jr.'
+        },
+        {
+          file: 'sources/thomas-owen-morris-1920-nashville-census-p2.jpg',
+          thumb: 'sources/thumbs/thomas-owen-morris-1920-nashville-census-p2.jpg',
+          title: 'Glenn S. & Owen T. Morris (15) (Sheet 9B) — 1920 U.S. Census (Nashville, TN)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Nashville, Davidson County, Tennessee (Sheet 9B)',
+          notes: 'Continuation sheet showing grandsons Glenn S. and Owen T. Morris (15).'
+        }
+      ],
+      sources: [
+        { label: '1910 & 1920 U.S. Federal Censuses (Nashville, Davidson County, TN)', url: 'https://www.ancestry.com/' }
+      ]
+    },
     {
       id: 'seymour-h-powell',
       name: 'Seymour H. Powell',
@@ -1371,23 +1711,23 @@
       dates: 'June 12, 1833 – Jan. 3, 1909',
       birthYear: 1833,
       deathYear: 1909,
-      birthPlace: 'Alabama',
+      birthPlace: 'Prattville, Autauga County, Alabama',
       deathPlace: 'Lowndesboro, AL',
       branch: 'powell',
       generation: 5,
       status: 'verified',
-      tagline: 'Daughter of Rev. William Rice & Charlotte Huddleston; verified mother of Benjamin Shelley Powell',
+      tagline: 'Prattville-born daughter of Rev. William Rice & Charlotte Huddleston; verified mother of Benjamin Shelley Powell',
       summary:
-        'Born June 12, 1833, daughter of Baptist minister Rev. William Rice and Charlotte Huddleston (her middle name Judson echoing famed Baptist missionary Adoniram Judson). Married Seymour H. Powell on August 24, 1852 in Lowndes County, Alabama and is buried beside him in Oakview Cemetery, Lowndesboro. Now 100% proven as the mother of Benjamin Shelley Powell across the 1860, 1870, and 1880 Lowndes County Censuses and Benjamin’s Oct. 3, 1928 Alabama Death Index (“Josephene Rice”).',
+        'Born June 12, 1833 near Prattville, Autauga County, Alabama (confirmed by her Feb. 18, 1909 Alabama Christian Advocate obituary abstract), daughter of Baptist minister Rev. William Rice and his first wife Charlotte Huddleston (her middle name Judson honoring famed Baptist missionary Adoniram Judson). Married Seymour H. Powell on August 24, 1852 in Lowndes County, Alabama, raised seven children who all survived her, and rests beside Seymour in Oakview Cemetery, Lowndesboro. 100% proven as the mother of Benjamin Shelley Powell across the 1860, 1870, and 1880 Lowndes County Censuses and Benjamin’s Oct. 3, 1928 Alabama Death Index (“Josephene Rice”).',
       tidbits: [
         {
-          title: 'Verified Mother of Benjamin Shelley Powell & Baptist Family Roots',
-          text: '1860, 1870, and 1880 Lowndes County Censuses plus Benjamin’s Oct. 3, 1928 Alabama Death Index (“Josephene Rice”) 100% confirm her maternity — explaining why grandson Bishop Noble Cilley Powell was raised Baptist in Lowndesboro via her father Rev. William Rice’s ministry.',
+          title: 'Feb. 18, 1909 Alabama Christian Advocate Obituary Abstract Proves Prattville Birth & Parents',
+          text: 'Her primary obituary abstract in the Alabama Christian Advocate (Feb. 18, 1909) confirms her birth near Prattville, Autauga County, AL (June 12, 1833), marriage Aug. 24, 1852, death Jan. 3, 1909, seven children all living, and parents Rev. William Rice & his first wife Charlotte Huddleston.',
           confidence: 'verified'
         },
         {
-          title: 'Aug. 24, 1852 Marriage & Oakview Cemetery',
-          text: 'Lowndes County marriage return resolves her wedding date to August 24, 1852. Died January 3, 1909 and rests in Oakview Cemetery, Lowndesboro; honored in granddaughter Josephine Seymour Powell (1898–1980).',
+          title: 'Verified Mother of Benjamin Shelley Powell & Baptist Family Roots',
+          text: '1860, 1870, and 1880 Lowndes County Censuses plus Benjamin’s Oct. 3, 1928 Alabama Death Index (“Josephene Rice”) 100% confirm her maternity — explaining why grandson Bishop Noble Cilley Powell was raised Baptist in Lowndesboro via her father Rev. William Rice’s ministry.',
           confidence: 'verified'
         }
       ],
@@ -1436,11 +1776,21 @@
           type: 'census',
           citation: '1900 U.S. Federal Census, Lowndesboro, Lowndes County, Alabama',
           notes: 'Documents Josephine and Seymour H. Powell together in Lowndesboro in 1900.'
+        },
+        {
+          file: 'sources/josephine-rice-powell-1909-advocate-abstract.jpg',
+          thumb: 'sources/thumbs/josephine-rice-powell-1909-advocate-abstract.jpg',
+          title: 'Josephine Judson (Rice) Powell — Feb. 18, 1909 Alabama Christian Advocate Abstract',
+          year: 1909,
+          type: 'newspaper',
+          citation: 'Alabama Christian Advocate, Feb. 18, 1909 (FamilySearch ARK)',
+          notes: 'Proves birthplace near Prattville, Autauga Co., AL, Aug. 24, 1852 marriage, Jan. 3, 1909 death, 7 surviving children, and parents Rev. William Rice & 1st wife Charlotte Huddleston.'
         }
       ],
       chartNotes:
-        'Upgraded from strong-lead to VERIFIED: Aug. 24, 1852 marriage return, 1860/1870/1880 Lowndes County Censuses, and Benjamin’s 1928 AL Death Index (“Josephene Rice”) lock this parent-child link.',
+        'Upgraded from strong-lead to VERIFIED: Aug. 24, 1852 marriage return, 1860/1870/1880 Censuses, 1909 Alabama Christian Advocate abstract (proving Prattville birthplace & parents Rev. William Rice × Charlotte Huddleston), and Benjamin’s 1928 AL Death Index lock every link.',
       sources: [
+        { label: 'Alabama Christian Advocate Abstract (Feb. 18, 1909, FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SH-W367-6' },
         { label: '1852 Lowndes Co. Marriage & 1860, 1870, 1880, 1900 Lowndes Co. Censuses', url: 'https://www.ancestry.com/' },
         { label: 'Oakview Cemetery, Lowndesboro, AL Memorial (1833–1909)', url: 'https://www.findagrave.com/' }
       ]
@@ -1785,8 +2135,76 @@
     },
 
     // -----------------------------------------------------------------------
-    // GENERATION 6 — LOWNDES CO. CLERK, WHITMAN–KAST, VERMONT RUSTIN & PARIS PASTOR (8 people)
+    // GENERATION 6 — LOWNDES CO. CLERK, REV. RICE, WHITMAN–KAST, VERMONT RUSTIN & PARIS PASTOR (10 people)
     // -----------------------------------------------------------------------
+    {
+      id: 'rev-william-rice',
+      name: 'Rev. William Rice',
+      dates: 'fl. 1833 (Autauga Co., AL)',
+      birthPlace: 'Alabama / Southern States',
+      branch: 'powell',
+      generation: 6,
+      status: 'verified',
+      tagline: 'Pioneer Alabama Baptist minister (Prattville / Autauga Co.) & great-grandfather of Bishop Noble Cilley Powell',
+      summary:
+        'Antebellum Alabama Baptist minister residing near Prattville, Autauga County, Alabama. Named his daughter Josephine Judson Rice (born June 12, 1833) in honor of pioneer American Baptist missionary Adoniram Judson; proven as her father alongside first wife Charlotte Huddleston in Josephine’s Feb. 18, 1909 Alabama Christian Advocate obituary abstract — illuminating the deep clerical roots behind his great-grandson Bishop Noble Cilley Powell’s Baptist boyhood.',
+      tidbits: [
+        {
+          title: 'Proven by 1909 Alabama Christian Advocate Obituary Abstract',
+          text: 'Josephine Judson (Rice) Powell’s Feb. 18, 1909 obituary abstract in the Alabama Christian Advocate explicitly identifies her as daughter of Rev. William Rice and his first wife Charlotte Huddleston, born near Prattville, Autauga County, Alabama.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/josephine-rice-powell-1909-advocate-abstract.jpg',
+          thumb: 'sources/thumbs/josephine-rice-powell-1909-advocate-abstract.jpg',
+          title: 'Josephine Judson (Rice) Powell — Feb. 18, 1909 Alabama Christian Advocate Abstract',
+          year: 1909,
+          type: 'newspaper',
+          citation: 'Alabama Christian Advocate, Feb. 18, 1909 (FamilySearch ARK)',
+          notes: 'Names Rev. William Rice and first wife Charlotte Huddleston as parents of Josephine Judson (Rice) Powell (b. June 12, 1833 near Prattville, Autauga Co., AL).'
+        }
+      ],
+      sources: [
+        { label: 'Alabama Christian Advocate Abstract (Feb. 18, 1909, FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SH-W367-6' }
+      ]
+    },
+
+    {
+      id: 'charlotte-huddleston-rice',
+      name: 'Charlotte (Huddleston) Rice',
+      maidenName: 'Huddleston',
+      dates: 'fl. 1833 (Autauga Co., AL)',
+      birthPlace: 'Alabama / Southern States',
+      branch: 'powell',
+      generation: 6,
+      status: 'verified',
+      tagline: 'First wife of Baptist minister Rev. William Rice & mother of Josephine Judson (Rice) Powell',
+      summary:
+        'First wife of Alabama Baptist minister Rev. William Rice and mother of Josephine Judson (Rice) Powell (born June 12, 1833 near Prattville, Autauga County, Alabama), verified directly by Josephine’s Feb. 18, 1909 Alabama Christian Advocate obituary abstract.',
+      tidbits: [
+        {
+          title: 'Documented in 1909 Alabama Christian Advocate',
+          text: 'Named explicitly as the first wife of Rev. William Rice and mother of Josephine Judson (Rice) Powell in the Feb. 18, 1909 Alabama Christian Advocate obituary abstract.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/josephine-rice-powell-1909-advocate-abstract.jpg',
+          thumb: 'sources/thumbs/josephine-rice-powell-1909-advocate-abstract.jpg',
+          title: 'Josephine Judson (Rice) Powell — Feb. 18, 1909 Alabama Christian Advocate Abstract',
+          year: 1909,
+          type: 'newspaper',
+          citation: 'Alabama Christian Advocate, Feb. 18, 1909 (FamilySearch ARK)',
+          notes: 'Identifies Charlotte Huddleston (1st wife of Rev. William Rice) as mother of Josephine Judson (Rice) Powell.'
+        }
+      ],
+      sources: [
+        { label: 'Alabama Christian Advocate Abstract (Feb. 18, 1909, FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SH-W367-6' }
+      ]
+    },
     {
       id: 'seymour-powell-jr',
       name: 'Seymour Powell Jr.',
@@ -2853,10 +3271,14 @@
     { from: 'owen-morris-sr', to: 'kathy-morris-loomis', type: 'parent' },
     { from: 'priscilla-spalding-morris', to: 'kathy-morris-loomis', type: 'parent' },
 
-    // --- Gen 4 -> Gen 3 (Morris, Powell & Rustin) ---
+    // --- Gen 4 -> Gen 3 (Morris, Spalding, Powell & Rustin) ---
     { from: 'thomas-owen-morris-jr', to: 'addie-glenn-morris', type: 'spouse' },
     { from: 'thomas-owen-morris-jr', to: 'owen-morris-sr', type: 'parent' },
     { from: 'addie-glenn-morris', to: 'owen-morris-sr', type: 'parent' },
+
+    { from: 'basil-d-spalding', to: 'margaret-cannon-spalding', type: 'spouse' },
+    { from: 'basil-d-spalding', to: 'priscilla-spalding-morris', type: 'parent' },
+    { from: 'margaret-cannon-spalding', to: 'priscilla-spalding-morris', type: 'parent' },
 
     { from: 'benjamin-shelley-powell', to: 'mary-whitman-powell', type: 'spouse' },
     { from: 'benjamin-shelley-powell', to: 'noble-cilley-powell', type: 'parent' },
@@ -2868,7 +3290,11 @@
     { from: 'frederick-rustin', to: 'jennette-how-rustin', type: 'parent' },
     { from: 'grace-frances-how', to: 'jennette-how-rustin', type: 'parent' },
 
-    // --- Gen 5 -> Gen 4 (All verified: Powell, Whitman, Rustin, How) ---
+    // --- Gen 5 -> Gen 4 (All verified: Morris, Powell, Whitman, Rustin, How) ---
+    { from: 'thomas-owen-morris-sr', to: 'mary-ann-morris', type: 'spouse' },
+    { from: 'thomas-owen-morris-sr', to: 'thomas-owen-morris-jr', type: 'parent' },
+    { from: 'mary-ann-morris', to: 'thomas-owen-morris-jr', type: 'parent' },
+
     { from: 'seymour-h-powell', to: 'josephine-judson-rice', type: 'spouse' },
     { from: 'seymour-h-powell', to: 'benjamin-shelley-powell', type: 'parent' },
     { from: 'josephine-judson-rice', to: 'benjamin-shelley-powell', type: 'parent' },
@@ -2891,6 +3317,10 @@
     { from: 'seymour-powell-jr', to: 'martha-ursula-cowling', type: 'spouse' },
     { from: 'seymour-powell-jr', to: 'seymour-h-powell', type: 'parent' },
     { from: 'martha-ursula-cowling', to: 'seymour-h-powell', type: 'parent' },
+
+    { from: 'rev-william-rice', to: 'charlotte-huddleston-rice', type: 'spouse' },
+    { from: 'rev-william-rice', to: 'josephine-judson-rice', type: 'parent' },
+    { from: 'charlotte-huddleston-rice', to: 'josephine-judson-rice', type: 'parent' },
 
     { from: 'daniel-whitman', to: 'sarah-kast', type: 'spouse' },
     { from: 'daniel-whitman', to: 'james-kast-whitman-sr', type: 'parent' },
@@ -2964,7 +3394,7 @@
   ]);
 
   // =========================================================================
-  // 3. CHRONOLOGICAL TIMELINE — POWELL, RUSTIN/HOOKER/WILLETT & MORRIS (24 entries)
+  // 3. CHRONOLOGICAL TIMELINE — POWELL, RUSTIN/HOOKER/WILLETT & MORRIS (27 entries)
   // =========================================================================
   D.addTimeline([
     {
@@ -3040,6 +3470,15 @@
       personIds: ['seymour-powell-jr', 'martha-ursula-cowling', 'seymour-h-powell']
     },
     {
+      id: 'tl-powell-rice-1833',
+      year: 'June 12, 1833',
+      sortYear: 1833,
+      title: 'Josephine Judson Rice Born Near Prattville, Autauga County, Alabama',
+      text: 'Baptist minister Rev. William Rice and first wife Charlotte Huddleston welcome daughter Josephine Judson Rice near Prattville, AL (verified by her Feb. 18, 1909 Alabama Christian Advocate abstract).',
+      branch: 'powell',
+      personIds: ['rev-william-rice', 'charlotte-huddleston-rice', 'josephine-judson-rice']
+    },
+    {
       id: 'tl-powell-amistad-1841',
       year: '1841',
       sortYear: 1841,
@@ -3103,11 +3542,20 @@
       personIds: ['charles-bradley-rustin', 'mary-elizabeth-wilkins']
     },
     {
+      id: 'tl-powell-spalding-1906',
+      year: '1906–20',
+      sortYear: 1906,
+      title: 'Priscilla Moore Spalding Born in Richmond & Raised in Bel Air, Harford County, Maryland',
+      text: 'Born Oct. 16, 1906 in Richmond (VA Birth Reg #764) to Maryland-born Basil D. Spalding & Margaret Cannon; moves to Creek Road in Bel Air, Harford County, MD by 1920 while young Owen Morris grows up at 605 Demonbreun St., Nashville.',
+      branch: 'morris',
+      personIds: ['priscilla-spalding-morris', 'basil-d-spalding', 'margaret-cannon-spalding', 'thomas-owen-morris-sr', 'mary-ann-morris', 'thomas-owen-morris-jr']
+    },
+    {
       id: 'tl-powell-rustin-shooting-1908',
       year: 'Sept. 2, 1908',
       sortYear: 1908,
       title: 'Omaha Porch Shooting Mystery of Dr. Frederick Rustin & Rustin v. Aetna',
-      text: 'Former 1895 Yale baseball captain and leading Omaha surgeon Dr. Frederick Rustin is fatally shot at 3:00 a.m. on his Farnam Street porch, sparking a national murder-vs.-suicide-pact trial (acquittal of Charles E. Davis) and widow Grace’s landmark litigation, Rustin v. Aetna Life Ins. Co.',
+      text: 'Omaha Evening Bee front page (“BULLET KILLS DR. RUSTIN / POLICE DOUBT SUICIDE THEORY”) reports Yale baseball captain and surgeon Dr. Frederick Rustin’s fatal 3:00 a.m. .38 pistol shooting at 4106 Farnam St., sparking a national trial and widow Grace’s landmark litigation, Rustin v. Aetna Life Ins. Co.',
       branch: 'rustin',
       personIds: ['frederick-rustin', 'grace-frances-how', 'mary-wilkins-rustin', 'jennette-how-rustin']
     },
@@ -3116,7 +3564,7 @@
       year: '1930',
       sortYear: 1930,
       title: 'Philip Noble Powell Born in Charlottesville; Owen Morris & Priscilla Spalding Wed in Richmond',
-      text: 'Philip Noble Powell is born Jan. 12, 1930 in Charlottesville, VA (1603 Chancellor St.), while Nashville-born builder Owen Morris Sr. marries Priscilla Moose Spalding on June 7, 1930 in Richmond, VA — establishing the two Virginia families joined 24 years later.',
+      text: 'Philip Noble Powell is born Jan. 12, 1930 in Charlottesville, VA (1603 Chancellor St.), while Nashville-born builder Owen Morris Sr. marries Priscilla Moore Spalding on June 7, 1930 in Richmond, VA — establishing the two Virginia families joined 24 years later.',
       branch: 'morris',
       personIds: ['philip-noble-powell', 'owen-morris-sr', 'priscilla-spalding-morris', 'thomas-owen-morris-jr', 'addie-glenn-morris']
     },
@@ -3143,7 +3591,7 @@
       year: 'Aug. 28, 1954',
       sortYear: 1954,
       title: 'Wedding of Philip Noble Powell & Margie Morris at St. James’s, Richmond',
-      text: 'Bishop Noble C. Powell officiates as his son Philip Noble Powell (Engineer, Gilman/Andover ’48) marries Sweet Briar ’54 graduate Margaret Glenn "Margie" Morris — daughter of Owen Morris Sr. & Priscilla Moose Spalding — at Richmond’s St. James’s Episcopal Church.',
+      text: 'Bishop Noble C. Powell officiates as his son Philip Noble Powell (UVA ’52, Engineer) marries Sweet Briar ’54 graduate Margaret Glenn "Margie" Morris — daughter of Owen Morris Sr. & Priscilla Moore Spalding — at Richmond’s St. James’s Episcopal Church.',
       branch: 'morris',
       personIds: ['philip-noble-powell', 'margie-morris-powell', 'owen-morris-sr', 'priscilla-spalding-morris', 'noble-cilley-powell']
     },
@@ -3182,6 +3630,15 @@
       text: 'Educator and legal-prep pioneer Priscilla "Missy" (Powell) Adams (1956–2026) co-founds Themis Bar Review while her siblings Margaret Bryant, Noby Powell, and Molly Finney carry forward Baltimore’s Powell–Morris traditions.',
       branch: 'powell',
       personIds: ['missy-powell-adams', 'margaret-powell-bryant', 'noby-powell', 'molly-powell-finney']
+    },
+    {
+      id: 'tl-powell-philip-2018',
+      year: 'Sept. 29, 2018',
+      sortYear: 2018,
+      title: 'Passing of Philip Noble Powell in Ruxton (Age 88)',
+      text: 'UVA ’52 and Johns Hopkins ’60 mechanical engineer Philip Noble Powell (retired from Walter Rankin & Co.) passes away peacefully at home on L’Hirondelle Club Rd., Ruxton after a 64-year marriage to Margie Morris.',
+      branch: 'powell',
+      personIds: ['philip-noble-powell', 'margie-morris-powell']
     }
   ]);
 })(typeof window !== 'undefined' ? window : globalThis);
