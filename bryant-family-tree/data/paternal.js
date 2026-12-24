@@ -19,14 +19,14 @@
       summary: 'Subject of the family atlas and AncestryDNA profile (45% Western Europe, 23% Celtic & Gaelic, 17% Nordic, 6% Northern Italy, 5% England, 4% Central & Eastern Europe). Son of software entrepreneur Michael Allen Lang and nurse Elizabeth "Beth" Moag, and brother of Brooke, Cara, Meaghy, and Michael Jr.',
       tidbits: [
         {
-          title: 'Four Pinpointed Ancestral Journeys',
-          text: 'AncestryDNA resolves four distinct regional clusters across his grandparents: Hesse/Baden-Württemberg (Muhly & Lang), Saarland Gusenburg–Hemmersdorf (Ida Bies), North Kerry & North Cork (Donovan & Clancy), and Setesdal Norway (Bygland & Valle, Svenson/Carrie).',
-          confidence: 'verified'
+          title: 'Four regional research leads',
+          text: 'The DNA profile suggests broad research areas in Germany, Ireland and Norway. Connecting a specific ancestor to a parish or farm requires records naming that person and family.',
+          confidence: 'strong-lead'
         },
         {
           title: 'Two-Coast Family Convergence',
           text: 'Unites five generations of historic Baltimore German-American food empires (C.C. Lang & Son pickles and Muhly\'s Gem Bakery) with Midwest railroad, sports-finance, and Chicago immigrant lineages.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: [
@@ -60,7 +60,7 @@
         {
           title: 'Five Lang Siblings',
           text: 'Listed first among Michael Allen Lang\'s five Lang children—Brooke Jones (Todd), Cara Morin (Nick), Meaghy Nacios (Jim), Michael Lang Jr. (Jessica), and Samuel Lang (Carter)—in his 2021 Sparks/Monkton obituary.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-hesse', 'journey-munster'],
@@ -85,7 +85,7 @@
         {
           title: 'Five Lang Siblings',
           text: 'Listed alongside sisters Brooke Jones and Meaghy Nacios and brothers Michael Lang Jr. and Samuel Lang in Michael Allen Lang\'s 2021 obituary.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-hesse', 'journey-munster'],
@@ -110,7 +110,7 @@
         {
           title: 'Bridge to the Nacios & Wormelle Atlas',
           text: 'Her marriage to James Nacios links this Baltimore/Chicago tree with Cape Cod maritime/manufacturing roots (F.C. Phillips golf spikes & The Flying Bridge restaurant) and Lackawanna County, Pennsylvania Polish/Austro-Hungarian lineages.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-hesse', 'journey-munster'],
@@ -132,7 +132,7 @@
         {
           title: 'Father–Son Semantic Web Collaboration',
           text: 'Worked directly with his father at Revelytix on enterprise semantic-data tooling and ontology engineering prior to Teradata\'s 2014 acquisition.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-hesse', 'journey-munster'],
@@ -155,33 +155,33 @@
       deathPlace: 'Sparks / Monkton, Maryland',
       branch: 'lang',
       generation: 1,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Enterprise data & semantic-web pioneer: co-founder of MetaMatrix (Red Hat) & Revelytix (Teradata), W3C PROV contributor',
       summary: 'Born April 4, 1952, in Baltimore, Maryland, and died September 22, 2021, at age 69 in Sparks/Monkton, Maryland. Son of Robert A. Lang and Mara Donovan. Co-founded two landmark enterprise data-integration companies—MetaMatrix (acquired by Red Hat in 2007) and Revelytix (acquired by Teradata in 2014)—and helped shape W3C data-provenance standards.',
       tidbits: [
         {
           title: 'MetaMatrix → Red Hat Teiid & ModeShape (1998–2007)',
           text: 'Co-founder and EVP of Development at MetaMatrix (~1998), pioneering Enterprise Information Integration (EII) and model-driven virtual databases widely adopted across the U.S. DoD and intelligence community. Acquired by Red Hat in June 2007, where the codebase became open-source Teiid and ModeShape.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Revelytix → Teradata Acquisition (2014)',
           text: 'Co-founder and CEO of Revelytix (Sparks/Cockeysville, MD), building Knoodl (an Amazon EC2 semantic wiki and OWL/RDF ontology registry used by DoD communities of interest) and Loom (Hadoop dataset management, provenance, and SQL/SPARQL/HiveQL/R analytics). Acquired by Teradata in July 2014 alongside Hadapt.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Credited Across 8 W3C PROV Specifications',
           text: 'Officially credited on w3.org representing Revelytix across eight W3C Provenance Working Group documents: PROV-DM, PROV-O, PROV-N, PROV-AQ, PROV-Dictionary, PROV-Primer, PROV-Links, and PROV-Overview.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Large Blended Family Legacy',
           text: 'Survived by wife Kathryn A. Lang (née Asam), mother Mara Dudrow (and husband Lou), seven children (Brooke Jones, Cara Morin, Meaghy Nacios, Michael Lang Jr., Samuel Lang, William Rogers, and late Leigh Rogers), and 16 grandchildren.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-hesse', 'journey-munster', 'dna-nw-germany', 'dna-bavaria-austria', 'dna-central-east', 'dna-netherlands', 'dna-munster'],
-      chartNotes: 'PDF tree correctly shows Baltimore, MD and 04/04/1952. Full legal name confirmed as Michael Allen Lang via Evans Funeral Chapel / Tribute Archive. No standalone U.S. patents surfaced in Google Patents—his lasting technical legacy is open-source platforms and W3C standards.',
+      chartNotes: 'No attached scan establishes these life dates and relationships. Confirm the proposed family with the relevant civil, church or estate records.',
       sources: [
         { label: 'Evans Funeral Chapel — Michael Allen Lang (2021)', url: 'https://www.evansfuneralchapel.com/' },
         { label: 'Tribute Archive — Michael Allen Lang', url: 'https://www.tributearchive.com/' },
@@ -206,7 +206,7 @@
         {
           title: 'Sparks/Monkton Blended Family',
           text: 'Michael Allen Lang\'s 2021 obituary honors their blended family of seven children and 16 grandchildren in northern Baltimore County.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       sources: [
@@ -230,17 +230,17 @@
       generation: 2,
       status: 'verified',
       tagline: 'McDonogh School alumnus & VP of C.C. Lang & Son who conceived "Real Kool"—America\'s 1956 push-button aerosol soda concentrate',
-      summary: 'Born September 30, 1928, in Baltimore, Maryland (DOB verified on his 1946 draft registration card, correcting the PDF chart\'s 1929), fourth and youngest child of Charles Gottlieb Lang and Genevieve I. "Jennie" Koenig; died August 12, 2011, in Sarasota, Florida, at age 82. Attended McDonogh School and served as Vice President of C.C. Lang & Son, Inc., where at age 27 he conceived the ambitious "Real Kool" aerosol fruit-drink concentrate. Married Mara Donovan c. 1950–51 (verified in the 1963 History of Walpole, NH) and resided along the Harford Road corridor in Glen Arm, Maryland.',
+      summary: 'Robert’s registration records September 30, 1928 in Baltimore and names his father C. G. Lang. He is 11 in 1940 and recorded as co-owner of a packing company in 1950.',
       tidbits: [
         {
-          title: '1946 Draft Card Corrects DOB to Sept. 30, 1928 & Confirms McDonogh School',
-          text: 'His primary October 1946 Selective Service registration card locks his exact birthdate as September 30, 1928 (not 1929), lists him as a student at Baltimore\'s prestigious McDonogh School, and documents him living at Glen Arm with father Charles G. Lang.',
+          title: 'September 30, 1928 on the draft card',
+          text: 'He signed Robert Allen Lang at age 18. His residence was Glen Arm, Maryland. The typed school entry reads McDonough.',
           confidence: 'verified'
         },
         {
           title: '"Real Kool" Push-Button Soda Concentrate (May 1956)',
           text: 'Per Advertising Age (May 21, 1956, "Real Kool Spurts Across U.S. in Push Button Can"), VP Robert Lang conceived Real Kool around 1955—triggering C.C. Lang & Son\'s first-ever consumer ad campaign in its 75-year history. Designed with American Can Co., each 16-oz lithographed dome-top pressure can made ~18 glasses at ~39¢ ("less than 3¢ a glass") in 7 flavors: orange, grape, lemon-lime, cola, root beer, strawberry, and black cherry.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: '$500K–$2M National Rollout Cut Short',
@@ -250,25 +250,43 @@
         {
           title: 'Glen Arm / Harford Road Footprint',
           text: 'Appears in the 1930, 1940 (305 Northfield Pl.), and 1950 (Glenarm Rd.) federal censuses with his parents, and in later Maryland directory listings along the Harford Road corridor in Glen Arm (21057) before retiring to Sarasota, Florida.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Multiple Namesake Traps Eliminated',
           text: 'Must not be confused with Spc. 5 Robert Allen Lang of Upperco/Carroll County, MD (d. Feb. 1976, age 22, son of Jacob O. Lang Jr.), Robert A. Lang of New Hyde Park, NY (1927–2011), Robert G. Lang of DeLand, FL (1926–2011), or WBAL anchor Robert Lang.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: 'PDF tree listed 1929; primary 1946 Selective Service draft registration card corrects exact birth date to Sept. 30, 1928 (died Aug. 12, 2011 in Sarasota, FL). Marriage to Mara Donovan verbatim verified in A History of Walpole, New Hampshire (1963) and Cheshire County, NH estate deeds.',
+      chartNotes: 'The signed registration records September 30, 1928. The form does not show the registration month.',
       documents: [
+        {
+          file: 'sources/charles-g-lang-1956-eveningsun-obit.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1956-eveningsun-obit.jpg',
+          title: 'Charles Gottlieb Lang — Aug. 28, 1956 Baltimore Evening Sun Obituary',
+          year: 1956,
+          type: 'newspaper',
+          citation: 'The Evening Sun (Baltimore), August 28, 1956, p. 4 (Newspapers.com)',
+          notes: 'The newspaper uses Long Valley Farm. The auction report uses Langvalley Farms.'
+        },
+        {
+          file: 'sources/charles-g-lang-1956-sun-p13-obit.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1956-sun-p13-obit.jpg',
+          title: 'Charles G. Lang — Aug. 28, 1956 Baltimore Sun Obituary (Page 13 Continuation)',
+          year: 1956,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, August 28, 1956, p. 13 (Newspapers.com)',
+          notes: 'The continuation names Mrs. Jennie Lang, sons Charles E. and Robert A., and two daughters by their married names.'
+        },
         {
           file: 'sources/robert-a-lang-1946-draft.jpg',
           thumb: 'sources/thumbs/robert-a-lang-1946-draft.jpg',
-          title: 'Robert Allen Lang — 1946 Draft Card (McDonogh School)',
+          title: 'Robert Allen Lang — draft registration, age 18',
           year: 1946,
           type: 'military',
           citation: 'U.S., World War II / Post-War Selective Service Registration Cards, Maryland (1946)',
-          notes: 'Proves exact DOB Sept. 30, 1928 (correcting chart\'s 1929), full middle name Allen, Glen Arm residence, and student enrollment at McDonogh School.'
+          notes: 'The card gives his birth date, age, school and father. The year of registration is inferred from age.'
         },
         {
           file: 'sources/charles-g-lang-1930-census.jpg',
@@ -286,7 +304,7 @@
           year: 1940,
           type: 'census',
           citation: '1940 U.S. Federal Census, Baltimore, Maryland (305 Northfield Pl.)',
-          notes: 'Shows 11-year-old Robert A. Lang living with parents Charles G. and Jennie Lang at 305 Northfield Place, Baltimore.'
+          notes: 'Lines 29–34 include the four children.'
         },
         {
           file: 'sources/charles-g-lang-1950-census.jpg',
@@ -295,7 +313,7 @@
           year: 1950,
           type: 'census',
           citation: '1950 U.S. Federal Census, Baltimore County, Maryland (Glenarm Rd.)',
-          notes: 'Enumerates Robert A. Lang with parents Charles G. and Jennie Lang on Glen Arm Road alongside two Latvian Displaced Persons household workers.'
+          notes: 'Robert is recorded as a co-owner. The displaced-person note is singular.'
         }
       ],
       sources: [
@@ -320,42 +338,51 @@
       generation: 2,
       status: 'verified',
       tagline: 'Friends School \'50 lifelong Class Secretary, First & Franklin Presbyterian mainstay, and Homewood "Treasure Corner" leader',
-      summary: 'Born September 23, 1932, in New Jersey to Frank Robert Donovan and Muriel Ethel Fischer. Grew up in South Orange, NJ (240 Thorndon St., 1940 Census) before moving to Roland Park, Baltimore (37 Club Rd., 1950 Census, steps from Friends School) with her divorced mother Muriel and brother Robert. Graduated from Friends School of Baltimore (Class of 1950), married Robert Allen Lang c. 1950–51, and raised Michael Allen Lang and his siblings. Around 1979–80 she married Louis A. "Lou" Dudrow for 43 years, passing away July 31, 2023, at age 90 in Frederick, Maryland—less than six months after Lou.',
+      summary: 'Born September 23, 1932, in New Jersey to Frank Robert Donovan and Muriel Ethel Fischer. Grew up in South Orange, NJ (240 Thorndon St., 1940 Census) before moving to Roland Park, Baltimore (4 Upland Rd., Apt. 57, Park Lynn Apartments, June 1, 1950 Census, steps from Friends School) with her divorced mother Muriel and brother Robert F. Graduated from Friends School of Baltimore (Class of 1950), married Robert Allen Lang c. 1950–51, and raised Michael Allen Lang and his siblings. Around 1979–80 she married Louis A. "Lou" Dudrow for 43 years, passing away July 31, 2023, at age 90 in Frederick, Maryland—less than six months after Lou.',
       tidbits: [
         {
-          title: '1940 South Orange, NJ → 1950 Roland Park, Baltimore (37 Club Rd.)',
-          text: 'The 1940 Census places 7-year-old Mara at 240 Thorndon St., South Orange, NJ with both parents; by April 1950, she was 17 and living with divorced mother Muriel E. Donovan and older brother Robert (22) at 37 Club Rd., Roland Park—just blocks from Friends School of Baltimore as she graduated in the Class of 1950.',
+          title: 'From South Orange to Baltimore',
+          text: 'Mara was seven on the 1940 return and seventeen on line 17 of the 1950 Baltimore schedule.',
           confidence: 'verified'
         },
         {
           title: 'Friends School of Baltimore Class of 1950 Secretary',
           text: 'Served for decades as Class Secretary for the Class of 1950 in Friends School\'s Collection magazine and supported alumni philanthropy including the Setting the Stage campaign.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Heart of Homewood\'s "Treasure Corner"',
           text: 'At Homewood at Frederick (Spring House Estates), Mara energetically led and managed the volunteer-run "Treasure Corner" resale shop inside the Catoctin Country Store, raising funds for the Homewood Foundation Benevolent Fund.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'First & Franklin Presbyterian All Saints\' Roll',
           text: 'Longtime beloved members of Baltimore\'s historic First & Franklin Presbyterian Church (Mount Vernon), which memorialized Mara and Lou together with memorial flowers on its November 5, 2023 All Saints\' Day roll.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Poignant Mirror of the Maternal Grandparents',
           text: 'Passed away July 31, 2023, fewer than six months after her husband of 43 years, Lou Dudrow (d. Feb. 2, 2023)—echoing maternal grandparents Joan Swanson Moag and John A. Moag Sr. dying 57 days apart in 2011.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
-          title: 'Walpole, NH Estate Co-Heir Deed & Father\'s 1975 Obituary',
-          text: 'Named as "Mara Lang" in her father Frank R. Donovan\'s Sept. 28, 1975 Hartford Courant obituary, and recorded on Cheshire County, NH deeds as "MARA D. LANG, now Mara Dudrow, married, of Baltimore, Baltimore County, Maryland" co-signing the final joint warranty deed for mother Muriel E. Dayhoff\'s remaining 20.4-acre Ramsay Hill tract alongside brother Robert F. Donovan and sister Muriel D. Nicholas.',
+          title: 'Mara in her father’s 1975 notice',
+          text: 'The Ridgefield Press prints the Baltimore daughter’s surname as Long. The 1940 and 1950 schedules identify Mara in the Donovan household.',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-munster', 'dna-munster', 'dna-netherlands', 'dna-england', 'dna-bavaria-austria', 'dna-central-east'],
-      chartNotes: 'PDF tree DOB 09/23/1932 and New Jersey birthplace are 100% verified by the 1940 South Orange NJ Census, 1950 Roland Park Baltimore Census (37 Club Rd.), A History of Walpole, New Hampshire (1963), Frank R. Donovan\'s Sept. 28, 1975 Hartford Courant obituary, and Cheshire County, NH deeds.',
+      chartNotes: 'The census ages support a birth around 1932. Verify the exact date with a birth record.',
       documents: [
+        {
+          file: 'sources/frank-donovan-1975-ridgefield-obit.jpg',
+          thumb: 'sources/thumbs/frank-donovan-1975-ridgefield-obit.jpg',
+          title: 'Frank R. Donovan — Ridgefield Press obituary',
+          year: 1975,
+          type: 'newspaper',
+          citation: 'The Ridgefield Press (CT), Oct. 2, 1975, p. 2 (Newspapers.com)',
+          notes: 'The printed Baltimore surname reads Long. Compare the census household.'
+        },
         {
           file: 'sources/frank-donovan-1940-census.jpg',
           thumb: 'sources/thumbs/frank-donovan-1940-census.jpg',
@@ -363,16 +390,16 @@
           year: 1940,
           type: 'census',
           citation: '1940 U.S. Federal Census, South Orange, Essex County, New Jersey (240 Thorndon St.)',
-          notes: 'Enumerates 7-year-old Mara Donovan living with parents Frank R. Donovan (Vice President, $5,000 income) and Muriel E. Donovan and older siblings Robert and Muriel.'
+          notes: 'Five people in the household. The position and wage bracket are on line 48.'
         },
         {
           file: 'sources/muriel-donovan-1950-census.jpg',
           thumb: 'sources/thumbs/muriel-donovan-1950-census.jpg',
-          title: 'Muriel E. Donovan & Mara (17) — 1950 U.S. Census (37 Club Rd., Baltimore)',
+          title: 'Muriel E. Donovan & Mara (17) — 1950 U.S. Census (4 Upland Rd., Apt. 57, Baltimore)',
           year: 1950,
           type: 'census',
-          citation: '1950 U.S. Federal Census, Baltimore, Maryland (37 Club Rd., Roland Park)',
-          notes: 'Enumerates 17-year-old Mara Donovan living with divorced mother Muriel E. Donovan and brother Robert (22) in Roland Park, steps from Friends School.'
+          citation: '1950 U.S. Federal Census, Baltimore, Maryland (4 Upland Rd., Apt. 57, Roland Park, June 1, 1950)',
+          notes: 'Lines 15–17 start a new street at 4 Upland Rd., Apt. 57 (Park Lynn Apartments), enumerated June 1, 1950.'
         }
       ],
       sources: [
@@ -396,19 +423,19 @@
       deathPlace: 'Frederick, Maryland',
       branch: 'donovan',
       generation: 2,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Denison \'45 grad, Naval Reserve officer, Maryland banking executive, and Mara Donovan\'s husband of 43 years',
       summary: 'Born in 1924 in Granville, Ohio, and died February 2, 2023, at age 98 in Frederick, Maryland. Married Mara Donovan c. 1979–80 and shared 43 years of marriage with her across Baltimore\'s First & Franklin Presbyterian community and Homewood at Frederick.',
       tidbits: [
         {
           title: 'Granville High School Science Whiz to Denison \'45',
           text: 'Earned Ohio state scholarship honors in chemistry and physics at Granville High School (Class of 1941), ran photoelectric demonstrations, led Hi-Y, and graduated from Denison University (Class of 1945, Lambda Chi Alpha fraternity).',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Naval Reserve Officer & Maryland Banker',
           text: 'Served as a U.S. Naval Reserve officer before building a corporate banking career in Maryland, appearing in late-1960s bank condition reports as a Maryland bank Secretary-Treasurer.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       sources: [
@@ -416,7 +443,8 @@
         { label: 'Denison Magazine Alumni Notes (Issuu)', url: 'https://issuu.com/' },
         { label: 'Granville & Maryland Historical Clips (NewspaperArchive)', url: 'https://newspaperarchive.com/' },
         { label: 'Homewood Living Ministries — The Fireside', url: 'https://www.homewoodlivingministries.com/' }
-      ]
+      ],
+      chartNotes: 'No attached scan establishes these life dates and relationships. Confirm the proposed family with the relevant civil, church or estate records.',
     },
     {
       id: 'charles-e-lang',
@@ -436,17 +464,44 @@
         {
           title: 'Patented Inventor of the "Pickle Pricker" (1942)',
           text: 'Filed U.S. Patent US2302701A ("Pickle pricker") on April 4, 1941, granted November 24, 1942, and assigned to C.C. Lang & Son, Inc. Some secondary histories mistakenly credit his father Charles Gottlieb Lang rather than Charles E. Lang.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: '69-Year Marriage & Eastern Shore Retirement',
           text: 'Raised his family in Baltimore County before retiring to Maryland\'s Eastern Shore with wife Trudy; laid to rest in the Lang family burial grounds at Loudon Park Cemetery.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
       chartNotes: 'Keep Charles E. Lang credited strictly for US2302701A ("Pickle pricker"). Do NOT attribute C.C. Lang & Son\'s 1951 corporate patent US2536507A ("Agricultural picker and assorter") to him, as its individual inventor is unnamed in open snippets.',
       documents: [
+        {
+          file: 'sources/charles-g-lang-1956-eveningsun-obit.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1956-eveningsun-obit.jpg',
+          title: 'Charles Gottlieb Lang — Aug. 28, 1956 Baltimore Evening Sun Obituary',
+          year: 1956,
+          type: 'newspaper',
+          citation: 'The Evening Sun (Baltimore), August 28, 1956, p. 4 (Newspapers.com)',
+          notes: 'The newspaper uses Long Valley Farm. The auction report uses Langvalley Farms.'
+        },
+        {
+          file: 'sources/charles-g-lang-1956-sun-p13-obit.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1956-sun-p13-obit.jpg',
+          title: 'Charles G. Lang — Aug. 28, 1956 Baltimore Sun Obituary (Page 13 Continuation)',
+          year: 1956,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, August 28, 1956, p. 13 (Newspapers.com)',
+          notes: 'The continuation names Mrs. Jennie Lang, sons Charles E. and Robert A., and two daughters by their married names.'
+        },
+        {
+          file: 'sources/charles-g-lang-1940-census.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1940-census.jpg',
+          title: 'Charles G. & Jennie Lang (305 Northfield Pl.) — 1940 U.S. Census',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Baltimore, Maryland (305 Northfield Pl.)',
+          notes: 'Lines 29–34 include the four children.'
+        },
         {
           file: 'sources/charles-g-lang-1930-census.jpg',
           thumb: 'sources/thumbs/charles-g-lang-1930-census.jpg',
@@ -487,6 +542,33 @@
       dnaLinks: ['journey-hesse'],
       documents: [
         {
+          file: 'sources/charles-g-lang-1956-eveningsun-obit.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1956-eveningsun-obit.jpg',
+          title: 'Charles Gottlieb Lang — Aug. 28, 1956 Baltimore Evening Sun Obituary',
+          year: 1956,
+          type: 'newspaper',
+          citation: 'The Evening Sun (Baltimore), August 28, 1956, p. 4 (Newspapers.com)',
+          notes: 'The newspaper uses Long Valley Farm. The auction report uses Langvalley Farms.'
+        },
+        {
+          file: 'sources/charles-g-lang-1956-sun-p13-obit.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1956-sun-p13-obit.jpg',
+          title: 'Charles G. Lang — Aug. 28, 1956 Baltimore Sun Obituary (Page 13 Continuation)',
+          year: 1956,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, August 28, 1956, p. 13 (Newspapers.com)',
+          notes: 'The continuation names Mrs. Jennie Lang, sons Charles E. and Robert A., and two daughters by their married names.'
+        },
+        {
+          file: 'sources/charles-g-lang-1940-census.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1940-census.jpg',
+          title: 'Charles G. & Jennie Lang (305 Northfield Pl.) — 1940 U.S. Census',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Baltimore, Maryland (305 Northfield Pl.)',
+          notes: 'Lines 29–34 include the four children.'
+        },
+        {
           file: 'sources/charles-g-lang-1930-census.jpg',
           thumb: 'sources/thumbs/charles-g-lang-1930-census.jpg',
           title: 'Charles G. & Jennie Lang — 1930 U.S. Census (Baltimore, MD)',
@@ -520,11 +602,38 @@
         {
           title: '1922 Baltimore Birth Certificate & NUMIDENT',
           text: 'Her 1922 Baltimore Birth Certificate verifies her full name as Charlotte Emma Lang, daughter of Charles Gottlieb Lang and Genevieve Koenig; she later appears as Charlotte Lang Downey in federal NUMIDENT vital records.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-hesse'],
       documents: [
+        {
+          file: 'sources/charles-g-lang-1956-eveningsun-obit.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1956-eveningsun-obit.jpg',
+          title: 'Charles Gottlieb Lang — Aug. 28, 1956 Baltimore Evening Sun Obituary',
+          year: 1956,
+          type: 'newspaper',
+          citation: 'The Evening Sun (Baltimore), August 28, 1956, p. 4 (Newspapers.com)',
+          notes: 'The newspaper uses Long Valley Farm. The auction report uses Langvalley Farms.'
+        },
+        {
+          file: 'sources/charles-g-lang-1956-sun-p13-obit.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1956-sun-p13-obit.jpg',
+          title: 'Charles G. Lang — Aug. 28, 1956 Baltimore Sun Obituary (Page 13 Continuation)',
+          year: 1956,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, August 28, 1956, p. 13 (Newspapers.com)',
+          notes: 'The continuation names Mrs. Jennie Lang, sons Charles E. and Robert A., and two daughters by their married names.'
+        },
+        {
+          file: 'sources/charles-g-lang-1940-census.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1940-census.jpg',
+          title: 'Charles G. & Jennie Lang (305 Northfield Pl.) — 1940 U.S. Census',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Baltimore, Maryland (305 Northfield Pl.)',
+          notes: 'Lines 29–34 include the four children.'
+        },
         {
           file: 'sources/charlotte-lang-1922-birth-cert.jpg',
           thumb: 'sources/thumbs/charlotte-lang-1922-birth-cert.jpg',
@@ -532,7 +641,7 @@
           year: 1922,
           type: 'birth',
           citation: 'Baltimore City, Maryland Birth Certificate (1922)',
-          notes: 'Primary birth registration for Charlotte Emma Lang, naming parents Charles Gottlieb Lang and Genevieve "Jennie" Koenig.'
+          notes: 'Registered No. C22808; gives Jan. 10, 1922 birth at 309 Potomac Ave., Ward 25, and parents’ names, ages and occupations.'
         },
         {
           file: 'sources/charles-g-lang-1930-census.jpg',
@@ -563,21 +672,39 @@
       generation: 2,
       status: 'verified',
       tagline: 'Eldest brother of Mara Donovan; Baltimore-based executor of mother Muriel E. Dayhoff\'s 1965–66 NH estate who later settled in Big Sky / Bozeman, MT',
-      summary: 'Born May 25, 1928, eldest child of Frank Robert Donovan and Muriel Ethel Fischer; died June 9, 2020, at age 92 in Bozeman, Montana (Dokken-Nelson Funeral Service). Raised in Maplewood (1930) and South Orange, NJ (1940) before moving to Roland Park, Baltimore (37 Club Rd., 1950 Census, age 22) with mother Muriel and sister Mara. Served as informant on his mother\'s April 20, 1965 NH death certificate and as Baltimore-based executor of her Walpole estate in 1965–66 before relocating to Big Sky, Gallatin County, Montana.',
+      summary: 'Born May 25, 1928, eldest child of Frank Robert Donovan and Muriel Ethel Fischer; died June 9, 2020, at age 92 in Bozeman, Montana (Dokken-Nelson Funeral Service). Raised in Maplewood (1930) and South Orange, NJ (1940) before moving to Roland Park, Baltimore (4 Upland Rd., Apt. 57, Park Lynn Apartments, June 1, 1950 Census, listed as Robert F., age 22) with mother Muriel and sister Mara. Served as informant on his mother\'s April 20, 1965 NH death certificate and as Baltimore-based executor of her Walpole estate in 1965–66 before relocating to Big Sky, Gallatin County, Montana.',
       tidbits: [
         {
           title: 'Informant & Executor for Mother Muriel E. Dayhoff (1965–66)',
-          text: 'Listed as informant ("Robert Donovan," Baltimore, MD) on Muriel\'s April 20, 1965 NH death certificate and licensed by Cheshire County Probate Court (Oct. 1, 1965 & Mar. 18, 1966) as "Robert F. Donovan, of Baltimore, Baltimore County, Maryland, executor under the will of Muriel E. Dayhoff, late of Walpole, New Hampshire," conveying Sparhawk Hill Farm ($30,000) and a 9.15-acre Ramsay Hill parcel ($14,000).',
+          text: 'Robert Donovan of Baltimore was informant on his mother’s death record. The fiduciary deed identifies Robert as executor.',
           confidence: 'verified'
         },
         {
-          title: 'Joint Warranty Deed Locks Big Sky / Bozeman, Montana Identity',
-          text: 'The later joint warranty deed conveying the remaining 20.4 Walpole acres identifies him verbatim as "ROBERT F. DONOVAN, married, of Big Sky, Gallatin County, Montana"—100% confirming the exact-DOB (May 25, 1928 – June 9, 2020) Bozeman, Gallatin County obituary.',
-          confidence: 'verified'
+          title: 'Limits of the executor’s deed',
+          text: 'The saved fiduciary deed names Robert as executor. Obtain the full Walpole probate file for additional land transfers and heirs.',
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-munster', 'dna-bavaria-austria'],
       documents: [
+        {
+          file: 'sources/frank-donovan-1975-ridgefield-obit.jpg',
+          thumb: 'sources/thumbs/frank-donovan-1975-ridgefield-obit.jpg',
+          title: 'Frank R. Donovan — Ridgefield Press obituary',
+          year: 1975,
+          type: 'newspaper',
+          citation: 'The Ridgefield Press (CT), Oct. 2, 1975, p. 2 (Newspapers.com)',
+          notes: 'The printed Baltimore surname reads Long. Compare the census household.'
+        },
+        {
+          file: 'sources/muriel-dayhoff-1965-nh-death-cert.jpg',
+          thumb: 'sources/thumbs/muriel-dayhoff-1965-nh-death-cert.jpg',
+          title: 'Murial E. Dayhoff — 1965 NH Certificate of Death',
+          year: 1965,
+          type: 'death',
+          citation: 'New Hampshire Certificate of Death, State File No. 65-2421 (Apr. 20, 1965, Keene, NH)',
+          notes: 'The death record names the deceased as Murial, age 55. The birthplace conflicts with her marriage record. No source of exposure is given.'
+        },
         {
           file: 'sources/frank-donovan-1930-census.jpg',
           thumb: 'sources/thumbs/frank-donovan-1930-census.jpg',
@@ -594,16 +721,16 @@
           year: 1940,
           type: 'census',
           citation: '1940 U.S. Federal Census, South Orange, Essex County, New Jersey (240 Thorndon St.)',
-          notes: 'Enumerates Robert Donovan with parents Frank and Muriel Donovan and sisters Muriel and Mara at 240 Thorndon St.'
+          notes: 'Five people in the household. The position and wage bracket are on line 48.'
         },
         {
           file: 'sources/muriel-donovan-1950-census.jpg',
           thumb: 'sources/thumbs/muriel-donovan-1950-census.jpg',
-          title: 'Muriel E. Donovan & Mara (17) — 1950 U.S. Census (37 Club Rd., Baltimore)',
+          title: 'Muriel E. Donovan & Mara (17) — 1950 U.S. Census (4 Upland Rd., Apt. 57, Baltimore)',
           year: 1950,
           type: 'census',
-          citation: '1950 U.S. Federal Census, Baltimore, Maryland (37 Club Rd., Roland Park)',
-          notes: 'Enumerates Robert Donovan (age 22) living with divorced mother Muriel E. Donovan and sister Mara (17) at 37 Club Rd., Roland Park.'
+          citation: '1950 U.S. Federal Census, Baltimore, Maryland (4 Upland Rd., Apt. 57, Roland Park, June 1, 1950)',
+          notes: 'Lines 15–17 start a new street at 4 Upland Rd., Apt. 57 (Park Lynn Apartments), enumerated June 1, 1950.'
         },
         {
           file: 'sources/muriel-dayhoff-1966-estate-deed.jpg',
@@ -612,7 +739,7 @@
           year: 1966,
           type: 'deed',
           citation: 'Cheshire County Registry of Deeds, NH (Vol. 748, p. 98, Mar. 1966)',
-          notes: 'Fiduciary deed executed by Robert F. Donovan of Baltimore, MD as executor under the will of Muriel E. Dayhoff, late of Walpole, NH.'
+          notes: 'The saved portion records the executor’s transfer for $14,000.'
         }
       ],
       sources: [
@@ -627,27 +754,28 @@
       maidenName: 'Donovan',
       dates: 'b. July 2, 1929',
       birthYear: 1929,
-      birthPlace: 'New York / New Jersey area',
+      birthPlace: 'New Jersey (1940 census)',
       branch: 'donovan',
       generation: 2,
-      status: 'verified',
-      tagline: 'Older sister of Mara Donovan; married Bayard Nicholas (Orange, NJ) & later resided in Ridgefield, CT',
-      summary: 'Born July 2, 1929, second child of Frank Robert Donovan and Muriel Ethel Fischer. Named after her mother; married Bayard Nicholas and resided in Orange, New Jersey (where son Christopher B. Nicholas was born Feb. 18, 1955; d. Nov. 14, 2018, Hinesburg, VT). Primary Cheshire County, NH estate deeds later identify her as a co-heir living in Ridgefield, Fairfield County, Connecticut.',
+      chartNotes: 'Don R. Dayhoff’s March 26, 1958 Brattleboro Daily Reformer obituary (sources/don-dayhoff-1958-brattleboro-obit.jpg) explicitly names stepdaughter Mrs. Bayard Nicholas alongside Mrs. Robert Lang and Robert Donovan, corroborated by Frank R. Donovan’s 1975 Ridgefield Press notice (Mrs. Muriel Nicholas). No scans are attached directly to this profile because no death date is verified; exact birth date requires a primary birth record.',
+      status: 'strong-lead',
+      tagline: 'Sister of Mara Donovan; named as Mrs. Bayard Nicholas (1958) & Mrs. Muriel Nicholas (1975)',
+      summary: 'The 1940 South Orange census lists Muriel, ten, born in New Jersey, between Robert and Mara. Stepfather Don R. Dayhoff’s March 26, 1958 Brattleboro Daily Reformer obituary explicitly names stepdaughter Mrs. Bayard Nicholas alongside Mrs. Robert Lang and Robert Donovan, and the 1975 Ridgefield Press identifies Mrs. Muriel Nicholas of Jefferson Road as Frank R. Donovan’s daughter. The saved 1966 probate deed excerpt gives no list of heirs.',
       tidbits: [
         {
           title: 'Orange, NJ Family & Hinesburg, VT Son',
           text: 'Son Christopher B. Nicholas\'s November 2018 Legacy obituary (Hinesburg, VT, formerly of Orange, NJ) names his parents as "Bayard and Muriel (née Donavan) Nicholas."',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
-          title: 'Ridgefield, CT Co-Heir on Mother\'s Walpole Estate Deed',
-          text: 'Co-signed the final Cheshire County, NH joint warranty deed for Muriel E. Dayhoff\'s remaining 20.4 Ramsay Hill acres as "MURIEL D. NICHOLAS, single [crossed out \'married\'], of Ridgefield, Fairfield County, Connecticut" alongside siblings Robert F. Donovan and Mara Dudrow.',
-          confidence: 'verified'
+          title: 'Walpole probate file',
+          text: 'Check the complete probate file and the signed deeds for the names of heirs. The saved excerpt identifies only the executor and grantee.',
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-munster', 'dna-bavaria-austria'],
       sources: [
-        { label: 'Cheshire County Registry of Deeds (NH) — Joint Estate Warranty Deed', url: 'https://www.nhdeeds.org/' },
+        { label: 'Cheshire County Registry of Deeds (NH) — research lead', url: 'https://www.nhdeeds.org/' },
         { label: 'Legacy.com — Christopher B. Nicholas Obituary (Nov. 2018)', url: 'https://www.legacy.com/' },
         { label: 'A History of Walpole, New Hampshire, Vol. II (1963)', url: 'https://archive.org/' }
       ]
@@ -660,19 +788,19 @@
       birthPlace: 'Baltimore, Maryland',
       branch: 'muhly',
       generation: 2,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Late-era operator of Muhly\'s Gem Bakery at Lexington Market—carrying the 1855 bakery to ~165 years',
       summary: 'Later-generation Muhly descendant who, alongside wife Kathleen L. Muhly (d. January 2021), operated Muhly\'s Bakery Lexington Market, Inc. long after the 1113–1115 S. Charles Street flagship closed in the 1990s.',
       tidbits: [
         {
           title: 'Kept the 1855 Bakery Alive Into the 2020s (~165 Years!)',
           text: 'While Federal Hill\'s flagship became Mother\'s Federal Hill Grille in 1997, the Lexington Market stall (est. mid-1930s) survived 25+ extra years—receiving a Maryland Small Business COVID-19 Emergency Relief Grant in July 2020 before permanently closing c. 2020–21 ahead of the market\'s 2022 rebuild.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Iconic Baltimore Cakes',
           text: 'Famous across generations for Federal Hill Cake (crumb-topped sheet cake with cream/custard middle layer) and Baltimore Peach Cake (yeasted sheet cake with sliced peaches and cinnamon sugar).',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       sources: [
@@ -696,8 +824,8 @@
       branch: 'lang',
       generation: 3,
       status: 'verified',
-      tagline: 'Head of "the world\'s largest packers of pickles and sauerkraut" (~700 staff), Eakins art patron, $37,000 Guernsey breeder & Orioles box holder',
-      summary: 'Born February 6, 1890, in Baltimore, Maryland, to Charles Conrad Lang and Elizabeth Kratz; died August 27, 1956, at Union Memorial Hospital, Baltimore, at age 66 (Baltimore Sun & Evening Sun obituaries Aug. 28, 1956; buried Loudon Park Cemetery; honored by Maryland House Resolution H.R. 63 on Mar. 13, 1957). Built his father\'s 1881 South Baltimore backyard pickle-wagon business into C.C. Lang & Son, Inc. (725 N. Haven St., incorporated 1934 for $300,000)—"the world\'s largest packers of pickles and sauerkraut," employing ~700 across MD, VA, SC, NC, NY, MI, and WI. Known for modesty and reserve, he was an active Lutheran, former youth baseball player with a Memorial Stadium Orioles box, fine-art collector lending to a $2.5M museum loan show alongside the Met and National Gallery, and champion Guernsey cattle breeder at Langvalley Farm (Glen Arm) with a second summer farm on the Choptank River near Cambridge, MD.',
+      tagline: 'Baltimore pickle packer and buyer of a $37,000 Guernsey bull',
+      summary: 'Charles headed C. C. Lang & Son. His 1942 draft card reports self-employment. The Evening Sun identifies him as the Glen Arm buyer of a 2-year-old Guernsey bull for $37,000 in December 1945.',
       tidbits: [
         {
           title: '1930 Plant Acquisition → 1934 $300K Incorporation → 700-Employee Empire',
@@ -710,29 +838,47 @@
           confidence: 'verified'
         },
         {
-          title: '1953 Fremont, MI 87-Day Strike & Sixth Circuit Precedent (1954)',
-          text: 'Following RWDSU-CIO Local 530\'s July 6, 1950 election and a 2.5-year NLRB ruling, workers struck the Fremont, MI plant on Aug. 11, 1953 (chronicled in the Nov. 5, 1953 Muskegon Chronicle). In NLRB v. C.C. Lang & Son, Inc., 102 N.L.R.B. 1667 (1953), enforced 212 F.2d 436 (6th Cir. Apr. 21, 1954), the Sixth Circuit established a frequently cited federal labor-law precedent on collective-bargaining impasse.',
+          title: 'Fremont strike and public meeting in 1953',
+          text: 'On November 5 the Muskegon Chronicle announced a meeting at the Community Building with Michigan CIO president August Scholle. The paper described the Fremont strike as 87 days old.',
           confidence: 'verified'
         },
         {
           title: 'World-Record $37,000 Guernsey Bull (Dec. 13, 1945 Evening Sun)',
-          text: 'Per The Evening Sun (Dec. 13, 1945, p. 39), Charles G. Lang of Langvalley Farms, Glen Arm paid a world-record $37,000 (breaking the prior $35,000 Guernsey record) for the 2-year-old Guernsey bull Curtiss Franchester Levity Ace from Otto Schnering (Curtiss Candy Co., Chicago) and Charles B. Bolton (Franchester Farms, Cleveland). Also kept a second summer farm on the Choptank River near Cambridge, MD.',
+          text: 'The Evening Sun of December 13, 1945 reports a $37,000 sale of a 2-year-old Guernsey bull to Charles G. Lang, Glen Arm. The previous reported record was $35,000. The article does not name the bull.',
           confidence: 'verified'
         },
         {
-          title: 'Fine Art Patronage: Eakins\'s "Baby at Play" & 1949 $2.5M Loan Exhibition',
-          text: 'Per the National Gallery of Art (nga.gov), Lang owned Thomas Eakins\'s masterpiece Baby at Play (bought Apr. 1946 from M. Knoedler & Co.; consigned back 1950). The March 12, 1949 Fort Worth Star-Telegram (p. 3) lists Charles G. Lang as a private lender to a $2,500,000 loan exhibition alongside the Metropolitan Museum, Boston MFA, National Gallery of Art, and Walters Art Gallery.',
-          confidence: 'verified'
+          title: 'Name in the 1949 loan exhibition report',
+          text: 'The lender list includes a Charles G. Lang. It gives neither his residence nor the artwork. Check the catalogue before identifying this lender.',
+          confidence: 'strong-lead'
         },
         {
-          title: 'Orioles Box, Lutheran Faith, 1950 Latvian D.P. Staff & MD House Resolution H.R. 63',
-          text: 'His Aug. 28, 1956 Sun & Evening Sun obituaries recall his lifelong modesty, active Lutheran membership, youth baseball days, and Memorial Stadium Orioles box. Chairman of the Board at his death (sons Charles E. Lang President, Robert A. Lang VP), he was honored posthumously by Maryland House Resolution H.R. 63 (Mar. 13, 1957). The 1950 Census on Glenarm Rd. also records two Latvian Displaced Persons (D.P.) household workers; C.C. Lang & Son held 1951 corporate patent US2536507A ("Agricultural picker and assorter").',
+          title: 'The Orioles, Long Valley Farm and the 1950 census',
+          text: 'The 1956 newspaper reports describe cattle at Long Valley Farm and an Orioles box. The single displaced-person annotation is on the 1950 census.',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: 'PDF tree correctly lists Baltimore, MD and 1890. Dec. 13, 1945 Evening Sun verifies the $37,000 bull was a 2-year-old Guernsey bull (breaking the prior $35,000 Guernsey record) bought from Otto Schnering & Charles B. Bolton. Residential sequence: 309 Potomac/Pontiac Ave. (1926–30) → 305 Northfield Pl. (1940) → Langvalley Farm, Glen Arm Rd. (1942–56) + Choptank River farm near Cambridge, MD.',
+      chartNotes: 'The 1945 report prints Langvalley Farms. The later obituaries use Long Valley Farm. The newspaper gives no registered name for the bull.',
       documents: [
+        {
+          file: 'sources/robert-a-lang-1946-draft.jpg',
+          thumb: 'sources/thumbs/robert-a-lang-1946-draft.jpg',
+          title: 'Robert Allen Lang — draft registration, age 18',
+          year: 1946,
+          type: 'military',
+          citation: 'U.S., World War II / Post-War Selective Service Registration Cards, Maryland (1946)',
+          notes: 'The card gives his birth date, age, school and father. The year of registration is inferred from age.'
+        },
+        {
+          file: 'sources/charles-c-lang-1926-sun-obit.jpg',
+          thumb: 'sources/thumbs/charles-c-lang-1926-sun-obit.jpg',
+          title: 'Charles Conrad Lang — March 16, 1926 Baltimore Sun Death Notice',
+          year: 1926,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, March 16, 1926, p. 24 (Newspapers.com)',
+          notes: 'The notice identifies his late wife Elizabeth and son Charles G. The abbreviation on the headstone is Charles C.'
+        },
         {
           file: 'sources/charles-g-lang-1956-sun-p34-obit.jpg',
           thumb: 'sources/thumbs/charles-g-lang-1956-sun-p34-obit.jpg',
@@ -740,7 +886,7 @@
           year: 1956,
           type: 'newspaper',
           citation: 'The Baltimore Sun, August 28, 1956, p. 34 (Newspapers.com)',
-          notes: 'Front obituary detailing his death at Union Memorial Hospital (age 66), rise of C.C. Lang & Son into "the world\'s largest packers of pickles and sauerkraut" (~700 staff across 6 states), Orioles box, and farms in Glen Arm & on the Choptank River.'
+          notes: 'Opening article on Lang’s death and the packing business. The family information continues on page 13.'
         },
         {
           file: 'sources/charles-g-lang-1956-sun-p13-obit.jpg',
@@ -749,7 +895,7 @@
           year: 1956,
           type: 'newspaper',
           citation: 'The Baltimore Sun, August 28, 1956, p. 13 (Newspapers.com)',
-          notes: 'Continuation detailing surviving family (wife Jennie, sons Charles E. Lang President & Robert A. Lang VP, daughters), Lutheran faith, and Loudon Park Cemetery burial.'
+          notes: 'The continuation names Mrs. Jennie Lang, sons Charles E. and Robert A., and two daughters by their married names.'
         },
         {
           file: 'sources/charles-g-lang-1956-eveningsun-obit.jpg',
@@ -758,7 +904,7 @@
           year: 1956,
           type: 'newspaper',
           citation: 'The Evening Sun (Baltimore), August 28, 1956, p. 4 (Newspapers.com)',
-          notes: 'Evening Sun tribute noting his modest, reserved temperament, transition from Chairman of the Board, prize purebred cattle at Langvalley Farm, and summer farm on the Choptank River near Cambridge, MD.'
+          notes: 'The newspaper uses Long Valley Farm. The auction report uses Langvalley Farms.'
         },
         {
           file: 'sources/cc-lang-1930-gelfand-plant-purchase.jpg',
@@ -785,16 +931,16 @@
           year: 1945,
           type: 'newspaper',
           citation: 'The Evening Sun (Baltimore), December 13, 1945, p. 39 (Newspapers.com)',
-          notes: 'Confirms Langvalley Farms (Glen Arm) paid a world-record $37,000 for a 2-year-old Guernsey bull (beating prior $35,000 Guernsey mark) from Otto Schnering (Curtiss Candy Co.) and Charles B. Bolton (Franchester Farms).'
+          notes: 'The article reports a $37,000 sale of a 2-year-old Guernsey.'
         },
         {
           file: 'sources/charles-g-lang-1949-art-loan.jpg',
           thumb: 'sources/thumbs/charles-g-lang-1949-art-loan.jpg',
-          title: 'Charles G. Lang Private Art Lender ($2.5M Loan Show) — March 12, 1949 Star-Telegram',
+          title: 'Charles G. Lang — possible match in exhibition report',
           year: 1949,
           type: 'newspaper',
           citation: 'Fort Worth Star-Telegram, March 12, 1949, p. 3 (Newspapers.com)',
-          notes: 'Lists Charles G. Lang as private fine-art lender to a $2,500,000 loan exhibition alongside the Metropolitan Museum, Boston MFA, National Gallery of Art, and Walters Art Gallery.'
+          notes: 'Identity of the listed lender remains uncertain.'
         },
         {
           file: 'sources/cc-lang-1953-fire-photo.jpg',
@@ -839,7 +985,7 @@
           year: 1922,
           type: 'birth',
           citation: 'Baltimore City, Maryland Birth Certificate (1922)',
-          notes: 'Lists Charles Gottlieb Lang and Genevieve Koenig as parents of daughter Charlotte Emma Lang.'
+          notes: 'Registered No. C22808; gives Jan. 10, 1922 birth at 309 Potomac Ave., Ward 25, and parents’ names, ages and occupations.'
         },
         {
           file: 'sources/charles-g-lang-1930-census.jpg',
@@ -857,7 +1003,7 @@
           year: 1940,
           type: 'census',
           citation: '1940 U.S. Federal Census, Baltimore, Maryland (305 Northfield Pl.)',
-          notes: 'Enumerates the Charles G. Lang family at 305 Northfield Place, Baltimore.'
+          notes: 'Lines 29–34 include the four children.'
         },
         {
           file: 'sources/charles-g-lang-1942-wwii-draft.jpg',
@@ -866,7 +1012,7 @@
           year: 1942,
           type: 'military',
           citation: 'U.S., World War II Draft Registration Cards (Old Man\'s Draft, 1942), Baltimore County, MD',
-          notes: 'Verifies Feb. 6, 1890 Baltimore birth, Glenarm, MD residence, and C.C. Lang & Son business leadership.'
+          notes: 'The card names his wife as contact and lists Self as employer. The workplace address is blank.'
         },
         {
           file: 'sources/charles-g-lang-1950-census.jpg',
@@ -875,7 +1021,7 @@
           year: 1950,
           type: 'census',
           citation: '1950 U.S. Federal Census, Baltimore County, Maryland (Glenarm Rd.)',
-          notes: 'Shows Charles G., Jennie, and Robert A. Lang on Glen Arm Road alongside two Latvian Displaced Persons household workers.'
+          notes: 'Robert is recorded as a co-owner. The displaced-person note is singular.'
         }
       ],
       sources: [
@@ -923,6 +1069,33 @@
       chartNotes: 'Exact vital dates (May 1, 1891 – Apr. 25, 1983) locked via headstone photograph and April 27, 1983 Baltimore Sun obituary; parents verified via 1900 & 1910 Baltimore Censuses as William Frederick Koenig & Mary Jenny Kummer.',
       documents: [
         {
+          file: 'sources/charles-g-lang-1942-wwii-draft.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1942-wwii-draft.jpg',
+          title: 'Charles Gottlieb Lang — 1942 WWII Draft Card (Glen Arm, MD)',
+          year: 1942,
+          type: 'military',
+          citation: 'U.S., World War II Draft Registration Cards (Old Man\'s Draft, 1942), Baltimore County, MD',
+          notes: 'The card names his wife as contact and lists Self as employer. The workplace address is blank.'
+        },
+        {
+          file: 'sources/charles-g-lang-1956-eveningsun-obit.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1956-eveningsun-obit.jpg',
+          title: 'Charles Gottlieb Lang — Aug. 28, 1956 Baltimore Evening Sun Obituary',
+          year: 1956,
+          type: 'newspaper',
+          citation: 'The Evening Sun (Baltimore), August 28, 1956, p. 4 (Newspapers.com)',
+          notes: 'The newspaper uses Long Valley Farm. The auction report uses Langvalley Farms.'
+        },
+        {
+          file: 'sources/charles-g-lang-1956-sun-p13-obit.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1956-sun-p13-obit.jpg',
+          title: 'Charles G. Lang — Aug. 28, 1956 Baltimore Sun Obituary (Page 13 Continuation)',
+          year: 1956,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, August 28, 1956, p. 13 (Newspapers.com)',
+          notes: 'The continuation names Mrs. Jennie Lang, sons Charles E. and Robert A., and two daughters by their married names.'
+        },
+        {
           file: 'sources/jennie-koenig-lang-1983-sun-obit.jpg',
           thumb: 'sources/thumbs/jennie-koenig-lang-1983-sun-obit.jpg',
           title: 'Jennie (Koenig) Lang — April 27, 1983 Baltimore Sun Obituary',
@@ -947,7 +1120,7 @@
           year: 1900,
           type: 'census',
           citation: '1900 U.S. Federal Census, Baltimore, Maryland',
-          notes: 'Enumerates young Jennie Koenig (b. May 1891) in the household of parents William F. Koenig and Mary Jenny (Kummer) Koenig.'
+          notes: 'The given names and occupation differ from the 1910 entry. Compare both schedules with the 1927 notice.'
         },
         {
           file: 'sources/william-koenig-1910-census.jpg',
@@ -956,7 +1129,7 @@
           year: 1910,
           type: 'census',
           citation: '1910 U.S. Federal Census, Baltimore, Maryland',
-          notes: 'Shows Jennie Koenig living with parents William F. and Mary J. Koenig in Baltimore shortly before her marriage to Charles G. Lang.'
+          notes: 'The enumerator used William F. Compare Frederick W. in the earlier census.'
         },
         {
           file: 'sources/charlotte-lang-1922-birth-cert.jpg',
@@ -965,7 +1138,7 @@
           year: 1922,
           type: 'birth',
           citation: 'Baltimore City, Maryland Birth Certificate (1922)',
-          notes: 'Names Genevieve Koenig as mother of daughter Charlotte Emma Lang.'
+          notes: 'Registered No. C22808; gives Jan. 10, 1922 birth at 309 Potomac Ave., Ward 25, and parents’ names, ages and occupations.'
         },
         {
           file: 'sources/charles-g-lang-1930-census.jpg',
@@ -983,7 +1156,7 @@
           year: 1940,
           type: 'census',
           citation: '1940 U.S. Federal Census, Baltimore, Maryland (305 Northfield Pl.)',
-          notes: 'Enumerates Jennie and Charles G. Lang at 305 Northfield Place, Baltimore.'
+          notes: 'Lines 29–34 include the four children.'
         },
         {
           file: 'sources/charles-g-lang-1950-census.jpg',
@@ -992,7 +1165,7 @@
           year: 1950,
           type: 'census',
           citation: '1950 U.S. Federal Census, Baltimore County, Maryland (Glenarm Rd.)',
-          notes: 'Shows Jennie Lang with Charles G. and Robert A. Lang on Glen Arm Road.'
+          notes: 'Robert is recorded as a co-owner. The displaced-person note is singular.'
         }
       ],
       sources: [
@@ -1015,83 +1188,68 @@
       branch: 'donovan',
       generation: 3,
       status: 'verified',
-      tagline: 'Two-time Oscar-winning RKO short-subjects producer, Pathé News VP & author of 32 history books; father of Mara Donovan',
-      summary: 'Born June 6, 1906, in New York City, son of Frank Timothy Donovan (b. MA) and Margaret Charlotte "Lottie" O\'Donnell (b. NY)—proven by the 1910 Manhattan Census (West 146th St.). Died September 26, 1975, at Norwalk Hospital (res. 15 Glory Rd., Weston, CT; CT Death File #18344). Began as a New York ad copywriter (VP at age 20) and Wall Street Magazine business manager before becoming Vice President of Pathé News Inc. and an RKO short-subjects producer who won TWO Academy Awards in a single year (Dionne Quintuplets & Information Please), later producing GM and Chrysler PR films and freelancing from 1958 as the author of 32 books. Married Muriel Ethel Fischer Dec. 25, 1925 (bearing Robert, Muriel, and Mara) and 2nd wife Gwendolyn "Joan" Orner Nov. 15, 1947 in Stamford, CT (bearing Lt. Michael, USN, and Kevin).',
+      tagline: 'Pathé News VP, RKO short-subjects producer & author of 32 books; father of Mara Donovan',
+      summary: 'Born June 6, 1906 in New York City. The 1910 Manhattan census (474 West 146th St., household 98) lists Frank, four, with Massachusetts-born father Frank Donovan (no middle initial written), New York-born mother Lottie J., and mother-in-law Sarah J. O’Donnell. Frank Robert’s 1940 draft card lists wife Muriel Eleanor and Pathe News Inc., and the 1940 South Orange census records him as vice president ($5,000+ income). His 1975 Connecticut obituaries chronicle his advertising, Pathé News, RKO, industrial-film, and 32-book writing career and name surviving wife Joan Douglas and his five children.',
       tidbits: [
         {
-          title: 'Two Academy Awards in One Year at RKO & 32 Published Books',
-          text: 'His Sept. 27, 1975 Danbury News-Times (p. 8) and Oct. 2, 1975 Ridgefield Press (p. 2) obituaries chronicle a dazzling media arc: NY ad copywriter → agency VP at age 20 → Wall Street Magazine business manager → Pathé News VP → RKO short-subjects producer winning TWO Academy Awards in a single year (Dionne Quintuplets & Information Please) → GM/Chrysler PR film producer → full-time freelance writer from 1958, authoring 32 books across American Heritage, Horizon, and Dodd, Mead (The Vikings, Ironclads of the Civil War, Mr. Lincoln\'s Proclamation, Never on a Broomstick).',
+          title: 'Pathé News VP, RKO Short Subjects & 32 Published Books',
+          text: 'The Sept. 27, 1975 Danbury News-Times and Oct. 2, 1975 Ridgefield Press trace his career from NY ad copywriter (account executive VP at 20) and Wall Street magazine manager to Pathé News VP (confirmed by his 1940 South Orange census and 1940 WWII draft card at 35 West 45th St., NYC), RKO short-subjects producer ("Dionne Quintuplets", "Information Please"—reporting that one year two RKO subjects written and directed by Donovan received Academy Awards, though titles and personal statuettes remain unconfirmed), independent GM/Chrysler PR film producer, and author of 32 books from 1958–60.',
           confidence: 'verified'
         },
         {
-          title: 'Filming the Dionne Quintuplets at −20°F (Jan. 30, 1938 Baltimore Sun)',
-          text: 'The January 30, 1938 Baltimore Sun (p. 40) profiled his sub-zero RKO Pathé News shoot in Ontario: "First the cameras froze, then the microphones and finally the film. Production Manager Frank Donovan learned that even ink in a fountain pen can turn to black ice."',
+          title: '1910 Manhattan Census Anchors Donovan–O’Donnell Household',
+          text: 'Enumerated at age 4 at 474 West 146th St., Manhattan (ED 609, Sheet 4B, lines 73–76) with father Donovan, Frank (26, b. Massachusetts, Garage Manager—no middle initial written), mother Lottie J. (30, b. New York, Garage Bookkeeper), and widowed maternal grandmother Sarah J. O’Donnell (59).',
           confidence: 'verified'
         },
         {
-          title: 'Pathé News Inc. VP Confirmed on 1940 WWII Draft Card',
-          text: 'His primary October 1940 WWII Draft Registration Card lists employer "Pathé News Inc., 35 West 45th St., NYC" (confirming his role co-producing 1939\'s Television: An RCA Presentation and newsreel specials), while the April 1940 South Orange, NJ Census (240 Thorndon St.) lists him as Vice President earning $5,000/year.',
+          title: '1975 Connecticut Obituaries & Two Families',
+          text: 'Died at Norwalk Hospital at age 69 (resident of 15 Glory Rd., Weston, CT for 25 years). The Ridgefield Press names wife "the former Joan Douglas," daughters Mrs. Muriel Nicholas (Jefferson Rd.) and Mrs. Mara Long [sic] of Baltimore, and sons Robert (Baltimore), Lt. Michael (U.S. Navy), and Kevin (Weston).',
           confidence: 'verified'
         },
         {
-          title: '1975 Danbury, Ridgefield & Hartford Obituaries Lock Family Roster',
-          text: 'Died Sept. 26, 1975 at Norwalk Hospital (res. 15 Glory Rd., Weston, CT); his 1975 Connecticut obituaries explicitly name wife "Joan Douglas" (Joan Douglas-Donovan), daughters "Mrs. Muriel Nicholas" and "Mrs. Mara Lang" (Baltimore), and sons Robert (Baltimore), Lt. Michael (USN), and Kevin (Weston).',
-          confidence: 'verified'
-        },
-        {
-          title: '1910 Manhattan Census Resolves Parents Conflict',
-          text: 'The 1910 U.S. Census on West 146th St., Manhattan (Frank T. Donovan 26 b. MA, Lottie 30 b. NY, son Frank 4 b. NY, mother-in-law Sarah J. O\'Donnell 59) proves his parents were Frank Timothy Donovan × Margaret Charlotte "Lottie" O\'Donnell—definitively ruling out the earlier FamilySearch John Q. Donovan × Naomi DeGraw conflation.',
-          confidence: 'verified'
-        },
-        {
-          title: 'Christmas Day Wedding (1925) & 1947 Remarriage to a Rockette',
-          text: 'Married Muriel Ethel Fischer on December 25, 1925 (NYC Marriage License Index), then married former Radio City Music Hall Rockette & Follies-Bergere dancer Gwendolyn "Joan" Orner on November 15, 1947 in Stamford, CT.',
-          confidence: 'verified'
-        },
-        {
-          title: 'Namesake Conflations Explicitly Eliminated',
-          text: 'Distinct from older NYC filmmaker Frank P. Donovan (1892–1969, Siege), White House press secretary Gertrude "Gerry" Burch van der Heuvel (1918–2009), and FamilySearch\'s unrelated John Q. Donovan × Naomi DeGraw pair.',
-          confidence: 'verified'
+          title: '1925 NYC Marriage Index & 1947 Remarriage Lead',
+          text: 'The Dec. 1925 NYC alphabetical Groom index (Vol. 15, Cert. 35921, Dec. 30, 1925) records Frank R [or G] Donovan without naming the bride; Frank and Muriel appear married in the 1930 Maplewood and 1940 South Orange censuses prior to his reported Nov. 15, 1947 Stamford remarriage.',
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-munster', 'dna-munster', 'dna-england'],
-      chartNotes: 'Both prior open mysteries are 100% resolved by primary records: (1) the 1910 Manhattan Census confirms the PDF chart\'s Frank Timothy Donovan × Lottie O\'Donnell parents (ruling out John Q. Donovan × Naomi DeGraw); (2) his 1940 WWII Draft Card (Pathé News Inc.) and Sept.–Oct. 1975 Danbury News-Times / Ridgefield Press / Hartford Courant obituaries (naming "Mrs. Mara Lang" of Baltimore, two Academy Awards at RKO, and 32 books) lock his full biography.',
+      chartNotes: 'The 1910 census gives plain Donovan, Frank (no middle initial) and Lottie J.; expanded names Frank Timothy and Margaret Charlotte require vital records. The 1925 groom index (Vol. 15, Cert. 35921, Dec. 30) has no bride on the page, and the Danbury clipping credits Academy Awards to two RKO films without naming specific titles or confirming personal statuettes. Check Stamford marriage records for Joan Douglas / Orner.',
       documents: [
         {
           file: 'sources/frank-donovan-1975-danbury-obit.jpg',
           thumb: 'sources/thumbs/frank-donovan-1975-danbury-obit.jpg',
-          title: 'Frank R. Donovan — Sept. 27, 1975 Danbury News-Times Obituary (2 Academy Awards)',
+          title: 'Frank Donovan — Danbury notice on two award-winning films',
           year: 1975,
           type: 'newspaper',
           citation: 'The News-Times (Danbury, CT), Sept. 27, 1975, p. 8 (Newspapers.com)',
-          notes: 'Chronicles his full career from NY ad copywriter (VP at 20) & Wall Street Magazine mgr. to Pathé News VP, two-time Academy Award-winning RKO short-subjects producer (Dionne Quintuplets & Information Please), GM/Chrysler PR films, and author of 32 books.'
+          notes: 'Reports his 15 Glory Rd., Weston residence, advertising/Pathé News/RKO/GM/Chrysler career, 32 books, and two RKO subjects receiving Academy Awards (personal statuettes unconfirmed; no survivors list).'
         },
         {
           file: 'sources/frank-donovan-1975-ridgefield-obit.jpg',
           thumb: 'sources/thumbs/frank-donovan-1975-ridgefield-obit.jpg',
-          title: 'Frank R. Donovan — Oct. 2, 1975 Ridgefield Press Obituary (Names Mara Lang)',
+          title: 'Frank R. Donovan — Ridgefield Press obituary',
           year: 1975,
           type: 'newspaper',
           citation: 'The Ridgefield Press (CT), Oct. 2, 1975, p. 2 (Newspapers.com)',
-          notes: 'Reports Sept. 26, 1975 death at Norwalk Hospital (res. 15 Glory Rd., Weston) and lists wife Joan Douglas, daughters Mrs. Muriel Nicholas & Mrs. Mara Lang (Baltimore), and sons Robert (Baltimore), Lt. Michael (USN), and Kevin (Weston).'
+          notes: 'The printed Baltimore surname reads Long. Compare the census household.'
         },
         {
           file: 'sources/frank-donovan-1910-census.jpg',
           thumb: 'sources/thumbs/frank-donovan-1910-census.jpg',
-          title: 'Frank T. & Lottie Donovan — 1910 U.S. Census (Manhattan, NY)',
+          title: 'Frank & Lottie J. Donovan — 1910 U.S. Census (Manhattan, NY)',
           year: 1910,
           type: 'census',
-          citation: '1910 U.S. Federal Census, Manhattan, New York (West 146th St.)',
-          notes: 'Proves 4-year-old Frank R. Donovan (b. NY) was the son of Frank T. Donovan (26, b. MA) and Lottie O\'Donnell (30, b. NY), living with grandmother Sarah J. O\'Donnell (59).'
+          citation: '1910 U.S. Federal Census, Manhattan, New York (474 West 146th St.)',
+          notes: 'Lines 73–76 list Donovan, Frank (26, no middle initial, Garage Manager), wife Lottie J. (30, Garage Bookkeeper), son Frank (4), and mother-in-law Sarah J. O’Donnell (59).'
         },
         {
           file: 'sources/donovan-fischer-1925-nyc-marriage-index.jpg',
           thumb: 'sources/thumbs/donovan-fischer-1925-nyc-marriage-index.jpg',
-          title: 'Frank Donovan & Muriel Fischer — 1925 NYC Marriage License Index',
+          title: 'Frank Donovan — possible 1925 New York groom index entry',
           year: 1925,
           type: 'marriage',
-          citation: 'New York City Marriage License Index (Dec. 1925)',
-          notes: 'Primary NYC marriage license index linking Frank Robert Donovan and Muriel Ethel Fischer for their Dec. 25, 1925 wedding.'
+          citation: 'New York City Marriage License Index (Dec. 1925, Vol. 15, Cert. 35921)',
+          notes: 'Alphabetical D groom entry only (Vol. 15, Cert. 35921, Dec. 30, 1925). Retrieve the complete license and return to identify the bride.'
         },
         {
           file: 'sources/frank-donovan-1930-census.jpg',
@@ -1109,7 +1267,7 @@
           year: 1940,
           type: 'census',
           citation: '1940 U.S. Federal Census, South Orange, Essex County, New Jersey (240 Thorndon St.)',
-          notes: 'Shows Frank R. Donovan as Vice President ($5,000 income) with wife Muriel and children Robert, Muriel, and Mara (7).'
+          notes: 'Five people in the household. The position and wage bracket are on line 48.'
         },
         {
           file: 'sources/frank-donovan-1940-wwii-draft.jpg',
@@ -1118,7 +1276,7 @@
           year: 1940,
           type: 'military',
           citation: 'U.S., World War II Draft Registration Cards (Oct. 1940), South Orange, NJ',
-          notes: 'Smoking-gun employer proof: names "Pathé News Inc., 35 West 45th St., NYC" and confirms June 6, 1906 NYC birth.'
+          notes: 'The card gives his wife and employer. The vice presidency appears in the census.'
         }
       ],
       sources: [
@@ -1130,7 +1288,8 @@
         { label: 'National Film Preservation Foundation — Pathé News', url: 'https://www.filmpreservation.org/' },
         { label: 'American Heritage — Frank R. Donovan Bibliography', url: 'https://www.americanheritage.com/' },
         { label: 'AuthorAndBookInfo — Frank Robert Donovan (1906–1975)', url: 'https://www.authorandbookinfo.com/' }
-      ]
+      ],
+      nextLookups: ["Obtain the original 1925 New York marriage license and return. Match the couple and both sets of parents before assigning a wedding date."],
     },
     {
       id: 'gwendolyn-joan-orner',
@@ -1144,30 +1303,31 @@
       deathPlace: 'Dawsonville, Georgia',
       branch: 'donovan',
       generation: 3,
-      status: 'verified',
-      tagline: 'Radio City Music Hall Rockette & Follies-Bergere dancer; verified 2nd wife of Frank Robert Donovan (m. Nov. 15, 1947, Stamford, CT)',
-      summary: 'Born June 3, 1914, in Garden City, Kansas, to Willis Byron Orner and Lillian Grace Hutchison; died May 24, 2003, at age 88 in Dawsonville, Georgia. Verified second wife of Frank Robert Donovan (1906–1975)—married November 15, 1947, in Stamford, Connecticut—living in Hempstead, Nassau County, NY (1950 Census) and 15 Glory Rd., Weston, CT, and raising sons Lt. Michael Donovan (USN; later Key Largo, FL) and Kevin Donovan (Dawsonville, GA).',
+      chartNotes: 'Obtain the Stamford marriage application for November 15, 1947. Compare the bride’s prior surname, birthplace and parents with the Orner family.',
+      status: 'strong-lead',
+      tagline: 'Joan Douglas in Frank R. Donovan’s obituary',
+      summary: 'The Ridgefield Press describes Frank’s surviving wife as the former Joan Douglas. It lists his children without specifying their mothers. The proposed identification with Gwendolyn Joan Orner needs corroboration.',
       tidbits: [
         {
           title: 'Rockettes, Paris Follies-Bergere & WWII Egypt',
           text: 'Per her May 2003 obituary (GenealogyBuff / Atlanta Journal-Constitution), she performed professionally with the Rockettes at Radio City Music Hall (home of RKO!), at the Follies-Bergere Theater in Paris, and entertained British troops in Alexandria, Egypt, during World War II.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
-          title: 'Verified Half-Uncles of Michael Allen Lang',
-          text: 'Frank R. Donovan\'s 1975 Danbury News-Times and Ridgefield Press obituaries confirm her marriage ("Joan Douglas") and name all five children together: Robert, Mrs. Muriel Nicholas, Mrs. Mara Lang, Lt. Michael (USN), and Kevin—locking Michael and Kevin Donovan as Mara\'s younger half-brothers.',
-          confidence: 'verified'
+          title: 'Names in the 1975 obituary',
+          text: 'The Ridgefield Press names Joan Douglas, Mrs. Mara Long of Baltimore and Mrs. Muriel Nicholas. The saved Danbury clipping does not list survivors.',
+          confidence: 'strong-lead'
         }
       ],
       documents: [
         {
           file: 'sources/frank-donovan-1975-ridgefield-obit.jpg',
           thumb: 'sources/thumbs/frank-donovan-1975-ridgefield-obit.jpg',
-          title: 'Frank R. Donovan — Oct. 2, 1975 Ridgefield Press Obituary (Names Joan Douglas)',
+          title: 'Frank R. Donovan — Ridgefield Press obituary',
           year: 1975,
           type: 'newspaper',
           citation: 'The Ridgefield Press (CT), Oct. 2, 1975, p. 2 (Newspapers.com)',
-          notes: 'Names surviving wife Joan Douglas at 15 Glory Rd., Weston, CT alongside sons Lt. Michael (USN) and Kevin and stepchildren Robert, Muriel Nicholas, and Mara Lang.'
+          notes: 'The printed Baltimore surname reads Long. Compare the census household.'
         }
       ],
       sources: [
@@ -1190,38 +1350,46 @@
       branch: 'fischer',
       generation: 3,
       status: 'verified',
-      tagline: 'Mother of Mara Donovan; Brooklyn-born daughter of NYC banker Mathias J. Fischer & Ella Haas, Roland Park resident (1950), Walpole landowner & Apr. 20, 1965 Keene, NH death verified',
-      summary: 'Born May 9, 1909, at 775 Washington Ave., Brooklyn, New York (NYC Birth Cert #14183, recorded as Muriel Elenor Fischer) to NYC Corn Exchange Bank banker Mathias Joseph Fischer and Brooklyn-born Ella Amelia Haas (surname anglicized to Fisher on the family chart). Lost her mother around age 9–10 (living with widowed father Mathias in Bloomfield, NJ in 1920), married Frank Robert Donovan on December 25, 1925 at age 16, and raised Robert (1928), Muriel (1929), and Mara (1932) in Maplewood and South Orange, NJ before moving to 37 Club Rd., Roland Park, Baltimore (1950 Census). Married Parker Pen Sales Manager Don Richard Dayhoff on July 26, 1951 in Nashua, NH (widowed Mar. 25, 1958 in Bellows Falls, VT), purchased Sparhawk Hill Farm (1961) and Ramsay Hill (1964) in Walpole, NH, and died April 20, 1965, at age 55 in Keene, New Hampshire (State File 65-2421).',
+      tagline: 'Mara Donovan’s mother, Roland Park resident (1950) & Walpole landowner; died Apr. 20, 1965 in Keene, NH',
+      summary: 'Born May 9, 1909 in New York to Mathias J. Fischer and Ella Haas. Enumerated in Brooklyn (1910), Bloomfield, NJ with her widowed father (1920), Maplewood and South Orange, NJ with Frank Donovan (1930–1940), and divorced on June 1, 1950 at 4 Upland Rd., Apt. 57 (Park Lynn Apartments, Roland Park, Baltimore) with Robert F. (22) and Mara (17). She married Don Richard Dayhoff on July 26, 1951 in Nashua, NH. Don died March 25, 1958 in Vermont. New Hampshire certificate 65-2421 records her death in Keene on April 20, 1965 at age 55—manner suicide, cause “Ingestion Monoxide Gas” [carbon monoxide].',
       tidbits: [
         {
           title: 'April 20, 1965 NH Certificate of Death (State File 65-2421)',
-          text: 'Primary NH Death Certificate (printed "Murial E. Dayhoff," usual residence Walpole, NH; age 55, 19 days shy of her 56th birthday—Mara was 32, not a teenager) records her death on Chesterfield Road, Keene, NH (length of stay 15 Hours) from "Ingestion Monoxide Gas" (ICD-7 W 973.1, Manner: SUICIDE; Autopsy: YES; certified Apr. 23, 1965 by Medical Referee James M. Ballou, M.D., "* Seen after death"). Status is checked WIDOWED (husband Donald Dayhoff had died 7 years earlier in 1958), father "Mathaias J. Fischer," mother "Unknown," informant son Robert Donovan (Baltimore, MD), birthplace misheard as "Brookline New Hampshire" for Brooklyn, NY; cremated Apr. 27, 1965 at Springfield Cemetery, Springfield, MA. Printed on p. 110 of the 1965 Walpole Annual Town Report.',
+          text: 'Records "Murial E. Dayhoff" (widowed, usual residence Walpole, NH, age 55) dying April 20, 1965 on Chesterfield Road, Keene, NH (stay 15 hours). Immediate cause is "Ingestion Monoxide Gas," manner SUICIDE, autopsy YES (Box 21B prose is blank; left margin carries handwritten statistical code W 973.1), certified Apr. 23, 1965 by Medical Referee James M. Ballou, M.D. ("* Seen after death"). Father is typed "Mathaias J. Fischer," mother "Unknown," informant son Robert Donovan (Baltimore, MD), birthplace typed "Brookline New Hampshire" (conflicting with New York on censuses and 1951 marriage); cremated Apr. 27, 1965 at Springfield Cemetery, MA.',
           confidence: 'verified'
         },
         {
-          title: 'Brooklyn Birth (1909), Bloomfield NJ (1920) & Roland Park Baltimore (1950)',
-          text: 'NYC Birth Cert #14183 proves her May 9, 1909 birth at 775 Washington Ave., Brooklyn. After losing mother Ella Haas around 1918–1920, she appears age 10 with widowed father Mathias in Bloomfield, NJ (1920 Census). Following her divorce from Frank R. Donovan, the 1950 Census captures her at 37 Club Rd., Roland Park, Baltimore with Robert (22) and Mara (17), steps from Friends School, before her July 26, 1951 Nashua, NH marriage to Don Richard Dayhoff (then residing at Buck Hill Falls, PA with her father).',
+          title: 'Brooklyn (1910), Bloomfield NJ (1920), South Orange (1940) & Roland Park (1950)',
+          text: 'Appears at 11 months in Brooklyn (1910) with Mathias and Ella, at age 10 as a boarder with widowed father Mathias in Bloomfield, NJ (1920), at 240 Thorndon St., South Orange, NJ with Frank Donovan and children Robert, Muriel, and Mara (1940), and divorced at 4 Upland Rd., Apt. 57 (Park Lynn Apartments, Roland Park, Baltimore) on June 1, 1950 with Robert F. (22) and Mara (17).',
           confidence: 'verified'
         },
         {
-          title: 'Primary Deeds Trace Saxtons River, VT → Walpole, NH (1961–1966)',
-          text: 'On Sept. 7, 1961 (Cheshire Co. Vol. 686, p. 34), Guy H. & Marion K. Bemis conveyed the 5.9-acre Sparhawk Hill Farm tract to "Muriel E. Dayhoff" of Saxtons River, VT; on May 1, 1964 (Vol. 719, p. 226), Ethel O./R. Selkirk conveyed ~29.55 acres on Ramsay Hill Road. Following her April 1965 passing, Cheshire County Probate Court licensed son Robert F. Donovan (Baltimore, MD) as executor to sell Sparhawk Hill Farm ($30,000, Oct. 15, 1965) and 9.15 acres of Ramsay Hill ($14,000, Mar. 18, 1966, Vol. 748, p. 98); all three children—Robert (Big Sky, MT), Mara Dudrow (Baltimore, MD), and Muriel Nicholas (Ridgefield, CT)—later jointly conveyed the remaining 20.4 acres.',
-          confidence: 'verified'
-        },
-        {
-          title: 'Her 1951 Remarriage Unlocked Three Generations',
-          text: 'Because she married Don Richard Dayhoff in 1951 and settled in Walpole, New Hampshire, Martha McDanolds Frizzell\'s 1963 town history preserved her May 9, 1909 birthdate, both parents (Mathias Fischer & Ella Haas), her 1925 marriage to Frank Robert Donovan, and all three Donovan children—including Mara\'s marriage to Robert A. Lang.',
-          confidence: 'verified'
-        },
-        {
-          title: 'Maiden Name Anglicization: Fischer → Fisher',
-          text: 'Born Muriel Elenor/Ethel Fischer in Brooklyn; her surname was later anglicized to Fisher on the family tree chart, explaining the mysterious "Fisher" clue from earlier summaries.',
+          title: '1951 Nashua Remarriage & 1961–1966 Walpole Land Extracts',
+          text: 'Resided at Buck Hill Falls, PA with father Mathias J. Fischer when she married Don Richard Dayhoff on July 26, 1951 in Nashua, NH (State File 51-3719, five-day waiver by Judge Emile Lemelin); widowed March 25, 1958 in Vermont. Saved Cheshire County deed extracts record her 5.9-acre Walpole purchase from Guy H. and Marion K. Bemis (while living in Saxtons River, VT) and son Robert F. Donovan’s $14,000 executor deed to Penelope R. Otis under a March 18, 1966 probate license.',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: 'Every vital detail is now 100% locked by primary records: May 9, 1909 Brooklyn birth (#14183), 1910–1950 censuses, 1925 & 1951 marriages, 1961–1966 Walpole deeds, and April 20, 1965 NH Certificate of Death (State File 65-2421, where "Brookline New Hampshire" was a clerical mishearing of Brooklyn, NY, and "Murial" a phonetic spelling).',
+      chartNotes: 'Identity locked across 12 scans (1910–1950 censuses, 1940 draft, 1951 marriage, 1958 obituary/death cert, 1961/1966 deeds, 1965 death cert). Clerical variants noted: NH 65-2421 spells her name Murial and enters Brookline, New Hampshire (conflicting with New York on censuses and 1951 marriage); middle name appears as Elinor (1951 marriage) and Eleanor (1940 draft). Obtain Brooklyn birth entry 14183 to confirm the original middle spelling.',
       documents: [
+        {
+          file: 'sources/frank-donovan-1940-wwii-draft.jpg',
+          thumb: 'sources/thumbs/frank-donovan-1940-wwii-draft.jpg',
+          title: 'Frank Robert Donovan — 1940 WWII Draft Card (Pathé News Inc.)',
+          year: 1940,
+          type: 'military',
+          citation: 'U.S., World War II Draft Registration Cards (Oct. 1940), South Orange, NJ',
+          notes: 'The card gives his wife and employer. The vice presidency appears in the census.'
+        },
+        {
+          file: 'sources/don-dayhoff-1958-vt-death-cert.jpg',
+          thumb: 'sources/thumbs/don-dayhoff-1958-vt-death-cert.jpg',
+          title: 'Don Richard Dayhoff — 1958 VT Certificate of Death',
+          year: 1958,
+          type: 'death',
+          citation: 'Vermont Certificate of Death, State File #0798 (Mar. 25, 1958, Bellows Falls, VT)',
+          notes: 'The Vermont record reports Almira Mossman, born in Indiana. The marriage record gives a different surname and state.'
+        },
         {
           file: 'sources/muriel-dayhoff-1965-nh-death-cert.jpg',
           thumb: 'sources/thumbs/muriel-dayhoff-1965-nh-death-cert.jpg',
@@ -1229,7 +1397,7 @@
           year: 1965,
           type: 'death',
           citation: 'New Hampshire Certificate of Death, State File No. 65-2421 (Apr. 20, 1965, Keene, NH)',
-          notes: 'Records death Apr. 20, 1965 on Chesterfield Rd., Keene, NH (age 55, res. Walpole, Widowed, Ingestion Monoxide Gas, ICD-7 W 973.1, Manner: Suicide, Autopsy: Yes; cremated Apr. 27, 1965 Springfield, MA; informant son Robert Donovan, Baltimore, MD).'
+          notes: 'The death record names the deceased as Murial, age 55. The birthplace conflicts with her marriage record. No source of exposure is given.'
         },
         {
           file: 'sources/dayhoff-donovan-1951-nh-marriage.jpg',
@@ -1238,7 +1406,7 @@
           year: 1951,
           type: 'marriage',
           citation: 'New Hampshire Marriage Record (July 26, 1951, Nashua, NH)',
-          notes: 'Documents 2nd marriage of Muriel Elinor (Fischer) Donovan (res. Buck Hill Falls, PA with father Mathias J. Fischer) to Don Richard Dayhoff on July 26, 1951.'
+          notes: 'The couple married on July 26. The mother listed for Don differs from his death record.'
         },
         {
           file: 'sources/don-dayhoff-1958-brattleboro-obit.jpg',
@@ -1252,20 +1420,20 @@
         {
           file: 'sources/muriel-donovan-1950-census.jpg',
           thumb: 'sources/thumbs/muriel-donovan-1950-census.jpg',
-          title: 'Muriel E. Donovan & Mara (17) — 1950 U.S. Census (37 Club Rd., Baltimore)',
+          title: 'Muriel E. Donovan & Mara (17) — 1950 U.S. Census (4 Upland Rd., Apt. 57, Baltimore)',
           year: 1950,
           type: 'census',
-          citation: '1950 U.S. Federal Census, Baltimore, Maryland (37 Club Rd., Roland Park)',
-          notes: 'Enumerates divorced Muriel E. Donovan at 37 Club Rd., Roland Park, Baltimore with children Robert (22) and Mara (17).'
+          citation: '1950 U.S. Federal Census, Baltimore, Maryland (4 Upland Rd., Apt. 57, Roland Park, June 1, 1950)',
+          notes: 'Lines 15–17 start a new street at 4 Upland Rd., Apt. 57 (Park Lynn Apartments), enumerated June 1, 1950.'
         },
         {
           file: 'sources/muriel-dayhoff-1961-walpole-deed.jpg',
           thumb: 'sources/thumbs/muriel-dayhoff-1961-walpole-deed.jpg',
-          title: 'Muriel E. Dayhoff — 1961 Sparhawk Hill Farm Warranty Deed (Walpole, NH)',
+          title: 'Bemis to Dayhoff — 1961 Walpole deed extract',
           year: 1961,
           type: 'deed',
           citation: 'Cheshire County Registry of Deeds, NH (Vol. 686, p. 34, Sept. 7, 1961)',
-          notes: 'Guy H. & Marion K. Bemis convey 5.9-acre Sparhawk Hill Farm tract in Walpole, NH to Muriel E. Dayhoff of Saxtons River, VT.'
+          notes: 'The saved portion documents a transfer of 5.9 acres.'
         },
         {
           file: 'sources/muriel-dayhoff-1966-estate-deed.jpg',
@@ -1274,16 +1442,7 @@
           year: 1966,
           type: 'deed',
           citation: 'Cheshire County Registry of Deeds, NH (Vol. 748, p. 98, Mar. 1966)',
-          notes: 'Probate fiduciary deed executed by son Robert F. Donovan (Baltimore, MD), executor under the will of Muriel E. Dayhoff, late of Walpole, NH.'
-        },
-        {
-          file: 'sources/donovan-fischer-1925-nyc-marriage-index.jpg',
-          thumb: 'sources/thumbs/donovan-fischer-1925-nyc-marriage-index.jpg',
-          title: 'Frank Donovan & Muriel Fischer — 1925 NYC Marriage License Index',
-          year: 1925,
-          type: 'marriage',
-          citation: 'New York City Marriage License Index (Dec. 1925)',
-          notes: 'Indexes 1st marriage of Muriel Ethel Fischer (age 16) and Frank Robert Donovan (Dec. 25, 1925).'
+          notes: 'The saved portion records the executor’s transfer for $14,000.'
         },
         {
           file: 'sources/frank-donovan-1930-census.jpg',
@@ -1301,7 +1460,7 @@
           year: 1940,
           type: 'census',
           citation: '1940 U.S. Federal Census, South Orange, Essex County, New Jersey (240 Thorndon St.)',
-          notes: 'Shows Muriel Donovan with Frank R. Donovan and all three children (Robert, Muriel, Mara) at 240 Thorndon St., South Orange, NJ.'
+          notes: 'Five people in the household. The position and wage bracket are on line 48.'
         },
         {
           file: 'sources/mathias-fischer-1910-census.jpg',
@@ -1310,16 +1469,16 @@
           year: 1910,
           type: 'census',
           citation: '1910 U.S. Federal Census, Brooklyn, Kings County, New York (390 Crescent St.)',
-          notes: 'Enumerates infant Muriel Fischer at 390 Crescent St., Brooklyn with parents Mathias J. Fischer and Ella Amelia (Haas) Fischer.'
+          notes: 'The schedule records ages, household roles and reported parental birthplaces.'
         },
         {
           file: 'sources/mathias-fischer-1920-census.jpg',
           thumb: 'sources/thumbs/mathias-fischer-1920-census.jpg',
-          title: 'Mathias J. Fischer (Widowed) & Muriel — 1920 U.S. Census (Bloomfield, NJ)',
+          title: 'Mathias and Muriel Fischer, boarders — 1920 census',
           year: 1920,
           type: 'census',
           citation: '1920 U.S. Federal Census, Bloomfield, Essex County, New Jersey',
-          notes: 'Shows 10-year-old Muriel living with widowed father Mathias J. Fischer after mother Ella Haas\'s ~1918–1920 passing.'
+          notes: 'Both are listed as boarders. Compare Mathias’s parental birthplaces in 1910.'
         }
       ],
       sources: [
@@ -1328,7 +1487,8 @@
         { label: 'Cheshire County Registry of Deeds (NH) — Vols. 686 p. 34, 719 p. 226, 748 p. 98 & Estate Deeds', url: 'https://www.nhdeeds.org/' },
         { label: 'UNH Scholars\' Repository — 1965 Walpole Annual Town Report (p. 110)', url: 'https://scholars.unh.edu/walpole_nh_reports/' },
         { label: 'A History of Walpole, New Hampshire, Vols. I–II (1963)', url: 'https://archive.org/' }
-      ]
+      ],
+      nextLookups: ["Inspect Brooklyn birth entry 14183 for the full name, date, parents and birthplace."],
     },
     {
       id: 'don-richard-dayhoff',
@@ -1340,24 +1500,24 @@
       deathPlace: 'Bellows Falls, Windham County, Vermont',
       branch: 'fischer',
       generation: 3,
-      status: 'verified',
-      tagline: 'Parker Pen Co. Sales Mgr. & 2nd husband of Muriel Ethel Fischer (m. July 26, 1951); died Mar. 25, 1958 in Bellows Falls, VT',
-      summary: 'Born January 3, 1898, in Hutchinson, Kansas, son of Insley Leyantis Dayhoff (b. IN; two-term Kansas State Superintendent of Public Instruction, 1903–1907) and Almira Mossman / Bordeaux (b. IN/KS). Worked as Sales Manager for the Parker Pen Co. (earlier residing on Lees Hill Rd., New Vernon, NJ) and married Muriel Elinor (Fischer) Donovan on July 26, 1951 in Nashua, NH. Died March 25, 1958, at age 60 at Rockingham Memorial Hospital in Bellows Falls, Windham County, Vermont (residence: Leach Rd., Saxtons River, VT), seven years before Muriel—explaining her "Widowed" status on her 1965 death certificate.',
+      status: 'conflict',
+      tagline: 'Parker Pen sales manager who married Muriel Donovan in 1951',
+      summary: 'The marriage was registered in Nashua. The Vermont death certificate records March 25, 1958 in Bellows Falls, age 60. Wife Muriel Fischer is named.',
       tidbits: [
         {
           title: '1958 Vermont Certificate of Death (State File #0798)',
-          text: 'Verified VT Death Certificate confirms he died March 25, 1958 (age 60) at Rockingham Memorial Hospital, Bellows Falls, VT of brain metastasis secondary to primary bronchogenic (lung) carcinoma (since 1954) and heart disease; informant Mrs. Muriel Dayhoff; cremated March 27, 1958 at Gardner Earl Crematory, Troy, NY.',
+          text: 'Died March 25, 1958 (1:30 a.m., age 60) at Rockingham Memorial Hospital, Bellows Falls, VT (stay 13 days; usual residence Leach Road, Saxtons River, VT) of brain carcinoma secondary to primary bronchogenic carcinoma (from 1954) with arteriosclerotic heart disease and myocardial infarction. Occupation: Sales Manager, Parker Pen Co.; informant wife Mrs. Muriel Dayhoff; cremated March 27, 1958 at Gardner Earl Crematory, Troy, NY. (Box 19 SSN redacted in archival image.)',
           confidence: 'verified'
         },
         {
-          title: 'Son of Kansas State Superintendent Insley Leyantis Dayhoff',
-          text: 'His father, Insley Leyantis Dayhoff, served two terms as Kansas State Superintendent of Public Instruction (1903–1907) before Don\'s executive career with Parker Pen Co. in New Jersey, New York, and Vermont.',
+          title: '1958 Brattleboro Daily Reformer Obituary Links Blended Family',
+          text: 'His March 26, 1958 obituary (p. 12) notes he moved to Saxtons River in 1952 and retired from Parker Pen Co. in 1956, naming parents Insley L. and Almira (Mossman) Dayhoff of Independence, MO, widow Muriel Fischer, three Dayhoff sons (Don, George W., James R.), stepson Robert Donovan (Lutherville, MD), and stepdaughters Mrs. Robert Lang (Towson, MD) and Mrs. Bayard Nicholas.',
           confidence: 'verified'
         },
         {
-          title: 'Key Genealogical Rosetta Stone',
-          text: 'His biographical sketch in Volume II of A History of Walpole, New Hampshire (1963) provided the printed primary link tying together Ella Haas, Mathias Fischer, Muriel Ethel Fischer, Frank Robert Donovan, Mara Donovan, and Robert A. Lang.',
-          confidence: 'verified'
+          title: 'Mother’s Name & Birthplace Conflict (1951 vs. 1958)',
+          text: 'Nashua marriage record 51-3719 (July 26, 1951, residence Lees Hill Rd., New Vernon, NJ) lists his mother as Almira M. Bordeaux (b. Kansas), whereas both his 1958 VT death certificate and Brattleboro obituary name Almira Mossman (b. Indiana on the death certificate).',
+          confidence: 'conflict'
         }
       ],
       documents: [
@@ -1368,7 +1528,7 @@
           year: 1958,
           type: 'death',
           citation: 'Vermont Certificate of Death, State File #0798 (Mar. 25, 1958, Bellows Falls, VT)',
-          notes: 'Records death Mar. 25, 1958 (age 60) at Rockingham Memorial Hospital (res. Leach Rd., Saxtons River, VT), Parker Pen Co. Sales Manager, brain metastasis from primary lung carcinoma; informant Mrs. Muriel Dayhoff; cremated Mar. 27, 1958 at Gardner Earl Crematory, Troy, NY.'
+          notes: 'The Vermont record reports Almira Mossman, born in Indiana. The marriage record gives a different surname and state.'
         },
         {
           file: 'sources/don-dayhoff-1958-brattleboro-obit.jpg',
@@ -1386,7 +1546,7 @@
           year: 1951,
           type: 'marriage',
           citation: 'New Hampshire Marriage Record (July 26, 1951, Nashua, NH)',
-          notes: 'Primary NH marriage return for Don Richard Dayhoff and Muriel Elinor (Fischer) Donovan on July 26, 1951.'
+          notes: 'The couple married on July 26. The mother listed for Don differs from his death record.'
         }
       ],
       sources: [
@@ -1394,7 +1554,8 @@
         { label: 'Vermont Certificate of Death — State File #0798 (Mar. 25, 1958)', url: 'https://www.ancestry.com/' },
         { label: 'New Hampshire Marriage Record — Nashua, NH (July 26, 1951)', url: 'https://www.ancestry.com/' },
         { label: 'A History of Walpole, New Hampshire, Vol. II (1963)', url: 'https://archive.org/' }
-      ]
+      ],
+      chartNotes: 'His mother appears as Almira M. Bordeaux on the marriage and Almira Mossman on the death return. The stated birthplaces also differ. Obtain his Kansas birth or parents’ marriage entry.',
     },
 
     // =========================================================================
@@ -1411,24 +1572,42 @@
       deathPlace: 'Baltimore, Maryland',
       branch: 'lang',
       generation: 4,
-      status: 'verified',
-      tagline: 'Founder of C.C. Lang & Son (1881) in Baltimore; Mar. 16, 1926 Sun notice & 1910 Census ("Pickles & Sour Kraut")',
-      summary: 'Born July 29, 1853, in Baltimore, Maryland (exact dates verified on headstone), son of Hesse-Darmstadt immigrant baker Charles John Lang and Caroline Lisette Maria Muhly; died March 14, 1926, in Baltimore at age 72 (Baltimore Sun notice Mar. 16, 1926, p. 24: funeral from son Charles G. Lang\'s home at 309 Potomac St., Brooklyn; interment Loudon Park Cemetery). Founded Baltimore pickle and sauerkraut manufacturer C.C. Lang & Son in 1881 at age ~27. Married German-born widow Elizabeth Kratz (formerly Eckhardt) and resided at 1213 and 1216 Hanover Street ("Pickles & Sour Kraut," 1900 & 1910 Censuses), outliving Elizabeth by nearly nine years.',
+      status: 'conflict',
+      tagline: 'Baker in the 1880 Baltimore census & patriarch of the C.C. Lang family',
+      summary: 'The Lang marker gives 1853 and the 1900 census gives July 1854. Charles appears on the final line of the 1910 page. The 1926 notice names Elizabeth and Charles G.',
       tidbits: [
         {
-          title: 'Founded C.C. Lang & Son in 1881 (Confirmed in 1926 Sun Notice)',
-          text: 'Both the March 16, 1926 Baltimore Sun notice (p. 24) and the 1910 Census at 1216 Hanover St. ("Pickles & Sour Kraut") confirm he launched his Baltimore pickle and sauerkraut business in 1881—before his son Charles Gottlieb Lang scaled it into the world\'s largest pickle packer.',
+          title: '1880 Light St. Baker to 1900–1910 Hanover St. Household',
+          text: 'Enumerated as a 27-year-old baker in his parents’ 294 Light St. home in 1880, at 1213 Hanover St. in 1900 (married 18 years to Elizabeth; headstone gives 1853 while 1900 census gives July 1854), and on the final line of his 1910 Baltimore sheet (age 56, married 28 years).',
           confidence: 'verified'
         },
         {
-          title: 'Primary Censuses, 1926 Sun Notice & Headstone Lock 1926 Passing',
-          text: 'The 1880, 1900 (1213 Hanover St.), and 1910 (1216 Hanover St.) Baltimore censuses confirm his Maryland birth to Hesse-Darmstadt father Charles John Lang; his headstone and Mar. 16, 1926 Baltimore Sun death notice (funeral from son Charles G. Lang\'s residence, 309 Potomac St., Brooklyn) lock his lifespan as July 29, 1853 – March 14, 1926.',
+          title: 'March 16, 1926 Baltimore Sun Notice & Loudon Park Burial',
+          text: 'Died March 14, 1926; the Baltimore Sun death notice identifies him as husband of the late Elizabeth Lang, with funeral March 17 from son Charles G. Lang’s residence at 309 Potomac Street, Brooklyn (Baltimore) and interment at Loudon Park Cemetery. Secondary histories credit him with founding C.C. Lang & Son in 1881.',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
-      chartNotes: 'Exact vital dates (July 29, 1853 – Mar. 14, 1926), 1881 pickle founding, and Loudon Park Cemetery burial verified via Mar. 16, 1926 Baltimore Sun notice, headstone photograph, and 1880/1900/1910 Baltimore censuses.',
+      chartNotes: 'Check Baltimore baptisms in 1853–54. The 1910 page does not show the rest of the household.',
       documents: [
+        {
+          file: 'sources/charles-j-lang-1870-census.jpg',
+          thumb: 'sources/thumbs/charles-j-lang-1870-census.jpg',
+          title: 'Charles J. & Caroline Lang (Hesse-Darmstadt) — 1870 U.S. Census (Baltimore Ward 17)',
+          year: 1870,
+          type: 'census',
+          citation: '1870 U.S. Federal Census, Baltimore Ward 17, Maryland (p. 154, Dwelling 1228)',
+          notes: 'The last name and age suggest a possible match with Eberhard Muhly. No relationship is specified.'
+        },
+        {
+          file: 'sources/charles-j-lang-1860-census.jpg',
+          thumb: 'sources/thumbs/charles-j-lang-1860-census.jpg',
+          title: 'Chas Long [?] and Caroline — possible 1860 household',
+          year: 1860,
+          type: 'census',
+          citation: '1860 U.S. Federal Census, Baltimore, Maryland',
+          notes: 'The occupation and ages fit the later Lang household, but this identification remains tentative.'
+        },
         {
           file: 'sources/charles-c-lang-1926-sun-obit.jpg',
           thumb: 'sources/thumbs/charles-c-lang-1926-sun-obit.jpg',
@@ -1436,7 +1615,7 @@
           year: 1926,
           type: 'newspaper',
           citation: 'The Baltimore Sun, March 16, 1926, p. 24 (Newspapers.com)',
-          notes: 'Reports March 14, 1926 death, 1881 start of pickle business, funeral from son Charles G. Lang\'s residence at 309 Potomac St., Brooklyn, and Loudon Park Cemetery interment.'
+          notes: 'The notice identifies his late wife Elizabeth and son Charles G. The abbreviation on the headstone is Charles C.'
         },
         {
           file: 'sources/charles-c-lang-headstone.jpg',
@@ -1445,7 +1624,7 @@
           year: 1926,
           type: 'photo',
           citation: 'Baltimore Cemetery Headstone — Charles Conrad Lang (1853–1926)',
-          notes: 'Confirms exact dates July 29, 1853 – March 14, 1926 for C.C. Lang & Son founder Charles Conrad Lang.'
+          notes: 'Only Charles C. is visible on this marker.'
         },
         {
           file: 'sources/charles-c-lang-1900-census.jpg',
@@ -1454,25 +1633,25 @@
           year: 1900,
           type: 'census',
           citation: '1900 U.S. Federal Census, Baltimore, Maryland (1213 Hanover St.)',
-          notes: 'Enumerates Charles C. and Elizabeth (Kratz) Lang at 1213 Hanover St., Baltimore with children including Charles Gottlieb Lang.'
+          notes: 'The birth year differs from the headstone. Charles G. is outside the visible portion.'
         },
         {
           file: 'sources/charles-c-lang-1910-census.jpg',
           thumb: 'sources/thumbs/charles-c-lang-1910-census.jpg',
-          title: 'Charles C. Lang (Pickles & Kraut) — 1910 U.S. Census (Baltimore, MD)',
+          title: 'Charles C. Lang — 1910 census, final line',
           year: 1910,
           type: 'census',
           citation: '1910 U.S. Federal Census, Baltimore, Maryland (1216 Hanover St.)',
-          notes: 'Explicitly lists Charles C. Lang\'s business as "Pickles & Sour Kraut" at 1216 Hanover St. alongside wife Elizabeth.'
+          notes: 'Only Charles C. appears on the last line.'
         },
         {
           file: 'sources/charles-j-lang-1880-census.jpg',
           thumb: 'sources/thumbs/charles-j-lang-1880-census.jpg',
-          title: 'John C. & Caroline Lang with Eberhard Muhly (79) — 1880 U.S. Census (Baltimore)',
+          title: 'John C. and Caroline Lang — 1880 Baltimore census',
           year: 1880,
           type: 'census',
           citation: '1880 U.S. Federal Census, Baltimore, Maryland (294 Light St.)',
-          notes: 'Shows Charles Conrad Lang in his parents\' Light St. household alongside maternal grandfather Eberhard Muhly (age 79) the year before launching C.C. Lang & Son.'
+          notes: 'Four Lang entries on the visible page. Compare the older resident on the 1870 return.'
         }
       ],
       sources: [
@@ -1494,32 +1673,32 @@
       deathPlace: 'Baltimore, Maryland',
       branch: 'lang',
       generation: 4,
-      status: 'verified',
-      tagline: 'German-born matriarch (immig. 1865; mother of 11 children, 8 living) who bridged prior Eckhardt & C.C. Lang families',
-      summary: 'Born July 30, 1847, in Germany (immigrated 1865 per 1900/1910 censuses) and died May 7, 1917, in Baltimore, Maryland, at age 69. Previously married an Eckhardt in Baltimore before marrying C.C. Lang & Son founder Charles Conrad Lang (six years her junior), bearing 11 children (8 surviving per 1900/1910 censuses) across their blended Hanover Street household.',
+      status: 'strong-lead',
+      tagline: 'Elizabeth in the 1900 Lang household',
+      summary: 'The 1900 return records July 1848, age 51, and 11 children born, eight living. The 1926 death notice of Charles C. names Elizabeth.',
       tidbits: [
         {
-          title: 'Hidden Prior Marriage & Large Hanover St. Household',
-          text: 'Primary censuses confirm she immigrated in 1865 and bore 11 children (8 living), bringing stepchildren August Henry Eckhardt and Louisa "Nettie" J. Eckhardt into the Baltimore home alongside Lang children Charles Gottlieb (1890), William E., George, and Caroline Elizabeth.',
+          title: '1900 Baltimore Census: 11 Children Born, 8 Living',
+          text: 'Recorded at 1213 Hanover St. as Elizabeth (July 1848, age 51, married 18 years to Charles C. Lang, 11 children born / 8 living, with stepsons William E., 26, and George, 23, visible on the sheet) and named as the late Elizabeth Lang in Charles C. Lang’s March 1926 Baltimore Sun notice.',
           confidence: 'verified'
         },
         {
-          title: 'Critical Namesake Warning',
-          text: 'Must NOT be confused with Baltimore\'s Mary Elizabeth Kratz (Oct. 18, 1870 – Dec. 30, 1962, buried Loudon Park Sec. W Lot 165), who married Thomas Albert Pietsch in 1894 (documented in Univ. of Washington\'s Pietsch Genealogy).',
-          confidence: 'verified'
+          title: 'Namesake Conflation Guard',
+          text: 'Distinct from Baltimore’s Mary Elizabeth Kratz (1870–1962), who married Thomas Albert Pietsch in 1894; an original Baltimore marriage record is needed to verify Elizabeth’s maiden surname Kratz and prior Eckhardt marriage.',
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: 'PDF tree omits maiden surname Kratz. Exact vital dates (July 30, 1847 – May 7, 1917) and 1865 immigration year are now verified via primary 1900/1910 Baltimore censuses and family burial records.',
+      chartNotes: 'A marriage record is needed for the prior marriage and maiden surname.',
       documents: [
         {
-          file: 'sources/charles-c-lang-headstone.jpg',
-          thumb: 'sources/thumbs/charles-c-lang-headstone.jpg',
-          title: 'Charles Conrad Lang (1853–1926) — Headstone Photograph',
+          file: 'sources/charles-c-lang-1926-sun-obit.jpg',
+          thumb: 'sources/thumbs/charles-c-lang-1926-sun-obit.jpg',
+          title: 'Charles Conrad Lang — March 16, 1926 Baltimore Sun Death Notice',
           year: 1926,
-          type: 'photo',
-          citation: 'Baltimore Family Plot — Charles C. & Elizabeth (Kratz) Lang',
-          notes: 'Family burial plot photograph documenting the C.C. Lang & Elizabeth Kratz family.'
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, March 16, 1926, p. 24 (Newspapers.com)',
+          notes: 'The notice identifies his late wife Elizabeth and son Charles G. The abbreviation on the headstone is Charles C.'
         },
         {
           file: 'sources/charles-c-lang-1900-census.jpg',
@@ -1528,17 +1707,8 @@
           year: 1900,
           type: 'census',
           citation: '1900 U.S. Federal Census, Baltimore, Maryland (1213 Hanover St.)',
-          notes: 'Documents Elizabeth (Kratz) Lang\'s 1865 immigration from Germany and 11 children born / 8 living at 1213 Hanover St.'
+          notes: 'The birth year differs from the headstone. Charles G. is outside the visible portion.'
         },
-        {
-          file: 'sources/charles-c-lang-1910-census.jpg',
-          thumb: 'sources/thumbs/charles-c-lang-1910-census.jpg',
-          title: 'Charles C. Lang (Pickles & Kraut) — 1910 U.S. Census (Baltimore, MD)',
-          year: 1910,
-          type: 'census',
-          citation: '1910 U.S. Federal Census, Baltimore, Maryland (1216 Hanover St.)',
-          notes: 'Enumerates Elizabeth Lang alongside Charles C. Lang at 1216 Hanover St., Baltimore.'
-        }
       ],
       sources: [
         { label: '1900 & 1910 Baltimore Federal Censuses (1213–1216 Hanover St.)', url: 'https://www.ancestry.com/' },
@@ -1558,23 +1728,32 @@
       branch: 'lang',
       generation: 4,
       status: 'verified',
-      tagline: 'Baltimore cooper (1880), watchman & ladies\' garment tailor (1900–1910); father of Genevieve "Jennie" Koenig Lang',
-      summary: 'Born in February 1865 in Maryland and died before March 1927 in Baltimore (wife Mary Jenny Kummer\'s March 20, 1927 Baltimore Sun notice). Verified across the 1900 and 1910 Baltimore Federal Censuses as William Frederick Koenig—working as a watchman and ladies\' garment tailor—husband of Mary Jenny Kummer and father of Genevieve I. "Jennie" Koenig Lang (1891–1983). The 1880 Baltimore Census (25 N. Caroline St.) points strongly to Württemberg-born George Koenig and Bavaria-born Margaret as his parents (enumerating 16-year-old Maryland-born cooper William Koenig).',
+      tagline: 'Baltimore watchman (1900) & ladies’ garment tailor (1910); father of Genevieve "Jennie" Koenig Lang',
+      summary: 'The 1900 Baltimore schedule (2102 Frederick Ave.) lists Frederick W. Koenig (Feb. 1865, age 35, watchman, married 12 years) with Jenny M. and children Charles W., Jennie, and Minie. The 1910 schedule (59 S. Payson St.) lists William F. Koenig (45, ladies’ garment tailor, married 22 years) with Mary J. and five children including Jennie I. (18), Alverta R., and Lillian. Wife Mary J. (Kummer) Koenig’s March 1927 Sun notice names late husband Frederick W.',
       tidbits: [
         {
-          title: 'Full Name & Trades Verified (1880, 1900 & 1910 Baltimore Censuses)',
-          text: 'Primary 1900 and 1910 Baltimore Census schedules confirm the PDF chart\'s "Fredrick Koenig (1865)" was William Frederick Koenig (b. Feb. 1865, MD), employed as a watchman and ladies\' garment tailor, matching 16-year-old cooper William Koenig in the 1880 census at 25 N. Caroline St.',
+          title: '1900 Watchman & 1910 Ladies’ Garment Tailor in Baltimore',
+          text: 'Exact 10-year age progression (35 to 45), marriage duration (12 to 22 years), and matching elder children (Charles, Jennie, Minnie) plus younger daughters Alverta and Lillian (named in Jennie Lang’s 1983 obituary) tie both censuses to the same couple despite the Frederick W. / William F. given-name inversion.',
           confidence: 'verified'
         },
         {
-          title: 'Strong-Lead Parents in 1880 Census: George (Württemberg) & Margaret (Bavaria)',
-          text: 'The 1880 Baltimore Census at 25 N. Caroline St. lists George Koenig (b. c. 1823 Württemberg) and Margaret (b. c. 1832 Bavaria) with Maryland-born son William (age 16, Cooper)—fitting William Frederick Koenig\'s Feb. 1865 DOB closely (tagged Strong Lead pending a Baltimore marriage certificate).',
+          title: 'Strong-Lead 1880 Parental Household (25 N. Caroline St.)',
+          text: 'The 1880 Baltimore census enumerates Württemberg-born George Koenig and Bavaria-born Margaret with 16-year-old Maryland-born cooper son William Koenig—a strong candidate household pending a Baltimore marriage or baptismal record.',
           confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: 'Chart spelled given name "Fredrick" (1865). Primary 1900 & 1910 Baltimore censuses lock his full name as William Frederick Koenig (b. Feb. 1865 MD) and identify his wife as Mary Jenny Kummer; 1880 Baltimore Census (25 N. Caroline St.) provides strong-lead parents George (Württemberg) & Margaret (Bavaria).',
+      chartNotes: 'The names and occupations vary. Match addresses, children and the original marriage record before assigning a German parish or parents.',
       documents: [
+        {
+          file: 'sources/mary-kummer-koenig-1927-sun-obit.jpg',
+          thumb: 'sources/thumbs/mary-kummer-koenig-1927-sun-obit.jpg',
+          title: 'Mary J. (Kummer) Koenig — March 20, 1927 Baltimore Sun Death Notice',
+          year: 1927,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, March 20, 1927, p. 29 (Newspapers.com)',
+          notes: 'Primary death notice for "Mary J. Koenig nee Kummer," died March 19, 1927 at 1120 Eighth St., Morrell Park, with interment at Loudon Park Cemetery.'
+        },
         {
           file: 'sources/william-koenig-1880-census.jpg',
           thumb: 'sources/thumbs/william-koenig-1880-census.jpg',
@@ -1591,7 +1770,7 @@
           year: 1900,
           type: 'census',
           citation: '1900 U.S. Federal Census, Baltimore, Maryland',
-          notes: 'Verifies William F. Koenig (b. Feb. 1865, MD) with wife Mary J. (Kummer) Koenig (b. Jan. 1870, MD) and daughter Jennie (b. May 1891).'
+          notes: 'The given names and occupation differ from the 1910 entry. Compare both schedules with the 1927 notice.'
         },
         {
           file: 'sources/william-koenig-1910-census.jpg',
@@ -1600,13 +1779,14 @@
           year: 1910,
           type: 'census',
           citation: '1910 U.S. Federal Census, Baltimore, Maryland',
-          notes: 'Documents William F. Koenig (watchman / ladies\' garment tailor) with wife Mary J. and daughter Jennie in Baltimore.'
+          notes: 'The enumerator used William F. Compare Frederick W. in the earlier census.'
         }
       ],
       sources: [
         { label: '1880, 1900 & 1910 Baltimore Federal Censuses — Koenig Households', url: 'https://www.ancestry.com/' },
         { label: 'FamilySearch — Genevieve I. Koenig Lang', url: 'https://www.familysearch.org/' }
-      ]
+      ],
+      nextLookups: ["Check Baltimore marriage registers for Koenig or König and Kummer. Match parents, addresses and the children’s baptisms to both schedules."],
     },
     {
       id: 'genevieve-koenig-sr',
@@ -1621,17 +1801,22 @@
       branch: 'lang',
       generation: 4,
       status: 'verified',
-      tagline: 'Solved! Maiden name Kummer (1900/1910 Censuses & Mar. 20, 1927 Baltimore Sun notice); died Mar. 19, 1927, Loudon Park Cem.',
-      summary: 'Born in January 1870 in Maryland and died March 19, 1927, at 1120 Eighth St., Morrell Park, Baltimore (Baltimore Sun death notice March 20, 1927, p. 29; buried Loudon Park Cemetery). Previously listed on the PDF chart only as "Genevieve (1870, MD)" without a maiden surname; primary 1900 & 1910 Baltimore Censuses and her 1927 Baltimore Sun notice ("Mary J. Koenig nee Kummer") identify her as Mary Jenny Kummer, wife of William Frederick Koenig and mother of Genevieve "Jennie" I. Koenig Lang (1891–1983).',
+      tagline: 'Maiden name Kummer verified in March 20, 1927 Baltimore Sun; mother of Jennie Koenig Lang',
+      summary: 'Enumerated in Baltimore as Jenny M. (Jan. 1870, age 30) in 1900 and Mary J. (age 40, five living children including Jennie I., Alverta R., and Lillian) in 1910. Her March 20, 1927 Baltimore Sun death notice names “Mary J. Koenig nee Kummer,” widow of Frederick W. Koenig, who died March 19, 1927 at 1120 Eighth St., Morrell Park, with interment at Loudon Park Cemetery.',
       tidbits: [
         {
-          title: 'Chart Mystery Solved: "Mary J. Koenig nee Kummer" (d. Mar. 19, 1927)',
-          text: 'The PDF tree copied daughter Genevieve "Jennie"\'s first name onto her mother; the 1900 & 1910 Baltimore Censuses and the March 20, 1927 Baltimore Sun (p. 29, 1120 Eighth St., Morrell Park, interment Loudon Park Cemetery) lock her exact maiden name and death date.',
+          title: 'Maiden Name Kummer Confirmed in March 20, 1927 Baltimore Sun',
+          text: 'Her Baltimore Sun death notice (p. 29) identifies “Mary J. Koenig nee Kummer,” widow of Frederick W. Koenig, died March 19, 1927 at 1120 Eighth St., Morrell Park, buried Loudon Park Cemetery—resolving the earlier chart’s missing maiden surname.',
+          confidence: 'verified'
+        },
+        {
+          title: '1900–1910 Baltimore Censuses Match Surviving Sisters in 1983 Obituary',
+          text: 'Recorded with three children (Charles W., Jennie, Minie) in 1900 and five living children (Charles, Jennie I., Minnie, Alverta R., Lillian) in 1910, directly matching surviving sisters Alverta Narer and Lillian Braun in daughter Jennie Lang’s 1983 obituary.',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
-      chartNotes: 'Chart listed her only as "Genevieve (1870)" with no maiden name; 1900/1910 Baltimore censuses & Mar. 20, 1927 Baltimore Sun notice verify Mary Jenny Kummer (Jan. 1870 – Mar. 19, 1927, Loudon Park Cemetery).',
+      chartNotes: 'The names and occupations vary. Match addresses, children and the original marriage record before assigning a German parish or parents.',
       documents: [
         {
           file: 'sources/mary-kummer-koenig-1927-sun-obit.jpg',
@@ -1649,7 +1834,7 @@
           year: 1900,
           type: 'census',
           citation: '1900 U.S. Federal Census, Baltimore, Maryland',
-          notes: 'Records Mary J. Koenig (b. Jan. 1870, MD) with husband William F. Koenig and daughter Jennie.'
+          notes: 'The given names and occupation differ from the 1910 entry. Compare both schedules with the 1927 notice.'
         },
         {
           file: 'sources/william-koenig-1910-census.jpg',
@@ -1658,13 +1843,14 @@
           year: 1910,
           type: 'census',
           citation: '1910 U.S. Federal Census, Baltimore, Maryland',
-          notes: 'Enumerates Mary J. (Kummer) Koenig with William F. Koenig and daughter Jennie in Baltimore.'
+          notes: 'The enumerator used William F. Compare Frederick W. in the earlier census.'
         }
       ],
       sources: [
         { label: 'Baltimore Sun Death Notice — Mary J. Koenig nee Kummer (Mar. 20, 1927, p. 29)', url: 'https://www.newspapers.com/image/373106161/?article=bd45b688-fbdb-45f5-bfe3-fdbe1fd34be3' },
         { label: '1900 & 1910 Baltimore Federal Censuses — William F. Koenig', url: 'https://www.ancestry.com/' }
-      ]
+      ],
+      nextLookups: ["Check Baltimore marriage registers for Koenig or König and Kummer. Match parents, addresses and the children’s baptisms to both schedules."],
     },
     {
       id: 'frank-donovan-1884',
@@ -1675,33 +1861,39 @@
       birthPlace: 'Wilbraham, Massachusetts',
       branch: 'donovan',
       generation: 4,
-      status: 'verified',
-      tagline: 'Massachusetts-born father of Frank Robert Donovan (1906–1975); 1910 Manhattan Census proves PDF chart & rules out DeGraw conflict',
-      summary: 'Born July 6, 1884, in Wilbraham, Massachusetts. Verified by the 1910 Manhattan Federal Census (West 146th St., age 26, b. MA) as husband of Margaret Charlotte "Lottie" O\'Donnell (30, b. NY) and father of 4-year-old Frank Robert Donovan (b. NY)—confirming the family chart and definitively ruling out the earlier FamilySearch John Q. Donovan × Naomi DeGraw conflict.',
+      status: 'strong-lead',
+      tagline: 'Massachusetts-born Frank Donovan (Garage Manager) in the 1910 Manhattan census',
+      summary: 'The 474 West 146th Street household (ED 609, Sheet 4B, lines 73–76) includes Donovan, Frank (26, born in Massachusetts, Garage Manager—no middle initial written), wife Lottie J. (30, Garage Bookkeeper), son Frank (4), and mother-in-law Sarah J. O’Donnell (59).',
       tidbits: [
         {
-          title: '1910 Manhattan Census Solves the Donovan Parent Conflict',
-          text: 'Enumerated on West 146th Street in Manhattan with wife Lottie (30, b. NY), son Frank (4, b. NY), and mother-in-law Sarah J. O\'Donnell (59)—100% proving the PDF chart\'s Frank Donovan × Lottie O\'Donnell lineage and anchoring Munster Irish roots via Massachusetts to New York.',
+          title: '1910 Manhattan Census: Garage Manager on West 146th St.',
+          text: 'Enumerated on line 73 as Donovan, Frank (age 26, b. Massachusetts, both parents Irish-born, married 5 years, Man [Manager] at a Garage) with wife Lottie J. (30, Garage Bookkeeper), son Frank (4, NY), and widowed mother-in-law Sarah J. O’Donnell (59).',
           confidence: 'verified'
+        },
+        {
+          title: 'Middle Name & Wilbraham Birth Lead',
+          text: 'Line 73 writes plain Frank without a middle initial; the Wilbraham, Massachusetts birth register (July 6, 1884) and New York marriage return remain needed to verify the full name Frank Timothy Donovan.',
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-munster', 'dna-munster'],
-      chartNotes: 'Conflict fully resolved! 1910 Manhattan Census verifies Wilbraham, MA-born Frank Timothy Donovan as father of Frank Robert Donovan (1906–1975), ruling out John Q. Donovan × Naomi DeGraw.',
+      chartNotes: 'Line 73 of the 1910 schedule reads plain Donovan, Frank with no middle initial. Check Massachusetts births and the New York marriage return for the full name and exact dates.',
       documents: [
         {
           file: 'sources/frank-donovan-1910-census.jpg',
           thumb: 'sources/thumbs/frank-donovan-1910-census.jpg',
-          title: 'Frank T. & Lottie Donovan — 1910 U.S. Census (Manhattan, NY)',
+          title: 'Frank & Lottie J. Donovan — 1910 U.S. Census (Manhattan, NY)',
           year: 1910,
           type: 'census',
-          citation: '1910 U.S. Federal Census, Manhattan, New York (West 146th St.)',
-          notes: 'Lists Frank T. Donovan (age 26, b. MA), wife Lottie (30, b. NY), son Frank (4, b. NY), and mother-in-law Sarah J. O\'Donnell (59).'
+          citation: '1910 U.S. Federal Census, Manhattan, New York (474 West 146th St.)',
+          notes: 'Lines 73–76 list Donovan, Frank (26, no middle initial, Garage Manager), wife Lottie J. (30, Garage Bookkeeper), son Frank (4), and mother-in-law Sarah J. O’Donnell (59).'
         }
       ],
       sources: [
         { label: '1910 U.S. Federal Census — Manhattan, NY (West 146th St.)', url: 'https://www.ancestry.com/' },
         { label: 'Massachusetts Vital Records — Wilbraham Birth (July 6, 1884)', url: 'https://www.ancestry.com/' }
-      ]
+      ],
+      nextLookups: ["Check the Wilbraham birth register in July 1884 for the full name and parents. Compare the New York marriage return with the 1910 census."],
     },
     {
       id: 'lotti-odonnell',
@@ -1715,27 +1907,32 @@
       deathPlace: 'New York, New York',
       branch: 'donovan',
       generation: 4,
-      status: 'verified',
-      tagline: 'Manhattan-born mother of Frank Robert Donovan (1906–1975); daughter of Robert O\'Donnell & Sarah J. Mayfield',
-      summary: 'Born in September 1876 in New York City, daughter of Irish-born Robert O\'Donnell (c. 1837–1893) and NYC-born Sarah J. Mayfield (c. 1851–1915); died February 20, 1940, in New York City. Verified by the 1910 Manhattan Census (West 146th St., Lottie Donovan age 30 b. NY, husband Frank T. Donovan 26, son Frank 4, and widowed mother Sarah J. O\'Donnell 59)—resolving the prior conflict and ruling out Naomi DeGraw.',
+      status: 'conflict',
+      tagline: 'Lottie J. Donovan (Garage Bookkeeper) in the 1910 Manhattan household',
+      summary: 'Lottie J. (age 30, Garage Bookkeeper) is the wife in household 98 at 474 West 146th St., with husband Frank (26) and son Frank (4). Sarah J. O’Donnell (59) is recorded as mother-in-law.',
       tidbits: [
         {
-          title: 'Mother-in-Law Sarah J. O\'Donnell Anchors Three Generations on West 146th St.',
-          text: 'The 1910 Manhattan Census shows Margaret Charlotte "Lottie" (O\'Donnell) Donovan living with husband Frank T. Donovan, 4-year-old son Frank Robert Donovan, and her widowed mother Sarah J. (Mayfield) O\'Donnell (age 59), locking both her maternity of Frank R. Donovan and her own O\'Donnell–Mayfield parentage.',
+          title: 'Three-Generation 1910 Household on West 146th St.',
+          text: 'Enumerated on line 74 as Lottie J. (age 30, b. New York, father Irish-born, mother NY-born, married 5 years, 1 child born / 1 living, Bookkeeper at a Garage) alongside husband Frank Donovan (26), son Frank (4), and widowed mother Sarah J. O’Donnell (59).',
           confidence: 'verified'
+        },
+        {
+          title: 'Birth-Year Discrepancy (~1880 vs. Sept. 1876)',
+          text: 'Age 30 in April 1910 implies birth circa 1880 rather than the proposed September 1876 date; original New York birth and marriage records are needed to confirm her exact birthdate and full name Margaret Charlotte.',
+          confidence: 'conflict'
         }
       ],
       dnaLinks: ['journey-munster', 'dna-munster', 'dna-england'],
-      chartNotes: 'Chart listed "Lotti O\'Donnell (1880, NY)". Primary NYC & 1910 Manhattan Census records confirm Margaret Charlotte "Lottie" O\'Donnell (Sept. 1876 – Feb. 20, 1940) and definitively rule out Naomi DeGraw.',
+      chartNotes: 'Line 74 writes Lottie J., age 30 (implying ~1880). The proposed 1876 birth date and Margaret Charlotte expansion need a New York birth or marriage record.',
       documents: [
         {
           file: 'sources/frank-donovan-1910-census.jpg',
           thumb: 'sources/thumbs/frank-donovan-1910-census.jpg',
-          title: 'Frank T. & Lottie Donovan — 1910 U.S. Census (Manhattan, NY)',
+          title: 'Frank & Lottie J. Donovan — 1910 U.S. Census (Manhattan, NY)',
           year: 1910,
           type: 'census',
-          citation: '1910 U.S. Federal Census, Manhattan, New York (West 146th St.)',
-          notes: 'Enumerates Lottie Donovan (30, b. NY) with husband Frank T. Donovan, son Frank (4), and widowed mother Sarah J. O\'Donnell (59).'
+          citation: '1910 U.S. Federal Census, Manhattan, New York (474 West 146th St.)',
+          notes: 'Lines 73–76 list Donovan, Frank (26, no middle initial, Garage Manager), wife Lottie J. (30, Garage Bookkeeper), son Frank (4), and mother-in-law Sarah J. O’Donnell (59).'
         }
       ],
       sources: [
@@ -1754,29 +1951,47 @@
       deathPlace: 'Buck Hill Falls, Monroe County, Pennsylvania',
       branch: 'fischer',
       generation: 4,
-      status: 'verified',
-      tagline: 'MAJOR CORRECTION: NYC-born Corn Exchange Bank banker (NOT Vienna!), father of Muriel; died July 30, 1965 in Buck Hill Falls, PA—3 months after Muriel',
-      summary: 'Born April 23, 1886, in New York City, son of German-born Mathias J. Fischer Sr. and Maryland-born Louise Draeger (100% proven by his 1965 PA Death Certificate, 1910/1920 Censuses, 1918 WWI Draft Card, Muriel\'s 1909 Brooklyn Birth Cert #14183, and Muriel\'s 1951 NH Marriage—retracting earlier Vienna birth assumptions!). Worked as a bank clerk and banker at Corn Exchange Bank (13 William St., NYC). Married Brooklyn-born Ella Amelia Haas on April 2, 1907 (res. 390 Crescent St., Brooklyn in 1910; 63 Essex Ave., Orange, NJ in 1918; widowed in Bloomfield, NJ in 1920 with 10-year-old Muriel), later remarried Laura Mervin Fischer and retired to Buck Hill Falls, Monroe County, PA. Died July 30, 1965 (age 79) of myocardial failure due to metastatic carcinoma—just three months after daughter Muriel\'s death; cremated July 31, 1965 at Rosedale Crematory, Orange, NJ.',
+      status: 'conflict',
+      tagline: 'New York City banker and father of Muriel; died July 30, 1965 in Buck Hill Falls, PA',
+      summary: 'The death return records April 23, 1886 in New York City and July 30, 1965 in Buck Hill Falls, Pennsylvania. It names Mathias J. Fischer Sr. and Louies Draeger. In 1910 Mathias was a bank clerk with wife Ella and daughter Muriel. In 1920 he and Muriel were boarders.',
       tidbits: [
         {
-          title: 'Major Correction: NYC-Born Corn Exchange Bank Banker (Vienna Retracted)',
-          text: 'Primary scans (Muriel\'s 1909 Brooklyn Birth Cert #14183, 1910 Brooklyn Census at 390 Crescent St., 1918 WWI Draft Card at 63 Essex Ave., Orange, NJ, 1920 Bloomfield NJ Census, Muriel\'s 1951 NH Marriage listing Buck Hill Falls, PA, and PA Death Cert #070409-65) 100% prove Mathias Joseph Fischer (Apr. 23, 1886 NYC – July 30, 1965 PA) IS our ancestor—retracting the PDF chart\'s "Vienna" birthplace and our earlier premature elimination of the NYC namesake.',
+          title: 'NYC-Born Bank Clerk & Banker (1910–1965 Primary Scans)',
+          text: 'Six primary scans—1910 Brooklyn census (390 Crescent St., bank clerk with Ella A. and 11-month-old Muriel), Sept. 10, 1918 WWI draft card (63 Essex Ave., Orange, NJ, wife Ella Amelia Fischer), 1920 Bloomfield, NJ census (widowed boarder with 10-year-old Muriel), Muriel’s 1951 NH marriage (Buck Hill Falls, Pa.), and PA Death Cert #070409-65—confirm his April 23, 1886 New York City birth, overturning the earlier chart’s Austrian birthplace assumption.',
           confidence: 'verified'
         },
         {
-          title: 'Tragic 1965 Convergence: Outlived Daughter Muriel by Just 3 Months',
-          text: 'Muriel lived with Mathias and his 2nd wife Laura Mervin Fischer at Buck Hill Falls, PA prior to her July 1951 marriage to Don Dayhoff. Mathias died July 30, 1965 (age 79) at Buck Hill Falls of myocardial failure due to metastatic carcinoma—just 101 days after Muriel\'s April 20, 1965 death in Keene, NH.',
+          title: 'Died July 30, 1965 in Buck Hill Falls—101 Days After Muriel',
+          text: 'Pennsylvania Certificate of Death #070409-65 records his passing at age 79 in Buck Hill Falls, Barrett Twp., Monroe County, PA (myocardial failure due to metastatic carcinoma; spouse Laura Mervin Fischer; parents Mathias J. Fischer Sr. and Louies Draeger; cremated July 31, 1965 at Rosedale Crematory, Orange, NJ)—just 101 days after daughter Muriel’s April 20, 1965 death.',
           confidence: 'verified'
         },
         {
-          title: 'Surprise Maryland Mother: Louise Draeger',
-          text: 'His 1965 Pennsylvania Death Certificate (#070409-65) confirms his parents were German-born Mathias J. Fischer Sr. and Maryland-born Louise Draeger—adding an unexpected early Maryland root on the Fischer side decades before Mara moved to Baltimore.',
-          confidence: 'verified'
+          title: 'Conflicting Parental Birthplaces (1910 vs. 1920)',
+          text: 'The 1965 PA death certificate has no parent birthplace fields; his 1910 Brooklyn census lists Germany (father) and Maryland (mother), while his 1920 Bloomfield census lists German-speaking Austria for both parents.',
+          confidence: 'conflict'
         }
       ],
       dnaLinks: ['dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: 'MAJOR CORRECTION: PDF chart misspelled given name "Mathais" and listed "Vienna / Austrian". Primary birth, census, WWI draft, marriage, and 1965 PA death records prove he was Mathias Joseph Fischer, born Apr. 23, 1886 in NYC to Mathias J. Fischer Sr. (Germany) & Louise Draeger (Maryland).',
+      chartNotes: 'The death certificate supplies no parental birthplaces. The census reports Germany and Maryland in 1910 and Austria for both in 1920. Obtain the New York birth entry before assigning a German or Austrian parish.',
       documents: [
+        {
+          file: 'sources/muriel-dayhoff-1965-nh-death-cert.jpg',
+          thumb: 'sources/thumbs/muriel-dayhoff-1965-nh-death-cert.jpg',
+          title: 'Murial E. Dayhoff — 1965 NH Certificate of Death',
+          year: 1965,
+          type: 'death',
+          citation: 'New Hampshire Certificate of Death, State File No. 65-2421 (Apr. 20, 1965, Keene, NH)',
+          notes: 'The death record names the deceased as Murial, age 55. The birthplace conflicts with her marriage record. No source of exposure is given.'
+        },
+        {
+          file: 'sources/dayhoff-donovan-1951-nh-marriage.jpg',
+          thumb: 'sources/thumbs/dayhoff-donovan-1951-nh-marriage.jpg',
+          title: 'Don Richard Dayhoff & Muriel Elinor Donovan — 1951 NH Marriage',
+          year: 1951,
+          type: 'marriage',
+          citation: 'New Hampshire Marriage Record (July 26, 1951, Nashua, NH)',
+          notes: 'The couple married on July 26. The mother listed for Don differs from his death record.'
+        },
         {
           file: 'sources/mathias-fischer-1910-census.jpg',
           thumb: 'sources/thumbs/mathias-fischer-1910-census.jpg',
@@ -1784,7 +1999,7 @@
           year: 1910,
           type: 'census',
           citation: '1910 U.S. Federal Census, Brooklyn, Kings County, New York (390 Crescent St.)',
-          notes: 'Enumerates Mathias J. Fischer (bank clerk), wife Ella Amelia (Haas) Fischer, and infant daughter Muriel at 390 Crescent St., Brooklyn.'
+          notes: 'The schedule records ages, household roles and reported parental birthplaces.'
         },
         {
           file: 'sources/mathias-fischer-1918-wwi-draft.jpg',
@@ -1793,16 +2008,16 @@
           year: 1918,
           type: 'military',
           citation: 'U.S., World War I Draft Registration Cards (Sept. 10, 1918), Orange, Essex County, NJ',
-          notes: 'Proves exact DOB Apr. 23, 1886, Corn Exchange Bank (13 William St., NYC) employment, 63 Essex Ave., Orange, NJ address, and confirms wife Ella alive Sept. 10, 1918.'
+          notes: 'The registration names Ella Amelia Fischer and describes his occupation as bank clerk.'
         },
         {
           file: 'sources/mathias-fischer-1920-census.jpg',
           thumb: 'sources/thumbs/mathias-fischer-1920-census.jpg',
-          title: 'Mathias J. Fischer (Widowed) & Muriel — 1920 U.S. Census (Bloomfield, NJ)',
+          title: 'Mathias and Muriel Fischer, boarders — 1920 census',
           year: 1920,
           type: 'census',
           citation: '1920 U.S. Federal Census, Bloomfield, Essex County, New Jersey',
-          notes: 'Lists Mathias J. Fischer as Widowed in Bloomfield, NJ raising 10-year-old daughter Muriel—bounding Ella Haas\'s passing to Sept. 1918 – Jan. 1920.'
+          notes: 'Both are listed as boarders. Compare Mathias’s parental birthplaces in 1910.'
         },
         {
           file: 'sources/mathias-fischer-1965-pa-death-cert.jpg',
@@ -1811,7 +2026,7 @@
           year: 1965,
           type: 'death',
           citation: 'Pennsylvania Certificate of Death #070409-65 (July 30, 1965, Buck Hill Falls, Monroe County, PA)',
-          notes: 'Confirms Apr. 23, 1886 NYC birth, retired banker, wife Laura Mervin Fischer, parents Mathias J. Fischer Sr. (Germany) & Louise Draeger (MD), death July 30, 1965 (age 79), cremated July 31, 1965 at Rosedale Crematory, Orange, NJ.'
+          notes: 'The certificate names both parents without reporting their birthplaces. Compare the 1910 and 1920 schedules.'
         }
       ],
       sources: [
@@ -1833,23 +2048,32 @@
       branch: 'fischer',
       generation: 4,
       status: 'verified',
-      tagline: 'EXACT DEATH DATE SOLVED: Died Mar. 4, 1919 at 63 Essex Ave., Orange, NJ (age 30, NYT Mar. 6, 1919 & NJ Death Index) during the Spanish Flu era',
-      summary: 'Born December 28, 1888, in Brooklyn, New York; married Corn Exchange Bank banker Mathias Joseph Fischer on April 2, 1907, in Kings County, New York (NYC Marriage Index), bearing Muriel Elenor/Ethel Fischer on May 9, 1909 at 775 Washington Ave., Brooklyn. Died March 4, 1919, at home at 63 Essex Ave., Orange, Essex County, New Jersey, in her 31st year (age 30, when daughter Muriel was 9)—verified by her March 6, 1919 New York Times death notice (p. 11) and the New Jersey Death Index, locking her passing squarely inside the 1918–1919 Spanish Flu pandemic.',
+      tagline: 'Ella A. Fischer of Orange, New Jersey (d. March 4, 1919)',
+      summary: 'The newspaper notice records Ella A., wife of Mathias J. Fischer, dying at home in Orange on March 4, 1919. The 1918 draft card gives Ella Amelia Fischer. Muriel’s later marriage record gives Ella Haas.',
       tidbits: [
         {
-          title: 'March 4, 1919 Death Solved via New York Times & NJ Death Index!',
-          text: 'The March 6, 1919 New York Times (p. 11) and March 1919 New Jersey Death Index confirm Ella Amelia (Haas) Fischer died March 4, 1919 at her home, 63 Essex Ave., Orange, NJ, in her 31st year (age 30, leaving 9-year-old Muriel)—validating the family chart\'s 1918–19 Spanish Flu memory to the exact day.',
+          title: 'March 4, 1919 Death Confirmed in NYT & NJ Death Index',
+          text: 'The March 6, 1919 New York Times death notice (p. 11) and March 1919 New Jersey Death Index confirm Ella A., wife of Mathias J. Fischer, died March 4, 1919 at home (63 Essex Av., Orange, NJ) in her 31st year, with services March 6 at Weatherhead’s Funeral Parlor, East Orange; neither record specifies a medical cause of death.',
           confidence: 'verified'
         },
         {
-          title: 'Brooklyn Birth & April 2, 1907 Marriage Verified',
-          text: 'NYC Marriage Index confirms her April 2, 1907 Kings County wedding to Mathias Joseph Fischer, and Muriel\'s May 9, 1909 Birth Cert #14183 + 1910 Brooklyn Census lock her full name as Ella Amelia Haas (b. Dec. 28, 1888, Brooklyn).',
+          title: 'Full Name Linked Across 1910 Census, 1918 Draft & 1951 Marriage',
+          text: 'Appears as Ella A. (21) with Mathias and infant Muriel in the 1910 Brooklyn census, as Ella Amelia Fischer on Mathias’s Sept. 10, 1918 WWI draft card (63 Essex Ave., Orange, NJ), and by maiden surname Ella Haas (deceased, Orange, NJ) on daughter Muriel’s 1951 New Hampshire marriage record.',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: 'PDF chart left her box blank with "(Austrian?) Died during Spanish Flu." Primary records restore full name Ella Amelia Haas (b. Dec. 28, 1888, Brooklyn, NY; m. Apr. 2, 1907) and lock her exact death date to March 4, 1919 at 63 Essex Ave., Orange, NJ (age 30).',
+      chartNotes: 'The death index and obituary support the date and place. Neither supplies a medical cause.',
       documents: [
+        {
+          file: 'sources/dayhoff-donovan-1951-nh-marriage.jpg',
+          thumb: 'sources/thumbs/dayhoff-donovan-1951-nh-marriage.jpg',
+          title: 'Don Richard Dayhoff & Muriel Elinor Donovan — 1951 NH Marriage',
+          year: 1951,
+          type: 'marriage',
+          citation: 'New Hampshire Marriage Record (July 26, 1951, Nashua, NH)',
+          notes: 'The couple married on July 26. The mother listed for Don differs from his death record.'
+        },
         {
           file: 'sources/ella-haas-fischer-1919-nyt-obit.jpg',
           thumb: 'sources/thumbs/ella-haas-fischer-1919-nyt-obit.jpg',
@@ -1857,7 +2081,7 @@
           year: 1919,
           type: 'newspaper',
           citation: 'The New York Times, March 6, 1919, p. 11 (Newspapers.com)',
-          notes: 'Reports her death on March 4, 1919 at her residence, 63 Essex Ave., Orange, NJ, in her 31st year (age 30), when daughter Muriel was 9.'
+          notes: 'Reports death on March 4, 1919 at 63 Essex Av., Orange, NJ, in her 31st year; gives no maiden surname or medical cause.'
         },
         {
           file: 'sources/ella-haas-fischer-1919-nj-death-index.jpg',
@@ -1875,7 +2099,7 @@
           year: 1910,
           type: 'census',
           citation: '1910 U.S. Federal Census, Brooklyn, Kings County, New York (390 Crescent St.)',
-          notes: 'Enumerates Brooklyn-born Ella Amelia (Haas) Fischer with husband Mathias J. Fischer and infant Muriel at 390 Crescent St.'
+          notes: 'The schedule records ages, household roles and reported parental birthplaces.'
         },
         {
           file: 'sources/mathias-fischer-1918-wwi-draft.jpg',
@@ -1884,7 +2108,7 @@
           year: 1918,
           type: 'military',
           citation: 'U.S., World War I Draft Registration Cards (Sept. 10, 1918), Orange, Essex County, NJ',
-          notes: 'Names wife Ella Fischer as nearest relative at 63 Essex Ave., Orange, NJ—just six months before her March 4, 1919 death.'
+          notes: 'The registration names Ella Amelia Fischer and describes his occupation as bank clerk.'
         }
       ],
       sources: [
@@ -1918,7 +2142,6 @@
           confidence: 'strong-lead'
         }
       ],
-      dnaLinks: ['journey-hesse', 'dna-nw-germany'],
       chartNotes: 'Strong-lead Gen 5 father of William Frederick Koenig via the 1880 Baltimore Census (25 N. Caroline St.); verify via Baltimore marriage/church records.',
       documents: [
         {
@@ -1954,7 +2177,6 @@
           confidence: 'strong-lead'
         }
       ],
-      dnaLinks: ['dna-bavaria-austria', 'journey-hesse'],
       chartNotes: 'Strong-lead Gen 5 mother of William Frederick Koenig via 1880 Baltimore Census; maiden surname awaits marriage/church record.',
       documents: [
         {
@@ -1981,20 +2203,21 @@
       deathPlace: 'Manhattan, New York',
       branch: 'donovan',
       generation: 5,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Irish-born Manhattan ancestor; father of Margaret Charlotte "Lottie" O\'Donnell',
       summary: 'Born circa 1837 in Ireland and died January 18, 1893, in Manhattan, New York. Married NYC-born Sarah J. Mayfield; father of Margaret Charlotte "Lottie" O\'Donnell (1876–1940) and maternal grandfather of Frank Robert Donovan (1906–1975).',
       tidbits: [
         {
           title: 'Irish Immigrant Ancestor of the Donovan–O\'Donnell Line',
           text: 'Emigrated from Ireland to Manhattan, where he married New York native Sarah J. Mayfield and raised daughter Lottie O\'Donnell.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-munster', 'dna-munster'],
       sources: [
         { label: 'NYC Vital Death Index — Robert O\'Donnell (Jan. 18, 1893, Manhattan)', url: 'https://a860-historicalvitalrecords.nyc.gov/' }
-      ]
+      ],
+      chartNotes: 'No attached scan establishes these life dates and relationships. Confirm the proposed family with the relevant civil, church or estate records.',
     },
     {
       id: 'sarah-mayfield',
@@ -2009,12 +2232,12 @@
       branch: 'donovan',
       generation: 5,
       status: 'verified',
-      tagline: 'NYC-born mother of Lottie O\'Donnell; lived with Frank T. & Lottie Donovan on West 146th St. in 1910',
-      summary: 'Born circa 1851 in New York City and died May 25, 1915, in the Bronx, New York. Wife of Irish-born Robert O\'Donnell (c. 1837–1893) and mother of Margaret Charlotte "Lottie" O\'Donnell. Enumerated at age 59 in the 1910 Manhattan Census on West 146th St. as mother-in-law inside the household of Frank Timothy Donovan, Lottie, and 4-year-old grandson Frank Robert Donovan.',
+      tagline: 'NYC-born mother of Lottie O\'Donnell; lived with Frank & Lottie J. Donovan on West 146th St. in 1910',
+      summary: 'Born circa 1851 in New York City and died May 25, 1915, in the Bronx, New York. Wife of Irish-born Robert O\'Donnell (c. 1837–1893) and mother of Margaret Charlotte "Lottie" O\'Donnell. Enumerated at age 59 in the 1910 Manhattan Census at 474 West 146th St. as mother-in-law inside the household of Frank Donovan, Lottie J., and 4-year-old grandson Frank.',
       tidbits: [
         {
           title: 'Three-Generation West 146th St. Household (1910 Census)',
-          text: 'Her presence as mother-in-law "Sarah J. O\'Donnell" (age 59) in the 1910 West 146th St. Manhattan household of Frank T. and Lottie Donovan directly bridges the O\'Donnell–Mayfield and Donovan lines.',
+          text: 'Her presence as widowed mother-in-law "Odonnell, Sarah J." (age 59) in the 1910 West 146th St. Manhattan household of Frank and Lottie J. Donovan directly bridges the O\'Donnell–Mayfield and Donovan lines.',
           confidence: 'verified'
         }
       ],
@@ -2023,11 +2246,11 @@
         {
           file: 'sources/frank-donovan-1910-census.jpg',
           thumb: 'sources/thumbs/frank-donovan-1910-census.jpg',
-          title: 'Frank T. & Lottie Donovan — 1910 U.S. Census (Manhattan, NY)',
+          title: 'Frank & Lottie J. Donovan — 1910 U.S. Census (Manhattan, NY)',
           year: 1910,
           type: 'census',
-          citation: '1910 U.S. Federal Census, Manhattan, New York (West 146th St.)',
-          notes: 'Enumerates widowed mother-in-law Sarah J. O\'Donnell (age 59, b. NY) living with Frank T. Donovan, Lottie, and grandson Frank (4).'
+          citation: '1910 U.S. Federal Census, Manhattan, New York (474 West 146th St.)',
+          notes: 'Lines 73–76 list Donovan, Frank (26, no middle initial, Garage Manager), wife Lottie J. (30, Garage Bookkeeper), son Frank (4), and mother-in-law Sarah J. O’Donnell (59).'
         }
       ],
       sources: [
@@ -2039,18 +2262,18 @@
       id: 'mathias-fischer-sr',
       name: 'Mathias J. Fischer Sr.',
       dates: '19th c.',
-      birthPlace: 'Germany',
+      birthPlace: 'Germany or Austria (conflicting census reports)',
       deathPlace: 'New York',
       branch: 'fischer',
       generation: 5,
-      status: 'verified',
-      tagline: 'German-born father of NYC banker Mathias Joseph Fischer (1886–1965)',
-      summary: 'Born in Germany; married Maryland-born Louise Draeger and settled in New York City, where son Mathias Joseph Fischer was born April 23, 1886. Documented as father on Mathias Joseph Fischer\'s July 30, 1965 Pennsylvania Certificate of Death (#070409-65).',
+      status: 'conflict',
+      tagline: 'Parent named in the 1965 Fischer certificate',
+      summary: 'The certificate gives Mathias J. Fischer Sr. and Louies Draeger [as typed]. The 1910 census reports Germany and Maryland, while the 1920 census gives Austria for both.',
       tidbits: [
         {
-          title: 'Proven via Son\'s 1965 Pennsylvania Death Certificate',
-          text: 'Pennsylvania Death Certificate #070409-65 confirms German-born Mathias J. Fischer Sr. and Maryland-born Louise Draeger as the parents of Corn Exchange Bank banker Mathias Joseph Fischer.',
-          confidence: 'verified'
+          title: 'Named on Son’s 1965 PA Death Certificate (Germany vs. Austria)',
+          text: 'Identified as Mathias J. Fischer Sr. on son Mathias J. Fischer’s 1965 Pennsylvania Certificate of Death (#070409-65), which has no parent birthplace fields; his son’s census entries conflict between Germany (1910) and German-speaking Austria (1920).',
+          confidence: 'conflict'
         }
       ],
       dnaLinks: ['dna-nw-germany', 'dna-bavaria-austria'],
@@ -2062,12 +2285,13 @@
           year: 1965,
           type: 'death',
           citation: 'Pennsylvania Certificate of Death #070409-65 (July 30, 1965, Buck Hill Falls, PA)',
-          notes: 'Names Mathias J. Fischer Sr. (born Germany) and Louise Draeger (born Maryland) as parents of Mathias Joseph Fischer.'
+          notes: 'The certificate names both parents without reporting their birthplaces. Compare the 1910 and 1920 schedules.'
         }
       ],
       sources: [
         { label: 'Pennsylvania Certificate of Death #070409-65 — Mathias J. Fischer (1965)', url: 'https://www.ancestry.com/' }
-      ]
+      ],
+      chartNotes: 'The 1965 certificate does not name a parish or birthplace for either parent. Verify their marriage and their son’s New York City birth return.',
     },
     {
       id: 'louise-draeger',
@@ -2075,18 +2299,18 @@
       maidenName: 'Draeger',
       nicknames: ['Louisa Draeger', 'Louise Fischer'],
       dates: '19th c.',
-      birthPlace: 'Maryland',
+      birthPlace: 'Maryland or Austria (conflicting census reports)',
       deathPlace: 'New York',
       branch: 'fischer',
       generation: 5,
-      status: 'verified',
-      tagline: 'Maryland-born mother of NYC banker Mathias Joseph Fischer (1886–1965)',
-      summary: 'Born in Maryland; married German-born Mathias J. Fischer Sr. and raised son Mathias Joseph Fischer (b. Apr. 23, 1886, NYC) in New York. Documented on her son\'s July 30, 1965 Pennsylvania Certificate of Death (#070409-65)—revealing an early Maryland root on the Fischer line.',
+      status: 'conflict',
+      tagline: 'Parent named in the 1965 Fischer certificate',
+      summary: 'The certificate gives Mathias J. Fischer Sr. and Louies Draeger [as typed]. The 1910 census reports Germany and Maryland, while the 1920 census gives Austria for both.',
       tidbits: [
         {
-          title: 'Unexpected Early Maryland Root on the Fischer Line',
-          text: 'Son Mathias Joseph Fischer\'s 1965 PA death certificate records his mother Louise Draeger as born in Maryland—nearly a century before granddaughter Mara Donovan settled in Baltimore.',
-          confidence: 'verified'
+          title: 'Named on Son’s 1965 PA Death Certificate (Maryland vs. Austria)',
+          text: 'Recorded as Louies Draeger [as typed] on son Mathias J. Fischer’s 1965 Pennsylvania Certificate of Death (#070409-65), which lacks a parent birthplace field; his son’s censuses conflict between Maryland (1910) and German-speaking Austria (1920).',
+          confidence: 'conflict'
         }
       ],
       dnaLinks: ['dna-nw-germany'],
@@ -2098,12 +2322,13 @@
           year: 1965,
           type: 'death',
           citation: 'Pennsylvania Certificate of Death #070409-65 (July 30, 1965, Buck Hill Falls, PA)',
-          notes: 'Lists Louise Draeger (born Maryland) as mother of Mathias Joseph Fischer.'
+          notes: 'The certificate names both parents without reporting their birthplaces. Compare the 1910 and 1920 schedules.'
         }
       ],
       sources: [
         { label: 'Pennsylvania Certificate of Death #070409-65 — Mathias J. Fischer (1965)', url: 'https://www.ancestry.com/' }
-      ]
+      ],
+      chartNotes: 'The 1965 certificate does not name a parish or birthplace for either parent. Verify their marriage and their son’s New York City birth return.',
     },
     {
       id: 'j-carl-lang',
@@ -2112,31 +2337,36 @@
       dates: 'Feb. 12, 1830 – Dec. 11, 1880',
       birthYear: 1830,
       deathYear: 1880,
-      birthPlace: 'Hesse-Darmstadt, Germany',
+      birthPlace: 'Hesse Darmstadt or Prussia (census conflict)',
       deathPlace: 'Baltimore, Maryland',
       branch: 'lang',
       generation: 5,
-      status: 'verified',
-      tagline: 'Hesse-Darmstadt immigrant confectioner & baker at 294 Light St., Baltimore; son-in-law of Eberhard Muhly',
-      summary: 'Born February 12, 1830, in Hesse-Darmstadt, Germany, and died December 11, 1880, in Baltimore, Maryland, at age 50. Operated as a confectioner and baker at 294 Light Street in South Baltimore. Married Caroline Lisette Maria Muhly (daughter of bakery founder Eberhard Muhly) and fathered C.C. Lang & Son founder Charles Conrad Lang. Both the 1870 and 1880 Baltimore censuses show father-in-law Eberhard Muhly living directly in their household.',
+      status: 'conflict',
+      tagline: 'Baltimore confectioner and baker (1870–1880 censuses)',
+      summary: 'The 1870 return lists Charles Lang, confectioner, with Caroline. The 1880 schedule lists John C. Lang, baker. The possible 1860 entry reads Chas Long.',
       tidbits: [
         {
-          title: 'Confectioner & Baker at 294 Light St. (1860, 1870 & 1880 Censuses)',
-          text: 'Verified across the 1860, 1870 (Ward 17, p. 154, Dwelling 1228 — Confectioner, birthplace explicitly recorded "Hesse Darmstadt"), and 1880 (294 Light St.) Baltimore Federal Censuses as a South Baltimore confectioner/baker—directly anchoring Samuel\'s Hesse DNA Journey alongside father-in-law Eberhard Muhly (age 79 in their 1880 home).',
+          title: 'South Baltimore Confectioner & Baker (1870–1880 Censuses)',
+          text: 'Enumerated in 1870 (Baltimore Ward 17, Dwelling 1228) as Charles Lang, 40, confectioner, born Hesse Darmstadt, with wife Caroline, six children, and 69-year-old Everhart Muhley (Hesse Darmstadt); and in 1880 (294 Light St.) as John C. Lang, 50, baker, born Prussia, with Caroline and sons Charles C. (27, baker) and Frederick (25).',
           confidence: 'verified'
+        },
+        {
+          title: 'Tentative 1860 Match & Origin Discrepancy',
+          text: 'A possible 1860 Baltimore household (Dwelling 450, Chas Long [?], 30, confectioner, with Prussia-born Caroline and children Louisa 8 and Charles 6) and the 1870 Hesse Darmstadt vs. 1880 Prussia discrepancy await original Baltimore German church marriage and baptismal registers.',
+          confidence: 'conflict'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
-      chartNotes: 'Exact vital dates (Feb. 12, 1830 – Dec. 11, 1880), 294 Light St. bakery/confectionery trade, and Hesse-Darmstadt birthplace verified across primary 1860, 1870 (Ward 17, Dwelling 1228), and 1880 Baltimore censuses.',
+      chartNotes: 'The 1870 schedule gives Hesse Darmstadt, while 1880 gives Prussia. Search the original Baltimore church marriage and children’s baptism entries for immigrant parents and towns.',
       documents: [
         {
           file: 'sources/charles-j-lang-1860-census.jpg',
           thumb: 'sources/thumbs/charles-j-lang-1860-census.jpg',
-          title: 'Charles J. & Caroline Lang — 1860 U.S. Census (Baltimore, MD)',
+          title: 'Chas Long [?] and Caroline — possible 1860 household',
           year: 1860,
           type: 'census',
           citation: '1860 U.S. Federal Census, Baltimore, Maryland',
-          notes: 'Enumerates Charles J. Lang and wife Caroline (Muhly) Lang with young son Charles Conrad Lang in Baltimore.'
+          notes: 'The occupation and ages fit the later Lang household, but this identification remains tentative.'
         },
         {
           file: 'sources/charles-j-lang-1870-census.jpg',
@@ -2145,16 +2375,16 @@
           year: 1870,
           type: 'census',
           citation: '1870 U.S. Federal Census, Baltimore Ward 17, Maryland (p. 154, Dwelling 1228)',
-          notes: 'Records Confectioner Charles J. Lang with explicit birthplace "Hesse Darmstadt" alongside wife Caroline and household.'
+          notes: 'The last name and age suggest a possible match with Eberhard Muhly. No relationship is specified.'
         },
         {
           file: 'sources/charles-j-lang-1880-census.jpg',
           thumb: 'sources/thumbs/charles-j-lang-1880-census.jpg',
-          title: 'John C. & Caroline Lang with Eberhard Muhly (79) — 1880 U.S. Census (Baltimore)',
+          title: 'John C. and Caroline Lang — 1880 Baltimore census',
           year: 1880,
           type: 'census',
           citation: '1880 U.S. Federal Census, Baltimore, Maryland (294 Light St.)',
-          notes: 'Shows John C. ("Charles") & Caroline Lang operating at 294 Light St. with father-in-law Eberhardt Muhley (age 79) living in their home just months before Charles\'s Dec. 1880 death.'
+          notes: 'Four Lang entries on the visible page. Compare the older resident on the 1870 return.'
         }
       ],
       sources: [
@@ -2183,7 +2413,7 @@
         {
           title: 'The $3.00 "Augsburg Acorn" (1892)',
           text: 'After hearing of two homeless orphans in early 1892, Caroline Lang gathered Martini Lutheran friends and took up a $3.00 collection—dubbed the "Augsburg Acorn"—launching the Ladies Society (May 1892) and Baltimore\'s historic Augsburg Lutheran Home (746 W. Lexington St. in 1893; Campfield Rd. in 1921).',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Solved: "C. Lang\'s Wife" vs. "C.C. Lang\'s Wife"',
@@ -2193,7 +2423,7 @@
         {
           title: 'Distinct From Half-Sister Louiza Caroline Muhly (1845)',
           text: 'Eberhard Muhly\'s second wife Louisa Eitel later bore a younger daughter Louiza Caroline Muhly (Sept. 4, 1845 – 1926); Caroline Lisette Maria Muhly (Mar. 7, 1830 – Nov. 21, 1908) was the elder half-sister born from Eberhard\'s first Elberfeld marriage to Johanna Carolina Klotz.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
@@ -2202,10 +2432,9 @@
           file: 'sources/caroline-muhly-lang-portrait.jpg',
           thumb: 'sources/thumbs/caroline-muhly-lang-portrait.jpg',
           title: 'Caroline Lisette Maria (Muhly) Lang — Archival Portrait',
-          year: 1895,
           type: 'photo',
           citation: 'Family Archival Photograph — Caroline Lisette Maria (Muhly) Lang (1830–1908)',
-          notes: 'Preserved archival studio portrait of Caroline Muhly Lang, daughter of Eberhard Muhly and mother of C.C. Lang founder Charles Conrad Lang.'
+          notes: 'The caption identifies the role. The portrait is undated.'
         },
         {
           file: 'sources/caroline-muhly-lang-1908-sun-obit.jpg',
@@ -2219,11 +2448,11 @@
         {
           file: 'sources/charles-j-lang-1860-census.jpg',
           thumb: 'sources/thumbs/charles-j-lang-1860-census.jpg',
-          title: 'Charles J. & Caroline Lang — 1860 U.S. Census (Baltimore, MD)',
+          title: 'Chas Long [?] and Caroline — possible 1860 household',
           year: 1860,
           type: 'census',
           citation: '1860 U.S. Federal Census, Baltimore, Maryland',
-          notes: 'Enumerates Caroline (Muhly) Lang with husband Charles J. Lang and son Charles Conrad Lang in Baltimore.'
+          notes: 'The occupation and ages fit the later Lang household, but this identification remains tentative.'
         },
         {
           file: 'sources/charles-j-lang-1870-census.jpg',
@@ -2232,16 +2461,16 @@
           year: 1870,
           type: 'census',
           citation: '1870 U.S. Federal Census, Baltimore Ward 17, Maryland (p. 154, Dwelling 1228)',
-          notes: 'Enumerates Caroline Lang in Ward 17 alongside Hesse-Darmstadt confectioner husband Charles J. Lang.'
+          notes: 'The last name and age suggest a possible match with Eberhard Muhly. No relationship is specified.'
         },
         {
           file: 'sources/charles-j-lang-1880-census.jpg',
           thumb: 'sources/thumbs/charles-j-lang-1880-census.jpg',
-          title: 'John C. & Caroline Lang with Eberhard Muhly (79) — 1880 U.S. Census (Baltimore)',
+          title: 'John C. and Caroline Lang — 1880 Baltimore census',
           year: 1880,
           type: 'census',
           citation: '1880 U.S. Federal Census, Baltimore, Maryland (294 Light St.)',
-          notes: 'Shows Caroline Lang at 294 Light St. with husband John C. Lang, son Charles Conrad, and her 79-year-old father Eberhardt Muhley living right in their home.'
+          notes: 'Four Lang entries on the visible page. Compare the older resident on the 1870 return.'
         }
       ],
       sources: [
@@ -2261,26 +2490,27 @@
       deathPlace: 'Baltimore, Maryland',
       branch: 'muhly',
       generation: 5,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Eldest Baltimore-born son of Eberhard Muhly & Louisa Eitel who took over Muhly\'s Bakery post–Civil War',
       summary: 'Born in 1841 in Baltimore, Maryland (disproving secondary claims that Eberhard Muhly immigrated as late as 1852), and died in 1887. Younger half-brother of Caroline Muhly Lang. Inherited day-to-day operations of Muhly\'s Bakery on S. Charles Street after the Civil War when Eberhard pivoted to homeopathic medicine, launching a Baltimore bakery dynasty that lasted ~165 years.',
       tidbits: [
         {
           title: 'Proof of Pre-1841 Muhly Immigration',
           text: 'Christian\'s 1841 birth in Baltimore (alongside eight younger Baltimore-born siblings through 1858) proves Eberhard Muhly settled in Maryland by early 1840—more than a decade earlier than German Marylanders\' erroneous "~1852" date.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Successor to Federal Hill\'s Muhly Bakery',
           text: 'Took over his father\'s 1115 S. Charles Street bakery after the Civil War, keeping the family name on Baltimore loaves, cakes, and pastries across four generations.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       sources: [
         { label: 'FamilySearch — Christian Muhly (1841–1887)', url: 'https://www.familysearch.org/' },
         { label: 'WikiTree — Muhly Family of Baltimore', url: 'https://www.wikitree.com/' },
         { label: 'German Marylanders — Eberhard Muhly', url: 'https://www.germanmarylanders.org/' }
-      ]
+      ],
+      chartNotes: 'No attached scan establishes these life dates and relationships. Confirm the proposed family with the relevant civil, church or estate records.',
     },
 
     // =========================================================================
@@ -2293,42 +2523,41 @@
       dates: 'June 8, 1801 – Aug. 22, 1885',
       birthYear: 1801,
       deathYear: 1885,
-      birthPlace: 'Allendorf an der Lumda, Hesse-Darmstadt',
+      birthPlace: 'Germany (parish unconfirmed)',
       deathPlace: 'Baltimore, Maryland',
       branch: 'muhly',
       generation: 6,
-      status: 'verified',
-      tagline: 'Cabinetmaker → 1855 bakery founder → Civil War gingerbread baker → Light St. homeopathic doctor → 1st president of Martini Lutheran',
-      summary: 'Born June 8, 1801, in Allendorf an der Lumda, Hesse-Darmstadt (Gießen district, Middle Hesse—dead center of Samuel Lang\'s Hesse DNA Journey!), son of Johann Christoph Muhly and Anna Catharina Stroh; died August 22, 1885, in Baltimore. Worked as a cabinetmaker (Schreiner) in Elberfeld (m. Johanna Carolina Klotz May 17, 1829; d. 1839), immigrated to Baltimore by early 1840 (m. Louisa Eitel Mar. 29, 1840), built a backyard brick bread oven at 1115 S. Charles St. that spawned a ~165-year Baltimore bakery institution, later practiced homeopathic medicine on Light Street, and served as first president of Martini German Evangelical Lutheran Church (1867).',
+      status: 'strong-lead',
+      tagline: 'South Baltimore homeopathic physician (1885 Sun notice) & reported Muhly’s Bakery patriarch',
+      summary: 'The funeral notice reports a German birth in June 1801 and arrival in Baltimore in 1836. A possible match appears in the Lang household in 1870, aged 69.',
       tidbits: [
         {
-          title: 'From Scrap Carpentry Wood to a ~165-Year Bakery Dynasty',
-          text: 'Built a backyard brick oven on S. Charles Street fired with scrap carpentry wood to feed his large family, charged neighborhood women 2¢/loaf to bake their own dough, began selling his own loaves for 5¢, and quit carpentry by 1855. Muhly\'s Gem Bakery survived until c. 2020–21 (receiving a July 2020 Maryland COVID grant at Lexington Market)!',
+          title: 'Dr. Eberhard Muhly: 30 Years as Homeopathic Physician (Aug. 25, 1885 Sun)',
+          text: 'His August 25, 1885 Baltimore Sun career and funeral notice (p. 4, 296 Light St.) reports German birth in June 1801, arrival in Baltimore in 1836, continuous practice as a South Baltimore homeopathic physician from 1855 until his August 22, 1885 death, services at St. Paul’s German Lutheran Church, and burial in German Lutheran Cemetery (Druid Hill Park).',
           confidence: 'verified'
         },
         {
-          title: 'Civil War Gingerbread Under Gen. Benjamin Butler',
-          text: 'When Union Gen. Benjamin Butler\'s troops occupied Federal Hill in 1861, they commandeered Eberhard\'s bakery on S. Charles Street—and Union soldiers stationed on the hill famously prized his gingerbread.',
-          confidence: 'verified'
+          title: '1870 Ward 17 Lang Household Resident',
+          text: 'A 69-year-old Everhart Muhley (born Hesse Darmstadt) appears inside Charles J. and Caroline Lang’s 1870 Baltimore Ward 17 household (no relationship column appears on the 1870 census schedule).',
+          confidence: 'strong-lead'
         },
         {
-          title: 'Dr. Eberhard Muhly: 30 Years as a South Baltimore Homeopathic Physician (1885 Sun Notice!)',
-          text: 'His August 25, 1885 Baltimore Sun career & funeral notice (p. 4) reveals he was styled "Dr. Eberhard Muhly" (296 Light St.), having practiced as a homeopathic physician in South Baltimore continuously from 1855 until his death on August 22, 1885 (in his 84th year). Elected 1st president of Martini German Evangelical Lutheran Church (org. May 1867), where descendants donated a "Christ Healing the Sick" stained-glass window; funeral held at St. Paul\'s German Lutheran Church with interment in German Lutheran Cemetery inside Druid Hill Park.',
-          confidence: 'verified'
-        },
-        {
-          title: 'Wild True-Crime Footnote: "The Keepers" (1969)',
-          text: 'Muhly\'s later operated a branch at Edmondson Village (and a Hecht Co. counter). On November 7, 1969—the night Sister Cathy Cesnik disappeared—Baltimore police found a box of buns from Edmondson Village\'s Muhly\'s Bakery inside her abandoned car.',
-          confidence: 'verified'
-        },
-        {
-          title: 'Birth & Immigration Dates Verified (June 1801; Baltimore 1836–1840)',
-          text: 'German Marylanders erroneously prints "June 8, 1804 / immigrated ~1852." Primary CompGen OFB Rabenau (113 Muhly entries in Allendorf an der Lumda) and the Aug. 25, 1885 Baltimore Sun confirm June 1801 birth; the 1885 Sun states he came to Baltimore in 1836, while Baltimore marriage records confirm his Mar. 29, 1840 wedding to Louisa Eitel and 1841–1858 Baltimore-born children.',
-          confidence: 'verified'
+          title: 'Muhly’s Bakery, Martini Lutheran & Allendorf Origin Leads',
+          text: 'Secondary Baltimore histories and regional church indexes credit him with founding South Charles Street’s Muhly’s Bakery (~1855), serving as first president of Martini German Evangelical Lutheran Church (1867), and originating in Allendorf an der Lumda, Hesse—pending original Baltimore directories, church registers, and reconciliation of the 1836 arrival notice with proposed Elberfeld records.',
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
       documents: [
+        {
+          file: 'sources/charles-j-lang-1870-census.jpg',
+          thumb: 'sources/thumbs/charles-j-lang-1870-census.jpg',
+          title: 'Charles J. & Caroline Lang (Hesse-Darmstadt) — 1870 U.S. Census (Baltimore Ward 17)',
+          year: 1870,
+          type: 'census',
+          citation: '1870 U.S. Federal Census, Baltimore Ward 17, Maryland (p. 154, Dwelling 1228)',
+          notes: 'The last name and age suggest a possible match with Eberhard Muhly. No relationship is specified.'
+        },
         {
           file: 'sources/eberhard-muhly-1885-sun-obit.jpg',
           thumb: 'sources/thumbs/eberhard-muhly-1885-sun-obit.jpg',
@@ -2338,15 +2567,6 @@
           citation: 'The Baltimore Sun, August 25, 1885, p. 4 (Newspapers.com)',
           notes: 'Major career notice for "Dr. Eberhard Muhly" (296 Light St.): born June 1801 in Germany, came to Baltimore in 1836, practiced as a South Baltimore homeopathic physician from 1855 until his death Aug. 22, 1885 (in his 84th year); funeral at St. Paul\'s German Lutheran Church, interment German Lutheran Cemetery (Druid Hill Park).'
         },
-        {
-          file: 'sources/charles-j-lang-1880-census.jpg',
-          thumb: 'sources/thumbs/charles-j-lang-1880-census.jpg',
-          title: 'John C. & Caroline Lang with Eberhard Muhly (79) — 1880 U.S. Census (Baltimore)',
-          year: 1880,
-          type: 'census',
-          citation: '1880 U.S. Federal Census, Baltimore, Maryland (294 Light St.)',
-          notes: 'Primary 1880 census enumerating Grandfather "Eberhardt Muhley" (age 79) living in the 294 Light St. home of daughter Caroline and son-in-law Charles John Lang.'
-        }
       ],
       sources: [
         { label: 'Baltimore Sun — Dr. Eberhard Muhly Career & Funeral Notice (Aug. 25, 1885, p. 4)', url: 'https://www.newspapers.com/image/371778415/' },
@@ -2357,7 +2577,8 @@
         { label: 'German Marylanders — Eberhard Muhly & Muhly\'s Bakery', url: 'https://www.germanmarylanders.org/' },
         { label: 'FamilySearch — Eberhard Muhly (1801–1885)', url: 'https://www.familysearch.org/' },
         { label: 'Wikipedia — Murder of Cathy Cesnik (Edmondson Village Muhly\'s Buns)', url: 'https://en.wikipedia.org/wiki/Murder_of_Cathy_Cesnik' }
-      ]
+      ],
+      chartNotes: 'The 1836 arrival requires comparison with the proposed Elberfeld family. The 1870 return supplies no relationship. The saved notice does not identify Allendorf.',
     },
     {
       id: 'johanna-carolina-klotz',
@@ -2369,7 +2590,7 @@
       deathPlace: 'Elberfeld (Wuppertal), Rhineland, Prussia',
       branch: 'muhly',
       generation: 6,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'First wife of Eberhard Muhly & biological 4x great-grandmother of the Lang line via daughter Caroline Muhly',
       summary: 'Married cabinetmaker (Schreiner) Eberhard Muhly on May 17, 1829, in Elberfeld, Rhineland, Prussia (now Wuppertal, an early industrial textile and craft center in North Rhine-Westphalia). Died in Elberfeld in 1839 without immigrating to Baltimore, leaving young daughter Caroline Muhly (~1830) as the biological bridge to the Lang family.',
       tidbits: [
@@ -2381,7 +2602,7 @@
         {
           title: 'NW Germany DNA Anchor',
           text: 'Her roots in Elberfeld / Wuppertal (Bergisches Land, North Rhine-Westphalia) directly support Samuel Lang\'s 15% Northwestern Germany ancestry. Local 1829–30 Elberfeld maps even mark a Klotzbach/Klotzbahn district (familial link unproven).',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['dna-nw-germany'],
@@ -2391,7 +2612,8 @@
       sources: [
         { label: 'FamilySearch — May 17, 1829 Elberfeld Marriage', url: 'https://www.familysearch.org/' },
         { label: 'Wuppertal Historical Archive Context (mi-wuppertal.de)', url: 'https://www.mi-wuppertal.de/' }
-      ]
+      ],
+      chartNotes: 'No attached scan establishes these life dates and relationships. Confirm the proposed family with the relevant civil, church or estate records.',
     },
     {
       id: 'louisa-eitel',
@@ -2405,19 +2627,19 @@
       deathPlace: 'Baltimore, Maryland',
       branch: 'muhly',
       generation: 6,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Second wife of Eberhard Muhly (m. Mar. 29, 1840 Baltimore); raised Caroline & bore 9 Baltimore-born Muhly children',
       summary: 'Born around 1815 in Germany and died in 1861 in Baltimore at age ~46. Married widower Eberhard Muhly on March 29, 1840, in Baltimore, Maryland, becoming stepmother to young Caroline Muhly and mother of nine American-born children—including Christian Muhly, who took over the family bakery.',
       tidbits: [
         {
           title: 'Matriarch of Nine Baltimore-Born Children (1841–1858)',
           text: 'Bore Christian (1841–1887), George Heinrich (1843–1874), Louiza Caroline (Sept. 4, 1845 – 1926), Catherine (1847–1850), Henry Anton (1850–1933), John Eberhard (1852–1933), Eberhard (1854–1854), Catherine (1855–1879), and Elizabeth Maria (1858–1936).',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Poignant 1861 Passing on the Eve of Federal Hill\'s Occupation',
           text: 'Died in 1861 at approximately age 46—the very year the Civil War broke out and Union Gen. Benjamin Butler\'s army occupied Federal Hill and commandeered Eberhard\'s bakery.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       nextLookups: [
@@ -2426,7 +2648,8 @@
       sources: [
         { label: 'FamilySearch — Louisa (Luisa) Eitel & Eberhard Muhly', url: 'https://www.familysearch.org/' },
         { label: 'WikiTree — Baltimore Muhly Children', url: 'https://www.wikitree.com/' }
-      ]
+      ],
+      chartNotes: 'No attached scan establishes these life dates and relationships. Confirm the proposed family with the relevant civil, church or estate records.',
     },
 
     // =========================================================================
@@ -2441,19 +2664,19 @@
       deathPlace: 'Hesse-Darmstadt, Germany',
       branch: 'muhly',
       generation: 7,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Born July 4, 1779 in Allendorf an der Lumda, Hesse; father of Baltimore bakery founder Eberhard Muhly',
       summary: 'Born July 4, 1779, in Allendorf an der Lumda, Gießen district, Hesse-Darmstadt (corroborated across CompGen OFB Rabenau/Gießen and WikiTree), son of Johann Anton Muhly and Anna Sabine Pickhardt. Married Anna Catharina Stroh and fathered Eberhard Muhly (b. June 8, 1801) and sister Christina Muhly (1812–1879, who also emigrated to Baltimore).',
       tidbits: [
         {
           title: '113 Muhly Entries in OFB Rabenau & Exact 1779 DOB',
           text: 'CompGen\'s Ortsfamilienbuch Rabenau/Gießen corroborates his exact birth date (July 4, 1779—age 21 years 11 months at Eberhard\'s June 8, 1801 birth) among 113 Muhly entries anchored in Allendorf an der Lumda, dead-center inside Samuel Lang\'s AncestryDNA Hesse Journey.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Sibling Chain Migration to Baltimore',
           text: 'OFB Baltimore independently documents his daughter Christina Muhly (b. June 2, 1812, Allendorf an der Lumda; d. 1879 Baltimore City), showing Eberhard was not the only Allendorf Muhly sibling to settle in Baltimore.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
@@ -2462,7 +2685,8 @@
         { label: 'CompGen OFB Baltimore — Christina Muhly (1812–1879)', url: 'https://www.online-ofb.de/baltimore/' },
         { label: 'WikiTree — Johann Christoph Muhly (b. 1779)', url: 'https://www.wikitree.com/' },
         { label: 'FamilySearch — Johann Christoph Muhly', url: 'https://www.familysearch.org/' }
-      ]
+      ],
+      chartNotes: 'No attached scan establishes these life dates and relationships. Confirm the proposed family with the relevant civil, church or estate records.',
     },
     {
       id: 'anna-catharina-stroh',
@@ -2474,14 +2698,14 @@
       deathPlace: 'Hesse-Darmstadt, Germany',
       branch: 'muhly',
       generation: 7,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Born Dec. 13, 1779 in Allendorf an der Lumda, Hesse; mother of Eberhard Muhly',
       summary: 'Born December 13, 1779, in Allendorf an der Lumda, Hesse-Darmstadt (indexed verbatim in CompGen\'s OFB Rabenau as "STROH, Anna Catharina ✶ 13.12.1779 in Allendorf/Lumda"—age 21.5 at Eberhard\'s June 8, 1801 birth). Wife of Johann Christoph Muhly and mother of Baltimore bakery founder Eberhard Muhly.',
       tidbits: [
         {
           title: 'Middle Hesse Ancestral Anchor (OFB Rabenau)',
           text: 'With her husband Johann Christoph Muhly (also born 1779 in Allendorf an der Lumda), anchors the paternal Hessian lineage ~65 km north of Frankfurt.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-hesse'],
@@ -2491,7 +2715,8 @@
       sources: [
         { label: 'CompGen OFB Rabenau — Anna Catharina Stroh (Dec. 13, 1779)', url: 'https://www.online-ofb.de/rabenau/' },
         { label: 'FamilySearch — Eberhard Muhly Parents', url: 'https://www.familysearch.org/' }
-      ]
+      ],
+      chartNotes: 'No attached scan establishes these life dates and relationships. Confirm the proposed family with the relevant civil, church or estate records.',
     },
 
     // =========================================================================
@@ -2514,12 +2739,12 @@
         {
           title: 'Allendorf Muhly Roots Dating Back to 1578',
           text: 'Local Hessian records in Allendorf an der Lumda document Muhly taxpayers as early as 1578, establishing more than two and a half centuries of deep Lumda-valley ancestry prior to Eberhard Muhly\'s 1840 migration to Baltimore.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Family Naming Echo in Baltimore',
           text: 'His middle name Anton echoed across generations in Baltimore when grandson Eberhard Muhly named one of his American-born sons Henry Anton Muhly (1850–1933).',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
@@ -2550,7 +2775,7 @@
         {
           title: 'Lumda Valley Pickhardt–Muhly Union',
           text: 'Both the Pickhardt and Muhly surnames appear extensively across the historic parish registers of the Lumda / Rabenau valley in Middle Hesse.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
@@ -2571,59 +2796,72 @@
   const PATERNAL_TRANSCRIPTS = {
     'muriel-dayhoff-1965-nh-death-cert.jpg': {
       transcript: [
-        '### STATE OF NEW HAMPSHIRE — CERTIFICATE OF DEATH',
-        'State File No.: 65-2421',
-        'Name of Deceased: Murial E. Dayhoff',
-        'Date of Death: April 20, 1965',
-        'Place of Death: Chesterfield Road, Keene, Cheshire County, New Hampshire',
-        'Length of Stay at Place: 15 Hours',
-        'Usual Residence: Walpole, Cheshire County, New Hampshire',
-        'Sex / Marital Status: Female — WIDOWED (Husband: Donald Dayhoff)',
-        'Date of Birth / Age: May 9, 1909 — Age 55 years, 11 months, 11 days',
-        'Birthplace (as typed): Brookline, New Hampshire [clerical mishearing of Brooklyn, New York]',
-        'Father: Mathaias J. Fischer',
-        'Mother: Unknown [verified elsewhere as Ella Amelia Haas]',
-        'Informant: Robert Donovan (son), Baltimore, Maryland',
+        '### NEW HAMPSHIRE • CERTIFICATE OF DEATH 65-2421',
+        'Name: Murial E. Dayhoff [as typed]',
+        'Date of death: April 20, 1965',
+        'Place: Chesterfield Road, Keene, Cheshire County, New Hampshire',
+        'Stay: 15 hours',
+        'Residence: Walpole, New Hampshire',
+        'Status: Widowed',
+        'Husband: Donald Dayhoff',
+        'Date of birth: May 9, 1909',
+        'Age: 55',
+        'Occupation: At home',
+        'Birthplace: Brookline New Hampshire [conflicts with New York evidence]',
+        'Father: Mathaias J. Fischer [as typed]',
+        'Mother: Unknown',
+        'Informant: Robert Donovan, Baltimore, Maryland',
         '### MEDICAL CERTIFICATION',
-        'Cause of Death: Ingestion Monoxide Gas',
-        'ICD-7 Classification: W 973.1 (Self-inflicted poisoning by motor vehicle exhaust gas)',
-        'Manner of Death: SUICIDE',
-        'Autopsy Performed: YES',
-        'Certifying Medical Referee: James M. Ballou, M.D. ("* Seen after death"), dated April 23, 1965',
+        'Cause: Ingestion Monoxide Gas [carbon monoxide]',
+        'Manner: Suicide',
+        'Autopsy: Yes',
+        'Margin statistical code: W 973.1 [handwritten ICD-7 external-cause code; Box 21B prose is blank]',
+        'Referee: James M. Ballou, M.D., April 23, 1965 [seen after death]',
         '### DISPOSITION',
-        'Method & Date: Cremation — April 27, 1965',
-        'Crematory: Springfield Cemetery, Springfield, Massachusetts',
-        'Funeral Director: Frank J. Foley',
-        '> Printed in the 1965 Walpole Annual Town Report (p. 110): "Apr. 20 | Keene | Murial E. Dayhoff | 55."'
+        'Cremation: Springfield Cemetery, Springfield, Massachusetts, April 27, 1965',
+        'Funeral director: Frank J. Foley',
+        'Clerk: Lena F. Warren'
       ].join('\n')
     },
     'dayhoff-donovan-1951-nh-marriage.jpg': {
       transcript: [
-        '### STATE OF NEW HAMPSHIRE — MARRIAGE RECORD',
-        'Date & Place of Marriage: July 26, 1951 — Nashua, Hillsborough County, New Hampshire',
-        'Groom: Don Richard Dayhoff',
-        'Bride: Muriel Elinor (Fischer) Donovan',
-        'Bride Residence: Buck Hill Falls, Monroe County, Pennsylvania (with father Mathias J. Fischer)',
-        'Bride Parents: Mathias J. Fischer & Ella Amelia Haas (last residence noted: Orange, New Jersey)',
-        'Prior Marital Status: Bride divorced from Frank Robert Donovan (1st marriage Dec. 25, 1925)'
+        '### NEW HAMPSHIRE • MARRIAGE NO. 51-3719',
+        'Intention: July 25, 1951',
+        'Date & place of marriage: July 26, 1951, Nashua',
+        'Officiant: Willis Hubert Porter',
+        'Filed: July 30, 1951',
+        '### GROOM',
+        'Name: Don Richard Dayhoff, 52, widower, sales',
+        'Parents: Insley L. Dayhoff and Almira M. Bordeaux [mother’s birthplace Kansas]',
+        '### BRIDE',
+        'Name: Muriel Elinor Donovan, 42, divorced, second marriage',
+        'Occupation: Homemaker',
+        'Birthplace: New York',
+        'Residence: Buck Hill Falls, Pa.',
+        'Parents: Mathias J. Fischer, Buck Hill Falls, and Ella Haas, deceased, Orange, N.J.'
       ].join('\n')
     },
     'don-dayhoff-1958-vt-death-cert.jpg': {
       transcript: [
-        '### STATE OF VERMONT — CERTIFICATE OF DEATH',
-        'State File No.: 0798',
-        'Name of Deceased: Don Richard Dayhoff',
-        'Date of Death: March 25, 1958',
-        'Place of Death: Rockingham Memorial Hospital, Bellows Falls, Windham County, Vermont',
-        'Usual Residence: Leach Road, Saxtons River, Town of Rockingham, Vermont',
-        'Date of Birth / Age: January 3, 1898 (Hutchinson, Kansas) — Age 60',
-        'Occupation: Sales Manager, Parker Pen Co. (formerly Lees Hill Rd., New Vernon, NJ)',
-        'Father: Insley Leyantis Dayhoff (born Indiana)',
-        'Mother: Almira Mossman / Bordeaux (born Indiana / Kansas)',
-        'Informant: Mrs. Muriel Dayhoff (wife)',
-        '### MEDICAL CERTIFICATION & DISPOSITION',
-        'Cause of Death: Brain metastasis secondary to primary bronchogenic (lung) carcinoma (onset 1954) & heart disease',
-        'Disposition: Cremated March 27, 1958 at Gardner Earl Crematory, Troy, New York'
+        '### VERMONT • DEATH CERTIFICATE 0798',
+        'Name: Don Richard Dayhoff',
+        'Date of death: March 25, 1958',
+        'Place: Rockingham Memorial Hospital, Bellows Falls, Windham County',
+        'Stay: 13 days',
+        'Residence: Leach Road, Saxtons River, Vermont',
+        'Date of birth: January 3, 1898',
+        'Birthplace: Hutchinson, Kansas',
+        'Age: 60',
+        'Occupation: Sales manager, Parker Pen Co.',
+        'Parents: Insley Leyantis Dayhoff and Almira Mossman, Indiana',
+        'Spouse: Muriel Fischer',
+        'Informant: Mrs. Muriel Dayhoff',
+        'Privacy note: [Box 19 SSN redacted in archival image]',
+        '### MEDICAL CERTIFICATION',
+        'Cause: Carcinoma of brain, secondary to primary bronchogenic carcinoma',
+        'Other conditions: Arteriosclerotic heart disease and myocardial infarction',
+        'Time: 1:30 a.m.',
+        'Cremation: Gardner Earl Crematory, Troy, New York, March 27, 1958'
       ].join('\n')
     },
     'don-dayhoff-1958-brattleboro-obit.jpg': {
@@ -2644,99 +2882,96 @@
     'muriel-dayhoff-1961-walpole-deed.jpg': {
       sourceUrl: 'https://www.nhdeeds.org/',
       transcript: [
-        '### CHESHIRE COUNTY REGISTRY OF DEEDS — WARRANTY DEED',
-        'Book & Page: Volume 686, Page 34',
-        'Date Executed: September 7, 1961 (Recorded September 12, 1961)',
-        'Grantors: Guy H. Bemis & Marion K. Bemis, of Walpole, Cheshire County, New Hampshire',
-        'Grantee: Muriel E. Dayhoff, of Saxtons River, Town of Rockingham, Windham County, Vermont',
-        'Property Conveyed: 5.9 acres — Sparhawk Hill Farm (North Road, East End, Walpole, NH), part of the Dec. 9, 1958 Sherwin tract (Vol. 651, p. 438)',
-        '> Establishes Muriel E. Dayhoff\'s exact move from Saxtons River, VT to Sparhawk Hill Farm in Walpole, NH.'
+        '### CHESHIRE COUNTY • DEED EXTRACT',
+        'Grantors: Guy H. and Marion K. Bemis',
+        'Grantee: Muriel E. Dayhoff',
+        'Land: 5.9 acres',
+        '[Property name and signing date are outside the saved portion.]'
       ].join('\n')
     },
     'muriel-dayhoff-1966-estate-deed.jpg': {
       sourceUrl: 'https://www.nhdeeds.org/',
       transcript: [
-        '### CHESHIRE COUNTY REGISTRY OF DEEDS — EXECUTOR FIDUCIARY DEED',
-        'Book & Page: Volume 748, Page 98 (Recorded March 21, 1966)',
-        'Probate License: Cheshire County Probate Court License dated March 18, 1966 (following Oct. 1, 1965 license for Sparhawk Hill)',
-        'Grantor: Robert F. Donovan, of Baltimore, Baltimore County, Maryland, executor under the will of Muriel E. Dayhoff, late of Walpole, New Hampshire',
+        '### CHESHIRE COUNTY • FIDUCIARY DEED EXTRACT',
+        'Executor: Robert F. Donovan',
+        'Estate: Muriel E. Dayhoff',
         'Grantee: Penelope R. Otis',
-        'Consideration: $14,000.00',
-        'Property Conveyed: 9.15 acres of the Ramsay Hill Road tract (acquired by Muriel E. Dayhoff from Ethel O./R. Selkirk on May 1, 1964, Vol. 719, p. 226)',
-        '### RELATED ESTATE CONVEYANCES',
-        'Oct. 15, 1965 Fiduciary Deed: Executor Robert F. Donovan sold 5.9-acre Sparhawk Hill Farm for $30,000.00 to Reginald F. & Marion S. Cahalane (Albuquerque, NM)',
-        'Joint Heirs Warranty Deed: Remaining 20.4 acres (surveyed Mar. 1966 by Heman Chase) conveyed to Alexander E. & Barbara K. Breckwoldt (Keene, NH) jointly by Robert F. Donovan (married, Big Sky, Gallatin Co., MT), Mara D. Lang now Mara Dudrow (married, Baltimore, MD), and Muriel D. Nicholas (single, Ridgefield, Fairfield Co., CT)'
+        'Consideration: $14,000',
+        'Authority: License dated March 18',
+        '[This crop does not establish acreage, other transfers or heirs.]'
       ].join('\n')
     },
     'muriel-donovan-1950-census.jpg': {
       transcript: [
-        '### 1950 UNITED STATES FEDERAL CENSUS — BALTIMORE, MARYLAND',
-        'Address: 37 Club Road, Roland Park, Baltimore, Maryland (steps from Friends School of Baltimore)',
-        '### HOUSEHOLD ENUMERATION',
-        '- Muriel E. Donovan — Head, Female, Divorced (age ~40, born New York)',
-        '- Robert Donovan — Son, Age 22',
-        '- Mara Donovan — Daughter, Age 17 (Friends School of Baltimore Class of 1950)',
-        '> Captures Muriel living in Roland Park with Robert and Mara just before Mara\'s marriage to Robert A. Lang and Muriel\'s 1951 marriage to Don Dayhoff.'
+        '### BALTIMORE • 1950',
+        'Sheet: 75, lines 15–17 (Serial 70)',
+        'Enumeration date: June 1, 1950',
+        'Address: 4 Upland Rd., Apt. 57 [Park Lynn Apartments, Roland Park]',
+        'Head: Muriel E. Donovan, 41, divorced, New York',
+        'Son: Robert F., 22, New Jersey',
+        'Daughter: Mara, 17, New Jersey',
+        '[Club Rd. ends at line 14; line 15 begins 4 Upland Rd. (unit 57, Serial 70; line 1 records unit 37 on Upland for Dorothy V. Ryan, Serial 63; line 18 records 4 Upland Rd., unit 32, Vacant, Serial 82).]'
       ].join('\n')
     },
     'mathias-fischer-1910-census.jpg': {
       transcript: [
-        '### 1910 UNITED STATES FEDERAL CENSUS — BROOKLYN, NEW YORK',
-        'Location: 390 Crescent Street, Brooklyn, Kings County, New York',
-        '### HOUSEHOLD ENUMERATION',
-        '- Mathias J. Fischer — Head, born Apr. 1886, New York; Occupation: Bank Clerk (Corn Exchange Bank)',
-        '- Ella Amelia (Haas) Fischer — Wife, born Dec. 1888, New York (married Apr. 2, 1907)',
-        '- Muriel Fischer — Daughter, infant (born May 9, 1909 at 775 Washington Ave., Brooklyn, Cert #14183)',
-        '> Primary proof refuting earlier Vienna assumptions and establishing Mathias J. Fischer & Ella Haas as Muriel\'s NYC-born parents.'
+        '### BROOKLYN • 1910',
+        'Lines: 41–43',
+        'Head: Mathias J. Fischer, 23, bank clerk',
+        'Parents’ birthplaces: Germany and Maryland',
+        'Wife: Ella A., 21',
+        'Daughter: Muriel, 11/12 [eleven months]'
       ].join('\n')
     },
     'mathias-fischer-1918-wwi-draft.jpg': {
       transcript: [
-        '### WORLD WAR I DRAFT REGISTRATION CARD — SEPTEMBER 10, 1918',
-        'Full Name: Mathias Joseph Fischer',
-        'Date of Birth: April 23, 1886 (Age 32)',
-        'Residence: 63 Essex Avenue, Orange, Essex County, New Jersey',
-        'Employer: Corn Exchange Bank, 13 William Street, New York City',
-        'Nearest Relative: Ella Fischer (wife), 63 Essex Avenue, Orange, New Jersey',
-        '> Proves Ella Amelia (Haas) Fischer was alive on Sept. 10, 1918—six months before her March 4, 1919 death at 63 Essex Ave.'
+        '### WORLD WAR I REGISTRATION',
+        'Name: Mathias J. Fischer',
+        'Order: 3332',
+        'Address: 63 Essex Ave., Orange, New Jersey',
+        'Occupation: Bank clerk',
+        'Nearest relative: Ella Amelia Fischer, wife'
       ].join('\n')
     },
     'mathias-fischer-1920-census.jpg': {
       transcript: [
-        '### 1920 UNITED STATES FEDERAL CENSUS — BLOOMFIELD, NEW JERSEY',
-        'Location: Bloomfield, Essex County, New Jersey',
-        '### HOUSEHOLD ENUMERATION',
-        '- Mathias J. Fischer — Head, Age 33, WIDOWED, born New York; Banker',
-        '- Muriel Fischer — Daughter, Age 10, born New York',
-        '> Confirms Mathias raising 10-year-old Muriel alone following Ella Amelia Haas\'s March 4, 1919 passing.'
+        '### BLOOMFIELD • 1920',
+        'Lines: 22–23',
+        'Boarder: Mathias, 32, widowed, bank clerk',
+        'Parents’ birthplaces and language: Austria, German [both parents]',
+        'Boarder: Muriel E., 10'
       ].join('\n')
     },
     'mathias-fischer-1965-pa-death-cert.jpg': {
       transcript: [
-        '### COMMONWEALTH OF PENNSYLVANIA — CERTIFICATE OF DEATH',
-        'Certificate No.: 070409-65',
-        'Name of Deceased: Mathias Joseph Fischer',
-        'Date of Death: July 30, 1965 (just 101 days after daughter Muriel\'s Apr. 20, 1965 death)',
-        'Place of Death: Buck Hill Falls, Monroe County, Pennsylvania',
-        'Date of Birth / Age: April 23, 1886 (New York City) — Age 79',
-        'Occupation: Retired Banker (Corn Exchange Bank)',
-        'Surviving Spouse: Laura Mervin Fischer (2nd wife)',
-        'Father: Mathias J. Fischer Sr. (born Germany)',
-        'Mother: Louise Draeger (born Maryland)',
-        '### MEDICAL & DISPOSITION',
-        'Cause of Death: Myocardial failure due to metastatic carcinoma',
-        'Disposition: Cremated July 31, 1965 at Rosedale Crematory, Orange, New Jersey'
+        '### PENNSYLVANIA • CERTIFICATE OF DEATH 070409-65',
+        'Name: Mathias J. Fischer',
+        'Date of death: July 30, 1965',
+        'Place: Buck Hill Falls, Barrett Twp., Monroe County, Pa.',
+        'Date of birth: April 23, 1886',
+        'Age: 79',
+        'Birthplace: New York City, N.Y.',
+        'Occupation: Banker',
+        'Spouse: Laura Mervin Fischer',
+        'Father: Mathias J. Fischer Sr.',
+        'Mother: Louies Draeger [as typed]',
+        'Informant: Mrs. Laura Fischer, Buck Hill Falls, Pa.',
+        '### MEDICAL AND DISPOSITION',
+        'Cause: Myocardial failure due to metastatic carcinoma',
+        'Autopsy: No',
+        'Cremation: Rosedale Crematory, Orange, New Jersey, July 31, 1965'
       ].join('\n')
     },
     'ella-haas-fischer-1919-nyt-obit.jpg': {
       sourceUrl: 'https://www.newspapers.com/image/20480242/?article=51b6df37-8523-4567-a10d-662414a6deb8',
       transcript: [
-        '### THE NEW YORK TIMES — MARCH 6, 1919 (PAGE 11)',
-        'Subject: Ella Amelia (Haas) Fischer',
-        'Date of Death: March 4, 1919',
-        'Residence: 63 Essex Avenue, Orange, Essex County, New Jersey',
-        'Age: In her 31st year (born Dec. 28, 1888, Brooklyn — age 30; daughter Muriel was 9)',
-        '> Locks the exact date of Ella\'s passing right inside the 1918–1919 Spanish Flu pandemic window recalled on the family chart.'
+        '### THE NEW YORK TIMES • MARCH 6, 1919 (PAGE 11)',
+        'Notice heading: FISCHER',
+        'Date of death: March 4, 1919',
+        'Place: At her home, 63 Essex Av., Orange, N. J.',
+        'Deceased: Ella A., wife of Mathias J. Fischer, in her 31st year',
+        'Services: Weatherhead’s Funeral Parlor, 540 Main St., East Orange, N. J., Thursday evening, March 6, at 8:30 o’clock',
+        '[No maiden surname or medical cause of death appears in the notice.]'
       ].join('\n')
     },
     'ella-haas-fischer-1919-nj-death-index.jpg': {
@@ -2749,22 +2984,23 @@
     },
     'frank-donovan-1910-census.jpg': {
       transcript: [
-        '### 1910 UNITED STATES FEDERAL CENSUS — MANHATTAN, NEW YORK',
-        'Location: West 146th Street, Manhattan, New York',
-        '### HOUSEHOLD ENUMERATION',
-        '- Frank T. Donovan — Head, Age 26, born Massachusetts [Frank Timothy Donovan, b. July 6, 1884, Wilbraham, MA]',
-        '- Lottie Donovan — Wife, Age 30, born New York [Margaret Charlotte "Lottie" O\'Donnell, 1876–1940]',
-        '- Frank Donovan — Son, Age 4, born New York [Frank Robert Donovan, b. June 6, 1906]',
-        '- Sarah J. O\'Donnell — Mother-in-law, Age 59, Widowed, born New York [Sarah J. Mayfield, c. 1851–1915]',
-        '> Definitively resolves the Donovan parent conflict and rules out FamilySearch\'s unrelated John Q. Donovan × Naomi DeGraw pair.'
+        '### MANHATTAN • 474 WEST 146TH STREET • 1910',
+        'District & sheet: Ward 12, ED 609, Sheet 4B, Household 98, lines 73–76',
+        'Head: Donovan, Frank, 26, Massachusetts — Man [Manager], Garage [no middle initial written]',
+        'Wife: Lottie J., 30, New York — Bookkeeper, Garage',
+        'Son: Frank, 4, New York',
+        'Mother-in-law: Odonnell, Sarah J., 59, widowed, New York',
+        '[The schedule writes plain Frank with no middle initial and does not spell out full given names.]'
       ].join('\n')
     },
     'donovan-fischer-1925-nyc-marriage-index.jpg': {
       transcript: [
-        '### NEW YORK CITY MARRIAGE LICENSE INDEX — DECEMBER 1925',
-        'Groom: Frank Robert Donovan (born June 6, 1906)',
-        'Bride: Muriel Ethel Fischer (born May 9, 1909, Brooklyn)',
-        'Wedding Date: December 25, 1925 (Christmas Day)'
+        '### NEW YORK CITY • 1925 MARRIAGE INDEX',
+        'Volume: 15',
+        'Certificate No.: 35921',
+        'Groom entry: Donovan, Frank R [initial R or G]',
+        'Date: December 30, 1925 [ditto]',
+        '[Alphabetical D Groom/Bride index; brides on the right are D surnames only, so this page does not name the bride or substantiate a December 25 wedding.]'
       ].join('\n')
     },
     'frank-donovan-1930-census.jpg': {
@@ -2780,93 +3016,117 @@
     },
     'frank-donovan-1940-census.jpg': {
       transcript: [
-        '### 1940 UNITED STATES FEDERAL CENSUS — SOUTH ORANGE, NEW JERSEY',
-        'Address: 240 Thorndon Street, South Orange, Essex County, New Jersey',
-        '### HOUSEHOLD ENUMERATION',
-        '- Frank R. Donovan — Head, Age 33, born New York; Occupation: Vice President; 1939 Income: $5,000',
-        '- Muriel E. Donovan — Wife, Age 30, born New York',
-        '- Robert Donovan — Son, Age 11',
-        '- Muriel Donovan — Daughter, Age 10',
-        '- Mara Donovan — Daughter, Age 7, born New Jersey'
+        '### SOUTH ORANGE • 1940',
+        'Address: 240 Thorndon St.',
+        'Lines: 48–52',
+        'Rent: $125',
+        'Head: Frank Donovan, 33, vice president, Pathé News',
+        'Weeks worked: 52',
+        'Income: $5,000+ [upper bracket]',
+        'Residence in 1935: Madison, Morris County, New Jersey',
+        'Wife: Muriel, 30, New York [no middle initial on schedule]',
+        'Children: Robert 11, Muriel 10 and Mara 7, all New Jersey'
       ].join('\n')
     },
     'frank-donovan-1940-wwii-draft.jpg': {
       transcript: [
-        '### WORLD WAR II DRAFT REGISTRATION CARD — OCTOBER 1940',
-        'Full Name: Frank Robert Donovan',
-        'Date & Place of Birth: June 6, 1906 — New York, New York',
-        'Residence: 240 Thorndon Street, South Orange, Essex County, New Jersey',
-        'Employer: Pathé News Inc., 35 West 45th Street, New York City',
-        '> Primary federal proof linking Mara Donovan\'s father directly to Pathé News Inc. in Manhattan.'
+        '### SELECTIVE SERVICE • 1940',
+        'Name: Frank Robert Donovan',
+        'Serial: 700',
+        'Order: 772',
+        'Birth: June 6, 1906, New York, New York',
+        'Residence: 240 Thorndon St., South Orange, N.J.',
+        'Contact: Muriel Eleanor Donovan, wife',
+        'Employer: Pathe News Inc., 35 West 45th St., New York City',
+        '[No job title appears.]'
       ].join('\n')
     },
     'frank-donovan-1975-danbury-obit.jpg': {
       sourceUrl: 'https://www.newspapers.com/image/1316572472/?article=924d0404-4bd6-4be7-a0bb-fac7883a6db1',
       transcript: [
-        '### THE NEWS-TIMES (DANBURY, CT) — SEPTEMBER 27, 1975 (PAGE 8)',
-        'Subject: Frank R. Donovan (June 6, 1906 – Sept. 26, 1975)',
-        'Residence: 15 Glory Road, Weston, Connecticut',
-        'Place of Death: Norwalk Hospital, Norwalk, Connecticut (CT Death File #18344)',
-        '### CAREER HIGHLIGHTS REPORTED',
-        '- New York advertising copywriter who became an agency Vice President at age 20',
-        '- Business Manager of Wall Street Magazine',
-        '- Vice President of Pathé News Inc.',
-        '- Producer of short subjects for RKO, winning TWO Academy Awards in one year (Dionne Quintuplets & Information Please)',
-        '- Producer of industrial and public-relations films for General Motors and Chrysler',
-        '- Full-time freelance author starting in 1958, writing 32 published books (American Heritage, Horizon, Dodd, Mead)'
+        '### THE NEWS-TIMES (DANBURY, CT) • SEPTEMBER 27, 1975 (PAGE 8)',
+        'Headline: Film producer Donovan dies in Norwalk',
+        'Subject: Frank R. Donovan, 69, author and motion picture producer',
+        'Residence: 15 Glory Rd., Weston (25-year resident)',
+        'Death: Friday at Norwalk Hospital',
+        'Birthplace: New York City',
+        'Community: Active in scouting and little league; teacher and vestryman in charge of youth activities at Emanuel Church [spelled with one m]',
+        'Career: New York advertising copywriter (account executive VP at 20); Wall Street direct advertising business; sales and business manager for Wall Street magazine; Pathe News scriptwriter and VP (producing RKO short subjects, writing and directing the "Dionne Quintuplets" pictures and "Information Please" among others); independent producer for General Motors PR pictures and Chrysler Corp.; freelance scriptwriter (1958) and author (1960) with 32 published books',
+        'Academy Awards report: "One year two RKO subjects written and directed by Mr. Donovan received Academy Awards" [clipping does not name the two specific winning titles or confirm personal statuettes]',
+        'Memorial: Saturday at 2 p.m., Emanuel Church, Weston (Rev. John H. Thomas officiating); Lillis Funeral Home, 210 E. State St., Wesport [sic]',
+        '[No survivors list appears in this clipping.]'
       ].join('\n')
     },
     'frank-donovan-1975-ridgefield-obit.jpg': {
       sourceUrl: 'https://www.newspapers.com/image/1301263645/?article=bd14df12-3a4e-4c8f-9ddd-bdeca7bca5b6',
       transcript: [
-        '### THE RIDGEFIELD PRESS (CT) — OCTOBER 2, 1975 (PAGE 2)',
-        'Subject: Frank R. Donovan, Author & Film Executive',
-        'Date & Place of Death: September 26, 1975, Norwalk Hospital (res. 15 Glory Rd., Weston, CT)',
-        '### SURVIVING FAMILY NAMED',
-        'Wife: Joan Douglas (Gwendolyn Joan Orner, m. Nov. 15, 1947)',
-        'Daughters: Mrs. Muriel Nicholas and Mrs. Mara Lang (Baltimore, Maryland)',
-        'Sons: Robert Donovan (Baltimore, Maryland), Lt. Michael Donovan (U.S. Navy), and Kevin Donovan (Weston, Connecticut)',
-        '> Locks 100% identity between Mara Donovan Lang\'s father and the two-time Oscar-winning RKO / Pathé News executive and 32-book historian.'
+        '### RIDGEFIELD PRESS • OCTOBER 2, 1975',
+        'Subject: Frank R. Donovan',
+        'Death reported: Friday at Norwalk Hospital, age 69',
+        'Birthplace: New York City',
+        'Work: Advertising, Pathe News shorts, public relations and writing. The paper reports 32 books.',
+        'Wife: Formerly Joan Douglas',
+        'Daughters: Mrs. Muriel Nicholas of Jefferson Road and Mrs. Mara Long [as printed] of Baltimore',
+        'Sons: Robert of Baltimore, Lt. Michael of the U.S. Navy and Kevin of Weston',
+        'Other survivors: Eleven grandchildren and one great-grandchild',
+        'Memorial service: Emmanuel Church, Weston'
       ].join('\n')
     },
     'robert-a-lang-1946-draft.jpg': {
       transcript: [
-        '### SELECTIVE SERVICE REGISTRATION CARD — OCTOBER 1946',
-        'Full Name: Robert Allen Lang',
-        'Date & Place of Birth: September 30, 1928 — Baltimore, Maryland (corrects PDF chart\'s 1929)',
-        'Residence: Glen Arm, Baltimore County, Maryland',
-        'School / Employer: Student, McDonogh School',
-        'Contact Person: Charles G. Lang (father), Glen Arm, Maryland'
+        '### SELECTIVE SERVICE REGISTRATION',
+        'Serial: W 713',
+        'Order: 12954',
+        'Name: Robert Allen Lang',
+        'Address: Glen Arm, Balto., Md.',
+        'Age: 18',
+        'Birth: September 30, 1928, Baltimore, Md.',
+        'Contact: C. G. Lang (Father), same address',
+        'Employer: Student McDonough School [as typed]',
+        '[The registration month is not visible on this side.]'
       ].join('\n')
     },
     'charles-g-lang-1956-sun-p34-obit.jpg': {
       transcript: [
-        '### THE BALTIMORE SUN — AUGUST 28, 1956 (PAGE 34)',
+        '### BALTIMORE SUN • AUGUST 28, 1956, P. 34',
         'Headline: Charles G. Lang, Pickle Packer, Dies at 66',
-        'Date & Place of Death: August 27, 1956 — Union Memorial Hospital, Baltimore, Maryland',
-        'Corporate Role: Chairman of the Board, C. C. Lang & Son, Inc. (725 N. Haven St.)',
-        'Scale of Business: Expanded his father\'s 1881 South Baltimore backyard pickle-wagon trade into "the world\'s largest packers of pickles and sauerkraut," employing ~700 across plants in Maryland, Virginia, South Carolina, North Carolina, New York, and Michigan',
-        'Estates & Recreation: Purebred Guernsey cattle breeder at Langvalley / Long Valley Farm in Glen Arm; second summer farm on the Choptank River near Cambridge, MD; youth baseball player who maintained a Memorial Stadium Orioles box',
-        '> Posthumously honored by Maryland House of Delegates Resolution H.R. 63 (March 13, 1957).'
+        'Death: August 27, Union Memorial Hospital, Baltimore',
+        'Role: Chairman of C. C. Lang & Son',
+        'Employment: About 700 across the business',
+        '[See the continuation on page 13.]'
       ].join('\n')
     },
     'charles-g-lang-1956-sun-p13-obit.jpg': {
       transcript: [
-        '### THE BALTIMORE SUN — AUGUST 28, 1956 (PAGE 13 CONTINUATION)',
-        'Subject: Charles Gottlieb Lang (1890–1956)',
-        'Company Succession: Sons Charles E. Lang (President) and Robert A. Lang (Vice President) of C. C. Lang & Son, Inc.',
-        'Survivors: Wife Genevieve "Jennie" (Koenig) Lang, sons Charles E. and Robert A., and daughters Elizabeth and Charlotte Downey',
-        'Faith & Burial: Active Lutheran layman; interment at Loudon Park Cemetery, Baltimore',
-        'Note: C. C. Lang & Son, Inc. corporate charter was later forfeited in October 1969.'
+        '### BALTIMORE SUN • AUGUST 28, 1956, P. 13',
+        'Headline: Charles G. Lang, Packer, Dies at 66 [continued from page 34]',
+        'Farm: Long Valley Farm, Glenarm. Another farm on the Choptank River near Cambridge.',
+        'Recreation: Baseball and flowers',
+        'Company: Charles G., chairman. Charles E., president. Robert A., vice president.',
+        '### SURVIVING FAMILY',
+        'Wife: Mrs. Jennie Lang',
+        'Daughters: Mrs. Harold Stewart and Mrs. Frank Downey',
+        'Sisters: Mrs. Henry Wittich and Mrs. Harry Wolf',
+        'Grandchildren: Ten',
+        'Services: Sander funeral establishment, North Avenue and Broadway, Thursday at 10 a.m.',
+        'Burial: Loudon Park Cemetery'
       ].join('\n')
     },
     'charles-g-lang-1956-eveningsun-obit.jpg': {
       transcript: [
-        '### THE EVENING SUN (BALTIMORE) — AUGUST 28, 1956 (PAGE 4)',
-        'Subject: Charles Gottlieb Lang (Feb. 6, 1890 – Aug. 27, 1956)',
-        'Character & Civic Life: Remembered across Baltimore industry for modesty and quiet reserve despite leading the world\'s largest pickle and sauerkraut packing operation',
-        'Farms: Raised champion purebred cattle at Langvalley Farm in Glen Arm and summered on his Choptank River farm near Cambridge, Maryland',
-        'Interment: Loudon Park Cemetery, Baltimore, Maryland'
+        '### THE EVENING SUN • AUGUST 28, 1956',
+        'Headline: Charles G. Lang Funeral Thursday',
+        'Name: Charles Gottlieb Lang, 66',
+        'Death: Union Memorial Hospital after a long illness',
+        'Residence: Long Valley Farm in Glenarm, with summers on the Choptank River',
+        'Position: Chairman of the board',
+        '### SURVIVORS',
+        'Wife: Mrs. Jennie Lang',
+        'Sons: Charles E. Lang, president, and Robert A. Lang, vice president',
+        'Daughters: Mrs. Harold Stewart and Mrs. Frank Downey',
+        'Grandchildren: Ten',
+        'Funeral: H. Sander & Sons, Thursday at 10 a.m.',
+        'Burial: Loudon Park Cemetery'
       ].join('\n')
     },
     'cc-lang-1930-gelfand-plant-purchase.jpg': {
@@ -2892,22 +3152,21 @@
     'charles-g-lang-1945-guernsey-bull.jpg': {
       sourceUrl: 'https://www.newspapers.com/image/369688565/',
       transcript: [
-        '### THE EVENING SUN (BALTIMORE) — DECEMBER 13, 1945 (PAGE 39)',
-        'Buyer: Charles G. Lang, Langvalley Farms, Glen Arm, Maryland',
-        'Purchase Price: $37,000 — breaking the prior $35,000 world record for the Guernsey breed',
-        'Animal: 2-year-old purebred Guernsey bull (Curtiss Franchester Levity Ace)',
-        'Sellers: Otto Schnering (Curtiss Candy Co., Chicago) and Charles B. Bolton (Franchester Farms, Cleveland)',
-        '> Primary contemporary press confirmation correcting later misreadings: the record $37,000 bull was a 2-year-old Guernsey.'
+        '### THE EVENING SUN • DECEMBER 13, 1945, P. 39',
+        'Headline: Bull Comes High',
+        'Buyer: Charles G. Lang, Langvalley Farms, Glen Arm, Md.',
+        'Animal: 2-year-old Guernsey bull [unnamed]',
+        'Price: $37,000',
+        'Prior reported record: $35,000',
+        'Sellers: Otto Schnering and Charles B. Bolton'
       ].join('\n')
     },
     'charles-g-lang-1949-art-loan.jpg': {
       sourceUrl: 'https://www.newspapers.com/image/637922621/',
       transcript: [
-        '### FORT WORTH STAR-TELEGRAM — MARCH 12, 1949 (PAGE 3)',
-        'Headline: "Art Lovers Crowd Library to View $2,500,000 Loan Collection Opening"',
-        'Private Lender Named: Charles G. Lang (Baltimore / Glen Arm, Maryland)',
-        'Institutional Co-Lenders: Metropolitan Museum of Art, Museum of Fine Arts Boston, National Gallery of Art, and Walters Art Gallery',
-        '> Places Charles G. Lang\'s private art collection directly alongside America\'s foremost museums during the years he owned Thomas Eakins\'s "Baby at Play" (1946–1950).'
+        '### ART LOAN EXHIBITION • 1949',
+        'Name in list: Charles G. Lang',
+        '[No hometown or specific work is supplied for this lender.]'
       ].join('\n')
     },
     'cc-lang-1953-fire-photo.jpg': {
@@ -2934,7 +3193,11 @@
         '### THE MUSKEGON CHRONICLE (MI) — NOVEMBER 5, 1953 (PAGE 45)',
         'Subject: 87-Day Strike & NLRB History at C. C. Lang & Son\'s Fremont, Michigan Plant',
         'Union: RWDSU-CIO Local 530',
-        'Chronology: July 6, 1950 NLRB union election → 2.5-year NLRB administrative ruling (102 N.L.R.B. 1667) → August 11, 1953 plant strike → preceded the landmark Sixth Circuit enforcement decision NLRB v. C.C. Lang & Son, Inc., 212 F.2d 436 (Apr. 21, 1954).'
+        'Headline: Scholle to Explain Strike at Fremont',
+        'Meeting announced: November 5, Community Building, with August Scholle',
+        'Election: July 6, 1950. The paper reports a subsequent ruling on refusal to bargain.',
+        'Strike began: August 11, 1953',
+        'Issues listed: Union security, check-off, holiday pay and wages for women'
       ].join('\n')
     },
     'charles-g-lang-headstone.jpg': {
@@ -2966,11 +3229,14 @@
     },
     'charlotte-lang-1922-birth-cert.jpg': {
       transcript: [
-        '### BALTIMORE CITY — CERTIFICATE OF BIRTH (1922)',
-        'Child: Charlotte Emma Lang',
-        'Year & Place: 1922 — Baltimore, Maryland',
-        'Father: Charles Gottlieb Lang',
-        'Mother: Genevieve "Jennie" Koenig'
+        '### BALTIMORE • BIRTH CERTIFICATE C22808',
+        'Name: Charlotte Emma Lang',
+        'Date: January 10, 1922 (born alive 1:10 a.m.)',
+        'Place of birth: 309 Potomac Ave., Ward 25, Baltimore',
+        'Received: January 14, 1922',
+        'Father: Charles G. Lang, 32, manufacturer, born Baltimore',
+        'Mother: Jennie Koenig, 30, housewife, born Baltimore',
+        'Children born and living: 3 and 3'
       ].join('\n')
     },
     'charles-g-lang-1930-census.jpg': {
@@ -2988,70 +3254,86 @@
     },
     'charles-g-lang-1940-census.jpg': {
       transcript: [
-        '### 1940 UNITED STATES FEDERAL CENSUS — BALTIMORE, MARYLAND',
-        'Address: 305 Northfield Place, Baltimore, Maryland',
-        '### HOUSEHOLD ENUMERATION',
-        '- Charles G. Lang — Head, Age 50, Executive, C. C. Lang & Son',
-        '- Jennie Lang — Wife, Age 48',
-        '- Robert A. Lang — Son, Age 11'
+        '### BALTIMORE • 1940',
+        'Address: 305 Northfield Place',
+        'Lines: 29–34',
+        'Head: Charles G., 50',
+        'Wife: Jennie, 49',
+        'Children: Elizabeth M., 25, bookkeeper. Charles E., 22, clerk. Charlotte [M.?], 18. Robert A., 11.'
       ].join('\n')
     },
     'charles-g-lang-1942-wwii-draft.jpg': {
       transcript: [
-        '### WORLD WAR II DRAFT REGISTRATION CARD ("OLD MAN\'S DRAFT") — 1942',
-        'Full Name: Charles Gottlieb Lang',
-        'Date & Place of Birth: February 6, 1890 — Baltimore, Maryland',
-        'Residence: Glenarm, Baltimore County, Maryland',
-        'Employer: C. C. Lang & Son, Inc., 725 N. Haven Street, Baltimore'
+        '### SELECTIVE SERVICE REGISTRATION • 1942',
+        'Serial: U 2553',
+        'Name: Charles Gottlieb Lang',
+        'Residence: Glenarm, Md.',
+        'Age: 52',
+        'Birth: February 6, 1890, Baltimore, Maryland',
+        'Contact: Mrs. C. G. Lang, Glenarm, Md. (wife)',
+        '[The 1940 and 1950 schedules name his wife Jennie. Her given name is absent here.]',
+        'Employer: Self',
+        'Business address: [blank]',
+        'Signature: Charles G. Lang',
+        '### REGISTRAR’S REPORT',
+        'Board: 23, Baltimore, Md.',
+        'Date: April 29, 1942',
+        'Height: 5 ft. 7 in.',
+        'Weight: 198 lbs.',
+        'Eyes: Blue',
+        'Hair: Gray',
+        'Complexion: Ruddy',
+        'Identifying marks: None'
       ].join('\n')
     },
     'charles-g-lang-1950-census.jpg': {
       transcript: [
-        '### 1950 UNITED STATES FEDERAL CENSUS — BALTIMORE COUNTY, MARYLAND',
-        'Address: Glenarm Road, Glen Arm, Baltimore County, Maryland',
-        '### HOUSEHOLD ENUMERATION',
-        '- Charles G. Lang — Head, Age 60, President / Pickle Packing',
-        '- Jennie Lang — Wife, Age 58',
-        '- Robert A. Lang — Son, Age 21',
-        '- Household Staff: Two post-WWII Latvian Displaced Persons (D.P.) household workers'
+        '### BALTIMORE COUNTY • 1950',
+        'Lines: 21–25, Glenarm Road',
+        'Head: Charles G. Lang, 60, president, packing company, 40 hours',
+        'Wife: Jennie, 58',
+        'Son: Robert A., 21, co-owner, packing company, 40 hours',
+        'Household workers: Cook and houseman, born in Latvia, 60 hours each',
+        '[A margin note refers to one person as a D.P., displaced person.]'
       ].join('\n')
     },
     'charles-c-lang-1926-sun-obit.jpg': {
       sourceUrl: 'https://www.newspapers.com/article/the-baltimore-sun-obituary-for-charles-c/212790974/',
       transcript: [
-        '### THE BALTIMORE SUN — MARCH 16, 1926 (PAGE 24)',
-        'Subject: Charles Conrad Lang (July 29, 1853 – March 14, 1926)',
-        'Business Legacy: Noted as having started making pickles in Baltimore in 1881 (founder of C. C. Lang & Son)',
-        'Funeral Location: Residence of son Charles G. Lang, 309 Potomac Street, Brooklyn (Baltimore)',
-        'Interment: Loudon Park Cemetery, Baltimore, Maryland'
+        '### BALTIMORE SUN • DEATH NOTICE',
+        'Deceased: Charles Conrad Lang',
+        'Death: March 14, 1926',
+        'Wife: The late Elizabeth Lang',
+        'Funeral: March 17 at 2:30 p.m. from the home of son Charles G. Lang, 309 Potomac Street, Brooklyn',
+        'Burial: Loudon Park Cemetery'
       ].join('\n')
     },
     'charles-c-lang-headstone.jpg': {
       transcript: [
-        '### BALTIMORE CEMETERY — HEADSTONE INSCRIPTION',
-        'Name: Charles Conrad Lang',
-        'Dates: July 29, 1853 – March 14, 1926',
-        'Spouse: Elizabeth (Kratz) Lang (July 30, 1847 – May 7, 1917)'
+        '### GRAVE MARKER',
+        'Name: Charles C. Lang',
+        'Years: 1853–1926'
       ].join('\n')
     },
     'charles-c-lang-1900-census.jpg': {
       transcript: [
-        '### 1900 UNITED STATES FEDERAL CENSUS — BALTIMORE, MARYLAND',
-        'Address: 1213 Hanover Street, South Baltimore, Maryland',
-        '### HOUSEHOLD ENUMERATION',
-        '- Charles C. Lang — Head, born July 1853, Maryland (parents born Germany)',
-        '- Elizabeth (Kratz) Lang — Wife, born July 1847, Germany; Immigrated 1865; 11 children born / 8 living',
-        '- Children: Including 9-year-old Charles Gottlieb Lang (born Feb. 1890, Maryland)'
+        '### BALTIMORE • 1900',
+        'Sheet: 11B, lines 96–100',
+        'Head: Charles, July 1854',
+        'Wife: Elizabeth, July 1848, 51',
+        'Marriage duration: 18 years',
+        'Children: 11 born, 8 living',
+        'Stepsons: William E., 26, and George, 23',
+        'Daughter: 17',
+        '[The remaining household is outside the image.]'
       ].join('\n')
     },
     'charles-c-lang-1910-census.jpg': {
       transcript: [
-        '### 1910 UNITED STATES FEDERAL CENSUS — BALTIMORE, MARYLAND',
-        'Address: 1216 Hanover Street, South Baltimore, Maryland',
-        '### HOUSEHOLD ENUMERATION',
-        '- Charles C. Lang — Head, Age 56, born Maryland; Occupation / Industry: "Pickles & Sour Kraut"',
-        '- Elizabeth Lang — Wife, Age 62, born Germany (immigrated 1865)',
-        '> Directly records C.C. Lang\'s South Baltimore pickle and sauerkraut manufacturing trade.'
+        '### BALTIMORE • 1910',
+        'Final line: Charles C. Lang, 56',
+        'Marriage duration: 28 years',
+        '[The family continues on the next sheet.]'
       ].join('\n')
     },
     'william-koenig-1880-census.jpg': {
@@ -3066,20 +3348,19 @@
     },
     'william-koenig-1900-census.jpg': {
       transcript: [
-        '### 1900 UNITED STATES FEDERAL CENSUS — BALTIMORE, MARYLAND',
-        '### HOUSEHOLD ENUMERATION',
-        '- William F. Koenig — Head, born February 1865, Maryland',
-        '- Mary J. (Kummer) Koenig — Wife, born January 1870, Maryland',
-        '- Jennie (Genevieve I.) Koenig — Daughter, born May 1891, Maryland'
+        '### BALTIMORE • 1900',
+        'Lines: 27–31',
+        'Head: Frederick W. Koenig, watchman',
+        'Household: Jenny M., Charles W., Jennie and Minie'
       ].join('\n')
     },
     'william-koenig-1910-census.jpg': {
       transcript: [
-        '### 1910 UNITED STATES FEDERAL CENSUS — BALTIMORE, MARYLAND',
-        '### HOUSEHOLD ENUMERATION',
-        '- William F. Koenig — Head, Age 45, born Maryland; Occupation: Watchman / Ladies\' Garment Tailor',
-        '- Mary J. (Kummer) Koenig — Wife, Age 40, born Maryland',
-        '- Jennie Koenig — Daughter, Age 18, born Maryland (shortly before marrying Charles G. Lang)'
+        '### BALTIMORE • 1910',
+        'Lines: 9–15',
+        'Head: William F. Koenig, tailor, ladies’ garments',
+        'Wife: Mary J.',
+        'Children: Charles, Jennie [18, hatter], Minnie, Alverta R. and Lillian'
       ].join('\n')
     },
     'mary-kummer-koenig-1927-sun-obit.jpg': {
@@ -3095,9 +3376,11 @@
     },
     'caroline-muhly-lang-portrait.jpg': {
       transcript: [
-        '### ARCHIVAL STUDIO PORTRAIT — c. 1895',
-        'Subject: Caroline Lisette Maria (Muhly) Lang (Mar. 7, 1830 – Nov. 21, 1908)',
-        'Lineage: Daughter of Dr. Eberhard Muhly & Johanna Carolina Klotz; wife of Charles John Lang; mother of C. C. Lang founder Charles Conrad Lang; sparked Baltimore\'s Augsburg Lutheran Home (1892).'
+        '### PORTRAIT CAPTION',
+        '> Mrs. Charles J. Lang',
+        '> Foundress',
+        '> Augsburg Lutheran Home',
+        '[Undated.]'
       ].join('\n')
     },
     'caroline-muhly-lang-1908-sun-obit.jpg': {
@@ -3112,34 +3395,34 @@
     },
     'charles-j-lang-1860-census.jpg': {
       transcript: [
-        '### 1860 UNITED STATES FEDERAL CENSUS — BALTIMORE, MARYLAND',
-        '### HOUSEHOLD ENUMERATION',
-        '- Charles J. Lang — Head, Age 30, born Germany; Confectioner / Baker',
-        '- Caroline (Muhly) Lang — Wife, Age 30, born Prussia (Elberfeld)',
-        '- Charles Conrad Lang — Son, Age 6, born Maryland'
+        '### BALTIMORE • 1860',
+        'Dwelling: 450',
+        'Line 18: Chas Long [?], 30, confectioner',
+        'Birthplace: [ditto, appears to repeat Maryland]',
+        'Line 19: Caroline, 30, Prussia',
+        'Lines 20–21: Louisa, 8, and Charles, 6',
+        '[Possible Lang household. The surname and birthplace require corroboration.]'
       ].join('\n')
     },
     'charles-j-lang-1870-census.jpg': {
       transcript: [
-        '### 1870 UNITED STATES FEDERAL CENSUS — BALTIMORE WARD 17, MARYLAND',
-        'Location: Ward 17, Page 154, Dwelling 1228, South Baltimore',
-        '### HOUSEHOLD ENUMERATION',
-        '- Charles J. Lang — Head, Age 40; Occupation: Confectioner; Birthplace explicitly recorded: "Hesse Darmstadt"',
-        '- Caroline (Muhly) Lang — Wife, Age 40',
-        '- Children: Including teenage Charles Conrad Lang',
-        '> Direct federal birthplace proof anchoring the Lang paternal line inside Samuel Lang\'s Hesse AncestryDNA Journey.'
+        '### BALTIMORE • 1870',
+        'Ward: 17, dwelling 1228, family 1250, lines 27–35',
+        'Charles Lang: 40, confectioner, Hesse Darmstadt',
+        'Caroline: 40, same birthplace',
+        'Children in household: Charles 17, Frederick 14, Henry 10, Edward 8, Amelia 5, William 1',
+        'Additional resident: Muhley, Everhart [?], 69, Hesse Darmstadt',
+        '[The schedule provides no relationship column.]'
       ].join('\n')
     },
     'charles-j-lang-1880-census.jpg': {
       transcript: [
-        '### 1880 UNITED STATES FEDERAL CENSUS — BALTIMORE, MARYLAND',
-        'Address: 294 Light Street, South Baltimore, Maryland',
-        '### HOUSEHOLD ENUMERATION',
-        '- John C. ("Charles") Lang — Head, Age 50, born Hesse-Darmstadt; Baker / Confectioner (died Dec. 11, 1880)',
-        '- Caroline (Muhly) Lang — Wife, Age 50, born Prussia',
-        '- Charles Conrad Lang — Son, Age 26, born Maryland (launched C. C. Lang & Son the next year, 1881)',
-        '- Eberhardt Muhley — Father-in-law, Age 79, born Hesse-Darmstadt (living directly in his daughter\'s home)',
-        '> Links three foundational Baltimore German-American generations under one Light Street roof.'
+        '### BALTIMORE • 1880',
+        'Page: 1, lines 47–50',
+        'Address: 294 Light St.',
+        'Head: John C. Lang, 50, baker, Prussia',
+        'Wife: Caroline, 50, Prussia',
+        'Children: Charles C., 27, baker, and Frederick, 25, tobacco stripper, both born Maryland'
       ].join('\n')
     },
     'eberhard-muhly-1885-sun-obit.jpg': {
@@ -3148,11 +3431,10 @@
         '### THE BALTIMORE SUN — AUGUST 25, 1885 (PAGE 4)',
         'Subject: Dr. Eberhard Muhly (June 1801 – August 22, 1885)',
         'Residence: 296 Light Street, South Baltimore, Maryland',
-        'Age & Birth: Died August 22, 1885 in his 84th year; born June 1801 in Germany (Allendorf an der Lumda, Hesse-Darmstadt)',
+        'Age and birth: The notice reports June 1801, Germany.',
         'Arrival in Baltimore: Noted as coming to Baltimore in 1836',
         'Medical Career: Practiced continuously as a homeopathic physician in South Baltimore from 1855 until his death in 1885',
         'Funeral & Burial: Services at St. Paul\'s German Lutheran Church; interment at German Lutheran Cemetery in Druid Hill Park',
-        '> Major contemporary press confirmation of his 30-year South Baltimore medical practice alongside his famous Muhly bakery legacy.'
       ].join('\n')
     }
   };
@@ -3201,8 +3483,8 @@
     { from: 'genevieve-koenig', to: 'robert-a-lang', type: 'parent' },
 
     // Gen 3 -> Gen 2 (Donovan & Fischer)
-    { from: 'frank-robert-donovan', to: 'muriel-fischer', type: 'spouse', label: 'm. Dec. 25, 1925 (div.)' },
-    { from: 'frank-robert-donovan', to: 'gwendolyn-joan-orner', type: 'spouse', label: 'Remarriage Nov. 15, 1947 (Stamford, CT)' },
+    { from: 'frank-robert-donovan', to: 'muriel-fischer', type: 'spouse', label: 'Married by the 1930 census (later divorced)' },
+    { from: 'frank-robert-donovan', to: 'gwendolyn-joan-orner', type: 'spouse', label: 'Reported Stamford remarriage, 1947. Check bride’s identity.' },
     { from: 'muriel-fischer', to: 'don-richard-dayhoff', type: 'spouse', label: 'Remarriage July 26, 1951 (Nashua, NH)' },
     { from: 'frank-robert-donovan', to: 'robert-donovan-1928', type: 'parent' },
     { from: 'muriel-fischer', to: 'robert-donovan-1928', type: 'parent' },
@@ -3276,94 +3558,106 @@
   // ===========================================================================
   DATA.addTimeline([
     {
+      id: 'tl-pat-1748-johann-anton-muhly',
       year: '1748',
       sortYear: 1748,
-      title: 'Johann Anton Muhly Born in Allendorf an der Lumda, Hesse',
+      title: 'Research lead · Johann Anton Muhly Born in Allendorf an der Lumda, Hesse',
       text: 'Born April 10, 1748, in Allendorf an der Lumda (where Muhly taxpayers appear as early as 1578). With wife Anna Sabine Pickhardt (1759–1816), anchors Gen 8 of the paternal Hesse lineage.',
       branch: 'muhly',
       personIds: ['johann-anton-muhly', 'anna-sabine-pickhardt', 'johann-christoph-muhly']
     },
     {
+      id: 'tl-pat-1801-eberhard-muhly',
       year: '1801',
       sortYear: 1801,
-      title: 'Eberhard Muhly Born in Hesse-Darmstadt',
-      text: 'Born June 8, 1801, in Allendorf an der Lumda, Middle Hesse, to Johann Christoph Muhly and Anna Catharina Stroh—anchoring Samuel Lang\'s Hesse AncestryDNA Journey.',
+      title: 'Eberhard Muhly’s reported German birth',
+      text: 'The 1885 notice reports Germany and June 1801. Check the baptismal register for the exact date and locality.',
       branch: 'muhly',
       personIds: ['eberhard-muhly', 'johann-christoph-muhly', 'anna-catharina-stroh']
     },
     {
+      id: 'tl-pat-1829-elberfeld-marriage',
       year: '1829',
       sortYear: 1829,
-      title: 'Elberfeld Wedding of Eberhard Muhly & Johanna Carolina Klotz',
-      text: 'Cabinetmaker (Schreiner) Eberhard Muhly marries Johanna Carolina Klotz on May 17, 1829, in Elberfeld (Wuppertal), Prussia; daughter Caroline Muhly is born c. 1830.',
+      title: 'Proposed Elberfeld marriage of Eberhard Muhly and Johanna Klotz',
+      text: 'The proposed May 17, 1829 marriage requires inspection of the original civil entry.',
       branch: 'muhly',
       personIds: ['eberhard-muhly', 'johanna-carolina-klotz', 'caroline-muhly-lang']
     },
     {
+      id: 'tl-pat-1840-louisa-eitel',
       year: '1840',
       sortYear: 1840,
-      title: 'Eberhard Muhly Marries Louisa Eitel in Baltimore',
-      text: 'Following Johanna Carolina Klotz\'s 1839 death in Elberfeld, Eberhard immigrates to Baltimore and marries Louisa Eitel on March 29, 1840, raising Caroline and nine Baltimore-born children.',
+      title: 'Proposed Baltimore marriage to Louisa Eitel',
+      text: 'The funeral notice places Muhly in Baltimore in 1836. Compare the reported 1840 marriage with original church registers before identifying the couple.',
       branch: 'muhly',
       personIds: ['eberhard-muhly', 'louisa-eitel', 'christian-muhly']
     },
     {
+      id: 'tl-pat-1855-muhly-bakery',
       year: '1855',
       sortYear: 1855,
-      title: 'Muhly\'s Bakery Launches on South Charles Street',
-      text: 'Eberhard Muhly quits carpentry after his scrap-wood backyard brick oven (2¢ neighborhood bakes, 5¢ loaves) at 1115 S. Charles St. becomes a thriving bakery—beginning a ~165-year Baltimore institution.',
+      title: 'Reported opening of Muhly’s bakery',
+      text: 'Check Baltimore directories and business licenses around 1855 for a bakery on South Charles Street. The physician’s notice alone cannot date the business.',
       branch: 'muhly',
       personIds: ['eberhard-muhly', 'christian-muhly']
     },
     {
+      id: 'tl-pat-1861-louisa-eitel-death',
       year: '1861',
       sortYear: 1861,
-      title: 'Union Troops Command Muhly\'s Bakery; Louisa Eitel Dies',
-      text: 'As Union Gen. Benjamin Butler occupies Federal Hill and commandeers Muhly\'s Bakery—where troops prize Eberhard\'s gingerbread—second wife Louisa Eitel passes away at age ~46.',
+      title: 'Louisa Eitel’s reported death in Baltimore',
+      text: 'The proposed 1861 death needs a church burial entry. The saved records do not document wartime use of the bakery.',
       branch: 'muhly',
       personIds: ['eberhard-muhly', 'louisa-eitel']
     },
     {
+      id: 'tl-pat-1867-martini-lutheran',
       year: '1867',
       sortYear: 1867,
-      title: 'First President of Martini Lutheran Church',
+      title: 'Research lead · First President of Martini Lutheran Church',
       text: 'Eberhard Muhly helps organize Martini German Evangelical Lutheran Church in May 1867 and serves as its first president while practicing homeopathic medicine on Light Street.',
       branch: 'muhly',
       personIds: ['eberhard-muhly']
     },
     {
+      id: 'tl-pat-1881-cc-lang-founded',
       year: '1881',
       sortYear: 1881,
-      title: 'C.C. Lang & Son Founded in Baltimore',
+      title: 'Research lead · C.C. Lang & Son Founded in Baltimore',
       text: 'Charles Conrad Lang (~age 27) launches the Baltimore pickle and sauerkraut business that will grow into a multi-state rival to H.J. Heinz.',
       branch: 'lang',
       personIds: ['charles-conrad-lang', 'elizabeth-kratz']
     },
     {
+      id: 'tl-pat-1892-augsburg-acorn',
       year: '1892',
       sortYear: 1892,
-      title: 'Caroline Muhly Lang\'s $3.00 "Augsburg Acorn"',
+      title: 'Research lead · Caroline Muhly Lang\'s $3.00 "Augsburg Acorn"',
       text: 'On her birthday, January 28, 1892, widow Caroline Muhly Lang rallies Martini Lutheran friends with a $3.00 collection after hearing of two homeless orphans, sparking Baltimore\'s Augsburg Lutheran Home.',
       branch: 'muhly',
       personIds: ['caroline-muhly-lang', 'j-carl-lang']
     },
     {
+      id: 'tl-pat-1909-muriel-fischer',
       year: '1909',
       sortYear: 1909,
-      title: 'Muriel Ethel Fischer Born in Brooklyn, New York',
-      text: 'Born May 9, 1909, at 775 Washington Ave., Brooklyn (NYC Birth Cert #14183) to NYC Corn Exchange Bank banker Mathias Joseph Fischer and Brooklyn-born Ella Amelia Haas (who passed away March 4, 1919 at 63 Essex Ave., Orange, NJ at age 30 during the Spanish Flu era).',
+      title: 'Muriel Fischer’s reported birth date',
+      text: 'Her death certificate gives May 9, 1909. The 1951 New Hampshire marriage entry and census evidence point to New York. Verify the place with an original birth entry.',
       branch: 'fischer',
       personIds: ['muriel-fischer', 'mathias-fischer', 'ella-haas']
     },
     {
+      id: 'tl-pat-1925-donovan-marriage-index',
       year: '1925',
       sortYear: 1925,
-      title: 'Christmas Day Wedding: Frank Robert Donovan & Muriel Fischer',
-      text: 'Frank Robert Donovan (b. June 6, 1906, NYC, son of Frank T. Donovan & Lottie O\'Donnell) marries Muriel Ethel Fischer on December 25, 1925; their children include Robert (1928), Muriel (1929), and Mara Donovan (Sept. 23, 1932).',
+      title: 'Frank Donovan in the New York marriage index',
+      text: 'A December index entry (Vol. 15, Cert. 35921, Dec. 30, 1925) names Frank R [or G] Donovan. The bride cannot be read from this alphabetical groom page. Frank and Muriel appear together in the 1930 census.',
       branch: 'donovan',
       personIds: ['frank-robert-donovan', 'muriel-fischer', 'mara-donovan']
     },
     {
+      id: 'tl-pat-1930-cc-lang-haven-st',
       year: '1930–34',
       sortYear: 1930,
       title: 'C.C. Lang & Son Buys 725 Haven St. & Incorporates for $300,000',
@@ -3372,105 +3666,118 @@
       personIds: ['charles-g-lang']
     },
     {
+      id: 'tl-pat-1938-frank-donovan-pathe',
       year: '1938–40',
       sortYear: 1940,
-      title: 'Frank Robert Donovan: −20°F Dionne Quints, Pathé News VP & Two Oscars',
-      text: 'In Jan. 1938 The Baltimore Sun profiled RKO Pathé News Production Manager Frank Donovan filming the Dionne Quintuplets at −20°F as cameras and fountain pens froze; his RKO short subjects (Dionne Quintuplets & Information Please) won TWO Academy Awards in one year before he authored 32 books.',
+      title: 'Frank Donovan’s position at Pathé News',
+      text: 'The 1940 schedule gives his role as vice president. The registration names Pathé News Inc. The obituary associates two Academy Awards with films without naming them.',
       branch: 'donovan',
       personIds: ['frank-robert-donovan', 'muriel-fischer', 'mara-donovan']
     },
     {
+      id: 'tl-pat-1942-pickle-pricker',
       year: '1942',
       sortYear: 1942,
-      title: 'Charles E. "Bud" Lang Patents the "Pickle Pricker"',
+      title: 'Research lead · Charles E. "Bud" Lang Patents the "Pickle Pricker"',
       text: 'On November 24, 1942, Charles Edwin Lang receives U.S. Patent US2302701A ("Pickle pricker"), assigned to C.C. Lang & Son, Inc.',
       branch: 'lang',
       personIds: ['charles-e-lang', 'charles-g-lang']
     },
     {
+      id: 'tl-pat-1945-guernsey-bull',
       year: '1945',
       sortYear: 1945,
-      title: '$37,000 World-Record Guernsey Bull at Langvalley Farm',
-      text: 'On Dec. 13, 1945, The Evening Sun reports Charles Gottlieb Lang paid a world-record $37,000 (breaking the prior $35,000 Guernsey record) for the 2-year-old Guernsey bull Curtiss Franchester Levity Ace for his Glen Arm farm.',
+      title: 'Charles Lang pays $37,000 for a Guernsey bull',
+      text: 'The Evening Sun of December 13, 1945 reports Charles G. Lang paid $37,000 for a 2-year-old Guernsey bull.',
       branch: 'lang',
       personIds: ['charles-g-lang', 'genevieve-koenig']
     },
     {
+      id: 'tl-pat-1946-robert-lang-draft',
       year: '1946–49',
       sortYear: 1946,
-      title: 'Eakins\'s "Baby at Play," $2.5M Loan Show, McDonogh Draft & Rockette Wedding',
-      text: 'Charles G. Lang acquires Thomas Eakins\'s Baby at Play (Apr. 1946) and lends to a $2.5M museum show alongside the Met and National Gallery (Mar. 1949); Robert Allen Lang registers at McDonogh School (1946); Frank R. Donovan marries Radio City Rockette Gwendolyn "Joan" Orner (Nov. 15, 1947).',
+      title: 'Robert Allen Lang’s registration and a possible art loan',
+      text: 'Robert’s card identifies his father C. G. Lang. A 1949 exhibition list includes a Charles G. Lang, without enough detail to identify the lender or object.',
       branch: 'lang',
       personIds: ['charles-g-lang', 'robert-a-lang', 'frank-robert-donovan', 'gwendolyn-joan-orner']
     },
     {
+      id: 'tl-pat-1950-upland-rd-dayhoff',
       year: '1950–51',
       sortYear: 1950,
-      title: '37 Club Rd. (Roland Park) & Muriel\'s Marriage to Don Dayhoff',
-      text: 'The 1950 Census places divorced Muriel E. Donovan at 37 Club Rd., Roland Park, Baltimore with Robert (22) and Friends School senior Mara (17), while Charles G., Jennie, and Robert Lang reside on Glen Arm Rd. On July 26, 1951 in Nashua, NH, Muriel marries Parker Pen Sales Manager Don Richard Dayhoff.',
+      title: '4 Upland Rd., Apt. 57 and Muriel’s marriage to Don Dayhoff',
+      text: 'The June 1, 1950 schedule lists Muriel E. Donovan at 4 Upland Rd., Apt. 57 (Park Lynn Apartments, Roland Park) with Robert F. and Mara. On July 26, 1951 she married Don Richard Dayhoff in Nashua.',
       branch: 'fischer',
       personIds: ['muriel-fischer', 'mara-donovan', 'robert-donovan-1928', 'don-richard-dayhoff']
     },
     {
-      year: '1953–54',
+      id: 'tl-pat-1953-fire-fremont-strike',
+      year: '1953',
       sortYear: 1953,
-      title: 'Six-Alarm Pickle Plant Fire, Fremont Strike & Sixth Circuit Precedent',
-      text: 'On Jan. 7, 1953, 36 Baltimore fire companies battle a snow-swept 6-alarm fire at Monument & Haven Sts.; an Aug. 1953 Fremont, MI strike leads to NLRB v. C.C. Lang & Son, Inc. (212 F.2d 436, Apr. 1954), a lasting federal labor-law precedent.',
+      title: 'Baltimore plant fire and Fremont strike',
+      text: 'The Sun reported 36 fire companies at the January 7 fire. In Michigan the Muskegon Chronicle dated the Fremont strike to August 11 and announced a November 5 public meeting.',
       branch: 'lang',
       personIds: ['charles-g-lang']
     },
     {
+      id: 'tl-pat-1956-charles-g-lang-death',
       year: '1956',
       sortYear: 1956,
-      title: 'Robert A. Lang Launches "Real Kool"; Charles G. Lang Passes (H.R. 63)',
-      text: 'In May 1956, Advertising Age highlights VP Robert A. Lang\'s push-button aerosol soda Real Kool (7 flavors, 39¢/18 glasses). Just three months later, Chairman Charles Gottlieb Lang dies Aug. 27, 1956 at Union Memorial Hospital (honored by Maryland House Resolution H.R. 63 in Mar. 1957).',
+      title: 'Charles G. Lang dies in Baltimore',
+      text: 'The August 28 Sun reports that Charles G. Lang, 66, chairman of C. C. Lang & Son, died August 27 at Union Memorial Hospital.',
       branch: 'lang',
       personIds: ['robert-a-lang', 'charles-g-lang']
     },
     {
+      id: 'tl-pat-1958-dayhoff-walpole-1965',
       year: '1958–65',
       sortYear: 1965,
       title: 'Don Dayhoff (1958), Walpole Estates & 1965 Deaths of Muriel & Mathias',
-      text: 'Widowed when Don Richard Dayhoff died Mar. 25, 1958 in Bellows Falls, VT, Muriel E. Dayhoff acquired Sparhawk Hill Farm (Sept. 7, 1961) and Ramsay Hill (May 1, 1964) in Walpole, NH before her tragic death on Apr. 20, 1965 in Keene, NH (age 55, State File 65-2421)—just three months before her father Mathias Joseph Fischer died July 30, 1965 in Buck Hill Falls, PA. Son Robert F. Donovan administered her Walpole estate alongside co-heir sisters Mara Dudrow and Muriel D. Nicholas.',
+      text: 'Don died March 25, 1958 in Bellows Falls, Vermont. Muriel died in Keene, New Hampshire on April 20, 1965 and Mathias died in Buck Hill Falls on July 30.',
       branch: 'fischer',
       personIds: ['muriel-fischer', 'don-richard-dayhoff', 'mathias-fischer', 'robert-donovan-1928', 'mara-donovan', 'muriel-donovan-1929']
     },
     {
+      id: 'tl-pat-1969-muhly-keepers',
       year: '1969',
       sortYear: 1969,
-      title: 'Muhly\'s Bakery Appears in "The Keepers" True-Crime Case',
+      title: 'Research lead · Muhly\'s Bakery Appears in "The Keepers" True-Crime Case',
       text: 'On November 7, 1969, police investigating the disappearance of Sister Cathy Cesnik recover a box of buns from the Edmondson Village branch of Muhly\'s Bakery inside her abandoned car.',
       branch: 'muhly',
       personIds: ['eberhard-muhly', 'sonny-muhly']
     },
     {
+      id: 'tl-pat-2007-metamatrix-redhat',
       year: '2007',
       sortYear: 2007,
-      title: 'Red Hat Acquires Michael Allen Lang\'s MetaMatrix',
+      title: 'Research lead · Red Hat Acquires Michael Allen Lang\'s MetaMatrix',
       text: 'In June 2007, Red Hat acquires enterprise data-virtualization pioneer MetaMatrix (co-founded by Michael Allen Lang), open-sourcing its codebase as Red Hat Teiid and ModeShape.',
       branch: 'lang',
       personIds: ['michael-allen-lang']
     },
     {
+      id: 'tl-pat-2014-revelytix-teradata',
       year: '2014',
       sortYear: 2014,
-      title: 'Teradata Acquires Revelytix; W3C PROV Legacy Cemented',
+      title: 'Research lead · Teradata Acquires Revelytix; W3C PROV Legacy Cemented',
       text: 'In July 2014, Teradata acquires Sparks, MD semantic-web firm Revelytix (co-founded and led by CEO Michael Allen Lang alongside son Michael Lang Jr.), creator of Knoodl and Loom.',
       branch: 'lang',
       personIds: ['michael-allen-lang', 'michael-lang-jr']
     },
     {
+      id: 'tl-pat-2020-muhly-lexington-market',
       year: '2020',
       sortYear: 2020,
-      title: 'Muhly\'s Lexington Market Stall Wins COVID Grant Before Closing',
+      title: 'Research lead · Muhly\'s Lexington Market Stall Wins COVID Grant Before Closing',
       text: 'After ~165 years of Baltimore baking, Muhly\'s Bakery Lexington Market (run by Sonny & Kathleen Muhly) receives a July 2020 Maryland COVID-19 grant before closing c. 2020–21 ahead of the market\'s 2022 rebuild.',
       branch: 'muhly',
       personIds: ['sonny-muhly', 'eberhard-muhly']
     },
     {
+      id: 'tl-pat-2023-dudrow-passings',
       year: '2023',
       sortYear: 2023,
-      title: 'Mara Donovan Dudrow & Lou Dudrow Pass Within Six Months',
+      title: 'Research lead · Mara Donovan Dudrow & Lou Dudrow Pass Within Six Months',
       text: 'Lou Dudrow passes away February 2, 2023 (age 98), followed less than six months later by Mara Donovan Dudrow on July 31, 2023 (age 90), after 43 years of marriage.',
       branch: 'donovan',
       personIds: ['mara-donovan', 'lou-dudrow']

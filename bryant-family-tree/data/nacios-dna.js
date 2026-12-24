@@ -7,7 +7,7 @@
   }
 
   // =========================================================================
-  // 0. VERBATIM TYPED-PRINT TRANSCRIPTS (11 / 11 Nacios & Wormelle Scans)
+  // 0. TYPED-PRINT EXTRACTS (11 / 11 Nacios & Wormelle Scans)
   // =========================================================================
   const TR = {
     'william-nacios-sr-1960-scranton-obit.jpg': `### HEADLINE & PUBLICATION
@@ -34,7 +34,7 @@ Sex / Race / Status: Male · White · Widowed
 Date of Birth / Age: 1883 (recorded) · Age 77 years
 Birthplace / Citizenship: Poland · U.S.A.
 Usual Occupation: Retired mineworker
-Full Name of Spouse: Mary Metupski Nacios [informant's spelling; wife's own 1930 cert proves father Joseph Domislawski]
+Full Name of Spouse: Mary Metupski Nacios [reading uncertain. Compare the father named on Mary’s 1930 record.]
 Father's Name: William Nacios
 Mother's Maiden Name: Don't Know
 Informant: William Nacios Jr., 1258 Watson St., Scranton, Pa.
@@ -43,7 +43,7 @@ Informant: William Nacios Jr., 1258 Watson St., Scranton, Pa.
 Immediate Cause (a): Influenza (10 days)
 Due To (b): Cardiac failure and Edema (2 days)
 Autopsy: No
-Attending Physician: Emil F. Lombar, M.D., Dickson City, Pa. (signed 2/22/60)
+Physician: [signature unclear], Dickson City, Pa. (signed February 22, 1960)
 Burial: February 24, 1960 — St. Anthony's Cemetery, Dickson City, Lackawanna Co., Pa.
 Funeral Director: John F. Glinsky, Throop, Pa. (Filed Feb. 23, 1960; Registrar Mary I. Nooney)`,
 
@@ -55,7 +55,7 @@ Place of Death: 110 Bellman St., 3rd Ward, Borough of Throop, Lackawanna County,
 ### PERSONAL PARTICULARS
 Full Name: Mary Nacios
 Sex / Race / Status: Female · White · Married
-Wife Of: Vincenty Nacios [original Polish form of William Nacios Sr.]
+Wife of: Vincenty Nacios [compare William at the same address on the 1930 census]
 Date of Birth / Age: August 1882 · Age 48 years
 Occupation: Housewife
 Birthplace: Poland
@@ -77,12 +77,12 @@ Place of Birth: No. 110 Bellman St., Borough of Throop, Lackawanna County, PA
 
 ### CHILD & PARENTS
 Full Name of Child: Anna Nacios
-Sex / Date of Birth: Female · December 26, 1914 (2nd child in order of birth)
-Father: William Nacios · Residence: Throop, Pa. · Age: 34 · Birthplace: Russia [Russian Partition of Poland] · Occupation: Miner
+Sex / Date of Birth: Female · December 26, 1914. The figure 2 appears under birth order on the form, beside the prompt about plural births.
+Father: William Nacios · Throop, Pa. · 34 · Birthplace Russia · Miner
 Mother: Mary Nacios · Residence: Throop, Pa. · Age: 30 · Birthplace: Russia · Occupation: House Wife
 
 ### CERTIFICATION
-Attending Midwife: Mary Kovalek
+Physician or midwife: Mary [surname uncertain]
 Filed: January 12, 1915 · Registrar: M. J. McGowan`,
 
     'william-nacios-jr-1940-wwii-draft.jpg': `### WWII DRAFT REGISTRATION CARD (D.S.S. FORM 1)
@@ -112,16 +112,16 @@ Address: 110 Bellman Street (Dwelling 161 · Family 185 · Home Owned, Value $2,
     'william-nacios-1940-census.jpg': `### CENSUS SCHEDULE HEADER
 Census: 1940 U.S. Federal Census (16th Census — Population Schedule)
 Location: Borough of Throop, Ward 3, Lackawanna County, Pennsylvania
-Enumeration: ED 35-145 · Sheet 11A · Enumerated April 10, 1940 by Stephen Washenko
+Enumeration: ED 35-14[last digit unclear] · Sheet 11A · April 10, 1940 · Stephen Washenko
 Address: 110 Bellman Street (Household 180 · Home Owned, Value $1,000 · Same house in 1935)
 
 ### HOUSEHOLD MEMBERS (LINES 16–18)
 - Nacios, William (Head): Male · White · Age 59 · Widowed · Born Poland (Naturalized) · Laborer, Coal Mine
-- Nacios, William Jr. (Son): Male · White · Age 29 · Married · Education C-3 (3 yrs. college/law; attending school) · Born Pennsylvania · Waiter, Public Restaurant (19 wks. worked, $380 in 1939)
+- Nacios, William Jr. (Son): Male · White · Age 29 · Married · Education C-3 (3 yrs. college/law; not attending school in Mar. 1940) · Born Pennsylvania · Waiter, Public Restaurant (19 wks. worked, $380 in 1939)
 - Nacios, Julia (Daughter-in-law): Female · White · Age 29 · Married · Education H-4 · Born Pennsylvania · File Clerk, Dept. of Public Assistance (52 wks. worked, $1,140 in 1939)`,
 
     'wormelle-dalton-1904-ma-marriage.jpg': `### MASSACHUSETTS MARRIAGE REGISTER
-Registry: Marriages Registered in the City of Brockton for the Year 1904 (Page 20, Entry No. 347)
+Registry: Marriages registered in the City of Brockton, 1904, entry 347
 Date & Place of Marriage: August 30, 1904, Brockton, Plymouth County, Massachusetts
 Date of Record: September 2, 1904
 
@@ -136,7 +136,7 @@ Parents: William C. Wormelle & Elizabeth R. Lawley
 ### BRIDE & OFFICIANT
 Full Name: Edith Emily Dalton
 Age / Marriage No.: Age 21 · First
-Residence: 150 No. Warren Ave., Brockton
+Residence: 401 No. Warren Ave., Brockton
 Birthplace: Leicester, England
 Parents: Walter Dalton & Emma Bradbury
 Officiant: Julian S. Wadsworth, Clergyman, 102 High St., Brockton`,
@@ -166,9 +166,9 @@ Enumeration: ED 1118 · Sheet 10B · Enumerated June 11–12, 1900 by Chas. E. R
 Address: 150 North Warren Avenue (Dwelling 168 · Family 246 · Owned Mortgaged)
 
 ### HOUSEHOLD MEMBERS (LINES 74–79)
-- Dalton, Walter (Head): Male · White · Born Oct. 1855 (Age 44) · Married 19 yrs. · Born England · Immigrated 1882 (Naturalized) · Goring Mill Weaver
-- Dalton, Emma (Wife): Female · White · Born Nov. 1859 (Age 40) · Married 19 yrs. · 3 children born, 3 living · Born England · Immigrated 1884
-- Dalton, Edith E. (Daughter): Female · White · Born May 1883 (Age 17) · Single · Born England · Immigrated 1884 (16 yrs. in U.S.) · Saleslady, Dry Goods
+- Dalton, Walter (Head): October 1855, age appears to be 45, married 19 years, born England, immigrated 1882, naturalized, mill weaver [first word unclear]
+- Dalton, Emma (Wife): March 1859, age 41, married 19 years, three children born and three living, born England, immigrated 1884
+- Dalton, Edith M. [Emily] (Daughter): Female · White · Born May 1883 (Age 17) · Single · Born England · Immigrated 1884 (16 yrs. in U.S.) · Saleslady, Dry Goods
 - Dalton, William W. (Son): Male · White · Born Jan. 1887 (Age 13) · Born Massachusetts · At School
 - Dalton, Verna G. (Daughter): Female · White · Born Oct. 1898 (Age 1) · Born Massachusetts
 - Bradbury, Wm. (Boarder): Male · White · Born Dec. 1876 (Age 23) · Born England · Immigrated 1899 · Salesman, Hats`,
@@ -181,11 +181,11 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
 
 ### HOUSEHOLD MEMBERS (LINES 60–65)
 - Wormell, William C. (Head): Male · White · Born Feb. 1839 (Age 61) · Married 33 yrs. · Born Germany (parents Germany) · Immigrated 1860 (Naturalized) · Mariner
-- Wormell, Elizabeth (Wife): Female · White · Born June 1841 [1848] (Age 58) · Married 33 yrs. · 6 children born, 6 living · Born Canada Eng. (Father England, Mother Canada Eng.) · Immigrated 1865
+- Wormell, Elizabeth (Wife): Female · White · Born June 1841 (Age 58) · Married 33 yrs. · 6 children born, 6 living · Born Canada Eng. (Father England, Mother Canada Eng.) · Immigrated 1865
 - Wormell, Isabelle H. (Daughter): Female · White · Born May 1872 (Age 28) · Born Massachusetts
 - Wormell, Maud E. (Daughter): Female · White · Born Apr. 1875 (Age 25) · Born Massachusetts
 - Wormell, Avard L. (Son): Male · White · Born May 1879 (Age 21) · Born Massachusetts · Brass Polisher
-- Wormell, Frederick W. (Son): Male · White · Born Jan. 1882 [Jan. 7, 1881] (Age 18) · Born Massachusetts · Messenger`
+- Wormell, Frederick W. (Son): Male · White · Born Jan. 1882 (Age 18) · Born Massachusetts · Messenger`
   };
 
   // =========================================================================
@@ -297,7 +297,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       summary: 'Edward Paul Nacios, born September 12, 1948 in Scranton, Pennsylvania, son of William A. Nacios and Julia "Jule L." (Sakosky) Nacios; brother of William P. Nacios. Married Gail Wormelle and resided in Chapel Hill, North Carolina.',
       tidbits: [
         {
-          title: 'Scranton & Chapel Hill Links Verified',
+          title: 'Scranton and Chapel Hill references',
           text: 'Independently confirmed in both his mother Jule L. Nacios’s March 2008 Scranton Times obituary ("Edward P. Nacios of Chapel Hill, N.C.") and his brother-in-law Phil Wormelle’s March 2010 Falmouth obituary.',
           confidence: 'verified'
         }
@@ -311,6 +311,10 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     // --- Gen 2 (Pink: Wormelle & Phillips) ---
     {
       id: 'frederick-wormelle-jr',
+      nextLookups: [
+        "Obtain the 1916 Brockton and Stoughton birth returns and the couple’s Massachusetts marriage entry. Compare both sets of parents."
+      ],
+      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
       name: 'Frederick Walter Wormelle Jr.',
       dates: 'Apr. 16, 1916 – Dec. 20, 1999',
       birthYear: 1916,
@@ -319,23 +323,23 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Falmouth, MA',
       branch: 'wormelle',
       generation: 2,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Cape Cod marine & restaurant entrepreneur; can-opener inventor',
       summary: 'Born April 16, 1916 in Brockton, Plymouth County, Massachusetts (Brockton HS Class of 1934); died December 20, 1999 in Falmouth, Cape Cod. Moved to Falmouth with wife Beatrice Phillips around 1939, operating Falmouth Marine Railways and building The Flying Bridge Restaurant in 1958.',
       tidbits: [
         {
           title: 'Built Cape Cod’s Iconic Flying Bridge Restaurant (1958)',
           text: 'The Wormelle family built The Flying Bridge Restaurant on Falmouth Harbor in 1958 and operated Falmouth Marine Railways — turning Falmouth Harbor hospitality and marine services into a decades-long family enterprise.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Patent Holder',
           text: 'Named inventor on U.S. patent filings for mechanical container/can-opener tooling in mid-20th-century Massachusetts.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Middle Name Carries English Grandfather',
-          text: 'His middle name "Walter" honors his maternal grandfather, English-born Brockton hatter Walter Dalton.',
+          text: 'Walter also appears as the name of Edith’s father on her marriage return. No reason for the naming is given.',
           confidence: 'strong-lead'
         }
       ],
@@ -348,6 +352,10 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     },
     {
       id: 'beatrice-phillips',
+      nextLookups: [
+        "Obtain the 1916 Brockton and Stoughton birth returns and the couple’s Massachusetts marriage entry. Compare both sets of parents."
+      ],
+      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
       name: 'Beatrice Hall Phillips',
       maidenName: 'Phillips',
       nicknames: ['Bea'],
@@ -358,14 +366,14 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Falmouth, MA',
       branch: 'wormelle',
       generation: 2,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Daughter of golf-spike industrialist Fred C. Phillips; Falmouth matriarch',
       summary: 'Born January 8, 1916 in Stoughton, Norfolk County, Massachusetts, daughter of Frederick Camille "Fred" Phillips and Ethel Alice Pratt. Married Frederick Walter Wormelle Jr. around 1939 in Wareham, Massachusetts, raising four children on Cape Cod before passing away June 14, 1998 in Falmouth.',
       tidbits: [
         {
           title: 'Middle Name Preserves Hall Lineage',
           text: 'Beatrice’s middle name "Hall" honors her paternal grandmother Viola Hall, linking the family into John Lisle’s Hall Families of New England database.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       sources: [
@@ -385,22 +393,32 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Pennsylvania',
       branch: 'nacios',
       generation: 2,
-      status: 'verified',
+      status: 'conflict',
       tagline: 'Dickinson School of Law student (1940 WWII Draft Card), USF&G Superintendent & Scranton Watson St. patriarch',
-      summary: 'Born July 11, 1912 in Throop, Lackawanna County, Pennsylvania, son of Polish-born anthracite miner William "Vincenty" Nacios Sr. and Mary Domislawska (verified across the 1930 and 1940 Throop Censuses). Attended the Dickinson School of Law in Carlisle, Pennsylvania (confirmed on his 1940 WWII Draft Registration Card while working as a waiter alongside wife Julia, a PA Dept. of Public Assistance file clerk), rose to serve as a Superintendent of the United States Fidelity & Guaranty Co. (USF&G — verified by his father’s Feb. 21, 1960 Scrantonian Tribune obituary), lived at 1258 Watson Street in Scranton (St. Ann’s Basilica Parish) raising sons William P. and Edward P. Nacios, and passed away December 26, 1993.',
+      summary: 'William’s signed card reports July 11, 1912 in Throop, names wife Juel L. and lists him as a Dickinson School of Law student. The 1940 schedule records a waiter. The 1960 obituary of his father describes him as a United States Fidelity & Guaranty superintendent.',
       tidbits: [
         {
           title: 'Dickinson School of Law (1940 Draft Card) & USF&G Superintendent (1960 Obit)',
-          text: 'His 1940 WWII Draft Registration Card proves both his exact birth date (July 11, 1912, Throop, PA) and enrollment at the Dickinson School of Law in Carlisle, PA (while working as a restaurant waiter in the 1940 Census as wife Julia worked as a PA Dept. of Public Assistance file clerk). His father’s February 21, 1960 Scrantonian Tribune obituary reveals his adult career: Superintendent of the United States Fidelity & Guaranty Co. (USF&G) residing at 1258 Watson Street in Scranton.',
+          text: 'William reported July 11, 1912 and Dickinson School of Law on the draft card. The census records his employment as a waiter. His father’s 1960 obituary describes his later employment with United States Fidelity & Guaranty.',
           confidence: 'verified'
         },
         {
-          title: '1930 & 1940 Throop Censuses Bridge Three Generations',
-          text: 'Both the 1930 Census (110 Bellman St., Throop, with parents William Sr. & Mary) and 1940 Census (Throop household with widowed father William Sr. and wife Julia) directly verify his parentage and marriage.',
+          title: 'Two generations at 110 Bellman Street',
+          text: 'William appears at 17 with William and Mary in 1930. In 1940 the younger William and Julia are both listed as 29. His draft card gives age 28 and a July 1912 birth.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/william-nacios-sr-1960-pa-death-cert.jpg',
+          thumb: 'sources/thumbs/william-nacios-sr-1960-pa-death-cert.jpg',
+          title: 'William Nacios Sr. — Feb. 20, 1960 Pennsylvania Certificate of Death',
+          year: 1960,
+          type: 'death',
+          citation: 'Pennsylvania, Death Certificates, 1906–1970 — Scranton, Lackawanna County (Feb. 20, 1960)',
+          notes: 'Records death on Feb. 20, 1960 in Scranton, PA (1258 Watson St.), occupation retired mineworker, and burial at St. Anthony’s Cemetery, Dickson City.',
+          transcript: TR['william-nacios-sr-1960-pa-death-cert.jpg']
+        },
         {
           file: 'sources/william-nacios-jr-1940-wwii-draft.jpg',
           thumb: 'sources/thumbs/william-nacios-jr-1940-wwii-draft.jpg',
@@ -408,7 +426,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
           year: 1940,
           type: 'military',
           citation: 'U.S., WWII Draft Registration Cards for Young Men, 1940–1947 — Pennsylvania (NARA / Ancestry)',
-          notes: 'Proves exact July 11, 1912 birth in Throop, PA, middle name Anthony, and enrollment as a student at Dickinson School of Law in Carlisle, PA.',
+          notes: 'The signed card gives the middle name Anthony, July 11, 1912 in Throop and Dickinson School of Law in Carlisle.',
           transcript: TR['william-nacios-jr-1940-wwii-draft.jpg']
         },
         {
@@ -443,9 +461,9 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
           transcript: TR['william-nacios-1940-census.jpg']
         }
       ],
-      chartNotes: 'All former gaps RESOLVED: exact July 11, 1912 Throop, PA DOB, Dickinson School of Law attendance, USF&G Superintendent career, parents William "Vincenty" Nacios Sr. & Mary Domislawska, spouse Julia Sakosky, and Dec. 26, 1993 death all verified via 1930–1940 censuses, 1940 WWII Draft Card, 1960 Scrantonian Tribune obit, and Jule’s 2008 obituary.',
+      chartNotes: 'The 1940 age differs from the birth date on the signed card. Check a Pennsylvania birth entry and school enrollment records.',
       nextLookups: [
-        'Archive Dickinson School of Law (Penn State Dickinson Law) alumni directory entry and USF&G career notices.'
+        "Look for a Throop birth return and baptism in 1910–12. Compare both parents, address and date with William’s signed 1940 registration."
       ],
       sources: [
         { label: 'The Scrantonian Tribune — William Nacios Sr. Obituary (Feb. 21, 1960, p. 19)', url: 'https://www.newspapers.com/image/529356087/?article=411f247e-26fb-4a97-b8d7-a021d5c3cbf5' },
@@ -457,7 +475,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       id: 'julia-sakosky',
       name: 'Julia "Jule L." Sakosky',
       maidenName: 'Sakosky',
-      nicknames: ['Jule', 'Julianne'],
+      nicknames: ['Jule', 'Juel', 'Julianne'],
       dates: '1912 – Mar. 16, 2008',
       birthYear: 1912,
       deathYear: 2008,
@@ -465,22 +483,32 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Philadelphia, PA',
       branch: 'nacios',
       generation: 2,
-      status: 'verified',
+      status: 'conflict',
       tagline: 'PA Commonwealth bookkeeper; chart misspelled maiden name as "Sukovsky"',
-      summary: 'Daughter of Michael Sakosky (1872–1926) and Theresa Pendel (1883–1955), one of eight children raised in Throop/Scranton, PA. Educated at St. Anthony’s School in Throop, married William Anthony Nacios Jr. (1940 Throop Census — working as a File Clerk for the PA Dept. of Public Assistance while William attended law school), member of St. Ann’s Basilica Parish on Watson Street in Scranton, and bookkeeper for the Commonwealth of Pennsylvania before retiring. Died March 16, 2008 at Sacred Heart Manor in Philadelphia at age 95; interred at St. John the Baptist Cemetery in Throop.',
+      summary: 'Julia appears as William’s wife in the 1940 household at 110 Bellman Street. His card spells her first name Juel. The schedule gives age 29, inconsistent with a 1912 birth.',
       tidbits: [
         {
-          title: 'Two Chart Errors Fixed (Maiden Name & Likely Copied Birthday)',
-          text: 'FamilySearch confirms her family surname was Sakosky (not "Sukovsky"). Her death at age 95 on March 16, 2008 mathematically proves a 1912 birth year — however, her mother Theresa Pendel’s verified birthday is June 23, 1883, suggesting the chart’s 06/23/1912 may have copied 06/23 from mother to daughter.',
-          confidence: 'verified'
+          title: 'Julia’s name and date require a birth entry',
+          text: 'The census and draft card do not give her maiden name. A birth registration and a marriage record are needed to verify the spelling and exact date.',
+          confidence: 'strong-lead'
         },
         {
           title: 'Sister Link Independently Confirmed',
           text: 'FamilySearch lists sister Mary Gloria Sakosky (1914–2007), independently confirmed by Mary Visotski’s April 3, 2007 obituary (age 92, buried St. Anthony Cemetery, Dickson City), which names surviving sister "Jule Nacios."',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       documents: [
+        {
+          file: 'sources/william-nacios-jr-1940-wwii-draft.jpg',
+          thumb: 'sources/thumbs/william-nacios-jr-1940-wwii-draft.jpg',
+          title: 'William Anthony Nacios Jr. — 1940 WWII Draft Card (Dickinson School of Law)',
+          year: 1940,
+          type: 'military',
+          citation: 'U.S., WWII Draft Registration Cards for Young Men, 1940–1947 — Pennsylvania (NARA / Ancestry)',
+          notes: 'The signed card gives the middle name Anthony, July 11, 1912 in Throop and Dickinson School of Law in Carlisle.',
+          transcript: TR['william-nacios-jr-1940-wwii-draft.jpg']
+        },
         {
           file: 'sources/william-nacios-1940-census.jpg',
           thumb: 'sources/thumbs/william-nacios-1940-census.jpg',
@@ -492,9 +520,9 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
           transcript: TR['william-nacios-1940-census.jpg']
         }
       ],
-      chartNotes: 'Chart misspelled maiden name as "Julianne Sukovsky" (verified as Julia Sakosky / Jule L. Nacios). Flag 06/23 birthday for check against mother Theresa Pendel’s June 23, 1883 DOB.',
+      chartNotes: 'Compare the spouse’s entry on William’s card with Julia on the census. The chart year is provisional.',
       nextLookups: [
-        'Check Jule L. Nacios’s 2008 SSDI entry or 1912 PA birth certificate to verify whether she truly shared her mother’s June 23 birthday.'
+        "Compare the Throop birth and baptismal registers for Julia or Jule Sakosky in 1910–12 with the bride’s details on her marriage return."
       ],
       sources: [
         { label: '1940 U.S. Federal Census (Throop, Lackawanna Co., PA)', url: 'https://www.ancestry.com/' },
@@ -505,6 +533,10 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     },
     {
       id: 'mary-visotski',
+      nextLookups: [
+        "Compare the Sakosky baptisms in Throop with the civil marriage and the parents’ Pennsylvania death certificates. Search surname variants before assigning a European parish."
+      ],
+      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
       name: 'Mary Gloria Sakosky',
       maidenName: 'Sakosky',
       nicknames: ['Mary Visotski'],
@@ -515,19 +547,19 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Pennsylvania',
       branch: 'nacios',
       generation: 2,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Sister of Jule Nacios; obituary bridge confirming the Sakosky family',
       summary: 'Daughter of Michael Sakosky and Theresa Pendel, born c. 1914 in Throop, Lackawanna County, Pennsylvania. Married Edward Visotski and resided in Dickson City and Throop before passing away April 3, 2007 at age 92; buried at St. Anthony Cemetery in Dickson City.',
       tidbits: [
         {
           title: 'Key Genealogical Rosetta Stone',
           text: 'Her April 2007 obituary explicitly names surviving sister "Jule Nacios" and daughter Theresa Zack (named for mother Theresa Pendel), locking together Jule L. Nacios and FamilySearch’s Michael Sakosky × Theresa Pendel household.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Conflation Guard',
           text: 'Distinct from an unrelated Mary (Krulewicz) Visotski (1921–2022, wife of Gustav Visotski) who also had Lackawanna County Polish roots.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       sources: [
@@ -546,9 +578,9 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       birthPlace: 'East Boston, MA',
       branch: 'wormelle',
       generation: 3,
-      status: 'verified',
+      status: 'conflict',
       tagline: 'Brockton optometrist (126 Main St.) born in East Boston; married Edith Emily Dalton Aug. 30, 1904',
-      summary: 'Born January 7, 1881 in East Boston (Suffolk County), Massachusetts, recorded at birth as Charles Frederick William Wormell — youngest son of Prussian-born mariner William Charles Wormell and Nova Scotia-born Elizabeth Rachel Lawley. Settled in Brockton, where he married English-born Edith Emily Dalton on August 30, 1904 (Massachusetts Vital Marriage Return) and practiced as an Optometrist at 126 Main Street, Brockton (1918 WWI Draft Registration Card).',
+      summary: 'His 1904 Brockton return gives Boston as birthplace and 23 as his age. He reported January 7, 1881 when registering in 1918, and identified his wife Edith and his optometry practice. The 1900 census gives January 1882.',
       tidbits: [
         {
           title: 'Brockton Optometrist (1918 WWI Draft Card) & 1904 Marriage to Edith Dalton',
@@ -567,6 +599,16 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
         }
       ],
       documents: [
+        {
+          file: 'sources/william-wormell-1900-census.jpg',
+          thumb: 'sources/thumbs/william-wormell-1900-census.jpg',
+          title: 'William C. & Elizabeth Wormell (Boston Ward 1) — 1900 U.S. Census',
+          year: 1900,
+          type: 'census',
+          citation: '1900 U.S. Federal Census, Boston Ward 1 (East Boston), Suffolk County, MA (NARA)',
+          notes: 'William and Elizabeth appear with four children. The census reports Germany and English Canada as their respective birthplaces.',
+          transcript: TR['william-wormell-1900-census.jpg']
+        },
         {
           file: 'sources/wormelle-dalton-1904-ma-marriage.jpg',
           thumb: 'sources/thumbs/wormelle-dalton-1904-ma-marriage.jpg',
@@ -588,9 +630,9 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
           transcript: TR['frederick-wormelle-1918-wwi-draft.jpg']
         }
       ],
-      chartNotes: 'Chart entry (East Boston, MA, 1881) verified via Jan. 7, 1881 birth, Aug. 30, 1904 Brockton marriage to Edith Emily Dalton, and 1918 WWI Draft Card (Optometrist, 126 Main St., Brockton).',
+      chartNotes: 'The signed draft card and marriage age favor 1881. Check the Boston birth register for exact date and recorded given names.',
       nextLookups: [
-        'Locate Frederick W. Wormelle Sr.’s exact Massachusetts death date and burial plot (Brockton / Cape Cod).'
+        "Check Boston birth registers for January 1881 and January 1882 under Wormell and Wormelle. Compare both parents with marriage no. 347 in Brockton."
       ],
       sources: [
         { label: 'Massachusetts Marriage Return (Brockton, Aug. 30, 1904) & 1918 WWI Draft Card', url: 'https://www.ancestry.com/' },
@@ -608,16 +650,26 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       branch: 'wormelle',
       generation: 3,
       status: 'verified',
-      tagline: 'Born May 1883 in Leicester, England (1883 vs. 1884 conflict RESOLVED!), emigrated 1884 & married Frederick W. Wormelle in Brockton (1904)',
-      summary: 'First-born child of Walter Dalton (hatter from Newark-on-Trent) and Emma Bradbury (from Bedworth, Warwickshire). Primary English civil registration (GRO Birth Index, Apr–Jun 1883, Leicester, Vol. 7a, p. 234) and the 1900 Brockton, MA Census (May 1883, immigration year 1884) conclusively confirm her birth in May 1883 in Leicester, England and emigration to Massachusetts in 1884. Married Brockton optometrist Frederick W. Wormelle Sr. on August 30, 1904 in Brockton (Massachusetts Marriage Return).',
+      tagline: 'Leicester-born daughter of Walter Dalton and Emma Bradbury',
+      summary: 'The 1900 census places Edith in Brockton, aged 17, working in dry goods. The 1904 marriage return names her parents and gives Leicester as her birthplace.',
       tidbits: [
         {
-          title: '1883 vs. 1884 Discrepancy 100% RESOLVED (May 1883 Confirmed!)',
-          text: 'Three independent primary records settle the old one-year discrepancy in favor of the family chart’s 1883 date: the England & Wales GRO Birth Index (Apr–Jun 1883, Leicester, Vol. 7a, p. 234), the 1900 U.S. Census (birth May 1883, immigrated 1884), and her August 30, 1904 Brockton marriage return naming parents Walter Dalton and Emma Bradbury — correcting the Dalton Genealogical Society’s off-by-one 1884 estimate.',
+          title: 'Birth year and immigration year',
+          text: 'The 1900 schedule distinguishes the May 1883 birth from the 1884 immigration entry. Edith gave age 21 on her marriage return.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/frederick-wormelle-1918-wwi-draft.jpg',
+          thumb: 'sources/thumbs/frederick-wormelle-1918-wwi-draft.jpg',
+          title: 'Frederick William Wormelle — 1918 WWI Draft Card (Optometrist, Brockton, MA)',
+          year: 1918,
+          type: 'military',
+          citation: 'U.S., World War I Draft Registration Cards, 1917–1918 — Brockton, MA (NARA)',
+          notes: 'Documents Jan. 7, 1881 birth and career as an Optometrist practicing at 126 Main St., Brockton, MA.',
+          transcript: TR['frederick-wormelle-1918-wwi-draft.jpg']
+        },
         {
           file: 'sources/wormelle-dalton-1904-ma-marriage.jpg',
           thumb: 'sources/thumbs/wormelle-dalton-1904-ma-marriage.jpg',
@@ -639,7 +691,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
           transcript: TR['edith-dalton-1900-census.jpg']
         }
       ],
-      chartNotes: 'Former 1883 vs. 1884 conflict RESOLVED: GRO Birth Index (Q2 1883, Leicester, Vol. 7a, p. 234), 1900 Census (May 1883, immig. 1884), and Aug. 30, 1904 Brockton marriage return all confirm May 1883.',
+      chartNotes: 'The Brockton census and marriage entry agree on an 1883 birth. Seek the Leicester civil entry for the day.',
       nextLookups: [
         'Locate Edith Emily (Dalton) Wormelle’s Massachusetts death date and burial record.'
       ],
@@ -651,6 +703,10 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     },
     {
       id: 'frederick-phillips',
+      nextLookups: [
+        "Check the 1883 Stoughton and 1884 Wilbraham birth registers against the parents named on the Massachusetts Phillips–Pratt marriage return."
+      ],
+      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
       name: 'Frederick Camille "Fred" Phillips',
       nicknames: ['Fred'],
       dates: 'July 16, 1884 – May 7, 1963',
@@ -660,14 +716,14 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Fort Lauderdale, FL',
       branch: 'wormelle',
       generation: 3,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Founder of F.C. Phillips, Inc. (1911–2020) — "The Spike of Champions" golf spikes',
       summary: 'Born July 16, 1884 in North Wilbraham, Massachusetts, son of barber Moses Phillips and Viola Hall. Orphaned young (losing his father at ~3 and mother at ~15), he rose to become a prominent Stoughton industrialist. Founded F.C. Phillips, Inc. on December 16, 1911; married Ethel Alice Pratt on July 18, 1914; died May 7, 1963 in Fort Lauderdale, Florida.',
       tidbits: [
         {
           title: '"The Spike of Champions" — A 108-Year Manufacturing Empire',
           text: 'F.C. Phillips, Inc. on Washington Street in Stoughton produced precision screw-machine parts (including Ford Model A components) and became world-famous for removable steel golf shoe spikes with proprietary cam-lock wrenches. The company operated for over a century before closing in early 2020.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       sources: [
@@ -678,6 +734,10 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     },
     {
       id: 'ethel-pratt',
+      nextLookups: [
+        "Check the 1883 Stoughton and 1884 Wilbraham birth registers against the parents named on the Massachusetts Phillips–Pratt marriage return."
+      ],
+      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
       name: 'Ethel Alice Pratt',
       maidenName: 'Pratt',
       dates: 'July 19, 1883 – Dec. 14, 1966',
@@ -687,14 +747,14 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Fort Lauderdale, FL',
       branch: 'wormelle',
       generation: 3,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'One of 12 surviving Pratt children featured in a 1903 Boston Globe profile',
       summary: 'Born July 19, 1883 in Stoughton, Norfolk County, Massachusetts, seventh of twelve surviving children of Civil War veteran and Stoughton Selectmen Chair George William Pratt and Clara Isabelle "Carrie" Pierce. Married Stoughton manufacturer Fred C. Phillips on July 18, 1914; died December 14, 1966 in Fort Lauderdale, Florida.',
       tidbits: [
         {
           title: 'Featured in the March 1903 Boston Globe',
           text: 'Because all twelve children of George and Carrie Pratt survived to adulthood in Stoughton — an extraordinary rarity in the late 19th century — The Boston Globe profiled the family in March 1903.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       sources: [
@@ -708,16 +768,16 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       id: 'william-nacios-sr',
       name: 'William "Vincenty" Nacios Sr.',
       nicknames: ['Vincenty Nacios', 'Wincenty Nacios'],
-      dates: 'c. Dec. 20, 1878 – Feb. 20, 1960',
-      birthYear: 1878,
+      dates: 'c. 1880 – Feb. 20, 1960',
+      birthYear: 1880,
       deathYear: 1960,
       birthPlace: 'Poland (partitioned)',
       deathPlace: 'Scranton, PA',
       branch: 'nacios',
       generation: 3,
-      status: 'verified',
-      tagline: 'Polish-born anthracite mineworker (>54 yrs. in Throop, oldest member of St. Anthony’s Church); died Feb. 20, 1960 in Scranton',
-      summary: 'Born circa December 20, 1878 in partitioned Poland as Vincenty / Wincenty Nacios (anglicized in Pennsylvania as William Nacios; emigrated c. 1906). Resided in Throop, Lackawanna County, Pennsylvania for more than 54 years (110 Bellman Street) with Polish-born wife Mary Domislawska (1914 PA birth cert of daughter Anna, 1930 & 1940 Throop Censuses), worked his career as an anthracite mineworker, and became one of the oldest members of St. Anthony’s Church in Throop. Moved a year before his death to live with son William Nacios Jr. (USF&G Superintendent) at 1258 Watson Street in Scranton, passed away February 20, 1960 (survived by son William Jr., two grandchildren, and sister Mrs. Julie Ann Sienkiewicz in Poland), and rests at St. Anthony’s Cemetery in Dickson City.',
+      status: 'conflict',
+      tagline: 'Polish-born Throop mineworker, later of Scranton',
+      summary: 'The 1914 return gives William’s age as 34, the 1930 census 50 and the 1940 census 59. The 1960 certificate instead gives 1883 and age 77. He died at 1258 Watson Street in Scranton, where his son was the informant.',
       tidbits: [
         {
           title: '1960 Scrantonian Tribune Obit: >54 Years in Throop & Sister Julie Ann Sienkiewicz in Poland!',
@@ -725,13 +785,13 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
           confidence: 'verified'
         },
         {
-          title: 'SOLVED: "Vincenty Nacios" = William Nacios Sr. (1930 & 1960 PA Death Certs)!',
-          text: 'Primary Pennsylvania vital certificates crack the Polish given-name mystery wide open: wife Mary’s November 11, 1930 PA Death Certificate explicitly names her husband as "Vincenty Nacios," while his own February 20, 1960 PA Certificate of Death records William Nacios Sr. (retired mineworker, 1258 Watson St., Scranton; buried St. Anthony’s Cemetery, Dickson City).',
-          confidence: 'verified'
+          title: 'Vincenty and William at 110 Bellman Street',
+          text: 'Mary’s certificate names Vincenty Nacios as husband and informant. William appears at the same address with Mary in the census. The address supports the identification but gives no original Polish spelling.',
+          confidence: 'strong-lead'
         },
         {
           title: 'Throop & Scranton Anthracite Household Proven Across 1914–1960',
-          text: 'Daughter Anna’s December 26, 1914 PA Birth Certificate, the 1930 Census (110 Bellman St., Throop), and the 1940 Census (widowed William Sr. alongside son William Jr. and daughter-in-law Julia) link the entire family cleanly across three generations.',
+          text: 'The birth certificate, 1930 schedule and 1940 schedule all give 110 Bellman Street. Anna’s form gives Russia for both parents. The 1930 schedule gives Poland.',
           confidence: 'verified'
         }
       ],
@@ -744,7 +804,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
           type: 'newspaper',
           citation: 'The Scrantonian Tribune (Scranton, PA), Feb. 21, 1960, p. 19 (Newspapers.com)',
           sourceUrl: 'https://www.newspapers.com/image/529356087/?article=411f247e-26fb-4a97-b8d7-a021d5c3cbf5',
-          notes: 'Confirms >54 years in Throop, oldest member of St. Anthony’s Church, son William Jr. (USF&G superintendent), and surviving sister Mrs. Julie Ann Sienkiewicz in Poland.',
+          notes: 'The notice calls William one of the oldest members of St. Anthony’s and names his son and sister Julie Ann Sienkiewicz in Poland.',
           transcript: TR['william-nacios-sr-1960-scranton-obit.jpg']
         },
         {
@@ -754,7 +814,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
           year: 1960,
           type: 'death',
           citation: 'Pennsylvania, Death Certificates, 1906–1970 — Scranton, Lackawanna County (Feb. 20, 1960)',
-          notes: 'Proves exact Feb. 20, 1960 death in Scranton, PA (1258 Watson St.), occupation retired mineworker, and burial at St. Anthony’s Cemetery, Dickson City.',
+          notes: 'Records death on Feb. 20, 1960 in Scranton, PA (1258 Watson St.), occupation retired mineworker, and burial at St. Anthony’s Cemetery, Dickson City.',
           transcript: TR['william-nacios-sr-1960-pa-death-cert.jpg']
         },
         {
@@ -764,7 +824,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
           year: 1930,
           type: 'death',
           citation: 'Pennsylvania, Death Certificates, 1906–1970 — Throop, Lackawanna County (Nov. 11, 1930)',
-          notes: 'Names husband using his original Polish given name "Vincenty Nacios" at 110 Bellman St., Throop, PA.',
+          notes: 'Names Vincenty Nacios as husband and informant at 110 Bellman Street.',
           transcript: TR['mary-domislawska-nacios-1930-pa-death-cert.jpg']
         },
         {
@@ -794,13 +854,13 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
           year: 1914,
           type: 'birth',
           citation: 'Pennsylvania, Birth Certificates, 1906–1914 — Throop, Lackawanna County (Dec. 26, 1914)',
-          notes: 'Primary PA birth certificate of daughter Anna Nacios documenting the Polish-born Nacios parents in Throop.',
+          notes: 'Anna’s parents William and Mary are both listed as born in Russia. The later census gives Poland.',
           transcript: TR['anna-nacios-1914-pa-birth-cert.jpg']
         }
       ],
-      chartNotes: 'Former open gap 100% RESOLVED via Feb. 21, 1960 Scrantonian Tribune obituary, 1960 & 1930 PA Death Certificates, 1914 PA Birth Certificate, and 1930–1940 Throop Censuses: Polish given name Vincenty/Wincenty Nacios, immigrated 1906, >54 yrs in Throop, surviving sister Mrs. Julie Ann Sienkiewicz (Poland), died Feb. 20, 1960, buried St. Anthony’s Cem. Dickson City.',
+      chartNotes: 'Birth year is estimated from census ages. The death record gives 1883. Compare a naturalization petition and passenger list before assigning a village.',
       nextLookups: [
-        'Locate 1906 passenger arrival manifest or naturalization petition for Wincenty/Vincenty Nacios (and sister Julie Ann Sienkiewicz) to pinpoint his exact home village in Russian-partitioned Poland.'
+        'Search Lackawanna County naturalization petitions under William, Vincenty and Wincenty. Match the port and ship to the manifest near 1906 and check last residence and family contact.'
       ],
       sources: [
         { label: 'The Scrantonian Tribune Obituary — William Nacios Sr. (Feb. 21, 1960, p. 19)', url: 'https://www.newspapers.com/image/529356087/?article=411f247e-26fb-4a97-b8d7-a021d5c3cbf5' },
@@ -819,17 +879,27 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Throop, PA',
       branch: 'nacios',
       generation: 3,
-      status: 'verified',
-      tagline: 'Born Aug. 1882 Poland, daughter of Joseph Domislawski — 1930 PA Death Cert 100% proves Domislawska maiden surname!',
-      summary: 'Born August 1882 in partitioned Poland, proven daughter of Joseph Domislawski (November 11, 1930 Pennsylvania Certificate of Death — 100% confirming the Polish maiden surname Domisławska!). Married Polish-born anthracite miner William "Vincenty" Nacios Sr., lived at 110 Bellman Street in Throop, Lackawanna County, Pennsylvania (1914 PA birth cert of daughter Anna & 1930 Census), passed away November 11, 1930 at age 48, and rests at St. Anthony’s Cemetery in Dickson City.',
+      status: 'conflict',
+      tagline: 'Mary Nacios of Throop, daughter of Joseph according to the 1930 death record',
+      summary: 'Mary’s death record gives August 1882 and age 48. The 1930 census gives 53 and Anna’s 1914 birth record gives 30. Her father’s surname appears to read Domislawski. Domislawska is an inferred form, and the 1960 certificate gives another surname for William’s spouse.',
       tidbits: [
         {
-          title: '100% RESOLVED: Father Joseph Domislawski Proves "Domislawska" vs. "Metupski / Nertupska"!',
-          text: 'Her November 11, 1930 Pennsylvania Certificate of Death (110 Bellman St., Throop, PA; age 48; buried St. Anthony’s Cemetery) explicitly names her father as Joseph Domislawski and her husband as Vincenty Nacios — conclusively vindicating the family chart’s maiden surname Domislawska and settling all conflicting transcriptions ("Metupski" / "Nertupska").',
-          confidence: 'verified'
+          title: 'Comparing surname evidence',
+          text: 'The 1914 return fills the maiden-name space with Mary Nacios. The 1930 return gives her father’s name. Check the church marriage register for Mary’s own maiden name and birthplace.',
+          confidence: 'conflict'
         }
       ],
       documents: [
+        {
+          file: 'sources/william-nacios-sr-1960-pa-death-cert.jpg',
+          thumb: 'sources/thumbs/william-nacios-sr-1960-pa-death-cert.jpg',
+          title: 'William Nacios Sr. — Feb. 20, 1960 Pennsylvania Certificate of Death',
+          year: 1960,
+          type: 'death',
+          citation: 'Pennsylvania, Death Certificates, 1906–1970 — Scranton, Lackawanna County (Feb. 20, 1960)',
+          notes: 'Records death on Feb. 20, 1960 in Scranton, PA (1258 Watson St.), occupation retired mineworker, and burial at St. Anthony’s Cemetery, Dickson City.',
+          transcript: TR['william-nacios-sr-1960-pa-death-cert.jpg']
+        },
         {
           file: 'sources/mary-domislawska-nacios-1930-pa-death-cert.jpg',
           thumb: 'sources/thumbs/mary-domislawska-nacios-1930-pa-death-cert.jpg',
@@ -837,7 +907,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
           year: 1930,
           type: 'death',
           citation: 'Pennsylvania, Death Certificates, 1906–1970 — Throop, Lackawanna County (Nov. 11, 1930)',
-          notes: 'Proves Aug. 1882 Poland birth, Nov. 11, 1930 death at 110 Bellman St. Throop (age 48), burial at St. Anthony’s Cemetery, husband Vincenty Nacios, and father Joseph Domislawski.',
+          notes: 'Mary died November 11, 1930, age 48 according to the return. The informant gives Poland for Mary and her father.',
           transcript: TR['mary-domislawska-nacios-1930-pa-death-cert.jpg']
         },
         {
@@ -861,9 +931,9 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
           transcript: TR['anna-nacios-1914-pa-birth-cert.jpg']
         }
       ],
-      chartNotes: 'Former open gap 100% RESOLVED: Nov. 11, 1930 PA Death Certificate proves exact dates (Aug. 1882 Poland – Nov. 11, 1930, 110 Bellman St. Throop, age 48, St. Anthony’s Cem.), husband Vincenty Nacios, and father Joseph Domislawski.',
+      chartNotes: 'Birth year and maiden name remain disputed. The death certificate supplies the displayed month and year.',
       nextLookups: [
-        'Trace father Joseph Domislawski’s Polish parish of origin via passenger arrival records.'
+        'Search St. Anthony’s marriage register and baptismal entries for William and Anna at 110 Bellman Street, then match a passenger entry near 1908.'
       ],
       sources: [
         { label: 'Pennsylvania Certificate of Death — Mary (Domislawska) Nacios (Nov. 11, 1930)', url: 'https://www.ancestry.com/' },
@@ -872,6 +942,9 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     },
     {
       id: 'michael-sakosky',
+      nextLookups: [
+        "Compare the Sakosky baptisms in Throop with the civil marriage and the parents’ Pennsylvania death certificates. Search surname variants before assigning a European parish."
+      ],
       name: 'Michael Sakosky',
       dates: 'c. 1872 – 1926',
       birthYear: 1872,
@@ -880,23 +953,26 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Throop, PA',
       branch: 'nacios',
       generation: 3,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Throop, PA coal-region patriarch; chart typo spelled surname "Sukovsky"',
       summary: 'Born circa 1872 in Austria-Hungary; married Theresa Pendel around 1901 and settled in Throop, Lackawanna County, Pennsylvania, where they raised eight children (Anna, Veronica "Vera", Margaret, Julia, Mary Gloria, Theresa, Michael, and Joseph). Died circa 1926.',
       tidbits: [
         {
           title: 'Chart Spelling Correction ("Sukovsky" → "Sakosky")',
-          text: 'Verified across FamilySearch family records of all eight Throop-born children that the family used the spelling Sakosky (occasionally Sakovsky), not "Sukovsky."',
-          confidence: 'verified'
+          text: 'reported across FamilySearch family records of all eight Throop-born children that the family used the spelling Sakosky (occasionally Sakovsky), not "Sukovsky."',
+          confidence: 'strong-lead'
         }
       ],
-      chartNotes: 'Chart misspelled surname as "Michael Sukovsky" (verified as Michael Sakosky, c. 1872–1926).',
+      chartNotes: 'Chart misspelled surname as "Michael Sukovsky" (reported as Michael Sakosky, c. 1872–1926).',
       sources: [
         { label: 'Michael Sakosky & Theresa Pendel Family (FamilySearch)', url: 'https://www.familysearch.org/' }
       ]
     },
     {
       id: 'theresa-pendel',
+      nextLookups: [
+        "Compare the Sakosky baptisms in Throop with the civil marriage and the parents’ Pennsylvania death certificates. Search surname variants before assigning a European parish."
+      ],
       name: 'Theresa Pendel',
       maidenName: 'Pendel',
       dates: 'June 23, 1883 – July 23, 1955',
@@ -906,22 +982,22 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Throop, PA',
       branch: 'nacios',
       generation: 3,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Immigrated c. 1900 to Throop, PA; chart had "Peudel" & anachronistic "Czechoslovakia"',
       summary: 'Born June 23, 1883 in Austria-Hungary, daughter of John Joseph Pendel Sr. and Mary Fletcher. Immigrated to the United States around 1900, married Michael Sakosky circa 1901, lived for decades in Throop, Lackawanna County, Pennsylvania, and raised eight children before passing away July 23, 1955.',
       tidbits: [
         {
           title: 'Two Clear Chart Fixes ("Peudel" → "Pendel"; No Czechoslovakia in 1883)',
           text: 'The chart’s "Peudel" is a classic misreading of handwritten "n" as "u" for Pendel. Likewise, Czechoslovakia was not formed until October 1918 — in 1883 her birthplace was the Austro-Hungarian Empire (recorded as "Austria" on FamilySearch, likely in the Slovak/Carpathian region).',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Source of the June 23 Birthday Flag',
-          text: 'Theresa’s verified birthday is June 23, 1883 — identical in month and day to the chart’s 06/23/1912 entry for daughter Julia, suggesting a possible copy-paste slip on the chart.',
+          text: 'Theresa’s reported birthday is June 23, 1883 — identical in month and day to the chart’s 06/23/1912 entry for daughter Julia, suggesting a possible copy-paste slip on the chart.',
           confidence: 'strong-lead'
         }
       ],
-      chartNotes: 'Chart contained two clear errors: "Peudel" (verified Pendel) and "Czechoslovakia, 1883" (anachronistic; Austria-Hungary in 1883).',
+      chartNotes: 'Chart contained two clear errors: "Peudel" (reported Pendel) and "Czechoslovakia, 1883" (anachronistic; Austria-Hungary in 1883).',
       sources: [
         { label: 'Theresa Pendel Profile (FamilySearch)', url: 'https://www.familysearch.org/' }
       ]
@@ -935,13 +1011,13 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       dates: 'Feb. 12, 1839 – Dec. 23, 1908',
       birthYear: 1839,
       deathYear: 1908,
-      birthPlace: 'Prussia, Germany',
+      birthPlace: 'Germany',
       deathPlace: 'Brockton, MA',
       branch: 'wormelle',
       generation: 4,
       status: 'verified',
-      tagline: 'Prussian-born Boston mariner who married a Nova Scotian in 1867',
-      summary: 'Born February 12, 1839 in Prussia (Germany), son of Charles and Anna Wormell/Womell; confirmed born in Germany in both the 1880 and 1900 Boston Ward 1 U.S. Censuses. Worked as a mariner in Boston, married Elizabeth Rachel Lawley on August 22, 1867 in Boston, raised six children, and died December 23, 1908 in Brockton, Massachusetts.',
+      tagline: 'German-born mariner enumerated in Boston in 1900',
+      summary: 'The 1900 return gives February 1839, Germany, arrival in 1860 and occupation mariner. His son’s marriage entry gives William C. as father and Elizabeth R. Lawley as mother.',
       tidbits: [
         {
           title: 'Prussian Mariner in East Boston',
@@ -951,13 +1027,23 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       ],
       documents: [
         {
+          file: 'sources/wormelle-dalton-1904-ma-marriage.jpg',
+          thumb: 'sources/thumbs/wormelle-dalton-1904-ma-marriage.jpg',
+          title: 'Frederick W. Wormelle & Edith Emily Dalton — 1904 Brockton, MA Marriage',
+          year: 1904,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — Brockton, Plymouth County (Aug. 30, 1904)',
+          notes: 'Primary Massachusetts marriage return uniting Frederick W. Wormelle and Edith Emily Dalton on Aug. 30, 1904 in Brockton, confirming parents on both sides.',
+          transcript: TR['wormelle-dalton-1904-ma-marriage.jpg']
+        },
+        {
           file: 'sources/william-wormell-1900-census.jpg',
           thumb: 'sources/thumbs/william-wormell-1900-census.jpg',
           title: 'William C. & Elizabeth Wormell (Boston Ward 1) — 1900 U.S. Census',
           year: 1900,
           type: 'census',
           citation: '1900 U.S. Federal Census, Boston Ward 1 (East Boston), Suffolk County, MA (NARA)',
-          notes: 'Documents German-born William C. Wormell and Nova Scotia-born wife Elizabeth (Lawley) Wormell in East Boston.',
+          notes: 'William and Elizabeth appear with four children. The census reports Germany and English Canada as their respective birthplaces.',
           transcript: TR['william-wormell-1900-census.jpg']
         }
       ],
@@ -968,6 +1054,9 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     },
     {
       id: 'elizabeth-lawley',
+      nextLookups: [
+        "Compare North Sydney baptisms around June 1841 and July 1848 with Elizabeth’s marriage return and the November 1921 Winthrop death register."
+      ],
       name: 'Elizabeth Rachel Lawley',
       maidenName: 'Lawley',
       dates: 'July 1, 1848 – Nov. 8, 1921',
@@ -977,22 +1066,32 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Winthrop, MA',
       branch: 'wormelle',
       generation: 4,
-      status: 'verified',
+      status: 'conflict',
       tagline: 'Cape Breton, Nova Scotia native; matriarch of the Boston/Brockton Wormelles',
-      summary: 'Born July 1, 1848 in North Sydney, Cape Breton, Nova Scotia, Canada, daughter of London-born North Sydney shipbuilder James Lawley (1811–1897) and Isabella Kelly (c. 1816–1881) — and granddaughter of Elizabeth Musgrave (1781–1865), daughter of United Empire Loyalist Bartholomew Musgrave. Married Prussian-born mariner William Charles Wormell in Boston on August 22, 1867 (enumerated together in Boston Ward 1 in 1900); mother of six children (Isabella, Maud, Grace, Blanche, Avard Lawley, and Charles Frederick William); died November 8, 1921 in Winthrop, Massachusetts.',
+      summary: 'The 1904 marriage return names Elizabeth R. Lawley as Frederick’s mother. The 1900 Boston census reports June 1841 and age 58. A baptism and marriage return are needed to test the proposed July 1848 date.',
       tidbits: [
         {
-          title: 'Surname Echoed Across Generations',
-          text: 'Her Cape Breton maiden name Lawley was passed as a middle name to both her son Avard Lawley Wormell (1878) and her great-grandson James Lawley Wormelle.',
+          title: 'Lawley in the Brockton marriage register',
+          text: 'The 1904 return identifies Frederick’s mother as Elizabeth R. Lawley. It does not name her parents.',
           confidence: 'verified'
         },
         {
-          title: 'Maternity Correction Verified (Isabella Kelly, Not Elizabeth Musgrave)',
-          text: 'Her August 22, 1867 Boston marriage record explicitly names her parents as "James and Isabella Lawley." Earlier conflated trees substituted her maternal grandmother Elizabeth Musgrave (1781–1865, age 67 in 1848) for her actual mother, Isabella Kelly (c. 1816–1881).',
-          confidence: 'verified'
+          title: 'Proposed parents James and Isabella',
+          text: 'Check the Boston marriage return for the names of Elizabeth’s parents and a Cape Breton baptism for her mother’s maiden name.',
+          confidence: 'strong-lead'
         }
       ],
       documents: [
+        {
+          file: 'sources/wormelle-dalton-1904-ma-marriage.jpg',
+          thumb: 'sources/thumbs/wormelle-dalton-1904-ma-marriage.jpg',
+          title: 'Frederick W. Wormelle & Edith Emily Dalton — 1904 Brockton, MA Marriage',
+          year: 1904,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — Brockton, Plymouth County (Aug. 30, 1904)',
+          notes: 'Primary Massachusetts marriage return uniting Frederick W. Wormelle and Edith Emily Dalton on Aug. 30, 1904 in Brockton, confirming parents on both sides.',
+          transcript: TR['wormelle-dalton-1904-ma-marriage.jpg']
+        },
         {
           file: 'sources/william-wormell-1900-census.jpg',
           thumb: 'sources/thumbs/william-wormell-1900-census.jpg',
@@ -1013,22 +1112,32 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     {
       id: 'walter-dalton',
       name: 'Walter Dalton',
-      dates: 'b. c. 1854',
-      birthYear: 1854,
-      birthPlace: 'Newark-on-Trent, Nottinghamshire, England',
+      dates: 'b. c. 1855',
+      birthYear: 1855,
+      birthPlace: 'England',
       branch: 'wormelle',
       generation: 4,
       status: 'verified',
-      tagline: 'Nottinghamshire hatter who emigrated to Brockton, MA in 1884',
-      summary: 'Born circa 1854 in Newark-on-Trent, Nottinghamshire, England, son of millwright William Dalton and Mary Ann Noble. Worked as a hatter and mill worker, married Emma Bradbury, and emigrated with Emma and infant daughter Edith Emily (b. May 1883, Leicester) to Brockton, Massachusetts in 1884 (1900 U.S. Census).',
+      tagline: 'English-born mill worker living in Brockton',
+      summary: 'The 1900 schedule gives October 1855 and an immigration year of 1882. Emma and Edith are both listed with 1884. Edith’s marriage return names Walter Dalton and Emma Bradbury as parents.',
       tidbits: [
         {
-          title: 'From Nottinghamshire to Brockton’s Shoe & Hat Boom',
-          text: 'In Brockton — then a booming industrial footwear and hat-making center — Walter continued as a hatter and raised two more U.S.-born children, William Walter (1887) and Verna Galdyson (1898).',
+          title: 'Reading the Brockton household',
+          text: 'Walter’s occupation appears to end in “Mill Weaver.” The boarder Wm. Bradbury is listed as a salesman of hats. No kinship to the boarder is specified.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/wormelle-dalton-1904-ma-marriage.jpg',
+          thumb: 'sources/thumbs/wormelle-dalton-1904-ma-marriage.jpg',
+          title: 'Frederick W. Wormelle & Edith Emily Dalton — 1904 Brockton, MA Marriage',
+          year: 1904,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — Brockton, Plymouth County (Aug. 30, 1904)',
+          notes: 'Primary Massachusetts marriage return uniting Frederick W. Wormelle and Edith Emily Dalton on Aug. 30, 1904 in Brockton, confirming parents on both sides.',
+          transcript: TR['wormelle-dalton-1904-ma-marriage.jpg']
+        },
         {
           file: 'sources/edith-dalton-1900-census.jpg',
           thumb: 'sources/thumbs/edith-dalton-1900-census.jpg',
@@ -1053,21 +1162,31 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       dates: '1859 – 1930',
       birthYear: 1859,
       deathYear: 1930,
-      birthPlace: 'Bedworth, Warwickshire, England',
+      birthPlace: 'England',
       deathPlace: 'Brockton, MA',
       branch: 'wormelle',
       generation: 4,
       status: 'verified',
-      tagline: 'Warwickshire native who crossed the Atlantic to Brockton, MA in 1884 with infant Edith',
-      summary: 'Born in 1859 in Bedworth, Warwickshire, England (Foleshill registration district), daughter of William Bradbury and Emma Beasley. Married Walter Dalton in England, sailed to Massachusetts in 1884 with infant daughter Edith Emily (b. May 1883; 1900 U.S. Census), settled in Brockton, and died there in 1930.',
+      tagline: 'Emma Bradbury, mother of Edith Emily Dalton',
+      summary: 'The 1900 household lists Emma’s birth in March 1859 and arrival in 1884. Edith’s 1904 marriage return supplies Emma’s maiden name.',
       tidbits: [
         {
-          title: 'Birthplace Precision',
-          text: 'The chart lists "Warwick, England" — referring to the county of Warwickshire; Dalton Genealogical Society and WikiTree records pinpoint Bedworth, Warwickshire, and verify her 1930 Brockton death.',
+          title: 'English birthplace',
+          text: 'The census gives England. Seek a civil birth record or baptism before assigning Bedworth.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/wormelle-dalton-1904-ma-marriage.jpg',
+          thumb: 'sources/thumbs/wormelle-dalton-1904-ma-marriage.jpg',
+          title: 'Frederick W. Wormelle & Edith Emily Dalton — 1904 Brockton, MA Marriage',
+          year: 1904,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — Brockton, Plymouth County (Aug. 30, 1904)',
+          notes: 'Primary Massachusetts marriage return uniting Frederick W. Wormelle and Edith Emily Dalton on Aug. 30, 1904 in Brockton, confirming parents on both sides.',
+          transcript: TR['wormelle-dalton-1904-ma-marriage.jpg']
+        },
         {
           file: 'sources/edith-dalton-1900-census.jpg',
           thumb: 'sources/thumbs/edith-dalton-1900-census.jpg',
@@ -1079,7 +1198,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
           transcript: TR['edith-dalton-1900-census.jpg']
         }
       ],
-      chartNotes: 'Chart says "Warwick, England"; verified as Bedworth, Warwickshire, England.',
+      chartNotes: 'Bedworth is a research lead. Compare the marriage record of Walter and Emma with a birth register.',
       sources: [
         { label: '1900 U.S. Federal Census (Brockton, Plymouth Co., MA)', url: 'https://www.ancestry.com/' },
         { label: 'Daltons in History (Dalton Genealogical Society)', url: 'https://www.daltongenealogicalsociety.org/' },
@@ -1096,17 +1215,17 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Massachusetts',
       branch: 'wormelle',
       generation: 4,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Massachusetts barber; died young in 1887 when son Fred C. Phillips was 3',
       summary: 'Native of Massachusetts who worked as a barber throughout his life until his early death in 1887. Married fellow Massachusetts native Viola Hall; father of Stoughton industrialist Frederick Camille "Fred" Phillips (1884–1963).',
       tidbits: [
         {
           title: 'Early Loss Shaped His Son’s Grit',
           text: 'Moses died in 1887 when Fred was just three years old, and Viola died in 1899 — leaving young Fred to forge his own path as a machinist and launch F.C. Phillips, Inc. at age 27.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
-      chartNotes: 'Name, Massachusetts nativity, barber trade, and 1887 death verified via Stoughton Historical Society; exact 1856 birth year not yet verified in open snippets.',
+      chartNotes: 'Name, Massachusetts nativity, barber trade, and 1887 death reported via Stoughton Historical Society; exact 1856 birth year not yet reported in open snippets.',
       nextLookups: [
         'Verify Moses Phillips’s exact 1856 birth record and Hampden County marriage to Viola Hall in Massachusetts Vital Records (1841–1910).'
       ],
@@ -1116,6 +1235,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     },
     {
       id: 'viola-hall',
+      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
       name: 'Viola Hall',
       maidenName: 'Hall',
       dates: 'd. 1899',
@@ -1124,7 +1244,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Massachusetts',
       branch: 'wormelle',
       generation: 4,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Massachusetts native; mother of golf-spike founder Fred C. Phillips',
       summary: 'Native of Massachusetts who married barber Moses Phillips and outlived him by twelve years before passing away in 1899. Her maiden surname "Hall" was passed down as the middle name of her granddaughter Beatrice Hall Phillips.',
       tidbits: [],
@@ -1137,6 +1257,10 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     },
     {
       id: 'george-pratt',
+      nextLookups: [
+        "Locate Ethel Pratt’s Stoughton birth entry and compare the parents’ names and residences with the Pratt–Pierce marriage return."
+      ],
+      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
       name: 'George William Pratt',
       dates: 'July 10, 1843 – c. 1927',
       birthYear: 1843,
@@ -1145,24 +1269,24 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Stoughton, MA',
       branch: 'wormelle',
       generation: 4,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Civil War veteran, 1623 Plymouth Colony descendant & Stoughton civic pillar',
       summary: 'Born July 10, 1843 in Chelsea, Massachusetts, son of Chelsea real-estate owner Allen Pratt and Oriann Lawrence; lineal descendant of 1623 Plymouth Colony settler Phinehas Pratt and Mayflower passenger Degory Priest. Served in Company H, 43rd Massachusetts Infantry during the Civil War, married Clara Isabelle "Carrie" Pierce in May 1868, moved to Stoughton in 1878, and served as Chairman of the Board of Selectmen, G.A.R. adjutant, and President of the Stoughton Historical Society (1922–1927).',
       tidbits: [
         {
           title: 'Civil War Veteran & Historian',
           text: 'Served in Co. H of the 43rd Massachusetts Infantry during the Civil War and later authored historical accounts of the war while leading the Stoughton Historical Society from 1922 to 1927.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: '1623 Plymouth Colony Lineage',
           text: 'Lineal descendant of Phineas Pratt, an early Plymouth Colony settler who arrived in New England in 1622/1623 (just after the Mayflower).',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Father of 12 Surviving Children',
           text: 'George and Carrie raised 12 surviving children in Stoughton — a feat celebrated in a March 1903 feature article in The Boston Globe.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       sources: [
@@ -1171,6 +1295,10 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     },
     {
       id: 'carrie-pierce',
+      nextLookups: [
+        "Locate Ethel Pratt’s Stoughton birth entry and compare the parents’ names and residences with the Pratt–Pierce marriage return."
+      ],
+      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
       name: 'Clara Isabelle "Carrie" Pierce',
       maidenName: 'Pierce',
       nicknames: ['Carrie'],
@@ -1179,14 +1307,14 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       birthPlace: 'West Townsend, MA',
       branch: 'wormelle',
       generation: 4,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'West Townsend native; mother of 12 surviving Pratt children in Stoughton',
       summary: 'Born circa 1850 in West Townsend, Middlesex County, Massachusetts as Clara Isabelle Pierce (known as "Carrie"). Married Civil War veteran George William Pratt in May 1868 and moved to Stoughton in 1878, raising twelve children who all reached adulthood.',
       tidbits: [
         {
-          title: 'Formal Given Name Verified',
-          text: 'Town histories confirm "Carrie Pierce" on the chart was her nickname; her formal name was Clara Isabelle Pierce.',
-          confidence: 'verified'
+          title: 'Given name to verify',
+          text: 'Check Ethel’s birth record and the original marriage entry for George Pratt to determine whether Carrie Pierce and Clara Isabelle Pierce were the same person.',
+          confidence: 'strong-lead'
         }
       ],
       sources: [
@@ -1250,20 +1378,21 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     // --- Gen 5 (Pink: Wormell, Lawley/Kelly, Dalton/Noble, Bradbury/Beasley, Pratt/Lawrence) ---
     {
       id: 'charles-wormell',
+      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
       name: 'Charles Wormell',
       nicknames: ['Charles Womell'],
       dates: 'fl. 1839',
       birthPlace: 'Prussia, Germany',
       branch: 'wormelle',
       generation: 5,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Prussian-born father of Boston mariner William Charles Wormell',
       summary: 'Named alongside his wife Anna as the parents of Prussian-born Boston mariner William Charles Wormell (b. Feb. 12, 1839) on William’s August 22, 1867 Boston, Massachusetts marriage record (surname indexed as both Wormell and Womell).',
       tidbits: [
         {
-          title: 'Verified on 1867 Boston Marriage Record',
+          title: 'reported on 1867 Boston Marriage Record',
           text: 'Massachusetts vital records from William’s August 22, 1867 wedding to Elizabeth Rachel Lawley establish Charles and Anna Wormell as Prussian/German parents.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       nextLookups: [
@@ -1275,12 +1404,13 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     },
     {
       id: 'anna-wormell',
+      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
       name: 'Anna (Wormell)',
       dates: 'fl. 1839',
       birthPlace: 'Prussia, Germany',
       branch: 'wormelle',
       generation: 5,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Prussian-born mother of Boston mariner William Charles Wormell',
       summary: 'Named as "Anna" alongside husband Charles Wormell on son William Charles Wormell’s August 22, 1867 Boston marriage record. Her maiden surname and Prussian hometown remain open for primary German archive lookup.',
       tidbits: [],
@@ -1293,6 +1423,10 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     },
     {
       id: 'james-lawley',
+      nextLookups: [
+        "Obtain the original Cape Breton Lawley–Kelly marriage and baptisms of their children, checking sponsors and the maiden surname."
+      ],
+      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
       name: 'James Lawley',
       dates: 'c. Nov. 4, 1811 – Nov. 9, 1897',
       birthYear: 1811,
@@ -1301,19 +1435,19 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'North Sydney, Cape Breton, Nova Scotia',
       branch: 'wormelle',
       generation: 5,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'London-born North Sydney shipbuilder of the Isabella (1842) & brig Alert (1843)',
       summary: 'Born circa November 4, 1811 in Stepney, Middlesex (London), England and baptized at St. Dunstan and All Saints (son of Richard Lawley). Emigrated to Cape Breton, Nova Scotia, where he became a prominent mariner and shipbuilder in North Sydney, married Isabella Kelly, fathered Elizabeth Rachel (Lawley) Wormell, and died November 9, 1897 in North Sydney.',
       tidbits: [
         {
           title: 'North Sydney Shipbuilder (Isabella & Alert)',
           text: 'Documented in Nova Scotia maritime histories as the builder of Cape Breton vessels including the Isabella (also recorded as Isabella Lawley, launched 1842 and named for his wife) and the brig Alert (1843).',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'From East London’s "Church of the High Seas" to Cape Breton',
           text: 'Baptized at St. Dunstan and All Saints, Stepney — London’s historic parish of sailors and shipwrights — before carrying his maritime craft across the Atlantic to Sydney Harbour.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       sources: [
@@ -1324,6 +1458,10 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     },
     {
       id: 'isabella-kelly',
+      nextLookups: [
+        "Obtain the original Cape Breton Lawley–Kelly marriage and baptisms of their children, checking sponsors and the maiden surname."
+      ],
+      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
       name: 'Isabella Kelly',
       maidenName: 'Kelly',
       dates: 'c. 1816 – Dec. 20, 1881',
@@ -1333,14 +1471,14 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'North Sydney, Cape Breton, Nova Scotia',
       branch: 'wormelle',
       generation: 5,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Cape Breton wife of shipbuilder James Lawley; namesake of his 1842 vessel Isabella',
-      summary: 'Born circa 1816 in Cape Breton, Nova Scotia, daughter of Michael Kelly and Elizabeth Musgrave (and granddaughter of United Empire Loyalists Bartholomew Musgrave and Anne Sparling). Married London-born shipbuilder James Lawley, mothered Elizabeth Rachel Lawley (1848–1921), and died December 20, 1881 in North Sydney, Nova Scotia.',
+      summary: 'Proposed wife of James Lawley and mother of Elizabeth. Verify each generation using parish or civil entries.',
       tidbits: [
         {
           title: 'Namesake Vessel & Maternity Verification',
-          text: 'James Lawley named his 1842 North Sydney vessel Isabella after her. Daughter Elizabeth’s 1867 Boston marriage record explicitly names "James and Isabella Lawley," resolving earlier confusion with Isabella’s mother Elizabeth Musgrave (1781–1865).',
-          confidence: 'verified'
+          text: 'Check the 1867 marriage return and Elizabeth’s baptism for the names of both parents. A ship name cannot establish maternity.',
+          confidence: 'strong-lead'
         }
       ],
       sources: [
@@ -1351,20 +1489,24 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     },
     {
       id: 'william-dalton',
+      nextLookups: [
+        "Obtain Walter Dalton’s English civil birth entry around October 1855 and compare the mother’s maiden name with the Nottinghamshire marriage register."
+      ],
+      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
       name: 'William Dalton',
       dates: 'chr. Dec. 19, 1819',
       birthYear: 1819,
       birthPlace: 'Mansfield Woodhouse, Nottinghamshire, England',
       branch: 'wormelle',
       generation: 5,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Nottinghamshire millwright; father of Brockton hatter Walter Dalton',
       summary: 'Born in Mansfield Woodhouse, Nottinghamshire, England and christened December 19, 1819 at St. Mary’s, Nottingham, son of Edward Dalton and Amy Taupin. Worked as a millwright in Nottinghamshire, married Mary Ann Noble, and fathered Walter Dalton (b. c. 1854, Newark-on-Trent), who emigrated to Brockton, Massachusetts.',
       tidbits: [
         {
           title: 'Traced by the Dalton Genealogical Society',
           text: 'Documented in the Dalton Genealogical Society’s Daltons in History (Vol. 7, No. 12, Dec. 2004), connecting his St. Mary’s Nottingham baptism to Walter Dalton’s Newark-on-Trent and Brockton family.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       sources: [
@@ -1373,13 +1515,17 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     },
     {
       id: 'mary-ann-noble',
+      nextLookups: [
+        "Obtain Walter Dalton’s English civil birth entry around October 1855 and compare the mother’s maiden name with the Nottinghamshire marriage register."
+      ],
+      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
       name: 'Mary Ann Noble',
       maidenName: 'Noble',
       dates: 'fl. 1854',
       birthPlace: 'Nottinghamshire, England',
       branch: 'wormelle',
       generation: 5,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Nottinghamshire wife of millwright William Dalton; mother of Walter Dalton',
       summary: 'Married Nottinghamshire millwright William Dalton and mothered Walter Dalton (born circa 1854 in Newark-on-Trent, Nottinghamshire), maternal great-grandfather of Gail (Wormelle) Nacios.',
       tidbits: [],
@@ -1389,6 +1535,10 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     },
     {
       id: 'william-bradbury',
+      nextLookups: [
+        "Check the civil birth entry and Bedworth baptism for Emma Bradbury around March 1859. Check the mother’s maiden name against the marriage register."
+      ],
+      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
       name: 'William Bradbury',
       dates: 'c. 1814 – c. 1890',
       birthYear: 1814,
@@ -1397,14 +1547,14 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Bedworth, Warwickshire, England',
       branch: 'wormelle',
       generation: 5,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Bedworth, Warwickshire patriarch; father of Emma (Bradbury) Dalton',
       summary: 'Born circa 1814 in Bedworth, Warwickshire, England and died there circa 1890. Married Emma Beasley; father of Emma Bradbury (1859–1930), who married Walter Dalton and emigrated to Brockton, Massachusetts around 1885.',
       tidbits: [
         {
-          title: 'Verified Against Conflated Bedworth Families',
+          title: 'reported Against Conflated Bedworth Families',
           text: 'WikiTree links William Bradbury and Emma Beasley directly to daughter Emma’s 1930 Brockton, Massachusetts death — distinguishing them from an unrelated same-town Bedworth Bradbury family.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       sources: [
@@ -1413,6 +1563,10 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     },
     {
       id: 'emma-beasley',
+      nextLookups: [
+        "Check the civil birth entry and Bedworth baptism for Emma Bradbury around March 1859. Check the mother’s maiden name against the marriage register."
+      ],
+      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
       name: 'Emma Beasley',
       maidenName: 'Beasley',
       dates: 'c. 1820 – 1892',
@@ -1422,7 +1576,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Bedworth, Warwickshire, England',
       branch: 'wormelle',
       generation: 5,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Bedworth, Warwickshire matriarch; mother & namesake of Emma (Bradbury) Dalton',
       summary: 'Born circa 1820 in Bedworth, Warwickshire, England and died there in 1892. Married William Bradbury; mother and namesake of Emma Bradbury (1859–1930), who emigrated to Brockton, Massachusetts with husband Walter Dalton.',
       tidbits: [],
@@ -1432,6 +1586,10 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     },
     {
       id: 'allen-pratt',
+      nextLookups: [
+        "Inspect the Chelsea birth register for George Pratt in 1843 and the parents’ Massachusetts marriage return."
+      ],
+      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
       name: 'Allen Pratt',
       dates: 'Sept. 7, 1814 – Jan. 4, 1892',
       birthYear: 1814,
@@ -1440,19 +1598,19 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Chelsea, MA',
       branch: 'wormelle',
       generation: 5,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Chelsea real-estate owner & 6th-gen descendant of 1622 Plymouth settler Phinehas Pratt & Mayflower lineage',
       summary: 'Born September 7, 1814 in Massachusetts and died January 4, 1892 in Chelsea, Massachusetts. Chelsea real-estate businessman who married Oriann Lawrence on February 25, 1843 and fathered Civil War veteran George William Pratt (b. July 10, 1843). Documented in the 1897 Phinehas Pratt genealogy as a 6th-generation descendant of 1622 Sparrow / 1623 Plymouth First Comer Phinehas Pratt and Mary Priest — a direct lineage to 1620 Mayflower passenger Degory Priest.',
       tidbits: [
         {
-          title: 'Verified Mayflower & 1623 Plymouth First Comer Chain',
+          title: 'reported Mayflower & 1623 Plymouth First Comer Chain',
           text: 'Eleazer Franklin Pratt’s 1897 genealogy documents the exact six-generation line: Allen⁶ ← Thomas⁵ ← Thomas⁴ ← Aaron³ ← Aaron² ← Phinehas Pratt¹ (c. 1593–1680, arrived 1622 on the Sparrow; Plymouth First Comer 1623), who married Mary Priest, daughter of Mayflower passenger Degory Priest.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Chelsea Real Estate & 1903 Globe Continuity',
           text: 'Allen’s Chelsea real-estate business anchored the Pratt family in Suffolk County; his widow Oriann was still living in Chelsea at age 89 when The Boston Globe profiled their son George’s twelve surviving children in March 1903.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       sources: [
@@ -1463,6 +1621,10 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     },
     {
       id: 'oriann-lawrence',
+      nextLookups: [
+        "Inspect the Chelsea birth register for George Pratt in 1843 and the parents’ Massachusetts marriage return."
+      ],
+      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
       name: 'Oriann Lawrence',
       maidenName: 'Lawrence',
       nicknames: ['Oriana'],
@@ -1471,14 +1633,14 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       birthPlace: 'Massachusetts',
       branch: 'wormelle',
       generation: 5,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Married Allen Pratt in 1843; living in Chelsea at age 89 in the 1903 Boston Globe',
-      summary: 'Born circa 1814 (also recorded as Oriana Lawrence). Married Chelsea real-estate owner Allen Pratt on February 25, 1843 in Boston/Chelsea; mother of Civil War veteran and Stoughton Selectmen Chair George William Pratt. Confirmed still living in Chelsea at age 89 in the March 1903 Boston Globe feature on her son’s twelve surviving children.',
+      summary: 'Born circa 1814 (also recorded as Oriana Lawrence). Married Chelsea real-estate owner Allen Pratt on February 25, 1843 in Boston/Chelsea; mother of Civil War veteran and Stoughton Selectmen Chair George William Pratt. reported still living in Chelsea at age 89 in the March 1903 Boston Globe feature on her son’s twelve surviving children.',
       tidbits: [
         {
-          title: 'Age-89 Longevity Confirmed in 1903 Boston Globe',
-          text: 'While one garbled secondary transcription printed an impossible 1823 death date (two decades before her 1843 marriage), the March 1903 Boston Globe explicitly confirms she was alive and living in Chelsea at age 89.',
-          confidence: 'verified'
+          title: 'Reported residence in Chelsea',
+          text: 'Check the March 1903 Boston Globe family profile and compare the Chelsea household with the 1900 census before using an age or death date.',
+          confidence: 'strong-lead'
         }
       ],
       sources: [
@@ -1491,12 +1653,16 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     // --- Gen 6 (Pink bonus: Kelly/Musgrave & Nottinghamshire Dalton/Taupin) ---
     {
       id: 'michael-kelly',
+      nextLookups: [
+        "Find an original baptism or marriage naming Isabella Kelly’s parents in Cape Breton and compare the family with probate distributions."
+      ],
+      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
       name: 'Michael Kelly',
       dates: 'b. c. 1780',
       birthYear: 1780,
       branch: 'wormelle',
       generation: 6,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Cape Breton patriarch; married Loyalist daughter Elizabeth Musgrave in 1800',
       summary: 'Born circa 1780; married Elizabeth Musgrave (daughter of United Empire Loyalists Bartholomew Musgrave and Anne Sparling) in 1800 in Cape Breton, Nova Scotia. Father of Isabella (Kelly) Lawley (c. 1816–1881).',
       tidbits: [],
@@ -1507,6 +1673,10 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     },
     {
       id: 'elizabeth-musgrave',
+      nextLookups: [
+        "Find an original baptism or marriage naming Isabella Kelly’s parents in Cape Breton and compare the family with probate distributions."
+      ],
+      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
       name: 'Elizabeth Musgrave',
       maidenName: 'Musgrave',
       dates: '1781 – 1865',
@@ -1515,14 +1685,14 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Cape Breton, Nova Scotia',
       branch: 'wormelle',
       generation: 6,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Daughter of United Empire Loyalists Bartholomew Musgrave & Anne Sparling',
       summary: 'Born in 1781 to United Empire Loyalists Bartholomew Musgrave (1757–1837) and Anne Sparling (1760–1833), who fled Revolutionary New York for Cape Breton, Nova Scotia in the 1780s. Married Michael Kelly in 1800, mothered Isabella (Kelly) Lawley, and died in 1865.',
       tidbits: [
         {
-          title: 'Grandmother — Not Mother — of Elizabeth Rachel Lawley',
-          text: 'Several online trees skipped a generation and attributed 1848-born Elizabeth Rachel Lawley directly to Elizabeth Musgrave (age 67 in 1848). Primary records confirm Elizabeth Musgrave was Isabella Kelly’s mother and Elizabeth Lawley’s maternal grandmother.',
-          confidence: 'verified'
+          title: 'Proposed Kelly connection',
+          text: 'Obtain the marriage of Michael Kelly and Elizabeth Musgrave, then look for Isabella’s baptism naming both parents.',
+          confidence: 'strong-lead'
         }
       ],
       sources: [
@@ -1533,12 +1703,16 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     },
     {
       id: 'edward-dalton',
+      nextLookups: [
+        "Inspect the December 1819 Mansfield Woodhouse baptism of William Dalton for the parents, occupation and abode. Match those details to the couple’s marriage."
+      ],
+      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
       name: 'Edward Dalton',
       dates: 'fl. 1819',
       birthPlace: 'Nottinghamshire, England',
       branch: 'wormelle',
       generation: 6,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Nottinghamshire ancestor; father of millwright William Dalton (chr. 1819)',
       summary: 'Recorded alongside wife Amy Taupin in Nottinghamshire parish registers (via the Dalton Genealogical Society) as the parents of millwright William Dalton, born in Mansfield Woodhouse and christened December 19, 1819 at St. Mary’s, Nottingham.',
       tidbits: [],
@@ -1548,13 +1722,17 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     },
     {
       id: 'amy-taupin',
+      nextLookups: [
+        "Inspect the December 1819 Mansfield Woodhouse baptism of William Dalton for the parents, occupation and abode. Match those details to the couple’s marriage."
+      ],
+      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
       name: 'Amy Taupin',
       maidenName: 'Taupin',
       dates: 'fl. 1819',
       birthPlace: 'Nottinghamshire, England',
       branch: 'wormelle',
       generation: 6,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Nottinghamshire mother of millwright William Dalton (chr. 1819)',
       summary: 'Married Edward Dalton in Nottinghamshire, England; documented in St. Mary’s, Nottingham parish records (Dalton Genealogical Society) as the mother of millwright William Dalton (christened December 19, 1819).',
       tidbits: [],
@@ -1566,6 +1744,10 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     // --- Gen 7 (Pink bonus: United Empire Loyalists Musgrave & Sparling) ---
     {
       id: 'bartholomew-musgrave',
+      nextLookups: [
+        "Inspect Cape Breton probate papers for the proposed Musgrave couple for a daughter Elizabeth or a named Kelly heir."
+      ],
+      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
       name: 'Bartholomew Musgrave',
       dates: '1757 – 1837',
       birthYear: 1757,
@@ -1574,14 +1756,14 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Cape Breton, Nova Scotia',
       branch: 'wormelle',
       generation: 7,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'United Empire Loyalist from Penrith, England → Revolutionary NY → Cape Breton settler',
       summary: 'Born in 1757 in Penrith, Cumberland, England. Married Anne Sparling on September 27, 1778 in New York during the American Revolution; relocated as a United Empire Loyalist to Upper North Sydney, Cape Breton, Nova Scotia in the 1780s, where he died in 1837.',
       tidbits: [
         {
           title: 'United Empire Loyalist Founder on Sydney Harbour',
           text: 'Following the Revolutionary War evacuation from New York in the 1780s, Bartholomew and Anne settled at Upper North Sydney on Cape Breton Island — planting the Loyalist family root later linked to shipbuilder James Lawley and the Boston Wormelles.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       sources: [
@@ -1592,6 +1774,10 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     },
     {
       id: 'anne-sparling',
+      nextLookups: [
+        "Inspect Cape Breton probate papers for the proposed Musgrave couple for a daughter Elizabeth or a named Kelly heir."
+      ],
+      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
       name: 'Anne Sparling',
       maidenName: 'Sparling',
       dates: '1760 – 1833',
@@ -1600,7 +1786,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       deathPlace: 'Cape Breton, Nova Scotia',
       branch: 'wormelle',
       generation: 7,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Married Loyalist Bartholomew Musgrave in 1778 NY; settled Cape Breton in the 1780s',
       summary: 'Born in 1760; married Bartholomew Musgrave in New York on September 27, 1778 during the American Revolution. Accompanied him as a United Empire Loyalist to Upper North Sydney, Cape Breton, Nova Scotia in the 1780s, mothered Elizabeth (Musgrave) Kelly (1781–1865), and died in 1833.',
       tidbits: [],
@@ -1738,8 +1924,8 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       id: 'tl-musgrave-loyalists-1778',
       year: '1778',
       sortYear: 1778,
-      title: 'United Empire Loyalists Marry in Revolutionary New York',
-      text: 'Penrith-born Bartholomew Musgrave (1757–1837) marries Anne Sparling on September 27, 1778 in New York before relocating as United Empire Loyalists to Upper North Sydney, Cape Breton, Nova Scotia in the 1780s.',
+      title: 'Proposed Musgrave–Sparling marriage',
+      text: 'Verify the reported September 27, 1778 marriage in a New York register and compare the couple with Cape Breton land petitions.',
       branch: 'wormelle',
       personIds: ['bartholomew-musgrave', 'anne-sparling', 'elizabeth-musgrave']
     },
@@ -1747,8 +1933,8 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       id: 'tl-allen-pratt-1814',
       year: '1814',
       sortYear: 1814,
-      title: 'Birth of Allen Pratt (Mayflower & 1623 Plymouth Lineage)',
-      text: 'Born September 7, 1814 in Massachusetts, Chelsea real-estate owner Allen Pratt stands 6th in descent from 1622 Sparrow / 1623 Plymouth First Comer Phinehas Pratt and Mary Priest — daughter of 1620 Mayflower passenger Degory Priest.',
+      title: 'Reported birth of Allen Pratt',
+      text: 'The proposed September 1814 birth and earlier generations need separate Massachusetts vital and probate evidence.',
       branch: 'wormelle',
       personIds: ['allen-pratt', 'oriann-lawrence', 'george-pratt']
     },
@@ -1756,8 +1942,8 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       id: 'tl-lawley-shipbuilding-1842',
       year: '1842–43',
       sortYear: 1842,
-      title: 'James Lawley Launches the Isabella & Alert in North Sydney',
-      text: 'London-born shipbuilder James Lawley launches the vessel Isabella (1842, named for wife Isabella Kelly) and the brig Alert (1843) on Sydney Harbour in Cape Breton, Nova Scotia.',
+      title: 'Lawley shipbuilding leads in North Sydney',
+      text: 'Check Sydney shipping registers for the Isabella and Alert in 1842 and 1843. The proposed connection to James Lawley needs the original builder entries.',
       branch: 'wormelle',
       personIds: ['james-lawley', 'isabella-kelly', 'elizabeth-lawley']
     },
@@ -1765,17 +1951,17 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       id: 'tl-wormell-marriage-1867',
       year: '1867',
       sortYear: 1867,
-      title: 'Prussian Mariner Marries Cape Breton Bride in Boston',
-      text: 'Prussian-born mariner William Charles Wormell (b. 1839) marries Nova Scotia native Elizabeth Rachel Lawley (b. 1848) in Boston on August 22, 1867.',
+      title: 'Reported Boston marriage of Wormell and Lawley',
+      text: 'Check the return for August 22, 1867. Frederick’s 1904 marriage record names his parents, but Elizabeth’s birth year remains disputed.',
       branch: 'wormelle',
       personIds: ['william-wormell', 'elizabeth-lawley']
     },
     {
       id: 'tl-dalton-emigration-1885',
-      year: '1884',
-      sortYear: 1884,
-      title: 'Daltons Sail from England to Brockton, MA',
-      text: 'Nottinghamshire hatter Walter Dalton and Emma Bradbury emigrate to Brockton, Massachusetts in 1884 with infant daughter Edith Emily Dalton (b. May 1883, Leicester — verified by GRO Q2 1883 & 1900 Census).',
+      year: '1882–84',
+      sortYear: 1882,
+      title: 'Immigration years reported by the Daltons',
+      text: 'In 1900 Walter reported 1882, while Emma and Edith appear with 1884. Neither a shared sailing nor a particular ship is established.',
       branch: 'wormelle',
       personIds: ['walter-dalton', 'emma-bradbury', 'edith-dalton']
     },
@@ -1783,8 +1969,8 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       id: 'tl-pendel-immigration-1900',
       year: 'c. 1900',
       sortYear: 1900,
-      title: 'Theresa Pendel Immigrates to Throop, PA',
-      text: 'Theresa Pendel (b. June 23, 1883, Austria-Hungary) emigrates to the Scranton/Throop anthracite region and marries Michael Sakosky c. 1901, raising eight children.',
+      title: 'Pendel and Sakosky in Pennsylvania',
+      text: 'Search Lackawanna County marriage returns around 1901 for Theresa Pendel and Michael Sakosky. Their immigration dates and places of origin remain open.',
       branch: 'nacios',
       personIds: ['theresa-pendel', 'michael-sakosky']
     },
@@ -1792,8 +1978,8 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       id: 'tl-pratt-globe-1903',
       year: '1903',
       sortYear: 1903,
-      title: 'The Boston Globe Profiles the 12 Pratt Children',
-      text: 'Civil War veteran and Stoughton Selectmen Chair George William Pratt and Clara "Carrie" Pierce are featured in The Boston Globe for raising 12 surviving children, including Ethel Alice Pratt.',
+      title: 'Reported newspaper profile of the Pratt family',
+      text: 'Locate the original Boston Globe page and compare the children and ages with the Stoughton household schedules.',
       branch: 'wormelle',
       personIds: ['george-pratt', 'carrie-pierce', 'ethel-pratt']
     },
@@ -1801,8 +1987,8 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       id: 'tl-fc-phillips-1911',
       year: '1911',
       sortYear: 1911,
-      title: 'Fred C. Phillips Founds F.C. Phillips, Inc. (Golf Spikes)',
-      text: 'On December 16, 1911, machinist Fred C. Phillips launches F.C. Phillips, Inc. in Stoughton, MA — famous for "The Spike of Champions" removable steel golf spikes, operating for 108+ years until 2020.',
+      title: 'Reported founding of F.C. Phillips',
+      text: 'Check the 1911 Massachusetts corporate and Stoughton business registers for Fred Phillips and the reported founding date.',
       branch: 'wormelle',
       personIds: ['frederick-phillips']
     },
@@ -1810,8 +1996,8 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
       id: 'tl-flying-bridge-1958',
       year: '1958',
       sortYear: 1958,
-      title: 'Wormelle Family Builds The Flying Bridge Restaurant',
-      text: 'Frederick Walter Wormelle Jr. and Beatrice (Phillips) Wormelle build the iconic Flying Bridge Restaurant on Falmouth Harbor, Cape Cod, alongside operating Falmouth Marine Railways.',
+      title: 'Wormelle family business lead in Falmouth',
+      text: 'Check Falmouth business registrations and building permits for the Flying Bridge and compare the names with Frederick and Beatrice Wormelle.',
       branch: 'wormelle',
       personIds: ['frederick-wormelle-jr', 'beatrice-phillips']
     }
@@ -1832,11 +2018,11 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
             id: 'dna-bavaria-austria',
             name: 'Bavaria & Western Austria',
             pct: 15,
-            note: 'Anchored by Austrian-born Josephina Dorigelie (b. Nov. 1, 1863 Austria — 1889 SS La Bourgogne arrival as Austrian "Josephine Dorighelli", South Tyrol/Trentino) & Zornheim/Nieder-Olm Plattner lines, plus paternal German roots via Bavaria/Württemberg Koenig leads, Mathias J. Fischer Sr. (Germany), and Ella Amelia Haas.',
+            note: 'Josephine’s death return names Austria. Her precise origin and the proposed 1889 passenger match are unresolved.',
             personIds: [
               'samuel-lang', 'michael-allen-lang', 'mara-donovan', 'muriel-fischer',
               'mathias-fischer', 'mathias-fischer-sr', 'ella-haas',
-              'genevieve-koenig', 'frederick-koenig', 'george-koenig-wurttemberg', 'margaret-koenig-bavaria',
+              'genevieve-koenig', 'frederick-koenig',
               'beth-moag', 'joan-swanson-moag',
               'josephine-plattner', 'henry-plattner', 'josephine-dorigalie',
               'phillip-plattner-ii', 'amalia-schlussel-plattner'
@@ -1846,7 +2032,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
             id: 'dna-nw-germany',
             name: 'Northwestern Germany',
             pct: 15,
-            note: 'Backed by Allendorf an der Lumda (Hesse) Muhly & Lang lines, Elberfeld (Wuppertal) Johanna Carolina Klotz, Bierfeld/Trier Weber–Simon & Bies lines, Zornheim/Nieder-Olm Plattners, and Mathias J. Fischer Sr. (Germany).',
+            note: 'The 1826 register names Bierfeld for Anna Maria Simon. The Plattner and other German places require individual parish evidence.',
             personIds: [
               'samuel-lang', 'michael-allen-lang', 'robert-a-lang', 'charles-g-lang',
               'charles-conrad-lang', 'j-carl-lang', 'caroline-muhly-lang', 'eberhard-muhly',
@@ -1856,17 +2042,17 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
               'mara-donovan', 'muriel-fischer', 'mathias-fischer', 'mathias-fischer-sr', 'ella-haas',
               'beth-moag', 'john-a-moag-sr', 'marie-weber', 'joseph-weber', 'ida-bies',
               'matthew-weber', 'anna-maria-simon', 'jacob-simon-bierfeld', 'gertrudis-reisdorf',
-              'peter-bies', 'henry-plattner', 'phillip-plattner-ii', 'amalia-schlussel-plattner'
+              'henry-plattner', 'phillip-plattner-ii', 'amalia-schlussel-plattner'
             ]
           },
           {
             id: 'dna-belgium',
             name: 'Belgium',
             pct: 5,
-            note: 'Border-region overlap with Trier (Matthew S. Weber), Bierfeld/Saarland (Anna Maria Simon), and Saarlouis/Alsace-Lorraine (Ida Louise Bies & mother Mary Sturzel).',
+            note: 'Bierfeld is documented. Geographic proximity cannot identify a Belgian ancestor.',
             personIds: [
               'samuel-lang', 'beth-moag', 'john-a-moag-sr', 'marie-weber', 'ida-bies', 'joseph-weber',
-              'matthew-weber', 'anna-maria-simon', 'peter-bies', 'mary-sturzel-bies'
+              'matthew-weber', 'anna-maria-simon'
             ]
           },
           {
@@ -1881,19 +2067,19 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
           },
           {
             id: 'dna-france',
-            name: 'France · Alsace-Lorraine (Mary Sturzel)',
+            name: 'France',
             pct: 2,
-            note: 'Corroborated by primary 1943 Illinois death record naming Alsace-Lorraine-born Mary Sturzel (mother of Ida Louise Bies), alongside adjacent Saarland/Trier border roots.',
+            note: 'The 1920 census gives Germany for Ida’s parents. A regional estimate does not identify their home parish.',
             personIds: [
               'samuel-lang', 'beth-moag', 'john-a-moag-sr', 'marie-weber', 'ida-bies', 'joseph-weber',
-              'peter-bies', 'mary-sturzel-bies', 'matthew-weber', 'anna-maria-simon'
+              'matthew-weber', 'anna-maria-simon'
             ]
           },
           {
             id: 'dna-switzerland',
             name: 'Switzerland',
             pct: 2,
-            note: 'Alpine overlap via Austrian-born Josephina Dorigelie (Nov. 1, 1863 – June 21, 1916; Historic Austrian Tyrol/Trentino).',
+            note: 'The available Plattner records do not identify a Swiss birthplace.',
             personIds: [
               'samuel-lang', 'beth-moag', 'joan-swanson-moag', 'josephine-plattner',
               'henry-plattner', 'josephine-dorigalie'
@@ -1903,7 +2089,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
             id: 'dna-netherlands',
             name: 'The Netherlands',
             pct: 2,
-            note: 'Low-Countries / Rhineland border overlap across Elberfeld (Wuppertal), Hesse, and Trier–Saarland German lines (earlier Naomi DeGraw lead ruled out by 1910 Manhattan Census).',
+            note: 'The regional estimate does not identify a specific ancestor.',
             personIds: [
               'samuel-lang', 'michael-allen-lang', 'robert-a-lang', 'charles-g-lang',
               'charles-conrad-lang', 'caroline-muhly-lang', 'johanna-carolina-klotz',
@@ -1921,7 +2107,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
             id: 'dna-munster',
             name: 'Munster, Ireland',
             pct: 6,
-            note: 'Dual-sided Munster heritage via confirmed Frank Timothy Donovan (b. 1884 MA) × Margaret Charlotte "Lottie" O’Donnell (daughter of Irish-born Robert O’Donnell) and maternal Mary Ann Clancy (daughter of Irish-born John Clancy & Ann McFarlane).',
+            note: 'The Donovan and Clancy branches include Irish ancestry. Look for parish records before assigning a particular county.',
             personIds: [
               'samuel-lang', 'michael-allen-lang', 'mara-donovan', 'frank-robert-donovan',
               'frank-donovan-1884', 'lotti-odonnell', 'robert-odonnell',
@@ -1932,9 +2118,9 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
           },
           {
             id: 'dna-wales',
-            name: 'Southern Wales · Proven (Jones & Phillips)',
+            name: 'Southern Wales',
             pct: 5,
-            note: '100% proven by primary record: Isobelle Rachel (Jones) Moag’s Aug. 25, 1930 Michigan Death Certificate names both parents as born in Wales — Benjamin Jones (Wales) & Phoebe Phillips (Wales)!',
+            note: 'Isobelle’s death certificate reports Wales for both parents. The 1871 Benjamin Jones household reports England. No specific Welsh parish is established.',
             personIds: [
               'samuel-lang', 'beth-moag', 'john-a-moag-sr', 'john-andrew-moag', 'stewart-moag-1871',
               'isobelle-jones-moag', 'benjamin-jones-wales', 'phoebe-phillips-wales'
@@ -1944,12 +2130,10 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
             id: 'dna-ulster',
             name: 'Ulster, Ireland',
             pct: 5,
-            note: 'PROVEN County Down / Armagh → Lanark, Ontario bridge! The May 10, 1852 Grand Lodge of Freemasons register (Lodge No. 77, Newry, Co. Down — straddling the Down/Armagh border) and 1871 Lanark South, Ontario Census (School Teacher Stewart Moag 46 & son Andrew Moag 20 Cabinet Maker) lock together the Ulster Moags!',
+            note: 'Stewart’s death certificate gives County Armagh for Andrew. The link between the Newry register and the Ontario household remains a hypothesis.',
             personIds: [
               'samuel-lang', 'beth-moag', 'john-a-moag-sr', 'john-andrew-moag',
               'stewart-moag-1871', 'andrew-moag', 'stuart-moag-ireland', 'margaret-smith-moag',
-              'stewart-moag-1823', 'john-moag-ballycrune',
-              'stewart-moag-1783', 'john-moag-1747', 'mary-petticrew', 'john-moak-carr'
             ]
           },
           {
@@ -1970,8 +2154,6 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
             personIds: [
               'samuel-lang', 'beth-moag', 'john-a-moag-sr', 'john-andrew-moag',
               'stewart-moag-1871', 'andrew-moag', 'stuart-moag-ireland', 'margaret-smith-moag',
-              'stewart-moag-1823', 'john-moag-ballycrune',
-              'stewart-moag-1783', 'john-moag-1747', 'mary-petticrew', 'john-moak-carr'
             ]
           }
         ]
@@ -1984,11 +2166,11 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
             id: 'dna-norway',
             name: 'Norway',
             pct: 15,
-            note: 'Bygland, Aust-Agder (Setesdal) PROVEN via AncestryDNA Pro Tools ThruLines (Donald Swanson 67 cM, John Coggins 40 cM, EmilyDuxbury25 36 cM) and brother Herbert Leo Swanson’s Feb. 11, 1895 birth in Bode, Iowa — a landmark Bygland/Setesdal settlement!',
+            note: 'Multiple schedules report Norway. Herbert’s registration places his birth in Bode, Iowa. Neither source supplies a Norwegian farm.',
             personIds: [
               'samuel-lang', 'beth-moag', 'joan-swanson-moag', 'vernon-swanson',
               'herbert-leo-swanson', 'clara-m-swanson',
-              'svenson-norway', 'carrie-norway'
+              'carrie-norway'
             ]
           },
           {
@@ -1998,7 +2180,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
             personIds: [
               'samuel-lang', 'beth-moag', 'joan-swanson-moag', 'vernon-swanson',
               'herbert-leo-swanson', 'clara-m-swanson',
-              'svenson-norway', 'carrie-norway'
+              'carrie-norway'
             ]
           }
         ]
@@ -2026,7 +2208,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
             id: 'dna-england',
             name: 'England (SE England 4% · N. England 1%)',
             pct: 5,
-            note: 'British Isles heritage across Sarah J. Mayfield (mother of Lottie O’Donnell), Maryland-born Louise Draeger (mother of Mathias J. Fischer), and Anglo-Welsh border overlap from Welsh-born Benjamin Jones & Phoebe Phillips.',
+            note: 'The Jones records conflict about England and Wales. An ethnicity estimate alone cannot resolve the question.',
             personIds: [
               'samuel-lang', 'michael-allen-lang', 'mara-donovan', 'frank-robert-donovan',
               'lotti-odonnell', 'sarah-mayfield', 'mathias-fischer', 'louise-draeger',
@@ -2044,7 +2226,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
             id: 'dna-central-east',
             name: 'W. Carpathian Basin 2% · W. Czechia 2%',
             pct: 4,
-            note: 'Central European overlap across Austrian-born Josephina Dorigelie (1863–1916) and paternal German-American Fischer/Haas lines (note: primary NYC/PA records proved Mathias J. Fischer was NYC-born to Mathias J. Fischer Sr. [Germany] & Louise Draeger [MD], retracting earlier Vienna speculation).',
+            note: 'The death certificates report Austria for Josephine and New York City for Mathias J. Fischer. Regional estimates cannot identify a particular ancestor or parish.',
             personIds: [
               'samuel-lang', 'michael-allen-lang', 'mara-donovan', 'muriel-fischer',
               'mathias-fischer', 'mathias-fischer-sr', 'ella-haas', 'beth-moag', 'joan-swanson-moag',
@@ -2062,13 +2244,12 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
           'Southern Rhineland-Palatinate, Hesse & Western Thuringia'
         ],
         branchOwner: 'Paternal · Muhly, Lang & Koenig (Baltimore Lutheran)',
-        summary: 'Verified directly via Eberhard Muhly (b. 1801, Allendorf an der Lumda, Hesse-Darmstadt; traced back to 1748 Johann Anton Muhly via OFB Rabenau & OFB Baltimore) and Charles John Lang (1830–1880, confirmed Hesse-Darmstadt in the 1870 Baltimore Ward 17 Census as Confectioner), alongside Baltimore Koenig roots (1880 Census strong-lead parents George Koenig [Württemberg] & Margaret [Bavaria]) and Zornheim/Nieder-Olm Rheinhessen Plattners.',
+        summary: 'German records and American census returns give leads for the Muhly, Lang and Koenig branches. Verify towns against baptisms and marriages before using them to identify an ancestor.',
         personIds: [
           'samuel-lang', 'michael-allen-lang', 'robert-a-lang', 'charles-g-lang',
           'charles-conrad-lang', 'j-carl-lang', 'caroline-muhly-lang', 'eberhard-muhly',
           'johann-christoph-muhly', 'anna-catharina-stroh', 'johann-anton-muhly',
           'anna-sabine-pickhardt', 'elizabeth-kratz', 'genevieve-koenig', 'frederick-koenig',
-          'george-koenig-wurttemberg', 'margaret-koenig-bavaria',
           'henry-plattner', 'phillip-plattner-ii', 'amalia-schlussel-plattner'
         ]
       },
@@ -2079,7 +2260,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
           'North Kerry & North Cork'
         ],
         branchOwner: 'Paternal Donovan & Maternal Mary Ann Clancy',
-        summary: 'Dual-sided Munster heritage: paternal Donovan (West Cork Ó Donnabháin sept) via verified Pathé News VP / American Heritage author Frank Robert Donovan (1906–1975) and his 1910 Manhattan Census-proven parents Frank Timothy Donovan (b. 1884 MA) & Margaret Charlotte "Lottie" O’Donnell (daughter of Irish-born Robert O’Donnell & Sarah J. Mayfield — definitively ruling out the earlier John Q. Donovan × Naomi DeGraw lead), plus maternal Mary Ann Clancy (1874–1954, daughter of Irish-born John Clancy & Ann McFarlane).',
+        summary: 'The 1867 Clancy and McFarlane return gives Ireland for both spouses. It does not name a county. A regional estimate cannot establish a Munster parish.',
         personIds: [
           'samuel-lang', 'michael-allen-lang', 'mara-donovan', 'frank-robert-donovan',
           'frank-donovan-1884', 'lotti-odonnell', 'robert-odonnell', 'sarah-mayfield',
@@ -2096,12 +2277,12 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
           'Bygland & Valle (Setesdal)',
           'Vest-Agder & Aust-Agder'
         ],
-        branchOwner: 'Maternal · Swanson / Svenson (Bygland → Bode, IA → Chicago)',
-        summary: '15% Norway + 2% Denmark (classic Skagerrak overlap) LOCKED TO BYGLAND, AUST-AGDER! AncestryDNA Pro Tools ThruLines & Shared Matches (Donald Swanson 67 cM, John Coggins 40 cM, EmilyDuxbury25 36 cM) combined with brother Herbert Leo Swanson’s 1917 WWI Draft Card showing birth on Feb. 11, 1895 in Bode, Iowa — a landmark Bygland/Setesdal Norwegian settlement — directly confirm the Bygland, Aust-Agder origin of Vernon Swanson (1898–1973), siblings Herbert & Clara, and mother Carrie (b. Feb. 1866 Norway, immig. 1882).',
+        branchOwner: 'Maternal · Swanson / Svenson',
+        summary: 'Bygland and Valle are search areas. The Chicago schedules and the Iowa birthplace on Herbert’s draft registration do not establish a particular parish or farm.',
         personIds: [
           'samuel-lang', 'beth-moag', 'joan-swanson-moag', 'vernon-swanson',
           'herbert-leo-swanson', 'clara-m-swanson',
-          'svenson-norway', 'carrie-norway'
+          'carrie-norway'
         ]
       },
       {
@@ -2112,12 +2293,11 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
           'Trier to Saarlouis, Germany',
           'Gusenburg to Hemmersdorf, Germany'
         ],
-        branchOwner: 'Maternal · Anna Maria Simon (Bierfeld), Matthew Weber (Trier) & Ida Bies',
-        summary: '100% primary-source bullseye! The 1826 civil birth register of Otzenhausen (Kreis Trier, Act #130) proves maternal ancestor Anna Maria Simon was born Nov. 21, 1826 in Bierfeld, Saarland — just 3 miles from Gusenburg, dead-center inside this Gusenburg-to-Hemmersdorf corridor! Daughter of nail smith (Nagelschmied) Jacob Simon & Gertrudis Reisdorf, she married Trier-born Matthew S. Weber (1824–1892). Their son Joseph B. Weber married Ida Louise Bies (daughter of Peter Bies [Germany] & Alsace-Lorraine-born Mary Sturzel, corroborating 2% France & 5% Belgium) — while on the adjacent Moag branch, Isobelle Rachel (Jones) Moag’s 1930 MI Death Cert 100% proves 5% Southern Wales via Welsh-born parents Benjamin Jones & Phoebe Phillips.',
+        branchOwner: 'Maternal · Anna Maria Simon, Matthew Weber and Ida Bies',
+        summary: 'Bierfeld is documented in Anna Maria Simon’s 1826 civil birth entry. Trier for Matthew Weber and Alsace-Lorraine for Mary Bies still require records.',
         personIds: [
           'samuel-lang', 'beth-moag', 'john-a-moag-sr', 'marie-weber', 'ida-bies', 'joseph-weber',
           'matthew-weber', 'anna-maria-simon', 'jacob-simon-bierfeld', 'gertrudis-reisdorf',
-          'peter-bies', 'mary-sturzel-bies'
         ]
       }
     ]
@@ -2143,7 +2323,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     {
       id: 'paternal',
       label: 'Paternal Deep (Lang · Muhly · Donovan · Fischer)',
-      description: 'Full paternal ancestry to 1748 Allendorf/Hesse (Muhly & Lang), plus Bud Lang, Lou Dudrow, Rockette Joan Orner, Mathias Fischer & Ella Haas.',
+      description: 'Lang, Koenig, Donovan, Fischer and Muhly families, including provisional connections in Germany.',
       focusId: 'michael-allen-lang',
       visibleIds: [
         'brooke-lang', 'cara-lang', 'meaghy-lang', 'michael-lang-jr', 'samuel-lang',
@@ -2167,7 +2347,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     {
       id: 'maternal',
       label: 'Maternal Deep (Moag · Weber · Swanson · Plattner)',
-      description: 'Full maternal ancestry to 1826 Bierfeld Saarland (Anna Maria Simon), Welsh-born Jones/Phillips (5% Wales), Alsace-Lorraine Mary Sturzel (2% France), Zornheim/Nieder-Olm Plattners, Setesdal Norway & pre-1738 Co. Down.',
+      description: 'Moag, Weber, Swanson and Plattner households, the Bierfeld register and candidate European connections.',
       focusId: 'beth-moag',
       visibleIds: [
         'brooke-lang', 'cara-lang', 'meaghy-lang', 'michael-lang-jr', 'samuel-lang',
@@ -2193,7 +2373,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     {
       id: 'nacios',
       label: 'Meaghy & James Nacios Tree',
-      description: 'Ceres, Odin & Nova with Meaghy & James Nacios, connecting Michael/Beth and Edward/Gail to Gen 5 Wormelle–Lawley–Dalton–Bradbury–Pratt (Mayflower/1623 Plymouth) & Scranton Pendel lines — click +2 on Isabella Kelly or William Dalton to unfold Loyalist Gen 6–7.',
+      description: 'Nacios, Wormelle, Dalton, Lawley, Pratt and Pendel families with proposed earlier connections in Europe and Cape Breton.',
       focusId: 'meaghy-lang',
       visibleIds: [
         'ceres-nacios', 'odin-nacios', 'nova-nacios',
@@ -2207,7 +2387,8 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
         'john-joseph-pendel-sr', 'mary-fletcher',
         'charles-wormell', 'anna-wormell', 'james-lawley', 'isabella-kelly',
         'william-dalton', 'mary-ann-noble', 'william-bradbury', 'emma-beasley',
-        'allen-pratt', 'oriann-lawrence'
+        'allen-pratt', 'oriann-lawrence', 'michael-kelly', 'elizabeth-musgrave',
+        'edward-dalton', 'amy-taupin', 'bartholomew-musgrave', 'anne-sparling'
       ]
     },
     {
@@ -2226,7 +2407,7 @@ Address: 252 East Eagle Street (Dwelling 57 · Family 92 · Rented)
     {
       id: 'bryant-deep',
       label: 'Bryant & Powell Deep (to 1630s CT & NYC Founders)',
-      description: 'Full Caroline Bryant heritage — 3 Blessings Tree Farm, Marion SC aviators (Glenn L. Martin Chief Test Pilot), Sampson County NC Revolutionary gun factory & Civil War POW, Bishop Noble C. Powell, 1908 Omaha Rustin mystery, Amistad shelterer Maj. Timothy Cowles, Rev. Thomas Hooker & Capt. Thomas Willett.',
+      description: 'Bryant, Herring, Powell and Morris families, with military records, original civil returns and proposed colonial connections.',
       focusId: 'caroline-bryant',
       visibleIds: [
         'samuel-lang', 'caroline-bryant', 'rustin-bryant', 'jack-bryant',

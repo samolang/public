@@ -6,12 +6,7 @@
 
   // ===========================================================================
   // PRIMARY SOURCE SCANS — Canonical Paths from primary-sources-manifest
-  // (All 27 verified Moag / Clancy / Weber / Bies / Simon archival records)
-  // ===========================================================================
-  // ===========================================================================
-  // PRIMARY SOURCE SCANS — Canonical Paths from primary-sources-manifest
-  // (All 28 verified Moag / Clancy / Weber / Bies / Simon archival records,
-  //  complete with structured verbatim transcripts for Scan | Typed Print view)
+  // Typed Print includes selected fields, translations and editorial notes.
   // ===========================================================================
   const DOC_CATALOG = {
     beatriceDeath1927: {
@@ -88,7 +83,7 @@
       year: 1900,
       type: 'birth',
       citation: 'State of Michigan, Return of Births in the County of Wayne for the Year Ending Dec. 31, 1900, p. 308, Tenth Ward, Record No. 4615 (Recorded Apr. 27, 1901).',
-      notes: 'Records birth of John Andrew Moag on March 11, 1900 in Detroit’s Tenth Ward; father Stuart Moag (pattern maker, born Canada) and mother Mary Clancy (born Michigan).',
+      notes: 'Line 4615 records John A. Moag in Detroit on March 11, 1900. His parents appear as Stuart and Mary. The marriage return supplies Mary’s maiden name.',
       transcript: [
         '### RETURN OF BIRTHS — WAYNE COUNTY, MICHIGAN (1900)',
         'Page / Ward: Page 308, Tenth Ward, Detroit',
@@ -110,13 +105,13 @@
       title: 'John A. & Marie J. Moag — 1930 U.S. Census (Detroit, MI)',
       year: 1930,
       type: 'census',
-      citation: '1930 U.S. Federal Census, City of Detroit, Ward 22, Block 2203, Wayne County, MI, ED 82-839, Sheet 10B (Enumerated May 1930 by Anne Simmons; Lines 51–53).',
+      citation: '1930 U.S. census, Detroit, Ward 22, Block 2203, Wayne County, Michigan, ED 82-839, sheet 10B, lines 51–53.',
       notes: 'John A. Moag (salesman, legal supplies; WWI veteran "Yes WW") and wife Marie J. (Weber) Moag renting at 13415 Lauder Ave., Detroit ($50/mo, with radio), with 3-month-old son Joseph S. Moag.',
       transcript: [
         '### 1930 U.S. CENSUS — DETROIT WARD 22, MICHIGAN',
         'Address: 13415 Lauder Avenue (Dwelling 37, Family 40)',
         'Housing: Rented, $50/month; Radio Set: Yes (R)',
-        'Enumeration: ED 82-839, Sheet 10B, May 1930',
+        'Enumeration: ED 82-839, Sheet 10B, April [7?], 1930',
         '### HOUSEHOLD MEMBERS (LINES 51–53)',
         '- Moag, John A. (Head): Male, White, age 30, Married; b. Michigan (Parents: Canada-English); Salesman, Legal Supplies; Veteran: Yes, WW (World War I)',
         '- Moag, Marie J. (Wife): Female, White, age 30, Married (age at 1st marriage: 28); b. Illinois (Parents: Illinois); Occupation: None',
@@ -130,17 +125,17 @@
       year: 1950,
       type: 'census',
       citation: '1950 U.S. Federal Census, Chicago, Cook County, Illinois, ED 103-948, Sheet 3 (Started Apr. 1, 1950 by Evelyn Baumbach; Lines 5–8).',
-      notes: 'Widowed Marie Moag (bookkeeper, wholesale liquor) living at 7926 Ingleside Ave. (3rd floor), Chicago with sons Joseph S. (20, railroad clerk), John A. (19, railroad clerk), and James R. (16) — literally five doors down from Vernon, Josephine & Joan Swanson (17) at 7946 Ingleside Ave.',
+      notes: 'Marie and her sons appear at 7926 Ingleside. Compare the Swanson household at 7946 on a separate sheet.',
       transcript: [
         '### 1950 U.S. CENSUS — CHICAGO, COOK COUNTY, ILLINOIS',
         'Address: 7926 Ingleside Ave., 3rd Floor (Serial No. 32)',
         'Enumeration: ED 103-948, Sheet 3, April 1, 1950',
-        'Neighborhood Note: Five doors down from Vernon, Josephine & 17-yr-old Joan Swanson at 7946 Ingleside Ave.',
+        'Comparison: The Swansons appear at 7946 Ingleside on a separate sheet in this district.',
         '### HOUSEHOLD MEMBERS (LINES 5–8)',
         '- Moag, Marie (Head): White, Female, age 50, Widowed (WD); b. Illinois; Working 40 hrs/wk — Bookkeeper, Wholesale Liquor (Private employer)',
         '- Moag, Joseph S. (Son): White, Male, age 20, Never married; b. Michigan; Working 40 hrs/wk — Railroad Clerk, Railroad (Private employer)',
         '- Moag, John A. (Son): White, Male, age 19, Never married; b. Michigan; Working 40 hrs/wk — Railroad Clerk, Railroad (Private employer)',
-        '- Moag, James R. (Son): White, Male, age 16, Never married; b. Michigan; Other (student)'
+        '- Moag, James R. (Son): White, Male, age 16, Never married; b. Michigan; OT [other activity]'
       ].join('\n')
     },
     stewartMoagDeath1926: {
@@ -150,7 +145,7 @@
       year: 1926,
       type: 'death',
       citation: 'Michigan Department of Health, Division of Vital Statistics, Certificate of Death, State No. 58272922, Register No. 12824 (Grace Hospital, Detroit, MI, Sept. 11, 1926).',
-      notes: 'Proves exact death date Sept. 11, 1926 (correcting earlier 1927 estimates). Born Dec. 11, 1871 in Hamilton, Ontario; U.S. Postal Clerk residing at 12155 Manor, Detroit; died at Grace Hospital of acute gangrenous appendicitis & general peritonitis following Sept. 1 surgery; buried Mt. Olivet Cemetery.',
+      notes: 'Records death on Sept. 11, 1926 and a reported birth on Dec. 11, 1871 in Hamilton, Ontario; U.S. Postal Clerk residing at 12155 Manor, Detroit; died at Grace Hospital of acute gangrenous appendicitis & general peritonitis following Sept. 1 surgery; buried Mt. Olivet Cemetery.',
       transcript: [
         '### MICHIGAN DEPARTMENT OF HEALTH — CERTIFICATE OF DEATH',
         'State No. / Register No.: 58272922 / 12824',
@@ -162,7 +157,7 @@
         'Date of Birth: Dec. 11, 1871 (Age: 54 yrs., 9 mos.)',
         'Occupation: Postal Clerk, U.S. Gov’t',
         'Birthplace: Hamilton, Ontario',
-        'Father: Andrew Moag (Birthplace: Armagh, County Ireland)',
+        'Father: Andrew Moag (Birthplace: Armagh County, Ireland)',
         'Mother: Isabelle Jones (Birthplace: Brantford, Ontario)',
         'Informant: Mrs. Mary Moag, 12155 Manor Ave.',
         '### MEDICAL CERTIFICATE OF DEATH',
@@ -202,7 +197,7 @@
       year: 1899,
       type: 'marriage',
       citation: 'State of Michigan, Return of Marriages in the County of Wayne for the Quarter Ending Sept. 30, 1899, p. 489, Record No. 28514 (July 12, 1899).',
-      notes: 'Verifies July 12, 1899 Detroit marriage of Hamilton-born pattern maker Stewart Moag (son of A. Moag) and Detroit-born Mary Clancy (daughter of John Clancy), officiated by Rev. Michael Corbett with Mary’s sister Ann Clancy as witness.',
+      notes: 'The return identifies the groom’s father as A. Moag and the bride’s as John Clancy. Ann Clancy is a witness. Neither mother is named.',
       transcript: [
         '### RETURN OF MARRIAGES — WAYNE COUNTY, MICHIGAN (1899)',
         'Record Number / Page: 28514 / Page 489',
@@ -249,7 +244,7 @@
       year: 1916,
       type: 'death',
       citation: 'State of Michigan, Department of State — Division of Vital Statistics, Transcript of Certificate of Death, Registered No. 2747 (Detroit, Wayne Co., MI, Mar. 22, 1916).',
-      notes: 'Born Mar. 4, 1851 in Ireland; lived at 188 Owen Ave., Detroit; died Mar. 22, 1916 of lobar pneumonia (5 days); salesman; informant daughter Mrs. Katherine Hutton; buried Evergreen Cemetery. Explicitly proves parents Stuart Moag (Ireland) and Margaret Smith (Ireland).',
+      notes: 'Andrew Moag died March 22, 1916 of lobar pneumonia. The informant reports his parents as Stuart Moag and Margaret Smith, both born in Ireland. No county appears here.',
       transcript: [
         '### STATE OF MICHIGAN — CERTIFICATE OF DEATH',
         'Registered No.: 2747 (Filed: Mar. 24, 1916)',
@@ -280,7 +275,7 @@
       year: 1930,
       type: 'death',
       citation: 'Michigan Department of Health, Division of Vital Statistics, Certificate of Death, State Office No. 134542, Register No. 10946 (Detroit, Wayne Co., MI, Aug. 25, 1930).',
-      notes: 'Born Aug. 23, 1852 in Hamilton, Ontario; died Aug. 25, 1930 at 13398 Terry Ave., Detroit (lobar pneumonia & myocarditis; informant daughter Miss Margaret Moag; buried Woodlawn Cemetery). Proves maiden name Jones and Welsh-born parents Benjamin Jones (Wales) & Phoebe Phillips (Wales) — directly solving Samuel Lang’s 5% Southern Wales DNA!',
+      notes: 'The certificate gives Hamilton as Isobelle’s birthplace and Wales for both parents. Compare Brantford on son Stewart’s death certificate and England for Benjamin in the Hamilton census.',
       transcript: [
         '### MICHIGAN DEPARTMENT OF HEALTH — CERTIFICATE OF DEATH',
         'State Office No. / Register No.: 134542 / 10946',
@@ -299,7 +294,7 @@
         'Date of Death: Aug. 25, 1930, at 8:30 P.M.',
         'Medical Attendance: Aug. 22, 1930 to Aug. 25, 1930',
         'Principal Cause of Death: Lobar Pneumonia (Duration: 3 days)',
-        'Contributory Cause: Myocarditis (Duration: 4 yrs.)',
+        'Contributory cause: Myocarditis [duration appears to read 14 years]',
         'Attending Physician: R. Warner, M.D., 14035 Terry Ave., Detroit',
         '### BURIAL & FILING',
         'Place of Burial: Woodlawn (Date: Aug. 28, 1930)',
@@ -381,7 +376,7 @@
       year: 1894,
       type: 'marriage',
       citation: 'State of Illinois, Cook County Marriage License & Return, License No. 222942 (Issued Sept. 17, 1894; Married Sept. 18, 1894, Chicago, IL; Certified copy by County Clerk Edward J. Barrett).',
-      notes: 'Primary marriage license #222942 & clergyman’s return uniting Chicago natives Joseph B. Weber (age 28) and Ida Bies (age 23) on September 18, 1894.',
+      notes: 'Joseph B. Weber, 28, and Ida Bies, 23, both residents of Chicago, married there on Sept. 18, 1894. The license was issued the previous day.',
       transcript: [
         '### STATE OF ILLINOIS, COOK COUNTY — MARRIAGE LICENSE',
         'License Number: 222942',
@@ -400,10 +395,10 @@
       year: 1900,
       type: 'census',
       citation: '1900 U.S. Federal Census, Town of Lake View, Chicago Ward 25, Cook County, IL, ED 755, Sheet 13B (Enumerated June 9, 1900 by William T. Little; Lines 51–55).',
-      notes: 'Continuation sheet at 849 Burling Street (pre-1909 renumbering of 2916 Burling St.) enumerating Joseph & Ida Weber’s daughters Edith (2) & infant Marie (b. Dec. 1899, age 5/12), widowed mother Annie (Anna Maria Simon, b. Nov. 1826 Germany, age 73), and nephews Joseph & John Franz.',
+      notes: 'Sheet 13B begins with daughters Edith and Marie, mother Annie and two nephews. The household head and spouse are on the preceding sheet, absent from this scan.',
       transcript: [
         '### 1900 U.S. CENSUS — LAKE VIEW / CHICAGO WARD 25, ILLINOIS',
-        'Address: 849 Burling Street (Dwelling 168, Family 309 — continuation from Sheet 13A)',
+        'Address: 849 [number struck through, continuation sheet]',
         'Enumeration: ED 755, Sheet 13B, June 9, 1900',
         '### HOUSEHOLD CONTINUATION (LINES 51–55)',
         '- Weber, Edith (Daughter): White, Female, b. June 1897 (age 2); b. Illinois (Parents: Illinois)',
@@ -420,21 +415,21 @@
       year: 1920,
       type: 'census',
       citation: '1920 U.S. Federal Census, City of Chicago, Ward 23, Cook County, IL, ED 2299, Sheet 3A (Enumerated Jan. 23, 1920 by Frances H. Hounshell; Lines 38–46).',
-      notes: 'Joseph B. Weber (53, plumber, own account, owning mortgaged home at 2916 Burling St.), wife Ida Louise (49), six children — including 20-year-old Marie doing office work at Marshall Field & Co.! — and Ida’s widowed mother Mary (Sturzel) Bies (73, immig. 1852, naturalized).',
+      notes: 'Joseph B. Weber and Ida Louise lived with six children and Mary Bies. The enumerator wrote “Mother” beside Mary. Her surname suggests a connection to Ida. Check a baptism or death record to confirm it.',
       transcript: [
         '### 1920 U.S. CENSUS — CHICAGO WARD 23, ILLINOIS',
         'Address: 2916 Burling Street (Dwelling 63, Family 66; Owned Mortgaged)',
         'Enumeration: ED 2299, Sheet 3A, January 23, 1920',
         '### HOUSEHOLD MEMBERS (LINES 38–46)',
-        '- Weber, Joseph B. (Head): Male, White, age 53, Married; b. Illinois (Parents: Germany); Plumber (Own Account)',
+        '- Weber, Joseph B. (Head): Male, White, age 53, Married; b. Illinois (Parents: Germany); Plumber (O.A. in industry field, Em in class of worker)',
         '- Weber, Ida Louise (Wife): Female, White, age 49, Married; b. Illinois (Parents: Germany)',
-        '- Weber, Edith (Daughter): Female, age 21, Single; Bookkeeper in Plumber’s Office',
+        '- Weber, Edith (Daughter): Female, age 2[2?], Single; Bookkeeper in Plumber’s Office',
         '- Weber, Marie (Daughter): Female, age 20, Single; Office Work, Marshall Field & Co.',
         '- Weber, Joseph (Son): Male, age 18, Single; Apprentice, Edison Electric Co.',
         '- Weber, Isabelle (Daughter): Female, age 15, Single; attending school',
         '- Weber, Angela (Daughter): Female, age 12, Single; attending school',
         '- Weber, Robert (Son): Male, age 9; attending school',
-        '- Bies, Mary (Mother-in-law): Female, White, age 73, Widowed; Immig. 1852, Naturalized; b. Germany (German mother tongue; Alsace-Lorraine on Ida’s 1943 death cert)'
+        '- Bies, Mary (Mother [as written]): Female, White, age 73, Widowed; Immig. 1852, Naturalized; b. Germany (German mother tongue)'
       ].join('\n')
     },
     josephWeberCensus1940: {
@@ -444,7 +439,7 @@
       year: 1940,
       type: 'census',
       citation: '1940 U.S. Federal Census, City of Chicago, Ward 44, Cook County, IL, ED 103-2774, Sheet 62A (Enumerated Apr. 15, 1940 by Helen Shoaf; Lines 1–7).',
-      notes: 'Joseph B. (73, plumbing & sewerage) & Ida Louise Weber (69) owning 2916 Burling St. ($2,950), sheltering widowed daughter Marie J. Moag (40, bookkeeper at Ford Retail Company, $1,981 income), children Angela (33), Robert (29), Isabel Christensen (35), and grandson James C. (4).',
+      notes: 'Household 205 includes widowed daughter Marie. Her occupation is bookkeeper. The industry appears to read “Food – Ret Company” [retail]. The schedule does not establish an employer name.',
       transcript: [
         '### 1940 U.S. CENSUS — CHICAGO WARD 44, ILLINOIS',
         'Address: 2916 Burling Street (Household 205; Owned, Value $2,950)',
@@ -452,7 +447,7 @@
         '### HOUSEHOLD MEMBERS (LINES 1–7)',
         '- Weber, Joseph B. (Head): Male, age 73, Married; b. Illinois; Plumber, Plumbing & Sewerage (Own Account; lived in same house 1935)',
         '- Weber, Ida Louise (Wife): Female, age 69, Married; b. Illinois (Informant)',
-        '- Weber [Moag], Marie (Daughter): Female, age 40, Widowed; High School 4 yrs; Bookkeeper, Ford Retail Company (52 wks, $1,981 in 1939)',
+        '- Weber [Moag], Marie (Daughter): Female, age 40, Widowed; High School 4 yrs; Bookkeeper, [apparently food retail, employer unnamed] (52 wks, $1,981 in 1939)',
         '- Weber, Angela (Daughter): Female, age 33, Single; Dictaphone Operator, Advertising ($965)',
         '- Weber, Robert (Son): Male, age 29, Single; Ad Solicitor, Newspaper ($1,031)',
         '- Christensen, Isabel (Daughter): Female, age 35, Married; Bookkeeper, Plumbing & Sewerage ($624)',
@@ -466,7 +461,7 @@
       year: 1870,
       type: 'census',
       citation: '1870 U.S. Federal Census, 19th Ward, Chicago, Cook County, Illinois, Page 124 (Enumerated June 24, 1870; Dwelling 827, Family 932; Lines 26–35).',
-      notes: 'Prussia-born carpenter Mathias (Matthew) S. Weber (45, owning $12,000 real estate & $500 personal estate!) and wife Ann (42) with 8 children — four older boys born Prussia (John 17, Peter 16, Jacob 13, Nicholas 11) and four younger children born Illinois (Henry 8, Gertrude 7, Joseph 4, Ann 2), pinpointing their emigration to c. 1859–62.',
+      notes: 'Mathias, 45, is a carpenter. The birthplace column carries ditto marks down from Prussia, even for the younger children. The 1880 schedule lists Illinois for five of them. Do not infer a migration year from this page.',
       transcript: [
         '### 1870 U.S. CENSUS — CHICAGO 19TH WARD, ILLINOIS',
         'Page / Household: Page 124, Dwelling 827, Family 932 (June 24, 1870)',
@@ -474,14 +469,14 @@
         '### HOUSEHOLD MEMBERS (LINES 26–35)',
         '- Webber, Mathias: Age 45, Male, White; Carpenter; b. Prussia (U.S. voting citizen)',
         '- Webber, Ann: Age 42, Female, White; Keeping house; b. Prussia',
-        '- Webber, John: Age 17, Male; Collector for Piano House; b. Prussia',
+        '- Webber, John: 17, collector for piano store [reading uncertain], birthplace ditto',
         '- Webber, Peter: Age 16, Male; Painter; b. Prussia',
         '- Webber, Jacob: Age 13, Male; At School; b. Prussia',
         '- Webber, Nicholas: Age 11, Male; At School; b. Prussia',
-        '- Webber, Henry: Age 8, Male; At School; b. Illinois',
-        '- Webber, Gertrude: Age 7, Female; At School; b. Illinois',
-        '- Webber, Joseph: Age 4, Male; b. Illinois',
-        '- Webber, Ann: Age 2, Female; b. Illinois'
+        '- Webber, Henry: Age 8, at school, birthplace ditto',
+        '- Webber, Joseph: Age 4, birthplace ditto',
+        '- Webber, Gertrude: Age 7, at school, birthplace ditto',
+        '- Webber, Ann: Age 2, birthplace ditto [compare Illinois in 1880]'
       ].join('\n')
     },
     matthewWeberCensus1880: {
@@ -511,19 +506,19 @@
       year: 1826,
       type: 'birth',
       citation: 'Bürgermeisterei Otzenhausen, Kreis Trier, Friedensgerichts-Bezirk Hermeskeil (Saarland), Geburts-Akt (Civil Birth Register) No. 130, p. 33 (Nov. 21, 1826).',
-      notes: 'Proves Anna Maria Simon was born Nov. 21, 1826 at 3:00 a.m. in Bierfeld (just 3 miles from Gusenburg — dead-center inside Samuel Lang’s Gusenburg-to-Hemmersdorf Saarland DNA Journey!) to Nagelschmied (nail smith) Jacob Simon and Gertrudis Reisdorf, with witnesses from historic Mariahütte ironworks.',
+      notes: 'Act 130, lower half of page 33. The clerk records Anna Maria Simon in Bierfeld on November 21, 1826, and names Jacob Simon and his wife Gertrudis Reisdorf. The registration time is distinct from the birth hour.',
       transcript: [
         '### GEBURTS-AKT (CIVIL BIRTH ACT) — Nº 130 (ENGLISH TRANSLATION & GERMAN KEY TERMS)',
         'Civil District: Bürgermeisterei Otzenhausen, Kreis Trier, Friedensgerichts-Bezirk Hermeskeil',
         'Record Date & Time: November 21, 1826, at 12:00 noon ("ein und zwanzigsten des Monats November ... Mittags um zwölf Uhr")',
         'Child: Anna Maria Simon of Bierfeld ("von Bierfeld")',
-        'Birth Date & Time: November 21, 1826, at 3:00 A.M. ("um drei Uhr des Morgens zu Bierfeld")',
+        'Birth: November 21, 1826, Bierfeld, morning [hour appears to read vier, four. Handwriting uncertain.]',
         'Sex Recognized: Female ("weiblich"; "männlich" crossed out)',
         'Father: Jacob Simon, Nagelschmied (nail smith) of Bierfeld',
         'Mother: His wife Gertrudis Reisdorf ("seiner Ehefrau Gertrudis Reisdorf")',
         '### WITNESSES & CIVIL OFFICIAL',
         'Declarant: Jacob Simon, father of the child ("dem Anzeiger und Vater des Kindes")',
-        'First Witness: Theodor Grund, Schreiber (clerk), age 49, residing at Marienhuette (Mariahütte ironworks)',
+        'First Witness: Theodor Grund, Schreiber (clerk), age 49, residing at Marienhuette [place name]',
         'Second Witness: Philipp Schali (signed Schaly), Taglöhner (day laborer), age 38, residing at Marienhuette',
         'Registrar: Christoph Gottbill, Bürgermeister (Mayor) of Otzenhausen, acting as Civil Status Officer',
         '### ORIGINAL HANDWRITTEN SIGNATURES AT FOOT',
@@ -534,17 +529,13 @@
       file: 'sources/anna-maria-simon-portrait.jpg',
       thumb: 'sources/thumbs/anna-maria-simon-portrait.jpg',
       title: 'Anna Maria (Simon) Weber (1826–1903) — Archival Portrait',
-      year: 1890,
       type: 'photo',
-      citation: 'Family archival studio portrait of Anna Maria (Simon) Weber (1826–1903), Chicago, Illinois.',
-      notes: 'Surviving archival studio portrait of Saarland-born matriarch Anna Maria (Simon) Weber (Nov. 21, 1826 Bierfeld – Sept. 27, 1903 Chicago; buried St. Boniface Cemetery).',
+      citation: 'Family portrait attributed to Anna Maria (Simon) Weber, undated.',
+      notes: 'Family identification. No inscription, date or place is visible on this print.',
       transcript: [
         '### ARCHIVAL PORTRAIT IDENTIFICATION',
         'Subject: Anna Maria (Simon) Weber ("Annie Weber")',
-        'Life Dates: Nov. 21, 1826 (Bierfeld, Saarland) – Sept. 27, 1903 (Chicago, Illinois)',
-        'Parents: Jacob Simon (Nagelschmied) & Gertrudis Reisdorf',
-        'Spouse: Matthew S. Weber (1824 Trier – 1892 Chicago)',
-        'Burial: St. Boniface Catholic Cemetery, Chicago, Illinois'
+        'Description: Head and shoulders, dark dress, high collar and brooch. [Identification supplied by the family.]',
       ].join('\n')
     },
     benjaminJonesCensus1871: {
@@ -554,13 +545,13 @@
       year: 1871,
       type: 'census',
       citation: '1871 Census of Canada, Province of Ontario, District No. 24 Hamilton, Sub-District D (St. Lawrence Ward), Page 21, Dwelling 76, Family 76.',
-      notes: 'Enumerates widowed carpenter Benjamin Jones (age 55, Baptist) with Ontario-born daughters Isabella (18, shortly before her 1871 marriage to Andrew Moag) and Louisa (17), living two doors down from Welsh-born merchant tailor Daniel Evans (age 57, b. Wales, Origin: Welsh).',
+      notes: 'Benjamin Jones appears in dwelling 76 with Isabella and Louisa. The form records England and English for Benjamin. Check the household identification against a marriage or baptism record.',
       transcript: [
         '### 1871 CENSUS OF CANADA — HAMILTON, ONTARIO (ST. LAWRENCE WARD)',
         'District / Page: District No. 24 Hamilton, Sub-District D, Page 21',
         'Dwelling / Family: No. 76 / No. 76 (Lines 1–3)',
         '### JONES HOUSEHOLD',
-        '- Jones, Benjamin: Male, age 55, Widowed; Carpenter; Religion: Baptist; Listed birthplace/origin: England/English (note: daughter Isobelle’s 1930 MI Death Cert proves Wales, and her 1881 Owen Sound Census lists Origin: Welsh)',
+        '- Jones, Benjamin: 55, widower, carpenter, Baptist. Birthplace England, origin English [conflicts with Wales on Isobelle’s death certificate].',
         '- Jones, Isabella: Female, age 18; b. Ontario; Baptist',
         '- Jones, Louisa: Female, age 17; b. Ontario; Baptist',
         '### WELSH NEIGHBOR TWO DOORS DOWN (DWELLING 78, LINES 6–8)',
@@ -574,7 +565,7 @@
       year: 1871,
       type: 'census',
       citation: '1871 Census of Canada, Province of Ontario, District No. 79 South Lanark, Sub-District a (Montague, 1st Division), Page 7, Dwelling 21, Family 22 (Lines 10–16).',
-      notes: '100% proves Lanark/Smiths Falls school teacher Stewart Moag is the exact father of Andrew Moag! Lists Stewart Moag (46, b. Ireland, School Teacher), wife Margaret (50), Mary (24, School Teacher), James (22, Cabinet Maker), Andrew (20, Cabinet Maker), Stewart (18, Machinist), and John (16, Machinist).',
+      notes: 'Stewart and Margaret appear in household 22 with Andrew, 20, a cabinet maker. The schedule gives no kinship column. Compare the parents named on Andrew’s 1916 death record.',
       transcript: [
         '### 1871 CENSUS OF CANADA — MONTAGUE, SOUTH LANARK, ONTARIO',
         'District / Sub-District: District No. 79 South Lanark, Sub-District a. Montague (1st Division)',
@@ -595,16 +586,16 @@
       title: 'Stewart Moag — May 10, 1852 Grand Lodge of Freemasons (Lodge No. 77, Newry, Co. Down)',
       year: 1852,
       type: 'vital',
-      citation: 'Grand Lodge of Freemasons of Ireland, Membership Register, Lodge No. 77, Newry, County Down (Entry dated 10 May 1852; Certificate issued 24 June 1853).',
-      notes: 'Records Stewart Moag in Lodge No. 77 at Newry, County Down on May 10, 1852 (certificate issued June 24, 1853, shortly before emigrating to Ontario!) — bridging County Down, Newry’s Down/Armagh border, and Stewart’s later Masonic secretaryship in Smiths Falls.',
+      citation: 'Grand Lodge of Freemasons of Ireland, membership register, Lodge No. 77, Newry, County Down, second entry.',
+      notes: 'Stewart Moag appears on line 2. A later date appears at right without a visible column heading. The page gives no family, occupation, or destination.',
       transcript: [
         '### GRAND LODGE OF FREEMASONS OF IRELAND — MEMBERSHIP REGISTER',
         'Lodge Heading: Nº 77 Newry — Co. Down',
         'Member Name (Line 2): Stewart Moag',
         'Date of Registration: 10 May 1852 (registered alongside John Murdoch & Sam’l Moore)',
-        'Certificate Issued: 24 June 1853',
-        '### HISTORICAL SIGNIFICANCE',
-        'Newry straddles the County Down / County Armagh border. Stewart’s May 10, 1852 registration occurs 14 months after son Andrew’s March 4, 1851 birth ("Armagh, Ireland" on Andrew’s 1916 Detroit death cert), and his June 24, 1853 Masonic certificate marks his departure era before resurfacing as Freemason Lodge Secretary & School Teacher in Smiths Falls / Montague, Ontario.'
+        'Right margin: 24 June 1853 [purpose of this date unclear]',
+        '### READING THE ENTRY',
+        '- Month and year repeat the entry above by ditto marks. No migration date is shown.'
       ].join('\n')
     },
     andrewMoagOwenSound1881: {
@@ -613,13 +604,13 @@
       title: 'Andrew & Isabella Moag (Owen Sound, Ontario) — 1881 Census of Canada',
       year: 1881,
       type: 'census',
-      citation: '1881 Census of Canada, Province of Ontario, District No. 156 Grey North, Sub-District Town of Owen Sound, Division 2, Page 21, Dwelling 94, Family 96 (Lines 14–20).',
-      notes: 'Enumerates cabinet maker Andrew Moag (31, b. Ireland, Irish) and wife Isabella (28, b. Ontario — Origin column literally written "Welsh"!), with five Ontario-born children: Stewart (9), James (7), Benjamin (5 — named for Welsh grandfather Benjamin Jones), Catherine (3), and Mary (1).',
+      citation: '1881 Census of Canada, Ontario, Grey North, Owen Sound, lines 14–20 [very faint].',
+      notes: 'Andrew, Isabella and five younger Moags appear together. The scan is faded. Confirm the column values against another copy.',
       transcript: [
         '### 1881 CENSUS OF CANADA — OWEN SOUND, GREY NORTH, ONTARIO',
         'District / Sub-District: District No. 156 Grey North, Town of Owen Sound (Division 2)',
-        'Page / Household: Page 21, Dwelling 94, Family 96 (Lines 14–20)',
-        '### HOUSEHOLD MEMBERS',
+        'Lines: 14–20 [dwelling and family numbers faint]',
+        '### HOUSEHOLD MEMBERS [TENTATIVE READINGS]',
         '- Moag, Andrew: Male, age 31, Married; b. Ireland; Church of England; Origin: Irish; Cabinet Maker',
         '- Moag, Isabella: Female, age 28, Married; b. Ontario; Church of England; Origin: Welsh',
         '- Moag, Stewart: Male, age 9; b. Ontario; Origin: Irish (attending school)',
@@ -636,7 +627,7 @@
       year: 1940,
       type: 'military',
       citation: 'U.S. Selective Service Registration Card (D.S.S. Form 1), Oct. 1940, Serial No. 1520, Order No. 2023 (Detroit, Wayne County, Michigan).',
-      notes: 'Verifies Edwin Stewart Moag’s exact DOB Dec. 2, 1906 in Detroit, residences at 12265 Washburn & 16840 Littlefield, wife Catherine Moag, and Detroit legal practice with Bernstein & Bernstein, 1634 National Bank Building.',
+      notes: 'Edwin’s card gives his wife Catherine as the contact, a change of address and the name of his employer. It gives no job title.',
       transcript: [
         '### U.S. WWII DRAFT REGISTRATION CARD (D.S.S. FORM 1)',
         'Serial / Order Number: 1520 / 2023',
@@ -912,29 +903,29 @@
       branch: 'moag',
       generation: 2,
       status: 'verified',
-      tagline: 'CSXT railroad executive who grew up five doors down from wife Joan Swanson on Ingleside Ave.',
+      tagline: 'Railroad clerk living on Ingleside Avenue in 1950',
       summary:
-        'Maternal grandfather of Samuel Lang. Born in Detroit shortly after the 1930 Census, he lost his father John Andrew "Jack" Moag at age six in 1937 and grew up in Chicago with mother Marie and brothers Joseph and James. The 1950 Census catches him at age 19 already working as a railroad clerk at 7926 Ingleside Ave. — literally five doors down from his future wife Joan Swanson at 7946 Ingleside Ave. After raising his young family in Hazel Crest, Illinois, he relocated to Baltimore’s Pinehurst neighborhood in 1965 as a CSXT railroad executive, passing away just 57 days after Joan.',
+        'In April 1950 John lived with his widowed mother Marie and brothers Joseph and James in Chicago. John and Joseph each reported 40 hours of railroad work that week.',
       tidbits: [
         {
-          title: 'The 1950 Ingleside Avenue Romance (Five Doors Down from Joan!)',
-          text: 'The 1950 U.S. Census reveals how John Sr. and Joan met: 19-year-old John A. Moag (already working as a railroad clerk alongside brother Joseph S., 20) lived with his widowed mother Marie at 7926 Ingleside Ave. on Chicago’s South Side — literally five doors down from 17-year-old Joan Swanson and her parents Vernon & Josephine at 7946 Ingleside Ave.!',
+          title: 'Two families on the same block',
+          text: 'John, 19, appears at 7926 Ingleside, while Joan, 17, appears at 7946. These records do not give the circumstances of their meeting.',
           confidence: 'verified'
         },
         {
           title: 'Hazel Crest Boy Scout Troop 302 Leader (1959–1962)',
           text: 'South-suburban Chicago newspapers place John and Joan at 3119 West 172nd Street, Hazel Crest, IL (phone DEwey 5-0409). The Homewood-Flossmoor Star (Sept. 22, 1959, p. 2) reported: "Boy Scout Troop 302 will hold its first meeting at the home of troop leader John Moag at 8:15 Friday." He also served as a local civic association treasurer and youth baseball volunteer.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'CSXT Railroad Career & 1965 Move to Baltimore',
           text: 'Rising from a 19-year-old Chicago railroad clerk in 1950 to railroad management, he relocated his growing family from Hazel Crest to Baltimore in 1965 (settled in Pinehurst near Memorial Stadium). A colleague’s 2011 Baltimore Sun guestbook tribute recalled: "It was my pleasure to know and work with John Moag at CSXT in Baltimore."',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Passed 57 Days After Joan; Deep Jesuit Ties',
           text: 'Died June 14, 2011 — just 57 days after Joan (April 18, 2011) — survived by 6 children, 18 grandchildren, and 5 great-grandchildren. His funeral Mass was held at St. Ignatius Church (740 N. Calvert St.) with a reception at L’Hirondelle Club in Ruxton and memorial gifts to the Franciscan Center, St. Ignatius Loyola Academy, and Cristo Rey Jesuit High School.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: [
@@ -949,7 +940,7 @@
         'dna-france'
       ],
       chartNotes:
-        'Birth year 1930, June 14, 2011 death, and railroad career are verified; the 1930 Detroit Census places Jack & Marie at 13415 Lauder Ave. just months before John Sr.’s Dec. 28, 1930 birth, and the 1950 Chicago Census confirms him age 19, railroad clerk, at 7926 Ingleside Ave.',
+        'The Chicago schedule confirms age, state of birth and railroad employment. It contains no exact birth date or later career history.',
       documents: [
         doc('marieMoagCensus1950')
       ],
@@ -979,17 +970,17 @@
         {
           title: 'From Railroad Clerk & John Milton Scholar to Business School Legend',
           text: 'At age 20 on the 1950 Chicago Census (7926 Ingleside Ave.), Joseph worked as a railroad clerk alongside brother John A. (19) before earning his A.B. in English from Loyola University Chicago (1953), M.A. (1957), and Ph.D. in English from Northwestern (1963) with dissertation "Traditional Patterns of Dialogue and Debate in Milton’s Poetry" — then pivoting to become Professor Emeritus of Management & Organizations (MOR) at Kellogg.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Co-Creator of "Interactional Justice" (Bies & Moag, 1986)',
           text: 'Co-authored the landmark 1986 chapter "Interactional Justice: Communication Criteria of Fairness" with Robert J. Bies (in Research on Negotiations in Organizations, Vol. 1, co-edited by Max Bazerman) — launching a cornerstone pillar of workplace fairness research with an estimated 7,000–9,000+ academic citations.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'A Double-Grandfather Name Bridging Both Maternal Lines',
           text: 'His full name — Joseph Stewart Moag — directly combines maternal grandfather Joseph Baptist Weber with paternal grandfather Stewart Moag! He and wife Helen (née Thorn) raised four children in Evanston: nutrition researcher Alicia Marie Moag-Stahlberg (RDN, MS — middle name Marie for grandmother Marie Weber), Peter, Kellogg MBA nonprofit leader Joseph S. "Joe" Moag Jr. (1964–2023), and late David C. Moag. Colleagues recalled him teaching abroad in Bangkok and stopping by Ph.D. students’ offices just to check in.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       documents: [
@@ -1010,7 +1001,7 @@
       nicknames: ['Jim'],
       dates: 'b. c. 1933–1934',
       birthYear: 1934,
-      birthPlace: 'Chicago, Illinois',
+      birthPlace: 'Michigan',
       branch: 'moag',
       generation: 2,
       status: 'verified',
@@ -1050,33 +1041,36 @@
       branch: 'moag',
       generation: 3,
       status: 'verified',
-      tagline: 'WWI veteran & legal-supplies salesman with three marriages who died at 37 in Tuscaloosa VA Hospital',
+      tagline: 'Detroit salesman and World War I veteran in the 1930 census',
       summary:
-        'Maternal great-grandfather of Samuel Lang — long a family mystery, now solved by primary vital and military records. Born March 11, 1900 in Detroit to Hamilton-born Stewart Moag and Detroit-born Mary Ann Clancy, Jack served in World War I ("In war against Germany"), married three times — first Beatrice Annette Flemming (1923–1927), second Marie J. Weber (c. 1929, mother of Joseph, John Sr. & James), and third Alice S. Moag in Alabama — and died September 3, 1937 at age 37 at the Tuscaloosa Veterans Hospital (usual residence Birmingham, AL), returning to Detroit for burial the next day.',
+        'The Detroit birth register lists John A. Moag on March 11, 1900. Jack A. Moag married Beatrice A. Flemming in 1923. The 1930 census lists John A. with wife Marie and son Joseph. A 1937 Alabama death index entry needs comparison with the original certificate.',
       tidbits: [
         {
           title: 'World War I Veteran ("In War Against Germany")',
-          text: 'Confirmed across three independent primary records: his July 10, 1923 Detroit marriage return notes service "In war against Germany," the 1930 Detroit Census marks him "Yes WW," and the VA Master Index records Military Date March 10, 1919 — explaining his final admission to the Tuscaloosa Veterans Hospital in 1937.',
+          text: 'The 1923 return bears the notation “In war against Germany.” The 1930 census records veteran status as Yes, WW.',
           confidence: 'verified'
         },
         {
-          title: 'Three Marriages Uncovered (Beatrice, Marie & Alice S. Moag)',
-          text: '(1) Married Detroit Catholic Beatrice Annette Flemming on July 10, 1923; widowed April 21, 1927 when Beatrice died of pulmonary tuberculosis. (2) Married Chicago-born Marie J. Weber circa 1929 — living at 13415 Lauder Ave., Detroit in 1930 as a legal-supplies salesman with infant son Joseph S., followed by sons John A. (Dec. 1930) and James R. (~1933–34). (3) By 1937 he had relocated to Birmingham, Alabama, where Alabama Death Certificate #22354 records his third spouse as Alice S. Moag.',
+          title: 'Two documented households',
+          text: 'Jack signed as informant on Beatrice’s 1927 death record. By 1930 John and Marie were living at 13415 Lauder with Joseph, age three months. Their marriage date requires a separate record.',
           confidence: 'verified'
         },
         {
-          title: '1937 Death Mystery Solved: Tuscaloosa Veterans Hospital, Alabama',
-          text: 'Alabama Death Certificate #22354 proves he died September 3, 1937 at age 37 at the Veterans Hospital in Tuscaloosa, Alabama (usual residence Birmingham, AL), with his remains returned to Detroit for burial on September 4, 1937.',
-          confidence: 'verified'
+          title: 'Alabama certificate pending inspection',
+          text: 'Index JDTM-3XS points to a possible death on September 3, 1937. Check the image for hospital, spouse, address, informant and disposition. A spouse entry alone cannot establish marriage order.',
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-munster', 'dna-ulster', 'dna-scotland', 'dna-wales', 'dna-munster'],
       chartNotes:
-        'Fully verified via 1900 Detroit Birth Register #4615 (Mar. 11, 1900), 1910 & 1930 Detroit Censuses, 1923 MI Marriage Return, VA Master Index, and Sept. 3, 1937 Alabama Death Cert #22354.',
+        'Birth and Detroit family records are on file. Death details are provisional pending review of Alabama certificate 22354.',
       nextLookups: [
         '[FSC/Affiliate Lookup] View scanned Sept. 3, 1937 Alabama Certificate of Death (FHL Film 1908557, DGS 004198745, Image 2762, Cert #22354, ARK https://www.familysearch.org/ark:/61903/1:1:JDTM-3XS) for cause of death, hospital, informant, and Alice S. Moag details.'
       ],
       documents: [
+        doc('beatriceDeath1927'),
+        doc('stewartMoagObit1926'),
+        doc('maryClancyObit1954'),
         doc('johnMoagBirth1900'),
         doc('stewartMoagCensus1910'),
         doc('moagFlemmingMarriage1923'),
@@ -1100,19 +1094,19 @@
       branch: 'moag',
       generation: 3,
       status: 'verified',
-      tagline: 'First wife of Jack Moag — 1927 MI death cert proves natural death from pulmonary tuberculosis',
+      tagline: 'Beatrice Annette Moag, Detroit, 1902–1927',
       summary:
-        'First wife of John Andrew "Jack" Moag. Born July 29, 1902 in Detroit to Detroit-born Catholics Albert William Flemming (1872–1932) and Ida Emilia Deimel (1872–1959). Married Jack on July 10, 1923 in Detroit and died less than four years later on April 21, 1927 of pulmonary tuberculosis, with burial at Detroit’s Mount Olivet Cemetery.',
+        'Beatrice married Jack A. Moag on July 10, 1923. Her death certificate gives July 29, 1902 in Detroit, parents Albert Flemming and Ida Deimel, and death from pulmonary tuberculosis on April 21, 1927.',
       tidbits: [
         {
-          title: '1927 Death Certificate Proves Natural Death from Pulmonary Tuberculosis',
-          text: 'Michigan Certificate of Death (File #58281495) definitively rules out any foul play or mystery: Beatrice suffered from pulmonary tuberculosis for 2 years and 2 months (confirmed by laboratory sputum examination), was treated continuously by Dr. R. A. Shankwiler from Sept. 10, 1926 until her death on April 21, 1927, and had husband "Jack A. Moag" listed as informant.',
+          title: 'Pulmonary tuberculosis on the death certificate',
+          text: 'The physician recorded two years and two months of illness and a sputum examination. The certificate names Jack A. Moag as informant and records no operation or autopsy.',
           confidence: 'verified'
         },
         {
           title: 'Mount Olivet Cemetery Family Ties',
-          text: 'Buried at Detroit’s historic Catholic Mount Olivet Cemetery alongside her parents and the Detroit Moag family (including Stewart Moag and Edwin Stewart Moag).',
-          confidence: 'verified'
+          text: 'The certificate gives April 25 for burial at Mt. Olivet. It does not identify a shared plot.',
+          confidence: 'strong-lead'
         }
       ],
       documents: [
@@ -1178,29 +1172,28 @@
       branch: 'weber',
       generation: 3,
       status: 'verified',
-      tagline: 'Resilient Chicago bookkeeper & matriarch who lived to 94 — five doors from the Swansons in 1950',
-      summary:
-        'Maternal great-grandmother of Samuel Lang. Born December 22, 1899 in Chicago to plumbing contractor Joseph Baptist Weber and Ida Louise Bies, she married WWI veteran John Andrew "Jack" Moag around 1929 and lived in Detroit (13415 Lauder Ave.) before returning to Chicago with her three young sons (Joseph, John Sr., and James). Supporting her family as a bookkeeper for decades, she lived five doors down from the Swansons on Ingleside Ave. in 1950 and lived nearly 95 years before passing away September 29, 1994 in Evanston (buried All Saints Catholic Cemetery, Des Plaines, IL).',
+      tagline: 'Chicago bookkeeper and head of household on Ingleside Avenue',
+      summary: 'Marie appears as an infant in the 1900 Weber household and with John A. Moag and their son Joseph in 1930. The 1950 Chicago schedule lists her as widowed with sons Joseph, John and James. She worked as a bookkeeper in the wholesale liquor business.',
       tidbits: [
         {
           title: 'From Marshall Field & Co. (1920) to 1940 Burling St. Grit',
-          text: 'At age 20 on the 1920 Chicago Census (2916 Burling St.), Marie worked in the offices of Marshall Field & Co.; twenty years later, the 1940 Census finds widowed Marie back under her parents Joseph & Ida Weber’s roof at 2916 Burling St., working as a bookkeeper for Ford Retail Company ($1,981/yr) to support her boys after Jack’s 1937 death.',
+          text: 'The 1920 census records office work at Marshall Field & Co. In 1940 Marie is listed as a widowed daughter and bookkeeper in her parents’ household. The industry entry appears to describe food retail.',
           confidence: 'verified'
         },
         {
-          title: '1950 Census — Five Doors Down from the Swansons on Ingleside Ave.',
-          text: 'By April 1950, widowed Marie headed her own household at 7926 Ingleside Ave. (bookkeeper, wholesale liquor) with sons Joseph S. (20, railroad clerk), John A. (19, railroad clerk), and James R. (16) — just five doors down from Vernon, Josephine & 17-year-old Joan Swanson at 7946 Ingleside Ave., sparking the Moag–Swanson marriage!',
+          title: 'The family on Ingleside Avenue in 1950',
+          text: 'In 1950 Marie and her sons Joseph, John and James lived at 7926 Ingleside. Vernon and Josephine Swanson lived with daughter Joan at 7946. The census gives no account of how the families met.',
           confidence: 'verified'
         },
         {
           title: 'The March 15, 1962 Harvey Tribune "Happy Winner" Moment',
           text: 'The Harvey Tribune (Mar. 15, 1962, p. 17) printed a charming multi-generational cameo: "John Moag 3119 West 172nd St., a student in the second Grade at St. Anne s school sold the winning ticket for the to contest. His grandmother mrs. Marie Moag. Of Chicago was the Happy Winner."',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Long Life to Age 94 & Honored in Her Granddaughter’s Name',
           text: 'Outlived Jack by 57 years, dying Sept. 29, 1994 in Evanston, Illinois with burial at All Saints Catholic Cemetery, Des Plaines. Son Prof. Joseph Stewart Moag named his daughter Alicia Marie Moag-Stahlberg in her honor.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-saarland', 'dna-nw-germany', 'dna-belgium', 'dna-france'],
@@ -1234,18 +1227,18 @@
       branch: 'moag',
       generation: 4,
       status: 'verified',
-      tagline: 'Hamilton-born Detroit postal clerk whose Welsh mother Isobelle Jones solves Samuel’s 5% Wales DNA',
+      tagline: 'Hamilton-born Detroit pattern maker, mail carrier and postal clerk',
       summary:
-        'Paternal grandfather of John A. Moag Sr. Born December 11, 1871 in Hamilton, Ontario to Armagh-born Andrew Moag and Hamilton-born Isobelle Rachel Jones (daughter of Welsh immigrants Benjamin Jones & Phoebe Phillips — 100% vindicating the family chart’s "Irish/Welsh" label!). Worked in Detroit as a pattern maker and later U.S. Postal Clerk (12155 Manor), married Detroit-born Mary Ann Clancy on July 12, 1899, and died September 11, 1926 at Grace Hospital of acute gangrenous appendicitis and general peritonitis (buried Mt. Olivet Cemetery).',
+        'Stewart married Mary Clancy in Detroit on July 12, 1899. The 1910 census lists him as a mail carrier. His death certificate records his birth in Hamilton on December 11, 1871 and death at Grace Hospital on September 11, 1926.',
       tidbits: [
         {
-          title: '5% Southern Wales DNA & "Irish/Welsh" Chart Tag 100% Vindicated!',
-          text: 'Primary Michigan death certificates solve a long-standing riddle: Stewart’s father Andrew Moag was born in Armagh, Ireland (explaining Ulster & Scotland DNA), while his mother Isobelle Rachel Jones was the daughter of Welsh-born Benjamin Jones and Phoebe Phillips — proving the family chart’s "Irish/Welsh" tag and directly anchoring Samuel Lang’s 5% Southern Wales DNA!',
+          title: 'Birthplaces reported by Mary Moag',
+          text: 'Mary gave County Armagh for Andrew and Brantford for Isabelle Jones. Andrew’s own death record gives Ireland without a county, while Isobelle’s gives Hamilton.',
           confidence: 'verified'
         },
         {
-          title: 'Death Date Corrected to Sept. 11, 1926 (Not 1927)',
-          text: 'His 1926 Michigan Certificate of Death corrects secondary trees that listed 1927: Stewart died September 11, 1926 at Grace Hospital in Detroit from acute gangrenous appendicitis and general peritonitis, just seven months before daughter-in-law Beatrice Flemming Moag’s death.',
+          title: 'Grace Hospital, September 11, 1926',
+          text: 'The certificate records acute gangrenous appendicitis with general peritonitis and a September 1 operation. Burial followed on September 14 at Mt. Olivet.',
           confidence: 'verified'
         },
         {
@@ -1256,8 +1249,10 @@
       ],
       dnaLinks: ['dna-ulster', 'dna-scotland', 'dna-wales'],
       chartNotes:
-        'Verified via 1881 Owen Sound Census (age 9 with parents Andrew & Isabella and siblings James, Benjamin, Catherine & Mary), July 12, 1899 Detroit marriage return, Mar. 11, 1900 son’s birth register, 1910 Detroit Census, Sept. 11, 1926 MI Death Cert (correcting 1927 typo), and Sept. 13, 1926 Detroit Free Press death notice (Church of the Epiphany).',
+        'The marriage return, census and death certificate document his changes of occupation. His mother’s birthplace remains disputed.',
       documents: [
+        doc('moagFlemmingMarriage1923'),
+        doc('maryClancyObit1954'),
         doc('andrewMoagOwenSound1881'),
         doc('moagClancyMarriage1899'),
         doc('johnMoagBirth1900'),
@@ -1284,31 +1279,29 @@
       deathPlace: 'Detroit, Michigan',
       branch: 'moag',
       generation: 4,
-      status: 'verified',
-      tagline: 'Detroit-born Irish Catholic matriarch linking Munster Clancy roots & the family’s Catholic faith',
+      status: 'conflict',
+      tagline: 'Wife of Stewart and mother of Edwin and John A. Moag',
       summary:
-        'Wife of Stewart Moag (married July 12, 1899 in Detroit) and mother of John Andrew "Jack" Moag and Detroit attorney Edwin Stewart Moag. Born March 12, 1874 in Detroit to Irish-born carpenter John Clancy and Ann McFarlane (married in Maidstone, Ontario in 1867). Outlived Stewart by 28 years, passing away in Detroit on September 12, 1954 at age 80 (funeral at Visitation Church, burial at Mount Olivet Cemetery).',
+        'Mary married Stewart in Detroit on July 12, 1899. Her death notice identifies her sons and sister. The birth year needs a separate check against Detroit records.',
       tidbits: [
         {
           title: 'Sept. 13, 1954 Detroit Free Press Obituary Confirms Both Sons & Sister',
           text: 'Her Sept. 13, 1954 Detroit Free Press obituary (p. 32) identifies her as widow of Stewart Moag, mother of surviving son Edwin S. Moag and late son John A. Moag, and sister of Mrs. Ann LaMere — with Requiem Mass at Visitation Church and burial at Mount Olivet Cemetery.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
-          title: 'Explaining the Presbyterian-to-Catholic Transition',
-          text: 'Ulster Moags were historically Presbyterian, whereas the Detroit, Chicago, and Baltimore descendants are devoutly Roman Catholic (Mt. Olivet Cemetery Detroit, St. Anne’s Hazel Crest, Loyola Chicago, St. Ignatius Baltimore). Stewart’s July 12, 1899 marriage to Irish-Catholic Mary Ann Clancy (whose parents married in the Catholic parish of Maidstone, Ontario) marks that exact turning point.',
-          confidence: 'verified'
+          title: 'The age entries differ',
+          text: 'The 1880 Mary Clancy is eight. The bride in 1899 is 24 and the 1910 wife is 36. Those ages do not yield a single birth year.',
+          confidence: 'conflict'
         },
-        {
-          title: 'Munster (Thomond) Sept & North Kerry / North Cork Spillover',
-          text: 'The Gaelic surname Clancy (Mac Fhlannchadha, "son of the ruddy warrior") has its largest historic Irish sept in Munster’s Kingdom of Thomond (County Clare — hereditary brehons/judges to the O’Briens) with historic spillover across the Shannon estuary into North Kerry and North Cork, aligning with Samuel’s 6% Munster DNA alongside paternal Donovan roots.',
-          confidence: 'verified'
-        }
       ],
       dnaLinks: ['journey-munster', 'dna-munster'],
       chartNotes:
-        'Fully verified via 1880 Detroit Census (with parents John & Ann Clancy), July 12, 1899 Detroit marriage return, 1910 Detroit Census, Stewart’s 1926 death cert, and Sept. 13, 1954 Detroit Free Press obituary.',
+        'Check the Detroit birth or baptismal register between 1871 and 1875 for Mary, daughter of John and Ann. No Irish parish is identified in these documents.',
       documents: [
+        doc('johnMoagBirth1900'),
+        doc('moagFlemmingMarriage1923'),
+        doc('stewartMoagObit1926'),
         doc('johnClancyCensus1880'),
         doc('moagClancyMarriage1899'),
         doc('stewartMoagCensus1910'),
@@ -1332,34 +1325,33 @@
       branch: 'weber',
       generation: 4,
       status: 'verified',
-      tagline: 'Chicago plumbing contractor & son of Trier/Saarland immigrants Matthew Weber & Anna Maria Simon',
+      tagline: 'Chicago plumber who married Ida Bies in 1894',
       summary:
-        'Father of Marie J. (Weber) Moag and namesake of grandson Prof. Joseph Stewart Moag. Born June 24, 1866 in Chicago to Trier-born Matthew S. Weber and Bierfeld, Saarland–born Anna Maria Simon. Built a long career as a Chicago plumbing contractor, married Ida Louise Bies on September 18, 1894, sheltered his widowed mother in 1900, his mother-in-law in 1920, and widowed daughter Marie at 2916 Burling St. in 1940, and was buried at St. Boniface Catholic Cemetery following his December 7, 1942 death.',
+        'The Chicago marriage license names Joseph B. Weber and Ida Bies. Their household included daughter Marie in 1920 and again in 1940. Joseph is listed as a plumber in both schedules.',
       tidbits: [
         {
-          title: 'Trier + Bierfeld (Saarland) Parents = Exact DNA Journey Bullseye',
-          text: 'Primary German and Chicago records prove Joseph’s father Matthew S. Weber came from Trier and his mother Anna Maria Simon was born in Bierfeld (just 3 miles from Gusenburg) — directly anchoring BOTH sub-regions of Samuel Lang’s "Trier to Saarlouis" and "Gusenburg to Hemmersdorf" AncestryDNA Journey!',
+          title: 'Evidence for the earlier Weber generation',
+          text: 'The 1870 census places Joseph with Mathias and Ann Webber. The Bierfeld birth record identifies Anna Maria Simon’s parents. A marriage record is needed to connect the two records independently.',
           confidence: 'verified'
         },
         {
           title: 'Three-Generation Hospitality at the Weber Home',
-          text: 'Successive Chicago censuses show Joseph and Ida keeping an open family home: sheltering his widowed mother Annie (Anna Maria Simon) in 1900, Ida’s Alsace-Lorraine–born mother Mary (Sturzel) Bies in 1920, and widowed daughter Marie J. Moag at 2916 Burling St. in 1940.',
+          text: 'Mary Bies appears in the 1920 household as “Mother.” In 1940 the daughter Marie is recorded with the Weber surname and marked widowed.',
           confidence: 'verified'
         },
         {
-          title: 'Grandson Named for Both Grandfathers',
-          text: 'Daughter Marie named her elder son Prof. Joseph Stewart Moag — pairing her father Joseph Baptist Weber with her father-in-law Stewart Moag.',
+          title: 'The names Joseph and Stewart',
+          text: 'Joseph Stewart Moag shares a given name with each grandfather. The records do not identify who chose the names.',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-saarland', 'dna-nw-germany', 'dna-belgium'],
       chartNotes:
-        'Fully verified via 1870, 1880, 1900, 1920 & 1940 Chicago Censuses, Sept. 18, 1894 Cook County Marriage Certificate, and St. Boniface Cemetery burial records.',
+        'The 1870 and 1880 schedules differ about the children’s birthplaces. Joseph is identified in the 1880 census and the 1894 marriage license.',
       documents: [
         doc('matthewWeberCensus1870'),
         doc('matthewWeberCensus1880'),
         doc('weberBiesMarriage1894'),
-        doc('josephWeberCensus1900'),
         doc('josephWeberCensus1920'),
         doc('josephWeberCensus1940')
       ],
@@ -1381,32 +1373,21 @@
       branch: 'weber',
       generation: 4,
       status: 'verified',
-      tagline: 'Daughter of Peter Bies (Germany) & Mary Sturzel (Alsace-Lorraine) — Saarland & 2% France DNA anchor',
+      tagline: 'Ida Bies of Chicago, wife of Joseph B. Weber',
       summary:
-        'Wife of plumbing contractor Joseph Baptist Weber (married Sept. 18, 1894 in Chicago) and mother of Marie J. (Weber) Moag. Born December 20, 1870 in Chicago and buried at St. Boniface Cemetery following her July 4, 1943 death. Her 1943 Illinois death record proves her parents were German-born Peter Bies (matching the Near North Side Chicago Bies cluster and Landkreis Saarlouis epicenter) and Alsace-Lorraine–born Mary Sturzel (directly corroborating Samuel’s 2% France DNA!).',
+        'Ida was 23 on the 1894 license. The 1920 census gives Illinois as her birthplace and Germany for both parents.',
       tidbits: [
         {
-          title: 'Parents Proven: Peter Bies (Germany) × Mary Sturzel (Alsace-Lorraine)',
-          text: 'Ida’s July 4, 1943 Illinois death record confirms her parents as Peter Bies (born Germany) and Mary Sturzel (born Alsace-Lorraine — living in Joseph & Ida’s household on the 1920 Chicago Census as Mary Bies). Mary Sturzel’s Alsace-Lorraine birth directly corroborates Samuel Lang’s 2% France DNA alongside the Saarland Rhineland corridor!',
-          confidence: 'verified'
+          title: 'Mary Bies at 2916 Burling Street',
+          text: 'The 1920 schedule calls Mary “Mother.” The surname suggests she was Ida’s mother. Obtain Ida’s baptism and death record to verify her parents and Mary’s maiden name.',
+          confidence: 'strong-lead'
         },
-        {
-          title: '#1 German Epicenter of Bies = Dead-Center of "Gusenburg to Hemmersdorf"',
-          text: 'Deutscher Familiennamenatlas (Vol. 4), Kreisarchiv Saarlouis (vfh-saarlouis.de), WikiTree, and Geneanet confirm that Landkreis Saarlouis — specifically the Nalbacher Tal villages (Nalbach, Bilsdorf, Piesbach), Roden (Saarlouis), and marriages into Hemmersdorf — is Germany’s primary historical heartland for the surname Bies (documented continuously since the 1600s, ~7 miles east of Hemmersdorf and ~17 miles southwest of Gusenburg).',
-          confidence: 'verified'
-        },
-        {
-          title: '1850s–1880s Near North Side Chicago German-Catholic Bies Cluster',
-          text: 'Digitized Chicago City Directories (including Edwards’ Annual Directory of Chicago, Internet Archive) bracketing Ida’s 1870 birth reveal a tight Near North Side German-Catholic Bies cluster — including expressman Peter Bies (5 Ogden Pl.), merchant Michael Bies (partnered with Mathias Grass in flour/feed firm Bies & Grass at SW corner N. Clark St. & Chicago Ave., residing on the east side of Gere/Green St. between White & Hinsdale Sts.), wagonmaker Stephen Bies (S. Bies & Co.), and John & John D. Bies.',
-          confidence: 'verified'
-        }
       ],
       dnaLinks: ['journey-saarland', 'dna-nw-germany', 'dna-belgium', 'dna-france'],
       chartNotes:
-        'Fully verified via Sept. 18, 1894 Cook County Marriage Certificate, 1900/1920/1940 Chicago Censuses, and July 4, 1943 Illinois death / St. Boniface Cemetery records.',
+        'The 1894 marriage is documented. Treat the parent names and Alsace-Lorraine origin as leads.',
       documents: [
         doc('weberBiesMarriage1894'),
-        doc('josephWeberCensus1900'),
         doc('josephWeberCensus1920'),
         doc('josephWeberCensus1940')
       ],
@@ -1427,28 +1408,31 @@
       dates: 'Mar. 4, 1851 – Mar. 22, 1916',
       birthYear: 1851,
       deathYear: 1916,
-      birthPlace: 'County Armagh / Newry Border, Ireland',
+      birthPlace: 'Ireland (County Armagh according to son Stewart’s death record)',
       deathPlace: 'Detroit, Michigan',
       branch: 'moag',
       generation: 5,
       status: 'verified',
-      tagline: 'Ulster-born cabinet maker & salesman bridging Lanark South, Hamilton, Owen Sound & Detroit',
+      tagline: 'Irish-born Andrew Moag, later a Detroit salesman',
       summary:
-        'Father of Stewart Moag (1871–1926). Born March 4, 1851 in Ireland (County Armagh / Newry border) to school teacher Stewart "Stuart" Moag and Margaret Smith. Enumerated at age 20 as a cabinet maker in his parents’ household in Montague, Lanark South, Ontario (1871 Census), he married Welsh-descended Hamilton native Isobelle Rachel Jones in 1871, raised five children in Owen Sound, Ontario (1881 Census), and later settled in Detroit as a salesman before dying March 22, 1916 of lobar pneumonia (buried Evergreen Cemetery).',
+        'His death record lists a March 4, 1851 birth in Ireland, parents Stuart Moag and Margaret Smith, and death in Detroit on March 22, 1916. The 1881 household in Owen Sound includes Stewart, age nine.',
       tidbits: [
         {
-          title: '1871 Montague (Lanark South) Census Proves the County Down → Ontario Bridge!',
-          text: 'The 1871 Census of Canada (Montague, Lanark South, ON, p. 7) lists 20-year-old Cabinet Maker Andrew Moag (b. 1851 Ireland) right inside the household of 46-year-old Irish-born School Teacher Stewart Moag and Margaret (50) alongside siblings Mary (24), James (22), Stewart (18), and John (16) — 100% uniting Andrew’s 1916 Detroit death cert with Smiths Falls’ famous Freemason schoolmaster!',
-          confidence: 'verified'
+          title: 'A possible match in Montague',
+          text: 'The 1871 schedule places a 20-year-old Irish-born cabinet maker named Andrew with Stewart and Margaret Moag. It records neither family relationships nor Irish counties.',
+          confidence: 'strong-lead'
         },
         {
           title: 'Hamilton Marriage, 1881 Owen Sound Family & Detroit Years',
-          text: 'Married Isobelle Rachel Jones in Hamilton, Ontario in 1871 (where son Stewart was born Dec. 11, 1871); the 1881 Canada Census finds Andrew (31, Cabinet Maker) and Isabella (28) in Owen Sound, Grey North, ON with Stewart (9), James (7), Benjamin (5 — named for Welsh grandfather Benjamin Jones!), Catherine (3), and Mary (1) before the family relocated to Detroit.',
+          text: 'Stewart’s death record names Andrew Moag and Isabelle Jones. Compare the Owen Sound family and the 1871 Montague household before assigning the earlier residence.',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['dna-ulster', 'dna-scotland'],
       documents: [
+        doc('stewartMoagDeath1926'),
+        doc('moagClancyMarriage1899'),
+        doc('isobelleMoagDeath1930'),
         doc('stewartMoagLanark1871'),
         doc('andrewMoagOwenSound1881'),
         doc('andrewMoagDeath1916')
@@ -1461,33 +1445,37 @@
     },
     {
       id: 'isobelle-jones-moag',
+      nextLookups: [
+        "Compare 1852–53 baptisms in Hamilton and Brantford for a daughter of Benjamin Jones and Phoebe. Check the parents’ residence on the entry."
+      ],
       name: 'Isobelle Rachel (Jones) Moag',
       maidenName: 'Jones',
       dates: 'Aug. 23, 1852 – Aug. 25, 1930',
       birthYear: 1852,
       deathYear: 1930,
-      birthPlace: 'Hamilton, Ontario, Canada',
+      birthPlace: 'Hamilton or Brantford, Ontario, Canada',
       deathPlace: 'Detroit, Michigan',
       branch: 'moag',
       generation: 5,
-      status: 'verified',
-      tagline: '5% Southern Wales DNA Solved — Hamilton-born daughter of Welsh immigrants Benjamin Jones & Phoebe Phillips',
+      status: 'conflict',
+      tagline: 'Daughter of Benjamin Jones and Phoebe Phillips',
       summary:
-        'Mother of Stewart Moag (1871–1926) and the definitive genealogical solution to Samuel Lang’s 5% Southern Wales AncestryDNA. Born August 23, 1852 in Hamilton, Ontario to Welsh-born parents Benjamin Jones and Phoebe Phillips (enumerated age 18 with widowed father Benjamin & sister Louisa in Hamilton’s St. Lawrence Ward in 1871), she married Ulster-born cabinet maker Andrew Moag in Hamilton in 1871, raised five children in Owen Sound (1881 Census), and lived in Detroit (13398 Terry Ave.) until her death August 25, 1930 (buried Woodlawn Cemetery).',
+        'Her 1930 death certificate identifies her parents, her husband Andrew and her birthplace as Hamilton. Four years earlier Mary Moag reported Brantford as Isabelle’s birthplace on Stewart’s certificate.',
       tidbits: [
         {
-          title: '1930 MI Death Cert, 1881 "Welsh" Origin & 1871 Hamilton Census Solve 5% Wales DNA',
-          text: 'Isobelle’s Aug. 25, 1930 Michigan Death Certificate proves her maiden name Jones and Welsh-born parents Benjamin Jones (Wales) & Phoebe Phillips (Wales); her own 1881 Owen Sound Census literally writes "Welsh" in her Origin column; and the 1871 Hamilton Census confirms 18-year-old Isabella with widowed carpenter Benjamin Jones (55) two doors down from Welsh-born tailor Daniel Evans (57, Origin: Welsh) — making Isobelle a 100% Welsh 3× great-grandmother!',
-          confidence: 'verified'
+          title: 'Two accounts of Benjamin’s origin',
+          text: 'Isobelle’s certificate gives Wales for both parents. The possible 1871 Hamilton household gives England for Benjamin. A Welsh origin entry for Isabella in 1881 would not resolve her father’s birthplace.',
+          confidence: 'conflict'
         },
         {
           title: 'Five Children in Owen Sound (1881 Census)',
-          text: 'The 1881 Census of Owen Sound, Grey North, Ontario enumerates Isabella (28) and Andrew (31) with five young children: Stewart (9), James (7), Benjamin (5 — honoring her Welsh father), Catherine (3), and Mary (1).',
+          text: 'Five younger Moags follow Andrew and Isabella in the Owen Sound schedule. The image is faint. The register gives no explanation for the children’s names.',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['dna-wales'],
       documents: [
+        doc('stewartMoagDeath1926'),
         doc('benjaminJonesCensus1871'),
         doc('andrewMoagOwenSound1881'),
         doc('isobelleMoagDeath1930')
@@ -1500,6 +1488,9 @@
     },
     {
       id: 'john-clancy',
+      nextLookups: [
+        "Compare the 1867 Maidstone return with John’s Wayne County death register and the 1870 census. Use his parents’ names to distinguish namesakes."
+      ],
       name: 'John Clancy',
       dates: 'c. 1842 – Oct. 16, 1906',
       birthYear: 1842,
@@ -1508,19 +1499,20 @@
       deathPlace: 'Wayne County, Michigan',
       branch: 'moag',
       generation: 5,
-      status: 'verified',
+      status: 'conflict',
       tagline: 'Irish-born Detroit carpenter who wed Ann McFarlane in Maidstone, Ontario (1867)',
       summary:
-        'Father of Mary Ann (Clancy) Moag. Born in Ireland circa 1842 to Thomas Clancy and Ann Dolan, he immigrated around 1860, married Ann McFarlane in the Roman Catholic parish of Maidstone, Essex County, Ontario on February 5, 1867, and settled across the river in Detroit as a carpenter (1880 & 1900 Censuses) until his death October 16, 1906 in Wayne County, Michigan.',
+        'The 1867 register lists John as a Detroit resident born in Ireland, with parents Thomas Clancy and Ann Dolan. In 1880 the Detroit household includes five children. The ages reported for John differ between records.',
       tidbits: [
         {
-          title: '1867 Maidstone, Ontario Catholic Marriage Unlocks Gen 6 Parents',
-          text: 'The Feb. 5, 1867 Maidstone, Essex County, Ontario marriage register documents John Clancy’s union with Ann McFarlane (McPharlin) and explicitly names all four Gen 6 Irish parents: Thomas Clancy × Ann Dolan and John McFarlane × Mary McHugh.',
+          title: 'Age and parentage in the marriage return',
+          text: 'John gives age 25 in 1867. The 1880 Detroit carpenter is 36, and the 1900 entry gives 51. Verify the later household against directories and the death return before relying on a birth year.',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-munster', 'dna-munster'],
       documents: [
+        doc('moagClancyMarriage1899'),
         doc('clancyMcFarlaneMarriage1867'),
         doc('johnClancyCensus1880'),
         doc('johnClancyCensus1900')
@@ -1532,6 +1524,9 @@
     },
     {
       id: 'ann-mcfarlane-clancy',
+      nextLookups: [
+        "Locate Ann’s 1894 Detroit death return and the 1851 and 1861 Ontario censuses for the McFarlane household. Compare the recorded birthplace with the marriage entry."
+      ],
       name: 'Ann (McFarlane) Clancy',
       maidenName: 'McFarlane',
       nicknames: ['Ann McPharlin'],
@@ -1542,15 +1537,15 @@
       deathPlace: 'Detroit, Michigan',
       branch: 'moag',
       generation: 5,
-      status: 'verified',
+      status: 'conflict',
       tagline: 'Mother of Mary Ann Clancy; wed John Clancy in Maidstone, Ontario (1867)',
       summary:
-        'Daughter of John McFarlane and Mary McHugh. Born in 1843, married Irish-born carpenter John Clancy on February 5, 1867 in Maidstone, Essex County, Ontario, settled in Detroit where daughter Mary Ann was born in March 1874, and died January 19, 1894 in Detroit.',
+        'Ann married John Clancy on February 5, 1867. The register gives her residence as Maidstone and names her parents John McFarlane and Mary McHugh.',
       tidbits: [
         {
           title: 'Surname Variant McFarlane / McPharlin',
-          text: 'Recorded across Ontario and Detroit records under both McFarlane and McPharlin; her Feb. 5, 1867 Maidstone marriage register identifies her parents as John McFarlane and Mary McHugh.',
-          confidence: 'verified'
+          text: 'The 1867 register lists Ireland. The 1880 Detroit census gives Canada and names Ireland for both parents. A baptism record could distinguish these accounts.',
+          confidence: 'conflict'
         }
       ],
       dnaLinks: ['dna-ulster', 'dna-scotland', 'dna-munster'],
@@ -1565,35 +1560,37 @@
     },
     {
       id: 'matthew-weber',
+      nextLookups: [
+        "Locate the 1892 Cook County death return and Chicago baptisms of the younger Webber children to establish where the family lived before 1870."
+      ],
       name: 'Matthew S. Weber',
       nicknames: ['Mathias S. Weber', 'Matt Weber'],
       dates: 'Oct. 24, 1824 – Aug. 7, 1892',
       birthYear: 1824,
       deathYear: 1892,
-      birthPlace: 'Trier, Rhineland-Palatinate, Germany',
+      birthPlace: 'Prussia (Trier unconfirmed)',
       deathPlace: 'Chicago, Illinois',
       branch: 'weber',
       generation: 5,
-      status: 'verified',
-      tagline: 'Trier-born patriarch anchoring Samuel’s "Trier to Saarlouis" AncestryDNA Journey',
+      status: 'strong-lead',
+      tagline: 'Chicago carpenter recorded as Mathias Webber',
       summary:
-        'Father of Chicago plumbing contractor Joseph Baptist Weber. Born October 24, 1824 in Trier, Germany — directly anchoring the northern half of Samuel Lang’s "Trier to Saarlouis" AncestryDNA Journey — he married Bierfeld, Saarland native Anna Maria Simon, settled in Chicago by the 1860s (1870 & 1880 Chicago Censuses), and passed away August 7, 1892 in Chicago.',
+        'The 1870 Chicago census lists Mathias Webber, 45, carpenter, and Ann, 42, followed by eight younger Webbers. Joseph is four. The page gives Prussia for Mathias.',
       tidbits: [
         {
-          title: 'Direct Geographic Match to Samuel’s Rhineland DNA Journey',
-          text: 'Born in Trier (1824) and married to Bierfeld-born Anna Maria Simon (1826, ~20 miles southeast of Trier and 3 miles from Gusenburg), Matthew & Anna Maria’s union literally traces the exact "Trier to Saarlouis / Gusenburg to Hemmersdorf" corridor identified by AncestryDNA!',
-          confidence: 'verified'
+          title: 'Trier remains a search lead',
+          text: 'No town is named in the census. Find the marriage of Mathias Weber and Anna Maria Simon and compare their parents with the Bierfeld register.',
+          confidence: 'strong-lead'
         },
         {
-          title: '1870 Chicago Ward 19 Census: $12,000 Real Estate & c. 1859–62 Emigration',
-          text: 'Enumerated on June 24, 1870 as a Chicago carpenter holding $12,000 in real estate (one year before the Great Chicago Fire!), with older sons John (17), Peter (16), Jacob (13), and Nicholas (11) born in Prussia and younger children Henry (8), Gertrude (7), Joseph (4), and Ann (2) born in Illinois — dating the family’s Atlantic crossing to c. 1859–62 and honoring Anna Maria’s Bierfeld parents Jacob Simon & Gertrudis Reisdorf!',
-          confidence: 'verified'
+          title: 'The children’s birthplace columns disagree',
+          text: 'The 1870 schedule carries down ditto marks below Prussia. The five children at the top of the 1880 page are listed as Illinois-born. The pages cannot establish a crossing year.',
+          confidence: 'conflict'
         }
       ],
       dnaLinks: ['journey-saarland', 'dna-nw-germany', 'dna-belgium'],
       documents: [
         doc('matthewWeberCensus1870'),
-        doc('matthewWeberCensus1880')
       ],
       sources: [
         { label: '1870 & 1880 U.S. Federal Censuses (Chicago, Cook Co., IL)', url: 'https://www.ancestry.com/' }
@@ -1613,19 +1610,19 @@
       generation: 5,
       status: 'verified',
       portrait: 'sources/anna-maria-simon-portrait.jpg',
-      tagline: 'Saarland DNA Bullseye — born in Bierfeld (3 mi from Gusenburg) with surviving archival portrait & 1826 civil birth act',
+      tagline: 'Anna Maria Simon, recorded in Bierfeld in 1826',
       summary:
-        'Mother of Joseph Baptist Weber and the crown jewel of the Saarland DNA investigation. Born November 21, 1826 in Bierfeld, Saarland — just 3 miles from Gusenburg, dead-center inside Samuel Lang’s hyper-specific "Gusenburg to Hemmersdorf, Germany" AncestryDNA Journey — to nail smith Jacob Simon and Gertrudis Reisdorf. Married Trier native Matthew S. Weber, emigrated to Chicago (1870, 1880 & 1900 Censuses), and died September 27, 1903 with burial at St. Boniface Catholic Cemetery.',
+        'Act 130 is the lower entry on page 33. Jacob Simon reported the birth of his daughter Anna Maria in Bierfeld on November 21, 1826. The record names his wife Gertrudis Reisdorf.',
       tidbits: [
         {
-          title: '1826 Otzenhausen Civil Birth Register — 3 Miles from Gusenburg!',
-          text: 'Standesamt Otzenhausen (Kreis Trier) Civil Birth Act #130 (Nov. 21, 1826) proves Anna Maria Simon was born in Bierfeld to Nagelschmied (nail smith) Jacob Simon and Gertrudis Reisdorf — placing her literally three miles from Gusenburg, right inside the tiny ~25-mile "Gusenburg to Hemmersdorf" DNA Journey!',
+          title: 'Reading the civil register',
+          text: 'Nagelschmied means nail smith. The father appears as Jacob in the entry and Jakob in his signature. The entry above, number 129, concerns another family.',
           confidence: 'verified'
         },
         {
-          title: 'Surviving 19th-Century Studio Portrait & 1900 Census',
-          text: 'One of only two surviving 19th-century archival ancestor portraits in the entire Family Atlas (alongside Caroline Muhly Lang). After Matthew’s 1892 death, the 1900 Chicago Census shows "Annie Weber" living happily with son Joseph, daughter-in-law Ida, and baby granddaughter Marie J. Weber.',
-          confidence: 'verified'
+          title: 'Annie Weber in 1900',
+          text: 'The Chicago census gives November 1826 and Germany for a widowed mother named Annie Weber. The birth month and year agree with the Bierfeld record. The census does not give her maiden name.',
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-saarland', 'dna-nw-germany', 'dna-belgium', 'dna-france'],
@@ -1633,7 +1630,6 @@
         doc('annaSimonPortrait'),
         doc('annaSimonBirth1826'),
         doc('matthewWeberCensus1870'),
-        doc('matthewWeberCensus1880'),
         doc('josephWeberCensus1900')
       ],
       sources: [
@@ -1644,24 +1640,26 @@
     },
     {
       id: 'peter-bies',
+      nextLookups: [
+        "Obtain Ida Weber’s death certificate and her baptism under Bies. Compare both parents with Mary Bies’s own marriage or death return."
+      ],
       name: 'Peter Bies',
       dates: 'fl. 1870',
       birthYear: 1840,
       birthPlace: 'Germany',
       branch: 'weber',
       generation: 5,
-      status: 'verified',
-      tagline: 'German-born father of Ida Louise Bies — matching Chicago’s Near North Side Bies cluster & Saarlouis epicenter',
+      status: 'strong-lead',
+      tagline: 'Proposed father of Ida Bies',
       summary:
-        'Father of Ida Louise (Bies) Weber. Proven as German-born father of Ida on Ida’s July 4, 1943 Illinois death record, directly matching expressman Peter Bies documented in Chicago’s Near North Side German-Catholic district (5 Ogden Pl.) in 1860s–1870s Chicago city directories.',
+        'Ida’s marriage license gives no parents. Her 1920 census reports a German-born father. The identification with Peter Bies needs the underlying vital record.',
       tidbits: [
         {
-          title: 'Vindicating the Chicago Directory & Saarlouis DNA Cluster',
-          text: 'Open directory research identified Peter Bies alongside Michael, Stephen, and John Bies in Chicago’s Near North Side German-Catholic enclave without guessing which man was Ida’s father; Ida’s 1943 Illinois death record confirmed Peter Bies directly!',
-          confidence: 'verified'
+          title: 'Distinguishing Chicago namesakes',
+          text: 'Compare the occupation and residence on Ida’s baptism with the directory entries before assigning a particular Peter Bies to this family.',
+          confidence: 'strong-lead'
         }
       ],
-      dnaLinks: ['journey-saarland', 'dna-nw-germany', 'dna-belgium'],
       sources: [
         { label: 'Illinois Death Record of Daughter Ida Louise (Bies) Weber (July 4, 1943)', url: 'https://www.ancestry.com/' },
         { label: 'Internet Archive — Chicago City Directories (Peter Bies, 5 Ogden Pl.)', url: 'https://archive.org/' }
@@ -1669,25 +1667,27 @@
     },
     {
       id: 'mary-sturzel-bies',
+      nextLookups: [
+        "Obtain Ida Weber’s death certificate and her baptism under Bies. Compare both parents with Mary Bies’s own marriage or death return."
+      ],
       name: 'Mary (Sturzel) Bies',
       maidenName: 'Sturzel',
       dates: 'fl. 1870 – 1920',
       birthYear: 1844,
-      birthPlace: 'Alsace-Lorraine, France',
+      birthPlace: 'Germany (1920 census)',
       branch: 'weber',
       generation: 5,
-      status: 'verified',
-      tagline: 'Alsace-Lorraine–born mother of Ida Louise Bies — corroborating Samuel’s 2% France DNA',
+      status: 'strong-lead',
+      tagline: 'Mary Bies in the Weber household',
       summary:
-        'Wife of Peter Bies and mother of Ida Louise (Bies) Weber. Proven on Ida’s July 4, 1943 Illinois death record as born in Alsace-Lorraine — sitting directly across the border from Saarlouis and corroborating Samuel Lang’s 2% France AncestryDNA. Enumerated as "Mary Bies" living in Joseph B. and Ida Weber’s Chicago household in the 1920 U.S. Census.',
+        'The 1920 return lists Mary Bies as a widow, age 73, born in Germany. Sturzel and a more specific place of birth require independent verification.',
       tidbits: [
         {
-          title: 'Alsace-Lorraine Origin Explains the 2% France DNA Signal',
-          text: 'Born in the historic Franco-German borderland of Alsace-Lorraine (adjacent to Saarland), Mary Sturzel provides primary genealogical confirmation for Samuel Lang’s 2% France DNA alongside the family’s Saarlouis/Bierfeld roots.',
-          confidence: 'verified'
+          title: 'Evidence needed for the maiden name',
+          text: 'Compare the mother’s name on Ida’s Chicago baptism with her Illinois death certificate.',
+          confidence: 'strong-lead'
         }
       ],
-      dnaLinks: ['journey-saarland', 'dna-france', 'dna-nw-germany', 'dna-belgium'],
       documents: [
         doc('josephWeberCensus1920')
       ],
@@ -1705,33 +1705,30 @@
       id: 'stuart-moag-ireland',
       name: 'Stewart "Stuart" Moag',
       nicknames: ['Stuart Moag', 'Stewart Moag'],
-      dates: 'c. 1823–25 – post-1880s',
-      birthYear: 1825,
-      birthPlace: 'County Down, Ireland',
-      deathPlace: 'Lanark County, Ontario (probable)',
+      dates: 'fl. c. 1851',
+      birthPlace: 'Ireland',
       branch: 'moag',
       generation: 6,
-      status: 'verified',
-      tagline: '1852 Newry Freemason (Lodge #77) & 1871 Lanark/Smiths Falls school teacher — County Down bridge PROVEN!',
+      status: 'strong-lead',
+      tagline: 'Father named in Andrew Moag’s death record',
       summary:
-        'Father of Andrew Moag (1851–1916) and husband of Margaret Smith — now 100% PROVEN to be the same man as Smiths Falls / Montague, Lanark South school teacher Stewart Moag! Registered May 10, 1852 in Grand Lodge of Freemasons Lodge No. 77 at Newry, County Down (straddling the Down/Armagh border, 14 months after son Andrew’s March 1851 birth), he emigrated with Margaret and their children to Lanark South, Ontario, where the 1871 Census of Montague Township captures School Teacher Stewart Moag (46) alongside 20-year-old Cabinet Maker Andrew Moag.',
+        'Andrew’s 1916 record gives the names Stuart Moag and Margaret Smith. The 1871 Montague household fits these names and Andrew’s age. The link to a Stewart Moag in Newry remains unconfirmed.',
       tidbits: [
         {
-          title: 'May 10, 1852 Newry Freemasons Register Bridges Down & Armagh!',
-          text: 'Grand Lodge of Freemasons of Ireland records register Stewart Moag in Lodge No. 77 at Newry, County Down on May 10, 1852. Because Newry sits right on the County Down / County Armagh border, this explains why son Andrew’s 1916 Detroit death cert listed "Armagh" while the Moag clan originates in neighboring County Down — and anticipates Stewart’s decades as Masonic Lodge Secretary in Smiths Falls!',
+          title: '1871 Montague, Lanark South Household Match',
+          text: 'Page 7 of the 1871 Canada Census for Montague Township, Lanark South, Ontario (adjoining Smiths Falls) enumerates Irish-born school teacher Stewart Moag (age 46) and Margaret Moag (age 50) in the same household as five younger Moags including 20-year-old Irish-born cabinet maker Andrew Moag — closely matching the parents "Stuart Moag" and "Margaret Smith" named on Andrew’s 1916 Detroit death certificate, though the 1871 schedule contains no explicit relationship column.',
           confidence: 'verified'
         },
         {
-          title: '1871 Montague (Lanark South) Census Locks Stewart → Andrew',
-          text: 'Page 7 of the 1871 Canada Census (Montague, Lanark South — adjoining Smiths Falls) lists Stewart Moag (46, b. Ireland, School Teacher), wife Margaret (50, b. Ireland), Mary (24), James (22), Andrew Moag (20, b. 1851 Ireland, Cabinet Maker), Stewart (18), and John (16), proving beyond doubt that Stuart Moag of Andrew’s 1916 death cert and Smiths Falls schoolteacher Stewart Moag are one and the same man!',
-          confidence: 'verified'
+          title: 'Newry Border & Smiths Falls Research Lead',
+          text: 'A separate May 10, 1852 Grand Lodge of Freemasons of Ireland register records a Stewart Moag in Lodge No. 77 at Newry (straddling the County Down / County Armagh border), and Ontario almanacs and Masonic proceedings document Smiths Falls schoolmaster Stewart Moag as lodge secretary. Because the Newry entry gives no age, occupation, family, or destination, linking the Newry Mason directly to Andrew’s father requires a lodge transfer, Irish baptism, or Ontario marriage/migration record.',
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['dna-ulster', 'dna-scotland'],
       chartNotes:
-        'County Down / Newry → Lanark Ontario → Detroit bridge 100% proven via May 10, 1852 Newry Lodge #77 register, 1871 Montague (Lanark South) Census, and 1916 Andrew Moag death cert. Linked to archival Smiths Falls record node stewart-moag-1823 (same man).',
+        'Compare Andrew’s marriage return and Irish baptism with the Montague family. The Newry lodge page supplies no parentage.',
       documents: [
-        doc('stewartMoagNewry1852'),
         doc('stewartMoagLanark1871'),
         doc('andrewMoagDeath1916')
       ],
@@ -1752,13 +1749,13 @@
       branch: 'moag',
       generation: 6,
       status: 'verified',
-      tagline: 'Irish-born wife of schoolmaster Stewart Moag & mother of six children in Lanark South, Ontario',
+      tagline: 'Mother of Andrew Moag named on his death record',
       summary:
-        'Wife of Stewart "Stuart" Moag and mother of Andrew Moag (1851–1916). Named as "Margaret Smith" (born Ireland) on son Andrew’s 1916 Detroit death cert and enumerated at age 50 (b. c. 1821 Ireland) with husband Stewart and children Mary (24), James (22), Andrew (20), Stewart (18), and John (16) in Montague, Lanark South, Ontario on the 1871 Canada Census.',
+        'Andrew’s death certificate gives his mother as Margaret Smith of Ireland. A Margaret Moag aged 50 appears in the 1871 Montague household beside Stewart.',
       tidbits: [
         {
           title: '1871 Montague, Lanark South Household',
-          text: 'Enumerated age 50 alongside 46-year-old school teacher Stewart Moag and five adult/teen children born in Ireland and Ontario — confirming the transatlantic move of the Moag–Smith family from Ulster to Lanark County.',
+          text: 'The census places five younger Moags in this household, including Andrew, a cabinet maker aged 20. Margaret’s maiden name is absent.',
           confidence: 'verified'
         }
       ],
@@ -1774,22 +1771,25 @@
     },
     {
       id: 'benjamin-jones-wales',
+      nextLookups: [
+        "Check the 1861 Ontario household and the original baptism of Isobelle Jones. Compare the parents’ names and birthplaces with the 1871 census and the 1930 informant’s account."
+      ],
       name: 'Benjamin Jones',
       dates: 'c. 1816 – post-1871',
       birthYear: 1816,
-      birthPlace: 'Wales',
+      birthPlace: 'England or Wales',
       deathPlace: 'Hamilton, Ontario (probable)',
       branch: 'moag',
       generation: 6,
-      status: 'verified',
-      tagline: 'Welsh-born Hamilton carpenter (1871 Census) — directly solving Samuel’s 5% Southern Wales DNA',
+      status: 'conflict',
+      tagline: 'Two records give different countries of birth',
       summary:
-        'Welsh immigrant carpenter and father of Hamilton, Ontario–born Isobelle Rachel (Jones) Moag (1852–1930). Proven as born in Wales (married to Welsh-born Phoebe Phillips) on daughter Isobelle’s August 25, 1930 Michigan Death Certificate (corroborated by Isobelle’s handwritten "Welsh" Origin on the 1881 Owen Sound Census) and documented in the 1871 Canada Census of St. Lawrence Ward, Hamilton, Ontario (widowed carpenter, age 55, with daughters Isabella 18 & Louisa 17 — two doors from Welsh-born tailor Daniel Evans, age 57).',
+        'His daughter’s 1930 death certificate reports Wales. An 1871 Hamilton census entry for Benjamin Jones, carpenter, with Isabella, 18, and Louisa, 17, gives England and English.',
       tidbits: [
         {
-          title: '1871 Hamilton St. Lawrence Ward Census Confirms Family & Welsh Neighborhood',
-          text: 'The 1871 Census of Canada captures widowed carpenter Benjamin Jones (55, Baptist) raising daughters Isabella (18, shortly before her 1871 marriage to Andrew Moag) and Louisa (17) just two doors down from Welsh-born tailor Daniel Evans (57, b. Wales, Origin: Welsh) — sealing the primary-source proof for Samuel Lang’s 5% Southern Wales DNA.',
-          confidence: 'verified'
+          title: 'Household 76 in Hamilton',
+          text: 'The 1871 schedule does not specify relationships. A Welsh-born neighbour in household 78 is no evidence of kinship.',
+          confidence: 'conflict'
         }
       ],
       dnaLinks: ['dna-wales'],
@@ -1804,6 +1804,9 @@
     },
     {
       id: 'phoebe-phillips-wales',
+      nextLookups: [
+        "Check the 1861 Ontario household and the original baptism of Isobelle Jones. Compare the parents’ names and birthplaces with the 1871 census and the 1930 informant’s account."
+      ],
       name: 'Phoebe (Phillips) Jones',
       maidenName: 'Phillips',
       dates: 'd. bef. 1871',
@@ -1811,15 +1814,15 @@
       birthPlace: 'Wales',
       branch: 'moag',
       generation: 6,
-      status: 'verified',
-      tagline: 'Welsh-born mother of Isobelle Rachel (Jones) Moag — directly solving Samuel’s 5% Southern Wales DNA',
+      status: 'strong-lead',
+      tagline: 'Mother named in Isobelle Moag’s death record',
       summary:
-        'Welsh-born wife of Hamilton carpenter Benjamin Jones and mother of Isobelle Rachel (Jones) Moag (1852–1930). Verified as born in Wales on daughter Isobelle’s August 25, 1930 Detroit Certificate of Death; passed away prior to the 1871 Hamilton Census (which enumerates Benjamin as widowed with daughters Isabella 18 and Louisa 17), completing the 100% Welsh ancestral couple behind Samuel Lang’s 5% Southern Wales DNA.',
+        'The 1930 record gives Phoebe Phillips and Wales. The inferred death before 1871 depends on the identification of a widowed Benjamin Jones in Hamilton.',
       tidbits: [
         {
-          title: 'Southern Welsh Surname Pair (Jones × Phillips)',
-          text: 'Both Jones and Phillips are classic South Wales patronymic surnames (dense in Carmarthenshire, Pembrokeshire, and Glamorgan), aligning cleanly with AncestryDNA’s specific "Southern Wales" region.',
-          confidence: 'verified'
+          title: 'Search for the parents’ marriage',
+          text: 'A marriage or baptism naming Phoebe would help identify the household and narrow the Welsh search.',
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['dna-wales'],
@@ -1835,11 +1838,10 @@
       name: 'Thomas Clancy',
       dates: 'fl. 1842',
       birthYear: 1815,
-      birthPlace: 'Ireland',
       branch: 'moag',
       generation: 6,
       status: 'verified',
-      tagline: 'Irish father of John Clancy — named on the 1867 Maidstone, Ontario Catholic marriage register',
+      tagline: 'Father of John Clancy — named on the 1867 Maidstone, Ontario Catholic marriage register',
       summary:
         'Father of Detroit carpenter John Clancy (c. 1842–1906) and husband of Ann Dolan. Documented on his son’s February 5, 1867 Roman Catholic marriage register in Maidstone, Essex County, Ontario.',
       tidbits: [],
@@ -1857,11 +1859,10 @@
       maidenName: 'Dolan',
       dates: 'fl. 1842',
       birthYear: 1818,
-      birthPlace: 'Ireland',
       branch: 'moag',
       generation: 6,
       status: 'verified',
-      tagline: 'Irish mother of John Clancy — named on the 1867 Maidstone, Ontario marriage register',
+      tagline: 'Mother of John Clancy — named on the 1867 Maidstone, Ontario marriage register',
       summary:
         'Wife of Thomas Clancy and mother of John Clancy (c. 1842–1906). Proven by the February 5, 1867 Catholic marriage register of Maidstone, Essex County, Ontario.',
       tidbits: [],
@@ -1878,7 +1879,6 @@
       name: 'John McFarlane',
       dates: 'fl. 1843',
       birthYear: 1815,
-      birthPlace: 'Ireland',
       branch: 'moag',
       generation: 6,
       status: 'verified',
@@ -1899,7 +1899,6 @@
       maidenName: 'McHugh',
       dates: 'fl. 1843',
       birthYear: 1818,
-      birthPlace: 'Ireland',
       branch: 'moag',
       generation: 6,
       status: 'verified',
@@ -1919,7 +1918,6 @@
       name: 'Jacob Simon',
       dates: 'fl. 1826',
       birthYear: 1798,
-      birthPlace: 'Bierfeld, Saarland, Germany',
       branch: 'weber',
       generation: 6,
       status: 'verified',
@@ -1947,7 +1945,6 @@
       maidenName: 'Reisdorf',
       dates: 'fl. 1826',
       birthYear: 1800,
-      birthPlace: 'Bierfeld / Saarland, Germany',
       branch: 'weber',
       generation: 6,
       status: 'verified',
@@ -1965,35 +1962,33 @@
     },
     {
       id: 'stewart-moag-1823',
-      name: 'Stewart Moag (Smiths Falls Record)',
-      dates: 'b. c. 1823–25',
-      birthYear: 1823,
-      birthPlace: 'County Down, Ireland',
-      deathPlace: 'Lanark County, Ontario (probable)',
+      nextLookups: [
+        "Search for a Newry lodge withdrawal or Ontario admission record identifying the former lodge, occupation and age."
+      ],
+      name: 'Stewart Moag (Newry lodge entry)',
+      dates: 'fl. 1852',
       branch: 'moag',
       generation: 6,
-      status: 'verified',
-      tagline: 'PROVEN SAME MAN as Stewart "Stuart" Moag — 1852 Newry Mason & 1871 Lanark School Teacher',
+      status: 'strong-lead',
+      tagline: 'Newry lodge member, possible match to the Smiths Falls / Ontario schoolmaster',
       summary:
-        'Archival County Down → Smiths Falls record card retained alongside Stewart "Stuart" Moag (stuart-moag-ireland) now that the 1871 Montague, Lanark South Census (School Teacher Stewart Moag 46 + son Andrew Moag 20 Cabinet Maker) and May 10, 1852 Newry, Co. Down Freemasons Lodge No. 77 register 100% PROVE they are the exact same man! Born in County Down c. 1823–25, he served as schoolteacher, municipal official, and Freemason secretary in Smiths Falls / Montague, Lanark County, Ontario.',
+        'The Grand Lodge of Freemasons of Ireland register lists Stewart Moag in Lodge No. 77 at Newry, County Down on May 10, 1852. Secondary and published Ontario sources (irishfamilyroots.com, BAnQ Canadian Almanacs, and Grand Lodge of Canada proceedings) separately track a Smiths Falls / Montague, Lanark South schoolmaster, municipal official, and Freemason lodge secretary (Lodge No. 14 / No. 23) matching the 46-year-old school teacher in the 1871 Montague census. Because the Newry register gives no age, family, or destination, identity between the Newry Mason and the Ontario teacher remains provisional.',
       tidbits: [
         {
-          title: 'Schoolmaster & Freemason Across Both Continents (Newry 1852 → Smiths Falls 1871)',
-          text: 'Registered in Grand Lodge of Freemasons of Ireland Lodge No. 77 (Newry, County Down) on May 10, 1852, then documented in 1860s–1880s Canadian Almanacs (BAnQ), the 1871 Montague, Lanark South Census, Ontario Minister of Education reports, and Grand Lodge of Canada proceedings as Smiths Falls schoolteacher and longtime secretary of Freemason Lodge No. 14 / No. 23.',
+          title: 'May 10, 1852 Newry Freemasons Register (Lodge No. 77)',
+          text: 'The surviving Grand Lodge of Freemasons of Ireland ledger records Stewart Moag in Lodge No. 77 at Newry, County Down on May 10, 1852 — on the Down/Armagh border near the historic Annahilt/Boardmills Moag cluster, though the entry records no age, occupation, parentage, or emigration note.',
           confidence: 'verified'
         },
         {
-          title: 'Identity Reconciled With Stuart Moag (Father of Andrew Moag)',
-          text: 'The 1871 Montague, Lanark South Census proves Smiths Falls schoolmaster Stewart Moag IS Stuart Moag (husband of Margaret Smith and father of Andrew Moag, b. Mar. 4, 1851) — completing the verified bridge from County Down/Newry to Lanark County, Hamilton, Owen Sound, and Detroit!',
-          confidence: 'verified'
+          title: 'Smiths Falls Schoolmaster & Masonic Lodge Secretary Lead',
+          text: 'Published Ontario sources (irishfamilyroots.com, 1860s–1880s Canadian Almanacs via BAnQ, Ontario education reports, and Grand Lodge of Canada proceedings) document Smiths Falls schoolmaster Stewart Moag as longtime secretary of Freemason Lodge No. 14 / No. 23 in Lanark County, aligning geographically with the 1871 Montague school teacher household — a strong parallel that still requires a lodge demit/transfer or family migration record to prove one-man identity.',
+          confidence: 'strong-lead'
         }
       ],
-      dnaLinks: ['dna-ulster', 'dna-scotland'],
       chartNotes:
-        'PROVEN SAME PERSON as stuart-moag-ireland via 1871 Montague, Lanark South Census & May 10, 1852 Newry Freemasons Lodge #77 register; canonical ID retained to bridge the County Down Annahilt/Boardmills cluster cleanly across modules.',
+        'Provisional lead bridging County Down and Smiths Falls / Montague, Lanark South, Ontario (schoolmaster & Masonic Lodge No. 14 / No. 23 secretary in BAnQ Canadian Almanacs, Grand Lodge of Canada proceedings, and irishfamilyroots.com). Keep the May 10, 1852 Newry Lodge #77 entry separate from stuart-moag-ireland until a lodge transfer, family record, or migration record identifies the same man in Ontario.',
       documents: [
-        doc('stewartMoagNewry1852'),
-        doc('stewartMoagLanark1871')
+        doc('stewartMoagNewry1852')
       ],
       sources: [
         { label: 'Grand Lodge of Freemasons of Ireland — Lodge No. 77, Newry, Co. Down (May 10, 1852)', url: 'https://www.ancestry.com/' },
@@ -2009,6 +2004,9 @@
     // =========================================================================
     {
       id: 'john-moag-ballycrune',
+      nextLookups: [
+        "Compare original Boardmills baptism and marriage entries with Downshire estate leases for named relatives, townlands and dates."
+      ],
       name: 'John Moag of Ballycrune',
       dates: 'b. pre-1782 – d. after 1829',
       birthYear: 1780,
@@ -2016,25 +2014,24 @@
       deathPlace: 'Annahilt, County Down, Ireland',
       branch: 'moag',
       generation: 7,
-      status: 'verified',
-      tagline: '1824 Downshire Ballycrune leaseholder whose descendants sparked a global Moag diaspora',
+      status: 'strong-lead',
+      tagline: 'Possible Ballycrune tenant in a reported 1824 lease',
       summary:
-        'Likely eldest son of John Moag (1747–1827) and Mary Petticrew, born shortly before 1st Boardmills Presbyterian baptismal registers began in 1782. Married Margaret McClean at Annahilt Parish Church on March 31, 1814, leased land in Ballycrune from Mary, Marchioness of Downshire in 1824, and fathered William Stewart Moag (c. 1823–1879) — nine of whose eleven surviving children emigrated to America.',
+        'The County Down index points to a Ballycrune tenant. Compare the reported March 31, 1814 Annahilt marriage to Margaret McClean with the lease and the 1829 tithe entries before assigning children or parents.',
       tidbits: [
         {
-          title: '1824 Marchioness of Downshire Lease & 1829 Tithe Applotment',
-          text: 'Ros Davies’ County Down index records John Moag leasing land in Ballycrune, Annahilt parish in 1824 directly from Mary, Marchioness of Downshire, and the 1829 Tithe Applotment Books list him in Ballycrune right beside John and Stewart Moag in neighboring Ballymurphy.',
-          confidence: 'verified'
+          title: 'Reported 1824 Downshire Lease & 1829 Tithe Applotment',
+          text: 'Ros Davies’ County Down index cites a John Moag leasing land in Ballycrune, Annahilt parish in 1824 from Mary, Marchioness of Downshire, and the 1829 Tithe Applotment Books list a John Moag in Ballycrune alongside John and Stewart Moag in neighboring Ballymurphy; original PRONI lease and tithe pages should be inspected to separate same-name tenants.',
+          confidence: 'strong-lead'
         },
         {
-          title: 'Mass 19th-Century Emigration Out of Annahilt',
-          text: 'Genealogist Donna Moughty’s research (irishfamilyroots.com / moughty.com) traces his son William Stewart Moag (buried at Loughaghery Presbyterian graveyard, 1879) — 9 of whose 11 surviving children emigrated to the United States (Upstate NY, Pittsburgh PA, and beyond) — while Smiths Falls’ Stewart Moag (b. ~1823) connects to this same tight Annahilt/Boardmills network.',
-          confidence: 'verified'
+          title: 'Annahilt Emigration Research Lead (Irish Family Roots)',
+          text: 'Genealogist Donna Moughty’s County Down research (irishfamilyroots.com / moughty.com) traces an Annahilt branch through William Stewart Moag (buried at Loughaghery Presbyterian graveyard, 1879), most of whose surviving children emigrated to the United States (Upstate New York and Pittsburgh), placing the Ontario Smiths Falls Moag lead within the same small Annahilt/Boardmills surname network.',
+          confidence: 'strong-lead'
         }
       ],
-      dnaLinks: ['dna-ulster', 'dna-scotland'],
       chartNotes:
-        'Unbridged County Down ancestral cluster (linked by dashed candidate-parent edge to Smiths Falls’ Stewart Moag b. c. 1823).',
+        'John of Ballycrune is a candidate relative only. Verify the original lease, register and tithe entries before drawing a generational link.',
       sources: [
         { label: 'Ros Davies’ Co. Down Surname Index — Moag (Annahilt / Ballycrune)', url: 'https://freepages.rootsweb.com/~rosdavies/' },
         { label: 'Irish Family Roots / Moughty.com — Separating the John Moags', url: 'https://www.irishfamilyroots.com/' }
@@ -2042,24 +2039,26 @@
     },
     {
       id: 'stewart-moag-1783',
+      nextLookups: [
+        "Compare original Boardmills baptism and marriage entries with Downshire estate leases for named relatives, townlands and dates."
+      ],
       name: 'Stewart Moag (1783)',
       dates: 'b. July 4, 1783',
       birthYear: 1783,
       birthPlace: 'Boardmills / Annahilt, County Down, Ireland',
       branch: 'moag',
       generation: 7,
-      status: 'verified',
-      tagline: 'July 4, 1783 1st Boardmills baptism — origin of the family’s signature "Stewart" given name',
+      status: 'strong-lead',
+      tagline: 'Reported Boardmills baptism of July 4, 1783',
       summary:
-        'Son of John Moag (1747–1827) and Mary Petticrew, baptized at 1st Boardmills Presbyterian Church (Killaney parish, County Down) on July 4, 1783 — launching the signature "Stewart/Stuart" naming tradition carried across County Down, County Armagh, Ontario, Detroit, and Chicago for over two centuries. Succeeded to his father’s Ballymurphy Downshire lease around 1830.',
+        'A secondary index associates Stewart with John Moag and Mary Petticrew. To identify any descendants, first verify the baptism and distinguish the adult men of the same name in the estate papers.',
       tidbits: [
         {
-          title: '1829 Tithe Applotment & 1830 Downshire Lease Renewal',
-          text: 'Listed as "Stew[art] Moag" in Ballymurphy in the 1829 Annahilt Tithe Applotment Books alongside his father/kinsman John, and recorded in PRONI Downshire Estate lease books as renewing/succeeding to the Ballymurphy lease around 1830.',
-          confidence: 'verified'
+          title: 'Ballymurphy tenancy',
+          text: 'Compare the names in the 1829 tithe applotment and the proposed 1830 lease renewal. A shared residence alone does not establish kinship.',
+          confidence: 'strong-lead'
         }
       ],
-      dnaLinks: ['dna-ulster', 'dna-scotland'],
       sources: [
         { label: 'Ros Davies’ Co. Down Genealogy — 1st Boardmills Presbyterian Baptisms', url: 'https://freepages.rootsweb.com/~rosdavies/' },
         { label: 'Irish Family Roots — PRONI D671 Downshire Lease for Lives', url: 'https://www.irishfamilyroots.com/' }
@@ -2067,6 +2066,9 @@
     },
     {
       id: 'john-moag-1747',
+      nextLookups: [
+        "Compare original Boardmills baptism and marriage entries with Downshire estate leases for named relatives, townlands and dates."
+      ],
       name: 'John Moag (Moak) of Ballymurphy',
       nicknames: ['John Moak of Ballymurphy'],
       dates: 'c. 1747 – Nov. 3, 1827',
@@ -2076,28 +2078,28 @@
       deathPlace: 'Ballymurphy, Annahilt, County Down, Ireland',
       branch: 'moag',
       generation: 8,
-      status: 'verified',
-      tagline: 'Foundational County Down Moag patriarch — 1805 Downshire "lease for lives" & 1st Boardmills gravestone',
+      status: 'strong-lead',
+      tagline: 'Ballymurphy tenant in a reported 1805 lease',
       summary:
-        'Foundational patriarch of the County Down Ulster-Scots Moag/Moak clan. Held property 29 in Ballymurphy (Annahilt parish) "at will" by 1800, signed a Marquis of Downshire "lease for lives" on May 15, 1805 at age 58 (establishing his c. 1747 birth), and lived right through the nearby 1798 Battle of Ballynahinch before his burial at 1st Boardmills Presbyterian Churchyard.',
+        'The reported May 15, 1805 lease gives an age of 58, suggesting a birth around 1747. Compare the original lease with the Boardmills inscription attributed to John Moak before using the proposed date of death.',
       tidbits: [
         {
-          title: 'PRONI D671 — The May 15, 1805 Downshire "Lease for Lives"',
-          text: 'Marquis of Downshire Estate Papers (Kilwarlin Estate, PRONI ref. D671) preserve his May 15, 1805 lease for lives listing his exact age as 58 (born c. 1747) and naming three lives including his 2-year-old son Samuel (born c. 1803, who later emigrated to Upstate New York around 1830).',
-          confidence: 'verified'
+          title: 'Reported PRONI D671 May 15, 1805 Downshire "Lease for Lives"',
+          text: 'Secondary abstracts of the Marquis of Downshire Kilwarlin Estate papers (PRONI ref. D671) report a May 15, 1805 lease for lives in Ballymurphy (Annahilt parish) giving lessee John Moag’s age as 58 (implying birth c. 1747) and naming three lives including a 2-year-old son Samuel; original PRONI lease images remain to be added to this collection.',
+          confidence: 'strong-lead'
         },
         {
-          title: 'Living in the Eye of the 1798 Battle of Ballynahinch',
-          text: 'While no surviving PRONI rebel roster names a Moag as a United Irishmen fighter, Ballymurphy, Ballycrune, and Boardmills sit just miles from Ballynahinch in the Presbyterian farming heartland of the June 12–13, 1798 rising — meaning John Moag (then ~51) weathered the rebellion right at his doorstep before securing his 1805 lease.',
-          confidence: 'verified'
+          title: 'Proximity to the 1798 Battle of Ballynahinch',
+          text: 'Ballymurphy, Ballycrune, and Boardmills lie just a few miles from Ballynahinch in the Presbyterian farming heartland of County Down’s June 12–13, 1798 rising. No surviving PRONI rebel roster names a Moag as a United Irishmen combatant, though any Ballymurphy tenant of that generation lived immediately beside the conflict.',
+          confidence: 'strong-lead'
         },
         {
-          title: 'Broken Gravestone at 1st Boardmills & Belfast Car-Trunk Family Bible',
-          text: 'His weathered, broken gravestone — inscribed "John Moak of Ballymurphy" — still survives at 1st Boardmills Presbyterian burying ground. Centuries later, a Belfast cousin named Andrew Moag famously popped his car trunk after lunch to show genealogist Donna Moughty the surviving Moag Family Bible.',
-          confidence: 'verified'
+          title: 'Reported 1st Boardmills Gravestone ("John Moak of Ballymurphy")',
+          text: 'Genealogist Donna Moughty’s research notes a weathered, broken gravestone at 1st Boardmills Presbyterian burying ground inscribed "John Moak of Ballymurphy" (reported death Nov. 3, 1827) as well as a Moag family Bible preserved by a Belfast descendant; original photographic copies have not yet been inspected here.',
+          confidence: 'strong-lead'
         }
       ],
-      dnaLinks: ['dna-ulster', 'dna-scotland'],
+      chartNotes: 'Neither the lease nor an image of the gravestone is in the collection. Keep the men of Carr, Ballymurphy and Ballycrune separate.',
       sources: [
         { label: 'Irish Family Roots — PRONI D671 Downshire Estate Lease & Boardmills Gravestone', url: 'https://www.irishfamilyroots.com/' },
         { label: 'Moughty.com — John Moag (c. 1747–1827) County Down Pedigree', url: 'https://www.moughty.com/' }
@@ -2105,6 +2107,9 @@
     },
     {
       id: 'mary-petticrew',
+      nextLookups: [
+        "Compare original Boardmills baptism and marriage entries with Downshire estate leases for named relatives, townlands and dates."
+      ],
       name: 'Mary Petticrew',
       maidenName: 'Petticrew',
       nicknames: ['Mary Pettigrew'],
@@ -2113,23 +2118,23 @@
       birthPlace: 'County Down, Ireland',
       branch: 'moag',
       generation: 8,
-      status: 'verified',
-      tagline: 'County Down Presbyterian matriarch recorded in 1783 & 1786 1st Boardmills baptisms',
+      status: 'strong-lead',
+      tagline: 'Proposed mother in the Boardmills entries',
       summary:
-        'Wife of Ballymurphy patriarch John Moag (c. 1747–1827). Recorded in the surviving 1st Boardmills Presbyterian Church baptismal registers (Killaney parish, County Down) as mother of Stewart Moag (b. July 4, 1783) and Margaret Moag (b. April 1, 1786), alongside older son John Moag of Ballycrune.',
+        'Check whether both the July 1783 baptism of Stewart and the April 1786 baptism of Margaret name this Mary. The Ballycrune relationship is a separate question.',
       tidbits: [
         {
-          title: 'Earliest Surviving Boardmills Parish Register Entries',
-          text: '1st Boardmills Presbyterian baptismal records survive starting in 1782; John Moag and Mary Petticrew appear almost immediately in July 1783 (Stewart) and April 1786 (Margaret).',
-          confidence: 'verified'
+          title: 'Earliest Surviving 1st Boardmills Baptismal Entries',
+          text: 'Surviving 1st Boardmills Presbyterian baptismal registers (Killaney parish, County Down) begin in 1782; secondary transcripts list John Moag and Mary Petticrew as parents of Stewart (July 1783) and Margaret (April 1786), pending direct inspection of the original church register.',
+          confidence: 'strong-lead'
         },
         {
-          title: '1496 Scottish Roots (petit cru) & 1775 Drumbo Pettigrew Kin',
-          text: 'The surname Petticrew (Pettigrew) derives from Old French petit cru ("small growth/stock"), documented in Scotland by 1496 (Matthew Petigru under the Archbishop of Glasgow) before spreading from Lanarkshire and Ayrshire into Ulster during the Plantation. Contemporaneous PRONI Downshire records (Ros Davies) record John Pettigrew (age 7 in a 1775 Ballymacbrennan lease) in the exact same Parish of Drumbo as John Moak of Carr, alongside Joseph Petticrew (m. Jean Armour, 1st Boardmills baptisms 1799/1803).',
-          confidence: 'verified'
+          title: 'Scottish Surname Origin (Petticrew / Pettigrew) & Drumbo Context',
+          text: 'The surname Petticrew (Pettigrew) is documented in Scotland by 1496 (from Old French petit cru) before spreading from Lanarkshire and Ayrshire into Ulster. Ros Davies’ County Down index also records contemporaneous Pettigrew/Petticrew entries in neighboring Drumbo parish (a 1775 Ballymacbrennan lease) and 1st Boardmills (1799/1803 baptisms), providing regional context without proving direct kinship.',
+          confidence: 'strong-lead'
         }
       ],
-      dnaLinks: ['dna-ulster', 'dna-scotland'],
+      chartNotes: 'The family grouping is based on a secondary index. The original parish entries are needed.',
       sources: [
         { label: 'Ros Davies’ Co. Down Surname Index — 1st Boardmills & Drumbo Petticrew/Pettigrew', url: 'https://freepages.rootsweb.com/~rosdavies/' },
         { label: 'Irish Family Roots — Creating a Research Plan for John Moag', url: 'https://www.irishfamilyroots.com/' },
@@ -2148,24 +2153,23 @@
       branch: 'moag',
       generation: 9,
       status: 'strong-lead',
-      tagline: 'Earliest archival Moag/Moak — 1759 Downshire Castlereagh Estate leaseholder in Carr, Drumbo (~3 mi from Ballymurphy)',
+      tagline: 'Possible namesake in the Carr estate papers',
       summary:
-        'Verified primary historical individual recorded in PRONI’s Marquis of Downshire Castlereagh Estate Lease Book (D671/A4/A8) and 1786 Drumbo Freeholder Records, holding a 1759 lease for lives in Carr, Parish of Drumbo — directly adjoining Boardmills and roughly three miles from Ballymurphy. Because John Moag of Ballymurphy (b. c. 1747) was only ~12 in 1759 and lived 37 years past 1790, genealogist Donna Moughty flags John Moak of Carr as a strong candidate father one generation earlier.',
+        'A research account points to a John Moak in the Castlereagh estate book for Carr in 1759. A person named as a life in a lease need not be the tenant. Check the original for his role.',
       tidbits: [
         {
-          title: 'PRONI D671/A4/A8 — The 1759 Castlereagh Estate Lease & Verbatim Marginalia',
-          text: 'Photographed in PRONI’s Marquis of Downshire Papers (Castlereagh Estate Lease Book, 1730–1800), his 1759 lease for lives in Carr (Parish of Drumbo) named three lives: Hill Wilson, Jno Moak, and Jno Shanks (beside leaseholders David & Geo. Shannon). Estate marginalia record: “Mr Wilson… died many years ago,” “Jno Moak died in 1790,” “Jno Shanks, a Printer in London is the only life in being he was heard of 3 or 4 years ago,” and “The Lease is so defaced that it cannot be read.” He also appears in 1786 Drumbo/Carr Freeholder Records.',
-          confidence: 'verified'
+          title: 'Reported PRONI D671/A4/A8 — 1759 Castlereagh Estate Lease & Marginalia',
+          text: 'Published research by Donna Moughty (irishfamilyroots.com, Apr. 2024) reports an entry in PRONI’s Marquis of Downshire Castlereagh Estate Lease Book (D671/A4/A8, 1730–1800) for Carr, Parish of Drumbo, naming three lives — Hill Wilson, Jno Moak, and London printer Jno Shanks — with marginalia noting "Jno Moak died in 1790" and "The Lease is so defaced that it cannot be read," alongside a 1786 Drumbo/Carr freeholder entry. Because a named "life" need not be the lessee, original PRONI pages should be checked for his exact role.',
+          confidence: 'strong-lead'
         },
         {
-          title: 'Why He Stands One Generation Above John Moag of Ballymurphy',
-          text: 'Ballymurphy patriarch John Moag (age 58 in May 1805, born c. 1747) would have been only ~12 years old in 1759 (too young to sign an adult lease) and survived until Nov. 3, 1827 — 37 years after “Jno Moak died in 1790.” Both men held Downshire leases within ~3 miles of each other and used the exact gravestone/estate spelling “John Moak,” pointing strongly to a father-son link across the pre-1782 parish-register barrier.',
+          title: 'Generational Hypothesis Above John Moag of Ballymurphy',
+          text: 'Carr in Drumbo parish lies roughly three miles from Ballymurphy in Annahilt parish, and the Ballymurphy tenant (reportedly age 58 in May 1805, b. c. 1747) would have been a child in 1759 and outlived the 1790 Carr death annotation by 37 years. Shared estate geography and the "John Moak" spelling make a father–son link plausible, though unproven across the pre-1782 parish-register gap.',
           confidence: 'strong-lead'
         }
       ],
-      dnaLinks: ['dna-ulster', 'dna-scotland'],
       chartNotes:
-        'Primary PRONI archival discovery extending beyond the uploaded chart (b. pre-1738, est. c. 1715–1735). Linked via dashed candidate-parent edge because 1st Boardmills Presbyterian registers do not begin until 1782 and the 1759 lease text is defaced.',
+        'The name and proximity to Ballymurphy do not prove a father–son relationship. Verify the reported 1790 death annotation on PRONI D671/A4/A8.',
       nextLookups: [
         'Inspect original PRONI Marquis of Downshire Estate rentals/maps (D671) for Carr (Drumbo) & Ballymurphy (Annahilt) pre-1800 and Dublin Registry of Deeds memorials for County Down Moak/Moag transfers.'
       ],
@@ -2205,7 +2209,7 @@
 
     // Gen 3 -> Gen 2 (John Andrew "Jack" Moag & Marie J. Weber -> 3 sons; 1st wife Beatrice Flemming verified)
     { from: 'john-andrew-moag', to: 'beatrice-flemming', type: 'spouse', label: '1st m. July 10, 1923' },
-    { from: 'john-andrew-moag', to: 'marie-weber', type: 'spouse', label: '2nd m. c. 1929' },
+    { from: 'john-andrew-moag', to: 'marie-weber', type: 'spouse', label: 'Spouses in 1930 census' },
     { from: 'john-andrew-moag', to: 'prof-joseph-stewart-moag', type: 'parent' },
     { from: 'marie-weber', to: 'prof-joseph-stewart-moag', type: 'parent' },
     { from: 'john-andrew-moag', to: 'john-a-moag-sr', type: 'parent' },
@@ -2223,8 +2227,8 @@
     { from: 'joseph-weber', to: 'marie-weber', type: 'parent' },
     { from: 'ida-bies', to: 'marie-weber', type: 'parent' },
 
-    // Gen 5 -> Gen 4 (VERIFIED: Andrew Moag × Isobelle Jones; John Clancy × Ann McFarlane; Matthew Weber × Anna Maria Simon; Peter Bies × Mary Sturzel)
-    { from: 'andrew-moag', to: 'isobelle-jones-moag', type: 'spouse', label: 'm. 1871 Hamilton, ON' },
+    // Generation 5, including the proposed Bies household
+    { from: 'andrew-moag', to: 'isobelle-jones-moag', type: 'spouse', label: 'm. 1871 Hamilton, ON [date unverified]' },
     { from: 'andrew-moag', to: 'stewart-moag-1871', type: 'parent' },
     { from: 'isobelle-jones-moag', to: 'stewart-moag-1871', type: 'parent' },
 
@@ -2236,9 +2240,9 @@
     { from: 'matthew-weber', to: 'joseph-weber', type: 'parent' },
     { from: 'anna-maria-simon', to: 'joseph-weber', type: 'parent' },
 
-    { from: 'peter-bies', to: 'mary-sturzel-bies', type: 'spouse' },
-    { from: 'peter-bies', to: 'ida-bies', type: 'parent' },
-    { from: 'mary-sturzel-bies', to: 'ida-bies', type: 'parent' },
+    { from: 'peter-bies', to: 'mary-sturzel-bies', type: 'candidate-spouse' },
+    { from: 'peter-bies', to: 'ida-bies', type: 'candidate-parent' },
+    { from: 'mary-sturzel-bies', to: 'ida-bies', type: 'candidate-parent' },
 
     // Gen 6 -> Gen 5 (VERIFIED: Stuart Moag × Margaret Smith; Benjamin Jones × Phoebe Phillips; Thomas Clancy × Ann Dolan; John McFarlane × Mary McHugh; Jacob Simon × Gertrudis Reisdorf)
     { from: 'stuart-moag-ireland', to: 'margaret-smith-moag', type: 'spouse' },
@@ -2261,50 +2265,43 @@
     { from: 'jacob-simon-bierfeld', to: 'anna-maria-simon', type: 'parent' },
     { from: 'gertrudis-reisdorf', to: 'anna-maria-simon', type: 'parent' },
 
-    // Gen 6–9 (Verified County Down / Newry -> Smiths Falls Identity + Unbridged Pre-1823 Cluster)
-    {
-      from: 'stuart-moag-ireland',
-      to: 'stewart-moag-1823',
-      type: 'sibling',
-      label: 'Same man (1871 Lanark proof)',
-      note: '1871 Montague, Lanark South Census (School Teacher Stewart Moag 46 + Andrew Moag 20 Cabinet Maker) & May 10, 1852 Newry Lodge #77 register prove Stuart Moag and Smiths Falls Stewart Moag are the exact same man.'
-    },
+    // Newry and Ontario may refer to one person. No sibling relationship is documented.
     {
       from: 'stewart-moag-1783',
       to: 'stuart-moag-ireland',
       type: 'candidate-parent',
       label: 'Candidate Co. Down clan link',
-      note: '1852 Newry Lodge #77 ties Stewart Moag directly to County Down; exact baptismal parent link to 1st Boardmills Stewart Moag (b. July 4, 1783) or John Moag of Ballycrune awaits pre-1825 parish records.'
+      note: 'Candidate only. Seek an Irish baptism naming the parents of Andrew’s father.'
     },
     {
       from: 'john-moag-ballycrune',
       to: 'stewart-moag-1823',
       type: 'candidate-parent',
       label: 'Unbridged Co. Down → Ontario cluster',
-      note: 'County Down records connect Smiths Falls Stewart Moag (~1823) to the Annahilt/Boardmills Moag clan, though his exact baptismal record has not yet been located.'
+      note: 'No baptism or other parentage record for the Newry lodge member has been inspected.'
     },
-    { from: 'john-moag-1747', to: 'mary-petticrew', type: 'spouse' },
-    { from: 'john-moag-1747', to: 'stewart-moag-1783', type: 'parent' },
-    { from: 'mary-petticrew', to: 'stewart-moag-1783', type: 'parent' },
+    { from: 'john-moag-1747', to: 'mary-petticrew', type: 'candidate-spouse' },
+    { from: 'john-moag-1747', to: 'stewart-moag-1783', type: 'candidate-parent' },
+    { from: 'mary-petticrew', to: 'stewart-moag-1783', type: 'candidate-parent' },
     {
       from: 'john-moag-1747',
       to: 'john-moag-ballycrune',
       type: 'candidate-parent',
-      label: 'Likely eldest son (pre-1782)',
-      note: 'Born before 1st Boardmills Presbyterian baptismal registers began in 1782; took the 1824 Downshire lease in neighboring Ballycrune.'
+      label: 'Possible son',
+      note: 'The original register and lease have not been matched. Birth order is unknown.'
     },
     {
       from: 'mary-petticrew',
       to: 'john-moag-ballycrune',
       type: 'candidate-parent',
-      label: 'Likely eldest son (pre-1782)'
+      label: 'Possible son'
     },
     {
       from: 'john-moak-carr',
       to: 'john-moag-1747',
       type: 'candidate-parent',
       label: 'Candidate father (PRONI 1759)',
-      note: 'Verified primary individual in PRONI D671/A4/A8 (1759 Castlereagh Estate lease in Carr, Drumbo, ~3 mi from Ballymurphy; died 1790); exact filiation unproven due to pre-1782 Boardmills register gap and defaced lease.'
+      note: 'Consult the original Carr lease and any associated deeds for a named child or heir.'
     }
   ]);
 
@@ -2317,8 +2314,8 @@
       year: '1759',
       date: '1759',
       sortYear: 1759,
-      title: 'John Moak of Carr Holds Downshire Lease in Drumbo, County Down',
-      text: 'PRONI Marquis of Downshire Castlereagh Estate records (D671/A4/A8) document John Moak holding a 1759 lease for lives in Carr, Parish of Drumbo — ~3 miles from Ballymurphy — alongside lives Hill Wilson and London printer John Shanks, with marginalia recording "Jno Moak died in 1790."',
+      title: 'Reported Carr lease in the Downshire estate papers',
+      text: 'Check PRONI D671/A4/A8 for the lease terms and marginal death entry before identifying the lessee with any later Moag household.',
       branch: 'moag',
       personIds: ['john-moak-carr', 'john-moag-1747']
     },
@@ -2327,8 +2324,8 @@
       year: '1783',
       date: 'July 4, 1783',
       sortYear: 1783,
-      title: 'Stewart Moag Baptized at 1st Boardmills, County Down',
-      text: 'John Moag and Mary Petticrew baptize son Stewart Moag at 1st Boardmills Presbyterian Church in County Down, launching a 200-year "Stewart" naming tradition.',
+      title: 'Reported Boardmills baptism',
+      text: 'Seek the original July 4 entry naming Stewart and verify both parents. A repeated given name cannot connect him to the later Ontario family.',
       branch: 'moag',
       personIds: ['john-moag-1747', 'mary-petticrew', 'stewart-moag-1783']
     },
@@ -2337,8 +2334,8 @@
       year: '1805',
       date: 'May 15, 1805',
       sortYear: 1805,
-      title: 'PRONI D671 Downshire "Lease for Lives" in Ballymurphy',
-      text: 'Having weathered the nearby 1798 Battle of Ballynahinch, John Moak/Moag signs a Marquis of Downshire lease for lives at age 58 (establishing his c. 1747 birth) naming his 2-year-old son Samuel.',
+      title: 'Ballymurphy lease lead',
+      text: 'Check the original Downshire lease for John’s age and whether Samuel is explicitly identified as his son.',
       branch: 'moag',
       personIds: ['john-moag-1747', 'stewart-moag-1783']
     },
@@ -2347,8 +2344,8 @@
       year: '1824',
       date: '1824',
       sortYear: 1824,
-      title: 'Ballycrune Lease from the Marchioness of Downshire',
-      text: 'John Moag of Ballycrune leases land in Annahilt parish from Mary, Marchioness of Downshire; five years later the 1829 Tithe Applotment Books record Moags farming Ballycrune and Ballymurphy side by side.',
+      title: 'Ballycrune tenancy lead',
+      text: 'Compare the reported 1824 lease with the 1829 tithe entries to distinguish Ballycrune from Ballymurphy.',
       branch: 'moag',
       personIds: ['john-moag-ballycrune', 'stewart-moag-1783']
     },
@@ -2357,8 +2354,8 @@
       year: '1826',
       date: 'Nov. 21, 1826',
       sortYear: 1826,
-      title: 'Anna Maria Simon Born in Bierfeld, Saarland (3 Miles from Gusenburg!)',
-      text: 'Standesamt Otzenhausen Civil Birth Act #130 records the birth of Anna Maria Simon to nail smith Jacob Simon and Gertrudis Reisdorf in Bierfeld — dead-center inside Samuel Lang’s Gusenburg-to-Hemmersdorf Saarland DNA Journey — before her marriage to Trier-born Matthew S. Weber.',
+      title: 'Anna Maria Simon born in Bierfeld',
+      text: 'Civil birth act 130 in Otzenhausen names Jacob Simon and Gertrudis Reisdorf as parents of Anna Maria, born in Bierfeld.',
       branch: 'weber',
       personIds: ['anna-maria-simon', 'jacob-simon-bierfeld', 'gertrudis-reisdorf', 'matthew-weber']
     },
@@ -2367,8 +2364,8 @@
       year: '1851–52',
       date: 'Mar. 4, 1851 & Aug. 23, 1852',
       sortYear: 1851,
-      title: 'Andrew Moag (Ulster) & Isobelle Jones (Hamilton, Welsh Parents) Born',
-      text: 'Andrew Moag is born in Ulster (Armagh/Newry border, son of Stewart "Stuart" Moag & Margaret Smith) and Isobelle Rachel Jones is born in Hamilton, Ontario to Welsh-born carpenter Benjamin Jones & Phoebe Phillips — directly proving Samuel Lang’s 5% Southern Wales DNA.',
+      title: 'Births reported on the Moag death certificates',
+      text: 'Andrew’s certificate gives Ireland and names Stuart Moag and Margaret Smith. Isobelle’s gives Hamilton and names Benjamin Jones and Phoebe Phillips. Other records differ on the Jones birthplaces.',
       branch: 'moag',
       personIds: ['andrew-moag', 'isobelle-jones-moag', 'stuart-moag-ireland', 'benjamin-jones-wales', 'phoebe-phillips-wales']
     },
@@ -2378,9 +2375,9 @@
       date: 'May 10, 1852',
       sortYear: 1852,
       title: 'Stewart Moag Registered in Newry Freemasons Lodge #77, County Down',
-      text: 'Grand Lodge of Freemasons of Ireland records Stewart Moag in Lodge No. 77 at Newry, County Down (straddling the Down/Armagh border) — 14 months after son Andrew’s birth, bridging County Down directly to Smiths Falls / Lanark South, Ontario.',
+      text: 'Stewart Moag is the second entry under No. 77 Newry, Co. Down. A connection to Ontario remains a research question.',
       branch: 'moag',
-      personIds: ['stuart-moag-ireland', 'stewart-moag-1823', 'andrew-moag']
+      personIds: ['stewart-moag-1823']
     },
     {
       id: 'tl-clancy-mcfarlane-1867',
@@ -2397,8 +2394,8 @@
       year: '1870',
       date: 'Dec. 20, 1870',
       sortYear: 1870,
-      title: 'Ida Louise Bies Born in Chicago (Germany × Alsace-Lorraine Roots)',
-      text: 'Ida Louise Bies is born in Chicago to German-born Peter Bies (Saarlouis surname cluster) and Alsace-Lorraine–born Mary Sturzel (corroborating Samuel’s 2% France DNA); she marries plumbing contractor Joseph Baptist Weber in 1894.',
+      title: 'Ida Bies of Chicago',
+      text: 'The date is provisional. Her 1894 Cook County marriage license gives her age as 23. The 1920 census reports Illinois as her birthplace.',
       branch: 'weber',
       personIds: ['ida-bies', 'peter-bies', 'mary-sturzel-bies', 'joseph-weber']
     },
@@ -2407,8 +2404,8 @@
       year: '1871',
       date: '1871 & Dec. 11, 1871',
       sortYear: 1871,
-      title: '1871 Canada Census Locks Lanark & Hamilton Bridges; Stewart Moag Born',
-      text: 'The 1871 Census captures school teacher Stewart Moag (46) & cabinet maker Andrew (20) in Montague, Lanark South AND widowed Welsh carpenter Benjamin Jones (55) & Isabella (18) in Hamilton — months before Andrew & Isabella marry and welcome son Stewart Moag (Dec. 11, 1871; later enumerated in Owen Sound in 1881).',
+      title: 'Moag and Jones households in Ontario',
+      text: 'Stewart and Andrew Moag appear in Montague. A Benjamin Jones and Isabella appear in Hamilton. The younger Stewart’s death certificate later reports a December 11 birth in Hamilton.',
       branch: 'moag',
       personIds: ['stewart-moag-1871', 'andrew-moag', 'isobelle-jones-moag', 'stuart-moag-ireland', 'benjamin-jones-wales']
     },
@@ -2427,7 +2424,7 @@
       year: '1930',
       date: 'Dec. 28, 1930',
       sortYear: 1930,
-      title: 'John A. Moag Sr. Born in Detroit (Brother of Prof. Joseph Stewart Moag)',
+      title: 'Research lead · John A. Moag Sr. Born in Detroit (Brother of Prof. Joseph Stewart Moag)',
       text: 'John Andrew Moag Sr. is born in Detroit to WWI veteran John Andrew "Jack" Moag and Marie J. Weber, joining infant brother Joseph Stewart Moag and later younger brother James R. Moag.',
       branch: 'moag',
       personIds: ['john-a-moag-sr', 'prof-joseph-stewart-moag', 'james-moag', 'john-andrew-moag', 'marie-weber']
@@ -2437,8 +2434,8 @@
       year: '1937',
       date: 'Sept. 3, 1937',
       sortYear: 1937,
-      title: 'WWI Veteran John Andrew "Jack" Moag Dies at 37 in Tuscaloosa, AL',
-      text: 'Alabama Death Certificate #22354 resolves the 1937 mystery: Jack Moag (res. Birmingham, AL; third spouse Alice S. Moag) dies at age 37 at the Tuscaloosa Veterans Hospital and is returned to Detroit for burial the next day.',
+      title: 'Possible Alabama death of John Andrew Moag',
+      text: 'The Alabama index entry for September 3 points to certificate 22354. Verify the identity, hospital, spouse and burial against the original.',
       branch: 'moag',
       personIds: ['john-andrew-moag', 'marie-weber']
     },
@@ -2447,8 +2444,8 @@
       year: '1950',
       date: 'Apr. 1950',
       sortYear: 1950,
-      title: 'Five Doors Apart on Ingleside Ave.: Moags (7926) & Swansons (7946)',
-      text: 'The 1950 Chicago Census reveals widowed bookkeeper Marie Moag and sons Joseph (20, railroad clerk), John A. (19, railroad clerk), and James (16) living at 7926 Ingleside Ave. — literally five doors down from Vernon, Josephine & 17-year-old Joan Swanson at 7946 Ingleside Ave.!',
+      title: 'Moag and Swanson households on Ingleside Avenue',
+      text: 'The census gives 7926 for Marie and sons Joseph, John and James, and 7946 for Vernon, Josephine and Joan.',
       branch: 'moag',
       personIds: ['marie-weber', 'john-a-moag-sr', 'prof-joseph-stewart-moag', 'joan-swanson-moag']
     },
@@ -2457,8 +2454,8 @@
       year: '1954',
       date: 'Sept. 12–13, 1954',
       sortYear: 1954,
-      title: 'Mary Ann (Clancy) Moag Passes in Detroit at 80',
-      text: 'Her Sept. 13, 1954 Detroit Free Press obituary names surviving son Edwin S. Moag (Detroit attorney at Bernstein & Bernstein), late son John A. Moag, and sister Mrs. Ann LaMere, with burial at Mount Olivet Cemetery.',
+      title: 'Mary Moag’s Detroit funeral notice',
+      text: 'The September 13 Free Press names Edwin S., the late John A. and sister Mrs. Ann LaMere. The notice announces interment at Mount Olivet. It gives no age.',
       branch: 'moag',
       personIds: ['mary-clancy', 'edwin-stewart-moag', 'john-andrew-moag']
     },
@@ -2467,7 +2464,7 @@
       year: '1959',
       date: 'Sept. 22, 1959',
       sortYear: 1959,
-      title: 'Hazel Crest Community Life & Boy Scout Troop 302',
+      title: 'Research lead · Hazel Crest Community Life & Boy Scout Troop 302',
       text: 'The Homewood-Flossmoor Star chronicles John A. Moag Sr. launching Boy Scout Troop 302 from the family home at 3119 W. 172nd St., Hazel Crest, Illinois, while Joan serves as local hostess.',
       branch: 'moag',
       personIds: ['john-a-moag-sr', 'joan-swanson-moag']
@@ -2477,7 +2474,7 @@
       year: '1962',
       date: 'Mar. 15, 1962',
       sortYear: 1962,
-      title: '2nd-Grader John Moag Jr. Sells Winning Ticket to Grandma Marie Moag',
+      title: 'Research lead · 2nd-Grader John Moag Jr. Sells Winning Ticket to Grandma Marie Moag',
       text: 'The Harvey Tribune reports that St. Anne’s School second-grader John Moag sold the winning parish contest ticket — and his grandmother, "Mrs. Marie Moag, of Chicago," was the Happy Winner.',
       branch: 'weber',
       personIds: ['marie-weber', 'john-a-moag-jr', 'john-a-moag-sr']
@@ -2487,7 +2484,7 @@
       year: '1965',
       date: '1965',
       sortYear: 1965,
-      title: 'Moag Family Moves from Chicago Suburbs to Baltimore',
+      title: 'Research lead · Moag Family Moves from Chicago Suburbs to Baltimore',
       text: 'Railroad executive John A. Moag Sr. (CSXT) relocates Joan and their children from Hazel Crest, Illinois, to Baltimore’s Pinehurst neighborhood near Memorial Stadium.',
       branch: 'moag',
       personIds: ['john-a-moag-sr', 'joan-swanson-moag', 'beth-moag', 'john-a-moag-jr', 'tony-moag']
@@ -2497,7 +2494,7 @@
       year: '1986',
       date: '1986',
       sortYear: 1986,
-      title: 'Prof. Joseph Stewart Moag Co-Coins "Interactional Justice"',
+      title: 'Research lead · Prof. Joseph Stewart Moag Co-Coins "Interactional Justice"',
       text: 'After starting out as a 20-year-old Chicago railroad clerk and earning a 1963 Northwestern Ph.D. on John Milton’s poetry, Kellogg professor Joseph Stewart Moag co-authors Bies & Moag (1986), creating one of organizational behavior’s most cited frameworks.',
       branch: 'moag',
       personIds: ['prof-joseph-stewart-moag']
@@ -2507,7 +2504,7 @@
       year: '1987',
       date: '1987',
       sortYear: 1987,
-      title: 'Gavin Moag Goes 1–0 as Pro Goalie for the Baltimore Thunder',
+      title: 'Research lead · Gavin Moag Goes 1–0 as Pro Goalie for the Baltimore Thunder',
       text: 'Two-time All-ECC Towson goalkeeper Gavin Moag plays professional indoor box lacrosse in the Eagle Pro Box League for the inaugural Baltimore Thunder.',
       branch: 'moag',
       personIds: ['gavin-moag']
@@ -2517,7 +2514,7 @@
       year: '1995',
       date: 'Oct. 27, 1995',
       sortYear: 1995,
-      title: 'John A. Moag Jr. Signs the Secret Browns-to-Ravens Lease at BWI',
+      title: 'Research lead · John A. Moag Jr. Signs the Secret Browns-to-Ravens Lease at BWI',
       text: 'Popping brown-and-orange balloons his family stuffed into his Lexus, Maryland Stadium Authority Chairman John A. Moag Jr. meets Art Modell and Gov. Glendening aboard Al Lerner’s private jet at BWI to return NFL football to Baltimore.',
       branch: 'moag',
       personIds: ['john-a-moag-jr']
@@ -2527,7 +2524,7 @@
       year: '2000',
       date: 'Mar. 2000',
       sortYear: 2000,
-      title: 'The Book of Lists Coup: Steve Bisciotti Buys Into the Ravens',
+      title: 'Research lead · The Book of Lists Coup: Steve Bisciotti Buys Into the Ravens',
       text: 'After spotting Steve Bisciotti owning four of Baltimore’s top ten private companies in the Baltimore Business Journal’s Book of Lists, John A. Moag Jr. brokers the $600M Ravens ownership succession.',
       branch: 'moag',
       personIds: ['john-a-moag-jr']
@@ -2537,7 +2534,7 @@
       year: '2011',
       date: 'Apr. 18 & June 14, 2011',
       sortYear: 2011,
-      title: 'Joan & John A. Moag Sr. Pass Away 57 Days Apart in Baltimore',
+      title: 'Research lead · Joan & John A. Moag Sr. Pass Away 57 Days Apart in Baltimore',
       text: 'Matriarch Joan C. Moag (age 78) and patriarch John A. Moag Sr. die 57 days apart in spring 2011, leaving 6 children, 18 grandchildren, and 5 great-grandchildren.',
       branch: 'moag',
       personIds: ['john-a-moag-sr', 'joan-swanson-moag']
@@ -2547,7 +2544,7 @@
       year: '2014',
       date: '2014',
       sortYear: 2014,
-      title: 'Tony Moag Named Chief Operating Officer of Whiting-Turner',
+      title: 'Research lead · Tony Moag Named Chief Operating Officer of Whiting-Turner',
       text: 'After 32 years at The Whiting-Turner Contracting Company — starting with co-founding its in-house MEP group in 1982 — Anthony G. "Tony" Moag becomes Senior EVP & COO.',
       branch: 'moag',
       personIds: ['tony-moag']

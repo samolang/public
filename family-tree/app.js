@@ -107,9 +107,14 @@
   }
 
   function getPersonDocuments(person) {
-    if (!person || !Array.isArray(person.documents)) return [];
+    if (!person) return [];
+    const rawDocs = [
+      ...(Array.isArray(person.documents) ? person.documents : []),
+      ...(Array.isArray(person.primaryDocs) ? person.primaryDocs : [])
+    ];
+    if (!rawDocs.length) return [];
     const list = [];
-    for (const raw of person.documents) {
+    for (const raw of rawDocs) {
       if (!raw || typeof raw !== 'object') continue;
       const file = safeAssetPath(raw.file);
       if (!file) continue;
@@ -2768,8 +2773,12 @@
         }
       }
 
-      if (Array.isArray(p.documents)) {
-        for (const doc of p.documents) {
+      const personDocs = [
+        ...(Array.isArray(p.documents) ? p.documents : []),
+        ...(Array.isArray(p.primaryDocs) ? p.primaryDocs : [])
+      ];
+      if (personDocs.length) {
+        for (const doc of personDocs) {
           if (!doc) continue;
           if (doc.title) fields.push({ text: doc.title, weight: 52 });
           if (doc.notes) fields.push({ text: doc.notes, weight: 42 });
@@ -3331,7 +3340,7 @@
     return PRINT_DOC_STAMPS[key] || `${getDocTypeInfo(key).label.toUpperCase()} RECORD`;
   }
 
-  const KV_LINE_RE = /^([A-Za-z0-9 &/'().#\-]{2,36}):\s+(.+)$/;
+  const KV_LINE_RE = /^([A-Za-z0-9 &/'’().#,\[\]?–—\-]{2,46}):\s+(.+)$/;
 
   function isKeyValueMatch(line) {
     const m = KV_LINE_RE.exec(line);
@@ -3478,7 +3487,7 @@
     const tr = (doc.transcript || '').trim();
     const nt = (doc.notes || '').trim();
     if (tr) {
-      lines.push('VERBATIM TRANSCRIPT');
+      lines.push('TYPED PRINT · TRANSCRIPTION AND EXTRACTS');
       lines.push(tr);
       if (nt && nt !== tr) {
         lines.push('');
@@ -3495,7 +3504,7 @@
         lines.push(`People Referenced: ${names.join(', ')}`);
       }
     }
-    if (doc.sourceUrl) lines.push(`Original Online Record: ${doc.sourceUrl}`);
+    if (doc.sourceUrl) lines.push(`Source link: ${doc.sourceUrl}`);
     return lines.join('\n');
   }
 
@@ -3506,13 +3515,13 @@
     const stamp = getDocPrintStamp(doc.type);
     const tr = (doc.transcript || '').trim();
     const nt = (doc.notes || '').trim();
-    const editionLabel = tr ? 'Verbatim Transcript' : 'Typed Print Edition';
+    const editionLabel = 'Typed Print Edition';
 
     let bodyHtml = '';
     if (tr && nt && tr !== nt) {
       bodyHtml = `
         <section class="print-section">
-          <h4 class="print-section-title">Verbatim Transcript</h4>
+          <h4 class="print-section-title">Transcription and extracts</h4>
           ${renderStructuredPrintHtml(tr)}
         </section>
         <section class="print-section">
@@ -3523,7 +3532,7 @@
     } else if (tr) {
       bodyHtml = `
         <section class="print-section">
-          <h4 class="print-section-title">Verbatim Transcript</h4>
+          <h4 class="print-section-title">Transcription and extracts</h4>
           ${renderStructuredPrintHtml(tr)}
         </section>
       `;
@@ -3578,7 +3587,7 @@
           </div>
         ` : ''}
         <div class="print-footer-actions">
-          ${sourceLink ? `<a class="print-action-btn" href="${escapeHtml(sourceLink)}" target="_blank" rel="noopener noreferrer">Original Online Record &#8599;</a>` : '<span></span>'}
+          ${sourceLink ? `<a class="print-action-btn" href="${escapeHtml(sourceLink)}" target="_blank" rel="noopener noreferrer">Source link &#8599;</a>` : '<span></span>'}
           <button type="button" class="print-action-btn primary" id="lb-switch-to-scan">Switch to Original Scan (T)</button>
         </div>
       </footer>
@@ -3652,9 +3661,9 @@
       ta.style.opacity = '0';
       document.body.appendChild(ta);
       ta.select();
-      document.execCommand('copy');
+      const copied = document.execCommand('copy');
       document.body.removeChild(ta);
-      if (onSuccess) onSuccess();
+      if (copied && onSuccess) onSuccess();
     } catch (_) {
       // Ignore copy failure under locked contexts
     }

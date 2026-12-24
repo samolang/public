@@ -166,7 +166,7 @@
         }
       ],
       chartNotes:
-        'Verified son of Frederic Morse "Fred" Bryant III and Mary (Herring) Bryant. Spouse link to Margaret Powell Bryant and her maternal parent edges to the three children are defined in powell-morris.js.',
+        'The family chart supplies the relationships to Fred, Mary, Margaret and the children. No personal documents are attached.',
       nextLookups: [
         'Confirm Washington College graduation year and earliest Alex. Brown & Sons tenure dates for biographical completeness.'
       ],
@@ -190,25 +190,25 @@
       birthPlace: 'Camden, South Carolina',
       branch: 'bryant',
       generation: 2,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Towson HS ’51 & Washington and Lee ’55 alumnus, Johns Hopkins Fisher Center & Baltimore philanthropic benefactor',
       summary:
-        'Paternal grandfather of Caroline "Carter" Bryant, born in Camden, South Carolina to WWII test pilot Frederic Morse Bryant Jr. and Martha Inez Wooten (and older brother of Karen A. Bryant). Moved north with his family to 908 Kingston Road in Towson, Maryland by 1950, graduated from Towson High School in 1951 alongside future wife Mary Herring, and earned his degree at Washington and Lee University in the Class of 1955. Together with Mary, Fred III became a major Baltimore philanthropic supporter — honored in W&L’s 1749 Circle and Doremus Society and recognized as a benefactor of Johns Hopkins Medicine’s Fisher Center for Environmental Infectious Diseases, the Baltimore Community Foundation, and Washington College.',
+        'The Camden schedule shows a seven-year-old son, Fred Jr., born in South Carolina, in the household of Fred and Inez Bryant. The 1950 Kingston Road return lists Frederic, age 17, with Frederic and Inez W. Bryant.',
       tidbits: [
         {
-          title: 'Camden, SC Origins to 908 Kingston Rd., Towson (1940 & 1950 Censuses)',
-          text: 'Both the 1940 Camden, South Carolina Census (age 7) and the 1950 Towson, Maryland Census (age 17, born SC, living at 908 Kingston Rd. with parents Fred Jr. & Inez and younger sister Karen A. Bryant) directly document his Carolina birth and wartime-to-postwar relocation to Towson.',
-          confidence: 'verified'
+          title: 'Camden, SC Origins to Kingston Rd., Towson (1940 & 1950 Censuses)',
+          text: 'The two schedules give the family’s residences in 1940 and 1950. Neither establishes the date of the move.',
+          confidence: 'strong-lead'
         },
         {
           title: 'Towson HS ’51 & Washington and Lee ’55 (1749 Circle & Doremus Society)',
           text: 'Attended Towson High School (Class of 1951) and graduated from Washington and Lee University in 1955; he and wife Mary Herring Bryant are recognized together in W&L’s 1749 Circle and Doremus Society donor honor rolls.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Johns Hopkins Medicine, Baltimore Community Foundation & Washington College Donor',
           text: 'Documented benefactor of Johns Hopkins Medicine’s Fisher Center for Environmental Infectious Diseases, donor to the Baltimore Community Foundation, and listed in Washington College’s Chesapeake Log honor roll of donors.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Preservation Maryland & Yeoho Rd. (Sparks, MD) — Unverified Strong Lead',
@@ -217,13 +217,13 @@
         }
       ],
       chartNotes:
-        'Identity, South Carolina birth (1940 Camden SC & 1950 Towson MD Censuses), parents Frederic Morse Bryant Jr. & Martha Inez Wooten, spouse Mary (Herring) Bryant (named with "husband Fredric" in brother Bud Herring’s 2015 obituary), and philanthropic records are all primary-source verified. Note: Preservation Maryland and Yeoho Rd. (Sparks, MD) references remain unverified strong leads.',
+        'The son’s suffix varies between the family chart and the Camden entry. Consult the original birth record to establish the full name. The educational, marriage and donation leads require separate documentation.',
       nextLookups: [
         'Archive a copy of Frederic Morse Bryant Jr.’s test-pilot memoir to pair with his 1942/1943 Glenn L. Martin Omaha draft card.',
         'Verify Preservation Maryland donor/board listings and Baltimore County land records for Yeoho Rd., Sparks, MD before upgrading that lead.'
       ],
       sources: [
-        { label: '1940 U.S. Census (Camden, Kershaw Co., SC) & 1950 U.S. Census (908 Kingston Rd., Towson, MD)', url: 'https://www.ancestry.com/' },
+        { label: '1940 U.S. Census (Camden, Kershaw Co., SC) & 1950 U.S. Census (Kingston Rd., Towson, MD)', url: 'https://www.ancestry.com/' },
         { label: 'Washington and Lee University Donor Honor Roll (Class of 1955 / 1749 Circle & Doremus Society)', url: 'https://www.wlu.edu/' },
         { label: 'Johns Hopkins Medicine — Fisher Center for Environmental Infectious Diseases', url: 'https://www.hopkinsmedicine.org/' },
         { label: 'Baltimore Community Foundation Annual Report', url: 'https://www.bcf.org/' },
@@ -240,34 +240,34 @@
       birthPlace: 'Baltimore County, Maryland',
       branch: 'herring',
       generation: 2,
-      status: 'verified',
-      tagline: 'Towson HS ’51 & UNCG ’55 alumni leader whose family papers bridge Baltimore County directly to Sampson County, NC',
+      status: 'strong-lead',
+      tagline: 'Mary in the Providence Road household in 1940',
       summary:
-        'Paternal grandmother of Caroline "Carter" Bryant and daughter of Odie Boone Herring and Mary Pride (Harris) Herring of Towson’s Providence Road / Sleepy Acres homestead. Graduated from Towson High School (1951) and Woman’s College of the University of North Carolina (now UNCG, Class of 1955), where she later chaired the Baltimore Area Alumni Chapter. Married Frederic Morse "Fred" Bryant III, joined him in supporting Washington and Lee and Johns Hopkins Medicine’s Fisher Center, and serves as the rigorously proven genealogical bridge back to nine generations of Sampson County, North Carolina Herring, Underwood, McPhail, Warren, and Thornton ancestors.',
+        'The 1940 Providence Road census shows Mary, six, with Odie and Mary Herring, Abbie and Adrian. Both parents have North Carolina birthplaces. Four children appear on the 1950 practice sheet. Earlier Sampson County connections still require original records.',
       tidbits: [
         {
-          title: 'Primary-Source Proof of Both Parents: Odie Boone Herring & Mary Pride Harris',
-          text: 'The 1940 and 1950 Towson Federal Censuses (Providence Road Box 26) confirm Mary M. Herring alongside parents Odie Boone Herring and Mary Pride (Harris) Herring and siblings Abbie, Bud, and Barbara — corroborating the Berkeley Township, NJ tax roll ("HERRING, ODIE B ET AL C/O M. BRYANT"), Bud Herring’s 2015 obituary, and the Rose family archive.',
-          confidence: 'verified'
+          title: 'The Herring household in 1940 and 1950',
+          text: 'The 1940 return lists three children born in Maryland. The 1950 practice sheet lists children aged 19, 16, 13 and 8.',
+          confidence: 'strong-lead'
         },
         {
           title: 'Woman’s College of UNC (UNCG ’55) Baltimore Alumni Chair',
           text: 'After Towson High School (1951), headed south to her parents’ home state to attend Woman’s College of the University of North Carolina (Class of 1955) and chaired the UNCG Baltimore Area Alumni Chapter.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Shared Philanthropy at Johns Hopkins & Washington and Lee',
           text: 'Recognized alongside husband Fred Bryant III as a benefactor of Johns Hopkins Medicine’s Fisher Center for Environmental Infectious Diseases and as a member of W&L’s 1749 Circle and Doremus Society.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
-          title: '2nd Cousin Once Removed to Iwo Jima Medal of Honor Hero',
-          text: 'Through great-great-grandparents Joseph Herring and Elizabeth Ann McPhail, Mary is the 2nd cousin once removed of Lt. Cmdr. Rufus Geddie Herring, USNR — Sampson County’s sole Medal of Honor recipient.',
-          confidence: 'verified'
+          title: 'Possible Herring connection',
+          text: 'The proposed relationship to Rufus Geddie Herring depends on identifying the father of Troy Herring.',
+          confidence: 'strong-lead'
         }
       ],
       chartNotes:
-        'Fully verified bridge from Baltimore County, MD back into Sampson County, NC via both parents: Odie Boone Herring (1904–1982) and Mary Pride Harris (1907–1971), verified via 1940 & 1950 Towson Censuses.',
+        'The 1940 schedule records the children’s relationship to Odie. The 1950 sheet is marked as a practice schedule. Neither supplies a complete ancestral line.',
       nextLookups: [
         'Trace maternal Harris ancestors in Sampson County, NC back beyond grandfather Avner Rose Harris.'
       ],
@@ -289,24 +289,24 @@
       birthPlace: 'Baltimore County, Maryland',
       branch: 'herring',
       generation: 2,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Eldest Herring sibling, steward of Towson’s 1903 Sleepy Acres farmhouse & Frostburg State scholarship namesake',
       summary:
-        'Eldest child of Odie Boone Herring and Mary Pride (Harris) Herring, and older sister of Mary (Herring) Bryant, Bud Herring, and Barbara (Herring) Thompson (all four confirmed MD-born in the 1940–50 Towson Censuses). Married scholar and permanent deacon Dr. Alan M. "Al" Rose in 1953, sharing nearly 66 years of marriage until his death in April 2019. For decades she and Al lived at her parents’ 1903 Towson farmhouse, Sleepy Acres, on Autumn Leaf Road, and both are honored through Frostburg State University’s Al and Abbie Rose Memorial Scholarship.',
+        'Eldest child of Odie Boone Herring and Mary Pride (Harris) Herring, and older sister of Mary (Herring) Bryant, Bud Herring, and Barbara (Herring) Thompson. Married scholar and permanent deacon Dr. Alan M. "Al" Rose in 1953, sharing nearly 66 years of marriage until his death in April 2019. For decades she and Al lived at her parents’ 1903 Towson farmhouse, Sleepy Acres, on Autumn Leaf Road, and both are honored through Frostburg State University’s Al and Abbie Rose Memorial Scholarship.',
       tidbits: [
         {
           title: 'Decades at Her Parents’ 1903 Farmhouse, Sleepy Acres',
           text: 'Preserved family continuity by living for decades at Sleepy Acres — the 1903 Towson farmhouse originally owned by her parents, Odie Boone Herring and Mary Pride Harris.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Nearly 66-Year Partnership & Frostburg State Memorial Scholarship',
           text: 'Married Dr. Alan M. Rose in 1953 and supported his decades of teaching at the U.S. Naval Academy and Frostburg State University as well as his diaconal prison ministry; Frostburg State established the Al and Abbie Rose Memorial Scholarship in their honor.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       chartNotes:
-        'Verified eldest sibling of Mary Herring Bryant via 1940/1950 Towson Censuses (Abbie R.), brother Bud Herring’s 2015 obituary, husband Alan M. Rose’s 2019 obituary, and the Rose family archive.',
+        'The 1940 census records Abbie, nine, as the oldest child present. Her married surname and the later family history require separate records.',
       nextLookups: [
         'Archive full Frostburg State scholarship announcement and Sleepy Acres farmhouse history notes.'
       ],
@@ -328,7 +328,7 @@
       deathPlace: 'Maryland',
       branch: 'herring',
       generation: 2,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Naval Academy & Frostburg State English professor, permanent deacon & death-row chaplain to DNA exoneree Kirk Bloodsworth',
       summary:
         'Husband of Abbie H. (Herring) Rose for nearly 66 years (m. 1953) and great-uncle by marriage to Caroline "Carter" Bryant. A U.S. Navy veteran and Johns Hopkins University alumnus (Class of 1956), Dr. Rose taught English at both the U.S. Naval Academy and Frostburg State University before serving as an Archdiocese of Baltimore permanent deacon and prison/hospice chaplain — earning enduring renown for befriending and ministering to wrongfully convicted death-row inmate Kirk Bloodsworth.',
@@ -336,21 +336,20 @@
         {
           title: 'Death-Row Ministry to Kirk Bloodsworth — First U.S. DNA Exoneree',
           text: 'As a Maryland prison chaplain, Deacon Al Rose ministered on death row to Kirk Bloodsworth — the first person in American history sentenced to death and later exonerated by DNA evidence (1993). Rose believed in Bloodsworth’s innocence from the beginning, received him into the Catholic Church in 1989, and remained a lifelong mentor; Bloodsworth delivered the eulogy at Rose’s funeral Mass in 2019.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Navy Veteran, Johns Hopkins ’56 & English Professor',
           text: 'Served in the U.S. Navy, graduated from Johns Hopkins University (1956), and spent his academic career teaching English at the U.S. Naval Academy in Annapolis and Frostburg State University, where the Al and Abbie Rose Memorial Scholarship honors his and Abbie’s legacy.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Nearly 66 Years With Abbie at Sleepy Acres',
           text: 'Married Abbie H. Herring in 1953 and made their longtime home at the Herring family’s 1903 Towson farmhouse, Sleepy Acres, on Autumn Leaf Road.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
-      chartNotes:
-        'Great-uncle by marriage (husband of Mary Herring Bryant’s eldest sister Abbie). Fully verified via Catholic Review / Archdiocese of Baltimore obituaries and Kirk Bloodsworth’s public tributes.',
+      chartNotes: 'The reported biographical details need independent records. A relative’s notice may establish a name without confirming the dates.',
       nextLookups: [
         'Archive the Catholic Review 2019 tribute article and Kirk Bloodsworth’s funeral eulogy remarks.'
       ],
@@ -372,7 +371,7 @@
       deathPlace: 'White Hall, Maryland',
       branch: 'herring',
       generation: 2,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Towson HS ’55 & East Carolina alumnus whose middle name honors North Carolina great-uncle Deems Nicholson Herring',
       summary:
         'Only brother of Mary (Herring) Bryant, Abbie Rose, and Barbara Thompson, and son of Odie Boone Herring and Mary Pride (Harris) Herring (verified in the 1940 & 1950 Towson Censuses). Graduated from Towson High School (Class of 1955) and attended East Carolina College before marrying Ann Belz around 1959 — a 56-year marriage that produced five children. Passed away in White Hall, Maryland on December 16, 2015; his obituary is a keystone genealogical document naming all three surviving Herring sisters and Mary’s husband Fredric.',
@@ -380,21 +379,20 @@
         {
           title: 'Keystone 2015 Obituary Linking the Towson Herring Siblings',
           text: 'His December 2015 obituary in Baltimore County explicitly lists all three surviving sisters — Abbie Rose, Mary Bryant (with husband Fredric), and Barbara Thompson — locking together Gen 2 of the Herring family tree.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Double Ancestral Name: Adrian + "Deams"',
           text: 'Named "Adrian" for his grandfather Adrian Herring (1876–1907) of Roseboro, NC, and given the middle name "Deams" in honor of his Sampson County great-uncle Deems Nicholson Herring (son of Pvt. Joseph Boon Herring and Emily Jane Underwood).',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: '56-Year Marriage & White Hall Connection',
           text: 'Married Ann Belz circa 1959 and raised five children; lived in White Hall, Maryland — the same northern Baltimore County countryside where nephew Ric Bryant established 3 Blessings Christmas Tree Farm.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
-      chartNotes:
-        'Exact dates (Jan. 4, 1937 – Dec. 16, 2015), parents Odie Boone Herring & Mary Pride Harris (1940/1950 Towson Censuses), and sibling roster verified directly from his December 2015 obituary.',
+      chartNotes: 'The reported biographical details need independent records. A relative’s notice may establish a name without confirming the dates.',
       nextLookups: [
         'Check East Carolina College yearbooks (c. 1955–59) for additional collegiate details.'
       ],
@@ -414,24 +412,24 @@
       birthPlace: 'Baltimore County, Maryland',
       branch: 'herring',
       generation: 2,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Youngest Herring sibling (Towson HS ’59) who returned to the Autumn Leaf Rd. homestead during her husband’s military service',
       summary:
-        'Youngest of the four children of Odie Boone Herring and Mary Pride (Harris) Herring (verified as Barbara J. in the 1950 Towson Census), and sister of Abbie Rose, Mary Bryant, and Bud Herring. Graduated from Towson High School in 1959 and married Richard "Dick" Thompson (Bucknell University Class of 1961). Following a U.S. military tour in Germany, Barbara resided at the family’s Towson homestead on Autumn Leaf Road in 1967 ahead of Dick’s deployment to Vietnam.',
+        'Youngest of the four children of Odie Boone Herring and Mary Pride (Harris) Herring, and sister of Abbie Rose, Mary Bryant, and Bud Herring. Graduated from Towson High School in 1959 and married Richard "Dick" Thompson (Bucknell University Class of 1961). Following a U.S. military tour in Germany, Barbara resided at the family’s Towson homestead on Autumn Leaf Road in 1967 ahead of Dick’s deployment to Vietnam.',
       tidbits: [
         {
           title: '1967 Return to Autumn Leaf Road Before Vietnam Deployment',
           text: 'Local Towson press and family records place Barbara and husband Richard "Dick" Thompson (Bucknell ’61) back at the Herring family’s Autumn Leaf Road homestead in 1967 following an overseas military tour in Germany and immediately prior to Dick’s Vietnam deployment.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Towson High School Class of 1959',
           text: 'Fourth Herring sibling to graduate from Towson High School (following Abbie, Mary ’51, and Bud ’55), confirming the family’s continuous multi-decade anchor in Towson.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
       chartNotes:
-        'Verified youngest sibling of Mary Herring Bryant via the 1950 Towson Census (Barbara J., daughter of Odie B. & Mary P. Herring), Bud Herring’s 2015 obituary, Towson HS ’59 records, and 1967 Autumn Leaf Rd. military-family records.',
+        'The 1950 crew leader’s practice sheet shows four children at Providence Road. Compare the original population schedule and a marriage entry to confirm the married surname.',
       nextLookups: [
         'Archive Towson High School Class of 1959 yearbook entries.'
       ],
@@ -448,7 +446,7 @@
     {
       id: 'fred-bryant-jr',
       name: 'Frederic Morse Bryant Jr.',
-      dates: 'Apr. 4, 1904 – Oct. 20, 1990',
+      dates: 'Apr. 7, 1904 – Oct. 20, 1990',
       birthYear: 1904,
       deathYear: 1990,
       birthPlace: 'Wilmington, New Hanover County, NC',
@@ -456,32 +454,50 @@
       branch: 'bryant',
       generation: 3,
       status: 'verified',
-      tagline: 'WWII Flight Operations Mgr. & Chief Test Pilot at Glenn L. Martin Omaha ("pilot, tested Enola Gay"), author of "Memoirs of a Test Pilot" & Clemson ’23 aviator',
+      tagline: 'Flight operations manager and chief test pilot at Glenn L. Martin in Omaha',
       summary:
-        'Born April 4, 1904 in Wilmington, New Hanover County, North Carolina, eldest of the seven sons of Frederick Morse Bryant (I) and Lillie Stokes McMillan of Marion, South Carolina, and died October 20, 1990 in Murrells Inlet, Georgetown County, South Carolina (buried Rose Hill Cemetery, Marion, SC). Graduated/attended Clemson (Class of 1923 / 1923–25), married Martha Inez Wooten on November 9, 1929 in Kershaw, SC, and raised Frederic M. Bryant III and Karen A. Bryant in Camden, SC before moving to 908 Kingston Road in Towson, Maryland by 1950. Flew vintage biplanes during aviation’s Golden Age (NC820H & NC5487), instructed at Northumberland Air Observer School in New Brunswick, Canada, authored "Memoirs of a Test Pilot," and — as proven by BOTH his June 9, 1943 WWII Draft Card annotation and his October 21, 1990 obituary in The State ("Frederick M. Bryant Jr., pilot, tested Enola Gay") — served as Flight Operations Manager & Chief Test Pilot at Glenn L. Martin Nebraska Co. in Omaha, flight-testing B-29 bombers including the Enola Gay.',
+        'Bryant’s signed WWII registration gives April 7, 1904 in Wilmington, N.C. (signed Frederic) and records an employer in Chatham, New Brunswick, with a June 9, 1943 margin note naming his Omaha test-pilot role. On November 9, 1929 he married Martha I. Wooten in Kershaw County, S.C.',
       tidbits: [
         {
-          title: 'DOUBLE PROOF: Chief Test Pilot Who Tested the Enola Gay (1943 Draft Card + 1985–90 Features)',
-          text: 'His 1942 WWII Draft Card carries a handwritten update dated 6-9-43 naming him Flight Operations Manager and Chief Test Pilot at Glenn L. Martin Nebraska Co. in Omaha (confirmed at 5113½ Cuming St. in the July 25, 1944 Omaha World-Herald). Later South Carolina features (1985 Myrtle Beach Sun-News with a 1945 crew photograph in front of the Enola Gay; 1988 Florence Morning News; Oct. 21, 1990 obituaries in The State and Sun-News) detail how he personally flew the smoke-filled maiden bomb-bay heater test flight of the Enola Gay, cleared it on flight two, and quipped about the Smithsonian’s five-year restoration: "We built the plane in 90 days."',
+          title: 'Chief Test Pilot at Glenn L. Martin Omaha & 1945 Enola Gay Flight Test Crew',
+          text: 'His 1942 WWII draft card carries a June 9, 1943 margin update naming him Flight Operations Manager and Chief Test Pilot at Glenn L. Martin Nebraska Co. in Omaha — corroborated contemporaneously at 5113½ Cuming St. in the July 25, 1944 Omaha World-Herald. Later press (June 20, 1985 Myrtle Beach Sun-News with a 1945 crew photo before the Enola Gay; June 19, 1988 Florence Morning News; Oct. 21, 1990 obituaries) details his B-29 testing and authorship of "Memoirs of a Test Pilot."',
           confidence: 'verified'
         },
         {
-          title: 'Self-Taught Camden Biplane Pilot, Brooks Field & $500/Mo. Canadian Trainer',
-          text: 'According to his June 19, 1988 Florence Morning News profile, Bryant gained entry to Brooks Field, Texas by fudging two-year Clemson paperwork until caught just prior to soloing, then traded for a vintage WWI biplane in Camden, SC and taught himself to fly (later registering Standard J-1 NC820H and Fairchild KR-31 NC5487). Before Omaha, he served as a $500/month bomber flight instructor in Toronto (Apr. 12, 1941 Toronto Telegram) and at Northumberland Air Observer School in Chatham, New Brunswick.',
+          title: 'One Year at Clemson Confirmed by BOTH 1940 & 1950 Censuses + Self-Taught Biplane Pilot',
+          text: 'While The State’s Oct. 21, 1990 obituary called him a "1923 graduate," four independent sources corroborate one year of college at Clemson: his 1940 Camden (C-1) and 1950 Towson (C 1) census returns plus his 1985 Sun-News and 1988 Florence Morning News interviews (recounting his ouster from Brooks Field for lacking two college years, self-taught WWI biplane flying in Camden, B-26 spin recovery dubbed "Bryant’s Spinner," and RCAF bomber instruction in Canada).',
           confidence: 'verified'
         },
         {
-          title: '1929 Kershaw SC Marriage to Martha Inez Wooten & 1950 Towson Home',
-          text: 'Married Martha Inez "Inez" Wooten on November 9, 1929 in Kershaw, South Carolina; enumerated in Camden, SC in 1930 and 1940 (with 7-year-old Frederic III) and at 908 Kingston Road, Towson, MD in the 1950 Census (with Inez 43, Frederic III 17 b. SC, and Karen A. 11 b. SC).',
+          title: '1929 Kershaw SC Marriage to Martha I. Wooten Through 1950 Towson Home',
+          text: 'Kershaw County Marriage Register File 6685 confirms his November 9, 1929 marriage to Martha I. Wooten of Florence. Censuses trace the family from Camden, S.C. (1930 coal dealer; 1940 coal-yard operator at 1518 Fair St. with children Fred Jr., 7, and Karen, 1) to 908 Kingston Rd., Towson, Md. in 1950 (plumbing salesman, $4,900, with wife Inez W., 43, Frederic, 17, and Karen A., 11).',
           confidence: 'verified'
         },
         {
-          title: 'Winthrop University Archives (Accession 546) & Authored "Memoirs of a Test Pilot"',
-          text: 'Attended Clemson (Class of 1923 / 1923–25) and authored "Memoirs of a Test Pilot"; his personal correspondence (including letters with brother Malcolm McMillan Bryant) and family Bryant Coal and Hauling Company business records are curated at Winthrop University’s Louise Pettus Archives (Accession 546).',
+          title: 'Winthrop University Archives (Accession 546) & Rose Hill Cemetery Burial',
+          text: 'Family correspondence and Bryant Coal and Hauling Co. records reside at Winthrop University’s Louise Pettus Archives (Accession 546). Following his October 20, 1990 death in Murrells Inlet, S.C., he was buried at Rose Hill Cemetery in Marion.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/fred-bryant-i-1920-census.jpg',
+          thumb: 'sources/thumbs/fred-bryant-i-1920-census.jpg',
+          title: 'Frederick M. & Lillie Bryant — 1920 U.S. Census (Conway, SC)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Conway, Horry County, South Carolina (NARA)',
+          notes: 'The schedule names Ralph without a middle name.'
+        },
+        {
+          file: 'sources/fred-bryant-i-1910-census.jpg',
+          thumb: 'sources/thumbs/fred-bryant-i-1910-census.jpg',
+          title: 'Frederick M. & Lillie Bryant — 1910 U.S. Census (Marion, SC)',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Marion, Marion County, South Carolina (NARA)',
+          notes: 'The return records marriage duration and four sons.'
+        },
         {
           file: 'sources/fred-bryant-jr-1985-enola-gay-reunion.jpg',
           thumb: 'sources/thumbs/fred-bryant-jr-1985-enola-gay-reunion.jpg',
@@ -498,7 +514,7 @@
           year: 1988,
           type: 'newspaper',
           citation: 'Florence Morning News (Florence, SC), June 19, 1988, p. 1 (cont. p. 3, Newspapers.com)',
-          notes: 'Front-page B-29 museum portrait and career profile covering Brooks Field, self-taught Camden WWI biplane flying, Canadian bomber training ($500/mo.), the smoky Enola Gay heater flight, and the 90-day build.'
+          notes: 'The printed age differs from the draft card. The continuation is outside the saved image.'
         },
         {
           file: 'sources/fred-bryant-jr-1944-omaha-crash.jpg',
@@ -512,11 +528,11 @@
         {
           file: 'sources/fred-bryant-jr-1941-toronto-telegram.jpg',
           thumb: 'sources/thumbs/fred-bryant-jr-1941-toronto-telegram.jpg',
-          title: 'Fred Bryant Jr. in Toronto (RCAF Training Years) — April 12, 1941 Toronto Telegram',
+          title: 'Fred Bryant Jr. in Toronto — April 12, 1941, Evening Telegram',
           year: 1941,
           type: 'newspaper',
           citation: 'The Toronto Telegram (Ontario), April 12, 1941, p. 9 (Newspapers.com)',
-          notes: 'Contemporary Toronto social notice documenting his April 1941 birthday dinner in Canada during his pre-war RCAF bomber-training tenure.'
+          notes: 'The caption identifies a dancing partner. The clipping gives no details of flight training.'
         },
         {
           file: 'sources/fred-bryant-jr-1990-sunnews-obit.jpg',
@@ -534,7 +550,7 @@
           year: 1990,
           type: 'newspaper',
           citation: 'The State (Columbia, SC), Oct. 21, 1990, p. 4-B (Newspapers.com)',
-          notes: 'Headlined "Frederick M. Bryant Jr., pilot, tested Enola Gay"; confirms Clemson ’23, authorship of "Memoirs of a Test Pilot," death in Murrells Inlet, and burial at Rose Hill Cemetery, Marion, SC.'
+          notes: 'The State describes Bryant as a 1923 Clemson graduate. The other obituary and the 1988 profile differ.'
         },
         {
           file: 'sources/fred-bryant-jr-1942-wwii-draft.jpg',
@@ -543,7 +559,7 @@
           year: 1942,
           type: 'military',
           citation: 'U.S., WWII Draft Registration Cards for Young Men, 1940–1947 (NARA / Ancestry)',
-          notes: 'Born Apr. 4, 1904, Wilmington, NC; initially lists Northumberland Air Observer School, Chatham, NB, Canada, with handwritten margin update "Flight Operations Mgr. & Chief Test Pilot. c/o Glenn L. Martin Neb. Co., Omaha, Nebraska 6-9-43."'
+          notes: 'The birth day reads 7. A marginal update gives the Omaha role. The date of that note does not establish his start date.'
         },
         {
           file: 'sources/bryant-wooten-1929-sc-marriage.jpg',
@@ -552,7 +568,7 @@
           year: 1929,
           type: 'marriage',
           citation: 'South Carolina, County Marriage Licenses, Kershaw County (Nov. 9, 1929)',
-          notes: 'Verifies Nov. 9, 1929 marriage of Frederic Morse Bryant Jr. and Martha Inez Wooten in Kershaw, SC.'
+          notes: 'The register gives initials for the groom and the bride’s middle name.'
         },
         {
           file: 'sources/fred-bryant-jr-1930-census.jpg',
@@ -561,29 +577,29 @@
           year: 1930,
           type: 'census',
           citation: '1930 U.S. Federal Census, Camden, Kershaw County, South Carolina (NARA)',
-          notes: 'Newlywed Frederic M. and Martha I. Bryant residing in Camden, South Carolina.'
+          notes: 'The reported South Carolina birthplace differs from the signed registration.'
         },
         {
           file: 'sources/fred-bryant-jr-1940-census.jpg',
           thumb: 'sources/thumbs/fred-bryant-jr-1940-census.jpg',
-          title: 'Fred & Inez Bryant with Fred III (7) — 1940 U.S. Census (Camden, SC)',
+          title: 'Fred and Inez Bryant household — 1940 Camden census',
           year: 1940,
           type: 'census',
           citation: '1940 U.S. Federal Census, Camden, Kershaw County, South Carolina (NARA T627)',
-          notes: 'Documents Fred and Inez Bryant raising 7-year-old son Frederic M. Bryant III in Camden, SC.'
+          notes: 'The enumerator used Jr. for the seven-year-old. The birthplaces differ from other records.'
         },
         {
           file: 'sources/fred-bryant-jr-1950-census.jpg',
           thumb: 'sources/thumbs/fred-bryant-jr-1950-census.jpg',
-          title: 'Frederic M. Bryant Jr. Family (908 Kingston Rd., Towson) — 1950 Census',
+          title: 'Bryant family on Kingston Road — 1950 census',
           year: 1950,
           type: 'census',
           citation: '1950 U.S. Federal Census, Towson, Baltimore County, Maryland (NARA)',
-          notes: 'Household at 908 Kingston Rd., Towson, MD: Frederic M. Jr., Inez W. (43), Frederic M. III (17, b. SC), and Karen A. Bryant (11, b. SC).'
+          notes: 'Lines 5–8. The house number is overwritten.'
         }
       ],
       chartNotes:
-        'All milestones verified by primary scans: Apr. 4, 1904 Wilmington NC birth, Nov. 9, 1929 Kershaw SC marriage, 1941 Toronto training, June 9, 1943 Glenn L. Martin Omaha draft annotation, July 25, 1944 Omaha World-Herald (5113½ Cuming St.), 1985 Enola Gay crew photo, 1988 Florence feature, and Oct. 21, 1990 obituaries.',
+        'Signed 1942 WWII draft card gives April 7, 1904 (earlier family summaries cited April 4); 1988 feature prints age 82. Both 1940 (C-1) and 1950 (C 1) censuses corroborate 1 year at Clemson (matching the 1985/1988 features and 1990 Sun-News obit against The State’s "1923 graduate" claim).',
       nextLookups: [
         'Archive a scanned copy of his book "Memoirs of a Test Pilot" alongside Glenn L. Martin Maryland Aviation Museum flight-test records (Middle River, MD).'
       ],
@@ -594,7 +610,7 @@
         { label: 'WWII Draft Card (1942 / June 9, 1943 Glenn L. Martin Omaha Annotation)', url: 'https://www.ancestry.com/' },
         { label: 'Kershaw County, SC Marriage Record (Nov. 9, 1929) & 1930–1950 U.S. Censuses', url: 'https://www.ancestry.com/' },
         { label: 'Winthrop University Louise Pettus Archives — Accession 546 (Bryant Papers)', url: 'https://www.winthrop.edu/dacus/archives/' },
-        { label: 'Clemson University Historic Yearbooks / Catalogs (Class of 1923)', url: 'https://tigerprints.clemson.edu/' },
+        { label: 'Clemson University Historic Yearbooks / Catalogs (1923 attendance; 1 yr per 1940/1950 censuses)', url: 'https://tigerprints.clemson.edu/' },
         { label: 'U.S. Civil Aircraft Register — Golden Age Biplanes (NC820H & NC5487)', url: 'https://www.aerofiles.com/' }
       ]
     },
@@ -612,22 +628,39 @@
       branch: 'bryant',
       generation: 3,
       status: 'verified',
-      tagline: 'Clarkton, NC native, wife of Chief Test Pilot Frederic M. Bryant Jr. (m. 1929) & mother of Fred III and Karen — lived to age 91 in Towson',
-      summary:
-        'Born in 1906 in Clarkton, Bladen County, North Carolina and known to family as "Inez." Married aviator Frederic Morse Bryant Jr. on November 9, 1929 in Kershaw, South Carolina; raised children Frederic M. Bryant III and Karen A. Bryant in Camden, SC, accompanied Fred during his pre-war Canadian flying years in Toronto and New Brunswick, and relocated with his Glenn L. Martin Company career to 908 Kingston Road in Towson, Maryland by 1950. Passed away January 30, 1998 at age 91 at Pickersgill Retirement Home in Towson, Maryland (Baltimore Sun obituary, Feb. 18, 1998).',
+      tagline: 'Florence bride in 1929 and Camden resident in 1940',
+      summary: 'Martha I. Wooten of Florence married F. M. Bryant Jr. on November 9, 1929. The 1940 Camden census lists Inez (2 years of college) and lodger John H. Wooten. The family lived at 908 Kingston Road, Towson in 1950.',
       tidbits: [
         {
-          title: 'Exact Birthplace (Clarkton, NC), Canadian Flying Years & 1998 Towson Death Verified',
-          text: 'Her February 18, 1998 Baltimore Sun obituary (p. 24) solves her exact birthplace (Clarkton, NC) and death (Jan. 30, 1998, age 91, at Pickersgill Retirement Home in Towson, MD), and adds that she lived in both Toronto and New Brunswick during husband Frederic Jr.’s Canadian aviation-instruction years before settling in Towson.',
+          title: '1929 Kershaw SC Marriage Through 1950 Towson Home (With 2 Years at USC)',
+          text: 'Kershaw County Marriage Register File 6685 confirms her November 9, 1929 marriage to F. M. Bryant Jr. (age 23, of Florence, S.C.). The 1940 Camden census (1518 Fair St.) records C-2 (two years of college) — matching her 1998 obituary’s statement that she attended the University of South Carolina for two years and taught before marrying — and the 1950 census places the family at 908 Kingston Rd., Towson, Md.',
           confidence: 'verified'
         },
         {
-          title: 'Kershaw SC Marriage (1929) Through 1950 Towson Home',
-          text: 'Primary marriage and census scans trace her journey alongside Frederic Jr.: November 9, 1929 Kershaw, SC marriage license, 1930 and 1940 Camden, SC federal censuses, and the 1950 Towson, MD Census at 908 Kingston Road (age 43, with children Frederic III and Karen).',
+          title: 'Clarkton NC Birth, Canadian Wartime Years & 1998 Baltimore Sun Tribute',
+          text: 'Her February 18, 1998 Baltimore Sun obituary clipping (which ends mid-sentence in the saved scan) records her 1906 birth in Clarkton, N.C., wartime years in Toronto and New Brunswick hosting younger couples, daughter-in-law Mary Bryant’s tribute to their Southern hospitality, and death on January 30 at age 91 at Pickersgill Retirement Home in Towson.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/fred-bryant-jr-1990-state-obit.jpg',
+          thumb: 'sources/thumbs/fred-bryant-jr-1990-state-obit.jpg',
+          title: 'Frederic M. Bryant Jr. — Oct. 21, 1990 The State Obituary (\'pilot, tested Enola Gay\')',
+          year: 1990,
+          type: 'newspaper',
+          citation: 'The State (Columbia, SC), Oct. 21, 1990, p. 4-B (Newspapers.com)',
+          notes: 'The State describes Bryant as a 1923 Clemson graduate. The other obituary and the 1988 profile differ.'
+        },
+        {
+          file: 'sources/fred-bryant-jr-1990-sunnews-obit.jpg',
+          thumb: 'sources/thumbs/fred-bryant-jr-1990-sunnews-obit.jpg',
+          title: 'Frederic M. Bryant Jr. — Oct. 21, 1990 Myrtle Beach Sun-News Obituary',
+          year: 1990,
+          type: 'newspaper',
+          citation: 'The Sun-News (Myrtle Beach, SC), Oct. 21, 1990, p. 38 (Newspapers.com)',
+          notes: 'Local Grand Strand obituary following his October 20, 1990 passing in Murrells Inlet, SC, confirming Marion burial and aviation career.'
+        },
         {
           file: 'sources/inez-wooten-bryant-1998-sun-obit.jpg',
           thumb: 'sources/thumbs/inez-wooten-bryant-1998-sun-obit.jpg',
@@ -635,7 +668,7 @@
           year: 1998,
           type: 'newspaper',
           citation: 'The Baltimore Sun, Feb. 18, 1998, p. 24 (Newspapers.com)',
-          notes: 'Verifies 1906 Clarkton, NC birthplace, Toronto & New Brunswick flying years with Fred Jr., and Jan. 30, 1998 death at age 91 at Pickersgill Retirement Home in Towson, MD.'
+          notes: 'The printed name is Inez W. Bryant. The clipping is incomplete.'
         },
         {
           file: 'sources/bryant-wooten-1929-sc-marriage.jpg',
@@ -644,7 +677,7 @@
           year: 1929,
           type: 'marriage',
           citation: 'South Carolina, County Marriage Licenses, Kershaw County (Nov. 9, 1929)',
-          notes: 'Records marriage of Martha Inez Wooten and Frederic Morse Bryant Jr. in Kershaw, SC.'
+          notes: 'The register gives initials for the groom and the bride’s middle name.'
         },
         {
           file: 'sources/fred-bryant-jr-1930-census.jpg',
@@ -653,29 +686,28 @@
           year: 1930,
           type: 'census',
           citation: '1930 U.S. Federal Census, Camden, Kershaw County, South Carolina (NARA)',
-          notes: 'Enumerated as Martha I. Bryant in Camden, SC.'
+          notes: 'The reported South Carolina birthplace differs from the signed registration.'
         },
         {
           file: 'sources/fred-bryant-jr-1940-census.jpg',
           thumb: 'sources/thumbs/fred-bryant-jr-1940-census.jpg',
-          title: 'Fred & Inez Bryant with Fred III (7) — 1940 U.S. Census (Camden, SC)',
+          title: 'Fred and Inez Bryant household — 1940 Camden census',
           year: 1940,
           type: 'census',
           citation: '1940 U.S. Federal Census, Camden, Kershaw County, South Carolina (NARA T627)',
-          notes: 'Enumerated as Inez Bryant in Camden, SC with 7-year-old son Frederic III.'
+          notes: 'The enumerator used Jr. for the seven-year-old. The birthplaces differ from other records.'
         },
         {
           file: 'sources/fred-bryant-jr-1950-census.jpg',
           thumb: 'sources/thumbs/fred-bryant-jr-1950-census.jpg',
-          title: 'Frederic M. Bryant Jr. Family (908 Kingston Rd., Towson) — 1950 Census',
+          title: 'Bryant family on Kingston Road — 1950 census',
           year: 1950,
           type: 'census',
           citation: '1950 U.S. Federal Census, Towson, Baltimore County, Maryland (NARA)',
-          notes: 'Enumerated at 908 Kingston Rd., Towson, MD as Inez W. Bryant (43, b. NC) with husband Fred Jr. and children Frederic M. III (17) and Karen A. (11).'
+          notes: 'Lines 5–8. The house number is overwritten.'
         }
       ],
-      chartNotes:
-        'Fully verified Gen 3 mother of Frederic Morse "Fred" Bryant III: 1906 Clarkton, NC birth, Nov. 9, 1929 Kershaw SC marriage, 1930–1950 Federal Censuses, and Jan. 30, 1998 Towson, MD death (age 91, Pickersgill Retirement Home; Feb. 18, 1998 Baltimore Sun).',
+      chartNotes: 'The 1930 schedule gives North Carolina. The 1940 schedule gives South Carolina. The 1998 notice is incomplete.',
       nextLookups: [
         'Trace Martha Inez Wooten’s parents in 1910–1920 Clarkton, Bladen County, North Carolina censuses.'
       ],
@@ -694,53 +726,65 @@
       birthYear: 1915,
       deathYear: 1944,
       birthPlace: 'Georgia',
-      deathPlace: 'North Sea, 30 mi off England (returning from Berlin raid, KIA)',
+      deathPlace: 'English Channel, about 30 miles off England (MACR 5473, image 14)',
       branch: 'bryant',
       generation: 3,
       status: 'verified',
-      tagline: 'Wofford ’37 scholar, GMC professor & Silver Star B-24 Pathfinder commander KIA ditching in high seas off England after leading the Apr. 29, 1944 Berlin raid',
+      tagline: 'Wofford Class of 1937 and teacher aboard the lead B-24 on the April 29, 1944 Berlin mission',
       summary:
-        'Younger brother of test pilot Frederic Morse Bryant Jr. (and Caroline Bryant’s collateral great-great-uncle), carrying his maternal grandmother Adelaide "Addie" Sherwood’s maiden surname as his middle name. Graduated from Wofford College (Class of 1937 — corrected from ’39 per Wofford’s Feb. 1946 WWII honor roll), earned his M.A. at Southern Methodist University, taught at Georgia Military College (1940 Census), and married Mary Gleaves Fields on August 17, 1943 — just eight months before his loss. Serving as USAAF Captain (Service #O-437192) and Deputy Squadron Commander / Operations Officer of the 786th Bomb Squadron (466th BG), he flew aboard Pathfinder B-24H Liberator #41-28784 (564th Bomb Squadron PFF, 389th BG) leading the 96th Combat Wing and 466th Bomb Group over Berlin on April 29, 1944 (MACR 5473). Despite electrical and suit-heating failures after takeoff and a flak-damaged engine over Berlin, the Pathfinder crew stayed on target; critically low on fuel returning across the North Sea, the crippled bomber ditched in high seas 30 miles off the English coast. Royal Marine Launch #498 rescued 7 of the 12 aboard, while Capt. Bryant and 4 crewmen perished — honored at Marion Methodist Church (May 1944), on Wofford’s WWII Honor Roll (Feb. 1946), and with the Silver Star, Air Medal, and Purple Heart at Cambridge American Cemetery.',
+        'The Florence Morning News lists Ralph Sherwood Bryant with Wofford’s Class of 1937. In 1940 he was a teacher in Milledgeville, Georgia. His interment card gives his unit as the 786th Bomb Squadron, 466th Bomb Group. On April 29, 1944 he flew aboard B-24H 41-28784, which led the 96th Combat Bomb Wing over Berlin. The crew reported generator trouble, flak damage and low fuel. The bomber ditched in the Channel about 30 miles from England. The crew roster marks Bryant killed in action.',
       tidbits: [
         {
-          title: 'MACR 5473 Full Story: Leading the Berlin Raid in Pathfinder B-24H #41-28784 (Apr. 29, 1944)',
-          text: 'Fold3’s Missing Air Crew Report 5473 reveals every dramatic detail of his final mission: flying with the 564th Bomb Squadron (Pathfinder Force / 389th BG) to lead the 96th Combat Wing and his own 466th Bomb Group over Berlin, B-24H #41-28784 suffered electrical and flight-suit heating failures right after takeoff, then took direct flak over Berlin that knocked out an engine. Running critically low on fuel, the bomber ditched in heavy North Sea swells 30 miles off the English coast; eyewitness 1st Lt. John W. Hortenstine recounted how Royal Marine Launch #498 rescued 7 of 12 crewmen while Capt. Bryant and 4 comrades were lost.',
-          confidence: 'verified'
-        },
-        {
-          title: 'Married Mary Gleaves Fields Just 8 Months Before His Loss (Aug. 17, 1943)',
-          text: 'Married Mary Gleaves Fields ("Mrs. Gleaves F. Bryant" of Arlington, VA on his ABMC interment record) on August 17, 1943 — only eight months before the April 29, 1944 Berlin Pathfinder mission.',
+          title: 'MACR 5473 Full Mission Record: Command Aboard Lead B-24H #41-28784 Over Berlin (Apr. 29, 1944)',
+          text: 'MACR 5473 (images 2–4 and 14) records Capt. Ralph S. Bryant (O-437192) in the Command slot — with 1st Lt. Alfred H. Locke as Pilot — aboard B-24H #41-28784 leading the 96th Combat Bomb Wing over Berlin. A handwritten "466 Bm Gp" annotation beside his serial on page 3 bridges his 786th BS / 466th BG assignment to the 389th BG / 564th BS (PFF) Pathfinder mission led with 1st Lt. Kenneth O. Reed. After electrical/suit-heating failures, flak damage to an engine, and a fuel leak, the bomber ditched ~30 miles off England, where Royal Marine Launch #498 rescued survivors while Bryant was lost.',
           confidence: 'verified'
         },
         {
           title: 'Silver Star, Air Medal & Purple Heart — Cambridge American Cemetery',
-          text: 'His official ABMC interment record (Service #O-437192) confirms awards of the Silver Star, Air Medal, and Purple Heart, and interment at Cambridge American Cemetery, Madingley, England — Plot A, Row 5, Grave 32.',
+          text: 'His official ABMC interment record (O-437192, 786th Bomb Sq., 466th Bomb Gp.) confirms awards of the Silver Star, Air Medal, and Purple Heart, interment at Cambridge American Cemetery (Plot A, Row 5, Grave 32), and next of kin Mrs. Gleaves F. Bryant (4115 N. Henderson Rd., Arlington, Va.).',
           confidence: 'verified'
         },
         {
-          title: 'Wofford Class of 1937 (Corrected!) & Marion / Wofford WWII Memorials',
-          text: 'Both Fold3 memorial filings and the February 23, 1946 Florence Morning News report of Wofford College’s WWII honor roll correct his graduation year to Class of 1937 (not ’39). He earned his M.A. at Southern Methodist University, taught at Georgia Military College (1940 Census), and was honored at Marion Methodist Church on May 27, 1944 (The State).',
+          title: 'Wofford Class of 1937, Georgia Military College Teacher & Marion Memorial',
+          text: 'The Feb. 23, 1946 Florence Morning News confirms Wofford Class of ’37. The 1940 Milledgeville, Ga. census (Georgia Military College, line 10) lists him at age 24 teaching high school ($1,275; 1935 residence Spartanburg, S.C.), and The State (May 27, 1944) announced May 28 memorial services at Marion Methodist Church.',
           confidence: 'verified'
         }
       ],
       documents: [
         {
+          file: 'sources/lillie-bryant-1930-census.jpg',
+          thumb: 'sources/thumbs/lillie-bryant-1930-census.jpg',
+          title: 'Lillie Stokes Bryant — 1930 U.S. Census (Marion, SC)',
+          year: 1930,
+          type: 'census',
+          citation: '1930 U.S. Federal Census, Marion, Marion County, South Carolina (NARA)',
+          notes: 'Adelaide appears in a separate household on the same page.'
+        },
+        {
+          file: 'sources/fred-bryant-i-1920-census.jpg',
+          thumb: 'sources/thumbs/fred-bryant-i-1920-census.jpg',
+          title: 'Frederick M. & Lillie Bryant — 1920 U.S. Census (Conway, SC)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Conway, Horry County, South Carolina (NARA)',
+          notes: 'The schedule names Ralph without a middle name.'
+        },
+        {
           file: 'sources/ralph-sherwood-bryant-portrait.jpg',
           thumb: 'sources/thumbs/ralph-sherwood-bryant-portrait.jpg',
           title: 'Capt. Ralph Sherwood Bryant, USAAF — Archival Military Portrait',
-          year: 1943,
           type: 'photo',
           citation: 'Archival USAAF Officer Portrait — Capt. Ralph Sherwood Bryant (Fold3 / Family Archive)',
-          notes: 'Wartime portrait of Capt. Ralph Sherwood Bryant, USAAF (1915–1944), awarded Silver Star, Air Medal, and Purple Heart.'
+          notes: 'Undated portrait attributed to Capt. Ralph Sherwood Bryant.'
         },
         {
           file: 'sources/ralph-bryant-1944-state-memorial.jpg',
           thumb: 'sources/thumbs/ralph-bryant-1944-state-memorial.jpg',
-          title: 'Capt. Ralph S. Bryant Memorial Rites at Marion — May 27, 1944 The State',
+          title: 'Marion memorial planned for May 28 — The State, May 27, 1944',
           year: 1944,
           type: 'newspaper',
           citation: 'The State (Columbia, SC), May 27, 1944, p. 7 (Newspapers.com)',
-          notes: 'Announces memorial rites at Marion Methodist Church honoring Capt. Ralph Sherwood Bryant following the April 29, 1944 Berlin mission.'
+          notes: 'Notice for Sunday, May 28 at 5 p.m. May 27 is the issue date.'
         },
         {
           file: 'sources/ralph-bryant-1946-wofford-memorial.jpg',
@@ -749,7 +793,7 @@
           year: 1946,
           type: 'newspaper',
           citation: 'Florence Morning News (Florence, SC), Feb. 23, 1946, p. 4 (Newspapers.com)',
-          notes: 'Wofford College WWII memorial roll naming Capt. Ralph S. Bryant as Class of ’37 — correcting earlier secondary references to ’39.'
+          notes: 'The article names Ralph Sherwood Bryant, class of ’37, among three former Wofford students.'
         },
         {
           file: 'sources/ralph-bryant-macr5473-p2-cover.jpg',
@@ -758,7 +802,7 @@
           year: 1944,
           type: 'military',
           citation: 'NARA Missing Air Crew Report (MACR) 5473, B-24H #41-28784, Page 2 (Fold3)',
-          notes: 'Official USAAF report covering the April 29, 1944 Berlin mission of Pathfinder B-24H #41-28784.'
+          notes: 'First page of the report, image 2. The later account on image 14 supplies details about the ditching.'
         },
         {
           file: 'sources/ralph-bryant-macr5473-p3-crew.jpg',
@@ -767,7 +811,7 @@
           year: 1944,
           type: 'military',
           citation: 'NARA Missing Air Crew Report (MACR) 5473, B-24H #41-28784, Page 3 (Fold3)',
-          notes: 'Complete 12-man crew roster recording Capt. Ralph S. Bryant (Service #O-437192) among the 5 crewmen killed in action.'
+          notes: 'The roster lists Capt. Ralph S. Bryant, O-437192, as KIA and identifies Alfred H. Locke as pilot. Several casualty entries have handwritten changes.'
         },
         {
           file: 'sources/ralph-bryant-macr5473-p4-eyewitness.jpg',
@@ -776,16 +820,16 @@
           year: 1944,
           type: 'military',
           citation: 'NARA Missing Air Crew Report (MACR) 5473, B-24H #41-28784, Page 4 (Fold3)',
-          notes: 'Eyewitness statement of survivor 1st Lt. John W. Hortenstine detailing electrical/suit-heating failure, flak damage over Berlin, and ditching in high seas 30 miles off England.'
+          notes: 'Lt. Cuff interviewed 1st Lt. Hortenstine about generator trouble, flak damage and low fuel. The August letter describes the rescue.'
         },
         {
           file: 'sources/ralph-bryant-macr5473-p14-pathfinder.jpg',
           thumb: 'sources/thumbs/ralph-bryant-macr5473-p14-pathfinder.jpg',
-          title: 'MACR 5473 Page 14 — 389th BG Pathfinder Squadron & Royal Marine Launch #498',
+          title: 'MACR 5473 Page 14 — Letter on Lt. Reed and the Channel rescue',
           year: 1944,
           type: 'military',
           citation: 'NARA Missing Air Crew Report (MACR) 5473, B-24H #41-28784, Page 14 (Fold3)',
-          notes: 'Documents 564th Bomb Sq. (PFF) / 389th BG Pathfinder assignment leading the 96th Combat Wing & 466th BG and rescue of 7 survivors by Royal Marine Launch #498.'
+          notes: 'August 23 correspondence about Lt. Reed records his 564th Squadron assignment, the Channel ditching and the rescue. Bryant’s own interment card lists the 786th.'
         },
         {
           file: 'sources/ralph-bryant-1944-abmc-interment.jpg',
@@ -803,11 +847,11 @@
           year: 1940,
           type: 'census',
           citation: '1940 U.S. Federal Census, Milledgeville, Baldwin County, Georgia (NARA T627)',
-          notes: 'Documents Ralph S. Bryant serving as a teacher at Georgia Military College on the eve of WWII.'
+          notes: 'Line 10 of the Georgia Military College schedule lists him as a teacher. The industry column reads High School.'
         }
       ],
       chartNotes:
-        'Fully verified via Fold3 NARA MACR 5473 (B-24H 41-28784, 564th BS PFF / 389th BG leading 96th Combat Wing & 466th BG, Apr. 29, 1944, Royal Marine Launch #498), ABMC interment record (#O-437192; Silver Star, Air Medal, Purple Heart), Aug. 17, 1943 marriage to Mary Gleaves Fields, and 1940 GMC Census.',
+        'MACR 5473 distinguishes Bryant from pilot Alfred H. Locke. The August letter identifies Lt. Reed as the 564th Squadron Pathfinder navigator. The interment card names Mrs. Gleaves F. Bryant. A marriage date and her full maiden name require a marriage record.',
       nextLookups: [
         'Archive full official Silver Star General Orders citation from Eighth Air Force / 2nd Air Division records.'
       ],
@@ -829,7 +873,7 @@
       deathPlace: 'Murrells Inlet, South Carolina',
       branch: 'bryant',
       generation: 3,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'U.S. Army Major, brother of Frederic Jr. & correspondent in Winthrop Archives Accession 546',
       summary:
         'Second son of Frederick Morse Bryant (I) and Lillie Stokes McMillan, born just a year after brother Frederic Morse Bryant Jr., carrying his mother’s maiden name as his middle name. Served as a Major in the U.S. Army, corresponded with brother Frederic Jr. in family letters preserved at Winthrop University Archives (Accession 546), lived to age 95 in Murrells Inlet, South Carolina, and is buried at Belin Memorial Cemetery.',
@@ -837,18 +881,55 @@
         {
           title: 'Brother & Correspondent in Winthrop Accession 546',
           text: 'Family letters exchanged with elder brother Frederic Morse Bryant Jr. survive in Winthrop University’s Louise Pettus Archives (Accession 546), anchoring the brotherhood of the seven Bryant sons.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Lived to Age 95 & Buried at Belin Cemetery',
           text: 'Born July 14, 1905 and died December 9, 2000 in Murrells Inlet, South Carolina; interred at Belin Cemetery.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
-      chartNotes:
-        'Vital dates, U.S. Army rank, Belin Cemetery burial, and brotherhood to test pilot Frederic Morse Bryant Jr. are verified.',
+      chartNotes: 'The reported biographical details need independent records. A relative’s notice may establish a name without confirming the dates.',
       nextLookups: [
         'Review Maj. Malcolm McMillan Bryant Sr.’s December 2000 South Carolina obituary and Winthrop Accession 546 letters for any mention of nephew Fred III in Maryland.'
+      ],
+      documents: [
+        {
+          file: 'sources/fred-bryant-i-1920-census.jpg',
+          thumb: 'sources/thumbs/fred-bryant-i-1920-census.jpg',
+          title: 'Frederick M. & Lillie Bryant — 1920 U.S. Census (Conway, SC)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Conway, Horry County, South Carolina (NARA)',
+          notes: 'The schedule names Ralph without a middle name.'
+        },
+        {
+          file: 'sources/fred-bryant-i-1910-census.jpg',
+          thumb: 'sources/thumbs/fred-bryant-i-1910-census.jpg',
+          title: 'Frederick M. & Lillie Bryant — 1910 U.S. Census (Marion, SC)',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Marion, Marion County, South Carolina (NARA)',
+          notes: 'The return records marriage duration and four sons.'
+        },
+        {
+          file: 'sources/fred-bryant-jr-1990-state-obit.jpg',
+          thumb: 'sources/thumbs/fred-bryant-jr-1990-state-obit.jpg',
+          title: 'Frederic M. Bryant Jr. — Oct. 21, 1990 The State Obituary (\'pilot, tested Enola Gay\')',
+          year: 1990,
+          type: 'newspaper',
+          citation: 'The State (Columbia, SC), Oct. 21, 1990, p. 4-B (Newspapers.com)',
+          notes: 'The State describes Bryant as a 1923 Clemson graduate. The other obituary and the 1988 profile differ.'
+        },
+        {
+          file: 'sources/fred-bryant-jr-1990-sunnews-obit.jpg',
+          thumb: 'sources/thumbs/fred-bryant-jr-1990-sunnews-obit.jpg',
+          title: 'Frederic M. Bryant Jr. — Oct. 21, 1990 Myrtle Beach Sun-News Obituary',
+          year: 1990,
+          type: 'newspaper',
+          citation: 'The Sun-News (Myrtle Beach, SC), Oct. 21, 1990, p. 38 (Newspapers.com)',
+          notes: 'Local Grand Strand obituary following his October 20, 1990 passing in Murrells Inlet, SC, confirming Marion burial and aviation career.'
+        }
       ],
       sources: [
         { label: 'Winthrop University Louise Pettus Archives — Accession 546 (Bryant Papers)', url: 'https://www.winthrop.edu/dacus/archives/' },
@@ -867,32 +948,35 @@
       branch: 'herring',
       generation: 3,
       status: 'verified',
-      tagline: 'Arrived in Baltimore in 1924 on a watermelon truck; ran Herring Jeep on Remington Ave. for 34 years & built Towson’s Sleepy Acres homestead',
-      summary:
-        'Born April 6, 1904 in Clinton, Sampson County, North Carolina, only son of Adrian Herring and Rosa Myrtle Herring — left fatherless before age three when Adrian died in January 1907. Attended UNC Chapel Hill (1921 Yackety Yack), first arrived in Baltimore in 1924 working as a watermelon truck helper, and married childhood sweetheart Mary Pride Harris in 1929. After managing auto sales for Jarman Motors Inc., Odie owned and operated "Herring Jeep" in the 2700 block of Remington Avenue for 34 years until his retirement in 1980, residing in Towson (Providence Road Box 26 / Autumn Leaf Road, Sleepy Acres), helping charter the Towson Lions Club, and joining the Masons and Shriners. Raised four Maryland-born children (Abbie, Mary, Bud, and Barbara), passed away July 28, 1982 in Baltimore, and rests beside Mary Pride at Dulaney Valley Memorial Gardens in Timonium.',
+      tagline: 'Towson automobile dealer whose draft card spells his middle name Boon',
+      summary: 'The delayed birth index and signed registration agree on April 6, 1904. His card gives Clinton, North Carolina and Jarman Motors in Baltimore. The 1940 census records a sales manager in used trucks. The obituary describes his 34-year Herring Jeep dealership.',
       tidbits: [
         {
-          title: 'From 1924 Watermelon Truck Helper to 34 Years Running "Herring Jeep"!',
-          text: 'His August 1, 1982 Baltimore Sun obituary (p. 16) preserves a classic Baltimore bootstrap story: Odie first reached Baltimore in 1924 as a helper on a North Carolina watermelon truck, married his childhood sweetheart Mary Pride Harris in 1929, worked as sales manager for Jarman Motors Inc. (1942 WWII Draft Card), and then ran "Herring Jeep" in the 2700 block of Remington Avenue for 34 years until 1980.',
+          title: 'From 1924 Watermelon Truck Helper to 34 Years Running "Herring Jeep"',
+          text: 'His August 1, 1982 Baltimore Sun obituary (p. 16) recounts that after attending UNC Chapel Hill, Odie came to Baltimore in 1924 as a helper on a watermelon truck, married childhood sweetheart Mary Pride Harris in 1929, and operated Herring Jeep in the 2700 block of Remington Avenue for 34 years until 1980 — famously "doing business on a handshake."',
           confidence: 'verified'
         },
         {
-          title: 'Towson Civic Pillar: Charter Towson Lion, Mason, Shriner & Sleepy Acres',
-          text: 'Lived at Providence Road Box 26 ("next to Guy’s Store") and Autumn Leaf Road in Towson (Sleepy Acres, later stewarded by daughter Abbie and Deacon Al Rose); served as a charter member of the Towson Lions Club and was active in the Masons and Shriners.',
+          title: 'Towson Providence Road Neighbor to Guy’s Store & Civic Pillar',
+          text: 'His 1942 WWII draft card (spelling his middle name "Boon") lists Clinton, N.C. (Apr. 6, 1904), Jarman Motors Inc. (301 W. 29th St., Baltimore), and Providence Rd. "next to Guy’s Store" with contact Willim Guy — directly corroborated by next-door neighbor William Guy (Proprietor, General Store) on line 46 of his 1940 Baltimore County census! His 1982 obituary also notes his charter membership in the Towson Lions Club, Elks, Masons, and Shriners.',
           confidence: 'verified'
         },
         {
-          title: 'UNC Chapel Hill (1921 Yackety Yack) & Exact 1904–1982 Vital Dates',
-          text: 'Attended the University of North Carolina at Chapel Hill (1921 Yackety Yack yearbook); primary 1942 draft registration and his August 1, 1982 Baltimore Sun obituary confirm April 6, 1904 – July 28, 1982, with interment at Dulaney Valley Memorial Gardens in Timonium, Maryland.',
-          confidence: 'verified'
-        },
-        {
-          title: 'Carries the Sampson County "Boon / Boone" Middle Name',
-          text: 'His middle name honors maternal grandfather Pvt. Joseph "Boon" Herring (1843–1922), tracing ultimately to 18th-century ancestor Esther Boon of Isle of Wight County, Virginia — not frontiersman Daniel Boone.',
+          title: 'Sampson County Delayed Birth Index Shares Page With Wife Mary Pride Harris',
+          text: 'Sampson County Delayed Birth Index Book 13 lists both Odie Boone Herring (p. 182, Apr. 6, 1904, parent Adrian Herring) and future wife Mary Pride Harris (p. 178, Oct. 6, 1907, parent Avner Rose Harris) on the same index sheet.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/mary-pride-harris-1907-nc-birth.jpg',
+          thumb: 'sources/thumbs/mary-pride-harris-1907-nc-birth.jpg',
+          title: 'Mary Pride Harris and Odie Boone Herring — delayed birth index, book 13',
+          year: 1907,
+          type: 'birth',
+          citation: 'North Carolina, Birth Indexes, 1800–2000 — Sampson County (Oct. 6, 1907)',
+          notes: 'Two entries on the same index page, citing separate records.'
+        },
         {
           file: 'sources/odie-boone-herring-1982-sun-obit.jpg',
           thumb: 'sources/thumbs/odie-boone-herring-1982-sun-obit.jpg',
@@ -900,7 +984,7 @@
           year: 1982,
           type: 'newspaper',
           citation: 'The Baltimore Sun, Aug. 1, 1982, p. 16 (Newspapers.com)',
-          notes: 'Details his 1924 arrival in Baltimore on a watermelon truck, 34-year ownership of Herring Jeep (2700 block Remington Ave., retired 1980), 1929 marriage to childhood sweetheart Mary Pride Harris, Autumn Leaf Rd. Towson home, Towson Lions charter membership, Masons & Shriners.'
+          notes: 'The birthplace in the article differs from his registration.'
         },
         {
           file: 'sources/odie-herring-1930-census.jpg',
@@ -909,7 +993,7 @@
           year: 1930,
           type: 'census',
           citation: '1930 U.S. Federal Census, Roseboro, Sampson County, North Carolina (NARA)',
-          notes: 'Newlywed Odie B. and Mary Pride Herring living in Roseboro, NC shortly after their 1929 marriage.'
+          notes: 'Names and ages of the couple. The schedule supplies no maiden name or exact wedding date.'
         },
         {
           file: 'sources/odie-herring-1940-census.jpg',
@@ -918,7 +1002,7 @@
           year: 1940,
           type: 'census',
           citation: '1940 U.S. Federal Census, Towson, Baltimore County, Maryland (NARA T627)',
-          notes: 'Residing at Providence Road Box 26, Towson, MD with wife Mary Pride and Maryland-born children Abbie R., Mary M., and Adrian D.'
+          notes: 'The box number is on the later sheet.'
         },
         {
           file: 'sources/odie-herring-1942-wwii-draft.jpg',
@@ -927,20 +1011,19 @@
           year: 1942,
           type: 'military',
           citation: 'U.S., WWII Draft Registration Cards for Young Men, 1940–1947 (NARA / Ancestry)',
-          notes: 'Confirms Apr. 6, 1904 Clinton, NC birth, Providence Rd. Box 26 ("next to Guy’s Store") Towson residence, wife Mary Pride Herring, and employer Jarman Motors Inc., Baltimore.'
+          notes: 'The contact appears to be a member of the Guy family. The card spells the middle name Boon.'
         },
         {
           file: 'sources/odie-herring-1950-census.jpg',
           thumb: 'sources/thumbs/odie-herring-1950-census.jpg',
-          title: 'Odie B. & Mary P. Herring Family (Providence Rd., Towson) — 1950 Census',
+          title: 'Herring household — 1950 crew leader’s practice sheet',
           year: 1950,
           type: 'census',
           citation: '1950 U.S. Federal Census, Towson, Baltimore County, Maryland (NARA)',
-          notes: 'Household at Providence Rd., Towson: Odie B., Mary P., and all four Maryland-born children (Abbie R., Mary M., Adrian D., and Barbara J.).'
+          notes: 'The heading identifies this page as a practice sheet.'
         }
       ],
-      chartNotes:
-        'All gaps resolved by primary scans: exact dates Apr. 6, 1904 – July 28, 1982 (Baltimore Sun Aug. 1, 1982, p. 16; Dulaney Valley Memorial Gardens), 1924 watermelon-truck arrival, 34-year Herring Jeep dealership (2700 block Remington Ave.), Jarman Motors Inc., wife Mary Pride Harris (1907–1971), and Towson Providence Rd. / Autumn Leaf Rd. homestead.',
+      chartNotes: 'The 1982 obituary prints South Carolina in conflict with the registration. Only the 1950 practice sheet gives Box 26.',
       nextLookups: [
         'Archive historic Baltimore city directory ads or photographs of Herring Jeep in the 2700 block of Remington Avenue (1946–1980).'
       ],
@@ -959,23 +1042,22 @@
       dates: 'Oct. 6, 1907 – Mar. 28, 1971',
       birthYear: 1907,
       deathYear: 1971,
-      birthPlace: 'Roseboro, Sampson County, NC',
+      birthPlace: 'Sampson County, North Carolina',
       deathPlace: 'Baltimore County, Maryland',
       branch: 'herring',
       generation: 3,
       status: 'verified',
-      tagline: 'Roseboro, NC native & Towson matriarch (m. Odie Boone Herring, 1929) — resolved maternal link of the Herring siblings',
-      summary:
-        'Born October 6, 1907 in Roseboro, Sampson County, North Carolina, daughter of Avner Rose Harris (verified by the 1907 Sampson County Birth Index). Married fellow Sampson County native Odie Boone Herring in 1929 (1930 Roseboro Census), relocated north to Towson, Maryland (Providence Road Box 26) where she raised four children — Abbie, Mary, Bud, and Barbara — and passed away March 28, 1971, resting alongside Odie at Dulaney Valley Memorial Gardens in Timonium, Maryland.',
+      tagline: 'Mary Pride Harris in the Sampson County delayed birth index',
+      summary: 'The Sampson County delayed index lists Mary Pride Harris, October 6, 1907, with Avner Rose Harris. In 1930 she lived with Odie in Roseboro.',
       tidbits: [
         {
-          title: 'Resolved Maternal Identity of the Towson Herring Siblings',
-          text: 'Her 1907 Sampson County birth index (naming father Avner Rose Harris), 1930 Roseboro Census, and 1940–1950 Towson Censuses conclusively fill the former open gap for Odie Boone Herring’s wife and link the Towson Herring family to a second deep Sampson County line (Harris).',
+          title: 'Sampson County Delayed Birth Index & Roseboro-to-Towson Censuses',
+          text: 'Book 13, page 178 of the Sampson County Delayed Birth Index confirms her October 6, 1907 birth and parent Avner Rose Harris (on the same sheet as husband Odie Boone Herring, p. 182). The 1930 Roseboro census and 1940–1950 Towson Providence Road schedules trace her household with Odie and children Abbie, Mary, Adrian, and Barbara.',
           confidence: 'verified'
         },
         {
-          title: 'Buried at Dulaney Valley Memorial Gardens (Timonium, MD)',
-          text: 'Passed away March 28, 1971 at age 63 and is buried at Dulaney Valley Memorial Gardens in Timonium beside husband Odie Boone Herring (1904–1982).',
+          title: '1929 Marriage & 1971 Passing Noted in Husband’s Obituary',
+          text: 'Odie Boone Herring’s August 1, 1982 Baltimore Sun obituary remembers Mary Pride Harris as his childhood sweetheart whom he married in 1929 and notes her passing in 1971.',
           confidence: 'verified'
         }
       ],
@@ -983,11 +1065,11 @@
         {
           file: 'sources/mary-pride-harris-1907-nc-birth.jpg',
           thumb: 'sources/thumbs/mary-pride-harris-1907-nc-birth.jpg',
-          title: 'Mary Pride Harris — 1907 Sampson County, NC Birth Index',
+          title: 'Mary Pride Harris and Odie Boone Herring — delayed birth index, book 13',
           year: 1907,
           type: 'birth',
           citation: 'North Carolina, Birth Indexes, 1800–2000 — Sampson County (Oct. 6, 1907)',
-          notes: 'Confirms Oct. 6, 1907 birth in Roseboro, Sampson County, NC, naming father Avner Rose Harris.'
+          notes: 'Two entries on the same index page, citing separate records.'
         },
         {
           file: 'sources/odie-herring-1930-census.jpg',
@@ -996,7 +1078,7 @@
           year: 1930,
           type: 'census',
           citation: '1930 U.S. Federal Census, Roseboro, Sampson County, North Carolina (NARA)',
-          notes: 'Enumerated in Roseboro, NC with husband Odie Boone Herring following their 1929 marriage.'
+          notes: 'Names and ages of the couple. The schedule supplies no maiden name or exact wedding date.'
         },
         {
           file: 'sources/odie-herring-1940-census.jpg',
@@ -1005,20 +1087,19 @@
           year: 1940,
           type: 'census',
           citation: '1940 U.S. Federal Census, Towson, Baltimore County, Maryland (NARA T627)',
-          notes: 'Residing at Providence Road Box 26, Towson, MD with husband Odie and children Abbie, Mary, and Bud.'
+          notes: 'The box number is on the later sheet.'
         },
         {
           file: 'sources/odie-herring-1950-census.jpg',
           thumb: 'sources/thumbs/odie-herring-1950-census.jpg',
-          title: 'Odie B. & Mary P. Herring Family (Providence Rd., Towson) — 1950 Census',
+          title: 'Herring household — 1950 crew leader’s practice sheet',
           year: 1950,
           type: 'census',
           citation: '1950 U.S. Federal Census, Towson, Baltimore County, Maryland (NARA)',
-          notes: 'Residing at Providence Road, Towson, MD with Odie and all four children (Abbie, Mary, Bud, Barbara).'
+          notes: 'The heading identifies this page as a practice sheet.'
         }
       ],
-      chartNotes:
-        'Newly verified Gen 3 spouse of Odie Boone Herring and mother of Abbie, Mary, Bud, and Barbara via 1907 Sampson Co. birth index, 1930–1950 censuses, and Dulaney Valley Memorial Gardens records.',
+      chartNotes: 'The township field in the delayed index is blank. Obtain the actual delayed return for supporting evidence.',
       nextLookups: [
         'Trace father Avner Rose Harris and mother’s maiden name in 1900–1920 Sampson County, NC censuses.'
       ],
@@ -1040,26 +1121,36 @@
       deathPlace: 'North Carolina',
       branch: 'herring',
       generation: 3,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Sister of Odie Boone Herring who lived to age 96, extending the five-generation Herring longevity streak',
       summary:
         'Elder sister of Isoline and younger sister of Odie Boone Herring, born July 3, 1902 in Roseboro, Sampson County, North Carolina to Adrian and Rosa Myrtle Herring. Married Bryon Lenon Fisher and lived to age 96, passing away April 13, 1999 — part of the extraordinary five-generation centenarian and near-centenarian streak running down from Isaiah Warren I.',
       tidbits: [
         {
           title: 'Lived to Age 96 in the Herring Longevity Dynasty',
-          text: 'Reaching age 96 alongside younger sister Isoline (age 104) and mother Rosa Myrtle (age 90), Janie exemplifies the remarkable five-generation Sampson County longevity run stretching back to Elizabeth Ann McPhail (101), Pheroba Warren (~99), and Isaiah Warren I (~99).',
-          confidence: 'verified'
+          text: 'Reaching age 96 alongside younger sister Isoline (age 104) and mother Rosa Myrtle (age 90), Janie exemplifies the remarkable five-generation Sampson County longevity run stretching back to Elizabeth Ann McPhail (reported age 102), Pheroba Warren (~99), and Isaiah Warren I (~99).',
+          confidence: 'strong-lead'
         },
         {
           title: 'Married Bryon Lenon Fisher',
           text: 'Remained rooted in North Carolina after marrying Bryon Lenon Fisher while brother Odie relocated north to Towson, Maryland.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
-      chartNotes:
-        'Verified sister of Odie Boone Herring and daughter of Adrian & Rosa Myrtle Herring.',
+      chartNotes: 'The reported biographical details need independent records. A relative’s notice may establish a name without confirming the dates.',
       nextLookups: [
         'Record cemetery and surviving Fisher descendants from Janie’s April 1999 North Carolina obituary.'
+      ],
+      documents: [
+        {
+          file: 'sources/rosa-myrtle-herring-1966-nc-death-cert.jpg',
+          thumb: 'sources/thumbs/rosa-myrtle-herring-1966-nc-death-cert.jpg',
+          title: 'Rosa Myrtle Herring — 1966 NC Certificate of Death',
+          year: 1966,
+          type: 'death',
+          citation: 'North Carolina, Death Certificates, 1909–1976 — Sampson County (Dec. 11, 1966)',
+          notes: 'Filed under Myrtle H. Herring. The informant was Mrs. Janie Fisher. Her relationship is not specified here.'
+        }
       ],
       sources: [
         { label: 'Find a Grave / North Carolina Vital Records (Janie Carolyn Herring Fisher)', url: 'https://www.findagrave.com/' },
@@ -1078,29 +1169,17 @@
       deathPlace: 'Clinton, NC',
       branch: 'herring',
       generation: 3,
-      status: 'verified',
-      tagline: 'Age-104 centenarian sister of Odie Boone Herring & co-owner of Griffin’s Poultry in Clinton, NC',
-      summary:
-        'Youngest child of Adrian Herring and Rosa Myrtle Herring, born in 1906 just months before her father’s premature death at age 30 and carrying his given name "Adrian" as her first name. Co-owned Griffin’s Poultry in Clinton, North Carolina and lived an astonishing 104 years, passing away March 6, 2011 — crowning the family’s five-generation Sampson County centenarian streak.',
+      status: 'strong-lead',
+      tagline: 'Proposed daughter of Adrian and Myrtle Herring',
+      summary: 'Verify the birth and family connection in the Sampson County registers before comparing ages across generations.',
       tidbits: [
         {
-          title: 'Lived to Age 104 — Spanning Theodore Roosevelt to Barack Obama',
-          text: 'Born in 1906 and living until March 6, 2011 (age 104), Isoline outlived her great-grandmother Elizabeth Ann McPhail (age 101) to set the high-water mark of the five-generation Warren–McPhail–Herring longevity lineage.',
-          confidence: 'verified'
-        },
-        {
-          title: 'Co-Owner of Griffin’s Poultry in Clinton, NC',
-          text: 'Built and co-owned Griffin’s Poultry in Clinton (Sampson County seat), remaining a beloved local business figure and matriarch for decades.',
-          confidence: 'verified'
-        },
-        {
-          title: 'Named for Her Late Father Adrian Herring',
-          text: 'Born in 1906 right before father Adrian Herring’s January 1907 death at age 30, she bore "Adrian" as her formal first name while going by Isoline.',
-          confidence: 'verified'
+          title: 'Named Surviving Sister in Odie Boone Herring’s 1982 Baltimore Sun Obituary',
+          text: 'Odie Boone Herring’s August 1, 1982 Baltimore Sun obituary names surviving sister "Isolene Griffin" of Roseboro, N.C. (alongside sister Jane Fisher); exact 1906–2011 birth and age-104 death records await Sampson County vital documentation.',
+          confidence: 'strong-lead'
         }
       ],
-      chartNotes:
-        'Verified youngest sibling of Odie Boone Herring via Sampson County records and March 2011 Clinton, NC obituary.',
+      chartNotes: 'The reported biographical details need independent records. A relative’s notice may establish a name without confirming the dates.',
       nextLookups: [
         'Archive full Clinton, NC obituary (March 2011) for complete family and civic details.'
       ],
@@ -1120,25 +1199,20 @@
       deathPlace: 'Roseboro, North Carolina',
       branch: 'herring',
       generation: 3,
-      status: 'verified',
-      tagline: 'Sampson County’s sole Medal of Honor recipient (USS LCI(G)-449 at Iwo Jima, Feb. 17, 1945) & Mayor of Roseboro',
+      status: 'strong-lead',
+      tagline: 'Naval officer with a proposed Sampson County family connection',
       summary:
-        'Second cousin to Odie Boone Herring and 2nd cousin once removed to Mary (Herring) Bryant (descending from Joseph Herring and Elizabeth Ann McPhail via Rufus King Herring I and Troy Isaiah Herring). On February 17, 1945 — two days before the Marine landings on Iwo Jima — Lieutenant (j.g.) Herring commanded gunboat USS LCI(G)-449 close inshore to protect underwater demolition teams; grievously wounded as his ship took repeated direct hits from concealed Japanese shore batteries, he propped himself up on empty shell cases to hold his shattered vessel on station and return fire until relief arrived, earning the Medal of Honor. Later returned home to serve as Mayor of Roseboro.',
+        'The family connection depends on the proposed father of Troy Herring. His certificate gives initials that do not match Rufus King Herring.',
       tidbits: [
         {
-          title: 'Medal of Honor Heroism Off Iwo Jima (Feb. 17, 1945)',
-          text: 'Commanding gunboat USS LCI(G)-449 during the ferocious pre-invasion reconnaissance of Iwo Jima’s beaches, Herring held his position in the face of devastating point-blank shore-battery fire that killed or wounded most of his crew. Severely wounded himself, he refused evacuation, used empty shell boxes to stay upright at the helm, and kept LCI(G)-449 fighting until all remaining gunboats could withdraw — earning the nation’s highest military decoration.',
+          title: 'Medal of Honor Action Off Iwo Jima Aboard LCI(G) 449 (Sept. 6, 1945 News & Observer)',
+          text: 'The September 6, 1945 Raleigh News & Observer (p. 12, AP dispatch from Washington) documents Lt. Rufus G. Herring of Roseboro receiving the Medal of Honor for commanding rocket gunboat LCI(G) 449 two days before the Iwo Jima landings — critically wounded twice yet returning to the helm and rallying his crew from empty shell cases to keep firing.',
           confidence: 'verified'
         },
         {
-          title: 'Sampson County’s Sole Medal of Honor Recipient & Mayor of Roseboro',
-          text: 'Remains the only Sampson County native ever awarded the Medal of Honor; after recovering from his wounds and retiring from the Naval Reserve as a Lieutenant Commander, he returned to Roseboro and served his hometown as Mayor.',
-          confidence: 'verified'
-        },
-        {
-          title: 'Verified Kinship to Mary (Herring) Bryant',
-          text: 'Shares direct ancestors Joseph Herring (1802–1880) and centenarian Elizabeth Ann McPhail (1812–1913) with Mary Herring Bryant: Joseph & Elizabeth → Rufus King Herring I → Troy Isaiah Herring → Lt. Cmdr. Rufus Geddie Herring (2nd cousin to Odie Boone Herring; 2nd cousin once removed to Mary).',
-          confidence: 'verified'
+          title: 'Proposed Sampson County Collateral Kinship Pending Troy Herring Parentage Proof',
+          text: 'Connecting Lt. Cmdr. Rufus Geddie Herring as 2nd cousin to Odie Boone Herring depends on confirming Rufus King Herring I as father of Troy Isaiah Herring — currently conflicted by "R-T. Herring" on Troy’s 1935 death certificate.',
+          confidence: 'strong-lead'
         }
       ],
       documents: [
@@ -1149,11 +1223,11 @@
           year: 1945,
           type: 'newspaper',
           citation: 'The News & Observer (Raleigh, NC), Sept. 6, 1945, p. 12 (Newspapers.com)',
-          notes: 'Contemporary North Carolina press portrait and feature covering his Medal of Honor presentation for heroic command of USS LCI(G)-449 off Iwo Jima.'
+          notes: 'The caption names the lieutenant and his vessel. It supplies no genealogical connection.'
         }
       ],
       chartNotes:
-        'Verified collateral kinsman in Gen 3 (2nd cousin to Odie Boone Herring; 2nd cousin once removed to Mary Herring Bryant). Exact lineage branch: Joseph Herring & Elizabeth Ann McPhail → Rufus King Herring I → Troy Isaiah Herring → Rufus Geddie Herring.',
+        'The portrait does not document a cousin relationship. Verify parentage through marriage and probate records.',
       nextLookups: [
         'Archive full official Medal of Honor citation and Naval History and Heritage Command photos of USS LCI(G)-449.'
       ],
@@ -1179,28 +1253,49 @@
       deathPlace: 'Luthersville, GA',
       branch: 'bryant',
       generation: 4,
-      status: 'verified',
-      tagline: 'Originator of the four-generation "Frederic Morse Bryant" name, Bryant Coal & Hauling founder, retired teacher & father of seven SC sons',
-      summary:
-        'Son of Marion County Bar attorney Ferdinand Davis Bryant and Mary Glenn Morse — combining his father’s surname with his mother’s maiden name to launch a four-generation naming tradition. Married first wife Lillie Stokes McMillan on May 7, 1903, raised seven sons across Marion and Conway, South Carolina (1900, 1910, 1920 Censuses & 1918 Horry Co. WWI Draft Card — including aviator Frederic Jr., Army Major Malcolm, and WWII B-24 Pathfinder Capt. Ralph Sherwood Bryant), and operated the Bryant Coal and Hauling Company in Marion. Later relocated to Luthersville, Meriwether County, Georgia, where he worked as a teacher, married second wife Virginia Haynes Bryant (with son Glenn Bryant), passed away March 28, 1965, and was buried at Luthersville Cemetery (Atlanta Constitution & Newnan Times-Herald obituaries).',
+      status: 'conflict',
+      tagline: 'Farmer and teacher with conflicting birth years in the census and obituary',
+      summary: 'Fred Morse is six months old in June 1880. The 1900 schedule gives November 1879 and the draft card November 17, 1879. He farmed in Adrian at registration. The Newnan paper reports death on March 28 at home and names his wife Virginia.',
       tidbits: [
         {
-          title: 'Bryant Coal & Hauling Co. (Marion, SC) & Father of Seven Sons',
-          text: 'Operated Bryant Coal and Hauling Company in Marion, South Carolina — whose surviving business records reside in Winthrop University Archives Accession 546 — while raising seven sons with first wife Lillie Stokes McMillan across Marion and Conway (Horry County), SC.',
+          title: 'Marion & Horry County Years Through 1918 Draft Registration & 1920 Conway Census',
+          text: 'Enumerated at age 6/12 in Marion in June 1880 and age 20 (Nov. 1879) in 1900, Fred M. Bryant farmed in Marion (1910) and Adrian/Conway, Horry County (1918 WWI draft card giving Nov. 17, 1879; 1920 census with wife Lilly M. and six young sons including Frederick Jr., Malcolm, and Ralph).',
           confidence: 'verified'
         },
         {
-          title: 'Georgia Chapter Verified: Retired Teacher, 2nd Wife Virginia Haynes & Son Glenn Bryant',
-          text: 'Both the March 29, 1965 Atlanta Constitution (p. 23) and April 1, 1965 Newnan Times-Herald (p. 8) obituaries verify his later Georgia chapter as a retired teacher in Luthersville (buried Luthersville Cemetery), survived by second wife Virginia Haynes Bryant and son Glenn Bryant. (1930s records also suggest a strong-lead tie as General Manager of the Luthersville Telephone Company / Luthersville Banking Company.)',
-          confidence: 'verified'
-        },
-        {
-          title: 'Carries Mother Mary Glenn Morse’s Maiden Name',
-          text: 'First in the family to carry the paired "Frederick/Frederic Morse Bryant" name — honoring his mother, Mary Glenn (Morse) Bryant.',
+          title: 'Later Georgia Chapter & 1965 Obituaries (Conflicting 1880 Birth Year)',
+          text: 'The March 29, 1965 Atlanta Constitution notice and April 1, 1965 Newnan Times-Herald obituary document his retirement as a school teacher in Luthersville, Ga., burial in Luthersville Cemetery, wife Virginia Haynes Bryant, son Glenn Bryant, and Mrs. Eva Stackhouse of Mullins, S.C. — while printing November 17, 1880 (age 84), which conflicts physically with his June 1880 census enumeration.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/ferdinand-bryant-1880-census.jpg',
+          thumb: 'sources/thumbs/ferdinand-bryant-1880-census.jpg',
+          title: 'Ferdinand D. & Mary Glenn Bryant — 1880 U.S. Census (Marion, SC)',
+          year: 1880,
+          type: 'census',
+          citation: '1880 U.S. Federal Census, Marion County, South Carolina (NARA)',
+          notes: 'The infant’s age suggests late 1879. The schedule lists three people together without specifying relationships.'
+        },
+        {
+          file: 'sources/fred-bryant-jr-1990-state-obit.jpg',
+          thumb: 'sources/thumbs/fred-bryant-jr-1990-state-obit.jpg',
+          title: 'Frederic M. Bryant Jr. — Oct. 21, 1990 The State Obituary (\'pilot, tested Enola Gay\')',
+          year: 1990,
+          type: 'newspaper',
+          citation: 'The State (Columbia, SC), Oct. 21, 1990, p. 4-B (Newspapers.com)',
+          notes: 'Obituary of eldest son Frederic M. Bryant Jr. noting Marion, S.C. family ties and Rose Hill Cemetery burial.'
+        },
+        {
+          file: 'sources/fred-bryant-jr-1990-sunnews-obit.jpg',
+          thumb: 'sources/thumbs/fred-bryant-jr-1990-sunnews-obit.jpg',
+          title: 'Frederic M. Bryant Jr. — Oct. 21, 1990 Myrtle Beach Sun-News Obituary',
+          year: 1990,
+          type: 'newspaper',
+          citation: 'The Sun-News (Myrtle Beach, SC), Oct. 21, 1990, p. 38 (Newspapers.com)',
+          notes: 'Local Grand Strand obituary following his October 20, 1990 passing in Murrells Inlet, SC, confirming Marion burial and aviation career.'
+        },
         {
           file: 'sources/fred-bryant-i-1965-ajc-obit.jpg',
           thumb: 'sources/thumbs/fred-bryant-i-1965-ajc-obit.jpg',
@@ -1208,7 +1303,7 @@
           year: 1965,
           type: 'newspaper',
           citation: 'The Atlanta Constitution, Mar. 29, 1965, p. 23 (Newspapers.com)',
-          notes: 'Death notice recording March 28, 1965 passing in Luthersville, GA and burial in Luthersville Cemetery.'
+          notes: 'Graveside service notice. The Newnan paper gives the death date.'
         },
         {
           file: 'sources/fred-bryant-i-1965-newnan-obit.jpg',
@@ -1217,7 +1312,7 @@
           year: 1965,
           type: 'newspaper',
           citation: 'The Times-Herald (Newnan, GA), Apr. 1, 1965, p. 8 (Newspapers.com)',
-          notes: 'Documents his career as a retired teacher, burial at Luthersville Cemetery, second wife Virginia Haynes Bryant, and son Glenn Bryant.'
+          notes: 'The reported year differs from the draft registration. The notice does not specify the order of marriages.'
         },
         {
           file: 'sources/fred-bryant-i-1900-census.jpg',
@@ -1226,7 +1321,7 @@
           year: 1900,
           type: 'census',
           citation: '1900 U.S. Federal Census, Marion, Marion County, South Carolina (NARA)',
-          notes: 'Enumerated in Marion, SC prior to his May 7, 1903 marriage to Lillie Stokes McMillan.'
+          notes: 'Line 2 gives November 1879 and age 20. No marriage date appears.'
         },
         {
           file: 'sources/fred-bryant-i-1910-census.jpg',
@@ -1235,16 +1330,16 @@
           year: 1910,
           type: 'census',
           citation: '1910 U.S. Federal Census, Marion, Marion County, South Carolina (NARA)',
-          notes: 'Household in Marion, SC with wife Lillie and young sons including Frederic Jr. and Malcolm.'
+          notes: 'The return records marriage duration and four sons.'
         },
         {
           file: 'sources/fred-bryant-i-1918-wwi-draft.jpg',
           thumb: 'sources/thumbs/fred-bryant-i-1918-wwi-draft.jpg',
-          title: 'Frederick Morse Bryant (I) — 1918 WWI Draft Card (Horry Co., SC)',
+          title: 'Fred M. Bryant — 1918 draft registration, Adrian, SC',
           year: 1918,
           type: 'military',
           citation: 'U.S., World War I Draft Registration Cards, 1917–1918 — Horry County, SC (NARA)',
-          notes: 'Confirms Nov. 17, 1879 birth date and WWI-era residence in Horry County (Conway), SC.'
+          notes: 'The address is Adrian. Conway is the registration board.'
         },
         {
           file: 'sources/fred-bryant-i-1920-census.jpg',
@@ -1253,11 +1348,10 @@
           year: 1920,
           type: 'census',
           citation: '1920 U.S. Federal Census, Conway, Horry County, South Carolina (NARA)',
-          notes: 'Documents Frederick M. and Lillie Bryant raising their sons (including Frederic Jr., Malcolm, and young Ralph) in Conway, SC.'
+          notes: 'The schedule names Ralph without a middle name.'
         }
       ],
-      chartNotes:
-        'South Carolina & Georgia vital facts, 1900/1910/1920 Censuses, 1918 Horry Co. WWI Draft Card, May 7, 1903 marriage to Lillie Stokes McMillan, later Luthersville GA retirement as a teacher with 2nd wife Virginia Haynes Bryant & son Glenn Bryant, and Luthersville Cemetery burial are all verified via primary scans.',
+      chartNotes: 'The obituary gives November 17, 1880 and age 84. A child already enumerated in June 1880 could not have been born that November. Check a South Carolina church register.',
       nextLookups: [
         'Verify 1930s Meriwether County / Luthersville Telephone Co. corporate listings to corroborate his local business role alongside his teaching career.'
       ],
@@ -1281,27 +1375,53 @@
       branch: 'bryant',
       generation: 4,
       status: 'verified',
-      tagline: 'Matriarch of seven Bryant sons — daughter of Major Sidney E. McMillan & Adelaide "Addie" Sherwood',
-      summary:
-        'Born December 31, 1876 in Marion County, South Carolina, daughter of Major Sidney E. McMillan (b. SC) and Adelaide "Addie" Sherwood (b. NC — the exact source of KIA son Capt. Ralph Sherwood Bryant’s middle name!). Married Frederick Morse Bryant (I) on May 7, 1903 and raised seven sons across Marion and Conway, SC — spanning Chief Test Pilot Frederic Morse Bryant Jr. (Baltimore), Maj. Malcolm McMillan Bryant Sr. (Murrells Inlet), J. Edward (Marion), John S. (Charlotte), Richard E. (Marion), Cmdr. Frank E. (NAS Alameda), and Gold Star WWII B-24 Pathfinder Capt. Ralph Sherwood Bryant (KIA 1944). Passed away June 27, 1967 at age 90 in Marion, South Carolina and is buried at Rose Hill Cemetery in Marion.',
+      tagline: 'Marion mother whose 1967 certificate names Sidney and Adelaide',
+      summary: 'Lillie McMillan Bryant’s death return names her husband Fred Bryant Sr., father Major Sidney McMillan and mother Adelaide Sherwood. J. Edward Bryant was the informant.',
       tidbits: [
         {
-          title: 'Proven Parents & Origin of KIA Son Ralph Sherwood Bryant’s Middle Name',
-          text: 'Both the 1880 Marion County Census (Lillie Stokes age 3) and her June 27, 1967 South Carolina Death Certificate prove her parents were Major Sidney E. McMillan (SC) and Adelaide "Addie" Sherwood (NC) — revealing that Capt. Ralph Sherwood Bryant’s middle name honored his maternal grandmother’s maiden surname.',
+          title: '1967 SC Death Certificate Proves Parents & Origin of Son Ralph’s Middle Name',
+          text: 'Her June 27, 1967 South Carolina death certificate (informant J. Edward Bryant; Rose Hill Cemetery burial) confirms her December 31, 1876 birth and parents Major Sidney McMillan and Adelaide Sherwood — explaining the "Sherwood" middle name carried by KIA son Capt. Ralph Sherwood Bryant.',
           confidence: 'verified'
         },
         {
-          title: 'Complete Roster of Her Seven Sons Confirmed (1967 Florence Morning News Obit)',
-          text: 'Her June 28, 1967 Florence Morning News obituary (p. 2) names all six surviving sons and their 1967 cities alongside Gold Star son Capt. Ralph (KIA 1944): Frederick Jr. (Baltimore), Malcolm (Murrells Inlet), J. Edward (Marion), John S. (Charlotte), Richard E. (Marion), and Cmdr. Frank E. Bryant (NAS Alameda) — directly linking Marion, SC to Baltimore!',
+          title: 'Six Surviving Sons & Cities Listed in June 28, 1967 Florence Morning News Obituary',
+          text: 'Her Florence obituary lists surviving sons Fredrick M. Jr. (Baltimore, Md.), Macolm M. (Murrells Inlet), J. Edward (Marion), John S. (Charlotte, N.C.), Richard E. (Marion), and Commander Frank E. Bryant (NAS Alameda, Calif.), plus sister Mrs. Cecil Miles, 14 grandchildren, and 12 great-grandchildren.',
           confidence: 'verified'
         },
         {
-          title: 'McMillan Name Preserved in Son Malcolm',
-          text: 'Passed her maiden surname directly to second son Maj. Malcolm McMillan Bryant Sr. (1905–2000), reflecting deep Pee Dee Scottish-American McMillan roots.',
+          title: '1930 Marion Census Lists Mother Adelaide McMillan (Age 90) Nearby',
+          text: 'On the same 1930 Marion census page (line 23) as Lillie’s household (lines 25–29), her widowed mother Adelaide McMillan appears at age 90 in the Miles household (born N.C., parents born N.Y. and N.J.).',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/fred-bryant-i-1918-wwi-draft.jpg',
+          thumb: 'sources/thumbs/fred-bryant-i-1918-wwi-draft.jpg',
+          title: 'Fred M. Bryant — 1918 draft registration, Adrian, SC',
+          year: 1918,
+          type: 'military',
+          citation: 'U.S., World War I Draft Registration Cards, 1917–1918 — Horry County, SC (NARA)',
+          notes: 'The address is Adrian. Conway is the registration board.'
+        },
+        {
+          file: 'sources/fred-bryant-jr-1990-state-obit.jpg',
+          thumb: 'sources/thumbs/fred-bryant-jr-1990-state-obit.jpg',
+          title: 'Frederic M. Bryant Jr. — Oct. 21, 1990 The State Obituary (\'pilot, tested Enola Gay\')',
+          year: 1990,
+          type: 'newspaper',
+          citation: 'The State (Columbia, SC), Oct. 21, 1990, p. 4-B (Newspapers.com)',
+          notes: 'Obituary of eldest son Frederic M. Bryant Jr. confirming family burial plot at Rose Hill Cemetery in Marion, S.C.'
+        },
+        {
+          file: 'sources/fred-bryant-jr-1990-sunnews-obit.jpg',
+          thumb: 'sources/thumbs/fred-bryant-jr-1990-sunnews-obit.jpg',
+          title: 'Frederic M. Bryant Jr. — Oct. 21, 1990 Myrtle Beach Sun-News Obituary',
+          year: 1990,
+          type: 'newspaper',
+          citation: 'The Sun-News (Myrtle Beach, SC), Oct. 21, 1990, p. 38 (Newspapers.com)',
+          notes: 'Local Grand Strand obituary following his October 20, 1990 passing in Murrells Inlet, SC, confirming Marion burial and aviation career.'
+        },
         {
           file: 'sources/lillie-mcmillan-bryant-1967-florence-obit.jpg',
           thumb: 'sources/thumbs/lillie-mcmillan-bryant-1967-florence-obit.jpg',
@@ -1309,7 +1429,7 @@
           year: 1967,
           type: 'newspaper',
           citation: 'Florence Morning News (Florence, SC), June 28, 1967, p. 2 (Newspapers.com)',
-          notes: 'Names all 6 surviving sons & cities: Frederick Jr. (Baltimore), Malcolm (Murrells Inlet), J. Edward (Marion), John S. (Charlotte), Richard E. (Marion), and Cmdr. Frank E. (NAS Alameda).'
+          notes: 'The newspaper spells her mother’s name Adeladia. No birth date appears.'
         },
         {
           file: 'sources/lillie-bryant-1967-sc-death-cert.jpg',
@@ -1318,16 +1438,16 @@
           year: 1967,
           type: 'death',
           citation: 'South Carolina, Death Records, 1821–1972 — Marion County (June 27, 1967)',
-          notes: 'Confirms Dec. 31, 1876 Marion Co. birth, June 27, 1967 death in Marion, SC, burial at Rose Hill Cemetery, and parents Major Sidney E. McMillan (SC) and Adelaide Sherwood (NC).'
+          notes: 'The certificate gives Major Sidney McMillan and Adelaide Sherwood. No parental birthplaces appear.'
         },
         {
           file: 'sources/lillie-mcmillan-1880-census.jpg',
           thumb: 'sources/thumbs/lillie-mcmillan-1880-census.jpg',
-          title: 'Sidney E. & Addie McMillan with Lillie Stokes (3) — 1880 Census (Marion, SC)',
+          title: 'L Stokes, daughter, 3 — 1880 continuation page',
           year: 1880,
           type: 'census',
           citation: '1880 U.S. Federal Census, Marion County, South Carolina (NARA)',
-          notes: 'Enumerates 3-year-old Lillie Stokes McMillan with parents Sidney E. and Addie McMillan in Marion, SC.'
+          notes: 'Possible match. Obtain the preceding sheet before identifying the family.'
         },
         {
           file: 'sources/fred-bryant-i-1910-census.jpg',
@@ -1336,7 +1456,7 @@
           year: 1910,
           type: 'census',
           citation: '1910 U.S. Federal Census, Marion, Marion County, South Carolina (NARA)',
-          notes: 'Residing in Marion, SC with husband Frederick M. Bryant (I) and young sons.'
+          notes: 'The return records marriage duration and four sons.'
         },
         {
           file: 'sources/fred-bryant-i-1920-census.jpg',
@@ -1345,7 +1465,7 @@
           year: 1920,
           type: 'census',
           citation: '1920 U.S. Federal Census, Conway, Horry County, South Carolina (NARA)',
-          notes: 'Residing in Conway, SC with husband Frederick M. Bryant (I) and their sons.'
+          notes: 'The schedule names Ralph without a middle name.'
         },
         {
           file: 'sources/lillie-bryant-1930-census.jpg',
@@ -1354,11 +1474,10 @@
           year: 1930,
           type: 'census',
           citation: '1930 U.S. Federal Census, Marion, Marion County, South Carolina (NARA)',
-          notes: 'Enumerated in Marion, South Carolina in 1930.'
+          notes: 'Adelaide appears in a separate household on the same page.'
         }
       ],
-      chartNotes:
-        'Exact dates (Dec. 31, 1876 – June 27, 1967), Rose Hill Cemetery burial, parents Major Sidney E. McMillan & Adelaide "Addie" Sherwood, and all 6 surviving sons (including Frederick Jr. in Baltimore) are primary-source verified via her 1967 SC Death Certificate, June 28, 1967 Florence Morning News obituary, and 1880 Marion County Census.',
+      chartNotes: 'The 1880 continuation has L Stokes with no surname. Check the preceding household and a baptism for the full name.',
       nextLookups: [
         'Trace Major Sidney E. McMillan’s Civil War / militia record and Adelaide Sherwood’s North Carolina family in 1850–1870 censuses.'
       ],
@@ -1381,43 +1500,59 @@
       branch: 'herring',
       generation: 4,
       status: 'verified',
-      tagline: 'Son of Owen Lafayette Herring & Sarah Caroline Boykin; Roseboro father taken at age 30',
-      summary:
-        'Born June 28, 1876 in Sampson County, North Carolina, proven son of Owen Lafayette Herring and Sarah Caroline Boykin (married Oct. 5, 1865; enumerated as 4-year-old Adrian in Clinton, NC in the 1880 Census). Married distant kinswoman Rosa Myrtle Herring on September 19, 1900 (Sampson County Marriage Register) and fathered three children — Odie Boone, Janie Carolyn, and Adrian Isoline — before dying tragically young at age 30 on January 14, 1907. Buried at Old Hollywood Cemetery in Roseboro, North Carolina.',
+      tagline: 'Clinton Township son listed in 1880 and groom in 1900',
+      summary: 'Adrian, age four, is listed as a son in the household of O. L. Herring with wife Caroline in Clinton Township in 1880. He married Myrtle Herring on September 19, 1900. The delayed index names Adrian as a parent of Odie.',
       tidbits: [
         {
-          title: 'Parents Proven by 1880 Clinton Census & 1900 Marriage Register',
-          text: 'The 1880 Clinton, Sampson County Census (showing 4-year-old Adrian with parents Owen Lafayette Herring and Sarah Caroline Boykin, m. Oct. 5, 1865) and his September 19, 1900 Sampson County marriage register conclusively resolve his parentage — confirming he belonged to a separate parallel Sampson County Herring branch and was NOT Rosa Myrtle’s twin.',
+          title: '1880 Clinton Township Household Establishes Separate Herring Branch',
+          text: 'The 1880 Clinton Township, Sampson County census (lines 33–41) lists four-year-old Adrian as a son of farmer O. L. Herring (41) and wife Caroline (41), establishing a parallel Sampson County Herring branch distinct from bride Myrtle’s parents.',
           confidence: 'verified'
         },
         {
-          title: 'Memorialized Across Two Generations of Descendants',
-          text: 'Died January 14, 1907 at just age 30 and was laid to rest in Old Hollywood Cemetery, Roseboro. Both his youngest daughter (Adrian Isoline, born 1906) and his Maryland grandson (Adrian "Bud" Deams Herring, 1937–2015) carried his given name.',
+          title: 'September 19, 1900 Sampson County Marriage & Delayed Birth Index',
+          text: 'The Sampson County Marriage Register records Adrian Herring (24) marrying Myrtle Herring (23) on September 19, 1900 at J. B. Herring’s (officiant Rev. A. B. Crumpler; witnesses C. N. Herring, D. C. Williams, W. T. Herring), and Book 13, p. 182 of the Delayed Birth Index names Adrian as parent of Odie Boone Herring.',
           confidence: 'verified'
         }
       ],
       documents: [
         {
+          file: 'sources/mary-pride-harris-1907-nc-birth.jpg',
+          thumb: 'sources/thumbs/mary-pride-harris-1907-nc-birth.jpg',
+          title: 'Mary Pride Harris and Odie Boone Herring — delayed birth index, book 13',
+          year: 1907,
+          type: 'birth',
+          citation: 'North Carolina, Birth Indexes, 1800–2000 — Sampson County (Oct. 6, 1907)',
+          notes: 'Two entries on the same index page, citing separate records.'
+        },
+        {
+          file: 'sources/rosa-myrtle-herring-1966-nc-death-cert.jpg',
+          thumb: 'sources/thumbs/rosa-myrtle-herring-1966-nc-death-cert.jpg',
+          title: 'Rosa Myrtle Herring — 1966 NC Certificate of Death',
+          year: 1966,
+          type: 'death',
+          citation: 'North Carolina, Death Certificates, 1909–1976 — Sampson County (Dec. 11, 1966)',
+          notes: 'Filed under Myrtle H. Herring. The informant was Mrs. Janie Fisher. Her relationship is not specified here.'
+        },
+        {
           file: 'sources/adrian-herring-1880-census.jpg',
           thumb: 'sources/thumbs/adrian-herring-1880-census.jpg',
-          title: 'Owen L. & Caroline Herring with Adrian (4) — 1880 Census (Clinton, NC)',
+          title: 'O. L. Herring, Caroline and Adrian — 1880 Clinton Township',
           year: 1880,
           type: 'census',
           citation: '1880 U.S. Federal Census, Clinton, Sampson County, North Carolina (NARA)',
-          notes: 'Proves 4-year-old Adrian Herring was the son of Owen Lafayette Herring and Sarah Caroline (Boykin) Herring.'
+          notes: 'The schedule gives the father’s initials and the mother’s first name. It does not supply her maiden surname.'
         },
         {
           file: 'sources/herring-herring-1900-nc-marriage.jpg',
           thumb: 'sources/thumbs/herring-herring-1900-nc-marriage.jpg',
-          title: 'Adrian Herring & Rosa Myrtle Herring — 1900 Sampson Co., NC Marriage Register',
+          title: 'Adrian Herring and Myrtle Herring — September 1900 marriage',
           year: 1900,
           type: 'marriage',
           citation: 'North Carolina, Marriage Records, 1741–2011 — Sampson County (Sept. 19, 1900)',
-          notes: 'Records Sept. 19, 1900 marriage of Adrian Herring and Rosa Myrtle Herring in Sampson County, NC.'
+          notes: 'No parents are listed. The place of marriage alone does not identify the bride’s father.'
         }
       ],
-      chartNotes:
-        'Former open gap RESOLVED: biological parents proven as Owen Lafayette Herring & Sarah Caroline Boykin (m. Oct. 5, 1865) via 1880 Clinton Census and 1900 Sampson Co. Marriage Register (explicitly distinct from Rosa Myrtle’s parents Joseph Boon Herring & Emily Jane Underwood).',
+      chartNotes: 'The marriage register supplies no parent fields. A maiden surname for Caroline and full names for O. L. require independent evidence.',
       nextLookups: [
         'Trace Owen Lafayette Herring’s earlier Sampson County Herring lineage to determine his exact kinship degree to Pvt. Joseph "Boon" Herring.'
       ],
@@ -1440,35 +1575,38 @@
       branch: 'herring',
       generation: 4,
       status: 'verified',
-      tagline: 'Widowed at 30 with three toddlers, lived to age 90 & verified carrier of the Sampson County Herring–Underwood–McPhail–Warren line',
-      summary:
-        'Born October 26, 1876 in Sampson County, North Carolina to Civil War POW survivor Pvt. Joseph "Boon" Herring and Emily Jane Underwood. Married Adrian Herring on September 19, 1900 (Sampson County Marriage Register) and was widowed barely six years later at age 30 with three very young children — Odie Boone, Janie Carolyn, and baby Isoline. Through sheer resilience she saw Odie off to UNC Chapel Hill and lived to age 90, passing away December 11, 1966 (NC Certificate of Death).',
+      tagline: 'Myrtle Herring in the marriage and death registers',
+      summary: 'Myrtle Herring married Adrian at J. B. Herring’s in 1900. Her 1966 certificate gives J. Boone Herring and Emily Jane Underwood as her parents and Mrs. Janie Fisher as informant.',
       tidbits: [
         {
-          title: 'Widowed at 30 — Sent Her Only Son to UNC Chapel Hill',
-          text: 'Left a young widow in January 1907 with three children under age five, Rosa Myrtle held her Roseboro household together for six decades, watching son Odie attend UNC Chapel Hill and move to Maryland while daughters Janie (96) and Isoline (104) flourished in Sampson County.',
+          title: '1966 NC Certificate of Death Proves Age-90 Lifespan & Parentage',
+          text: 'North Carolina Death Certificate #41749 ("Myrtle H. Herring") documents her October 26, 1876 birth, December 11, 1966 death at age 90 on N.C. Highway 242 in Roseboro, widowhood of Adrian Herring, parents J. Boone Herring and Emily Jane Underwood, informant Mrs. Janie Fisher, and burial at Roseboro Cemetery.',
           confidence: 'verified'
         },
         {
-          title: 'Verified Carrier of Four Colonial Sampson County Lineages',
-          text: 'As the documented daughter of Pvt. Joseph "Boon" Herring and Emily Jane Underwood, Rosa Myrtle is the verified conduit connecting Caroline Bryant to the Herring, McPhail, Warren, Underwood, and Thornton colonial founders of Sampson County.',
-          confidence: 'verified'
-        },
-        {
-          title: 'Age-90 Link in the Five-Generation Longevity Chain',
-          text: 'Lived 90 years (1876–1966), bridging grandmother Elizabeth Ann McPhail (age 101) to daughters Janie (age 96) and Isoline (age 104).',
+          title: '1900 Marriage at J. B. Herring’s Residence',
+          text: 'Married Adrian Herring on September 19, 1900 at J. B. Herring’s in Sampson County before Rev. A. B. Crumpler and witnesses C. N. Herring, D. C. Williams, and W. T. Herring.',
           confidence: 'verified'
         }
       ],
       documents: [
         {
+          file: 'sources/joseph-boon-herring-1922-nc-death-cert.jpg',
+          thumb: 'sources/thumbs/joseph-boon-herring-1922-nc-death-cert.jpg',
+          title: 'Pvt. Joseph "Boon" Herring — 1922 NC Certificate of Death',
+          year: 1922,
+          type: 'death',
+          citation: 'North Carolina, Death Certificates, 1909–1976 — Sampson County (July 17, 1922)',
+          notes: 'Birth year 1844 and age 78 differ from the age of 18 on the 1861 muster card.'
+        },
+        {
           file: 'sources/herring-herring-1900-nc-marriage.jpg',
           thumb: 'sources/thumbs/herring-herring-1900-nc-marriage.jpg',
-          title: 'Adrian Herring & Rosa Myrtle Herring — 1900 Sampson Co., NC Marriage Register',
+          title: 'Adrian Herring and Myrtle Herring — September 1900 marriage',
           year: 1900,
           type: 'marriage',
           citation: 'North Carolina, Marriage Records, 1741–2011 — Sampson County (Sept. 19, 1900)',
-          notes: 'Primary Sampson County marriage register documenting the Sept. 19, 1900 wedding of Rosa Myrtle Herring and Adrian Herring.'
+          notes: 'No parents are listed. The place of marriage alone does not identify the bride’s father.'
         },
         {
           file: 'sources/rosa-myrtle-herring-1966-nc-death-cert.jpg',
@@ -1477,11 +1615,10 @@
           year: 1966,
           type: 'death',
           citation: 'North Carolina, Death Certificates, 1909–1976 — Sampson County (Dec. 11, 1966)',
-          notes: 'Confirms Oct. 26, 1876 – Dec. 11, 1966 lifespan (age 90) and parents Joseph Boon Herring & Emily Jane Underwood.'
+          notes: 'Filed under Myrtle H. Herring. The informant was Mrs. Janie Fisher. Her relationship is not specified here.'
         }
       ],
-      chartNotes:
-        'Fully verified via 1900 Sampson County Marriage Register and Dec. 11, 1966 NC Certificate of Death.',
+      chartNotes: 'The marriage register and death certificate both use Myrtle. Verify Rosa in a birth or baptismal record.',
       nextLookups: [
         'Archive any surviving 1966 Sampson Independent obituary listing Towson, MD son Odie Boone Herring.'
       ],
@@ -1495,27 +1632,27 @@
     {
       id: 'troy-isaiah-herring',
       name: 'Troy Isaiah Herring',
-      dates: 'Feb. 2, 1883 – Oct. 22, 1935',
+      dates: 'c. 1883 – Oct. 22, 1935',
       birthYear: 1883,
       deathYear: 1935,
-      birthPlace: 'Roseboro, Sampson County, NC',
+      birthPlace: 'Sampson County, NC',
       deathPlace: 'Reidsville, North Carolina',
       branch: 'herring',
       generation: 4,
-      status: 'verified',
-      tagline: 'First cousin of Rosa Myrtle Herring & father of Iwo Jima Medal of Honor hero Lt. Cmdr. Rufus Geddie Herring',
+      status: 'conflict',
+      tagline: 'Roseboro mill owner whose father’s initials require further research',
       summary:
-        'Born February 2, 1883 in Roseboro, Sampson County, North Carolina to Rufus King Herring I (younger brother of Pvt. Joseph "Boon" Herring), making him first cousin to Rosa Myrtle Herring. Father of WWII Navy hero Lt. Cmdr. Rufus Geddie Herring, USNR, Sampson County’s sole Medal of Honor recipient. Passed away October 22, 1935 at age 52 of coronary thrombosis at Memorial Hospital in Reidsville, North Carolina — nearly a decade before his son’s February 1945 Iwo Jima heroism.',
+        'Troy’s death certificate gives Roseboro as his home, Sampson County as his birthplace and age 52. He died of coronary thrombosis on October 22, 1935 at Memorial Hospital in Reidsville.',
       tidbits: [
         {
-          title: 'Death Date Corrected (Oct. 22, 1935 — 10 Years Before Iwo Jima)',
-          text: 'His 1935 North Carolina Certificate of Death corrects older secondary estimates ("1884–1945") to February 2, 1883 – October 22, 1935, proving he died at age 52 of coronary thrombosis at Memorial Hospital in Reidsville, NC — nearly ten years before son Rufus earned the Medal of Honor commanding USS LCI(G)-449 off Iwo Jima (Feb. 17, 1945).',
+          title: '1935 NC Certificate of Death Corrects Secondary 1945 Claims',
+          text: 'North Carolina Death Certificate #110 ("Mr Troy Isiah Herring") documents his occupation as mill owner in Roseboro and confirms death at age 52 from coronary thrombosis on October 22, 1935 at Memorial Hospital in Reidsville (buried Roseboro) — nearly a decade earlier than secondary "1945" estimates.',
           confidence: 'verified'
         },
         {
-          title: 'Middle Name Honors Revolutionary Soldier Isaiah Warren I',
-          text: 'Carries "Isaiah" in echo of great-great-grandfather Isaiah Warren I (c. 1749–1848), the Revolutionary War veteran who died in Sampson County in his 99th year.',
-          confidence: 'verified'
+          title: 'Father Field "R-T. Herring" Leaves Collateral MOH Kinship Open',
+          text: 'Field 13 of his 1935 death certificate types his father as "R-T. Herring" (mother "D-Know"), conflicting with the proposed identification of Rufus King Herring I and requiring a marriage or census record to verify the collateral cousin link.',
+          confidence: 'strong-lead'
         }
       ],
       documents: [
@@ -1526,14 +1663,12 @@
           year: 1935,
           type: 'death',
           citation: 'North Carolina, Death Certificates, 1909–1976 — Reidsville, Rockingham County (Oct. 22, 1935)',
-          notes: 'Proves exact Feb. 2, 1883 birth and Oct. 22, 1935 death (age 52, coronary thrombosis, Memorial Hospital, Reidsville, NC) — correcting secondary "1945" death claims.'
+          notes: 'The age supports an 1883 birth estimate. No birth month or day appears. The father’s initials read R-T., which conflicts with the proposed link to Rufus King Herring.'
         }
       ],
       chartNotes:
-        'Verified collateral first cousin of Rosa Myrtle Herring; exact dates Feb. 2, 1883 – Oct. 22, 1935 proven by his 1935 NC Certificate of Death (correcting earlier secondary "1884–1945" dates).',
-      nextLookups: [
-        'Archive full Reidsville/Roseboro newspaper obituary from October 1935.'
-      ],
+        'Field 13 reads R-T. Herring. The chart’s proposed father, Rufus King Herring I, has different initials. This relationship and the resulting cousin links remain unresolved.',
+      nextLookups: ['Check Troy’s original marriage return and the Sampson County estate of Rufus King Herring for a named son Troy.'],
       sources: [
         { label: 'North Carolina Certificate of Death — Troy Isaiah Herring (Oct. 22, 1935)', url: 'https://www.ancestry.com/' },
         { label: 'FamilySearch — Sampson County, NC Census & Vital Records', url: 'https://www.familysearch.org/' }
@@ -1553,19 +1688,14 @@
       deathPlace: 'Marion, South Carolina',
       branch: 'bryant',
       generation: 5,
-      status: 'verified',
-      tagline: 'Practicing attorney of the Marion County Bar, cited in Sellers’ 1902 History & Clinton Masonic Lodge delegate',
+      status: 'strong-lead',
+      tagline: 'Marion County household and a possible link to attorney F. D. Bryant',
       summary:
-        'Son of Stephen D. Bryant and Martha Price of Marion County, South Carolina. Built a prominent legal career as a practicing attorney of the Marion County Bar — documented in W. W. Sellers’ classic 1902 History of Marion County, South Carolina and in contemporary Horry Herald reports — served as a delegate of the Clinton Masonic Lodge, married Mary Glenn Morse (1880 Marion Census), and was laid to rest in Marion’s historic Old Town Cemetery following his death on July 17, 1911.',
+        'Sellers cites an attorney named F. D. Bryant. The number of generations separating the attorney from Stephen is uncertain.',
       tidbits: [
         {
-          title: 'Attorney of the Marion County Bar (Sellers 1902 & Horry Herald)',
-          text: 'Documented as an active member of the Marion County legal bar in W. W. Sellers’ foundational 1902 A History of Marion County, South Carolina and regional newspaper coverage in the Horry Herald.',
-          confidence: 'verified'
-        },
-        {
-          title: 'Clinton Masonic Lodge Delegate & Old Town Cemetery Burial',
-          text: 'Represented the local Clinton Masonic Lodge as a delegate and was buried in Marion’s Old Town Cemetery after dying July 17, 1911.',
+          title: '1880 Marion Household & Sellers’ 1902 History Citation',
+          text: 'The June 7, 1880 Marion census (p. 13, lines 28–30) enumerates lawyer Ferd. D. Bryant (31), M. Glennie (19, born N.C., mother born Washington, D.C.), and infant Fred Morse (6/12), though the relationship column is blank. W. W. Sellers’ 1902 History of Marion County (p. 198) cites "F. D. Bryant, Esq., of the Marion bar" while explicitly qualifying his account of the Bryant family.',
           confidence: 'verified'
         }
       ],
@@ -1577,7 +1707,7 @@
           year: 1902,
           type: 'vital',
           citation: 'W. W. Sellers, A History of Marion County, South Carolina (1902), pp. 198–199 (FamilySearch)',
-          notes: 'Primary published county history documenting three consecutive generations: Constable William H. Bryant, son Stephen D. Bryant, and grandson attorney Ferdinand Davis Bryant of the Marion Bar.'
+          notes: 'Secondary account on p. 198. Sellers first gives alternatives for Stephen’s relationship to F. D., later calls him father and expressly qualifies the family account.'
         },
         {
           file: 'sources/ferdinand-bryant-1880-census.jpg',
@@ -1586,7 +1716,7 @@
           year: 1880,
           type: 'census',
           citation: '1880 U.S. Federal Census, Marion County, South Carolina (NARA)',
-          notes: 'Enumerates attorney Ferdinand D. Bryant and wife Mary Glenn (Morse) Bryant in Marion, SC with infant Frederick Morse Bryant (I).'
+          notes: 'The infant’s age suggests late 1879. The schedule lists three people together without specifying relationships.'
         },
         {
           file: 'sources/fred-bryant-i-1900-census.jpg',
@@ -1595,11 +1725,11 @@
           year: 1900,
           type: 'census',
           citation: '1900 U.S. Federal Census, Marion, Marion County, South Carolina (NARA)',
-          notes: 'Marion, SC household records anchoring Ferdinand’s son Frederick Morse Bryant (I) at the turn of the century.'
+          notes: 'Line 2 gives November 1879 and age 20. No marriage date appears.'
         }
       ],
       chartNotes:
-        'Legal career, 1880 Marion Census, Sellers’ 1902 History (pp. 198–199), parents (Stephen D. Bryant & Martha Price), spouse (Mary Glenn Morse), and Old Town Cemetery burial are verified in South Carolina records.',
+        'Match the census household to the attorney through estate, marriage or bar records.',
       nextLookups: [
         'Inspect Ferdinand Davis Bryant’s July 1911 Marion Star / Horry Herald obituary and Marion County estate packet.'
       ],
@@ -1619,35 +1749,35 @@
       dates: 'Apr. 17, 1861 – Feb. 5, 1948',
       birthYear: 1861,
       deathYear: 1948,
-      birthPlace: 'Louisburg, Franklin County, NC',
+      birthPlace: 'North Carolina (town uncertain)',
       deathPlace: 'Clio, Marlboro County, SC',
       branch: 'bryant',
       generation: 5,
-      status: 'verified',
-      tagline: 'Daughter of Thomas Morse & Mary Zimmerman; origin of the four-generation "Morse" middle name',
+      status: 'strong-lead',
+      tagline: 'Mary Glenn Foxworth in the 1948 South Carolina death return',
       summary:
-        'Born April 17, 1861 in Louisburg, Franklin County, North Carolina, proven daughter of Thomas Morse and Mary Zimmerman (1948 SC Death Certificate; enumerated age 8 as "Glendora Moss" in Horry County, SC in 1870). Married Marion County Bar attorney Ferdinand Davis Bryant, gave her maiden surname to son Frederick Morse Bryant (I) (launching the family’s four-generation "Morse" naming line), later married second husband William S. Foxworth, and passed away February 5, 1948 at age 86 in Clio, Marlboro County, South Carolina.',
+        'The record gives April 17, 1861 and a February 5, 1948 death in Clio. It names William S. Foxworth. The town of birth and parental surnames are faint.',
       tidbits: [
         {
-          title: 'Proven Parents (Thomas Morse & Mary Zimmerman) & Exact 1861–1948 Dates',
-          text: 'Her February 5, 1948 South Carolina Certificate of Death (Clio, Marlboro County, SC; under 2nd married name Foxworth) proves her exact April 17, 1861 Louisburg, NC birth, 2nd marriage to William S. Foxworth, and parents Thomas Morse and Mary Zimmerman.',
+          title: '1948 SC Death Certificate ("Mrs. Mary Glenn Foxworth") & 1880 Marion Census',
+          text: 'South Carolina State File 02032 (Clio, Marlboro Co., Feb. 5, 1948) records Mrs. Mary Glenn Foxworth, widow of William S. Foxworth, age 86y 9m 18d (b. Apr. 17, 1861, N.C.), with faint parental surnames reading Thomas Mor[se?] and Mary [Zimmerman?]. On the 1880 Marion census (p. 13, line 29), M. Glennie (19) lists her mother’s birthplace as Washington, D.C.',
           confidence: 'verified'
         },
         {
-          title: 'Origin of the 4-Generation "Morse" Middle Name',
-          text: 'Bestowed her maiden name onto son Frederick Morse Bryant (I), creating the distinctive sequential naming chain (Frederic Morse Bryant I → Jr. → III → IV) bridging Marion, SC to Towson, MD.',
-          confidence: 'verified'
+          title: '1870 Horry County Candidate ("Glendora Moss, 8")',
+          text: 'The 1870 Bayboro Township, Horry County census lists North Carolina-born siblings Charles (12), Henry (10), and Glendora Moss (8) in William and Mary E. Privett’s household; a marriage or estate record is needed to prove whether Glendora Moss is Mary Glenn Morse.',
+          confidence: 'strong-lead'
         }
       ],
       documents: [
         {
           file: 'sources/mary-morse-1870-census.jpg',
           thumb: 'sources/thumbs/mary-morse-1870-census.jpg',
-          title: 'Mary Glenn Morse (Glendora Moss, age 8) — 1870 U.S. Census (Horry, SC)',
+          title: 'Glendora Moss, 8 — possible match, Horry County 1870',
           year: 1870,
           type: 'census',
           citation: '1870 U.S. Federal Census, Horry County, South Carolina (NARA)',
-          notes: 'Childhood enumeration (age 8, indexed as "Glendora Moss") in Horry County, SC.'
+          notes: 'The connection to Mary Glenn Morse is unproved.'
         },
         {
           file: 'sources/ferdinand-bryant-1880-census.jpg',
@@ -1656,7 +1786,7 @@
           year: 1880,
           type: 'census',
           citation: '1880 U.S. Federal Census, Marion County, South Carolina (NARA)',
-          notes: 'Enumerated in Marion, SC with husband Ferdinand Davis Bryant and infant Frederick Morse Bryant (I).'
+          notes: 'The infant’s age suggests late 1879. The schedule lists three people together without specifying relationships.'
         },
         {
           file: 'sources/mary-morse-bryant-1948-sc-death-cert.jpg',
@@ -1665,11 +1795,11 @@
           year: 1948,
           type: 'death',
           citation: 'South Carolina, Death Records, 1821–1972 — Clio, Marlboro County (Feb. 5, 1948)',
-          notes: 'Proves Apr. 17, 1861 Louisburg, NC birth, Feb. 5, 1948 Clio, SC death, 2nd husband William S. Foxworth, and parents Thomas Morse & Mary Zimmerman.'
+          notes: 'Certificate in the name Mary Glenn Foxworth. The birthplace and parents’ surnames are difficult to read. Earlier marriages require separate records.'
         }
       ],
       chartNotes:
-        'Exact dates (Apr. 17, 1861 – Feb. 5, 1948), Louisburg NC birthplace, 2nd husband William S. Foxworth, and parents Thomas Morse & Mary Zimmerman all proven by her 1948 SC Certificate of Death.',
+        'Verify the proposed identification of Glendora Moss on the 1870 schedule with a marriage or probate record before extending the Morse line.',
       nextLookups: [
         'Trace parents Thomas Morse and Mary Zimmerman in 1850–1860 Franklin County, NC records.'
       ],
@@ -1686,27 +1816,17 @@
       birthPlace: 'South Carolina',
       branch: 'bryant',
       generation: 5,
-      status: 'verified',
-      tagline: 'South Carolina patriarch & proven father of Lillie Stokes (McMillan) Bryant',
-      summary:
-        'South Carolina native documented in both the 1880 Marion County Census (with wife Addie and 3-year-old daughter Lillie Stokes) and Lillie Stokes (McMillan) Bryant’s June 27, 1967 South Carolina Certificate of Death as Major Sidney E. McMillan, husband of Adelaide "Addie" Sherwood.',
+      status: 'strong-lead',
+      tagline: 'Parent named in Lillie McMillan Bryant’s death record',
+      summary: 'Lillie’s 1967 death record names Major Sidney McMillan and Adelaide Sherwood. The newspaper uses the spelling Adeladia.',
       tidbits: [
         {
-          title: 'Proven via 1880 Marion Census & 1967 SC Death Certificate',
-          text: 'Daughter Lillie Stokes Bryant’s 1967 Marion County death certificate explicitly names her father as Major Sidney E. McMillan (b. SC), corroborated by the 1880 Marion County Census.',
+          title: 'Named Father on Daughter Lillie’s 1967 SC Death Certificate & Obituary',
+          text: 'Both Lillie McMillan Bryant’s June 27, 1967 South Carolina death certificate and her June 28, 1967 Florence Morning News obituary identify her father as Major Sidney McMillan of Marion County (Page 4 of the 1880 Rowell Township census is still needed above the saved Page 5 continuation).',
           confidence: 'verified'
         }
       ],
       documents: [
-        {
-          file: 'sources/lillie-mcmillan-1880-census.jpg',
-          thumb: 'sources/thumbs/lillie-mcmillan-1880-census.jpg',
-          title: 'Sidney E. & Addie McMillan with Lillie Stokes (3) — 1880 Census (Marion, SC)',
-          year: 1880,
-          type: 'census',
-          citation: '1880 U.S. Federal Census, Marion County, South Carolina (NARA)',
-          notes: 'Head of household in Marion County, SC with wife Addie and 3-year-old daughter Lillie Stokes McMillan.'
-        },
         {
           file: 'sources/lillie-bryant-1967-sc-death-cert.jpg',
           thumb: 'sources/thumbs/lillie-bryant-1967-sc-death-cert.jpg',
@@ -1714,11 +1834,10 @@
           year: 1967,
           type: 'death',
           citation: 'South Carolina, Death Records, 1821–1972 — Marion County (June 27, 1967)',
-          notes: 'Names father Major Sidney E. McMillan (born South Carolina) and mother Adelaide Sherwood (born North Carolina).'
+          notes: 'The certificate gives Major Sidney McMillan and Adelaide Sherwood. No parental birthplaces appear.'
         }
       ],
-      chartNotes:
-        'Newly added Gen 5 father of Lillie Stokes McMillan Bryant, verified via 1880 Marion Census and 1967 SC Death Certificate.',
+      chartNotes: 'The 1880 continuation page omits both parents’ names. A marriage record and the preceding census page are needed.',
       nextLookups: [
         'Pull Major Sidney E. McMillan’s Marion County vital dates, estate records, and Civil War/militia service record.'
       ],
@@ -1736,26 +1855,25 @@
       birthPlace: 'North Carolina',
       branch: 'bryant',
       generation: 5,
-      status: 'verified',
-      tagline: 'North Carolina native, mother of Lillie Stokes McMillan & namesake of KIA grandson Capt. Ralph Sherwood Bryant',
-      summary:
-        'North Carolina native known as "Addie," married to Major Sidney E. McMillan in Marion County, South Carolina (1880 Census) and proven mother of Lillie Stokes (McMillan) Bryant via Lillie’s 1967 South Carolina Certificate of Death. Her maiden surname "Sherwood" was passed down to her grandson, WWII B-24 commander Capt. Ralph Sherwood Bryant (KIA over Berlin, 1944).',
+      status: 'strong-lead',
+      tagline: 'Parent named in Lillie McMillan Bryant’s death record',
+      summary: 'Lillie’s 1967 death record names Major Sidney McMillan and Adelaide Sherwood. The newspaper uses the spelling Adeladia.',
       tidbits: [
         {
-          title: 'Namesake of Capt. Ralph Sherwood Bryant (KIA 1944)',
-          text: 'Her 1967 verification as Adelaide Sherwood explains why daughter Lillie gave grandson Ralph Sherwood Bryant — the Wofford ’37 scholar and Silver Star B-24 pilot lost over Berlin — the middle name "Sherwood."',
+          title: 'Named on Lillie’s 1967 Certificate & Enumerated at Age 90 in 1930 Marion Census',
+          text: 'Daughter Lillie’s 1967 death certificate gives Adelaide Sherwood as her mother (matching the middle name of grandson Capt. Ralph Sherwood Bryant). Line 23 of Lillie’s 1930 Marion census page lists widowed mother-in-law Adelaide McMillan, age 90, in the Miles household (born N.C.; father born N.Y., mother born N.J.).',
           confidence: 'verified'
         }
       ],
       documents: [
         {
-          file: 'sources/lillie-mcmillan-1880-census.jpg',
-          thumb: 'sources/thumbs/lillie-mcmillan-1880-census.jpg',
-          title: 'Sidney E. & Addie McMillan with Lillie Stokes (3) — 1880 Census (Marion, SC)',
-          year: 1880,
+          file: 'sources/lillie-bryant-1930-census.jpg',
+          thumb: 'sources/thumbs/lillie-bryant-1930-census.jpg',
+          title: 'Lillie Stokes Bryant — 1930 U.S. Census (Marion, SC)',
+          year: 1930,
           type: 'census',
-          citation: '1880 U.S. Federal Census, Marion County, South Carolina (NARA)',
-          notes: 'Enumerated as Addie McMillan in Marion County, SC with husband Sidney E. and daughter Lillie Stokes (3).'
+          citation: '1930 U.S. Federal Census, Marion, Marion County, South Carolina (NARA)',
+          notes: 'Adelaide appears in a separate household on the same page.'
         },
         {
           file: 'sources/lillie-bryant-1967-sc-death-cert.jpg',
@@ -1764,11 +1882,10 @@
           year: 1967,
           type: 'death',
           citation: 'South Carolina, Death Records, 1821–1972 — Marion County (June 27, 1967)',
-          notes: 'Names mother Adelaide Sherwood (born North Carolina).'
+          notes: 'The certificate gives Major Sidney McMillan and Adelaide Sherwood. No parental birthplaces appear.'
         }
       ],
-      chartNotes:
-        'Newly added Gen 5 mother of Lillie Stokes McMillan Bryant, verified via 1880 Marion Census and 1967 SC Death Certificate.',
+      chartNotes: 'The 1880 continuation page omits both parents’ names. A marriage record and the preceding census page are needed.',
       nextLookups: [
         'Trace Adelaide Sherwood’s North Carolina birth and parents in 1850–1870 NC census records.'
       ],
@@ -1784,14 +1901,13 @@
       birthPlace: 'Sampson County, NC',
       branch: 'herring',
       generation: 5,
-      status: 'verified',
-      tagline: 'Clinton, NC patriarch (m. Sarah Caroline Boykin, Oct. 5, 1865) & proven father of Adrian Herring',
-      summary:
-        'Sampson County, North Carolina resident who married Sarah Caroline Boykin on October 5, 1865. Proven by the 1880 Clinton, Sampson County Federal Census as the father of 4-year-old Adrian Herring (1876–1907), resolving the long-standing open gap on Odie Boone Herring’s paternal grandfather.',
+      status: 'strong-lead',
+      tagline: 'Adult in Adrian Herring’s 1880 household',
+      summary: 'The 1880 schedule names O. L. Herring, his wife Caroline and a son Adrian aged four. Both adults were recorded as 41 and born in North Carolina.',
       tidbits: [
         {
-          title: 'Resolves Adrian Herring’s Separate Sampson County Branch',
-          text: 'The 1880 Clinton Census proves Adrian Herring descended from Owen Lafayette Herring and Sarah Caroline Boykin — establishing a parallel Sampson County Herring branch distinct from Pvt. Joseph "Boon" Herring.',
+          title: '1880 Clinton Township Household Anchors Adrian’s Parallel Herring Line',
+          text: 'The 1880 Clinton Township, Sampson County census (lines 33–41) records farmer O. L. Herring (41, born N.C.) with wife Caroline (41) and four-year-old son Adrian — separating Adrian’s paternal branch from Joseph Boon Herring’s household (expanded given names await a marriage return).',
           confidence: 'verified'
         }
       ],
@@ -1799,15 +1915,14 @@
         {
           file: 'sources/adrian-herring-1880-census.jpg',
           thumb: 'sources/thumbs/adrian-herring-1880-census.jpg',
-          title: 'Owen L. & Caroline Herring with Adrian (4) — 1880 Census (Clinton, NC)',
+          title: 'O. L. Herring, Caroline and Adrian — 1880 Clinton Township',
           year: 1880,
           type: 'census',
           citation: '1880 U.S. Federal Census, Clinton, Sampson County, North Carolina (NARA)',
-          notes: 'Enumerates Owen L. and Caroline Herring in Clinton, NC with 4-year-old son Adrian Herring.'
+          notes: 'The schedule gives the father’s initials and the mother’s first name. It does not supply her maiden surname.'
         }
       ],
-      chartNotes:
-        'Newly added Gen 5 father of Adrian Herring (1876–1907), proven by the 1880 Clinton, NC Census and Oct. 5, 1865 marriage to Sarah Caroline Boykin.',
+      chartNotes: 'The expanded names and Caroline’s maiden surname require a marriage return or other independent record.',
       nextLookups: [
         'Trace Owen Lafayette Herring’s exact birth/death dates and earlier Sampson County Herring ancestry in 1850–1870 censuses.'
       ],
@@ -1825,14 +1940,13 @@
       birthPlace: 'Sampson County, NC',
       branch: 'herring',
       generation: 5,
-      status: 'verified',
-      tagline: 'Married Owen Lafayette Herring (Oct. 5, 1865) & proven mother of Adrian Herring',
-      summary:
-        'Married Owen Lafayette Herring on October 5, 1865 in Sampson County, North Carolina and enumerated as "Caroline Herring" alongside 4-year-old son Adrian Herring in the 1880 Clinton, NC Federal Census — bringing the historic Sampson County Boykin family into the Herring tree.',
+      status: 'strong-lead',
+      tagline: 'Adult in Adrian Herring’s 1880 household',
+      summary: 'The 1880 schedule names O. L. Herring, his wife Caroline and a son Adrian aged four. Both adults were recorded as 41 and born in North Carolina.',
       tidbits: [
         {
-          title: 'Introduces the Sampson County Boykin Line',
-          text: 'Verified via her October 5, 1865 marriage to Owen Lafayette Herring and the 1880 Clinton Census as the mother of Adrian Herring (1876–1907).',
+          title: '1880 Clinton Township Enumeration With O. L. & Adrian Herring',
+          text: 'Recorded as Caroline (41, born N.C.) alongside husband O. L. Herring and son Adrian (4) in the 1880 Clinton Township census; her maiden surname Boykin and 1865 marriage date await an original Sampson County marriage return.',
           confidence: 'verified'
         }
       ],
@@ -1840,15 +1954,14 @@
         {
           file: 'sources/adrian-herring-1880-census.jpg',
           thumb: 'sources/thumbs/adrian-herring-1880-census.jpg',
-          title: 'Owen L. & Caroline Herring with Adrian (4) — 1880 Census (Clinton, NC)',
+          title: 'O. L. Herring, Caroline and Adrian — 1880 Clinton Township',
           year: 1880,
           type: 'census',
           citation: '1880 U.S. Federal Census, Clinton, Sampson County, North Carolina (NARA)',
-          notes: 'Enumerated as Caroline Herring in Clinton, NC with husband Owen L. and son Adrian (4).'
+          notes: 'The schedule gives the father’s initials and the mother’s first name. It does not supply her maiden surname.'
         }
       ],
-      chartNotes:
-        'Newly added Gen 5 mother of Adrian Herring (1876–1907), proven by the 1880 Clinton, NC Census.',
+      chartNotes: 'The expanded names and Caroline’s maiden surname require a marriage return or other independent record.',
       nextLookups: [
         'Trace Sarah Caroline Boykin’s Sampson County Boykin parents and death record.'
       ],
@@ -1861,40 +1974,53 @@
       id: 'joseph-boon-herring',
       name: 'Pvt. Joseph "Boon" Herring',
       nicknames: ['Boon', 'J. B. Hering'],
-      dates: 'Mar. 30, 1843 – July 17, 1922',
-      birthYear: 1843,
+      dates: 'Mar. 30, 1844? – July 17, 1922',
+      birthYear: 1844,
       deathYear: 1922,
       birthPlace: 'Sampson County, NC',
-      deathPlace: 'Sampson County, North Carolina',
+      deathPlace: 'Roseboro, Sampson County, North Carolina',
       branch: 'herring',
       generation: 5,
-      status: 'verified',
-      tagline: 'Co. F, 20th NC Infantry veteran (6 ft. 1½ in.) wounded at Gaines’ Mill & Gettysburg ("G. S. Heel") and twice captured (Davids Island, Point Lookout & 10 mos. at Elmira POW camp)',
+      status: 'conflict',
+      tagline: 'Holmes Riflemen farmer listed at Gettysburg and released at Elmira in 1865',
       summary:
-        'Born March 30, 1843 in Sampson County, North Carolina to Joseph Herring and centenarian Elizabeth Ann McPhail. His full Fold3 Compiled Military Service Record (CMSR) traces his remarkable Civil War odyssey: enrolled at age 18 on May 9, 1861 in Clinton ("Holmes Riflemen" → Co. F, 20th NC Infantry, signing "J. B. Hering"; mustered June 26, 1861 at Fort Johnson), wounded at Gaines’ Mill (June 27, 1862), shot in the heel ("G. S. Heel") and captured at Gettysburg (July 5, 1863 → De Camp General Hospital, Davids Island, NY Harbor; exchanged Sept. 16, 1863), and captured a second time at Spotsylvania Court House (May 12, 1864 → Point Lookout, MD → survived 10 months at notorious Elmira, NY POW camp before signing his Oath of Allegiance on June 23, 1865: 6 ft. 1½ in., dark hair, hazel eyes). Returned home to marry Emily Jane Underwood (Feb. 25, 1869), raise nine children, and live to age 79.',
+        'The death certificate for Joseph Boon Herring names Joseph Herring and Elizabeth McPhail as his parents, Emily Jane Herring as his wife and Mrs. Myrtle Herring as informant. It gives a March 30, 1844 birth and a July 17, 1922 death. Joseph B. Herring enrolled May 9, 1861 in Clinton and mustered June 18 at Fort Johnson. The roll dated June 26 gives a height of 5 feet 10 inches. The later Elmira card records 6 feet 1½ inches.',
       tidbits: [
         {
-          title: 'Fold3 CMSR: Holmes Riflemen (1861), Gaines’ Mill (1862) & "G. S. Heel" at Gettysburg (1863)',
-          text: 'Enrolled May 9, 1861 at Clinton in the "Holmes Riflemen" (Co. F, 20th NC Infantry, signing his muster roll "J. B. Hering" at Fort Johnson on June 26, 1861). Wounded at Gaines’ Mill (June 27, 1862), he was shot in the heel ("G. S. Heel") and captured at Gettysburg on July 5, 1863, treated as a POW at De Camp General Hospital on Davids Island in New York Harbor, and exchanged September 16, 1863.',
+          title: 'Three Saved CMSR Cards: Holmes Riflemen (1861), Gettysburg Heel Wound (1863) & Elmira Oath (1865)',
+          text: 'His saved NARA service cards record enrollment May 9, 1861 at Clinton (mustered June 18 at Fort Johnson, Co. F, 20th N.C. Inf., age 18, 5 ft. 10 in., oath copied as "J. B. Hering"), a Gettysburg hospital register entry for "Boone Herring" with "G. S. Heel" (sent to Gen. Hosp. July 18), and an Elmira, N.Y. Oath of Allegiance release on June 23, 1865 (signed by mark, Warsaw residence, florid complexion, dark hair, hazel eyes, 6 ft. 1½ in.). Remaining CMSR cards are needed to confirm intermediate battles and prison transfers.',
           confidence: 'verified'
         },
         {
-          title: 'Spotsylvania Capture & Surviving 10 Months at Elmira Prison (6 ft. 1½ in., June 23, 1865 Oath)',
-          text: 'Rejoined the 20th NC only to be recaptured on May 12, 1864 at Spotsylvania Court House ("Bloody Angle"). Sent first to Point Lookout, Maryland and then transferred to Elmira, New York ("Helmira," where nearly a quarter of Confederate POWs perished), he survived 10 months of captivity and signed his Oath of Allegiance on June 23, 1865 — giving us a vivid physical portrait: 6 ft. 1½ in. tall, dark hair, and hazel eyes.',
+          title: '1922 NC Death Certificate & Birth-Year Conflict',
+          text: 'Sampson County Death Register No. 8 confirms death on July 17, 1922 in Roseboro (burial at McGee Church Cemetery), wife Emily Jane Herring, informant Mrs. Myrtle Herring, and parents Joseph Herring and Elizabeth McPhail — giving a March 30, 1844 birth (age 78) that conflicts by roughly a year with age 18 on the June 1861 muster roll.',
           confidence: 'verified'
         },
         {
-          title: 'Fact-Check: "Boon" Honors Isle of Wight Virginia Boons — Not Daniel Boone',
-          text: 'Family lore occasionally linked Joseph "Boon" Herring (and grandson Odie Boone Herring) to frontiersman Daniel Boone. Documentary genealogy disproves a Daniel Boone descent: the name actually honors great-grandmother Esther Boon (mother of Bathsheba Sessions Herring) of the separate colonial Boon family of Isle of Wight County, Virginia.',
-          confidence: 'verified'
-        },
-        {
-          title: 'Father of Nine Including Rosa Myrtle & Deems Nicholson Herring',
-          text: 'Married Emily Jane Underwood on February 25, 1869 and fathered nine children — including direct ancestor Rosa Myrtle Herring and son Deems Nicholson Herring (namesake of Maryland great-grandson Adrian "Bud" Deams Herring).',
-          confidence: 'verified'
+          title: 'Proposed "Boon" Naming Heritage (Not Daniel Boone)',
+          text: 'Genealogical tradition attributes his middle name "Boon" (later echoed in grandson Odie Boone Herring) to colonial Isle of Wight, Virginia Boon ancestry via Bathsheba Sessions rather than frontiersman Daniel Boone, pending primary proof of Sessions–Boon estates.',
+          confidence: 'strong-lead'
         }
       ],
       documents: [
+        {
+          file: 'sources/rosa-myrtle-herring-1966-nc-death-cert.jpg',
+          thumb: 'sources/thumbs/rosa-myrtle-herring-1966-nc-death-cert.jpg',
+          title: 'Rosa Myrtle Herring — 1966 NC Certificate of Death',
+          year: 1966,
+          type: 'death',
+          citation: 'North Carolina, Death Certificates, 1909–1976 — Sampson County (Dec. 11, 1966)',
+          notes: 'Filed under Myrtle H. Herring. The informant was Mrs. Janie Fisher. Her relationship is not specified here.'
+        },
+        {
+          file: 'sources/emily-underwood-herring-1925-nc-death-cert.jpg',
+          thumb: 'sources/thumbs/emily-underwood-herring-1925-nc-death-cert.jpg',
+          title: 'Emily Jane (Underwood) Herring — 1925 NC Certificate of Death',
+          year: 1925,
+          type: 'death',
+          citation: 'North Carolina, Death Certificates, 1909–1976 — Sampson County (Nov. 8, 1925)',
+          notes: 'Spouse J. B. Herring, parents Jacob Underwood and Mary Jane Parker. The physician’s entries help interpret the faint death date.'
+        },
         {
           file: 'sources/joseph-boon-herring-cmsr-p2-muster.jpg',
           thumb: 'sources/thumbs/joseph-boon-herring-cmsr-p2-muster.jpg',
@@ -1902,7 +2028,7 @@
           year: 1861,
           type: 'military',
           citation: 'NARA Compiled Military Service Records (CMSR), Co. F, 20th NC Infantry, Page 2 (Fold3)',
-          notes: 'Records May 9, 1861 enrollment in Clinton ("Holmes Riflemen") and June 26, 1861 muster roll at Fort Johnson signed "J. B. Hering."'
+          notes: 'Enrolled May 9 in Clinton, mustered June 18 at Fort Johnson. The roll is dated June 26. This is a copyist’s card.'
         },
         {
           file: 'sources/joseph-boon-herring-cmsr-p20-gettysburg.jpg',
@@ -1911,7 +2037,7 @@
           year: 1863,
           type: 'military',
           citation: 'NARA Compiled Military Service Records (CMSR), Co. F, 20th NC Infantry, Page 20 (Fold3)',
-          notes: 'Confirms gunshot wound to the heel ("G. S. Heel") and July 5, 1863 Gettysburg capture, followed by POW hospitalization at De Camp Hospital, Davids Island, NY Harbor (exchanged Sept. 16, 1863).'
+          notes: 'Filed as Boone Herring. The register card records a heel wound and transfer to a general hospital. Capture, destination and exchange details require other records.'
         },
         {
           file: 'sources/joseph-boon-herring-cmsr-p19-elmira-oath.jpg',
@@ -1920,7 +2046,7 @@
           year: 1865,
           type: 'military',
           citation: 'NARA Compiled Military Service Records (CMSR), Co. F, 20th NC Infantry, Page 19 (Fold3)',
-          notes: 'Oath of Allegiance signed June 23, 1865 after surviving 10 months at Elmira, NY POW camp (following May 12, 1864 Spotsylvania capture & Point Lookout); physical description: 6 ft. 1½ in., dark hair, hazel eyes.'
+          notes: 'The card records the oath and release on June 23. The entry date at Elmira is absent.'
         },
         {
           file: 'sources/joseph-boon-herring-1922-nc-death-cert.jpg',
@@ -1929,14 +2055,12 @@
           year: 1922,
           type: 'death',
           citation: 'North Carolina, Death Certificates, 1909–1976 — Sampson County (July 17, 1922)',
-          notes: 'Primary NC death certificate confirming July 17, 1922 passing in Sampson County, parents Joseph Herring & Elizabeth Ann McPhail, and burial at McGee UMC Cemetery.'
+          notes: 'Birth year 1844 and age 78 differ from the age of 18 on the 1861 muster card.'
         }
       ],
       chartNotes:
-        'Fully verified via Fold3 NARA Civil War CMSR (Co. F, 20th NC Infantry — May 9, 1861 Holmes Riflemen enrollment, Gaines’ Mill, July 5, 1863 Gettysburg "G. S. Heel" & Davids Island, May 12, 1864 Spotsylvania & 10-month Elmira POW survival, June 23, 1865 Oath), 1922 NC Death Certificate, and Sampson County lineage. Linked as parent ONLY of Rosa Myrtle Herring (NOT Adrian Herring).',
-      nextLookups: [
-        'Check North Carolina State Archives for any late-life Sampson County Confederate veteran pension application (1901–1922) filed by Joseph Boon or widow Emily Jane Herring.'
-      ],
+        'The 1922 certificate gives 1844 and age 78. The muster roll reports 18 in 1861, suggesting 1842 or 1843. The three service cards do not establish two captures, the route between prisons or the length of captivity.',
+      nextLookups: ['Compare the 1850 and 1860 Sampson County households with a birth or baptism entry. Obtain the remaining CMSR cards and Elmira prisoner register for admission and capture dates.'],
       sources: [
         { label: 'Fold3 / NARA Compiled Military Service Records (CMSR — Co. F, 20th NC Infantry, 1861–1865)', url: 'https://www.fold3.com/' },
         { label: 'North Carolina Troops, 1861–1865: A Roster (Vol. VI — 20th NC Infantry, Co. F)', url: 'https://www.ncdcr.gov/' },
@@ -1957,22 +2081,40 @@
       branch: 'herring',
       generation: 5,
       status: 'verified',
-      tagline: 'Mother of nine Sampson County children & bridge linking the Herrings to Sampson co-founder Thomas Thornton II',
+      tagline: 'Daughter of Jacob Underwood and Mary Jane Parker of Sampson County',
       summary:
-        'Born March 18, 1850 in Sampson County, North Carolina to Jacob Underwood and Mary Jane Parker. Married Civil War veteran Pvt. Joseph "Boon" Herring on February 25, 1869, raising nine children — among them direct ancestor Rosa Myrtle Herring and Deems Nicholson Herring — before passing away November 8, 1925 and being buried at McGee United Methodist Church Cemetery. Through her father’s Underwood and Thornton ancestry, Emily Jane connects Caroline Bryant to Thomas Thornton II, who sat beside Richard Herring on the 1784 founding commission of Sampson County.',
+        'Emily Jane Herring’s death certificate records a March 18, 1850 birth and names her husband as J. B. Herring. Myrtle H. Herring’s death certificate gives her mother’s maiden name as Emily Jane Underwood.',
       tidbits: [
         {
-          title: 'Mother of Nine & Buried at McGee UMC Cemetery',
-          text: 'Married Joseph Boon Herring on February 25, 1869; raised nine children including Rosa Myrtle Herring and Deems Nicholson Herring, and rests alongside her husband and parents at McGee UMC Cemetery in Sampson County.',
+          title: '1925 Sampson County Death Certificate Proves Parents & Burial',
+          text: 'Sampson County Register No. 30 (Honeycutt Township; informant D. M. Herring, Clinton) records Mrs. Emily Jane Herring, widow of J. B. Herring, age 75y 7m 20d (b. Mar. 18, 1850), parents Jacob Underwood and Mary Jane Parker, cause diabetes with diabetic gangrene in foot, and burial at McGee’s Cemetery.',
           confidence: 'verified'
         },
         {
-          title: 'Completes the "Double Founding" of Sampson County',
-          text: 'Her marriage to Joseph Boon Herring united descendants of TWO members of the seven-man 1784 commission that founded Sampson County — Joseph’s great-grandfather Richard Herring and Emily Jane’s great-great-grandfather Thomas Thornton II.',
+          title: 'Verified Mother of Rosa Myrtle Herring',
+          text: 'Confirmed as Emily Jane Underwood on daughter Myrtle H. Herring’s 1966 death certificate and as wife Emily Jane Herring on Joseph Boon Herring’s 1922 death certificate.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/rosa-myrtle-herring-1966-nc-death-cert.jpg',
+          thumb: 'sources/thumbs/rosa-myrtle-herring-1966-nc-death-cert.jpg',
+          title: 'Rosa Myrtle Herring — 1966 NC Certificate of Death',
+          year: 1966,
+          type: 'death',
+          citation: 'North Carolina, Death Certificates, 1909–1976 — Sampson County (Dec. 11, 1966)',
+          notes: 'Filed under Myrtle H. Herring. The informant was Mrs. Janie Fisher. Her relationship is not specified here.'
+        },
+        {
+          file: 'sources/joseph-boon-herring-1922-nc-death-cert.jpg',
+          thumb: 'sources/thumbs/joseph-boon-herring-1922-nc-death-cert.jpg',
+          title: 'Pvt. Joseph "Boon" Herring — 1922 NC Certificate of Death',
+          year: 1922,
+          type: 'death',
+          citation: 'North Carolina, Death Certificates, 1909–1976 — Sampson County (July 17, 1922)',
+          notes: 'Birth year 1844 and age 78 differ from the age of 18 on the 1861 muster card.'
+        },
         {
           file: 'sources/emily-underwood-herring-1925-nc-death-cert.jpg',
           thumb: 'sources/thumbs/emily-underwood-herring-1925-nc-death-cert.jpg',
@@ -1980,14 +2122,12 @@
           year: 1925,
           type: 'death',
           citation: 'North Carolina, Death Certificates, 1909–1976 — Sampson County (Nov. 8, 1925)',
-          notes: 'Primary NC death certificate confirming Mar. 18, 1850 – Nov. 8, 1925 dates, parents Jacob Underwood & Mary Jane Parker, and burial at McGee UMC Cemetery.'
+          notes: 'Spouse J. B. Herring, parents Jacob Underwood and Mary Jane Parker. The physician’s entries help interpret the faint death date.'
         }
       ],
       chartNotes:
-        'Verified daughter of Jacob Underwood & Mary Jane Parker via her Nov. 8, 1925 NC Certificate of Death (audit corrected older skipped-generation online snippets that jumped directly to Josiah Underwood).',
-      nextLookups: [
-        'Archive Emily Jane’s November 1925 NC death certificate confirming parents Jacob Underwood and Mary Jane Parker.'
-      ],
+        'The two death certificates support the link to Myrtle. Earlier Underwood and Thornton generations require separate probate records.',
+      nextLookups: ['Locate the Sampson County marriage register entry for Joseph B. Herring and Emily Jane Underwood, reportedly in 1869.'],
       sources: [
         { label: 'Find a Grave — McGee UMC Cemetery, Sampson County, NC (Emily Jane Underwood Herring)', url: 'https://www.findagrave.com/' },
         { label: 'FamilySearch — North Carolina Deaths (1925) & Sampson County Censuses', url: 'https://www.familysearch.org/' }
@@ -2004,27 +2144,20 @@
       deathPlace: 'Sampson County, North Carolina',
       branch: 'herring',
       generation: 5,
-      status: 'verified',
-      tagline: 'Younger brother of Pvt. Joseph Boon Herring & grandfather of Iwo Jima Medal of Honor hero Lt. Cmdr. Rufus Geddie Herring',
+      status: 'conflict',
+      tagline: 'Proposed father of Troy Herring in Sampson County',
       summary:
-        'Born in 1848 in Sampson County, North Carolina to Joseph Herring and Elizabeth Ann McPhail, five years younger than brother Pvt. Joseph "Boon" Herring. Father of Troy Isaiah Herring and paternal grandfather of WWII Medal of Honor hero Lt. Cmdr. Rufus Geddie Herring — establishing the exact collateral branch connecting Caroline Bryant and grandmother Mary Herring Bryant to Sampson County’s most decorated naval officer.',
+        'The chart tentatively places Rufus King Herring between Joseph Herring and Troy Herring. Troy’s death certificate gives different paternal initials.',
       tidbits: [
         {
-          title: 'Bridge to the Medal of Honor Branch',
-          text: 'As full younger brother of Pvt. Joseph "Boon" Herring, Rufus King Herring I is the grandfather of Lt. Cmdr. Rufus Geddie Herring (USS LCI(G)-449, Iwo Jima, Feb. 17, 1945) — who bore his grandfather’s first name.',
-          confidence: 'verified'
-        },
-        {
-          title: 'Named After U.S. Senator & Future Vice President William Rufus King',
-          text: 'His given name echoes Sampson County’s own famous political son, William Rufus DeVane King (1786–1853), longtime U.S. Senator and 13th Vice President of the United States.',
+          title: 'Proposed Collateral Bridge to Medal of Honor Branch (Unresolved)',
+          text: 'If confirmed as son of Joseph Herring and father of Troy Isaiah Herring, Rufus King Herring I would link Mary Herring Bryant to Iwo Jima Medal of Honor recipient Lt. Cmdr. Rufus Geddie Herring; however, Troy’s 1935 death certificate gives father "R-T. Herring," keeping this link provisional pending census and probate proof.',
           confidence: 'strong-lead'
         }
       ],
       chartNotes:
-        'Verified son of Joseph Herring & Elizabeth Ann McPhail and father of Troy Isaiah Herring.',
-      nextLookups: [
-        'Record Rufus King Herring I’s spouse and burial plot in Roseboro / Sampson County cemetery surveys.'
-      ],
+        'The certificate reads R-T. Herring. Establish the identities of both men through independent family records.',
+      nextLookups: ['Read the Sampson County probate files for Joseph Herring (1880) and Rufus Herring (around 1898) for named heirs.'],
       sources: [
         { label: 'FamilySearch — Sampson County, NC 1850–1880 Censuses (Joseph Herring Household)', url: 'https://www.familysearch.org/' },
         { label: 'Find a Grave — Sampson County, NC (Rufus King Herring)', url: 'https://www.findagrave.com/' }
@@ -2044,20 +2177,15 @@
       deathPlace: 'Marion County, South Carolina',
       branch: 'bryant',
       generation: 6,
-      status: 'verified',
-      tagline: 'Marion District planter, son of William H. Bryant & Rebecca Miller, and father of seven including attorney Ferdinand Davis Bryant',
+      status: 'strong-lead',
+      tagline: 'Possible father of F. D. Bryant of the Marion bar',
       summary:
-        'Born circa 1818 in Marion District, South Carolina to William H. Bryant and Rebecca Miller. Married Martha Price and raised seven children — including Marion County Bar attorney Ferdinand Davis Bryant — before passing away November 25, 1892 in Marion County.',
+        'Sellers alternately calls Stephen the father or grandfather and the father of attorney F. D. Bryant. The account describes more than one William and more than one Jesse.',
       tidbits: [
         {
-          title: 'Father of Seven in Antebellum & Reconstruction Marion County',
-          text: 'Headed a large Marion County household of seven children with wife Martha Price across the 1850–1880 federal censuses, educating son Ferdinand Davis Bryant for the South Carolina bar.',
-          confidence: 'verified'
-        },
-        {
-          title: 'Generation Audit Restored Father William H. Bryant',
-          text: 'Genealogical verification — corroborated by W. W. Sellers’ 1902 History of Marion County (pp. 198–199) — confirmed Stephen D. Bryant was the son of William H. Bryant (c. 1779–1860) and Rebecca Miller, correcting compressed online trees that skipped a generation straight back to Jesse Bryant.',
-          confidence: 'verified'
+          title: 'Qualified Citation in W. W. Sellers’ 1902 History of Marion County',
+          text: 'On page 198, Sellers first writes that Stephen Bryant "was the father or grand-father of F. D. Bryant, Esq., of the Marion bar," later calls him father, and expressly cautions that he is "not reasonably certain" of every particular — making Marion County probate and census verification essential.',
+          confidence: 'strong-lead'
         }
       ],
       documents: [
@@ -2068,11 +2196,11 @@
           year: 1902,
           type: 'vital',
           citation: 'W. W. Sellers, A History of Marion County, South Carolina (1902), pp. 198–199 (FamilySearch)',
-          notes: 'Documents Stephen D. Bryant directly between father William H. Bryant and attorney son Ferdinand Davis Bryant.'
+          notes: 'Secondary account on p. 198. Sellers first gives alternatives for Stephen’s relationship to F. D., later calls him father and expressly qualifies the family account.'
         }
       ],
       chartNotes:
-        'Marion County vital data, Sellers’ 1902 History (pp. 198–199), and parent link to William H. Bryant & Rebecca Miller are verified.',
+        'The Stephen-to-Ferdinand and William-to-Stephen links are provisional. Page 198 omits their middle initials.',
       nextLookups: [
         'Review Stephen D. Bryant’s 1892 Marion County estate administration and cemetery marker.'
       ],
@@ -2093,7 +2221,7 @@
       deathPlace: 'Marion County, South Carolina',
       branch: 'bryant',
       generation: 6,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Wife of Stephen D. Bryant & mother of seven in Marion County, South Carolina',
       summary:
         'Born circa 1820 in South Carolina, Martha Price married Stephen D. Bryant of Marion District, raised seven children including attorney Ferdinand Davis Bryant, and passed away in 1892 — the same year as her husband.',
@@ -2101,11 +2229,10 @@
         {
           title: 'Departed the Same Year as Husband Stephen D. Bryant (1892)',
           text: 'Shared roughly half a century of marriage with Stephen D. Bryant in Marion County before both died in 1892.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
-      chartNotes:
-        'Verified wife of Stephen D. Bryant in 1850–1880 Marion County, SC censuses.',
+      chartNotes: 'Treat this reconstruction as provisional. The saved documents do not establish both generations. Check the original wills, estate divisions and marriage entries for the named spouse and children before joining households.',
       nextLookups: [
         'Identify Martha Price’s parents among the early Marion District Price families in 1820–1840 SC records.'
       ],
@@ -2124,26 +2251,39 @@
       deathPlace: 'Sampson County, North Carolina',
       branch: 'herring',
       generation: 6,
-      status: 'verified',
-      tagline: 'Sampson County patriarch & shared ancestor uniting Mary Herring Bryant with Iwo Jima Medal of Honor hero Rufus Geddie Herring',
-      summary:
-        'Born October 19, 1802 in Sampson County, North Carolina to Jonathan Bruce Herring I and Bathsheba Sessions. Married centenarian Elizabeth Ann McPhail and fathered both Pvt. Joseph "Boon" Herring (Caroline Bryant’s direct line) and Rufus King Herring I (grandfather of WWII Medal of Honor recipient Lt. Cmdr. Rufus Geddie Herring), passing away March 9, 1880 at age 77.',
+      status: 'strong-lead',
+      tagline: 'Father named on Joseph Boon Herring’s certificate',
+      summary: 'The death certificate pairs Joseph Herring with Elizabeth McPhail. Elizabeth’s death notice names a husband Joseph. These sources do not list all of the couple’s children.',
       tidbits: [
         {
-          title: 'Common Ancestor of Mary Herring Bryant & MOH Hero Rufus Geddie Herring',
-          text: 'Father of both Pvt. Joseph "Boon" Herring (1843–1922) and Rufus King Herring I (1848–1898), making Joseph and wife Elizabeth Ann McPhail the exact shared great-great-grandparents linking grandmother Mary Herring Bryant to Iwo Jima Medal of Honor recipient Lt. Cmdr. Rufus Geddie Herring.',
-          confidence: 'verified'
-        },
-        {
-          title: 'Grandson of Revolutionary Arms-Maker Richard Herring',
-          text: 'Grew up along Sampson County’s Little Coharie River corridor established by his father Jonathan Bruce Herring I and grandfather Richard Herring (founder of the 1776 gun factory and 1784 county co-founder).',
+          title: 'Named Father of Joseph Boon Herring & Husband of Elizabeth McPhail',
+          text: 'Joseph Boon Herring’s 1922 North Carolina death certificate identifies his parents as Joseph Herring and Elizabeth McPhail, corroborated by Elizabeth’s October 16, 1913 Morning Star death notice naming husband Joseph Herring (earlier Sampson County probate records are needed to verify all 11 children).',
           confidence: 'verified'
         }
       ],
-      chartNotes:
-        'Fully verified Sampson County vital dates and dual-son lineage.',
+      chartNotes: 'The proposed son Rufus King and Joseph’s own parents require independent estate or marriage evidence.',
       nextLookups: [
         'Check Sampson County estate and deed records (1880) for Joseph Herring’s land divisions among his heirs.'
+      ],
+      documents: [
+        {
+          file: 'sources/elizabeth-mcphail-herring-1913-obit.jpg',
+          thumb: 'sources/thumbs/elizabeth-mcphail-herring-1913-obit.jpg',
+          title: 'Elizabeth Herring death notice — Oct. 16, 1913, Morning Star',
+          year: 1913,
+          type: 'newspaper',
+          citation: 'The Morning Star (Wilmington, NC), Oct. 16, 1913, p. 4 (Newspapers.com)',
+          notes: 'Reports September 3, 1811 and age 102. The Clarkton headline and Clinton dateline leave the death locality uncertain.'
+        },
+        {
+          file: 'sources/joseph-boon-herring-1922-nc-death-cert.jpg',
+          thumb: 'sources/thumbs/joseph-boon-herring-1922-nc-death-cert.jpg',
+          title: 'Pvt. Joseph "Boon" Herring — 1922 NC Certificate of Death',
+          year: 1922,
+          type: 'death',
+          citation: 'North Carolina, Death Certificates, 1909–1976 — Sampson County (July 17, 1922)',
+          notes: 'Birth year 1844 and age 78 differ from the age of 18 on the 1861 muster card.'
+        }
       ],
       sources: [
         { label: 'FamilySearch — Sampson County, NC 1850–1880 Censuses & Probate', url: 'https://www.familysearch.org/' },
@@ -2155,38 +2295,47 @@
       id: 'elizabeth-ann-mcphail',
       name: 'Elizabeth Ann (McPhail) Herring',
       maidenName: 'McPhail',
-      dates: 'Sept. 3, 1812 – Oct. 15, 1913',
-      birthYear: 1812,
+      dates: 'Sept. 3, 1811? – Oct. 15, 1913',
+      birthYear: 1811,
       deathYear: 1913,
-      birthPlace: 'Sampson County, NC',
-      deathPlace: 'Sampson County, North Carolina',
+      birthPlace: 'North Carolina (county disputed)',
+      deathPlace: 'North Carolina (locality uncertain)',
       branch: 'herring',
       generation: 6,
-      status: 'verified',
-      tagline: 'Born during the War of 1812 & lived to age 101 — centerpiece of the five-generation centenarian streak',
+      status: 'conflict',
+      tagline: 'Elizabeth Herring, age 98 in 1910 and reported as 102 in 1913',
       summary:
-        'Born September 3, 1812 in Sampson County, North Carolina to Scottish Highland descendant Duncan Campbell McPhail and near-centenarian Pheroba Warren. Married Joseph Herring, raised both Civil War soldier Pvt. Joseph "Boon" Herring and Rufus King Herring I, and lived 101 years and 42 days — from James Madison’s presidency to Woodrow Wilson’s — passing away October 15, 1913 as the centerpiece of a five-generation Sampson County longevity dynasty.',
+        'The Clinton dispatch of October 15 reports her death at the home of W. J. Butler, her son-in-law. It names Duncan McPhail as father and Joseph Herring as husband, and reports her birth on September 3, 1811 in Cumberland County.',
       tidbits: [
         {
-          title: 'Centerpiece of the 5-Generation Centenarian Streak',
-          text: 'At age 101 (Sept. 3, 1812 – Oct. 15, 1913), Elizabeth Ann anchors five unbroken generations of extraordinary Sampson County longevity: grandfather Isaiah Warren I (~99) → mother Pheroba Warren (~99) → Elizabeth Ann McPhail (101) → granddaughter Rosa Myrtle Herring (90) → great-granddaughters Janie Fisher (96) and Isoline Griffin (104)!',
+          title: 'Age 98 in the April 1910 Sampson County Census',
+          text: 'Line 5 of the 1910 Honeycutts Township census records widowed Elizabeth Herring at age 98 (11 children born, 6 living; father’s birthplace given as North Carolina) — consistent with a September 3, 1811 birth.',
           confidence: 'verified'
         },
         {
-          title: 'Lived From the War of 1812 to the Eve of World War I',
-          text: 'Born three months after Congress declared the War of 1812, she lived long enough to know her great-grandchildren Odie Boone, Janie, and Isoline Herring in Roseboro during the final year before World War I.',
+          title: 'Reported Age 102 in the October 16, 1913 Wilmington Morning Star',
+          text: 'An October 15 Clinton dispatch printed the next day reports her death at age 102 at son-in-law W. J. Butler’s home, naming father Duncan McPhail ("a native of Scotland"), husband Joseph Herring, and 7 of 11 children surviving — conflicting with the 1910 census on her father’s birthplace (Scotland vs. N.C.) and surviving child count (7 vs. 6), while pairing a Clarkton headline with a Clinton dateline.',
           confidence: 'verified'
         }
       ],
       documents: [
         {
+          file: 'sources/joseph-boon-herring-1922-nc-death-cert.jpg',
+          thumb: 'sources/thumbs/joseph-boon-herring-1922-nc-death-cert.jpg',
+          title: 'Pvt. Joseph "Boon" Herring — 1922 NC Certificate of Death',
+          year: 1922,
+          type: 'death',
+          citation: 'North Carolina, Death Certificates, 1909–1976 — Sampson County (July 17, 1922)',
+          notes: 'Birth year 1844 and age 78 differ from the age of 18 on the 1861 muster card.'
+        },
+        {
           file: 'sources/elizabeth-mcphail-herring-1913-obit.jpg',
           thumb: 'sources/thumbs/elizabeth-mcphail-herring-1913-obit.jpg',
-          title: 'Elizabeth Ann (McPhail) Herring — Oct. 16, 1913 Wilmington Morning Star (\'Age of 102\')',
+          title: 'Elizabeth Herring death notice — Oct. 16, 1913, Morning Star',
           year: 1913,
           type: 'newspaper',
           citation: 'The Morning Star (Wilmington, NC), Oct. 16, 1913, p. 4 (Newspapers.com)',
-          notes: 'Published the day after her Oct. 15, 1913 passing under the headline "AT THE AGE OF 102" (in her 102nd year / age 101), celebrating Sampson County’s venerable centenarian matriarch.'
+          notes: 'Reports September 3, 1811 and age 102. The Clarkton headline and Clinton dateline leave the death locality uncertain.'
         },
         {
           file: 'sources/elizabeth-mcphail-herring-1910-census.jpg',
@@ -2195,17 +2344,15 @@
           year: 1910,
           type: 'census',
           citation: '1910 U.S. Federal Census, Sampson County, North Carolina (NARA)',
-          notes: 'Documents centenarian matriarch Elizabeth Ann (McPhail) Herring at age 98 in Sampson County, NC, three years before her 1913 passing at age 101.'
+          notes: 'Line 5, after several Butler entries. Age 98 in April is consistent with the September 1811 birth reported in the death notice.'
         }
       ],
       chartNotes:
-        'Fully verified dates (Sept. 3, 1812 – Oct. 15, 1913; age 101 / 102nd year), 1910 Census scan at age 98, Oct. 16, 1913 Wilmington Morning Star obituary ("AT THE AGE OF 102"), and McPhail–Warren parentage.',
-      nextLookups: [
-        'Archive any surviving 1913 Sampson County / Clinton newspaper tribute alongside the Wilmington Morning Star notice.'
-      ],
+        'Age 98 in April 1910 fits a birth in 1811. The census gives North Carolina for her father’s birthplace, the notice Scotland, and Joseph Boon’s death certificate Sampson County for his mother’s birthplace. The notice names no mother.',
+      nextLookups: ['Obtain a contemporary birth or family Bible entry and the original 1913 death return. Check the Butler household on the previous 1910 census sheet.'],
       sources: [
-        { label: 'Wilmington Morning Star — "AT THE AGE OF 102" (Oct. 16, 1913, p. 4)', url: 'https://www.newspapers.com/' },
-        { label: 'Find a Grave — Sampson County, NC (Elizabeth Ann McPhail Herring, 1812–1913)', url: 'https://www.findagrave.com/' },
+        { label: 'Wilmington Morning Star — Elizabeth Herring death notice (Oct. 16, 1913, p. 4)', url: 'https://www.newspapers.com/' },
+        { label: 'Find a Grave — Sampson County, NC (Elizabeth Ann McPhail Herring, died 1913)', url: 'https://www.findagrave.com/' },
         { label: 'FamilySearch — North Carolina Vital & Census Records (1850–1910)', url: 'https://www.familysearch.org/' }
       ]
     },
@@ -2220,7 +2367,7 @@
       deathPlace: 'Sampson County, North Carolina',
       branch: 'herring',
       generation: 6,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Sampson County planter buried at McGee UMC Cemetery & verified father of Emily Jane Underwood',
       summary:
         'Born circa 1817 in Sampson County, North Carolina to Josiah Underwood and Sabra Royal. Married Mary Jane Parker and fathered Emily Jane (Underwood) Herring; died November 27, 1896 and rests at McGee United Methodist Church Cemetery alongside his wife and daughter.',
@@ -2228,18 +2375,28 @@
         {
           title: 'Genealogical Audit Restored Skipped Generation',
           text: 'Careful cemetery and census verification confirmed Jacob Underwood (c. 1817–1896) and Mary Jane Parker as the true parents of Emily Jane Underwood (1850–1925), correcting compressed online snippets that skipped straight to grandfather Josiah Underwood.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Buried at McGee UMC Cemetery',
           text: 'Interred at McGee United Methodist Church Cemetery in Sampson County, anchoring the multi-generational Underwood–Herring family burial ground.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
-      chartNotes:
-        'Verified father of Emily Jane Underwood and son of Josiah Underwood & Sabra Royal.',
+      chartNotes: 'Treat this reconstruction as provisional. The saved documents do not establish both generations. Check the original wills, estate divisions and marriage entries for the named spouse and children before joining households.',
       nextLookups: [
         'Transcribe full headstone inscription and 1896 estate settlement in Sampson County probate records.'
+      ],
+      documents: [
+        {
+          file: 'sources/emily-underwood-herring-1925-nc-death-cert.jpg',
+          thumb: 'sources/thumbs/emily-underwood-herring-1925-nc-death-cert.jpg',
+          title: 'Emily Jane (Underwood) Herring — 1925 NC Certificate of Death',
+          year: 1925,
+          type: 'death',
+          citation: 'North Carolina, Death Certificates, 1909–1976 — Sampson County (Nov. 8, 1925)',
+          notes: 'Spouse J. B. Herring, parents Jacob Underwood and Mary Jane Parker. The physician’s entries help interpret the faint death date.'
+        }
       ],
       sources: [
         { label: 'Find a Grave — McGee UMC Cemetery, Sampson County, NC (Jacob Underwood, d. 1896)', url: 'https://www.findagrave.com/' },
@@ -2258,7 +2415,7 @@
       deathPlace: 'Sampson County, North Carolina',
       branch: 'herring',
       generation: 6,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Wife of Jacob Underwood, mother of Emily Jane Underwood & buried at McGee UMC Cemetery',
       summary:
         'Born circa 1826 in Sampson County, North Carolina, Mary Jane Parker married Jacob Underwood and became mother of Emily Jane (Underwood) Herring. Passed away April 9, 1886 and is buried at McGee United Methodist Church Cemetery in Sampson County.',
@@ -2266,13 +2423,23 @@
         {
           title: 'McGee UMC Cemetery Family Cluster',
           text: 'Buried at McGee UMC Cemetery beside husband Jacob Underwood and daughter Emily Jane (Underwood) Herring, confirming the maternal link across generations.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
-      chartNotes:
-        'Verified wife of Jacob Underwood and mother of Emily Jane Underwood.',
+      chartNotes: 'Treat this reconstruction as provisional. The saved documents do not establish both generations. Check the original wills, estate divisions and marriage entries for the named spouse and children before joining households.',
       nextLookups: [
         'Identify Mary Jane Parker’s parents in pre-1850 Sampson County Parker family estates and deeds.'
+      ],
+      documents: [
+        {
+          file: 'sources/emily-underwood-herring-1925-nc-death-cert.jpg',
+          thumb: 'sources/thumbs/emily-underwood-herring-1925-nc-death-cert.jpg',
+          title: 'Emily Jane (Underwood) Herring — 1925 NC Certificate of Death',
+          year: 1925,
+          type: 'death',
+          citation: 'North Carolina, Death Certificates, 1909–1976 — Sampson County (Nov. 8, 1925)',
+          notes: 'Spouse J. B. Herring, parents Jacob Underwood and Mary Jane Parker. The physician’s entries help interpret the faint death date.'
+        }
       ],
       sources: [
         { label: 'Find a Grave — McGee UMC Cemetery, Sampson County, NC (Mary Jane Parker Underwood)', url: 'https://www.findagrave.com/' },
@@ -2293,25 +2460,15 @@
       deathPlace: 'Marion District, South Carolina',
       branch: 'bryant',
       generation: 7,
-      status: 'verified',
-      tagline: 'Marion District planter & Constable near Ebenezer Church (m. Rebecca Miller, 1802) — immortalized in Sellers’ 1902 History',
+      status: 'strong-lead',
+      tagline: 'Possible match to Constable William Bryant in Marion County',
       summary:
-        'Born circa 1779 in Marion District, South Carolina to Catfish Creek planter Jesse Bryant and Mourning "Nancy" Smith — named as son William in Jesse’s 1818 will (probated 1822). Married Rebecca Miller in 1802, served as a Marion District Constable immortalized in a classic cowpen-levy anecdote in W. W. Sellers’ 1902 History of Marion County (pp. 198–199), lived near Ebenezer Church, fathered Stephen D. Bryant, and lived until 1860.',
+        'Sellers describes a constable named William and a William who became a Baptist preacher.',
       tidbits: [
         {
-          title: 'Sellers’ 1902 Classic Anecdote: "I Levy Upon This Yearling in the Name of South Carolina!"',
-          text: 'W. W. Sellers’ A History of Marion County, South Carolina (1902, pp. 198–199) preserves a hilarious folk portrait of Constable William Bryant trying to seize property on a writ: chasing a spirited yearling calf around a cowpen while clinging to its tail, he shouted at the top of his lungs, "I levy upon this yearling in the name of the State of South Carolina!"',
-          confidence: 'verified'
-        },
-        {
-          title: 'Audit Restored Skipped Generation Between Jesse & Stephen D.',
-          text: 'Cross-checking Jesse Bryant’s 1818/1822 will, Sellers’ 1902 History, and Marion District census ages restored William H. Bryant (c. 1779–1860) and Rebecca Miller as the proper parents of Stephen D. Bryant (b. c. 1818), fixing online trees that collapsed two generations into one.',
-          confidence: 'verified'
-        },
-        {
-          title: 'Ebenezer Church Community & 1802 Marriage',
-          text: 'Married Rebecca Miller in 1802 and settled near Ebenezer Church in Marion District, South Carolina, living into his early eighties on the eve of the Civil War.',
-          confidence: 'verified'
+          title: 'Sellers’ 1902 Folklore: Constable William Bryant & the Bull Yearling Levy',
+          text: 'W. W. Sellers’ 1902 History of Marion County (p. 198) tells how "old man William Bryant," long a Marion constable, chased a bull yearling around a cowpen by its tail to lay a magistrate’s writ upon its back, declaring, "I levy upon this yearling in the name of the State of South Carolina!" — while cautioning that his Bryant family sketch was not certain in every particular.',
+          confidence: 'strong-lead'
         }
       ],
       documents: [
@@ -2322,11 +2479,11 @@
           year: 1902,
           type: 'vital',
           citation: 'W. W. Sellers, A History of Marion County, South Carolina (1902), pp. 198–199 (FamilySearch)',
-          notes: 'Recounts Constable William Bryant’s famous cowpen yearling-tail levy anecdote and traces his descendants Stephen D. Bryant and attorney Ferdinand Davis Bryant.'
+          notes: 'Secondary account on p. 198. Sellers first gives alternatives for Stephen’s relationship to F. D., later calls him father and expressly qualifies the family account.'
         }
       ],
       chartNotes:
-        'Marion District documentation (1818 will of Jesse Bryant, 1802 marriage, Ebenezer Church residence, Sellers’ 1902 History pp. 198–199) verified.',
+        'The constable’s identification as William H. and his relationships to Jesse and Stephen need independent evidence.',
       nextLookups: [
         'Pull William H. Bryant’s 1850/1860 Marion District Census entries and 1860 estate probate packet.'
       ],
@@ -2347,7 +2504,7 @@
       deathPlace: 'Marion District, South Carolina',
       branch: 'bryant',
       generation: 7,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Married William H. Bryant in 1802 & lived nearly six decades in Marion District, South Carolina',
       summary:
         'Born circa 1786, Rebecca Miller married William H. Bryant in 1802 in Marion District, South Carolina, lived with him near Ebenezer Church, mothered Stephen D. Bryant, and died in 1860.',
@@ -2355,11 +2512,10 @@
         {
           title: '58-Year Marion District Marriage (1802–1860)',
           text: 'Married William H. Bryant in 1802 at roughly age 16 and lived through nearly six decades of Pee Dee history before passing in 1860.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
-      chartNotes:
-        'Verified wife of William H. Bryant (m. 1802) in Marion District, SC.',
+      chartNotes: 'Treat this reconstruction as provisional. The saved documents do not establish both generations. Check the original wills, estate divisions and marriage entries for the named spouse and children before joining households.',
       nextLookups: [
         'Investigate early Marion District Miller wills and Ebenezer Church records for Rebecca’s parents.'
       ],
@@ -2378,7 +2534,7 @@
       deathPlace: 'Sampson County, North Carolina',
       branch: 'herring',
       generation: 7,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Little Coharie River farmer near Rattlesnake Branch & son of Revolutionary arms-maker Richard Herring',
       summary:
         'Born circa 1766 in old Duplin County (the portion carved out as Sampson County in 1784) to Revolutionary gun-factory founder Richard Herring and Sarah Meredith Andrews. Farmed the west side of the Little Coharie River near Rattlesnake Branch, married Bathsheba Sessions, fathered Joseph Herring, and passed away March 3, 1814.',
@@ -2386,16 +2542,15 @@
         {
           title: 'Little Coharie River & Rattlesnake Branch Homestead',
           text: 'Sampson County land records place Jonathan Bruce Herring I farming on the west side of the Little Coharie River near Rattlesnake Branch — the historic rural heartland where his descendants remained for over a century.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Son of Revolutionary Gunmaker & County Co-Founder Richard Herring',
           text: 'Came of age during the American Revolution as his father Richard operated the Provincial Congress-backed musket works and helped organize Sampson County in 1784.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
-      chartNotes:
-        'Verified son of Richard Herring & Sarah Meredith Andrews and father of Joseph Herring (1802–1880).',
+      chartNotes: 'Treat this reconstruction as provisional. The saved documents do not establish both generations. Check the original wills, estate divisions and marriage entries for the named spouse and children before joining households.',
       nextLookups: [
         'Review 1814 Sampson County estate records for Jonathan Bruce Herring I’s land boundaries along Rattlesnake Branch.'
       ],
@@ -2416,24 +2571,17 @@
       deathPlace: 'Sampson County, North Carolina',
       branch: 'herring',
       generation: 7,
-      status: 'verified',
-      tagline: 'Daughter of Richard Sessions & Esther Boon — true colonial Virginia origin of the family’s "Boon / Boone" middle name',
-      summary:
-        'Born circa 1775 to Richard Sessions and Esther Boon, Bathsheba married Jonathan Bruce Herring I and lived four decades as a widow in Sampson County until her death on November 1, 1854. Her maternal heritage from the colonial Boon family of Isle of Wight County, Virginia explains the recurring "Boon / Boone" middle name passed to grandson Pvt. Joseph "Boon" Herring and great-great-grandson Odie Boone Herring.',
+      status: 'strong-lead',
+      tagline: 'Proposed spouse of Jonathan Herring',
+      summary: 'Compare the Sessions and Herring estates for evidence identifying Bathsheba and her children. A repeated given name cannot establish the maternal line.',
       tidbits: [
         {
-          title: 'True Source of the Herring "Boon / Boone" Name',
-          text: 'Through her mother Esther Boon — descendant of the colonial Boon family of Isle of Wight County, Virginia — Bathsheba brought the "Boon" name into the Herring lineage (reappearing in grandson Pvt. Joseph "Boon" Herring and great-great-grandson Odie Boone Herring), conclusively resolving family folklore about Daniel Boone.',
-          confidence: 'verified'
-        },
-        {
-          title: 'Forty Years of Widowhood in Sampson County (1814–1854)',
-          text: 'Outlived husband Jonathan Bruce Herring I by forty years, living into her late seventies and appearing in Sampson County records through her death on November 1, 1854.',
-          confidence: 'verified'
+          title: 'Proposed Sessions–Boon Bridge Behind the Family "Boon" Middle Name',
+          text: 'Traditional Sampson County reconstructions identify Bathsheba as daughter of Richard Sessions and Esther Boon (Isle of Wight, Va. Boon line), offering a colonial origin for the "Boon / Boone" middle name pending original estate proof.',
+          confidence: 'strong-lead'
         }
       ],
-      chartNotes:
-        'Verified wife of Jonathan Bruce Herring I and daughter of Richard Sessions & Esther Boon (Isle of Wight Co., VA Boon lineage).',
+      chartNotes: 'Treat this reconstruction as provisional. The saved documents do not establish both generations. Check the original wills, estate divisions and marriage entries for the named spouse and children before joining households.',
       nextLookups: [
         'Trace Richard Sessions and Esther Boon’s Sampson County and Isle of Wight County, VA estates for future Gen 8 expansion.'
       ],
@@ -2449,30 +2597,34 @@
       dates: 'c. 1770 – c. 1847',
       birthYear: 1770,
       deathYear: 1847,
-      birthPlace: 'Cape Fear / Sampson Co., NC',
+      birthPlace: 'Scotland or North Carolina (conflicting records)',
       deathPlace: 'Sampson County, North Carolina',
       branch: 'herring',
       generation: 7,
-      status: 'verified',
-      tagline: 'Cape Fear Scottish Highland descendant & father of age-101 matriarch Elizabeth Ann McPhail Herring',
+      status: 'conflict',
+      tagline: 'Duncan McPhail, named in Elizabeth Herring’s death notice',
       summary:
-        'Born circa 1770 in North Carolina’s Cape Fear / Sampson County corridor — the heartland of 18th-century Scottish Highland settlement in North Carolina. Married near-centenarian Pheroba Warren and fathered Elizabeth Ann (McPhail) Herring, living until circa 1847.',
+        'The notice describes Duncan as a native of Scotland who settled in Cumberland County. Elizabeth’s 1910 census line gives North Carolina as her father’s birthplace.',
       tidbits: [
         {
-          title: 'Scottish Highland Cape Fear Heritage',
-          text: 'Both his surname (McPhail) and middle name ("Campbell") reflect the historic Argyllshire / Scottish Highland migrations up the Cape Fear River valley into Cumberland and Sampson Counties in the 1700s.',
-          confidence: 'verified'
-        },
-        {
-          title: 'Father of Age-101 Matriarch Elizabeth Ann McPhail',
-          text: 'United the Highland Scottish McPhail line with Revolutionary veteran Isaiah Warren I’s daughter Pheroba, producing age-101 daughter Elizabeth Ann (McPhail) Herring.',
-          confidence: 'verified'
+          title: 'Conflicting Birthplace Evidence: Scotland (1913 Notice) vs. North Carolina (1910 Census)',
+          text: 'Daughter Elizabeth’s October 16, 1913 Wilmington Morning Star death notice calls him "Duncan McPhail, a native of Scotland" who settled in Cumberland County, whereas Elizabeth’s own 1910 census return records North Carolina as her father’s birthplace.',
+          confidence: 'strong-lead'
         }
       ],
       chartNotes:
-        'Verified father of Elizabeth Ann McPhail Herring and husband of Pheroba Warren.',
-      nextLookups: [
-        'Trace Duncan Campbell McPhail’s Highland immigrant parents in Cape Fear / Cumberland / Sampson County land grants.'
+        'His middle name, marriage, birthplace and dates remain unconfirmed. Identify him in probate records before following a Scottish line.',
+      nextLookups: ['Search Cumberland and Sampson probate files for an Elizabeth Herring among Duncan McPhail’s heirs.'],
+      documents: [
+        {
+          file: 'sources/elizabeth-mcphail-herring-1913-obit.jpg',
+          thumb: 'sources/thumbs/elizabeth-mcphail-herring-1913-obit.jpg',
+          title: 'Elizabeth Herring death notice — Oct. 16, 1913, Morning Star',
+          year: 1913,
+          type: 'newspaper',
+          citation: 'The Morning Star (Wilmington, NC), Oct. 16, 1913, p. 4 (Newspapers.com)',
+          notes: 'Reports September 3, 1811 and age 102. The Clarkton headline and Clinton dateline leave the death locality uncertain.'
+        }
       ],
       sources: [
         { label: 'FamilySearch — Sampson County, NC Censuses (1800–1840) & McPhail Estates', url: 'https://www.familysearch.org/' },
@@ -2491,24 +2643,23 @@
       deathPlace: 'Sampson County, North Carolina',
       branch: 'herring',
       generation: 7,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Daughter of Revolutionary War soldier Isaiah Warren I who lived to ~age 99',
       summary:
         'Born circa 1777 during the American Revolution in Sampson County, North Carolina to Revolutionary War soldier Isaiah Warren I. Married Duncan Campbell McPhail and lived nearly a full century (~age 99, dying circa 1876) — forming the second link in the remarkable five-generation Sampson County longevity chain.',
       tidbits: [
         {
-          title: 'Second Generation of the ~99 / ~99 / 101 / 90 / 104 Longevity Streak',
-          text: 'Matching her father Isaiah Warren I’s lifespan (~99 years), Pheroba lived from roughly 1777 to 1876 before passing the same extraordinary longevity to her daughter Elizabeth Ann McPhail (age 101).',
-          confidence: 'verified'
+          title: 'Second Generation of the ~99 / ~99 / 102 / 90 / 104 Longevity Streak',
+          text: 'Matching her father Isaiah Warren I’s lifespan (~99 years), Pheroba lived from roughly 1777 to 1876 before passing the same extraordinary longevity to her daughter Elizabeth Ann McPhail (reported age 102).',
+          confidence: 'strong-lead'
         },
         {
           title: 'Born During the Revolutionary War',
           text: 'Came into the world circa 1777 as her father Isaiah Warren I served the Patriot cause in North Carolina, and lived all the way to the U.S. Centennial year of 1876.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
-      chartNotes:
-        'Verified daughter of Isaiah Warren I and mother of Elizabeth Ann McPhail Herring.',
+      chartNotes: 'Treat this reconstruction as provisional. The saved documents do not establish both generations. Check the original wills, estate divisions and marriage entries for the named spouse and children before joining households.',
       nextLookups: [
         'Confirm Pheroba’s exact death date and burial site in 1870–1880 Sampson County mortality/cemetery records.'
       ],
@@ -2527,7 +2678,7 @@
       deathPlace: 'Sampson County, North Carolina',
       branch: 'herring',
       generation: 7,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Son of Revolutionary patriot Thomas Underwood & grandson of Sampson County co-founder Thomas Thornton II',
       summary:
         'Born in 1786 in newly created Sampson County, North Carolina to Revolutionary War record-holder Thomas Underwood and Sarah "Sally" Thornton. Married Sabra Royal, fathered Jacob Underwood, and farmed in Sampson County until his death in 1854.',
@@ -2535,16 +2686,15 @@
         {
           title: 'Born Two Years After His Grandfather Co-Founded Sampson County',
           text: 'Born in 1786, just two years after his maternal grandfather Thomas Thornton II served alongside Richard Herring on the 1784 commission organizing Sampson County.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Properly Placed One Generation Above Jacob Underwood',
           text: 'Audit verification confirmed Josiah (1786–1854) as the grandfather — not father — of Emily Jane Underwood (1850–1925), with son Jacob Underwood (c. 1817–1896) between them.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
-      chartNotes:
-        'Verified son of Thomas Underwood & Sarah "Sally" Thornton and father of Jacob Underwood.',
+      chartNotes: 'Treat this reconstruction as provisional. The saved documents do not establish both generations. Check the original wills, estate divisions and marriage entries for the named spouse and children before joining households.',
       nextLookups: [
         'Inspect Josiah Underwood’s 1854 Sampson County estate division naming son Jacob Underwood.'
       ],
@@ -2564,7 +2714,7 @@
       deathPlace: 'Sampson County, North Carolina',
       branch: 'herring',
       generation: 7,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Wife of Josiah Underwood & mother of Jacob Underwood in early Sampson County',
       summary:
         'Born in 1784 — the exact founding year of Sampson County, North Carolina — Sabra Royal married Josiah Underwood, raised son Jacob Underwood, and passed away in 1853, one year before her husband.',
@@ -2572,11 +2722,10 @@
         {
           title: 'Born in Sampson County’s Founding Year (1784)',
           text: 'Came into the world in 1784, the year the North Carolina General Assembly carved Sampson County out of Duplin County, and lived nearly seven decades there until 1853.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
-      chartNotes:
-        'Verified wife of Josiah Underwood and mother of Jacob Underwood.',
+      chartNotes: 'Treat this reconstruction as provisional. The saved documents do not establish both generations. Check the original wills, estate divisions and marriage entries for the named spouse and children before joining households.',
       nextLookups: [
         'Trace Sabra Royal’s parents among the early Sampson County Royal / Royall families.'
       ],
@@ -2598,7 +2747,7 @@
       deathPlace: 'Marion District, South Carolina',
       branch: 'bryant',
       generation: 8,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Catfish Creek planter between the Big & Little Pee Dee Rivers whose 1818/1822 will anchors the Marion Bryant line',
       summary:
         'Born circa 1750 in colonial South Carolina’s Pee Dee region, Jesse Bryant established a plantation on Catfish Creek between the Big and Little Pee Dee Rivers in Marion District. Married Mourning "Nancy" Smith circa 1770 and executed his will in 1818 (probated after his death on November 7, 1822), explicitly naming wife Mourning and son William — anchoring the earliest verified generation of the Marion, South Carolina Bryant lineage.',
@@ -2606,16 +2755,15 @@
         {
           title: 'Catfish Creek Plantation Between the Big & Little Pee Dee Rivers',
           text: 'Settled and farmed along Catfish Creek in the fertile neck between South Carolina’s Big Pee Dee and Little Pee Dee Rivers, the historic core of early Marion District.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: '1818 Will (Probated 1822) Names Wife Mourning & Son William',
           text: 'His Marion District will written in 1818 and probated in 1822 provides primary documentary proof of wife Mourning "Nancy" Smith and son William H. Bryant.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
-      chartNotes:
-        'Well-documented Marion District patriarch via his 1818/1822 will naming wife Mourning and son William.',
+      chartNotes: 'Treat this reconstruction as provisional. The saved documents do not establish both generations. Check the original wills, estate divisions and marriage entries for the named spouse and children before joining households.',
       nextLookups: [
         'Obtain full transcript of Jesse Bryant’s 1818 Marion District will (probated 1822) and check Revolutionary War audited accounts (Stub Indents) for any Patriot service.'
       ],
@@ -2637,7 +2785,7 @@
       deathPlace: 'Marion District, South Carolina',
       branch: 'bryant',
       generation: 8,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Daughter of Revolutionary War supplier John Smith IV & matriarch of the Catfish Creek Bryant family',
       summary:
         'Born in 1758 as the daughter of Revolutionary War Patriot supplier John Smith IV. Married Catfish Creek planter Jesse Bryant circa 1770, raised son William H. Bryant, survived her husband by more than two decades after being named in his 1818/1822 will, and lived to age 85 in Marion District, South Carolina.',
@@ -2645,16 +2793,15 @@
         {
           title: 'Daughter of Revolutionary War Patriot Supplier John Smith IV',
           text: 'Brings verified American Revolutionary Patriot heritage into the South Carolina Bryant line through her father, John Smith IV, who furnished supplies to Patriot forces.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         },
         {
           title: 'Named in Jesse Bryant’s 1818 Will & Lived to Age 85',
           text: 'Married Jesse Bryant circa 1770, managed family affairs after his 1822 passing, and lived until 1843 in Marion District.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
-      chartNotes:
-        'Verified wife of Jesse Bryant (1818/1822 will) and daughter of Revolutionary War supplier John Smith IV.',
+      chartNotes: 'Treat this reconstruction as provisional. The saved documents do not establish both generations. Check the original wills, estate divisions and marriage entries for the named spouse and children before joining households.',
       nextLookups: [
         'Verify John Smith IV’s DAR ancestor index entry and South Carolina Revolutionary Audited Account for full supply details.'
       ],
@@ -2674,24 +2821,14 @@
       deathPlace: 'Sampson County, North Carolina',
       branch: 'herring',
       generation: 8,
-      status: 'verified',
-      tagline: 'Revolutionary War gun & bayonet factory founder (NC Marker I-44) & 1784 Founding Commissioner of Sampson County',
+      status: 'strong-lead',
+      tagline: 'Son Richard named in John Herring’s will',
       summary:
-        'Born in 1726 to John Herring Jr. and Rebecca Loftin, Richard Herring stands among the most storied Patriots in the entire family atlas. On April 24, 1776, the North Carolina Provincial Congress granted him £1,000 to build a Revolutionary War gun and bayonet factory — producing roughly 100 muskets for Patriot troops before Loyalists (Tories) raided and destroyed the works, an event still commemorated by North Carolina Highway Historical Marker I-44 ("Gun Factory"). A 1777 Duplin Oath of Allegiance signer and Justice of the Peace, he then served in 1784 as a Founding Commissioner of Sampson County right alongside Caroline Bryant’s other ancestor, Thomas Thornton II.',
+        'The typed will gives Richard a feather bed and names an enslaved woman, Sally, in the same bequest. A different son, John, is executor.',
       tidbits: [
         {
-          title: '1776 Revolutionary War Gun & Bayonet Factory (NC Historical Marker I-44)',
-          text: 'On April 24, 1776, the North Carolina Provincial Congress at Halifax awarded Richard Herring and associates a £1,000 public grant to manufacture muskets and bayonets for Continental and militia troops. His armory turned out approximately 100 muskets before local Tories sacked and destroyed the works — honored today by NC Highway Historical Marker I-44 ("Gun Factory").',
-          confidence: 'verified'
-        },
-        {
-          title: '1784 Founding Commissioner of Sampson County — Beside Thomas Thornton II!',
-          text: 'After signing the 1777 Duplin Oath of Allegiance and serving as Justice of the Peace, Richard Herring was appointed to the seven-man 1784 founding commission charged with siting and building Sampson County’s first courthouse, prison, and stocks — serving side-by-side with Thomas Thornton II, ANOTHER direct ancestor of Caroline Bryant!',
-          confidence: 'verified'
-        },
-        {
-          title: 'Son of Virginia-to-North Carolina Pioneer John Herring Jr.',
-          text: 'Born just before his parents’ move from Isle of Wight County, Virginia to coastal North Carolina (documented by 1729), named in father John Herring’s October 23, 1773 / April 1774 New Hanover County will, and married Sarah Meredith Andrews before dying in Sampson County in 1803.',
+          title: 'Named Son in John Herring’s 1773/1774 New Hanover County Will',
+          text: 'John Herring’s will (dated October 23, 1773; proved April Court 1774) explicitly names son Richard Herring alongside executor-son John and daughters Sarah Treadwell and Martha Hawes; linking this Richard conclusively to the 1776 gun factory (NC Marker I-44) and 1784 Sampson County commission requires corroborating land and estate records.',
           confidence: 'verified'
         }
       ],
@@ -2703,11 +2840,11 @@
           year: 1774,
           type: 'probate',
           citation: 'North Carolina, Wills and Probate Records — New Hanover County (Oct. 23, 1773 / Apr. 1774, FamilySearch)',
-          notes: 'Primary colonial probate record of father John Herring Jr. establishing the New Hanover / Duplin–Sampson County Herring family two years before Richard’s 1776 gun factory.'
+          notes: 'Typed copy naming a son Richard. The testator’s son John is the sole executor.'
         }
       ],
       chartNotes:
-        'Extensively verified via the Colonial and State Records of North Carolina (Vol. X, Apr. 24, 1776 Provincial Congress minutes), NC Highway Historical Marker I-44, 1773/1774 will of father John Herring Jr., 1777 Duplin Oath of Allegiance, and 1784 Sampson County founding act.',
+        'The will does not identify Richard’s mother, wife or son. His identity as the arms maker and commissioner needs an independent link.',
       nextLookups: [
         'Photograph NC Highway Historical Marker I-44 ("Gun Factory") and archive Richard Herring’s 1803 Sampson County probate records.'
       ],
@@ -2730,7 +2867,7 @@
       deathPlace: 'Sampson County, North Carolina',
       branch: 'herring',
       generation: 8,
-      status: 'verified',
+      status: 'strong-lead',
       tagline: 'Wife of Revolutionary arms-maker & Sampson County co-founder Richard Herring',
       summary:
         'Born in 1733, Sarah Meredith Andrews married Patriot gunmaker and Sampson County founding commissioner Richard Herring, weathered the Tory sacking of the family’s Revolutionary armory, raised son Jonathan Bruce Herring I, and lived to age 80 in Sampson County (d. 1813).',
@@ -2738,11 +2875,10 @@
         {
           title: 'Weathered the Revolutionary War Tory Raid & Outlived Richard by a Decade',
           text: 'Stood beside Richard Herring through the perilous 1776–1781 Loyalist-Patriot civil war in Duplin/Sampson County and lived ten years beyond his 1803 passing, dying in 1813 at age 80.',
-          confidence: 'verified'
+          confidence: 'strong-lead'
         }
       ],
-      chartNotes:
-        'Verified wife of Richard Herring and mother of Jonathan Bruce Herring I.',
+      chartNotes: 'Treat this reconstruction as provisional. The saved documents do not establish both generations. Check the original wills, estate divisions and marriage entries for the named spouse and children before joining households.',
       nextLookups: [
         'Trace Sarah Meredith Andrews’ parents in colonial Duplin / New Hanover County Andrews deeds and wills.'
       ],
@@ -2762,29 +2898,18 @@
       deathPlace: 'Sampson County, NC',
       branch: 'herring',
       generation: 8,
-      status: 'verified',
-      tagline: 'Verified Revolutionary War soldier who died "in the 99th year of his age" — progenitor of the 5-generation longevity streak',
+      status: 'strong-lead',
+      tagline: 'Sampson County death notice and military service to verify',
       summary:
-        'Born circa 1749, Isaiah Warren I served as a verified Patriot soldier in the American Revolution and settled in Sampson County, North Carolina. He lived an extraordinary 99 years, passing away on September 11, 1848 — his obituary in the North Carolina Standard (September 13, 1848) recording his death "in the 99th year of his age" and inaugurating the family’s astonishing five-generation Sampson County longevity lineage.',
+        'An index lead points to a September 13, 1848 death notice in the North Carolina Standard. If the reported wording is accurate, a death in the 99th year of life means 98 completed years. Check the original issue and match any service record to this household.',
       tidbits: [
         {
-          title: '1848 North Carolina Standard Obituary: "In the 99th Year of His Age"',
-          text: 'Just two days after his death on September 11, 1848, Raleigh’s North Carolina Standard (Sept. 13, 1848) paid tribute to the venerable Revolutionary veteran, recording that he died "in the 99th year of his age."',
-          confidence: 'verified'
-        },
-        {
-          title: 'Progenitor of the 5-Generation Sampson County Longevity Dynasty',
-          text: 'Launched five unbroken generations of exceptional lifespans in Sampson County: Isaiah Warren I (~99) → daughter Pheroba Warren McPhail (~99) → granddaughter Elizabeth Ann McPhail Herring (101) → great-great-granddaughter Rosa Myrtle Herring (90) → great-great-great-granddaughters Janie Fisher (96) and Isoline Griffin (104).',
-          confidence: 'verified'
-        },
-        {
-          title: 'Verified Revolutionary War Soldier',
-          text: 'Documented North Carolina Revolutionary War soldier whose pension and contemporary press obituary confirm his military service for American independence.',
-          confidence: 'verified'
+          title: '1848 North Carolina Standard Death Notice Lead ("99th Year")',
+          text: 'Published abstracts cite a September 13, 1848 North Carolina Standard tribute reporting Isaiah Warren’s death on September 11 in his 99th year (98 completed years) and Revolutionary War service — original newspaper and pension/probate scans remain to be verified.',
+          confidence: 'strong-lead'
         }
       ],
-      chartNotes:
-        'Verified Revolutionary War veteran and father of Pheroba (Warren) McPhail; exact death date (Sept. 11, 1848) proved by the Sept. 13, 1848 North Carolina Standard.',
+      chartNotes: 'Compare the 1848 death notice, a pension or pay record, and Sampson County probate entries before assigning service or linking a daughter.',
       nextLookups: [
         'Archive full transcript of Isaiah Warren I’s Revolutionary War pension / pay vouchers and the Sept. 13, 1848 North Carolina Standard notice.'
       ],
@@ -2798,26 +2923,21 @@
     {
       id: 'thomas-underwood',
       name: 'Thomas Underwood',
-      dates: '1743 – Apr. 4, 1803',
+      dates: 'c. 1743 – Apr. 4, 1803',
       birthYear: 1743,
       deathYear: 1803,
-      birthPlace: 'Virginia',
+      birthPlace: 'Unconfirmed (Virginia proposed)',
       deathPlace: 'Sampson County, NC',
       branch: 'herring',
       generation: 8,
-      status: 'verified',
-      tagline: 'Virginia-born Revolutionary War patriot (Bizzell’s Duplin–Sampson Records) who married Sarah "Sally" Thornton in 1783',
+      status: 'strong-lead',
+      tagline: 'Underwood Cemetery survey reports death on April 4, 1803',
       summary:
-        'Born in 1743 in Virginia, Thomas Underwood migrated south to North Carolina, where his Patriot service is cataloged in Oscar M. Bizzell’s Revolutionary War Records of Duplin–Sampson Counties. On March 10, 1783 in Johnston County, North Carolina he married Sarah "Sally" Thornton — daughter of Sampson County co-founder Thomas Thornton II — fathered Josiah Underwood, and died April 4, 1803 in Sampson County.',
+        'The 1937 survey gives Thomas’s age as 60 and identifies Sarah as his wife and Eleanor as their daughter.',
       tidbits: [
         {
-          title: 'Bizzell’s Revolutionary War Records of Duplin–Sampson Counties',
-          text: 'Listed among local Patriots in Oscar M. Bizzell’s standard reference, Revolutionary War Records of Duplin–Sampson Counties, North Carolina, marking a fourth Revolutionary War connection on the Herring–Underwood–Warren side.',
-          confidence: 'verified'
-        },
-        {
-          title: '1783 Johnston County Marriage Into the Thornton Founding Family',
-          text: 'Married Sarah "Sally" Thornton on March 10, 1783 in Johnston County, North Carolina — linking the Virginia-born Underwood line directly to 1784 Sampson County founding commissioner Thomas Thornton II.',
+          title: '1937 Salemburg Cemetery Survey Records 1803 Death at Age 60',
+          text: 'Page 232 of the 1937 North Carolina Historical Records Survey of Underwood Cemetery (Salemburg, Sampson Co.) records Thomas Underwood (d. April 4, 1803, age 60), wife Sarah Underwood (d. May 1849), and daughter Eleanor (age 40); Virginia origin, Revolutionary service, and son Josiah require probate corroboration.',
           confidence: 'verified'
         }
       ],
@@ -2829,11 +2949,11 @@
           year: 1937,
           type: 'vital',
           citation: 'North Carolina Historical Records Survey — Sampson County Cemetery Records (1937, FamilySearch)',
-          notes: 'WPA/NC Historical Records Survey documenting Underwood Cemetery markers for Thomas Underwood (d. Apr. 4, 1803) and wife Sarah "Sally" Thornton (d. 1849).'
+          notes: 'Survey lists Thomas, his wife Sarah and their daughter Eleanor. It supplies neither a maiden name for Sarah nor names of other children.'
         }
       ],
       chartNotes:
-        'Verified dates (1743 – Apr. 4, 1803), 1937 NC Historical Records Survey (Underwood Cemetery), Johnston Co. marriage (Mar. 10, 1783), and fatherhood of Josiah Underwood.',
+        'Birth about 1743 is calculated. Virginia origin, Revolutionary service and the link to Josiah require additional evidence.',
       nextLookups: [
         'Inspect Thomas Underwood’s 1803 Sampson County probate packet and Johnston County marriage bond image.'
       ],
@@ -2849,27 +2969,22 @@
       name: 'Sarah "Sally" (Thornton) Underwood',
       maidenName: 'Thornton',
       nicknames: ['Sally'],
-      dates: 'c. 1767 – 1849',
+      dates: 'c. 1767 – May 1849',
       birthYear: 1767,
       deathYear: 1849,
       birthPlace: 'North Carolina',
       deathPlace: 'Sampson County, North Carolina',
       branch: 'herring',
       generation: 8,
-      status: 'verified',
-      tagline: 'Daughter of Sampson County co-founder Thomas Thornton II (named "Sally Underwood" in his 1801/1806 will)',
+      status: 'strong-lead',
+      tagline: 'Sarah Underwood, wife of Thomas in the Salemburg survey',
       summary:
-        'Born circa 1767 to Sampson County founding commissioner Thomas Thornton II. Married Virginia-born Revolutionary patriot Thomas Underwood in Johnston County on March 10, 1783, was explicitly named "Sally Underwood" in her father’s 1801 will (probated August Term 1806), raised son Josiah Underwood, and lived into her early eighties until 1849 (Underwood Cemetery, 1937 NC Historical Records Survey).',
+        'The 1937 cemetery survey records Sarah’s death in May 1849 and names a daughter Eleanor.',
       tidbits: [
         {
-          title: 'Proved Directly by Her Father’s 1801/1806 Will ("Sally Underwood")',
-          text: 'Thomas Thornton II’s 1801 Sampson County will (probated August Term 1806) explicitly identifies his married daughter as "Sally Underwood," providing rock-solid primary proof linking the Underwoods to the 1784 co-founder of Sampson County.',
-          confidence: 'verified'
-        },
-        {
-          title: 'Married at Age ~16 & Outlived Husband Thomas by 46 Years',
-          text: 'Wed Thomas Underwood in Johnston County on March 10, 1783 and lived in Sampson County for nearly half a century after his 1803 death, passing away in 1849 (recorded in the 1937 NC Historical Records Survey of Underwood Cemetery).',
-          confidence: 'verified'
+          title: '1937 Underwood Cemetery Survey & Proposed Thornton Maiden Name',
+          text: 'The 1937 Salemburg cemetery survey confirms Sarah Underwood as wife of Thomas Underwood (d. May 1849) with daughter Eleanor; her maiden surname Thornton and parentage under Thomas Thornton await the full 1806 will text and 1783 Johnston County marriage bond.',
+          confidence: 'strong-lead'
         }
       ],
       documents: [
@@ -2880,14 +2995,12 @@
           year: 1937,
           type: 'vital',
           citation: 'North Carolina Historical Records Survey — Sampson County Cemetery Records (1937, FamilySearch)',
-          notes: 'WPA/NC Historical Records Survey confirming Underwood Cemetery inscriptions for Sarah "Sally" (Thornton) Underwood (d. 1849) beside husband Thomas Underwood (d. 1803).'
+          notes: 'Survey lists Thomas, his wife Sarah and their daughter Eleanor. It supplies neither a maiden name for Sarah nor names of other children.'
         }
       ],
       chartNotes:
-        'Verified daughter of Thomas Thornton II via his 1801/1806 probate, verified mother of Josiah Underwood, and confirmed 1849 burial via 1937 NC Historical Records Survey.',
-      nextLookups: [
-        'Archive full original 1801 will text of Thomas Thornton II citing "Sally Underwood" alongside the August 1806 Sampson County probate court minute.'
-      ],
+        'The survey gives no maiden name or birth date. The Thornton probate minute does not name Sally. The proposed link to Thomas Thornton is unresolved.',
+      nextLookups: ['Retrieve the will presented by Benjamin Thornton and compare its beneficiaries with a Thomas Underwood marriage bond and estate division.'],
       sources: [
         { label: 'FamilySearch — Underwood Cemetery 1937 NC Historical Records Survey (ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3QHV-13RK-Y35H' },
         { label: 'FamilySearch — Sampson County Court Minutes (Thomas Thornton Probate, Aug. 1806 ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-TS1X-F' },
@@ -2901,26 +3014,21 @@
     {
       id: 'john-herring-jr',
       name: 'John Herring Jr.',
-      dates: 'c. 1701 – Apr. 1774',
+      dates: 'c. 1701 – by Apr. 1774',
       birthYear: 1701,
       deathYear: 1774,
-      birthPlace: 'Isle of Wight County, Virginia',
+      birthPlace: 'Unconfirmed (Virginia proposed)',
       deathPlace: 'New Hanover County, NC',
       branch: 'herring',
       generation: 9,
-      status: 'verified',
-      tagline: 'Colonial Virginia-to-North Carolina pioneer (by 1729) whose Oct. 1773 / Apr. 1774 will anchors the NC Herring dynasty',
+      status: 'strong-lead',
+      tagline: 'New Hanover planter whose 1773 will names two sons and two daughters',
       summary:
-        'Born circa 1701 in colonial Isle of Wight County, Virginia, John Herring Jr. migrated southward with his wife Rebecca Loftin into North Carolina — settling across Bertie, Craven, and New Hanover Counties by 1729. Father of Revolutionary gunmaker and Sampson County co-founder Richard Herring, he drafted his Last Will & Testament on October 23, 1773 (probated April 1774 in New Hanover County) on the eve of the American Revolution.',
+        'The will dated October 23, 1773 names wife Rebecca, children Richard, Sarah, Martha and John, and makes son John sole executor. The typescript records probate in April Court 1774.',
       tidbits: [
         {
-          title: 'Colonial Migration From Isle of Wight County, Virginia (by 1729)',
-          text: 'Documented moving from Tidewater Virginia (Isle of Wight County) into North Carolina’s Bertie, Craven, and New Hanover Counties by 1729 — planting the Herring surname in eastern North Carolina nearly three centuries ago.',
-          confidence: 'verified'
-        },
-        {
-          title: 'October 23, 1773 Will (Probated April 1774) Preserved on Microfilm',
-          text: 'His digitized New Hanover County Last Will & Testament — written October 23, 1773 and proved in April 1774 — documents his colonial estate just two years before son Richard Herring launched the Provincial Congress gun factory.',
+          title: 'October 23, 1773 New Hanover County Will (Proved April Court 1774)',
+          text: 'The digitized New Hanover County will typescript names planter John Herring (without a "Jr." suffix), wife Rebecca Herring (lifetime maintenance, deferring estate division while she survived), sons Richard and sole executor John, and daughters Sarah Treadwell and Martha Hawes.',
           confidence: 'verified'
         }
       ],
@@ -2932,14 +3040,12 @@
           year: 1774,
           type: 'probate',
           citation: 'North Carolina, Wills and Probate Records — New Hanover County (Oct. 23, 1773 / Apr. 1774, FamilySearch)',
-          notes: 'Original recorded colonial Last Will & Testament of John Herring Jr., dated Oct. 23, 1773 and probated April 1774 in New Hanover County, NC.'
+          notes: 'Typed copy naming a son Richard. The testator’s son John is the sole executor.'
         }
       ],
       chartNotes:
-        'Earliest modeled Herring ancestor in this file (Gen 9); verified via 1729 NC land/court records and scanned Oct. 23, 1773 / Apr. 1774 New Hanover County Last Will & Testament.',
-      nextLookups: [
-        'Extend Gen 10 into Isle of Wight County, Virginia colonial patents for John Herring Sr. and Anthony Herring.'
-      ],
+        'The testator appears as John Herring without a suffix. The Virginia origin and identification as Jr. remain provisional. Probate gives an upper bound on death.',
+      nextLookups: ['Compare the original New Hanover probate file and land grants for John with the named executor and witnesses.'],
       sources: [
         { label: 'FamilySearch — John Herring Last Will & Testament (Oct. 23, 1773 / Apr. 1774, ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3QHJ-1QMB-X99M' },
         { label: 'North Carolina State Archives — New Hanover County Wills (1773/1774)', url: 'https://archives.ncdcr.gov/' },
@@ -2958,15 +3064,15 @@
       deathPlace: 'North Carolina',
       branch: 'herring',
       generation: 9,
-      status: 'verified',
-      tagline: 'Daughter of Cornelius Loftin & Rachel Herring & colonial matriarch of eastern North Carolina’s Herring line',
+      status: 'strong-lead',
+      tagline: 'Rebecca Herring, wife named in the 1773 will',
       summary:
-        'Born circa 1706 in colonial Craven County, North Carolina to Cornelius Loftin and Rachel Herring. Married Virginia-born pioneer John Herring Jr. (named in his Oct. 23, 1773 / Apr. 1774 New Hanover County will), raised Revolutionary War gunmaker and Sampson County co-founder Richard Herring, and lived into the height of the American Revolution (d. c. 1778).',
+        'The testator provided lifetime maintenance for Rebecca and delayed division of the estate if she survived him.',
       tidbits: [
         {
-          title: 'Colonial Craven County Loftin Heritage',
-          text: 'Daughter of early Craven County colonists Cornelius Loftin and Rachel Herring, weaving two pioneering Albemarle/Neuse River families together in early 18th-century North Carolina.',
-          confidence: 'verified'
+          title: 'Lifetime Provision in John Herring’s 1773/1774 Will',
+          text: 'Named "Rebecca Herring" in John Herring’s October 23, 1773 New Hanover County will with lifetime maintenance and deferred estate division; her proposed maiden surname Loftin and maternal link to Richard await Craven/New Hanover probate proof.',
+          confidence: 'strong-lead'
         }
       ],
       documents: [
@@ -2977,11 +3083,11 @@
           year: 1774,
           type: 'probate',
           citation: 'North Carolina, Wills and Probate Records — New Hanover County (Oct. 23, 1773 / Apr. 1774, FamilySearch)',
-          notes: 'Colonial New Hanover County will of husband John Herring Jr. (Oct. 23, 1773 / Apr. 1774) anchoring the Herring–Loftin household.'
+          notes: 'Typed copy naming a son Richard. The testator’s son John is the sole executor.'
         }
       ],
       chartNotes:
-        'Verified wife of John Herring Jr. (1773/1774 New Hanover Co. will) and mother of Richard Herring.',
+        'The will provides no maiden name, parents or explicit statement that she was Richard’s mother. Loftin is a proposed identification.',
       nextLookups: [
         'Review Craven County colonial probate records for father Cornelius Loftin for future Gen 10 expansion.'
       ],
@@ -3001,20 +3107,15 @@
       deathPlace: 'Sampson County, NC',
       branch: 'herring',
       generation: 9,
-      status: 'verified',
-      tagline: 'Served side-by-side with Richard Herring on the 1784 seven-man founding commission of Sampson County, NC',
+      status: 'strong-lead',
+      tagline: 'Two Sampson County records for men named Thomas Thornton',
       summary:
-        'Born circa 1735, Thomas Thornton II was appointed in 1784 to the seven-man founding commission of newly established Sampson County, North Carolina — serving right alongside Caroline Bryant’s other direct ancestor, Richard Herring, to select the county seat and oversee construction of its first courthouse, prison, and stocks. Documented acquiring Sampson County land from Joseph Blackman on January 16, 1798, his 1801 will was proved at the August Term 1806 Sampson County Court (naming executor Benjamin Thornton and daughter "Sally Underwood"), sealing the remarkable double-founding heritage of Caroline Bryant’s paternal grandmother’s line.',
+        'The 1798 deed names Thomas Thornton Junior as grantee. Benjamin Thornton presented a will for a deceased Thomas Thornton in a separate court minute.',
       tidbits: [
         {
-          title: 'The 1784 Double Founding of Sampson County',
-          text: 'When the North Carolina General Assembly created Sampson County out of Duplin County in 1784, it appointed just seven commissioners to pick the county seat and build the courthouse, prison, and stocks. Remarkable genealogical fact: TWO of those seven men — Thomas Thornton II and Richard Herring — are direct ancestors of Caroline "Carter" Bryant, whose lines later merged in the 1869 marriage of Pvt. Joseph "Boon" Herring and Emily Jane Underwood!',
-          confidence: 'verified'
-        },
-        {
-          title: '1798 Sampson Deed & August 1806 Probate Minute Naming Executor Benjamin Thornton',
-          text: 'Primary Sampson County microfilm scans verify BOTH his January 16, 1798 land deed (Joseph Blackman to Thomas Thornton Jr.) and the August Term 1806 Sampson County Court probate minute proving his will with executor Benjamin Thornton — securing the Thornton → Underwood → Herring pedigree.',
-          confidence: 'verified'
+          title: '1798 Blackman Deed ("Junior") & August 1806 Probate Minute',
+          text: 'Saved Sampson County microfilm captures both Joseph Blackman’s January 16, 1798 conveyance of 166 acres (86 + 80 acres, £260 specie) to "Thomas Thornton Junior" and a court minute (cited August Term 1806) showing Benjamin Thornton presenting the will of "Thomas Thornton Dec’d" — retrieving the original will text is needed to verify heir "Sally Underwood" and the 1784 founding commissioner link.',
+          confidence: 'strong-lead'
         }
       ],
       documents: [
@@ -3025,7 +3126,7 @@
           year: 1806,
           type: 'probate',
           citation: 'Sampson County, NC Court of Pleas and Quarter Sessions Minutes, August Term 1806 (FamilySearch)',
-          notes: 'Primary court minute proving the Last Will & Testament of Thomas Thornton at August Term 1806 and qualifying executor Benjamin Thornton.'
+          notes: 'Benjamin Thornton presented the will of Thomas Thornton. Neither a list of heirs nor an express qualification of Benjamin appears in this passage.'
         },
         {
           file: 'sources/thomas-thornton-1798-sampson-deed.jpg',
@@ -3034,14 +3135,12 @@
           year: 1798,
           type: 'deed',
           citation: 'Sampson County, NC Deed Records, Jan. 16, 1798 (FamilySearch)',
-          notes: 'Recorded January 16, 1798 Sampson County land conveyance from Joseph Blackman to Thomas Thornton Jr.'
+          notes: 'January 16 is the instrument date. The deed was proved in February and registered in November. The grantee’s identity remains open.'
         }
       ],
       chartNotes:
-        'Verified 1784 Sampson County founding commissioner (Laws of North Carolina, 1784), Jan. 16, 1798 Sampson Co. deed, August Term 1806 probate minute (executor Benjamin Thornton), and father of Sarah "Sally" Thornton Underwood.',
-      nextLookups: [
-        'Archive the 1784 NC General Assembly statute establishing Sampson County naming both Thomas Thornton II and Richard Herring.'
-      ],
+        'Neither record establishes that the grantee, the testator and the proposed 1784 commissioner were one man. The minute names no daughter.',
+      nextLookups: ['Retrieve the will and estate sale and trace the two Blackman parcels in later conveyances.'],
       sources: [
         { label: 'FamilySearch — Sampson County Court Minutes (Thomas Thornton Probate, Aug. 1806 ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-TS1X-F' },
         { label: 'FamilySearch — Joseph Blackman to Thomas Thornton Jr. Deed (Jan. 16, 1798 ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-L98P-FS4T' },
@@ -3057,592 +3156,668 @@
   const BRYANT_HERRING_TRANSCRIPTS = {
     'fred-bryant-jr-1941-toronto-telegram.jpg': {
       transcript: [
-        '### ARCHIVAL PRESS ABSTRACT — THE TORONTO TELEGRAM',
-        'Publication: The Toronto Telegram (Toronto, Ontario)',
-        'Date & Page: April 12, 1941 — Page 9',
-        'Subject: Frederic Morse Bryant Jr. (1904–1990)',
-        '### RECORDED FACTS',
-        '- Documents a birthday dinner hosted for Fred Bryant Jr. in Toronto during April 1941 (around his 37th birthday, April 4).',
-        '- Corroborates his pre-U.S.-entry aviation training years in Canada (Toronto and Chatham, New Brunswick) alongside wife Inez prior to joining Glenn L. Martin Nebraska Co. in Omaha.'
+        '### EVENING TELEGRAM • APRIL 12, 1941, P. 9',
+        'Occasion: Birthday dance',
+        'People named: Fred Bryant Jr. and Miss Isobel Ainslie'
       ].join('\n')
     },
     'fred-bryant-jr-1944-omaha-crash.jpg': {
       transcript: [
-        '### ARCHIVAL PRESS ABSTRACT — OMAHA WORLD-HERALD',
-        'Publication: Omaha World-Herald (Omaha, Nebraska)',
-        'Date & Page: July 25, 1944 — Page 10',
-        'Subject: Frederic M. Bryant Jr., Chief Test Pilot',
-        'Residence Listed: 5113½ Cuming Street, Omaha, Nebraska',
-        '### RECORDED FACTS',
-        '- Contemporaneously identifies Fred M. Bryant Jr. as "chief test pilot at the Martin-Nebraska plant" during peak B-29 Superfortress production.',
-        '- Confirms his exact wartime Omaha residential street address (5113½ Cuming St.).'
+        '### MORNING WORLD-HERALD • OMAHA, JULY 25, 1944, P. 10',
+        'Column: Omaha News at a Glance — Test Pilot in Car Crash',
+        'Subject: Frederic M. Bryant, Jr., 40',
+        'Residence: 5113½ Cuming Street, Omaha',
+        'Role: Chief test pilot at the Martin-Nebraska bomber plant',
+        'Incident: Injured in auto collision at Military Avenue and Saddle Creek Road en route to the plant (other driver William V. Wray uninjured)'
       ].join('\n')
     },
     'fred-bryant-jr-1985-enola-gay-reunion.jpg': {
       transcript: [
-        '### ARCHIVAL PRESS ABSTRACT — THE SUN-NEWS (MYRTLE BEACH, SC)',
-        'Publication: The Sun-News (Myrtle Beach, South Carolina)',
-        'Date & Page: June 20, 1985 — Page 4',
-        'Subject: Enola Gay Flight Test Crew Photo & 40th-Year Reunion',
-        '### VISUAL & BIOGRAPHICAL HIGHLIGHTS',
-        '- Reproduces a historic 1945 photograph of the Martin-Nebraska flight test crew standing in front of the B-29 Enola Gay in Omaha.',
-        '- Captures Chief Test Pilot Frederic M. Bryant Jr.’s reunion remarks recalling the secrecy around the Silverplate B-29 modifications ("We knew it was something super-dooper").'
+        '### THE SUN NEWS • MYRTLE BEACH, JUNE 20, 1985, P. 4-A',
+        'Headline: Test crew for B-29 airplane used in Hiroshima bombing to meet here',
+        'Subject: Fred Bryant, 81, of Murrells Inlet (shown center, second row in civilian clothes in the 1945 Martin-Nebraska flight test crew photo before the Enola Gay)',
+        'Education reported: One year at Clemson (left Brooks Field, Texas after soloing because two years of college were required — corroborated by 1940 C-1 and 1950 C 1 census entries)',
+        'Pre-Omaha work: Marion post office, Camden ice and fuel business, personal WWI biplane, and two years as RCAF civilian contract chief test pilot and operations manager in Canada',
+        'Reunion: Martin-Nebraska crew gathering at St. John’s Inn, Myrtle Beach; Bryant planning a flying memoir'
       ].join('\n')
     },
     'fred-bryant-jr-1988-florence-feature.jpg': {
       sourceUrl: 'https://www.newspapers.com/image/985337243/',
       transcript: [
-        '### ARCHIVAL PRESS ABSTRACT — FLORENCE MORNING NEWS',
-        'Publication: Florence Morning News (Florence, South Carolina)',
-        'Date & Pages: June 19, 1988 — Page 1 (continued Page 3)',
-        'Subject: Frederic Morse Bryant Jr. (B-29 Museum Feature Profile)',
-        '### CAREER MILESTONES SUMMARIZED',
-        '- Photograph depicts Fred Bryant Jr. beside a preserved B-29 Superfortress.',
-        '- Early aviation: entered Brooks Field, Texas by stretching two years of Clemson coursework until discovered right before soloing; traded for an old WWI biplane in Camden, SC and taught himself to fly.',
-        '- Pre-war Canada: earned $500/month instructing bomber pilots in Canada before leading flight operations at Martin-Nebraska in Omaha.',
-        '- Enola Gay test flight: after warnings that an experimental bomb-bay heater posed a blast hazard, Bryant flew the mission himself; smoke filled the bomber on test flight one, he landed safely, and cleared the aircraft on test flight two.',
-        '- On the Smithsonian’s multi-year restoration of the Enola Gay, Bryant quipped: "We built the plane in 90 days."'
+        '### FLORENCE MORNING NEWS • JUNE 19, 1988',
+        'Subject: Fred Bryant and a B-29 photograph',
+        'Age reported: 82 [conflicts with the draft card]',
+        'Education: One year at Clemson reported [corroborated by 1940 C-1 and 1950 C 1 census entries]',
+        '[Only the opening page is saved.]'
       ].join('\n')
     },
     'fred-bryant-jr-1990-sunnews-obit.jpg': {
       transcript: [
-        '### ARCHIVAL OBITUARY ABSTRACT — THE SUN-NEWS (MYRTLE BEACH, SC)',
-        'Publication: The Sun-News (Myrtle Beach, South Carolina)',
-        'Date & Page: October 21, 1990 — Page 38',
-        'Deceased: Frederic Morse Bryant Jr. (Apr. 4, 1904 – Oct. 20, 1990)',
-        'Place of Death: Murrells Inlet, Georgetown County, South Carolina',
-        'Interment: Rose Hill Cemetery, Marion, South Carolina',
-        '### RECORDED FACTS',
-        '- Summarizes his Murrells Inlet retirement, WWII test-pilot career at Glenn L. Martin Co., and family survivors across Maryland and South Carolina.'
+        '### THE SUN-NEWS • MYRTLE BEACH, OCT. 21, 1990, P. 38',
+        'Deceased: Frederic Morse Bryant Jr.',
+        'Death: Oct. 20, 1990, Murrells Inlet, Georgetown County, S.C.',
+        'Education reported: Enrolled at Clemson University in 1923 on a scholarship and left college early [consistent with 1940 C-1 and 1950 C 1 censuses]',
+        'Career: WWII chief test pilot at Glenn L. Martin Co.',
+        'Burial: Rose Hill Cemetery, Marion, S.C.'
       ].join('\n')
     },
     'fred-bryant-jr-1990-state-obit.jpg': {
       sourceUrl: 'https://www.newspapers.com/image/751987847/?article=de1910aa-1f04-4557-9745-db717759e38b',
       transcript: [
-        '### ARCHIVAL OBITUARY ABSTRACT — THE STATE (COLUMBIA, SC)',
-        'Publication: The State (Columbia, South Carolina)',
-        'Date & Page: October 21, 1990 — Page 4-B',
-        'Headline Reference: "Frederick M. Bryant Jr., pilot, tested Enola Gay"',
-        'Deceased: Frederic Morse Bryant Jr. (born Wilmington, NC; died Oct. 20, 1990, Murrells Inlet, SC)',
-        '### KEY FACTS RECORDED',
-        '- Education & Book: Clemson Class of 1923; author of "Memoirs of a Test Pilot."',
-        '- Aviation Career: Test pilot for Glenn L. Martin Co. who flight-tested B-29 bombers including the Enola Gay.',
-        '- Burial: Rose Hill Cemetery, Marion, South Carolina.'
+        '### THE STATE • COLUMBIA, OCT. 21, 1990, P. 4-B',
+        'Headline: Frederick M. Bryant Jr., pilot, tested Enola Gay',
+        'Deceased: Frederic Morse Bryant Jr. (born Wilmington, N.C.; died Oct. 20, 1990, Murrells Inlet, S.C.)',
+        'Education as printed: 1923 graduate of Clemson University [conflicts with Sun-News 1985/1990, Florence 1988, and 1940 C-1 / 1950 C 1 censuses reporting one year of college]',
+        'Career and book: Glenn L. Martin Co. test pilot who tested B-29 bombers including the Enola Gay; author of "Memoirs of a Test Pilot"',
+        'Burial: Rose Hill Cemetery, Marion, S.C.'
       ].join('\n')
     },
     'fred-bryant-jr-1942-wwii-draft.jpg': {
       transcript: [
-        '### WORLD WAR II DRAFT REGISTRATION CARD (NARA)',
-        'Full Name: Frederic Morse Bryant Jr.',
-        'Date & Place of Birth: April 4, 1904 — Wilmington, New Hanover County, North Carolina',
-        'Initial Employer Listed: Northumberland Air Observer School, Chatham, New Brunswick, Canada',
-        '### HANDWRITTEN MARGIN ANNOTATION (JUNE 9, 1943)',
-        '> "Flight Operations Mgr. & Chief Test Pilot. c/o Glenn L. Martin Neb. Co., Omaha, Nebraska 6-9-43"',
-        'Significance: Federal primary-source confirmation of his exact wartime leadership title at the Omaha B-29 factory.'
+        '### REGISTRATION CARD',
+        'Serial number: T 1570',
+        'Order number: T 11,027-A',
+        'Name as entered: Frederick Morse Bryant Jr.',
+        'Residence: Marion, Marion County, S.C.',
+        'Age: 38',
+        'Date of birth: April 7, 1904',
+        'Birthplace: Wilmington, North Carolina',
+        'Contact: J. Edward Bryant, Marion, S.C.',
+        'Employer: North Umberland Air Observer School, Chatham, New Brunswick, Canada',
+        'Signature: Frederic Morse Bryant Jr.',
+        'Margin: Flight operations manager and chief test pilot, Glenn L. Martin, Omaha [dated 6-9-43]'
       ].join('\n')
     },
     'bryant-wooten-1929-sc-marriage.jpg': {
       transcript: [
-        '### SOUTH CAROLINA MARRIAGE LICENSE — KERSHAW COUNTY',
-        'Date of Marriage: November 9, 1929',
-        'County: Kershaw County, South Carolina',
-        'Groom: Frederic Morse Bryant Jr.',
-        'Bride: Martha Inez Wooten'
+        '### KERSHAW COUNTY • FILE 6685',
+        'Groom: F. M. Bryant Jr., 25, Camden',
+        'Bride: Martha I. Wooten, 23, Florence',
+        'License issued: October 31, 1929',
+        'Date of marriage: November 9, 1929',
+        'Returned: November 12, 1929'
       ].join('\n')
     },
     'fred-bryant-jr-1930-census.jpg': {
       transcript: [
-        '### 1930 UNITED STATES FEDERAL CENSUS — CAMDEN, SOUTH CAROLINA',
-        'Location: Camden, Kershaw County, South Carolina',
-        '### HOUSEHOLD ENUMERATION',
-        '- Frederic M. Bryant Jr. — Head, born North Carolina',
-        '- Martha I. (Wooten) Bryant — Wife, born North Carolina (married Nov. 1929)'
+        '### CAMDEN • 1930',
+        'Lines: 9–10',
+        'Head: Frederic M. Bryant, 25, South Carolina, coal dealer',
+        'Wife: Martha I., 23, North Carolina',
+        '[No suffix, maiden name or marriage date shown.]'
       ].join('\n')
     },
     'fred-bryant-jr-1940-census.jpg': {
       transcript: [
-        '### 1940 UNITED STATES FEDERAL CENSUS — CAMDEN, SOUTH CAROLINA',
-        'Location: Camden, Kershaw County, South Carolina',
-        '### HOUSEHOLD ENUMERATION',
-        '- Fred Bryant — Head',
-        '- Inez Bryant — Wife',
-        '- Frederic M. Bryant III — Son, Age 7, born South Carolina'
+        '### CAMDEN • 1940',
+        'Address: 1518 Fair Street',
+        'Lines: 55–59',
+        'Head: Fred Bryant, 36, operator, own coal yard, education C-1 [one year of college]',
+        'Wife: Inez, 33, education C-2 [two years of college]',
+        'Son: Fred Jr., 7 [suffix as entered]',
+        'Daughter: Karen [written Karean/Korean], 1',
+        'Lodger: John H. Wooten, 20, retail drug store salesman',
+        'Birthplaces: South Carolina throughout'
       ].join('\n')
     },
     'fred-bryant-jr-1950-census.jpg': {
       transcript: [
-        '### 1950 UNITED STATES FEDERAL CENSUS — TOWSON, MARYLAND',
-        'Address: 908 Kingston Road, Towson, Baltimore County, Maryland',
-        '### HOUSEHOLD ENUMERATION',
-        '- Frederic M. Bryant Jr. — Head, born North Carolina',
-        '- Inez W. Bryant — Wife, Age 43, born North Carolina',
-        '- Frederic M. Bryant III — Son, Age 17, born South Carolina',
-        '- Karen A. Bryant — Daughter, Age 11, born South Carolina'
+        '### TOWSON • 1950',
+        'Address: 908 Kingston Road [house number written over; sits in sequence 905–915]',
+        'Lines: 5–8',
+        'Head: Frederic, 46, Plumbing Salesman, income $4,900, education C 1 [one year of college]',
+        'Wife: Inez W., 43',
+        'Son: Frederic, 17',
+        'Daughter: Karen A., 11'
       ].join('\n')
     },
     'inez-wooten-bryant-1998-sun-obit.jpg': {
       sourceUrl: 'https://www.newspapers.com/image/172691248/?article=799ac4d2-e473-407d-ba72-c174700a1bd0',
       transcript: [
-        '### ARCHIVAL OBITUARY ABSTRACT — THE BALTIMORE SUN',
-        'Publication: The Baltimore Sun',
-        'Date & Page: February 18, 1998 — Page 24',
-        'Deceased: Martha Inez "Inez" (Wooten) Bryant (1906 – Jan. 30, 1998)',
-        'Birthplace: Clarkton, Bladen County, North Carolina',
-        'Place of Death: Pickersgill Retirement Home, Towson, Maryland (Age 91)',
-        '### KEY BIOGRAPHICAL FACTS',
-        '- Widow of WWII test pilot Frederic Morse Bryant Jr.',
-        '- Resided in Toronto and New Brunswick during Fred Jr.’s Canadian flight-instruction years before settling in Towson, Maryland.'
+        '### BALTIMORE SUN • 1998',
+        'Name: Inez W. Bryant',
+        '[The saved clipping ends mid-sentence. The marriage record supplies Wooten.]'
       ].join('\n')
     },
     'ralph-sherwood-bryant-portrait.jpg': {
       transcript: [
-        '### ARCHIVAL MILITARY PORTRAIT — c. 1943',
-        'Subject: Capt. Ralph Sherwood Bryant, U.S. Army Air Forces (1915 – Apr. 29, 1944)',
-        'Service Number: O-437192',
-        'Decorations: Silver Star, Air Medal, Purple Heart',
-        'Unit: 786th Bomb Squadron (466th BG) / attached to 564th Bomb Squadron (Pathfinder, 389th BG)'
+        '### PORTRAIT',
+        'Description: Man in uniform with collar insignia.',
+        '[Attributed to Ralph Sherwood Bryant. No visible caption or date.]'
       ].join('\n')
     },
     'ralph-bryant-1944-state-memorial.jpg': {
       transcript: [
-        '### ARCHIVAL PRESS ABSTRACT — THE STATE (COLUMBIA, SC)',
-        'Publication: The State (Columbia, South Carolina)',
-        'Date & Page: May 27, 1944 — Page 7',
-        'Subject: Memorial Service for Capt. Ralph Sherwood Bryant, USAAF',
-        '### RECORDED FACTS',
-        '- Announces memorial rites held at Marion Methodist Church (Marion, SC) honoring Capt. Ralph Sherwood Bryant after his April 29, 1944 loss on the Berlin Pathfinder mission.'
+        '### THE STATE • MARION DISPATCH, MAY 26',
+        'Subject: Capt. Ralph S. Bryant, 28, lost April 29 on a bombing mission over Germany',
+        'Service announced: Sunday, May 28 at 5 p.m., Methodist church in Marion',
+        'Scheduled speakers: Maj. Harold E. Keller of Shaw Field and the Rev. B. L. Knight, pastor'
       ].join('\n')
     },
     'ralph-bryant-1946-wofford-memorial.jpg': {
       transcript: [
-        '### ARCHIVAL PRESS ABSTRACT — FLORENCE MORNING NEWS',
-        'Publication: Florence Morning News (Florence, South Carolina)',
-        'Date & Page: February 23, 1946 — Page 4',
-        'Subject: Wofford College World War II Memorial Honor Roll',
-        '### RECORDED FACTS',
-        '- Honors Wofford alumni killed in World War II, explicitly listing Capt. Ralph Sherwood Bryant as Class of ’37 (correcting earlier secondary citations of ’39).'
+        '### FLORENCE MORNING NEWS • FEB. 23, 1946, P. 4',
+        'Headline: Wofford Honors Marion County Men Who Died',
+        'Entry: Ralph Sherwood Bryant, class of ’37',
+        '[Near the bottom of the center column, above the oil advertisement.]'
       ].join('\n')
     },
     'ralph-bryant-macr5473-p2-cover.jpg': {
       sourceUrl: 'https://www.fold3.com/',
       transcript: [
-        '### USAAF MISSING AIR CREW REPORT (MACR) 5473 — PAGE 2',
-        'Date of Loss: April 29, 1944',
-        'Aircraft: Consolidated B-24H Liberator, Serial No. 41-28784',
-        'Target: Berlin, Germany',
-        'Mission Role: Pathfinder Force (PFF) lead bomber',
-        'Location of Loss: Ditched in North Sea approximately 30 miles off the English coast'
+        '### MISSING AIR CREW REPORT 5473 • FORM PAGE 1',
+        'Organization: Eighth Air Force, 389th Group, 564th Squadron',
+        'Departure: AAF 114, APO 558',
+        'Destination: Berlin, Germany',
+        'Mission: Operational',
+        'Date: 29 April 1944',
+        'Last known position: Off the coast of England (30 miles)',
+        'Cause of loss: Details not available',
+        'Aircraft: B-24 H, AAF serial 41-28784',
+        'Engines: R 1830-43',
+        'Installed weapons: Browning 50 Cal.',
+        'Casualty classification: Battle casualty'
       ].join('\n')
     },
     'ralph-bryant-macr5473-p3-crew.jpg': {
       sourceUrl: 'https://www.fold3.com/',
       transcript: [
-        '### USAAF MISSING AIR CREW REPORT (MACR) 5473 — PAGE 3 (CREW ROSTER)',
-        'Aircraft: B-24H #41-28784 (12-man Pathfinder crew)',
-        'Officer Listed: Capt. Ralph Sherwood Bryant, Service No. O-437192 (KIA)',
-        'Outcome: 7 crewmen rescued from high seas; Capt. Bryant and 4 crewmen killed in action'
+        '### MISSING AIR CREW REPORT 5473 • CREW',
+        'Crew: 12',
+        'Command: Bryant, Ralph S., Capt, O-437192 (KIA) [killed in action; handwritten "466 Bm Gp" beside serial bridges to his ABMC 786th BS / 466th BG card]',
+        'Pilot: Locke, Alfred H., 1st Lt.',
+        'Co-pilot: Self, Errol A., 1st Lt.',
+        'Navigator: Hortenstine, John W., 1st Lt.',
+        'Additional crew: Reed, Kenneth O., 1st Lt. and Bloznelis, John D., 2d Lt.',
+        '### LAST KNOWLEDGE OF AIRCRAFT',
+        'Witness: Hortenstine, John W., O-673077',
+        '> Was on ship when it crashed.',
+        'Report date: 26 May 1944',
+        'Preparing officer: John P. Cuff, 1st Lt., Air Corps'
       ].join('\n')
     },
     'ralph-bryant-macr5473-p4-eyewitness.jpg': {
       sourceUrl: 'https://www.fold3.com/',
       transcript: [
-        '### USAAF MISSING AIR CREW REPORT (MACR) 5473 — PAGE 4 (EYEWITNESS STATEMENT)',
-        'Eyewitness: 1st Lt. John W. Hortenstine (surviving crew member)',
-        '### SEQUENCE OF EVENTS',
-        '- Electrical and flight-suit heating systems failed shortly after takeoff.',
-        '- Heavy anti-aircraft flak over Berlin knocked out an engine while the bomber stayed on its lead run.',
-        '- Critically low on fuel returning across the North Sea, B-24H #41-28784 ditched in heavy swells 30 miles off England.'
+        '### EYEWITNESS ACCOUNT OF CRASH OF A/C 41-28784',
+        'Date: [29 April 1944 per cover]',
+        'Interview: Lt. John P. Cuff with 1st Lt. Hortenstine',
+        '> Generator trouble developed soon after take off. The entire electrical system was impaired. The heating system in the flying suits were useless.',
+        '> Over the target an engine was knocked out by flak, and there was other battle damage. The ship led the formation over the target, but dropped out on the return trip.',
+        '> A fuel reading revealed that fuel was low, so orders for ditching were carried out. The plane was ditched about [30 miles, handwritten correction] from the English coast.'
       ].join('\n')
     },
     'ralph-bryant-macr5473-p14-pathfinder.jpg': {
       sourceUrl: 'https://www.fold3.com/',
       transcript: [
-        '### USAAF MISSING AIR CREW REPORT (MACR) 5473 — PAGE 14 (UNIT & RESCUE)',
-        'Pathfinder Unit: 564th Bomb Squadron (PFF), 389th Bombardment Group',
-        'Formations Led: 96th Combat Wing & 466th Bombardment Group over Berlin',
-        'Rescue Vessel: Royal Marine Launch #498 (recovered 7 of 12 crewmen from the North Sea)'
+        '### HQ 389TH BOMBARDMENT GROUP • 23 AUGUST 1944',
+        'Subject: 1st Lt. Kenneth O. Reed, O-416197',
+        'To: Commanding General, 2d Bomb Division',
+        '### CORRESPONDENCE ABSTRACT',
+        '- Reed transferred from the 448th Bomb Group on 4 April to the PFF Squadron (564th Bomb Sq) for Pathfinder navigator training.',
+        '- Flying with the 466th Bomb Group on 29 April, his crew led the 96th Combat Bomb Wing to Berlin. Flak disabled an engine and a fuel leak developed.',
+        '> As a result, the aircraft was forced to ditch in the Channel about 30 miles from the English coast.',
+        '- Hortenstine reported Reed dead. Royal Marine Launch #498 picked up survivors within an hour. Reed remained officially missing.',
+        'Aircraft number: 41-28784',
+        'Pilot: 1st Lt. Alfred H. Locke, O-680460'
       ].join('\n')
     },
     'ralph-bryant-1944-abmc-interment.jpg': {
       sourceUrl: 'https://www.abmc.gov/',
       transcript: [
-        '### ABMC HEADSTONE & INTERMENT RECORD (NARA)',
-        'Name: Capt. Ralph Sherwood Bryant, USAAF',
-        'Service Number: O-437192',
-        'Date of Death: April 29, 1944 (KIA)',
-        'Decorations: Silver Star, Air Medal, Purple Heart',
-        'Cemetery: Cambridge American Cemetery, Madingley, England — Plot A, Row 5, Grave 32',
-        'Next of Kin: Mrs. Gleaves F. Bryant (Mary Gleaves Fields, m. Aug. 17, 1943), Arlington, Virginia'
+        '### HEADSTONE INSCRIPTION AND INTERMENT RECORD',
+        'Name: Ralph S. Bryant',
+        'Rank and unit: Capt, 786 Bomb Sq, 466 Bomb Gp (H) [Heavy]',
+        'State: Georgia',
+        'Death: Apr 29 1944',
+        'Service number: 0437192 [O-437192 on crew roster]',
+        'Decorations: AM [Air Medal], SS [Silver Star], PH [Purple Heart]',
+        'Permanent cemetery: Cambridge 1601, block A, row 5, grave 32',
+        'Marker: Cross',
+        'Temporary cemetery: 1615, block D, row 7, grave 24',
+        'Next of kin: Mrs. Gleaves F. Bryant, 4115 North Henderson Road, Arlington, Virginia'
       ].join('\n')
     },
     'ralph-bryant-1940-census.jpg': {
       transcript: [
-        '### 1940 UNITED STATES FEDERAL CENSUS — MILLEDGEVILLE, GEORGIA',
-        'Institution: Georgia Military College, Milledgeville, Baldwin County, Georgia',
-        'Entry: Ralph S. Bryant — Teacher / Faculty member (prior to WWII USAAF commissioning)'
+        '### 1940 CENSUS • MILLEDGEVILLE, BALDWIN COUNTY, GEORGIA',
+        'Schedule: Georgia Military College, April 8, sheet 4A, line 10',
+        'Name: Bryant, Ralph S.',
+        'Age and marital status: 24, single',
+        'Birthplace: Georgia',
+        'Residence in 1935: Spartanburg, South Carolina',
+        'Occupation: Teacher',
+        'Industry: High School',
+        '1939 earnings: $1,275 for 36 weeks'
       ].join('\n')
     },
     'odie-boone-herring-1982-sun-obit.jpg': {
       sourceUrl: 'https://www.newspapers.com/image/225729252/?article=cc9eedcb-c170-41ad-a739-fe6e35107ef4',
       transcript: [
-        '### ARCHIVAL OBITUARY ABSTRACT — THE BALTIMORE SUN',
-        'Publication: The Baltimore Sun',
-        'Date & Page: August 1, 1982 — Page 16',
-        'Deceased: Odie Boone Herring (Apr. 6, 1904 – July 28, 1982)',
-        'Residence: Autumn Leaf Road, Towson, Maryland (Sleepy Acres)',
-        'Interment: Dulaney Valley Memorial Gardens, Timonium, Maryland',
-        '### KEY CAREER & FAMILY FACTS',
-        '- First came to Baltimore from North Carolina in 1924 working as a watermelon truck helper.',
-        '- Married childhood sweetheart Mary Pride Harris in 1929.',
-        '- Operated "Herring Jeep" in the 2700 block of Remington Avenue for 34 years until retiring in 1980.',
-        '- Charter member of the Towson Lions Club; active in the Masons and Shriners.'
+        '### BALTIMORE SUN • AUGUST 1, 1982',
+        'Name: Odie B. Herring',
+        'Age: 78',
+        'Death: Wednesday, Greater Baltimore Medical Center',
+        'Birthplace as printed: Sampson County, South Carolina [compare the draft card, Clinton, North Carolina]',
+        'Marriage: 1929. His wife died in 1971.',
+        '[No birth date or interment in this clipping.]'
       ].join('\n')
     },
     'odie-herring-1930-census.jpg': {
       transcript: [
-        '### 1930 UNITED STATES FEDERAL CENSUS — ROSEBORO, NORTH CAROLINA',
-        'Location: Roseboro, Sampson County, North Carolina',
-        '### HOUSEHOLD ENUMERATION',
-        '- Odie B. Herring — Head, born North Carolina',
-        '- Mary Pride (Harris) Herring — Wife, born North Carolina (married 1929)'
+        '### 1930 • ROSEBORO',
+        'Lines: 92–93',
+        'Head: Odie Boone Herring, 25, North Carolina',
+        'Wife: Mary Pride, 22, North Carolina'
       ].join('\n')
     },
     'odie-herring-1940-census.jpg': {
       transcript: [
-        '### 1940 UNITED STATES FEDERAL CENSUS — TOWSON, MARYLAND',
-        'Address: Providence Road Box 26, Towson, Baltimore County, Maryland',
-        '### HOUSEHOLD ENUMERATION',
-        '- Odie B. Herring — Head, Auto Sales Manager',
-        '- Mary P. Herring — Wife',
-        '- Children (all born Maryland): Abbie R., Mary M., and Adrian D. ("Bud") Herring'
+        '### 1940 • BALTIMORE COUNTY, DISTRICT 9',
+        'Road: Providence Road',
+        'Lines: 51–55',
+        'Head: Odie, 36, North Carolina, sales manager, used trucks',
+        'Wife: Mary, 32, North Carolina',
+        'Children: Abbie 9, Mary 6 and Adrian 3, born in Maryland'
       ].join('\n')
     },
     'odie-herring-1942-wwii-draft.jpg': {
       transcript: [
-        '### WORLD WAR II DRAFT REGISTRATION CARD — 1942',
-        'Full Name: Odie Boone Herring',
-        'Date & Place of Birth: April 6, 1904 — Clinton, Sampson County, North Carolina',
-        'Residence: Providence Road Box 26 ("next to Guy’s Store"), Towson, Baltimore County, Maryland',
-        'Employer: Jarman Motors Inc., Baltimore, Maryland',
-        'Contact Person: Mary Pride Herring (wife)'
+        '### REGISTRATION CARD',
+        'Serial: T 717',
+        'Name: Odie Boon Herring',
+        'Residence: Providence Rd. next to Guy’s Store, Towson, Maryland',
+        'Birth: April 6, 1904, Clinton, North Carolina',
+        'Age: 38',
+        'Contact: [William?] Guy, Providence Rd., Towson',
+        'Employer: Jarman Motors Inc.',
+        'Business: 301 W. 29th St., Baltimore, Md.',
+        'Signature: Odie B. Herring'
       ].join('\n')
     },
     'odie-herring-1950-census.jpg': {
       transcript: [
-        '### 1950 UNITED STATES FEDERAL CENSUS — TOWSON, MARYLAND',
-        'Address: Providence Road, Towson, Baltimore County, Maryland',
-        '### HOUSEHOLD ENUMERATION',
-        '- Odie B. Herring — Head, Auto Dealer',
-        '- Mary P. Herring — Wife',
-        '- Children (all born Maryland): Abbie R., Mary M., Adrian D., and Barbara J. Herring'
+        '### CREW LEADER’S PRACTICE SHEET • MARCH 11, 1950',
+        'District: 3-113, sheet 20, lines 13–18',
+        'Address: Providence Road, Box 26',
+        'Head: O. B., 45, Auto Dealer — Automobiles',
+        'Wife: Mary P., 42',
+        'Children: Abbie R. 19, Mary M. 16, Adrien D. 13, Barbara J. 8'
       ].join('\n')
     },
     'mary-pride-harris-1907-nc-birth.jpg': {
       transcript: [
-        '### NORTH CAROLINA BIRTH INDEX — SAMPSON COUNTY',
-        'Child: Mary Pride Harris',
-        'Date of Birth: October 6, 1907',
-        'Place of Birth: Roseboro, Sampson County, North Carolina',
-        'Father Listed: Avner Rose Harris'
+        '### SAMPSON COUNTY • DELAYED BIRTH INDEX',
+        'Book 13, p. 178: Mary Pride Harris, Oct. 6, 1907. Parent Avner Rose Harris.',
+        'Book 13, p. 182: Odie Boone Herring, Apr. 6, 1904. Parent Adrian Herring.',
+        'Township: [blank]'
       ].join('\n')
     },
     'rufus-herring-1945-moh-portrait.jpg': {
-      sourceUrl: 'https://www.newspapers.com/image/1385726460/',
       transcript: [
-        '### ARCHIVAL PRESS ABSTRACT — THE NEWS & OBSERVER (RALEIGH, NC)',
-        'Publication: The News & Observer (Raleigh, North Carolina)',
-        'Date & Page: September 6, 1945 — Page 12 (paired with Fayetteville Observer p. 1 coverage)',
-        'Subject: Lt. (j.g.) Rufus Geddie Herring, USNR (1921–1996)',
-        '### RECORDED FACTS',
-        '- Publishes a wartime portrait alongside coverage of his Medal of Honor presentation.',
-        '- Honors his February 17, 1945 command of gunboat USS LCI(G)-449 off Iwo Jima, where he kept his battered vessel on station despite grave wounds to protect underwater demolition teams.'
+        '### NEWS & OBSERVER • SEPTEMBER 6, PAGE 12',
+        'Dispatch: Associated Press, Sept. 5',
+        'Subject: Lt. Rufus G. Herring, LCI(G) 449',
+        'Action: Two days before the invasion',
+        '[The saved page does not include the Fayetteville report.]'
       ].join('\n')
     },
     'fred-bryant-i-1965-ajc-obit.jpg': {
       transcript: [
-        '### ARCHIVAL DEATH NOTICE ABSTRACT — THE ATLANTA CONSTITUTION',
-        'Publication: The Atlanta Constitution',
-        'Date & Page: March 29, 1965 — Page 23',
-        'Deceased: Frederick Morse Bryant (I) (Nov. 17, 1879 – Mar. 28, 1965)',
-        'Place of Death: Luthersville, Meriwether County, Georgia',
-        'Interment: Luthersville Cemetery, Georgia'
+        '### ATLANTA OBITUARY',
+        'Name: Fredric Morse Bryant',
+        'Service: March 29, 1965, 11 a.m., Luthersville Cemetery',
+        'Also named: Glenn Bryant and Mrs. Eva Stackhouse',
+        '[No birth or death date appears here.]'
       ].join('\n')
     },
     'fred-bryant-i-1965-newnan-obit.jpg': {
       transcript: [
-        '### ARCHIVAL OBITUARY ABSTRACT — THE TIMES-HERALD (NEWNAN, GA)',
-        'Publication: The Times-Herald (Newnan, Georgia)',
-        'Date & Page: April 1, 1965 — Page 8',
-        'Deceased: Frederick Morse Bryant (I) (1879–1965)',
-        '### KEY FACTS RECORDED',
-        '- Career: Retired school teacher residing in Luthersville, Georgia.',
-        '- Georgia Family Named: Second wife Virginia Haynes Bryant and son Glenn Bryant.',
-        '- Burial: Luthersville Cemetery.'
+        '### NEWNAN NOTICE',
+        'Name: Fredric Morse Bryant',
+        'Reported birth: Nov. 17, 1880',
+        'Death: Sunday, March 28 at home, aged 84',
+        'Wife: Virginia'
       ].join('\n')
     },
     'fred-bryant-i-1900-census.jpg': {
       transcript: [
-        '### 1900 UNITED STATES FEDERAL CENSUS — MARION, SOUTH CAROLINA',
-        'Location: Marion, Marion County, South Carolina',
-        'Entry: Frederick Morse Bryant (I), born November 1879, South Carolina (prior to his May 7, 1903 marriage to Lillie Stokes McMillan)'
+        '### 1900 CENSUS • LINE 2',
+        'Name: Fred M. Bryant',
+        'Relationship: Son',
+        'Birth: November 1879',
+        'Age and status: 20, single, at school'
       ].join('\n')
     },
     'fred-bryant-i-1910-census.jpg': {
       transcript: [
-        '### 1910 UNITED STATES FEDERAL CENSUS — MARION, SOUTH CAROLINA',
-        'Location: Marion, Marion County, South Carolina',
-        '### HOUSEHOLD ENUMERATION',
-        '- Frederick M. Bryant (I) — Head, born South Carolina',
-        '- Lillie Stokes (McMillan) Bryant — Wife, born South Carolina (married 1903)',
-        '- Young sons including Frederic Jr. and Malcolm'
+        '### 1910 • MARION TOWN',
+        'Lines: 21–26',
+        'Head: Fred M. Bryant, 30, farmer',
+        'Wife: Lilly M., 33',
+        'Marriage duration: 7 years',
+        'Children living: 4',
+        'Sons: Fred M. Jr. 6, Malcolm 4, James 2, John 1'
       ].join('\n')
     },
     'fred-bryant-i-1918-wwi-draft.jpg': {
       transcript: [
-        '### WORLD WAR I DRAFT REGISTRATION CARD — 1918',
-        'Full Name: Frederick Morse Bryant',
-        'Date of Birth: November 17, 1879',
-        'Residence: Horry County (Conway area), South Carolina'
+        '### WWI REGISTRATION • SEPTEMBER 12, 1918',
+        'Name: Fred M. Bryant',
+        'Birth: November 17, 1879',
+        'Residence and work: Adrian, S.C., farming',
+        'Nearest relative: Mrs. F. M. Bryant',
+        'Board: Conway'
       ].join('\n')
     },
     'fred-bryant-i-1920-census.jpg': {
       transcript: [
-        '### 1920 UNITED STATES FEDERAL CENSUS — CONWAY, SOUTH CAROLINA',
-        'Location: Conway, Horry County, South Carolina',
-        '### HOUSEHOLD ENUMERATION',
-        '- Frederick M. Bryant (I) — Head',
-        '- Lillie S. Bryant — Wife',
-        '- Sons including Frederic Jr., Malcolm, and young Ralph Sherwood Bryant'
+        '### 1920 • CONWAY TOWNSHIP',
+        'Lines: 65–72',
+        'Head: Fred M., 40, farmer',
+        'Wife: Lilly M., 42',
+        'Sons: Frederick 15, Malcom 14, James 12, John 10, Richard 8, Ralph 4 [fraction unclear]',
+        'Birthplaces: Richard and Ralph both Georgia'
       ].join('\n')
     },
     'lillie-mcmillan-bryant-1967-florence-obit.jpg': {
       transcript: [
-        '### ARCHIVAL OBITUARY ABSTRACT — FLORENCE MORNING NEWS',
-        'Publication: Florence Morning News (Florence, South Carolina)',
-        'Date & Page: June 28, 1967 — Page 2',
-        'Deceased: Lillie Stokes (McMillan) Bryant (Dec. 31, 1876 – June 27, 1967)',
-        'Interment: Rose Hill Cemetery, Marion, South Carolina',
-        '### SIX SURVIVING SONS NAMED (WITH 1967 CITIES)',
-        '- Frederick M. Bryant Jr. (Baltimore, Maryland)',
-        '- Malcolm M. Bryant (Murrells Inlet, South Carolina)',
-        '- J. Edward Bryant (Marion, South Carolina)',
-        '- John S. Bryant (Charlotte, North Carolina)',
-        '- Richard E. Bryant (Marion, South Carolina)',
-        '- Cmdr. Frank E. Bryant (NAS Alameda, California)'
+        '### FLORENCE OBITUARY',
+        'Name: Mrs. Lillie McMillan Bryant, 90',
+        'Death: Tuesday morning at home',
+        'Parents as printed: Major Sidney and Adeladia Sherwood McMillan',
+        'Names in sons list: Fredrick and Macolm [as printed]',
+        'Sister: Mrs. Cecil Miles of Marion',
+        'Descendants: 14 grandchildren and 12 great-grandchildren'
       ].join('\n')
     },
     'lillie-bryant-1967-sc-death-cert.jpg': {
       transcript: [
-        '### STATE OF SOUTH CAROLINA — CERTIFICATE OF DEATH',
-        'Name of Deceased: Lillie Stokes (McMillan) Bryant',
-        'Date & Place of Birth: December 31, 1876 — Marion County, South Carolina',
-        'Date & Place of Death: June 27, 1967 — Marion, South Carolina (Age 90)',
-        'Father: Major Sidney E. McMillan (born South Carolina)',
-        'Mother: Adelaide Sherwood (born North Carolina)',
-        'Burial: Rose Hill Cemetery, Marion, South Carolina'
+        '### SOUTH CAROLINA • DEATH CERTIFICATE',
+        'Name: Lillie McMillan Bryant',
+        'Date of birth: December 31, 1876',
+        'Date of death: June 27, 1967',
+        'Marital status: Widowed',
+        'Husband: Fred Bryant Sr.',
+        'Father: Major Sidney McMillan',
+        'Mother: Adelaide Sherwood',
+        'Informant: J. Edward Bryant',
+        'Burial: Rose Hill, June 28, 1967'
       ].join('\n')
     },
     'lillie-mcmillan-1880-census.jpg': {
       transcript: [
-        '### 1880 UNITED STATES FEDERAL CENSUS — MARION COUNTY, SOUTH CAROLINA',
-        'Location: Marion County, South Carolina',
-        '### HOUSEHOLD ENUMERATION',
-        '- Sidney E. McMillan — Head, born South Carolina',
-        '- Addie (Sherwood) McMillan — Wife, born North Carolina',
-        '- Lillie Stokes McMillan — Daughter, Age 3, born South Carolina'
+        '### 1880 • ROWELL TOWNSHIP, MARION COUNTY',
+        'Page: 5, line 5, continuation',
+        'Entry: L Stokes, daughter, 3, South Carolina',
+        'Parents’ birthplaces: South Carolina and North Carolina',
+        '[No surname or names of parents visible.]'
       ].join('\n')
     },
     'lillie-bryant-1930-census.jpg': {
       transcript: [
-        '### 1930 UNITED STATES FEDERAL CENSUS — MARION, SOUTH CAROLINA',
-        'Location: Marion, Marion County, South Carolina',
-        'Entry: Lillie Stokes Bryant residing in Marion, South Carolina with younger members of the Bryant family'
+        '### MARION TOWN • 1930',
+        'Lines: 25–29',
+        'Head: Lilly McM. Bryant, 53, married, age 26 at first marriage',
+        'Sons: Edward 22, Richard 18, Ralph 15, Frank 9',
+        '### MILES HOUSEHOLD • LINE 23',
+        'Adelaide McMillan: 90, widowed, mother-in-law, born North Carolina. Father born New York and mother New Jersey.'
       ].join('\n')
     },
     'adrian-herring-1880-census.jpg': {
       transcript: [
-        '### 1880 UNITED STATES FEDERAL CENSUS — CLINTON, NORTH CAROLINA',
-        'Location: Clinton, Sampson County, North Carolina',
-        '### HOUSEHOLD ENUMERATION',
-        '- Owen L. Herring — Head [Owen Lafayette Herring, m. Oct. 5, 1865]',
-        '- Caroline Herring — Wife [Sarah Caroline Boykin]',
-        '- Adrian Herring — Son, Age 4, born North Carolina (June 28, 1876 – Jan. 14, 1907)',
-        '> Primary proof identifying Adrian Herring’s parents as Owen Lafayette Herring & Sarah Caroline Boykin.'
+        '### CLINTON TOWNSHIP • 1880',
+        'Lines: 33–41',
+        'Head: O. L. Herring, 41, farmer',
+        'Wife: Caroline, 41',
+        'Line 40: Adrian, son, 4',
+        'Birthplaces: North Carolina'
       ].join('\n')
     },
     'herring-herring-1900-nc-marriage.jpg': {
       transcript: [
-        '### SAMPSON COUNTY, NORTH CAROLINA — MARRIAGE REGISTER',
-        'Date of Marriage: September 19, 1900',
-        'County: Sampson County, North Carolina',
-        'Groom: Adrian Herring (son of Owen Lafayette Herring & Sarah Caroline Boykin)',
-        'Bride: Rosa Myrtle Herring (daughter of Pvt. Joseph "Boon" Herring & Emily Jane Underwood)'
+        '### SAMPSON COUNTY • MARRIAGE REGISTER',
+        'Groom: Adrian Herring, 24',
+        'Bride: Myrtle Herring, 23',
+        'Issued: September 14, 1900',
+        'Date of marriage: September 19, 1900',
+        'Place: J. B. Herring’s',
+        'Officiant: Rev. A. B. Crumpler',
+        'Witnesses: C. N. Herring, D. C. Williams, W. T. Herring'
       ].join('\n')
     },
     'rosa-myrtle-herring-1966-nc-death-cert.jpg': {
       transcript: [
-        '### STATE OF NORTH CAROLINA — CERTIFICATE OF DEATH',
-        'Name of Deceased: Rosa Myrtle Herring',
-        'Date of Birth: October 26, 1876 (Sampson County, North Carolina)',
-        'Date of Death: December 11, 1966 — Sampson County, North Carolina (Age 90)',
-        'Father: Joseph Boon Herring',
-        'Mother: Emily Jane Underwood'
+        '### NORTH CAROLINA • DEATH CERTIFICATE 41749',
+        'Name: Myrtle H. Herring',
+        'Residence and death: N.C. Highway No. 242, Roseboro, Little Coharie, Sampson County',
+        'Born: 10-26-1876, North Carolina',
+        'Died: Dec. 11th, 1966, 3 p.m., age 90',
+        'Occupation: Domestic',
+        'Marital status: Widowed',
+        'Husband: Adrian Herring',
+        'Father: J. Boone Herring',
+        'Mother: Emily Jane Underwood',
+        'Informant: Mrs. Janie Fisher, Roseboro',
+        'Cause: Recurrent cancer of the lower sigmoid and rectum',
+        'Burial: Roseboro Cemetery, Dec. 13, 1966'
       ].join('\n')
     },
     'troy-isaiah-herring-1935-nc-death-cert.jpg': {
       transcript: [
-        '### STATE OF NORTH CAROLINA — CERTIFICATE OF DEATH',
-        'Name of Deceased: Troy Isaiah Herring',
-        'Date of Birth: February 2, 1883 (Roseboro, Sampson County, North Carolina)',
-        'Date & Place of Death: October 22, 1935 — Memorial Hospital, Reidsville, Rockingham County, North Carolina (Age 52)',
-        'Cause of Death: Coronary thrombosis',
-        '> Corrects secondary 1945 death claims: died 10 years before son Rufus Geddie Herring’s Iwo Jima Medal of Honor action.'
+        '### NORTH CAROLINA • DEATH CERTIFICATE 110',
+        'Name: Mr Troy Isiah Herring [spelling on form]',
+        'Residence: Roseboro, N.C.',
+        'Born: 1883 [year appears overtyped], Sampson County, N.C.',
+        'Age: 52',
+        'Industry: Mills – Owner',
+        'Father: R-T. Herring [initials as typed]',
+        'Mother: D-Know [unknown]',
+        'Died: Oct. 22, 1935 at 11 a.m., Memorial Hospital, Reidsville, Rockingham County',
+        'Principal cause: Coronary thrombosis, onset Oct. 13',
+        'Burial: Roseboro, Oct. 23, 1935'
       ].join('\n')
     },
     'marion-county-history-bryants-1902.jpg': {
       sourceUrl: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-99DX-4ZY',
       transcript: [
-        '### HISTORICAL COUNTY SKETCH — W. W. SELLERS (1902)',
-        'Work: A History of Marion County, South Carolina (1902), Pages 198–199',
-        'Lineage Documented: William H. Bryant → Stephen D. Bryant → Ferdinand Davis Bryant, Esq. (Marion County Bar)',
-        '### HIGHLIGHTS SUMMARIZED',
-        '- Traces the Marion District Bryant line across three 19th-century generations.',
-        '- Recounts the celebrated folk anecdote of Constable William Bryant chasing a yearling calf by the tail around a cowpen to execute a legal levy in the name of the State of South Carolina.'
+        '### A HISTORY OF MARION COUNTY • PP. 198–199',
+        'Source: W. W. Sellers, 1902 [retrospective account]',
+        '### BRYANTS • PAGE 198',
+        '> Stephen Bryant was the father or grand-father of F. D. Bryant, Esq., of the Marion bar.',
+        '- A later line calls Stephen the father of F. D. Bryant. William Bryant is described as a constable.',
+        '> The writer is not reasonably certain that his account of the Bryant family is correct in every particular—it is, however, in accord with the information obtained.',
+        '[The Watson family entry starts on page 199.]'
       ].join('\n')
     },
     'ferdinand-bryant-1880-census.jpg': {
       transcript: [
-        '### 1880 UNITED STATES FEDERAL CENSUS — MARION COUNTY, SOUTH CAROLINA',
-        'Location: Marion County, South Carolina',
-        '### HOUSEHOLD ENUMERATION',
-        '- Ferdinand Davis Bryant — Head, Attorney at Law, born South Carolina',
-        '- Mary Glenn (Morse) Bryant — Wife, born North Carolina',
-        '- Frederick Morse Bryant (I) — Infant son (born Nov. 17, 1879)'
+        '### MARION • JUNE 7, 1880',
+        'Page: 13, lines 28–30',
+        'Ferd. D. [?] Bryant: 31, lawyer, South Carolina',
+        'M. Glennie: 19, keeping house, North Carolina',
+        'Fred Morse: 6/12, South Carolina',
+        'Relationship column: [blank]'
       ].join('\n')
     },
     'mary-morse-1870-census.jpg': {
       transcript: [
-        '### 1870 UNITED STATES FEDERAL CENSUS — HORRY COUNTY, SOUTH CAROLINA',
-        'Location: Horry County, South Carolina',
-        'Entry: Mary Glenn Morse enumerated at age 8 (indexed phonetically as "Glendora Moss") prior to her marriage to Ferdinand Davis Bryant'
+        '### HORRY COUNTY • JULY 23, 1870',
+        'Page: 41, lines 34–36',
+        'Children: Charles Moss 12, Henry 10, Glendora 8, all born in North Carolina',
+        '[No Mary Glenn Morse named in these entries.]'
       ].join('\n')
     },
     'mary-morse-bryant-1948-sc-death-cert.jpg': {
       transcript: [
-        '### STATE OF SOUTH CAROLINA — CERTIFICATE OF DEATH',
-        'Name of Deceased: Mary Glenn (Morse) Bryant Foxworth',
-        'Date & Place of Birth: April 17, 1861 — Louisburg, Franklin County, North Carolina',
-        'Date & Place of Death: February 5, 1948 — Clio, Marlboro County, South Carolina (Age 86)',
-        'Second Husband: William S. Foxworth',
-        'Father: Thomas Morse',
-        'Mother: Mary Zimmerman'
+        '### SOUTH CAROLINA • STATE FILE 02032',
+        'Name: Mrs. Mary Glenn Foxworth',
+        'Residence: Main Street, Marion, S.C.',
+        'Place of death: Clio, Marlboro County, S.C.',
+        'Date of death: Feb. 5, 1948',
+        'Birth: April 17, 1861, [town unclear], N.C.',
+        'Age: 86 years, 9 months, 18 days',
+        'Status: Widowed',
+        'Spouse: William S. Foxworth',
+        'Father: Thomas Mor[se?]',
+        'Mother: Mary [Zimmerman?]',
+        'Burial: Marion, S.C., Feb. 6, 1948'
       ].join('\n')
     },
     'joseph-boon-herring-cmsr-p2-muster.jpg': {
       sourceUrl: 'https://www.fold3.com/',
       transcript: [
-        '### CIVIL WAR COMPILED MILITARY SERVICE RECORD (CMSR) — PAGE 2',
-        'Soldier: Pvt. Joseph "Boon" Herring (signed "J. B. Hering")',
-        'Unit: Company F ("Holmes Riflemen"), 20th North Carolina Infantry',
-        'Enrollment: May 9, 1861 at Clinton, Sampson County, North Carolina (Age 18)',
-        'Muster Roll: June 26, 1861 at Fort Johnson, North Carolina'
+        '### COMPANY MUSTER-IN AND DESCRIPTIVE ROLL • COPYIST’S CARD',
+        'Name: Joseph B. Herring, Pvt.',
+        'Company: Capt. Owen L. Chesnutt’s Company (Holmes Riflemen), 10 Regt North Carolina Inf. (Vols.)',
+        'Roll dated: Fort Johnson, June 26, 1861',
+        'Birthplace: Sampson, N.C.',
+        'Description: Age 18, farmer, 5 feet 10 inches',
+        'Enrolled: May 9, 1861 at Clinton by O. L. Chesnutt',
+        'Oath signature as copied: J. B. Hering',
+        'Mustered: June 18, 1861 at Fort Johnson for one year',
+        '[The printed footnote identifies the later designation as Company F, 20th Regiment North Carolina Infantry.]'
       ].join('\n')
     },
     'joseph-boon-herring-cmsr-p20-gettysburg.jpg': {
       sourceUrl: 'https://www.fold3.com/',
       transcript: [
-        '### CIVIL WAR COMPILED MILITARY SERVICE RECORD (CMSR) — PAGE 20',
-        'Soldier: Pvt. Joseph B. Herring, Co. F, 20th NC Infantry',
-        'Earlier Wound: Wounded at Gaines’ Mill, Virginia (June 27, 1862)',
-        'Gettysburg Wound & Capture: Gunshot wound to the heel ("G. S. Heel"), captured at Gettysburg on July 5, 1863',
-        'Hospitalization & Exchange: De Camp General Hospital, Davids Island, New York Harbor; paroled/exchanged September 16, 1863'
+        '### GETTYSBURG • HOSPITAL REGISTER ABSTRACT',
+        'Soldier: Herring, Boone',
+        'Rank and unit: Pvt, Co. F, 20 Regt N.C.',
+        'Register: Sick and wounded Confederates in and about Gettysburg after July 1–3, 1863',
+        'Complaint: G. S. Heel [gunshot wound to heel]',
+        'Sent to Gen. Hosp.: July 18 [year left incomplete]',
+        'Reference: Pa. Reg. No. 557 (Gettysburg), page 9'
       ].join('\n')
     },
     'joseph-boon-herring-cmsr-p19-elmira-oath.jpg': {
       sourceUrl: 'https://www.fold3.com/',
       transcript: [
-        '### CIVIL WAR COMPILED MILITARY SERVICE RECORD (CMSR) — PAGE 19',
-        'Document: Oath of Allegiance to the United States (Prisoner of War Release)',
-        'Date & Place: June 23, 1865 — Elmira, New York POW Camp',
-        'Capture History: Recaptured May 12, 1864 at Spotsylvania Court House → Point Lookout, MD → survived 10 months at Elmira Prison',
-        'Physical Description: Height 6 ft. 1½ in.; Hair: Dark; Eyes: Hazel'
+        '### ELMIRA • OATH OF ALLEGIANCE ABSTRACT',
+        'Name: J. B. Herring',
+        'Rank and unit: Private, 20 N.C.',
+        'Oath: To the United States at Elmira, N.Y., June 23, 1865',
+        'Residence: Warsaw, N.C.',
+        'Complexion: Florid',
+        'Hair: Dark',
+        'Eyes: Hazel',
+        'Height: 6 ft. 1½ in.',
+        'Release: June 23, 1865, under General Orders No. 109 of June 6, 1865',
+        'Reference: Roll 66, sheet 4'
       ].join('\n')
     },
     'joseph-boon-herring-1922-nc-death-cert.jpg': {
       transcript: [
-        '### STATE OF NORTH CAROLINA — CERTIFICATE OF DEATH',
-        'Name of Deceased: Joseph "Boon" Herring',
-        'Date of Birth: March 30, 1843 (Sampson County, North Carolina)',
-        'Date of Death: July 17, 1922 — Sampson County, North Carolina (Age 79)',
+        '### NORTH CAROLINA • DEATH REGISTER NO. 8',
+        'Name: Joseph Boon Herring',
+        'Residence and death: Roseboro, Sampson County',
+        'Spouse: Emily Jane Herring',
+        'Birth: Mar. 30, 1844, Sampson County',
+        'Age recorded: 78 years, 3 months, 18 days',
         'Father: Joseph Herring',
-        'Mother: Elizabeth Ann McPhail',
-        'Burial: McGee United Methodist Church Cemetery, Sampson County, NC'
+        'Mother: Elizabeth McPhail',
+        'Informant: Mrs. Myrtle Herring, Roseboro',
+        'Death: July 17, 1922 at 11 p.m.',
+        'Cause: No physician in attendance. Death described as sudden, rheumatism given as probable cause.',
+        'Burial: McGee Church Cemetery, July 18, 1922'
       ].join('\n')
     },
     'emily-underwood-herring-1925-nc-death-cert.jpg': {
       transcript: [
-        '### STATE OF NORTH CAROLINA — CERTIFICATE OF DEATH',
-        'Name of Deceased: Emily Jane (Underwood) Herring',
-        'Date of Birth: March 18, 1850 (Sampson County, North Carolina)',
-        'Date of Death: November 8, 1925 — Sampson County, North Carolina (Age 75)',
-        'Father: Jacob Underwood',
+        '### NORTH CAROLINA • SAMPSON COUNTY, REGISTER NO. 30',
+        'Township: Honeycutt',
+        'Name: Mrs. Emily Jane Herring',
+        'Status: Widowed',
+        'Spouse: J B Herring',
+        'Birth: March 18, 1850, Sampson County',
+        'Age: 75 years, 7 months, 20 days',
+        'Occupation: At home',
+        'Father: Jacob Underwood [surname runs into margin]',
         'Mother: Mary Jane Parker',
-        'Burial: McGee United Methodist Church Cemetery, Sampson County, NC'
+        'Informant: D. M. Herring, Clinton, N.C.',
+        'Death: Nov. [8], 1925 [day faint in field 16, see attendance and last-seen entries in field 17]',
+        'Cause: Diabetes with diabetic gangrene in foot',
+        'Burial: McGee Cemetery, Nov. 9, 1925'
       ].join('\n')
     },
     'elizabeth-mcphail-herring-1913-obit.jpg': {
       transcript: [
-        '### THE MORNING STAR (WILMINGTON, NC) — OCTOBER 16, 1913 (PAGE 4)',
-        'Headline: "AT THE AGE OF 102"',
-        'Deceased: Elizabeth Ann (McPhail) Herring (Sept. 3, 1812 – Oct. 15, 1913)',
-        'Location: Sampson County, North Carolina',
-        'Note: Passed away in her 102nd year (age 101 years, 42 days) — centerpiece of the family’s five-generation longevity line.'
+        '### MORNING STAR • CLINTON DISPATCH, OCT. 15, 1913',
+        'Headline: Mrs. Elizabeth Herring Dead at Home Near Clarkton, N. C.',
+        'Reported birth: September 3, 1811 in Cumberland County',
+        'Father: Duncan McPhail, described as a native of Scotland',
+        'Husband: Joseph Herring',
+        'Children: 11, seven surviving',
+        'Reported death: Age 102 at the home of son-in-law W. J. Butler',
+        'Burial planned: Next day, 11 a.m., family burial ground',
+        '[The headline says Clarkton. The Clinton dispatch says “near here.”]'
       ].join('\n')
     },
     'elizabeth-mcphail-herring-1910-census.jpg': {
       transcript: [
-        '### 1910 UNITED STATES FEDERAL CENSUS — SAMPSON COUNTY, NORTH CAROLINA',
-        'Location: Sampson County, North Carolina',
-        'Entry: Elizabeth Ann (McPhail) Herring enumerated at age 98, three years prior to her October 1913 death at age 101.'
+        '### 1910 CENSUS • SAMPSON COUNTY, NORTH CAROLINA',
+        'Township: Honeycutts',
+        'Line 5: Herring, Elizabeth',
+        'Relationship: Appears to read step mother',
+        'Age and status: 98, widowed',
+        'Children: 11 born, 6 living',
+        'Birthplace: North Carolina',
+        'Father’s birthplace: North Carolina [differs from the 1913 newspaper account]'
       ].join('\n')
     },
     'john-herring-1773-nc-will.jpg': {
       sourceUrl: 'https://www.familysearch.org/ark:/61903/3:1:3QHJ-1QMB-X99M',
       transcript: [
-        '### COLONIAL LAST WILL & TESTAMENT — NEW HANOVER COUNTY, NC',
-        'Testator: John Herring Jr. (c. 1701 Isle of Wight Co., VA – Apr. 1774 New Hanover Co., NC)',
-        'Date Written: October 23, 1773',
-        'Date Probated: April 1774, New Hanover County, North Carolina',
-        'Family Anchored: Wife Rebecca (Loftin) Herring and children including Revolutionary gunmaker and 1784 Sampson County co-founder Richard Herring.'
+        '### WILL OF JOHN HERRING • TYPESCRIPT',
+        'Testator: John Herring, planter, New Hanover County, Province of North Carolina',
+        'Date: 23 October 1773',
+        'Probate: April Court 1774',
+        '### FAMILY NAMED',
+        'Wife: Rebecca Herring, maintenance for life',
+        'Sons: Richard Herring and John Herring',
+        'Daughters: Sarah Treadwell and Martha [H]awes',
+        'Executor: Son John Herring',
+        '### BEQUESTS',
+        '- The document names enslaved people including Sally, Mary, Isac, Ben and Jack.',
+        '- Division of the estate is deferred during Rebecca’s lifetime if she survives the testator.',
+        '[No suffix for the testator, maiden name for Rebecca or identification of Richard’s mother.]'
       ].join('\n')
     },
     'thomas-underwood-1937-cemetery-survey.jpg': {
       sourceUrl: 'https://www.familysearch.org/ark:/61903/3:1:3QHV-13RK-Y35H',
       transcript: [
-        '### NORTH CAROLINA HISTORICAL RECORDS SURVEY — CEMETERY RECORD (1937)',
-        'Cemetery: Underwood Cemetery, Sampson County, North Carolina',
-        '### GRAVE INSCRIPTIONS RECORDED',
-        '- Thomas Underwood (born 1743, Virginia — died April 4, 1803; Revolutionary War patriot)',
-        '- Sarah "Sally" (Thornton) Underwood (born c. 1767 — died 1849; daughter of 1784 Sampson Co. co-founder Thomas Thornton II)'
+        '### UNDERWOOD CEMETERY • SALEMBURG, SAMPSON COUNTY',
+        'Source: Historical Records Survey of North Carolina, 1937, page 232',
+        'Eleanor Underwood: Daughter of Thos. & Sarah Underwood, age 40',
+        'Sarah Underwood: Wife of Thomas Underwood, died May [day blank] 1849',
+        'Thomas Underwood: Died 4-4-1803, age 60',
+        '[The birth fields are blank. Faint text from another page shows through.]'
       ].join('\n')
     },
     'thomas-thornton-1806-probate-minute.jpg': {
       sourceUrl: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-TS1X-F',
       transcript: [
-        '### SAMPSON COUNTY COURT OF PLEAS & QUARTER SESSIONS — PROBATE MINUTE',
-        'Court Term: August Term 1806 — Sampson County, North Carolina',
-        'Estate: Last Will & Testament of Thomas Thornton II (written 1801; naming daughter "Sally Underwood")',
-        'Executor Qualified: Benjamin Thornton'
+        '### COURT MINUTES • TOP LEFT',
+        'Term: [August 1806 per citation, term heading outside this image]',
+        '> Benjamin Thornton Produced to this Court the last will and Testament of Thomas Thornton Dec’d which was admitted to probate by the Oath of two of the Subscribing Witnesses and Ordered to be filed',
+        '- The next order directs the executor to sell property designated for sale and report to the next court.',
+        '[Dec’d means deceased. This minute gives no heirs or generational suffix.]'
       ].join('\n')
     },
     'thomas-thornton-1798-sampson-deed.jpg': {
       sourceUrl: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-L98P-FS4T',
       transcript: [
-        '### SAMPSON COUNTY, NORTH CAROLINA — RECORDED LAND DEED',
-        'Date: January 16, 1798',
-        'Grantor: Joseph Blackman',
-        'Grantee: Thomas Thornton Jr. (Thomas Thornton II, 1784 Sampson County Founding Commissioner)',
-        'County: Sampson County, North Carolina'
+        '### SAMPSON COUNTY DEED • PP. 462–463',
+        'Indenture: January 16, 1798',
+        'Grantor: Joseph Blackman, planter',
+        'Grantee: Thomas Thornton Junior',
+        'Consideration: Two hundred and sixty pounds specie',
+        'Land: Two tracts, 86 acres and 80 acres, 166 acres more or less',
+        'Prior owner: Joseph Blackman, deceased, father of the grantor',
+        'Court: February Term 1798',
+        'Registration: November 18, 1798',
+        '[Junior identifies the grantee on this deed. The text does not identify his father or match him to the later probate.]'
       ].join('\n')
     }
   };
@@ -3734,18 +3909,18 @@
     { from: 'joseph-boon-herring', to: 'emily-jane-underwood', type: 'spouse', label: 'm. Feb. 25, 1869' },
 
     // Gen 5 -> Gen 4 (MOH collateral branch: Rufus King Herring I -> Troy Isaiah Herring)
-    { from: 'rufus-king-herring-i', to: 'troy-isaiah-herring', type: 'parent' },
+    { from: 'rufus-king-herring-i', to: 'troy-isaiah-herring', type: 'candidate-parent' },
 
     // Gen 6 -> Gen 5 (Bryant)
-    { from: 'stephen-d-bryant', to: 'ferdinand-davis-bryant', type: 'parent' },
-    { from: 'martha-price', to: 'ferdinand-davis-bryant', type: 'parent' },
+    { from: 'stephen-d-bryant', to: 'ferdinand-davis-bryant', type: 'candidate-parent' },
+    { from: 'martha-price', to: 'ferdinand-davis-bryant', type: 'candidate-parent' },
     { from: 'stephen-d-bryant', to: 'martha-price', type: 'spouse' },
 
     // Gen 6 -> Gen 5 (Herring — Joseph & Elizabeth Ann McPhail -> BOTH Joseph Boon & Rufus King I)
     { from: 'joseph-herring', to: 'joseph-boon-herring', type: 'parent' },
     { from: 'elizabeth-ann-mcphail', to: 'joseph-boon-herring', type: 'parent' },
-    { from: 'joseph-herring', to: 'rufus-king-herring-i', type: 'parent' },
-    { from: 'elizabeth-ann-mcphail', to: 'rufus-king-herring-i', type: 'parent' },
+    { from: 'joseph-herring', to: 'rufus-king-herring-i', type: 'candidate-parent' },
+    { from: 'elizabeth-ann-mcphail', to: 'rufus-king-herring-i', type: 'candidate-parent' },
     { from: 'joseph-herring', to: 'elizabeth-ann-mcphail', type: 'spouse' },
 
     // Gen 6 -> Gen 5 (Underwood)
@@ -3754,45 +3929,45 @@
     { from: 'jacob-underwood', to: 'mary-jane-parker', type: 'spouse' },
 
     // Gen 7 -> Gen 6 (Bryant)
-    { from: 'william-h-bryant', to: 'stephen-d-bryant', type: 'parent' },
-    { from: 'rebecca-miller', to: 'stephen-d-bryant', type: 'parent' },
+    { from: 'william-h-bryant', to: 'stephen-d-bryant', type: 'candidate-parent' },
+    { from: 'rebecca-miller', to: 'stephen-d-bryant', type: 'candidate-parent' },
     { from: 'william-h-bryant', to: 'rebecca-miller', type: 'spouse', label: 'm. 1802' },
 
     // Gen 7 -> Gen 6 (Herring, McPhail, Underwood)
-    { from: 'jonathan-bruce-herring-i', to: 'joseph-herring', type: 'parent' },
-    { from: 'bathsheba-sessions', to: 'joseph-herring', type: 'parent' },
+    { from: 'jonathan-bruce-herring-i', to: 'joseph-herring', type: 'candidate-parent' },
+    { from: 'bathsheba-sessions', to: 'joseph-herring', type: 'candidate-parent' },
     { from: 'jonathan-bruce-herring-i', to: 'bathsheba-sessions', type: 'spouse' },
 
     { from: 'duncan-campbell-mcphail', to: 'elizabeth-ann-mcphail', type: 'parent' },
-    { from: 'pheroba-warren', to: 'elizabeth-ann-mcphail', type: 'parent' },
+    { from: 'pheroba-warren', to: 'elizabeth-ann-mcphail', type: 'candidate-parent' },
     { from: 'duncan-campbell-mcphail', to: 'pheroba-warren', type: 'spouse' },
 
-    { from: 'josiah-underwood', to: 'jacob-underwood', type: 'parent' },
-    { from: 'sabra-royal', to: 'jacob-underwood', type: 'parent' },
+    { from: 'josiah-underwood', to: 'jacob-underwood', type: 'candidate-parent' },
+    { from: 'sabra-royal', to: 'jacob-underwood', type: 'candidate-parent' },
     { from: 'josiah-underwood', to: 'sabra-royal', type: 'spouse' },
 
     // Gen 8 -> Gen 7 (Bryant)
-    { from: 'jesse-bryant', to: 'william-h-bryant', type: 'parent' },
-    { from: 'mourning-nancy-smith', to: 'william-h-bryant', type: 'parent' },
+    { from: 'jesse-bryant', to: 'william-h-bryant', type: 'candidate-parent' },
+    { from: 'mourning-nancy-smith', to: 'william-h-bryant', type: 'candidate-parent' },
     { from: 'jesse-bryant', to: 'mourning-nancy-smith', type: 'spouse', label: 'm. c. 1770' },
 
     // Gen 8 -> Gen 7 (Herring, Warren, Underwood/Thornton)
-    { from: 'richard-herring', to: 'jonathan-bruce-herring-i', type: 'parent' },
-    { from: 'sarah-meredith-andrews', to: 'jonathan-bruce-herring-i', type: 'parent' },
+    { from: 'richard-herring', to: 'jonathan-bruce-herring-i', type: 'candidate-parent' },
+    { from: 'sarah-meredith-andrews', to: 'jonathan-bruce-herring-i', type: 'candidate-parent' },
     { from: 'richard-herring', to: 'sarah-meredith-andrews', type: 'spouse' },
 
-    { from: 'isaiah-warren-i', to: 'pheroba-warren', type: 'parent' },
+    { from: 'isaiah-warren-i', to: 'pheroba-warren', type: 'candidate-parent' },
 
-    { from: 'thomas-underwood', to: 'josiah-underwood', type: 'parent' },
-    { from: 'sarah-sally-thornton', to: 'josiah-underwood', type: 'parent' },
+    { from: 'thomas-underwood', to: 'josiah-underwood', type: 'candidate-parent' },
+    { from: 'sarah-sally-thornton', to: 'josiah-underwood', type: 'candidate-parent' },
     { from: 'thomas-underwood', to: 'sarah-sally-thornton', type: 'spouse', label: 'm. Mar. 10, 1783' },
 
     // Gen 9 -> Gen 8 (Herring & Thornton)
     { from: 'john-herring-jr', to: 'richard-herring', type: 'parent' },
-    { from: 'rebecca-loftin', to: 'richard-herring', type: 'parent' },
+    { from: 'rebecca-loftin', to: 'richard-herring', type: 'candidate-parent' },
     { from: 'john-herring-jr', to: 'rebecca-loftin', type: 'spouse' },
 
-    { from: 'thomas-thornton-ii', to: 'sarah-sally-thornton', type: 'parent' }
+    { from: 'thomas-thornton-ii', to: 'sarah-sally-thornton', type: 'candidate-parent' }
   ]);
 
   D.addTimeline([
@@ -3800,8 +3975,8 @@
       id: 'tl-bh-1776-gun-factory',
       year: '1776',
       sortYear: 1776,
-      title: 'Richard Herring’s Revolutionary War Gun & Bayonet Factory',
-      text: 'On April 24, 1776, the North Carolina Provincial Congress awards Richard Herring £1,000 to manufacture muskets and bayonets for Patriot forces; roughly 100 muskets are built before Tories sack and destroy the armory (honored by NC Highway Historical Marker I-44, "Gun Factory").',
+      title: 'Proposed connection to a wartime gun factory',
+      text: 'Compare Richard Herring in the 1773 will with manufacturing accounts and land records before identifying him as the arms maker.',
       branch: 'herring',
       personIds: ['richard-herring', 'sarah-meredith-andrews']
     },
@@ -3809,8 +3984,8 @@
       id: 'tl-bh-1784-double-founding',
       year: '1784',
       sortYear: 1784,
-      title: 'Double Founding of Sampson County, North Carolina',
-      text: 'Two of Caroline Bryant’s direct ancestors — Richard Herring and Thomas Thornton II — sit side-by-side on the seven-man founding commission charged with siting and building Sampson County’s first courthouse, prison, and stocks.',
+      title: 'Sampson County commissioners to identify',
+      text: 'Compare the commissioners named in the 1784 statute with land and estate files. Neither the 1798 deed nor the court minute identifies a commissioner.',
       branch: 'herring',
       personIds: ['richard-herring', 'thomas-thornton-ii']
     },
@@ -3818,8 +3993,8 @@
       id: 'tl-bh-1848-isaiah-warren',
       year: '1848',
       sortYear: 1848,
-      title: 'Revolutionary Soldier Isaiah Warren I Dies in His 99th Year',
-      text: 'Verified Revolutionary War soldier Isaiah Warren I dies September 11, 1848 in Sampson County — remembered in the North Carolina Standard "in the 99th year of his age," launching a five-generation longevity dynasty.',
+      title: 'Research lead · Isaiah Warren’s reported death',
+      text: 'Check the September 13, 1848 North Carolina Standard for the reported September 11 death. Service and family relationships require separate documentation.',
       branch: 'herring',
       personIds: ['isaiah-warren-i', 'pheroba-warren']
     },
@@ -3827,8 +4002,8 @@
       id: 'tl-bh-1863-boon-herring-pow',
       year: '1863–65',
       sortYear: 1863,
-      title: 'Pvt. Joseph "Boon" Herring Captured Twice: Gettysburg & Spotsylvania',
-      text: 'Enrolled May 9, 1861 in Clinton ("Holmes Riflemen" → Co. F, 20th NC), Joseph "Boon" Herring is wounded at Gaines’ Mill (1862), shot in the heel ("G. S. Heel") and captured at Gettysburg (July 5, 1863 → Davids Island, NY; exchanged Sept. 16), recaptured at Spotsylvania (May 12, 1864), and survives 10 months at Elmira POW camp before signing his June 23, 1865 Oath of Allegiance.',
+      title: 'A heel wound at Gettysburg and release at Elmira',
+      text: 'A Confederate hospital register lists Boone Herring, Co. F, 20th North Carolina, with “G. S. Heel” and a July 18 transfer. A separate card records J. B. Herring taking the U.S. oath and being released at Elmira on June 23, 1865.',
       branch: 'herring',
       personIds: ['joseph-boon-herring', 'emily-jane-underwood']
     },
@@ -3836,8 +4011,8 @@
       id: 'tl-bh-1913-elizabeth-101',
       year: '1913',
       sortYear: 1913,
-      title: 'Elizabeth Ann (McPhail) Herring Lives to Age 101',
-      text: 'Born during the War of 1812 (Sept. 3, 1812), Elizabeth Ann McPhail Herring passes away October 15, 1913 at age 101 (celebrated in the Oct. 16 Wilmington Morning Star as "AT THE AGE OF 102") — centerpiece of the five-generation Sampson County centenarian streak (Isaiah ~99 → Pheroba ~99 → Elizabeth 101 → Rosa Myrtle 90 → Janie 96 & Isoline 104).',
+      title: 'Elizabeth Herring’s death reported at age 102',
+      text: 'An October 15 dispatch reports Elizabeth’s birth on September 3, 1811. Her age of 98 in the April 1910 census is consistent with that account. The county of birth and place of death need corroboration.',
       branch: 'herring',
       personIds: ['elizabeth-ann-mcphail', 'rosa-myrtle-herring', 'isoline-herring-griffin', 'janie-herring-fisher']
     },
@@ -3845,17 +4020,17 @@
       id: 'tl-bh-1929-carolina-marriages',
       year: '1929',
       sortYear: 1929,
-      title: 'Two 1929 Carolina Marriages Launch the Towson Bryant & Herring Branches',
-      text: 'In 1929, aviator Frederic Morse Bryant Jr. marries Martha Inez Wooten in Kershaw, SC (Nov. 9) while Odie Boone Herring (who reached Baltimore in 1924 on a watermelon truck and later ran Herring Jeep for 34 years) marries childhood sweetheart Mary Pride Harris in Sampson County, NC — both couples settling in Towson, MD.',
+      title: 'A Kershaw County marriage and a Herring marriage reported later',
+      text: 'The South Carolina return dates F. M. Bryant Jr. and Martha I. Wooten’s marriage to November 9. Odie Herring’s 1982 obituary gives 1929 for his marriage without identifying a county.',
       branch: 'bryant',
       personIds: ['fred-bryant-jr', 'martha-wooten-bryant', 'odie-boone-herring', 'mary-pride-harris-herring']
     },
     {
       id: 'tl-bh-1931-biplanes',
-      year: '1931–45',
+      year: '1943–44',
       sortYear: 1943,
-      title: 'Frederic Morse Bryant Jr.: Self-Taught Aviator & Chief Test Pilot of the Enola Gay',
-      text: 'After teaching himself to fly a WWI biplane in Camden, SC, flying NC820H & NC5487, and instructing bomber pilots in Toronto and New Brunswick ($500/mo.), Frederic Morse Bryant Jr.’s WWII Draft Card logs his June 9, 1943 appointment as Flight Operations Mgr. & Chief Test Pilot at Glenn L. Martin Omaha (5113½ Cuming St.) — where he flew the smoke-filled maiden bomb-bay heater test flight of the Enola Gay and later authored "Memoirs of a Test Pilot."',
+      title: 'Frederic Bryant’s Omaha flight-test work',
+      text: 'A note dated June 9, 1943 on the registration card names the Omaha role. The Omaha World-Herald identified Bryant as chief test pilot in July 1944.',
       branch: 'bryant',
       personIds: ['fred-bryant-jr', 'martha-wooten-bryant', 'fred-bryant-iii', 'frederick-morse-bryant-i']
     },
@@ -3863,8 +4038,8 @@
       id: 'tl-bh-1944-ralph-berlin',
       year: '1944',
       sortYear: 1944,
-      title: 'Capt. Ralph Sherwood Bryant, USAAF (Silver Star) KIA Leading Berlin Raid',
-      text: 'On April 29, 1944 (just 8 months after marrying Mary Gleaves Fields), Capt. Ralph Sherwood Bryant (#O-437192; Silver Star, Air Medal, Purple Heart) flies aboard Pathfinder B-24H #41-28784 (564th BS PFF / 389th BG) leading the 96th Combat Wing & 466th BG over Berlin; hit by flak and low on fuel, the bomber ditches 30 mi off England, where Royal Marine Launch #498 saves 7 of 12 (MACR 5473).',
+      title: 'Capt. Ralph Sherwood Bryant lost on return from Berlin',
+      text: 'The April 29 mission roster lists Capt. Ralph S. Bryant, O-437192, aboard B-24H 41-28784. The aircraft led the formation over Berlin and ditched in the Channel after flak damage and a fuel leak. Royal Marine Launch #498 picked up survivors. Bryant is marked killed in action (MACR 5473, images 2–4 and 14).',
       branch: 'bryant',
       personIds: ['ralph-sherwood-bryant', 'fred-bryant-jr', 'lillie-stokes-mcmillan']
     },
@@ -3872,8 +4047,8 @@
       id: 'tl-bh-1945-iwo-jima-moh',
       year: '1945',
       sortYear: 1945,
-      title: 'Lt. Cmdr. Rufus Geddie Herring Earns the Medal of Honor at Iwo Jima',
-      text: 'On February 17, 1945, Mary Herring Bryant’s 2nd cousin once removed commands gunboat USS LCI(G)-449 under devastating shore-battery fire off Iwo Jima — holding station despite grave wounds to earn Sampson County’s sole Medal of Honor.',
+      title: 'Rufus G. Herring and LCI(G) 449',
+      text: 'A September Associated Press dispatch identifies Lt. Rufus G. Herring with landing craft 449 and describes action two days before the Iwo Jima invasion.',
       branch: 'herring',
       personIds: ['rufus-geddie-herring', 'troy-isaiah-herring', 'rufus-king-herring-i']
     },
@@ -3881,7 +4056,7 @@
       id: 'tl-bh-1955-towson-graduates',
       year: '1955',
       sortYear: 1955,
-      title: 'Fred Bryant III (W&L ’55) & Mary Herring (UNCG ’55) Graduate',
+      title: 'Research lead · Fred Bryant III (W&L ’55) & Mary Herring (UNCG ’55) Graduate',
       text: 'Towson High School ’51 classmates Frederic Morse "Fred" Bryant III (Washington and Lee ’55) and Mary Herring (Woman’s College of UNC ’55) graduate and go on to build a decades-long philanthropic partnership in Baltimore.',
       branch: 'bryant',
       personIds: ['fred-bryant-iii', 'mary-herring-bryant']
@@ -3890,7 +4065,7 @@
       id: 'tl-bh-1989-rose-bloodsworth',
       year: '1989',
       sortYear: 1989,
-      title: 'Deacon Al Rose Ministers on Death Row to Kirk Bloodsworth',
+      title: 'Research lead · Deacon Al Rose Ministers on Death Row to Kirk Bloodsworth',
       text: 'Archdiocese of Baltimore permanent deacon and English professor Dr. Alan M. "Al" Rose believes in Maryland death-row inmate Kirk Bloodsworth’s innocence from the start and receives him into the Catholic Church in 1989 — four years before Bloodsworth’s historic 1993 DNA exoneration.',
       branch: 'herring',
       personIds: ['alan-m-rose', 'abbie-herring-rose']
@@ -3899,7 +4074,7 @@
       id: 'tl-bh-2000-three-blessings',
       year: 'c. 2000',
       sortYear: 2000,
-      title: '3 Blessings Christmas Tree Farm Established in White Hall, Maryland',
+      title: 'Research lead · 3 Blessings Christmas Tree Farm Established in White Hall, Maryland',
       text: 'Ric Bryant establishes the 100-acre Canaan and Concolor fir farm at 2605 Hunter Mill Rd. in White Hall, Maryland — named "3 Blessings" for children Carter, Rustin, and Freddy, with its farmhouse later designed by Carter and featured in American Farmhouse Style.',
       branch: 'bryant',
       personIds: ['ric-bryant', 'caroline-bryant', 'rustin-bryant', 'jack-bryant']
