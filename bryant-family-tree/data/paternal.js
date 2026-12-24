@@ -160,13 +160,18 @@
       summary: 'Born April 4, 1952, in Baltimore, Maryland, and died September 22, 2021, at age 69 in Sparks/Monkton, Maryland. Son of Robert A. Lang and Mara Donovan. Worked at Kidder Peabody, Alex. Brown & Sons, and Bridge Information Systems before co-founding computer-networking systems integrator Micro Systems Solutions Inc. (MSSI, 1987; featured in the August 27, 1990 Baltimore Sun Maryland Business Weekly cover story while he also led a New York financial-systems project for Reuters), and later co-founded enterprise data-integration pioneer MetaMatrix (acquired by Red Hat in 2007) and semantic-web firm Revelytix (acquired by Teradata in 2014), helping shape W3C data-provenance standards.',
       tidbits: [
         {
-          title: 'Micro Systems Solutions Inc. (MSSI) — 1990 Baltimore Sun Cover Story',
-          text: 'After a 1978 inquiry to open a Maryland ComputerLand franchise stalled over the $50,000 franchise fee while he was a 26-year-old Kidder Peabody stockbroker, Michael Lang worked at Alex. Brown & Sons and Bridge Information Systems before financing Micro Systems Solutions Inc. in 1987 ($50,000 personal savings plus a $150,000 home-backed credit line) with brother Doug Lang (CFO) and Brad Clemmons (SVP of Engineering). Profiled in the August 27, 1990 Baltimore Sun Maryland Business Weekly cover story "Striving and Surviving," the Timonium-based systems integrator (operating outside Maryland as NSI Inc.) had grown to about 150 clients—including BG&E, T. Rowe Price, and Westinghouse—16 employees, and profitable offices in Timonium, Philadelphia, and Washington while Michael commuted between Sparks and a Reuters financial-systems project in Manhattan.',
+          title: 'Early Baltimore Footprint & Alex. Brown & Sons (1954–1982)',
+          text: 'Photographed at age 2 riding the carousel at Baltimore’s Flower Mart in The Evening Sun (May 12, 1954, p. 40, residence 908 Southerly Rd.), matching his April 1952 birth. After working as a stockbroker at Kidder Peabody (1978), he formally joined Baltimore investment bank Alex. Brown & Sons in its Baltimore Options group (announced in The Baltimore Sun, July 1, 1982, p. 34).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Micro Systems Solutions Inc. (MSSI) — 1990–91 Baltimore Sun Features',
+          text: 'After a 1978 inquiry to open a Maryland ComputerLand franchise stalled over the $50,000 fee, Michael Lang worked at Alex. Brown & Sons and Bridge Information Systems before financing Micro Systems Solutions Inc. in 1987 ($50,000 personal savings plus a $150,000 home-backed credit line) with brother Doug Lang (CFO) and Brad Clemmons (SVP of Engineering). Profiled in the August 27, 1990 Baltimore Sun Maryland Business Weekly cover story "Striving and Surviving," the Timonium-based systems integrator (operating outside Maryland as NSI Inc.) reached ~150 clients—including BG&E, T. Rowe Price, and Westinghouse—and 16 employees across Timonium, Philadelphia, and Washington while Michael commuted between Sparks and a Reuters project in Manhattan. A Sept. 16, 1991 MBW cover follow-up ("Reaching for Credit") quoted him as president after MSSI moved to Hunt Valley, navigating a $500,000 credit-line renegotiation and exploring European venture capital.',
           confidence: 'verified'
         },
         {
           title: 'MetaMatrix → Red Hat Teiid & ModeShape (1998–2007)',
-          text: 'Co-founder and EVP of Development at MetaMatrix (~1998), pioneering Enterprise Information Integration (EII) and model-driven virtual databases widely adopted across the U.S. DoD and intelligence community. Acquired by Red Hat in June 2007, where the codebase became open-source Teiid and ModeShape.',
+          text: 'Co-founder and EVP of Development at MetaMatrix (~1998), pioneering Enterprise Information Integration (EII) and model-driven virtual databases widely adopted across the U.S. DoD and intelligence community. Acquisition agreement with Red Hat was announced April 2007 (News & Observer, Apr. 25, 2007) and closed June 2007, where the codebase became open-source Teiid and ModeShape.',
           confidence: 'strong-lead'
         },
         {
@@ -186,8 +191,26 @@
         }
       ],
       dnaLinks: ['journey-hesse', 'journey-munster', 'dna-nw-germany', 'dna-bavaria-austria', 'dna-central-east', 'dna-netherlands', 'dna-munster'],
-      chartNotes: 'The four attached August 27, 1990 Baltimore Sun scans confirm Michael Lang’s identity, 1952 birth year (age 26 in 1978, age 38 in August 1990), Sparks household (wife and five children), brother Doug, and Micro Systems Solutions Inc. Exact birth/death dates (Apr. 4, 1952 – Sept. 22, 2021) and parentage rest on his 2021 obituary and family records.',
+      chartNotes: 'Attached Baltimore Sun and Evening Sun scans corroborate age 2 in May 1954 (908 Southerly Rd. [Towson], matching Mrs. Robert Lang of Towson in Don Dayhoff’s 1958 obituary), Alex. Brown & Sons (1982), and age 38 in Aug. 1990 (Sparks household with wife and five children, brother Doug, and MSSI/Hunt Valley). Exact birth/death dates (Apr. 4, 1952 – Sept. 22, 2021) and parentage rest on his 2021 obituary and family records.',
       documents: [
+        {
+          file: 'sources/michael-allen-lang-1954-eveningsun-flowermart.jpg',
+          thumb: 'sources/thumbs/michael-allen-lang-1954-eveningsun-flowermart.jpg',
+          title: 'Michael Allen Lang (Age 2) — May 12, 1954 Evening Sun Flower Mart Photo',
+          year: 1954,
+          type: 'newspaper',
+          citation: 'The Evening Sun (Baltimore), May 12, 1954, p. 40 (Newspapers.com)',
+          notes: 'Childhood newspaper photograph showing Michael Allen Lang, age 2, riding the carousel at Baltimore’s Flower Mart (residence listed as 908 Southerly Rd.).'
+        },
+        {
+          file: 'sources/michael-allen-lang-1982-sun-alexbrown.jpg',
+          thumb: 'sources/thumbs/michael-allen-lang-1982-sun-alexbrown.jpg',
+          title: 'Michael A. Lang — July 1, 1982 Baltimore Sun Alex. Brown & Sons Announcement',
+          year: 1982,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, July 1, 1982, p. 34 / C10 (Newspapers.com)',
+          notes: 'Display announcement by Alex. Brown & Sons naming Michael A. Lang as newly associated with the firm in Baltimore (Options).'
+        },
         {
           file: 'sources/michael-allen-lang-1990-sun-mbw-p1-cover.jpg',
           thumb: 'sources/thumbs/michael-allen-lang-1990-sun-mbw-p1-cover.jpg',
@@ -223,16 +246,57 @@
           type: 'newspaper',
           citation: 'The Baltimore Sun, Maryland Business Weekly, August 27, 1990, p. 14 (Sun p. 50, Newspapers.com)',
           notes: 'Conclusion of the profile documenting Michael Lang at age 38 splitting time between Sparks (wife and five children) and a Reuters project in Manhattan, MSSI’s ~150 clients, NSI Inc. expansion to Philadelphia and Washington, and venture-capital plans.'
+        },
+        {
+          file: 'sources/michael-allen-lang-1991-sun-mbw-p10-credit.jpg',
+          thumb: 'sources/thumbs/michael-allen-lang-1991-sun-mbw-p10-credit.jpg',
+          title: 'MBW Cover Story: "Reaching for Credit" — Sept. 16, 1991 Baltimore Sun (MBW p. 10)',
+          year: 1991,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Maryland Business Weekly, September 16, 1991, p. 10 (Sun p. 48, Newspapers.com)',
+          notes: 'Opening page of Michael Dresser’s Maryland Business Weekly cover report on the 1991 credit crunch; continues on page 11 quoting Michael Lang.'
+        },
+        {
+          file: 'sources/michael-allen-lang-1991-sun-mbw-p11-credit.jpg',
+          thumb: 'sources/thumbs/michael-allen-lang-1991-sun-mbw-p11-credit.jpg',
+          title: 'Michael Lang Quoted on MSSI Credit Crunch — Sept. 16, 1991 Baltimore Sun (MBW p. 11)',
+          year: 1991,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Maryland Business Weekly, September 16, 1991, p. 11 (Sun p. 49, Newspapers.com)',
+          notes: 'Quotes Michael Lang, president of Hunt Valley-based Micro Systems Solutions Inc., on renegotiating MSSI’s $500,000 Maryland National Bank credit line and fielding European venture-capital interest.'
+        },
+        {
+          file: 'sources/michael-allen-lang-2007-metamatrix-redhat.jpg',
+          thumb: 'sources/thumbs/michael-allen-lang-2007-metamatrix-redhat.jpg',
+          title: 'Red Hat Acquires MetaMatrix — Apr. 25, 2007 News & Observer (Raleigh, NC)',
+          year: 2007,
+          type: 'newspaper',
+          citation: 'The News & Observer (Raleigh, NC), April 25, 2007, p. 2D / p. 36 (Newspapers.com)',
+          notes: 'Contemporary business brief reporting Red Hat’s agreement to acquire 50-employee middleware firm MetaMatrix (co-founded by Michael Lang; company brief does not name individual founders).'
+        },
+        {
+          file: 'sources/michael-allen-lang-2014-revelytix-teradata.jpg',
+          thumb: 'sources/thumbs/michael-allen-lang-2014-revelytix-teradata.jpg',
+          title: 'Teradata Acquires Revelytix — July 23, 2014 Dayton Daily News',
+          year: 2014,
+          type: 'newspaper',
+          citation: 'Dayton Daily News (Dayton, OH), July 23, 2014, p. A8 (Newspapers.com)',
+          notes: 'Local business report on Teradata Corp. acquiring the assets, IP, and employees of Maryland-based Revelytix (co-founded and led by CEO Michael Lang; company article does not name individual founders).'
         }
       ],
       sources: [
-        { label: 'The Baltimore Sun (Maryland Business Weekly) — "Striving and Surviving" by Leslie Cauley (Aug. 27, 1990, pp. 1, 12–14)', url: 'https://www.newspapers.com/image/376303821/' },
-        { label: 'Evans Funeral Chapel — Michael Allen Lang (2021)', url: 'https://www.evansfuneralchapel.com/' },
-        { label: 'Tribute Archive — Michael Allen Lang', url: 'https://www.tributearchive.com/' },
+        { label: 'The Evening Sun — Flower Mart Carousel Photo, Age 2 (May 12, 1954, p. 40)', url: 'https://www.newspapers.com/image/370047625/' },
+        { label: 'The Baltimore Sun — Alex. Brown & Sons Announcement (July 1, 1982, p. 34)', url: 'https://www.newspapers.com/image/225711672/' },
+        { label: 'The Baltimore Sun (MBW) — "Striving and Surviving" by Leslie Cauley (Aug. 27, 1990, pp. 1, 12–14)', url: 'https://www.newspapers.com/image/376303821/' },
+        { label: 'The Baltimore Sun (MBW) — "Reaching for Credit" (Sept. 16, 1991, pp. 10–11)', url: 'https://www.newspapers.com/image/375928489/' },
+        { label: 'The News & Observer — Red Hat Buys MetaMatrix (Apr. 25, 2007, p. 2D)', url: 'https://www.newspapers.com/image/659940302/' },
+        { label: 'Computerworld — "The Semantic Web Gets Down to Business" (Revelytix)', url: 'https://www.computerworld.com/article/2549045/the-semantic-web-gets-down-to-business.html' },
+        { label: 'Dayton Daily News — Teradata Acquires Revelytix (July 23, 2014, p. A8)', url: 'https://www.newspapers.com/image/430494911/' },
+        { label: 'InformationWeek — Teradata Acquires Hadapt, Revelytix (2014)', url: 'https://www.informationweek.com/big-data/teradata-acquires-hadapt-revelytix-for-big-data-boost' },
+        { label: 'PCWorld — Teradata Acquires Assets of Hadapt, Revelytix (2014)', url: 'https://www.pcworld.com/article/433095/teradata-acquires-assets-of-hadapt-revelytix-for-big-data.html' },
         { label: 'W3C PROV-DM Specification Credits', url: 'https://www.w3.org/TR/prov-dm/' },
-        { label: 'Red Hat Acquires MetaMatrix (2007)', url: 'https://www.redhat.com/' },
-        { label: 'Computerworld — Teradata Acquires Revelytix (2014)', url: 'https://www.computerworld.com/' },
-        { label: 'CRN — Revelytix & Loom Coverage', url: 'https://www.crn.com/' }
+        { label: 'Evans Funeral Chapel — Michael Allen Lang (2021)', url: 'https://www.evansfuneralchapel.com/' },
+        { label: 'Tribute Archive — Michael Allen Lang', url: 'https://www.tributearchive.com/' }
       ]
     },
     {
@@ -3116,6 +3180,26 @@
         'Memorial service: Emmanuel Church, Weston'
       ].join('\n')
     },
+    'michael-allen-lang-1954-eveningsun-flowermart.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/370047625/',
+      transcript: [
+        '### THE EVENING SUN (BALTIMORE) • MAY 12, 1954, P. 40',
+        'Subject: Michael Allen Lang, age 2',
+        'Event: Baltimore Flower Mart (carousel photograph)',
+        'Caption: "Michael Allen Lang, 2, takes a spin on the carousel at the Flower Mart. Michael lives at 908 Southerly road"'
+      ].join('\n')
+    },
+    'michael-allen-lang-1982-sun-alexbrown.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/225711672/',
+      transcript: [
+        '### THE BALTIMORE SUN • JULY 1, 1982, P. 34 (C10)',
+        'Firm: Alex. Brown & Sons ("Established 1800 · America’s oldest name in Investment Banking · Baltimore, Md.")',
+        'Notice: "We are pleased to announce the following have become associated with our Firm:"',
+        'Office & Division: Baltimore — Options',
+        'Named Associate: Michael A. Lang',
+        '[The same display notice also ran in The Evening Sun on July 1, 1982, p. 34.]'
+      ].join('\n')
+    },
     'michael-allen-lang-1990-sun-mbw-p1-cover.jpg': {
       sourceUrl: 'https://www.newspapers.com/image/376303577/',
       transcript: [
@@ -3169,6 +3253,47 @@
         'Reuters & Sparks–Manhattan Commute: Over the prior year Michael implemented a multi-million-dollar New York-based financial information system for Reuters (expected to run another year), dividing time between Sparks, Baltimore County (wife and five children) and an apartment overlooking Central Park in Manhattan; planned to work at MSSI several days weekly starting in October.',
         'Bethany Beach & Venture Capital Plan: During a two-week family vacation at Bethany Beach, Del. (six children between the two brothers), Michael and Doug built five-year revenue projections targeting ~$2 million in venture capital to open four U.S. offices plus Paris by end of 1991 and 12 offices worldwide by end of 1992.',
         'Investor Commentary: Features commentary on systems-integration scaling (contrasted with Businessland) from Barbara Plantholt (Zero Stage, Baltimore), Pete Welles (Emerging Growth Partners, Baltimore), Arthur Marks (New Enterprise Associates, $700M VC fund), and Federal Engineering Inc. (Fairfax, VA) projecting a $15 billion market by 1993.'
+      ].join('\n')
+    },
+    'michael-allen-lang-1991-sun-mbw-p10-credit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/375928478/',
+      transcript: [
+        '### THE BALTIMORE SUN • MARYLAND BUSINESS WEEKLY • SEPTEMBER 16, 1991, P. 10 (SUN P. 48)',
+        'Headline: REACHING FOR CREDIT (MBW Cover Story)',
+        'Byline: By Michael Dresser [with contributions from Leslie Cauley, Kim Clark, Edward Gunts, and Ellen James Martin]',
+        'Summary: Examines tighter bank lending standards and declining commercial loans hitting Maryland small and mid-sized businesses during the 1991 recession.',
+        '[Continues on p. 11 / Sun p. 49, quoting Michael Lang of Micro Systems Solutions Inc.]'
+      ].join('\n')
+    },
+    'michael-allen-lang-1991-sun-mbw-p11-credit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/375928489/',
+      transcript: [
+        '### THE BALTIMORE SUN • MARYLAND BUSINESS WEEKLY • SEPTEMBER 16, 1991, P. 11 (SUN P. 49)',
+        'Article: REACHING FOR CREDIT (continued from p. 10)',
+        'Company & Role: Micro Systems Solutions Inc. (Hunt Valley computer systems company) — President Michael Lang',
+        'Credit-Crunch Context: Reports MSSI held a $500,000 credit line with Maryland National Bank that the bank was trying to renegotiate; after a chilly reception at other banks, MSSI considered issuing more stock and fielded interest from European venture capitalists.',
+        'Quoted Commentary: Michael Lang observed that European venture investors were more friendly, intrigued by U.S. technology, and operated under looser investment guidelines than domestic venture funds.'
+      ].join('\n')
+    },
+    'michael-allen-lang-2007-metamatrix-redhat.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/659940302/',
+      transcript: [
+        '### THE NEWS & OBSERVER (RALEIGH, NC) • APRIL 25, 2007, P. 2D (P. 36)',
+        'Headline: Red Hat buys Mass. company',
+        'Byline: From Staff Reports (Raleigh)',
+        'Transaction: Red Hat agreed to acquire 50-employee middleware firm MetaMatrix (Waltham, Mass.) for an undisclosed sum to expand its middleware portfolio, building on its $350 million June [2006] JBoss acquisition.',
+        '[Corporate acquisition brief; does not individually name co-founder Michael Lang.]'
+      ].join('\n')
+    },
+    'michael-allen-lang-2014-revelytix-teradata.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/430494911/',
+      transcript: [
+        '### DAYTON DAILY NEWS (DAYTON, OH) • JULY 23, 2014, P. A8',
+        'Headline: Teradata boosts ‘big data’',
+        'Byline: By Dave Larsen, Staff Writer',
+        'Transaction: Reports Teradata Corp.’s Tuesday [July 22, 2014] announcement acquiring the assets, intellectual property, and employees of Maryland-based Revelytix and Boston-based Hadapt for integration into Teradata Labs (employees continuing from their current locations; financial terms undisclosed).',
+        'Executive Quote: Teradata Labs president Scott Gnau highlighted the additions as extending Teradata’s big-data portfolio and Unified Data Architecture.',
+        '[Corporate acquisition report; does not individually name Revelytix co-founder and CEO Michael Lang.]'
       ].join('\n')
     },
     'robert-a-lang-1946-draft.jpg': {
@@ -3859,7 +3984,7 @@
       year: '2007',
       sortYear: 2007,
       title: 'Research lead · Red Hat Acquires Michael Allen Lang\'s MetaMatrix',
-      text: 'In June 2007, Red Hat acquires enterprise data-virtualization pioneer MetaMatrix (co-founded by Michael Allen Lang), open-sourcing its codebase as Red Hat Teiid and ModeShape.',
+      text: 'Red Hat announces its agreement to acquire enterprise data-virtualization pioneer MetaMatrix (co-founded by Michael Allen Lang) in April 2007 and closes the deal in June 2007, open-sourcing its codebase as Red Hat Teiid and ModeShape.',
       branch: 'lang',
       personIds: ['michael-allen-lang']
     },
