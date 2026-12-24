@@ -1185,6 +1185,177 @@
         'Heading: WEBER',
         'Notice: Ida Weber née Bies, July 4, 1943, of 2916 Burling St., beloved wife of the late Joseph B.; mother of Mrs. Dorothy M. Donovan (Oak Park, IL), Mrs. Edith Myers (Bedford, OH), Mrs. Marie Moag, Joseph G. (Lake Bluff, IL), Mrs. Isabel Christensen, Mrs. Angela Schmidt (Mount Prospect, IL), and Robert L.; 15 grandchildren; St. Sebastian’s Church; interment St. Boniface Cemetery.'
       ].join('\n')
+    },
+    andrewMoagNotice1916: {
+      file: 'sources/andrew-moag-1916-detroitnews-notice.jpg',
+      thumb: 'sources/thumbs/andrew-moag-1916-detroitnews-notice.jpg',
+      title: 'Andrew Moag (188 Owen Ave.) — Mar. 23, 1916 Detroit News Death Notice',
+      year: 1916,
+      type: 'newspaper',
+      citation: 'The Detroit News, Thursday, March 23, 1916, p. 27 (Death Notices, Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/1378321874/',
+      notes: 'Contemporary death notice confirming March 22, 1916 death at residence, 188 Owen Ave., Detroit.',
+      transcript: [
+        '### THE DETROIT NEWS • THURSDAY, MARCH 23, 1916, P. 27 (DEATH NOTICES)',
+        '### VERBATIM NOTICE',
+        '> "MOAG—March 22, at his residence, 188 Owen ave., Andrew Moag. Funeral from his late residence, Friday at 2 p. m."'
+      ].join('\n')
+    },
+    andrewMoagDeathList1916: {
+      file: 'sources/andrew-moag-1916-detroitnews-deathlist.jpg',
+      thumb: 'sources/thumbs/andrew-moag-1916-detroitnews-deathlist.jpg',
+      title: 'Andrew Moag ("The Death List" — Lobar Pneumonia) — Mar. 26, 1916 Detroit News',
+      year: 1916,
+      type: 'newspaper',
+      citation: 'The Detroit News Tribune, Sunday, March 26, 1916, p. 17 (The Death List, Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/1378322456/',
+      notes: 'Official city death list confirming address 188 Owen Ave., age 65, and cause of death lobar pneumonia.',
+      transcript: [
+        '### THE DETROIT NEWS TRIBUNE • SUNDAY, MARCH 26, 1916, P. 17 (THE DEATH LIST)',
+        '### VERBATIM ENTRY',
+        '> "Andrew Moag, 188 Owen avenue, 65 years, lobar pneumonia."'
+      ].join('\n')
+    },
+    isobelleMoagObit1930: {
+      file: 'sources/isobelle-jones-moag-1930-freepress-obit.jpg',
+      thumb: 'sources/thumbs/isobelle-jones-moag-1930-freepress-obit.jpg',
+      title: 'Isobelle (Jones) Moag (13398 Terry Ave.) — Aug. 27, 1930 Detroit Free Press Death Notice',
+      year: 1930,
+      type: 'newspaper',
+      citation: 'Detroit Free Press, Wednesday, August 27, 1930, p. 22 (Death Notices, Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/97549739/',
+      notes: 'Death notice naming widow of Andrew Moag at 13398 Terry Ave. and listing all seven children (Doctor J. A., Benjamin F., Miss Margaret, Mrs. W. H. Leavens, Mrs. W. D. C. Moebs, the late Stewart, and Mrs. R. S. Hutton).',
+      transcript: [
+        '### DETROIT FREE PRESS • WEDNESDAY, AUGUST 27, 1930, P. 22 (DEATH NOTICES)',
+        'Heading: MOAG—Isobelle',
+        'Residence & Status: 13398 Terry Ave., Detroit; widow of Andrew Moag',
+        'Children Listed: Doctor J. A., Benjamin F., Miss Margaret, Mrs. W. H. Leavens, Mrs. W. D. C. Moebs, the late Stewart, and Mrs. R. S. Hutton',
+        'Service: Funeral from residence, Thursday [Aug. 28] at 2:30 p.m.'
+      ].join('\n')
+    },
+    isobelleMoagVitals1930: {
+      file: 'sources/isobelle-jones-moag-1930-detroitnews-vitals.jpg',
+      thumb: 'sources/thumbs/isobelle-jones-moag-1930-detroitnews-vitals.jpg',
+      title: 'Isobelle Rachel Moag (Age 78) — Aug. 30, 1930 Detroit News Vital Statistics',
+      year: 1930,
+      type: 'newspaper',
+      citation: 'The Detroit News, Saturday, August 30, 1930, p. 11 (Vital Statistics — Deaths, Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/1379017669/',
+      notes: 'Official vital statistics listing confirming middle name Rachel, residence 13398 Terry Ave., and age 78.',
+      transcript: [
+        '### THE DETROIT NEWS • SATURDAY, AUGUST 30, 1930, P. 11 (VITAL STATISTICS — DEATHS)',
+        'Name: Isobelle Rachel Moag',
+        'Residence & Age: 13398 Terry Ave., Detroit · Age 78'
+      ].join('\n')
+    },
+    johnClancyObit1906: {
+      file: 'sources/john-clancy-1906-detroitnews-obit.jpg',
+      thumb: 'sources/thumbs/john-clancy-1906-detroitnews-obit.jpg',
+      title: '"John Clancy Dead" — Oct. 18, 1906 Detroit News Obituary',
+      year: 1906,
+      type: 'newspaper',
+      citation: 'The Detroit News, Thursday, October 18, 1906, p. 5 (Town Talk, Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/1377987111/',
+      notes: 'News obituary noting he came from Ireland as a boy, resided at daughter Mrs. Patrick O’Leary’s home (198 Custer Ave.), belonged to Branch 5, C.M.B.A., with Holy Rosary Church funeral and Mt. Elliott burial (prints "Wednesday" [Oct. 17] vs. Oct. 16 in paid notice).',
+      transcript: [
+        '### THE DETROIT NEWS • THURSDAY, OCTOBER 18, 1906, P. 5 (TOWN TALK)',
+        '### VERBATIM OBITUARY',
+        '> "John Clancy Dead.—John Clancy, an old resident of Detroit, died Wednesday at the home of his daughter, Mrs. Patrick O’Leary, 198 Custer avenue, after a long illness. Mr. Clancy came from Ireland when a boy. He has lived in Detroit with his daughter for several years. He was a member of branch 5, C. M. B. A. The funeral will be held at the home of his daughter Friday morning at 8:30 o’clock and from Holy Rosary church at 9. Interment in Mt. Elliott."'
+      ].join('\n')
+    },
+    johnClancyNotice1906: {
+      file: 'sources/john-clancy-1906-detroitnews-notice.jpg',
+      thumb: 'sources/thumbs/john-clancy-1906-detroitnews-notice.jpg',
+      title: 'John T. Clancy Death & C.M.B.A. Notice (Names Mrs. S. Moag) — Oct. 18, 1906 Detroit News',
+      year: 1906,
+      type: 'newspaper',
+      citation: 'The Detroit News, Thursday, October 18, 1906, p. 14 (Died & Meetings, Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/1377987182/',
+      notes: 'Paid death notice and Branch 5 C.M.B.A. lodge notice revealing middle initial T. ("John T. Clancy"), Oct. 16, 1906 death date, and explicitly naming children Thos. J. Clancy, Anna Clancy, Mrs. P. O’Leary, and Mrs. S. Moag [Mary Clancy Moag].',
+      transcript: [
+        '### THE DETROIT NEWS • THURSDAY, OCTOBER 18, 1906, P. 14 (DIED & MEETINGS)',
+        '### VERBATIM DEATH NOTICE',
+        '> "CLANCY—Oct. 16, 1906, John T. Clancy, father of Thos. J. and Anna Clancy, Mrs. P. O’Leary, Mrs. S. Moag. Funeral from residence of his daughter, Mrs. P. O’Leary, 198 Custer ave., at 8:30 a. m., from Holy Rosary church at 9 a. m. Deceased was member of Branch No. 5, C. M. B. A. Interment at Mt. Elliott (pri[vate). — bottom line cropped in scan]"',
+        '### VERBATIM LODGE NOTICE',
+        '> "BRANCH 5, C. M. B. A.—Special meeting called to take action on the death of Bro. John Clancy at 7:30 Thursday evening. J. H. Crumley, President. E. L. Leddy, Secretary."'
+      ].join('\n')
+    },
+    annClancyObit1894: {
+      file: 'sources/ann-mcfarlane-clancy-1894-detroitnews-obit.jpg',
+      thumb: 'sources/thumbs/ann-mcfarlane-clancy-1894-detroitnews-obit.jpg',
+      title: 'Ann (McFarlane) Clancy (64 Seventeenth St.) — Jan. 21, 1894 Detroit News Death Notice',
+      year: 1894,
+      type: 'newspaper',
+      citation: 'The Sunday News-Tribune (The Detroit News), Sunday, January 21, 1894, p. 14 (Deaths, Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/1378023935/',
+      notes: 'Death notice confirming Ann Clancy, wife of John Clancy, 64 Seventeenth St., died Friday, Jan. 19, 1894; funeral at St. Vincent’s Church.',
+      transcript: [
+        '### THE SUNDAY NEWS-TRIBUNE (DETROIT) • JANUARY 21, 1894, P. 14 (DEATHS)',
+        '### VERBATIM NOTICE',
+        '> "CLANCY—Ann Clancy, beloved wife of John Clancy, 64 Seventeenth st., Friday, Jan. 19, 1894. Funeral Monday at 8:30 from the residence, and 9 o’clock from St. Vincent’s Church. Friends invited."'
+      ].join('\n')
+    },
+    matthewWeberObit1892: {
+      file: 'sources/matthew-weber-1892-interocean-obit.jpg',
+      thumb: 'sources/thumbs/matthew-weber-1892-interocean-obit.jpg',
+      title: 'Mathias Weber (No. 50 Hill St., All 8 Children Named) — Aug. 9, 1892 Chicago Inter Ocean',
+      year: 1892,
+      type: 'newspaper',
+      citation: 'The Inter Ocean (Chicago, IL), Tuesday, August 9, 1892, p. 7 (Deaths, Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/34353822/',
+      notes: 'Confirms Aug. 7, 1892 death at 2 p.m., age 67 years 9 months 7 days (matching Oct. 1824 birth), wife Anna, all eight children (John, Peter, Jacob, Nicholas, Henry, Joseph, Gertrude, Anna), and residence No. 50 Hill Street.',
+      transcript: [
+        '### THE INTER OCEAN (CHICAGO) • TUESDAY, AUGUST 9, 1892, P. 7 (DEATHS)',
+        '### VERBATIM NOTICE',
+        '> "WEBER—Aug. 7, at 2 p. m., Mathias, beloved husband of Anna, and father of John, Peter, Jacob, Nicholas, Henry, Joseph, Gertrude, and Anna Weber, aged 67 years 9 months and 7 days. Funeral to-day from late residence, No. 50 Hill street, at 9 a. m."'
+      ].join('\n')
+    },
+    annaSimonObit1903: {
+      file: 'sources/anna-maria-simon-1903-tribune-obit.jpg',
+      thumb: 'sources/thumbs/anna-maria-simon-1903-tribune-obit.jpg',
+      title: 'Anna (Simon) Weber (849 Burling St., St. Boniface) — Sept. 29, 1903 Chicago Tribune Notice',
+      year: 1903,
+      type: 'newspaper',
+      citation: 'Chicago Tribune, Tuesday, September 29, 1903, p. 9 (Deaths, Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/350248997/',
+      notes: 'Paid death notice confirming Sept. 27, 1903 death at age 76, late husband Mathias [printed Mathais] S. Weber, residence 849 Burling St., Mass at St. Joseph’s Church, and burial at St. Boniface Cemetery.',
+      transcript: [
+        '### CHICAGO TRIBUNE • TUESDAY, SEPTEMBER 29, 1903, P. 9 (DEATHS)',
+        '### VERBATIM NOTICE',
+        '> "WEBER—Anna, Sept. 27, aged 76 years, wife of the late Mathais S. Weber. Funeral Wednesday from 849 Burling-st. Mass at St. Joseph’s church at 10 a. m.; burial at St. Boniface."'
+      ].join('\n')
+    },
+    annaSimonRecord1903: {
+      file: 'sources/anna-maria-simon-1903-tribune-record.jpg',
+      thumb: 'sources/thumbs/anna-maria-simon-1903-tribune-record.jpg',
+      title: 'Annie Weber Official Burial Permit Record — Oct. 1, 1903 Chicago Tribune',
+      year: 1903,
+      type: 'newspaper',
+      citation: 'Chicago Tribune, Thursday, October 1, 1903, p. 9 (Official Death Record, Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/350219915/',
+      notes: 'Health department burial-permit listing corroborating Annie Weber, age 76, 849 Burling-st., Sept. 27, 1903.',
+      transcript: [
+        '### CHICAGO TRIBUNE • THURSDAY, OCTOBER 1, 1903, P. 9 (OFFICIAL DEATH RECORD)',
+        '### VERBATIM ENTRY',
+        '> "Weber, Annie, 76; 849 Burling-st., Sept. 27."'
+      ].join('\n')
+    },
+    marySturzelBiesObit1929: {
+      file: 'sources/mary-sturzel-bies-1929-tribune-obit.jpg',
+      thumb: 'sources/thumbs/mary-sturzel-bies-1929-tribune-obit.jpg',
+      title: 'Mary (Sturzel) Bies (2916 Burling St., Late Peter) — Mar. 28, 1929 Chicago Tribune Notice',
+      year: 1929,
+      type: 'newspaper',
+      citation: 'Chicago Tribune, Thursday, March 28, 1929, p. 36 (Death Notices, Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/355050852/',
+      notes: 'Major breakthrough notice verifying maiden name Sturzel, late husband Peter Bies, exact death date March 26, 1929 at age 82 at 2916 Burling St., all four children (George M., Ida Weber, Amelia Olson, Dorothea Juhnke), St. Sebastian Church, and St. Boniface Cemetery.',
+      transcript: [
+        '### CHICAGO TRIBUNE • THURSDAY, MARCH 28, 1929, P. 36 (DEATH NOTICES)',
+        'Heading: BIES—Mary Bies, née Sturzel',
+        'Vital Details: Age 82 years; died March 26 [1929] at residence, 2916 Burling St., Chicago; widow of the late Peter Bies',
+        'Children Listed: George M., Ida Weber, Amelia Olson, and Dorothea Juhnke',
+        'Service & Burial: Funeral Friday, March 29, 10:30 a.m. at St. Sebastian Church; interment at St. Boniface Cemetery'
+      ].join('\n')
     }
   };
 
@@ -2048,9 +2219,12 @@
         doc('isobelleMoagDeath1930'),
         doc('stewartMoagLanark1871'),
         doc('andrewMoagOwenSound1881'),
-        doc('andrewMoagDeath1916')
+        doc('andrewMoagDeath1916'),
+        doc('andrewMoagNotice1916'),
+        doc('andrewMoagDeathList1916')
       ],
       sources: [
+        { label: 'The Detroit News — Death Notice (Mar. 23, 1916, p. 27) & Death List (Mar. 26, 1916, p. 17)', url: 'https://www.newspapers.com/image/1378321874/' },
         { label: '1871 Census of Canada — Montague, Lanark South, ON (Stewart & Andrew Moag)', url: 'https://www.ancestry.com/' },
         { label: '1881 Census of Canada — Owen Sound, Grey North, ON (Andrew & Isabella Moag)', url: 'https://www.ancestry.com/' },
         { label: 'Michigan Certificate of Death — Andrew Moag (Mar. 22, 1916, Detroit)', url: 'https://www.ancestry.com/' }
@@ -2073,7 +2247,7 @@
       status: 'conflict',
       tagline: 'Daughter of Benjamin Jones and Phoebe Phillips',
       summary:
-        'Her 1930 death certificate identifies her parents, her husband Andrew and her birthplace as Hamilton. Four years earlier Mary Moag reported Brantford as Isabelle’s birthplace on Stewart’s certificate.',
+        'Her 1930 death certificate identifies her parents, her husband Andrew and her birthplace as Hamilton. Four years earlier Mary Moag reported Brantford as Isabelle’s birthplace on Stewart’s certificate. Her August 1930 Detroit Free Press and Detroit News notices document her 13398 Terry Ave. residence, middle name Rachel, age 78, and seven children.',
       tidbits: [
         {
           title: 'Two accounts of Benjamin’s origin',
@@ -2081,8 +2255,8 @@
           confidence: 'conflict'
         },
         {
-          title: 'Five Children in Owen Sound (1881 Census)',
-          text: 'Five younger Moags follow Andrew and Isabella in the Owen Sound schedule. The image is faint. The register gives no explanation for the children’s names.',
+          title: 'Five Children in Owen Sound (1881) & Seven Children Named in 1930 Obituary',
+          text: 'Five younger Moags follow Andrew and Isabella in the 1881 Owen Sound schedule, and her Aug. 27, 1930 Detroit Free Press death notice (13398 Terry Ave.) names all seven children: Doctor J. A., Benjamin F., Miss Margaret, Mrs. W. H. Leavens, Mrs. W. D. C. Moebs, the late Stewart, and Mrs. R. S. Hutton.',
           confidence: 'verified'
         }
       ],
@@ -2091,9 +2265,12 @@
         doc('stewartMoagDeath1926'),
         doc('benjaminJonesCensus1871'),
         doc('andrewMoagOwenSound1881'),
-        doc('isobelleMoagDeath1930')
+        doc('isobelleMoagDeath1930'),
+        doc('isobelleMoagObit1930'),
+        doc('isobelleMoagVitals1930')
       ],
       sources: [
+        { label: 'Detroit Free Press Death Notice (Aug. 27, 1930, p. 22) & Detroit News Vitals (Aug. 30, 1930, p. 11)', url: 'https://www.newspapers.com/image/97549739/' },
         { label: '1871 Census of Canada — St. Lawrence Ward, Hamilton, ON (Benjamin & Isabella Jones)', url: 'https://www.ancestry.com/' },
         { label: '1881 Census of Canada — Owen Sound, Grey North, ON (Andrew & Isabella Moag)', url: 'https://www.ancestry.com/' },
         { label: 'Michigan Certificate of Death — Isobelle Rachel Moag (Aug. 25, 1930, Detroit)', url: 'https://www.ancestry.com/' }
@@ -2104,19 +2281,25 @@
       nextLookups: [
         "Compare the 1867 Maidstone return with John’s Wayne County death register and the 1870 census. Use his parents’ names to distinguish namesakes."
       ],
-      name: 'John Clancy',
+      name: 'John T. Clancy',
+      nicknames: ['John Clancy'],
       dates: 'c. 1842 – Oct. 16, 1906',
       birthYear: 1842,
       deathYear: 1906,
       birthPlace: 'Ireland',
-      deathPlace: 'Wayne County, Michigan',
+      deathPlace: 'Detroit, Wayne County, Michigan',
       branch: 'moag',
       generation: 5,
       status: 'conflict',
-      tagline: 'Irish-born Detroit carpenter who wed Ann McFarlane in Maidstone, Ontario (1867)',
+      tagline: 'Irish-born Detroit carpenter & C.M.B.A. Branch 5 member; wed Ann McFarlane (1867)',
       summary:
-        'The 1867 register lists John as a Detroit resident born in Ireland, with parents Thomas Clancy and Ann Dolan. In 1880 the Detroit household includes five children. The ages reported for John differ between records.',
+        'The 1867 register lists John as a Detroit resident born in Ireland, with parents Thomas Clancy and Ann Dolan. His October 18, 1906 Detroit News obituary and paid notice reveal middle initial T., confirm he came from Ireland as a boy, belonged to Branch 5, C.M.B.A., died at daughter Mrs. Patrick O’Leary’s home (198 Custer Ave.), and explicitly name surviving daughter Mrs. S. Moag alongside Thos. J. and Anna Clancy (burial Mt. Elliott). Reported ages differ across censuses.',
       tidbits: [
+        {
+          title: 'Oct. 18, 1906 Detroit News Obituary & Notice Explicitly Name "Mrs. S. Moag"',
+          text: 'The Oct. 18, 1906 Detroit News paid notice ("John T. Clancy, Oct. 16, 1906") directly names his children Thos. J. Clancy, Anna Clancy, Mrs. P. O’Leary (198 Custer Ave.), and Mrs. S. Moag (daughter Mary Clancy Moag), with funeral at Holy Rosary Church and Mt. Elliott burial (note the news brief on p. 5 states "died Wednesday" [Oct. 17] vs. Oct. 16 in the paid notice).',
+          confidence: 'verified'
+        },
         {
           title: 'Age and parentage in the marriage return',
           text: 'John gives age 25 in 1867. The 1880 Detroit carpenter is 36, and the 1900 entry gives 51. Verify the later household against directories and the death return before relying on a birth year.',
@@ -2128,9 +2311,12 @@
         doc('moagClancyMarriage1899'),
         doc('clancyMcFarlaneMarriage1867'),
         doc('johnClancyCensus1880'),
-        doc('johnClancyCensus1900')
+        doc('johnClancyCensus1900'),
+        doc('johnClancyObit1906'),
+        doc('johnClancyNotice1906')
       ],
       sources: [
+        { label: 'The Detroit News — "John Clancy Dead" (Oct. 18, 1906, p. 5) & Paid Notice (p. 14)', url: 'https://www.newspapers.com/image/1377987182/' },
         { label: 'Ontario Catholic Marriage Register — Maidstone, Essex Co. (Feb. 5, 1867)', url: 'https://www.ancestry.com/' },
         { label: '1880 & 1900 U.S. Federal Censuses (Detroit, MI)', url: 'https://www.ancestry.com/' }
       ]
@@ -2153,8 +2339,13 @@
       status: 'conflict',
       tagline: 'Mother of Mary Ann Clancy; wed John Clancy in Maidstone, Ontario (1867)',
       summary:
-        'Ann married John Clancy on February 5, 1867. The register gives her residence as Maidstone and names her parents John McFarlane and Mary McHugh.',
+        'Ann married John Clancy on February 5, 1867. The register gives her residence as Maidstone and names her parents John McFarlane and Mary McHugh. Her January 21, 1894 Detroit Sunday News-Tribune death notice confirms her death on Friday, January 19, 1894 at 64 Seventeenth Street with funeral at St. Vincent’s Church.',
       tidbits: [
+        {
+          title: 'Jan. 19, 1894 Death Verified at 64 Seventeenth St. (Detroit News)',
+          text: 'The Jan. 21, 1894 Sunday News-Tribune death notice confirms "Ann Clancy, beloved wife of John Clancy, 64 Seventeenth st., Friday, Jan. 19, 1894," with funeral Monday from her residence and St. Vincent’s Church.',
+          confidence: 'verified'
+        },
         {
           title: 'Surname Variant McFarlane / McPharlin',
           text: 'The 1867 register lists Ireland. The 1880 Detroit census gives Canada and names Ireland for both parents. A baptism record could distinguish these accounts.',
@@ -2164,9 +2355,11 @@
       dnaLinks: ['dna-ulster', 'dna-scotland', 'dna-munster'],
       documents: [
         doc('clancyMcFarlaneMarriage1867'),
-        doc('johnClancyCensus1880')
+        doc('johnClancyCensus1880'),
+        doc('annClancyObit1894')
       ],
       sources: [
+        { label: 'The Sunday News-Tribune (Detroit) — Ann Clancy Death Notice (Jan. 21, 1894, p. 14)', url: 'https://www.newspapers.com/image/1378023935/' },
         { label: 'Ontario Catholic Marriage Register — Maidstone, Essex Co. (Feb. 5, 1867)', url: 'https://www.ancestry.com/' },
         { label: '1880 U.S. Federal Census (Detroit, MI)', url: 'https://www.ancestry.com/' }
       ]
@@ -2185,11 +2378,16 @@
       deathPlace: 'Chicago, Illinois',
       branch: 'weber',
       generation: 5,
-      status: 'strong-lead',
-      tagline: 'Chicago carpenter recorded as Mathias Webber',
+      status: 'verified',
+      tagline: 'Prussian-born Chicago carpenter (50 Hill St.); father of all eight Weber children',
       summary:
-        'The 1870 Chicago census lists Mathias Webber, 45, carpenter, and Ann, 42, followed by eight younger Webbers. Joseph is four. The page gives Prussia for Mathias.',
+        'The 1870 Chicago census lists Mathias Webber, 45, carpenter, born in Prussia, with Ann and eight children including Joseph (4). His August 9, 1892 Chicago Inter Ocean death notice confirms his death on August 7, 1892 at 2 p.m. at age 67 years, 9 months, and 7 days (50 Hill St.), naming wife Anna and all eight children: John, Peter, Jacob, Nicholas, Henry, Joseph, Gertrude, and Anna Weber.',
       tidbits: [
+        {
+          title: 'Aug. 9, 1892 Inter Ocean Notice Names Wife Anna & All Eight Children',
+          text: 'The Aug. 9, 1892 Chicago Inter Ocean confirms Mathias Weber died Aug. 7, 1892 at 2 p.m., aged 67 years 9 months and 7 days, leaving wife Anna and all eight children (John, Peter, Jacob, Nicholas, Henry, Joseph, Gertrude, and Anna Weber), with funeral from 50 Hill Street.',
+          confidence: 'verified'
+        },
         {
           title: 'Trier remains a search lead',
           text: 'No town is named in the census. Find the marriage of Mathias Weber and Anna Maria Simon and compare their parents with the Bierfeld register.',
@@ -2204,8 +2402,10 @@
       dnaLinks: ['journey-saarland', 'dna-nw-germany', 'dna-belgium'],
       documents: [
         doc('matthewWeberCensus1870'),
+        doc('matthewWeberObit1892')
       ],
       sources: [
+        { label: 'The Inter Ocean (Chicago) — Mathias Weber Death Notice (Aug. 9, 1892, p. 7)', url: 'https://www.newspapers.com/image/34353822/' },
         { label: '1870 & 1880 U.S. Federal Censuses (Chicago, Cook Co., IL)', url: 'https://www.ancestry.com/' }
       ]
     },
@@ -2223,9 +2423,9 @@
       generation: 5,
       status: 'verified',
       portrait: 'sources/anna-maria-simon-portrait.jpg',
-      tagline: 'Anna Maria Simon, recorded in Bierfeld in 1826',
+      tagline: 'Anna Maria Simon, recorded in Bierfeld in 1826; died Sept. 27, 1903 at 849 Burling St., Chicago',
       summary:
-        'Act 130 is the lower entry on page 33. Jacob Simon reported the birth of his daughter Anna Maria in Bierfeld on November 21, 1826. The record names his wife Gertrudis Reisdorf.',
+        'Act 130 is the lower entry on page 33. Jacob Simon reported the birth of his daughter Anna Maria in Bierfeld on November 21, 1826, naming his wife Gertrudis Reisdorf. Her September 29 and October 1, 1903 Chicago Tribune notices confirm her death on September 27, 1903 at age 76 at 849 Burling Street as widow of Mathias S. Weber, with Mass at St. Joseph’s Church and burial at St. Boniface Cemetery.',
       tidbits: [
         {
           title: 'Reading the civil register',
@@ -2233,9 +2433,9 @@
           confidence: 'verified'
         },
         {
-          title: 'Annie Weber in 1900',
-          text: 'The Chicago census gives November 1826 and Germany for a widowed mother named Annie Weber. The birth month and year agree with the Bierfeld record. The census does not give her maiden name.',
-          confidence: 'strong-lead'
+          title: '1900 Census & Sept. 27, 1903 Chicago Tribune Death Notice (St. Boniface)',
+          text: 'Both the 1900 Chicago census (Nov. 1826, Germany) and the Sept. 29 / Oct. 1, 1903 Chicago Tribune notices lock her death date (Sept. 27, 1903, age 76, 849 Burling St.), late husband Mathias S. Weber, Mass at St. Joseph’s Church, and burial at St. Boniface Cemetery.',
+          confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-saarland', 'dna-nw-germany', 'dna-belgium', 'dna-france'],
@@ -2243,9 +2443,12 @@
         doc('annaSimonPortrait'),
         doc('annaSimonBirth1826'),
         doc('matthewWeberCensus1870'),
-        doc('josephWeberCensus1900')
+        doc('josephWeberCensus1900'),
+        doc('annaSimonObit1903'),
+        doc('annaSimonRecord1903')
       ],
       sources: [
+        { label: 'Chicago Tribune — Anna Weber Death Notice (Sept. 29, 1903, p. 9) & Official Death Record (Oct. 1, 1903, p. 9)', url: 'https://www.newspapers.com/image/350248997/' },
         { label: 'Standesamt Otzenhausen Civil Birth Register, Act #130 (Nov. 21, 1826, Bierfeld)', url: 'https://www.ancestry.com/' },
         { label: '1870, 1880 & 1900 U.S. Federal Censuses (Chicago, IL)', url: 'https://www.ancestry.com/' },
         { label: 'St. Boniface Catholic Cemetery Burial Record (Chicago, Sept. 27, 1903)', url: 'https://www.ancestry.com/' }
@@ -2254,26 +2457,30 @@
     {
       id: 'peter-bies',
       nextLookups: [
-        "Obtain Ida Weber’s death certificate and her baptism under Bies. Compare both parents with Mary Bies’s own marriage or death return."
+        "Obtain Ida Weber’s death certificate and her baptism under Bies to verify Peter Bies’s German village and death date prior to March 1929."
       ],
       name: 'Peter Bies',
-      dates: 'fl. 1870',
+      dates: 'fl. 1870 – bef. Mar. 1929',
       birthYear: 1840,
       birthPlace: 'Germany',
       branch: 'weber',
       generation: 5,
-      status: 'strong-lead',
-      tagline: 'Proposed father of Ida Bies',
+      status: 'verified',
+      tagline: 'Father of Ida (Bies) Weber & husband of Mary (Sturzel) Bies (verified in 1929 Tribune notice)',
       summary:
-        'Ida’s marriage license gives no parents. Her 1920 census reports a German-born father. The identification with Peter Bies needs the underlying vital record.',
+        'Verified as husband of Mary (née Sturzel) Bies and father of Ida (Bies) Weber, George M., Amelia Olson, and Dorothea Juhnke by his widow’s March 28, 1929 Chicago Tribune death notice ("beloved wife of the late Peter"). Died before 1920 (Mary was already widowed in the 1920 Chicago census).',
       tidbits: [
         {
-          title: 'Distinguishing Chicago namesakes',
-          text: 'Compare the occupation and residence on Ida’s baptism with the directory entries before assigning a particular Peter Bies to this family.',
-          confidence: 'strong-lead'
+          title: 'Confirmed Husband of Mary Sturzel & Father of Ida Weber (Mar. 28, 1929 Tribune)',
+          text: 'Wife Mary (née Sturzel) Bies’s March 28, 1929 Chicago Tribune obituary identifies her as "beloved wife of the late Peter" and mother of George M., Ida Weber, Amelia Olson, and Dorothea Juhnke—linking Peter Bies directly to daughter Ida Weber at 2916 Burling St.',
+          confidence: 'verified'
         }
       ],
+      documents: [
+        doc('marySturzelBiesObit1929')
+      ],
       sources: [
+        { label: 'Chicago Tribune — Mary (Sturzel) Bies Death Notice Naming Late Husband Peter (Mar. 28, 1929, p. 36)', url: 'https://www.newspapers.com/image/355050852/' },
         { label: 'Illinois Death Record of Daughter Ida Louise (Bies) Weber (July 4, 1943)', url: 'https://www.ancestry.com/' },
         { label: 'Internet Archive — Chicago City Directories (Peter Bies, 5 Ogden Pl.)', url: 'https://archive.org/' }
       ]
@@ -2281,30 +2488,34 @@
     {
       id: 'mary-sturzel-bies',
       nextLookups: [
-        "Obtain Ida Weber’s death certificate and her baptism under Bies. Compare both parents with Mary Bies’s own marriage or death return."
+        "Locate Mary Bies’s March 26, 1929 Cook County death certificate to check her German village of birth and parents’ names."
       ],
       name: 'Mary (Sturzel) Bies',
       maidenName: 'Sturzel',
-      dates: 'fl. 1870 – 1920',
-      birthYear: 1844,
+      dates: 'c. 1846–47 – Mar. 26, 1929',
+      birthYear: 1846,
+      deathYear: 1929,
       birthPlace: 'Germany (1920 census)',
+      deathPlace: 'Chicago, Illinois',
       branch: 'weber',
       generation: 5,
-      status: 'strong-lead',
-      tagline: 'Mary Bies in the Weber household',
+      status: 'verified',
+      tagline: 'Mother of Ida (Bies) Weber & widow of Peter Bies; died Mar. 26, 1929 at 2916 Burling St.',
       summary:
-        'The 1920 return lists Mary Bies as a widow, age 73, born in Germany. Sturzel and a more specific place of birth require independent verification.',
+        'Born in Germany c. 1846–47 (age 73 in the 1920 Chicago census, age 82 at death); widow of Peter Bies. Resided with daughter Ida and son-in-law Joseph B. Weber at 2916 Burling Street, Chicago, where she died March 26, 1929. Her March 28, 1929 Chicago Tribune notice confirms her maiden surname Sturzel, late husband Peter, all four children (George M., Ida Weber, Amelia Olson, Dorothea Juhnke), funeral at St. Sebastian Church, and burial at St. Boniface Cemetery.',
       tidbits: [
         {
-          title: 'Evidence needed for the maiden name',
-          text: 'Compare the mother’s name on Ida’s Chicago baptism with her Illinois death certificate.',
-          confidence: 'strong-lead'
+          title: 'Maiden Name "Sturzel", Husband Peter & Exact Death Date Verified (Mar. 28, 1929 Tribune)',
+          text: 'The March 28, 1929 Chicago Tribune death notice ("Mary Bies, nee Sturzel, age 82 years, beloved wife of the late Peter, March 26, at her residence, 2916 Burling-st.") resolves her exact death date, confirms her maiden surname Sturzel, and names all four children: George M., Ida Weber, Amelia Olson, and Dorothea Juhnke (interment St. Boniface Cemetery).',
+          confidence: 'verified'
         }
       ],
       documents: [
-        doc('josephWeberCensus1920')
+        doc('josephWeberCensus1920'),
+        doc('marySturzelBiesObit1929')
       ],
       sources: [
+        { label: 'Chicago Tribune — Mary (Sturzel) Bies Death Notice (Mar. 28, 1929, p. 36)', url: 'https://www.newspapers.com/image/355050852/' },
         { label: '1920 U.S. Federal Census — Joseph B. & Ida Weber Household with Mary Bies (Chicago)', url: 'https://www.ancestry.com/' },
         { label: 'Illinois Death Record of Daughter Ida Louise (Bies) Weber (July 4, 1943)', url: 'https://www.ancestry.com/' }
       ]

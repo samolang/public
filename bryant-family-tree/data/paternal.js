@@ -19,6 +19,11 @@
       summary: 'Subject of the family atlas and AncestryDNA profile (45% Western Europe, 23% Celtic & Gaelic, 17% Nordic, 6% Northern Italy, 5% England, 4% Central & Eastern Europe). Son of software entrepreneur Michael Allen Lang and nurse Elizabeth "Beth" Moag, and brother of Brooke, Cara, Meaghy, and Michael Jr.',
       tidbits: [
         {
+          title: '2007 U.S. Presidential Scholars Academic Candidate (Baltimore Sun)',
+          text: 'Named in The Baltimore Sun (Feb. 9, 2007, p. B4, "PRESIDENTIAL AWARD — 8 are candidates for scholarships") as Samuel O. Lang of Hereford High School, one of only two Baltimore County public school academic candidates—and among 2,700 nationwide competing for 121 academic slots—in the 2007 U.S. Presidential Scholars Program.',
+          confidence: 'verified'
+        },
+        {
           title: 'Four regional research leads',
           text: 'The DNA profile suggests broad research areas in Germany, Ireland and Norway. Connecting a specific ancestor to a parish or farm requires records naming that person and family.',
           confidence: 'strong-lead'
@@ -27,6 +32,17 @@
           title: 'Two-Coast Family Convergence',
           text: 'Unites five generations of historic Baltimore German-American food empires (C.C. Lang & Son pickles and Muhly\'s Gem Bakery) with Midwest railroad, sports-finance, and Chicago immigrant lineages.',
           confidence: 'strong-lead'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/samuel-lang-2007-sun-presidential-scholar.jpg',
+          thumb: 'sources/thumbs/samuel-lang-2007-sun-presidential-scholar.jpg',
+          title: 'U.S. Presidential Scholars Candidate (Hereford HS) — Feb. 9, 2007 Baltimore Sun',
+          year: 2007,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Friday, February 9, 2007, p. B4 (Newspapers.com)',
+          notes: 'Names Samuel O. Lang (Hereford High School) as one of two Baltimore County public school academic candidates for the 2007 U.S. Presidential Scholars Program.'
         }
       ],
       dnaLinks: [
@@ -40,6 +56,7 @@
         'dna-munster'
       ],
       sources: [
+        { label: 'The Baltimore Sun — "PRESIDENTIAL AWARD / 8 are candidates for scholarships" (Feb. 9, 2007, p. B4)', url: 'https://www.newspapers.com/image/248445524/' },
         { label: 'Michael Allen Lang Obituary (Evans Funeral Chapel, 2021)', url: 'https://www.evansfuneralchapel.com/' },
         { label: 'Tribute Archive — Michael Allen Lang', url: 'https://www.tributearchive.com/' }
       ]
@@ -54,17 +71,34 @@
       branch: 'core',
       generation: 0,
       status: 'verified',
-      tagline: 'Sister of Samuel, Cara, Meaghy & Michael Jr.; married to Todd Jones',
-      summary: 'Daughter of Michael Allen Lang and Elizabeth "Beth" Moag, and one of the five Lang siblings alongside Cara, Meaghy, Michael Jr., and Samuel. Married to Todd Jones; named in Michael Allen Lang\'s September 2021 obituary.',
+      tagline: 'Hereford High School lacrosse midfielder; sister of Samuel, Cara, Meaghy & Michael Jr.; married to Todd Jones',
+      summary: 'Daughter of Michael Allen Lang and Elizabeth "Beth" Moag, and one of the five Lang siblings alongside Cara, Meaghy, Michael Jr., and Samuel. Played varsity midfield for Hereford High School’s girls lacrosse team (listed as a sophomore among the Bulls’ top players in The Baltimore Sun’s March 23, 1995 season preview). Married to Todd Jones; named in Michael Allen Lang\'s September 2021 obituary.',
       tidbits: [
+        {
+          title: 'Hereford High School Varsity Lacrosse (Mar. 23, 1995 Baltimore Sun)',
+          text: 'Listed among the Hereford Bulls’ top players ("Brooke Lang, Soph., M") in The Baltimore Sun’s 1995 Baltimore County girls lacrosse season preview under Coach Nancy Love.',
+          confidence: 'verified'
+        },
         {
           title: 'Five Lang Siblings',
           text: 'Listed first among Michael Allen Lang\'s five Lang children—Brooke Jones (Todd), Cara Morin (Nick), Meaghy Nacios (Jim), Michael Lang Jr. (Jessica), and Samuel Lang (Carter)—in his 2021 Sparks/Monkton obituary.',
           confidence: 'strong-lead'
         }
       ],
+      documents: [
+        {
+          file: 'sources/brooke-lang-1995-sun-lacrosse.jpg',
+          thumb: 'sources/thumbs/brooke-lang-1995-sun-lacrosse.jpg',
+          title: 'Hereford Bulls Girls Lacrosse Preview (Brooke Lang, Soph., M) — Mar. 23, 1995 Baltimore Sun',
+          year: 1995,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Thursday, March 23, 1995, p. 40 (Newspapers.com)',
+          notes: 'Names sophomore midfielder Brooke Lang among Hereford High School’s top varsity girls lacrosse players.'
+        }
+      ],
       dnaLinks: ['journey-hesse', 'journey-munster'],
       sources: [
+        { label: 'The Baltimore Sun — Girls Lacrosse Preview: Hereford Bulls (Mar. 23, 1995, p. 40)', url: 'https://www.newspapers.com/image/172195386/' },
         { label: 'Michael Allen Lang Obituary (Evans Funeral Chapel, 2021)', url: 'https://www.evansfuneralchapel.com/' },
         { label: 'Tribute Archive — Michael Allen Lang', url: 'https://www.tributearchive.com/' }
       ]
@@ -79,17 +113,44 @@
       branch: 'core',
       generation: 0,
       status: 'verified',
-      tagline: 'Sister of Samuel, Brooke, Meaghy & Michael Jr.; married to Nick Morin',
-      summary: 'Daughter of Michael Allen Lang and Elizabeth "Beth" Moag, and one of the five Lang siblings alongside Brooke, Meaghy, Michael Jr., and Samuel. Married to Nick Morin; named in Michael Allen Lang\'s September 2021 obituary.',
+      tagline: 'Hereford High School soccer midfielder; sister of Samuel, Brooke, Meaghy & Michael Jr.; married to Nick Morin',
+      summary: 'Daughter of Michael Allen Lang and Elizabeth "Beth" Moag, and one of the five Lang siblings alongside Brooke, Meaghy, Michael Jr., and Samuel. Featured in The Baltimore Sun both as a 10-year-old "Tell Me Why" book-contest winner from Sparks (Sept. 5, 1991) and as a varsity midfielder for Hereford High School’s girls soccer team (Aug. 29, 1996). Married to Nick Morin; named in Michael Allen Lang\'s September 2021 obituary.',
       tidbits: [
+        {
+          title: '1991 "Tell Me Why" Winner & 1996 Hereford Varsity Soccer (Baltimore Sun)',
+          text: 'Named "Today’s winner: Cara Lang, 10, Sparks, Md." in Arkady Leokum’s Sept. 5, 1991 Baltimore Sun "Tell Me Why" column, and five years later listed among Hereford High School’s top girls varsity soccer players ("Cara Lang, Jr., M") in the Aug. 29, 1996 Sun season preview.',
+          confidence: 'verified'
+        },
         {
           title: 'Five Lang Siblings',
           text: 'Listed alongside sisters Brooke Jones and Meaghy Nacios and brothers Michael Lang Jr. and Samuel Lang in Michael Allen Lang\'s 2021 obituary.',
           confidence: 'strong-lead'
         }
       ],
+      documents: [
+        {
+          file: 'sources/cara-lang-1991-sun-tellmewhy.jpg',
+          thumb: 'sources/thumbs/cara-lang-1991-sun-tellmewhy.jpg',
+          title: '"Tell Me Why" Book Winner (Cara Lang, 10, Sparks) — Sept. 5, 1991 Baltimore Sun',
+          year: 1991,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Thursday, September 5, 1991, p. 44 (Newspapers.com)',
+          notes: 'Names 10-year-old Cara Lang of Sparks, MD as the day’s winner of a "Tell Me Why" book.'
+        },
+        {
+          file: 'sources/cara-lang-1996-sun-soccer.jpg',
+          thumb: 'sources/thumbs/cara-lang-1996-sun-soccer.jpg',
+          title: 'Hereford Bulls Girls Soccer Preview (Cara Lang, Jr., M) — Aug. 29, 1996 Baltimore Sun',
+          year: 1996,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Thursday, August 29, 1996, p. 60 (Newspapers.com)',
+          notes: 'Names junior midfielder Cara Lang among Hereford High School’s top varsity girls soccer players.'
+        }
+      ],
       dnaLinks: ['journey-hesse', 'journey-munster'],
       sources: [
+        { label: 'The Baltimore Sun — "Tell Me Why" Winner (Sept. 5, 1991, p. 44)', url: 'https://www.newspapers.com/image/375935349/' },
+        { label: 'The Baltimore Sun — Girls Soccer Preview: Hereford Bulls (Aug. 29, 1996, p. 60)', url: 'https://www.newspapers.com/image/171363277/' },
         { label: 'Michael Allen Lang Obituary (Evans Funeral Chapel, 2021)', url: 'https://www.evansfuneralchapel.com/' },
         { label: 'Tribute Archive — Michael Allen Lang', url: 'https://www.tributearchive.com/' }
       ]
@@ -2792,13 +2853,18 @@
           confidence: 'verified'
         },
         {
+          title: 'Dec. 13, 1880 Baltimore Sun Death Notice (294 Light St. & Martini Lutheran Church)',
+          text: 'The Dec. 13, 1880 Baltimore Sun death notice locks his exact death date (Dec. 11, 1880), age ("50 years and 10 months," matching Feb. 12, 1830), 1880 census address ("No. 294 Light street"), and bilingual German/English funeral services at Martini German Lutheran Church, Sharp & Henrietta streets.',
+          confidence: 'verified'
+        },
+        {
           title: 'Tentative 1860 Match & Origin Discrepancy',
           text: 'A possible 1860 Baltimore household (Dwelling 450, Chas Long [?], 30, confectioner, with Prussia-born Caroline and children Louisa 8 and Charles 6) and the 1870 Hesse Darmstadt vs. 1880 Prussia discrepancy await original Baltimore German church marriage and baptismal registers.',
           confidence: 'conflict'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
-      chartNotes: 'The 1870 schedule gives Hesse Darmstadt, while 1880 gives Prussia. Search the original Baltimore church marriage and children’s baptism entries for immigrant parents and towns.',
+      chartNotes: 'The Dec. 13, 1880 Baltimore Sun notice locks his Dec. 11, 1880 death, age 50y 10m, 294 Light St. residence, and Martini German Lutheran funeral. The 1870 schedule gives Hesse Darmstadt while 1880 gives Prussia; search original Baltimore church records for origin town.',
       documents: [
         {
           file: 'sources/charles-j-lang-1860-census.jpg',
@@ -2826,9 +2892,19 @@
           type: 'census',
           citation: '1880 U.S. Federal Census, Baltimore, Maryland (294 Light St.)',
           notes: 'Four Lang entries on the visible page. Compare the older resident on the 1870 return.'
+        },
+        {
+          file: 'sources/j-carl-lang-1880-sun-obit.jpg',
+          thumb: 'sources/thumbs/j-carl-lang-1880-sun-obit.jpg',
+          title: 'J. Chas. Lang (294 Light St., Martini Lutheran) — Dec. 13, 1880 Baltimore Sun Death Notice',
+          year: 1880,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Monday, December 13, 1880, p. 2 (Newspapers.com)',
+          notes: 'Confirms Dec. 11, 1880 death, age 50 years 10 months (matching Feb. 1830 birth), 294 Light Street residence (matching 1880 census), and German/English services at Martini German Lutheran Church.'
         }
       ],
       sources: [
+        { label: 'The Baltimore Sun — J. Chas. Lang Death Notice (Dec. 13, 1880, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/373025199/' },
         { label: '1860, 1870 (Ward 17) & 1880 (294 Light St.) Baltimore Federal Censuses', url: 'https://www.ancestry.com/' },
         { label: 'Maryland State Archives — 1870 Baltimore Census Index (MSA S 453)', url: 'https://msa.maryland.gov/msa/speccol/sc5800/sc5881/000001/html/s453.html' },
         { label: 'FamilySearch — 1870 Baltimore Census (Charles Lang & Everhart Muhley)', url: 'https://www.familysearch.org/' }
@@ -4222,6 +4298,46 @@
         'Heading: Realty transfers (O’Conor and Flynn, Realtors)',
         'Entry 1 (Col. 3): 714 St. Johns road for Judith L. Raynor to Michael A. Lang, M. Elizabeth Lang, and John H. Elliott.',
         'Entry 2 (Col. 4): 914 Saint Dunstans road for Mr. and Mrs. Michael A. Lang and John Elliott.'
+      ].join('\n')
+    },
+    'samuel-lang-2007-sun-presidential-scholar.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/248445524/',
+      transcript: [
+        '### THE BALTIMORE SUN • FRIDAY, FEBRUARY 9, 2007, P. B4',
+        'Headline: PRESIDENTIAL AWARD — 8 are candidates for scholarships',
+        'Summary: Reports eight Baltimore County public school students named candidates for the U.S. Department of Education’s 2007 Presidential Scholars Program based on outstanding SAT/ACT scores or arts recognition. Lists Samuel O. Lang (Hereford High School) as one of only two county academic candidates (alongside Rebecca A. Buxbaum of Loch Raven High School) among 2,700 students nationwide competing for 121 academic slots.'
+      ].join('\n')
+    },
+    'brooke-lang-1995-sun-lacrosse.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/172195386/',
+      transcript: [
+        '### THE BALTIMORE SUN • THURSDAY, MARCH 23, 1995, P. 40',
+        'Section: 1995 Girls Lacrosse Preview — Hereford Bulls',
+        'Summary: Previews Hereford High School’s 1995 girls lacrosse season (1994 record: 6-5; Coach Nancy Love), listing "Brooke Lang, Soph., M" among the Bulls’ top players and noting the scoring core of underclassmen.'
+      ].join('\n')
+    },
+    'cara-lang-1991-sun-tellmewhy.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/375935349/',
+      transcript: [
+        '### THE BALTIMORE SUN • THURSDAY, SEPTEMBER 5, 1991, P. 44',
+        'Column: TELL ME WHY — By Arkady Leokum ("What are the different types of hair?")',
+        'Contest Winner: "Today’s winner: Cara Lang, 10, Sparks, Md." (winner of a "Tell Me Why" book).'
+      ].join('\n')
+    },
+    'cara-lang-1996-sun-soccer.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/171363277/',
+      transcript: [
+        '### THE BALTIMORE SUN • THURSDAY, AUGUST 29, 1996, P. 60',
+        'Section: 1996 Girls Soccer Preview — Hereford Bulls',
+        'Summary: Previews Hereford High School’s 1996 girls soccer team (1995 record: 8-6-1; Coach Tammy Mundie), listing "Cara Lang, Jr., M" among the Bulls’ top players.'
+      ].join('\n')
+    },
+    'j-carl-lang-1880-sun-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/373025199/',
+      transcript: [
+        '### THE BALTIMORE SUN • MONDAY, DECEMBER 13, 1880, P. 2 (DIED)',
+        '### VERBATIM NOTICE',
+        '> "LANG.—December 11, after a long and painful illness, J. CHAS. LANG, aged 50 years and 10 months. [Chicago papers please copy.] His funeral will take place this afternoon, at 1½ o’clock, from his late residence, No. 294 Light street. Funeral services in German and English, at Martini German Lutheran Church, corner of Sharp and Henrietta streets. [No flowers.]"'
       ].join('\n')
     }
   };

@@ -1113,24 +1113,26 @@
     {
       id: 'elder-martin-plattner',
       name: 'Martin Plattner (Sr.)',
-      dates: 'c. 1872 – post-1944',
+      dates: 'c. 1872 – July 1948',
       birthYear: 1872,
+      deathYear: 1948,
       birthPlace: 'Germany',
+      deathPlace: 'Chicago, Illinois',
       branch: 'plattner',
       generation: 4,
       status: 'strong-lead',
-      tagline: 'Older Chicago namesake whose relationship to Henry is unknown',
+      tagline: 'Past Master of John B. Sherman Lodge No. 880 (6107 S. Artesian Ave.); candidate sibling of Henry Plattner',
       summary:
-        'The proposed relative of Henry Plattner has an estimated birth year of 1872. Keep this lead separate from Henry’s son Martin Robert, who appears on the troop manifests.',
+        'German-born Chicago namesake (b. c. 1872) living one street east of Henry Plattner at 6107 S. Artesian Avenue; died mid-July 1948 (funeral July 17, 1948 at Auburn Park Masonic Temple, Fairmount Cemetery). His July 16, 1948 Chicago Tribune death notice names late wife Christine, four children (John, Ann, Fred, and Thomas), six grandchildren, and Masonic leadership as Past Master of John B. Sherman Lodge No. 880. Keep distinct from Henry’s son Martin Robert Plattner (1895–1963); exact kinship to Henry remains provisional pending a record naming his parents.',
       tidbits: [
         {
-          title: 'Proposed family connection',
-          text: 'A shared surname and Chicago residence are insufficient to establish a sibling relationship. Compare both men’s baptismal entries.',
-          confidence: 'strong-lead'
+          title: 'July 16, 1948 Chicago Tribune Notice: 6107 S. Artesian Ave. & Masonic Past Master',
+          text: 'The July 16, 1948 Chicago Tribune resolves his death to mid-July 1948, confirms his 6107 S. Artesian Avenue home, late wife Christine, four children (John, Ann, Fred, and Thomas), six grandchildren, Past Master status in John B. Sherman Lodge No. 880 A.F. & A.M., service at Auburn Park Masonic Temple (7832 S. Union Ave.), and burial at Fairmount Cemetery.',
+          confidence: 'verified'
         },
         {
-          title: 'Anniversary clipping to locate',
-          text: 'Check the Southtown Economist for December 6, 1944, page 23. Compare the couple’s address and reported anniversary with the Cook County marriage register.',
+          title: 'Proposed family connection',
+          text: 'A shared surname and neighboring South Side Chicago addresses (6107 S. Artesian vs. 5234 S. Maplewood) make kinship plausible, but his 1948 Cook County death certificate or German baptismal entry is needed to verify whether his parents were Phillip Plattner and Amelia Schlussel.',
           confidence: 'strong-lead'
         },
         {
@@ -1139,12 +1141,24 @@
           confidence: 'strong-lead'
         }
       ],
+      documents: [
+        {
+          file: 'sources/elder-martin-plattner-1948-tribune-obit.jpg',
+          thumb: 'sources/thumbs/elder-martin-plattner-1948-tribune-obit.jpg',
+          title: 'Martin Plattner (6107 S. Artesian Ave., Masonic Past Master) — July 16, 1948 Chicago Tribune',
+          year: 1948,
+          type: 'newspaper',
+          citation: 'Chicago Tribune, Friday, July 16, 1948, p. 29 (Death Notices, Newspapers.com)',
+          notes: 'Resolves death to mid-July 1948, confirms 6107 S. Artesian Ave., late wife Christine, four children (John, Ann, Fred, Thomas), Past Master of John B. Sherman Lodge No. 880, and Fairmount Cemetery burial.'
+        }
+      ],
       chartNotes:
-        'The dashed line represents a proposed sibling relationship. A marriage, baptism or death record naming the older Martin’s parents is needed.',
+        'The July 16, 1948 Tribune notice places his death in mid-July 1948 and confirms his address, wife Christine, and four children. The dashed line to Henry Plattner remains a proposed sibling relationship until a record naming his parents is checked.',
       nextLookups: [
-        'Check the Cook County death register after 1944 for this Martin’s parents and birthplace. Compare them with Henry’s record.'
+        'Pull the July 1948 Cook County death certificate for Martin Plattner (6107 S. Artesian Ave.) to verify his exact death day and parents’ names against Henry Plattner’s parents.'
       ],
       sources: [
+        { label: 'Chicago Tribune — Martin Plattner Death Notice (July 16, 1948, p. 29 via Newspapers.com)', url: 'https://www.newspapers.com/image/371947015/' },
         { label: 'Southtown Economist (Dec. 6, 1944, p. 23 via NewspaperArchive)', url: 'https://newspaperarchive.com/' },
         { label: 'FamilySearch Ancestors (Son Thomas Albert Plattner, 1905–1976)', url: 'https://ancestors.familysearch.org/' }
       ]
@@ -1778,6 +1792,16 @@
         '### CHICAGO TRIBUNE • AUGUST 4, 1947, P. 24 (DEATH NOTICES)',
         'Heading: PLATTNER',
         'Notice: Henry Plattner, late of DeMotte, Ind., formerly of 5234 S. Maplewood Ave., loving husband of Frieda Plattner, beloved father of Martin R., Josephine Swanson, and the late Henry, stepfather of Arthur E. Funeral Tuesday, Aug. 5, from chapel at 5112 S. Western Ave. to St. Clare of Montefalco Church; interment St. Mary’s Cemetery.'
+      ].join('\n')
+    },
+    'sources/elder-martin-plattner-1948-tribune-obit.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/371947015/',
+      transcript: [
+        '### CHICAGO TRIBUNE • FRIDAY, JULY 16, 1948, P. 29 (DEATH NOTICES)',
+        'Heading: PLATTNER—Martin Plattner',
+        'Residence & Family: 6107 S. Artesian Ave., Chicago; widower of the late Christine; father of John, Ann, Fred, and Thomas; grandfather of six',
+        'Fraternal Office: Past Master of John B. Sherman Lodge No. 880, A.F. & A.M.',
+        'Service & Burial: Resting at chapel, 7030 S. Halsted St., until 12 noon Saturday, July 17; service at Auburn Park Masonic Temple, 7832 S. Union Ave., at 2 p.m.; interment Fairmount Cemetery'
       ].join('\n')
     }
   };
