@@ -1161,9 +1161,9 @@
           confidence: 'verified'
         },
         {
-          title: 'American Legion Couple at 5617 S. Homan Ave. (Three Links Post No. 361)',
-          text: 'Moved just 8 blocks west of his childhood home to 5617 S. Homan Ave. in Gage Park. On Sept. 15, 1938 (Southtown Economist), wife Alice Plattner was slated for installation as 2nd Vice President of Three Links Unit No. 361, American Legion Auxiliary (Pythian Temple, 6455 S. Marshfield); on Sept. 24, 1941 (Suburbanite Economist, p. 24), Martin served as installing officer at Three Links American Legion Hall for Outrite Inc., Council No. 3.',
-          confidence: 'strong-lead'
+          title: '1941 Ourite Council No. 3 Installing Officer (5617 S. Homan Ave.) & 1938 Auxiliary Note',
+          text: 'The Sept. 24, 1941 Suburbanite Economist (Chicago, viewer p. 5) verifies Martin Plattner of 5617 Homan Ave. serving as installing officer on Friday evening (Sept. 19) for Ourite, Inc., Council No. 3 at Three Links American Legion hall—inducting incoming president Charles Ponstein alongside Virgil Danielson (installing secretary) and Walter Nye (installing marshal). His 5617 Homan address distinguishes him from elder Martin Plattner (6107 S. Artesian); the hall name alone does not establish Legion membership, and the article summarizes his role without quoting remarks. Earlier, on Sept. 15, 1938 (Southtown Economist), wife Alice Plattner was slated for installation as 2nd Vice President of Three Links Unit No. 361, American Legion Auxiliary (Pythian Temple, 6455 S. Marshfield).',
+          confidence: 'verified'
         },
         {
           title: 'Family & Concordia Cemetery Burial',
@@ -1274,17 +1274,19 @@
         }
       ],
       chartNotes:
-        'Both WWI manifests and both signed draft cards (1917 & 1942) give January 15, 1895; paired Cook County birth indexes (Ancestry 2545/805540 & 1938788, mother Josephina Dorigelie) record January 16, 1895 — inspect original Cook County birth return before preferring one day.',
+        'Both WWI manifests and both signed draft cards (1917 & 1942) give January 15, 1895; paired Cook County birth indexes (Ancestry 2545/805540 & 1938788, mother Josephina Dorigelie) record January 16, 1895 — inspect original Cook County birth return before preferring one day. Unverified visitor lead: H. W. Fay’s "Lincoln Tomb Notes" column (Springfield State Journal-Register, Dec. 21, 1936, p. 3) mentions "Martin R. Plattner of Chicago" among Dec. 19–20 callers—middle initial and city favor the younger Martin over elder Martin, but no street address, relative, or original visitor-register autograph has been inspected to confirm identity.',
       sources: [
         { label: '1930 U.S. Federal Census — Chicago Ward 15, ED 16-562, Sheet 11B (Homan Ave.)', url: 'https://archive.org/download/illinoiscensus00reel439/page/n851.jpg' },
         { label: '1942 WWII Draft Registration Card — Chicago Local Board 100 (Apr. 27, 1942, Fold3)', url: 'https://www.fold3.com/file/272470354' },
         { label: '1950 U.S. Federal Census — Chicago, ED 103-1375, Sheet 4 (5617 S. Homan Ave.)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Illinois/43290879-Illinois-138845/43290879-Illinois-138845-0005.jpg' },
         { label: 'Chicago White Pages (1932 p. 936, 1940 p. 1078 & 1947 p. 1423 — 5617 S. Homan vs. Elder Martin at 6107 S. Artesian, LoC)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04773x:usteledirec04773x_0122/full/4600,/0/default.jpg' },
         { label: 'Cook County Birth Indexes — Jan. 16, 1895 (FHL 1287978 & 1287741, Ancestry 2545)', url: 'https://www.ancestry.com/search/collections/2545/records/805540' },
+        { label: 'Suburbanite Economist (Chicago) — Ourite, Inc., Council No. 3 Installing Officer (Sept. 24, 1941, viewer p. 5 via Newspapers.com)', url: 'https://www.newspapers.com/image/54382369/' },
+        { label: 'Springfield State Journal-Register — Lincoln Tomb Notes Lead ("Martin R. Plattner of Chicago", Dec. 21, 1936, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/1329941670/' },
         { label: 'Chicago Tribune — Martin R. Plattner Death Notice (July 14, 1963, p. 48)', url: 'https://www.newspapers.com/image/374667227/' },
         { label: 'Fold3 — SS Euripides Outgoing Army Transport Manifest (June 20, 1918)', url: 'https://www.fold3.com/sub-image/623220491' },
         { label: '1917 WWI Draft Card & 1919 USS Maui Return Manifest (Ancestry/NARA)', url: 'https://www.ancestry.com/' },
-        { label: 'Southtown Economist (Sept. 15, 1938) & Suburbanite Economist (Sept. 24, 1941, p. 24) via NewspaperArchive', url: 'https://newspaperarchive.com/' }
+        { label: 'Southtown Economist (Sept. 15, 1938 — Three Links Auxiliary Unit No. 361 via NewspaperArchive)', url: 'https://newspaperarchive.com/' }
       ]
     },
 
@@ -1324,8 +1326,13 @@
           confidence: 'verified'
         },
         {
+          title: '54th U.S. Infantry Official History (Mabry, 1919): Roll of Honor & Co. C Roster',
+          text: 'Chaplain Gregory Mabry’s 1919 regimental history (Recollections of a Recruit, Library of Congress copy) prints "HENRY J. PLATTNER, Private" on "Our Roll of Honor" (p. 149 / PDF p. 245; p. 147 intro records those named as having died "In Line of Duty") and enters "Plattner, Henry J., Pvt., 5338 S. Maplewood Ave., Chicago." on the Company C enlisted roster (Co. C heading p. 202 / PDF p. 300; entry p. 205 / PDF p. 303). Preserve the address disagreement: 5338 S. Maplewood (Mabry Co. C roster & 1918 draft card) vs. father Henry’s 5234 S. Maplewood (4th Pioneer Inf. embarkation roster & burial card). Mabry’s unit narrative (pp. 130–131, 178 placing Co. C at Hönningen after reaching Dümpelfeld May 6) supplies context only and proves neither Henry’s exact death site nor authorship by Henry.',
+          confidence: 'verified'
+        },
+        {
           title: 'Two Maplewood addresses on the 1918 card',
-          text: 'Henry John recorded 5338 S. Maplewood for himself and 5234 for his nearest relative Henry. The 1911 Chicago directory explains 5338 S. Maplewood as the home of Bernhard, Rudolph, and Rose Plattner (Rudolph was Henry Sr.’s 1892 naturalization witness).',
+          text: 'Henry John recorded 5338 S. Maplewood for himself (repeated in Mabry’s 1919 Company C roster) and 5234 for his nearest relative Henry. The 1911 Chicago directory explains 5338 S. Maplewood as the home of Bernhard, Rudolph, and Rose Plattner (Rudolph was Henry Sr.’s 1892 naturalization witness).',
           confidence: 'verified'
         }
       ],
@@ -1411,11 +1418,31 @@
           type: 'newspaper',
           citation: 'The Come-Back (Walter Reed General Hospital, Washington, D.C.), August 6, 1919, p. 10 (Newspapers.com)',
           notes: 'Inquiry filed by across-the-street neighbor Miss Louise C. Hummel (5233 S. Maplewood Ave., Chicago) noting Henry’s captain unofficially reported June 2, 1919 that he drowned at Hönningen, Germany on May 14, 1919.'
+        },
+        {
+          file: 'sources/henry-john-plattner-1919-mabry-54th-inf-p149.jpg',
+          thumb: 'sources/thumbs/henry-john-plattner-1919-mabry-54th-inf-p149.jpg',
+          title: 'Pvt. Henry J. Plattner ("Our Roll of Honor", p. 149) — 1919 Official History of 54th U.S. Infantry',
+          year: 1919,
+          type: 'military',
+          citation: 'Chaplain Gregory Mabry, Recollections of a Recruit: An Official History of the Fifty-Fourth U.S. Infantry (1919), p. 149 (PDF p. 245, Library of Congress / Internet Archive)',
+          notes: 'Lists "HENRY J. PLATTNER, Private" in the right column of the regimental Roll of Honor (p. 147 intro: died "In Line of Duty"). Unit compilation only; neither death place nor authorship by Henry follows from it.'
+        },
+        {
+          file: 'sources/henry-john-plattner-1919-mabry-54th-inf-p205.jpg',
+          thumb: 'sources/thumbs/henry-john-plattner-1919-mabry-54th-inf-p205.jpg',
+          title: 'Pvt. Henry J. Plattner (Company C Roster, p. 205) — 1919 Official History of 54th U.S. Infantry',
+          year: 1919,
+          type: 'military',
+          citation: 'Chaplain Gregory Mabry, Recollections of a Recruit: An Official History of the Fifty-Fourth U.S. Infantry (1919), p. 205 (PDF p. 303; Co. C heading p. 202 / PDF p. 300, Library of Congress / Internet Archive)',
+          notes: 'Lists "Plattner, Henry J., Pvt., 5338 S. Maplewood Ave., Chicago." on line 2 of the Company C enlisted roster—preserving the disagreement with father Henry’s 5234 S. Maplewood address on the 4th Pioneer Inf. embarkation roster.'
         }
       ],
       chartNotes:
-        'Paired Cook County birth indexes (Ancestry 2545/698187 & 2153711, mother Josephine Dorigali Plattner) record November 21, 1896 vs. November 22 on his signed 1918 draft card. A compiled St. Mary Cemetery, Evergreen Park burial list includes "Plattner, Henry J - WW1 Vet" without date or lot; check St. Mary’s interment register from Sept. 24, 1920 to confirm final reburial.',
+        'Paired Cook County birth indexes (Ancestry 2545/698187 & 2153711, mother Josephine Dorigali Plattner) record November 21, 1896 vs. November 22 on his signed 1918 draft card. Preserve both Maplewood numbers: 5338 S. Maplewood (1918 draft card & Mabry 1919 Co. C roster p. 205) vs. father Henry’s 5234 S. Maplewood (4th Pioneer Inf. roster & burial card). A compiled St. Mary Cemetery, Evergreen Park burial list includes "Plattner, Henry J - WW1 Vet" without date or lot; check St. Mary’s interment register from Sept. 24, 1920, NARA St. Louis WWI burial case file (NAID 595318, serial #4246159), and the May 14, 1919 Co. C morning report.',
       sources: [
+        { label: 'Mabry, Recollections of a Recruit: 54th U.S. Infantry (1919) — Roll of Honor, p. 149 (PDF p. 245, LoC / Internet Archive)', url: 'https://archive.org/download/recollectionsofr00mabr/recollectionsofr00mabr.pdf#page=245' },
+        { label: 'Mabry, Recollections of a Recruit: 54th U.S. Infantry (1919) — Co. C Roster, p. 205 (PDF p. 303, LoC / Internet Archive)', url: 'https://archive.org/download/recollectionsofr00mabr/recollectionsofr00mabr.pdf#page=303' },
         { label: 'U.S. Army Transport Embarkation Roster — Co. D, 4th Pioneer Inf. (Newport News, Ancestry 61174)', url: 'https://www.ancestry.com/imageviewer/collections/61174/images/44509_3421606189_0219-01137' },
         { label: 'U.S. Army Returning List — USAT Princess Matoika (Antwerp → Hoboken, Sept. 4, 1920, Ancestry 61174)', url: 'https://www.ancestry.com/imageviewer/collections/61174/images/46920_3421606189_0170-00659' },
         { label: 'Cook County Birth Indexes — Nov. 21, 1896 (FHL 1288002 & 1287743, Ancestry 2545)', url: 'https://www.ancestry.com/search/collections/2545/records/698187' },
@@ -1424,8 +1451,7 @@
         { label: 'The Come-Back (Walter Reed) — "The Port of Missing Men" Inquiry (Aug. 6, 1919, p. 10)', url: 'https://www.newspapers.com/image/1141880026/' },
         { label: 'Fold3 — WWI Burial Card Front (#4246159, Drowned in Ahr River, May 14, 1919)', url: 'https://www.fold3.com/image/705196847' },
         { label: 'Fold3 — WWI Burial Card Back (Disinterred Aug. 9, 1920; USAT Princess Matoika)', url: 'https://www.fold3.com/image/705196848' },
-        { label: '1918 WWI Draft Card (Chicago, IL, DOB Nov. 22, 1896)', url: 'https://www.ancestry.com/' },
-        { label: 'Recollections of a Recruit: Official History of the 54th U.S. Infantry (Internet Archive, 1919)', url: 'https://archive.org/stream/recollectionsofr00mabr/recollectionsofr00mabr_djvu.txt' }
+        { label: '1918 WWI Draft Card (Chicago, IL, DOB Nov. 22, 1896)', url: 'https://www.ancestry.com/' }
       ]
     },
 
@@ -1681,8 +1707,8 @@
       id: 'tl-sp-legion-1938',
       year: '1938–41',
       sortYear: 1938,
-      title: 'Research lead · Martin & Alice Plattner Lead Three Links American Legion Post No. 361',
-      text: 'Residing at 5617 S. Homan Ave. in Gage Park, Alice Bertha (Rempet) Plattner is installed as 2nd VP of Three Links Auxiliary Unit No. 361 (Sept. 1938) and Martin officiates installations at Three Links American Legion Hall (Sept. 1941).',
+      title: 'Martin & Alice Plattner Community Leadership on S. Homan Ave.',
+      text: 'Residing at 5617 S. Homan Ave. in Gage Park, Alice (Rempet) Plattner is slated as 2nd VP of Three Links Auxiliary Unit No. 361 (Sept. 1938) and Martin Plattner serves as installing officer for Ourite, Inc., Council No. 3 at Three Links American Legion Hall (Sept. 19, 1941; Suburbanite Economist, Sept. 24, 1941).',
       branch: 'plattner',
       personIds: ['martin-robert-plattner']
     },
@@ -1725,7 +1751,7 @@
   ]);
 
   // =========================================================================
-  // TYPED PRINT EXTRACTS (50/50 SWANSON & PLATTNER SCANS)
+  // TYPED PRINT EXTRACTS (52/52 SWANSON & PLATTNER SCANS)
   // =========================================================================
   const DOC_PRINTS = {
     'sources/carrie-svenson-1900-census.jpg': {
@@ -2433,6 +2459,28 @@
         'Head: Plattner, Martin — Age 68, Married, Grade 8, born Germany, Naturalized, Same House 1935, Motorman, Surface Lines (46 hrs/wk; 52 wks in 1939, $1,900 wages)',
         'Wife: Christine — Age 65, Married, Grade 8, born Germany, Naturalized, Same House 1935, Homemaker',
         'Daughter: Ann — Age 43, Single, H-4, born Illinois, Same House 1935, Secretary, Locomotive Co. (38 hrs/wk; 52 wks, $1,800 wages)'
+      ].join('\n')
+    },
+    'sources/henry-john-plattner-1919-mabry-54th-inf-p149.jpg': {
+      sourceUrl: 'https://archive.org/download/recollectionsofr00mabr/recollectionsofr00mabr.pdf#page=245',
+      transcript: [
+        '### RECOLLECTIONS OF A RECRUIT — OFFICIAL HISTORY OF THE 54TH U.S. INFANTRY (1919)',
+        'Compiler & Copy: Chaplain Gregory Mabry (Library of Congress copy via Internet Archive)',
+        'Section & Page: OUR ROLL OF HONOR — Printed p. 149 (PDF p. 245; p. 147 intro records those named as having died "In Line of Duty")',
+        'Entry (Right Column, Line 13): HENRY J. PLATTNER, Private (between Frank McIntyre, Private and Alonzo Pullela, Private)',
+        '### ARCHIVAL NOTE',
+        '- Unit compilation by Chaplain Mabry; establishes neither place of death nor authorship by Henry. Compare Co. C enlisted roster on printed p. 205 (PDF p. 303).'
+      ].join('\n')
+    },
+    'sources/henry-john-plattner-1919-mabry-54th-inf-p205.jpg': {
+      sourceUrl: 'https://archive.org/download/recollectionsofr00mabr/recollectionsofr00mabr.pdf#page=303',
+      transcript: [
+        '### RECOLLECTIONS OF A RECRUIT — OFFICIAL HISTORY OF THE 54TH U.S. INFANTRY (1919)',
+        'Compiler & Copy: Chaplain Gregory Mabry (Library of Congress copy via Internet Archive)',
+        'Section & Page: ROSTER OF ENLISTED PERSONNEL — COMPANY "C" (Co. C heading p. 202 / PDF p. 300; continuation p. 205 / PDF p. 303)',
+        'Entry (Line 2): Plattner, Henry J. — Rank: Pvt. — Home Address: 5338 S. Maplewood Ave., Chicago.',
+        '### ARCHIVAL NOTE',
+        '- Matches Henry John’s June 5, 1918 WWI draft address (5338 S. Maplewood Ave.) while preserving the disagreement with father Henry Plattner’s address (5234 S. Maplewood Ave.) on the Co. D, 4th Pioneer Infantry embarkation roster and burial card. Unit history context on pp. 130–131 and 178 does not establish place of death or authorship by Henry.'
       ].join('\n')
     }
   };

@@ -408,9 +408,9 @@
       branch: 'powell',
       generation: 2,
       status: 'strong-lead',
-      tagline: 'Younger brother of Philip Noble Powell',
+      tagline: 'Princeton ’54, Johns Hopkins M.D. ’62 orthopedic surgeon & AMA Volunteer Physician for Viet Nam',
       summary:
-        'The 1941 Baltimore Sun family photograph names Philip N. and Thomas H. Powell. The 1950 Baltimore schedule records Thomas H., 17, as a son of Noble C. Powell, living with Noble and Mary.',
+        'Younger brother of Philip Noble Powell; named in the 1941 Baltimore Sun family photograph and the 1950 Baltimore federal census (age 17, son of Noble C. and Mary Powell). Earned his Princeton A.B. in History (1954) and Johns Hopkins University M.D. (June 12, 1962), and served two two-month volunteer orthopedic surgery tours in South Vietnam under the AMA Volunteer Physicians for Viet Nam program (1967–69), receiving a Medical and Chirurgical Faculty of the State of Maryland plaque in Baltimore on April 9, 1969.',
       tidbits: [
         {
           title: 'The Hooker middle name',
@@ -418,14 +418,14 @@
           confidence: 'strong-lead'
         },
         {
-          title: 'Orthopedic Surgeon in Wartime South Vietnam (Nov. 1967 Baltimore Sun)',
-          text: 'The Nov. 7, 1967 Baltimore Sun ("Doctor Is Viet Volunteer") confirms that Dr. Thomas H. Powell of the 5900 block Charlesmeade Road, an orthopedic surgeon at Johns Hopkins Hospital, was serving in South Vietnam for two months; secondary alumni and family records note he volunteered treating civilian and wartime trauma cases in the Mekong Delta.',
+          title: 'Princeton ’54 History Thesis & Johns Hopkins M.D. (June 12, 1962)',
+          text: 'Princeton Thesis Central catalogues a 1954 History senior thesis by "Powell, Thomas Hooker" titled "John Quincy Adams and the Growth of Democracy" (handle 88435/dsp01gf06g3815; metadata-only catalogue record held at Mudd Manuscript Library — thesis text and signature not inspected). Johns Hopkins University’s June 12, 1962 commencement program (Keyser Quadrangle, Homewood, pp. 17–18) links full name, city, and college by listing "Thomas Hooker Powell, of Baltimore, Md., A. B. Princeton University, 1954" among the Doctors of Medicine. Earlier, an Aug. 1954 Richmond wedding notice identified him as Lt. Thomas Hooker Powell serving as best man for brother Philip.',
           confidence: 'verified'
         },
         {
-          title: 'Princeton, U.S. Army & Johns Hopkins Medicine',
-          text: 'Princeton A.B. (1954), U.S. Army 1st Lieutenant (1954–56; named Lt. Thomas Hooker Powell as best man at brother Philip’s Aug. 1954 Richmond wedding), Johns Hopkins M.D. (1962), and Johns Hopkins orthopedic surgery faculty.',
-          confidence: 'strong-lead'
+          title: 'AMA Volunteer Physicians for Viet Nam — Two Two-Month Orthopedic Tours (1967–69) & MedChi Plaque',
+          text: 'Seven Maryland State Medical Journal (MSMJ) notices corroborate and extend the Nov. 7, 1967 Baltimore Sun report ("Doctor Is Viet Volunteer") that Johns Hopkins Hospital orthopedic surgeon Dr. Thomas H. Powell of Baltimore was serving a two-month volunteer tour in South Vietnam: MSMJ Nov. 1967 (Vol. 16, Executive Secretary’s Newsletter) names Baltimore orthopedic surgeon Thomas H. Powell, M.D., in the Volunteer Physician for Viet Nam program; Jan. 1968 (Vol. 17, News Notes) names Powell and Baltimore colleague Michael B. Flynn, M.D., in the American Medical Association program (issue date alone does not establish a second tour); Nov. 1968 (Vol. 17, pp. 69, 71; Sept. 6 Ocean City House of Delegates) defers Viet Nam plaque presentations for Thomas Powell, Louis Padovano, and Glendon E. Royson; Jan. 1969 (Vol. 18, p. 37) reports that Powell and Padovano volunteered for a second tour; June 1969 (Vol. 18, pp. 35, 37; Apr. 9, 1969 171st Annual Session at The Alcazar, Baltimore) records MedChi awarding AMA Viet Nam plaques to five Baltimore physicians including Thomas H. Powell, M.D. (no speech or personal attendance recorded); Jan. 1970 (Vol. 19, p. 54) specifically credits Powell and Padovano with two two-month tours each (giving no service dates or hospital assignment); and Dec. 1972 (Vol. 21, p. 27, Doctors in the News) summarizes the AMA’s Volunteer Physicians for Viet Nam Maryland honor roll under his full name "Thomas Hooker Powell" alongside Flynn and Padovano, tying the 1967–70 notices directly to his 1962 Johns Hopkins M.D.',
+          confidence: 'verified'
         }
       ],
       documents: [
@@ -440,11 +440,23 @@
         }
       ],
       chartNotes:
-        'Privacy guard: only the public 1967 newspaper notice is attached directly to this potentially living profile (no vital, census, or portrait files); Thomas H. Powell also appears in Bishop Noble C. Powell’s Oct. 17, 1941 Baltimore Sun family photograph and 1950 Baltimore census records.',
+        'Privacy guard: potentially living profile — only the pre-existing public Nov. 7, 1967 Baltimore Sun clip is attached directly (zero new scans, PDFs, vital/census files, or portraits); public academic and 1967–72 MSMJ service records are cited by canonical URL only, and he also appears in Bishop Noble C. Powell’s Oct. 17, 1941 Sun family photo and 1950 Baltimore census. Unconfirmed publication leads (not attributed): journal author indexes list "Powell TH" for an Orthopedics 7(1) Jan. 1984 p. 12 letter (DOI metadata also names Robert D. D’Ambrosia; no institution, full middle name, or text inspected) and three Orthopaedic Review entries (Feb. 1987, Dec. 1987, May 1988; PubMed 3453964, 2976149, 2971917 — initials only, no affiliations or abstracts).',
+      nextLookups: [
+        'Request or inspect the Princeton Mudd Manuscript Library 1954 History senior thesis (ark:/88435/dsp01gf06g3815) if examining thesis text or signature.',
+        'Locate the original AMA publication "Volunteer Physicians for Viet Nam" (summarized in Dec. 1972 MSMJ p. 27) for exact tour dates and hospital assignments.',
+        'Verify whether the initials-only "Powell TH" items in Orthopedics (Jan. 1984 p. 12) and Orthopaedic Review (1987–88) belong to this Baltimore orthopedic surgeon before attributing authorship.'
+      ],
       sources: [
         { label: 'The Baltimore Sun — "Doctor Is Viet Volunteer" (Nov. 7, 1967, p. 35 via Newspapers.com)', url: 'https://www.newspapers.com/image/377291615/' },
-        { label: 'Johns Hopkins Medicine & Princeton ’54 Alumni Records', url: 'https://alumni.princeton.edu/' },
-        { label: 'David Hein, Noble Powell and the Episcopal Establishment in the Twentieth Century (2001)', url: 'https://www.worldcat.org/' }
+        { label: 'Princeton Thesis Central — "John Quincy Adams and the Growth of Democracy" (1954 History thesis, metadata-only catalogue record)', url: 'https://theses-dissertations.princeton.edu/items/49a21c75-59f6-4026-8e98-801dfb131183' },
+        { label: 'Johns Hopkins University — Conferring of Degrees Commencement Program (June 12, 1962, pp. 17–18, JScholarship)', url: 'https://jscholarship.library.jhu.edu/bitstream/handle/1774.2/36816/commencement1962.pdf#page=20' },
+        { label: 'Maryland State Medical Journal Vol. 16 (Nov. 1967, Executive Secretary’s Newsletter, PDF p. 1609 — Volunteer Physician for Viet Nam)', url: 'https://archive.org/details/2985229RX3.nlm.nih.gov/page/n1608/mode/1up' },
+        { label: 'Maryland State Medical Journal Vol. 17 (Jan. 1968, Executive Secretary’s Newsletter, PDF pp. 19–20 — Powell & Flynn, AMA program)', url: 'https://archive.org/details/2985229RX4.nlm.nih.gov/page/n19/mode/1up' },
+        { label: 'Maryland State Medical Journal Vol. 17 (Nov. 1968, pp. 69, 71 — Sept. 6 Ocean City House of Delegates deferral)', url: 'https://archive.org/details/2985229RX4.nlm.nih.gov/page/n1598/mode/1up' },
+        { label: 'Maryland State Medical Journal Vol. 18 (Jan. 1969, p. 37 — Medical News, volunteered for a second tour)', url: 'https://archive.org/details/2985229RX5.nlm.nih.gov/page/n38/mode/1up' },
+        { label: 'Maryland State Medical Journal Vol. 18 (June 1969, pp. 35, 37 — Apr. 9, 1969 MedChi House of Delegates Viet Nam plaque)', url: 'https://archive.org/details/2985229RX5.nlm.nih.gov/page/n716/mode/1up' },
+        { label: 'Maryland State Medical Journal Vol. 19 (Jan. 1970, p. 54 — credited with two two-month tours in Vietnam)', url: 'https://archive.org/details/2985229RX6.nlm.nih.gov/page/n55/mode/1up' },
+        { label: 'Maryland State Medical Journal Vol. 21 (Dec. 1972, p. 27 — AMA Volunteer Physicians for Viet Nam full-name honor roll)', url: 'https://archive.org/details/2985229RX8.nlm.nih.gov/page/n1216/mode/1up' }
       ]
     },
 
@@ -6646,10 +6658,10 @@
     },
     {
       id: 'tl-powell-vietnam-1967',
-      year: '1967–68',
+      year: '1967–69',
       sortYear: 1967,
-      title: 'Research lead · Dr. Thomas Hooker Powell Serves as Orthopedic Surgeon in South Vietnam',
-      text: 'Princeton ’54 and Johns Hopkins M.D. ’62 orthopedic surgeon Dr. Thomas Hooker Powell serves at Can Tho Municipal Hospital in South Vietnam’s Mekong Delta during 1967–68.',
+      title: 'Dr. Thomas Hooker Powell Serves Two Volunteer Orthopedic Surgery Tours in South Vietnam',
+      text: 'Princeton ’54 and Johns Hopkins M.D. (June 12, 1962) orthopedic surgeon Dr. Thomas Hooker Powell serves two two-month volunteer tours in South Vietnam under the AMA Volunteer Physicians for Viet Nam program (documented in the Nov. 7, 1967 Baltimore Sun and 1967–72 Maryland State Medical Journal notices, including an Apr. 9, 1969 MedChi plaque in Baltimore; MSMJ lists no specific hospital assignment).',
       branch: 'powell',
       personIds: ['thomas-hooker-powell']
     },

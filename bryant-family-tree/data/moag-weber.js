@@ -2133,6 +2133,43 @@
         'Residence Entry: res 2916 N Burling · LAK vw-1930',
         'Caveat: Retaining the listing does not establish active shop operations or account holder; separate W. Addison Ida Weber entry is unrelated.'
       ].join('\n')
+    },
+    maryBiesLakeside1887: {
+      file: 'sources/mary-sturzel-bies-1887-lakeside-dir-p213.jpg',
+      thumb: 'sources/thumbs/mary-sturzel-bies-1887-lakeside-dir-p213.jpg',
+      title: 'Mary Bies (wid. Peter) & George M. Bies — 1887 Chicago Lakeside Directory (p. 213)',
+      year: 1887,
+      type: 'vital',
+      citation: 'The Lakeside Annual Directory of the City of Chicago, 1887, p. 213, left column (Google Books highlighted strip extract).',
+      sourceUrl: 'https://books.google.com/books?id=VB9WoDuBaKAC&pg=PA213&vq=Bies',
+      notes: 'Contemporary directory extract listing Mary, widow of Peter, and clerk George M. Bies (174 State) at 733 Milwaukee Ave., bringing the same address and widowhood five years earlier than 1892 (within one directory year of the unconfirmed May 14, 1886 inquest lead, favoring the Inter Ocean’s 733 Milwaukee Ave. over the Tribune’s 783). Neither independently dates the death nor names the dead expressman’s wife; both parent links to Ida remain provisional.',
+      transcript: [
+        '### LAKESIDE ANNUAL DIRECTORY OF CHICAGO (1887, PAGE 213)',
+        'Column / Highlight: Left column, Bies entries (Google Books extract)',
+        'Mary Bies Entry: Bies Mary, wid. Peter, h. 733 Milwaukee av.',
+        'George M. Bies Entry: Bies George M. clk. 174 State, h. 733 Milwaukee av.',
+        'Adjacent Bies Entries: Alexander (salesman, h. 342 N. Franklin); Michael (coal, 359 North av., h. 301 N. Market); Nicholas A. (salesman, 129 South Water, h. 342 N. Franklin)',
+        'Scope Caveat: Confirms widowhood at 733 Milwaukee av. by 1887; does not establish death date, confirm the 1886 inquest lead, or prove Ida’s parentage (both parent links remain provisional).'
+      ].join('\n')
+    },
+    maryBiesLakeside1906: {
+      file: 'sources/mary-sturzel-bies-1906-lakeside-dir-p302.jpg',
+      thumb: 'sources/thumbs/mary-sturzel-bies-1906-lakeside-dir-p302.jpg',
+      title: 'Mary Bies (wid. Peter) & Dorothea Bies — 1906 Chicago Lakeside Directory (p. 302)',
+      year: 1906,
+      type: 'vital',
+      citation: 'The Lakeside Annual Directory of the City of Chicago, 1906, p. 302, right column (Google Books highlighted strip extract).',
+      sourceUrl: 'https://books.google.com/books?id=LvWS04kgczcC&pg=PA302&vq=Bies',
+      notes: 'Contemporary directory extract extending Mary (wid. Peter) and music teacher Miss Dorothea Bies at 733 Milwaukee Ave. four years past the 1902 directory and 1900 census, while clerk George M. Bies appears separately at 1003 N. California Ave. (no kinship to George stated). Does not prove birthplace or parentage; both parent links to Ida remain provisional.',
+      transcript: [
+        '### LAKESIDE ANNUAL DIRECTORY OF CHICAGO (1906, PAGE 302)',
+        'Column / Highlight: Right column, Bies entries (Google Books extract)',
+        'Mary Bies Entry: Bies Mary wid Peter h 733 Milwaukee av',
+        'Dorothea Bies Entry: Bies Dorothea Miss music teacher 733 Milwaukee av',
+        'George M. Bies Entry: Bies George M clk h 1003 N California av',
+        'Adjacent Bies Entries: Joseph E (driver, h 264 W Erie); Michael J (clk B 205 Lasalle, h 74 Hill); Nicholas A (salesman, 159 South Water, h 74 Hill)',
+        'Scope Caveat: Extends 733 Milwaukee av. residence through 1906; states no kinship to George M. and does not prove birthplace or parentage (both parent links to Ida remain provisional).'
+      ].join('\n')
     }
   };
 
@@ -3352,7 +3389,9 @@
     {
       id: 'matthew-weber',
       nextLookups: [
-        "Locate the 1892 Cook County death return and Chicago baptisms of the younger Webber children to establish where the family lived before 1870."
+        "Check Newberry Church Guide Chicago German Catholic parish microfilms: St. Joseph (Hill & Orleans, p. 128 — deaths FHL 1579730 item 1, baptisms 1579728 items 7–8 from 1856 including Jacob c. 1857–58, marriages 1579729; avoid Bohemian/Polish St. Joseph) and St. Michael (Eugenie & Cleveland, p. 137 — deaths 1579541 items 1–3, baptisms 1579537 items 4–7 & 1579538 items 1–4); neither parish is established yet.",
+        "Locate the Aug. 7, 1892 Cook County death return (and Anna’s Sept. 27, 1903 return) under Weber/Webber variants; check 1888, 1890, and 1892 Chicago voter books for 335 N. Franklin, 48 Hill, and 50 Hill; test 109 N. Dearborn, 300 Chicago Ave., and 42 E. Pearson against 1860 U.S. census neighbors.",
+        "Inspect Nonnweiler St. Hubertus registers (Kb 6, Kb 8) and Walter Petto’s 1841–1870 emigration index to test the Bierfeld/Trier link without conflating the 1819 and 1826 Anna Maria Simon sisters."
       ],
       name: 'Matthew S. Weber',
       nicknames: ['Mathias S. Weber', 'Matt Weber'],
@@ -3385,13 +3424,21 @@
         }
       ],
       dnaLinks: ['journey-saarland', 'dna-nw-germany', 'dna-belgium'],
+      chartNotes:
+        'Four pre-1872 Chicago directory leads remain strictly unconfirmed because two spellings (Weber/Webber) and competing Chicago carpenters overlap: (1) E. H. Hall 1855–56 (p. 150, PDF p. 190): "Webber Mat. S. ship carpenter, h 109 N. Dearb." (scan reads S., not OCR "8"; separate Peter Webber at 97 N. Dearborn, no kinship stated); (2) Halpin & Bailey 1863–64 (p. 473, PDF p. 477): "Weber Matthew, ship carpenter, 300 Chicago av." sharing 300 Chicago av. with "Weber Martin, sausagemaker, 186 Van Buren, h. 300 Chicago, av." (no kinship or continuity with 1855 proven); (3) Edwards 1869–70 (Vol. 12, p. 928, n935): "Weber Matthias, carpenter, r. 42 E. Pearson" matching 1867 p. 801 "Mathias S. Webber, carpenter, 42 E. Pearson" (competing 1867 p. 802 carpenter Mathias Weber at 188 Ohio / h. 9 Rush; distinct 1869–70 cigarmaker Matthias Weber bds. 216 W. Chicago av.); (4) Edwards 1871 (Vol. 14, p. 930, n925): three adjacent entries distinguish "Weber Mathias, carpenter, r. 42 Pearson" (no "E."), "Weber Mathias J. cigarmnfr. r. 310 Milwaukee av.", and competing "Weber Matthew, carpenter, r. 529 S. Jefferson". Do not append the ship-carpenter trade, Martin Weber kinship, or Pearson continuity as fact until a household or parish bridge confirms identity.',
       documents: [
         doc('matthewWeberCensus1870'),
         doc('matthewWeberObit1892')
       ],
       sources: [
         { label: 'The Inter Ocean (Chicago) — Mathias Weber Death Notice (Aug. 9, 1892, p. 7)', url: 'https://www.newspapers.com/image/34353822/' },
-        { label: '1870 & 1880 U.S. Federal Censuses (Chicago, Cook Co., IL)', url: 'https://www.ancestry.com/' }
+        { label: '1870 & 1880 U.S. Federal Censuses (Chicago, Cook Co., IL)', url: 'https://www.ancestry.com/' },
+        { label: 'Unconfirmed Lead: E. H. Hall Chicago Directory (1855–56, p. 150 — Mat. S. Webber, ship carpenter, 109 N. Dearb., Archive.org)', url: 'https://archive.org/download/chicagocitydire01unkngoog/chicagocitydire01unkngoog.pdf#page=190' },
+        { label: 'Unconfirmed Lead: Halpin & Bailey Chicago Directory (1863–64, p. 473 — Matthew Weber, ship carpenter, 300 Chicago av., Archive.org)', url: 'https://archive.org/download/chicagocitydirec18631864chic/chicagocitydirec18631864chic.pdf#page=477' },
+        { label: 'Unconfirmed Lead: Edwards Chicago Directory (1869–70, Vol. 12, p. 928 — Matthias Weber, carpenter, 42 E. Pearson, Archive.org)', url: 'https://archive.org/download/edwardsannualdir12186970chic/page/n935.jpg' },
+        { label: 'Unconfirmed Lead: Edwards Chicago Directory (1871, Vol. 14, p. 930 — Mathias at 42 Pearson vs. Matthew at 529 S. Jefferson & Mathias J. cigarmnfr., Archive.org)', url: 'https://archive.org/download/edwardsannualdir141871chic/page/n925.jpg' },
+        { label: 'Research Target: Newberry Library Chicago Church Guide — St. Joseph German Parish (Hill & Orleans, p. 128)', url: 'https://www.newberry.org/uploads/files/churchguide.pdf#page=128' },
+        { label: 'Research Target: Newberry Library Chicago Church Guide — St. Michael German Parish (Eugenie & Cleveland, p. 137)', url: 'https://www.newberry.org/uploads/files/churchguide.pdf#page=137' }
       ]
     },
     {
@@ -3443,38 +3490,52 @@
     {
       id: 'peter-bies',
       nextLookups: [
-        "Inspect the original May 14, 1886 Cook County coroner’s inquest (Vol. 14, p. 36) or death certificate for Peter Bies (and Ida Weber’s 1943 death certificate) to test whether the 1886 Milwaukee Ave. death belongs to Mary Sturzel’s husband."
+        "Inspect the original May 14, 1886 Cook County coroner’s inquest (Vol. 14, p. 36) and original 1886 death return (plus Ida Weber’s 1943 death certificate) for birthplace, informant, or spouse to test whether the 1886 Milwaukee Ave. death belongs to Mary Sturzel’s husband.",
+        "Compare 1885–86 Chicago directories with Mary’s 1887 listing at 733 Milwaukee Ave. and search Cook County naturalization declarations or probate petitions for a signature; do not assign the 1853 Helvetia Baden lead or search a Baden parish without primary corroboration."
       ],
       name: 'Peter Bies',
-      dates: 'fl. 1870 – bef. 1892',
+      dates: 'fl. 1870 – bef. 1887',
       birthYear: 1840,
       birthPlace: 'Germany',
       branch: 'weber',
       generation: 5,
       status: 'verified',
-      tagline: 'Father of Ida (Bies) Weber & husband of Mary (Sturzel) Bies (widowed at 733 Milwaukee Ave. by 1892)',
+      tagline: 'Provisional father of Ida (Bies) Weber & husband of Mary (Sturzel) Bies (widowed at 733 Milwaukee Ave. by 1887)',
       summary:
-        'Verified as husband of Mary (née Sturzel) Bies and father of Ida (Bies) Weber, George M., Amelia Olson, and Dorothea Juhnke by his widow’s March 28, 1929 Chicago Tribune death notice ("beloved wife of the late Peter"). Chicago Lakeside Directories of 1892 (p. 196) and 1902 (p. 270) already list "Mary, wid. Peter" at 733 Milwaukee Ave., narrowing his death prior to 1892.',
+        'Verified as husband of Mary (née Sturzel) Bies by her March 28, 1929 Chicago Tribune death notice ("beloved wife of the late Peter," naming George M., Ida Weber, Amelia Olson, and Dorothea Juhnke; both parent links to Ida remain provisional pending primary vital proof). Chicago Lakeside Directories from 1887 (p. 213), 1892 (p. 196), 1902 (p. 270), and 1906 (p. 302) continuously list "Mary, wid. Peter" at 733 Milwaukee Ave., narrowing his death prior to 1887.',
       tidbits: [
         {
-          title: 'Confirmed Husband of Mary Sturzel & Widowed by 1892 (Chicago Directories & 1929 Notice)',
-          text: 'The 1892 (Newberry, p. 196) and 1902 (p. 270) Lakeside Chicago Directories list "Mary, wid. Peter" at 733 Milwaukee Ave. alongside George (1892) and music teacher Miss Dorothea Bies (1902), matching Mary (née Sturzel) Bies’s March 28, 1929 Chicago Tribune obituary naming late husband Peter and children George M., Ida Weber, Amelia Olson, and Dorothea Juhnke.',
+          title: 'Confirmed Husband of Mary Sturzel & Widowed at 733 Milwaukee Ave. by 1887 (1887–1906 Directories & 1929 Notice)',
+          text: 'The 1887 (p. 213), 1892 (p. 196), 1902 (p. 270), and 1906 (p. 302) Lakeside Chicago Directories continuously list "Mary, wid. Peter" at 733 Milwaukee Ave. — alongside clerk George M. Bies (174 State) in 1887 and 1892 and music teacher Miss Dorothea Bies in 1902 and 1906 (with George M. at 1003 N. California Ave. by 1906, no kinship stated) — matching Mary (née Sturzel) Bies’s March 28, 1929 Tribune obituary. Both parent links to Ida remain provisional.',
           confidence: 'verified'
         },
         {
           title: 'Unconfirmed Research Lead: May 14, 1886 Cook County Inquest & Death Index',
-          text: 'Illinois State Archives indexes record a Cook County coroner’s inquest (Vol. 14, p. 36) and death entry (age 50) for a Peter Bies on May 14, 1886. Contemporary May 15, 1886 press reports conflict: the Daily Inter Ocean (p. 6) prints 733 Milwaukee Ave. (matching Mary’s later address) but spells the surname Beis and gives age "over 70," while the Chicago Tribune (p. 8) prints expressman Peter Bies, age 50, at 783 Milwaukee Ave. Neither article names Mary Sturzel or a child; treat strictly as an unconfirmed lead pending the original coroner’s file or death certificate.',
+          text: 'Illinois State Archives indexes record a Cook County coroner’s inquest (Vol. 14, p. 36) and death entry (age 50) for a Peter Bies on May 14, 1886. Contemporary May 15, 1886 press reports conflict: the Daily Inter Ocean (p. 6) prints 733 Milwaukee Ave. (matching Mary’s 1887–1906 address) but spells the surname Beis and gives age "over 70," while the Chicago Tribune (p. 8) prints expressman Peter Bies, age 50, at 783 Milwaukee Ave. While the 1887 directory narrows widowhood at 733 Milwaukee Ave. to within one directory year of May 1886 and favors the Inter Ocean address, neither press notice names Mary Sturzel and the 1887 listing does not date the death; keep strictly unconfirmed pending the original coroner’s file or death return.',
           confidence: 'strong-lead'
+        },
+        {
+          title: 'Unverified Passenger Namesake Leads to Distinguish (1853 Helvetia vs. 1867 Ottawa)',
+          text: 'NARA Germans to America (Series 1746067) indexes two distinct New York arrivals named Peter Bies that must not be conflated or assigned without a Chicago bridge: (1) Aug. 16, 1853, Ship Helvetia from Havre (M237 Roll 130, MID 00007530, entry 373): Peter Bies, age 19, farmer, apparent ditto under Baden (near the 1886 Cook death index age 50, but the surname crosses a dark film line, the manifest has no autograph, and there is no Illinois destination or link to Mary); (2) July 9, 1867, Ottawa from Antwerp (M237 Roll 282, MID 00030476): Peter Bies, age 46, joiner, Germany, traveling with Anna (42) and other Bies passengers (no Illinois link). No German state, ship, or arrival year is assigned.',
+          confidence: 'uncertain'
         }
       ],
+      chartNotes:
+        'Both parent links to Ida (ida-bies) remain provisional (candidate-parent). The 1887 (p. 213) and 1906 (p. 302) Lakeside Chicago Directories bracket the 1892/1902 directories and 1900 census, establishing "Mary, wid. Peter" at 733 Milwaukee Ave. by 1887 (five years earlier than 1892, within one directory year of the unconfirmed May 14, 1886 Cook County inquest lead). Keep the May 14, 1886 inquest and both NARA NY passenger namesakes (Aug. 16, 1853 Helvetia M237 Roll 130 entry 373, age 19, Baden; July 9, 1867 Ottawa M237 Roll 282, age 46, Germany) strictly unconfirmed until a primary Chicago/Illinois record proves identity.',
       documents: [
+        doc('maryBiesLakeside1887'),
+        doc('maryBiesLakeside1906'),
         doc('marySturzelBiesObit1929')
       ],
       sources: [
-        { label: 'Chicago Tribune — Mary (Sturzel) Bies Death Notice Naming Late Husband Peter (Mar. 28, 1929, p. 36)', url: 'https://www.newspapers.com/image/355050852/' },
+        { label: 'Lakeside Annual Directory of Chicago (1887, p. 213 — Mary, wid. Peter & George M., 733 Milwaukee Ave., Google Books)', url: 'https://books.google.com/books?id=VB9WoDuBaKAC&pg=PA213&vq=Bies' },
         { label: 'Lakeside Annual Directory of Chicago (1892, p. 196 — Mary, wid. Peter, 733 Milwaukee Ave., Newberry)', url: 'https://collections.newberry.org/asset-management/2KXJ8ZSLUHGRD' },
         { label: 'Lakeside City Directory of Chicago (1902, p. 270 — Mary, wid. Peter & Dorothea, Archive.org)', url: 'https://archive.org/download/LakesideCityDirectoryOfChicago1902/Lakeside%20City%20Directory%20of%20Chicago%2C%201902.pdf#page=274' },
-        { label: 'Illinois Death Record of Daughter Ida Louise (Bies) Weber (July 4, 1943)', url: 'https://www.ancestry.com/' }
+        { label: 'Lakeside Annual Directory of Chicago (1906, p. 302 — Mary, wid. Peter & Dorothea, 733 Milwaukee Ave., Google Books)', url: 'https://books.google.com/books?id=LvWS04kgczcC&pg=PA302&vq=Bies' },
+        { label: 'Chicago Tribune — Mary (Sturzel) Bies Death Notice Naming Late Husband Peter (Mar. 28, 1929, p. 36)', url: 'https://www.newspapers.com/image/355050852/' },
+        { label: 'Illinois Death Record of Daughter Ida Louise (Bies) Weber (July 4, 1943)', url: 'https://www.ancestry.com/' },
+        { label: 'Unconfirmed Namesake Lead: NARA M237 Roll 130, Ship Helvetia (Aug. 16, 1853, entry 373 — Peter Bies, 19, Baden, Archive.org)', url: 'https://archive.org/details/passengerlistsoo0130unix/page/n187/mode/1up' },
+        { label: 'Unconfirmed Namesake Index: NARA Germans to America (Series 1746067 — 1853 Helvetia MID 00007530 & 1867 Ottawa MID 00030476)', url: 'https://catalog.archives.gov/id/1746067' }
       ]
     },
     {
@@ -3492,13 +3553,13 @@
       branch: 'weber',
       generation: 5,
       status: 'verified',
-      tagline: 'Mother of Ida (Bies) Weber & widow of Peter Bies; died Mar. 26, 1929 at 2916 Burling St.',
+      tagline: 'Provisional mother of Ida (Bies) Weber & widow of Peter Bies (733 Milwaukee Ave., 1887–1906); died Mar. 26, 1929 at 2916 Burling St.',
       summary:
-        'Born in Germany c. 1846–47 (Sept. 1847, immig. 1854, 6 children born / 4 living on the 1900 Chicago census at 733 Milwaukee Ave.; age 73, immig. 1852 in 1920; age 82 at death); widow of Peter Bies by 1892. Later resided with daughter Ida and son-in-law Joseph B. Weber at 2916 Burling Street, where she died March 26, 1929 (St. Sebastian Church; St. Boniface Cemetery).',
+        'Born in Germany c. 1846–47 (Sept. 1847, immig. 1854, 6 children born / 4 living on the 1900 Chicago census at 733 Milwaukee Ave.; age 73, immig. 1852 in 1920; age 82 at death); listed continuously as widow of Peter Bies at 733 Milwaukee Ave. across the 1887, 1892, 1902, and 1906 Chicago Lakeside Directories (both parent links to Ida remain provisional pending primary vital proof). Later resided with daughter Ida and son-in-law Joseph B. Weber at 2916 Burling Street, where she died March 26, 1929 (St. Sebastian Church; St. Boniface Cemetery).',
       tidbits: [
         {
-          title: '1892–1902 Milwaukee Ave. Household & 1900 Census (6 Born, 4 Living)',
-          text: 'The 1892 and 1902 Lakeside Chicago Directories list "Mary, wid. Peter" at 733 Milwaukee Ave. (with George in 1892 and music teacher Dorothea in 1902), and the 1900 census enumerates her there as a widowed German-born house owner (immig. 1854) with 6 children born and 4 living alongside daughter Dorothy (b. Aug. 1881, assistant cashier).',
+          title: '1887–1906 Milwaukee Ave. Household & 1900 Census (6 Born, 4 Living)',
+          text: 'The 1887 (p. 213), 1892 (p. 196), 1902 (p. 270), and 1906 (p. 302) Lakeside Chicago Directories continuously list "Mary, wid. Peter" at 733 Milwaukee Ave. — with clerk George M. Bies (174 State) in 1887 and 1892 and music teacher Miss Dorothea Bies in 1902 and 1906 (while George M. moved to 1003 N. California Ave. by 1906, with no kinship stated on the directory line). The 1900 census enumerates her there as a widowed German-born house owner (immig. 1854) with 6 children born and 4 living alongside daughter Dorothy (b. Aug. 1881, assistant cashier). Both parent links to Ida remain provisional.',
           confidence: 'verified'
         },
         {
@@ -3507,14 +3568,20 @@
           confidence: 'verified'
         }
       ],
+      chartNotes:
+        'Both parent links to Ida (ida-bies) remain provisional (candidate-parent). The 1887 (p. 213) and 1906 (p. 302) Lakeside Directories extend continuous "Mary, wid. Peter" occupancy at 733 Milwaukee Ave. across nearly two decades (1887–1906), bringing widowhood within one directory year of the unconfirmed May 14, 1886 Cook County inquest lead without dating Peter’s death. NARA Germans to America Sturzel/Sterzel passenger candidates (1853 Samuel Badger, 1857 Hammonia infant, 1863 Washington Marie Sterzel age 16 from Breslau) all conflict on age or arrival year; no passenger match assigned.',
       documents: [
+        doc('maryBiesLakeside1887'),
         doc('maryBiesCensus1900'),
+        doc('maryBiesLakeside1906'),
         doc('josephWeberCensus1920'),
         doc('marySturzelBiesObit1929')
       ],
       sources: [
+        { label: 'Lakeside Annual Directory of Chicago (1887, p. 213 — Mary, wid. Peter & George M., 733 Milwaukee Ave., Google Books)', url: 'https://books.google.com/books?id=VB9WoDuBaKAC&pg=PA213&vq=Bies' },
         { label: '1900 U.S. Federal Census — Widowed Mary & Dorothy Bies, 733 Milwaukee Ave. (Archive.org)', url: 'https://archive.org/download/12thcensusofpopu266unit/page/n779.jpg' },
         { label: 'Lakeside Annual Directory of Chicago (1892, p. 196 — Newberry) & 1902 Directory (p. 270, Archive.org)', url: 'https://archive.org/download/LakesideCityDirectoryOfChicago1902/Lakeside%20City%20Directory%20of%20Chicago%2C%201902.pdf#page=274' },
+        { label: 'Lakeside Annual Directory of Chicago (1906, p. 302 — Mary, wid. Peter & Dorothea, 733 Milwaukee Ave., Google Books)', url: 'https://books.google.com/books?id=LvWS04kgczcC&pg=PA302&vq=Bies' },
         { label: 'Chicago Tribune — Mary (Sturzel) Bies Death Notice (Mar. 28, 1929, p. 36)', url: 'https://www.newspapers.com/image/355050852/' },
         { label: '1920 U.S. Federal Census — Joseph B. & Ida Weber Household with Mary Bies (Chicago)', url: 'https://www.ancestry.com/' },
         { label: 'Illinois Death Record of Daughter Ida Louise (Bies) Weber (July 4, 1943)', url: 'https://www.ancestry.com/' }
