@@ -41,6 +41,11 @@
           confidence: 'verified'
         },
         {
+          title: 'St. Paul’s School for Girls Class of 1978 Alumna Listing',
+          text: 'Public alumnae listings in The St. Paul’s Schools: Connections through Innovation (2020–2021 Impact Report, p. 18) and St. Paul’s School for Girls Spiritus (Winter 2020–21, p. 66) record Margaret Powell Bryant under the Class of 1978 (public alumna class listing only; no personal authorship or exact graduation date stated).',
+          confidence: 'verified'
+        },
+        {
           title: 'Carrying Forward Ancestral Names',
           text: 'Her full maiden name Margaret Cannon Rustin Powell honors great-grandmother Margaret Cannon and grandmother Mary Wilkins (Rustin) Powell, while son Rustin Bryant carries the Rustin name forward another generation.',
           confidence: 'verified'
@@ -79,6 +84,8 @@
         { label: 'The Baltimore Sun — "Children’s Fun At Easter" Photo with Lambchop (Apr. 14, 1963, p. 64)', url: 'https://www.newspapers.com/image/376366108/' },
         { label: 'The Baltimore Sun — Bryant–Powell Engagement (July 14, 1985, p. 10G)', url: 'https://www.newspapers.com/image/377784721/' },
         { label: 'The Baltimore Sun — Bryant–Powell Wedding (Oct. 20, 1985, p. 14G)', url: 'https://www.newspapers.com/image/377758480/' },
+        { label: 'The St. Paul’s Schools — 2020–21 Community Impact Report (p. 18, Class of 1978 Alumna Listing)', url: 'https://resources.finalsite.net/images/v1636995533/spsfg/yza81i9mvnqrr2f7m7gf/TSPS2020-21FullImpactReport_r03.pdf' },
+        { label: 'St. Paul’s School for Girls — Spiritus Magazine (Winter 2020–21, p. 66, Class of 1978 Listing)', url: 'https://resources.finalsite.net/images/v1612456446/spsfg/rco5glvflpxn0fxnz04n/SPSG_Spiritus_WI20-21_web.pdf#page=66' },
         { label: 'University of Maryland — 2014 Men’s Lacrosse Roster (Rustin Bryant Bio)', url: 'https://umterps.com/sports/mens-lacrosse/roster/rustin-bryant/3104' },
         { label: 'Margaret Glenn "Margie" Morris Powell Obituary (2026)', url: 'https://www.legacy.com/' },
         { label: 'Priscilla "Missy" Powell Adams Obituary (Apr. 2026)', url: 'https://www.legacy.com/' }
@@ -267,8 +274,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Ruxton Home on L’Hirondelle Club Rd., Blue Ridge Cabin & Missy’s Quote (d. Sept. 29, 2018)',
-          text: 'With Margie, raised Margaret, Missy, Noby, and Molly on L’Hirondelle Club Rd., volunteering each spring for the Maryland House and Garden Pilgrimage, hiking the Blue Ridge Mountains, and retreating to a Virginia family cabin built by Bishop Powell. Daughter Missy Adams recalled with a laugh in his Baltimore Sun obituary: “He liked projects that he could only improve himself.” Former president of the Churchman’s Club and member of the Bachelors’ Cotillon; died in his sleep Sept. 29, 2018 (age 88) and rests at Church of the Good Shepherd.',
+          title: 'Ruxton Home on L’Hirondelle Club Rd., Retirement Lab Work, Sanibel Winters & Missy’s Quote (d. Sept. 29, 2018)',
+          text: 'With Margie, raised Margaret, Missy, Noby, and Molly on L’Hirondelle Club Rd., volunteering each spring for the Maryland House and Garden Pilgrimage, hiking the Blue Ridge Mountains, and retreating to a Virginia family cabin built by Bishop Powell. In the Spring/Summer 2006 Sweet Briar Alumnae Magazine (p. 45, indirect class-correspondent summary of a written update from Margie), she reported that after retiring from engineering Philip worked part-time for a pathology lab (employer unnamed), wintered each year at the Island Inn on Sanibel Island, gardened at home, and cared for two rescued dogs. Daughter Missy Adams recalled with a laugh in his Baltimore Sun obituary: “He liked projects that he could only improve himself.” Former president of the Churchman’s Club and member of the Bachelors’ Cotillon; died in his sleep Sept. 29, 2018 (age 88) and rests at Church of the Good Shepherd.',
           confidence: 'strong-lead'
         }
       ],
@@ -328,6 +335,15 @@
           notes: 'Detailed wedding report naming Bishop Noble C. Powell and Rev. Dr. Churchill J. Gibson as officiants, Lt. Thomas Hooker Powell as best man, Katharine Spalding Morris as maid of honor, and Owen Morris Jr. as usher.'
         },
         {
+          file: 'sources/margie-philip-powell-2006-sweetbriar-update.jpg',
+          thumb: 'sources/thumbs/margie-philip-powell-2006-sweetbriar-update.jpg',
+          title: 'Margie & Philip Powell Retirement Update — Spring/Summer 2006 Sweet Briar Alumnae Magazine (p. 45)',
+          year: 2006,
+          type: 'newspaper',
+          citation: 'Sweet Briar Alumnae Magazine, Spring/Summer 2006, Class of 1954 notes, p. 45 (Internet Archive)',
+          notes: 'Class correspondent’s indirect summary of a written update from Margie reporting Philip’s post-retirement part-time pathology lab job (employer unnamed), winter trips to Sanibel Island’s Island Inn, home gardening, and two rescued dogs.'
+        },
+        {
           file: 'sources/philip-noble-powell-2018-sun-obit.jpg',
           thumb: 'sources/thumbs/philip-noble-powell-2018-sun-obit.jpg',
           title: 'Philip Noble Powell — Oct. 3, 2018 Baltimore Sun Obituary (with Portrait)',
@@ -343,6 +359,7 @@
         { label: '1940 U.S. Federal Census — Washington, D.C. ED 1-254, Sheet 5A (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/dc/district-of-columbia-county/ed/1-254/m-t0627-00561-00635.jpg' },
         { label: 'Phillips Academy, Andover — The 1948 Pot Pourri, p. 80 (Internet Archive)', url: 'https://archive.org/download/potpourri00unse_55/potpourri00unse_55.pdf#page=84' },
         { label: 'Johns Hopkins University — Conferring of Degrees, June 14, 1960, p. 12 (JScholarship)', url: 'https://jscholarship.library.jhu.edu/server/api/core/bitstreams/4591f3d1-fb51-485d-84aa-9e0147118616/content#page=14' },
+        { label: 'Sweet Briar Alumnae Magazine — Class of 1954 Retirement Update on Margie & Philip (Spring/Summer 2006, p. 45, Internet Archive)', url: 'https://archive.org/details/alumnaemagazine7576swee/page/n562/mode/1up' },
         { label: 'Richmond Times-Dispatch Wedding Report (Aug. 30, 1954 via Newspapers.com)', url: 'https://www.newspapers.com/image/828637025/' },
         { label: 'Virginia Birth Certificate #1930000068 (Jan. 12, 1930) & 1954 VA Marriage Certificate', url: 'https://www.ancestry.com/' }
       ]
@@ -415,8 +432,8 @@
         'The 1940 census lists eight-year-old Margaret in Owen and Priscilla Morris’s household. In Richmond on August 28, 1954, Bishop Noble C. Powell officiated at Margaret’s marriage to his son Philip. Her certificate gives age 22 and Richmond as her birthplace.',
       tidbits: [
         {
-          title: '50 Years & 20-Year Executive Director: Maryland House & Garden Pilgrimage',
-          text: 'Stewarded Maryland’s premier historic-preservation home tour for five decades—named on the MHGP central committee in the Apr. 22, 1979 Baltimore Sun and quoted as Executive Director in the Feb. 1, 2008 Bay Times & Record Observer ("our planning begins a year in advance as [our] committee members seek out the most interesting sites, some of which have never before been open to the public").',
+          title: '50 Years & MHGP Leadership: Sweet Briar Alumnae Columns (1967–2006) & 2004 Washington Post',
+          text: 'Contemporary Sweet Briar College Alumnae Magazine Class of 1954 columns trace Margie’s four-decade civic and teaching arc: judging flower shows and giving ballet lessons (Summer 1967, p. 24); teaching tennis and geriatric movement therapy (Winter 1979, p. 44); serving in Baltimore as MHGP executive secretary and teaching an exercise class (Winter 1983, p. 34 — compare Winter 1994, p. 31 noting 30 volunteer years and an executive secretary post); stepping into the new Executive Director role with secretarial support (Winter 1996, p. 30) and hosting two visiting Sweet Briar Classics Club students for a November Walters Art Gallery trip (Spring 1996, p. 13); and writing in Spring/Summer 2006 (p. 45) about her part-time MHGP directorship, Philip’s post-retirement pathology lab work, winters at the Island Inn on Sanibel Island, home gardening, and two rescued dogs. In The Washington Post (Apr. 28/29, 2004, by Sandra Travis-Bildahl), Margaret Powell — described as 11-year MHGP executive director (tenure estimate) — spoke about preserving Annapolis historic houses ("This day recalls a gracious way of living"), joining her Apr. 22, 1979 Baltimore Sun and Feb. 1, 2008 Bay Times MHGP appearances.',
           confidence: 'verified'
         },
         {
@@ -482,6 +499,24 @@
           notes: 'Wedding report describing her white organdie gown, bridal party including sister Katharine Spalding Morris (maid of honor) and brother Owen Morris Jr., and ceremony at St. James’s Episcopal Church.'
         },
         {
+          file: 'sources/margie-powell-1967-sweetbriar-ballet.jpg',
+          thumb: 'sources/thumbs/margie-powell-1967-sweetbriar-ballet.jpg',
+          title: 'Flower-Show Judging & Ballet Lessons — Summer 1967 Sweet Briar Alumnae Magazine (p. 24)',
+          year: 1967,
+          type: 'newspaper',
+          citation: 'Sweet Briar Alumnae Magazine, Summer 1967, Class of 1954 notes, p. 24 (Internet Archive)',
+          notes: 'Classmate report via Dodo noting Margie Morris Powell judging flower shows and giving ballet lessons (no direct statement from Margie).'
+        },
+        {
+          file: 'sources/margie-powell-1979-sweetbriar-tennis.jpg',
+          thumb: 'sources/thumbs/margie-powell-1979-sweetbriar-tennis.jpg',
+          title: 'Tennis Instruction & Movement Therapy — Winter 1979 Sweet Briar Alumnae Magazine (p. 44)',
+          year: 1979,
+          type: 'newspaper',
+          citation: 'Sweet Briar Alumnae Magazine, Winter 1979, 25th Reunion page, p. 44, col. 3 (Internet Archive)',
+          notes: 'Reports Margie giving tennis lessons and teaching movement therapy to geriatric patients (also mentions daughter Missy ’78; no employer or credential stated).'
+        },
+        {
           file: 'sources/margie-powell-1979-sun-mhgp.jpg',
           thumb: 'sources/thumbs/margie-powell-1979-sun-mhgp.jpg',
           title: '"House and Garden Pilgrimage Set" (Central Committee) — Apr. 22, 1979 Baltimore Sun',
@@ -489,6 +524,42 @@
           type: 'newspaper',
           citation: 'The Baltimore Sun, Sunday, April 22, 1979, p. E2 / p. 66 (Newspapers.com)',
           notes: 'Names Mrs. Philip N. Powell on the central committee of the Maryland House and Garden Pilgrimage.'
+        },
+        {
+          file: 'sources/margie-powell-1983-sweetbriar-mhgp.jpg',
+          thumb: 'sources/thumbs/margie-powell-1983-sweetbriar-mhgp.jpg',
+          title: 'MHGP Executive Secretary & Exercise Class — Winter 1983 Sweet Briar Alumnae Magazine (p. 34)',
+          year: 1983,
+          type: 'newspaper',
+          citation: 'Sweet Briar Alumnae Magazine, Vol. 54 No. 2 (Winter 1983), p. 34, col. 4 (Internet Archive)',
+          notes: 'Identifies Margie Morris Powell of Baltimore as executive secretary of the Maryland House and Garden Pilgrimage and exercise instructor (trailing dog-obedience remark belongs to the class correspondent).'
+        },
+        {
+          file: 'sources/margie-powell-1994-sweetbriar-maryland.jpg',
+          thumb: 'sources/thumbs/margie-powell-1994-sweetbriar-maryland.jpg',
+          title: '30 Volunteer Years & MHGP Invitation — Winter 1994 Sweet Briar Alumnae Magazine (p. 31)',
+          year: 1994,
+          type: 'newspaper',
+          citation: 'Sweet Briar Alumnae Magazine, Winter 1994, p. 31, cols. 2–3 (Internet Archive)',
+          notes: 'Notes 30 years of volunteering and executive secretary role (compare 1983 title) plus Maryland tourism slogan attributed by class writer.'
+        },
+        {
+          file: 'sources/margie-powell-1996-sweetbriar-director.jpg',
+          thumb: 'sources/thumbs/margie-powell-1996-sweetbriar-director.jpg',
+          title: 'New MHGP Executive Director Role — Winter 1996 Sweet Briar Alumnae Magazine (p. 30)',
+          year: 1996,
+          type: 'newspaper',
+          citation: 'Sweet Briar Alumnae Magazine, Vol. 66 No. 2 (Winter 1996), p. 30, col. 1 (Internet Archive)',
+          notes: 'Reports Margie’s new Executive Director title with secretarial support and vow not to miss another Sweet Briar reunion (predates 2014).'
+        },
+        {
+          file: 'sources/margie-philip-powell-2006-sweetbriar-update.jpg',
+          thumb: 'sources/thumbs/margie-philip-powell-2006-sweetbriar-update.jpg',
+          title: 'Margie & Philip Powell Retirement Update — Spring/Summer 2006 Sweet Briar Alumnae Magazine (p. 45)',
+          year: 2006,
+          type: 'newspaper',
+          citation: 'Sweet Briar Alumnae Magazine, Spring/Summer 2006, Class of 1954 notes, p. 45 (Internet Archive)',
+          notes: 'Indirect class-correspondent summary of a written update from Margie detailing her part-time MHGP directorship, Philip’s pathology lab job, Sanibel Island winters, gardening, and two rescued dogs.'
         },
         {
           file: 'sources/margie-powell-2008-baytimes-mhgp.jpg',
@@ -503,13 +574,22 @@
       chartNotes:
         'The 1950 census, 1954 certificate, Sweet Briar College 1951–95 yearbooks/directories, Boxwood Bulletin (Jan. 1999), and press notices verify her parentage, wedding, Sweet Briar Class of 1954 affiliation, and decades of MHGP leadership. Exact 2026 death date and Colonial Dames application details remain to be confirmed from primary records.',
       nextLookups: [
-        'Request Margie Morris Powell’s qualifying ancestor record from NSCDA-MD (Mount Clare Museum House / Baltimore archives).'
+        'Request Margie Morris Powell’s qualifying ancestor record from NSCDA-MD (Mount Clare Museum House / Baltimore archives).',
+        'Check Maryland House and Garden Pilgrimage board minutes (1983 and 1993–96) to clarify title/payroll transitions between executive secretary and Executive Director, and Sweet Briar Class of 1954 correspondent files for Spring/Summer 2006.'
       ],
       sources: [
         { label: '1950 U.S. Federal Census — Richmond, VA ED 119-253, Sheet 8 (NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Virginia/43290879-Virginia-028019/43290879-Virginia-028019-0009.jpg' },
         { label: 'Richmond Times-Dispatch Wedding Report (Aug. 30, 1954 via Newspapers.com)', url: 'https://www.newspapers.com/image/828637025/' },
+        { label: 'Sweet Briar Alumnae Magazine — Summer 1967, p. 24 (Flower Shows & Ballet, Internet Archive)', url: 'https://archive.org/details/alumnaemagazine3740swee/page/n163/mode/1up' },
+        { label: 'Sweet Briar Alumnae Magazine — Winter 1979, p. 44 (Tennis & Movement Therapy, Internet Archive)', url: 'https://archive.org/details/alumnaemagazine4952swee/page/n297/mode/1up' },
         { label: 'The Baltimore Sun — MHGP Central Committee (Apr. 22, 1979, p. 66 via Newspapers.com)', url: 'https://www.newspapers.com/image/373458905/' },
+        { label: 'Sweet Briar Alumnae Magazine — Winter 1983, p. 34 (MHGP Executive Secretary, Internet Archive)', url: 'https://archive.org/details/alumnaemagazine5356swee/page/n297/mode/1up' },
+        { label: 'Sweet Briar Alumnae Magazine — Winter 1994, p. 31 (30 Volunteer Years & MHGP, Internet Archive)', url: 'https://archive.org/details/alumnaemagazine6466swee/page/n84/mode/1up' },
+        { label: 'Sweet Briar Alumnae Magazine — Winter 1996, p. 30 (MHGP Executive Director, Internet Archive)', url: 'https://archive.org/details/alumnaemagazine6466swee/page/n483/mode/1up' },
+        { label: 'Sweet Briar Alumnae Magazine — Spring 1996, p. 13 (Classics Club Baltimore Host, Internet Archive)', url: 'https://archive.org/details/alumnaemagazine6466swee/page/n510/mode/1up' },
         { label: 'The Boxwood Bulletin (Jan. 1999, p. 63) & Ruxton Newsletter (Spring 2003) — MHGP Executive Director', url: 'https://boxwoodsociety.org/uploads/38_3_1999_January.pdf#page=23' },
+        { label: 'The Washington Post — "Looking Back At ’Gracious Way of Living’" (Apr. 28/29, 2004, Sandra Travis-Bildahl)', url: 'https://www.washingtonpost.com/archive/local/2004/04/29/looking-back-at-gracious-way-of-living/3d70f2a7-93c9-461b-86e3-b3e83615ccac/' },
+        { label: 'Sweet Briar Alumnae Magazine — Spring/Summer 2006, p. 45 (Margie & Philip Update, Internet Archive)', url: 'https://archive.org/details/alumnaemagazine7576swee/page/n562/mode/1up' },
         { label: 'Bay Times & Record Observer — MHGP Executive Director Feature (Feb. 1, 2008, p. A6 via Newspapers.com)', url: 'https://www.newspapers.com/image/115890387/' },
         { label: 'Sweet Briar College — Briar Patch (1951–52) & Alumnae Directories (1960–95, Internet Archive)', url: 'https://archive.org/download/sweetbriaralumna1995unse/sweetbriaralumna1995unse.pdf#page=185' },
         { label: 'Virginia Certificate of Marriage (Aug. 28, 1954) & 1940 Richmond Census', url: 'https://www.ancestry.com/' },
@@ -8583,6 +8663,61 @@
         '### PHYSICIAN’S RECOLLECTION ("WIFE’S STATEMENT TO DOCTOR")',
         '> "Dr. Millard Langfeldt, who was a neighbor of Dr. Rustin, and was called by Mrs. Rustin soon after the shooting of her husband... said: ‘I asked Mrs. Rustin, "How did this happen?" and she answered that she heard a shot and found her husband outside.’ Nothing further was said on the subject."',
         'Audit Note: The quoted exchange is Dr. Langfeldt’s courtroom recollection, NOT Grace’s verbatim trial testimony; also reports Dr. W. R. Lavender’s autopsy opinion that the wound could not have been self-inflicted.'
+      ].join('\n')
+    },
+    'sources/margie-powell-1967-sweetbriar-ballet.jpg': {
+      sourceUrl: 'https://archive.org/details/alumnaemagazine3740swee/page/n163/mode/1up',
+      transcript: [
+        '### SWEET BRIAR ALUMNAE MAGAZINE (SUMMER 1967, P. 24) — CONCISE EXTRACT',
+        'Section & Subject: Class of 1954 notes, printed p. 24 (scan 164), naming Margie Morris Powell',
+        'Reported Activities: Classmate Dodo reports encountering Margie several times and notes she is busy judging flower shows and giving ballet lessons',
+        'Audit Caveat: Secondhand classmate note; contains no direct statement or signature from Margie.'
+      ].join('\n')
+    },
+    'sources/margie-powell-1979-sweetbriar-tennis.jpg': {
+      sourceUrl: 'https://archive.org/details/alumnaemagazine4952swee/page/n297/mode/1up',
+      transcript: [
+        '### SWEET BRIAR ALUMNAE MAGAZINE (WINTER 1979, P. 44) — CONCISE EXTRACT',
+        'Section & Subject: Class of 1954 25th Reunion notes, printed p. 44, col. 3 (scan 298), naming Margie Morris Powell',
+        'Reported Activities: Notes Margie gives tennis lessons and teaches movement therapy to geriatric patients; following sentence mentions daughter Missy ’78',
+        'Audit Caveat: Class-notes summary without employer, credential, individual byline, or proof of reunion attendance.'
+      ].join('\n')
+    },
+    'sources/margie-powell-1983-sweetbriar-mhgp.jpg': {
+      sourceUrl: 'https://archive.org/details/alumnaemagazine5356swee/page/n297/mode/1up',
+      transcript: [
+        '### SWEET BRIAR ALUMNAE MAGAZINE (WINTER 1983, P. 34) — CONCISE EXTRACT',
+        'Section & Subject: Vol. 54 No. 2, Class of 1954 notes, printed p. 34, col. 4 (scan 298), naming Margie Morris Powell of Baltimore',
+        'Reported Roles: Identifies Margie as executive secretary of the Maryland House and Garden Pilgrimage and notes she teaches an exercise class',
+        'Audit Caveat: The trailing first-person sentence about teaching dog obedience belongs to the class correspondent, NOT Margie; no appointment date is stated.'
+      ].join('\n')
+    },
+    'sources/margie-powell-1994-sweetbriar-maryland.jpg': {
+      sourceUrl: 'https://archive.org/details/alumnaemagazine6466swee/page/n84/mode/1up',
+      transcript: [
+        '### SWEET BRIAR ALUMNAE MAGAZINE (WINTER 1994, P. 31) — CONCISE EXTRACT',
+        'Section & Subject: Class of 1954 notes, printed p. 31 (scan 85, two clips across cols. 2–3 break), naming Margie Morris Powell',
+        'Reported Role & Invitation: Notes 30 years of volunteering followed by taking a job as executive secretary for the Maryland House and Garden Pilgrimage, and attributes an invitation citing the "America in Miniature" Maryland tourism slogan',
+        'Audit Caveat: Compare with the 1983 executive secretary title (check MHGP minutes for role/payroll shift); trailing "I forgot to say" belongs to the class writer; no claim Margie originated the slogan.'
+      ].join('\n')
+    },
+    'sources/margie-powell-1996-sweetbriar-director.jpg': {
+      sourceUrl: 'https://archive.org/details/alumnaemagazine6466swee/page/n483/mode/1up',
+      transcript: [
+        '### SWEET BRIAR ALUMNAE MAGAZINE (WINTER 1996, P. 30) — CONCISE EXTRACT',
+        'Section & Subject: Vol. 66 No. 2, Class of 1954 notes, printed p. 30, col. 1 (scan 484), naming Margie Morris Powell',
+        'Reported Title & Note: Reports Margie is now Executive Director of the Maryland House and Garden Pilgrimage — described as a new position with secretarial support — and vows not to miss another reunion',
+        'Audit Caveat: Predates her 2014 60th reunion; supplies no exact appointment date or direct letter text.'
+      ].join('\n')
+    },
+    'sources/margie-philip-powell-2006-sweetbriar-update.jpg': {
+      sourceUrl: 'https://archive.org/details/alumnaemagazine7576swee/page/n562/mode/1up',
+      transcript: [
+        '### SWEET BRIAR ALUMNAE MAGAZINE (SPRING/SUMMER 2006, P. 45) — CONCISE EXTRACT',
+        'Section & Subjects: Class of 1954 notes, printed p. 45, col. 3 (scan 563), summarizing a written update from Margie Morris Powell about herself and husband Philip',
+        'Work & Retirement: Reports Margie works part-time as Executive Director of the MD House and Garden Pilgrimage, and Philip works part-time for a pathology lab following his retirement as an engineer',
+        'Home & Travel: Notes annual winter stays at the Island Inn on Sanibel Island, staying in their home for gardening, and caring for two rescued dogs',
+        'Audit Caveat: Indirect speech summarized by the class correspondent ("Margie Morris Powell writes that..."); no original letter image, writing date, or pathology lab name appears.'
       ].join('\n')
     }
   };

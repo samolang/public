@@ -1218,6 +1218,11 @@ Order Signature: By order of GEORGE W. PRATT, Department Commander · OFFICIAL: 
       summary: 'Daughter of Frederick Walter Wormelle Jr. and Beatrice Hall "Bea" Phillips; sister of Fred Phillips "Phil" Wormelle (1943–2010), James Lawley Wormelle, and Jeanne Sewall. Graduated Walnut Hill School (Natick, MA, 1971) and Bucknell University (BA mathematics, 1975) before joining Computer Sciences Corp. in Silver Spring, MD. Married Edward Paul Nacios on June 24, 1978 at Rooke Chapel, Bucknell University; later resided in Wayne, PA and Chapel Hill, NC.',
       tidbits: [
         {
+          title: 'Bucknell University (Class of 1975): Pi Mu Epsilon & Varsity Basketball (#24)',
+          text: 'Bucknell’s L’Agenda ’75 (Vol. 1, pp. 130 & 167) lists Gail Wormelle of Falmouth, Mass., majoring in Mathematics, as a member of Phi Mu (years 1–4), national mathematics honor society Pi Mu Epsilon (years 3–4), Women’s Rec. Assoc., Lacrosse Club, Softball Club, Intramurals, and Varsity Basketball (years 2–4). Bucknell’s official Women’s Basketball Record Book (pp. 20 & 36) and 2005–06 Media Guide (p. 21) list #24 Gail Wormelle on the 1974–75 roster (7 games, 1.1 PPG) and all-time roster (1975); earlier-season game appearances remain unverified pending contemporary box scores.',
+          confidence: 'verified'
+        },
+        {
           title: 'Family Lineage Bridge',
           text: 'Her brother Phil’s March 2010 Falmouth obituary names "Gail (and husband Ed) Nacios of Chapel Hill, North Carolina" and brother James Lawley Wormelle — preserving great-grandmother Elizabeth Lawley’s Nova Scotia maiden surname.',
           confidence: 'verified'
@@ -1248,6 +1253,9 @@ Order Signature: By order of GEORGE W. PRATT, Department Commander · OFFICIAL: 
         }
       ],
       sources: [
+        { label: 'Bucknell University, L’Agenda ’75, Vol. 1, pp. 130 & 167 — Gail Wormelle', url: 'https://img1.wsimg.com/blobby/go/335a42cb-b8ef-4420-9f1d-d8d7a3619f3e/downloads/1c3u10uk6_76206.pdf' },
+        { label: 'Bucknell Women’s Basketball Record Book (2026–27, pp. 20 & 36 — #24 Gail Wormelle, 1974–75)', url: 'https://bucknellbison.com/documents/download/2026/4/1/2026-27_WBB_Record_Book.pdf' },
+        { label: 'Bucknell Women’s Basketball 2005–06 Media Guide (p. 21 — All-Time Roster: Gail Wormelle, 1975)', url: 'https://bucknellbison.com/documents/download/2013/8/26/historyWBBMG0506.pdf#page=21' },
         { label: 'The Boston Globe — Nacios–Wormelle Wedding (July 23, 1978, p. 49)', url: 'https://www.newspapers.com/image/437033898/' },
         { label: 'The Sunday Times (Scranton) — Mr. & Mrs. Edward Paul Nacios (July 23, 1978, p. C-2)', url: 'https://www.newspapers.com/image/531175607/' },
         { label: 'Fred Phillips Wormelle Obituary (Chapman Funeral, Mar. 2010)', url: 'https://www.chapmanfuneral.com/' },

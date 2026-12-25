@@ -1458,8 +1458,13 @@
           confidence: 'verified'
         },
         {
-          title: 'Name in the 1949 loan exhibition report',
-          text: 'The lender list includes a Charles G. Lang. It gives neither his residence nor the artwork. Check the catalogue before identifying this lender.',
+          title: 'M. Knoedler & Co. Fine-Art Ledgers (1945–1950): Gilbert Stuart, Winslow Homer & Thomas Eakins',
+          text: 'Handwritten M. Knoedler & Co. sales and commission ledgers (Getty Research Institute, 2012.M.54, Boxes 74 & 96) document Charles G. Lang of "Lang Valley Farm, Glen Arm, Md." acquiring and consigning major American works: Gilbert Stuart’s "Gabriel Manigault" (CA 1858, Apr. 17, 1945, $8,500; consigned June 9, 1949, CA 3314), Edward Lamson Henry’s "Judge Duffy at Sag Harbor" (A 2700, Dec. 8, 1945, $600), Winslow Homer’s "Milking Time" (CA 2621, Mar. 6, 1946, $22,500 incl. $2,750 Knoedler commission), Thomas Eakins’s "Baby at Play" (A 2913, Apr. 10, 1946, $14,000, "Glenarme, Maryland" — now National Gallery of Art, acc. 1982.76.5), and two American School works attributed to Rembrandt Peale ("George Washington") and Henry Inman ("Niagara Falls") ($1,500 pair, Mar. 31, 1947 return canceled Apr. 1, 1947; CA 2838–39). On June 27, 1950 (Folio 137), Knoedler entered both Homer’s "Milking Time" (CA 3640, asking $27,500) and Eakins’s "Baby at Play" (CA 3641, asking $20,000) for Charles Lang of Glen Arm. These are dealer records without Lang’s personal signature or correspondence.',
+          confidence: 'verified'
+        },
+        {
+          title: '1949 Fort Worth Loan Exhibition & NGA Provenance Link',
+          text: 'The National Gallery of Art provenance for Thomas Eakins’s "Baby at Play" (acc. 1982.76.5) aligns with the Knoedler April 1946 sale and June 1950 consignment and cites Fort Worth 1949 exhibition no. 21—strengthening the identification of the "Charles G. Lang" named in the March 12, 1949 Fort Worth Star-Telegram loan exhibition list, though the original exhibition catalogue and signed loan form have not yet been inspected.',
           confidence: 'strong-lead'
         },
         {
@@ -1474,7 +1479,10 @@
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: 'The 1945 report prints Langvalley Farms. The later obituaries use Long Valley Farm. The newspaper gives no registered name for the bull.',
+      chartNotes: 'The 1945 Guernsey report prints "Langvalley Farms," Knoedler Sales Book 14 (1945–46) writes "Lang Valley Farm, Glen Arm" (and "Glenarme" on p. 272), and the 1956 obituaries use "Long Valley Farm." The 1945 newspaper gives no registered name for the bull. Knoedler ledgers (Getty 2012.M.54) are dealer entries without customer signatures.',
+      nextLookups: [
+        'Inspect M. Knoedler & Co. Sales Book 17 (Box 77, Getty 2012.M.54) for the May 1954 sale of Thomas Eakins’s "Baby at Play" to John Hay Whitney, plus Knoedler Daybooks (Boxes 281 & 284) for invoices/letters around Mar. 6 & Apr. 10, 1946 and June 27, 1950, and the 1949 Fort Worth exhibition catalogue (no. 21)'
+      ],
       documents: [
         {
           file: 'sources/robert-a-lang-1946-draft.jpg',
@@ -1547,6 +1555,42 @@
           type: 'newspaper',
           citation: 'The Evening Sun (Baltimore), December 13, 1945, p. 39 (Newspapers.com)',
           notes: 'The article reports a $37,000 sale of a 2-year-old Guernsey.'
+        },
+        {
+          file: 'sources/charles-g-lang-1945-knoedler-stuart.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1945-knoedler-stuart.jpg',
+          title: 'M. Knoedler & Co. Sales Book 14 (p. 228) — Gilbert Stuart "Gabriel Manigault" ($8,500, Apr. 17, 1945)',
+          year: 1945,
+          type: 'vital',
+          citation: 'Getty Research Institute, M. Knoedler & Co. Records (2012.M.54), Series II, Box 74, Sales Book 14, printed p. 228 (PDF p. 342, Apr. 17, 1945)',
+          notes: 'Dealer sales entry for Charles G. Lang (initial D crossed through with G above) of "Lang Valley Farm, Glen Arm, Md." purchasing Gilbert Stuart’s portrait "Gabriel Manigault" (CA 1858, 25×30) for $8,500.'
+        },
+        {
+          file: 'sources/charles-g-lang-1946-knoedler-homer.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1946-knoedler-homer.jpg',
+          title: 'M. Knoedler & Co. Sales Book 14 (p. 270) — Winslow Homer "Milking Time" ($22,500, Mar. 6, 1946)',
+          year: 1946,
+          type: 'vital',
+          citation: 'Getty Research Institute, M. Knoedler & Co. Records (2012.M.54), Series II, Box 74, Sales Book 14, printed p. 270 (PDF p. 384, Mar. 6, 1946)',
+          notes: 'Dealer sales entry for Charles G. Lang of "Lang Valley Farm, Glen Arm, Maryland" purchasing Winslow Homer’s "Milking Time" (CA 2621, 38¼×24) for $22,500 (owner net $19,750 + Knoedler commission $2,750 per Commission Book 4, Folio 63).'
+        },
+        {
+          file: 'sources/charles-g-lang-1946-knoedler-eakins.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1946-knoedler-eakins.jpg',
+          title: 'M. Knoedler & Co. Sales Book 14 (p. 272) — Thomas Eakins "Baby at Play" ($14,000, Apr. 10, 1946)',
+          year: 1946,
+          type: 'vital',
+          citation: 'Getty Research Institute, M. Knoedler & Co. Records (2012.M.54), Series II, Box 74, Sales Book 14, printed p. 272 (PDF p. 386, Apr. 10, 1946)',
+          notes: 'Dealer sales entry for Charles G. Lang of "Glenarme, Maryland" purchasing Thomas Eakins’s "Baby at Play" (A 2913, 48×32, signed/dated lower right "Eakins ’76") for $14,000—now in the National Gallery of Art (acc. 1982.76.5).'
+        },
+        {
+          file: 'sources/charles-g-lang-1950-knoedler-consignment.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1950-knoedler-consignment.jpg',
+          title: 'M. Knoedler & Co. Commission Book 4 (Folio 137) — Homer & Eakins Consigned (June 27, 1950)',
+          year: 1950,
+          type: 'vital',
+          citation: 'Getty Research Institute, M. Knoedler & Co. Records (2012.M.54), Series III, Box 96, Commission Book 4, Folio 137 (PDF p. 191, June 27, 1950)',
+          notes: 'Dealer commission spread recording Charles Lang of Glen Arm, Md. consigning Winslow Homer’s "Milking Time" (CA 3640, price $22,500, asking $27,500) and Thomas Eakins’s "Baby at Play" (CA 3641, price $14,000, asking $20,000; no buyer listed on spread).'
         },
         {
           file: 'sources/charles-g-lang-1949-art-loan.jpg',
@@ -1702,7 +1746,11 @@
         { label: 'Fort Worth Star-Telegram — $2.5M Loan Art Collection (Mar. 12, 1949, p. 3)', url: 'https://www.newspapers.com/image/637922621/' },
         { label: 'Baltimore Sun — 6-Alarm Pickle Plant Fire Photo & Report (Jan. 8, 1953, p. 34)', url: 'https://www.newspapers.com/image/373684529/' },
         { label: 'Muskegon Chronicle — Fremont, MI Plant Strike & NLRB (Nov. 5, 1953, p. 45)', url: 'https://www.newspapers.com/image/1078402080/' },
-        { label: 'National Gallery of Art — Baby at Play Provenance', url: 'https://www.nga.gov/' },
+        { label: 'Getty Research Institute — M. Knoedler & Co. Sales Book 14, p. 228: Gilbert Stuart "Gabriel Manigault" (Apr. 17, 1945)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL837800&dps_func=stream#page=342' },
+        { label: 'Getty Research Institute — M. Knoedler & Co. Sales Book 14, p. 270: Winslow Homer "Milking Time" (Mar. 6, 1946)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL837800&dps_func=stream#page=384' },
+        { label: 'Getty Research Institute — M. Knoedler & Co. Sales Book 14, p. 272: Thomas Eakins "Baby at Play" (Apr. 10, 1946)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL837800&dps_func=stream#page=386' },
+        { label: 'Getty Research Institute — M. Knoedler & Co. Commission Book 4, Folio 137: Homer & Eakins Consignment (June 27, 1950)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL997235&dps_func=stream#page=191' },
+        { label: 'National Gallery of Art — Thomas Eakins, "Baby at Play" (Acc. 1982.76.5 Provenance)', url: 'https://www.nga.gov/artworks/61251-baby-play' },
         { label: 'NLRB v. C.C. Lang & Son, 212 F.2d 436 (Justia)', url: 'https://law.justia.com/' },
         { label: 'Baltimore Museum of Industry — C.C. Lang & Son', url: 'https://www.thebmi.org/' },
         { label: 'Maryland Historical Trust — BA-1920 (5606 Glen Arm Rd)', url: 'https://mht.maryland.gov/' },
@@ -1939,13 +1987,18 @@
           confidence: 'verified'
         },
         {
+          title: '1947–1952 Business Screen Trade Press: TWA "Flight To The Sun" & Sound Masters Portrait',
+          text: 'Four contemporary Business Screen reports document Frank Donovan’s post-Pathé industrial-film career: preparing material with TWA’s Frank Hargrove for a Kodachrome Southwest travel film (1947, 8:4 p. 34); reporting field color-projection findings on printing brighter release prints for ordinary screening rooms as producer of "Flight To The Sun" (1948, 9:1; unsigned indirect speech); a four-reel case history crediting Frank Donovan Associates with "Flight To The Sun" for TWA (1948, 9:5 p. 26; no scriptwriter named); and a 1952 captioned portrait announcing his return to Sound Masters while explicitly identifying him as a former Pathé News VP who had independently produced for DuPont, GM, Ford, Nash Kelvinator, and TWA (1952, 13:7 p. 61).',
+          confidence: 'verified'
+        },
+        {
           title: 'Original 1906 Birth Cert (#27333) & Dec. 30, 1925 Manhattan Marriage Cert (#3516)',
           text: 'Manhattan Birth Certificate #27333 confirms Frank R. Donovan born June 6, 1906 at 511 W. 168th St. to chauffeur Frank T. Donovan (25) and Lottie Jean Donovan née O’Donnell (26). Original Manhattan Marriage Certificate #3516 (paired with City Clerk License #35921) locks his December 30, 1925 Municipal Building wedding to Muriel E. Fischer (naming all four parents: Frank Donovan & Lottie J. O’Donnell; Mathias Fischer & Ella Haas). Notably, both overstated their ages on the certificate—22 and 18—when their birth certificates prove they were 19 and 16!',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-munster', 'dna-munster', 'dna-england'],
-      chartNotes: 'Manhattan birth cert #27333 (June 6, 1906) and original Manhattan marriage cert #3516 (Dec. 30, 1925, filed Feb. 1926; clerical "Frank P." signed "F. R. Donovan" on reverse) lock both parents and his wedding to Muriel E. Fischer (overstating ages as 22 and 18 vs. true ages 19 and 16). The Danbury clipping credits Academy Awards to two RKO films without naming specific titles; check Stamford marriage records for Joan Douglas / Orner. Authorship disambiguation warning: do NOT treat Wheels for a Nation (Thomas Y. Crowell, 1965; LCCN 65-23776; Copyright A805589, Oct. 5, 1965, registered simply as "Frank Donovan") as a confirmed family book—Library of Congress, Columbia, and Harvard MARC records (authority n50026722) attribute it to Frank Robert Donovan (1906–1975), possibly via shared cataloging, whereas the Minnesota Historical Society finding aid attributes it to Frank Pierce Donovan Jr. (1909–1970); keep unresolved pending Copyright application A805589 or Crowell author files.',
+      chartNotes: 'Manhattan birth cert #27333 (June 6, 1906) and original Manhattan marriage cert #3516 (Dec. 30, 1925, filed Feb. 1926; clerical "Frank P." signed "F. R. Donovan" on reverse) lock both parents and his wedding to Muriel E. Fischer (overstating ages as 22 and 18 vs. true ages 19 and 16). The Danbury clipping credits Academy Awards to two RKO films without naming specific titles; check Stamford marriage records for Joan Douglas / Orner. Unresolved 1945 film-editing lead: Business Screen 6, no. 3 (1945, n119, inferred p. 22) credits "Frank Donovan" (no middle initial or production company; gutter crops line ends) as editor of the CIAA film "Gracias Amigo[s]" narrated by Lowell Thomas—identity unresolved, not attached as a confirmed record. Authorship disambiguation warning: do NOT treat Wheels for a Nation (Thomas Y. Crowell, 1965; LCCN 65-23776; Copyright A805589, Oct. 5, 1965, registered simply as "Frank Donovan") as a confirmed family book—Library of Congress, Columbia, and Harvard MARC records (authority n50026722) attribute it to Frank Robert Donovan (1906–1975), possibly via shared cataloging, whereas the Minnesota Historical Society finding aid attributes it to Frank Pierce Donovan Jr. (1909–1970); keep unresolved pending Copyright application A805589 or Crowell author files.',
       nextLookups: [
         'Disputed authorship of Wheels for a Nation (Crowell, 1965; LCCN 65-23776; Copyright A805589, Oct. 5, 1965): request the original U.S. Copyright Office registration application A805589 or Thomas Y. Crowell author contract/correspondence file to resolve the conflict between LC MARC authority n50026722 (Frank Robert Donovan, 1906–1975) and the Minnesota Historical Society finding aid (Frank Pierce Donovan Jr., 1909–1970)'
       ],
@@ -2041,6 +2094,42 @@
           notes: 'Screen News item quoting RKO Pathé News production manager Frank R. Donovan on filming the first motion pictures inside a French munitions factory.'
         },
         {
+          file: 'sources/frank-robert-donovan-1947-busscreen-twa.jpg',
+          thumb: 'sources/thumbs/frank-robert-donovan-1947-busscreen-twa.jpg',
+          title: 'Frank Donovan Associates & TWA Southwest Kodachrome Film — 1947 Business Screen (p. 34)',
+          year: 1947,
+          type: 'newspaper',
+          citation: 'Business Screen Magazine, Vol. 8, No. 4 (1947), p. 34 (Internet Archive n213)',
+          notes: 'Reports Trans World Airline cooperating with Frank Donovan Associates on a Kodachrome Southwest travel film, with material jointly prepared by Frank Donovan and TWA’s Frank Hargrove after a Southwestern tour (no film title or separate script credit stated).'
+        },
+        {
+          file: 'sources/frank-robert-donovan-1948-busscreen-color.jpg',
+          thumb: 'sources/thumbs/frank-robert-donovan-1948-busscreen-color.jpg',
+          title: 'Frank Donovan Checks Color in Field Research Project — 1948 Business Screen (Vol. 9, No. 1)',
+          year: 1948,
+          type: 'newspaper',
+          citation: 'Business Screen Magazine, Vol. 9, No. 1 (1948), unnumbered page after p. 55 (Internet Archive n535)',
+          notes: 'Unsigned trade brief reporting why Frank Donovan, producer of Flight To The Sun, printed color release prints lighter than normal for ordinary screening conditions (indirect speech).'
+        },
+        {
+          file: 'sources/frank-robert-donovan-1948-busscreen-flight.jpg',
+          thumb: 'sources/thumbs/frank-robert-donovan-1948-busscreen-flight.jpg',
+          title: 'Case History: TWA "Flight To The Sun" (Frank Donovan Associates) — 1948 Business Screen (p. 26)',
+          year: 1948,
+          type: 'newspaper',
+          citation: 'Business Screen Magazine, Vol. 9, No. 5 (1948), p. 26 (Internet Archive n753)',
+          notes: 'Trade case history crediting Frank Donovan Associates as producer of TWA’s four-reel Kodachrome Southwest film Flight To The Sun (supervised by Frank Hargrove for TWA; no scriptwriter named).'
+        },
+        {
+          file: 'sources/frank-robert-donovan-1952-busscreen-soundmasters.jpg',
+          thumb: 'sources/thumbs/frank-robert-donovan-1952-busscreen-soundmasters.jpg',
+          title: 'Donovan Returns to Sound Masters (With Captioned Portrait) — 1952 Business Screen (p. 61)',
+          year: 1952,
+          type: 'newspaper',
+          citation: 'Business Screen Magazine, Vol. 13, No. 7 (1952), p. 61 (Internet Archive n1000)',
+          notes: 'Captioned portrait of Frank Donovan and trade notice reporting his return to Sound Masters’ production staff, explicitly linking former Pathé News VP to independent productions for DuPont, GM, Ford, Nash Kelvinator, and TWA.'
+        },
+        {
           file: 'sources/frank-robert-donovan-1962-ctpost-author.jpg',
           thumb: 'sources/thumbs/frank-robert-donovan-1962-ctpost-author.jpg',
           title: 'Frank Donovan Featured Among 5 Connecticut Authors — Oct. 28, 1962 Bridgeport Sunday Post',
@@ -2055,6 +2144,10 @@
         { label: 'NYC Historical Vital Records — Marriage Cert #3516, Frank Donovan & Muriel E. Fischer (Dec. 30, 1925)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/9228215' },
         { label: 'NYC Marriage License Index — Paired Entries #35921 (Dec. 30, 1925, Reclaim The Records)', url: 'https://archive.org/download/NYC_Marriage_Index_Manhattan_1925/Reclaim_The_Records_-_NYC_Marriage_Index_-_Microfilm_Roll_18_-_Manhattan_-_1925.pdf#page=494' },
         { label: 'Brooklyn Eagle — RKO Pathé News Production Manager (Apr. 8, 1938, p. 19)', url: 'https://www.newspapers.com/image/686098919/' },
+        { label: 'Business Screen (Vol. 8, No. 4, 1947, p. 34) — Frank Donovan Associates & TWA Southwest Film (Internet Archive)', url: 'https://archive.org/download/businesss1947creenma8and91948rich/page/n213.jpg' },
+        { label: 'Business Screen (Vol. 9, No. 1, 1948, n535) — Frank Donovan Checks Color in Field Research Project (Internet Archive)', url: 'https://archive.org/download/businesss1947creenma8and91948rich/page/n535.jpg' },
+        { label: 'Business Screen (Vol. 9, No. 5, 1948, p. 26) — Case History: TWA "Flight To The Sun" (Internet Archive)', url: 'https://archive.org/download/businesss1947creenma8and91948rich/page/n753.jpg' },
+        { label: 'Business Screen (Vol. 13, No. 7, 1952, p. 61) — "Donovan Returns to Sound Masters" + Portrait (Internet Archive)', url: 'https://archive.org/download/business19511952screenmav121v3rich/page/n1000.jpg' },
         { label: 'Bridgeport Sunday Post — "5 Area Authors to Speak At YW Book Luncheon" (Oct. 28, 1962, p. C-7)', url: 'https://www.newspapers.com/image/1249996370/' },
         { label: 'Baltimore Sun Feature — Frank Donovan Filming Dionne Quints at −20°F (Jan. 30, 1938, p. 40)', url: 'https://www.newspapers.com/image/374038827/' },
         { label: 'Danbury News-Times Obituary — Frank R. Donovan (Sept. 27, 1975, p. 8)', url: 'https://www.newspapers.com/image/1316572472/?article=924d0404-4bd6-4be7-a0bb-fac7883a6db1' },
@@ -6422,6 +6515,85 @@
         'Chronological entry (1948): Bob Lang — 155 lbs (alongside 1948 teammates Ted Phillips 121, Harry Tighe 128, Bill Schaefer 136)',
         'Title summary panel: All-Time Mason Dixon Titles (By Number Won) — 1: Bob Lang, 1948',
         'Evidentiary note: January 2026 retrospective university compilation (no middle initial; top-right photo shows modern wrestler Marcello); aligns with contemporary Feb. 29 & Mar. 19, 1948 Baltimore Sun/Evening Sun coverage of 155-lb champion Robert A. Lang'
+      ].join('\n')
+    },
+    'frank-robert-donovan-1947-busscreen-twa.jpg': {
+      sourceUrl: 'https://archive.org/download/businesss1947creenma8and91948rich/page/n213.jpg',
+      transcript: [
+        '### BUSINESS SCREEN MAGAZINE • VOL. 8, NO. 4 (1947), PAGE 34',
+        'Column & item: "In the Picture Parade" — "AIR TRAVEL: Scenic Southwest Pictured in Trans World Film" (right column)',
+        'Sponsor & producer: Trans World Airline (TWA) in cooperation with Frank Donovan Associates',
+        'Project summary: Forthcoming Kodachrome motion picture promoting Southwestern travel (Grand Canyon, Death Valley, hunting, fishing, pack trips, dude ranches), shot partly on location and partly in studio with professional actors',
+        'Preparation credit: Announced by TWA Advertising Director James C. DeLong; material prepared jointly by Frank Donovan and Frank Hargrove of TWA following a Southwestern tour (no film title or separate script credit printed)'
+      ].join('\n')
+    },
+    'frank-robert-donovan-1948-busscreen-color.jpg': {
+      sourceUrl: 'https://archive.org/download/businesss1947creenma8and91948rich/page/n535.jpg',
+      transcript: [
+        '### BUSINESS SCREEN MAGAZINE • VOL. 9, NO. 1 (1948), NEWS OF PRODUCERS',
+        'Location & headline: Unnumbered page following p. 55 (right column) — "Frank Donovan Checks Color in Field Research Project"',
+        'Subject & film: Frank Donovan, identified as producer of Flight To The Sun (referencing an earlier March Business Screen review)',
+        'Technical finding: Unsigned trade summary (indirect speech) stating that after field testing average screening conditions (room darkening, lamp wattage, screen distance, improvised sheet or plaster wall screens), Donovan printed color release prints several degrees lighter than normal'
+      ].join('\n')
+    },
+    'frank-robert-donovan-1948-busscreen-flight.jpg': {
+      sourceUrl: 'https://archive.org/download/businesss1947creenma8and91948rich/page/n753.jpg',
+      transcript: [
+        '### BUSINESS SCREEN MAGAZINE • VOL. 9, NO. 5 (1948), PAGE 26',
+        'Section & title: "Case Histories" — "FILM FLIGHT TO THE SUN" (center column continuing top right)',
+        'Credits: Sponsor Trans-World Airlines; Film Flight To The Sun; Producer Frank Donovan Associates; TWA supervisor Frank Hargrove (no scriptwriter named)',
+        'Format & storyline: Four-reel combined location and studio film in regular and commercial Kodachrome following a daughter luring her father to the Southwest for golf, hunting, fishing, swimming, and sightseeing before returning via TWA for a June wedding',
+        'Distribution: Group showings by TWA travel agents for prospective winter travelers, with selective distribution by the Institute of Visual Training'
+      ].join('\n')
+    },
+    'frank-robert-donovan-1952-busscreen-soundmasters.jpg': {
+      sourceUrl: 'https://archive.org/download/business19511952screenmav121v3rich/page/n1000.jpg',
+      transcript: [
+        '### BUSINESS SCREEN MAGAZINE • VOL. 13, NO. 7 (1952), PAGE 61',
+        'Portrait & heading: Captioned headshot "FRANK DONOVAN" above "Donovan Returns to Sound Masters" (center column)',
+        'Appointment: Reports Frank Donovan returned to Sound Masters as a member of the production staff (no exact employment dates printed)',
+        'Career linkage: Explicitly identifies him as a former vice president of Pathé News who had recently produced independently for DuPont, General Motors, Ford Motor Co., Nash Kelvinator, and Trans-World Airlines'
+      ].join('\n')
+    },
+    'charles-g-lang-1945-knoedler-stuart.jpg': {
+      sourceUrl: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL837800&dps_func=stream#page=342',
+      transcript: [
+        '### M. KNOEDLER & CO. • SALES BOOK 14, PRINTED PAGE 228 (APRIL 17, 1945)',
+        'Collection: Getty Research Institute, M. Knoedler & Co. Records (2012.M.54), Series II, Box 74, PDF p. 342',
+        'Date & buyer: April 17, 1945 — Charles G. Lang (initial D crossed through with G above), "Lang Valley Farm, Glen Arm, Md."',
+        'Stock & artwork: CA 1858 — Painting by Gilbert Stuart, "Gabriel Manigault" (25 × 30)',
+        'Price & staff: $8,500; salesman initials WFD (dealer ledger entry, no customer signature; re-consigned June 9, 1949 as CA 3314 in Commission Book 4, Folio 116)'
+      ].join('\n')
+    },
+    'charles-g-lang-1946-knoedler-homer.jpg': {
+      sourceUrl: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL837800&dps_func=stream#page=384',
+      transcript: [
+        '### M. KNOEDLER & CO. • SALES BOOK 14, PRINTED PAGE 270 (MARCH 6, 1946)',
+        'Collection: Getty Research Institute, M. Knoedler & Co. Records (2012.M.54), Series II, Box 74, PDF p. 384',
+        'Date & buyer: March 6, 1946 — Charles G. Lang, "Lang Valley Farm, Glen Arm, Maryland"',
+        'Stock & artwork: CA 2621 — Painting by Winslow Homer, "Milking Time" (38¼ × 24)',
+        'Sale & commission: "Sold for $22,500 — our Commission $2,750" (Commission Book 4, Folio 63 confirms Lang paid owner E. & A. Milch, Inc. $19,750 net plus $2,750 commission; salesman WFD)'
+      ].join('\n')
+    },
+    'charles-g-lang-1946-knoedler-eakins.jpg': {
+      sourceUrl: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL837800&dps_func=stream#page=386',
+      transcript: [
+        '### M. KNOEDLER & CO. • SALES BOOK 14, PRINTED PAGE 272 (APRIL 10, 1946)',
+        'Collection: Getty Research Institute, M. Knoedler & Co. Records (2012.M.54), Series II, Box 74, PDF p. 386',
+        'Date & buyer: April 10, 1946 — Charles G. Lang, "Glenarme, Maryland"',
+        'Stock & artwork: A 2913 — Painting by Thomas Eakins, "Baby at Play" (48 × 32; "S+DLR \'Eakins ’76\'")',
+        'Price & provenance: $14,000 (salesman WFD; dealer ledger entry without customer signature; painting is now National Gallery of Art accession 1982.76.5)'
+      ].join('\n')
+    },
+    'charles-g-lang-1950-knoedler-consignment.jpg': {
+      sourceUrl: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL997235&dps_func=stream#page=191',
+      transcript: [
+        '### M. KNOEDLER & CO. • COMMISSION BOOK 4, FOLIO 137 (JUNE 27, 1950)',
+        'Collection: Getty Research Institute, M. Knoedler & Co. Records (2012.M.54), Series III, Box 96, PDF p. 191',
+        'Consignor: Charles Lang, Glen Arm, Md. (entered June 27, 1950; salesman WFD)',
+        'Row CA 3640: Winslow Homer, "Milking Time" (38¼ × 24; ON CA 2621) — Price $22,500; Asking Price $27,500 (ref. 43241)',
+        'Row CA 3641: Thomas Eakins, "Baby at Play" (48 × 32; S+DLR "Eakins ’76"; ON A 2913; owner "do") — Price $14,000; Asking Price $20,000 (ref. 43267)',
+        'Status on spread: Asking prices listed separately from base price column; Sold To column blank on this spread (no personal statement by Lang)'
       ].join('\n')
     }
   };

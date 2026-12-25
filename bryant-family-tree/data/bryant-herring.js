@@ -73,6 +73,11 @@
           confidence: 'verified'
         },
         {
+          title: '2012 Maryland Terrapins Game Recaps: First Career Goal & Early Assists',
+          text: 'Official University of Maryland 2012 men’s lacrosse game recaps (pp. 15–17) record sophomore attackman Rustin Bryant scoring his first career goal in the fourth quarter (7:41 remaining, off a feed from John Haus) during the Feb. 18, 2012 12–6 opener over Hartford, assisting the opening man-up goal in the Feb. 24 16–11 win at Georgetown, and assisting the 10–0 goal in the Mar. 10 17–4 win over Marist.',
+          confidence: 'verified'
+        },
+        {
           title: 'Two-Generation Advisory Team at RCR Wealth Advisors',
           text: 'Serves alongside father Ric Bryant as Assistant Vice President / Financial Advisor with RCR Wealth Advisors of Janney Montgomery Scott in Towson, Maryland.',
           confidence: 'verified'
@@ -84,7 +89,7 @@
         }
       ],
       chartNotes:
-        'Official umterps.com Terrapins athletic bio explicitly names parents Ric and Margaret Bryant and siblings Carter and Jack (Frederic Jackson "Freddy" Bryant); June 10, 2010 Baltimore Sun feature documents his All-Metro Boys Lacrosse Player of the Year honor and three straight Hereford HS state titles.',
+        'Official umterps.com Terrapins athletic bio explicitly names parents Ric and Margaret Bryant and siblings Carter and Jack (Frederic Jackson "Freddy" Bryant); June 10, 2010 Baltimore Sun feature documents his All-Metro Boys Lacrosse Player of the Year honor and three straight Hereford HS state titles; 2012 Maryland final release (pp. 15–17) documents his first career goal and early assists (team recaps, not personal writing).',
       documents: [
         {
           file: 'sources/rustin-bryant-2010-sun-lacrosse.jpg',
@@ -97,11 +102,12 @@
         }
       ],
       nextLookups: [
-        'Archive University of Maryland Terrapins lacrosse career highlights.'
+        'Archive remaining 2013–2014 University of Maryland Terrapins lacrosse game recaps as desired.'
       ],
       sources: [
         { label: 'The Baltimore Sun — 2010 All-Metro Boys Lacrosse Player of the Year (June 10, 2010, p. D6)', url: 'https://www.newspapers.com/image/252375884/' },
         { label: 'University of Maryland Athletics — Rustin Bryant 2014 Lacrosse Roster Bio', url: 'https://umterps.com/sports/mens-lacrosse/roster/rustin-bryant/3104' },
+        { label: 'University of Maryland Athletics — 2012 Men’s Lacrosse Final Release Game Recaps (pp. 15–17: Hartford, Georgetown & Marist)', url: 'https://static.umterps.com/custompages/old_site/pdf/m-lacros/2011-12/release/release_final.pdf#page=15' },
         { label: 'University of Maryland Athletics — 2010 Incoming Men’s Lacrosse Class Announcement', url: 'https://umterps.com/news/2010/6/30/207267988' },
         { label: 'RCR Wealth Advisors / Janney Montgomery Scott — Team Profile', url: 'https://advisor.janney.com/rcrwealthadvisors/who-we-are/our-team/' }
       ]
@@ -110,16 +116,26 @@
     {
       id: 'jack-bryant',
       name: 'Frederic Jackson "Freddy" Bryant',
-      nicknames: ['Freddy', 'Jack'],
+      nicknames: ['Freddy', 'Jack', 'Fred Bryant'],
       dates: 'Living',
       birthPlace: 'Baltimore area, Maryland',
       branch: 'bryant',
       generation: 0,
       status: 'verified',
-      tagline: 'Youngest of the three children of Ric & Margaret Powell Bryant; carries the family’s multi-generational Frederic name',
+      tagline: 'UX/UI designer & director (Penn State ’16, Moxie Sozo); youngest of Ric & Margaret Powell Bryant’s three children',
       summary:
-        'Youngest child of Frederic Morse "Ric" Bryant IV and Margaret (Powell) Bryant, and younger brother of Caroline "Carter" Bryant and James "Rustin" Bryant. Known to family as "Freddy" (and listed as "Jack" in brother Rustin’s University of Maryland athletic bio), his full name Frederic Jackson Bryant carries forward the Bryant family’s five-generation Frederic naming tradition and makes him one of the three children honored in the name of 3 Blessings Christmas Tree Farm.',
+        'Youngest child of Frederic Morse "Ric" Bryant IV and Margaret (Powell) Bryant, and younger brother of Caroline "Carter" Bryant and James "Rustin" Bryant. Known to family as "Freddy" (and listed as "Jack" in brother Rustin’s University of Maryland athletic bio), his full name Frederic Jackson Bryant carries forward the Bryant family’s five-generation Frederic naming tradition and makes him one of the three children honored in the name of 3 Blessings Christmas Tree Farm. Professionally credited as Fred Bryant (Penn State B.A. in Integrative Arts, 2016), he has built a UX/UI design and direction career through Fred Bryant, LLC and agency Moxie Sozo.',
       tidbits: [
+        {
+          title: 'UX/UI Design Career & Moxie Sozo Direction Credits (Penn State ’16)',
+          text: 'Working professionally as Fred Bryant (with full name Frederic Jackson Bryant on his public portfolio and résumés), he earned a B.A. in Integrative Arts from Penn State (2016), founded Fred Bryant, LLC (UX consulting, 2013–present per his 2026 résumé), and served at Moxie Sozo as UX & UI Designer (2019–2021) and Director of UX & UI (2021–2025). Moxie Sozo independently credits him for UI/UX Direction on five collaborative brand projects — Bubbies, Mauna Loa, LOVO Chocolate, Great Lakes Wellness, and Cave Pets — alongside a 15-project public portfolio register (including Kodiak Cakes, Sierra Nevada, Visit Bend, and City of Bend; UI/UX direction reflects collaborative team work and portfolio project years do not establish employment dates).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Published Essay: "All Roads Lead to Brand Success" (Oct. 2, 2024)',
+          text: 'Authored the bylined Moxie Sozo essay "All Roads Lead to Brand Success" (published Oct. 2, 2024; updated Oct. 7, 2024), examining how UX strategy aligns business and consumer objectives into intentional omnichannel digital journeys and flexible, humanistic brand personas.',
+          confidence: 'verified'
+        },
         {
           title: 'Fifth-Generation Bearer of the "Frederic" Name',
           text: 'Named Frederic Jackson Bryant (preserving the family’s distinctive no-"k" spelling) and known as "Freddy," continuing the naming line running from Frederick Morse Bryant (I) (b. 1879) through Frederic Jr., Fred III, and father Ric (Frederic IV).',
@@ -132,13 +148,17 @@
         }
       ],
       chartNotes:
-        'Full name Frederic Jackson Bryant ("Freddy") confirmed directly by family; canonical node ID kept as jack-bryant for cross-link continuity (also appears as "Jack" in Rustin’s umterps.com roster bio).',
+        'Full name Frederic Jackson Bryant ("Freddy") confirmed directly by family; canonical node ID kept as jack-bryant for cross-link continuity (also appears as "Jack" in Rustin’s umterps.com roster bio). Public portfolio (fredbryant.co), 2024/2026 résumés, and independent Moxie Sozo credits match the exact full name contextually without asserting family kinship.',
       nextLookups: [
-        'Add family-supplied educational and career highlights as desired.'
+        'Add family-supplied educational or career milestones as desired.'
       ],
       sources: [
         { label: 'Family Confirmation (Frederic Jackson "Freddy" Bryant)', url: '' },
-        { label: 'University of Maryland Athletics — Rustin Bryant 2014 Lacrosse Roster Bio (names siblings Carter & Jack)', url: 'https://umterps.com/sports/mens-lacrosse/roster/rustin-bryant/3104' }
+        { label: 'University of Maryland Athletics — Rustin Bryant 2014 Lacrosse Roster Bio (names siblings Carter & Jack)', url: 'https://umterps.com/sports/mens-lacrosse/roster/rustin-bryant/3104' },
+        { label: 'Moxie Sozo — "All Roads Lead to Brand Success" by Fred Bryant (Oct. 2, 2024)', url: 'https://moxiesozo.com/ideas/all-roads-lead-to-brand-success' },
+        { label: 'Frederic Jackson Bryant — Public Résumé (2026 PDF: Penn State ’16, Fred Bryant LLC & Moxie Sozo)', url: 'https://www.fredbryant.co/wp-content/themes/fjbryant/assets/PDF/FredericJacksonBryant-Resume-2026.pdf' },
+        { label: 'Frederic Jackson Bryant — Selected Works Portfolio Archive (15 Projects)', url: 'https://www.fredbryant.co/archive' },
+        { label: 'Moxie Sozo — Independent UI/UX Direction Credit: Bubbies (also credited on Mauna Loa, LOVO, Great Lakes Wellness & Cave Pets)', url: 'https://moxiesozo.com/work/bubbies' }
       ]
     },
 
@@ -159,8 +179,8 @@
         'Fourth-generation bearer of the Frederic Morse Bryant name and father of Carter, Rustin, and Freddy. A Washington College alumnus and graduate of the Wharton Securities Industry Institute (SIA) program, Ric previously served as a Director at historic Baltimore investment bank Alex. Brown & Sons before leading RCR Wealth Advisors of Janney Montgomery Scott in Towson (recognized on Forbes Best-in-State Wealth Management Teams). Outside finance, he is sole proprietor of the 100-acre 3 Blessings Christmas Tree Farm in White Hall, Maryland, and a prolific Maryland conservation and civic leader.',
       tidbits: [
         {
-          title: 'Alex. Brown & Sons to Forbes-Ranked RCR Wealth Advisors',
-          text: 'Built a long Baltimore wealth-management career starting at storied Alex. Brown & Sons (Director) and continuing as Managing Director of RCR Wealth Advisors / Janney Montgomery Scott in Towson, honored among Forbes Best-in-State Wealth Management Teams.',
+          title: 'Alex. Brown & Sons to Forbes-Ranked RCR Wealth Advisors (FINRA Verified)',
+          text: 'Built a long Baltimore wealth-management career starting at storied Alex. Brown & Sons (Director) and continuing as Managing Director of RCR Wealth Advisors / Janney Montgomery Scott LLC in Towson, honored among Forbes Best-in-State Wealth Management Teams. Public FINRA BrokerCheck records (CRD #1697941, "FREDERIC MORSE BRYANT IV") document his Towson broker registration with Janney beginning June 28, 2002 and investment adviser registration beginning December 16, 2004 (distinct Janney registration category dates rather than career-start dates).',
           confidence: 'verified'
         },
         {
@@ -180,7 +200,7 @@
         }
       ],
       chartNotes:
-        'July 14 and October 20, 1985 Baltimore Sun engagement and wedding reports independently verify parents Frederic M. Bryant 3rd & Mary Bryant of Ruxton, Washington College degree, and marriage to Margaret Cannon Rustin Powell at Episcopal Church of the Good Shepherd.',
+        'July 14 and October 20, 1985 Baltimore Sun engagement and wedding reports independently verify parents Frederic M. Bryant 3rd & Mary Bryant of Ruxton, Washington College degree, and marriage to Margaret Cannon Rustin Powell at Episcopal Church of the Good Shepherd; FINRA BrokerCheck CRD #1697941 (distinct from father Fred III’s CRD #33974) confirms Towson Janney Montgomery Scott LLC broker (June 28, 2002) and IA (Dec. 16, 2004) registrations.',
       documents: [
         {
           file: 'sources/ric-bryant-1985-sun-engagement.jpg',
@@ -207,6 +227,7 @@
       sources: [
         { label: 'The Baltimore Sun — Bryant–Powell Engagement (July 14, 1985, p. 10G)', url: 'https://www.newspapers.com/image/377784721/' },
         { label: 'The Baltimore Sun — Bryant–Powell Wedding (Oct. 20, 1985, p. 14G)', url: 'https://www.newspapers.com/image/377758480/' },
+        { label: 'FINRA BrokerCheck — Frederic Morse Bryant IV (CRD #1697941, Janney Montgomery Scott LLC Towson Registration)', url: 'https://files.brokercheck.finra.org/individual/individual_1697941.pdf' },
         { label: 'RCR Wealth Advisors / Janney Montgomery Scott — Leadership Team Profile', url: 'https://advisor.janney.com/rcrwealthadvisors/who-we-are/our-team/' },
         { label: 'Maryland Christmas Tree Association — 3 Blessings Christmas Tree Farm Directory', url: 'https://www.marylandchristmastrees.org/mcta-member-directory/3-blessings-christmas-tree-farm' },
         { label: 'University of Maryland Athletics — Rustin Bryant 2014 Lacrosse Roster Bio', url: 'https://umterps.com/sports/mens-lacrosse/roster/rustin-bryant/3104' },
@@ -229,10 +250,15 @@
       branch: 'bryant',
       generation: 2,
       status: 'strong-lead',
-      tagline: 'Towson HS ’51 & Washington and Lee ’55 alumnus, Johns Hopkins Fisher Center & Baltimore philanthropic benefactor',
+      tagline: 'Towson HS ’51, W&L ’55 alumnus, 34-year Alex. Brown & Sons registered representative & Baltimore philanthropist',
       summary:
         'The Camden schedule shows a seven-year-old son, Fred Jr., born in South Carolina, in the household of Fred and Inez Bryant. The 1950 Kingston Road return lists Frederic, age 17, with Frederic and Inez W. Bryant.',
       tidbits: [
+        {
+          title: '34-Year Registration at Alex. Brown & Sons (1960–1994, FINRA BrokerCheck)',
+          text: 'Public FINRA BrokerCheck records (CRD #33974, cover and PDF p. 5, explicitly naming "FREDERIC MORSE BRYANT III") record securities registration with historic Baltimore investment bank Alex. Brown & Sons Incorporated from July 21, 1960 to August 8, 1994 — distinct from son Frederic Morse Bryant IV’s FINRA record (CRD #1697941) and establishing a two-generation Alex. Brown & Sons tenure (regulatory registration history alone does not establish kinship or university degree).',
+          confidence: 'verified'
+        },
         {
           title: 'Camden, SC Origins to Kingston Rd., Towson (1940 & 1950 Censuses)',
           text: 'The two schedules give the family’s residences in 1940 and 1950. Neither establishes the date of the move.',
@@ -255,7 +281,7 @@
         }
       ],
       chartNotes:
-        'July 17, 1955 Baltimore Sun engagement notice verifies parents Frederic M. Bryant Jr. of Stoneleigh, Washington & Lee (Phi Gamma Delta), University of Maryland study, and betrothal to Mary Herring. His 1985 son’s wedding notices place them in Ruxton.',
+        'July 17, 1955 Baltimore Sun engagement notice verifies parents Frederic M. Bryant Jr. of Stoneleigh, Washington & Lee (Phi Gamma Delta), University of Maryland study, and betrothal to Mary Herring; 1985 son’s wedding notices place them in Ruxton; FINRA BrokerCheck CRD #33974 verifies Frederic Morse Bryant III’s 1960–1994 registration with Alex. Brown & Sons Incorporated (distinct from son IV’s CRD #1697941).',
       documents: [
         {
           file: 'sources/fred-bryant-iii-1955-sun-engagement.jpg',
@@ -273,6 +299,7 @@
       ],
       sources: [
         { label: 'The Baltimore Sun — Herring–Bryant Engagement (July 17, 1955, p. 106)', url: 'https://www.newspapers.com/image/374904576/' },
+        { label: 'FINRA BrokerCheck — Frederic Morse Bryant III (CRD #33974, Alex. Brown & Sons 1960–1994 Registration)', url: 'https://files.brokercheck.finra.org/individual/individual_33974.pdf' },
         { label: 'Washington and Lee University — Calyx Yearbooks (1952 p. 78, 1953 p. 73, 1954 p. 56 via Internet Archive)', url: 'https://archive.org/download/calyx1954wash/calyx1954wash.pdf#page=56' },
         { label: '1940 U.S. Census (Camden, Kershaw Co., SC) & 1950 U.S. Census (Kingston Rd., Towson, MD)', url: 'https://www.ancestry.com/' },
         { label: 'Washington and Lee University Donor Honor Roll (Class of 1955 / 1749 Circle & Doremus Society)', url: 'https://www.wlu.edu/' },
@@ -302,9 +329,9 @@
           confidence: 'strong-lead'
         },
         {
-          title: 'Woman’s College of UNC (UNCG ’55) Baltimore Alumni Chair',
-          text: 'After Towson High School (1951), headed south to her parents’ home state to attend Woman’s College of the University of North Carolina (Class of 1955) and chaired the UNCG Baltimore Area Alumni Chapter.',
-          confidence: 'strong-lead'
+          title: 'Woman’s College of UNC (UNCG ’55): Class of ’55 Vice-President, Phi Beta Kappa & Alumni Chair',
+          text: 'After Towson High School (1951), attended Woman’s College of the University of North Carolina (Class of 1955), where contemporary Pine Needles yearbooks document "Mary Herring" as sophomore Class of ’55 Vice-President (1953, leaf n118 — a sophomore class office, not a campus-wide presidency; also pictured in the p. 124 sophomore class group) and "Mary Myrtle Herring, Towson, Md." in the 1954 Juniors section (pp. 118–119, second in row one), matching her 1955 senior entry (p. 83) and July 17, 1955 Baltimore Sun Phi Beta Kappa engagement notice; later chaired the UNCG Baltimore Area Alumni Chapter.',
+          confidence: 'verified'
         },
         {
           title: 'Shared Philanthropy at Johns Hopkins & Washington and Lee',
@@ -318,7 +345,7 @@
         }
       ],
       chartNotes:
-        'July 17, 1955 Baltimore Sun engagement notice verifies Woman’s College of UNC (Phi Beta Kappa), parents Mr. & Mrs. Odie B. Herring of Towson, and betrothal to Frederic Morse Bryant 3d; 1955 Pine Needles (p. 83) corroborates her Woman’s College senior class.',
+        'July 17, 1955 Baltimore Sun engagement notice verifies Woman’s College of UNC (Phi Beta Kappa), parents Mr. & Mrs. Odie B. Herring of Towson, and betrothal to Frederic Morse Bryant 3d; 1953 Pine Needles (leaf n118 Class of ’55 Vice-President; p. 124 sophomore group), 1954 Pine Needles (pp. 118–119, "Mary Myrtle Herring, Towson, Md."), and 1955 Pine Needles (p. 83) corroborate her Woman’s College cohort and full middle name.',
       documents: [
         {
           file: 'sources/fred-bryant-iii-1955-sun-engagement.jpg',
@@ -335,6 +362,9 @@
       ],
       sources: [
         { label: 'The Baltimore Sun — Herring–Bryant Engagement (July 17, 1955, p. 106)', url: 'https://www.newspapers.com/image/374904576/' },
+        { label: 'Woman’s College of UNC — 1953 Pine Needles Yearbook (Class of ’55 Officers, Vice-President, leaf n118)', url: 'https://archive.org/details/pineneedlesseria1953nort/page/n118/mode/1up' },
+        { label: 'Woman’s College of UNC — 1953 Pine Needles Yearbook (Sophomore Class p. 124, leaf n127)', url: 'https://archive.org/details/pineneedlesseria1953nort/page/n127/mode/1up' },
+        { label: 'Woman’s College of UNC — 1954 Pine Needles Yearbook (Juniors pp. 118–119: Mary Myrtle Herring, Towson, Md.)', url: 'https://archive.org/details/pineneedlesseria1954nort/page/n121/mode/2up' },
         { label: 'Woman’s College of the University of North Carolina — 1955 Pine Needles Yearbook (p. 83 via Internet Archive)', url: 'https://archive.org/download/pineneedlesseria1955nort/pineneedlesseria1955nort.pdf#page=83' },
         { label: '1940 & 1950 U.S. Federal Censuses (Providence Rd. Box 26, Towson, MD)', url: 'https://www.ancestry.com/' },
         { label: 'UNC Greensboro (Woman’s College Class of 1955 Alumni Records)', url: 'https://www.uncg.edu/' },

@@ -2159,11 +2159,18 @@
           confidence: 'verified'
         },
         {
+          title: 'MSA Annual Reports (1995–98), U.S. Senate Judiciary Testimony & Olympic Bid',
+          text: 'Across the Maryland Stadium Authority’s 1995–98 Annual Reports (jointly signed in print with Executive Director Bruce H. Hoffman; reproduced letters do not establish individual authorship), he chronicled the Browns relocation, Memorial Stadium renovations, and the Sept. 6, 1998 opening of the Camden Yards NFL stadium (named 1996 Sportsman of the Year by the Sports Boosters of Maryland), stepping down as chairman in Jan. 1999 with formal farewell thanks in the 1999 MSA report (succeeded by John Brown III). On Nov. 29, 1995 (Congressional Record Daily Digest, pp. D1395–D1396), he testified before the Senate Judiciary Antitrust Subcommittee on franchise relocation alongside NFL Commissioner Paul Tagliabue; on June 15, 1999 (S. Hrg. 106-484, pp. 25–30, chaired by Sen. Arlen Specter), testifying as former MSA chair and Legg Mason Sports Industry Group managing director, he opposed S. 952 ("paraphrasing Tip O’Neill that, like politics, all sports is local"), detailed Baltimore’s lottery/admissions-tax stadium model, and accurately predicted Houston would secure an NFL expansion team ahead of Los Angeles. Salisbury State University also announced him to lecture Apr. 21, 1999 on "Is There an Olympics in Maryland’s Future?" (announcement only; delivery unverified here).',
+          confidence: 'verified'
+        },
+        {
           title: 'First $1B U.S. Franchise Sale, Olympic Bid & Dan Snyder Showdown',
           text: 'After launching Legg Mason’s Sports Investment Banking Group (1998) and spinning out Moag & Company (Dec. 2001), he advised Stephen Ross on acquiring the Miami Dolphins (first-ever $1B U.S. pro sports franchise sale), Mark Attanasio on buying the Milwaukee Brewers, the San Diego Padres sale, Atlanta Hawks & Thrashers, and the NBA’s $300M Charlotte Bobcats expansion fee. He chaired Baltimore’s 2012 Olympic Bid (merging it with Washington, D.C.’s bid) and drew national headlines in 2020–21 when Washington Football Team owner Dan Snyder subpoenaed him during the 40% minority-stake civil war — prompting Moag’s federal affidavit alleging "serious corporate irregularities" in the team’s 2019 books.',
           confidence: 'verified'
         }
       ],
+      chartNotes:
+        'Public official records include MSA Annual Reports (1995–99) and U.S. Senate Judiciary hearings (Nov. 29, 1995; June 15, 1999). Lead: the Nov. 15, 1995 Maryland Board of Public Works transcript (pp. 13–14) notes Comptroller Louis Goldstein citing an Oct. 27 Attorney General opinion written in response to a letter from MSA Chair John A. Moag Jr. (absent in Washington that morning); Moag’s underlying request letter has not been inspected.',
       documents: [
         doc('johnMoagJrTeamQuest1995'),
         doc('johnMoagJrBrownsProfile1995'),
@@ -2173,6 +2180,15 @@
       sources: [
         { label: 'The Baltimore Sun — "Heating Up Team Quest" (Apr. 25, 1995, p. 1C)', url: 'https://www.newspapers.com/image/373622135/' },
         { label: 'The Baltimore Sun — "Mover Moag comes out of hiding, with a team" (Nov. 7, 1995, p. 6A)', url: 'https://www.newspapers.com/image/172286558/' },
+        { label: 'Congressional Record Daily Digest — Senate Judiciary Relocation Hearing Witness (Nov. 29, 1995, pp. D1395–D1396)', url: 'https://www.govinfo.gov/content/pkg/CREC-1995-11-29/pdf/CREC-1995-11-29-dailydigest.pdf#page=2' },
+        { label: 'Maryland Board of Public Works Transcript — AG Opinion Reference (Nov. 15, 1995, pp. 13–14, Lead)', url: 'https://bpw.maryland.gov/MeetingDocsArchives/11-1995%20November%2015%20Transcript.pdf#page=13' },
+        { label: 'Maryland Stadium Authority — 1995 Annual Report (Transmittal Letter, p. 3)', url: 'https://mdstad.com/sites/default/files/2023-09/1995%20MSA%20Annual%20Report.pdf#page=2' },
+        { label: 'Maryland Stadium Authority — 1996 Annual Report (Letter & Honors, pp. 2–4)', url: 'https://mdstad.com/sites/default/files/2023-09/1996%20MSA%20Annual%20Report.pdf#page=2' },
+        { label: 'Maryland Stadium Authority — 1997 Annual Report (Transmittal Letter, p. 4)', url: 'https://mdstad.com/sites/default/files/2023-09/1997%20MSA%20Annual%20Report.pdf#page=4' },
+        { label: 'Maryland Stadium Authority — 1998 Annual Report (Transmittal Letter, p. 5)', url: 'https://mdstad.com/sites/default/files/2023-09/1998%20MSA%20Annual%20Report_0.pdf#page=3' },
+        { label: 'Maryland Stadium Authority — 1999 Annual Report (Farewell to Former Chair John A. Moag, p. 4)', url: 'https://mdstad.com/sites/default/files/2023-09/1999%20MSA%20Annual%20Report.pdf#page=3' },
+        { label: 'Salisbury State University — Announced Olympic Bid Lecture by John Moag (Mar. 31, 1999)', url: 'https://www.salisbury.edu/news/article/1999-3-31-Is-There-an-Olympics-In-Marylands-Future-Subject-of-April-21-Lecture-by-John-Moag' },
+        { label: 'U.S. Senate Judiciary Committee — S. Hrg. 106-484, Testimony of John Moag Jr. (June 15, 1999, pp. 25–30)', url: 'https://www.govinfo.gov/content/pkg/CHRG-106shrg63000/pdf/CHRG-106shrg63000.pdf#page=5' },
         { label: 'The Baltimore Sun — "Glendening reappointing Moag" (Feb. 20, 1998, p. 12D)', url: 'https://www.newspapers.com/image/172768645/' },
         { label: 'The Baltimore Sun — "Moag joining Legg Mason" (May 29, 1998, p. 1C)', url: 'https://www.newspapers.com/image/173569874/' },
         { label: 'Baltimore Magazine — "How The Deal Went Down" (Jan. 1996)', url: 'https://www.baltimoremagazine.com/' },
@@ -2236,8 +2252,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Deep Baltimore Civic & Maryvale Leadership',
-          text: 'Married Elizabeth Kilty "Liz" Macsherry Moag ’79 in November 1985 (first family to graduate three generations from Maryvale; lived in CT, VT, and Cleveland raising four children before returning to Baltimore in 2008). Served as Chair of the Maryvale Board of Trustees, Treasurer & Board of Governors of The Center Club, Board Member of Baltimore Homecoming, former Board Member of St. Ignatius Loyola Academy, Loyola’s Sellinger Leadership Council, and Leadership Maryland Class of 2010.',
+          title: 'Deep Baltimore Civic, Higher-Ed & Maryvale Leadership',
+          text: 'Married Elizabeth Kilty "Liz" Macsherry Moag ’79 in November 1985 (first family to graduate three generations from Maryvale; lived in CT, VT, and Cleveland raising four children before returning to Baltimore in 2008). Served as Chair of the Maryvale Board of Trustees, Treasurer & Board of Governors of The Center Club, Board Member of Baltimore Homecoming, former Board Member of St. Ignatius Loyola Academy, Loyola’s Sellinger Leadership Council, and Leadership Maryland Class of 2010. On Oct. 5, 2026, participated as Whiting-Turner COO on Goucher College’s NACCED conference panel "The Connected Campus."',
           confidence: 'verified'
         }
       ],
@@ -2250,6 +2266,7 @@
         { label: 'The Baltimore Sun — UPenn Lacrosse Hat Trick vs. Yale (Mar. 29, 1981, p. 22)', url: 'https://www.newspapers.com/image/377506087/' },
         { label: 'The Baltimore Sun — Moag–Macsherry Engagement (Sept. 8, 1985, p. 10H)', url: 'https://www.newspapers.com/image/377607553/' },
         { label: 'The Journal News (NY) — Whiting-Turner IBM Palisades Project (Aug. 9, 1986, p. A3)', url: 'https://www.newspapers.com/image/163288659/' },
+        { label: 'Goucher College — "The Connected Campus" NACCED Conference Panel (Oct. 5, 2026)', url: 'https://www.goucher.edu/news/nacced-conference-goucher-connected-campus' },
         { label: 'The Whiting-Turner Contracting Company — Leadership', url: 'https://www.whiting-turner.com/' },
         { label: 'GovCon Wire & ExecutiveBiz — Anthony G. Moag Executive Profile', url: 'https://www.govconwire.com/' },
         { label: 'Maryvale Preparatory School — Liz Macsherry Moag ’79 Profile', url: 'https://www.maryvale.com/' }
@@ -2317,8 +2334,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Under Armour to Maury, Donnelly & Parr',
-          text: 'Served as a strategic account/sales representative at Baltimore-based Under Armour before becoming a Client Executive at Maury, Donnelly & Parr, Inc. (National Trust Insurance Services); married Christie Test Moag.',
+          title: 'Under Armour to Maury, Donnelly & Parr / National Trust Insurance Services',
+          text: 'Served as a strategic account/sales representative at Baltimore-based Under Armour before becoming a Client Executive at Maury, Donnelly & Parr, Inc. (National Trust Insurance Services); married Christie Test Moag. Listed as a featured speaker for Missouri Main Street Connection’s June 4, 2025 program "Disaster Preparedness and Insurance for Main Street" (announced speaker listing; recording not in file).',
           confidence: 'verified'
         }
       ],
@@ -2331,6 +2348,7 @@
         { label: 'The Gettysburg Times — Mount St. Mary’s vs. Stony Brook (Mar. 24, 1995, p. B2)', url: 'https://www.newspapers.com/image/55663216/' },
         { label: 'The Baltimore Sun — Division I Lacrosse Preview (Feb. 23, 1996, p. 4D)', url: 'https://www.newspapers.com/image/171322938/' },
         { label: 'The Baltimore Sun — 4-Goal Game vs. Radford (Mar. 16, 1997, p. 12C)', url: 'https://www.newspapers.com/image/172828997/' },
+        { label: 'Missouri Main Street Connection — Disaster Preparedness & Insurance Workshop Speaker (June 4, 2025)', url: 'https://momainstreet.org/events/disaster-preparedness-and-insurance-for-main-street/' },
         { label: 'Maury, Donnelly & Parr — National Trust Insurance Services', url: 'https://www.mdpins.com/' },
         { label: 'Mount St. Mary’s University & Loyola Blakefield Publications', url: 'https://www.msmary.edu/' }
       ]
@@ -2388,7 +2406,7 @@
         'dna-france'
       ],
       chartNotes:
-        'The 1950 Chicago schedule, Apr. 1949 St. Norbert HS baseball report, Sept. 9, 1953 Cook County marriage index (license #2286697), Sept. 1969 Baltimore Sun Auto-Trans article, June 16, 2011 Sun death notice (Legacy.com), and June 20, 2011 feature obituary confirm Detroit birth, Chicago youth, CSX career, and June 14, 2011 passing at age 80. Request the signed 1953 Cook County marriage return for ceremony details.',
+        'The 1950 Chicago schedule, Apr. 1949 St. Norbert HS baseball report, Sept. 9, 1953 Cook County marriage index (license #2286697), Sept. 1969 Baltimore Sun Auto-Trans article, June 16, 2011 Sun death notice (Legacy.com), and June 20, 2011 feature obituary confirm Detroit birth, Chicago youth, CSX career, and June 14, 2011 passing at age 80. Lead: St. Norbert High School’s 1947 yearbook prints surname-only "Moag" in two group captions (p. 56 Knights of the Altar; p. 59 N Club) — identity unconfirmed without a given name. Request the signed 1953 Cook County marriage return for ceremony details.',
       documents: [
         doc('johnMoagSrBaseball1949'),
         doc('marieMoagCensus1950'),
@@ -2397,6 +2415,7 @@
         doc('johnMoagSrObit2011')
       ],
       sources: [
+        { label: 'Saint Norbert High School 1947 Yearbook — Knights of the Altar (p. 56) & N Club (p. 59, surname-only lead)', url: 'https://www.ancestry.com/imageviewer/collections/1265/images/sid_24424_1947_0060' },
         { label: 'Green Bay Press-Gazette — St. Norbert High Baseball Prospects (Apr. 16, 1949, p. 14)', url: 'https://www.newspapers.com/image/186306940/' },
         { label: '1950 U.S. Federal Census — 7926 Ingleside Ave., Chicago, IL', url: 'https://www.ancestry.com/' },
         { label: 'Cook County Marriage Index — John A. Moag & Joan C. Swanson, License #2286697 (Sept. 9, 1953)', url: 'https://www.ancestry.com/' },
@@ -2530,16 +2549,17 @@
         },
         {
           title: 'Alabama certificate pending inspection',
-          text: 'Index JDTM-3XS points to a possible death on September 3, 1937. Check the image for hospital, spouse, address, informant and disposition. A spouse entry alone cannot establish marriage order.',
+          text: 'FamilySearch index JDTM-3XS (cert #22354, Batch B01990-3) lists John A. Moag (age 37, salesman, married, res. Birmingham, d. 1937 Tuscaloosa, burial Detroit, parents Stewart Moag & Mary Clancy) with spouse Alice S. Moag — differing from Marie J. in 1930 and omitting middle name expansion as well as month/day in the displayed summary. Do not infer remarriage or equate Alice S. and Marie J. until the original certificate is inspected.',
           confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-munster', 'dna-ulster', 'dna-scotland', 'dna-wales', 'dna-munster'],
       chartNotes:
-        'Birth and Detroit family records (1900–1930 censuses, 1923 return #251023, 1919 VA Master Index) are on file. Death details are provisional pending review of Alabama certificate 22354.',
+        'Birth and Detroit family records (1900–1930 censuses, 1923 return #251023, 1919 VA Master Index) are on file. Death details and the competing spouse entry ("Alice S. Moag") are provisional pending inspection of Alabama certificate 22354. Unconfirmed Detroit Free Press namesake leads lacking middle initial or address: Dec. 7, 1924 (p. 80 — "Jack Moag" first of four on the dance committee for Epsilon Alpha Chapter of Pi Psi’s ball at the Book-Cadillac Hotel) and Sept. 14, 1928 (p. 17 — 7:50 p.m. slot for "Jack Moag" on Detroit radio station WAFD 1300 Kc.).',
       nextLookups: [
-        '[FSC/Affiliate Lookup] View scanned Sept. 3, 1937 Alabama Certificate of Death (FHL Film 1908557, DGS 004198745, Image 2762, Cert #22354, ARK https://www.familysearch.org/ark:/61903/1:1:JDTM-3XS) for cause of death, hospital, informant, and Alice S. Moag details.',
-        'Obtain the original VA Master Index card (NARA RG 15, NAID 76193916, Military Date Mar. 10, 1919) for unit and service dates.'
+        '[FSC/Affiliate Lookup] View scanned Sept. 3, 1937 Alabama Certificate of Death (FHL Film 1908557, DGS 004198745, Image 2762, Cert #22354, ARK https://www.familysearch.org/ark:/61903/1:1:JDTM-3XS) for exact date, cause of death, hospital, informant, and Alice S. Moag details.',
+        'Obtain the original VA Master Index card (NARA RG 15, NAID 76193916, Military Date Mar. 10, 1919) for unit and service dates.',
+        'Check 1924 Pi Psi / Book-Cadillac society notes and 1928 WAFD radio logs to test whether those Detroit "Jack Moag" leads refer to John Andrew Moag.'
       ],
       documents: [
         doc('johnMoagBirth1900'),
@@ -2558,11 +2578,13 @@
         { label: '1900 U.S. Federal Census — Stuart, Mary & Infant John Moag (Detroit, Archive.org)', url: 'https://archive.org/download/12thcensusofpopu751unit/page/n359.jpg' },
         { label: '1920 U.S. Federal Census — Stewart & Mary Moag Household with Jack (Detroit, Archive.org)', url: 'https://archive.org/download/14thcensusofpopu805unit/page/n69.jpg' },
         { label: 'Michigan Marriage Return #251023 — Jack A. Moog [Moag] & Beatrice A. Flemming (July 10, 1923)', url: 'https://www.ancestry.com/imageviewer/collections/9093/images/41326_342238-00201' },
+        { label: 'Detroit Free Press — Pi Psi Dance Committee ("Jack Moag", Dec. 7, 1924, p. 80, Unconfirmed Lead)', url: 'https://www.newspapers.com/image/97563526/' },
+        { label: 'Detroit Free Press — WAFD Radio Schedule ("Jack Moag", Sept. 14, 1928, p. 17, Unconfirmed Lead)', url: 'https://www.newspapers.com/image/97630733/' },
         { label: 'U.S. Veterans Administration Master Index — John Andrew / Jack Andrew Moag (Mar. 10, 1919, NARA RG 15)', url: 'https://www.familysearch.org/' },
         { label: 'Detroit Free Press — Father Stewart Moag Death Notice (Sept. 13, 1926, p. 20)', url: 'https://www.newspapers.com/image/97459759/?article=92964648-280d-4e33-96bd-27e95f512d3e' },
         { label: 'The Detroit News — Dearborn K. of C. Portrait Photo of Jack Moag (Feb. 8, 1931, p. 48)', url: 'https://www.newspapers.com/image/1379047640/' },
         { label: 'Detroit Free Press — Mother Mary Ann Moag Obituary (Sept. 13, 1954, p. 32)', url: 'https://www.newspapers.com/image/98298987/?article=d8fc0b83-ad33-4dad-bad6-b31b6f39aa3c' },
-        { label: 'Alabama Deaths, 1908–1974 — John Andrew Moag, Cert #22354 (FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/1:1:JDTM-3XS' }
+        { label: 'Alabama Deaths, 1908–1974 — John A. Moag, Cert #22354 (FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/1:1:JDTM-3XS' }
       ]
     },
     {
@@ -2701,6 +2723,11 @@
           confidence: 'strong-lead'
         },
         {
+          title: '1968 Rockford Probate Petition for Amalia M. Olsen',
+          text: 'The Rockford Register-Republic (June 15, 1968, p. 2, Probate Division) reported a petition to probate the will of Amalia M. Olsen (1114 Benton St., Rockford, IL; $500 personal / $9,000 real estate), listing "Marie Moag, Isabelle Christensen, Joseph G. Weber and Elizabeth Weber" among the beneficiaries alongside Dorothy Donovan, Edith Myers, Angela Schmidt, and Robert L. Weber — matching the Weber sibling group (compare aunt Amelia Olson named in grandmother Mary Sturzel Bies’s 1929 obituary; newspaper petition notice only, without will text, stated kinship, or distributions).',
+          confidence: 'verified'
+        },
+        {
           title: 'Long Life to Age 94 & Honored in Her Granddaughter’s Name',
           text: 'Outlived Jack by 57 years, dying Sept. 29, 1994 in Evanston, Illinois with burial at All Saints Catholic Cemetery, Des Plaines. Son Prof. Joseph Stewart Moag named his daughter Alicia Marie Moag-Stahlberg in her honor.',
           confidence: 'strong-lead'
@@ -2708,7 +2735,7 @@
       ],
       dnaLinks: ['journey-saarland', 'dna-nw-germany', 'dna-belgium', 'dna-france'],
       chartNotes:
-        'All dates and residences verified across 1900, 1910, 1920, 1930, 1940, and 1950 U.S. Censuses, 1962 Harvey Tribune, and Sept. 29, 1994 Evanston death / All Saints Cemetery burial records.',
+        'All dates and residences verified across 1900, 1910, 1920, 1930, 1940, and 1950 U.S. Censuses, 1962 Harvey Tribune, June 15, 1968 Rockford probate petition notice, and Sept. 29, 1994 Evanston death / All Saints Cemetery burial records.',
       documents: [
         doc('josephWeberCensus1900'),
         doc('josephWeberCensus1910'),
@@ -2720,6 +2747,7 @@
       ],
       sources: [
         { label: '1910 U.S. Federal Census — Joseph B., Ida & Marie J. Weber (2916 Burling St.)', url: 'https://www.ancestry.com/imageviewer/collections/7884/images/31111_4328163-00985' },
+        { label: 'Rockford Register-Republic — Amalia M. Olsen Probate Petition (June 15, 1968, p. 2)', url: 'https://www.newspapers.com/image/1286560395/' },
         { label: 'Chicago Tribune — Marie W. Moag Death Notice (Oct. 2, 1994, Sec. 2, p. 7)', url: 'https://www.newspapers.com/image/167146695/' },
         { label: '1900, 1920, 1930, 1940 & 1950 U.S. Federal Censuses (Chicago & Detroit)', url: 'https://www.ancestry.com/' },
         { label: 'All Saints Catholic Cemetery Burial Record (Des Plaines, IL, Sept. 29, 1994)', url: 'https://www.ancestry.com/' },
