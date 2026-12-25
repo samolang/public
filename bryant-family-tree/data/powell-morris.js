@@ -3169,8 +3169,13 @@
         'Born September 4, 1865 in Omaha to Capt. Charles B. Rustin and Mary Elizabeth Wilkins; elder brother of Dr. Frederick Rustin. Graduated from Phillips Academy, Andover (1883) and Yale Sheffield Scientific School (1886). Electrified Portland, Oregon’s streetcar system (3 to 50 miles) before achieving international fame directing the electrical illumination of the 1898–99 Omaha expositions, the 1901 Pan-American Exposition in Buffalo, and the 1904 St. Louis World’s Fair (300,000 white bulbs, 80,000 colored bulbs, 80,000 arc lamps). Married Lola Goodwin in 1894; died of consumption on February 27, 1906 at his home at Florence near Omaha.',
       tidbits: [
         {
-          title: 'Three World’s Fairs (1898, 1901, 1904) — Verified in 1901 & 1906 Omaha World-Herald',
-          text: 'Both the Nov. 9, 1901 front-page feature ("Rustin’s Next Exposition; Night Turned Into Day") and his full Feb. 28, 1906 portrait obituary document his electrical leadership across Omaha (1898–99), Buffalo (1901), and the 1904 St. Louis World’s Fair—designing 300,000 white bulbs, 80,000 colored lights, 80,000 arc lamps, 150,000 Pike lights, and 30,000 Philippine reservation lights.',
+          title: 'In His Own Print: Buffalo 1901 Essay ("The Exposition Illuminated") & Sept. 7 Rebuttal Letter',
+          text: 'Two newly audited contemporary publications preserve Henry Rustin’s own published voice at the 1901 Pan-American Exposition: (1) his signed essay "The Exposition Illuminated" in David Gray’s Art Hand-Book (pp. 23–24, distinct from the editor’s bracketed preface), explaining low-mounted ornamental clusters eliminating shadows, the gradual crescendo to the Electric Tower (visible 20+ miles), his exposition-first reduction to 8-candle-power incandescent lamps to eliminate arc-light glare, and full-current rheostat dimming from zero to full brightness; and (2) his Sept. 7, 1901 letter in Electrical World and Engineer (pp. 385–386, signed "Buffalo, N. Y. / Henry Rustin"), rebuking the Aug. 24 underwriters’ hazard report (p. 298) as "manifestly unfair" and rooted in a dispute between the National and Buffalo Boards of Underwriters (preserved without resolving the merits).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Three World’s Fairs (1898, 1901, 1904) — AIEE Rosters, Official Guides & Press Coverage',
+          text: 'Contemporary institutional and exposition sources independently lock his career arc: elected an AIEE Associate on Oct. 24, 1900 while Chief of Buffalo’s Mechanical & Electrical Bureau (Vol. XVII pp. 787, 805; Official Catalogue p. 7 separates him from Chief Engineer S. J. Fields and Electrical Exhibits Supt. G. F. Sever); recipient of North Bay electric fountain plans with consulting engineer Luther Stieringer (EWE Feb. 9, 1901 pp. 242–243); honored with a fireworks likeness on Electrical Day (EWE Aug. 31, 1901 p. 341, alongside a two-hour cable outage unrelated to the Aug. 24 claim); listed at the St. Louis World’s Fair in AIEE Vol. XVIII (1902 p. 1026) and as "Chief Electrical and Mechanical Engineer of World’s Fair, St. Louis, Mo." in AIEE Vol. XX (1904 p. 390); credited by St. Louis’s 1904 Authentic Guide (pp. 44, 46 & Varied Industries night frontispiece; publisher claims 200,000+ lamps & 20,000 cascade globes); profiled in the Nov. 9, 1901 Omaha World-Herald; and recorded on AIEE’s 1906 death roll (Vol. XXV p. 939) alongside his Feb. 28, 1906 portrait obituary.',
           confidence: 'verified'
         },
         {
@@ -3209,6 +3214,23 @@
           notes: 'The mother is entered as Sarah, 79. Confirm her maiden name independently.'
         },
         {
+          file: 'sources/henry-b-rustin-1901-exposition-illuminated.pdf',
+          title: 'Henry Rustin, "The Exposition Illuminated" — 1901 Pan-American Exposition Art Hand-Book (pp. 23–24)',
+          year: 1901,
+          type: 'vital',
+          citation: 'David Gray, Art Hand-Book: Official Handbook of Architecture and Sculpture and Art Catalogue to the Pan-American Exposition (Buffalo, 1901), title, concession & pp. 23–24 (Library of Congress / Internet Archive)',
+          notes: 'Complete printed essay credited to Henry Rustin, Chief of Mechanical and Electrical Bureau (separating the opening bracketed Editor’s note), detailing low ornamental lamp clusters, 8-candle-power incandescent diffusion, Electric Tower crescendo, and rheostat dimming.'
+        },
+        {
+          file: 'sources/henry-b-rustin-1901-ewe-hazard-letter.jpg',
+          thumb: 'sources/thumbs/henry-b-rustin-1901-ewe-hazard-letter.jpg',
+          title: 'Henry Rustin Letter: "The Pan-American Electrical Hazard" — Sept. 7, 1901 Electrical World & Engineer (p. 386)',
+          year: 1901,
+          type: 'newspaper',
+          citation: 'Electrical World and Engineer, Vol. XXXVIII, No. 10, Sept. 7, 1901, pp. 385–386 (shown: p. 386 closing & printed signature, Internet Archive)',
+          notes: 'Henry Rustin’s printed rebuttal ("Buffalo, N. Y. / Henry Rustin") protesting the Aug. 24, 1901 underwriters’ hazard report (p. 298) as "manifestly unfair" and alleging a quarrel between the National and Buffalo Boards of Underwriters (no autograph; underlying dispute left unresolved).'
+        },
+        {
           file: 'sources/henry-b-rustin-1901-omaha-worldsfair.jpg',
           thumb: 'sources/thumbs/henry-b-rustin-1901-omaha-worldsfair.jpg',
           title: '"Rustin’s Next Exposition; Night Turned Into Day" — Nov. 9, 1901 Evening World-Herald',
@@ -3216,6 +3238,22 @@
           type: 'newspaper',
           citation: 'Evening World-Herald (Omaha), Saturday, November 9, 1901, p. 1 (Newspapers.com)',
           notes: 'Front-page interview with Henry B. Rustin on dismantling Buffalo’s Pan-American electrical plant and taking full charge of electricity and illumination for the St. Louis World’s Fair.'
+        },
+        {
+          file: 'sources/henry-b-rustin-1904-st-louis-guide.pdf',
+          title: 'St. Louis World’s Fair Illumination Credit & Varied Industries Night View — 1904 Authentic Guide (pp. 44, 46)',
+          year: 1904,
+          type: 'vital',
+          citation: 'The Official Guide Company, World’s Fair Authentic Guide to St. Louis and the Louisiana Purchase Exposition (1904), frontispiece, title & pp. 44, 46 (Internet Archive)',
+          notes: 'Credits installation of the Exposition’s electrical illumination to "Henry Rustin, late chief engineer of the Mechanical and Electrical Department of the Division of Works," with publisher claims of 200,000+ lamps, 20,000 cascade color globes, rheostat control, and night frontispiece of Varied Industries Building.'
+        },
+        {
+          file: 'sources/henry-b-rustin-1904-aiee-st-louis.pdf',
+          title: 'AIEE Roster Naming Henry Rustin Chief Electrical & Mechanical Engineer, St. Louis — Vol. XX (1904, p. 390)',
+          year: 1904,
+          type: 'vital',
+          citation: 'Transactions of the American Institute of Electrical Engineers, Vol. XX (July–Dec. 1902, published 1904), title & Associates list p. 390 (Internet Archive)',
+          notes: 'Professional roster entry: "Rustin, Henry, Chief Electrical and Mechanical Engineer of World’s Fair, St. Louis, Mo. Oct. 24, 1900" (date is his AIEE Associate election date per Vol. XVII p. 787, not his St. Louis appointment date).'
         },
         {
           file: 'sources/henry-b-rustin-1906-omaha-obit.jpg',
@@ -3237,8 +3275,24 @@
         }
       ],
       chartNotes:
-        'Collateral great-great-uncle: elder brother of Dr. Frederick Rustin (child of Charles Bradley Rustin & Mary Elizabeth Wilkins), NOT a direct ancestor.',
+        'Collateral great-great-uncle: elder brother of Dr. Frederick Rustin (child of Charles Bradley Rustin & Mary Elizabeth Wilkins), NOT a direct ancestor. His 1901 Art Hand-Book essay and Sept. 7 Electrical World and Engineer letter are verified printed writings (no autograph recovered). Note AIEE Vol. XX p. 390 date "Oct. 24, 1900" is his AIEE election date (not St. Louis hiring date), and Feb. 9, 1901 North Bay fountain plans identify him as recipient alongside consulting engineer Luther Stieringer without proving authorship or completion.',
+      nextLookups: [
+        'Locate the Jan. 1901 Pan-American Magazine electrical articles by Henry Rustin and G. F. Sever noticed in Electrical World and Engineer (Feb. 16, 1901 p. 295).',
+        'Request Henry Rustin’s Oct. 24, 1900 AIEE Associate membership application/references and inspect Buffalo Dept. of Works correspondence and St. Louis Exposition payrolls for exact appointment dates.'
+      ],
       sources: [
+        { label: 'Transactions of the AIEE Vol. XVII (1901, pp. 787, 805 — Elected Associate Oct. 24, 1900, Internet Archive)', url: 'https://archive.org/download/transactionsame62unkngoog/transactionsame62unkngoog.pdf#page=802' },
+        { label: 'Pan-American Exposition Official Catalogue & Guide Book (1901, p. 7 — Dept. of Works Roster, Internet Archive)', url: 'https://archive.org/download/officialcatalog00panaa/officialcatalog00panaa.pdf#page=9' },
+        { label: 'Henry Rustin, "The Exposition Illuminated" — 1901 Pan-American Art Hand-Book (pp. 23–24, Internet Archive)', url: 'https://archive.org/download/arthandbooksculp00gray/arthandbooksculp00gray.pdf#page=29' },
+        { label: 'Electrical World & Engineer — O. E. Dunlap, North Bay Fountain Plans Sent to Rustin (Feb. 9, 1901, pp. 242–243, Internet Archive)', url: 'https://archive.org/download/sim_electrical-world_1901-02-09_37_6/sim_electrical-world_1901-02-09_37_6.pdf#page=22' },
+        { label: 'Electrical World & Engineer — Notice of Jan. Pan-American Magazine Articles (Feb. 16, 1901, p. 295, Internet Archive)', url: 'https://archive.org/download/sim_electrical-world_1901-02-16_37_7/sim_electrical-world_1901-02-16_37_7.pdf#page=35' },
+        { label: 'Electrical World & Engineer — "The Electrical Hazard at the Pan-American" Context (Aug. 24, 1901, p. 298, Internet Archive)', url: 'https://archive.org/download/sim_electrical-world_1901-08-24_38_8/sim_electrical-world_1901-08-24_38_8.pdf#page=18' },
+        { label: 'Electrical World & Engineer — Electrical Day Fireworks Depicting Rustin (Aug. 31, 1901, p. 341, Internet Archive)', url: 'https://archive.org/download/sim_electrical-world_1901-08-31_38_9/sim_electrical-world_1901-08-31_38_9.pdf#page=23' },
+        { label: 'Electrical World & Engineer — Henry Rustin Letter: "The Pan-American Electrical Hazard" (Sept. 7, 1901, pp. 385–386, Internet Archive)', url: 'https://archive.org/download/sim_electrical-world_1901-09-07_38_10/sim_electrical-world_1901-09-07_38_10.pdf#page=23' },
+        { label: 'Transactions of the AIEE Vol. XVIII (1902, p. 1026 — St. Louis World’s Fair Directory, Internet Archive)', url: 'https://archive.org/download/transactions34unkngoog/transactions34unkngoog.pdf#page=1051' },
+        { label: 'World’s Fair Authentic Guide (St. Louis, 1904, pp. 44, 46 & Varied Industries Night Frontispiece, Internet Archive)', url: 'https://archive.org/download/worldsfairauthen00offi/worldsfairauthen00offi.pdf#page=50' },
+        { label: 'Transactions of the AIEE Vol. XX (1904, p. 390 — Chief Electrical & Mechanical Engineer, St. Louis, Internet Archive)', url: 'https://archive.org/download/transactions-american-institute-of-electrical-engineers_july-1-december-31-1902_20/transactions-american-institute-of-electrical-engineers_july-1-december-31-1902_20.pdf#page=404' },
+        { label: 'Transactions of the AIEE Vol. XXV (1906/07, p. 939 — Annual Report Deaths, Associates, Internet Archive)', url: 'https://archive.org/download/transactions56unkngoog/transactions56unkngoog.pdf#page=934' },
         { label: 'Henry Rustin, "Machinery and Electricity" in John A. Wakefield’s 1903 Omaha Exposition History (UNL Transcription)', url: 'https://trans-mississippi.unl.edu/texts/view/transmiss.book.wakefield.1903.html' },
         { label: 'Evening World-Herald — St. Louis World’s Fair Feature (Nov. 9, 1901, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/859691343/' },
         { label: 'Morning World-Herald — Henry B. Rustin Portrait Obituary (Feb. 28, 1906, p. 5 via Newspapers.com)', url: 'https://www.newspapers.com/image/860061541/' },
@@ -3659,8 +3713,9 @@
           notes: 'Confirms Mar. 16, 1902 death at Lowndesboro, 1817 Oglethorpe Co. GA birth, 1819 arrival in Alabama, widow, five sons & two daughters (incl. Gaston Powell & Mrs. Arthur Tyson of Montgomery), and Methodist funeral.'
         }
       ],
-      chartNotes: 'Slaughter Cowling’s July 23, 1837 will (Lowndes Will Book pp. 63–65) proves maternal parentage to Martha U. Powell (upgraded to verified parent), while paternal parentage to Seymour Powell Jr. remains candidate-parent pending Lowndes estate distribution naming Seymour H. as son of Seymour Powell dec’d. Note 1850 Lowndes census sheet 167A lists Seymour H. at age 31 (vs. 33 for Jan. 1817) in brother Wm. F. Powell’s household with "Martha A." (50), whereas 1860 p. 503 lists S. H. Powell (43, GA) near a separate 65-yr-old Georgia-born "M. U. Powell." Candidate 1866 Alabama State Census lead (NOT attached as scan): Lowndes Co. Schedule 3 p. 63 (T15 R14, Tracking Your Roots DSC01203) and Schedule 1 p. 27 (DSC01237, between E. Alexander and Rug[e]ly) list a 7-person white household (4 males, 3 females; male 40–50, female 30–40 matching Seymour & Josephine) whose first initial resembles S but is web-indexed "L. H. Powell" — check T15 R14 tax/land registers before confirming identity. NARA 1900 Alabama Soundex (T1030 r.125 P400, image 3869, ED 90 sheet 15 line 26) indexes S. H. (Jan. 1817, GA) with Josephine, William, and Kate (reference index only, not an independent birth record). Published July 1976 Oakview Cemetery survey (p. 4, transcription only) records Oglethorpe Co., GA Jan. 20, 1817 – Mar. 16, 1902 and Aug. 24, 1852 Hayneville marriage to Josephine J. Rice (noting nearby "Mrs. Martha U. Powell, d. Dec. 10, 1865, age 21" is a younger woman — do NOT conflate with elder Martha Ursula Cowling).',
+      chartNotes: 'Slaughter Cowling’s July 23, 1837 will (Lowndes Will Book pp. 63–65) proves maternal parentage to Martha U. Powell (upgraded to verified parent), while paternal parentage to Seymour Powell Jr. remains candidate-parent pending Lowndes estate distribution naming Seymour H. as son of Seymour Powell dec’d. Note 1850 Lowndes census sheet 167A lists Seymour H. at age 31 (vs. 33 for Jan. 1817) in brother Wm. F. Powell’s household with "Martha A." (50), whereas 1860 p. 503 lists S. H. Powell (43, GA) near a separate 65-yr-old Georgia-born "M. U. Powell." A Mar. 17, 1881 Hayneville Citizen-Examiner (p. 1; repeated Mar. 24 — count once) commissioner’s notice in M. E. Russell as guardian v. "S. H., J. W. Powell, et al." sets a Mar. 24, 1881 probate sale of "the house and lot known as the Mrs. M. U. Powell residence in Lowndesboro" (five commissioners Shemei Gresham through W. R. Polley; initials alone neither prove kinship nor confirm sale completion). Candidate 1866 Alabama State Census lead (NOT attached as scan): Lowndes Co. Schedule 3 p. 63 (T15 R14, Tracking Your Roots DSC01203) and Schedule 1 p. 27 (DSC01237, between E. Alexander and Rug[e]ly) list a 7-person white household (4 males, 3 females; male 40–50, female 30–40 matching Seymour & Josephine) whose first initial resembles S but is web-indexed "L. H. Powell" — check T15 R14 tax/land registers before confirming identity. NARA 1900 Alabama Soundex (T1030 r.125 P400, image 3869, ED 90 sheet 15 line 26) indexes S. H. (Jan. 1817, GA) with Josephine, William, and Kate (reference index only, not an independent birth record). Published July 1976 Oakview Cemetery survey (p. 4, transcription only) records Oglethorpe Co., GA Jan. 20, 1817 – Mar. 16, 1902 and Aug. 24, 1852 Hayneville marriage to Josephine J. Rice (noting nearby "Mrs. Martha U. Powell, d. Dec. 10, 1865, age 21" is a younger woman — do NOT conflate with elder Martha Ursula Cowling).',
       nextLookups: [
+        'Inspect Lowndes County partition proceedings (M. E. Russell, guardian v. S. H., J. W. Powell, et al., Mar. 1881), commissioners’ return, and Lowndesboro deed for the "Mrs. M. U. Powell residence" alongside John W. Powell’s Jan. 2, 1866 administration petition.',
         'Inspect Lowndes County Orphans’ Court minutes (Mar. 29 & May 1850 settlement docket) for Seymour H. Powell’s signed guardianship account/vouchers, T15 R14 1866 tax rolls to test "L. H. vs. S. H. Powell", and NARA M1900 roll 25 vols. 196–199 (Montgomery Freedmen’s Bureau contracts) if Lowndesboro township appears.'
       ],
       sources: [
@@ -3672,6 +3727,7 @@
         { label: '1866 Alabama State Census Leads — Lowndes Co. Sched. 3 p. 63 & Sched. 1 p. 27 (L. H. / S. H. Powell, Tracking Your Roots)', url: 'https://www.trackingyourroots.com/images/1866Lowndes/DSC01203.JPG' },
         { label: 'Alabama 1867 Voter Registration — Lowndes Co. Vol. 1, p. 44 (S. H. Powell, ADAH)', url: 'https://digital.archives.alabama.gov/iiif/2/voter1867:3717/full/full/0/default.jpg' },
         { label: '1880 U.S. Federal Census — Lowndesboro, AL ED 111, p. 6 (Internet Archive)', url: 'https://archive.org/download/10thcensus0020unit/page/n820.jpg' },
+        { label: 'The Citizen-Examiner (Hayneville) — Commissioner’s Sale of Mrs. M. U. Powell Residence (M. E. Russell v. S. H., J. W. Powell et al., Mar. 17, 1881, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/272940110/' },
         { label: 'The Citizen-Examiner (Hayneville) — S. H. Powell Gin Fire (Nov. 21, 1883, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/272948360/' },
         { label: '1900 Alabama Soundex Card — S. H. Powell (NARA T1030 r.125 P400, image 3869, Internet Archive)', url: 'https://archive.org/download/soundex1900al125/soundex1900al125.pdf#page=3869' },
         { label: '1850 & 1860 Lowndes County, AL Censuses (Sheet 167A, Sheet 503 & 1860 Schedule 2, Internet Archive)', url: 'https://archive.org/download/7thcensus0007unit/7thcensus0007unit.pdf#page=579' },
@@ -3909,7 +3965,8 @@
         { label: '1870 U.S. Federal Census — Lowndesboro, AL Beat 2, Sheet 34 (James K. & Mary B. Whitman, Internet Archive)', url: 'https://archive.org/download/populationschedu0025unit/populationschedu0025unit.pdf#page=125' },
         { label: 'The Montgomery Advertiser — J. Beasley Mortgage Sale on James K. & Mary B. Whitman Deed (Dec. 31, 1870, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/355642301/' },
         { label: 'ADAH Watts Files — Cecil D. Whitman Letter to Gov. Watts (Feb. 11, 1864, Collateral Lead, ADAH 45843)', url: 'https://digital.archives.alabama.gov/digital/collection/cwrg/id/45843' },
-        { label: 'Charles H. Farnam, History of the Descendants of John Whitman (1889, pp. 940–941 entries 14104–14125, Internet Archive)', url: 'https://archive.org/download/historyofdescenda00farn/historyofdescenda00farn.pdf#page=958' },
+        { label: 'Charles H. Farnam, History of the Descendants of John Whitman (1889, pp. 923–929 entry 13904 & H. T. Carr Letters; pp. 940–941 entries 14104–14125, Internet Archive)', url: 'https://archive.org/download/historyofdescenda00farn/historyofdescenda00farn.pdf#page=958' },
+        { label: 'Harrison Thomas Carr to Charles H. Farnam (Apr. 26–27, 1886, Farnam pp. 923–929, Entry 13904 Lists James Kast Tenth, Internet Archive)', url: 'https://archive.org/details/historyofdescenda00farn/page/n941/mode/1up' },
         { label: 'Lowndes County Historical Society IX:3 — Oakview Cemetery Survey (July 1976, p. 10, ADAH)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38904' },
         { label: 'Lowndes County, AL Probate Vouchers — Caroline M. Powell / Whitman & Tatum (1846–47, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/007736899_02879' },
         { label: 'Namesake Warning — 1843 Estate of James Powell (Misfiled under Seymour Powell Tab, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/007736899_03118' },
@@ -3920,7 +3977,7 @@
         'Inspect NARA Atlanta RG 21 Montgomery bankruptcy case 693 (James K. Whitman, Lowndes, Apr. 25, 1868 — separate from Cecil D. Whitman case 798 on May 18, 1868; check petition signature & age to distinguish elder James from son James K. Jr.).',
         'Pull Lowndes County Mortgage Book C pp. 257–258 (1866? joint deed by James K. & Mary B. Whitman to J. Beasley), Lowndes Circuit Court Mar. 1854 original note in Duramus v. Harrison & Whitman, William Gordon Dec. 1851 estate bond/vouchers, 1867 Voter Oath Book B pp. 180 & 187, and James K. Whitman’s Lowndes probate distribution.'
       ],
-      chartNotes: 'The 1850 (sheet 123B), 1855 (p. 45), and 1870 (Beat 2 sheet 34: James K. 56 VA, Mary B. 51 SC, William 18, Harrison 16, Mary 11, Halifax 9) censuses plus two ADAH autographs (Aug. 8, 1864 bond & Aug. 4, 1865 Beat 2 JP oath) anchor his Lowndesboro life (note 1854 Supreme Court case 4111 / 26 Ala. 326 copies the Feb. 1, 1852 $1,500 note in a clerk’s hand — NOT autograph — and reversed/remanded with unknown final collection). NARA Atlanta RG 21 lists Montgomery bankruptcy case 693 "WHITMAN, JAMES K., Lowndes, 4/25/1868" separately from case 798 Cecil D. Whitman (5/18/1868; May 31, 1868 Advertiser warrant belongs to Cecil D., NOT James K.) — younger son James K. Jr. (b. Sept. 1847) remains a possible namesake until the petition is inspected. Leads not copied as scans: 1867 Lowndes Precinct 2 voter register Vol. 1 p. 50 clerk entry no. 1360 "[J./F.] K. Whitman"; Feb. 11, 1864 Cecil D. Whitman collateral letter (ADAH 45843); Farnam 1889 pp. 940–941 (secondary; "Mary Irvin"); July 1976 Oakview Cemetery survey p. 10 (transcription only). Namesake caution: 1843 Lowndes probate accounts (frames 3118–3121) belong to decedent James Powell, NOT Seymour Powell; ADAH case 2692 constable Walter C. Whitman is a different man.',
+      chartNotes: 'The 1850 (sheet 123B), 1855 (p. 45), and 1870 (Beat 2 sheet 34: James K. 56 VA, Mary B. 51 SC, William 18, Harrison 16, Mary 11, Halifax 9) censuses plus two ADAH autographs (Aug. 8, 1864 bond & Aug. 4, 1865 Beat 2 JP oath) anchor his Lowndesboro life (note 1854 Supreme Court case 4111 / 26 Ala. 326 copies the Feb. 1, 1852 $1,500 note in a clerk’s hand — NOT autograph — and reversed/remanded with unknown final collection). NARA Atlanta RG 21 lists Montgomery bankruptcy case 693 "WHITMAN, JAMES K., Lowndes, 4/25/1868" separately from case 798 Cecil D. Whitman (5/18/1868; May 31, 1868 Advertiser warrant belongs to Cecil D., NOT James K.) — younger son James K. Jr. (b. Sept. 1847) remains a possible namesake until the petition is inspected. Leads not copied as scans: 1867 Lowndes Precinct 2 voter register Vol. 1 p. 50 clerk entry no. 1360 "[J./F.] K. Whitman"; Feb. 11, 1864 Cecil D. Whitman collateral letter (ADAH 45843); Farnam 1889 pp. 923–929 (entry 13904 listing James Kast tenth, preceding nephew Harrison T. Carr’s Apr. 26, 1886 recollections of Halifax/Huntsville — editorial linkage still conflicts with 1880 Henniker history) & pp. 940–941 (secondary; "Mary Irvin"); July 1976 Oakview Cemetery survey p. 10 (transcription only). Namesake caution: 1843 Lowndes probate accounts (frames 3118–3121) belong to decedent James Powell, NOT Seymour Powell; ADAH case 2692 constable Walter C. Whitman is a different man.',
     },
 
     {
@@ -4478,6 +4535,16 @@
         'Virginia-born Methodist Protestant clergyman (correcting the earlier Baptist label!) documented in the 1840 Lowndes County census, 1841–43 Lowndes County Chronicle extracts ("Methodist-Protestant church"), and the Sept. 17, 1850 Lowndes District census (sheet 104, family 16: William Rice, 63, "M P Clergyman", Virginia, with Georgia-born Charlotte, 57, Wesley P., 22, Rebecca C., 19, and Josephine J., 17). Named with first wife Charlotte Huddleston in Josephine Judson (Rice) Powell’s 1909 Alabama Christian Advocate obituary abstract; by June 1860 a matching Virginia-born Wm. Rice (73) appears in Escambia County, Florida with second wife Elizabeth (25, GA) near W. P. Rice.',
       tidbits: [
         {
+          title: '1831–34 Alabama Methodist Protestant Conferences Alongside Seymour Powell (Big Swamp & Cedar Creek)',
+          text: 'Contemporary Baltimore issues of Mutual Rights and Methodist Protestant prove his early Alabama ministry two decades before daughter Josephine married Seymour H. Powell: (1) Dec. 16, 1831 (pp. 397–398, Sept. 15, 1831 conference at Lebanon, Big Swamp Circuit, Seymour Powell Secretary) lists Wm. Rice as Big Swamp Deacon, elected to elders’ orders, co-manager of the presidential election, and placed with John Crumpton in charge of Big Swamp; (2) Feb. 22, 1833 (front page, Seymour Powell’s Lowndes dispatch dated Jan. 15, 1833 reporting the Oct. 17, 1832 Catoma camp ground conference) lists Elder William Rice on the newly united Cedar Creek Circuit; (3) Aug. 16, 1833 (p. 264) records a joint subscription remittance by "Seymoure Powell, for himself, and Wm. Rice"; and (4) Jan. 17, 1834 (front page, Oct. 16, 1833 Dallas Co. conference certified by S. Powell) marks Elder *William Rice absent yet assigns him assistant on Cedar Creek.',
+          confidence: 'verified'
+        },
+        {
+          title: '1839–57 Alabama Press: Weddings, Hayneville Courthouse Committee, School Petition & Circuit Preaching',
+          text: 'Seven newly audited Alabama press notices trace his Lowndes and central Alabama ministry: officiated Lowndes marriages of Thomas J. Judge & Susan Graves (Feb. 2, 1839 Daily Selma Reporter p. 3; problematic "17th inst." date needs civil return) and William Zeigler & Nancy Graves (Sept. 15, 1857 Wetumpka Spectator p. 2, married Sept. 10 — distinct from the unverified Sept. 6 Wheeler marriage lead); served on the Oct. 1841 Hayneville courthouse committee (with John Varner, John L. Powell, and E. Marvin) obtaining Judge John D. Phelan’s published sentencing address to Isaac Davis (Dec. 18, 1841 Huntsville Democrat p. 4); named prospective speaker alongside Rev. P. S. Alexander for the Union Juvenile Bible Society at Hayneville’s M.P. Church (Aug. 24, 1850 Hayneville Chronicle p. 2; delivery unproved); headed the June 24, 1851 Hayneville Academies petition as "Wm. Rice, Sen." while "Wm. A. Rice" signed separately in the right column (July 10, 1851 Chronicle p. 4); cited as Lowndes reference for Miss Jessie E. Gill’s Montgomery M.P. Church school (Jan. 10, 1855 Weekly Advertiser p. 3); and announced as expected minister for the July 11–12 Rocky Mount Circuit quarterly meeting at Prattville (June 25, 1857 Autauga Citizen p. 2; attendance unproved).',
+          confidence: 'verified'
+        },
+        {
           title: 'Denomination Corrected: Methodist Protestant Clergyman (1841–43 Chronicle & 1850 Census)',
           text: 'Both the Sept. 17, 1850 Lowndes District census (explicitly reading "M P Clergyman") and 1841–43 Lowndes County Chronicle church reports (quoted in Russell, Lowndes Court House pp. 78–79) identify Rev. William Rice as a Methodist Protestant minister — refuting the earlier Baptist attribution. (1850 Lowndes and 1860 Escambia Schedule 2 returns also record 8 and 5 unnamed enslaved people under his name.)',
           confidence: 'verified'
@@ -4489,6 +4556,15 @@
         }
       ],
       documents: [
+        {
+          file: 'sources/seymour-powell-jr-1831-mp-alabama-minutes.jpg',
+          thumb: 'sources/thumbs/seymour-powell-jr-1831-mp-alabama-minutes.jpg',
+          title: 'Alabama M.P. Conference Minutes (Wm. Rice Elected Elder, Seymour Powell Sec.) — Dec. 16, 1831 Methodist Protestant (p. 397)',
+          year: 1831,
+          type: 'newspaper',
+          citation: 'Mutual Rights and Methodist Protestant (Baltimore), Vol. 1, No. 50, Dec. 16, 1831, p. 397 (cont. pp. 398, 400; Internet Archive)',
+          notes: 'Reports Sept. 15, 1831 Alabama Annual Conference at Lebanon, Big Swamp Circuit (Seymour Powell Secretary & Lay Delegate): Wm. Rice listed as Big Swamp Deacon, elected to elders’ orders, co-manager of presidential election, and (p. 398) placed with John Crumpton in charge of Big Swamp. (See Seymour Powell Jr.’s profile for the Feb. 22, 1833 & Jan. 17, 1834 conference scans.)'
+        },
         {
           file: 'sources/william-rice-1850-lowndes-census.pdf',
           title: 'Rev. William & Charlotte Rice with Josephine J. (17) — Sept. 17, 1850 Census (Lowndes Dist., AL)',
@@ -4508,16 +4584,30 @@
         }
       ],
       sources: [
+        { label: 'Mutual Rights & Methodist Protestant — Alabama Conference Minutes (Dec. 16, 1831, pp. 397–398, Internet Archive)', url: 'https://archive.org/download/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protesta_1831-12-16_1_50/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protesta_1831-12-16_1_50.pdf#page=5' },
+        { label: 'Mutual Rights & Methodist Protestant — Lowndes Co. Jan. 15, 1833 Dispatch (Feb. 22, 1833, front page, Internet Archive)', url: 'https://archive.org/download/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protestan_1833-02-22_3_8/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protestan_1833-02-22_3_8.pdf#page=1' },
+        { label: 'Mutual Rights & Methodist Protestant — "Seymoure Powell, for himself, and Wm. Rice" Remittance (Aug. 16, 1833, p. 264, Internet Archive)', url: 'https://archive.org/download/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protesta_1833-08-16_3_33/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protesta_1833-08-16_3_33.pdf#page=8' },
+        { label: 'Mutual Rights & Methodist Protestant — Certified Alabama Minutes (*William Rice Absent, Jan. 17, 1834, p. 17, Internet Archive)', url: 'https://archive.org/download/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protestan_1834-01-17_4_3/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protestan_1834-01-17_4_3.pdf#page=1' },
+        { label: 'The Daily Selma Reporter — Judge–Graves Wedding Officiant Rev. Wm. Rice (Feb. 2, 1839, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/571077792/' },
+        { label: 'The Democrat (Huntsville) — Hayneville Public Meeting & Judge Phelan Reply (Dec. 18, 1841, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/348705872/' },
+        { label: 'Lead — Fifth M.P. General Conference, Baltimore (May 1850, IA mislabeled 1842, p. 5: W. Rice* Absent, Internet Archive)', url: 'https://archive.org/download/per_journal-of-the-general-conference-of-the-metho_1842/per_journal-of-the-general-conference-of-the-metho_1842.pdf#page=2' },
+        { label: 'Hayneville Chronicle — Union Juvenile Bible Society Prospective Speaker (Aug. 24, 1850, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/607518812/' },
         { label: '1850 U.S. Federal Census — Lowndes District, AL Sheet 104 (William Rice, M.P. Clergyman, Internet Archive)', url: 'https://archive.org/download/7thcensus0007unit/7thcensus0007unit.pdf#page=453' },
+        { label: 'Hayneville Chronicle — Hayneville Academies Petition Headed by Wm. Rice, Sen. (July 10, 1851, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/607524017/' },
+        { label: 'The Weekly Advertiser (Montgomery) — Miss Jessie E. Gill School Reference (Jan. 10, 1855, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/349597823/' },
         { label: '1855 & 1866 Alabama State Census Leads — Lowndes Co. Wm Rice sen./Sr. (Tracking Your Roots DSC01147, 1166, 1181, 1237)', url: 'https://www.trackingyourroots.com/images/1855Lowndes/DSC01147.JPG' },
+        { label: 'Namesake Exclusions — 1855 Wm A Rice (DSC01151) & 1866 W A Rice (DSC01213, Tracking Your Roots)', url: 'https://www.trackingyourroots.com/images/1855Lowndes/DSC01151.JPG' },
+        { label: 'The Autauga Citizen (Prattville) — Rocky Mount Circuit Quarterly Meeting Notice (June 25, 1857, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/307771985/' },
+        { label: 'Wetumpka Spectator — Zeigler–Graves Wedding Officiant Rev. Wm. Rice (Sept. 15, 1857, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/577386349/' },
         { label: 'Lowndes County Chronicle Extracts (1841–43, Methodist-Protestant Church, Russell p. 78–79, Internet Archive)', url: 'https://archive.org/download/lowndescourthouse/lowndescourthouse.pdf#page=94' },
         { label: '1860 U.S. Federal Census — Escambia County, FL Family 88 (Wm. & Elizabeth Rice, Internet Archive)', url: 'https://archive.org/download/populationschedu106unit/populationschedu106unit.pdf#page=423' },
         { label: 'Alabama Christian Advocate Abstract (Feb. 18, 1909, FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SH-W367-6' }
       ],
       nextLookups: [
-        'Check Lowndes County T12 R15 land/probate records alongside Escambia Co., FL probate and Methodist Protestant conference minutes to test whether the 1855/1866 Lowndes "Wm Rice sen./Sr." entries belong to Rev. William Rice and settle his post-1860 death date.'
+        'Check Maryland State Archives Methodist Protestant microfilm reels SC 3879/3881 (SCM 8673-7 / 8674-1 for Charlotte late 1855–56; SCM 8675-1 for William from Feb. 1867) and ADAH Church Records box 023/folder 003 (Greenville/Lowndes M.P. minute book 1867–79) & box 163/folder 007 (1862 Autaugaville conference).',
+        'Check Lowndes County T12 R15 land/probate records, Cedar Creek 1832 quarterly conference minutes, original June 24, 1851 Hayneville Academies appeal, and Lowndes civil marriage returns (1839 Judge–Graves & 1857 Zeigler–Graves) alongside Escambia Co., FL probate.'
       ],
-      chartNotes: 'The 1850 Lowndes census ("M P Clergyman") and 1841–43 Lowndes County Chronicle prove he was Methodist Protestant (not Baptist) and born c. 1787 in Virginia. Candidate Lowndes County Alabama state census leads (NOT attached as scans): 1855 right page (DSC01147: "Wm Rice sen.", 1 adult white male, 1 adult white female, 6 enslaved, total 8) and 1866 Schedule 3 p. 26 T12 R15 (DSC01181: "Wm Rice Sr", 2 males & 2 females near Wesley P. Rice; matching 4-person Schedule 1 p. 27 DSC01237; Schedule 3 p. 1 T11 R16 DSC01166 is a struck-through cancellation — do NOT count as a second residence). Counts alone cannot confirm the minister or identify unnamed dependents.',
+      chartNotes: 'The 1831–34 Mutual Rights and Methodist Protestant minutes, 1839–57 Alabama press, 1841–43 Chronicle, and 1850 Lowndes census ("M P Clergyman") lock his Methodist Protestant ministry and Virginia birth (~1787). Lead caveats: (1) May 1850 Baltimore Fifth General Conference journal (mislabeled 1842 on Internet Archive, p. 5) lists "W. Rice*" as absent Alabama minister — Illinois layman Joel Rice (p. 4) is the active layman "Rice", so do NOT credit votes/motions to Rev. William Rice; (2) explicit namesake exclusions (NOT copied): separate younger "Wm A Rice" in 1855 (DSC01151: 6 white, 6 enslaved) and "W A Rice" in 1866 (DSC01213, Sched. 1 p. 3: 10 white), separate "Wm. A. Rice" on the July 10, 1851 Hayneville Academies petition, and Hunley v. Hunley witness William A. Rice — do NOT merge with "Wm Rice sen./Sr." (1855 DSC01147; 1866 DSC01181/1237; DSC01166 cancelled) or infer kinship.',
     },
 
     {
@@ -4579,6 +4669,11 @@
         'Visually audited Columbia County, Georgia Marriage Book A (p. 80) corrects the long-repeated Oglethorpe Oct. 1 marriage error: license issued Oct. 1, 1814, marriage of Seymour Powell and Martha U. [possibly W.] Cowling solemnized Oct. 4, 1814 by Drury Powell and registered Oct. 11, 1814 (no "Jr." suffix, expanded "Ursula", or parents stated). In Lowndes County, Alabama, Seymour Powell served as circuit court clerk on the Aug. 17, 1830 venire, surety on a Nov. 15, 1830 $800 guardianship bond (described as "since deceased" in Alabama Supreme Court case 2674, Turner & Wife v. Esselman, Jan. 1849), and Hayneville incorporation commissioner (Dec. 15, 1831) — though the Aug. 1831 town square deed extract does NOT name him. Candidate son of Seymour Powell Sr. (Oglethorpe will May 24, 1816 / proved June 15, 1818) and candidate father of Seymour H. Powell.',
       tidbits: [
         {
+          title: 'Secretary of the Alabama Methodist Protestant Conference (1831–34) & Colleague of Rev. William Rice',
+          text: 'Contemporary Baltimore issues of Mutual Rights and Methodist Protestant place adult layman Seymour Powell (distinct from teenage Seymour H. Powell, b. 1817) at the center of Alabama’s early Methodist Protestant Church alongside Rev. William Rice: Secretary & Big Swamp Lay Delegate at Lebanon on Sept. 15, 1831 (Dec. 16, 1831 pp. 397–398, 400); author of the printed Lowndes County dispatch dated Jan. 15, 1833 (Feb. 22, 1833 p. 57, signed "Seymour Powell, Secretary" & "S. P.") reporting the Oct. 17, 1832 Catoma camp ground conference where he won election as Secretary and Standing Committee layman; joint remitter ("Seymoure Powell, for himself, and Wm. Rice", Aug. 16, 1833 p. 264); and Secretary certifying the Oct. 16, 1833 Dallas Co. conference minutes (Jan. 17, 1834 p. 17, "S. Powell, Secretary", named alternate General Conference lay representative). Earlier/interim publisher notices (Sept. 16 & 23, 1831; Feb. 15, 1833) also acknowledge mailings/subscriptions without stated subject or address.',
+          confidence: 'verified'
+        },
+        {
           title: 'Columbia County, GA Marriage Corrected: License Oct. 1, Wedding Oct. 4, 1814',
           text: 'Georgia Archives Columbia County Ordinary Court Book A p. 80 (indexed under Cowling->Powell) proves license Oct. 1, 1814 (A. Crawford Clk), marriage Oct. 4, 1814 returned by Drury Powell, and registration Oct. 11, 1814 — correcting the erroneous "Oglethorpe County, Oct. 1, 1814" claim. Neither parents, "Jr.", nor "Ursula" appear on the return.',
           confidence: 'verified'
@@ -4614,6 +4709,24 @@
           notes: '8th clause devises the 300-acre home tract (after wife Elizabeth’s death/remarriage), named enslaved people, and still to "my beloved son Seymour Powell"; does not name son’s wife or Alabama move.'
         },
         {
+          file: 'sources/seymour-powell-jr-1833-mp-lowndes-letter.jpg',
+          thumb: 'sources/thumbs/seymour-powell-jr-1833-mp-lowndes-letter.jpg',
+          title: 'Seymour Powell’s Lowndes Dispatch (Jan. 15, 1833, Initialed "S. P.") — Feb. 22, 1833 Methodist Protestant (p. 57)',
+          year: 1833,
+          type: 'newspaper',
+          citation: 'Mutual Rights and Methodist Protestant (Baltimore), Vol. 3, No. 8 / Whole No. 112, Feb. 22, 1833, front page [p. 57] (Internet Archive)',
+          notes: 'Printed dispatch headed "Lowndes County, Jan. 15, 1833" (NOT OCR Jan. 1) reporting the Oct. 17, 1832 Catoma camp ground conference, naming Big Swamp lay delegate Seymour Powell as Secretary & Standing Committee member alongside Elder William Rice, closing "Seymour Powell, Secretary / Yours, &c. S. P." (no autograph or Jr. suffix; see Rev. William Rice’s profile for the Dec. 16, 1831 conference scan).'
+        },
+        {
+          file: 'sources/seymour-powell-jr-1834-mp-certified-extracts.jpg',
+          thumb: 'sources/thumbs/seymour-powell-jr-1834-mp-certified-extracts.jpg',
+          title: 'Alabama M.P. Conference Certified Extracts ("S. Powell, Secretary") — Jan. 17, 1834 Methodist Protestant (p. 17)',
+          year: 1834,
+          type: 'newspaper',
+          citation: 'Mutual Rights and Methodist Protestant (Baltimore), Vol. 4, No. 3 / Whole No. 159, Jan. 17, 1834, front page [p. 17] (p. 24 misprints 1833; Internet Archive)',
+          notes: 'Oct. 16, 1833 Dallas Co. conference minutes naming Seymour Powell Secretary & alternate General Conference lay representative and closing "The above are correct extracts from the minutes. S. Powell, Secretary" (p. 24 notes letter from Powell and misprints 1833 twice).'
+        },
+        {
           file: 'sources/martha-u-powell-1835-horse-receipt.jpg',
           thumb: 'sources/thumbs/martha-u-powell-1835-horse-receipt.jpg',
           title: 'Martha U. Powell $160 Sorrel-Horse Receipt (Seymour Powell Jacket) — Nov. 26, 1835 (Lowndesboro)',
@@ -4641,10 +4754,19 @@
           notes: 'Names "one Seymour Powell, since deceased" as surety on Hugh P. Caffey’s Nov. 15, 1830 Lowndes County guardianship bond ($800), separating this adult Seymour from Seymour H. Powell (b. 1817).'
         }
       ],
-      chartNotes: 'Keep BOTH edges (seymour-powell-sr -> seymour-powell-jr and seymour-powell-jr -> seymour-h-powell) as candidate-parent: Oglethorpe 1816 will does not follow son Seymour to Columbia Co./Alabama, and Slaughter Cowling’s 1837/38 will proves Martha U. -> Seymour H. without naming Seymour H.’s father. Published July 1976 Oakview Cemetery survey (p. 8, ADAH 38902, transcription only) transcribes Josiah Whittaker Powell (1832–91) as "son of Seymour Powell and Martha Ursula Cowling" (no "Jr." suffix on Seymour) — a late cemetery transcription cannot by itself prove the parents of Seymour H. Resolve 1834 vs. 1844 death year and Martha U. vs. Martha A. in full Lowndes probate packet (excluding misfiled frames 3118–3121 of James Powell).',
+      chartNotes: 'Keep BOTH edges (seymour-powell-sr -> seymour-powell-jr and seymour-powell-jr -> seymour-h-powell) as candidate-parent: Oglethorpe 1816 will does not follow son Seymour to Columbia Co./Alabama, Slaughter Cowling’s 1837/38 will proves Martha U. -> Seymour H. without naming Seymour H.’s father, and the 1831–34 Methodist Protestant minutes prove his adult Lowndes leadership alongside Rev. William Rice without using "Jr." or stating family ties. Exclude July 21, 1838 Cahawba postal list entry "Seymore B. Powell" (different initial/date). Published July 1976 Oakview Cemetery survey (p. 8, ADAH 38902, transcription only) transcribes Josiah Whittaker Powell (1832–91) as "son of Seymour Powell and Martha Ursula Cowling" (no "Jr." suffix on Seymour) — a late cemetery transcription cannot by itself prove the parents of Seymour H. Resolve 1834 vs. 1844 death year and Martha U. vs. Martha A. in full Lowndes probate packet (excluding misfiled frames 3118–3121 of James Powell).',
+      nextLookups: [
+        'Inspect Maryland State Archives Methodist Protestant microfilm SC 3879 reel SCM 8672-1 (winter 1834–35, Dec. 1834 Montgomery conference minutes) for a replacement secretary or memorial for Seymour Powell, and seek original 1831–33 conference manuscripts sent to publisher John J. Harrod.',
+        'Locate Lowndes probate estate distribution naming the heirs of Seymour Powell dec’d and resolve 1834 vs. 1844 death year and patent 2636 assignment.'
+      ],
       sources: [
         { label: 'Georgia Archives — Columbia County Marriage Book A, p. 80 (Oct. 1/4, 1814)', url: 'https://vault.georgiaarchives.org/digital/collection/countyfilm/id/41562/' },
         { label: 'Oglethorpe County, GA Estate Packet — Will of Seymour Powell Sr. (1816–18 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8635/images/007702317_01056' },
+        { label: 'Mutual Rights & Methodist Protestant — Leads: Letters/Remittances (Sept. 16 p. 296, Sept. 23 p. 304, 1831 & Feb. 15, 1833 p. 56, Internet Archive)', url: 'https://archive.org/download/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protesta_1831-09-23_1_38/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protesta_1831-09-23_1_38.pdf#page=8' },
+        { label: 'Mutual Rights & Methodist Protestant — Alabama Conference Minutes (Dec. 16, 1831, pp. 397–398, Internet Archive)', url: 'https://archive.org/download/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protesta_1831-12-16_1_50/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protesta_1831-12-16_1_50.pdf#page=5' },
+        { label: 'Mutual Rights & Methodist Protestant — Lowndes Co. Jan. 15, 1833 Dispatch (Feb. 22, 1833, front page, Internet Archive)', url: 'https://archive.org/download/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protestan_1833-02-22_3_8/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protestan_1833-02-22_3_8.pdf#page=1' },
+        { label: 'Mutual Rights & Methodist Protestant — "Seymoure Powell, for himself, and Wm. Rice" Remittance (Aug. 16, 1833, p. 264, Internet Archive)', url: 'https://archive.org/download/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protesta_1833-08-16_3_33/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protesta_1833-08-16_3_33.pdf#page=8' },
+        { label: 'Mutual Rights & Methodist Protestant — Certified Alabama Minutes (Jan. 17, 1834, p. 17, Internet Archive)', url: 'https://archive.org/download/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protestan_1834-01-17_4_3/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protestan_1834-01-17_4_3.pdf#page=1' },
         { label: 'Lowndes County Estate Jacket — Martha U. Powell Horse Receipt (Nov. 26, 1835 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/007736899_02547' },
         { label: 'Lowndes County Estate Jacket — Caroline M. Powell / J. K. Whitman Voucher (Jan. 1847 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/007736899_02879' },
         { label: 'Alabama Supreme Court Case 2674 — Turner & Wife v. Esselman, p. 4 (Jan. 1849, ADAH)', url: 'https://digital.archives.alabama.gov/iiif/2/supreme_court:6659/full/full/0/default.jpg' },
@@ -4679,6 +4801,11 @@
           title: 'Middle Initial Evidence & Conflicts ("Martha U." vs. "Martha A. / M. A." — "Ursula" Unproved)',
           text: 'Three primary records support initial "U." (1814 Columbia Co. marriage index & p. 80 [U. or W.], Nov. 26, 1835 Lowndesboro $160 horse receipt, and 1837/38 Cowling will), while none expands "U." to "Ursula." By contrast, 1845–46 Alabama Supreme Court appeals (7 Ala. 582; 10 Ala. 900) call deceased Seymour Powell’s administratrix "Martha A. / M. A. Powell," and the 1850 Lowndes census lists a 50-year-old "Martha A." with Wm. F. & Seymour H. Powell while 1860 lists a separate 65-year-old "M. U. Powell" nearby — preserve both initials until original estate settlements resolve the discrepancy.',
           confidence: 'conflict'
+        },
+        {
+          title: '1866 Letters of Administration & 1881 Lowndesboro Residence Partition Sale (Press Notices)',
+          text: 'Two newly audited Lowndes legal notices preserve her exact initial "U.": (1) Feb. 9, 1866 Montgomery Advertiser (p. 6) prints "Administrator’s Notice" by John W. Powell reporting Lowndes County probate letters of administration granted Jan. 2, 1866 on the estate of "Martha U. Powell, deceased" (no death date, age, maiden name, or kinship stated — compare also the younger "Mrs. Martha U. Powell, d. Dec. 10, 1865, age 21" in Oakview Cemetery survey p. 4 before assigning the 1866 estate!); and (2) Mar. 17, 1881 Hayneville Citizen-Examiner (p. 1; repeated Mar. 24 — count once) advertises a Mar. 24 probate commissioner’s sale in M. E. Russell as guardian v. "S. H., J. W. Powell, et al." of "the house and lot known as the Mrs. M. U. Powell residence in Lowndesboro" (residence label does not imply survival in 1881; initials alone do not prove kinship or completed sale).',
+          confidence: 'strong-lead'
         }
       ],
       documents: [
@@ -4728,12 +4855,18 @@
           notes: 'Lowndes voucher for daughter Caroline M. Powell paid via guardian J. H. Howard (executor Joseph H. Howard of Slaughter Cowling’s will) and signed J. K. Whitman.'
         }
       ],
-      chartNotes: 'Slaughter Cowling’s July 23, 1837 will proves martha-ursula-cowling -> seymour-h-powell (upgraded to verified parent), though no primary contemporary record yet expands "U." to "Ursula" or reconciles "Martha U." with "Martha A. / M. A. Powell" in 7 Ala. 582, 10 Ala. 900, and the 1850 census. The July 1976 Oakview Cemetery survey (p. 8, ADAH 38902, transcription only) prints "son of Seymour Powell and Martha Ursula Cowling" on Josiah Whittaker Powell’s (1832–91) stone — useful secondary support for "Ursula" pending stone photo, while p. 4 lists a separate younger "Mrs. Martha U. Powell, d. Dec. 10, 1865, age 21" (do NOT conflate with the elder Martha).',
+      chartNotes: 'Slaughter Cowling’s July 23, 1837 will proves martha-ursula-cowling -> seymour-h-powell (upgraded to verified parent), though no primary contemporary record yet expands "U." to "Ursula" or reconciles "Martha U." with "Martha A. / M. A. Powell" in 7 Ala. 582, 10 Ala. 900, and the 1850 census. Explicit 1866 namesake exclusions (NOT copied): Lowndes 1866 State Census Schedule 3 p. 61 T15 R13 (DSC01202: "Mrs Martha Powell" next to a Cowling, 2 males / 3 females) and Schedule 1 p. 32 (DSC01242: female bands <10, 10–20, 40–50) have NO female old enough to be the Oct. 1814 bride — exclusion only, NOT proof of survival in 1866. Test the Jan. 2, 1866 Lowndes letters of administration (John W. Powell, admr. of Martha U. Powell dec’d) against both elder Martha U. Cowling Powell and the younger "Mrs. Martha U. Powell, d. Dec. 10, 1865, age 21" transcribed on Oakview Cemetery survey p. 4 (p. 8 also transcribes Josiah Whittaker Powell [1832–91] as "son of Seymour Powell and Martha Ursula Cowling").',
+      nextLookups: [
+        'Pull Lowndes County Probate Jan. 2, 1866 administration order, bond, petition, and heir list for Martha U. Powell (John W. Powell, admr.) plus the Mar. 1881 partition file (M. E. Russell guardian v. S. H., J. W. Powell et al.) for the Mrs. M. U. Powell residence in Lowndesboro.'
+      ],
       sources: [
         { label: 'Georgia Archives — Columbia County Marriage Book A, p. 80 (Oct. 1/4, 1814)', url: 'https://vault.georgiaarchives.org/digital/collection/countyfilm/id/41562/' },
         { label: 'Lowndes County Estate Jacket — Martha U. Powell Horse Receipt (Nov. 26, 1835 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/007736899_02547' },
         { label: 'Lowndes County, AL Will Book pp. 63–65 — Will of Slaughter Cowling (July 23, 1837 / Mar. 14, 1838 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/005175961_00059' },
         { label: 'Lowndes County Estate Jacket — Caroline M. Powell / J. K. Whitman Voucher (Jan. 1847 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/007736899_02879' },
+        { label: 'The Montgomery Advertiser — Letters of Administration for Martha U. Powell (Jan. 2 / Feb. 9, 1866, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/355697404/' },
+        { label: 'Namesake Exclusions — 1866 Lowndes State Census Martha Powell (Oldest Female 40–50, Tracking Your Roots DSC01202 & DSC01242)', url: 'https://www.trackingyourroots.com/images/1866Lowndes/DSC01242.JPG' },
+        { label: 'The Citizen-Examiner (Hayneville) — Court Sale of Mrs. M. U. Powell Residence (Mar. 17, 1881, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/272940110/' },
         { label: 'Lowndes County Historical Society IX:3 — Oakview Cemetery Survey (July 1976, p. 8 Josiah W. Powell, ADAH)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38902' },
         { label: 'Powell v. Powell Administratrix — 7 Ala. 582 (1845) & 10 Ala. 900 (1846) (Martha A. Discrepancy, Caselaw)', url: 'https://static.case.law/ala/7/case-pdfs/0582-01.pdf' }
       ]
@@ -4755,13 +4888,23 @@
         'Stow Vital Records (p. 98) record "Daniel, s. Zachariah and Elizabeth, Mar. 7, 1765," and the Oct. 1, 1834 National Banner and Daily Advertiser (Nashville) notices the death "In Bedford county, Captain Daniel Whitman." However, Leander W. Cogswell’s 1880 History of Henniker, NH (pp. 778–779) assigns the May 6, 1792 marriage to Sally Kast of Hopkinton to a DIFFERENT Daniel Whitman — a Boston-born merchant (June 8, 1750) first married June 15, 1773 (impossible for the 1765 Stow child!) who allegedly died in Virginia. Original Henniker marriage/land records and Bedford County probate are required before merging these identities.',
       tidbits: [
         {
+          title: '1820 Halifax, VA & 1830 Madison, AL Censuses Track the Southward Migration (Ages Match 1765/1772)',
+          text: 'Two newly audited federal schedules bridge New England to northern Alabama: (1) 1820 Halifax County, VA (M33 r.131 p. 73 / n87, margin ending in "[Me]adsville") enumerates Daniel Whitman immediately above William P. Carr (named as daughter Elizabeth’s husband in Farnam entry 13906; enumerator names neither wife nor daughter); and (2) 1830 Madison County, AL (M19 r.4 p. 81 / n163–164) lists Daniel Whitman with 17 free white persons including a male aged 60–69 and female 50–59—fitting Daniel b. Mar. 1765 (age 65, whereas the 1750 Boston candidate would be 79!) and Sarah b. Apr. 1772 (age 58), though a younger Daniel (b. 1796) is also known and tallies name no individuals. Crucially, the right continuation (n164, total 22) records marks for 4 enslaved people and 1 free person of color in the household—preserve that tension against grandson Carr’s p. 927 claim ("He could never be induced to own slaves"), since household counts do not prove legal ownership.',
+          confidence: 'strong-lead'
+        },
+        {
+          title: 'Grandson Harrison Thomas Carr’s Apr. 26, 1886 Letter (Farnam pp. 923–929): Halifax Tavern to Huntsville',
+          text: 'In printed letters from Winchester, TN (Apr. 26–27, 1886, Farnam pp. 924–929), grandson Harrison Thomas Carr distinguishes boyhood memories from family lore: recalling Daniel’s New England lumber/store business (supposedly supplying timber for the USS Constitution), marriage to "Sallie Kast," Virginia land-speculator fraud, keeping a Halifax County village tavern near 1808, emigrating in Nov. 1829 past Ross’s Landing (Dec. 24) and Christmas dinner at Gunter’s Landing (Dec. 25, 1829, keeping "close under my grandmother’s arm"), reaching Huntsville Jan. 1, 1830, and Daniel’s mild temper, dislike of whistling, and peaceful death at his Bedford County, TN farm. (Retrospective portrait containing period racial language; printed initials only, no autograph.)',
+          confidence: 'strong-lead'
+        },
+        {
           title: 'Stow Birth Register (Mar. 7, 1765) & Oct. 1, 1834 Bedford County, TN Death Notice',
           text: 'Stow Vital Records p. 98 directly confirm Daniel born Mar. 7, 1765 to Zachariah and Elizabeth (no maternal maiden name printed); the Oct. 1, 1834 Nashville National Banner and Daily Advertiser confirms "In Bedford county, Captain Daniel Whitman."',
           confidence: 'verified'
         },
         {
           title: 'Major Identity Conflict: 1880 Henniker History Assigns Sally Kast to Boston-Born 1750 Daniel',
-          text: 'Cogswell’s History of Henniker (1880, pp. 778–779) claims Sally Kast of Hopkinton married on May 6, 1792 (as second wife) a Daniel Whitman born in Boston June 8, 1750 (1st marriage June 15, 1773, died in Virginia), while a Daniel Whitman already heads a 5-person Henniker household in the 1790 NH census. Do not combine the 1765 Stow son, the 1792 Henniker groom, and the 1834 Tennessee captain without original marriage, deed, and probate proofs.',
+          text: 'Cogswell’s History of Henniker (1880, pp. 778–779) claims Sally Kast of Hopkinton married on May 6, 1792 (as second wife) a Daniel Whitman born in Boston June 8, 1750 (1st marriage June 15, 1773, died in Virginia), while a Daniel Whitman already heads a 5-person Henniker household in the 1790 NH census. Even though the 1830 Madison male 60–69 tally favors the 1765 Stow birth over 1750, do not combine the 1765 Stow son, 1792 Henniker groom, and 1834 Tennessee captain without original NH marriage/deed and TN probate proofs.',
           confidence: 'conflict'
         }
       ],
@@ -4775,6 +4918,24 @@
           notes: 'Records "Daniel, s. Zachariah and Elizabeth, Mar. 7, 1765" alongside older generations Zacheriah (1722) and John Esq. (1688, Hull); no maternal maiden names stated.'
         },
         {
+          file: 'sources/daniel-whitman-1820-halifax-census.jpg',
+          thumb: 'sources/thumbs/daniel-whitman-1820-halifax-census.jpg',
+          title: 'Daniel Whitman Above William P. Carr (Meadsville Margin) — 1820 Census (Halifax Co., VA, p. 73)',
+          year: 1820,
+          type: 'census',
+          citation: '1820 U.S. Federal Census, Halifax County, Virginia, M33 roll 131, stamped p. 73 / penned 308, scan n87 upper half, 7th head (Internet Archive)',
+          notes: 'Lists Daniel Whitman (left margin ending in "[Me]adsville") immediately above William P. Carr (matching Farnam entry 13906 p. 928); names neither Sarah nor Elizabeth and proximity alone does not prove marriage or parentage.'
+        },
+        {
+          file: 'sources/daniel-whitman-1830-madison-census.jpg',
+          thumb: 'sources/thumbs/daniel-whitman-1830-madison-census.jpg',
+          title: 'Daniel Whitman Household (Male 60–69, Female 50–59) — 1830 Census (Madison Co., AL, p. 81 Left)',
+          year: 1830,
+          type: 'census',
+          citation: '1830 U.S. Federal Census, Madison County, Alabama, M19 roll 4, stamped p. 81, scan n163 (left half; cont. on n164, Internet Archive)',
+          notes: '4th household up from bottom (above George Kelley): 17 free white persons including male 60–69 and female 50–59 (fitting 1765/1772 dates over 1750 Boston candidate, though younger Daniel b. 1796 exists). Right continuation (n164, total 22) records 4 enslaved persons & 1 free person of color — preserve tension with Carr p. 927.'
+        },
+        {
           file: 'sources/daniel-whitman-1834-nashville-obit.jpg',
           thumb: 'sources/thumbs/daniel-whitman-1834-nashville-obit.jpg',
           title: 'Captain Daniel Whitman (Bedford County, TN) — Oct. 1, 1834 National Banner & Daily Advertiser',
@@ -4782,15 +4943,36 @@
           type: 'newspaper',
           citation: 'National Banner and Daily Advertiser (Nashville, TN), Wednesday, October 1, 1834, p. 3 (Newspapers.com)',
           notes: 'Contemporary Tennessee death listing: "In Bedford county, Captain Daniel Whitman."'
+        },
+        {
+          file: 'sources/daniel-whitman-1886-carr-letter-p924.jpg',
+          thumb: 'sources/thumbs/daniel-whitman-1886-carr-letter-p924.jpg',
+          title: 'Grandson Harrison T. Carr’s Apr. 26, 1886 Letter on Daniel & Sallie Whitman — Farnam (1889, p. 924)',
+          year: 1886,
+          type: 'vital',
+          citation: 'Charles H. Farnam, History of the Descendants of John Whitman of Weymouth, Mass. (1889), pp. 923–929 (shown: p. 924 opening of Apr. 26, 1886 letter, Internet Archive)',
+          notes: 'Representative opening page of grandson Harrison Thomas Carr’s printed recollections from Winchester, TN (pp. 924–929, following editorial entry 13904 on p. 923), recalling Halifax tavern, Sallie Kast, Christmas 1829 at Gunter’s Landing, Jan. 1, 1830 arrival at Huntsville, and Bedford Co. death. Preserve Henniker 1880 & enslavement-tally conflicts.'
         }
       ],
       sources: [
         { label: 'Vital Records of Stow, MA — Whitman Births (pp. 98–100, Daniel Mar. 7, 1765, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=100' },
+        { label: '1820 U.S. Federal Census — Halifax County, VA p. 73 (Daniel Whitman & William P. Carr, Internet Archive)', url: 'https://archive.org/download/populationsc18200131unit/page/n87.jpg' },
+        { label: '1830 U.S. Federal Census — Madison County, AL p. 81 Left (Daniel Whitman Free White Tallies, Internet Archive)', url: 'https://archive.org/download/populationsc18300004unit/page/n163.jpg' },
+        { label: '1830 U.S. Federal Census — Madison County, AL p. 81 Right Continuation (Total 22 incl. Enslaved/Free Colored Columns, Internet Archive)', url: 'https://archive.org/download/populationsc18300004unit/page/n164.jpg' },
         { label: 'National Banner & Daily Advertiser — Capt. Daniel Whitman Notice (Oct. 1, 1834, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/603624843/' },
+        { label: 'Harrison Thomas Carr to Charles H. Farnam (Apr. 26–27, 1886, Farnam pp. 923–929, Internet Archive)', url: 'https://archive.org/details/historyofdescenda00farn/page/n941/mode/1up' },
+        { label: 'Lead — Farnam Collateral Whitman Entries (1889, pp. 930–937: Ellen, Edward, Robert, William, Internet Archive)', url: 'https://archive.org/details/historyofdescenda00farn/page/n947/mode/1up' },
+        { label: 'Lead — William Fenno Whitman Gravestone, New Market, AL (IMG 9653, 1809–1888)', url: 'https://smtc-website.s3.us-east-2.amazonaws.com/AlabamaCemeteriesImages/MadisonCounty/WhitmanCem/IMG_9653.JPG' },
+        { label: 'Lead — Whitman-Cobb House NRHP 82002057 Section 8 (William F. Whitman 1849 Purchase, NPS)', url: 'https://npgallery.nps.gov/NRHP/GetAsset/NRHP/82002057_text#page=3' },
         { label: 'Conflict Lead — L. W. Cogswell, History of Henniker, NH (1880, pp. 778–779 — Boston 1750 Daniel, Internet Archive)', url: 'https://archive.org/download/historyoftownofh00cogs/historyoftownofh00cogs.pdf#page=829' },
         { label: '1790 U.S. Federal Census — Henniker, Hillsborough Co., NH (Daniel Whitman, Internet Archive)', url: 'https://archive.org/download/populationsc17900005unit/populationsc17900005unit.pdf#page=171' }
       ],
-      chartNotes: 'Identity conflict flagged: Stow VRs prove Daniel b. Mar. 7, 1765 to Zachariah & Elizabeth, and 1834 press confirms Capt. Daniel Whitman d. Bedford Co., TN, but Cogswell’s 1880 Henniker history gives Sally Kast’s 1792 husband as a Boston-born 1750 Daniel Whitman. Keep parent and child links as candidate-parent until NH marriage/land and TN probate records resolve both identities.',
+      nextLookups: [
+        'Obtain the original May 6, 1792 New Hampshire marriage record plus Pattee-to-Whitman / Whitman-to-Joseph Smith deeds (Warner/Henniker/Hopkinton) to resolve the 1765 Stow vs. 1750 Boston conflict.',
+        'Check Halifax Co., VA marriage register (William P. Carr), tavern licenses, personal property lists, and deed books (DB 36 p. 653 witness Daniel W. Whitman; DB 42 p. 12, DB 49 p. 510, DB 50 p. 45 Edward & Susannah).',
+        'Check 1834 Bedford County, TN estate papers, Madison Co., AL 1850 folios 342B & 359A, and Farnam papers for Carr’s original Apr. 26–27, 1886 manuscripts.'
+      ],
+      chartNotes: 'Identity conflict flagged: Stow VRs prove Daniel b. Mar. 7, 1765 to Zachariah & Elizabeth, 1820 Halifax & 1830 Madison censuses fit the southward migration and 1765/1772 ages (male 60–69 vs. 79 for 1750 candidate), and 1834 press confirms Capt. Daniel Whitman d. Bedford Co., TN—yet Cogswell’s 1880 Henniker history gives Sally Kast’s 1792 husband as a Boston-born 1750 Daniel Whitman, and Farnam contains internal discrepancies (Elizabeth’s marriage printed "Meadsville, Pa." vs. Philip’s death "Meadsville, Va."; Elizabeth 1795 vs. Betsey 1794; Philip’s marriage ~1815 vs. before Virginia; "William Fenn" vs. "Fenno"; "McCard" vs. "McHard"). Also preserve tension between 1830 Madison right-page enslaved tallies (n164: 4 enslaved, 1 free person of color, total 22) and Carr’s p. 927 statement that Daniel refused to own slaves, plus collateral leads (New Market gravestone IMG 9653 of William Fenno Whitman 1809–88; NRHP Whitman-Cobb House 82002057; Farnam pp. 930–937). Keep parent and child links as candidate-parent until NH marriage/land and TN/AL probate records resolve both identities.',
     },
 
     {
@@ -4811,8 +4993,13 @@
       tidbits: [
         {
           title: 'Exact Birth-to-Grave Match: Salem Register (Apr. 3, 1772) → New Market, AL Headstone (May 6, 1863)',
-          text: 'Salem Vital Records p. 480 ("Sarah, d. Philip Godfrid and Sally, Apr. 3, 1772") matches word-for-word her carved marker in Whitman Cemetery, New Market, Madison County, Alabama ("Born in Salem Mass April 3, 1772 and died at New market Ala. May 6, 1863") — proving the Massachusetts-to-Alabama migration of Sarah K. Whitman across 91 years (headstone carves middle initial "K." only and names no spouse or child).',
+          text: 'Salem Vital Records p. 480 ("Sarah, d. Philip Godfrid and Sally, Apr. 3, 1772") matches word-for-word her carved marker in Whitman Cemetery, New Market, Madison County, Alabama ("Born in Salem Mass April 3, 1772 and died at New market Ala. May 6, 1863") — proving the Massachusetts-to-Alabama migration of Sarah K. Whitman across 91 years (headstone carves middle initial "K." only and names no spouse or child; nearby stone IMG 9653 marks possible son William Fenno Whitman, b. Halifax Co. Mar. 27, 1809, d. New Market Mar. 10, 1888, without naming parents).',
           confidence: 'verified'
+        },
+        {
+          title: '1820 Halifax, 1830 Madison & Grandson Carr’s 1886 Christmas 1829 Recollection ("Sallie Kast")',
+          text: 'Grandson Harrison Thomas Carr’s Apr. 26, 1886 letter to Farnam (pp. 924–928) names "the brave little beauty and wit, Sallie Kast," credits his grandmother and mother for family stories, and recalls her accepting a Christmas 1829 dinner invitation at Gunter’s Landing (Guntersville, AL) while he "kept close under my grandmother’s arm," arriving in Huntsville Jan. 1, 1830—matching the 1820 Halifax Co., VA schedule (Daniel Whitman above William P. Carr, Meadsville margin) and 1830 Madison Co., AL schedule (p. 81: female aged 50–59 fitting age 58 for Apr. 1772; neither census names her).',
+          confidence: 'strong-lead'
         },
         {
           title: 'Henniker 1792 Marriage Conflict Preserved',
@@ -4830,6 +5017,24 @@
           notes: 'Records "Sarah, d. Philip Godfrid and Sally, Apr. 3, 1772" alongside 1770 entries for Margaret McHard Kast and Elisabeth McHard Kast; mother’s maiden name unstated.'
         },
         {
+          file: 'sources/daniel-whitman-1820-halifax-census.jpg',
+          thumb: 'sources/thumbs/daniel-whitman-1820-halifax-census.jpg',
+          title: 'Daniel Whitman Above William P. Carr (Meadsville Margin) — 1820 Census (Halifax Co., VA, p. 73)',
+          year: 1820,
+          type: 'census',
+          citation: '1820 U.S. Federal Census, Halifax County, Virginia, M33 roll 131, stamped p. 73 / penned 308, scan n87 upper half, 7th head (Internet Archive)',
+          notes: 'Possible household of Daniel and Sarah in Halifax Co., VA immediately above son-in-law candidate William P. Carr; enumerator names neither Sarah nor Elizabeth.'
+        },
+        {
+          file: 'sources/daniel-whitman-1830-madison-census.jpg',
+          thumb: 'sources/thumbs/daniel-whitman-1830-madison-census.jpg',
+          title: 'Daniel Whitman Household (Female 50–59 Matching Apr. 1772) — 1830 Census (Madison Co., AL, p. 81 Left)',
+          year: 1830,
+          type: 'census',
+          citation: '1830 U.S. Federal Census, Madison County, Alabama, M19 roll 4, stamped p. 81, scan n163 (left half; cont. on n164, Internet Archive)',
+          notes: 'Includes a free white female aged 50–59 matching Sarah’s age 58 in 1830 alongside male 60–69; household tallies name no individual residents (right continuation n164 lists 4 enslaved persons & 1 free person of color, total 22).'
+        },
+        {
           file: 'sources/sarah-kast-whitman-1863-gravestone.jpg',
           thumb: 'sources/thumbs/sarah-kast-whitman-1863-gravestone.jpg',
           title: 'Sarah K. Whitman Gravestone (Apr. 3, 1772 Salem, MA – May 6, 1863 New Market, AL)',
@@ -4837,14 +5042,30 @@
           type: 'photo',
           citation: 'Whitman Cemetery, New Market, Madison County, Alabama — Image 9643 (Southern Madison / SMTC Cemetery Listing)',
           notes: 'Carved stone reads: "Sarah K. Whitman / Born in Salem Mass April 3, 1772 and died at New market Ala. May 6, 1863." Matches Salem birth entry verbatim; names no husband, parents, or children.'
+        },
+        {
+          file: 'sources/daniel-whitman-1886-carr-letter-p924.jpg',
+          thumb: 'sources/thumbs/daniel-whitman-1886-carr-letter-p924.jpg',
+          title: 'Grandson Harrison T. Carr’s Apr. 26, 1886 Letter Recalling "Sallie Kast" — Farnam (1889, p. 924)',
+          year: 1886,
+          type: 'vital',
+          citation: 'Charles H. Farnam, History of the Descendants of John Whitman of Weymouth, Mass. (1889), pp. 923–929 (shown: p. 924 opening of Apr. 26, 1886 letter, Internet Archive)',
+          notes: 'Grandson’s printed recollections crediting grandmother Sallie Kast for family lore and recalling her Christmas 1829 dinner at Gunter’s Landing (p. 926); retrospective account only, no autograph.'
         }
       ],
       sources: [
         { label: 'Vital Records of Salem, MA, Vol. I — Kast Births (pp. 479–480, Apr. 3, 1772, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofsa01sale/vitalrecordsofsa01sale.pdf#page=483' },
+        { label: '1820 U.S. Federal Census — Halifax County, VA p. 73 (Daniel Whitman & William P. Carr, Internet Archive)', url: 'https://archive.org/download/populationsc18200131unit/page/n87.jpg' },
+        { label: '1830 U.S. Federal Census — Madison County, AL p. 81 Left (Daniel Whitman Household, Internet Archive)', url: 'https://archive.org/download/populationsc18300004unit/page/n163.jpg' },
+        { label: '1830 U.S. Federal Census — Madison County, AL p. 81 Right Continuation (Total 22, Internet Archive)', url: 'https://archive.org/download/populationsc18300004unit/page/n164.jpg' },
         { label: 'Whitman Cemetery, New Market, Madison Co., AL — Sarah K. Whitman Gravestone (Image 9643)', url: 'https://jparkes.github.io/smtc-website/AlabamaCemeteriesWeb/MadisonCounty/WhitmanCem/WhitmanCemListing.html' },
+        { label: 'Lead — William Fenno Whitman Gravestone, New Market, AL (IMG 9653, 1809–1888)', url: 'https://smtc-website.s3.us-east-2.amazonaws.com/AlabamaCemeteriesImages/MadisonCounty/WhitmanCem/IMG_9653.JPG' },
+        { label: 'Lead — Whitman-Cobb House NRHP 82002057 Section 8 (William F. Whitman 1849 Purchase, NPS)', url: 'https://npgallery.nps.gov/NRHP/GetAsset/NRHP/82002057_text#page=3' },
+        { label: 'Harrison Thomas Carr to Charles H. Farnam (Apr. 26–27, 1886, Farnam pp. 923–929, Internet Archive)', url: 'https://archive.org/details/historyofdescenda00farn/page/n941/mode/1up' },
+        { label: 'Lead — Farnam Collateral Whitman Entries (1889, pp. 930–937, Internet Archive)', url: 'https://archive.org/details/historyofdescenda00farn/page/n947/mode/1up' },
         { label: 'Conflict Lead — L. W. Cogswell, History of Henniker, NH (1880, pp. 778–779, Internet Archive)', url: 'https://archive.org/download/historyoftownofh00cogs/historyoftownofh00cogs.pdf#page=829' }
       ],
-      chartNotes: 'Exact April 3, 1772 Salem birth and May 6, 1863 New Market, AL death are now visually verified; keep parent link to James Kast Whitman Sr. as candidate-parent pending probate/deed linking Sarah K. Whitman of Madison Co. to James K. Whitman of Lowndesboro.',
+      chartNotes: 'Exact April 3, 1772 Salem birth and May 6, 1863 New Market, AL death are visually verified, and the 1820 Halifax, 1830 Madison, and 1886 Carr recollections bridge New England to northern Alabama (note Farnam p. 923 prints mother’s maiden name as "McCard" vs. Salem/Hopkinton "McHard", and NRHP 82002057 Whitman-Cobb House does not establish residence by Sarah or Daniel). Keep parent link to James Kast Whitman Sr. as candidate-parent pending probate/deed linking Sarah K. Whitman of Madison Co. to James K. Whitman of Lowndesboro.',
     },
 
     {
@@ -4887,9 +5108,15 @@
         { label: 'Rutland Weekly Herald — Estate of James Rustin Probate Notice (July 12, 1848, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/533693313/' },
         { label: 'Vermont Session Laws (Oct. 27, 1820, Ch. 118 — Wallingford Aqueduct Society Incorporator)', url: 'https://www.waterworkshistory.us/VT/Wallingford/1820VTchap118.pdf' },
         { label: '1840 U.S. Federal Census — Wallingford, Rutland Co., VT (James Rustin, Internet Archive)', url: 'https://archive.org/download/populationsch1840545unit/populationsch1840545unit.pdf#page=321' },
+        { label: 'Lead — H. P. Smith & W. S. Rann, History of Rutland County, VT (1886, pp. 840–841: Harris Informants, Hat Shop & 1815 Schoolhouse, Internet Archive)', url: 'https://archive.org/download/historyofrutland00smit/historyofrutland00smit.pdf#page=920' },
+        { label: 'Lead — Walter Thorpe, History of Wallingford, VT (1911, pp. 106, 154: Gilbert Hart Library Site & 1818 Schoolhouse Conflict, Internet Archive)', url: 'https://archive.org/download/historyofwalling00thor/historyofwalling00thor.pdf#page=112' },
         { label: 'Omaha Daily Bee — "Honorable Old Age" (Sarah L. Rustin, Mar. 11, 1890, p. 8 via Library of Congress)', url: 'https://www.loc.gov/resource/sn99021999/1890-03-11/ed-1/?sp=8' }
       ],
-      chartNotes: '1820 Vermont act, 1840 Wallingford census, and July 12, 1848 Rutland probate notice anchor James Rustin in Wallingford; verify his direct paternity of Charles Bradley Rustin via Rutland probate heir distribution (keep candidate-parent until distribution is inspected).',
+      nextLookups: [
+        'Inspect Rutland District Probate heir distribution for James Rustin (1848) to verify paternity of Charles Bradley Rustin.',
+        'Check Wallingford school district minutes (1814–19) to settle the 1815 vs. 1818 Ives–Rustin schoolhouse date conflict, plus Wallingford land deeds (house, hat shop & garden before/after 1848, transfer to Sherman Pratt) and the Oct. 16, 1826 Howard Harris – Pamela Rustin marriage.'
+      ],
+      chartNotes: '1820 Vermont act, 1840 Wallingford census, and July 12, 1848 Rutland probate notice anchor James Rustin in Wallingford. Two retrospective town-history leads (NOT copied) add site detail and a date conflict: Smith & Rann (1886, pp. 840–841, crediting informants Mr. & Mrs. Howard Harris) identify James as father of Pamela Rustin (m. Howard Harris Oct. 16, 1826), place his hat shop just north of his home at the later Main & Depot junction (later Sherman Pratt), and imply the Lent Ives & James Rustin schoolhouse was operating by 1815—conflicting with Walter Thorpe’s 1911 History of Wallingford (pp. 106, 154), which places the shop near the Gilbert Hart Library site and dates the Ives–Rustin school building to 1818. Neither town history establishes Charles Bradley Rustin’s parentage; keep candidate-parent until Rutland probate distribution is inspected.',
     },
 
     {
@@ -7067,8 +7294,8 @@
       id: 'tl-powell-henry-rustin-1898',
       year: '1898–1904',
       sortYear: 1898,
-      title: 'Research lead · Henry B. Rustin Illuminates Three Consecutive World’s Fairs',
-      text: 'Omaha electrical pioneer Henry B. Rustin assists Luther Stieringer at the 1898 Omaha Trans-Mississippi Exposition, directs the glowing Electric Tower at the 1901 Buffalo Pan-American Exposition, and serves as Chief Electrical Engineer of the 1904 St. Louis World’s Fair.',
+      title: 'Henry B. Rustin Illuminates Three Consecutive World’s Fairs (Omaha, Buffalo & St. Louis)',
+      text: 'Omaha electrical engineer Henry B. Rustin serves as Superintendent of Machinery & Electricity at the 1898 Omaha Exposition (1903 report), Chief of Buffalo’s Mechanical & Electrical Bureau in 1901 (author of "The Exposition Illuminated" & Sept. 7 Electrical World rebuttal), and Chief Electrical & Mechanical Engineer of the 1904 St. Louis World’s Fair (AIEE Vol. XX & Authentic Guide).',
       branch: 'rustin',
       personIds: ['henry-b-rustin', 'charles-bradley-rustin']
     },
@@ -9760,6 +9987,120 @@
         'Service Date & Designator: Service Date 60; Designator 1100 (Regular Navy unrestricted line officer)',
         'Date of Present Rank: 10 01 68 (October 1, 1968)',
         'Privacy & Audit Note: Pre-cropped extract showing heading and officer line only (zero service number or SSN); confirms LCDR grade (distinct from full Commander) with no command assignment shown.'
+      ].join('\n')
+    },
+    'sources/seymour-powell-jr-1831-mp-alabama-minutes.jpg': {
+      sourceUrl: 'https://archive.org/download/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protesta_1831-12-16_1_50/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protesta_1831-12-16_1_50.pdf#page=5',
+      transcript: [
+        '### MUTUAL RIGHTS AND METHODIST PROTESTANT (BALTIMORE, DEC. 16, 1831, P. 397)',
+        'Publication: Mutual Rights and Methodist Protestant (Baltimore), Vol. 1, No. 50, Friday, December 16, 1831, p. 397 (continued pp. 398, 400)',
+        'Heading & Opening: ALABAMA ANNUAL CONFERENCE — held at Lebanon, Big Swamp Circuit, Thursday, Sept. 15, 1831; Britton Capel appointed President and Seymour Powell, Secretary',
+        'Big Swamp Circuit Roster: Elder George A. Campbell; Deacons James Holley, Wm. Rice, John Crumpton, John B. Purden [Purdew]; Lay Delegates Robert Mayes, Seymour Powell, John Oliver, Joseph Robertson, Wm. Kirkpatrick',
+        'William Rice Actions (p. 397): Elected to elders’ orders (with Peyton Bibb, James Holley, James Meek, John B. Purdew, John Meek, Wiley J. Stanton); appointed with Abner McGehee to manage election of President (Benjamin Dulaney elected)',
+        'Continuation (pp. 398 & 400): P. 398 assigns John Crumpton and Wm. Rice in charge of Big Swamp Circuit and prints "Benjamin Dulaney, Chairman / Seymour Powell, Secretary"; p. 400 acknowledges a letter from Seymour Powell without contents',
+        'Audit Caveat: Collective conference minutes in print with no autograph, "Jr." suffix, or proof that the p. 400 letter enclosed these minutes.'
+      ].join('\n')
+    },
+    'sources/seymour-powell-jr-1833-mp-lowndes-letter.jpg': {
+      sourceUrl: 'https://archive.org/download/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protestan_1833-02-22_3_8/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protestan_1833-02-22_3_8.pdf#page=1',
+      transcript: [
+        '### MUTUAL RIGHTS AND METHODIST PROTESTANT (BALTIMORE, FEB. 22, 1833, P. 57)',
+        'Publication: Mutual Rights and Methodist Protestant (Baltimore), Vol. 3, No. 8 (Whole No. 112), February 22, 1833, front page [p. 57], cols. 1–3',
+        'Dateline: RELIGIOUS INTELLIGENCE / ALABAMA / "Lowndes County, Jan. 15, 1833." (scan confirms Jan. 15, correcting OCR Jan. 1)',
+        'Conference Opening: Annual Conference of the Methodist Protestant Church for the Alabama District met at Catoma camp ground, Montgomery County, Wednesday, Oct. 17, 1832; Benjamin Dulaney, President',
+        'Elders & Lay Delegates: Lists Elder William Rice; Big Swamp Circuit Lay Delegates Edmund Jennings, Joseph Robertson, Seymour Powell, Owen W. Shackleford; Big Swamp (158) and Cedar Creek (255) united as Cedar Creek Circuit (district total 923)',
+        'Elections & Appointments: S. Powell elected to Standing Committee (with R. Mayes & B. S. Bibb); Seymour Powell elected Secretary and alternate messenger to Georgia; William Rice stationed on Cedar Creek Circuit (under Elias Carrol, assignments by first Quarterly Meeting)',
+        'Printed Signoff: "Seymour Powell, Secretary. / The above is forwarded for publication in the Methodist Protestant. Yours, &c. S. P."',
+        'Audit Caveat: Printed dispatch with secretary’s name and initials "S. P." (no autograph, "Jr." suffix, familial link, or sermon).'
+      ].join('\n')
+    },
+    'sources/seymour-powell-jr-1834-mp-certified-extracts.jpg': {
+      sourceUrl: 'https://archive.org/download/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protestan_1834-01-17_4_3/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protestan_1834-01-17_4_3.pdf#page=1',
+      transcript: [
+        '### MUTUAL RIGHTS AND METHODIST PROTESTANT (BALTIMORE, JAN. 17, 1834, P. 17)',
+        'Publication: Mutual Rights and Methodist Protestant (Baltimore), Vol. 4, No. 3 (Whole No. 159), January 17, 1834, front page [p. 17] (p. 24 misprints 1833 twice)',
+        'Opening: Extracts of minutes of the Alabama District Annual Conference held at Lebanon meeting-house, Dallas County, Oct. 16–19, 1833; Britton Capel chair pro tem, Seymour Powell appointed Secretary',
+        'Cedar Creek Circuit Roll: Elders *Samuel Oliver, James Holley, *William Rice, John B. Purdue (footnote: "Those marked thus (*) were absent"); Lay Delegates include Seymour Powell (482 members; district total 1,162)',
+        'Elections & Stationing: Seymour Powell elected alternate lay representative to the next General Conference (behind Abner McGehee); William Rice assigned assistant to Supt. Robert C. Dunham on Cedar Creek Circuit',
+        'Certification: "The above are correct extracts from the minutes. S. Powell, Secretary." (p. 24 business column also lists a letter from Powell)',
+        'Audit Caveat: Printed certification only (no autograph); clearly marks William Rice absent at roll call while preserving the p. 24 1833 misprint.'
+      ].join('\n')
+    },
+    'sources/henry-b-rustin-1901-exposition-illuminated.pdf': {
+      sourceUrl: 'https://archive.org/download/arthandbooksculp00gray/arthandbooksculp00gray.pdf#page=29',
+      transcript: [
+        '### PAN-AMERICAN EXPOSITION ART HAND-BOOK (BUFFALO, 1901, PP. 23–24)',
+        'Publication: David Gray, Art Hand-Book: Official Handbook of Architecture and Sculpture and Art Catalogue to the Pan-American Exposition (Buffalo, 1901), title, Mar. 30, 1901 concession & pp. 23–24',
+        'Title & Byline: "THE EXPOSITION ILLUMINATED / BY HENRY RUSTIN / Chief of Mechanical and Electrical Bureau"',
+        'Editorial Preface: Opening bracketed paragraph signed "—EDITOR." praises the dawn-like flush brightening into luminous yellow and credits Rustin’s direction (distinct from Rustin’s text)',
+        'Lighting Design: Rustin explains placing clusters on low ornamental staff supports along walks so "one seeks in vain for a shadow," building intensity toward the Electric Tower visible "twenty miles or even more"',
+        'Technical Innovations: First exposition reduction to eight-candle-power incandescent lamps to eliminate arc/Welsbach glare, full-current rheostat dimming from zero to full candle-power and back, and blended water-and-light fountain display in the Electric Tower niche',
+        'Audit Caveat: Complete printed authorship in official concession handbook (no manuscript or autograph).'
+      ].join('\n')
+    },
+    'sources/henry-b-rustin-1901-ewe-hazard-letter.jpg': {
+      sourceUrl: 'https://archive.org/download/sim_electrical-world_1901-09-07_38_10/sim_electrical-world_1901-09-07_38_10.pdf#page=23',
+      transcript: [
+        '### ELECTRICAL WORLD AND ENGINEER (SEPT. 7, 1901, VOL. XXXVIII, NO. 10, PP. 385–386)',
+        'Publication: Electrical World and Engineer, Vol. 38, No. 10, Sept. 7, 1901, pp. 385–386 ("Letter to the Editors: The Pan-American Electrical Hazard"; scan shows p. 386 closing & signature)',
+        'Opening Context (p. 385): Cites the Aug. 24 article (p. 298) summarizing National Board of Fire Underwriters inspectors G. D. Bruin, E. A. Fitzgerald, and J. C. Forsythe’s report',
+        'Rustin Rebuttal (p. 386): Calls the report’s impression "manifestly unfair," stating none of its five principal claims was true when written and alleging they served as a weapon in a quarrel between the National Board and Buffalo Board of Underwriters',
+        'Inspector Critique: Notes the "evident safe position" for an insurance inspector is to condemn ("I told you so" if fire occurs), asserts nearly every U.S. electrical manufacturer’s exhibit was similarly condemned, and protests publishing findings "without the true facts of the case being brought out"',
+        'Printed Signature: "BUFFALO, N. Y. / HENRY RUSTIN."',
+        'Audit Caveat: Printed letter only (no handwriting); preserves Rustin’s rebuttal without adjudicating the dispute with the underwriters.'
+      ].join('\n')
+    },
+    'sources/henry-b-rustin-1904-st-louis-guide.pdf': {
+      sourceUrl: 'https://archive.org/download/worldsfairauthen00offi/worldsfairauthen00offi.pdf#page=50',
+      transcript: [
+        '### WORLD’S FAIR AUTHENTIC GUIDE (ST. LOUIS, 1904, FRONTISPIECE & PP. 44, 46)',
+        'Publication: The Official Guide Company, World’s Fair Authentic Guide to St. Louis and the Louisiana Purchase Exposition (St. Louis, 1904), copyright, frontispiece, title & pp. 44, 46',
+        'Electrical Illumination Credit (p. 44): "The electrical illumination of the Exposition was installed by Henry Rustin, late chief engineer of the Mechanical and Electrical Department of the Division of Works, and is the result of experience in lighting the grounds and buildings of the Pan-American Exposition at Buffalo."',
+        'Publisher Lamp Claims: Reports over 200,000 lamps (120,000 on Main Picture; 80,000 by concessionaires and exhibitors) plus 20,000 concealed cascade globes shifting white to red to blue via switches and rheostat',
+        'Ground Illumination & Plate (p. 46): Rheostats fade twilight lights up to full splendor and down to red glow at closing; references frontispiece halftone "VARIED INDUSTRIES BUILDING AT NIGHT"',
+        'Audit Caveat: Publisher’s credit and lamp counts (no byline for Rustin).'
+      ].join('\n')
+    },
+    'sources/henry-b-rustin-1904-aiee-st-louis.pdf': {
+      sourceUrl: 'https://archive.org/download/transactions-american-institute-of-electrical-engineers_july-1-december-31-1902_20/transactions-american-institute-of-electrical-engineers_july-1-december-31-1902_20.pdf#page=404',
+      transcript: [
+        '### TRANSACTIONS OF THE AIEE, VOL. XX (PUBLISHED 1904, TITLE & P. 390)',
+        'Publication: Transactions of the American Institute of Electrical Engineers, Vol. XX (covering July 1 – Dec. 31, 1902; published New York, 1904; Associates roster includes 1903 elections)',
+        'Associates Entry (p. 390): "RUSTIN, HENRY, Chief Electrical and Mechanical Engineer of World’s Fair, St. Louis, Mo. — Oct. 24, 1900"',
+        'Audit Caveat: Date Oct. 24, 1900 is his AIEE Associate election date (confirmed by Vol. XVII p. 787), NOT his St. Louis appointment date; no dated job offer or autograph.'
+      ].join('\n')
+    },
+    'sources/daniel-whitman-1820-halifax-census.jpg': {
+      sourceUrl: 'https://archive.org/download/populationsc18200131unit/page/n87.jpg',
+      transcript: [
+        '### 1820 U.S. FEDERAL CENSUS — HALIFAX COUNTY, VIRGINIA (STAMPED P. 73 / SCAN N87)',
+        'Source: NARA M33 Roll 131, Halifax County, VA, stamped p. 73 (penned 308/309), scan n87, upper half, 7th head (below Sarah Lawless)',
+        'Margin & Head Entry: Left margin ending in "[Me]adsville"; Row 7 "Daniel Whitman" immediately above Row 8 "William P. Carr"',
+        'Cluster Significance: Juxtaposes Daniel Whitman with William P. Carr (matching Farnam entry 13906 p. 928 naming William P. Carr as husband of Elizabeth Whitman) in Meadsville, Halifax Co.',
+        'Audit Caveat: Page lacks printed column headers and names only heads of household (neither Sarah nor Elizabeth is named); proximity alone proves neither marriage nor parentage.'
+      ].join('\n')
+    },
+    'sources/daniel-whitman-1830-madison-census.jpg': {
+      sourceUrl: 'https://archive.org/download/populationsc18300004unit/page/n163.jpg',
+      transcript: [
+        '### 1830 U.S. FEDERAL CENSUS — MADISON COUNTY, ALABAMA (STAMPED P. 81, LEFT HALF)',
+        'Source: NARA M19 Roll 4, Madison County, Northern District of Alabama, stamped p. 81 (left scan n163; right continuation n164), 4th household up from bottom (between William Pelley and George Kelley)',
+        'Named Head: Daniel Whitman',
+        'Free White Males (8): 1 under 5; 2 aged 10–15; 2 aged 20–30; 2 aged 30–40; 1 aged 60–70',
+        'Free White Females (9): 2 under 5; 2 aged 5–10; 1 aged 15–20; 2 aged 20–30; 1 aged 30–40; 1 aged 50–60',
+        'Right Continuation (n164, Total 22): 4 enslaved persons (1 male 24–36; 3 females <10, 10–24, 24–36) and 1 free colored male 24–36 plus 17 free white = 22 total',
+        'Audit Caveat: Male 60–69 & female 50–59 align with 1765/1772 Stow/Salem ages (vs. 79 for 1750 Boston candidate), though younger Daniel (b. 1796) exists and tallies name no individuals; preserve tension between n164 enslaved counts and Carr p. 927 pending deeds/probate.'
+      ].join('\n')
+    },
+    'sources/daniel-whitman-1886-carr-letter-p924.jpg': {
+      sourceUrl: 'https://archive.org/details/historyofdescenda00farn/page/n941/mode/1up',
+      transcript: [
+        '### HARRISON THOMAS CARR LETTER TO CHARLES H. FARNAM (APRIL 26, 1886 — FARNAM P. 924)',
+        'Publication: Charles H. Farnam, History of the Descendants of John Whitman of Weymouth, Mass. (1889), pp. 923–929 (scan shows p. 924 opening of Apr. 26, 1886 letter from Winchester, Franklin Co., Tenn.)',
+        'Editorial Context (p. 923): Entry 13904 links Capt. Daniel Whitman (b. Stow Mar. 7, 1765; d. Sept. 13, 1834) & Sarah Kast (b. Salem Apr. 3, 1772; d. May 6, 1863) and lists ten children ending with X. James Kast',
+        'Opening Caveat by Carr (p. 924): Distinguishes boyhood memories ("at least sixty years old... sixty-two years ago") from fireside stories heard from grandmother and mother; describes Daniel as "bold in outline, open and confiding, robust in form, square built"',
+        'Key Recollections (pp. 925–928): Lumber/store trade in New England, marriage to "Sallie Kast," Virginia land fraud, Halifax Co. village tavern c. 1808, Nov. 1829 emigration via Ross’s Landing (Dec. 24) and Christmas dinner at Gunter’s Landing (Dec. 25, 1829, "close under my grandmother’s arm"), Huntsville arrival Jan. 1, 1830, mild temper, and death at his Bedford Co., TN farm (signed "H. T. Carr")',
+        'Audit Caveat: Primary for Carr’s retrospective voice only (printed initials, no autograph; contains period racial wording on p. 926); p. 923 Stow linkage conflicts with Cogswell’s 1880 Henniker history, and p. 927 enslavement claim stands in tension with 1830 Madison census n164.'
       ].join('\n')
     }
   };
