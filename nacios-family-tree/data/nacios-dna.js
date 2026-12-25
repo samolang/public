@@ -7,7 +7,7 @@
   }
 
   // =========================================================================
-  // 0. TYPED-PRINT EXTRACTS (88 Nacios & Wormelle Audited Primary Records)
+  // 0. TYPED-PRINT EXTRACTS (98 Nacios & Wormelle Audited Primary Records)
   // =========================================================================
   const TR = {
     'william-nacios-sr-1960-scranton-obit.jpg': `### HEADLINE & PUBLICATION
@@ -1172,7 +1172,110 @@ Publication: Annual Report of the Town of Falmouth, Massachusetts (1965; bound 1
 Issuing Body & Signatory: Falmouth Waterways Committee — signed in type by F. W. Wormelle, Jr., Secretary (sole named officer)
 Addressee: Dr. Mary Sears, Falmouth School Committee, Falmouth, Massachusetts
 Letter Summary: Citing a recent news report that the School Committee might release the existing Woods Hole school property once a new Woods Hole School is built, the Waterways Committee stated that Woods Hole long needed boating facilities and asked the School Committee to consider releasing the site for recreational boating development when ready
-Archival Caveat: Printed without month, day, or manuscript signature; establishes the committee's formal request only, without proving personal drafting or final property transfer.`
+Archival Caveat: Printed without month, day, or manuscript signature; establishes the committee's formal request only, without proving personal drafting or final property transfer.`,
+
+    'ethel-pratt-1910-stoughton-census.jpg': `### 1910 U.S. FEDERAL CENSUS
+Location: Town of Stoughton (part of), Norfolk County, Massachusetts
+Enumeration: SD 119 · ED 1157 · Sheet 21A (stamped 137) · May 5, 1910 · Enumerator Ray F. Herring
+Street & Household: Washington Street · Dwelling 450 [digits tight] · Family 468 (Home Owned, Mortgaged)
+
+### PRATT HOUSEHOLD (LINES 39–48)
+- Pratt, George W. (Head): Male · White · Age 66 · Married 1st (42 yrs.) · Born Mass. (Father Mass., Mother New Hampshire) · Town Officer, Stoughton
+- Pratt, Clara I. (Wife): Female · White · Age 60 · Married 1st (42 yrs.) · 13 children born, 12 living · Born Mass. (Father Mass., Mother New Hampshire)
+- Pratt, Ida B. (Daughter): Female · White · Age 40 · Single · Teacher, Music (Own Account)
+- Pratt, Albert (Son): Male · White · Age 33 · Married 1st (6 yrs.) · Machine Operator, Shoe Shop
+- Pratt, Oscar E. (Son): Male · White · Age 29 · Single · Machine Operator, Shoe Shop
+- Pratt, Ethel A. (Daughter): Female · White · Age 26 · Single · Born Mass. · Compositor, Job Print (4 wks. out of work in 1909)
+- Pratt, Mabel G. (Daughter): Female · White · Age 24 · Single · Telephone Operator, Telephone
+- Pratt, Cora L. (Daughter): Female · White · Age 22 · Single · Stenographer, Office
+- Pratt, Stella M. (Daughter): Female · White · Age 21 · Single · Telephone Operator, Telephone
+- Pratt, Harold L. (Son): Male · White · Age 19 · Single · Pressman, Printing Office
+Archival Note: Directly corroborates Ethel's "Printer" occupation on her Aug. 15, 1914 Stoughton marriage return (#40) and records 13 births / 12 living children for Clara I. (no employer or publication named).`,
+
+    'frederick-phillips-1929-patent-us1730684.jpg': `### UNITED STATES PATENT GRANT (DRAWING SHEET, P. 1)
+Patent No.: U.S. Patent 1,730,684 (Patented Oct. 8, 1929; Filed Aug. 24, 1927, Serial No. 215,095)
+Title: Fluid-Projecting Apparatus (13 Claims)
+Inventor: Fred C. Phillips, of Stoughton, Massachusetts
+Attorneys on Drawing: Heard Smith & Tennant, Attys.
+Technical Summary: Spring-actuated piston oil-can dispenser (Figs. 1–2) projecting a fine stream of oil onto automobile springs without pressurizing the can walls
+Archival Caveat: Cursive credit on drawing sheet is the patent attorneys' firm signature (not Fred C. Phillips's autograph); printed specification attestation appears on p. 6 without identifying the drafter.`,
+
+    'frederick-phillips-1931-patent-us1795314.pdf': `### UNITED STATES PATENT GRANT (4 PAGES)
+Patent No.: U.S. Patent 1,795,314 (Patented Mar. 10, 1931; Filed Dec. 7, 1928, Serial No. 324,556)
+Title: Nozzle for Projecting a Fine Stream of Fluid (4 Claims)
+Inventor: Fred C. Phillips, of Stoughton, Massachusetts
+Attorneys on Drawing: Heard Smith & Tennant, Attys.
+Technical Summary: Thin sheet-metal disc orifice nozzle preventing spray atomization and clogging for automobile lubrication and hydrocarbon-engine carburetors; p. 3 expressly cites his prior Patent 1,730,684
+Archival Caveat: Cursive credit on drawing p. 1 belongs to patent attorneys (not inventor's autograph); typeset attestation appears on p. 4 without establishing personal drafting.`,
+
+    'frederick-phillips-1938-patent-us2120711.pdf': `### UNITED STATES PATENT GRANT (4 PAGES)
+Patent No.: U.S. Patent 2,120,711 (Patented June 14, 1938; Filed Sept. 22, 1936, Serial No. 101,962)
+Title: Apparatus for Securing Calks to Athletic Shoe Soles (3 Claims, Cl. 1–1)
+Inventor: Fred C. Phillips, Stoughton, Mass.
+Attorneys on Drawing: Heard Smith & Tennant, Attys.
+Technical Summary: Spring-actuated plunger press (Figs. 1–5) cutting and seating internally threaded calk-anchoring sleeves directly into athletic shoe soles, improving upon Daniel J. Golden's Patent 1,827,514 (1931) and predating Phillips's 1940 US2194720A series
+Archival Caveat: Cursive name on drawing p. 1 is the patent attorneys' firm credit (no autograph or proof of personal specification drafting).`,
+
+    'frederick-phillips-1941-patent-us2266580.jpg': `### UNITED STATES PATENT GRANT (SPECIFICATION HEADING, P. 2)
+Patent No.: U.S. Patent 2,266,580 (Patented Dec. 16, 1941; Filed May 10, 1940, Serial No. 334,353)
+Title: Display Case (13 Claims, Cl. 312–128)
+Inventor: Henry A. Alheit, Milton, Mass. (sole inventor; drawing p. 1 & claims close p. 6 bear Alheit's name)
+Assignee: Fred C. Phillips, Stoughton, Mass. ("assignor to Fred C. Phillips, Stoughton, Mass.")
+Technical Summary: Insect-proof, vibration-damped glass counter display case for restaurants, soda fountains, and pastries (improving upon Alheit's Patent 1,980,973)
+Archival Caveat: Documents a commercial assignee business interest ONLY — Henry A. Alheit is the sole inventor, and no authorship or signature is attributed to Fred C. Phillips.`,
+
+    'frederick-phillips-1920-stoughton-bank.pdf': `### MASSACHUSETTS COMMISSIONER OF BANKS ANNUAL REPORT (1920)
+Publication: Commonwealth of Massachusetts, Public Document No. 8 — Annual Report of the Commissioner of Banks, Part II (Year Ending Oct. 30, 1920), p. 291 (Archive.org PDF pp. 7 & 335)
+Institution: Stoughton Co-operative Bank, 3 Pearl Street, Stoughton (Incorporated Mar. 23, 1886; Began business Apr. 10, 1886)
+Officers: George Monk (President), Henry W. Britton (Treasurer), Ralph S. Blake (Assistant Treasurer)
+Board of Directors: G. E. Belcher, R. S. Blake, H. E. Britton, H. W. Britton, E. E. Curtis, A. L. Holmes, J. J. Kennedy, George Monk, Cornelius Murphy, F. C. Phillips, M. F. Powers, W. L. Russell, E. B. Southworth, Richard Vanston, R. B. Ward
+Condition (Oct. 1920): Total assets $582,748.59 · 941 members · 403 borrowers · 378 real estate loans ($520,845)
+Archival Caveat: Extends printed board-director evidence for F. C. Phillips back to 1920 (compare 1921 p. 320, 1936 p. 178, and 1944–63 rosters); initials only, with no election date, autograph, or authorship of return shown.`,
+
+    'michael-sakosky-1910-census.pdf': `### 1910 U.S. FEDERAL CENSUS
+Location: Borough of Throop, Lackawanna County, Pennsylvania
+Enumeration: SD 5 · ED 142 · Sheet 42B [side letter overmarked; stamped 205 / 4301] · May 13, 1910 · Enumerator Arthur E. Jones
+Street & Household: Brick Street [no house number entered] · Dwelling 700 · Family 737 (Home Owned Free)
+
+### SUKOFSKY [SAKOSKY] HOUSEHOLD (LINES 77–81)
+- Sukofsky, Mike (Head): Male · White · Age 34 · Married 1st (10 yrs.) · Born Aust. Slovak (parents Aust. Slovak) · Immigrated 1895 (Naturalized) · English · Miner, Coal Mines
+- Sukofsky, Terease [Theresa] (Wife): Female · White · Age 28 · Married 1st (10 yrs.) · 3 children born, 3 living · Born Aust. Slovak (parents Aust. Slovak) · Immigrated 1900 · English · None
+- Sukofsky, Annie (Daughter): Female · White · Age 8 · Single · Born Pennsylvania
+- Sukofsky, Vera (Daughter): Female · White · Age 5 · Single · Born Pennsylvania
+- Sukofsky, Margaret (Daughter): Female · White · Age 2 · Single · Born Pennsylvania
+Archival Note: Enumerates the Brick Street household two years before daughter Julia's June 30, 1912 birth; compare 1901 license #22493 (marriage duration 10 yrs. vs. ~9) and 1920 census (Mike age 48 vs. 34 here; daughters Anna 17, Veronica 14, Margaret 12).`,
+
+    'mary-domislawska-1910-census.pdf': `### 1910 U.S. FEDERAL CENSUS
+Location: Borough of Throop, Lackawanna County, Pennsylvania
+Enumeration: SD 5 · ED 142 · Sheet 43B [side letter overmarked; stamped 206] · May 13, 1910 · Enumerator Arthur E. Jones
+Household: Dwelling 714 · Family 750 [street & house number not printed on this sheet; adjacent sheets name Brick & Bellman] · Home Owned Free
+
+### NETOPSKY [NIETUPSKI] HOUSEHOLD & BOARDERS (LINES 60–64)
+- Netopsky [tentative], Victor (Head): Male · White · Age 38 · Married 1st (5 yrs.) · Born Russ. Polish (parents Russ. Polish) · Immigrated 1901 (Alien) · English · Miner, Coal Mines
+- Netopsky, Mary (Wife): Female · White · Age 38 · Married 1st (5 yrs.) · 1 child born, 1 living · Born Russ. Polish (parents Russ. Polish) · Immigrated 1902 · English · None
+- Netopsky, Victor (Son): Male · White · Age 2 · Single · Born Pennsylvania (parents Russ. Polish) [enumerated 3 weeks before infant Wicktor Nietupski's June 3, 1910 death, PA cert 60613]
+- Novchak [uncertain], Joseph (Boarder): Male · White · Age 25 · Single · Born Russ. Polish · Immigrated 1907 (Alien) · Laborer, Coal Mines
+- Nutchias [or Natchias], William (Boarder): Male · White · Age overwritten (24 or 26) · Single · Born Russ. Polish · Immigrated 1904 (Alien) · English · Laborer, Coal Mines
+Archival Caveats: Strong primary match to Mary Domyslawska's prior Nietupski household in PA cert 60613, while "5 yrs. married" (c. 1905) conflicts with the unverified Wigry 1898 marriage index lead. Boarder William Nutchias/Natchias is an unusually promising candidate for William Nacios Sr. (1911 license #2330), but remains an unconfirmed lead pending corroboration (age/1904 arrival diverge from his 1880 draft DOB & 1906 census arrival).`,
+
+    'frederick-wormelle-sr-1907-jewelers-circular.jpg': `### TRADE JOURNAL REPORT (PRE-1928 PUBLIC DOMAIN)
+Publication: The Jewelers' Circular—Weekly (New York)
+Date & Page: Wednesday, April 3, 1907, p. 70 (Archive.org leaf n1163)
+Headline: Southeastern Massachusetts Association of Optometrists Formed at Brockton.
+Dateline: Brockton, Mass., March 26 [1907]
+
+### VERBATIM REPORT TEXT
+> The Southeastern Massachusetts Association of Optometrists was organized to-day in this city. The membership is expected to grow until it includes all the optometrists in the five counties in this part of the State.
+> The following officers were elected: President, A. A. Day, Brockton; first vice-president, G. H. Dears, Stoughton; second vice-president, W. J. Jenkins, Brockton; treasurer, W. L. Bemis, Brockton; secretary, F. W. Wormelle, Brockton.
+Archival Note: Predates the Nov.–Dec. 1907 Keystone officer listing (compare Apr. 1908 Keystone p. 715 showing R. M. Sawyer succeeding as secretary-treasurer on Mar. 24, 1908); no signature or article by Wormelle appears on this page.`,
+
+    'edith-dalton-1921-brockton-pageant.jpg': `### CENTENNIAL PAGEANT BOOKLET (PRE-1928 PUBLIC DOMAIN)
+Publication: The Book of the Pageant of Brockton — Written by Suzanne Cary Gruver (1921)
+Production Event: Centennial Celebration of the Incorporation of the Town of North Bridgewater, Now Brockton, at the Fair Grounds, June 15–16, 1921
+Pages Excerpted: Title & production note, p. 39, and appended cast list p. 9 left (Archive.org PDF pp. 9, 45 & 65)
+Scene & Sponsor: Episode IV, Scene III — "Arrival of the City, 1881" (In charge of Woman's Club; Mrs. Ralph G. Swain, Leader)
+Cast Credit: Truth: Mrs. F. W. Wormelle (listed alongside Perseverance [Mrs. Henry Perkins], Charity [Mrs. C. F. Bachelder], Prosperity [Mrs. Emory C. Wixon], Temperance [Mrs. Harris Fleming], Faith, Tolerance, and Peace — civic virtues attending the City)
+Archival Caveats: Identifies the performer solely under married initials "Mrs. F. W. Wormelle" (contextual match to Edith Emily Dalton Wormelle in Brockton, 1921); Suzanne Cary Gruver holds sole writing credit, and a printed cast roster does not prove attendance, club membership, or a speaking part.`
   };
 
   // =========================================================================
@@ -1738,13 +1841,14 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
           transcript: TR['william-nacios-1940-census.jpg']
         }
       ],
-      chartNotes: 'Exact July 11, 1912 Throop birth, parents Wicenty Nacios & Mary Domalofski, and Penn State golf captaincy verified by PA Birth Cert 110847, 1933 La Vie yearbook, 1940 draft card, and 1993 obituary (1940 census overstated age as 29).',
+      chartNotes: 'Exact July 11, 1912 Throop birth, parents Wicenty Nacios & Mary Domalofski, and Penn State golf captaincy verified by PA Birth Cert 110847, 1933 La Vie yearbook, 1940 draft card, and 1993 obituary (1940 census overstated age as 29). Note: a Jan. 16, 1920 Throop census entry on Bellman St. (ED 204 sheet 4A, lines 16–18: William & "Hannah" Nachey/Nachy with unclear son age 8, house number marked X between 110 & 108) remains an unverified lead.',
       nextLookups: [
         "Obtain Lackawanna County marriage return (c. June 1934) for William A. Nacios Jr. and Julia Sakosky.",
         "Inspect Lackawanna County Common Pleas Docket No. 610, Sept. Term 1958 (William & Jule Nacios Action to Quiet Title, Watson St.) for original signed complaint and disposition, plus Penn State / Dickinson commencement programs."
       ],
       sources: [
         { label: 'Pennsylvania Certificate of Birth 110847 — William Nacios (July 11, 1912, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04309' },
+        { label: '1920 U.S. Census Lead — William & Hannah Nachey/Nachy, Bellman St., Throop (Archive.org)', url: 'https://archive.org/download/14thcensusofpopu1581unit/14thcensusofpopu1581unit.pdf#page=804' },
         { label: 'The Scranton Republican — Throop High School Graduating Class Photo (June 12, 1929, p. 24)', url: 'https://www.newspapers.com/image/529192585/' },
         { label: 'Scranton Times-Tribune — "Nacios Named Golf Captain of Penn State College Team" (June 10, 1932, p. 29)', url: 'https://www.newspapers.com/image/532238784/' },
         { label: 'Penn State La Vie 1933, p. 126 — William A. Nacios Portrait (PSU Digital Collections)', url: 'https://digital.libraries.psu.edu/iiif/2/lavie:51651/full/full/0/default.jpg' },
@@ -1755,6 +1859,7 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
         { label: 'Scranton Times-Tribune — Action to Quiet Title, Watson St. (July 11, 1958, p. 17)', url: 'https://www.newspapers.com/image/534191861/' },
         { label: 'The Scranton Times — William A. Nacios Obituary (Dec. 27, 1993, p. 8)', url: 'https://www.newspapers.com/image/531094903/' },
         { label: 'The Scrantonian Tribune — William Nacios Sr. Obituary (Feb. 21, 1960, p. 19)', url: 'https://www.newspapers.com/image/529356087/?article=411f247e-26fb-4a97-b8d7-a021d5c3cbf5' },
+        { label: 'The Scranton Times — William Nacios Sr. Obituary (Feb. 22, 1960, p. 18)', url: 'https://www.newspapers.com/image/534216314/' },
         { label: 'The Times-Tribune — Jule L. Nacios Obituary (Mar. 17, 2008, p. B8)', url: 'https://www.newspapers.com/image/521020905/' }
       ]
     },
@@ -1964,8 +2069,8 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
       summary: 'His 1904 Brockton marriage return gives Boston as birthplace and age 23; both his 1918 WWI and signed April 27, 1942 WWII draft cards report January 7, 1881 in Boston, wife Edith at 15 Oakdale St., and his Brockton optometry practice (126 Main St. in 1918, 106 Main St. in 1942; the 1900 census gives January 1882). Moved to Hollywood, Florida in late 1951 and died there December 31, 1952 at age 71.',
       tidbits: [
         {
-          title: 'Brockton Optometrist, Masonic Leader & 1952 Hollywood, FL Obituary',
-          text: 'Featured in The Keystone (1907, Southeastern MA Association of Optometrists) and enumerated in Brockton in 1920 & 1930. His Dec. 31, 1952 Fort Lauderdale News obituary documents his retirement to 1635 Hayes St., Hollywood, FL, Masonic leadership in Brockton (Past Worshipful Master of Paul Revere Lodge F&AM, Past Eminent Commander of Bay State Commandery No. 38, Shedad Grotto), surviving wife Edith, son F. W. Jr. (Falmouth), three daughters (Mrs. Robert B. Nelson, Mrs. D. M. Ebberts, Mrs. Donald Holt), and 14 grandchildren.',
+          title: 'Founding Secretary of Southeastern MA Optometrists (1907), Masonic Leader & 1952 Obituary',
+          text: 'The Jewelers’ Circular—Weekly (Apr. 3, 1907, p. 70) reports that F. W. Wormelle of Brockton was elected founding secretary of the Southeastern Massachusetts Association of Optometrists at its March 26, 1907 organization in Brockton (predating the Nov.–Dec. 1907 Keystone officer roster; R. M. Sawyer succeeded on Mar. 24, 1908). Enumerated in Brockton in 1920 & 1930; his Dec. 31, 1952 Fort Lauderdale News obituary documents his retirement to 1635 Hayes St., Hollywood, FL, Masonic leadership in Brockton (Past Worshipful Master of Paul Revere Lodge F&AM, Past Eminent Commander of Bay State Commandery No. 38, Shedad Grotto), surviving wife Edith, son F. W. Jr. (Falmouth), three daughters (Mrs. Robert B. Nelson, Mrs. D. M. Ebberts, Mrs. Donald Holt), and 14 grandchildren.',
           confidence: 'verified'
         },
         {
@@ -2023,6 +2128,17 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
           transcript: TR['wormelle-dalton-1904-ma-marriage.jpg']
         },
         {
+          file: 'sources/frederick-wormelle-sr-1907-jewelers-circular.jpg',
+          thumb: 'sources/thumbs/frederick-wormelle-sr-1907-jewelers-circular.jpg',
+          title: 'Southeastern MA Association of Optometrists (Secretary F. W. Wormelle) — Apr. 3, 1907 Jewelers’ Circular',
+          year: 1907,
+          type: 'newspaper',
+          citation: 'The Jewelers’ Circular—Weekly, April 3, 1907, p. 70 (Archive.org leaf n1163)',
+          sourceUrl: 'https://archive.org/download/jewelerscircular00unse_62/page/n1163.jpg',
+          notes: 'Reports the March 26, 1907 Brockton founding of the Southeastern Massachusetts Association of Optometrists electing F. W. Wormelle as secretary.',
+          transcript: TR['frederick-wormelle-sr-1907-jewelers-circular.jpg']
+        },
+        {
           file: 'sources/frederick-wormelle-1918-wwi-draft.jpg',
           thumb: 'sources/thumbs/frederick-wormelle-1918-wwi-draft.jpg',
           title: 'Frederick William Wormelle — 1918 WWI Draft Card (Optometrist, Brockton, MA)',
@@ -2033,13 +2149,16 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
           transcript: TR['frederick-wormelle-1918-wwi-draft.jpg']
         }
       ],
-      chartNotes: 'Both signed WWI (1918) and WWII (1942) draft cards plus 1904 marriage age confirm Jan. 7, 1881 (vs. Jan. 1882 on 1900 census; check 1881 Boston birth lead "Charles Frederick William Wormell").',
+      chartNotes: 'Both signed WWI (1918) and WWII (1942) draft cards plus 1904 marriage age confirm Jan. 7, 1881 (vs. Jan. 1882 on 1900 census; check 1881 Boston birth lead "Charles Frederick William Wormell"). Cemetery index lead: Lauderdale Memorial Park (Fort Lauderdale, FL, Block 3 Row 6) lists Frederick W. Wormelle (1881–1952, IMG0528) adjacent in transcription to Edith D. Wormelle (1883–1969, IMG0529); marker images & burial register not yet inspected.',
       nextLookups: [
-        "Verify the 1881 Boston birth entry indexed as Charles Frederick William Wormell against marriage no. 347 in Brockton."
+        "Verify the 1881 Boston birth entry indexed as Charles Frederick William Wormell against marriage no. 347 in Brockton.",
+        "Inspect Lauderdale Memorial Park (Block 3 Row 6) burial register/markers and Southeastern MA Optometrists 1907–08 minutes."
       ],
       sources: [
+        { label: 'The Jewelers’ Circular—Weekly — Southeastern MA Optometrists Founded (Apr. 3, 1907, p. 70, Archive.org)', url: 'https://archive.org/download/jewelerscircular00unse_62/page/n1163.jpg' },
         { label: '1942 WWII Draft Card — Frederick William Wormelle (Brockton, Fold3)', url: 'https://www.fold3.com/file/276445510' },
         { label: 'Fort Lauderdale News — Dr. Frederick W. Wormelle Obituary (Dec. 31, 1952, p. 22)', url: 'https://www.newspapers.com/image/232433979/' },
+        { label: 'Lauderdale Memorial Park W-Section Transcription Lead (Block 3 Row 6, Broward County)', url: 'https://learnwebskills.com/browardcem/lauderdalew.htm' },
         { label: '1920 U.S. Census (Brockton, MA, ED 94, Archive.org)', url: 'https://archive.org/download/14thcensusofpopu725unit/14thcensusofpopu725unit.pdf#page=441' },
         { label: 'The Keystone (Nov–Dec 1907, p. 147) — Southeastern MA Assn. of Optometrists', url: 'https://pubs.nawcc.org/images/stories/Keystone/Full_PDFs/Vol28_Nov-Dec1907.pdf#page=147' }
       ]
@@ -2061,9 +2180,25 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
           title: 'Birth year and immigration year',
           text: 'The 1900 schedule distinguishes the May 1883 birth from the 1884 immigration entry (compare April 1884 Boston passenger lead for Emma Dalton with infant Emily E. aboard S.S. Marathon). Edith gave age 21 on her marriage return.',
           confidence: 'verified'
+        },
+        {
+          title: 'Cast as "Truth" in the 1921 Brockton Centennial Pageant (Mrs. F. W. Wormelle)',
+          text: 'Suzanne Cary Gruver’s The Book of the Pageant of Brockton (Fair Grounds, June 15–16, 1921; p. 39 & cast appendix p. 9) lists "Mrs. F. W. Wormelle" in the role of Truth in Episode IV, Scene III ("Arrival of the City, 1881," directed by the Woman’s Club under Mrs. Ralph G. Swain). Caveats: Gruver holds sole writing credit, the roster gives married initials without Edith’s given name, and a printed cast list does not prove stage attendance or a speaking part.',
+          confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/edith-dalton-1921-brockton-pageant.jpg',
+          thumb: 'sources/thumbs/edith-dalton-1921-brockton-pageant.jpg',
+          title: 'The Book of the Pageant of Brockton ("Truth: Mrs. F. W. Wormelle") — June 15–16, 1921',
+          year: 1921,
+          type: 'vital',
+          citation: 'Suzanne Cary Gruver, The Book of the Pageant of Brockton (1921), p. 39 & cast list p. 9 (Archive.org PDF pp. 9, 45, 65)',
+          sourceUrl: 'https://archive.org/download/bookofpageantofb00gruv/bookofpageantofb00gruv.pdf#page=45',
+          notes: 'Lists "Mrs. F. W. Wormelle" as Truth in the Woman’s Club scene "Arrival of the City, 1881" (married initials only; Gruver authored the pageant).',
+          transcript: TR['edith-dalton-1921-brockton-pageant.jpg']
+        },
         {
           file: 'sources/frederick-wormelle-sr-1952-ftlauderdale-obit.jpg',
           thumb: 'sources/thumbs/frederick-wormelle-sr-1952-ftlauderdale-obit.jpg',
@@ -2117,11 +2252,13 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
           transcript: TR['edith-dalton-1900-census.jpg']
         }
       ],
-      chartNotes: 'The Brockton census and marriage entry agree on an 1883 Leicester birth. Seek the Leicester civil birth certificate for exact day and Florida death record post-1952.',
+      chartNotes: 'The Brockton census and marriage entry agree on an 1883 Leicester birth; the 1920 census gives naturalization year 1904 (matching marriage year; no independent petition located). Cemetery index lead: Lauderdale Memorial Park (Fort Lauderdale, FL, Block 3 Row 6) lists "Edith D. Wormelle, 1883–1969" (IMG0529) alongside Frederick W. (1881–1952, IMG0528) — unverified until the official Florida death index, burial register, and gravestone photos are inspected.',
       nextLookups: [
-        'Locate Edith Emily (Dalton) Wormelle’s post-1952 Florida or Massachusetts death date and burial record.'
+        'Inspect Florida 1969 death index and Lauderdale Memorial Park (Block 3 Row 6) burial register/markers to verify the "Edith D. Wormelle, 1883–1969" transcription lead, plus her Q2 1883 Leicester civil birth certificate.'
       ],
       sources: [
+        { label: 'The Book of the Pageant of Brockton (1921), pp. 39 & 9 — "Truth: Mrs. F. W. Wormelle" (Archive.org)', url: 'https://archive.org/download/bookofpageantofb00gruv/bookofpageantofb00gruv.pdf#page=45' },
+        { label: 'Lauderdale Memorial Park W-Section Transcription Lead — Edith D. Wormelle 1883–1969 (Broward County)', url: 'https://learnwebskills.com/browardcem/lauderdalew.htm' },
         { label: '1942 WWII Draft Card — Frederick William Wormelle (Brockton, Fold3)', url: 'https://www.fold3.com/file/276445510' },
         { label: 'Fort Lauderdale News — Dr. Frederick W. Wormelle Obituary (Dec. 31, 1952, p. 22)', url: 'https://www.newspapers.com/image/232433979/' },
         { label: '1920 U.S. Census (Brockton, MA, ED 94, Archive.org)', url: 'https://archive.org/download/14thcensusofpopu725unit/14thcensusofpopu725unit.pdf#page=441' }
@@ -2130,9 +2267,10 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
     {
       id: 'frederick-phillips',
       nextLookups: [
-        "Obtain Fred C. Phillips’s Norfolk County probate file to confirm will provisions for executors Frederick W. Wormelle Jr., Robert B. Snow, and Robert C. Howard."
+        "Obtain Fred C. Phillips’s Norfolk County probate file to confirm will provisions for executors Frederick W. Wormelle Jr., Robert B. Snow, and Robert C. Howard.",
+        "Inspect original USPTO declarations for Serial Nos. 215,095 (1927) & 324,556 (1928) for manuscript signatures, and Stoughton Co-operative Bank minutes prior to Oct. 1920."
       ],
-      chartNotes: 'Birth (July 16, 1884 Wilbraham #12), marriage (Aug. 15, 1914 Stoughton #40 — correcting secondary July 18 date!), patents (incl. US3133363 with 1964 Warmelle → Wormelle correction), and May 7, 1963 Fort Lauderdale death verified by primary Massachusetts, USPTO, and newspaper scans.',
+      chartNotes: 'Birth (July 16, 1884 Wilbraham #12), marriage (Aug. 15, 1914 Stoughton #40), Stoughton Co-operative Bank directorship (1920, 1921, 1936, 1944–63), patents (1929–1964, incl. US2120711A shoe-calk tooling & US3133363 Warmelle → Wormelle correction; US2266580A assignee interest only), and May 7, 1963 Fort Lauderdale death verified by primary scans. Leads cited only: unsigned 1918 History of Norfolk County Vol. II pp. 256–258 (Springfield toolmaking/Mellor partnership, Nov. 16, 1911 move to Stoughton, 471 Washington St. — prints conflicting July 18, 1914 marriage vs. primary Aug. 15!) and Feb. 1959 Fort Lauderdale phone directory p. 127 (705 SE 5 Court address lead; distinct namesakes in 1960).',
       name: 'Frederick Camille "Fred" Phillips',
       nicknames: ['Fred'],
       dates: 'July 16, 1884 – May 7, 1963',
@@ -2152,8 +2290,8 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
           confidence: 'verified'
         },
         {
-          title: '"The Largest Manufacturer of Golf Spikes in America" & U.S. Patents (1911–2020)',
-          text: 'Documented across nine USPTO athletic-cleat patents (US2194720A through US3133364A), 1946–59 Golfdom magazine ads for Phillips Cam Lock golf spikes, Stoughton Co-operative Bank director rosters (1944–63), and his May 9, 1963 Boston Globe obituary. Posthumous U.S. Patent 3,133,363 (May 19, 1964) names sons-in-law Frederick W. Wormelle Jr. (amended from "Warmelle" on Aug. 4, 1964), Robert B. Snow, and Robert C. Howard as executors.',
+          title: '"The Largest Manufacturer of Golf Spikes in America", Earlier Patents (1929–1964) & Bank Board (1920–63)',
+          text: 'Primary USPTO grants trace his inventive trajectory from automotive lubrication devices — U.S. Patent 1,730,684 (Fluid-Projecting Apparatus, filed Aug. 1927, granted Oct. 8, 1929) and U.S. Patent 1,795,314 (Fine-Stream Nozzle, filed Dec. 1928, granted Mar. 10, 1931) — to athletic-shoe calk tooling in U.S. Patent 2,120,711 (filed Sept. 22, 1936, granted June 14, 1938, improving on Daniel J. Golden’s 1931 design and predating his 1940–64 US2194720A–US3133364A golf-spike series). U.S. Patent 2,266,580 (Dec. 16, 1941, Display Case by inventor Henry A. Alheit of Milton) documents a separate commercial assignee interest only (attorney firm Heard Smith & Tennant signed the patent drawings; no autograph). Massachusetts Commissioner of Banks reports confirm F. C. Phillips on the Stoughton Co-operative Bank Board of Directors as early as Oct. 1920 (p. 291), 1921 (p. 320), and 1936 (p. 178; board colleague W. G. Pratt unlinked on initials alone), alongside 1944–63 rosters, 1946–59 Golfdom ads, and posthumous Patent 3,133,363 naming sons-in-law Frederick W. Wormelle Jr. (corrected from "Warmelle"), Robert B. Snow, and Robert C. Howard as executors.',
           confidence: 'verified'
         },
         {
@@ -2184,6 +2322,58 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
           sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132',
           notes: 'Proves Aug. 15, 1914 marriage (correcting July 18), names parents Moses & Viola L. Hall and George W. & Clara Isabel Pierce.',
           transcript: TR['phillips-pratt-1914-ma-marriage.jpg']
+        },
+        {
+          file: 'sources/frederick-phillips-1920-stoughton-bank.pdf',
+          title: 'Stoughton Co-operative Bank Board of Directors (F. C. Phillips) — 1920 MA Bank Report',
+          year: 1920,
+          type: 'vital',
+          citation: 'Commonwealth of Massachusetts, Annual Report of the Commissioner of Banks (Oct. 30, 1920), Part II, p. 291 (Archive.org)',
+          sourceUrl: 'https://archive.org/download/annualreportofco1920mass2/annualreportofco1920mass2.pdf#page=335',
+          notes: 'Official Massachusetts bank report extending F. C. Phillips’s Stoughton Co-operative Bank directorship back to 1920 (compare 1921 p. 320 & 1936 p. 178).',
+          transcript: TR['frederick-phillips-1920-stoughton-bank.pdf']
+        },
+        {
+          file: 'sources/frederick-phillips-1929-patent-us1730684.jpg',
+          thumb: 'sources/thumbs/frederick-phillips-1929-patent-us1730684.jpg',
+          title: 'U.S. Patent 1,730,684 — Fluid-Projecting Apparatus (Drawing Sheet) — Oct. 8, 1929',
+          year: 1929,
+          type: 'vital',
+          citation: 'United States Patent Office, Patent No. 1,730,684 (Filed Aug. 24, 1927; Granted Oct. 8, 1929, p. 1)',
+          sourceUrl: 'https://patentimages.storage.googleapis.com/5d/c5/d4/59f0abacfbdd05/US1730684.pdf',
+          notes: 'Spring-actuated oil-dispensing apparatus invented by Fred C. Phillips of Stoughton (cursive signature on drawing belongs to attorneys Heard Smith & Tennant).',
+          transcript: TR['frederick-phillips-1929-patent-us1730684.jpg']
+        },
+        {
+          file: 'sources/frederick-phillips-1931-patent-us1795314.pdf',
+          title: 'U.S. Patent 1,795,314 — Nozzle for Projecting a Fine Stream of Fluid — Mar. 10, 1931',
+          year: 1931,
+          type: 'vital',
+          citation: 'United States Patent Office, Patent No. 1,795,314 (Filed Dec. 7, 1928; Granted Mar. 10, 1931, 4 pp.)',
+          sourceUrl: 'https://patentimages.storage.googleapis.com/b6/a1/f8/481faf03b3d29f/US1795314.pdf',
+          notes: 'Fine-stream non-spraying nozzle invented by Fred C. Phillips of Stoughton, expressly referencing his prior Patent 1,730,684 (no autograph).',
+          transcript: TR['frederick-phillips-1931-patent-us1795314.pdf']
+        },
+        {
+          file: 'sources/frederick-phillips-1938-patent-us2120711.pdf',
+          title: 'U.S. Patent 2,120,711 — Apparatus for Securing Calks to Athletic Shoe Soles — June 14, 1938',
+          year: 1938,
+          type: 'vital',
+          citation: 'United States Patent Office, Patent No. 2,120,711 (Filed Sept. 22, 1936; Granted June 14, 1938, 4 pp.)',
+          sourceUrl: 'https://patentimages.storage.googleapis.com/b3/bc/3f/026a637b4655b3/US2120711.pdf',
+          notes: 'Athletic shoe calk-anchoring press invented by Fred C. Phillips of Stoughton — predates his 1940 US2194720A spike series (attorneys Heard Smith & Tennant; no autograph).',
+          transcript: TR['frederick-phillips-1938-patent-us2120711.pdf']
+        },
+        {
+          file: 'sources/frederick-phillips-1941-patent-us2266580.jpg',
+          thumb: 'sources/thumbs/frederick-phillips-1941-patent-us2266580.jpg',
+          title: 'U.S. Patent 2,266,580 — Display Case (Henry A. Alheit, Assignor to Fred C. Phillips) — Dec. 16, 1941',
+          year: 1941,
+          type: 'vital',
+          citation: 'United States Patent Office, Patent No. 2,266,580 (Filed May 10, 1940; Granted Dec. 16, 1941, p. 2)',
+          sourceUrl: 'https://patentimages.storage.googleapis.com/28/76/d9/5d181e409cd4e1/US2266580.pdf',
+          notes: 'Documents Fred C. Phillips strictly as commercial assignee of Milton inventor Henry A. Alheit’s glass counter display case (no inventorship or autograph attributed to Phillips).',
+          transcript: TR['frederick-phillips-1941-patent-us2266580.jpg']
         },
         {
           file: 'sources/frederick-phillips-1964-patent-us3133363.pdf',
@@ -2232,7 +2422,16 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
       sources: [
         { label: 'Massachusetts Birth Register — Frederick C. Phillips (Wilbraham, July 16, 1884, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139311-00495' },
         { label: 'Massachusetts Marriage Register — Fred C. Phillips & Ethel A. Pratt (Stoughton, Aug. 15, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132' },
+        { label: 'History of Norfolk County, MA (1918), Vol. II, pp. 256–258 — Unsigned Biographical Lead (Archive.org)', url: 'https://archive.org/download/historyofnorfolk02cook/historyofnorfolk02cook.pdf#page=262' },
+        { label: 'MA Commissioner of Banks Report (1920), Part II, p. 291 — Stoughton Co-operative Bank Board (Archive.org)', url: 'https://archive.org/download/annualreportofco1920mass2/annualreportofco1920mass2.pdf#page=335' },
+        { label: 'MA Commissioner of Banks Report (1921), Part II, p. 320 — Stoughton Co-operative Bank Board (Archive.org)', url: 'https://archive.org/download/annualreportofcomm1921mass2/annualreportofcomm1921mass2.pdf#page=376' },
+        { label: 'MA Commissioner of Banks Report (1936), Part III, p. 178 — Stoughton Co-operative Bank Board (Archive.org)', url: 'https://archive.org/download/annualreportofcomm1936mass/annualreportofcomm1936mass.pdf#page=208' },
+        { label: 'U.S. Patent 1,730,684 — Fluid-Projecting Apparatus (USPTO, Oct. 8, 1929)', url: 'https://patentimages.storage.googleapis.com/5d/c5/d4/59f0abacfbdd05/US1730684.pdf' },
+        { label: 'U.S. Patent 1,795,314 — Nozzle for Projecting a Fine Stream of Fluid (USPTO, Mar. 10, 1931)', url: 'https://patentimages.storage.googleapis.com/b6/a1/f8/481faf03b3d29f/US1795314.pdf' },
+        { label: 'U.S. Patent 2,120,711 — Apparatus for Securing Calks to Athletic Shoe Soles (USPTO, June 14, 1938)', url: 'https://patentimages.storage.googleapis.com/b3/bc/3f/026a637b4655b3/US2120711.pdf' },
+        { label: 'U.S. Patent 2,266,580 — Display Case (Henry A. Alheit, Assignor to Fred C. Phillips, USPTO, Dec. 16, 1941)', url: 'https://patentimages.storage.googleapis.com/28/76/d9/5d181e409cd4e1/US2266580.pdf' },
         { label: 'Falmouth Town Report 1951, pp. 38–39 — Scranton Ave. Art. 97 (Fred C. Phillips Land, Archive.org)', url: 'https://archive.org/details/ars-1951-12-31-1/page/n38/mode/1up' },
+        { label: 'Fort Lauderdale Telephone Directory (Feb. 1959, p. 127) — 705 SE 5 Ct. Lead (Library of Congress)', url: 'https://www.loc.gov/resource/gdcmassbookdig.usteledirec06910/?sp=423' },
         { label: 'Falmouth Town Report 1963, p. 56 — Scranton Ave. Art. 62 (Fred C. Phillips Property, Archive.org)', url: 'https://archive.org/details/falmouthtownrepo1963town/page/n63/mode/1up' },
         { label: 'U.S. Patent 3,133,363 & Certificate of Correction (USPTO, May/Aug. 1964)', url: 'https://patentimages.storage.googleapis.com/4f/0b/b9/bcdd209a9b9843/US3133363.pdf' },
         { label: '1920 U.S. Census (Stoughton, MA, ED 269, Archive.org)', url: 'https://archive.org/download/14thcensusofpopu724unit/14thcensusofpopu724unit.pdf#page=722' },
@@ -2243,9 +2442,9 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
     {
       id: 'ethel-pratt',
       nextLookups: [
-        "Obtain Ethel’s Florida death certificate (Dec. 14, 1966, Broward County) if needed for maternal records."
+        "Obtain Ethel’s Florida death certificate (Dec. 14, 1966, Broward County) and check Stoughton 1908–14 job-printing/composing records."
       ],
-      chartNotes: 'Verified by July 19, 1883 Stoughton birth register #55, March 19, 1903 Boston Globe portrait feature, Aug. 15, 1914 Stoughton marriage return #40 (correcting secondary July 18 date; occupation printer), and Dec. 15, 1966 Patriot Ledger & Fort Lauderdale News obituaries.',
+      chartNotes: 'Verified by July 19, 1883 Stoughton birth register #55, March 19, 1903 Boston Globe portrait feature, May 5, 1910 Stoughton census (age 26, compositor in Job Print on Washington St.), Aug. 15, 1914 Stoughton marriage return #40 (correcting unsigned 1918 History of Norfolk County Vol. II p. 256 July 18 date; occupation printer), and Dec. 15, 1966 Patriot Ledger & Fort Lauderdale News obituaries.',
       name: 'Ethel Alice Pratt',
       maidenName: 'Pratt',
       dates: 'July 19, 1883 – Dec. 14, 1966',
@@ -2260,8 +2459,8 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
       summary: 'Born July 19, 1883 in Stoughton, Massachusetts (Stoughton birth register #55), seventh of twelve surviving children of Civil War veteran and Stoughton Selectmen Chair George William Pratt and Clara Isabelle "Carrie" Pierce. Worked as a printer in Stoughton before marrying Stoughton manufacturer Fred C. Phillips on August 15, 1914 (Stoughton marriage #40, correcting secondary July 18); wintered in Fort Lauderdale for 25 years and died December 14, 1966 at Broward Hospital, Fort Lauderdale (age 83), buried Evergreen Cemetery, Stoughton.',
       tidbits: [
         {
-          title: '1883 Stoughton Birth Return & 1914 Marriage Return (Printer)',
-          text: 'Stoughton birth entry #55 confirms her July 19, 1883 birth to farmer George W. Pratt (born Chelsea) and Clara I. Pierce (born Boston). Her August 15, 1914 Stoughton marriage entry #40 records her occupation as printer and corrects secondary July 18 marriage dates.',
+          title: '1883 Stoughton Birth, 1910 Census (Compositor, Job Print) & 1914 Marriage Return',
+          text: 'Stoughton birth entry #55 confirms her July 19, 1883 birth to farmer George W. Pratt (born Chelsea) and Clara I. Pierce (born Boston). The May 5, 1910 Stoughton census (Washington St., ED 1157 sheet 21A, line 44) enumerates 26-year-old single Ethel A. Pratt as a "Compositor, Job Print" (with younger brother Harold L. as a printing-office pressman; no employer named) — directly corroborating "Printer" on her August 15, 1914 Stoughton marriage entry #40 (which corrects July 18 in the unsigned 1918 History of Norfolk County biography).',
           confidence: 'verified'
         },
         {
@@ -2305,6 +2504,17 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
           transcript: TR['george-pratt-1903-globe-family.jpg']
         },
         {
+          file: 'sources/ethel-pratt-1910-stoughton-census.jpg',
+          thumb: 'sources/thumbs/ethel-pratt-1910-stoughton-census.jpg',
+          title: 'George W. & Clara I. Pratt Household (Ethel A., 26, Compositor) — 1910 U.S. Census (Stoughton, MA)',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Stoughton, Norfolk County, MA, ED 1157, Sheet 21A, Family 468, Washington St. (NARA T624 roll 610)',
+          sourceUrl: 'https://archive.org/details/13thcensus1910po610unit/page/n276/mode/1up',
+          notes: 'Enumerates Ethel A. Pratt (26, single, Compositor in Job Print) on Washington St., Stoughton with parents George W. & Clara I. and seven siblings.',
+          transcript: TR['ethel-pratt-1910-stoughton-census.jpg']
+        },
+        {
           file: 'sources/ethel-pratt-1966-patriotledger-obit.jpg',
           thumb: 'sources/thumbs/ethel-pratt-1966-patriotledger-obit.jpg',
           title: 'Mrs. Ethel A. (Pratt) Phillips Obituary — Dec. 15, 1966 Patriot Ledger',
@@ -2329,7 +2539,9 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
       ],
       sources: [
         { label: 'Massachusetts Birth Register — Ethel Alice Pratt (Stoughton, July 19, 1883, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139303-00319' },
+        { label: '1910 U.S. Census — George W., Clara I. & Ethel A. Pratt, Stoughton, MA (Archive.org)', url: 'https://archive.org/details/13thcensus1910po610unit/page/n276/mode/1up' },
         { label: 'Massachusetts Marriage Register — Fred C. Phillips & Ethel A. Pratt (Stoughton, Aug. 15, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132' },
+        { label: 'History of Norfolk County, MA (1918), Vol. II, pp. 256–258 — Biographical Lead (Archive.org)', url: 'https://archive.org/download/historyofnorfolk02cook/historyofnorfolk02cook.pdf#page=262' },
         { label: 'The Boston Globe — "Stoughton’s Interesting Family" (Mar. 19, 1903, p. 4)', url: 'https://www.newspapers.com/image/430674818/' },
         { label: 'The Patriot Ledger — Mrs. Fred C. Phillips Obituary (Dec. 15, 1966, p. 4)', url: 'https://www.newspapers.com/image/1345232420/' },
         { label: 'Fort Lauderdale News — Mrs. Ethel A. Phillips Notice (Dec. 15, 1966, p. 13C)', url: 'https://www.newspapers.com/image/272514486/' },
@@ -2359,9 +2571,14 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
           confidence: 'verified'
         },
         {
-          title: '1960 Scrantonian Tribune Obit: >54 Years in Throop & Sister Julie Ann Sienkiewicz in Poland!',
-          text: 'His February 21, 1960 Scrantonian Tribune obituary (p. 19) confirms he lived over 54 years in Throop (matching his 1906 immigration year in the 1930 Census), was one of the oldest members of St. Anthony’s Church in Throop, lived his final year with son William Jr. (a superintendent of USF&G), and was survived by a sister in Poland, Mrs. Julie Ann Sienkiewicz.',
+          title: '1960 Scrantonian Tribune & Scranton Times Obits: >54 Years in Throop & Sister Julie Ann Sienkiewicz in Poland',
+          text: 'Both the Feb. 21, 1960 Scrantonian Tribune (p. 19) and a separate Feb. 22, 1960 Scranton Times obituary (p. 18) confirm he lived over 54 years in Throop (consistent with 1906 immigration on the 1930 census), was one of the oldest members of St. Anthony’s Church, lived his final year at 1258 Watson St., Scranton with son William Jr. (USF&G supervisor/superintendent — note the 1958 Watson St. quiet title belongs to Jr. & Jule, not Sr.), and was survived by a sister in Poland, Mrs. Julie Ann Sienkiewicz.',
           confidence: 'verified'
+        },
+        {
+          title: '1910 Throop Census Boarder Lead (Victor & Mary Nietupski Household)',
+          text: 'On May 13, 1910 (Throop ED 142 sheet 43B, Family 750, line 64), a single Russian-Polish coal mine laborer recorded as "William Nutchias" [or Natchias, age overwritten 24/26, immig. 1904, Al] boarded directly inside the household of Victor & Mary Netopsky [Nietupski] — fourteen months before Wincenty Nacios licensed to marry widowed Mary Anna Nertupska (1911 #2330). Treat strictly as a strong lead pending corroboration, as his age and 1904 arrival diverge from William Sr.’s Dec. 15, 1880 draft DOB and 1906 census arrival.',
+          confidence: 'strong-lead'
         },
         {
           title: 'Infant Children Anna (1914–1915) & Antoni (d. Jan. 3, 1916) at 110 Bellman St.',
@@ -2370,6 +2587,16 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
         }
       ],
       documents: [
+        {
+          file: 'sources/mary-domislawska-1910-census.pdf',
+          title: 'Victor & Mary Netopsky [Nietupski] Household with Boarder William Nutchias/Natchias — 1910 U.S. Census (Lead)',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Throop Borough, Lackawanna County, PA, ED 142, Sheet 43B, Family 750, lines 60–64 (NARA T624 roll 1358)',
+          sourceUrl: 'https://archive.org/download/13thcensus1910po1358unit/13thcensus1910po1358unit.pdf#page=415',
+          notes: 'Candidate boarder "William Nutchias/Natchias" (single Polish coal laborer, age overwritten 24/26, immig. 1904) inside Victor & Mary Nietupski’s Throop household — unconfirmed lead.',
+          transcript: TR['mary-domislawska-1910-census.pdf']
+        },
         {
           file: 'sources/william-nacios-jr-1912-pa-birth-cert.jpg',
           thumb: 'sources/thumbs/william-nacios-jr-1912-pa-birth-cert.jpg',
@@ -2465,16 +2692,21 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
           transcript: TR['anna-nacios-1914-pa-birth-cert.jpg']
         }
       ],
-      chartNotes: 'Signed 1942 draft card supplies Dec. 15, 1880 (agreeing with 1930/1940 census ages; 1960 death cert gives 1883). Retrieve full Lackawanna marriage application 2330 (1911, vol. 103, p. 311) and naturalization petition for Polish parish of origin.',
+      chartNotes: 'Signed 1942 draft card supplies Dec. 15, 1880 (agreeing with 1930/1940 census ages; 1960 death cert gives 1883). Unconfirmed leads cited only: (1) 1910 Throop ED 142 sheet 43B boarder "William Nutchias/Natchias" in Victor & Mary Nietupski’s household; (2) Aug. 3, 1916 Scranton Times p. 7 & Aug. 4 Republican bail-surety list naming "Vincent Nacios, of Boulevard avenue, Throop" ($500 surety for Anthony Dandowicz — Boulevard Ave. conflicts with Jan. 1916 Bellman St. & no charge against William); (3) Jan. 16, 1920 Throop ED 204 sheet 4A lines 16–18 ("William & Hannah Nachey/Nachy", son age 8, Bellman St. house marked X between 110 & 108, Na 1919).',
       nextLookups: [
-        'Inspect Lackawanna County marriage application #2330 (1911, Vol. 103, p. 311: Wincenty Nacios & Mary Anna Nertupska) and naturalization petition for Polish village.'
+        'Inspect Lackawanna County marriage application #2330 (1911, Vol. 103, p. 311: Wincenty Nacios & Mary Anna Nertupska) and Middle District of PA (Scranton) naturalization declarations/petitions (NARA 573390 / 580015, c. 1919) for Polish village.',
+        'Check Aug. 3, 1916 Lackawanna recognizance docket (Boulevard Ave. surety lead) against signed 1942 draft card.'
       ],
       sources: [
+        { label: '1910 U.S. Census — Victor & Mary Netopsky with Boarder William Nutchias/Natchias, Throop (Archive.org)', url: 'https://archive.org/download/13thcensus1910po1358unit/13thcensus1910po1358unit.pdf#page=415' },
+        { label: '1920 U.S. Census Lead — William & Hannah Nachey/Nachy, Bellman St., Throop (Archive.org)', url: 'https://archive.org/download/14thcensusofpopu1581unit/14thcensusofpopu1581unit.pdf#page=804' },
+        { label: 'The Scranton Times — Bail Surety Lead: "Vincent Nacios, Boulevard Ave., Throop" (Aug. 3, 1916, p. 7)', url: 'https://www.newspapers.com/image/533928885/' },
         { label: '1942 WWII Draft Card — William Nacios (Lackawanna Co., Fold3)', url: 'https://www.fold3.com/file/289945811' },
         { label: 'Pennsylvania Birth Cert 110847 (July 11, 1912) — William Nacios (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04309' },
         { label: 'Pennsylvania Death Cert 28336 (Mar. 22, 1915) — Anna Nacies (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/41381_620305176_0829-01563' },
         { label: 'Lackawanna County Marriage License Index Vol. 103, p. 311 (1911 #2330, PAGenWeb)', url: 'https://lackawanna.pagenweb.org/marriages/marriage412.html' },
-        { label: 'The Scrantonian Tribune Obituary — William Nacios Sr. (Feb. 21, 1960, p. 19)', url: 'https://www.newspapers.com/image/529356087/?article=411f247e-26fb-4a97-b8d7-a021d5c3cbf5' }
+        { label: 'The Scrantonian Tribune Obituary — William Nacios Sr. (Feb. 21, 1960, p. 19)', url: 'https://www.newspapers.com/image/529356087/?article=411f247e-26fb-4a97-b8d7-a021d5c3cbf5' },
+        { label: 'The Scranton Times Obituary — William Nacios Sr. (Feb. 22, 1960, p. 18)', url: 'https://www.newspapers.com/image/534216314/' }
       ]
     },
     {
@@ -2499,12 +2731,22 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
           confidence: 'strong-lead'
         },
         {
-          title: 'Wigry Parish 1898 Index Lead (Requires Original Act & Supplements)',
-          text: 'A public Geneteka index (AP Suwałki, Wigry parish, Podlaskie, 1898 marriage act 32) lists "Wiktor Nietupski" and "Marianna Domysłowski" without parents’ names. Treat Wigry strictly as an unverified research lead until original act 32 and AP Suwałki aneksy (63/167/0/2/56) are inspected and compared against Lackawanna application #2330 and PA cert 60613.',
+          title: 'Wigry Parish 1898 Index Lead vs. 1910 Throop Census ("5 Years Married")',
+          text: 'The May 13, 1910 Throop census (ED 142 sheet 43B, Family 750) enumerates Victor & Mary Netopsky [Nietupski] (both 38, immig. 1901/1902, 2-year-old son Victor — three weeks before PA death cert 60613) as married 5 years (c. 1905) in their first marriage, directly conflicting with the public Geneteka Wigry 1898 marriage act 32 index ("Wiktor Nietupski & Marianna Domysłowski"). Treat Wigry strictly as an unverified lead until original act 32, AP Suwałki supplements (63/167/0/2/56), and Lackawanna application #2330 are inspected.',
           confidence: 'conflict'
         }
       ],
       documents: [
+        {
+          file: 'sources/mary-domislawska-1910-census.pdf',
+          title: 'Victor & Mary Netopsky [Nietupski] Household (Son Victor 2 & Boarder William) — 1910 U.S. Census',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Throop Borough, Lackawanna County, PA, ED 142, Sheet 43B, Family 750, lines 60–64 (NARA T624 roll 1358)',
+          sourceUrl: 'https://archive.org/download/13thcensus1910po1358unit/13thcensus1910po1358unit.pdf#page=415',
+          notes: 'Primary census of Victor (38), Mary (38, married 5 yrs., 1 child born/living), and 2-year-old son Victor three weeks before June 3, 1910 death cert 60613; boarder William Nutchias/Natchias remains a lead.',
+          transcript: TR['mary-domislawska-1910-census.pdf']
+        },
         {
           file: 'sources/mary-domislawska-1910-pa-nietupski-death.jpg',
           thumb: 'sources/thumbs/mary-domislawska-1910-pa-nietupski-death.jpg',
@@ -2579,11 +2821,13 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
           transcript: TR['anna-nacios-1914-pa-birth-cert.jpg']
         }
       ],
-      chartNotes: 'Maiden name Domyslowska/Domalofski verified on 1912 & 1915 PA vital returns; age (b. 1877–1884) and prior Nietupski marriage (1910 cert 60613, 1911 cert 70054, 1911 license 2330, Wigry 1898 lead) require Lackawanna application #2330 and Wigry act 32 inspection.',
+      chartNotes: 'Maiden name Domyslowska/Domalofski verified on 1912 & 1915 PA vital returns; 1910 Throop census (ED 142 sheet 43B: Victor & Mary Netopsky, married 5 yrs., son Victor 2) strengthens the prior Nietupski marriage while conflicting with the Wigry 1898 lead. Note also unverified 1920 Throop Bellman St. lead (ED 204 sheet 4A: William & "Hannah" Nachey/Nachy, house marked X between 110 & 108).',
       nextLookups: [
         'Inspect Lackawanna County marriage application #2330 (1911, Vol. 103, p. 311) and AP Suwałki Wigry 1898 marriage act 32 + supplements (63/167/0/2/56) before asserting Wigry origin.'
       ],
       sources: [
+        { label: '1910 U.S. Census — Victor & Mary Netopsky Household, Throop, PA (Archive.org)', url: 'https://archive.org/download/13thcensus1910po1358unit/13thcensus1910po1358unit.pdf#page=415' },
+        { label: '1920 U.S. Census Lead — William & Hannah Nachey/Nachy, Bellman St., Throop (Archive.org)', url: 'https://archive.org/download/14thcensusofpopu1581unit/14thcensusofpopu1581unit.pdf#page=804' },
         { label: 'Pennsylvania Death Cert 60613 — Wicktor Nietupski (June 3, 1910, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/41381_645856_0500-00885' },
         { label: 'Pennsylvania Death Cert 70054 — Wiktor Nietopski (July 13, 1911, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/41381_645856_0504-03048' },
         { label: 'Pennsylvania Birth Cert 110847 — William Nacios (July 11, 1912, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04309' },
@@ -2595,7 +2839,8 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
     {
       id: 'michael-sakosky',
       nextLookups: [
-        "Retrieve Lackawanna County marriage application #22493 (Vol. 57, p. 193, July–Sept. 1901: Michael Surkowsky & Teressa Pendell) and Michael’s c. 1902 naturalization papers to identify his Slovak/Austro-Hungarian village."
+        "Retrieve Lackawanna County marriage application #22493 (Vol. 57, p. 193, July 1901: Michael Sukorski of Dunmore & Theresa Pendall of Pittston) for original signatures and Austro-Hungarian village.",
+        "Inspect Lackawanna Quarter Sessions naturalization leads (Michael Sukorski 1904 reel 23 file 6507 / PHMC roll 10257; Mike Sukorski 1905 reel 11 file 8739 / PHMC roll 10249 — differ from 1920 census year 1902) plus Throop Wilson School 1924–26 payrolls and Slovak church burial register."
       ],
       name: 'Michael Sakosky',
       nicknames: ['Mike Sukosky', 'Michael Sukovsky', 'Michael Sukoski'],
@@ -2616,12 +2861,22 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
           confidence: 'verified'
         },
         {
-          title: '1901 Marriage License Lead & Surname Variants',
-          text: 'Lackawanna County Marriage License Index Vol. 57, p. 193 (License #22493, July–Sept. 1901) pairs "Michael Surkowsky" and "Teressa Pendell." Primary PA certificates spell the surname Sukosky, Sukoski, Sukoskey, and Sukovsky; a 1919 PA birth index entry (#9667, Jan. 1, 1919, Throop) lists candidate son Michael Sukasky (mother "Theresa Bender").',
-          confidence: 'strong-lead'
+          title: '1901 License Notice (Dunmore/Pittston), 1910 Brick St. Census & 1926 Wilson School / Funeral Press',
+          text: 'The July 4, 1901 Scranton Republican (p. 4) publishes the marriage license of "Michael Sukorski of Dunmore, and Theresa Pendall of Pittston" (corroborating Lackawanna index #22493, Vol. 57, p. 193). The May 13, 1910 Brick Street census (ED 142 sheet 42B, Family 737) enumerates Mike Sukofsky (34, coal miner, Na, immig. 1895) and Terease (28, immig. 1900) with daughters Annie (8), Vera (5), and Margaret (2) — two years before Julia’s birth. Following his March 11, 1926 death, The Scranton Republican reported he had worked "as janitor in the Wilson school for the past two years" (Mar. 12, p. 14 — contrasting with coal miner on death cert 37082), announced a high mass of requiem at the Throop Slovak Church (Mar. 13, p. 22), and reported the Monday, March 15 funeral and Throop Cemetery interment (Mar. 17, p. 20, vs. March 14 on the death cert filed March 12).',
+          confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/michael-sakosky-1910-census.pdf',
+          title: 'Mike & Terease Sukofsky Household (Brick St., Throop) — 1910 U.S. Census',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Throop Borough, Lackawanna County, PA, ED 142, Sheet 42B, Family 737, Brick St. (NARA T624 roll 1358)',
+          sourceUrl: 'https://archive.org/download/13thcensus1910po1358unit/13thcensus1910po1358unit.pdf#page=413',
+          notes: 'Enumerates Mike (34, Aust. Slovak, immig. 1895, Na, coal miner) & Terease (28, immig. 1900) with daughters Annie (8), Vera (5), and Margaret (2) on Brick Street before Julia’s birth.',
+          transcript: TR['michael-sakosky-1910-census.pdf']
+        },
         {
           file: 'sources/julia-sakosky-1912-pa-birth-cert.jpg',
           thumb: 'sources/thumbs/julia-sakosky-1912-pa-birth-cert.jpg',
@@ -2678,20 +2933,28 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
           transcript: TR['michael-sakosky-1926-pa-death-cert.jpg']
         }
       ],
-      chartNotes: 'Verified by five primary PA scans (1912/1914/1916 births, 1920 census, and Mar. 11, 1926 death cert 37082). Note birthplace conflict (1912 Russia vs. 1914–26 Austria/Austria-Hungary/Slovak) and age spread (b. c. 1870–1876).',
+      chartNotes: 'Verified by six primary PA scans (1910 & 1920 censuses, 1912/1914/1916 births, Mar. 11, 1926 death cert 37082) plus 1901 & 1926 Scranton Republican reports (note coal miner vs. Wilson School janitor, Mar. 14 cert vs. Mar. 15 press funeral, and age spread b. c. 1870–1876). Unverified naturalization leads: PAGenWeb Q–Z rows 4469–70 (Michael Sukorski 1904 reel 23 file 6507; Mike Sukorski 1905 reel 11 file 8739; PHMC Lackawanna rolls 10257 & 10249 — check addresses/parties before assigning).',
       sources: [
+        { label: 'The Scranton Republican — Marriage License: Michael Sukorski (Dunmore) & Theresa Pendall (Pittston) (July 4, 1901, p. 4)', url: 'https://www.newspapers.com/image/48205357/' },
+        { label: '1910 U.S. Census — Mike & Terease Sukofsky Household, Brick St., Throop (Archive.org)', url: 'https://archive.org/download/13thcensus1910po1358unit/13thcensus1910po1358unit.pdf#page=413' },
         { label: 'Pennsylvania Death Cert 37082 — Michael Sukovsky (Mar. 11, 1926, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/42342_2421406260_0635-00089' },
+        { label: 'The Scranton Republican — Michael Sokosky, Wilson School Janitor (Mar. 12, 1926, p. 14)', url: 'https://www.newspapers.com/image/48834939/' },
+        { label: 'The Scranton Republican — Michal Sokosky Funeral Notice, Throop Slovak Church (Mar. 13, 1926, p. 22)', url: 'https://www.newspapers.com/image/48835032/' },
+        { label: 'The Scranton Republican — Michael Sokosky Funeral Report, Mar. 15 Service (Mar. 17, 1926, p. 20)', url: 'https://www.newspapers.com/image/48835198/' },
         { label: '1920 U.S. Census — Mike & Theresa Sukoskey Household, Throop, PA (Archive.org)', url: 'https://archive.org/download/14thcensusofpopu1581unit/page/n813.jpg' },
         { label: 'Pennsylvania Birth Cert 110859 — Julley Sukosky (June 30, 1912, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04329' },
         { label: 'Pennsylvania Birth Cert 227931 — Mary Sukoski (Sept. 17, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_0766-00180' },
         { label: 'Pennsylvania Birth Cert 140030 — Theresa Sukosky (Aug. 14, 1916, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_2133-00171' },
-        { label: 'Lackawanna County Marriage License Index Vol. 57, p. 193 (1901 #22493, PAGenWeb)', url: 'https://lackawanna.pagenweb.org/marriages/marriage228.html' }
+        { label: 'Lackawanna County Marriage License Index Vol. 57, p. 193 (1901 #22493, PAGenWeb)', url: 'https://lackawanna.pagenweb.org/marriages/marriage228.html' },
+        { label: 'Lackawanna Naturalization Index Lead — Michael/Mike Sukorski 1904–05 (PAGenWeb Q–Z)', url: 'https://lackawanna.pagenweb.org/naturalizations/LackawannaCountyNaturalizationsQ-Z.xlsx' },
+        { label: 'PHMC Lackawanna County Digitized Naturalization Roll Guide pp. 1–2 (PA State Archives)', url: 'https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/Lackawanna.pdf#page=1' }
       ]
     },
     {
       id: 'theresa-pendel',
       nextLookups: [
-        "Retrieve Lackawanna County marriage application #22493 (1901, Vol. 57, p. 193) and Theresa’s second marriage to Stephen Baran to identify her exact Austro-Hungarian village."
+        "Retrieve Lackawanna County marriage application #22493 (1901, Vol. 57, p. 193: Michael Sukorski of Dunmore & Theresa Pendall of Pittston), Theresa’s second marriage to Stephen Baran, and St. John the Baptist parish burial register (July 26, 1955).",
+        "Test Lackawanna naturalization index lead John Pendell (Austria, 1898, reel 32 file 6959) against father John Pendel and 1901 Pittston residence."
       ],
       name: 'Theresa Pendel',
       maidenName: 'Pendel',
@@ -2718,12 +2981,22 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
           confidence: 'verified'
         },
         {
-          title: '1901 License Lead & 1919 Birth Index Lead',
-          text: 'Lackawanna County Marriage License Index #22493 (July–Sept. 1901, Vol. 57, p. 193) pairs Teressa Pendell and Michael Surkowsky; PA 1919 birth index #9667 (Jan. 1, 1919, Throop) lists candidate son Michael Sukasky with mother "Theresa Bender."',
-          confidence: 'strong-lead'
+          title: '1901 Pittston License, 1910 Brick St. Census & July 1955 Scranton Press (St. Anthony’s vs. St. John the Baptist)',
+          text: 'The July 4, 1901 Scranton Republican (p. 4) pairs "Michael Sukorski of Dunmore, and Theresa Pendall of Pittston" (corroborating license #22493), and the May 13, 1910 Brick Street census (ED 142 sheet 42B) enumerates Terease (28, immig. 1900) with Mike and daughters Annie, Vera, and Margaret. Both The Scranton Times (July 23, 1955, p. 16: "Theresa Sukosky Baran", husband Stephen Baran, 158 Brick St., ~55 yrs Olyphant/Throop, sisters Hannah Wasilko & Mary Scepanik in Czechoslovakia, brother Andrew Pendel of Reading) and its July 27 funeral report (p. 4, under "Baron", matching the July 27 Tribune) document her family ties; while the July 23 story cites St. Anthony’s Church membership, the July 27 reports record a Tuesday, July 26 requiem by Rev. Joseph Tomicek at St. John the Baptist Church with burial in the parish cemetery. Note also PA 1919 birth index #9667 (Michael Sukasky, mother "Theresa Bender").',
+          confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/michael-sakosky-1910-census.pdf',
+          title: 'Mike & Terease Sukofsky Household (Brick St., Throop) — 1910 U.S. Census',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Throop Borough, Lackawanna County, PA, ED 142, Sheet 42B, Family 737, Brick St. (NARA T624 roll 1358)',
+          sourceUrl: 'https://archive.org/download/13thcensus1910po1358unit/13thcensus1910po1358unit.pdf#page=413',
+          notes: 'Enumerates Terease Sukofsky (28, Aust. Slovak, immig. 1900, 3 children born/living) on Brick St., Throop with husband Mike and daughters Annie, Vera & Margaret.',
+          transcript: TR['michael-sakosky-1910-census.pdf']
+        },
         {
           file: 'sources/theresa-pendel-1955-pa-death-cert.jpg',
           thumb: 'sources/thumbs/theresa-pendel-1955-pa-death-cert.jpg',
@@ -2813,17 +3086,22 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
           transcript: TR['michael-sakosky-1926-pa-death-cert.jpg']
         }
       ],
-      chartNotes: 'Verified across eight primary PA/U.S. records (1912–1964), confirming Pendel maiden name, June 23, 1883 birth, 1900 immigration, 158 Brick St. household, father John Pendel, and July 23, 1955 death.',
+      chartNotes: 'Verified across nine primary PA/U.S. records (1910–1964) plus 1901 & July 1955 Scranton press, confirming Pendel maiden name, June 23, 1883 birth, 1900 immigration, 158 Brick St. household, father John Pendel, and July 23, 1955 death (note St. Anthony’s membership vs. St. John the Baptist funeral). Provisional collateral lead cited only: 1898 Lackawanna naturalization index entry for John Pendell (Austria, reel 32 file 6959; does not establish kinship or Theresa’s 1898 PA presence).',
       sources: [
+        { label: 'The Scranton Republican — Marriage License: Michael Sukorski (Dunmore) & Theresa Pendall (Pittston) (July 4, 1901, p. 4)', url: 'https://www.newspapers.com/image/48205357/' },
+        { label: '1910 U.S. Census — Mike & Terease Sukofsky Household, Brick St., Throop (Archive.org)', url: 'https://archive.org/download/13thcensus1910po1358unit/13thcensus1910po1358unit.pdf#page=413' },
         { label: 'Pennsylvania Death Cert 60847 — Theresa Baran (July 23, 1955, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/42410_3421606189_0988-03533' },
         { label: 'Pennsylvania Death Cert 104080-64 — Andrew Pendel (Nov. 13, 1964, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/46628_520306900_0047-02580' },
+        { label: 'The Scranton Times — "Theresa S. Baran, Throop, Is Dead" (July 23, 1955, p. 16)', url: 'https://www.newspapers.com/image/531408850/' },
         { label: 'The Scrantonian — Theresa Baran Obituary (July 24, 1955, p. 14)', url: 'https://www.newspapers.com/image/527659169/' },
+        { label: 'The Scranton Times — "Baron Funeral Held" (July 27, 1955, p. 4)', url: 'https://www.newspapers.com/image/531409522/' },
         { label: '1920 U.S. Census — Mike & Theresa Sukoskey Household, Throop, PA (Archive.org)', url: 'https://archive.org/download/14thcensusofpopu1581unit/page/n813.jpg' },
         { label: 'Pennsylvania Birth Cert 110859 — Julley Sukosky (June 30, 1912, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04329' },
         { label: 'Pennsylvania Birth Cert 227931 — Mary Sukoski (Sept. 17, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_0766-00180' },
         { label: 'Pennsylvania Birth Cert 140030 — Theresa Sukosky (Aug. 14, 1916, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_2133-00171' },
         { label: 'Pennsylvania Death Cert 37082 — Michael Sukovsky (Mar. 11, 1926, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/42342_2421406260_0635-00089' },
         { label: 'Lackawanna County Marriage License Index Vol. 57, p. 193 (1901 #22493, PAGenWeb)', url: 'https://lackawanna.pagenweb.org/marriages/marriage228.html' },
+        { label: 'Lackawanna Naturalization Index Lead — John Pendell 1898 (PAGenWeb L–P)', url: 'https://lackawanna.pagenweb.org/naturalizations/LackawannaCountyNaturalizationsL-P.xlsx' },
         { label: 'PA 1919 Birth Index Lead #9667 — Michael Sukasky (PA State Archives)', url: 'https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/1919-S.pdf#page=1109' }
       ]
     },
@@ -3441,6 +3719,17 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
           transcript: TR['george-pratt-1903-globe-family.jpg']
         },
         {
+          file: 'sources/ethel-pratt-1910-stoughton-census.jpg',
+          thumb: 'sources/thumbs/ethel-pratt-1910-stoughton-census.jpg',
+          title: 'George W. & Clara I. Pratt Household (Town Officer, Washington St.) — 1910 U.S. Census',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Stoughton, Norfolk County, MA, ED 1157, Sheet 21A, Family 468, Washington St. (NARA T624 roll 610)',
+          sourceUrl: 'https://archive.org/details/13thcensus1910po610unit/page/n276/mode/1up',
+          notes: 'Enumerates George W. Pratt (66, Town Officer, Stoughton; married 42 yrs.) and Clara I. (60, 13 children born / 12 living) with eight adult children on Washington St.',
+          transcript: TR['ethel-pratt-1910-stoughton-census.jpg']
+        },
+        {
           file: 'sources/george-pratt-1922-gar-report-remarks.pdf',
           title: 'Junior Vice-Commander Report & Election Remarks — 1922 Mass. G.A.R. Journal (pp. 72, 139)',
           year: 1922,
@@ -3500,6 +3789,7 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
         { label: 'Massachusetts Marriage Register — Fred C. Phillips & Ethel A. Pratt (Stoughton, Aug. 15, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132' },
         { label: '1850 U.S. Census — Chelsea Pratt Households (William & Phebe A. / Allen & Oriann, Archive.org)', url: 'https://archive.org/download/populationschedu0339unix/populationschedu0339unix.pdf#page=336' },
         { label: '1860 U.S. Census — William, Phebe A. & Geo. W. Pratt, Chelsea (Archive.org)', url: 'https://archive.org/download/populationschedu526unit/populationschedu526unit.pdf#page=87' },
+        { label: '1910 U.S. Census — George W. & Clara I. Pratt Household, Washington St., Stoughton (Archive.org)', url: 'https://archive.org/details/13thcensus1910po610unit/page/n276/mode/1up' },
         { label: 'The Boston Globe — "Stoughton’s Interesting Family" (Mar. 19, 1903, p. 4)', url: 'https://www.newspapers.com/image/430674818/' },
         { label: '56th Annual Encampment, Dept. of Mass. G.A.R. (1922), pp. 72 & 139 — Pratt Report & Remarks (Archive.org)', url: 'https://archive.org/download/fiftysixthannual00gran/fiftysixthannual00gran.pdf?download=1#page=78' },
         { label: '57th Annual Encampment, Dept. of Mass. G.A.R. (1923), p. 55 — Pratt Report to Eben W. Pike (Archive.org)', url: 'https://archive.org/download/fiftyseventhannu00gran/fiftyseventhannu00gran.pdf#page=61' },
@@ -3511,9 +3801,9 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
     {
       id: 'carrie-pierce',
       nextLookups: [
-        "Locate Clara Isabelle (Pierce) Pratt’s c. 1922 Stoughton death certificate and verify parents Amos & Delaney Pierce’s marriage and earlier East Boston residence."
+        "Locate Clara Isabelle (Pierce) Pratt’s c. 1922 Stoughton death certificate and verify parents Amos & Delaney Pierce’s marriage and earlier East Boston vs. West Townsend birthplace records (1918 Norfolk County biography gives West Townsend vs. 1868 Chelsea marriage East Boston)."
       ],
-      chartNotes: 'Verified by May 26, 1868 Chelsea marriage return #72 (age 18, resident W. Townsend, born East Boston, parents Amos & Delaney Pierce), 1860 Townsend census, 1883 Ethel birth, 1903 Boston Globe portrait, and 1914 Phillips–Pratt marriage ("Clara Isabel Pierce").',
+      chartNotes: 'Verified by May 26, 1868 Chelsea marriage return #72 (age 18, resident W. Townsend, born East Boston, parents Amos & Delaney Pierce), 1860 Townsend census, 1883 Ethel birth, 1903 Boston Globe portrait, May 5, 1910 Stoughton census (60, married 42 yrs., 13 children born / 12 living), and 1914 Phillips–Pratt marriage ("Clara Isabel Pierce"). Note: unsigned 1918 History of Norfolk County Vol. II p. 256 gives West Townsend birthplace — keep checked against 1868 primary return.',
       name: 'Clara Isabelle "Carrie" Pierce',
       maidenName: 'Pierce',
       nicknames: ['Carrie', 'Clara Isabel Pierce'],
@@ -3583,13 +3873,26 @@ Archival Caveat: Printed without month, day, or manuscript signature; establishe
           sourceUrl: 'https://www.newspapers.com/image/430674818/',
           notes: 'Group portrait labeling her as MOTHER and identifying her as Clara Isabelle Pierce of West Townsend, married May 1868, with all 12 children listed.',
           transcript: TR['george-pratt-1903-globe-family.jpg']
+        },
+        {
+          file: 'sources/ethel-pratt-1910-stoughton-census.jpg',
+          thumb: 'sources/thumbs/ethel-pratt-1910-stoughton-census.jpg',
+          title: 'George W. & Clara I. Pratt Household (13 Born, 12 Living) — 1910 U.S. Census (Stoughton, MA)',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Stoughton, Norfolk County, MA, ED 1157, Sheet 21A, Family 468, Washington St. (NARA T624 roll 610)',
+          sourceUrl: 'https://archive.org/details/13thcensus1910po610unit/page/n276/mode/1up',
+          notes: 'Enumerates Clara I. Pratt (60, married 42 yrs., 13 children born / 12 living) on Washington St., Stoughton with George W. and eight adult children.',
+          transcript: TR['ethel-pratt-1910-stoughton-census.jpg']
         }
       ],
       sources: [
         { label: 'Massachusetts Marriage Register — George W. Pratt & Clara I. Pierce (Chelsea, May 26, 1868, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139172-00179' },
         { label: '1860 U.S. Census — Amos & Delaney Pierce with Clara I. (11), Townsend, MA (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7667/images/4232240_00176' },
+        { label: '1910 U.S. Census — George W. & Clara I. Pratt Household, Washington St., Stoughton (Archive.org)', url: 'https://archive.org/details/13thcensus1910po610unit/page/n276/mode/1up' },
         { label: 'Massachusetts Birth Register — Ethel Alice Pratt (Stoughton, July 19, 1883, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139303-00319' },
         { label: 'Massachusetts Marriage Register — Fred C. Phillips & Ethel A. Pratt (Stoughton, Aug. 15, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132' },
+        { label: 'History of Norfolk County, MA (1918), Vol. II, pp. 256–258 — Biographical Lead (Archive.org)', url: 'https://archive.org/download/historyofnorfolk02cook/historyofnorfolk02cook.pdf#page=262' },
         { label: 'The Boston Globe — "Stoughton’s Interesting Family" (Mar. 19, 1903, p. 4)', url: 'https://www.newspapers.com/image/430674818/' }
       ]
     },

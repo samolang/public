@@ -2559,8 +2559,8 @@
           confidence: 'verified'
         },
         {
-          title: 'The 1908 Farnam Street Shooting, Inquest & Davis Acquittal',
-          text: 'Fatally shot near his Farnam Street residence (~3:00–3:30 a.m. Sept. 2, 1908; died 7:00 a.m. at Clarkson Memorial Hospital). The Sept. 10 coroner’s jury found the gunshot was fired by some man with intent to cause death but deemed evidence too indefinite to identify the shooter; Charles E. Davis was arrested on $5,000 bond after Mrs. Abbie C. Rice’s inquest testimony and acquitted unanimously on Dec. 10, 1908.',
+          title: 'The 1908 Farnam Street Shooting, All Saints Funeral, Inquest & Davis Acquittal (14 Omaha Daily Bee Issues)',
+          text: 'Fatally shot near 4106 Farnam St. (~3:00 a.m. Sept. 2, 1908; died 7:00 a.m. at Clarkson Memorial Hospital; autopsy by Dr. W. R. Lavender recovered an 86-grain .32-caliber bullet with slight vest scorching, contradicting the initial Sept. 3 police report of .38 caliber). Fourteen Library of Congress Omaha Daily Bee issues (Sept. 3 – Dec. 11, 1908) document the contemporary press record (all mediated through reporters, no certified transcript or autograph): Sept. 3 police-mediated reply ("I’ve been shot"; Dr. J. P. Lord did not check his watch); Sept. 5 funeral at All Saints Episcopal Church & Forest Lawn burial (Sept. 6 Sunday Bee quoting Rev. T. J. Mackay’s "clearing house" sermon, poems by Dodge & Riley, 10 pallbearers, and "it is said" Sunday-evening piano singing of "There’s a Green Hill Far Away" and "Tarry With Me, O, My Savior"); Sept. 8–9 inquest Q&A of Grace How Rustin ("A man shot me", 40th & Farnam parting vs. 41st & Farnam shot impression, "$75,000" burden); Sept. 10 disputed $500 Aug. 28 check testimony (no check reproduced); Sept. 25 preliminary hearing ("Polly, oh, Polly" indistinct sounds) and Dec. 5 testimony that Rice used "Polly" on her own office letter while court reporter Frank J. Sutcliffe read Davis’s inquest transcript; Dec. 2–3 trial (Judge Sears admitting "A man shot me", Grace estimating ~$78,000 total / $28,000 accident coverage — not a payout record — and local Bee assigning the 10:15 p.m. sighting to Hannah Dineen and 4:10 a.m. sighting to watchman Benjamin A. Pease); Dec. 4 First National note testimony & Dec. 8 testimony by agent John Dale describing a signed but unreturned Aetna premium extension note to Sept. 12; Dec. 9 closing argument & disputed Margaret Anderson / Mrs. Allen identification; and Dec. 10–11 unanimous acquittal of Charles E. Davis after 13 hours deliberation as Grace departed for Haverhill, MA.',
           confidence: 'verified'
         },
         {
@@ -2689,6 +2689,24 @@
           notes: 'Recalls the tragic deaths of all three Rustin sons (Henry of consumption, Wilkins in a blindfolded Yale hazing wagon-tongue accident, and Frederick) plus father C. B. Rustin in Alaska.'
         },
         {
+          file: 'sources/frederick-rustin-1908-09-03-bee-police-talk.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1908-09-03-bee-police-talk.jpg',
+          title: '"Bullet Kills Dr. Rustin / Doctor and Wife Talk" — Sept. 3, 1908 Omaha Daily Bee (p. 1)',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Omaha Daily Bee, Vol. XXXVIII No. 66, Thursday, Sept. 3, 1908, p. 1 (LOC Chronicling America sn99021999)',
+          notes: 'Morning edition police-mediated account via Chief of Detectives Savage ("I’ve been shot"; Dr. Lord did not check his watch; ~$75,000 insurance estimate) — distinct from Sept. 2 evening paper and Sept. 9 inquest Q&A.'
+        },
+        {
+          file: 'sources/frederick-rustin-1908-09-06-bee-funeral.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1908-09-06-bee-funeral.jpg',
+          title: '"Dr. Fred Rustin Is at Rest" (All Saints & Forest Lawn) — Sept. 6, 1908 Omaha Sunday Bee (p. 11)',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Omaha Sunday Bee, Sept. 6, 1908, p. 11, cols. 1–2 (LOC Chronicling America sn99021999)',
+          notes: 'Reports Saturday All Saints Episcopal funeral (Rev. T. J. Mackay), Forest Lawn burial, 10 pallbearers, sister Mrs. J. H. McIntosh & Mrs. How, and "it is said" Sunday-evening piano hymns (Dodge/Riley poems read by rector, not written by couple).'
+        },
+        {
           file: 'sources/frederick-rustin-1908-suicide-pact.jpg',
           thumb: 'sources/thumbs/frederick-rustin-1908-suicide-pact.jpg',
           title: '“Case of Suicide by Proxy” (Mrs. Rice Inquest Testimony) — Sept. 9, 1908 Omaha Daily News',
@@ -2696,6 +2714,15 @@
           type: 'newspaper',
           citation: 'The Omaha Daily News, Sept. 9, 1908, p. 1',
           notes: 'Front-page account of Mrs. Abbie C. Rice (alias Leona Bunnell) testifying at the coroner’s inquest to an alleged murder-suicide pact and naming Charles Edward Davis.'
+        },
+        {
+          file: 'sources/grace-rustin-1908-09-09-bee-inquest.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1908-09-09-bee-inquest.jpg',
+          title: '"Mrs. Rustin Testifies" (Grace How Rustin Inquest Q&A) — Sept. 9, 1908 Omaha Daily Bee (p. 2)',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Omaha Daily Bee, Wednesday, Sept. 9, 1908, p. 2 (continuing to p. 3; LOC Chronicling America sn99021999)',
+          notes: 'Inquest Q&A under Grace How Rustin’s name (6:30 p.m. dinner, 40th & Farnam goodbye, 10:30 phone call, "$75,000" burden, continuing on p. 3 to "A man shot me", Dr. Lavender’s .32-caliber autopsy & Dr. Langfeld).'
         },
         {
           file: 'sources/frederick-rustin-1908-davis-arrested.jpg',
@@ -2714,6 +2741,15 @@
           type: 'newspaper',
           citation: 'The Omaha Daily Bee (Evening), Dec. 10, 1908, Front Page (p. 1)',
           notes: 'Prints verbatim jury acquittal signed by Foreman G. W. Barber at 6:14 a.m. after 13 hours of deliberation.'
+        },
+        {
+          file: 'sources/grace-rustin-1908-12-11-bee-haverhill.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1908-12-11-bee-haverhill.jpg',
+          title: 'Davis Acquittal Continuation & "Mrs. Rustin Leaves Omaha" — Dec. 11, 1908 Omaha Daily Bee (p. 2)',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Omaha Daily Bee, Friday, Dec. 11, 1908, p. 2 (LOC Chronicling America sn99021999)',
+          notes: 'Morning edition follow-up (distinct from Dec. 10 evening issue) covering English’s response, Mrs. Rice’s release, and Grace leaving Tuesday (Dec. 8) with both daughters for Haverhill, MA.'
         },
         {
           file: 'sources/grace-rustin-1909-insurance-suits.jpg',
@@ -2757,13 +2793,28 @@
         { label: 'Aetna Life v. Rustin Rehearing (152 Ky. 42, 1913) & Rustin v. Aetna Life (98 Neb. 426, 1915)', url: 'https://static.case.law/neb/98/case-pdfs/0426-01.pdf' },
         { label: 'NYU Medical Alumni Catalogue (Class of 1897) & Creighton Medical College Bulletins (1900–04)', url: 'https://archive.org/download/alumnicat00generalnewyrich/alumnicat00generalnewyrich.pdf#page=542' },
         { label: 'Yale Sheffield Class of 1895 Quindecennial Record (1912, Portrait & Bio, Internet Archive)', url: 'https://archive.org/download/quindecennialrec00yalerich/quindecennialrec00yalerich.pdf#page=148' },
+        { label: 'The Omaha Daily Bee — "Doctor and Wife Talk" (Sept. 3, 1908, pp. 1 & 3, LOC Chronicling America)', url: 'https://www.loc.gov/resource/sn99021999/1908-09-03/ed-1/?sp=1' },
+        { label: 'The Omaha Daily Bee — Funeral Plans & Arrivals (Sept. 4 & Sept. 5, 1908, p. 1, LOC Chronicling America)', url: 'https://www.loc.gov/resource/sn99021999/1908-09-04/ed-1/?sp=1' },
+        { label: 'The Omaha Daily Bee — Family Arrivals & Forest Lawn Plans (Sept. 5, 1908, p. 1, LOC Chronicling America)', url: 'https://www.loc.gov/resource/sn99021999/1908-09-05/ed-1/?sp=1' },
+        { label: 'The Omaha Sunday Bee — "Dr. Fred Rustin Is at Rest" (Sept. 6, 1908, p. 11, LOC Chronicling America)', url: 'https://www.loc.gov/resource/sn99021999/1908-09-06/ed-1/?sp=11' },
+        { label: 'The Omaha Daily Bee — Grace How Rustin Inquest Q&A & Autopsy (Sept. 9, 1908, pp. 2–3, LOC Chronicling America)', url: 'https://www.loc.gov/resource/sn99021999/1908-09-09/ed-1/?sp=2' },
+        { label: 'The Omaha Daily Bee — "About That Check" ($500 Aug. 28 Check Testimony, Sept. 10, 1908, p. 2, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-09-10/ed-1/?sp=2' },
+        { label: 'The Omaha Daily Bee — Preliminary Hearing ("Polly, oh, Polly", Sept. 25, 1908, p. 2, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-09-25/ed-1/?sp=2' },
+        { label: 'The Omaha Daily Bee — Trial Testimony & Insurance Estimates (Dec. 2 & Dec. 3, 1908, p. 2, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-12-02/ed-1/?sp=2' },
+        { label: 'The Omaha Daily Bee — Dineen/Pease Sightings & Cross-Examination (Dec. 3, 1908, pp. 1–2, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-12-03/ed-1/?sp=2' },
+        { label: 'The Omaha Daily Bee — Rice on First National Bank Note (Dec. 4, 1908, p. 1, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-12-04/ed-1/?sp=1' },
+        { label: 'The Omaha Daily Bee — Rice’s Own "Polly" Office Letter & Sutcliffe Inquest Transcript (Dec. 5, 1908, pp. 1 & 5, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-12-05/ed-1/?sp=1' },
+        { label: 'The Omaha Daily Bee — Agent John Dale on Unreturned Signed Aetna Extension Note (Dec. 8, 1908, p. 3, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-12-08/ed-1/?sp=3' },
+        { label: 'The Omaha Daily Bee — Closing Argument & Contested Identification (Dec. 9, 1908, pp. 1–2, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-12-09/ed-1/?sp=2' },
+        { label: 'The Omaha Daily Bee — Davis Acquittal & "Mrs. Rustin Leaves Omaha" (Dec. 11, 1908, pp. 1–2, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-12-11/ed-1/?sp=2' },
         { label: 'The Omaha Evening Bee Front-Page Report (Sept. 2, 1908 via Newspapers.com)', url: 'https://www.newspapers.com/image/743890110/?match=1&terms=%22Frederick%20Rustin%22' }
       ],
       nextLookups: [
         'Check New Haven coverage (Feb. 26–28, 1891) and Yale Andover Club minutes for the text of Rustin’s Feb. 25, 1891 banquet toast; inspect Andover class annuals/musical programs to determine whether the surname-only "Rustin" selected for the Sept. 27, 1890 Banjo Club was Frederick or a brother.',
+        'Search Douglas County coroner proceedings (Sept. 8–9, 1908, incl. Frank J. Sutcliffe’s transcript), State v. Charles E. Davis district court exhibits (Dec. 1908, Judge Sears, incl. John Dale’s unreturned signed Aetna extension note), and Nebraska Supreme Court case 18004 (1915) / Jefferson Circuit Court RG6275 civil files (1910–13).',
         'Search Yale 1894–95 baseball captain/manager papers for signed correspondence, and seek Nebraska State Medical Association discussion transcripts separate from his 1906 paper.'
       ],
-      chartNotes: 'The newspaper accounts include conflicting testimony and the inquest did not identify a shooter. Kentucky Court of Appeals decision 151 Ky. 103 (Dec. 10, 1912; reh’g denied 152 Ky. 42, Feb. 4, 1913) confirms Grace H. Rustin’s accident-insurance judgment was affirmed; Nebraska Supreme Court decision 98 Neb. 426 (1915) resolved the separate life-policy loan dispute. Andover/Yale caveats: The Phillipian (Sept. 27, 1890, Vol. XIII No. 4 p. 2; pdf.phillipian.net/1890/09271890.pdf#page=2) lists a surname-only "Rustin" on banjo near F. Rustin’s masthead credit — keep strictly as an unconfirmed lead because a brother also attended school and played sports (note June 10, 1891 Phillipian p. 3 mentions a brother on Yale’s freshman nine, so do not assign 1891 Yale play to Frederick); no individual Phillipian editorial or speech verbatim text has been attributed to him.',
+      chartNotes: 'All 14 Omaha Daily Bee LOC reports (Sept. 3 – Dec. 11, 1908) are reporter-mediated accounts — no certified court transcript, autograph, or reproduced check/note survives in press coverage. Evidentiary distinctions preserved: Sept. 3 police account ("I’ve been shot", .38 cal.) vs. Sept. 9 inquest Q&A ("A man shot me", Dr. Lavender’s .32-cal. autopsy); Sept. 6 Sunday Bee erroneous middle initial "Frederick T. Rustin" & qualified ("it is said") piano hymns; Sept. 9 "$75,000" vs. Dec. 2 "$78,000 / $28,000 accident" estimates (neither documents actual payout); Sept. 10 disputed $500 check, Dec. 4 First National note, Dec. 5 Rice’s own incoming "Polly" letter, and Dec. 8 John Dale’s signed/unreturned Aetna extension note remain separate items (distinct from the July 1906 joint loan in 98 Neb. 426). Kentucky Court of Appeals 151 Ky. 103 (1912; reh’g 152 Ky. 42) affirmed Grace’s Louisville accident-insurance verdict. Andover/Yale caveats: Sept. 27, 1890 Phillipian Banjo Club surname-only "Rustin" stays a lead (brother also played sports; June 10, 1891 Phillipian places a brother on Yale’s freshman nine); no individual Phillipian editorial or speech text attributed.',
     },
 
     {
@@ -2792,9 +2843,9 @@
           confidence: 'verified'
         },
         {
-          title: 'Dec. 1–2, 1908 Omaha Murder Trial Testimony — Conflicting Press Attributions',
-          text: 'Contemporary Pacific Northwest wire dispatches (Morning Astorian Dec. 2 & Dec. 3, 1908; Morning Oregonian Dec. 3, 1908) place Mrs. Rustin on the witness stand Dec. 1–2, 1908 in State v. Charles E. Davis, calmly parrying defense cross-examination on suicide-incontestable life policies while household servant Hannah Dineen collapsed during direct examination. Two critical caveats apply: (1) the papers conflict on who sighted a man resembling Davis near the house before midnight — the Astorian attributes that sighting to Mrs. Rustin (corroborated by Dineen), whereas the Oregonian assigns it solely to Dineen as additional testimony; (2) the quoted line that she "heard a shot and found her husband outside" is neighbor Dr. Millard Langfeldt’s courtroom recollection, NOT a verbatim transcript of Grace’s own testimony.',
-          confidence: 'conflict'
+          title: 'Sept.–Dec. 1908 Omaha Daily Bee Inquest Q&A, Trial Testimony & Departure for Haverhill',
+          text: 'Local Omaha Daily Bee reports (LOC Chronicling America, Sept. 3 – Dec. 11, 1908) supply primary Omaha reporting that clarifies and resolves the later Pacific Northwest wire dispatches (Morning Astorian vs. Morning Oregonian): after the early Sept. 3 police-mediated summary ("I’ve been shot") and Sept. 5 All Saints Episcopal funeral (Sept. 6 Sunday Bee noting her mother Mrs. How arriving from near Boston and "it is said" Sunday-evening piano hymns with Frederick), the Sept. 9 Bee (pp. 2–3) prints Grace How Rustin’s 75-minute inquest Q&A — dining with Fred at 6:30 p.m. Sept. 1, walking with her little daughter to 40th & Farnam ("Fred, kiss me goodbye and come in early"), his 10:30 phone call, waking to a shot she thought came from 41st & Farnam, going downstairs ("This.", pressing her black-gloved hand to her heart), and hearing "A man shot me." In the Sept. 25 preliminary hearing and Dec. 2–3 trial before Judge Sears, she could not interpret indistinct "Polly, oh, Polly" sounds (denying it was her name; Rice later admitted on Dec. 5 using "Polly" on her own office letter), estimated ~$78,000 total / $28,000 accident insurance (compare Sept. 9 "$75,000" — neither documents payout), and the Dec. 3 Bee resolves the Astorian/Oregonian wire conflict by explicitly attributing the 10:15 p.m. 40th & Farnam sighting to servant Hannah Dineen and a separate 4:10 a.m. sighting to watchman Benjamin A. Pease (neither to Grace; Dec. 9 also notes Margaret Anderson disputing Mrs. Allen’s identification claim). On Dec. 11 (p. 2), after Davis’s Dec. 10 acquittal, the Bee reported Grace had left Omaha Tuesday (Dec. 8) with both daughters for her parents’ Haverhill, MA home (though 1910 census records her back in Omaha before Charlottesville by 1920).',
+          confidence: 'verified'
         },
         {
           title: 'Estate “Pentucket” in Charlottesville (1920–40 Censuses) & Removal to Haverhill (Jan. 12, 1943)',
@@ -2849,6 +2900,24 @@
           notes: 'Notes Grace How of Haverhill, Mass. met Dr. Rustin while visiting Omaha relatives about twelve years earlier before wedding in Haverhill.'
         },
         {
+          file: 'sources/frederick-rustin-1908-09-03-bee-police-talk.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1908-09-03-bee-police-talk.jpg',
+          title: '"Bullet Kills Dr. Rustin / Doctor and Wife Talk" — Sept. 3, 1908 Omaha Daily Bee (p. 1)',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Omaha Daily Bee, Vol. XXXVIII No. 66, Thursday, Sept. 3, 1908, p. 1 (LOC Chronicling America sn99021999)',
+          notes: 'Early police-mediated statement attributed through Chief Savage ("I’ve been shot"; p. 3 walk to 40th & Farnam) — compare Sept. 9 inquest wording.'
+        },
+        {
+          file: 'sources/frederick-rustin-1908-09-06-bee-funeral.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1908-09-06-bee-funeral.jpg',
+          title: '"Dr. Fred Rustin Is at Rest" (All Saints & Forest Lawn) — Sept. 6, 1908 Omaha Sunday Bee (p. 11)',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Omaha Sunday Bee, Sept. 6, 1908, p. 11, cols. 1–2 (LOC Chronicling America sn99021999)',
+          notes: 'Reports Grace (All Saints member) bearing bereavement with fortitude beside aged mother-in-law Mary W. Rustin, arrival of mother Mrs. How from near Boston, and "it is said" Sunday-evening piano hymns.'
+        },
+        {
           file: 'sources/frederick-rustin-1908-suicide-pact.jpg',
           thumb: 'sources/thumbs/frederick-rustin-1908-suicide-pact.jpg',
           title: '“Case of Suicide by Proxy” (Mrs. Rice Inquest Testimony) — Sept. 9, 1908 Omaha Daily News',
@@ -2856,6 +2925,15 @@
           type: 'newspaper',
           citation: 'The Omaha Daily News, Sept. 9, 1908, p. 1',
           notes: 'Inquest testimony of Mrs. Abbie C. Rice alleging a murder-suicide scheme.'
+        },
+        {
+          file: 'sources/grace-rustin-1908-09-09-bee-inquest.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1908-09-09-bee-inquest.jpg',
+          title: '"Mrs. Rustin Testifies" (Grace How Rustin Inquest Q&A) — Sept. 9, 1908 Omaha Daily Bee (p. 2)',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Omaha Daily Bee, Wednesday, Sept. 9, 1908, p. 2 (continuing to p. 3; LOC Chronicling America sn99021999)',
+          notes: 'Full reporter-mediated inquest Q&A of Grace How Rustin: 6:30 p.m. dinner, 40th & Farnam parting ("Fred, kiss me goodbye and come in early"), 10:30 phone call, and (p. 3) 41st & Farnam shot impression, "This." gesture, and "A man shot me."'
         },
         {
           file: 'sources/frederick-rustin-1908-davis-arrested.jpg',
@@ -2901,6 +2979,15 @@
           type: 'newspaper',
           citation: 'The Omaha Daily Bee (Evening), Dec. 10, 1908, Front Page (p. 1)',
           notes: 'Reports the jury’s acquittal of Charles E. Davis in the Rustin murder trial.'
+        },
+        {
+          file: 'sources/grace-rustin-1908-12-11-bee-haverhill.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1908-12-11-bee-haverhill.jpg',
+          title: 'Davis Acquittal Continuation & "Mrs. Rustin Leaves Omaha" — Dec. 11, 1908 Omaha Daily Bee (p. 2)',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Omaha Daily Bee, Friday, Dec. 11, 1908, p. 2 (LOC Chronicling America sn99021999)',
+          notes: 'Reports Grace leaving Omaha Tuesday (Dec. 8) with her two little girls for her parents’ home (Mr. and Mrs. How) in Haverhill, Mass.; reported intention to remain permanently does not prove later residence (1910 census shows her back in Omaha).'
         },
         {
           file: 'sources/grace-rustin-1909-insurance-suits.jpg',
@@ -2983,9 +3070,19 @@
           notes: 'Reports death at "Pentucket" on Meadowbrook Hills, parents George C. & Frances Seeley How of Haverhill, MA, St. Paul’s funeral conducted by Bishop Powell & Rev. Stephen Davenport, and Haverhill interment.'
         }
       ],
-      chartNotes: 'The 1880 Haverhill census (ED 182 p. 53) and Kentucky Court of Appeals opinion (151 Ky. 103, 1912) verify her childhood household and accident-insurance affirmance. Note the unresolved Dec. 3, 1908 press conflict between the Morning Astorian and Morning Oregonian over whether Grace or servant Hannah Dineen testified to seeing a man resembling Davis near the home before midnight.',
+      chartNotes: 'The 1880 Haverhill census (ED 182 p. 53) and Kentucky Court of Appeals opinion (151 Ky. 103, 1912) verify her childhood household and accident-insurance affirmance. Local Omaha Daily Bee coverage (LOC Chronicling America, Sept. 3 – Dec. 11, 1908) resolves the earlier Dec. 3 Pacific Northwest wire conflict: the local Dec. 3 Bee attributes the 10:15 p.m. sighting to servant Hannah Dineen and a 4:10 a.m. sighting to watchman Benjamin A. Pease (neither to Grace), and confirms Dr. Millard Langfeld’s Sept. 9 recollection is distinct from Grace’s own inquest Q&A. Preserve evidentiary distinctions: reporter-mediated press accounts (no certified court transcript); Sept. 3 police version ("I’ve been shot") vs. Sept. 9 inquest ("A man shot me"); Sept. 9 "$75,000" vs. Dec. 2 "$78,000 / $28,000 accident" estimates (not payout proof); Dec. 11 reported intention to settle permanently in Haverhill did not prevent her 1910 Omaha return before Charlottesville by 1920.',
       sources: [
         { label: '1880 U.S. Federal Census — Haverhill, MA ED 182, p. 53 (Internet Archive)', url: 'https://archive.org/download/10thcensus0529unit/page/n479.jpg' },
+        { label: 'The Omaha Daily Bee — "Doctor and Wife Talk" (Sept. 3, 1908, pp. 1 & 3, LOC Chronicling America)', url: 'https://www.loc.gov/resource/sn99021999/1908-09-03/ed-1/?sp=1' },
+        { label: 'The Omaha Daily Bee — Funeral Plans & Arrivals (Sept. 4 & Sept. 5, 1908, p. 1, LOC Chronicling America)', url: 'https://www.loc.gov/resource/sn99021999/1908-09-04/ed-1/?sp=1' },
+        { label: 'The Omaha Daily Bee — Family Arrivals & Forest Lawn Plans (Sept. 5, 1908, p. 1, LOC Chronicling America)', url: 'https://www.loc.gov/resource/sn99021999/1908-09-05/ed-1/?sp=1' },
+        { label: 'The Omaha Sunday Bee — "Dr. Fred Rustin Is at Rest" (Sept. 6, 1908, p. 11, LOC Chronicling America)', url: 'https://www.loc.gov/resource/sn99021999/1908-09-06/ed-1/?sp=11' },
+        { label: 'The Omaha Daily Bee — Grace How Rustin Inquest Q&A (Sept. 9, 1908, pp. 2–3, LOC Chronicling America)', url: 'https://www.loc.gov/resource/sn99021999/1908-09-09/ed-1/?sp=2' },
+        { label: 'The Omaha Daily Bee — Preliminary Hearing ("Polly, oh, Polly", Sept. 25, 1908, p. 2, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-09-25/ed-1/?sp=2' },
+        { label: 'The Omaha Daily Bee — Grace H. Rustin Trial Testimony & Insurance Estimates (Dec. 2, 1908, p. 2, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-12-02/ed-1/?sp=2' },
+        { label: 'The Omaha Daily Bee — Dineen/Pease Sightings & Cross-Examination (Dec. 3, 1908, pp. 1–2, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-12-03/ed-1/?sp=2' },
+        { label: 'The Omaha Daily Bee — Contested Identification Testimony (Dec. 9, 1908, pp. 1–2, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-12-09/ed-1/?sp=2' },
+        { label: 'The Omaha Daily Bee — Davis Acquittal & "Mrs. Rustin Leaves Omaha" (Dec. 11, 1908, pp. 1–2, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-12-11/ed-1/?sp=2' },
         { label: 'Morning Astorian — "Mrs. Rustin Testifies" (Dec. 2, 1908, p. 1, Historic Oregon Newspapers)', url: 'https://oregonnews.uoregon.edu/lccn/sn85042400/1908-12-02/ed-1/seq-1.pdf' },
         { label: 'Morning Astorian — "Mrs. Rustin Completes Her Testimony at Omaha" (Dec. 3, 1908, p. 1, Historic Oregon Newspapers)', url: 'https://oregonnews.uoregon.edu/lccn/sn85042400/1908-12-03/ed-1/seq-1.pdf' },
         { label: 'Morning Oregonian — "Widow Rustin Is Cool" (Dec. 3, 1908, p. 2, Historic Oregon Newspapers)', url: 'https://oregonnews.uoregon.edu/lccn/sn83025138/1908-12-03/ed-1/seq-2.pdf' },
@@ -2996,7 +3093,7 @@
         { label: 'The Daily Progress Obituary (Jan. 12, 1943, p. 7 via Newspapers.com)', url: 'https://www.newspapers.com/image/1070034469/' }
       ],
       nextLookups: [
-        'Douglas County District Court (Omaha, NE): locate original trial minutes or stenographic transcript for State v. Charles E. Davis (Dec. 1–2, 1908) to verify Grace’s exact words and resolve the Astorian vs. Oregonian conflict over the midnight sighting'
+        'Douglas County Coroner proceedings (Sept. 8–9, 1908, incl. court reporter Frank J. Sutcliffe’s transcript) and District Court criminal appearance docket for State v. Charles E. Davis (Judge Sears, Dec. 1–10, 1908) to obtain certified stenographic records.'
       ]
     },
 
@@ -6775,8 +6872,8 @@
       id: 'tl-powell-rustin-shooting-1908',
       year: 'Sept.–Dec. 1908',
       sortYear: 1908,
-      title: 'Omaha shooting, inquest and acquittal of Charles Davis',
-      text: 'The inquest heard testimony about an alleged agreement. The verdict did not identify the shooter. Charles Davis was prosecuted and acquitted in December.',
+      title: 'Omaha Shooting, All Saints Funeral, Inquest & Acquittal of Charles Davis',
+      text: 'Dr. Frederick Rustin dies Sept. 2 after a ~3 a.m. Farnam Street gunshot; buried at Forest Lawn Sept. 5 after All Saints Episcopal services (Rev. T. J. Mackay). Grace How Rustin testifies at the Sept. 8–9 inquest ("A man shot me") and Dec. 1–3 trial; Charles E. Davis is acquitted Dec. 10 after 13 hours deliberation as Grace takes her daughters to Haverhill, MA (Dec. 11 Bee).',
       branch: 'rustin',
       personIds: ['frederick-rustin', 'grace-frances-how', 'mary-wilkins-rustin', 'jennette-how-rustin']
     },
@@ -9266,6 +9363,51 @@
         'Acknowledgments (p. ix / PDF p. 15): Editorial thanks to contributors who furnished data for the volume, explicitly naming "Mrs. Basil Dennis Spalding"',
         'Compiled Entry (p. 51 / PDF p. 79): Entry 362 names "Margaret Antoinette Cannon" as married to "Basil Dennis Spalding, M. D., of Maryland and Richmond, Virginia"',
         'Audit Caveat: Evidence of an editorial acknowledgment credit only — content, medium, and date of her contribution are unspecified; no claim that she authored entry 362 or that this compiled book independently proves kinship.'
+      ].join('\n')
+    },
+    'sources/frederick-rustin-1908-09-03-bee-police-talk.jpg': {
+      sourceUrl: 'https://www.loc.gov/resource/sn99021999/1908-09-03/ed-1/?sp=1',
+      transcript: [
+        '### THE OMAHA DAILY BEE — THURSDAY MORNING, SEPTEMBER 3, 1908, P. 1, COL. 3',
+        'Headline: BULLET KILLS DR. RUSTIN / Tragedy Occurs Before Day at His Farnam Street Home / POLICE SAY IT WAS A SUICIDE',
+        'Death & Police Theory: Reports Dr. Frederick Rustin died at 7 a.m. Wednesday at Clarkson Memorial Hospital after operation by Drs. J. P. Lord & Langfeld; Chief Donahue & Chief of Detectives Savage searched 4106 Farnam St. without finding a pistol and shifted to a suicide theory (printing ".38-caliber", later corrected by Sept. 9 autopsy to .32-caliber)',
+        'Doctor and Wife Talk: Statement mediated through Chief of Detectives Savage — Grace woke ~3 a.m. to a shot up the street, then a nearer second shot; ran downstairs onto the porch, found Fred sitting in a chair, asked "What’s the matter?" and he replied "I’ve been shot"',
+        'Dr. J. P. Lord Statement: Called ~3:30 a.m., judged arrival ~3:45 without looking at his watch; said Dr. Rustin spoke incoherently, never regained full consciousness, and gave his own opinion as suicide',
+        'Insurance & Finances: Luther Kountze estimated insurance in the neighborhood of $75,000 ($22,500 incontestable Penn Mutual, some New York Life, lapsed Equitable); First National Bank officer denied crowding his paper',
+        'Audit Caveat: Morning edition (distinct from Sept. 2 evening paper) mediated through police; compare the fuller Sept. 9 inquest Q&A ("A man shot me") and p. 3 walk to 40th & Farnam.'
+      ].join('\n')
+    },
+    'sources/frederick-rustin-1908-09-06-bee-funeral.jpg': {
+      sourceUrl: 'https://www.loc.gov/resource/sn99021999/1908-09-06/ed-1/?sp=11',
+      transcript: [
+        '### THE OMAHA SUNDAY BEE — SEPTEMBER 6, 1908, P. 11, COLS. 1–2',
+        'Headline: DR. FRED RUSTIN IS AT REST / Buried at Forest Lawn, with Services at All Saints Church / "LET SOMETHING GOOD BE SAID"',
+        'Service & Burial: Saturday afternoon (Sept. 5) funeral at All Saints Episcopal Church (26th & Dewey Ave., where Mrs. Rustin was a member), conducted by Rev. T. J. Mackay; interment at Forest Lawn Cemetery (prints erroneous middle initial "Dr. Frederick T. Rustin")',
+        'Favorite Hymns & Piano Habit: Reports his two favorite hymns — "There’s a Green Hill Far Away" and "Tarry With Me O, My Savior, for the Night Draws Nigh" — noting ("it is said") he gathered his family around the piano each Sunday evening to sing them with his wife',
+        'Sermon & Poems Read: Rev. Mackay called death "the ’clearing house of this transitory existence’", recalled his college brilliance carried into medicine, and read Mary Mapes Dodge’s "Two Mysteries" and James Whitcomb Riley’s "Let Something Good Be Said" (neither written by the couple)',
+        'Pallbearers: Victor B. Caldwell, Henry T. Clarke Jr., Randall K. Brown, Dr. John P. Lord, Dr. B. A. McDermott, L. L. Kountze, W. W. Hoagland, Carl E. Balbach, Dr. C. W. Pollard, and F. E. Cox of Council Bluffs',
+        'Family Attendees: Sister Mrs. J. H. McIntosh (formerly Omaha, now New York) and Grace’s mother Mrs. How (near Boston — correcting Sept. 4–5 "Howe"); Grace bore bereavement with noticeable fortitude beside Dr. Rustin’s aged mother.'
+      ].join('\n')
+    },
+    'sources/grace-rustin-1908-09-09-bee-inquest.jpg': {
+      sourceUrl: 'https://www.loc.gov/resource/sn99021999/1908-09-09/ed-1/?sp=2',
+      transcript: [
+        '### THE OMAHA DAILY BEE — WEDNESDAY, SEPTEMBER 9, 1908, P. 2 (CONT. P. 3)',
+        'Heading: Mrs. Rustin Testifies / Ransom Attorney for Widow / House Rent Past Due',
+        'Setting & Identity: Questioned 1 hr 15 min Tuesday morning (Sept. 8) at Davis undertaking rooms (709 S. 16th St.) by County Attorney James P. English; accompanied by mother Mrs. How, mother-in-law Mrs. Rustin, Forrest Richardson, and attorney Frank T. Ransom; identified herself as Grace How Rustin, married 10 years, lived East two years, Omaha since 1900',
+        'Evening of Sept. 1 (p. 2): Dined together ~6:30 p.m.; testified house rent was past due and she felt "$75,000" insurance was too heavy a burden; walked with little daughter to 40th & Farnam ("Fred, kiss me goodbye and come in early"), where Fred kissed his daughter goodbye and mentioned an appointment with "Charlie Davis"; telephoned ~10:30 p.m. saying "All he told me was that he was just leaving the office"',
+        'Continuation on Page 3: Uncertain when she fell asleep; thought shot came from 41st & Farnam (distinct from 40th & Farnam parting); saw no one from windows; pressed black-gloved hand to heart ("This."); found Fred on porch chair and testified he replied "A man shot me"; helped him inside with servant, phoned Drs. Lord & Langfeld; answered "Never, when he was in his own mind" to suicide',
+        'Medical Testimony (p. 3): Coroner’s physician Dr. W. R. Lavender recovered an 86-grain .32-caliber bullet with slight vest scorching (gun within 12 inches); Dr. Millard Langfeld separately testified to hearing Fred murmur "Polly, oh, Polly"',
+        'Audit Caveat: Reporter-mediated newspaper Q&A (no certified transcript); "$75,000" figure (vs. Dec. 2 "$78,000") does not establish actual proceeds; Rice’s allegation on p. 1 is separate.'
+      ].join('\n')
+    },
+    'sources/grace-rustin-1908-12-11-bee-haverhill.jpg': {
+      sourceUrl: 'https://www.loc.gov/resource/sn99021999/1908-12-11/ed-1/?sp=2',
+      transcript: [
+        '### THE OMAHA DAILY BEE — FRIDAY MORNING, DECEMBER 11, 1908, P. 2, COLS. 4–5',
+        'Verdict Continuation: "CHARLES E. DAVIS NOT GUILTY (Continued from First Page)" — following p. 1 acquittal after 13 hours deliberation (signed by Foreman G. W. Barber at 6:14 a.m. Dec. 10); County Attorney English declined to comment on the verdict while defending the prosecution; "MRS. RICE CRIES WHEN FREED" reports Abbie Rice released from custody while choosing to remain briefly with Matron Gibson',
+        'Grace’s Departure: "MRS. RUSTIN LEAVES OMAHA / Takes Two Children to Haverhill, Mass., to Make Home." — reports Mrs. Rustin, widow of Dr. Fred Rustin, left Omaha Tuesday (Dec. 8) with her two little girls for her old home in Haverhill, Mass., residence of her parents Mr. and Mrs. How (noting her father is an invalid and mother in poor health, and Mrs. How had stayed in Omaha after the tragedy)',
+        'Audit Caveat: Morning edition distinct from Dec. 10 evening coverage; reported intention to reside permanently in Haverhill does not establish later residence (the 1910 census finds Grace back in Omaha with Mary W. Rustin before relocating to Charlottesville, VA by 1920).'
       ].join('\n')
     }
   };
