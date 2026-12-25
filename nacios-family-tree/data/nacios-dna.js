@@ -7,7 +7,7 @@
   }
 
   // =========================================================================
-  // 0. TYPED-PRINT EXTRACTS (105 Nacios & Wormelle Audited Primary Records)
+  // 0. TYPED-PRINT EXTRACTS (107 Nacios & Wormelle Audited Primary Records)
   // =========================================================================
   const TR = {
     'william-nacios-sr-1960-scranton-obit.jpg': `### HEADLINE & PUBLICATION
@@ -1344,7 +1344,21 @@ Stoughton Presentation (p. 113): Commander Pratt introduces Mrs. Carrie Rockwood
 ### RETIRING COMMANDER RESPONSE (PRINTED P. 114)
 Presenter: Comrade Henry A. Monk of Post 87 presents the retiring Department Commander's memorial envelope
 > I receive it in all kindness, and hope to be the same comrade I have been in the past, not commander but one of the past commanders, but more than that — a comrade, which to me is far dearer than the word "Commander." I thank you again.
-Archival Note: Recorded spoken remarks at the close of Pratt's 1923–24 term (distinct from his formal Department Commander annual address); no autograph.`
+Archival Note: Recorded spoken remarks at the close of Pratt's 1923–24 term (distinct from his formal Department Commander annual address); no autograph.`,
+
+    'james-lawley-1884-church-map.jpg': `### TOPOGRAPHICAL TOWNSHIP MAP (PRE-1928 PUBLIC DOMAIN)
+Map & Publisher: A. F. Church, Topographical Township Map of Cape Breton County, Nova Scotia (Regional Map, not Town Inset)
+Collection & Dates: David Rumsey Historical Map Collection 16658.000 · Inscription Entry Date Mar. 24, 1864 / Catalogue Publication 1884
+Visible Area & Labels: Immediately beneath NORTH SYDNEY, "J. Lawley" [engraved final letters cramped against "A. Andrews" below] sits directly across the road from "H. Kelly" and "Thos. Andrew[s]" on the eastern shore of [Po]ttles Lake (nearby: T. Moffat, Woollen Mills, Furniture Factory, Post Office, Presbt Ch., Upper North Sydney)
+Archival Caveats: The spatial sequence (Thos. Andrews, H. Kelly, J. Lawley) mirrors the 1871 Sydney Mines (pp. 55–57) and 1881 North Sydney (pp. 7–8) census household order for Thomas & Mary Andrews, Henry & Rachel Kelly, and [James Lawley] & [Isabella Kelly]. However, no exact year can be assigned to individual labels (1864 entry vs. 1884 publication), the initial "J." cannot exclude son John Lawley, and map proximity proves neither land title nor kinship between Isabella Kelly and neighbor Henry Kelly.`,
+
+    'james-lawley-1885-evening-mercury.jpg': `### CONTEMPORARY NEWSPAPER REPORT (PRE-1928 PUBLIC DOMAIN)
+Publication: The Evening Mercury (St. John's, Newfoundland)
+Date & Page: Tuesday, September 22, 1885 · Image 3 · "Local and General Items," Column 1 (lower half)
+
+### VERBATIM REPORT TEXT
+> The Boston yacht Puritan, which has now become famous the world over, was built by George Lawley, of Boston, a brother of James Lawley, of North Sydney, C.B. The builder of the Puritan, after coming from England, resided in North Sydney for three or four years. He was on a visit to his brother about four years ago.
+Archival Caveats: Contemporary report predating the June 26, 1897 Halifax Herald obituary by twelve years. The three-to-four-year North Sydney stay after coming from England and the visit ~4 years earlier (~1881) describe Boston builder George Lawley, not James Lawley's migration date. Neither a statement by James nor proof that James and George shared both parents (compare collateral Sept. 12, 1838 Mystic Seaport Coll. 279 indenture naming George's father Richard Lawley of Limehouse — not assigned to James without parish proof).`
   };
 
   // =========================================================================
@@ -3320,13 +3334,16 @@ Archival Note: Recorded spoken remarks at the close of Pratt's 1923–24 term (d
           transcript: TR['william-wormell-1900-census.jpg']
         }
       ],
-      chartNotes: 'Primary Boston marriage (1867), signed federal naturalization (1878), 1883–95 Boston directories, 1900 census & W654 Soundex abstract, and Brockton death (1908) verify William’s life; arrival conflict (Feb. 29, 1856 petition vs. 1860 census) and 1839 vs. 1840 birth-year discrepancy remain flagged. Caveated directory leads: 1874 p. 977 ("Womel W. C., mariner, 128 Decatur" — spelling/address to test) and 1886–87 pp. 1231 & 1303 ("Mrs. William C. Wormell, 2 Homer" — married-style listings following William’s 1884 Homer near Moore entry; listing shift alone does not imply absence or widowhood).',
+      chartNotes: 'Primary Boston marriage (1867), signed federal naturalization (1878), 1883–95 Boston directories, 1900 census & W654 Soundex abstract, and Brockton death (1908) verify William’s life; arrival conflict (Feb. 29, 1856 petition vs. 1860 census) and 1839 vs. 1840 birth-year discrepancy remain flagged. Caveated directory/officiant leads: (1) 1867 Boston Directory p. 682 & 1869 Wesleyan Alumni Records #546 identify Rev. Samuel Foster Upham at First M.E. Church, Hanover St. (1866 / 1867–69) — possible officiant suggested by faint ditto marks on marriage #2193 below partially crossed #2192 (neither names the family or proves wedding site/membership; Zion’s Herald Aug. 29–Sept. 26, 1867 had no notice); (2) 1874 p. 977 ("Womel W. C., mariner, 128 Decatur"); (3) 1886–87 pp. 1231 & 1303 ("Mrs. William C. Wormell, 2 Homer" — married-style listings following William’s 1884 Homer near Moore entry; listing shift alone does not imply absence or widowhood).',
       nextLookups: [
+        'Compare Boston marriage #2193 against the local original return / intentions to test the faint ditto reading for Rev. Samuel F. Upham (First M.E. Church, Hanover St.; check BU CAH CH-MA B6 H3 1866–67 Bible class list without assuming membership).',
         'Search Boston passenger arrival lists around Feb. 29–Mar. 1, 1856 to test the signed 1878 petition arrival against the 1900 census "1860" entry.',
         'Check City of Boston naturalized voter indexes I-1 and I-2 around Apr. 22, 1878 (Womel/Womell/Wormell at 160 & 206 Saratoga) for signature comparison.'
       ],
       sources: [
         { label: 'Massachusetts Marriage Register — William Womell & Elizabeth Lawley (Boston, Aug. 22, 1867, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139163-00122' },
+        { label: 'Boston Directory Lead (1867, p. 682) — Possible Officiant Rev. Saml. F. Upham, First M.E. Church, Hanover St. (Archive.org)', url: 'https://archive.org/download/bd-1867/page/n673.jpg' },
+        { label: 'Wesleyan University Alumni Records (1869, p. 165, #546) — Rev. Samuel Foster Upham, Hanover St. 1867–69 (Archive.org)', url: 'https://archive.org/download/alumnirecords18300wesl/alumnirecords18300wesl.pdf#page=167' },
         { label: 'Boston Directory Lead (1874, p. 977) — Womel W. C., Mariner, 128 Decatur (Archive.org)', url: 'https://archive.org/download/bd-1874/page/n991.jpg' },
         { label: 'U.S. District Court Naturalization Petition — William C. Wormell (Boston, Apr. 22, 1878, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2361/images/007775919_00394' },
         { label: 'Boston Directory (1883, p. 1152) — William C. Wormell, Seaman, 180 Bennington (Archive.org)', url: 'https://archive.org/download/bd-1883/page/n1173.jpg' },
@@ -3415,9 +3432,11 @@ Archival Note: Recorded spoken remarks at the close of Pratt's 1923–24 term (d
           transcript: TR['william-wormell-1900-census.jpg']
         }
       ],
-      chartNotes: '1867 Boston marriage confirms parents James & Isabella and Sydney, C.B. origin, while highlighting a 3-way birth-year conflict (1900 census & W654 Soundex June 1841 vs. 1867 marriage age 24 / 1880 age 37 vs. unsupported July 1848). Caveated leads: (1) 1886–87 Boston directories ("Mrs. William C. Wormell, 2 Homer", pp. 1231 & 1303 — married style only, no given name); (2) 1920 MA Soundex W654 card (NARA M1567 roll 323, p. 4733) listing a younger Elizabeth (48, Massachusetts-born, sister-in-law of Wm. S. Hutchinson) at 61 Birch Rd., Winthrop (same address as Elizabeth’s 1921 funeral notice — age, birthplace & relationship rule against equating this younger namesake with Cape Breton–born widow Elizabeth R. Lawley).',
+      chartNotes: '1867 Boston marriage confirms parents James & Isabella and Sydney, C.B. origin, while highlighting a 3-way birth-year conflict (1900 census & W654 Soundex June 1841 vs. 1867 marriage age 24 / 1880 age 37 vs. unsupported July 1848). Caveated leads: (1) 1867 Boston Directory p. 682 & 1869 Wesleyan Alumni Records #546 identify Rev. Samuel Foster Upham at First M.E. Church, Hanover St. (1866 / 1867–69) as a possible officiant for marriage #2193 based on faint ditto marks below crossed entry #2192 (neither names the family or proves wedding site/membership); (2) 1886–87 Boston directories ("Mrs. William C. Wormell, 2 Homer", pp. 1231 & 1303 — married style only, no given name); (3) 1920 MA Soundex W654 card (NARA M1567 roll 323, p. 4733) listing a younger Elizabeth (48, Massachusetts-born, sister-in-law of Wm. S. Hutchinson) at 61 Birch Rd., Winthrop (same address as Elizabeth’s 1921 funeral notice — age, birthplace & relationship rule against equating this younger namesake with Cape Breton–born widow Elizabeth R. Lawley).',
       sources: [
         { label: 'Massachusetts Marriage Register — William Womell & Elizabeth Lawley (Boston, Aug. 22, 1867, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139163-00122' },
+        { label: 'Boston Directory Lead (1867, p. 682) — Possible Officiant Rev. Saml. F. Upham, First M.E. Church, Hanover St. (Archive.org)', url: 'https://archive.org/download/bd-1867/page/n673.jpg' },
+        { label: 'Wesleyan University Alumni Records (1869, p. 165, #546) — Rev. Samuel Foster Upham, Hanover St. 1867–69 (Archive.org)', url: 'https://archive.org/download/alumnirecords18300wesl/alumnirecords18300wesl.pdf#page=167' },
         { label: 'Boston Directory Lead (1886, p. 1231) — Mrs. William C. Wormell, 2 Homer (Archive.org)', url: 'https://archive.org/download/bd-1886/page/n1263.jpg' },
         { label: 'Boston Directory Lead (1887, p. 1303) — Mrs. William C. Wormell, 2 Homer (Archive.org)', url: 'https://archive.org/download/bd-1887/page/n1311.jpg' },
         { label: '1900 U.S. Census Soundex Card — William C. & Elizabeth Wormell, 252 East Eagle (Archive.org)', url: 'https://archive.org/download/soundex1900ma312/soundex1900ma312.pdf#page=1196' },
@@ -4233,7 +4252,7 @@ Archival Note: Recorded spoken remarks at the close of Pratt's 1923–24 term (d
     // --- Gen 5 (Pink: Wormell, Lawley/Kelly, Dalton/Noble, Bradbury/Beasley, Pratt/Lawrence) ---
     {
       id: 'charles-wormell',
-      chartNotes: 'Named as "Charles" alongside wife "Anna" on son William Womell [Wormell]’s Aug. 22, 1867 Boston marriage return (#2193; son born Prussia); William’s 1908 Brockton death lists both parents Unknown.',
+      chartNotes: 'Named as "Charles" alongside wife "Anna" on son William Womell [Wormell]’s Aug. 22, 1867 Boston marriage return (#2193; son born Prussia); William’s 1908 Brockton death lists both parents Unknown. Officiant lookup lead: faint ditto marks on #2193 below crossed #2192 suggest Rev. Samuel Foster Upham (First M.E. Church, Hanover St., Boston — 1867 Directory p. 682 settled 1866; 1869 Wesleyan Alumni Records #546 station 1867–69); neither source names Charles/Anna or implies a Prussian denomination.',
       name: 'Charles Wormell',
       nicknames: ['Charles Womell'],
       dates: 'fl. 1839',
@@ -4264,15 +4283,17 @@ Archival Note: Recorded spoken remarks at the close of Pratt's 1923–24 term (d
         }
       ],
       nextLookups: [
-        'Search Boston passenger arrivals around Feb. 29, 1856 and Prussian parish lists for Charles (Karl) Wormell’s German province and surname spelling.'
+        'Compare Boston marriage #2193 against the local original return / intentions (testing faint ditto marks for Rev. Samuel F. Upham, First M.E. Church, Hanover St.) for parents’ surnames or a Prussian locality, and search Boston passenger arrivals around Feb. 29, 1856.'
       ],
       sources: [
-        { label: 'Massachusetts Marriage Register — William Womell & Elizabeth Lawley (Boston, Aug. 22, 1867, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139163-00122' }
+        { label: 'Massachusetts Marriage Register — William Womell & Elizabeth Lawley (Boston, Aug. 22, 1867, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139163-00122' },
+        { label: 'Boston Directory Lead (1867, p. 682) — Possible Officiant Rev. Saml. F. Upham, First M.E. Church, Hanover St. (Archive.org)', url: 'https://archive.org/download/bd-1867/page/n673.jpg' },
+        { label: 'Wesleyan University Alumni Records (1869, p. 165, #546) — Rev. Samuel Foster Upham, Hanover St. 1867–69 (Archive.org)', url: 'https://archive.org/download/alumnirecords18300wesl/alumnirecords18300wesl.pdf#page=167' }
       ]
     },
     {
       id: 'anna-wormell',
-      chartNotes: 'Named as "Anna" alongside husband "Charles" on son William Womell [Wormell]’s Aug. 22, 1867 Boston marriage return (#2193); maiden surname and Prussian town remain open.',
+      chartNotes: 'Named as "Anna" alongside husband "Charles" on son William Womell [Wormell]’s Aug. 22, 1867 Boston marriage return (#2193); maiden surname and Prussian town remain open. Officiant lookup lead: faint ditto marks on #2193 below crossed #2192 suggest Rev. Samuel Foster Upham (First M.E. Church, Hanover St., Boston — 1867 Directory p. 682; 1869 Wesleyan Alumni Records #546); neither source names Charles/Anna or establishes a Prussian denomination.',
       name: 'Anna (Wormell)',
       dates: 'fl. 1839',
       birthPlace: 'Prussia, Germany',
@@ -4296,18 +4317,21 @@ Archival Note: Recorded spoken remarks at the close of Pratt's 1923–24 term (d
         }
       ],
       nextLookups: [
-        'Search Prussian emigration and parish records once William’s exact Prussian hometown is identified.'
+        'Compare Boston marriage #2193 against the local original return / intentions (testing faint ditto marks for Rev. Samuel F. Upham, First M.E. Church, Hanover St.) for Anna’s maiden surname or a Prussian locality before searching Prussian parish registers.'
       ],
       sources: [
-        { label: 'Massachusetts Marriage Register — William Womell & Elizabeth Lawley (Boston, Aug. 22, 1867, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139163-00122' }
+        { label: 'Massachusetts Marriage Register — William Womell & Elizabeth Lawley (Boston, Aug. 22, 1867, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139163-00122' },
+        { label: 'Boston Directory Lead (1867, p. 682) — Possible Officiant Rev. Saml. F. Upham, First M.E. Church, Hanover St. (Archive.org)', url: 'https://archive.org/download/bd-1867/page/n673.jpg' },
+        { label: 'Wesleyan University Alumni Records (1869, p. 165, #546) — Rev. Samuel Foster Upham, Hanover St. 1867–69 (Archive.org)', url: 'https://archive.org/download/alumnirecords18300wesl/alumnirecords18300wesl.pdf#page=167' }
       ]
     },
     {
       id: 'james-lawley',
       nextLookups: [
-        "Obtain Cape Breton parish baptisms for Elizabeth Lawley (1841–48) and the original Lawley–Kelly marriage entry."
+        "Obtain Cape Breton parish baptisms for Elizabeth Lawley (1841–48) and the original Lawley–Kelly marriage entry (start with Sydney St. George’s MB 16 & MB 19 and Trinity Anglican Sydney Mines from 1840).",
+        "Check St. Anne Limehouse, Middlesex baptisms (~1811 & ~1823) and Mystic Seaport Coll. 279 Box 2 Folder 1 (1880 business correspondence) to test whether George Lawley’s father Richard Lawley of Limehouse was also James’s father, plus the Dec. 11, 1854 Sydney ship registry for Isabella Lawley (ON 35866)."
       ],
-      chartNotes: 'Verified across five primary scans: 1867 Boston marriage of Elizabeth Lawley (parents James & Isabella), 1871 Sydney Mines census (boat-builder, 59, England), 1880 River View marriage & 1928 North Sydney death of son George Lawley (confirming parents James Lawley & Isabella Kelly), and June 26, 1897 Halifax Herald obituary (d. June 18, 1897, age 86, brother of Boston yacht builder George Lawley).',
+      chartNotes: 'Verified across seven primary scans: 1867 Boston marriage of Elizabeth Lawley (parents James & Isabella), 1871 Sydney Mines census (boat-builder, 59, England; preceded on p. 55 by Thomas Andrews & p. 56 by Henry Kelly, matching 1881 pp. 7–8), A. F. Church’s Cape Breton County map (1864 entry / 1884 pub.: J. Lawley beside H. Kelly & Thos. Andrews near Pottle Lake — initial J. cannot exclude John; no title/kinship proved), 1880 marriage & 1928 death of son George Lawley (parents James Lawley & Isabella Kelly), Sept. 22, 1885 St. John’s Evening Mercury (brother of Boston Puritan builder George Lawley; 3–4 yr stay & ~1881 visit refer to George, not James), and June 26, 1897 Halifax Herald obituary. Collateral leads cited only: Sept. 12, 1838 Mystic Seaport Coll. 279 indenture (George Lawley, son of Richard Lawley of Limehouse — NOT assigned as James’s father); Church map Upper North Sydney subscriber John B. Jackson, carriage builder (separating Daniel Lawler, tailor); and May 19, 1944 Annie Jackson family-Bible delayed birth affidavit (ID=188852, Mary Emeline Jackson b. Oct. 2, 1879 — neither James nor Isabella Kelly named).',
       name: 'James Lawley',
       dates: '1811 – June 18, 1897',
       birthYear: 1811,
@@ -4328,6 +4352,11 @@ Archival Note: Recorded spoken remarks at the close of Pratt's 1923–24 term (d
         {
           title: 'June 26, 1897 Halifax Herald Obituary: Brother of America’s Cup Yacht Builder George Lawley',
           text: 'Reprinting the North Sydney Herald, the June 26, 1897 Halifax Herald confirms James Lawley died Friday, June 18, 1897 at age 86 (correcting Nov. 9, 1897), born London 1811, emigrated 1832, North Sydney boatbuilder & Presbyterian elder, and brother of George Lawley of East Boston (George Lawley & Son, builders of Puritan) — corroborating great-grandson Fred Wormelle Jr.’s 1999 obituary.',
+          confidence: 'verified'
+        },
+        {
+          title: '1885 Evening Mercury, Pottle Lake Map & Collateral Leads (Limehouse & Jackson)',
+          text: 'Twelve years before his obituary, the Sept. 22, 1885 St. John’s Evening Mercury (p. 3) identified Boston yacht builder George Lawley (builder of Puritan) as "a brother of James Lawley, of North Sydney, C.B." — noting George lived in North Sydney three or four years after coming from England and visited his brother about four years earlier (~1881; both claims describe George, not James’s migration date, and do not prove shared parentage). A collateral Sept. 12, 1838 apprenticeship indenture at Mystic Seaport (Coll. 279, Box 1 Folder 1, cited only) names George Lawley (1823–1915, distinct from son George F. and James’s son George H.) as son of boat builder Richard Lawley of Limehouse, Middlesex (signed George Lawley & R Lawley) — a London parish lead to test, NOT assigned to James. Locally, A. F. Church’s Cape Breton County map (1864 entry / 1884 pub., Rumsey 16658.000) shows "J. Lawley" beside "H. Kelly" and "Thos. Andrews" near Pottle Lake — matching the exact neighbor order on the preceding 1871 Sydney Mines (pp. 55–57) and 1881 North Sydney (pp. 7–8) census frames (initial J. cannot exclude son John, and proximity proves neither land title nor Kelly kinship). Collateral Upper North Sydney leads (cited only) list "John B. Jackson, carriage builder" at Jacksonville on the Church map (matching daughter Isabella Eunice Lawley’s 1873 marriage; explicitly separate from North Sydney tailor Daniel Lawler) and aunt Annie Jackson’s May 19, 1944 sworn family-Bible affidavit for Mary Emeline Jackson (b. Oct. 2, 1879, NS Archives ID=188852; original Bible unknown, neither James nor Isabella Kelly named).',
           confidence: 'verified'
         }
       ],
@@ -4366,6 +4395,28 @@ Archival Note: Recorded spoken remarks at the close of Pratt's 1923–24 term (d
           transcript: TR['george-lawley-1880-ns-marriage.jpg']
         },
         {
+          file: 'sources/james-lawley-1884-church-map.jpg',
+          thumb: 'sources/thumbs/james-lawley-1884-church-map.jpg',
+          title: 'A. F. Church Cape Breton Map (J. Lawley, H. Kelly & Thos. Andrews near Pottle Lake) — 1864/1884',
+          year: 1884,
+          type: 'vital',
+          citation: 'A. F. Church, Topographical Township Map of Cape Breton County, NS (Entry Mar. 24, 1864 / Pub. 1884, David Rumsey 16658.000)',
+          sourceUrl: 'https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~374821~90141223/15950,10050,2200,1600/full/0/default.jpg',
+          notes: 'Regional map showing "J. Lawley" beneath NORTH SYDNEY beside "H. Kelly" & "Thos. Andrews" near Pottle Lake (matches 1871/1881 census order; initial J. cannot exclude John; no title or kinship proved).',
+          transcript: TR['james-lawley-1884-church-map.jpg']
+        },
+        {
+          file: 'sources/james-lawley-1885-evening-mercury.jpg',
+          thumb: 'sources/thumbs/james-lawley-1885-evening-mercury.jpg',
+          title: 'Puritan Yacht Builder George Lawley Named Brother of James Lawley — Sept. 22, 1885 Evening Mercury',
+          year: 1885,
+          type: 'newspaper',
+          citation: 'The Evening Mercury (St. John’s, Newfoundland), Tuesday, September 22, 1885, image 3, Col. 1 (MUN DAI)',
+          sourceUrl: 'https://dai.mun.ca/pdfs/eveherald/EveningMercury18850922.pdf#page=3',
+          notes: 'Contemporary report identifying Puritan builder George Lawley of Boston as brother of James Lawley of North Sydney (3–4 yr stay & ~1881 visit refer to George; no proof of shared parentage).',
+          transcript: TR['james-lawley-1885-evening-mercury.jpg']
+        },
+        {
           file: 'sources/james-lawley-1897-halifax-obit.jpg',
           thumb: 'sources/thumbs/james-lawley-1897-halifax-obit.jpg',
           title: 'James Lawley Obituary (Brother of George Lawley, Builder of Puritan) — June 26, 1897 Halifax Herald',
@@ -4389,20 +4440,28 @@ Archival Note: Recorded spoken remarks at the close of Pratt's 1923–24 term (d
         }
       ],
       sources: [
+        { label: 'The Evening Mercury (St. John’s, NL) — George & James Lawley / Puritan Report (Sept. 22, 1885, p. 3, MUN DAI)', url: 'https://dai.mun.ca/pdfs/eveherald/EveningMercury18850922.pdf#page=3' },
+        { label: 'A. F. Church Cape Breton County Map (1864/1884) — J. Lawley & H. Kelly near Pottle Lake (David Rumsey 16658.000)', url: 'https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~374821~90141223/15950,10050,2200,1600/full/0/default.jpg' },
+        { label: 'Mystic Seaport Coll. 279 (Collateral Lead) — Sept. 12, 1838 Apprenticeship of George Lawley, Son of Richard of Limehouse', url: 'https://educators.mysticseaport.org/documents/george_lawley_indenture/' },
+        { label: 'Mystic Seaport Manuscripts Collection 279 — Lawley Family Collection Finding Aid', url: 'https://research.mysticseaport.org/coll/coll279/' },
         { label: 'The Halifax Herald — James Lawley Obituary (June 26, 1897, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/774527390/' },
+        { label: '1871 Canada Census — Preceding Neighbor Thomas Andrews, Sydney Mines p. 55 (LAC)', url: 'https://data2.collectionscanada.gc.ca/1871/jpg/4396282_00633.jpg' },
         { label: '1871 Canada Census — James & Isabella Lawley, Sydney Mines, NS (LAC)', url: 'https://data2.collectionscanada.gc.ca/1871/jpg/4396282_00634.jpg' },
+        { label: '1881 Canada Census — Preceding Neighbors Thomas Andrews & Henry Kelly, North Sydney p. 7 (LAC)', url: 'https://data2.collectionscanada.gc.ca/e/e325/e008115720.jpg' },
+        { label: '1881 Canada Census — James & Isabella Lawley, North Sydney, NS (LAC)', url: 'https://data2.collectionscanada.gc.ca/e/e325/e008115721.jpg' },
+        { label: 'A. F. Church Cape Breton Map (Lead) — Upper North Sydney Subscriber John B. Jackson, Carriage Builder (Rumsey)', url: 'https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~374821~90141223/6430,28800,2350,3990/1320,/0/default.jpg' },
+        { label: 'Nova Scotia Delayed Birth #188852 (Collateral Lead) — Annie Jackson 1944 Family-Bible Affidavit for Mary Emeline Jackson', url: 'https://archives.novascotia.ca/vital-statistics/birth/?ID=188852' },
         { label: 'Nova Scotia Death #220960 — George Lawley (June 22, 1928, NS Archives)', url: 'https://archives.novascotia.ca/vital-statistics/death/?ID=220960' },
         { label: 'Nova Scotia Marriage #56224 — George Lawley & Mary A. MacDonald (Aug. 5, 1880, NS Archives)', url: 'https://archives.novascotia.ca/vital-statistics/marriage/?ID=56224' },
-        { label: 'Massachusetts Marriage Register — William Womell & Elizabeth Lawley (Boston, Aug. 22, 1867, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139163-00122' },
-        { label: '1881 Canada Census — James & Isabella Lawley, North Sydney, NS (LAC)', url: 'https://data2.collectionscanada.gc.ca/e/e325/e008115721.jpg' }
+        { label: 'Massachusetts Marriage Register — William Womell & Elizabeth Lawley (Boston, Aug. 22, 1867, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139163-00122' }
       ]
     },
     {
       id: 'isabella-kelly',
       nextLookups: [
-        "Obtain a Cape Breton baptism, marriage, or probate record explicitly connecting Isabella (Kelly) Lawley to Michael Kelly & Elizabeth Musgrave and confirming Elizabeth Lawley’s baptism."
+        "Obtain a Cape Breton baptism, marriage, or probate record explicitly connecting Isabella (Kelly) Lawley to Michael Kelly & Elizabeth Musgrave and confirming Elizabeth Lawley’s baptism (check Sydney St. George’s MB 16 & MB 19, Trinity Anglican Sydney Mines from 1840, and Rev. Matthew Wilson’s North Sydney church records)."
       ],
-      chartNotes: 'Maiden surname "Isabella Kelly" (born Nova Scotia) and marriage to James Lawley are directly confirmed by son George Lawley’s June 22, 1928 North Sydney death registration (informant son Tom Lawley), 1871 & 1881 Cape Breton censuses, and collateral children’s marriages; Elizabeth Lawley’s 1867 Boston marriage names James & Isabella without maternal surname, and Isabella’s own parentage link to Michael Kelly & Elizabeth Musgrave remains a lead.',
+      chartNotes: 'Maiden surname "Isabella Kelly" (born Nova Scotia) and marriage to James Lawley are directly confirmed by son George Lawley’s June 22, 1928 North Sydney death registration (informant son Tom Lawley), 1871 & 1881 Cape Breton censuses (preceded on both 1871 p. 55–56 & 1881 p. 7 by Thomas Andrews & Henry Kelly, mirroring A. F. Church’s 1864/1884 Cape Breton map labels Thos. Andrews, H. Kelly & J. Lawley near Pottle Lake — proximity alone proves neither land title nor Kelly kinship), and collateral children’s marriages; Elizabeth Lawley’s 1867 Boston marriage names James & Isabella without maternal surname, and Isabella’s own parentage link to Michael Kelly & Elizabeth Musgrave remains a lead. Collateral leads cited only: Church map subscriber John B. Jackson (carriage builder, Jacksonville; separating tailor Daniel Lawler) and May 19, 1944 Annie Jackson family-Bible affidavit (NS Archives ID=188852, Mary Emeline Jackson b. Oct. 2, 1879 — neither James nor Isabella Kelly named).',
       name: 'Isabella Kelly',
       maidenName: 'Kelly',
       dates: 'c. 1815 – Dec. 20, 1881',
@@ -4419,6 +4478,11 @@ Archival Note: Recorded spoken remarks at the close of Pratt's 1923–24 term (d
         {
           title: '1928 North Sydney Death Registration Proves Maiden Name "Isabella Kelly"',
           text: 'Nova Scotia death registration #220960 (June 22, 1928, George Lawley of Musgrave Street, North Sydney) records father James Lawley (England) and mother "Isabella Kelly" (Nova Scotia) on the testimony of George’s brother Tom Lawley — corroborated by the 1871 & 1881 Cape Breton censuses and marriages of children Richard (1868), Isabella Eunice (1873), George (1880), and John (1894). Note: Henry Kelly (48, ship carpenter) lived immediately adjacent in 1871, but adjacency alone cannot prove kinship.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Pottle Lake Map Adjacency (1871/1881 Census Sequence) & Collateral Jackson Leads',
+          text: 'A. F. Church’s Cape Breton County map (1864 entry / 1884 pub., Rumsey 16658.000) labels "J. Lawley" directly beside "H. Kelly" and "Thos. Andrews" near Pottle Lake — replicating the exact household sequence across the preceding 1871 Sydney Mines (pp. 55–57) and 1881 North Sydney (pp. 7–8) census frames (Thomas & Mary Andrews -> Henry & Rachel Kelly -> James & Isabella Lawley). Caveats: initial "J." cannot exclude son John Lawley, no precise year applies to the labels, and map proximity proves neither land ownership nor kinship to Henry Kelly. Collateral leads (cited only): Upper North Sydney map subscriber "John B. Jackson, carriage builder" (matching daughter Isabella Eunice Lawley’s 1873 Pottle’s Lake marriage; distinct from North Sydney tailor Daniel Lawler) and aunt Annie Jackson’s May 19, 1944 sworn family-Bible affidavit for Mary Emeline Jackson (b. Oct. 2, 1879, NS Archives ID=188852; original Bible unknown, neither James nor Isabella Kelly named).',
           confidence: 'verified'
         }
       ],
@@ -4457,6 +4521,17 @@ Archival Note: Recorded spoken remarks at the close of Pratt's 1923–24 term (d
           transcript: TR['george-lawley-1880-ns-marriage.jpg']
         },
         {
+          file: 'sources/james-lawley-1884-church-map.jpg',
+          thumb: 'sources/thumbs/james-lawley-1884-church-map.jpg',
+          title: 'A. F. Church Cape Breton Map (J. Lawley, H. Kelly & Thos. Andrews near Pottle Lake) — 1864/1884',
+          year: 1884,
+          type: 'vital',
+          citation: 'A. F. Church, Topographical Township Map of Cape Breton County, NS (Entry Mar. 24, 1864 / Pub. 1884, David Rumsey 16658.000)',
+          sourceUrl: 'https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~374821~90141223/15950,10050,2200,1600/full/0/default.jpg',
+          notes: 'Regional map showing "J. Lawley" beneath NORTH SYDNEY beside "H. Kelly" & "Thos. Andrews" near Pottle Lake (matches 1871/1881 census order; initial J. cannot exclude John; proximity proves neither title nor Kelly kinship).',
+          transcript: TR['james-lawley-1884-church-map.jpg']
+        },
+        {
           file: 'sources/george-lawley-1928-ns-death.jpg',
           thumb: 'sources/thumbs/george-lawley-1928-ns-death.jpg',
           title: 'George Lawley North Sydney Death (Proves Mother Isabella Kelly) — June 22, 1928',
@@ -4469,11 +4544,16 @@ Archival Note: Recorded spoken remarks at the close of Pratt's 1923–24 term (d
         }
       ],
       sources: [
+        { label: 'A. F. Church Cape Breton County Map (1864/1884) — J. Lawley & H. Kelly near Pottle Lake (David Rumsey 16658.000)', url: 'https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~374821~90141223/15950,10050,2200,1600/full/0/default.jpg' },
         { label: 'Nova Scotia Death #220960 — George Lawley (June 22, 1928, NS Archives)', url: 'https://archives.novascotia.ca/vital-statistics/death/?ID=220960' },
         { label: 'Nova Scotia Marriage #56224 — George Lawley & Mary A. MacDonald (Aug. 5, 1880, NS Archives)', url: 'https://archives.novascotia.ca/vital-statistics/marriage/?ID=56224' },
+        { label: '1871 Canada Census — Preceding Neighbor Thomas Andrews, Sydney Mines p. 55 (LAC)', url: 'https://data2.collectionscanada.gc.ca/1871/jpg/4396282_00633.jpg' },
         { label: '1871 Canada Census — James & Isabella Lawley, Sydney Mines, NS (LAC)', url: 'https://data2.collectionscanada.gc.ca/1871/jpg/4396282_00634.jpg' },
-        { label: 'Massachusetts Marriage Register — William Womell & Elizabeth Lawley (Boston, Aug. 22, 1867, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139163-00122' },
-        { label: '1881 Canada Census — James & Isabella Lawley, North Sydney, NS (LAC)', url: 'https://data2.collectionscanada.gc.ca/e/e325/e008115721.jpg' }
+        { label: '1881 Canada Census — Preceding Neighbors Thomas Andrews & Henry Kelly, North Sydney p. 7 (LAC)', url: 'https://data2.collectionscanada.gc.ca/e/e325/e008115720.jpg' },
+        { label: '1881 Canada Census — James & Isabella Lawley, North Sydney, NS (LAC)', url: 'https://data2.collectionscanada.gc.ca/e/e325/e008115721.jpg' },
+        { label: 'A. F. Church Cape Breton Map (Lead) — Upper North Sydney Subscriber John B. Jackson, Carriage Builder (Rumsey)', url: 'https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~374821~90141223/6430,28800,2350,3990/1320,/0/default.jpg' },
+        { label: 'Nova Scotia Delayed Birth #188852 (Collateral Lead) — Annie Jackson 1944 Family-Bible Affidavit for Mary Emeline Jackson', url: 'https://archives.novascotia.ca/vital-statistics/birth/?ID=188852' },
+        { label: 'Massachusetts Marriage Register — William Womell & Elizabeth Lawley (Boston, Aug. 22, 1867, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139163-00122' }
       ]
     },
     {

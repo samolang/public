@@ -4062,6 +4062,11 @@
         'Born March 1836 in Vermont (Mt. Holly 1850 census places 15-year-old Charles Rustin in farmer Orlando B. Dickerman’s household; Sioux City June 6, 1860 census records 24-year-old Vermont-born C. B. Rustin and Ohio-born Mary, married within the year). Served as District 5 Nebraska State Senator and smelter in 1875, signed the 1880 Omaha branch-mint Senate memorial, and headed the 205 S. 37th St. household as "Broker, Cap’t’list" on Sheet 1A of the June 1, 1900 Omaha census (married 41 years) while sailing north to Cape Nome, Alaska — where he died of pneumonia on July 18, 1900 (buried Forest Lawn Cemetery, Omaha, Aug. 6, 1900).',
       tidbits: [
         {
+          title: 'Mar. 28, 1849 Rutland Probate Guardian Order: Heir of James Rustin Under Sally L. Rustin',
+          text: 'Two consecutive District of Rutland Probate Court orders in the Mar. 28, 1849 Rutland Weekly Herald (p. 3, certified by Register Henry Hall; Apr. 11 repeat counted once) record Mar. 20 applications for Apr. 16 hearings by "Sally L. Rustin, guardian of Charles B. Rustin" and immediately below by "Lincoln Andrus, guardian of Gilbert Rustin" to sell each ward’s undivided fifth (plus dower reversion) of the Wallingford village house and lot of "James Rustin, late of Wallingford," deceased intestate, putting proceeds at interest. This contemporary court record links James, Charles B., and Gilbert as heirs and helps explain Charles and Gilbert’s separate 1850 households (compare Andrus vs. census Andrews), though the printed orders call them heirs rather than sons, omit Sally’s maiden name/signature, and do not confirm a completed sale.',
+          confidence: 'verified'
+        },
+        {
           title: 'Mount Holly, VT (1850) → Sioux City Newlyweds (1860) → 1875 Nebraska Senator & 1900 Sheet 1A',
           text: 'Newly audited primary schedules bridge his entire westward arc: age 15 with Orlando B. Dickerman in Mt. Holly, VT (Sept. 7, 1850) → newlywed farmer C. B. Rustin (24, VT) & Mary (24, OH, married within year) in Sioux City, IA (June 6, 1860, one sheet after brother Gilbert & mother Sarah) → 1875 Nebraska State Senator & smelter (age 39, District 5) → 1880 & 1900 Omaha (Sheet 1A line 50: "Chas B.", b. Mar. 1836, age 64, M-41, Broker / Capitalist at 205 S. 37th St.).',
           confidence: 'verified'
@@ -4142,18 +4147,21 @@
           notes: 'Summarizes the passing of Col./Capt. C. B. Rustin in Alaska and all three of his sons (Henry, Wilkins, and Frederick).'
         }
       ],
-      chartNotes: 'Secondary 1857 Sioux City plat lead (NOT attached as scan): Past and Present of Sioux City and Woodbury County, Iowa (1904, pp. 800, 807) connects the Sioux City pioneer to Omaha and attributes two 1857 joint plats to C. B. Rustin — C. B. Rustin & Co. Addition (May 10, 1857, with Samuel H. Cassady, A. W. Hubbard et al.) and Central Sioux City (June 8, 1857, with Hiram Nelson & Jacob Ruth); this retrospective history does not establish that Rustin drew, signed, or filed either plat himself.',
+      chartNotes: 'The Mar. 28, 1849 Rutland Weekly Herald probate orders prove Charles B. & Gilbert Rustin were heirs of intestate James Rustin of Wallingford under separate guardians Sally L. Rustin and Lincoln Andrus (without expressly stating "sons" or confirming a completed sale). Secondary leads (NOT copied): Past and Present of Sioux City and Woodbury County, Iowa (1904, pp. 800, 807) attributes two 1857 joint plats to C. B. Rustin (May 10 & June 8, 1857 — verify original signatures); Winona Evans Reeves’s 1916 Blue Book of Nebraska Women (pp. 138–139) explicitly links Charles Bradley Rustin & Mary Elizabeth Wilkins in Omaha and credits Charles with the frontier ride/telegram (retrospective compilation; verify in Gov. Kirkwood’s papers).',
       nextLookups: [
-        'Woodbury County Recorder (Sioux City, IA): inspect original May 10, 1857 (C. B. Rustin & Co. Addition) and June 8, 1857 (Central Sioux City) plat acknowledgments for C. B. Rustin’s signature, plus post-1859 deeds naming Mary Rustin and 1875 Nebraska Senate journals/committee reports.'
+        'Inspect Rutland District Probate special sessions of Mar. 20 & Apr. 16, 1849 (original guardian applications, orders & guardian’s deeds) for Sally L. Rustin’s signature and explicit heirship of Charles B. & Gilbert Rustin.',
+        'Woodbury County Recorder (Sioux City, IA): inspect original May 10, 1857 (C. B. Rustin & Co. Addition) and June 8, 1857 (Central Sioux City) plat acknowledgments for C. B. Rustin’s signature, plus post-1859 deeds naming Mary Rustin, Gov. Kirkwood papers for the frontier telegram, and 1875 Nebraska Senate journals/committee reports.'
       ],
       sources: [
+        { label: 'Rutland Weekly Herald — District of Rutland Probate Guardian Orders for Charles B. & Gilbert Rustin (Mar. 28, 1849, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/519096245/' },
         { label: '1850 U.S. Federal Census — Mount Holly, VT (Charles Rustin in Orlando Dickerman Home, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4206190_00731' },
         { label: 'Past and Present of Sioux City and Woodbury County, Iowa (1904, pp. 800 & 807 — 1857 Plat Leads, Internet Archive)', url: 'https://archive.org/download/pastpresentofsio00inmark/pastpresentofsio00inmark.pdf#page=807' },
         { label: '1860 U.S. Federal Census — Sioux City, IA p. 9 (C. B. & Mary Rustin, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7667/images/4230555_00451' },
         { label: '1900 U.S. Federal Census — Omaha Ward 9, ED 96, Sheet 1A (Chas. B. Rustin, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7602/images/4119887_00341' },
         { label: 'Nebraska Legislative Manual (1875, p. 6 — Senator C. B. Rustin, Smelter)', url: 'https://govdocs.nebraska.gov/epubs/L3000/H001-1875.pdf#page=5' },
         { label: 'Omaha Daily Bee — Funeral of Capt. C. B. Rustin (Aug. 7, 1900, p. 7 via Library of Congress)', url: 'https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_julius_ver01:data:sn99021999:00237284975:1900080701:0166/full/full/0/default.jpg' },
-        { label: 'Congressional Record, U.S. Senate (May 3, 1880, p. 2942 — Omaha Mint Memorial, GovInfo)', url: 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1880-pt3-v10/pdf/GPO-CRECB-1880-pt3-v10-28.pdf' }
+        { label: 'Congressional Record, U.S. Senate (May 3, 1880, p. 2942 — Omaha Mint Memorial, GovInfo)', url: 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1880-pt3-v10/pdf/GPO-CRECB-1880-pt3-v10-28.pdf' },
+        { label: 'Lead — Winona Evans Reeves, The Blue Book of Nebraska Women (1916, pp. 138–139, Google Books)', url: 'https://books.google.com/books?id=RBo1AQAAMAAJ&pg=PA138' }
       ]
     },
 
@@ -4178,8 +4186,13 @@
           confidence: 'conflict'
         },
         {
-          title: 'Frontier Teacher Lead (Sioux City 1857 & Blue Book of Nebraska Women)',
-          text: 'Regional histories and the 1916 Blue Book of Nebraska Women credit Ohio-born Mary Elizabeth Wilkins with an 1857 Missouri River steamboat passage to open Sioux City’s first school before marrying Charles Bradley Rustin.',
+          title: 'Secretary of Omaha First Church Mission Society (1891, 1894 & 1895 WBMI Reports)',
+          text: 'Annual reports of the Woman’s Board of Missions of the Interior document "Mrs. C. B. Rustin" as secretary of the Omaha First Congregational Church auxiliary across three years: 1891 (23rd Report, p. 77 Omaha attendees list & p. 111 society secretary at "1623 Har[u/n]ey St."), 1894 (26th Report, p. 125 printing "305 So. 37th St."), and 1895 (27th Report, p. 116 printing "205 So. 37th St." — matching Frederick’s 1897 Phillips Academy catalogue and Capt. Rustin’s 1900 funeral notice; society contributions such as $51.10 in 1895 represent the auxiliary, not personal gifts).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Frontier Teacher & Civic Lead (1916 Blue Book of Nebraska Women, pp. 138–139)',
+          text: 'Winona Evans Reeves’s 1916 Blue Book of Nebraska Women (pp. 138–139, retrospective compilation) explicitly links "Mrs. Charles B. Rustin," Omaha, Mary Elizabeth Wilkins, and Charles Bradley Rustin, names her Omaha Garden Club president and active in civic associations, and prints an 1836 birth year (matching 1860–1900 censuses against the 1835 profile date; verify dates and roles independently).',
           confidence: 'strong-lead'
         }
       ],
@@ -4201,6 +4214,14 @@
           type: 'census',
           citation: '1880 U.S. Federal Census, Omaha, Douglas County, Nebraska',
           notes: 'The mother is entered as Sarah, 79. Confirm her maiden name independently.'
+        },
+        {
+          file: 'sources/mary-elizabeth-wilkins-1895-wbmi-omaha.pdf',
+          title: 'Mrs. C. B. Rustin, Secretary of Omaha 1st Church Society (205 So. 37th St.) — 1895 WBMI 27th Report (p. 116)',
+          year: 1895,
+          type: 'vital',
+          citation: 'Twenty-Seventh Annual Report of the Woman’s Board of Missions of the Interior (Chicago, 1895), title & p. 116 (Google Books)',
+          notes: 'Lists "Mrs. C. B. Rustin, 205 So. 37th St." as secretary of Omaha 1st Church society ($51.10 society contribution, not a personal gift); address agrees with 1897/1900 records while preserving the 1894 report’s "305 So. 37th St." discrepancy.'
         },
         {
           file: 'sources/rustin-how-1898-ma-marriage.jpg',
@@ -4250,10 +4271,17 @@
       ],
       sources: [
         { label: '1860 U.S. Federal Census — Sioux City, IA p. 9 (C. B. & Mary Rustin, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7667/images/4230555_00451' },
+        { label: 'Woman’s Board of Missions of the Interior — 23rd Annual Report (1891, pp. 77 & 111, 1623 Har[u/n]ey St., Google Books)', url: 'https://books.google.com/books?id=SdhMAAAAMAAJ&pg=PA111' },
+        { label: 'Woman’s Board of Missions of the Interior — 26th Annual Report (1894, p. 125, 305 So. 37th St. Discrepancy, Google Books)', url: 'https://books.google.com/books?id=sAPohUp2_xQC&pg=PA125' },
+        { label: 'Woman’s Board of Missions of the Interior — 27th Annual Report (1895, p. 116, Mrs. C. B. Rustin, 205 So. 37th St., Google Books)', url: 'https://books.google.com/books?id=OthMAAAAMAAJ&pg=PA116' },
+        { label: 'Lead — Winona Evans Reeves, The Blue Book of Nebraska Women (1916, pp. 138–139, 1836 vs. 1835 Conflict, Google Books)', url: 'https://books.google.com/books?id=RBo1AQAAMAAJ&pg=PA138' },
         { label: '1880, 1900 & 1910 Omaha Censuses & 1898 Haverhill, MA Marriage Register', url: 'https://www.ancestry.com/' },
         { label: 'Yale Sheffield Class of 1895 Quindecennial Record (1912, Internet Archive)', url: 'https://archive.org/download/quindecennialrec00yalerich/quindecennialrec00yalerich.pdf#page=148' }
       ],
-      chartNotes: 'The 1860 Sioux City census (age 24, married within year) aligns with the 1880 and 1900 Omaha schedules favoring a Feb. 1836 birth year over 1835; seek the 1859–60 Woodbury County marriage return and Ohio birth record.',
+      nextLookups: [
+        'Test the three WBMI Omaha addresses (1891 "1623 Har[u/n]ey St.", 1894 "305 So. 37th St.", 1895 "205 So. 37th St.") against 1891–95 Omaha city directories, check Omaha Garden Club presidential correspondence, and retrieve the 1859–60 Woodbury County marriage return and Ohio birth record.'
+      ],
+      chartNotes: 'The 1860 Sioux City census (age 24, married within year), 1880/1900 Omaha schedules, and 1916 Blue Book of Nebraska Women (pp. 138–139) favor a Feb. 1836 birth year over 1835 (1910 census age 75). WBMI reports confirm her 1891–95 Omaha First Church society secretaryship while preserving the 1894 "305" vs. 1895 "205 So. 37th St." and 1891 "1623 Har[u/n]ey St." printings (society contributions are not personal donations).',
     },
 
     {
@@ -5088,6 +5116,11 @@
           confidence: 'verified'
         },
         {
+          title: 'Mar. 28, 1849 Rutland Probate Orders Link Intestate Estate to Heirs Charles B. & Gilbert Rustin',
+          text: 'Two consecutive District of Rutland Probate Court orders (Rutland Weekly Herald, Mar. 28, 1849, p. 3; Apr. 11 repeat counted once; Register Henry Hall) publish Mar. 20 applications (set for Apr. 16 hearings) by Sally L. Rustin (guardian of Charles B. Rustin) and Lincoln Andrus (guardian of Gilbert Rustin) to sell each ward’s undivided fifth (plus dower reversion) of James Rustin’s Wallingford village house and lot—expressly identifying James as deceased intestate and both Charles B. and Gilbert as heirs (though not using the word "sons" or confirming a completed sale).',
+          confidence: 'verified'
+        },
+        {
           title: 'Mar. 11, 1890 Omaha Daily Bee Retrospective Sketch of Widow Sarah L. Rustin',
           text: 'Wife Sarah L. Rustin’s Mar. 11, 1890 Omaha Daily Bee obituary ("Honorable Old Age," p. 8) retrospectively names James Rustin as her husband (m. 1830, d. 1848) and father of Sarah (1832), Gilbert (1833), and Charles B. (1836) — though its "over fifty years" widowhood wording internally conflicts with 1848.',
           confidence: 'strong-lead'
@@ -5106,6 +5139,7 @@
       ],
       sources: [
         { label: 'Rutland Weekly Herald — Estate of James Rustin Probate Notice (July 12, 1848, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/533693313/' },
+        { label: 'Rutland Weekly Herald — Probate Guardian Sale Orders for Heirs Charles B. & Gilbert Rustin (Mar. 28, 1849, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/519096245/' },
         { label: 'Vermont Session Laws (Oct. 27, 1820, Ch. 118 — Wallingford Aqueduct Society Incorporator)', url: 'https://www.waterworkshistory.us/VT/Wallingford/1820VTchap118.pdf' },
         { label: '1840 U.S. Federal Census — Wallingford, Rutland Co., VT (James Rustin, Internet Archive)', url: 'https://archive.org/download/populationsch1840545unit/populationsch1840545unit.pdf#page=321' },
         { label: 'Lead — H. P. Smith & W. S. Rann, History of Rutland County, VT (1886, pp. 840–841: Harris Informants, Hat Shop & 1815 Schoolhouse, Internet Archive)', url: 'https://archive.org/download/historyofrutland00smit/historyofrutland00smit.pdf#page=920' },
@@ -5113,10 +5147,10 @@
         { label: 'Omaha Daily Bee — "Honorable Old Age" (Sarah L. Rustin, Mar. 11, 1890, p. 8 via Library of Congress)', url: 'https://www.loc.gov/resource/sn99021999/1890-03-11/ed-1/?sp=8' }
       ],
       nextLookups: [
-        'Inspect Rutland District Probate heir distribution for James Rustin (1848) to verify paternity of Charles Bradley Rustin.',
+        'Inspect Rutland District Probate special sessions of Mar. 20 & Apr. 16, 1849 (original guardian applications by Sally L. Rustin & Lincoln Andrus, decrees, and guardian’s deeds) plus full 1848–49 heir distribution naming the five fifth-shares.',
         'Check Wallingford school district minutes (1814–19) to settle the 1815 vs. 1818 Ives–Rustin schoolhouse date conflict, plus Wallingford land deeds (house, hat shop & garden before/after 1848, transfer to Sherman Pratt) and the Oct. 16, 1826 Howard Harris – Pamela Rustin marriage.'
       ],
-      chartNotes: '1820 Vermont act, 1840 Wallingford census, and July 12, 1848 Rutland probate notice anchor James Rustin in Wallingford. Two retrospective town-history leads (NOT copied) add site detail and a date conflict: Smith & Rann (1886, pp. 840–841, crediting informants Mr. & Mrs. Howard Harris) identify James as father of Pamela Rustin (m. Howard Harris Oct. 16, 1826), place his hat shop just north of his home at the later Main & Depot junction (later Sherman Pratt), and imply the Lent Ives & James Rustin schoolhouse was operating by 1815—conflicting with Walter Thorpe’s 1911 History of Wallingford (pp. 106, 154), which places the shop near the Gilbert Hart Library site and dates the Ives–Rustin school building to 1818. Neither town history establishes Charles Bradley Rustin’s parentage; keep candidate-parent until Rutland probate distribution is inspected.',
+      chartNotes: '1820 Vermont act, 1840 Wallingford census, July 12, 1848 probate notice, and Mar. 28, 1849 guardian orders anchor James Rustin in Wallingford and directly prove Charles B. & Gilbert Rustin were fifth-share heirs of his intestate village house and lot (though the 1849 printed notices say "heir" without "son" — keep candidate-parent pending the full Rutland probate distribution). Two retrospective town-history leads (NOT copied) add site detail and a date conflict: Smith & Rann (1886, pp. 840–841, crediting informants Mr. & Mrs. Howard Harris) identify James as father of Pamela Rustin (m. Howard Harris Oct. 16, 1826), place his hat shop just north of his home at the later Main & Depot junction (later Sherman Pratt), and imply the Lent Ives & James Rustin schoolhouse was operating by 1815—conflicting with Walter Thorpe’s 1911 History of Wallingford (pp. 106, 154), which places the shop near the Gilbert Hart Library site and dates the Ives–Rustin school building to 1818.',
     },
 
     {
@@ -5138,6 +5172,11 @@
         {
           title: 'Sioux City (1860), Omaha (1880) & Four March 1890 Omaha Notices',
           text: 'The June 6, 1860 Sioux City census (p. 8, family 71) shows Vermont-born Sarah (age 52 — 6-year conflict with Dec. 1801 — with $2,000 personal estate) in Gilbert Rustin’s home right beside newlywed C. B. Rustin on p. 9; both the Mar. 10 Omaha World-Herald and three Omaha Daily Bee notices (Mar. 10, 11, 13, 1890) confirm her Mar. 9, 1890 death at 1622 Harney St. (age 88), First Baptist attendance, and motherhood of Capt. C. B. and Gilbert Rustin.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Mar. 28, 1849 Rutland Probate Guardian Order ("Sally L. Rustin, Guardian of Charles B. Rustin")',
+          text: 'A Mar. 28, 1849 Rutland Weekly Herald probate order (p. 3, certified by Register Henry Hall; Apr. 11 repeat counted once) records the Mar. 20 application of "Sally L. Rustin, guardian of Charles B. Rustin" (heard Apr. 16 alongside Lincoln Andrus as guardian of Gilbert Rustin) to sell Charles’s undivided fifth and dower reversion in intestate James Rustin’s Wallingford village house and lot, putting proceeds at interest. The order provides contemporary Vermont evidence linking Sally, Charles B., and James’s estate without stating Sally’s maiden surname, calling her Charles’s mother, or carrying her signature.',
           confidence: 'verified'
         },
         {
@@ -5167,12 +5206,16 @@
         }
       ],
       sources: [
+        { label: 'Rutland Weekly Herald — Sally L. Rustin Guardian Application for Charles B. Rustin (Mar. 28, 1849, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/519096245/' },
         { label: '1860 U.S. Federal Census — Sioux City, IA p. 8 (Gilbert & Sarah Rustin, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7667/images/4230555_00450' },
         { label: 'Omaha Daily World-Herald — Mrs. Sarah L. Rustin Death Notice (Mar. 10, 1890, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/857828444/' },
         { label: 'Omaha Daily Bee — "Honorable Old Age" (Mar. 11, 1890, p. 8 via Library of Congress)', url: 'https://www.loc.gov/resource/sn99021999/1890-03-11/ed-1/?sp=8' },
         { label: '1850 U.S. Federal Census — Mount Holly, VT (Son Charles with Orlando B. Dickerman, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4206190_00731' }
       ],
-      chartNotes: '1860 Sioux City census (flagging age 52 vs. 58 conflict), 1880 Omaha census, and four March 1890 Omaha press reports establish her Omaha death and motherhood of Capt. C. B. & Gilbert Rustin; verify parentage to Simeon Dickerman via Vermont vital/probate records.',
+      nextLookups: [
+        'Inspect the original Mar. 20 & Apr. 16, 1849 Rutland District Probate guardianship petitions and deeds for Sally L. Rustin’s autograph, and verify parentage to Simeon Dickerman via Vermont vital/probate records.'
+      ],
+      chartNotes: 'Mar. 28, 1849 Rutland probate notice ("Sally L. Rustin, guardian of Charles B. Rustin"), 1860 Sioux City census (flagging age 52 vs. 58 conflict), 1880 Omaha census, and four March 1890 Omaha press reports establish her guardianship, Omaha death, and motherhood of Capt. C. B. & Gilbert Rustin; verify parentage to Simeon Dickerman via Vermont vital/probate records.',
     },
 
     {
@@ -5206,8 +5249,18 @@
           confidence: 'verified'
         },
         {
-          title: 'Published Sermons, 1856 Election Sermon Correction, Essex Farming Wit & Paris "M. Zilet" Footnote',
-          text: 'Surviving publications preserve Seeley’s distinctive voice: (1) Sermon DLX in The American National Preacher (Nov. 1851, pp. 253–268, on Hosea 6:4); (2) the Jan. 5, 1856 Palmer Journal reporting he preached the Massachusetts Annual Election Sermon at Old South Church, Boston on Wednesday, Jan. 2, 1856 — decisively correcting the erroneous 1857 year in the 1865 Essex North sketch (p. 216); (3) his Sept. 25, 1867 Haverhill Annual Address to the Essex Agricultural Society (pp. 3–35, asking "What shall I do with my Farm?" and recalling New York’s Brevoort House paying $19 plus express for five pecks of Boston pears) plus the 1868 fruit committee report (pp. 76–79, refusing to call sugared fruit or "Stalks of Rhubarb!" mixtures "Wine" — signed "For the Committee—R. H. Seeley", alongside Dr. George B. Loring’s p. 25 quotation); and (4) his posthumous Sketches and Notes on the Life and Times of Robert Seeley (pp. 8–31), whose p. 10 footnote laughs that Paris tradesmen billed him as "M. Zilet" (historical essay only; does not establish descent from Robert Seeley).',
+          title: '1856 Massachusetts Election Sermon (4,000 Copies Ordered) & London Regeneration Abridgment',
+          text: 'The newly audited British Library copy of his printed Election Sermon (Boston: William White, 1856, pp. 7–31, BL:A0021938911) locks delivery to Wednesday, Jan. 2, 1856 before Gov. Henry J. Gardner and the Legislature (House orders Jan. 3 & 15 printing 4,000 copies) on 2 Samuel 23:3–4 (both verses, correcting the Jan. 3–4 Springfield Daily Republican correspondent’s sketch—one single delivery—which cited only v. 3 and differed in phrasing on pp. 23 & 31). His Nov. 1851 American National Preacher sermon on Hosea 6:4 was also reprinted in London as an abridged Religious Tract Society chapter in Regeneration; being Five Discourses (ca. 1860, pp. 135–158, ending just before p. 264 Concluding Remarks — counted ONCE as a composition). Earlier Bristol ABS reports (1847 p. 191, 1848 p. 205) list "Seely, Rev. Raymond H., Bristol, Conn." as a life member, and an Apr. 10, 1854 Springfield Daily Republican note records his fruit-culture remarks before the Hampden Agricultural Debating Society.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Paris American Chapel: Signed Jan. 18, 1858 Letter ("In Essentials Unity") & Aug. 1858 Evangelist Tribute',
+          text: 'Before sailing to Paris, Seeley published a signed letter in the Jan. 19, 1858 Springfield Daily Republican (p. 2, dated Springfield, Jan. 18, "R. H. SEELEY.") correcting three press errors on the American Chapel—estimating ~1,000 permanent American residents (incl. 250 students) and 2,000–5,000 visitors, explaining that worship would unite American Protestants under "in essentials unity, in non-essentials charity" (prompting a separate Jan. 23 Republican editorial), and clarifying Dr. Kirk never resigned Mount Vernon Church. After dedicating the Rue de Berri chapel on May 2, 1858 with his sermon Christian Unity (24-page Paris pamphlet by N. Chaix catalogued at BnF FRBNF31344774 [D2-11232 / BR-27718] & Drew p. 951), New York’s The Evangelist (Aug. 12, 1858, p. 1) printed a Paris letter dated July 10 by friend "H. M. F." (Henry M. Field) praising his tact, pastoral care for American medical students and the sick, and bipartisan worship.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Essex Farming Wit (1867–68) & Posthumous Paris "M. Zilet" Footnote',
+          text: 'His Sept. 25, 1867 Haverhill Annual Address to the Essex Agricultural Society (pp. 3–35, asking "What shall I do with my Farm?" and recalling New York’s Brevoort House paying $19 plus express for five pecks of Boston pears) and 1868 fruit committee report (pp. 76–79, refusing to call sugared fruit or "Stalks of Rhubarb!" mixtures "Wine" — signed "For the Committee—R. H. Seeley", alongside Dr. George B. Loring’s p. 25 quotation) showcase his dry humor; his posthumous Sketches and Notes on the Life and Times of Robert Seeley (pp. 8–31, p. 10 fn.) laughs that Paris tradesmen billed him as "M. Zilet" (historical essay only; does not establish descent from Robert Seeley).',
           confidence: 'verified'
         }
       ],
@@ -5222,12 +5275,39 @@
           notes: 'Enumerates Congregational clergyman Raymond H. Seeley (38, CT, $10,000 real estate) with Catharine (33) and daughters age 6 and Frances H. (4), all born Connecticut.'
         },
         {
+          file: 'sources/raymond-hoyt-seeley-1856-election-sermon.jpg',
+          thumb: 'sources/thumbs/raymond-hoyt-seeley-1856-election-sermon.jpg',
+          title: 'Massachusetts Annual Election Sermon (Title Leaf, Jan. 2, 1856) — Boston: William White',
+          year: 1856,
+          type: 'vital',
+          citation: 'Raymond H. Seeley, A Sermon Delivered Before His Excellency Henry J. Gardner... at the Annual Election, Wednesday, Jan. 2, 1856 (Boston: William White, 1856), title, House orders & pp. 7–31 (British Library BL:A0021938911 / Google Books)',
+          notes: 'Title leaf of Seeley’s printed Jan. 2, 1856 Massachusetts Election Sermon (House orders Jan. 3 & 15 for 4,000 copies; text 2 Sam. 23:3–4; theme on p. 9 "The Character and Influence of Good Rulers"; no autograph).'
+        },
+        {
           file: 'sources/raymond-hoyt-seeley-1856-palmer-election-sermon.pdf',
           title: 'Palmer Journal Report of Rev. R. H. Seeley’s Boston Election Sermon — Jan. 5, 1856',
           year: 1856,
           type: 'newspaper',
           citation: 'The Journal (Palmer, MA), Saturday, January 5, 1856, col. 6 ("Massachusetts Legislature", Internet Archive)',
           notes: 'Reports Rev. Raymond H. Seeley of Springfield preached the Annual Election Sermon at Old South Church, Boston on Wednesday (Jan. 2, 1856) — proving 1856 over the erroneous 1857 date in Essex North (1865).'
+        },
+        {
+          file: 'sources/raymond-hoyt-seeley-1858-evangelist-paris.jpg',
+          thumb: 'sources/thumbs/raymond-hoyt-seeley-1858-evangelist-paris.jpg',
+          title: '"The American Chapel in Paris" (Paris Letter by H. M. F. on Rev. Seeley) — Aug. 12, 1858 The Evangelist (p. 1)',
+          year: 1858,
+          type: 'newspaper',
+          citation: 'The Evangelist (New York), Vol. XXIX, No. 32 / Whole No. 1481, Aug. 12, 1858, p. 1, cols. 1–2 (Internet Archive)',
+          notes: 'July 10, 1858 Paris letter signed "H. M. F." praising Rev. Mr. Seeley of Springfield, naming his May Christian Unity dedication sermon, and describing his pastoral visits to American medical students and sick visitors (observer’s voice; neither claims H. M. F. attended dedication nor credits Seeley as letter author).'
+        },
+        {
+          file: 'sources/raymond-hoyt-seeley-1860-regeneration-london.jpg',
+          thumb: 'sources/thumbs/raymond-hoyt-seeley-1860-regeneration-london.jpg',
+          title: 'London Abridgment of 1851 Hosea Sermon: Regeneration; Being Five Discourses — ca. 1860 (RTS)',
+          year: 1860,
+          type: 'vital',
+          citation: 'Regeneration; Being Five Discourses by Daniel Wilson... R. H. Seeley (London: The Religious Tract Society, ca. 1860), title & pp. 135–158 (Internet Archive)',
+          notes: 'Title leaf crediting R. H. Seeley in the Religious Tract Society’s London reprint of his Nov. 1851 American National Preacher sermon on Hosea 6:4 (abridged before p. 264 Concluding Remarks; counted ONCE as a composition).'
         },
         {
           file: 'sources/raymond-hoyt-seeley-1868-essex-fruit-report.pdf',
@@ -5284,9 +5364,19 @@
         }
       ],
       sources: [
+        { label: 'American Bible Society Annual Reports 31 & 32 (1847 p. 191 & 1848 p. 205 — Rev. Raymond H. Seely, Bristol, CT, Google Books)', url: 'https://books.google.com/books?id=MnXRJy4pC-oC&pg=RA1-PA191' },
         { label: '1850 U.S. Federal Census — Springfield, MA Family 762 (Seeley Household, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4199348_00098' },
         { label: 'The American National Preacher Vol. XXV No. 11 (Nov. 1851, Sermon DLX, pp. 253–268, Internet Archive)', url: 'https://archive.org/download/sim_national-preacher-and-village-pulpit_1851-11_25_11/sim_national-preacher-and-village-pulpit_1851-11_25_11.pdf#page=9' },
+        { label: 'The Springfield Daily Republican — Hampden Fruit Culture Remarks (Apr. 10, 1854, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/1061585205/' },
+        { label: 'Boston Evening Transcript — Catharine L. Seeley Death Notice Naming North Congregational Church (May 24, 1854, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/735181496/' },
+        { label: 'Raymond H. Seeley, Massachusetts Election Sermon (Jan. 2, 1856, Boston: William White, BL:A0021938911, Google Books)', url: 'https://books.google.com/books?id=IyI_Jx_1Xu4C&pg=PA1' },
+        { label: 'The Springfield Daily Republican — Election Sermon Sketch (Jan. 3 & 4, 1856, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/1061550541/' },
         { label: 'The Journal (Palmer, MA) — Jan. 5, 1856 Report of Boston Election Sermon (Internet Archive)', url: 'https://archive.org/download/janfeb1856images/JanFeb1856.pdf#page=2' },
+        { label: 'The Springfield Daily Republican — Signed Letter "R. H. Seeley: The American Chapel in Paris" (Jan. 19, 1858, p. 2; cf. Jan. 23 editorial p. 4, Newspapers.com)', url: 'https://www.newspapers.com/image/1062378209/' },
+        { label: 'The Evangelist — Paris Letter by H. M. F. on Rev. Seeley & American Chapel (Aug. 12, 1858, p. 1, Internet Archive)', url: 'https://archive.org/download/sim_evangelist-and-religious-review_1858-08-12_29_32/sim_evangelist-and-religious-review_1858-08-12_29_32.pdf#page=1' },
+        { label: 'BnF Catalogue FRBNF31344774 — Christian Unity (Paris: N. Chaix, 1858, 24 pp.; Tolbiac D2-11232 & Arsenal BR-27718)', url: 'https://catalogue.bnf.fr/ark:/12148/cb313447749' },
+        { label: 'Drew University Methodist Library Pamphlets Finding Aid (p. 951 — R. H. Seeley, Christian Unity, Paris 1858)', url: 'https://drew.edu/wp-content/uploads/2024/02/Methodist_FindingAids_MethodistLibraryPamphlets_20240207.pdf#page=951' },
+        { label: 'Regeneration; Being Five Discourses — R. H. Seeley London Abridgment (RTS ca. 1860, pp. 135–158, Internet Archive)', url: 'https://archive.org/download/MN41640ucmf_4/MN41640ucmf_4.pdf#page=138' },
         { label: 'Transactions of the Essex Agricultural Society for 1867 — Annual Address by Rev. R. H. Seeley (pp. 3–35, Internet Archive)', url: 'https://archive.org/download/transactionsofes6670esse/transactionsofes6670esse.pdf#page=127' },
         { label: 'Transactions of the Essex Agricultural Society for 1868 — Dr. Loring p. 25 & Fruit Committee Report pp. 76–79 (Internet Archive)', url: 'https://archive.org/download/transactionsofes6670esse/transactionsofes6670esse.pdf#page=346' },
         { label: 'R. H. Seeley, Sketches and Notes on the Life and Times of Robert Seeley (pp. 8–31, Paris "M. Zilet" fn. p. 10, Internet Archive)', url: 'https://archive.org/download/sketchesnotesonl00seel/sketchesnotesonl00seel.pdf#page=18' },
@@ -5300,11 +5390,11 @@
         { label: 'Haverhill Public Library — MSS 55 North Congregational Church Finding Aid (p. 6: 1862 Autograph, 1874 Letter & Manuscript Sermons)', url: 'https://haverhillpl.org/wp-content/uploads/2024/08/North_Congregational_Church_Records_FA_rvsd2024.2.pdf#page=6' },
         { label: 'The Boston Globe — Daughter Mrs. George C. How Obituary (Jan. 1, 1913, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/430621758/' }
       ],
-      chartNotes: 'Four corrections/clarifications from primary scans: (1) mother was Nancy R. (Raymond), NOT Mary; (2) educated at NYU (1839, D.D. 1864) and Union Theological Seminary (1842), NOT Yale; (3) preached the Massachusetts Election Sermon Jan. 2, 1856 (Palmer Journal Jan. 5, 1856), NOT 1857; (4) returned from Paris in Nov. 1859 (not 1860) and was installed at North Church Haverhill Aug. 8, 1860. Archival manuscript locator: Haverhill Public Library MSS 55 (p. 6) inventories an 1862 autograph, an 1874 letter (container 2 f. 5), and handwritten sermons (2/6 & container 10; note folder list spells "Holt" while subject heading p. 4 reads "Hoyt" — originals unseen).',
+      chartNotes: 'Four corrections/clarifications from primary scans: (1) mother was Nancy R. (Raymond), NOT Mary; (2) educated at NYU (1839, D.D. 1864) and Union Theological Seminary (1842), NOT Yale; (3) preached the Massachusetts Election Sermon Jan. 2, 1856 (printed British Library pamphlet + Jan. 3–5 press — count as one delivery), NOT 1857; (4) returned from Paris in Nov. 1859 (not 1860) and was installed at North Church Haverhill Aug. 8, 1860. Note London RTS Regeneration (ca. 1860) is an abridgment of his Nov. 1851 Hosea sermon (count ONCE as a composition), and distinguish three separate 1858 Paris voices: Seeley’s signed Jan. 18 letter, the Republican’s Jan. 23 editorial, and H. M. F.’s Aug. 12 Evangelist tribute. Archival locators: Haverhill Public Library MSS 55 (p. 6: 1862 autograph, 1874 letter, manuscript sermons — "Holt" vs. "Hoyt" typo); BnF FRBNF31344774 & Drew p. 951 for the 1858 Christian Unity pamphlet.',
       nextLookups: [
+        'Obtain scans of the 24-page May 2, 1858 Paris dedication pamphlet Christian Unity (Paris: N. Chaix, 1858) via BnF (Tolbiac D2-11232 / Arsenal BR-27718) or Drew University Methodist Library (p. 951).',
         'Haverhill Public Library Special Collections, MSS 55 (North Congregational Church Records): inspect container 2 f. 5 (1862 autograph & 1874 letter) and containers 2/6 & 10 (manuscript sermons of Rev. R. H. Seeley).',
-        'Locate the printed text of Rev. R. H. Seeley’s Jan. 2, 1856 Massachusetts Election Sermon (Boston: William White, 1856) via Simmons University Archives or the American Antiquarian Society',
-        'Check Springfield Republican (1858–59) for Seeley’s Paris American Chapel correspondence'
+        'Check Springfield Daily Republican (spring 1858–59) for follow-up Paris letters promised in his Jan. 18, 1858 closing, plus Centennial Contrasts (1876, OCLC 1530657551) and his library sale catalogue (LCCN 14003327).'
       ]
     },
 
@@ -5333,9 +5423,22 @@
           title: 'Maternity of Frances H. Seeley Proved (1868 Marriage) & Oct. 7 vs. Oct. 9, 1843 Marriage Conflict',
           text: 'Daughter Frances H. Seeley’s Oct. 14, 1868 Haverhill marriage register (#122, officiated by Rev. R. H. Seeley) names parents Raymond H. & Catharine L. Seeley (upgrading catharine-lucina-cowles -> frances-hooker-seeley to verified parent). Note a 2-day conflict on Catharine’s wedding date: Oct. 9, 1843 in the 1852 Bristol Congregational Church history (pp. 15–16, which also records her Aug. 2, 1847 letter from Farmington) vs. Oct. 7, 1843 in the 1865 Essex North sketch.',
           confidence: 'verified'
+        },
+        {
+          title: 'Farmington American Tract Society Life Roll (1836 & 1838), 1849 Art-Union Lead & Boston Transcript Notice',
+          text: 'The American Tract Society’s 11th (May 1836, p. 142) and 13th (May 1838, p. 183) Annual Reports list "Catharine L. Cowles" under Farmington, CT alongside Mrs. Catharine Cowles, Chauncey D. Cowles, and Timothy Cowles, Esq. (keeping separate Mrs. Rachel Cowles and Charlotte L. Cowles distinct; lists do not prove parentage or payment dates). A Dec. 1849 American Art-Union supplement (p. 12, #7509) lists probable Springfield subscriber "Mrs. R. H. Seeley" by married initials only; and a separate May 24, 1854 Boston Evening Transcript death notice (p. 2) records her May 19 death (age 37) as wife of Rev. R. H. Seeley, "Pastor of the North Congregational Church" (naming neither maiden surname nor children).',
+          confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/cowles-family-1836-farmington-ats.pdf',
+          title: 'Farmington Life Members (Catharine L., Mrs. Catharine & Timothy Cowles, Esq.) — 1836 ATS 11th Report (p. 142)',
+          year: 1836,
+          type: 'vital',
+          citation: 'Eleventh Annual Report of the American Tract Society (New York, May 1836), title & p. 142 (Google Books)',
+          notes: 'Lists Catharine L. Cowles, Mrs. Catharine Cowles, Chauncey D. Cowles, and Timothy Cowles, Esq. under Farmington life members (separately from Mrs. Rachel Cowles); does not state parentage or date of admission.'
+        },
         {
           file: 'sources/raymond-hoyt-seeley-1850-springfield-census.jpg',
           thumb: 'sources/thumbs/raymond-hoyt-seeley-1850-springfield-census.jpg',
@@ -5383,15 +5486,22 @@
         }
       ],
       sources: [
+        { label: 'American Tract Society 11th Annual Report (May 1836, p. 142 — Farmington Cowles Life Members, Google Books)', url: 'https://books.google.com/books?id=TZdVAAAAYAAJ&pg=RA10-PA142' },
+        { label: 'American Tract Society 13th Annual Report (May 1838, p. 183 — Continuing Farmington Roll, Google Books)', url: 'https://books.google.com/books?id=gm0yAAAAYAAJ&pg=RA1-PA183' },
+        { label: 'Lead — Bulletin of the American Art-Union (Dec. 1849 Supplement p. 12, #7509 "Mrs. R. H. Seeley", Springfield, Google Books)', url: 'https://books.google.com/books?id=8XBFAQAAMAAJ&pg=RA15-PA12' },
         { label: '1850 U.S. Federal Census — Springfield, MA Family 762 (Seeley Household, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4199348_00098' },
         { label: 'Massachusetts Vital Records — Springfield Death Register #40 (May 19, 1854 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_B139047-00237' },
+        { label: 'Springfield Daily Republican — Catharine L. Seeley Death Notice (May 20, 1854, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/1061587633/' },
+        { label: 'Boston Evening Transcript — Catharine L. Seeley Death Notice Naming North Congregational Church (May 24, 1854, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/735181496/' },
         { label: 'Massachusetts Marriage Register — George C. How & Frances H. Seeley (#122, Oct. 14, 1868 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139170-00189' },
         { label: 'Massachusetts Certificate of Death — Frances Seeley How (#3, Jan. 1, 1913 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b132251-00362' },
         { label: 'Bristol Congregational Church History (1852, pp. 15–16, 68–70 — Oct. 9, 1843 Marriage, Internet Archive)', url: 'https://archive.org/download/historicalsketch00firs_2/historicalsketch00firs_2.pdf#page=37' },
-        { label: 'Essex North Association Sketch (1865, pp. 215–216 — Oct. 7, 1843 Marriage & Mother Catharine Deming)', url: 'https://archive.org/download/contributionstoe00esse/contributionstoe00esse.pdf#page=231' },
-        { label: 'Springfield Daily Republican — Catharine L. Seeley Death Notice (May 20, 1854, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/1061587633/' }
+        { label: 'Essex North Association Sketch (1865, pp. 215–216 — Oct. 7, 1843 Marriage & Mother Catharine Deming)', url: 'https://archive.org/download/contributionstoe00esse/contributionstoe00esse.pdf#page=231' }
       ],
-      chartNotes: 'Both timothy-cowles -> catharine-lucina-cowles (1854 death register) and catharine-lucina-cowles -> frances-hooker-seeley (1868 marriage register) are now verified parents; keep catherine-deming -> catharine-lucina-cowles as candidate-parent pending Farmington birth/probate record. Note Oct. 7 vs. Oct. 9, 1843 marriage date conflict.',
+      nextLookups: [
+        'Check Farmington church letters of dismission, Bristol Congregational admission (Aug. 1847), and transfer to Springfield, plus Farmington birth/probate records confirming maternity of Catherine Deming.'
+      ],
+      chartNotes: 'Both timothy-cowles -> catharine-lucina-cowles (1854 death register) and catharine-lucina-cowles -> frances-hooker-seeley (1868 marriage register) are verified parents (note neither the 1836/38 ATS rolls nor the May 24, 1854 Boston Evening Transcript notice independently proves parentage or Frances’s maternity); keep catherine-deming -> catharine-lucina-cowles as candidate-parent pending Farmington birth/probate record. Note Oct. 7 vs. Oct. 9, 1843 marriage date conflict and caveated Dec. 1849 Art-Union lead ("Mrs. R. H. Seeley", #7509, Springfield, initials only).',
     },
 
     // -----------------------------------------------------------------------
@@ -5791,6 +5901,14 @@
           notes: 'Lists Timothy Cowles below Gad Cowles and above Selah Porter with 7 household members (incl. male 40–49 and female 40–49).'
         },
         {
+          file: 'sources/cowles-family-1836-farmington-ats.pdf',
+          title: 'Farmington Life Members (Timothy Cowles, Esq., Mrs. Catharine & Catharine L. Cowles) — 1836 ATS 11th Report (p. 142)',
+          year: 1836,
+          type: 'vital',
+          citation: 'Eleventh Annual Report of the American Tract Society (New York, May 1836), title & p. 142 (Google Books)',
+          notes: 'Lists Timothy Cowles, Esq., Mrs. Catharine Cowles, Catharine L. Cowles, and Chauncey D. Cowles under Farmington life members (separately from Mrs. Rachel Cowles; repeated in 1838 p. 183); does not prove parentage or date of admission.'
+        },
+        {
           file: 'sources/timothy-cowles-1850-farmington-census.pdf',
           title: 'Timothy (66, $35,000) & Catharine (63) Cowles — Aug. 20, 1850 Census (Farmington, CT)',
           year: 1850,
@@ -5819,6 +5937,8 @@
       ],
       sources: [
         { label: '1830 U.S. Federal Census — Farmington, CT Sheet 299 (Timothy Cowles, Internet Archive)', url: 'https://archive.org/download/populationsc18300007unit/page/n563.jpg' },
+        { label: 'American Tract Society 11th Annual Report (May 1836, p. 142 — Farmington Cowles Life Members, Google Books)', url: 'https://books.google.com/books?id=TZdVAAAAYAAJ&pg=RA10-PA142' },
+        { label: 'American Tract Society 13th Annual Report (May 1838, p. 183 — Continuing Farmington Roll, Google Books)', url: 'https://books.google.com/books?id=gm0yAAAAYAAJ&pg=RA1-PA183' },
         { label: '1850 U.S. Federal Census — Farmington, CT Dwelling 380 (Timothy & Catharine Cowles, Internet Archive)', url: 'https://archive.org/download/7thcensus0034unit/7thcensus0034unit.pdf#page=240' },
         { label: 'Massachusetts Vital Records — Springfield Death Register #40 (Catharine L. Seeley, May 19, 1854 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_B139047-00237' },
         { label: 'Connecticut Registers (1811–1819 — Lt., Capt. & Maj. Timothy Cowles, Internet Archive)', url: 'https://archive.org/download/greensconnectic181620gree/greensconnectic181620gree.pdf#page=5' },
@@ -5857,6 +5977,14 @@
       ],
       documents: [
         {
+          file: 'sources/cowles-family-1836-farmington-ats.pdf',
+          title: 'Farmington Life Members (Mrs. Catharine, Catharine L. & Timothy Cowles, Esq.) — 1836 ATS 11th Report (p. 142)',
+          year: 1836,
+          type: 'vital',
+          citation: 'Eleventh Annual Report of the American Tract Society (New York, May 1836), title & p. 142 (Google Books)',
+          notes: 'Lists Mrs. Catharine Cowles, Catharine L. Cowles, Chauncey D. Cowles, and Timothy Cowles, Esq. (plus sponsor line "by Mrs. Timothy Cowles and daughters") under Farmington life members, separating Mrs. Rachel Cowles; repeated in 1838 p. 183 (lists alone do not prove parentage).'
+        },
+        {
           file: 'sources/timothy-cowles-1850-farmington-census.pdf',
           title: 'Timothy (66, $35,000) & Catharine (63) Cowles — Aug. 20, 1850 Census (Farmington, CT)',
           year: 1850,
@@ -5875,6 +6003,8 @@
         }
       ],
       sources: [
+        { label: 'American Tract Society 11th Annual Report (May 1836, p. 142 — Farmington Cowles Life Members, Google Books)', url: 'https://books.google.com/books?id=TZdVAAAAYAAJ&pg=RA10-PA142' },
+        { label: 'American Tract Society 13th Annual Report (May 1838, p. 183 — Continuing Farmington Roll, Google Books)', url: 'https://books.google.com/books?id=gm0yAAAAYAAJ&pg=RA1-PA183' },
         { label: '1850 U.S. Federal Census — Farmington, CT Dwelling 380 (Timothy & Catharine Cowles, Internet Archive)', url: 'https://archive.org/download/7thcensus0034unit/7thcensus0034unit.pdf#page=240' },
         { label: 'Essex North Association Sketch (1865, pp. 215–216 — Timothy & Catharine Deming Cowles, Internet Archive)', url: 'https://archive.org/download/contributionstoe00esse/contributionstoe00esse.pdf#page=231' },
         { label: 'Hartford Courant — Catharine Cowles Death Notice (Nov. 1, 1859, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/367416329/' }
@@ -10101,6 +10231,61 @@
         'Opening Caveat by Carr (p. 924): Distinguishes boyhood memories ("at least sixty years old... sixty-two years ago") from fireside stories heard from grandmother and mother; describes Daniel as "bold in outline, open and confiding, robust in form, square built"',
         'Key Recollections (pp. 925–928): Lumber/store trade in New England, marriage to "Sallie Kast," Virginia land fraud, Halifax Co. village tavern c. 1808, Nov. 1829 emigration via Ross’s Landing (Dec. 24) and Christmas dinner at Gunter’s Landing (Dec. 25, 1829, "close under my grandmother’s arm"), Huntsville arrival Jan. 1, 1830, mild temper, and death at his Bedford Co., TN farm (signed "H. T. Carr")',
         'Audit Caveat: Primary for Carr’s retrospective voice only (printed initials, no autograph; contains period racial wording on p. 926); p. 923 Stow linkage conflicts with Cogswell’s 1880 Henniker history, and p. 927 enslavement claim stands in tension with 1830 Madison census n164.'
+      ].join('\n')
+    },
+    'sources/raymond-hoyt-seeley-1856-election-sermon.jpg': {
+      sourceUrl: 'https://books.google.com/books?id=IyI_Jx_1Xu4C&pg=PA1',
+      transcript: [
+        '### MASSACHUSETTS ANNUAL ELECTION SERMON — TITLE LEAF (BOSTON, JAN. 2, 1856)',
+        'Title Leaf: "A SERMON DELIVERED BEFORE HIS EXCELLENCY HENRY J. GARDNER, GOVERNOR, HIS HONOR SIMON BROWN, LIEUTENANT-GOVERNOR, The Honorable Council, AND THE LEGISLATURE OF MASSACHUSETTS, AT THE ANNUAL ELECTION, WEDNESDAY, JAN. 2, 1856."',
+        'Author & Imprint: "By RAYMOND H. SEELEY, Pastor North Congregational Church, Springfield. / BOSTON: WILLIAM WHITE, PRINTER TO THE STATE. 1856." (British Library copy BL:A0021938911, shelfmark 4485.a.5.)',
+        'House Orders (pp. 3 & 5): Jan. 3, 1856 committee (Pollard, Conant, Temple; W. E. P. Haskell, Clerk) requested copy for publication; Jan. 15, 1856 Andrew Pollard reported compliance and the House ordered 4,000 copies printed',
+        'Scripture & Argument (pp. 7–31): Opens on 2 Samuel 23:3–4 (both verses, correcting the Jan. 3 newspaper sketch citing only v. 3); p. 9 states theme (character & influence of good rulers); p. 11 caucus remark; pp. 20–21 compares Washington & Napoleon; pp. 30–31 addresses officeholders and prays for their families',
+        'Audit Caveat: Official printed pamphlet superseding the erroneous 1857 date in Essex North (1865); House printing order does not prove distribution count; no autograph.'
+      ].join('\n')
+    },
+    'sources/raymond-hoyt-seeley-1858-evangelist-paris.jpg': {
+      sourceUrl: 'https://archive.org/download/sim_evangelist-and-religious-review_1858-08-12_29_32/sim_evangelist-and-religious-review_1858-08-12_29_32.pdf#page=1',
+      transcript: [
+        '### THE EVANGELIST (NEW YORK, AUG. 12, 1858, VOL. XXIX NO. 32, P. 1)',
+        'Publication: The Evangelist (New York, Henry M. Field & J. G. Craighead, Editors), Vol. XXIX, No. 32 / Whole No. 1481, Thursday, August 12, 1858, p. 1, cols. 1–2',
+        'Dateline & Author: EDITORIAL CORRESPONDENCE / PARIS, July 10, 1858 — "The American Chapel in Paris," signed "H. M. F." (Henry M. Field)',
+        'Seeley Arrival & Dedication: Notes the American & Foreign Christian Union gave $10,000 toward the Rue de Berri chapel (near Champs Elysées), Dr. Kirk launched the work before returning to Boston, and in Feb. 1858 "Rev. Mr. Seeley, late of Springfield, Mass." arrived as successor; in May it opened before the American Minister with Seeley’s "appropriate discourse on the subject of Christian Unity"',
+        'Personal Tribute: H. M. F. writes "For four years we were settled side by side on the banks of the Connecticut, and there I learned to love him," praising Seeley’s tact, judgment, and unwearied pastoral visits across Paris to young American medical students and sick or dying travelers',
+        'Worship Description: Attended two Sabbaths; describes service partly Episcopal and partly Presbyterian/Congregational as a union of American Christians',
+        'Audit Caveat: Observer’s printed tribute by H. M. F. (does not claim H. M. F. witnessed the May dedication or that Seeley authored the letter).'
+      ].join('\n')
+    },
+    'sources/raymond-hoyt-seeley-1860-regeneration-london.jpg': {
+      sourceUrl: 'https://archive.org/download/MN41640ucmf_4/MN41640ucmf_4.pdf#page=138',
+      transcript: [
+        '### REGENERATION; BEING FIVE DISCOURSES — LONDON TITLE LEAF (CA. 1860)',
+        'Title & Authors: "REGENERATION; BEING FIVE DISCOURSES BY DANIEL WILSON, D.D., BISHOP OF CALCUTTA, DANIEL DE SUPERVILLE, GEORGE PAYNE, LL.D., JOHN CAIRD, D.D., R. H. SEELEY."',
+        'Imprint: "LONDON: THE RELIGIOUS TRACT SOCIETY; 56, PATERNOSTER ROW; 65, ST. PAUL’S CHURCHYARD; AND 164, PICCADILLY" (undated; catalogued ca. 1860; copy bears former owner signature "E. B. Hulbert")',
+        'Seeley Chapter (pp. 135–158): Half-title "THE REGENERATE AND UNREGENERATE COMPARED. BY THE REV. R. H. SEELEY." opens on Hosea 6:4 ("O Ephraim, what shall I do unto thee?...")',
+        'Editorial Note & Relationship to 1851: Introductory Note states passages on secondary/immaterial points are omitted; text stops on p. 158 exactly where the Nov. 1851 American National Preacher printing begins Concluding Remarks on p. 264',
+        'Audit Caveat: London abridgment of his Nov. 1851 Hosea sermon — counted ONCE as a composition, with no evidence that Seeley made the cuts.'
+      ].join('\n')
+    },
+    'sources/mary-elizabeth-wilkins-1895-wbmi-omaha.pdf': {
+      sourceUrl: 'https://books.google.com/books?id=OthMAAAAMAAJ&pg=PA116',
+      transcript: [
+        '### WOMAN’S BOARD OF MISSIONS OF THE INTERIOR — 27TH ANNUAL REPORT (1895, P. 116)',
+        'Publication: Twenty-Seventh Annual Report of the Woman’s Board of Missions of the Interior (presented at Euclid Ave. Congregational Church, Cleveland, Oct. 29–31, 1895; Chicago: James Guilbert, 1895), title & p. 116',
+        'Section: NEBRASKA BRANCH — Continued (table of Name of Society, Amount of Contributions Oct. 25, 1894 to Oct. 21, 1895, and Address of Secretary)',
+        'Omaha First Church Row: "Omaha, 1st Church | 51 10 | Mrs. C. B. Rustin, 205 So. 37th St." (immediately above Omaha St. Mary’s Ave. Church)',
+        'Address Cross-Check: 205 So. 37th St. matches Frederick Rustin’s 1897 Phillips Academy catalogue and Capt. Rustin’s Aug. 1900 funeral notice (preserve discrepancy with 1894 WBMI p. 125 "305 So. 37th St." & 1891 p. 111 "1623 Har[u/n]ey St.")',
+        'Audit Caveat: Lists society contact address and society-wide contribution ($51.10) — proves neither a personal donation nor an autograph.'
+      ].join('\n')
+    },
+    'sources/cowles-family-1836-farmington-ats.pdf': {
+      sourceUrl: 'https://books.google.com/books?id=TZdVAAAAYAAJ&pg=RA10-PA142',
+      transcript: [
+        '### AMERICAN TRACT SOCIETY — ELEVENTH ANNUAL REPORT (NEW YORK, MAY 1836, P. 142)',
+        'Publication: Eleventh Annual Report of the American Tract Society, Presented at New-York, May, 1836 (New York: D. Fanshaw, 1836), title & p. 142 ("MEMBERS FOR LIFE. [11th Rep.]")',
+        'Farmington Sponsor Line: Right column under "Farmington" lists "Miss Lucy Benham, by Mrs. Timothy Cowles and daughters" followed by "by do." entries for Mrs. Rachel Cowles, Miss Charlotte L. Cowles, and Miss Jane E. Cowles',
+        'Target Cowles Entries: "Mrs. Catharine Cowles.", "Catharine L. Cowles.", "Chauncey D. Cowles.", and "Timothy Cowles, Esq." (repeated in 13th Report, May 9, 1838, p. 183)',
+        'Audit Caveat: Continuing membership roll places these Farmington individuals together without stating parentage, admission date, or individual payment; keep separate Mrs. Rachel Cowles and Charlotte L. Cowles distinct.'
       ].join('\n')
     }
   };
