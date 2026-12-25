@@ -3021,7 +3021,7 @@
           year: 1896,
           type: 'probate',
           citation: 'Sampson County, NC Original Wills — Jacob Underwood, text page 2, 1896 (Ancestry)',
-          notes: 'Appoints J. B. Herring as executor and directs residuary proceeds to be divided equally among daughters Emily J. Herring, Mary L. Caison, Frances E. Cooper, and Leah J. Crumpler.'
+          notes: 'Names executor strictly by initials (J. B. Herring) and residuary daughters Emily J. Herring, Mary L. Caison, Frances E. Cooper, and Leah J. Crumpler; expresses testamentary intent without establishing qualification or final distributions.'
         },
         {
           file: 'sources/jacob-underwood-1896-nc-probate.jpg',
@@ -3030,7 +3030,7 @@
           year: 1896,
           type: 'probate',
           citation: 'Sampson County, NC Superior Court — Probate of Will of Jacob Underwood, Dec. 12, 1896 (Ancestry)',
-          notes: 'Will dated June 17, 1896 exhibited by executor J. B. Herring and proved Dec. 12, 1896 by witnesses R. M. Crumpler and R. C. Turlington before Clerk W. K. Pigford.'
+          notes: 'Will dated June 17, 1896 presented by J. B. Herring (initials only) and proved Dec. 12, 1896 by witnesses R. M. Crumpler and R. C. Turlington before Clerk W. K. Pigford; supports Jacob’s signature on p. 3 without proving body penmanship or whether J. B. qualified.'
         },
         {
           file: 'sources/joseph-boon-herring-1920-census.pdf',
@@ -3069,7 +3069,7 @@
         }
       ],
       chartNotes:
-        'Birth year conflicts across primary records: age 18 in June 1860 census and June 1861 muster roll (~1842) vs. Mar. 30, 1844 on 1922 death cert. Elmira release date also conflicts: June 30, 1865 on Elmira Register No. 2 (p. 206) vs. June 23, 1865 on his Oath of Allegiance card (Roll 66, sheet 4). Compare separate Co. I Gettysburg hospital cards independently before assigning them to the Co. F soldier.',
+        'Birth year conflicts across primary records: age 18 in June 1860 census and June 1861 muster roll (~1842) vs. Mar. 30, 1844 on 1922 death cert. Elmira release date also conflicts: June 30, 1865 on Elmira Register No. 2 (p. 206) vs. June 23, 1865 on his Oath of Allegiance card (Roll 66, sheet 4). Compare separate Co. I Gettysburg hospital cards independently before assigning them to the Co. F soldier. In Jacob Underwood’s June 17, 1896 will and Dec. 12, 1896 probate proof, he appears strictly by initials ("J. B. Herring") as named executor and presenter; those scans alone do not establish whether he qualified or record final distributions.',
       nextLookups: ['Check Sampson County family Bible or church baptismal entries to resolve the 1842 vs. 1844 birth year.'],
       sources: [
         { label: '1860 U.S. Census — Honeycutts, Sampson Co., NC (Joseph Herring Household, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7667/images/4237519_00341' },
@@ -3127,7 +3127,7 @@
           year: 1896,
           type: 'probate',
           citation: 'Sampson County, NC Original Wills — Jacob Underwood, text page 2, 1896 (Ancestry)',
-          notes: 'Appoints J. B. Herring as executor and directs residuary proceeds to be divided equally among daughters Emily J. Herring, Mary L. Caison, Frances E. Cooper, and Leah J. Crumpler.'
+          notes: 'Names residuary daughter Emily J. Herring and executor J. B. Herring (by initials only), alongside sisters Mary L. Caison, Frances E. Cooper, and Leah J. Crumpler; references an unnamed first wife without naming Emily’s mother.'
         },
         {
           file: 'sources/rosa-myrtle-herring-1966-nc-death-cert.jpg',
@@ -3166,7 +3166,7 @@
         }
       ],
       chartNotes:
-        'Feb. 25, 1869 marriage register, Jacob Underwood’s 1896 will, 1920 Honeycutts census (living alone with Joseph B., age 76, home owned free; final digit of Emily’s age uncertain, 66/68), and 1925/1966 death certificates establish her parents, marriage, and daughter Myrtle; earlier Underwood and Thornton links are now also backed by 1854, 1821, and 1807 Sampson estates.',
+        'Feb. 25, 1869 marriage register, Jacob Underwood’s 1896 will (naming residuary daughter Emily J. Herring and executor J. B. Herring by initials only, while leaving Jacob’s first wife and Emily’s mother unnamed — Mary Jane Parker comes from the 1869 register and 1925 death cert), 1920 Honeycutts census (living alone with Joseph B., age 76, home owned free; final digit of Emily’s age uncertain, 66/68), and 1925/1966 death certificates establish her parents, marriage, and daughter Myrtle; earlier Underwood and Thornton links are now also backed by 1854, 1821, and 1807 Sampson estates.',
       nextLookups: ['Check 1860 Sampson County census (Jacob Underwood household, family 89) for Emily’s childhood enumeration.'],
       sources: [
         { label: 'Sampson County, NC Marriage Register — Joseph B. Herring & Emily Underwood (Feb. 25, 1869, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60548/images/42091_342856-00239' },
@@ -3297,12 +3297,14 @@
         }
       ],
       chartNotes:
-        'James Calvin Bryant’s 1916 SC death certificate (#32700) documents Stephen Dennis Bryant & Martha Price as James’s reported parents, and 1850/1860 Marion censuses place James & Firdinand/F. in Stephen D. & Martha’s household; Stephen-to-Ferdinand and William-to-Stephen remain candidate-parent edges pending Marion probate records.',
+        'James Calvin Bryant’s 1916 SC death certificate (#32700) documents Stephen Dennis Bryant & Martha Price as James’s reported parents, and 1850/1860 Marion censuses place James & Firdinand/F. in Stephen D. & Martha’s household; Stephen-to-Ferdinand and William-to-Stephen remain candidate-parent edges pending Marion probate records. Neighboring/boundary-page census leads (not archived as scans): (1) 1850 Marion District p. 138 (M432/856 n141, Oct. 4) lines 34–37 list Sydney [Sidney?] Price (50, F) with Mary (25), Edwards [?] (18), and William (14), separated from Stephen D. & Martha on p. 139 by Needham Perrit’s household (plus Thomas Bryant, 22, in David Johnson’s household on p. 138 line 16) — neighboring household only, no relationships stated, and do not equate 1860 family 1161 Edmund Price with 1850 Edwards [?]; (2) 1860 Marion District p. 150 (M653/1223 n152, July 17, page boundary immediately after S. D. Bryant family 1164 on p. 149) opens at lines 1–2 with two apparent Carmichael children (ages ~10 and 6) carrying blank dwelling/family numbers before Alex Carmichael’s 1177/1165 at line 3 — DO NOT assign parentage or add these Carmichael carryover entries to the Bryant household.',
       nextLookups: [
-        'Review Stephen D. Bryant’s 1892 Horry/Marion County estate administration and 1870 Green Sea Township, Horry County census.'
+        'Review Stephen D. Bryant’s 1892 Horry/Marion County estate administration, Marion conveyances/estates for Price heirs, the actual Marion returns of the 1869 SC state census, and the 1870 Green Sea Township, Horry County census (1840 M704/513 faded script yields no secure Stephen/Sidney match).'
       ],
       sources: [
         { label: '1850 U.S. Census — Marion District, SC (Stephen D., Martha, James & Firdinand Bryant, Internet Archive)', url: 'https://archive.org/download/populationschedu0856unix/page/n142.jpg' },
+        { label: '1850 U.S. Census — Marion District, SC, p. 138 (Neighboring Sydney/Sidney Price Household Lead Only, Internet Archive)', url: 'https://archive.org/download/populationschedu0856unix/page/n141.jpg' },
+        { label: '1860 U.S. Census — Marion District, SC, p. 150 (Page Boundary After S. D. Bryant — Carmichael Carryover Caution Only, Internet Archive)', url: 'https://archive.org/download/populationschedu1223unix/page/n152.jpg' },
         { label: 'South Carolina Death Certificate 32700 — James Calvin Bryant (May 12, 1916, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8741/images/VRDUSASC1821_088571-01335' },
         { label: 'W. W. Sellers, A History of Marion County, SC (1902, pp. 198–199 — FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-99DX-4ZY' },
         { label: 'FamilySearch — Marion District/County, SC Censuses (1850–1880)', url: 'https://www.familysearch.org/' }
@@ -3351,12 +3353,14 @@
           notes: 'Fields 10–13 report Stephen Dennis Bryant and Martha Price (both born Marion Co., S.C.) as parents of James Calvin Bryant (1843–1916). Directly documents James’s reported parents; evaluate each proposed sibling independently.'
         }
       ],
-      chartNotes: 'James Calvin Bryant’s 1916 SC death certificate (#32700) identifies Stephen Dennis Bryant & Martha Price as James’s reported parents, and 1850/1860 Marion households place Martha with James and Firdinand/F.; Ferdinand’s maternal edge stays candidate-parent pending probate proof.',
+      chartNotes: 'James Calvin Bryant’s 1916 SC death certificate (#32700) identifies Stephen Dennis Bryant & Martha Price as James’s reported parents, and 1850/1860 Marion households place Martha with James and Firdinand/F.; Ferdinand’s maternal edge stays candidate-parent pending probate proof. Neighboring/boundary-page census leads (not archived as scans): (1) 1850 Marion District p. 138 (M432/856 n141, Oct. 4) lines 34–37 list Sydney [Sidney?] Price (50, F) with Mary (25), Edwards [?] (18), and William (14), with Needham Perrit intervening before Stephen D. & Martha on p. 139 — neighboring lead only, no relationships or widowhood stated, and do not equate 1860 neighbor Edmund Price (family 1161) with 1850 Edwards [?]; (2) 1860 Marion District p. 150 (M653/1223 n152, July 17, boundary page after S. D. Bryant family 1164 on p. 149) opens at lines 1–2 with two apparent Carmichael children (ages ~10 and 6) carrying blank dwelling/family numbers before Alex Carmichael’s 1177/1165 at line 3 — DO NOT assign parentage or add these Carmichael carryover children to Stephen D. & Martha Bryant.',
       nextLookups: [
-        'Identify Martha Price’s parents among the early Marion District Price families (compare 1860 Allens Bridge neighbor Edmund Price, dwelling 1173).'
+        'Search Marion District conveyances and estates for Price heirs (and locate the actual Marion returns of the 1869 SC state census) rather than equating neighboring 1850 Sydney/Sidney Price or 1860 Edmund Price households without probate proof.'
       ],
       sources: [
         { label: '1850 U.S. Census — Marion District, SC (Stephen D., Martha, James & Firdinand Bryant, Internet Archive)', url: 'https://archive.org/download/populationschedu0856unix/page/n142.jpg' },
+        { label: '1850 U.S. Census — Marion District, SC, p. 138 (Neighboring Sydney/Sidney Price Household Lead Only, Internet Archive)', url: 'https://archive.org/download/populationschedu0856unix/page/n141.jpg' },
+        { label: '1860 U.S. Census — Marion District, SC, p. 150 (Page Boundary After S. D. Bryant — Carmichael Carryover Caution Only, Internet Archive)', url: 'https://archive.org/download/populationschedu1223unix/page/n152.jpg' },
         { label: 'South Carolina Death Certificate 32700 — James Calvin Bryant (May 12, 1916, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8741/images/VRDUSASC1821_088571-01335' },
         { label: 'FamilySearch — Marion County, SC Censuses (1850–1880)', url: 'https://www.familysearch.org/' }
       ]
@@ -3374,7 +3378,7 @@
       generation: 6,
       status: 'verified',
       tagline: 'Honeycutts farmer, executor of Duncan McPhail (1838), administrator of Bathsheba Herring (1854) & father of Joseph B. & Rufus K.',
-      summary: 'Prominent Honeycutts District, Sampson County farmer ($5,000 real / $10,000 personal estate in 1860). Named co-executor ("Joseph Hering") in father-in-law Duncan McPhail’s Oct. 12, 1838 will (proved Feb. 1841), submitted the Dec. 23, 1854 inventory as administrator of Bathsheba Herring deceased, and named with wife Elizabeth as parents of Joseph B. Herring on his Feb. 25, 1869 marriage register. Following his 1880 passing, son Isaiah Herring’s April 5, 1880 probate application names widow Elizabeth and all eight surviving children — including both Joseph B. Herring and Rufus K. Herring.',
+      summary: 'Prominent Honeycutts District, Sampson County farmer ($5,000 real / $10,000 personal estate in 1860). Named co-executor ("Joseph Hering") in Duncan McPhail’s Oct. 12, 1838 will (proved Feb. 1841, which also names two daughters surnamed Herring — Mary and Elizabeth — without stating either husband), named as administrator ("Joseph Herring Adm[r]") on Bathsheba Herring’s Dec. 23, 1854 inventory and 1854–55 estate sales, and recorded with wife Elizabeth as parents of Joseph B. Herring on his Feb. 25, 1869 marriage register. Following his 1880 passing, son Isaiah Herring’s April 5, 1880 probate application names widow Elizabeth and all eight surviving children — including both Joseph B. Herring and Rufus K. Herring.',
       tidbits: [
         {
           title: 'Apr. 5, 1880 Sampson Estate Application Proves All Eight Surviving Children',
@@ -3382,14 +3386,14 @@
           confidence: 'verified'
         },
         {
-          title: '1838 McPhail Executor, 1854 Bathsheba Herring Administrator & 1869 Marriage Register',
-          text: 'Named co-executor of Duncan McPhail’s 1838 will, signed the Dec. 23, 1854 estate inventory of Bathsheba Herring deceased ("Joseph Herring Admintr"), headed Honeycutts household 106/94 in June 1860, and appears alongside wife Elizabeth Herring as parents of Joseph B. Herring on the Feb. 25, 1869 Sampson Marriage Register.',
+          title: '1838 McPhail Co-Executor, 1854–55 Bathsheba Herring Returns & 1869 Marriage Register',
+          text: 'Named co-executor ("Joseph Hering") alongside Duncan C. McPhail in Duncan McPhail’s 1838 will (which names both Mary Herring and Elizabeth Herring without stating either woman’s husband), appears as administrator ("Joseph Herring Adm[r]") on Bathsheba Herring’s Dec. 23, 1854 inventory/6-month credit sale (enslaved men Owen, 38, sold for $805.00 and Jacob, 47, sold for $800.00 to John H. Spearman) and Jan. 20, 1855 personalty sale at Spearman’s house (where Joseph Herring bought the desk and a feather bed; companion Aug. 7, 1855 $176.70 receipt signed by Isaiah McPhail Gdn for minor heirs of Willie Herring dec’d). Note: the 1854–55 returns alone prove neither which Joseph Herring served, nor his kinship to Bathsheba, nor individual penmanship. Headed Honeycutts household 106/94 in 1860 and appears with wife Elizabeth on Joseph B. Herring’s Feb. 25, 1869 marriage register.',
           confidence: 'verified'
         }
       ],
-      chartNotes: 'Primary probate, census, and marriage records now verify his roles as McPhail executor (1838/41), Bathsheba Herring administrator (1854/55), husband of Elizabeth A. McPhail, and father of both Joseph B. and Rufus K. Herring; his own parentage under Jonathan Bruce Herring & Bathsheba Sessions remains candidate-parent pending an explicit record calling him their son.',
+      chartNotes: 'Primary probate, census, and marriage records verify his marriage to Elizabeth A. McPhail and fatherhood of both Joseph B. and Rufus K. Herring. Caveats from refined 1838 and 1854–55 probate readings: Duncan McPhail’s 1838 will names co-executor Joseph Hering and two Herring daughters (Mary and Elizabeth) without stating a marriage to Joseph; Bathsheba Herring’s 1854–55 inventory/sale returns in the name Joseph Herring Adm[r] establish neither which Joseph Herring served, nor his kinship to Bathsheba, nor her maiden name, nor who penned the returns. His parentage under Jonathan Bruce Herring & Bathsheba Sessions stays candidate-parent pending an explicit record calling him their son.',
       nextLookups: [
-        'Locate explicit Sampson County probate or deed proof naming Joseph Herring as son of Jonathan Herring and Bathsheba Sessions.'
+        'Locate explicit Sampson County probate or deed proof naming Joseph Herring as son of Jonathan Herring and Bathsheba Sessions, plus Bathsheba Herring’s 1855 sale bonds and John H. Spearman estate records (to trace Jacob and Owen separately).'
       ],
       documents: [
         {
@@ -3399,7 +3403,7 @@
           year: 1838,
           type: 'probate',
           citation: 'Sampson County, NC Original Wills — Duncan McPhail, Oct. 12, 1838 (proved Feb. Term 1841, Will Book 1 p. 237, Ancestry)',
-          notes: 'Names wife Phereby McPhail, daughters Mary Herring, Elizabeth Herring, Ann Eliza and Catherin[e], sons Duncan C. and Isaiah McPhail (342-acre home tract), and executors Joseph Hering and Duncan C. McPhail.'
+          notes: 'Names wife [Phereby?] McPhail (no maiden name Warren), two Herring daughters — Mary Herring and Elizabeth Herring (no middle name Ann, no marriage stated to co-executor Joseph Hering, no mother named) — plus Ann Eliza, [Catherin?], son/co-executor Duncan C. McPhail, and son Isaiah McPhail; body penmanship open.'
         },
         {
           file: 'sources/bathsheba-herring-1854-nc-inventory.jpg',
@@ -3408,7 +3412,7 @@
           year: 1854,
           type: 'probate',
           citation: 'Sampson County, NC Estate Papers — Bathsheba Herring, Dec. 23, 1854 / Feb. Term 1855, Book G p. 412 (Ancestry)',
-          notes: 'Handwritten inventory submitted and signed by Joseph Herring, Administrator, on Dec. 23, 1854, proving Bathsheba’s death by that date and linking her estate to Joseph Herring.'
+          notes: 'Inventory and 1854–55 sale returns submitted in the name Joseph Herring, Adm[r] (recording Jacob aged 47 and Owen 38 sold on 6-month credit to John H. Spearman, Jan. 20, 1855 sale at Spearman’s, and companion Aug. 7, 1855 $176.70 receipt by Isaiah McPhail Gdn for Willie Herring’s minor heirs); proves neither which Joseph Herring served, nor kinship to Bathsheba, nor her maiden name, nor individual penmanship.'
         },
         {
           file: 'sources/joseph-herring-1860-census.jpg',
@@ -3480,11 +3484,11 @@
       status: 'conflict',
       tagline: 'Daughter Elizabeth Herring in Duncan McPhail’s 1838 will; age 98 in 1910 & reported 102 in 1913',
       summary:
-        'Directly named as daughter Elizabeth Herring in Duncan McPhail’s October 12, 1838 Sampson County will (proved February Term 1841), alongside wife Phereby McPhail and executor Joseph Herring. Enumerated with Joseph Herring in 1860 (age 48), named mother on Joseph B. Herring’s Feb. 25, 1869 marriage register, and co-administrator of Joseph’s 1880–83 estate (signing Elizabeth A. Herring). Enumerated at age 98 in April 1910, and reported dead at age 102 in the October 16, 1913 Wilmington Morning Star.',
+        'Directly named as daughter Elizabeth Herring (alongside sister Mary Herring) in Duncan McPhail’s October 12, 1838 Sampson County will (proved February Term 1841; no middle name "Ann," no mother named, and no marriage to co-executor Joseph Hering stated in the will itself). Enumerated with Joseph Herring in 1860 (age 48), named mother on Joseph B. Herring’s Feb. 25, 1869 marriage register, and co-administrator of Joseph’s 1880–83 estate (signing Elizabeth A. Herring). Enumerated at age 98 in April 1910, and reported dead at age 102 in the October 16, 1913 Wilmington Morning Star.',
       tidbits: [
         {
           title: 'Confirmed Daughter in Duncan McPhail’s Oct. 12, 1838 Will & 1880 Estate Co-Administrator',
-          text: 'Duncan McPhail’s 1838 will (proved Feb. 1841) leaves a bed, furniture, and an enslaved girl named Hannah to daughter Elizabeth Herring (and names Joseph Herring co-executor). She appears at age 48 in 1860, as mother on Joseph B. Herring’s 1869 marriage register, and as widow Elizabeth Herring in Joseph’s April 5, 1880 estate application (signing the Jan. 31, 1883 final account as "Elizabeth A. Herring").',
+          text: 'Duncan McPhail’s 1838 will (proved Feb. 1841; Will Book 1 p. 237 locator) leaves a bed, furniture, and an enslaved girl named Hannah to daughter "Elizabeth Herring" (alongside sister "Mary Herring," who receives Sam, and co-executor "Joseph Hering" — without stating Elizabeth’s middle name "Ann," her mother, or which daughter married Joseph). She appears at age 48 with Joseph in 1860, as mother on Joseph B. Herring’s 1869 marriage register, and as widow Elizabeth Herring in Joseph’s April 5, 1880 estate application (signing the Jan. 31, 1883 final account as "Elizabeth A. Herring").',
           confidence: 'verified'
         },
         {
@@ -3501,7 +3505,7 @@
           year: 1838,
           type: 'probate',
           citation: 'Sampson County, NC Original Wills — Duncan McPhail, Oct. 12, 1838 (proved Feb. Term 1841, Will Book 1 p. 237, Ancestry)',
-          notes: 'Names wife Phereby McPhail, daughters Mary Herring, Elizabeth Herring, Ann Eliza and Catherin[e], sons Duncan C. and Isaiah McPhail (342-acre home tract), and executors Joseph Hering and Duncan C. McPhail.'
+          notes: 'Names wife [Phereby?] McPhail (no maiden name Warren), daughters Mary Herring (Sam) and Elizabeth Herring (Hannah; no middle name Ann, no mother named, no marriage stated to co-executor Joseph Hering), Ann Eliza, [Catherin?], son/co-executor Duncan C. McPhail, and son Isaiah McPhail; body handwriting open.'
         },
         {
           file: 'sources/joseph-herring-1860-census.jpg',
@@ -3559,7 +3563,7 @@
         }
       ],
       chartNotes:
-        'Duncan McPhail’s 1838 will proves she was his daughter, though Phereby McPhail’s maternity of every child is not explicitly stated in the will. Conflicts remain on father’s birthplace (Scotland vs. N.C.), birth county (Cumberland vs. Sampson), and age spread (48 in 1860 vs. 98 in 1910 / 102 in 1913).',
+        'Duncan McPhail’s 1838 will proves she was his daughter ("Elizabeth Herring," bequeathed bed/furniture and Hannah), while naming a second Herring daughter (Mary Herring) and single co-executor Joseph Hering without stating Elizabeth’s middle name "Ann," her marriage to Joseph, or Phereby’s maternity of every child (her marriage to Joseph and initial "A." come from 1860/1869/1880–83 records). Conflicts remain on father’s birthplace (Scotland vs. N.C.), birth county (Cumberland vs. Sampson), and age spread (48 in 1860 vs. 98 in 1910 / 102 in 1913).',
       nextLookups: ['Obtain a contemporary birth or family Bible entry and the original 1913 death return.'],
       sources: [
         { label: 'Sampson County Original Wills — Duncan McPhail (Oct. 12, 1838 / Feb. Term 1841, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640078_01354' },
@@ -3582,13 +3586,18 @@
       branch: 'herring',
       generation: 6,
       status: 'verified',
-      tagline: 'Son of Josiah Underwood (1854 will) & Honeycutts farmer whose 1896 will names daughter Emily J. Herring',
+      tagline: 'Son of Josiah Underwood (1854 will), 1859 Clinton Methodist trustee & Honeycutts farmer (1896 will)',
       summary:
-        'Named son Jacob Underwood in Item 3 of Josiah Underwood’s March 24, 1854 Sampson County will (proved Aug. Term 1854). Farmed in Honeycutts Township with wife Mary Jane Parker (named together on daughter Emily Underwood’s Feb. 25, 1869 marriage register and 1925 death certificate). Executed his own will on June 17, 1896 (proved Dec. 12, 1896), appointing son-in-law J. B. Herring as executor and naming daughter Emily J. Herring as co-residuary heir — filling the omission in his Dec. 3, 1896 Sampson Democrat obituary.',
+        'Named son Jacob Underwood in Item 3 of Josiah Underwood’s March 24, 1854 Sampson County will (proved Aug. Term 1854), and documented in Clinton First United Methodist Church’s 2015 history as a 1853 building-committee member, 1854 Sampson Street lot trustee, and joint signatory with L. C. Hubbard on the October 7, 1859 trustees’ report ($2,500 building and lot; $100–200 shortfall). Farmed in Honeycutts Township with wife Mary Jane Parker (named together on daughter Emily Underwood’s Feb. 25, 1869 marriage register and 1925 death certificate), and later married Jemima. Executed his own will on June 17, 1896 (proved Dec. 12, 1896), naming executor J. B. Herring (by initials) and residuary daughter Emily J. Herring — filling the omission in his Dec. 3, 1896 Sampson Democrat obituary.',
       tidbits: [
         {
-          title: 'Two Sampson County Wills (1854 & 1896) Lock Both Generations',
-          text: 'Item 3 of Josiah Underwood’s 1854 will leaves one dollar to "my Son Jacob Underwood" in addition to earlier gifts, while Jacob Underwood’s own June 17, 1896 will (proved Dec. 12, 1896 before Clerk W. K. Pigford) appoints J. B. Herring executor and divides residuary proceeds equally among daughters Emily J. Herring, Mary L. Caison, Frances E. Cooper, and Leah J. Crumpler — fully corroborating his parentage and children (check land/census continuity for the intervening Jacob).',
+          title: 'Oct. 7, 1859 Clinton Methodist Trustees’ Report & 1862 Son Junius Link (2015 Printed History)',
+          text: 'First United Methodist Church of Clinton’s 2015 church history (pp. 5–7) records Jacob Underwood on the May 21, 1853 building committee (with L. C. Hubbard and Francis Pugh), as a trustee on the July 5, 1854 Sampson Street lot deed ($10, 100×150 ft.), and as co-signer with L. C. Hubbard of the Oct. 7, 1859 trustees’ report valuing the nearly completed church and lot at $2,500 with a $100–200 shortfall (do NOT confuse with the preceding Oct. 6, 1858 report citing ~$950 debt, which was signed by L. C. Hubbard and Allmand A. McKoy). Page 7 adds that "Junius Underwood, son of Trustee Jacob Underwood, joined the church" in 1862 — matching the May 27, 1915 News Dispatch memorial stating Junius (b. Feb. 14, 1848) joined the Methodists at ~14 (~1862) before later joining the Baptists. Caveats: later printed transcription (no autograph or drafter attribution), and the quarterly conference ordinal differs across editions (Third vs. Second).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Two Sampson County Wills (1854 & 1896) Lock Both Generations — With Working-Reading Caveats',
+          text: 'Item 3 of Josiah Underwood’s 1854 will leaves $1 to "my Son Jacob Underwood" in addition to prior gifts. Jacob’s June 17, 1896 will (proved Dec. 12, 1896 before Clerk W. K. Pigford by witnesses R. M. Crumpler and R. C. Turlington) grants widow Jemima Underwood a life/widowhood estate, names executor "J. B. Herring" by initials only, notes sons Junius A., L. D., John, and Walter J. Underwood already received shares, gives $1 each to five children of daughter Elizabeth Crumpler (Novella D. [Person?], [Odius?] B., Jacob C., Allie L., David [J.?]) plus $1 to son-in-law J. J. Matthis, notes grandson James O. Crumpler was provided for by land deed and receives Jemima’s horse/mule plus the bed/quilts from "James O. Crumpler’s grandmother Underwood (my first wife)" (unnamed — Mary Jane Parker comes from Emily’s 1869/1925 records, not this will), and splits the residue equally among daughters Emily J. Herring, Mary L. Caison, Frances E. Cooper, and Leah J. Crumpler. Attesting witnesses support Jacob’s p. 3 signature without identifying the body hand or establishing final distributions or whether J. B. qualified.',
           confidence: 'verified'
         },
         {
@@ -3597,9 +3606,9 @@
           confidence: 'verified'
         }
       ],
-      chartNotes: '1854 Josiah Underwood will (Item 3), Feb. 25, 1869 marriage register, June 17 / Dec. 12, 1896 Jacob Underwood will and probate, and Dec. 3, 1896 Sampson Democrat obituary verify both his parentage and daughter Emily J. Herring. Note age discrepancy: age 54 in 1870 (~1816) vs. "about eighty four" in 1896 obit (~1812).',
+      chartNotes: '1854 Josiah Underwood will (Item 3), Oct. 7, 1859 Clinton Methodist trustees’ report (2015 printed history pp. 5–7; no autograph; $950 debt belongs to the separate 1858 Hubbard & McKoy report; conference ordinal varies between Third and Second across editions; 1862 Junius church-entry aligns with his 1915 memorial), Feb. 25, 1869 marriage register, June 17 / Dec. 12, 1896 Jacob Underwood will and probate (Jemima widow, J. B. Herring named/presenting strictly by initials, first wife unnamed — Mary Jane Parker is a cross-reference from 1869/1925 records; attesting witnesses support Jacob’s p. 3 signature without proving body penmanship, executor qualification, or final distributions), and Dec. 3, 1896 Sampson Democrat obituary verify both his parentage and daughter Emily J. Herring. Note age/death discrepancies: age 54 in 1870 (~1816) vs. "about eighty four" in 1896 obit (~1812), and Nov. 27 (obit) vs. Nov. 28 (cemetery transcription — inspect stone photo before fixing).',
       nextLookups: [
-        'Compare Sampson County deeds (1840–1870) between Josiah Underwood and Jacob Underwood to confirm land continuity.'
+        'Search Sampson County grantee/deed books for the July 5, 1854 Clinton Methodist lot deed (Hubbard/Underwood), Josiah-to-Jacob land deeds (1840–1870), the land deed referenced for grandson James O. Crumpler, original Sampson Circuit Quarterly Conference minutes (1852–1881, film 553994 item 2), and McGee Cemetery headstone photos.'
       ],
       documents: [
         {
@@ -3610,6 +3619,14 @@
           type: 'probate',
           citation: 'Sampson County, NC Original Wills — Josiah Underwood, p. 1 (dated Mar. 24, 1854, proved Aug. Term 1854, Ancestry)',
           notes: 'Item 3rd bequeaths one dollar to "my Son Jacob Underwood in addition to what I hav heretofore given him," alongside sons Thomas, Theophilus (dec’d), and Uriah.'
+        },
+        {
+          file: 'sources/jacob-underwood-1859-clinton-trustees.pdf',
+          title: 'Clinton Methodist Trustees’ Report (L. C. Hubbard & Jacob Underwood) — Oct. 7, 1859 (2015 History, pp. 5–7)',
+          year: 1859,
+          type: 'vital',
+          citation: 'First United Methodist Church, Clinton, NC — Church History (2015), pp. 5–7 (lower half p. 6 / PDF p. 2 prints Oct. 7, 1859 trustees’ report)',
+          notes: 'Later printed transcription (no autograph, collective report with L. C. Hubbard): values nearly finished Clinton church and lot at $2,500 with $100–200 shortfall (the $950 figure on p. 6 belongs to an Oct. 6, 1858 Hubbard & Allmand A. McKoy report); p. 5 cites 1853 building committee and 1854 lot deed; p. 7 notes son Junius Underwood joined in 1862; conference ordinal differs across editions.'
         },
         {
           file: 'sources/herring-underwood-1869-nc-marriage.jpg',
@@ -3627,7 +3644,7 @@
           year: 1896,
           type: 'probate',
           citation: 'Sampson County, NC Original Wills — Jacob Underwood, text page 2, 1896 (Ancestry)',
-          notes: 'Appoints J. B. Herring as executor and directs residuary proceeds to be divided equally among daughters Emily J. Herring, Mary L. Caison, Frances E. Cooper, and Leah J. Crumpler.'
+          notes: 'Leaves widowhood life estate to Jemima Underwood, names executor J. B. Herring (initials only) and residuary daughters Emily J. Herring, Mary L. Caison, Frances E. Cooper, and Leah J. Crumpler, and references an unnamed first wife ("James O. Crumpler’s grandmother Underwood"); body penmanship and final distributions remain open.'
         },
         {
           file: 'sources/jacob-underwood-1896-nc-probate.jpg',
@@ -3636,7 +3653,7 @@
           year: 1896,
           type: 'probate',
           citation: 'Sampson County, NC Superior Court — Probate of Will of Jacob Underwood, Dec. 12, 1896 (Ancestry)',
-          notes: 'Will dated June 17, 1896 exhibited by executor J. B. Herring and proved Dec. 12, 1896 by witnesses R. M. Crumpler and R. C. Turlington before Clerk W. K. Pigford.'
+          notes: 'Will dated June 17, 1896 presented by J. B. Herring (initials only) and proved Dec. 12, 1896 by witnesses R. M. Crumpler and R. C. Turlington before Clerk W. K. Pigford; supports Jacob’s p. 3 signature without proving body penmanship or executor qualification.'
         },
         {
           file: 'sources/jacob-underwood-1896-sampson-obit.jpg',
@@ -3659,6 +3676,8 @@
       ],
       sources: [
         { label: 'Sampson County Original Wills — Josiah Underwood (Mar. 24 / Aug. Term 1854, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640081_00787' },
+        { label: 'First United Methodist Church, Clinton, NC — Church History (2015, p. 6: Oct. 7, 1859 Trustees’ Report)', url: 'https://irp.cdn-website.com/917908de/files/uploaded/FUMC%20Church%20History%202015.pdf#page=6' },
+        { label: 'NC Conference UMC — First UMC Clinton History (p. 10: Variant Quarterly Conference Ordinal)', url: 'https://nccumc.org/history/wp-content/uploads/sites/14/First-UMC-Clinton-History.pdf#page=10' },
         { label: 'Sampson County, NC Marriage Register — Joseph B. Herring & Emily Underwood (Feb. 25, 1869, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60548/images/42091_342856-00239' },
         { label: 'Sampson County Original Wills — Jacob Underwood (June 17 / Dec. 12, 1896, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640081_00781' },
         { label: 'The Sampson Democrat — Death of Mr. Jacob Underwood (Dec. 3, 1896, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/62635504/' },
@@ -3688,9 +3707,9 @@
           confidence: 'verified'
         }
       ],
-      chartNotes: 'Feb. 25, 1869 marriage register and Nov. 8, 1925 death certificate verify her marriage to Jacob Underwood, maiden name Parker, and maternity of Emily Jane Underwood; her own Parker parents remain open.',
+      chartNotes: 'Feb. 25, 1869 marriage register and Nov. 8, 1925 death certificate verify her marriage to Jacob Underwood, maiden name Parker, and maternity of Emily Jane Underwood; Jacob’s June 17, 1896 will explicitly mentions a bed/quilts given to grandson James O. Crumpler by "James O. Crumpler’s grandmother Underwood (my first wife)" without naming her or Emily’s mother (making the 1896 will a cross-reference only, not an independent naming witness). April 9, 1886 rests on a cemetery transcription pending a direct headstone photograph; her own Parker parents remain open.',
       nextLookups: [
-        'Identify Mary Jane Parker’s parents in pre-1850 Sampson County Parker family estates and deeds.'
+        'Obtain a direct headstone photograph at McGee Cemetery to confirm April 9, 1886, and identify Mary Jane Parker’s parents in pre-1850 Sampson County Parker estates and deeds.'
       ],
       documents: [
         {
@@ -3877,7 +3896,7 @@
       generation: 7,
       status: 'verified',
       tagline: 'Daughter "Bathshaba Herring" in Richard Sessoms’ 1812 will; 1854 Sampson inventory filed by Joseph Herring',
-      summary: 'Directly named "Bathshaba Herring" among the twelve children of Richard Sessoms and wife Esther in Richard’s April 7, 1812 Sampson County will (archived under 1816), alongside brother Boon Sessoms — documenting the Sessoms/Boon naming trail in Sampson County. Following her death in late 1854, Joseph Herring submitted and signed the December 23, 1854 inventory of the personal property of "Bathsheba Herring deceased" as her administrator (recorded Feb. Term 1855, Book G p. 412).',
+      summary: 'Directly named "Bathshaba Herring" among the twelve children of Richard Sessoms and wife Esther in Richard’s April 7, 1812 Sampson County will (archived under 1816), alongside brother Boon Sessoms — documenting the Sessoms/Boon naming trail in Sampson County. Following her death by late 1854, her Sampson County estate inventory (Dec. 23, 1854, Book G p. 412) and Dec. 23, 1854 / Jan. 20, 1855 estate sales were returned in the name "Joseph Herring Adm[r]" (with a companion Aug. 7, 1855 $176.70 receipt signed by Isaiah McPhail Gdn for the minor heirs of Willie Herring dec’d).',
       tidbits: [
         {
           title: 'Apr. 7, 1812 Will of Richard Sessoms Proves Maiden Family & Brother "Boon Sessoms"',
@@ -3885,8 +3904,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Dec. 23, 1854 Estate Inventory Signed by Administrator Joseph Herring',
-          text: 'Her original Sampson County personal-property inventory, submitted December 23, 1854 and recorded February Term 1855 (Book G, p. 412), is signed "Joseph Herring Admintr" — confirming her death by December 1854 and linking her estate directly to Joseph Herring (though not explicitly stating "son").',
+          title: '1854–55 Sampson Estate Inventory, Credit Sale & Companion Guardian Receipt',
+          text: 'Personal-property inventory (Dec. 23, 1854; recorded Feb. Term 1855, Book G p. 412) lists enslaved men Jacob (aged 47) and Owen (38) plus household furnishings (desk, bofet, andirons, pots, 2 feather beds, 2 chests). A Dec. 23, 1854 six-month credit sale records Owen ($805.00) and Jacob ($800.00) both purchased by John H. Spearman, followed by a Jan. 20, 1855 personalty sale at Spearman’s house (where Joseph Herring bought the desk and a feather bed) — both returns signed in the name "Joseph Herring Adm[r]." A separate Aug. 7, 1855 receipt ($176.70, Book E p. 11) is signed by Isaiah McPhail, Gdn, for the minor heirs of Willie Herring dec’d. Caveat: this packet alone proves neither which Joseph Herring served, nor his kinship to Bathsheba, nor her maiden name Sessions, nor individual penmanship.',
           confidence: 'verified'
         }
       ],
@@ -3907,12 +3926,12 @@
           year: 1854,
           type: 'probate',
           citation: 'Sampson County, NC Estate Papers — Bathsheba Herring, Dec. 23, 1854 / Feb. Term 1855, Book G p. 412 (Ancestry)',
-          notes: 'Handwritten inventory submitted and signed by Joseph Herring, Administrator, on Dec. 23, 1854, proving Bathsheba’s death by that date and linking her estate to Joseph Herring.'
+          notes: 'Inventory and 1854–55 sale returns submitted in the name Joseph Herring, Adm[r] (recording Jacob aged 47 and Owen 38 sold on 6-month credit to John H. Spearman, Jan. 20, 1855 sale at Spearman’s, and companion Aug. 7, 1855 $176.70 receipt by Isaiah McPhail Gdn for Willie Herring’s minor heirs); establishes death by Dec. 23, 1854 without proving which Joseph Herring served, kinship, maiden name, or individual penmanship.'
         }
       ],
-      chartNotes: 'Richard Sessoms’ Apr. 7, 1812 will proves Bathshaba Herring’s parentage (Richard & Esther Sessoms) and brother Boon Sessoms; Dec. 23, 1854 estate inventory signed by Joseph Herring Admr. links her to Joseph Herring, though her husband’s given name and explicit maternal link to Joseph remain candidate edges.',
+      chartNotes: 'Richard Sessoms’ Apr. 7, 1812 will proves Bathshaba Herring’s parentage (Richard & Esther Sessoms) and brother Boon Sessoms; the Dec. 23, 1854 estate inventory and 1854–55 sale returns in the name Joseph Herring Adm[r] prove her death by Dec. 1854 and record Jacob (47) and Owen (38) sold to John H. Spearman, while establishing neither which Joseph Herring served, nor kinship to Bathsheba, nor her maiden name, nor who penned the returns. Her husband’s given name and explicit maternal link to Joseph remain candidate edges.',
       nextLookups: [
-        'Inspect Bathsheba Herring’s 1855 Sampson estate final distribution (Book G pp. 427–28) for named heirs and explicit parent–child wording.'
+        'Inspect Bathsheba Herring’s 1855 Sampson estate final distribution (Book G pp. 427–28), sale bonds, and John H. Spearman estate records (to confirm heirs and trace Jacob and Owen separately).'
       ],
       sources: [
         { label: 'Sampson County Original Wills — Richard Sessoms (Apr. 7, 1812 / 1816 folder, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640077_01483' },
@@ -3934,11 +3953,11 @@
       status: 'conflict',
       tagline: 'Sampson testator (will Oct. 12, 1838, proved Feb. Term 1841) naming Elizabeth Herring & son Duncan C.',
       summary:
-        'Signed his original Sampson County will as "D. McPhail" on October 12, 1838; proved in open court at February Term 1841 by subscribing witness Daniel Maxwell and recorded in Will Book 1, p. 237 — correcting secondary death claims of c. 1847. Names beloved wife Phereby McPhail, daughters Mary Herring, Elizabeth Herring, Ann Eliza, and Catherin[e], and sons Duncan C. McPhail (separate from his father!) and Isaiah McPhail (given the 342-acre home tract), appointing Joseph Herring and Duncan C. McPhail as executors. The father’s proposed middle name "Campbell," his birthplace (Scotland vs. N.C.), and Phereby’s maternity of every child remain unproved.',
+        'Signed his original Sampson County will as "D. McPhail" on October 12, 1838; proved in open court at February Term 1841 by subscribing witness Daniel Maxwell (docket locator Will Book 1, p. 237) — correcting secondary death claims of c. 1847. Names beloved wife [Phereby?] McPhail (lent Ben and [Nett?]; no maiden name Warren here), two daughters surnamed Herring — Mary Herring (Sam) and Elizabeth Herring (Hannah; no middle name Ann and no marriage stated to co-executor Joseph Hering) — plus Ann Eliza, [Catherin?], son/co-executor Duncan C. McPhail (distinct from his father), and son Isaiah McPhail (342-acre home tract plus Tony and Strong). The father’s proposed middle name "Campbell," his birthplace (Scotland vs. N.C.), body handwriting/authorship, and Phereby’s maternity of every child remain open.',
       tidbits: [
         {
           title: 'Oct. 12, 1838 Will & Feb. Term 1841 Proof Correct Death Year From 1847 & Separate Son Duncan C.',
-          text: 'Sampson County’s original probate file (Will Book 1, p. 237) proves testator "D. McPhail" died before February Term 1841 — NOT circa 1847. Crucially, the middle initial "C." appears on his SON ("Duncan C. McPhail," named co-executor with Joseph Herring), NOT on the testator himself; his own proposed middle name "Campbell" remains unproved.',
+          text: 'Sampson County’s original probate file (Will Book 1, p. 237 locator) proves testator "D. McPhail" died before February Term 1841 — NOT circa 1847. Crucially, the middle initial "C." appears ONLY on his son and co-executor ("Duncan C. McPhail"), NOT on the testator himself; father "Duncan McPhail" has no attested "Campbell" in the text. The will names two Herring daughters (Mary Herring and Elizabeth Herring) alongside co-executor Joseph Hering without stating which daughter married Joseph, distinguishes "lend" to wife [Phereby?] from daughters’ bequests, and leaves body handwriting/authorship open.',
           confidence: 'verified'
         },
         {
@@ -3948,8 +3967,8 @@
         }
       ],
       chartNotes:
-        'Original Sampson will (Oct. 12, 1838, proved Feb. Term 1841) establishes death by Feb. 1841, daughter Elizabeth Herring, wife Phereby, and executor Joseph Herring, while separating son Duncan C. McPhail. The testator’s proposed middle name "Campbell," his birthplace (Scotland vs. N.C.), wife Phereby’s birth surname in this record alone, and her maternity of every child remain unproved.',
-      nextLookups: ['Check Cumberland and Sampson County land grants and 1800–1840 censuses to determine whether Duncan McPhail was born in Scotland or North Carolina.'],
+        'Original Sampson will (Oct. 12, 1838, proved Feb. Term 1841; Will Book 1 p. 237 locator) establishes death by Feb. 1841, both Mary Herring and Elizabeth Herring as daughters, wife [Phereby?], and co-executors Joseph Hering and son Duncan C. McPhail. No middle name "Campbell" or initial "C." appears on the father; the will states neither Elizabeth’s middle name "Ann," nor a marriage to Joseph Hering, nor wife Phereby’s maiden name Warren or maternity of every child, and leaves body handwriting/authorship and birthplace (Scotland vs. N.C.) open.',
+      nextLookups: ['Verify doubtful name spellings against the recorded copy in Sampson Will Book 1, p. 237, and check Cumberland/Sampson land grants and 1800–1840 censuses for birthplace (Scotland vs. N.C.).'],
       documents: [
         {
           file: 'sources/duncan-mcphail-1838-nc-will.jpg',
@@ -3958,7 +3977,7 @@
           year: 1838,
           type: 'probate',
           citation: 'Sampson County, NC Original Wills — Duncan McPhail, Oct. 12, 1838 (proved Feb. Term 1841, Will Book 1 p. 237, Ancestry)',
-          notes: 'Names wife Phereby McPhail, daughters Mary Herring, Elizabeth Herring, Ann Eliza and Catherin[e], sons Duncan C. and Isaiah McPhail (342-acre home tract), and executors Joseph Hering and Duncan C. McPhail.'
+          notes: 'Names father Duncan McPhail (no "Campbell" or "C."), wife [Phereby?] McPhail ("lend" of Ben & [Nett?]; no maiden name Warren), daughters Mary Herring (Sam), Elizabeth Herring (Hannah; no "Ann," no marriage to co-executor Joseph Hering stated), Ann Eliza, [Catherin?], son/co-executor Duncan C. McPhail, and son Isaiah McPhail (342-acre home tract, Tony & Strong); body handwriting open.'
         },
         {
           file: 'sources/duncan-mcphail-1841-nc-probate.jpg',
@@ -4003,7 +4022,7 @@
       tidbits: [
         {
           title: 'Two Sampson County Wills (1838 & 1846) Prove Both Marriage & Warren Parentage',
-          text: 'Duncan McPhail’s 1838 will names wife Phereby McPhail (lending enslaved Ben and Kete and a bed), while Isaiah Warren Sr.’s Sept. 4, 1846 will (proved Aug. Term 1847) explicitly divides his residuary estate among his heirs including Phereba McPhail — establishing her Warren parentage independently of Duncan’s will.',
+          text: 'Duncan McPhail’s 1838 will names wife [Phereby?] McPhail (using "lend" for enslaved Ben and [Nett? / Kete?] in contrast to daughters’ outright bequests, without stating her maiden name Warren), while Isaiah Warren Sr.’s Sept. 4, 1846 will (proved Aug. Term 1847) explicitly divides his residuary estate among his heirs including Phereba McPhail — establishing her Warren parentage independently of Duncan’s will.',
           confidence: 'verified'
         },
         {
@@ -4020,7 +4039,7 @@
           year: 1838,
           type: 'probate',
           citation: 'Sampson County, NC Original Wills — Duncan McPhail, Oct. 12, 1838 (proved Feb. Term 1841, Will Book 1 p. 237, Ancestry)',
-          notes: 'Names wife Phereby McPhail, daughters Mary Herring, Elizabeth Herring, Ann Eliza and Catherin[e], sons Duncan C. and Isaiah McPhail (342-acre home tract), and executors Joseph Hering and Duncan C. McPhail.'
+          notes: 'Names wife [Phereby?] McPhail ("lend" of Ben & [Nett?]; no maiden name Warren here, and no mother named for daughters Mary Herring, Elizabeth Herring, Ann Eliza, or [Catherin?]); body handwriting open.'
         },
         {
           file: 'sources/isaiah-warren-1846-nc-will.jpg',
@@ -4041,7 +4060,7 @@
           notes: 'Line 2 (continuing Joseph & Elizabeth A. Herring’s dwelling 26 from p. 3): McPhail, Pheebe, 82, F, W, at Home, N.C.; Jacob & Mary J. Underwood’s household appears five doors down on lines 23–32.'
         }
       ],
-      chartNotes: '1838 Duncan McPhail will, 1846 Isaiah Warren Sr. will, and 1870 Honeycutts census (age 82; consistent with age 63 in 1850) verify her Warren parentage, McPhail marriage, and living with the Herring family in 1870; her maternity of Elizabeth Ann McPhail remains candidate-parent because Duncan’s will does not specify whether Phereby bore every child.',
+      chartNotes: '1838 Duncan McPhail will (naming wife [Phereby?] McPhail with "lend" wording and no maiden name Warren), 1846 Isaiah Warren Sr. will (proving Warren parentage independently), and 1870 Honeycutts census (age 82; consistent with age 63 in 1850) verify her Warren parentage, McPhail marriage, and residence with the Herring family in 1870; her maternity of Elizabeth Ann McPhail remains candidate-parent because Duncan’s will names no mother for any child.',
       nextLookups: [
         'Confirm Pheroba McPhail’s exact death date after August 1870 in Sampson County estate or cemetery records.'
       ],
@@ -5595,24 +5614,24 @@
       sourceUrl: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640078_01354',
       transcript: [
         '### ORIGINAL WILL OF DUNCAN McPHAIL • SAMPSON COUNTY, NC',
-        'Date of will: October 12, 1838 [folder tab: MacPHAIL, Duncan 1841]',
-        'Testator signature: D. Mcphail [no middle initial on testator]',
-        'Wife named: Phereby Mcphail (bed and furniture; lent enslaved man Ben and woman Kete)',
-        'Daughters named: Mary Herring (bed and furniture; boy Sam), Elizabeth Herring (bed and furniture; girl Hannah), Ann Eliza Mcphail (boy Joe), Catherin[e] Mcphail (girl Rebecca)',
-        'Sons named: Duncan C. Mcphail (boy George, bay mare, desk, bed and furniture) and Isaiah Mcphail (boys Tony and Strong, sorrel filly, and "All of my home Track of land consisting of 342 Acres")',
-        'Executors: Joseph Hering and Duncan C. Mcphail',
-        'Witnesses: Daniel Maxwell and Thos. A. Bullard [or Bulla]',
-        '[Middle initial C. belongs to son Duncan C. McPhail, not the testator; wife’s maiden name and maternity of each child are not stated here.]'
+        'Date and docket: October 12, 1838; folder tab MacPHAIL, Duncan 1841 (Will Book 1, p. 237 locator)',
+        'Testator signature: D. McPhail [seal] — father named Duncan McPhail only (no "Campbell" or initial "C.")',
+        'Wife provision: Beloved wife [Phereby?] McPhail (bed and furniture; "lend" wording for enslaved Ben and [Nett? / Kete?]; no maiden name Warren here)',
+        'Daughters named: Mary Herring (bed/furniture; Sam), Elizabeth Herring (bed/furniture; Hannah — no middle name "Ann"), Ann Eliza McPhail (Joe), and [Catherin?] McPhail ([Rebecca?])',
+        'Sons named: Duncan C. McPhail (George, bay mare, desk, bed/furniture) and Isaiah McPhail (Tony and Strong, sorrel filly, and 342-acre home tract)',
+        'Executors: Joseph Hering and son Duncan C. McPhail',
+        'Witnesses: Daniel Maxwell and Thos. [A.?] Bullard',
+        'Archival caveat: Distinguishes father Duncan McPhail from son Duncan C. McPhail; names two Herring daughters without stating a marriage to co-executor Joseph Hering or naming any child’s mother; body handwriting/authorship open (verify doubtful spellings against Will Book 1, p. 237)'
       ].join('\n')
     },
     'duncan-mcphail-1841-nc-probate.jpg': {
       sourceUrl: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640078_01354',
       transcript: [
         '### SAMPSON COUNTY COURT OF PLEAS & QUARTER SESSIONS • FEB. TERM 1841',
-        'Instrument: Last Will and Testament of Duncan McPhail deceased',
+        'Instrument: Last Will and Testament of Duncan McPhail deceased (dated Oct. 12, 1838)',
         'Proof: Duly proved in open court by the oath of subscribing witness Daniel Maxwell and ordered recorded',
-        'Clerk: Thomas I. Faison, Clk [Will Book 1, p. 237 per docket]',
-        '[Proves Duncan McPhail died before February Term 1841, correcting c. 1847 estimates.]'
+        'Clerk and locator: Thomas I. Faison, Clk (Will Book 1, p. 237 docket locator)',
+        'Archival caveat: Proves Duncan McPhail died before February Term 1841 (refuting c. 1847 estimates); verify recorded copy in Will Book 1, p. 237 for doubtful spellings'
       ].join('\n')
     },
     'joseph-boon-herring-1863-cmsr-roll.jpg': {
@@ -5748,11 +5767,12 @@
     'bathsheba-herring-1854-nc-inventory.jpg': {
       sourceUrl: 'https://www.ancestry.com/imageviewer/collections/9061/images/007384325_00638',
       transcript: [
-        '### SAMPSON COUNTY ESTATE PAPERS • BATHSHEBA HERRING DECEASED',
-        'Date: December 23, 1854 [recorded Feb. Term 1855, Book G p. 412 per docket]',
-        'Administrator: Joseph Herring, Administrator (signed "Joseph Herring Admintr")',
-        'Personal property listed: Enslaved men Jacob (aged 47) and Owen (38), 1 desk, 1 buffet, 1 pair andirons, 2 pots, 2 feather beds/bedsteads and furniture, and 2 chests',
-        '[Establishes Bathsheba’s death by Dec. 23, 1854 and links her estate directly to Joseph Herring.]'
+        '### SAMPSON COUNTY ESTATE PAPERS • BATHSHEBA HERRING DECEASED (1854–55)',
+        'Inventory return (p. 3): December 23, 1854 (recorded Feb. Term 1855, Book G p. 412), returned in the name Joseph Herring [administrator]',
+        'Property inventoried: Enslaved men Jacob (aged 47) and Owen (38), 1 desk, 1 bofet [buffet], 1 pair andirons, 2 pots, 2 feather beds/bedsteads and furniture, and 2 chests',
+        'Credit sale (p. 5): December 23, 1854 (6 months’ credit), Owen sold for $805.00 and Jacob for $800.00 — both purchased by John H. Spearman; followed Jan. 20, 1855 by personalty sale at John H. Spearman’s house (Joseph Herring buys desk and 1 feather bed), signed in the name Joseph Herring Adm[r]',
+        'Companion receipt (pp. 6–7): August 7, 1855 receipt for $176.70 signed Isaiah McPhail Gdn for minor heirs of Willie Herring dec’d (Book E, p. 11)',
+        'Archival caveat: Proves Bathsheba’s death by Dec. 23, 1854; this packet alone establishes neither which Joseph Herring served, nor his kinship to Bathsheba, nor her maiden name Sessions, nor who penned either return (do not attach enslavers’ surnames to Jacob or Owen)'
       ].join('\n')
     },
     'joseph-herring-1860-census.jpg': {
@@ -5851,22 +5871,26 @@
     'jacob-underwood-1896-nc-will.jpg': {
       sourceUrl: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640081_00781',
       transcript: [
-        '### ORIGINAL WILL OF JACOB UNDERWOOD (TEXT PAGE 2) • SAMPSON COUNTY, NC',
-        'Executor appointed: J. B. Herring directed to sell personal property at termination of wife’s widowhood or death',
-        'Sons named: Junius A. Underwood, L. D. Underwood, John Underwood, and Walter J. Underwood (nothing more, having already received their shares)',
-        'Grandchildren and son-in-law: Children of daughter Elizabeth Crumpler ($1 each to Novella D. Faison/Parson, Odins B., Jacob C., Allie L., and David J. Crumpler; James O. Crumpler provided by deed); son-in-law J. J. Matthis ($1)',
-        'Residuary daughters: Remainder divided equally among daughters Emily J. Herring, Mary L. Caison, Frances E. Cooper, and Leah J. Crumpler'
+        '### ORIGINAL WILL OF JACOB UNDERWOOD • SAMPSON COUNTY, NC (PP. 1–3)',
+        'Date and execution: Executed June 17, 1896, signed Jacob Underwood [seal] on p. 3; witnesses R. M. Crumpler and R. C. Turlington',
+        'Wife provision: Wife Jemima Underwood receives life estate in land and personal property during widowhood',
+        'Executor appointed: J. B. Herring (named strictly by initials) directed to sell personal property at termination of Jemima’s widowhood or death',
+        'Sons named: Junius A. Underwood, L. D. Underwood, John Underwood, and Walter J. Underwood (already received their shares)',
+        'Crumpler & Matthis clauses: Daughter Elizabeth Crumpler’s children ($1 each to Novella D. [Person?], [Odius?] B., Jacob C., Allie L., and David [J.?] Crumpler; James O. Crumpler provided for in land deed, receives Jemima’s horse/mule at her death plus bed and quilts for cold weather already given by "James O. Crumpler’s grandmother Underwood (my first wife)"); son-in-law J. J. Matthis ($1)',
+        'Residuary daughters: Remainder divided equally among daughters Emily J. Herring, Mary L. Caison, Frances E. Cooper, and Leah J. Crumpler',
+        'Archival caveat: First wife is referenced without a given or maiden name (Mary Jane Parker is a cross-reference from Emily’s 1869/1925 records only); witnesses’ oath supports Jacob’s p. 3 signature without identifying the body hand or establishing final distributions or whether J. B. qualified'
       ].join('\n')
     },
     'jacob-underwood-1896-nc-probate.jpg': {
       sourceUrl: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640081_00781',
       transcript: [
-        '### SAMPSON COUNTY SUPERIOR COURT • PROBATE OF WILL (FORM NO. 79)',
-        'Testator: Jacob Underwood, deceased [folder tab: UNDERWOOD, Jacob 1896]',
+        '### SAMPSON COUNTY SUPERIOR COURT • PROBATE OF WILL (FORM NO. 79, P. 5)',
+        'Testator: Jacob Underwood, deceased (folder tab UNDERWOOD, Jacob 1896)',
         'Date of will: June 17, 1896',
-        'Exhibited by: J. B. Herring, executor therein mentioned',
+        'Exhibited by: J. B. Herring (initials only), executor therein mentioned',
         'Subscribing witnesses: R. M. Crumpler and R. C. Turlington',
-        'Adjudged and filed: December 12, 1896 before W. K. Pigford, Clerk Superior Court'
+        'Adjudged and filed: December 12, 1896 before W. K. Pigford, Clerk Superior Court',
+        'Archival caveat: Records presentation by J. B. Herring and witness attestation supporting Jacob’s p. 3 signature; does not identify body handwriting or prove qualification or estate settlement'
       ].join('\n')
     },
     'herring-underwood-1869-nc-marriage.jpg': {
@@ -6259,6 +6283,18 @@
         'Household (lines 7–8): Pleasant [St.] #5, serial 286; Griffin, James B., Head, W M 44, married, N.C., Poultry Processor, Poultry Farm (Own business O); Isolene H., Wife, W F 43, married, N.C., keeping house (H)',
         'Sample line 8: Same house a year ago (Yes); father & mother born U.S.; highest grade attended S11, finished Yes; attended school since Feb. 1 (No, 30 or over); 1949 income None',
         'Archival caveat: Uncommon given name, middle initial H, age, married surname, and Roseboro agree; maiden surname Herring is not written out and no diploma is named'
+      ].join('\n')
+    },
+    'jacob-underwood-1859-clinton-trustees.pdf': {
+      sourceUrl: 'https://irp.cdn-website.com/917908de/files/uploaded/FUMC%20Church%20History%202015.pdf#page=6',
+      transcript: [
+        '### FIRST UMC CLINTON, NC • CHURCH HISTORY (2015), PP. 5–7 (PDF PP. 1–3)',
+        'Building committee & deed (p. 5): May 21, 1853 building committee L. C. Hubbard, Jacob Underwood, and Francis Pugh; July 5, 1854 deed ($10, 100×150 ft. Sampson St. lot from Alex E. McKoy & James H. Robinson) to trustees Langdon C. Hubbard, Jacob Underwood, Allmand H. McKoy, William L. Berry, and Sion B. Killett',
+        'Separate 1858 report (p. 6): Oct. 6, 1858 report ($2,000 value, debts about $950) signed by L. C. Hubbard and Allmand A. McKoy — NOT Jacob Underwood (do not transfer $950 to 1859)',
+        '### VERBATIM OCT. 7, 1859 TRUSTEES’ REPORT (P. 6 / PDF P. 2)',
+        '> "The undersigned Trustees of the M.E. Church of Clinton beg leave to report as follows: Our church is nearly complete and will probably be finished the present month. Value of building and lot $2500. We have nearly sufficient funds raised and pledged to pay all of our debt and complete the building. Shall probably fall short between one and two hundred dollars. All of which is respectfully submitted. Clinton, October 7th, 1859, L.C. Hubbard, Jacob Underwood."',
+        'Son Junius link (p. 7): Under 1862 — "This year Junius Underwood, son of Trustee Jacob Underwood, joined the church" (corroborating the May 27, 1915 News Dispatch memorial placing Junius’s Methodist entry at age ~14 / ~1862)',
+        'Archival caveat: Later 2015 printed transcription (no autograph, no drafter attribution for collective wording); quarterly conference ordinal varies between editions (Third here vs. Second in NCCUMC edition) pending check of original 1852–1881 Sampson Circuit minutes'
       ].join('\n')
     }
   };

@@ -7,7 +7,7 @@
   }
 
   // =========================================================================
-  // 0. TYPED-PRINT EXTRACTS (100 Nacios & Wormelle Audited Primary Records)
+  // 0. TYPED-PRINT EXTRACTS (105 Nacios & Wormelle Audited Primary Records)
   // =========================================================================
   const TR = {
     'william-nacios-sr-1960-scranton-obit.jpg': `### HEADLINE & PUBLICATION
@@ -1289,7 +1289,62 @@ Publication: The Boston Directory (Sampson, Murdock, & Co., Publishers, 155 Fran
 Page & Column: Printed p. 1487, right column under WOR (Archive.org leaf n1500)
 Entry Text: Wormell William C. mariner, h. 288 Princeton, E.B. [continuation ditto under Wormell Nancy Mrs., 14 Tyler]
 Distinct Namesakes: Immediately followed by separate Brighton Wormelle entries — Benjamin (master Brighton high school, h. 6 Menlo), Charles B. (student, bds. 6 Menlo), and Wilson W. (clerk, bds. 6 Menlo)
-Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching 1892, 1894, and 1895 directories) while cleanly distinguishing the unrelated Brighton Wormelle household; no other family members named.`
+Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching 1892, 1894, and 1895 directories) while cleanly distinguishing the unrelated Brighton Wormelle household; no other family members named.`,
+
+    'frederick-phillips-1900-chicopee-census.jpg': `### 1900 U.S. FEDERAL CENSUS (12TH CENSUS)
+Location: City of Chicopee (Chicopee Center), Ward 3, Hampden County, Massachusetts
+Enumeration: SD 115 · ED 510 · Sheet 15B · June 1900 [day blank] · Enumerator Daniel F. Barry
+Address: 62 Chicopee · Dwelling 174 · Family 215 · Rented House
+
+### CONNORS & PHILLIPS HOUSEHOLD (LINES 68–71)
+- Connors, John (Head): White · Male · Born Nov. 1852 (Age 47) · Widowed · Born Massachusetts (parents Ireland) · Assistant Foreman (City), 0 mos. unemp. · Reads/Writes/Speaks English
+- Connors, John (Son): White · Male · Born March 1885 (Age 15) · Single · Born Massachusetts (father Massachusetts, mother Ireland) · At School (9 mos.) · Reads/Writes/Speaks English
+- Connors, William (Son): White · Male · Born Sept. 1891 (Age 8) · Single · Born Massachusetts (father Massachusetts, mother Ireland) · At School (9 mos.) · Reads/Writes/Speaks English [compare Sept. 6, 1891 Chicopee birth #323]
+- Phillips, Fred (Step Son): White · Male · Born July 1884 (Age 15) · Single · Born Massachusetts (father Canada [Fr], mother Ireland) · At School (9 mos.) · Reads/Writes/Speaks English
+Archival Note: Documents 15-year-old Fred Phillips living as stepson in widowed John Connors's household fourteen months after Viola L. (Hall) Phillips Connors's Apr. 13, 1899 death. Neither biological parent [Moses Phillips nor Viola Hall] is named on the schedule. Preserved discrepancies: Fred's mother's birthplace reads Ireland (conflicting with Viola's Tyringham/Lee MA records), father's birthplace reads Canada (Fr), and John Connors's birthplace reads Massachusetts (conflicting with Ireland on his Feb. 1891 marriage & Sept. 1891 birth #323).`,
+
+    'george-pratt-1918-gar-audit-portrait.pdf': `### MASS. G.A.R. ENCAMPMENT JOURNAL (PRE-1928 PUBLIC DOMAIN)
+Publication: Journal of the Fifty-Second Annual Encampment, Department of Massachusetts, G.A.R. (Wright & Potter, 1918)
+Event & Pages: Faneuil Hall, Boston, Apr. 9–10, 1918 · Commander Daniel E. Denny · Printed pp. 82–83 + Portrait Plate (Archive.org PDF pp. 7, 108, 114–115)
+Council Report (p. 82): Boston, Mar. 4, 1918 (Philip A. Nordell, A.A.G.) — June 28, 1917 meeting appointed Comrades Edwin F. Morrill, Walter E. Swan, and George W. Pratt as auditors; voted to withdraw $5,000 from savings banks for Liberty Bonds
+Portrait Plate (facing p. 83): Dual oval portrait leaf (displayed sideways in original scan) captioned "GEORGE W. PRATT / Council of Administration" alongside Henry A. Pond, Chief of Staff (distinct from his 1924 Commander portrait)
+
+### AUDITING COMMITTEE REPORT (PRINTED P. 83)
+Dateline & Addressee: Boston, March 4, 1918 · To Daniel E. Denny, Department Commander
+Audits & Verified Balance: Books of Assistant Adjutant-General examined Oct. 1, 1917 and Mar. 4, 1918; cash on hand Mar. 1, 1918 verified at $13,266.58 ($6,247.62 savings banks, $5,000.00 Liberty Bonds, $1,668.42 New England Trust Co., $350.54 cash)
+Printed Signatures: Edwin F. Morrill · Walter E. Swan · George W. Pratt (joint printed report; no manuscript autograph)`,
+
+    'george-pratt-1921-gar-veterans-form.pdf': `### MASS. G.A.R. ENCAMPMENT JOURNAL (PRE-1928 PUBLIC DOMAIN)
+Publication: Journal of the Fifty-Fifth Annual Encampment, Department of Massachusetts, G.A.R. (1921)
+Event & Pages: Gardner Hall, State House, Boston, Apr. 5–6, 1921 · Commander Horace Goodwin · Printed pp. 148–149 (Archive.org PDF pp. 7, 154–155)
+Nominator & Office: Comrade Ham of Post 2 (seconded by Comrade Monk of Post 87) nominating Geo. W. Pratt for Junior Vice-Commander
+
+### BIOGRAPHICAL RECORD & STOUGHTON SERVICE FORM
+Civic & Post Record: Moved to Stoughton in 1878; transferred from Chelsea Post to Stoughton Post 72 in 1883; Selectman 19 years and Chairman of the Board of Selectmen; enlisted 113 leading citizens of Stoughton as associate members; 10 years Commander of Veterans' Union; Post Commander and 39 years Adjutant
+Service Record Form: Ham holds up a printed Stoughton town service-record form conceived by Pratt recording birthplace, parentage, military service, and life incidents for all 363 Stoughton men who served in the Civil War, Spanish War, and World War
+Archival Note: Nominating testimony by Comrade Ham; the printed form itself is not reproduced in the journal (seek Stoughton Selectmen & Post 72 records).`,
+
+    'george-pratt-1923-gar-acceptance.pdf': `### MASS. G.A.R. ENCAMPMENT JOURNAL (PRE-1928 PUBLIC DOMAIN)
+Publication: Journal of the Fifty-Seventh Annual Encampment, Department of Massachusetts, G.A.R. (1923)
+Event & Pages: Faneuil Hall, Boston, April 1923 · Commander Henry Clark · Printed pp. 114 & 137 (Archive.org PDF pp. 7, 122, 147)
+County Notice (p. 114): Second Day, April 11, 1923 — Senior Vice-Commander Pratt announces Suffolk County Convention on Thursday, April 26 at Green & Myrtle Streets, Jamaica Plain
+
+### ACCEPTANCE SPEECH AS COMMANDER-ELECT (PRINTED P. 137)
+Presentation: Commander-elect Geo. W. Pratt greeted "[All up with a rousing welcome.]"
+> Comrades, I thank you from the bottom of my heart for the great honor you have bestowed upon me. I pledge to the Commander-in-Chief my hearty support for the coming year.
+> I shall bring to the office the best that is in me to give. In the installation service it says: "With your help my term of office may be highly successful; without it the results of my labors must be barren."
+> I will work for you and stand by you with all my heart. I thank you.
+Archival Note: Quotations inside Pratt's remarks cite the G.A.R. installation ritual; the subsequent remarks on p. 137 belong to Percy C. Bolster. Compare the election/daughter proceedings in the same encampment.`,
+
+    'george-pratt-1924-gar-retirement.pdf': `### MASS. G.A.R. ENCAMPMENT JOURNAL (PRE-1928 PUBLIC DOMAIN)
+Publication: Journal of the Fifty-Eighth Annual Encampment, Department of Massachusetts, G.A.R. (1924)
+Event & Pages: Gardner Hall, State House, Boston, April 1924 · Address of Dept. Commander George W. Pratt & Reports · Printed pp. 113–114 (Archive.org PDF pp. 7, 123–124)
+Stoughton Presentation (p. 113): Commander Pratt introduces Mrs. Carrie Rockwood (President, Relief Corps No. 99 of Stoughton — distinct from wife Clara "Carrie" Pierce Pratt, d. c. 1922) and then Miss Ella Pratt ("She is one of my own family, — nearer than the Corps — Miss Ella Pratt"; exact kinship unspecified; Ella replies briefly)
+
+### RETIRING COMMANDER RESPONSE (PRINTED P. 114)
+Presenter: Comrade Henry A. Monk of Post 87 presents the retiring Department Commander's memorial envelope
+> I receive it in all kindness, and hope to be the same comrade I have been in the past, not commander but one of the past commanders, but more than that — a comrade, which to me is far dearer than the word "Commander." I thank you again.
+Archival Note: Recorded spoken remarks at the close of Pratt's 1923–24 term (distinct from his formal Department Commander annual address); no autograph.`
   };
 
   // =========================================================================
@@ -2268,12 +2323,14 @@ Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching
           transcript: TR['edith-dalton-1900-census.jpg']
         }
       ],
-      chartNotes: 'The Brockton census and marriage entry agree on an 1883 Leicester birth; the 1920 census gives naturalization year 1904 (matching marriage year; no independent petition located). Cemetery index lead: Lauderdale Memorial Park (Fort Lauderdale, FL, Block 3 Row 6) lists "Edith D. Wormelle, 1883–1969" (IMG0529) alongside Frederick W. (1881–1952, IMG0528) — unverified until the official Florida death index, burial register, and gravestone photos are inspected.',
+      chartNotes: 'The Brockton census and marriage entry agree on an 1883 Leicester birth; 1900 MA Soundex D435 (T1051 roll 78, p. 1388) supports "150 Ford Street" over the earlier "150 North Warren Ave." transcription for her parents’ 1900 household. The 1920 census gives naturalization year 1904 (matching marriage year; no independent petition located). Do NOT conflate Edith Emily (Dalton) Wormelle with the distinct English-born "Edith E. Dalton" (33) enumerated in 1920 at 729 Belmont, Brockton as wife of candidate brother William W. Dalton (32, MA; Soundex D435 n2674). Cemetery index lead: Lauderdale Memorial Park (Fort Lauderdale, FL, Block 3 Row 6) lists "Edith D. Wormelle, 1883–1969" (IMG0529) alongside Frederick W. (1881–1952, IMG0528) — unverified until the official Florida death index, burial register, and gravestone photos are inspected.',
       nextLookups: [
         'Inspect Florida 1969 death index and Lauderdale Memorial Park (Block 3 Row 6) burial register/markers to verify the "Edith D. Wormelle, 1883–1969" transcription lead, plus her Q2 1883 Leicester civil birth certificate.'
       ],
       sources: [
         { label: 'The Book of the Pageant of Brockton (1921), pp. 39 & 9 — "Truth: Mrs. F. W. Wormelle" (Archive.org)', url: 'https://archive.org/download/bookofpageantofb00gruv/bookofpageantofb00gruv.pdf#page=45' },
+        { label: '1900 MA Soundex D435 (T1051 Roll 78, p. 1388) — Walter Dalton Household, 150 Ford St., Brockton (Archive.org)', url: 'https://archive.org/download/soundex1900ma078/soundex1900ma078.pdf#page=1388' },
+        { label: '1920 MA Soundex D435 (n2674) — Distinct Wife Edith E. Dalton with Candidate Brother William W. Dalton, 729 Belmont (Archive.org)', url: 'https://archive.org/download/soundex1920ma080/page/n2674.jpg' },
         { label: 'Lauderdale Memorial Park W-Section Transcription Lead — Edith D. Wormelle 1883–1969 (Broward County)', url: 'https://learnwebskills.com/browardcem/lauderdalew.htm' },
         { label: '1942 WWII Draft Card — Frederick William Wormelle (Brockton, Fold3)', url: 'https://www.fold3.com/file/276445510' },
         { label: 'Fort Lauderdale News — Dr. Frederick W. Wormelle Obituary (Dec. 31, 1952, p. 22)', url: 'https://www.newspapers.com/image/232433979/' },
@@ -2283,10 +2340,11 @@ Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching
     {
       id: 'frederick-phillips',
       nextLookups: [
+        "Check Chicopee school and guardianship records (1899–1901) following Viola L. Connors’s April 1899 death.",
         "Obtain Fred C. Phillips’s Norfolk County probate file to confirm will provisions for executors Frederick W. Wormelle Jr., Robert B. Snow, and Robert C. Howard.",
         "Inspect original USPTO declarations for Serial Nos. 215,095 (1927) & 324,556 (1928) for manuscript signatures, and Stoughton Co-operative Bank minutes prior to Oct. 1920."
       ],
-      chartNotes: 'Birth (July 16, 1884 Wilbraham #12), marriage (Aug. 15, 1914 Stoughton #40), Stoughton Co-operative Bank directorship (1920, 1921, 1936, 1944–63), patents (1929–1964, incl. US2120711A shoe-calk tooling & US3133363 Warmelle → Wormelle correction; US2266580A assignee interest only), and May 7, 1963 Fort Lauderdale death verified by primary scans. Leads cited only: unsigned 1918 History of Norfolk County Vol. II pp. 256–258 (Springfield toolmaking/Mellor partnership, Nov. 16, 1911 move to Stoughton, 471 Washington St. — prints conflicting July 18, 1914 marriage vs. primary Aug. 15!) and Feb. 1959 Fort Lauderdale phone directory p. 127 (705 SE 5 Court address lead; distinct namesakes in 1960).',
+      chartNotes: 'Birth (July 16, 1884 Wilbraham #12), 1900 Chicopee census (ED 510 Sheet 15B, 62 Chicopee, age 15 stepson of widowed John Connors; mother’s birthplace entered Ireland in conflict with Viola’s MA records, father Canada [Fr]), marriage (Aug. 15, 1914 Stoughton #40), Stoughton Co-operative Bank directorship (1920, 1921, 1936, 1944–63), patents (1929–1964, incl. US2120711A shoe-calk tooling & US3133363 Warmelle → Wormelle correction; US2266580A assignee interest only), and May 7, 1963 Fort Lauderdale death verified by primary scans. Leads cited only: unsigned 1918 History of Norfolk County Vol. II pp. 256–258 (Springfield toolmaking/Mellor partnership, Nov. 16, 1911 move to Stoughton, 471 Washington St. — prints conflicting July 18, 1914 marriage vs. primary Aug. 15!) and Feb. 1959 Fort Lauderdale phone directory p. 127 (705 SE 5 Court address lead; distinct namesakes in 1960).',
       name: 'Frederick Camille "Fred" Phillips',
       nicknames: ['Fred'],
       dates: 'July 16, 1884 – May 7, 1963',
@@ -2300,6 +2358,11 @@ Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching
       tagline: 'Founder of F.C. Phillips, Inc. (1911–2020) — "largest manufacturer of golf spikes in America"',
       summary: 'Born July 16, 1884 in Wilbraham, Massachusetts (Wilbraham birth register #12, parents Moses Phillips, Canada-born paper maker, and Viola L. Hall). Founded F.C. Phillips Screw Machine Co. in Stoughton in 1911 ("the largest manufacturer of golf spikes in America"), held numerous U.S. athletic-cleat patents (1940–1964), served as president of Stoughton Cooperative Bank and Stoughton Rotary Club, and was a charter member of Falmouth Yacht Club. Married Ethel Alice Pratt on August 15, 1914 in Stoughton (correcting secondary July 18); died May 7, 1963 at Broward General Hospital, Fort Lauderdale, buried Evergreen Cemetery, Stoughton.',
       tidbits: [
+        {
+          title: '1900 Chicopee Census: 15-Year-Old Stepson of Widowed John Connors',
+          text: 'The June 1900 federal census (Chicopee Ward 3, ED 510 Sheet 15B, 62 Chicopee, lines 68–71; cross-indexed on Soundex P412 & C562) places 15-year-old Fred Phillips (born July 1884 in Massachusetts, attending school 9 months) as stepson in the household of widowed city assistant foreman John Connors (47) and sons John (15) and William (8, matching Sept. 6, 1891 Chicopee birth #323) — fourteen months after mother Viola L. (Hall) Phillips Connors’s April 1899 death. Neither biological parent is named; the enumerator recorded Fred’s father’s birthplace as Canada (Fr) and mother’s as Ireland (conflicting with Viola’s Berkshire County, MA records), and John Connors’s own birthplace as Massachusetts (conflicting with Ireland on his 1891 records).',
+          confidence: 'verified'
+        },
         {
           title: 'Aug. 15, 1914 Stoughton Marriage Return Corrects Secondary Date',
           text: 'Stoughton marriage register p. 133, no. 40 (recorded Jan. 1915) proves Fred C. Phillips (30, manufacturer, born No. Wilbraham, parents Moses & Viola L. Hall) married Ethel A. Pratt (31, printer, parents George W. & Clara Isabel Pierce) on August 15, 1914 — correcting July 18 in secondary biographies.',
@@ -2327,6 +2390,17 @@ Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching
           sourceUrl: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139311-00495',
           notes: 'Primary birth register recording July 16, 1884 in Wilbraham, parents Moses (Canada, Paper Maker) and Viola (Monterey).',
           transcript: TR['frederick-phillips-1884-ma-birth.jpg']
+        },
+        {
+          file: 'sources/frederick-phillips-1900-chicopee-census.jpg',
+          thumb: 'sources/thumbs/frederick-phillips-1900-chicopee-census.jpg',
+          title: 'Fred Phillips (15, Stepson of Widowed John Connors) — 1900 U.S. Census (Chicopee, MA)',
+          year: 1900,
+          type: 'census',
+          citation: '1900 U.S. Federal Census, City of Chicopee, Ward 3, Hampden County, MA, ED 510, Sheet 15B, 62 Chicopee, lines 68–71 (NARA T623 roll 649, image n709)',
+          sourceUrl: 'https://archive.org/download/12thcensusofpopu649unit/page/n709.jpg',
+          notes: 'Enumerates Fred Phillips (b. July 1884, 15, at school) as stepson of widowed John Connors alongside half-brother William (b. Sept. 1891); preserves father Canada (Fr) and conflicting mother Ireland entries.',
+          transcript: TR['frederick-phillips-1900-chicopee-census.jpg']
         },
         {
           file: 'sources/phillips-pratt-1914-ma-marriage.jpg',
@@ -2437,6 +2511,9 @@ Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching
       ],
       sources: [
         { label: 'Massachusetts Birth Register — Frederick C. Phillips (Wilbraham, July 16, 1884, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139311-00495' },
+        { label: '1900 U.S. Census — John Connors Household with Stepson Fred Phillips (15), Chicopee, MA, ED 510 Sheet 15B (Archive.org)', url: 'https://archive.org/download/12thcensusofpopu649unit/page/n709.jpg' },
+        { label: '1900 MA Soundex P412 (T1051 Roll 231, Frame 65) — Fred Phillips Individual Card (Archive.org)', url: 'https://archive.org/download/soundex1900ma231/soundex1900ma231.pdf#page=65' },
+        { label: '1900 MA Soundex C562 (T1051 Roll 60, Frame 1612) — John Connors Household Card (Archive.org)', url: 'https://archive.org/download/soundex1900ma060/soundex1900ma060.pdf#page=1612' },
         { label: 'Massachusetts Marriage Register — Fred C. Phillips & Ethel A. Pratt (Stoughton, Aug. 15, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132' },
         { label: 'History of Norfolk County, MA (1918), Vol. II, pp. 256–258 — Unsigned Biographical Lead (Archive.org)', url: 'https://archive.org/download/historyofnorfolk02cook/historyofnorfolk02cook.pdf#page=262' },
         { label: 'MA Commissioner of Banks Report (1920), Part II, p. 291 — Stoughton Co-operative Bank Board (Archive.org)', url: 'https://archive.org/download/annualreportofco1920mass2/annualreportofco1920mass2.pdf#page=335' },
@@ -3370,6 +3447,11 @@ Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching
           title: '1871–1881 Leicester Household Connects Newark Daltons to Bedworth, Warwickshire',
           text: 'In 1871 (163 Upper Conduit St., Leicester), widowed Mary Ann Dalton and sons Aaron (18) & Walter (16, both elastic weavers) boarded Bedworth-born elastic weaver Thomas Spencer, whom Mary Ann subsequently married — explaining how Walter met Bedworth-born wife Emma Bradbury in St. Margaret, Leicester.',
           confidence: 'verified'
+        },
+        {
+          title: 'Sons of St. George Leadership (1906–1909) & Brockton Street / Namesake Audit (1893–1920)',
+          text: 'Massachusetts press traces Walter’s fraternal leadership in the Sons of St. George: the Worcester Telegram (July 26, 1906, p. 12) lists Walter Dalton of Brockton heading Grand Lodge nominees for Assistant Messenger (1907 Fall River election; result unstated), and the Quincy Daily Ledger (June 11, 1909, p. 2) credits "D. D. G. P. Walter Dalton" of Earl Shaftesbury Lodge, Brockton, delivering remarks at Granite Lodge 193’s officer installation in Quincy (no quoted text). A probable visitor notice in the New Bedford Standard-Times (July 13, 1906, p. 8) lists "Mr. and Mrs. Walter Dalton" on a Brockton special-trolley visit to an artillery camp (omits Emma’s given name and address). Address & namesake audit: 1900 MA Soundex D435 (T1051 roll 78, p. 1388) supports "150 Ford Street" over the earlier "150 North Warren Ave." schedule transcription (compare 1893 Brockton Sanborn Sheet 37 showing 144 Ford on Block 255 and nearby Hub Gore Makers, Herbert & Rapp Co. on North Warren — contextual elastic-weaving trade match only, employment unproved; boarder Wm. Bradbury’s kinship also unproved). 1920 Soundex D435 (n2633) places Walter (65), Emma (60), and Verna (20) at 370 North Warren Ave., while adjacent card n2634 separates a distinct English-born Brockton namesake Walter E. Dalton (29, wife Marjorie L., 309 Belmont); card n2674 gives a candidate son lead William W. Dalton (32, MA, 729 Belmont, wife Edith E., 33, England — distinct from daughter Edith Emily Dalton Wormelle).',
+          confidence: 'verified'
         }
       ],
       documents: [
@@ -3427,15 +3509,23 @@ Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching
           transcript: TR['edith-dalton-1900-census.jpg']
         }
       ],
-      chartNotes: 'Newark birth (Oct. 24, 1854), 1861/1871/1881 Leicester trajectory, Oct. 17, 1883 NY arrival, and Nov. 6, 1889 Brockton naturalization verified by primary UK & MA records. Enumerated widowed in Brockton in April 1930; seek post-1930 MA death record.',
+      chartNotes: 'Newark birth (Oct. 24, 1854), 1861/1871/1881 Leicester trajectory, Oct. 17, 1883 NY arrival, Nov. 6, 1889 Brockton naturalization, and 1906–09 Sons of St. George office (D.D.G.P., Earl Shaftesbury Lodge) verified by primary UK & MA records. 1900 Soundex D435 supports "150 Ford Street" (over "150 North Warren Ave."); 1920 Soundex D435 places Walter, Emma & Verna at 370 North Warren Ave. while distinguishing namesake Walter E. Dalton (29, 309 Belmont). Enumerated widowed in Brockton in April 1930; seek post-1930 MA death record.',
       nextLookups: [
-        'Locate Walter Dalton’s post-April 1930 Massachusetts death record and Q2 1881 Leicester civil marriage certificate to Emma Bradbury.'
+        'Locate Walter Dalton’s post-April 1930 Massachusetts death record, Q2 1881 Leicester civil marriage certificate to Emma Bradbury, and Sons of St. George Earl Shaftesbury Lodge (Brockton) proceedings/returns.'
       ],
       sources: [
         { label: 'Brockton Police Court Naturalization Petition #182 — Walter Dalton (1889, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2361/images/007187264_00389' },
         { label: '1861 England Census — William & Mary Ann Dalton with Walter (6), Leicester (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8767/images/LEIRG9_2282_2287-0475' },
         { label: '1871 England Census — Mary Ann & Walter Dalton, Leicester (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7619/images/LEIRG10_3268_3271-0290' },
-        { label: '1881 England Census — Thomas & Mary Ann Spencer with Walter Dalton, Leicester (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7572/images/LEIRG11_3156_3159-0512' }
+        { label: '1881 England Census — Thomas & Mary Ann Spencer with Walter Dalton, Leicester (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7572/images/LEIRG11_3156_3159-0512' },
+        { label: '1893 Sanborn Fire Insurance Map, Brockton Sheet 37 — Ford St. & Hub Gore Makers Context (Library of Congress)', url: 'https://www.loc.gov/resource/g3764bm.g036981893/?sp=39' },
+        { label: '1900 MA Soundex D435 (T1051 Roll 78, p. 1388) — Walter Dalton Household, 150 Ford St. (Archive.org)', url: 'https://archive.org/download/soundex1900ma078/soundex1900ma078.pdf#page=1388' },
+        { label: 'The Standard-Times (New Bedford) — Probable "Mr. & Mrs. Walter Dalton" Artillery Camp Visit (July 13, 1906, p. 8)', url: 'https://www.newspapers.com/image/1260434184/' },
+        { label: 'Worcester Telegram — Sons of St. George Assistant Messenger Nominee Walter Dalton (July 26, 1906, p. 12)', url: 'https://www.newspapers.com/image/1375666127/' },
+        { label: 'Quincy Daily Ledger — D.D.G.P. Walter Dalton (Earl Shaftesbury Lodge, Brockton) Remarks (June 11, 1909, p. 2)', url: 'https://www.newspapers.com/image/1326210984/' },
+        { label: '1920 MA Soundex D435 (n2633) — Walter, Emma & Verna Dalton, 370 North Warren Ave. (Archive.org)', url: 'https://archive.org/download/soundex1920ma080/page/n2633.jpg' },
+        { label: '1920 MA Soundex D435 (n2634) — Distinct Namesake Walter E. Dalton (29), 309 Belmont (Archive.org)', url: 'https://archive.org/download/soundex1920ma080/page/n2634.jpg' },
+        { label: '1920 MA Soundex D435 (n2674) — Candidate Son William W. & Edith E. Dalton, 729 Belmont (Archive.org)', url: 'https://archive.org/download/soundex1920ma080/page/n2674.jpg' }
       ]
     },
     {
@@ -3456,6 +3546,11 @@ Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching
         {
           title: '1859 Bedworth Baptism Confirms Exact Birth Date (March 16, 1859) & Parents',
           text: 'Bedworth Parish Baptism #3250 (Sept. 4, 1859) explicitly enters "Born March 16th [1859]" for Emma, daughter of William and Emma Bradbury, miner of Bedworth — matching the 1900 Brockton census ("March 1859"), 1861 Bedworth census (age 2 at The Grove), and 1871/1881 St. Margaret, Leicester households.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Brockton Residences (1900–1920) & 1906 Artillery-Camp Lead',
+          text: '1900 MA Soundex D435 (T1051 roll 78, p. 1388) supports "150 Ford Street" over the earlier "150 North Warren Ave." transcription for the 1900 Dalton household (boarder Wm. Bradbury’s kinship to Emma remains unproved). 1920 Soundex D435 (n2633) enumerates Emma (60) with Walter (65) and daughter Verna (20) at 370 North Warren Ave. A probable press notice in the New Bedford Standard-Times (July 13, 1906, p. 8) lists "Mr. and Mrs. Walter Dalton" in a Brockton trolley party visiting an artillery camp (omits Emma’s given name and address).',
           confidence: 'verified'
         }
       ],
@@ -3492,10 +3587,13 @@ Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching
           transcript: TR['edith-dalton-1900-census.jpg']
         }
       ],
-      chartNotes: 'Bedworth origin, exact March 16, 1859 birth, and parentage verified by Bedworth baptism #3250 and 1861–1920 UK/US censuses; obtain Q2 1881 Leicester marriage certificate and 1930 Brockton death certificate.',
+      chartNotes: 'Bedworth origin, exact March 16, 1859 birth, and parentage verified by Bedworth baptism #3250 and 1861–1920 UK/US censuses (1900 Soundex D435 supports 150 Ford St., boarder Wm. Bradbury kinship unproved; 1920 Soundex places household at 370 North Warren Ave.); obtain Q2 1881 Leicester marriage certificate and 1930 Brockton death certificate.',
       sources: [
         { label: 'Bedworth Parish Baptism #3250 — Emma Bradbury (Mar. 16 / Sept. 4, 1859, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2446/images/4290980_00122' },
         { label: '1861 England Census — William & Emma Bradbury with Emma (2), Bedworth (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8767/images/WARRG9_2197_2199-0537' },
+        { label: '1900 MA Soundex D435 (T1051 Roll 78, p. 1388) — Walter & Emma Dalton, 150 Ford St. (Archive.org)', url: 'https://archive.org/download/soundex1900ma078/soundex1900ma078.pdf#page=1388' },
+        { label: 'The Standard-Times (New Bedford) — Probable "Mr. & Mrs. Walter Dalton" Artillery Camp Visit (July 13, 1906, p. 8)', url: 'https://www.newspapers.com/image/1260434184/' },
+        { label: '1920 MA Soundex D435 (n2633) — Walter, Emma & Verna Dalton, 370 North Warren Ave. (Archive.org)', url: 'https://archive.org/download/soundex1920ma080/page/n2633.jpg' },
         { label: 'Daltons in History (Dalton Genealogical Society)', url: 'https://www.daltongenealogicalsociety.org/' }
       ]
     },
@@ -3520,9 +3618,14 @@ Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching
           confidence: 'conflict'
         },
         {
-          title: 'Candidate Oct. 22, 1886 South Hadley Death (vs. Secondary 1887)',
-          text: 'South Hadley death register #47 (Oct. 22, 1886) records "Moses Philips," married barber age 30 (b. c. 1856), born Canada, parents Moses Philips & Eliza, died of typhoid fever — matching trade, age, nativity, and parents but naming no spouse and falling one year before the secondary 1887 death date.',
+          title: 'Oct. 22, 1886 Holyoke Daily Transcript Reconciles Barber & Mill Trades (vs. Secondary 1887 Death)',
+          text: 'The Holyoke Daily Transcript (Fri., Oct. 22, 1886, p. 1, no. 1248) reports that Moses H. Phillips died that morning of typhoid fever, leaving a family (unnamed). It places his shop in Maegdefrau’s building, traces him from Collins Depot, notes he belonged to Court Pride of the Valley of Foresters, and resolves the apparent trade conflict between the June 1880 Wilbraham census / Oct. 22, 1886 South Hadley death #47 ("Moses Philips", married barber, 30, Canada, typhoid) and his July 16, 1884 Wilbraham birth entry ("paper maker"): he first "worked in a mill, running his barber shop evenings," then left mill work. Sharing middle initial H. and the barber trade with groom Moses H. Hoyle (Aug. 1, 1880 marriage #9) strengthens the case for inspecting the Palmer parish register without proving an alias; check the Foresters death-benefit ledger for a named spouse to settle 1886 vs. secondary 1887.',
           confidence: 'strong-lead'
+        },
+        {
+          title: '1880 North Wilbraham Newspaper Leads & 1900 Census Nativity (Cited Only)',
+          text: 'Two Palmer Journal notices from North Wilbraham (cited only) introduce an unresolved date discrepancy: Saturday, July 31, 1880 (p. 2, n122) reports a marriage and outdoor reception for Moses Phillips "last Sunday" (implying July 25, predating the Aug. 1, 1880 civil return #9 for Moses H. Hoyle & Viola Hall and naming no bride or occupation — check both Sundays in Fr. Sullivan’s Palmer register rather than equating them); and Sept. 18, 1880 (p. 2, n150) notes a Moses Phillips to furnish supper for a Monday Liberty Hall dance (does not distinguish Moses Sr. vs. Jr.). On the 1900 Chicopee census (ED 510 Sheet 15B), son Fred Phillips’s unnamed father’s birthplace is entered specifically as "Canada (Fr)."',
+          confidence: 'conflict'
         }
       ],
       documents: [
@@ -3571,21 +3674,25 @@ Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching
           transcript: TR['phillips-pratt-1914-ma-marriage.jpg']
         }
       ],
-      chartNotes: 'Primary 1880–1884 Massachusetts records show Canada birthplace and both barber & paper-maker trades, while raising an unresolved surname shift between Moses Philips Jr. (June 1880 census) and Moses H. Hoyle (Aug. 1, 1880 marriage to Viola Hall), plus the Oct. 22, 1886 South Hadley death candidate.',
+      chartNotes: 'Primary 1880–1886 Massachusetts records confirm Canada birthplace (1900 Chicopee census adds "Canada [Fr]") and reconcile his barber & paper-maker trades via the Oct. 22, 1886 Holyoke Daily Transcript notice ("worked in a mill, running his barber shop evenings"; Court Pride of the Valley of Foresters; typhoid death matching South Hadley #47). Open conflicts: June 1880 "Moses Philips Jr." vs. Aug. 1, 1880 "Moses H. Hoyle" civil marriage #9 vs. July 31, 1880 Palmer Journal ("last Sunday" = July 25, unnamed bride); and Oct. 22, 1886 death vs. secondary 1887.',
       nextLookups: [
-        'Inspect Palmer Catholic parish records (Rev. Thos. J. Sullivan, Aug. 1, 1880) and South Hadley probate/obituaries (Oct. 1886) to resolve the Hoyle/Phillips surname shift and confirm exact 1886 vs. 1887 death.'
+        'Inspect Palmer Catholic parish records (Rev. Thos. J. Sullivan, checking both July 25 and Aug. 1, 1880), Court Pride of the Valley of Foresters death-benefit ledgers (Oct. 1886), and South Hadley probate to resolve the Hoyle/Phillips surname shift and confirm Viola as beneficiary.'
       ],
       sources: [
         { label: '1880 U.S. Census — Moses Philips Jr. (Barber), Wilbraham, MA, ED 285 p. 23 (Archive.org)', url: 'https://archive.org/download/10thcensus0534unit/page/n383.jpg' },
+        { label: 'The Palmer Journal — North Wilbraham Notice of Moses Phillips Marriage Lead (July 31, 1880, n122, Archive.org)', url: 'https://archive.org/download/palmerjournal1880/page/n122.jpg' },
         { label: 'Massachusetts Marriage Register — Moses H. Hoyle & Viola Hall (Wilbraham, Aug. 1, 1880, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_b139278-00438' },
+        { label: 'The Palmer Journal — North Wilbraham Liberty Hall Dance Supper Lead (Sept. 18, 1880, n150, Archive.org)', url: 'https://archive.org/download/palmerjournal1880/page/n150.jpg' },
         { label: 'Massachusetts Birth Register — Frederick C. Phillips (Wilbraham, July 16, 1884, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139311-00495' },
-        { label: 'Massachusetts Marriage Register — Fred C. Phillips & Ethel A. Pratt (Stoughton, Aug. 15, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132' },
-        { label: 'Candidate Death Lead — Moses Philips (South Hadley, Oct. 22, 1886, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b139336-00035' }
+        { label: 'The Daily Transcript (Holyoke, MA) — Moses H. Phillips Death Notice & Barber/Mill Reconciliation (Oct. 22, 1886, p. 1)', url: 'https://www.newspapers.com/image/836555874/' },
+        { label: 'Candidate Death Lead — Moses Philips (South Hadley, Oct. 22, 1886, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b139336-00035' },
+        { label: '1900 U.S. Census — Stepson Fred Phillips (Father Born Canada [Fr]), Chicopee, MA, ED 510 Sheet 15B (Archive.org)', url: 'https://archive.org/download/12thcensusofpopu649unit/page/n709.jpg' },
+        { label: 'Massachusetts Marriage Register — Fred C. Phillips & Ethel A. Pratt (Stoughton, Aug. 15, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132' }
       ]
     },
     {
       id: 'viola-hall',
-      chartNotes: 'Verified across five primary MA vital scans (1880–1914): Tyringham/Lee birth c. 1856, father Jacob Hall, 1880 marriage to Moses H. Hoyle (surname puzzle), 1884 birth of Frederick C. Phillips, Feb. 10, 1891 remarriage as "Viola Phillips" to John Connors, and Apr. 13, 1899 Chicopee death (pneumonia, age 43). Maternal name differs between Fidelia (1870/1880/1899) and Ann D./Ann Dee (1891).',
+      chartNotes: 'Verified across primary MA vital returns (1880–1914): Tyringham/Lee birth c. 1856, father Jacob Hall, 1880 marriage to Moses H. Hoyle (surname puzzle; compare July 31, 1880 Palmer Journal lead citing "last Sunday" = July 25 without naming bride), 1884 birth of Frederick C. Phillips, Feb. 10, 1891 remarriage as "Viola Phillips" to John Connors, Sept. 6, 1891 Chicopee birth #323 of son William Connors ("Viola M Hall", Tyringham — middle initial M vs. L.), and Apr. 13, 1899 Chicopee death (pneumonia, age 43). Fourteen months post-death, the 1900 Chicopee census (ED 510 Sheet 15B) places Fred Phillips (15, stepson) and William (8) with widowed John Connors (mother unnamed; erroneous "Ireland" birthplace entry). Maternal name differs between Fidelia (1870/1880/1899) and Ann D./Ann Dee (1891).',
       name: 'Viola L. Hall',
       maidenName: 'Hall',
       nicknames: ['Viola Phillips', 'Viola L. Connors'],
@@ -3607,8 +3714,13 @@ Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching
         },
         {
           title: 'Two Open Conflicts: 1880 Groom "Hoyle" & Mother "Fidelia" vs. "Ann D."',
-          text: 'While 1870 Lee, 1880 Wilbraham marriage #9, and 1899 Chicopee death all identify her mother as Fidelia (married Jacob Hall in Tyringham July 3, 1853), all three 1891 town copies of her Connors marriage print her mother as "Ann D." or "Ann Dee." Her 1880 marriage also names the groom "Moses H. Hoyle" rather than Phillips.',
+          text: 'While 1870 Lee, 1880 Wilbraham marriage #9, and 1899 Chicopee death all identify her mother as Fidelia (married Jacob Hall in Tyringham July 3, 1853), all three 1891 town copies of her Connors marriage print her mother as "Ann D." or "Ann Dee." Her 1880 marriage also names the groom "Moses H. Hoyle" on Aug. 1, 1880 — conflicting with the July 31, 1880 Palmer Journal report of a Moses Phillips marriage "last Sunday" (July 25, bride unnamed).',
           confidence: 'conflict'
+        },
+        {
+          title: 'Sept. 6, 1891 Chicopee Birth (#323) & 1900 Post-Death Household Trace',
+          text: 'Chicopee birth return #323 (Sept. 6, 1891, Ancestry frame 732) records son William Connors born in Chicopee to Irish-born brickmason John Connors and Tyringham-born "Viola M Hall" (preserving middle-initial conflict M vs. L. on her 1870/1899/1914 records, and Tyringham vs. Lee on her Feb. 1891 marriage). Fourteen months after Viola’s April 1899 death, the June 1900 Chicopee census (ED 510 Sheet 15B, 62 Chicopee; Soundex P412/C562) enumerates William (8, b. Sept. 1891) alongside 15-year-old stepson Fred Phillips in widowed John Connors’s household — without naming Viola and erroneously entering Fred’s mother’s birthplace as Ireland.',
+          confidence: 'verified'
         }
       ],
       documents: [
@@ -3669,13 +3781,18 @@ Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching
         }
       ],
       nextLookups: [
-        'Inspect Tyringham/Lee birth records (1855–56) and Palmer Catholic marriage registers (1880 & 1891) to explain the "Ann Dee" vs. "Fidelia" maternal discrepancy and Moses Hoyle/Phillips alias.'
+        'Inspect Tyringham/Lee birth records (1855–56) and Palmer Catholic marriage registers (checking both July 25 and Aug. 1, 1880, plus Feb. 1891) to explain the "Ann Dee" vs. "Fidelia" maternal discrepancy, the Viola L./M. initial variant, and Moses Hoyle/Phillips.'
       ],
       sources: [
+        { label: 'The Palmer Journal — North Wilbraham Notice of Moses Phillips Marriage Lead (July 31, 1880, n122, Archive.org)', url: 'https://archive.org/download/palmerjournal1880/page/n122.jpg' },
         { label: 'Massachusetts Marriage Register — Moses H. Hoyle & Viola Hall (Wilbraham, Aug. 1, 1880, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_b139278-00438' },
         { label: 'Massachusetts Birth Register — Frederick C. Phillips (Wilbraham, July 16, 1884, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139311-00495' },
         { label: 'Massachusetts Marriage Register — Viola Phillips & John Connors (Chicopee, Feb. 10, 1891, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_b139377-00566' },
+        { label: 'Massachusetts Birth Register — William Connors (Parents John & Viola M. Hall, Chicopee, Sept. 6, 1891, #323, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139374-00584' },
         { label: 'Massachusetts Death Register — Viola L. Connors (Chicopee, Apr. 13, 1899, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b139455-00084' },
+        { label: '1900 U.S. Census — Widowed John Connors with William (8) & Stepson Fred Phillips (15), Chicopee, MA (Archive.org)', url: 'https://archive.org/download/12thcensusofpopu649unit/page/n709.jpg' },
+        { label: '1900 MA Soundex P412 (T1051 Roll 231, Frame 65) — Fred Phillips Individual Card (Archive.org)', url: 'https://archive.org/download/soundex1900ma231/soundex1900ma231.pdf#page=65' },
+        { label: '1900 MA Soundex C562 (T1051 Roll 60, Frame 1612) — John Connors Household Card (Archive.org)', url: 'https://archive.org/download/soundex1900ma060/soundex1900ma060.pdf#page=1612' },
         { label: 'Massachusetts Marriage Register — Fred C. Phillips & Ethel A. Pratt (Stoughton, Aug. 15, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132' }
       ]
     },
@@ -3683,7 +3800,8 @@ Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching
       id: 'george-pratt',
       nextLookups: [
         "Inspect George W. Pratt’s Aug. 18, 1927 Stoughton death certificate and William & Phebe A. Pratt’s Chelsea marriage/death records to verify Phebe A.’s maiden name (reported as Clark in George’s 1927 obituary, absent from his 1843 birth and 1868 marriage).",
-        "Inspect the original incoming letter in the Calvin Coolidge presidential papers to resolve the 10-day printed chronology conflict in the 1924 Mass. G.A.R. journal (Pratt’s letter printed Aug. 23, 1923 vs. White House secretary E. T. Clark’s acknowledgment printed Aug. 13, 1923)."
+        "Locate Stoughton Selectmen / Post 72 records for the 363-veteran biographical form credited to Pratt in the 1921 G.A.R. proceedings, and check the Jan. 1924 Massachusetts Legal Affairs petition packet (Washington–Lincoln Day, Pratt & Weatherbee).",
+        "Search the Edward T. Clark papers and Massachusetts G.A.R. outgoing letterbooks to resolve the 10-day printed chronology conflict in the 1924 G.A.R. journal (Pratt’s letter printed Aug. 23, 1923 vs. White House reply Aug. 13, 1923; August 1923 LOC Coolidge Papers Series 1 Case 70 film sampled without locating the incoming letter)."
       ],
       chartNotes: 'PARENTAGE CONFLICT CONFIRMED BY TWO PRIMARY MA RETURNS: Both Chelsea birth p. 179 (July 10, 1843: "Geo. W. C. Pratt", parents "Will. & Phebe A.") AND Chelsea marriage #72 (May 26, 1868: parents "William, Phebe A.") directly contradict the Allen Pratt & Oriann Lawrence link! Preserve extra initial C. and do NOT supply Phebe’s maiden name from the 1843 return alone.',
       name: 'George William Pratt',
@@ -3710,8 +3828,13 @@ Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching
           confidence: 'verified'
         },
         {
-          title: 'In His Own Words: 1922–1923 Mass. G.A.R. Reports & Coolidge Correspondence',
-          text: 'Three published Massachusetts G.A.R. Encampment journals preserve Pratt’s official writings from Stoughton and the Boston State House (printed text and signatures, no manuscript autographs): his Feb. 25, 1922 Junior Vice-Commander report and unanimous election remarks as Senior Vice-Commander; his Jan. 20, 1923 Senior Vice-Commander report noting attendance at the September 1922 Des Moines National Encampment; and his 1923 Department Commander letter to President Calvin Coolidge mourning Warren G. Harding’s passing and welcoming "a citizen of Massachusetts" for "the boys of ’61 to ’65, who answered the call of Father Abraham." Chronology conflict preserved: the 1924 journal prints Pratt’s letter as Aug. 23, 1923, while E. T. Clark’s White House reply immediately below prints Aug. 13, 1923 (ten days earlier).',
+          title: 'In His Own Words: Mass. G.A.R. Leadership, Stoughton 363-Veteran Form & Speeches (1918–1927)',
+          text: 'Published Massachusetts G.A.R. Encampment journals (1918–1927; printed text and signatures, no manuscript autographs) trace a full decade of state leadership: Auditing Committee reports in 1918 ($13,266.58 on hand, with a distinct sideways oval Council portrait facing p. 83), 1919 (p. 75, $11,683.15 — preserving a Feb. 28 dateline conflicting with a Mar. 12 audit), and 1920 (p. 92, $10,276.03); Comrade Ham’s April 1921 nominating speech (pp. 148–149) crediting Pratt (moved to Stoughton 1878, joined Post 72 in 1883, Selectman 19 yrs., 39 yrs. Adjutant) with designing a Stoughton service-record form covering all 363 local Civil, Spanish, and World War veterans; 1922–23 Vice-Commander reports and 1923 Coolidge correspondence (preserving Aug. 23 vs. Aug. 13 printed conflict); his April 11, 1923 Faneuil Hall acceptance speech ("I will work for you and stand by you with all my heart"); his April 1924 State House retirement remarks (pp. 113–114) introducing Relief Corps No. 99 President Mrs. Carrie Rockwood (distinct from wife Clara "Carrie" Pierce) and "one of my own family ... Miss Ella Pratt" (kinship unspecified) before calling "comrade ... far dearer than the word \'Commander\'"; and later service chairing the 1926 Resolutions Committee (pp. 62, 70–72, 76–78: Senate Bill 3646 pension endorsement & fund debate) and escorting South Braintree Auxiliary No. 16 president Mrs. James Fox at Faneuil Hall on April 12, 1927 (p. 66), four months before his death.',
+          confidence: 'verified'
+        },
+        {
+          title: '1923–1924 Press Advocacy: Keeping G.A.R. Posts Open & the Washington–Lincoln Monday Holiday Bill',
+          text: 'Massachusetts newspapers preserve Pratt’s public advocacy during his term as Department Commander: at New Bedford Post 1’s 57th anniversary (Standard-Times, Oct. 4, 1923, p. 23), he urged allowing Sons of Veterans to serve as post adjutants so aging posts could remain open (Mayor Remington also quoted Pratt secondhand from a Boston dinner on "the call of Father Abraham"). On December 18, 1923, The Boston Globe (p. 24) reported that Pratt (assisted by Past Commander Wilfred A. Weatherbee) drafted a bill moving February 22 to the third Monday in February as a combined Washington–Lincoln Holiday, quoting Pratt directly: "It would have the advantage of always being a Monday holiday ... That ought to make it popular" (no signature image or evidence of passage). On January 16, 1924, The Springfield Union (p. 4) reported G.A.R. support without opposition before the Mass. Legal Affairs Committee (retaining the residence discrepancy "of Malden" vs. Stoughton; no bill number stated). Earlier, the May 8, 1911 Boston Daily Globe (p. 12) named "Mr and Mrs George W. Pratt of Stoughton" in daughter Mabel Gertrude Pratt’s engagement to Burt.',
           confidence: 'verified'
         },
         {
@@ -3788,6 +3911,26 @@ Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching
           transcript: TR['ethel-pratt-1910-stoughton-census.jpg']
         },
         {
+          file: 'sources/george-pratt-1918-gar-audit-portrait.pdf',
+          title: 'G.A.R. Auditing Committee Report & Council Portrait — Mar. 4, 1918 Mass. G.A.R. Journal (pp. 82–83)',
+          year: 1918,
+          type: 'military',
+          citation: 'Journal of the 52nd Annual Encampment, Dept. of Massachusetts, G.A.R. (1918), pp. 82–83 & Portrait Plate (Archive.org)',
+          sourceUrl: 'https://archive.org/download/journaloffiftyse00gran/journaloffiftyse00gran.pdf#page=115',
+          notes: 'Joint auditing report verifying $13,266.58 cash/Liberty Bonds balance plus a distinct captioned oval portrait of George W. Pratt (Council of Administration; printed sideways in scan; no autograph).',
+          transcript: TR['george-pratt-1918-gar-audit-portrait.pdf']
+        },
+        {
+          file: 'sources/george-pratt-1921-gar-veterans-form.pdf',
+          title: 'Nomination for Junior Vice-Commander & Stoughton 363-Veteran Form — Apr. 1921 Mass. G.A.R. Journal (pp. 148–149)',
+          year: 1921,
+          type: 'military',
+          citation: 'Journal of the 55th Annual Encampment, Dept. of Massachusetts, G.A.R. (1921), pp. 148–149 (Archive.org)',
+          sourceUrl: 'https://archive.org/download/fiftyfifthannual00gran/fiftyfifthannual00gran.pdf#page=155',
+          notes: 'Comrade Ham’s nominating speech detailing Pratt’s 1878 move to Stoughton, 1883 transfer to Post 72, 19 yrs. as Selectman, and creation of a service-record form covering 363 Stoughton veterans.',
+          transcript: TR['george-pratt-1921-gar-veterans-form.pdf']
+        },
+        {
           file: 'sources/george-pratt-1922-gar-report-remarks.pdf',
           title: 'Junior Vice-Commander Report & Election Remarks — 1922 Mass. G.A.R. Journal (pp. 72, 139)',
           year: 1922,
@@ -3808,6 +3951,16 @@ Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching
           transcript: TR['george-pratt-1923-gar-report-pike.pdf']
         },
         {
+          file: 'sources/george-pratt-1923-gar-acceptance.pdf',
+          title: 'Department Commander Acceptance Speech & Suffolk County Notice — Apr. 11, 1923 Mass. G.A.R. Journal (pp. 114, 137)',
+          year: 1923,
+          type: 'military',
+          citation: 'Journal of the 57th Annual Encampment, Dept. of Massachusetts, G.A.R. (1923), pp. 114 & 137 (Archive.org)',
+          sourceUrl: 'https://archive.org/download/fiftyseventhannu00gran/fiftyseventhannu00gran.pdf#page=147',
+          notes: 'Verbatim Faneuil Hall acceptance speech as Commander-elect ("I will work for you and stand by you with all my heart") plus Suffolk County Convention announcement.',
+          transcript: TR['george-pratt-1923-gar-acceptance.pdf']
+        },
+        {
           file: 'sources/george-pratt-1923-gar-coolidge-letter.pdf',
           title: 'Letter to President Coolidge, White House Reply & Special Orders No. 1 — 1923/24 Mass. G.A.R. Journal',
           year: 1923,
@@ -3816,6 +3969,16 @@ Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching
           sourceUrl: 'https://archive.org/download/fiftyeighthannua00gran/fiftyeighthannua00gran.pdf#page=142',
           notes: 'Printed Department Commander correspondence on Harding’s passing & Coolidge’s accession — preserves unresolved printed chronology conflict (Aug. 23 letter vs. Aug. 13 White House reply) — plus Special Orders No. 1 & Post 72 Stoughton roster.',
           transcript: TR['george-pratt-1923-gar-coolidge-letter.pdf']
+        },
+        {
+          file: 'sources/george-pratt-1924-gar-retirement.pdf',
+          title: 'Introduction of Miss Ella Pratt & Retiring Commander Remarks ("Comrade") — Apr. 1924 Mass. G.A.R. Journal (pp. 113–114)',
+          year: 1924,
+          type: 'military',
+          citation: 'Journal of the 58th Annual Encampment, Dept. of Massachusetts, G.A.R. (1924), pp. 113–114 (Archive.org)',
+          sourceUrl: 'https://archive.org/download/fiftyeighthannua00gran/fiftyeighthannua00gran.pdf#page=124',
+          notes: 'State House retirement presentation introducing Mrs. Carrie Rockwood (Corps 99) and family member Miss Ella Pratt (kinship unspecified), closing with Pratt’s tribute to the title "comrade" over "Commander."',
+          transcript: TR['george-pratt-1924-gar-retirement.pdf']
         },
         {
           file: 'sources/george-pratt-1927-globe-obit.jpg',
@@ -3849,9 +4012,21 @@ Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching
         { label: '1860 U.S. Census — William, Phebe A. & Geo. W. Pratt, Chelsea (Archive.org)', url: 'https://archive.org/download/populationschedu526unit/populationschedu526unit.pdf#page=87' },
         { label: '1910 U.S. Census — George W. & Clara I. Pratt Household, Washington St., Stoughton (Archive.org)', url: 'https://archive.org/details/13thcensus1910po610unit/page/n276/mode/1up' },
         { label: 'The Boston Globe — "Stoughton’s Interesting Family" (Mar. 19, 1903, p. 4)', url: 'https://www.newspapers.com/image/430674818/' },
+        { label: 'The Boston Daily Globe — Mabel Gertrude Pratt / Burt Engagement Notice (May 8, 1911, p. 12)', url: 'https://www.newspapers.com/image/430226050/' },
+        { label: '52nd Annual Encampment, Dept. of Mass. G.A.R. (1918), pp. 82–83 — Audit Report & Council Portrait (Archive.org)', url: 'https://archive.org/download/journaloffiftyse00gran/journaloffiftyse00gran.pdf#page=115' },
+        { label: '53rd Annual Encampment, Dept. of Mass. G.A.R. (1919), pp. 75, 173 — Audit Committee Report (Archive.org)', url: 'https://archive.org/download/journaloffiftyth00gran/journaloffiftyth00gran.pdf#page=81' },
+        { label: '54th Annual Encampment, Dept. of Mass. G.A.R. (1920), pp. 92, 210 — Audit Committee Report (Archive.org)', url: 'https://archive.org/download/journaloffiftyfo00gran/journaloffiftyfo00gran.pdf#page=98' },
+        { label: '55th Annual Encampment, Dept. of Mass. G.A.R. (1921), pp. 148–149 — Nomination & Stoughton 363-Veteran Form (Archive.org)', url: 'https://archive.org/download/fiftyfifthannual00gran/fiftyfifthannual00gran.pdf#page=155' },
         { label: '56th Annual Encampment, Dept. of Mass. G.A.R. (1922), pp. 72 & 139 — Pratt Report & Remarks (Archive.org)', url: 'https://archive.org/download/fiftysixthannual00gran/fiftysixthannual00gran.pdf?download=1#page=78' },
         { label: '57th Annual Encampment, Dept. of Mass. G.A.R. (1923), p. 55 — Pratt Report to Eben W. Pike (Archive.org)', url: 'https://archive.org/download/fiftyseventhannu00gran/fiftyseventhannu00gran.pdf#page=61' },
+        { label: '57th Annual Encampment, Dept. of Mass. G.A.R. (1923), pp. 114 & 137 — Commander-Elect Acceptance Speech (Archive.org)', url: 'https://archive.org/download/fiftyseventhannu00gran/fiftyseventhannu00gran.pdf#page=147' },
+        { label: 'The Standard-Times (New Bedford) — Dept. Commander Pratt at Post 1 Anniversary (Oct. 4, 1923, p. 23)', url: 'https://www.newspapers.com/image/1258075606/' },
+        { label: 'The Boston Globe — "Favors Washington-Lincoln Holiday" (Pratt Quote, Dec. 18, 1923, p. 24)', url: 'https://www.newspapers.com/image/430503172/' },
+        { label: 'The Springfield Union — Legal Affairs Hearing on Washington–Lincoln Holiday Petition (Jan. 16, 1924, p. 4)', url: 'https://www.newspapers.com/image/1067711499/' },
+        { label: '58th Annual Encampment, Dept. of Mass. G.A.R. (1924), pp. 113–114 — Miss Ella Pratt & Retiring Remarks (Archive.org)', url: 'https://archive.org/download/fiftyeighthannua00gran/fiftyeighthannua00gran.pdf#page=124' },
         { label: '58th Annual Encampment, Dept. of Mass. G.A.R. (1924), pp. 132 & 136 — Pratt–Coolidge Letters & Roster (Archive.org)', url: 'https://archive.org/download/fiftyeighthannua00gran/fiftyeighthannua00gran.pdf#page=142' },
+        { label: '60th Annual Encampment, Dept. of Mass. G.A.R. (1926), pp. 62, 70–72, 76–78 — Resolutions Chair Reports (Archive.org)', url: 'https://archive.org/download/journalofsixtiet00gran/journalofsixtiet00gran.pdf#page=80' },
+        { label: '61st Annual Encampment, Dept. of Mass. G.A.R. (1927), p. 66 — Escort & Introduction at Faneuil Hall (Archive.org)', url: 'https://archive.org/download/sixtyfirstannual00gran/sixtyfirstannual00gran.pdf#page=76' },
         { label: 'The Boston Globe — George W. Pratt Obituary (Aug. 19, 1927, p. 24)', url: 'https://www.newspapers.com/image/431068167/' },
         { label: 'Boston Evening Globe — George W. Pratt Funeral (Aug. 22, 1927, p. 7)', url: 'https://www.newspapers.com/image/431073768/' }
       ]
@@ -3859,7 +4034,7 @@ Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching
     {
       id: 'carrie-pierce',
       nextLookups: [
-        "Locate Clara Isabelle (Pierce) Pratt’s c. 1922 Stoughton death certificate and verify parents Amos & Delaney Pierce’s marriage and earlier East Boston vs. West Townsend birthplace records (1918 Norfolk County biography gives West Townsend vs. 1868 Chelsea marriage East Boston)."
+        "Inspect Stoughton town death records and the Evergreen Cemetery interment ledger around March 11, 1922 (unverified grave-listing date lead; no original obtained yet) and verify parents Amos & Delaney Pierce’s marriage and earlier East Boston vs. West Townsend birthplace records (1918 Norfolk County biography gives West Townsend vs. 1868 Chelsea marriage East Boston)."
       ],
       chartNotes: 'Verified by May 26, 1868 Chelsea marriage return #72 (age 18, resident W. Townsend, born East Boston, parents Amos & Delaney Pierce), 1860 Townsend census, 1883 Ethel birth, 1903 Boston Globe portrait, May 5, 1910 Stoughton census (60, married 42 yrs., 13 children born / 12 living), and 1914 Phillips–Pratt marriage ("Clara Isabel Pierce"). Note: unsigned 1918 History of Norfolk County Vol. II p. 256 gives West Townsend birthplace — keep checked against 1868 primary return.',
       name: 'Clara Isabelle "Carrie" Pierce',
@@ -3882,8 +4057,8 @@ Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching
           confidence: 'verified'
         },
         {
-          title: '1903 Boston Globe Portrait & c. 1922 Passing',
-          text: 'Photographed as "MOTHER" in the March 19, 1903 Boston Globe ("Clara Isabelle Pierce of West Townsend"). Enumerated with George in Chelsea (1870) and Stoughton (1880, 1900, 1920); George’s 1927 obituary notes she died "about five years ago" (c. 1922).',
+          title: '1903 Boston Globe Portrait, 1911 Engagement Notice & c. 1922 Passing',
+          text: 'Photographed as "MOTHER" in the March 19, 1903 Boston Globe ("Clara Isabelle Pierce of West Townsend"), and named by married title ("Mr and Mrs George W. Pratt of Stoughton") in the May 8, 1911 Boston Daily Globe (p. 12) engagement notice for daughter Mabel Gertrude Pratt and Burt. Enumerated with George in Chelsea (1870) and Stoughton (1880, 1900, 1910, 1920); George’s 1927 obituary notes she died "about five years ago" (c. 1922). Note: Mrs. Carrie Rockwood, President of Stoughton Relief Corps No. 99 in the April 1924 G.A.R. proceedings, was a distinct person.',
           confidence: 'verified'
         }
       ],
@@ -3951,7 +4126,8 @@ Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching
         { label: 'Massachusetts Birth Register — Ethel Alice Pratt (Stoughton, July 19, 1883, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139303-00319' },
         { label: 'Massachusetts Marriage Register — Fred C. Phillips & Ethel A. Pratt (Stoughton, Aug. 15, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132' },
         { label: 'History of Norfolk County, MA (1918), Vol. II, pp. 256–258 — Biographical Lead (Archive.org)', url: 'https://archive.org/download/historyofnorfolk02cook/historyofnorfolk02cook.pdf#page=262' },
-        { label: 'The Boston Globe — "Stoughton’s Interesting Family" (Mar. 19, 1903, p. 4)', url: 'https://www.newspapers.com/image/430674818/' }
+        { label: 'The Boston Globe — "Stoughton’s Interesting Family" (Mar. 19, 1903, p. 4)', url: 'https://www.newspapers.com/image/430674818/' },
+        { label: 'The Boston Daily Globe — Mabel Gertrude Pratt / Burt Engagement Notice (May 8, 1911, p. 12)', url: 'https://www.newspapers.com/image/430226050/' }
       ]
     },
 

@@ -4225,7 +4225,9 @@
     {
       id: 'stewart-moag-1783',
       nextLookups: [
-        "Inspect the original 1st Boardmills Presbyterian register (not the 1941 typescript copy) and Downshire estate rentals to test whether the July 4, 1783 child is the adult Stewart Moak of Ballymurphy (1818/1830)."
+        "Inspect the original 1st Boardmills Presbyterian register (PRONI MIC1P/72/2: July 1783 & Apr. 1786 entries, 1824–42 disciplinary/certificate records, 1823–44 marriages) and Loughaghery Presbyterian records (CR3/8/1 session minutes/accounts 1801–63; CR3/8/4 marriages 1859–82) for Stewart’s signature or family links.",
+        "Inspect Downshire/Kilwarlin estate records at PRONI: Ballymurphy leases (D671/L/8/13), lease books (D671/A/4/18, /22, /34, /39), rentals around Nov. 1830 (D671/R/8/11, /22, /31, /33, /34 & /34A [July 1830–Jan. 1831], /35), and later Ballymurphy/Ballylintagh rentals (D671/R/8/93, /99, /135, /136 & /136A [1895], /137, /149) to test both the 1830 succession and whether John Moag moved from Ballymurphy to Ballylintagh in 1895.",
+        "Check the original Aug. 15, 1860 civil marriage return (John Moag, father Stewart, m. Eleanor McMaster, father James) and 1901 Ireland Census Form A for Ballylintagh to test whether that Stewart connects to the 1783 Boardmills child (do not equate them without a primary bridge)."
       ],
       name: 'Stewart Moag (1783)',
       dates: 'b. July 4, 1783',
@@ -4244,6 +4246,8 @@
           confidence: 'strong-lead'
         }
       ],
+      chartNotes:
+        'Unbridged County Down collateral leads & indexes (none proves identity with the 1783 child or the Ontario Smiths Falls line): (1) Ros Davies Moa–Mon & McMaster civil marriage indexes (CR) list an Aug. 15, 1860 Annahilt marriage of John Moag (father Stewart Moag) to Eleanor/Ellen McMaster (father James McMaster), with indexed births of James Henry (Oct. 3, 1868) and Alexander (Sept. 15, 1872) — test against the Ballylintagh will without equating father Stewart to the 1783 Boardmills child. (2) PRONI Valuation Revision Book VAL/12/B/20/1A (Annahilt, 1866–75) shows later occupier John Moag at Ballymurphy holdings 28–30 (lessor at 28a/b; p. 12) and a separate adult Alexander Moag replacing William Rea at Ballymurphy 36a/b (p. 13) — do NOT conflate this 1866–75 Ballymurphy occupier with John’s son Alexander (b. c. 1872). (3) VAL/12/B/20/1C (1886–97, pp. 6–7) enters John Moag replacing Martin Shaw at Ballylintagh 30, 31, 31a (lessor) & 35 (7A 1R 20P, £7 10s) marked "95" — the exact year William Peake replaces John Moag at Ballymurphy (different townlands; test possible move in Kilwarlin rentals D671/R/8/136 & 136A). (4) PRONI Belfast recorded will #1681 (B-0074-0443-0, dated Apr. 30, 1901; d. Jan. 11, 1908, probate Dec. 14, 1908, effects £673 13s., clerk’s copy, no named father or parcel numbers) of John Moag of Ballylintagh leaves his farm to son Alexander (co-executor with James McCormick of Loughaghery), providing for wife Eleanor (front parlour & large upstairs room + £10/yr if unable to live together) and daughter Margaret (£100 legacy), noting daughters Mary & Susannah already provided for — paired with VAL/12/B/20/1D (1897–1914, pp. 6–7) red "Alexr" replacing "Jno" marked "08" (distinct from 1913 notes). (5) Keep strictly separate the Ballymurphy holding 36 succession (VAL/12/B/20/1D p. 15, 30A 2R 30P, £28): red "Jas Rea" replacing "Alexr" Moag (1911), matching Belfast administration granted Dec. 9, 1908 (five days before John’s probate) for Alexander Moag of Ballymurphy (d. June 8, 1906, £467 5s.) to Alexander Moag & Rea Moag.',
       documents: [
         doc('boardmillsBirths1783'),
         doc('stewartMoagFreeholders1818')
@@ -4251,7 +4255,13 @@
       sources: [
         { label: 'PRONI County Down Freeholders — D/654/A3/1H, p. 14, No. 206 (Stewart Moak, Sept. 1, 1818)', url: 'https://apps.proni.gov.uk/Freeholders/DetailedSearchResults.aspx?VolumeNo=85&PageNo=14&LineNum=2&Result=3' },
         { label: '1st Boardmills Presbyterian Church Births 1782–1889 (1941 Rev. David Stewart / Z. Mettam copy)', url: 'https://www.irishfamilyroots.com/' },
-        { label: 'Ros Davies’ Co. Down Genealogy — 1st Boardmills Presbyterian Entries', url: 'https://freepages.rootsweb.com/~rosdavies/' }
+        { label: 'Secondary Index Lead: Ros Davies Co. Down Moa–Mon Index (1860 John Moag [father Stewart] × Eleanor McMaster)', url: 'https://www.rosdavies.com/SURNAMES/M/MoaMon.htm' },
+        { label: 'Collateral Lead: PRONI VAL/12/B/20/1A p. 12 — Ballymurphy 1866–75, John Moag Holdings 28–30', url: 'https://apps.proni.gov.uk/DCAL_PRONI_Val12b/Large%20JPeg/IRELBEL1D_036/IRELBEL1D_VAL12B-20-1A/IRELBEL1D_VAL12B-20-1A_M_00012.jpg' },
+        { label: 'Collateral Lead: PRONI VAL/12/B/20/1A p. 13 — Ballymurphy 1866–75, Separate Adult Alexander Moag at 36a/b', url: 'https://apps.proni.gov.uk/DCAL_PRONI_Val12b/Large%20JPeg/IRELBEL1D_036/IRELBEL1D_VAL12B-20-1A/IRELBEL1D_VAL12B-20-1A_M_00013.jpg' },
+        { label: 'Collateral Lead: PRONI VAL/12/B/20/1C pp. 6–7 — Ballylintagh 1895, John Moag Added at 30, 31, 31a & 35', url: 'https://apps.proni.gov.uk/DCAL_PRONI_Val12b/Large%20JPeg/IRELBEL1D_036/IRELBEL1D_VAL12B-20-1C/IRELBEL1D_VAL12B-20-1C_M_00006.jpg' },
+        { label: 'Collateral Lead: PRONI VAL/12/B/20/1D pp. 6–7 — Ballylintagh 1908, Red "Alexr" for "Jno" Moag at 30, 31, 31a & 35', url: 'https://apps.proni.gov.uk/DCAL_PRONI_Val12b/Large%20JPeg/IRELBEL1D_036/IRELBEL1D_VAL12B-20-1D/IRELBEL1D_VAL12B-20-1D_M_00006.jpg' },
+        { label: 'Collateral Lead: PRONI Belfast Will #1681 — John Moag of Ballylintagh (Apr. 30, 1901; Probate Dec. 14, 1908)', url: 'https://apps.proni.gov.uk/DCAL_PRONI_WillsCalendar/B-0074-0443-0.png' },
+        { label: 'Collateral Lead: PRONI VAL/12/B/20/1D p. 15 — Ballymurphy Holding 36, Separate Alexander to Jas Rea Moag (Dec. 9, 1908 Admin.)', url: 'https://apps.proni.gov.uk/DCAL_PRONI_Val12b/Large%20JPeg/IRELBEL1D_036/IRELBEL1D_VAL12B-20-1D/IRELBEL1D_VAL12B-20-1D_M_00015.jpg' }
       ]
     },
     {

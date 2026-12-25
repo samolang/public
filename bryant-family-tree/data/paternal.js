@@ -4206,8 +4206,8 @@
       branch: 'muhly',
       generation: 5,
       status: 'conflict',
-      tagline: 'Muhly’s Bakery successor at 1115 S. Charles St. (d. Nov. 27, 1887, Permit A4612) — age & 1880 jail-baker conflicts',
-      summary: 'Baltimore-born son in Eberhard and Louisa Muhly’s 1850 Ward 17 household (indexed "Mailey," age 9), and bakery proprietor at 391 / 1115 South Charles Street (1879–1880 Woods Directories and 1887 death records). Baltimore City Death Certificate Permit A4612 confirms his November 27, 1887 death at 1115 S. Charles St. (Immanuel Cemetery burial Nov. 30), while flagging two primary-source conflicts: age 46y 9m 13d (certificate) vs. 46y 9m 18d (Sun notice), and an 1880 Baltimore City Jail baker contradiction between Woods’ Directory ("Christian W.") and the official municipal roster ("Charles W. Muhly").',
+      tagline: 'Muhly’s Bakery proprietor at 1115 S. Charles St. (d. Nov. 27, 1887, Permit A4612), German bakers’ chair & 17th Ward civic figure — age & jail-baker conflicts',
+      summary: 'Baltimore-born son in Eberhard and Louisa Muhly’s 1850 Ward 17 household (indexed "Mailey," age 9), South Charles Street bakery proprietor (391 / 1115 S. Charles St., 1879–1887), and active neighborhood figure who presided over an April 1877 Baltimore German bakers’ pricing meeting, served on the 17th Ward Democratic Association’s 1879 ball reception committee and 1883 primary judges’ slate, and filed an April 1881 shed application at 393 S. Charles St. He stood surety on father Eberhard’s $5,500 executor bond in August 1885 (CE305-12, f. 138), died November 27, 1887 at 1115 S. Charles St. (Permit A4612, buried Immanuel Cemetery Nov. 30), and left a $7,505.75 estate probated under widow Sarah Muhly (CE305-13, f. 151)—while two primary-source conflicts remain open: age 46y 9m 13d (certificate) vs. 46y 9m 18d (Sun notice), and an 1880 City Jail baker contradiction between Woods’ Directory ("Christian W.") and the official municipal roster ("Charles W. Muhly").',
       tidbits: [
         {
           title: 'Nov. 27, 1887 Death Cert (A4612) vs. Sun Obit: 5-Day Age Difference',
@@ -4218,6 +4218,16 @@
           title: '1880 City Jail Baker Contradiction: Woods’ Directory ("Christian W.") vs. Municipal Roster ("Charles W.")',
           text: 'Woods’ 1880 Baltimore Directory (p. 568) prints "Muhly Christian W. baker, jail, 391 s Charles" directly below "Muhly Chas. W. baker, 168 Hamburg." However, the official 1880 Baltimore Mayor’s Message ("Officers of Baltimore City Jail, 1880") names "CHARLES W. MUHLY, Baker"—counterevidence warning against assigning the City Jail post or middle initial W. to Christian without independent proof.',
           confidence: 'conflict'
+        },
+        {
+          title: '1877–1883 Baltimore Sun: German Bakers’ Meeting Chair, 393 S. Charles Shed & 17th Ward Democratic Roles',
+          text: 'Four contemporary Baltimore Sun notices capture Christian’s trade and neighborhood standing (none quoting him verbatim): on April 30, 1877 (p. 4, "Raising the Price of Bread—Action of Bakers"), he presided over ~70 mostly German bakers at Mechanics’ Hall on W. Fayette St. (with secretary D. H. Rice), where the paper reports the president explained overseas shipment demand had driven up flour prices (adding in its own wording that "The present price allowed no margin for profits") and named him to a five-man compliance committee after a 21–15 vote setting a 14-ounce loaf at 5¢ wholesale / 6¢ retail (no individual vote given); on April 14, 1879 (p. 2), he appeared on the 17th Ward Democratic Association reception committee for its Cross Street Institute ball (ad cannot prove attendance); on April 4, 1881 (p. 2, Inspector of Buildings notice dated Apr. 2), he applied for a 7 × 9 ft open shed at 393 S. Charles St. (two doors from the 1881 directory listing for bakers Christian and John at 391 S. Charles; application alone does not prove approval, construction, or ownership); and on Sept. 14, 1883 (p. 2), he was appointed one of three 17th Ward, 8th Precinct judges (polling place 119 West St.) for the Sept. 17 Democratic primary (appointment alone does not prove service).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Baltimore Probate Dockets (1885 & 1887–88): Surety for Father Eberhard & Own $7,505.75 Estate',
+          text: 'Baltimore City Register of Wills Administration Docket CE305-12 (f. 138, Aug. 31, 1885) lists "Christian Muhly" alongside Charles Schwab[?] as securities on executor Henry A. Muhly’s $5,500 bond for father "Muhly Eberhardt’s" will ($3,079.28 settled Oct. 9, 1885). Two years later, Administration Docket CE305-13 (f. 151, Dec. 21, 1887) records letters testamentary on Christian’s own will granted to executrix Sarah Muhly ($500 bond under Act 1882 ch. 365; securities Henry A. Muhly and George L. Bauer [middle initial indistinct]), recording a $7,505.75 inventory filed Feb. 1, 1888 (matching the Feb. 2, 1888 Sun Orphans’ Court notice) and first account settled Nov. 26, 1888 for $7,505.75.',
+          confidence: 'verified'
         }
       ],
       documents: [
@@ -4258,6 +4268,14 @@
           notes: 'Official municipal roster naming "CHARLES W. MUHLY, Baker"—direct counterevidence contradicting Woods’ 1880 directory attribution of the jail post to Christian W. Muhly.'
         },
         {
+          file: 'sources/eberhard-muhly-1885-admin-docket.pdf',
+          title: 'Eberhardt Muhly — Aug. 31, 1885 Baltimore Administration Docket (Henry A. Muhly Executor; Christian Muhly Surety)',
+          year: 1885,
+          type: 'probate',
+          citation: 'Baltimore City Register of Wills, Administration Docket CE305-12, folio 138 (Aug. 31, 1885, MSA CE305-12, PDF p. 91)',
+          notes: 'Clerk docket recording Will letters to executor Henry A. Muhly ($5,500 bond), securities Christian Muhly & Charles Schwab[?], $3,079.28 debts due and disbursements, and First Account settled Oct. 9, 1885 (no original signatures).'
+        },
+        {
           file: 'sources/christian-muhly-1887-death-cert.jpg',
           thumb: 'sources/thumbs/christian-muhly-1887-death-cert.jpg',
           title: 'Christian Muhly — Nov. 27, 1887 Baltimore Death Certificate (Permit A4612)',
@@ -4276,6 +4294,14 @@
           notes: 'Confirms Nov. 27, 1887 death at 7:50 p.m., exact age 46y 9m 18d (Feb. 9, 1841), wife Sarah Muhly, residence 1115 S. Charles St., and funeral at Martini Evangelical Lutheran Church.'
         },
         {
+          file: 'sources/christian-muhly-1887-admin-docket.pdf',
+          title: 'Christian Muhly — Dec. 21, 1887 Baltimore Administration Docket (Sarah Muhly Executrix; $7,505.75 Inventory)',
+          year: 1887,
+          type: 'probate',
+          citation: 'Baltimore City Register of Wills, Administration Docket CE305-13, folio 151 (Dec. 21, 1887, MSA CE305-13, PDF p. 145)',
+          notes: 'Clerk docket recording Will letters to executrix Sarah Muhly ($500 bond under Act 1882 ch. 365), securities Henry A. Muhly & George L. Bauer [middle initial indistinct], $7,505.75 inventory filed Feb. 1, 1888, and First Account settled Nov. 26, 1888 (no original signatures).'
+        },
+        {
           file: 'sources/christian-muhly-1888-sun-estate.jpg',
           thumb: 'sources/thumbs/christian-muhly-1888-sun-estate.jpg',
           title: 'Christian Muhly Estate Inventory (Orphans’ Court) — Feb. 2, 1888 Baltimore Sun',
@@ -4286,17 +4312,28 @@
         }
       ],
       sources: [
+        { label: 'Baltimore City Register of Wills — Eberhardt Muhly Administration Docket (CE305-12, f. 138, Aug. 31, 1885, MSA)', url: 'https://msa.maryland.gov/megafile/msa/coagsere/ce300/ce305/000000/000012/pdf/mdsa_ce305_12.pdf#page=91' },
+        { label: 'Baltimore City Register of Wills — Christian Muhly Administration Docket (CE305-13, f. 151, Dec. 21, 1887, MSA)', url: 'https://msa.maryland.gov/megafile/msa/coagsere/ce300/ce305/000000/000013/pdf/mdsa_ce305_13.pdf#page=145' },
         { label: 'Baltimore City Death Certificate Permit A4612 — Christian Muhly (Nov. 27, 1887, MSA CM1132-32)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-1875-1921-msa-cm-1132-00032-40/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_1875-1921_-_msa_cm1132_-_00032/page/n2651.jpg' },
         { label: 'Woods’ Baltimore City Directories (1879 p. 547 & 1880 p. 568, Internet Archive)', url: 'https://archive.org/download/woodsbaltimoreci1880balt/page/n567.jpg' },
         { label: 'Baltimore Mayor’s Message (1880) — Officers of Baltimore City Jail: Charles W. Muhly, Baker', url: 'https://archive.org/download/mayorsmessage18802balt/page/n174.jpg' },
         { label: '1850 U.S. Federal Census — Baltimore Ward 17 ("Everhart Mailey" household, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4199327_00601' },
+        { label: 'The Baltimore Sun — Caveated Lead: Real Estate Transfer, Robert Frederick to Christian Muhly, Brown St. (Aug. 5, 1875, p. 4)', url: 'https://www.newspapers.com/image/372051764/' },
+        { label: 'The Baltimore Sun — Caveated Lead: Station Relief (Southern), "C. Muhly, 150 loaves of bread" (Jan. 5, 1877, p. 4)', url: 'https://www.newspapers.com/image/371677911/' },
+        { label: 'The Baltimore Sun — "Raising the Price of Bread—Action of Bakers" (Christian Muhly Presiding, Apr. 30, 1877, p. 4)', url: 'https://www.newspapers.com/image/371689410/' },
+        { label: 'The Baltimore Sun — 17th Ward Democratic Association Ball Reception Committee (Apr. 14, 1879, p. 2)', url: 'https://www.newspapers.com/image/372002249/' },
+        { label: 'The Baltimore Sun — Inspector of Buildings Application: Christian Muhly, 393 S. Charles St. Open Shed (Apr. 4, 1881, p. 2)', url: 'https://www.newspapers.com/image/372060518/' },
+        { label: 'The Baltimore Sun — 17th Ward, 8th Precinct Democratic Primary Judges List (Sept. 14, 1883, p. 2)', url: 'https://www.newspapers.com/image/373245111/' },
         { label: 'The Baltimore Sun — Christian Muhly Death Notice (Nov. 29, 1887, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/371101420/' },
         { label: 'The Baltimore Sun — Orphans’ Court Estate Inventory (Feb. 2, 1888, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/371729839/' },
         { label: 'FamilySearch — Christian Muhly (1841–1887)', url: 'https://www.familysearch.org/' },
         { label: 'WikiTree — Muhly Family of Baltimore', url: 'https://www.wikitree.com/' },
         { label: 'German Marylanders — Eberhard Muhly', url: 'https://www.germanmarylanders.org/' }
       ],
-      chartNotes: 'Two conflicts flagged: (1) Death Cert A4612 gives age 46y 9m 13d vs. Sun notice 46y 9m 18d (do not fix day within Feb. 1841 without a baptismal entry); (2) 1880 Woods Dir p. 568 assigns "jail" to Christian W., whereas the official 1880 municipal roster names Charles W. Muhly as Baltimore City Jail baker.',
+      chartNotes: 'Two conflicts flagged: (1) Death Cert A4612 gives age 46y 9m 13d vs. Sun notice 46y 9m 18d (do not fix day within Feb. 1841 without a baptismal entry—targeted Zion Lutheran SCM 1546 check found no secure 1841 baptism, and do not infer his biological mother from the 1840 marriage year alone); (2) 1880 Woods Dir p. 568 assigns "jail" to Christian W., whereas the official 1880 municipal roster names Charles W. Muhly as Baltimore City Jail baker. Caveated press leads (not yet independently verified to this Christian Muhly): (a) Aug. 5, 1875 Sun (p. 4, "Transfers of Real Estate") notes "Robert Frederick to Christian Muhly" for a south-side Brown St. lot (11 × 65 ft, $1,750, $25 ground rent) without occupation or residence—keep separate from the South Charles St. bakehouse pending deed inspection; (b) Jan. 5, 1877 Sun (p. 4, "Station Relief," Southern subsection, 115 families relieved) credits "C. Muhly, 150 loaves of bread"—initial, neighborhood, and goods fit, but no full given name or street appears.',
+      nextLookups: [
+        'Inspect Christian Muhly’s original will (MSA C2551-36, 02/33/14/012/S00), Sarah Muhly’s Dec. 1887 executor bond (MSA C3353-20/21), and Christian’s Aug. 1885 surety signature on Eberhard’s bond (MSA C3353-18/19), plus Baltimore grantee/grantor indexes (Aug. 1875 Brown St. transfer), April 9, 1881 Inspector of Buildings hearing file (393 S. Charles St.), and German bakers’ minutes under D. H. Rice (Apr. 28, 1877)'
+      ],
     },
 
     // =========================================================================
@@ -4315,7 +4352,7 @@
       generation: 6,
       status: 'verified',
       tagline: 'Born June 8, 1801 in Allendorf a.d. Lumda (Kleinmühle baptism #14); Elberfeld cabinetmaker (1829–36) turned Baltimore baker & Light St. homeopathic practitioner',
-      summary: 'Born June 8, 1801, and baptized June 10, 1801, in Allendorf an der Lumda, Hesse-Darmstadt (Evangelical Church Book 01, p. 228, #14, ARCHION), where Catharina Stroh (daughter of late local forester Stroh) named Johann Christoph Muhli of the Kleinmühle as father, he acknowledged paternity, and a marginal note confirms their later marriage (October 17, 1806, #5). Elberfeld Civil Marriage #113 (May 17–18, 1829, Landesarchiv NRW) directly locks that exact June 8, 1801 Allendorf birth and parents as Eberhard worked as a Schreiner (joiner/cabinetmaker) with first wife Johanna Carolina Klotz (daughter Carolina Lisetta Maria born March 7, 1830; final Elberfeld declaration March 1836) before settling in Baltimore (~1836), marrying second wife Louisa Eitel (parents of Henry A. Muhly on his 1933 Baltimore death certificate; 1850 Ward 17 census "Mailey"), and practicing medicine on Light Street until his August 22, 1885 death (Baltimore Death Permit 86071 & Sun notice).',
+      summary: 'Born June 8, 1801, and baptized June 10, 1801, in Allendorf an der Lumda, Hesse-Darmstadt (Evangelical Church Book 01, p. 228, #14, ARCHION), where Catharina Stroh (daughter of late local forester Stroh) named Johann Christoph Muhli of the Kleinmühle as father, he acknowledged paternity, and a marginal note confirms their later marriage (October 17, 1806, #5). Elberfeld Civil Marriage #113 (May 17–18, 1829, Landesarchiv NRW) directly locks that exact June 8, 1801 Allendorf birth and parents as Eberhard worked as a Schreiner (joiner/cabinetmaker) with first wife Johanna Carolina Klotz (daughter Carolina Lisetta Maria born March 7, 1830; final Elberfeld declaration March 1836) before settling in Baltimore (~1836), marrying second wife Louisa Eitel (entered in Baltimore’s Zion Lutheran Church Record SCM 1546, p. 281, 1840 #2, "pub. 29 Mar[z]"; 1850 Ward 17 census "Mailey"; parents of Henry A. Muhly on his 1933 Baltimore death certificate), and practicing medicine on Light Street until his August 22, 1885 death (Baltimore Death Permit 86071, Sun notice, and Aug. 31, 1885 Administration Docket CE305-12, f. 138: executor Henry A. Muhly, $5,500 bond, $3,079.28 settled Oct. 9, 1885).',
       tidbits: [
         {
           title: '1801 Allendorf Baptism (#14) Bridges Directly to 1829 Elberfeld Marriage (#113)',
@@ -4325,6 +4362,11 @@
         {
           title: 'Elberfeld Civil Registers (1829–1836) Lock Johanna Carolina Klotz & 1836 Departure',
           text: 'Landesarchiv NRW civil marriage entry #113 (May 18, 1829; Lutheran ceremony May 17 by Pastor Döring) records joiner Eberhard Muhly marrying Johanna Carolina Klotz of Solingen, noting father Johann Christoph Muhly had died in Pillau, Prussia. Eberhard registered daughter Carolina Lisetta Maria’s March 7, 1830 birth (#279) and remained in Elberfeld through March 23, 1836—matching the "49 years in Baltimore" (1836 arrival) on his 1885 death certificate.',
+          confidence: 'verified'
+        },
+        {
+          title: '1840 Zion Lutheran Marriage Entry (SCM 1546) & 1885 Baltimore Probate Docket (CE305-12)',
+          text: 'Zion Lutheran Church Record (MSA SCM 1546, p. 281, 1840 #2) records "Eberhard Muhlie Louisa Eitel" with "pub. 29 Mar[z]" (final letters of Muhlie and Marz slightly indistinct; adjacent rows contrast pub. [banns publication] against lic. [license], so do not assume ceremony date; no parents, hometown, or autographs appear). At the close of his life, Baltimore City Register of Wills Administration Docket CE305-12 (f. 138, Aug. 31, 1885) records letters testamentary on "Muhly Eberhardt’s" will granted to son Henry A. Muhly ($5,500 bond; securities Christian Muhly and Charles Schwab[?]), with $3,079.28 in debts due to deceased and $3,079.28 in payments/disbursements settled in First Account on Oct. 9, 1885—the exact day The Sun noted his Orphans’ Court inventory filing.',
           confidence: 'verified'
         },
         {
@@ -4387,6 +4429,15 @@
           notes: 'Signed by father Eberhard Muhly (Schreiner); locks Sunday March 7, 1830 birth of Carolina Lisetta Maria Muhly to wife Johanna Carolina Klotz—matching her 1908 Baltimore death certificate.'
         },
         {
+          file: 'sources/muhly-eitel-1840-zion-marriage.jpg',
+          thumb: 'sources/thumbs/muhly-eitel-1840-zion-marriage.jpg',
+          title: 'Eberhard Muhlie & Louisa Eitel — Mar. 29, 1840 (pub.) Zion Lutheran Marriage Register (p. 281)',
+          year: 1840,
+          type: 'marriage',
+          citation: 'Zion Lutheran Church (Baltimore), Church Record 1785–1855, Marriages 1833–1849, p. 281, 1840 #2 (MSA SCM 1546, PDF p. 149)',
+          notes: 'Records "2. Eberhard Muhlie Louisa Eitel | pub. 29 Mar[z]" under 1840 (final letters of Muhlie & Marz slightly indistinct; adjacent rows contrast pub. [banns] vs. lic. [license], so do not assume ceremony date; no parents, birthplace, or autographs).'
+        },
+        {
           file: 'sources/eberhard-muhly-1850-census.jpg',
           thumb: 'sources/thumbs/eberhard-muhly-1850-census.jpg',
           title: 'Everhart, Louisa, Caroline & Christian "Mailey" [Muhly] — 1850 U.S. Census (Baltimore Ward 17)',
@@ -4441,6 +4492,14 @@
           notes: 'Major career notice for "Dr. Eberhard Muhly" (296 Light St.): born June 1801 in Germany, came to Baltimore in 1836, practiced as a South Baltimore homeopathic physician from 1855 until his death Aug. 22, 1885 (in his 84th year); funeral at St. Paul\'s German Lutheran Church, interment German Lutheran Cemetery (Druid Hill Park).'
         },
         {
+          file: 'sources/eberhard-muhly-1885-admin-docket.pdf',
+          title: 'Eberhardt Muhly — Aug. 31, 1885 Baltimore Administration Docket (Henry A. Muhly Executor; Christian Muhly Surety)',
+          year: 1885,
+          type: 'probate',
+          citation: 'Baltimore City Register of Wills, Administration Docket CE305-12, folio 138 (Aug. 31, 1885, MSA CE305-12, PDF p. 91)',
+          notes: 'Clerk docket recording Will letters to executor Henry A. Muhly ($5,500 bond), securities Christian Muhly & Charles Schwab[?], $3,079.28 debts due and disbursements, and First Account settled Oct. 9, 1885 (no original signatures).'
+        },
+        {
           file: 'sources/caroline-lang-1908-death-cert.jpg',
           thumb: 'sources/thumbs/caroline-lang-1908-death-cert.jpg',
           title: 'Caroline L. (Muhly) Lang — Nov. 21, 1908 Baltimore Death Certificate (C17309)',
@@ -4464,6 +4523,8 @@
         { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 02 (Image 37, p. 78, #8: Counterevidence Christina Muhly Nispel, June 2, 1812)', url: 'https://www.archion.de/de/viewer/churchRegister/344223?cHash=8e613710a6b972346fcc29c679719f71' },
         { label: 'Landesarchiv NRW — Elberfeld Civil Marriage #113, Eberhard Muhly & Johanna Carolina Klotz (May 17–18, 1829)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~013/01384/LAV_NRW_R_PA_2104_01384_0233.jpg' },
         { label: 'Landesarchiv NRW — Elberfeld Civil Birth #279, Carolina Lisetta Maria Muhly (Mar. 7, 1830)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~012/01256_Bd1/LAV_NRW_R_PA_2104_01256_Bd1_0301.jpg' },
+        { label: 'Zion Lutheran Church (Baltimore) — Marriage Register 1840 #2, Eberhard Muhlie & Louisa Eitel (MSA SCM 1546, p. 281)', url: 'https://msa.maryland.gov/megafile/msa/speccolm/m1000/m1500/m1546/pdf/m1546.pdf#page=149' },
+        { label: 'Baltimore City Register of Wills — Eberhardt Muhly Administration Docket (CE305-12, f. 138, Aug. 31, 1885, MSA)', url: 'https://msa.maryland.gov/megafile/msa/coagsere/ce300/ce305/000000/000012/pdf/mdsa_ce305_12.pdf#page=91' },
         { label: 'Baltimore City Death Certificate Permit 86071 — Eberhart Muhly (Aug. 22, 1885, MSA CM1132-28)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-1875-1921-msa-cm-1132-00001-30/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_1875-1921_-_msa_cm1132_-_00028/page/n1783.jpg' },
         { label: 'Woods’ Baltimore City Directories (1864 p. 287, 1879 p. 547 & 1880 p. 568, Internet Archive)', url: 'https://archive.org/download/woodsbaltimoreci1879balt/page/n554.jpg' },
         { label: 'Woods’ Baltimore City Directory (1872, p. 186) — Unconfirmed Lead: "Everhart Muhley, cabinetmaker, 294 Light" (Internet Archive)', url: 'https://archive.org/download/woodsbaltimoreci1872balt/page/n203.jpg' },
@@ -4478,9 +4539,9 @@
         { label: 'FamilySearch — Eberhard Muhly (1801–1885)', url: 'https://www.familysearch.org/' },
         { label: 'Wikipedia — Murder of Cathy Cesnik (Edmondson Village Muhly\'s Buns)', url: 'https://en.wikipedia.org/wiki/Murder_of_Cathy_Cesnik' }
       ],
-      chartNotes: 'Allendorf a.d. Lumda baptism #14 (June 8/10, 1801, Kleinmühle; acknowledged paternity + subsequent-marriage note) matches Elberfeld civil marriage #113 (1829) and birth #279 (1830), which link to Caroline Lang’s 1908 Baltimore death cert C17309 and Eberhard’s 1885 death cert 86071 (49 yrs in Baltimore = 1836 arrival). Note that the June 9, 1881 Sun 80th-birthday report estimates 46 years in Baltimore (implying by June 1835), conflicting with the March 23, 1836 Elberfeld declaration—preserve both without fixing an exact landing date. Allendorf 1812 baptism #8 rules out Christina Muhly (b. June 2, 1812 to farmer Anton Muhly & Catharina Nispelin) as Eberhard’s sister. Woods’ 1879–80 directories style him "Dr." without proving a medical degree. Caveated unresolved leads: (1) Woods’ 1872 directory (p. 186, indexed under E) lists "Everhart Muhley, cabinetmaker, 294 Light" (compare p. 437 Eberhard Muhly at 652 Light); (2) Jan. 12, 1882 Baltimore Sun (p. 4, Funeral of Herman Frederick Thiemeyer at St. Paul’s German Lutheran Church) lists "Eberhard Muhly" among active pallbearers, matching exact name and local context but omitting age, title, address, and relationship (age 80 warrants caution pending St. Paul’s records).',
+      chartNotes: 'Allendorf a.d. Lumda baptism #14 (June 8/10, 1801, Kleinmühle; acknowledged paternity + subsequent-marriage note) matches Elberfeld civil marriage #113 (1829) and birth #279 (1830), which link to Caroline Lang’s 1908 Baltimore death cert C17309 and Eberhard’s 1885 death cert 86071 (49 yrs in Baltimore = 1836 arrival). Zion Lutheran Church Record (MSA SCM 1546, p. 281, 1840 #2) verifies his union with Louisa Eitel ("pub. 29 Mar[z]"—preserve banns vs. ceremony-date distinction; targeted Zion SCM 1546 checks found no 1839 burial for Klotz or 1861 burial for Eitel). Note that the June 9, 1881 Sun 80th-birthday report estimates 46 years in Baltimore (implying by June 1835), conflicting with the March 23, 1836 Elberfeld declaration—preserve both without fixing an exact landing date. Allendorf 1812 baptism #8 rules out Christina Muhly (b. June 2, 1812 to farmer Anton Muhly & Catharina Nispelin) as Eberhard’s sister. Woods’ 1879–80 directories style him "Dr." without proving a medical degree. Caveated unresolved leads: (1) Woods’ 1872 directory (p. 186, indexed under E) lists "Everhart Muhley, cabinetmaker, 294 Light" (compare p. 437 Eberhard Muhly at 652 Light); (2) Jan. 12, 1882 Baltimore Sun (p. 4, Funeral of Herman Frederick Thiemeyer at St. Paul’s German Lutheran Church) lists "Eberhard Muhly" among active pallbearers, matching exact name and local context but omitting age, title, address, and relationship (age 80 warrants caution pending St. Paul’s records).',
       nextLookups: [
-        'Inspect Baltimore City marriage register (c. June 8, 1881, under groom variants Mesz/Mess/Metz) for youngest daughter Elizabeth Muhly’s wedding, Eberhard’s recorded estate inventory (RTB 129, folio 42, MSA CM200-63), St. Paul’s German Lutheran records (Jan. 1882), and early Martini Lutheran council minutes'
+        'Inspect Eberhard’s original will (MSA C2551-31, 02/33/14/007/S00), Henry A. Muhly’s Aug. 1885 executor/security bond (MSA C3353-18/19), and recorded inventory (RTB 129, f. 42, MSA CM200-63), plus Baltimore marriage register (c. June 8, 1881, groom variants Mesz/Mess/Metz) for daughter Elizabeth’s wedding, St. Paul’s Lutheran records (Jan. 1882), and early Martini Lutheran council minutes'
       ],
     },
     {
@@ -4559,22 +4620,36 @@
       deathPlace: 'Baltimore, Maryland',
       branch: 'muhly',
       generation: 6,
-      status: 'strong-lead',
-      tagline: 'Second wife of Eberhard Muhly (1850 Baltimore Census & 1933 Henry A. Muhly Death Cert E89319); mother of the Baltimore Muhly children',
-      summary: 'Born around 1815 in Germany and enumerated at age 35 beside cabinetmaker Everhart Muhly (indexed "Mailey") in Baltimore Ward 17 on August 26, 1850, with Caroline (20), Christian (9), and infant Henry (6/12). Son Henry A. Muhly’s April 7, 1933 Baltimore City Death Certificate (E89319, b. Feb. 12, 1850) explicitly names his parents as "Eberhardt Muhly" and "Louisa Eitel" (both Germany), anchoring her maiden surname in primary Baltimore vital records.',
+      status: 'verified',
+      tagline: 'Second wife of Eberhard Muhly (1840 Zion Lutheran Register SCM 1546, 1850 Census & 1933 Henry A. Muhly Death Cert E89319)',
+      summary: 'Born around 1815 in Germany; entered alongside Eberhard Muhly in Baltimore’s Zion Lutheran Church marriage register (MSA SCM 1546, p. 281, 1840 #2: "Eberhard Muhlie Louisa Eitel," "pub. 29 Mar[z]"—preserving the banns-publication vs. ceremony-date distinction), enumerated at age 35 beside cabinetmaker Everhart Muhly (indexed "Mailey") in Baltimore Ward 17 on August 26, 1850, and explicitly named German-born mother "Louisa Eitel" alongside "Eberhardt Muhly" on son Henry A. Muhly’s April 7, 1933 Baltimore City Death Certificate (E89319, b. Feb. 12, 1850). Her parents, German hometown, and exact 1861 burial remain open pending additional church/cemetery records.',
       tidbits: [
+        {
+          title: 'March 1840 Zion Lutheran Marriage Register Entry (MSA SCM 1546, p. 281)',
+          text: 'Baltimore’s Zion Lutheran Church Record (1785–1855, Marriages 1833–1849, p. 281, 1840 #2) records "2. Eberhard Muhlie Louisa Eitel | pub. 29 Mar[z]" (final letters of Muhlie and Marz slightly indistinct). Adjacent entries distinguish pub. (publication of banns) from lic. (license), so the date should not be assumed to be the solemnization date; the register records no parents, birthplace, witnesses, or autographs.',
+          confidence: 'verified'
+        },
         {
           title: '1933 Death Cert (E89319) Anchors Maiden Name "Louisa Eitel"; 1850 Ward 17 Household',
           text: 'Baltimore Death Certificate E89319 for Henry A. Muhly (Feb. 12, 1850 – Apr. 7, 1933, 1514 S. Charles St.) directly identifies his mother as German-born "Louisa Eitel" and father as "Eberhardt Muhly," aligning with the August 26, 1850 Ward 17 census showing 35-year-old German-born Louisa with 6-month-old Henry and 9-year-old Christian.',
           confidence: 'verified'
         },
         {
-          title: 'Matriarch of the Baltimore-Born Muhly Children',
-          text: 'Reported in family registers as marrying Eberhard Muhly on March 29, 1840 in Baltimore and bearing nine American-born children (including Christian, Henry Anton, and John Eberhard) prior to her reported 1861 death—exact marriage and burial dates still await church-register inspection.',
+          title: 'Baltimore-Born Muhly Children & Open 1861 Burial Check',
+          text: 'While the March 1840 Zion Lutheran register anchors her marriage to Eberhard and the 1850 census and 1933 death certificate verify her maternity of Henry A. Muhly, exact baptismal maternity for earlier children (including Christian—do not infer maternity from the 1840 wedding year alone) and her reported 1861 Baltimore death still await primary registers (a targeted Zion Lutheran SCM 1546 p. 312 burial check found no secure Louisa Muhly entry; do not conflate with unrelated Louisa Bitter).',
           confidence: 'strong-lead'
         }
       ],
       documents: [
+        {
+          file: 'sources/muhly-eitel-1840-zion-marriage.jpg',
+          thumb: 'sources/thumbs/muhly-eitel-1840-zion-marriage.jpg',
+          title: 'Eberhard Muhlie & Louisa Eitel — Mar. 29, 1840 (pub.) Zion Lutheran Marriage Register (p. 281)',
+          year: 1840,
+          type: 'marriage',
+          citation: 'Zion Lutheran Church (Baltimore), Church Record 1785–1855, Marriages 1833–1849, p. 281, 1840 #2 (MSA SCM 1546, PDF p. 149)',
+          notes: 'Records "2. Eberhard Muhlie Louisa Eitel | pub. 29 Mar[z]" under 1840 (final letters of Muhlie & Marz slightly indistinct; adjacent rows contrast pub. [banns] vs. lic. [license], so do not assume ceremony date; no parents, birthplace, or autographs).'
+        },
         {
           file: 'sources/eberhard-muhly-1850-census.jpg',
           thumb: 'sources/thumbs/eberhard-muhly-1850-census.jpg',
@@ -4595,15 +4670,16 @@
         }
       ],
       nextLookups: [
-        'Check 1840 Baltimore German Lutheran/Reformed marriage registers and 1861 burial ledgers for Louisa Eitel’s exact German hometown, marriage date, and exact death date'
+        'Check St. Paul’s German Lutheran, Immanuel/Druid Hill Park Cemetery, and Baltimore Reformed burial registers (c. 1861) plus 1830s passenger/church records for Louisa Eitel’s German hometown, parents, and exact death date'
       ],
       sources: [
+        { label: 'Zion Lutheran Church (Baltimore) — Marriage Register 1840 #2, Eberhard Muhlie & Louisa Eitel (MSA SCM 1546, p. 281)', url: 'https://msa.maryland.gov/megafile/msa/speccolm/m1000/m1500/m1546/pdf/m1546.pdf#page=149' },
         { label: 'Baltimore City Death Certificate E89319 — Henry A. Muhly (Apr. 7, 1933, MSA CM1132-186)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-cm-1132-000150-248/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_cm1132_000186/page/n3034.jpg' },
         { label: '1850 U.S. Federal Census — Baltimore Ward 17 ("Everhart Mailey" household, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4199327_00601' },
         { label: 'FamilySearch — Louisa (Luisa) Eitel & Eberhard Muhly', url: 'https://www.familysearch.org/' },
         { label: 'WikiTree — Baltimore Muhly Children', url: 'https://www.wikitree.com/' }
       ],
-      chartNotes: '1850 Baltimore census ("Mailey") and son Henry A. Muhly’s 1933 Baltimore death cert E89319 confirm Louisa Eitel (born c. 1815, Germany) as mother of Henry A. Muhly alongside Eberhardt Muhly; exact 1840 marriage and 1861 death dates still need Baltimore church registers.',
+      chartNotes: 'Zion Lutheran Church Record (MSA SCM 1546, p. 281, 1840 #2) confirms "Eberhard Muhlie Louisa Eitel" ("pub. 29 Mar[z]"—preserve banns vs. solemnization-date distinction; no parents or birthplace given), corroborated by the 1850 Baltimore census ("Mailey") and son Henry A. Muhly’s 1933 death cert E89319. Targeted Zion SCM 1546 p. 312 burial screening found no secure 1861 Louisa Muhly entry (do not attach Louisa Bitter); exact parents, German origin, and 1861 death date remain open.',
     },
 
     // =========================================================================
@@ -6978,6 +7054,51 @@
         'German excerpt: "Die Mitglieder des Direktoriums des Augsburg Waisen- und Altenheims, der Damenverein der genannten Anstalt, dessen Gründerin die Verblichene war, und der Frauen-Verein der Martini-Kirche wohnten dem Leichenbegängniß in Corpore bei."',
         'Service & attendance: Funeral held yesterday afternoon (Tuesday Nov. 24; differs from Sunday’s Monday forecast) from 916 Light St., service at Martini Church (Pastor D. H. Steffens), burial Druid Hill Cemetery; attended in corpore by the Augsburg Home board, its Ladies’ Society (specifically identifying Caroline as its founder), Martini’s Women’s Society, and delegations from all Baltimore Missouri Synod churches'
       ].join('\n')
+    },
+    'muhly-eitel-1840-zion-marriage.jpg': {
+      sourceUrl: 'https://msa.maryland.gov/megafile/msa/speccolm/m1000/m1500/m1546/pdf/m1546.pdf#page=149',
+      transcript: [
+        '### ZION LUTHERAN CHURCH, BALTIMORE • MARRIAGES 1840, PAGE 281 (ENTRY #2)',
+        'Archive reference: Maryland State Archives SCM 1546 (Zion Lutheran Church Record 1785-1855, Marriages 1833-1849, p. 281, PDF p. 149)',
+        'Section heading: 1840 (foot of right-hand register page 281)',
+        'Entry number: 2 (between #1 Jacob Weitzel / Marget Hamon, pub. 16 Feb, and #3 William Schleigh / Lydia Cropper, lic 2 August)',
+        'Verbatim line: "2. Eberhard Muhlie Louisa Eitel — pub. 29 Mar[z]" (final letters of Muhlie and Marz slightly indistinct)',
+        'Groom: Eberhard Muhlie [Eberhard Muhly]',
+        'Bride: Louisa Eitel',
+        'Date entered (pub.): March 29, 1840 (adjacent rows contrast pub. [banns] vs. lic. [license]; do not assume ceremony date)',
+        'Additional data: None recorded — no parents, birthplaces, witnesses, officiating minister line, or signatures'
+      ].join('\n')
+    },
+    'eberhard-muhly-1885-admin-docket.pdf': {
+      sourceUrl: 'https://msa.maryland.gov/megafile/msa/coagsere/ce300/ce305/000000/000012/pdf/mdsa_ce305_12.pdf#page=91',
+      transcript: [
+        '### BALTIMORE CITY REGISTER OF WILLS • ADMINISTRATION DOCKET CE305-12, FOLIO 138 (1885)',
+        'Archive reference: Maryland State Archives CE305-12, Registry of Administrations Granted in Baltimore City, folio 138 (PDF p. 91)',
+        'Date of letters: August 31, 1885 (3rd entry on folio 138)',
+        'Deceased: Muhly Eberhardt [Eberhard Muhly] — estate class: Will',
+        'Executor and bond: Henry A. Muhly, Executor — $5,500.00',
+        'Securities (sureties): Christian Muhly and Charles Schwab[?] (surname partially cramped)',
+        'Inventory and sales: Inventory column blank; Sales column blank (cf. Oct. 9, 1885 Sun Orphans’ Court notice & RTB 129, f. 42)',
+        'Debts due to deceased: $3,079.28',
+        'Payments and disbursements: $3,079.28',
+        'Account settled: 1. Account, 9. October 1885',
+        'Evidentiary note: Clerk docket abstract only — no original signatures; seek will (MSA C2551-31) and bond (MSA C3353-18/19) for autographs'
+      ].join('\n')
+    },
+    'christian-muhly-1887-admin-docket.pdf': {
+      sourceUrl: 'https://msa.maryland.gov/megafile/msa/coagsere/ce300/ce305/000000/000013/pdf/mdsa_ce305_13.pdf#page=145',
+      transcript: [
+        '### BALTIMORE CITY REGISTER OF WILLS • ADMINISTRATION DOCKET CE305-13, FOLIO 151 (1887)',
+        'Archive reference: Maryland State Archives CE305-13, Registry of Administrations Granted in Baltimore City, folio 151 (PDF p. 145)',
+        'Date of letters: December 21, 1887 (by ditto from row 3; 4th entry on folio 151)',
+        'Deceased: Muhly Christian — estate class: Will',
+        'Executrix and bond: Sarah Muhly, Executrix — $500.00, Bond under Act 1882 ch 365',
+        'Securities (sureties): Henry A. Muhly and George L. Bauer (middle initial slightly indistinct)',
+        'Inventory filed: $7,505.75 filed 1. Feby 1888 (aligns with Feb. 2, 1888 Baltimore Sun notice)',
+        'Payments and disbursements: $7,505.75',
+        'Account settled: 1. Account, 26 November 1888',
+        'Evidentiary note: Clerk docket abstract only — no original signatures; seek will (MSA C2551-36) and bond (MSA C3353-20/21) for autographs'
+      ].join('\n')
     }
   };
 
@@ -7139,10 +7260,10 @@
       id: 'tl-pat-1840-louisa-eitel',
       year: '1840',
       sortYear: 1840,
-      title: 'Proposed Baltimore marriage to Louisa Eitel',
-      text: 'The funeral notice places Muhly in Baltimore in 1836. Compare the reported 1840 marriage with original church registers before identifying the couple.',
+      title: 'Zion Lutheran marriage register entry for Eberhard Muhly & Louisa Eitel (Mar. 1840)',
+      text: 'Baltimore’s Zion Lutheran Church Record (MSA SCM 1546, p. 281, 1840 #2) records "Eberhard Muhlie Louisa Eitel" with "pub. 29 Mar[z]"—confirming the union while preserving the banns-publication (pub.) vs. solemnization-date distinction; no parents or birthplace are listed.',
       branch: 'muhly',
-      personIds: ['eberhard-muhly', 'louisa-eitel', 'christian-muhly']
+      personIds: ['eberhard-muhly', 'louisa-eitel']
     },
     {
       id: 'tl-pat-1855-muhly-bakery',
