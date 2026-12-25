@@ -1395,8 +1395,8 @@
       summary: 'Born in 1899 in New Canaan, Connecticut to Dr. Frederick Rustin and Grace Frances How; enumerated in Omaha in 1900 and 1910. Educated in Paris, Miss Wheeler’s School (Providence, RI), Vassar College, the University of Pennsylvania, and the University of Virginia (M.S.). Moved to Charlottesville in 1920 with her mother and sister Mary, serving as parish secretary of St. Paul’s Memorial Church, president of the Albemarle Garden Club, and Daffodil Test Committee chair for the Garden Club of Virginia. Died February 7, 1985 in Lutherville, Maryland (correcting earlier secondary "Nov. 1985" notes).',
       tidbits: [
         {
-          title: 'Born in New Canaan, CT & Educated in Paris, Vassar, UPenn & UVA',
-          text: 'Her Feb. 10, 1985 Daily Progress obituary specifies New Canaan, Connecticut (corroborating 1900 & 1910 Omaha censuses listing Connecticut) and traces her education in Paris, Miss Wheeler’s School (Providence, RI), Vassar College, University of Pennsylvania, and an M.S. from the University of Virginia.',
+          title: 'Born in New Canaan, CT & Educated in Paris, Vassar, UPenn (1924 School of Education Freshmen) & UVA',
+          text: 'Her Feb. 10, 1985 Daily Progress obituary specifies New Canaan, Connecticut (corroborating 1900 & 1910 Omaha censuses listing Connecticut) and traces her education in Paris, Miss Wheeler’s School (Providence, RI), Vassar College, University of Pennsylvania, and an M.S. from the University of Virginia. The 1924 UPenn Women’s Yearbook (pp. 133, 143, 145) explicitly lists "Rustin, Jennette How" under The School of Education — Freshmen, home residence "University, Va.", Philadelphia address "2105 Chestnut St." (note: yearbook entry confirms freshman enrollment only — it does not prove graduation, degree, or the later reported Virginia thesis).',
           confidence: 'verified'
         },
         {
@@ -1434,6 +1434,15 @@
           notes: 'Lodging with cousin Russell Bradford; records Jeanette (22, single; birthplace erroneously given as Nebraska here vs. Connecticut in 1900, 1910, 1930 & 1940).'
         },
         {
+          file: 'sources/jennette-how-rustin-1924-penn-freshmen.jpg',
+          thumb: 'sources/thumbs/jennette-how-rustin-1924-penn-freshmen.jpg',
+          title: 'Jennette How Rustin (School of Education Freshmen, 2105 Chestnut St.) — 1924 UPenn Women’s Yearbook',
+          year: 1924,
+          type: 'vital',
+          citation: 'University of Pennsylvania Women’s Yearbook (1924), pp. 133, 143, 145 / PDF pp. 126, 136, 138 (UPenn Archives)',
+          notes: 'Lists "Rustin, Jennette How" under The School of Education Freshmen, Residence "University, Va.", City Address "2105 Chestnut St." (confirms 1924 enrollment only — does NOT establish graduation, degree, or UVA thesis).'
+        },
+        {
           file: 'sources/grace-rustin-1930-albemarle-census.jpg',
           thumb: 'sources/thumbs/grace-rustin-1930-albemarle-census.jpg',
           title: 'Grace H. & Jennette Rustin (Meadowbrook Hills) — 1930 Census (Albemarle Co., VA)',
@@ -1463,6 +1472,7 @@
       ],
       sources: [
         { label: '1920 U.S. Federal Census — Albemarle Co., VA ED 2, Sheet 3A (Internet Archive)', url: 'https://archive.org/download/14thcensusofpopu1878unit/page/n35.jpg' },
+        { label: 'University of Pennsylvania — 1924 Women’s Yearbook (School of Education Freshmen, pp. 133, 143, 145, UPenn Archives)', url: 'https://archives.upenn.edu/wp-content/uploads/2018/02/womens-yearbook-1924.pdf#page=138' },
         { label: '1930 U.S. Federal Census — Albemarle Co., VA ED 2-1, Sheet 11B (Internet Archive)', url: 'https://archive.org/download/15thcensus2434unit/page/n24.jpg' },
         { label: '1940 U.S. Federal Census — Charlottesville, VA ED 104-8, Sheet 61A (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/va/charlottesville-city-county/ed/104-8/m-t0627-04305-00667.jpg' },
         { label: 'Garden Club of Virginia — Daffodil Day 2026 Horticulture Schedule (Jennette H. Rustin Trophy, p. 23)', url: 'https://gcvirginia.org/wp-content/uploads/2026/01/Daffodil-Day-2026-Horticulture-Schedule.pdf' },
@@ -1470,9 +1480,10 @@
         { label: 'The Daily Progress Obituary (Feb. 10, 1985, p. 26 via Newspapers.com)', url: 'https://www.newspapers.com/image/965535776/' },
         { label: '1900 & 1910 U.S. Federal Censuses (Omaha, NE)', url: 'https://www.ancestry.com/' }
       ],
-      chartNotes: 'Feb. 7, 1985 death in Lutherville, MD and 1899 New Canaan, CT birth are verified by The Daily Progress; check New Canaan birth registers for exact August 9 day. Unconfirmed correspondence lead: Smithsonian Institution Archives RU 7335 (S. Stillman Berry Papers, Series 3 Horticultural Correspondence, Box 8 of 15, folder "Rud-Rus, general", p. 39) lists "Jeannette H. Rustin, 1942" (matching her 1937/1938 daffodil spelling, but town, direction, and identity remain unconfirmed until the physical letter is inspected).',
+      chartNotes: 'Feb. 7, 1985 death in Lutherville, MD and 1899 New Canaan, CT birth are verified by The Daily Progress; check New Canaan birth registers for exact August 9 day. The 1924 UPenn Women’s Yearbook (pp. 133, 143, 145) confirms School of Education Freshman enrollment (University, Va. / 2105 Chestnut St.) without proving graduation, degree, or the later reported UVA thesis (searchable 1925–27 Penn yearbooks & 1924–29 commencement snippets showed no continuation). Unconfirmed correspondence lead: Smithsonian Institution Archives RU 7335 (S. Stillman Berry Papers, Series 3 Horticultural Correspondence, Box 8 of 15, folder "Rud-Rus, general", p. 39) lists "Jeannette H. Rustin, 1942" (matching her 1937/1938 daffodil spelling, but town, direction, and identity remain unconfirmed until the physical letter is inspected).',
       nextLookups: [
-        'Smithsonian Institution Archives, RU 7335 (S. Stillman Berry Papers), Series 3, Box 8 of 15, folder "Rud-Rus, general": inspect the 1942 "Jeannette H. Rustin" item for Charlottesville address, salutation, direction of correspondence, and signature'
+        'UPenn Archives / Registrar: seek School of Education registration or withdrawal records after 1924, and UVA graduate registers for M.S. degree/thesis verification.',
+        'Smithsonian Institution Archives, RU 7335 (S. Stillman Berry Papers), Series 3, Box 8 of 15, folder "Rud-Rus, general": inspect the 1942 "Jeannette H. Rustin" item for Charlottesville address, salutation, direction of correspondence, and signature.'
       ]
     },
 
@@ -2425,6 +2436,15 @@
           notes: 'The child’s identification as Mamie needs another record.'
         },
         {
+          file: 'sources/james-kast-whitman-sr-1870-lowndes-census.jpg',
+          thumb: 'sources/thumbs/james-kast-whitman-sr-1870-lowndes-census.jpg',
+          title: 'James K. & Mary B. Whitman with Mary (11) — June 10, 1870 Census (Beat 2, Lowndesboro, AL)',
+          year: 1870,
+          type: 'census',
+          citation: '1870 U.S. Federal Census, Beat No. 2, Lowndesboro, Lowndes County, AL, M593 r.25, p. 34, dwelling 267, family 288, lines 33–40 (cont. p. 35; Internet Archive)',
+          notes: 'Lists Mary (11, AL, attending school — 1 yr under Dec. 1857 birth) in James K. (56, VA) & Mary B. (51, SC) Whitman’s household in exact Farnam #14122–14125 order (William 18, Harrison 16, Mary 11, Halifax 9); no relationship column — parentage remains provisional.'
+        },
+        {
           file: 'sources/mary-whitman-1880-lowndesboro-census.jpg',
           thumb: 'sources/thumbs/mary-whitman-1880-lowndesboro-census.jpg',
           title: 'Mary Whitman (22, Sister-in-Law of Dr. Philip Cilley) — 1880 Census (Lowndesboro, AL)',
@@ -2516,6 +2536,7 @@
         }
       ],
       sources: [
+        { label: '1870 U.S. Federal Census — Lowndesboro, AL Beat 2, Sheet 34 (James K. & Mary B. Whitman with Mary, 11, Internet Archive)', url: 'https://archive.org/download/populationschedu0025unit/populationschedu0025unit.pdf#page=125' },
         { label: '1880 U.S. Federal Census — Lowndesboro, AL ED 111, p. 8 (Mary Whitman in Cilley Home, Internet Archive)', url: 'https://archive.org/download/10thcensus0021unit/page/n4.jpg' },
         { label: 'Charles H. Farnam, History of the Descendants of John Whitman (1889, p. 941 entry 14124: Mary Irvin, Internet Archive)', url: 'https://archive.org/download/historyofdescenda00farn/historyofdescenda00farn.pdf#page=958' },
         { label: 'The Alabama Baptist — Powell–Whitman Wedding (Jan. 8, 1891, p. 2 via Samford University)', url: 'https://library.samford.edu/digitallibrary/tab/1891/1891010801rc.pdf#page=2' },
@@ -2531,7 +2552,7 @@
         'Obtain original Apr. 19, 1942 Alabama death certificate or James K. Whitman estate distribution to confirm parentage and settle middle-name variant Irvin (Farnam) vs. Irving.',
         'Search 1900 Alabama census schedules under Cilley or P4xx Soundex misreadings for Benjamin and Mary Powell (no household located in P400 Soundex roll 125; do not infer absence).'
       ],
-      chartNotes: 'The 1880 Lowndesboro household of physician Philip Cilley & wife Sarah (matching Virginia/South Carolina parental birthplaces) strongly bridges 1860 child M. B. Whitman (3) to Mamie I. Whitman (m. 1890) and 1910–40 Mamie W. Powell. Middle-name variant: Charles H. Farnam (1889, p. 941 entry 14124, secondary) clearly prints "Mary Irvin, b. Dec. 23, 1857" — preserve Irvin alongside profile’s Irving and the 1891 wedding notice’s "Mamie I." The July 1976 Oakview Cemetery survey (p. 10, transcription only) prints "Mary Whitman Powell, Dec. 23, 1857 – Apr. 19, 1942" near James K. & Mary B. Whitman and Mrs. S. K. Cilley (noting p. 10 prints "Dr. P. M. Cilley" vs. "Dr. Philip Noble Cilley" on p. 12, where Caroline Sarah’s stated age 26 conflicts with 1830–57 arithmetic); cemetery proximity alone does not prove parentage. ADAH 45843 (Feb. 11, 1864 letter of probable brother Cecil D. Whitman to Gov. Watts) does not name Mamie.',
+      chartNotes: 'The June 10, 1870 Lowndesboro Beat 2 census (sheet 34, dwelling 267: James K. 56 VA, Mary B. 51 SC, William 18, Harrison 16, Mary 11, Halifax 9 — matching Farnam #14122–14125 order with a 1-year age variance) and the 1880 Lowndesboro household of physician Philip Cilley & wife Sarah (matching Virginia/South Carolina parental birthplaces) strongly bridge 1860 child M. B. Whitman (3) to Mamie I. Whitman (m. 1890) and 1910–40 Mamie W. Powell, though 1870 lacks a relationship column so parentage remains provisional pending original 1942 Alabama death certificate or estate distribution. Middle-name variant: Charles H. Farnam (1889, p. 941 entry 14124, secondary) clearly prints "Mary Irvin, b. Dec. 23, 1857" — preserve Irvin alongside profile’s Irving and the 1891 wedding notice’s "Mamie I." The July 1976 Oakview Cemetery survey (p. 10, transcription only) prints "Mary Whitman Powell, Dec. 23, 1857 – Apr. 19, 1942" near James K. & Mary B. Whitman and Mrs. S. K. Cilley (noting p. 10 prints "Dr. P. M. Cilley" vs. "Dr. Philip Noble Cilley" on p. 12, where Caroline Sarah’s stated age 26 conflicts with 1830–57 arithmetic); cemetery proximity alone does not prove parentage. ADAH 45843 (Feb. 11, 1864 letter of probable brother Cecil D. Whitman to Gov. Watts) does not name Mamie.',
     },
 
     {
@@ -3463,8 +3484,8 @@
           confidence: 'verified'
         },
         {
-          title: '1867 Alabama Voter Registration & Complete 1850–1900 Lowndesboro Census Run',
-          text: 'Registered as "S. H. Powell" in Lowndes County Precinct 2 on June 27, 1867 (Vol. 1 p. 44, Oath Book B p. 88, on the same page as brother Wm. F. Powell). The newly recovered 1880 Lowndesboro p. 6 (lines 46–50: Seymour 63 GA, Josephine 48 AL, William 26, Kate 24, Sallie 22) joins directly across the reel boundary to p. 7 line 1 ("Shelley", 20, son), locking the 1850–1900 household sequence (noting 1860 Schedule 2 also records 39 unnamed enslaved people under S. H. Powell).',
+          title: '1850–83 Lowndes County Press, 1855 State Census & Complete 1850–1900 Household Run',
+          text: 'Contemporary Hayneville/Lowndesboro notices trace his public and plantation life: Apr. 20, 1850 Lowndes County Chronicle (p. 3, Mar. 29 Orphans’ Court order by clerk W. A. Rice) recording Seymour H. Powell filing his guardianship annual account and vouchers (compare J. H. Howard in 1847; approval not established); June 5, 1851 Chronicle (p. 2) naming S. H. Powell third on the Lowndesboro Southern Rights Club delegate list for Montgomery (no speech or proof of attendance); July 31, 1851 Chronicle (p. 3) naming Seymour H. Powell with John G. Rogers and J. H. Howard as requested Lowndesboro election managers; the 1855 Alabama State Census (Lowndes Co. p. 48) enumerating S. H. Powell (4 white, 26 enslaved, total 30 — immediately ahead of M. U., J. W., and W. F. Powell; unnamed counts only); June 27, 1867 Reconstruction voter registration (Vol. 1 p. 44, Oath Book B p. 88); the 1880 Lowndesboro p. 6–7 household bridging across the reel boundary to "Shelley" (20); and Nov. 21, 1883 Hayneville Citizen-Examiner (p. 4) reporting the Nov. 14 burning of S. H. Powell’s Lowndesboro gin house and 4–5 bales of cotton (noting the Nov. 23 Montgomery Advertiser added "accidental / no insurance" without independent backing in the local report).',
           confidence: 'verified'
         },
         {
@@ -3500,6 +3521,15 @@
           type: 'marriage',
           citation: 'Alabama County Marriage Records, Lowndes County (Aug. 24, 1852)',
           notes: 'Proves exact marriage date Aug. 24, 1852 in Lowndes County, AL (settling earlier 1852 vs. 1853 uncertainty).'
+        },
+        {
+          file: 'sources/seymour-h-powell-1855-lowndes-census.jpg',
+          thumb: 'sources/thumbs/seymour-h-powell-1855-lowndes-census.jpg',
+          title: 'S. H. Powell Household (4 White, 26 Enslaved, Total 30) — 1855 Alabama State Census (Lowndes Co., p. 48)',
+          year: 1855,
+          type: 'census',
+          citation: '1855 Alabama State Census, Lowndes County, p. 48 left leaf (Tracking Your Roots DSC01152)',
+          notes: 'Lists S. H. Powell (1 white male <21, 1 >21; 1 white female <21, 1 >21 = 4 white; 26 enslaved; total 30) first in a block of four Powell entries ahead of M. U., J. W., and W. F. Powell; only heads are named — counts neither prove kinship nor identify the 26 unnamed enslaved individuals.'
         },
         {
           file: 'sources/seymour-h-powell-1867-al-voter-reg.jpg',
@@ -3547,14 +3577,24 @@
           notes: 'Confirms Mar. 16, 1902 death at Lowndesboro, 1817 Oglethorpe Co. GA birth, 1819 arrival in Alabama, widow, five sons & two daughters (incl. Gaston Powell & Mrs. Arthur Tyson of Montgomery), and Methodist funeral.'
         }
       ],
-      chartNotes: 'Slaughter Cowling’s July 23, 1837 will (Lowndes Will Book pp. 63–65) proves maternal parentage to Martha U. Powell (upgraded to verified parent), while paternal parentage to Seymour Powell Jr. remains candidate-parent pending Lowndes estate distribution naming Seymour H. as son of Seymour Powell dec’d. Note 1850 Lowndes census sheet 167A lists Seymour H. at age 31 (vs. 33 for Jan. 1817) in brother Wm. F. Powell’s household with "Martha A." (50), whereas 1860 p. 503 lists S. H. Powell (43, GA) near a separate 65-yr-old Georgia-born "M. U. Powell." NARA 1900 Alabama Soundex (T1030 r.125 P400, image 3869, ED 90 sheet 15 line 26) indexes S. H. (Jan. 1817, GA) with Josephine, William, and Kate (reference index only, not an independent birth record). Published July 1976 Oakview Cemetery survey (p. 4, transcription only) records Oglethorpe Co., GA Jan. 20, 1817 – Mar. 16, 1902 and Aug. 24, 1852 Hayneville marriage to Josephine J. Rice (noting nearby "Mrs. Martha U. Powell, d. Dec. 10, 1865, age 21" is a younger woman — do NOT conflate with elder Martha Ursula Cowling).',
+      chartNotes: 'Slaughter Cowling’s July 23, 1837 will (Lowndes Will Book pp. 63–65) proves maternal parentage to Martha U. Powell (upgraded to verified parent), while paternal parentage to Seymour Powell Jr. remains candidate-parent pending Lowndes estate distribution naming Seymour H. as son of Seymour Powell dec’d. Note 1850 Lowndes census sheet 167A lists Seymour H. at age 31 (vs. 33 for Jan. 1817) in brother Wm. F. Powell’s household with "Martha A." (50), whereas 1860 p. 503 lists S. H. Powell (43, GA) near a separate 65-yr-old Georgia-born "M. U. Powell." Candidate 1866 Alabama State Census lead (NOT attached as scan): Lowndes Co. Schedule 3 p. 63 (T15 R14, Tracking Your Roots DSC01203) and Schedule 1 p. 27 (DSC01237, between E. Alexander and Rug[e]ly) list a 7-person white household (4 males, 3 females; male 40–50, female 30–40 matching Seymour & Josephine) whose first initial resembles S but is web-indexed "L. H. Powell" — check T15 R14 tax/land registers before confirming identity. NARA 1900 Alabama Soundex (T1030 r.125 P400, image 3869, ED 90 sheet 15 line 26) indexes S. H. (Jan. 1817, GA) with Josephine, William, and Kate (reference index only, not an independent birth record). Published July 1976 Oakview Cemetery survey (p. 4, transcription only) records Oglethorpe Co., GA Jan. 20, 1817 – Mar. 16, 1902 and Aug. 24, 1852 Hayneville marriage to Josephine J. Rice (noting nearby "Mrs. Martha U. Powell, d. Dec. 10, 1865, age 21" is a younger woman — do NOT conflate with elder Martha Ursula Cowling).',
+      nextLookups: [
+        'Inspect Lowndes County Orphans’ Court minutes (Mar. 29 & May 1850 settlement docket) for Seymour H. Powell’s signed guardianship account/vouchers, T15 R14 1866 tax rolls to test "L. H. vs. S. H. Powell", and NARA M1900 roll 25 vols. 196–199 (Montgomery Freedmen’s Bureau contracts) if Lowndesboro township appears.'
+      ],
       sources: [
         { label: 'Lowndes County, AL Will Book pp. 63–65 — Will of Slaughter Cowling (July 23, 1837 / Mar. 14, 1838 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/005175961_00059' },
+        { label: 'Lowndes County Chronicle — Guardianship Account Notice (Apr. 20, 1850, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/607518098/' },
+        { label: 'Lowndes County Chronicle — Southern Rights Club Delegate (June 5, 1851, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/607523593/' },
+        { label: 'Lowndes County Chronicle — Lowndesboro Election Managers (July 31, 1851, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/607524167/' },
+        { label: '1855 Alabama State Census — Lowndes Co., p. 48: S. H. Powell (Tracking Your Roots DSC01152)', url: 'https://www.trackingyourroots.com/images/1855Lowndes/DSC01152.JPG' },
+        { label: '1866 Alabama State Census Leads — Lowndes Co. Sched. 3 p. 63 & Sched. 1 p. 27 (L. H. / S. H. Powell, Tracking Your Roots)', url: 'https://www.trackingyourroots.com/images/1866Lowndes/DSC01203.JPG' },
         { label: 'Alabama 1867 Voter Registration — Lowndes Co. Vol. 1, p. 44 (S. H. Powell, ADAH)', url: 'https://digital.archives.alabama.gov/iiif/2/voter1867:3717/full/full/0/default.jpg' },
         { label: '1880 U.S. Federal Census — Lowndesboro, AL ED 111, p. 6 (Internet Archive)', url: 'https://archive.org/download/10thcensus0020unit/page/n820.jpg' },
+        { label: 'The Citizen-Examiner (Hayneville) — S. H. Powell Gin Fire (Nov. 21, 1883, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/272948360/' },
         { label: '1900 Alabama Soundex Card — S. H. Powell (NARA T1030 r.125 P400, image 3869, Internet Archive)', url: 'https://archive.org/download/soundex1900al125/soundex1900al125.pdf#page=3869' },
         { label: '1850 & 1860 Lowndes County, AL Censuses (Sheet 167A, Sheet 503 & 1860 Schedule 2, Internet Archive)', url: 'https://archive.org/download/7thcensus0007unit/7thcensus0007unit.pdf#page=579' },
         { label: 'The Montgomery Advertiser — Seymour Powell Obituary (Mar. 18, 1902, p. 5 via Newspapers.com)', url: 'https://www.newspapers.com/image/412297890/' },
+        { label: 'The Montgomery Advertiser — Death of Mrs. Josephine Powell (Jan. 7, 1909, p. 5 via Newspapers.com)', url: 'https://www.newspapers.com/image/412794076/' },
         { label: 'Lowndes County Historical Society IX:3 — Oakview Cemetery Survey (July 1976, p. 4, ADAH)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38898' },
         { label: '1852 Lowndes Co. Marriage & 1870, 1900 Lowndes Co. Censuses', url: 'https://www.ancestry.com/' }
       ]
@@ -3586,8 +3626,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Feb. 18, 1909 Alabama Christian Advocate Obituary Abstract',
-          text: 'A handwritten archival abstract of the Feb. 18, 1909 Alabama Christian Advocate names her parents as Rev. William Rice & first wife Charlotte Huddleston, records birth near Prattville in June 1833 (day left blank), marriage Aug. 24, 1852, death Jan. 3, 1909 in Lowndesboro, and 7 surviving children.',
+          title: 'Jan. 7, 1909 Montgomery Advertiser & Feb. 18, 1909 Alabama Christian Advocate Obituaries',
+          text: 'Two independent 1909 notices document her Jan. 3, 1909 death in Lowndesboro: (1) The Montgomery Advertiser (Jan. 7, 1909, p. 5, Lowndesboro correspondent Jan. 6) identifies "Mrs. Josephine Powell, relict of S. H. Powell", age ~75, buried Monday afternoon (Jan. 4), lifelong Methodist who took an active part in church affairs, naming six survivors — Mrs. S. A. Tyson and Gaston Powell (Montgomery), Frank Powell (Birmingham), Mr. Marian [sic] Powell (Chicago), Miss Kate Powell and Will Powell (local) — while omitting seventh living child Benjamin Shelley (compare 1880 pp. 6–7 & 1900 "7 living"); and (2) the Feb. 18, 1909 Alabama Christian Advocate abstract naming parents Rev. William Rice & first wife Charlotte Huddleston, birth near Prattville in June 1833 (day blank), marriage Aug. 24, 1852, death Jan. 3, 1909, and 7 surviving children.',
           confidence: 'verified'
         }
       ],
@@ -3655,14 +3695,15 @@
           notes: 'The handwritten abstract reports a birth near Prattville in June 1833 with the day left blank.'
         }
       ],
-      chartNotes: 'The 1850 Lowndes census (sheet 104, family 16) independently places 17-year-old Josephine J. in Rev. William & Charlotte Rice’s home (showing M.P. Clergyman, not Baptist); the day of birth remains blank in the 1909 Advocate abstract. Published July 1976 Oakview Cemetery survey (p. 4, transcription only) prints "B. 12th June, 1833 / D. 3rd January, 1909" — seek stone photographs, original cemetery register, or family Bible before elevating June 12 as verified. NARA 1900 Alabama Soundex (T1030 r.125 P400, image 3869) indexes Josephine (June 1833, AL) in S. H. Powell’s household.',
+      chartNotes: 'The 1850 Lowndes census (sheet 104, family 16) independently places 17-year-old Josephine J. in Rev. William & Charlotte Rice’s home (showing M.P. Clergyman, not Baptist); the day of birth remains blank in the 1909 Advocate abstract. Published July 1976 Oakview Cemetery survey (p. 4, transcription only) prints "B. 12th June, 1833 / D. 3rd January, 1909" — seek stone photographs, original cemetery register, or family Bible before elevating June 12 as verified. Note the Jan. 7, 1909 Montgomery Advertiser obituary omits son Benjamin Shelley among six listed survivors (whereas 1860–80 censuses, 1900 "7 living", and 1909 Advocate "7 surviving children" include him — check Hayneville church/estate notices). NARA 1900 Alabama Soundex (T1030 r.125 P400, image 3869) indexes Josephine (June 1833, AL) in S. H. Powell’s household.',
       nextLookups: [
-        'Inspect Oakview Cemetery headstone photographs or original register to verify the June 12, 1833 birth day reported in the July 1976 Lowndes County Historical Society survey (p. 4).'
+        'Inspect Oakview Cemetery headstone photographs or original register to verify the June 12, 1833 birth day reported in the July 1976 Lowndes County Historical Society survey (p. 4), and check Jan. 1909 Hayneville church/estate notices for Benjamin Shelley.'
       ],
       sources: [
         { label: '1850 U.S. Federal Census — Lowndes District, AL Sheet 104 (William Rice Household, Internet Archive)', url: 'https://archive.org/download/7thcensus0007unit/7thcensus0007unit.pdf#page=453' },
         { label: '1880 U.S. Federal Census — Lowndesboro, AL ED 111, p. 6 (Internet Archive)', url: 'https://archive.org/download/10thcensus0020unit/page/n820.jpg' },
         { label: '1900 Alabama Soundex Card — S. H. & Josephine Powell (NARA T1030 r.125, image 3869, Internet Archive)', url: 'https://archive.org/download/soundex1900al125/soundex1900al125.pdf#page=3869' },
+        { label: 'The Montgomery Advertiser — Death of Mrs. Josephine Powell (Jan. 7, 1909, p. 5 via Newspapers.com)', url: 'https://www.newspapers.com/image/412794076/' },
         { label: 'Alabama Christian Advocate Abstract (Feb. 18, 1909, FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SH-W367-6' },
         { label: 'Lowndes County Historical Society IX:3 — Oakview Cemetery Survey (July 1976, p. 4, ADAH)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38898' },
         { label: '1852 Lowndes Co. Marriage & 1860, 1870, 1900 Lowndes Co. Censuses', url: 'https://www.ancestry.com/' }
@@ -3685,8 +3726,8 @@
         'Virginia-born Lowndesboro merchant documented in the 1840 Lowndes census (J. K. Whitman), 1843 Lowndes County Chronicle ("J. K. Whitman, Esq."), 1850 Lowndes District census (sheet 123B: "James K Whitmon", 37, merchant, Virginia, with South Carolina-born Mary B., 31, and five children including Sarah K.), 1860 census (with 3-year-old M. B.), and April 1, 1880 Greenville Advocate death brief ("died at Lowndesboro last week, aged 68"). Proposed son of Daniel Whitman and Sarah Kast and proposed father of Mary "Mamie" Irving (Whitman) Powell.',
       tidbits: [
         {
-          title: '1850 Lowndes District Census & 1843–47 Local Merchant Records (With Namesake Warning)',
-          text: 'The Oct. 21, 1850 Lowndes census (sheet 123B, lines 34–40) lists "James K Whitmon" (37, merchant, VA), "Mary B" (31, SC), and children Sarah K. (9), Hugh B. (7), Cecil (5), Margaret (3), and James (1) — matching the Virginia/South Carolina parental birthplaces of Mary Whitman (1880, sister-in-law of Dr. Philip Cilley & Sarah) and Mamie W. Powell (1910). Note also 1850/1860 Schedule 2 entries (36 unnamed enslaved people in 1850) and two Lowndes probate vouchers signed "J. K. Whitman" (1846–47 Caroline M. Powell account via Whitman & Tatum; plus two 1843 accounts misfiled under Seymour Powell’s tab that actually belong to an unrelated decedent James Powell!).',
+          title: '1850–70 Lowndesboro Censuses, 1851 Civic/Legal Notices, 1852 Promissory Note & 1870 Mortgage',
+          text: 'Expanded primary records trace his Lowndesboro merchant and farming career across three decades: Oct. 21, 1850 Lowndes census (sheet 123B: "James K Whitmon", 37, merchant, VA; Mary B., 31, SC; 5 children); Apr. 17, 1851 Lowndes County Chronicle (p. 4, notice dated Sept. 24, 1850) naming "J. K. WHITMAN, Secretary" alongside President H. B. McCall for the Lowndesboro Male and Female Academies (plus a J. K. Whitman & Co. retail plaster notice); Dec. 18, 1851 Chronicle (p. 3) printing "JA’S K. WHITMAN, Adm’r." on William Gordon’s estate and separate chancery notice Whitman v. Jacob & Shadrach Bonnett; ADAH Alabama Supreme Court Case 4111 (Duramus v. Harrison & Whitman, 26 Ala. 326, Jan. 1855; transcript p. 3 copying a Feb. 1, 1852 $1,500 joint promissory note by James Harrison & James K. Whitman to Henry G. Doramus/Duramus — copyist’s hand, reversed & remanded, payment unknown); 1855 Alabama State Census (Lowndes Co. p. 45: J. K. Whitman, 9 white, 21 enslaved, 1 free person of color, total 31); June 10, 1870 Beat 2 census (sheet 34, dwelling 267: James K. 56 VA farmer $500 personal, Mary B. 51 SC $1,200 real estate, William 18, Harrison 16, Mary 11, Halifax 9, plus Black domestic servants continuing to sheet 35 — no relationship column, parentage of Mary stays provisional); and Dec. 31, 1870 Montgomery Advertiser (p. 2; repeated Jan. 17, 1871) advertising J. Beasley’s mortgage sale under a Sept. 28 [1866?] deed by James K. & Mary B. Whitman (Lowndes Mortgage Book C pp. 257–258; completion unestablished). Note also 1846–47 Whitman & Tatum probate voucher and 1843 James Powell namesake warning.',
           confidence: 'verified'
         },
         {
@@ -3708,6 +3749,24 @@
           type: 'census',
           citation: '1850 U.S. Federal Census, Lowndes District, Lowndes County, AL, sheet 123B, lines 34–40 (Internet Archive)',
           notes: 'Enumerates James K. Whitmon (37, merchant, Virginia) and Mary B. (31, South Carolina) with Sarah K. (9), Hugh B. (7), Cecil (5), Margaret (3), and James (1) — predating 1857 birth of Mamie.'
+        },
+        {
+          file: 'sources/james-kast-whitman-sr-1854-appeal-note.jpg',
+          thumb: 'sources/thumbs/james-kast-whitman-sr-1854-appeal-note.jpg',
+          title: 'Duramus v. Harrison & Whitman (Copied Feb. 1, 1852 $1,500 Note, p. 3) — Fall 1854 Lowndes Appeal',
+          year: 1854,
+          type: 'probate',
+          citation: 'ADAH Alabama Supreme Court Case Files, SC00119, 2nd Div. Jan. 1855, Case 4111, certified transcript p. 3 (also printed 26 Ala. 326–331)',
+          notes: 'Clerk’s certified transcript (copyist’s hand, NOT autograph) copying joint $1,500 note dated Feb. 1, 1852 (due Feb. 1, 1854) by James Harrison & James K. Whitman to Henry G. Doramus/Duramus; reversed & remanded Feb. 1855.'
+        },
+        {
+          file: 'sources/james-kast-whitman-sr-1855-lowndes-census.jpg',
+          thumb: 'sources/thumbs/james-kast-whitman-sr-1855-lowndes-census.jpg',
+          title: 'J. K. Whitman Household (9 White, 21 Enslaved, 1 Free Person of Color) — 1855 AL State Census (p. 45)',
+          year: 1855,
+          type: 'census',
+          citation: '1855 Alabama State Census, Lowndes County, p. 45 right leaf, entry 18 (Tracking Your Roots DSC01150)',
+          notes: 'Records J. K. Whitman between Thos. Kennedy and E. A. Hearne (9 white, 21 enslaved, 1 free person of color, total 31; P. N. Cilley 6 rows above, separate Priscilla Whitman 2 rows below); counts alone identify no unnamed residents.'
         },
         {
           file: 'sources/mary-whitman-1860-census.jpg',
@@ -3737,6 +3796,15 @@
           notes: 'Printed Reconstruction oath of U.S. allegiance and emancipation clauses for Justice of the Peace, Beat No. 2, Lowndes County ("boro" struck through), subscribed "J K Whitman" before Probate Judge James W. Graham; prescribed form text, no age or family stated.'
         },
         {
+          file: 'sources/james-kast-whitman-sr-1870-lowndes-census.jpg',
+          thumb: 'sources/thumbs/james-kast-whitman-sr-1870-lowndes-census.jpg',
+          title: 'James K. & Mary B. Whitman with Mary (11) — June 10, 1870 Census (Beat 2, Lowndesboro, AL)',
+          year: 1870,
+          type: 'census',
+          citation: '1870 U.S. Federal Census, Beat No. 2, Lowndesboro, Lowndes County, AL, M593 r.25, p. 34, dwelling 267, family 288, lines 33–40 (cont. p. 35; Internet Archive)',
+          notes: 'Lists James K. (56, VA, farmer, $500 personal) and Mary B. (51, SC, $1,200 real estate) with William (18), Harrison (16), Mary (11, attending school), Halifax (9), and Black domestic servants continuing to p. 35; no relationship column (parentage of Mary stays provisional).'
+        },
+        {
           file: 'sources/james-kast-whitman-1880-greenville-obit.jpg',
           thumb: 'sources/thumbs/james-kast-whitman-1880-greenville-obit.jpg',
           title: 'James K. Whitman Death Notice (Lowndesboro) — Apr. 1, 1880 Greenville Advocate',
@@ -3748,9 +3816,16 @@
       ],
       sources: [
         { label: '1850 U.S. Federal Census — Lowndes District, AL Sheet 123B (Whitman Household, Internet Archive)', url: 'https://archive.org/download/7thcensus0007unit/7thcensus0007unit.pdf#page=492' },
+        { label: 'Lowndes County Chronicle — Lowndesboro Academies Secretary J. K. Whitman (Apr. 17, 1851, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/607523141/' },
+        { label: 'Lowndes County Chronicle — Wm. Gordon Adm’r & Whitman v. Bonnett (Dec. 18, 1851, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/607525908/' },
+        { label: 'ADAH Alabama Supreme Court Case 4111 — Duramus v. Harrison & Whitman (1854 Transcript p. 3 & 26 Ala. 326)', url: 'https://digital.archives.alabama.gov/digital/collection/supreme_court/id/42324' },
+        { label: '1855 Alabama State Census — Lowndes Co., p. 45: J. K. Whitman (Tracking Your Roots DSC01150)', url: 'https://www.trackingyourroots.com/images/1855Lowndes/DSC01150.JPG' },
         { label: 'ADAH Watts Files — Lowndes Circuit Clerk Bond, J. K. Whitman Surety Autograph (Aug. 8, 1864, ADAH 44489)', url: 'https://digital.archives.alabama.gov/digital/collection/cwrg/id/44489' },
         { label: 'ADAH Parsons Files — Oath of Office, James K. Whitman JP Beat 2 (Aug. 4, 1865, ADAH 50583)', url: 'https://digital.archives.alabama.gov/digital/collection/cwrg/id/50583' },
         { label: 'ADAH 1867 Voter Register — Lowndes Co. Vol. 1, p. 50 (Precinct 2 Clerk Lead: [J./F.] K. & Cecil D. Whitman, ADAH 3723)', url: 'https://digital.archives.alabama.gov/digital/collection/voter1867/id/3723' },
+        { label: 'NARA Atlanta RG 21 — Montgomery Bankruptcy Case 693 (James K. Whitman, Apr. 25, 1868) & Case 798 (Cecil D. Whitman)', url: 'https://www.archives.gov/atlanta/finding-aids/rg21-74033237' },
+        { label: '1870 U.S. Federal Census — Lowndesboro, AL Beat 2, Sheet 34 (James K. & Mary B. Whitman, Internet Archive)', url: 'https://archive.org/download/populationschedu0025unit/populationschedu0025unit.pdf#page=125' },
+        { label: 'The Montgomery Advertiser — J. Beasley Mortgage Sale on James K. & Mary B. Whitman Deed (Dec. 31, 1870, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/355642301/' },
         { label: 'ADAH Watts Files — Cecil D. Whitman Letter to Gov. Watts (Feb. 11, 1864, Collateral Lead, ADAH 45843)', url: 'https://digital.archives.alabama.gov/digital/collection/cwrg/id/45843' },
         { label: 'Charles H. Farnam, History of the Descendants of John Whitman (1889, pp. 940–941 entries 14104–14125, Internet Archive)', url: 'https://archive.org/download/historyofdescenda00farn/historyofdescenda00farn.pdf#page=958' },
         { label: 'Lowndes County Historical Society IX:3 — Oakview Cemetery Survey (July 1976, p. 10, ADAH)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38904' },
@@ -3760,9 +3835,10 @@
         { label: 'The Greenville Advocate — Lowndes County News Death Brief (Apr. 1, 1880, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/244614479/' }
       ],
       nextLookups: [
-        'Seek Lowndes County 1867 Voter Oath Book B pp. 180 & 187 (nos. 1360 & 1373) if extant to check signatures for [J./F.] K. and Cecil D. Whitman, and locate James K. Whitman’s Lowndes probate distribution and original Oakview headstone photographs.'
+        'Inspect NARA Atlanta RG 21 Montgomery bankruptcy case 693 (James K. Whitman, Lowndes, Apr. 25, 1868 — separate from Cecil D. Whitman case 798 on May 18, 1868; check petition signature & age to distinguish elder James from son James K. Jr.).',
+        'Pull Lowndes County Mortgage Book C pp. 257–258 (1866? joint deed by James K. & Mary B. Whitman to J. Beasley), Lowndes Circuit Court Mar. 1854 original note in Duramus v. Harrison & Whitman, William Gordon Dec. 1851 estate bond/vouchers, 1867 Voter Oath Book B pp. 180 & 187, and James K. Whitman’s Lowndes probate distribution.'
       ],
-      chartNotes: 'The 1850 Lowndes census (sheet 123B) confirms James K. (37, VA), Mary B. (31, SC), and daughter Sarah K. (matching Sarah Cilley in 1880 with sister-in-law Mary Whitman, 22). Two ADAH manuscripts (Aug. 8, 1864 bond & Aug. 4, 1865 Beat 2 JP oath) supply matching "J K Whitman" autographs without naming relatives (compare broader-looped "J" on the Jan. 1847 receipt). Leads not copied as scans: (1) 1867 Lowndes Precinct 2 voter register Vol. 1 p. 50 (ADAH 3723) lists June 27 clerk entry no. 1360 "Whitman, [J. or F.] K." (Oath Book B p. 180; index 107218 reads F. K.) near no. 1373 Cecil D. Whitman (B p. 187; clerk entries, not signatures or kinship proof); (2) Feb. 11, 1864 Lowndesboro letter by probable son Cecil D. Whitman to Gov. Watts (ADAH 45843; docket reads Feby 11/64, answered 12th — correcting UA’s "July" reading; asks about recruiting 16–18 yr youths for Confederate provost duty; names neither parent nor Mamie); (3) Farnam 1889 pp. 940–941 (secondary; prints Sallie’s Cilley marriage 1859 despite OCR 1869, and daughter #14124 as "Mary Irvin"); (4) July 1976 Oakview Cemetery survey p. 10 (transcription only; lists James K. Dec. 13, 1813 – Mar. 23, 1880 and Mary B., consort, with Willie R. explicitly named their son). Namesake caution: 1843 Lowndes probate accounts (frames 3118–3121) belong to decedent James Powell, NOT Seymour Powell.',
+      chartNotes: 'The 1850 (sheet 123B), 1855 (p. 45), and 1870 (Beat 2 sheet 34: James K. 56 VA, Mary B. 51 SC, William 18, Harrison 16, Mary 11, Halifax 9) censuses plus two ADAH autographs (Aug. 8, 1864 bond & Aug. 4, 1865 Beat 2 JP oath) anchor his Lowndesboro life (note 1854 Supreme Court case 4111 / 26 Ala. 326 copies the Feb. 1, 1852 $1,500 note in a clerk’s hand — NOT autograph — and reversed/remanded with unknown final collection). NARA Atlanta RG 21 lists Montgomery bankruptcy case 693 "WHITMAN, JAMES K., Lowndes, 4/25/1868" separately from case 798 Cecil D. Whitman (5/18/1868; May 31, 1868 Advertiser warrant belongs to Cecil D., NOT James K.) — younger son James K. Jr. (b. Sept. 1847) remains a possible namesake until the petition is inspected. Leads not copied as scans: 1867 Lowndes Precinct 2 voter register Vol. 1 p. 50 clerk entry no. 1360 "[J./F.] K. Whitman"; Feb. 11, 1864 Cecil D. Whitman collateral letter (ADAH 45843); Farnam 1889 pp. 940–941 (secondary; "Mary Irvin"); July 1976 Oakview Cemetery survey p. 10 (transcription only). Namesake caution: 1843 Lowndes probate accounts (frames 3118–3121) belong to decedent James Powell, NOT Seymour Powell; ADAH case 2692 constable Walter C. Whitman is a different man.',
     },
 
     {
@@ -3804,16 +3880,30 @@
           type: 'census',
           citation: '1860 U.S. Federal Census, Lowndes County, Alabama',
           notes: 'The child’s identification as Mamie needs another record.'
+        },
+        {
+          file: 'sources/james-kast-whitman-sr-1870-lowndes-census.jpg',
+          thumb: 'sources/thumbs/james-kast-whitman-sr-1870-lowndes-census.jpg',
+          title: 'James K. & Mary B. Whitman with Mary (11) — June 10, 1870 Census (Beat 2, Lowndesboro, AL)',
+          year: 1870,
+          type: 'census',
+          citation: '1870 U.S. Federal Census, Beat No. 2, Lowndesboro, Lowndes County, AL, M593 r.25, p. 34, dwelling 267, family 288, lines 33–40 (cont. p. 35; Internet Archive)',
+          notes: 'Lists Mary B. Whitman (51, South Carolina, keeping house) with $1,200 real estate valuation on her line alongside James K. (56, VA, $500 personal) and four Alabama-born youths including Mary (11); enumerator valuation cannot settle legal title and schedule gives no maiden name or relationships.'
         }
       ],
       sources: [
         { label: '1850 U.S. Federal Census — Lowndes District, AL Sheet 123B (Whitman Household, Internet Archive)', url: 'https://archive.org/download/7thcensus0007unit/7thcensus0007unit.pdf#page=492' },
+        { label: '1870 U.S. Federal Census — Lowndesboro, AL Beat 2, Sheet 34 (James K. & Mary B. Whitman, Internet Archive)', url: 'https://archive.org/download/populationschedu0025unit/populationschedu0025unit.pdf#page=125' },
+        { label: 'The Montgomery Advertiser — J. Beasley Mortgage Sale on James K. & Mary B. Whitman Deed (Dec. 31, 1870, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/355642301/' },
         { label: 'Charles H. Farnam, History of the Descendants of John Whitman (1889, pp. 940–941 entry 14104, Internet Archive)', url: 'https://archive.org/download/historyofdescenda00farn/historyofdescenda00farn.pdf#page=958' },
         { label: 'Lowndes County Historical Society IX:3 — Oakview Cemetery Survey (July 1976, p. 10, ADAH)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38904' },
         { label: 'ADAH Watts Files — Cecil D. Whitman Letter (Feb. 11, 1864, Probable Collateral Lead, ADAH 45843)', url: 'https://digital.archives.alabama.gov/digital/collection/cwrg/id/45843' },
         { label: '1860 Lowndes County, AL Census & Mamie Powell 1942 AL Death Record', url: 'https://www.ancestry.com/' }
       ],
-      chartNotes: 'The 1850 and 1860 schedules confirm South Carolina-born Mary B. alongside James K. Whitman without stating maiden surname McCall or explicit relationships; Farnam (1889, p. 940 entry 14104, secondary) names Mary Brown McCall (b. Camden, SC Jan. 15, 1818; d. Mar. 15, 1874) and the July 1976 Oakview Cemetery survey (p. 10, transcription only) reads "Mary B., consort of James K. Whitman, B. in Camden, S. C. 15th January, 1818 / D. 15th March, 1874" (explicitly linking only adjacent Willie R. to J. K. & M. B. Whitman; Cecil D. Whitman’s Feb. 11, 1864 letter ADAH 45843 does not name her). Verify via marriage record, headstone photographs, and probate distribution.',
+      nextLookups: [
+        'Inspect Lowndes County Mortgage Book C pp. 257–258 (Sept. 28 [1866?] joint deed by James K. & Mary B. Whitman to J. Beasley), pre-1870 deeds explaining the $1,200 real estate valuation on Mary B.’s 1870 census line, original 1837 marriage return, and post-1874 estate records.'
+      ],
+      chartNotes: 'The 1850, 1860, and June 10, 1870 (Beat 2 sheet 34: Mary B., 51, SC, $1,200 real estate on her line) schedules plus J. Beasley’s Dec. 31, 1870 Montgomery Advertiser mortgage sale notice (Lowndes Mortgage Book C pp. 257–258, repeated Jan. 17, 1871; signatures and sale completion unestablished) document Mary B. alongside James K. Whitman without stating maiden surname McCall or explicit relationships; Farnam (1889, p. 940 entry 14104, secondary) names Mary Brown McCall (b. Camden, SC Jan. 15, 1818; d. Mar. 15, 1874) and the July 1976 Oakview Cemetery survey (p. 10, transcription only) reads "Mary B., consort of James K. Whitman, B. in Camden, S. C. 15th January, 1818 / D. 15th March, 1874" (explicitly linking only adjacent Willie R. to J. K. & M. B. Whitman; Cecil D. Whitman’s Feb. 11, 1864 letter ADAH 45843 does not name her). Verify via original marriage return, headstone photographs, and probate distribution.',
     },
 
     {
@@ -3913,8 +4003,13 @@
           notes: 'Summarizes the passing of Col./Capt. C. B. Rustin in Alaska and all three of his sons (Henry, Wilkins, and Frederick).'
         }
       ],
+      chartNotes: 'Secondary 1857 Sioux City plat lead (NOT attached as scan): Past and Present of Sioux City and Woodbury County, Iowa (1904, pp. 800, 807) connects the Sioux City pioneer to Omaha and attributes two 1857 joint plats to C. B. Rustin — C. B. Rustin & Co. Addition (May 10, 1857, with Samuel H. Cassady, A. W. Hubbard et al.) and Central Sioux City (June 8, 1857, with Hiram Nelson & Jacob Ruth); this retrospective history does not establish that Rustin drew, signed, or filed either plat himself.',
+      nextLookups: [
+        'Woodbury County Recorder (Sioux City, IA): inspect original May 10, 1857 (C. B. Rustin & Co. Addition) and June 8, 1857 (Central Sioux City) plat acknowledgments for C. B. Rustin’s signature, plus post-1859 deeds naming Mary Rustin and 1875 Nebraska Senate journals/committee reports.'
+      ],
       sources: [
         { label: '1850 U.S. Federal Census — Mount Holly, VT (Charles Rustin in Orlando Dickerman Home, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4206190_00731' },
+        { label: 'Past and Present of Sioux City and Woodbury County, Iowa (1904, pp. 800 & 807 — 1857 Plat Leads, Internet Archive)', url: 'https://archive.org/download/pastpresentofsio00inmark/pastpresentofsio00inmark.pdf#page=807' },
         { label: '1860 U.S. Federal Census — Sioux City, IA p. 9 (C. B. & Mary Rustin, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7667/images/4230555_00451' },
         { label: '1900 U.S. Federal Census — Omaha Ward 9, ED 96, Sheet 1A (Chas. B. Rustin, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7602/images/4119887_00341' },
         { label: 'Nebraska Legislative Manual (1875, p. 6 — Senator C. B. Rustin, Smelter)', url: 'https://govdocs.nebraska.gov/epubs/L3000/H001-1875.pdf#page=5' },
@@ -4042,8 +4137,8 @@
           confidence: 'verified'
         },
         {
-          title: '1880 Haverhill Census (p. 53) & Business Directories (1880–1902)',
-          text: 'The true 1880 Haverhill Ward 1 census (ED 182 p. 53, 82 Main St., spelled "Howe") enumerates George (34, shoe manufacturer), Frances (33, CT), Grace (8), and Jennett[e] (2); Greenough’s 1880 directory (p. 260) lists George C. How at Kimball Block, Washington St., and 1879–1902 directories document his 23 Essex St. factory, North Church clerkship, and Public Library trusteeship.',
+          title: '1880 Census, Haverhill Board of Trade (1889), Library Life Trustee (1890–1910) & Trade Listings',
+          text: 'The 1880 Haverhill Ward 1 census (ED 182 p. 53, 82 Main St., spelled "Howe") enumerates George (34, shoe manufacturer), Frances (33, CT), Grace (8), and Jennett[e] (2); Greenough’s 1880 directory (p. 260) lists George C. How at Kimball Block, Washington St., and the 1911 St. Louis Shoe and Leather Encyclopedia (pp. 47, 59) still lists "How, Geo. C., Haverhill, Mass." separately from C. M. How. Civic publications document his leadership: Haverhill, Massachusetts: An Industrial and Commercial Center (Board of Trade, 1889, pp. 7–10) lists George C. How among the Board’s vice presidents (p. 8) and on the Standing Committee on Manufacturing and Mercantile Affairs (p. 10); Haverhill Board of Trade’s History of the City of Haverhill (1905, p. 99) and the Haverhill Public Library Trustees’ Annual Reports for 1905–1909 record his 1890 life election as Trustee and continuous Library Committee service (corporate reports signed in print by secretary Albert L. Bartlett — no individual drafting attributed to How); and the 1907 Report’s Whittier Centenary Exhibition account (pp. 34–38, reprinting the Apr. 25, 1908 Haverhill Gazette) credits George C. How (separately from James How) among donors/lenders to the exhibition (no specific item assigned).',
           confidence: 'verified'
         }
       ],
@@ -4076,6 +4171,14 @@
           notes: 'Lists George C. How among Haverhill shoe manufacturers at Kimball Block, Washington Street.'
         },
         {
+          file: 'sources/george-calvin-how-1889-board-of-trade.pdf',
+          title: 'Haverhill Board of Trade Vice President & Manufacturing Committee — 1889 Publication (pp. 7–10)',
+          year: 1889,
+          type: 'vital',
+          citation: 'Haverhill, Massachusetts: An Industrial and Commercial Center (Board of Trade, 1889), title & pp. 7–10 (Internet Archive)',
+          notes: 'Lists George C. How among Board of Trade Vice Presidents (p. 8) and on the Standing Committee on Manufacturing and Mercantile Affairs (p. 10); organization account dated 1888.'
+        },
+        {
           file: 'sources/rustin-how-1898-ma-marriage.jpg',
           thumb: 'sources/thumbs/rustin-how-1898-ma-marriage.jpg',
           title: 'Dr. Frederick Rustin & Grace F. How — 1898 Haverhill, MA Marriage Register',
@@ -4083,6 +4186,22 @@
           type: 'marriage',
           citation: 'Massachusetts Marriage Register, Haverhill, Essex County (June 14, 1898)',
           notes: 'Names George C. How and Frances (Seeley) as parents of bride Grace F. How.'
+        },
+        {
+          file: 'sources/george-calvin-how-1907-whittier-exhibition.pdf',
+          title: 'Whittier Centenary Exhibition Contributor List — 1907 Haverhill Public Library Report (pp. 34–38)',
+          year: 1907,
+          type: 'vital',
+          citation: '33rd Annual Report of the Trustees of the Haverhill Public Library (for 1907, pub. 1908), pp. 34–38 (Google Books)',
+          notes: 'Reprints the Apr. 25, 1908 Haverhill Gazette exhibition account and lists George C. How (separately from James How) on p. 38 among those making gifts or loans (no specific item assigned to George).'
+        },
+        {
+          file: 'sources/george-calvin-how-1911-shoe-leather-enc.pdf',
+          title: 'Geo. C. How, Haverhill, Mass. — 1911 Shoe and Leather Encyclopedia (pp. 47, 59)',
+          year: 1911,
+          type: 'vital',
+          citation: 'Shoe and Leather Encyclopedia (Shoe and Leather Gazette, St. Louis, 1911), cover, pp. 47 & 59 (Internet Archive)',
+          notes: 'Lists "How, Geo. C., Haverhill, Mass." (p. 59, fifth line, separate from C. M. How immediately above) among 1,200 American shoe manufacturers.'
         },
         {
           file: 'sources/george-calvin-how-1912-ma-death-cert.jpg',
@@ -4125,12 +4244,23 @@
         { label: 'Massachusetts Marriage Register — George C. How & Frances H. Seeley (#122, Oct. 14, 1868 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139170-00189' },
         { label: '1880 U.S. Federal Census — Haverhill, MA ED 182, p. 53 (Internet Archive)', url: 'https://archive.org/download/10thcensus0529unit/page/n479.jpg' },
         { label: 'Greenough’s 1880 Haverhill Directory (p. 260 — Shoe Manufacturers, Internet Archive)', url: 'https://archive.org/download/greenoughsdirect1880unse/page/n564.jpg' },
+        { label: 'Haverhill Board of Trade — An Industrial and Commercial Center (1889, pp. 7–10, Internet Archive)', url: 'https://archive.org/download/haverhillmassach00have/haverhillmassach00have.pdf#page=22' },
+        { label: 'Haverhill Board of Trade — History of the City of Haverhill (1905, p. 99 Library Trustees, Internet Archive)', url: 'https://archive.org/download/historyofcityofh00have/historyofcityofh00have.pdf#page=107' },
+        { label: 'Haverhill Public Library — Trustees’ Annual Reports (1905–09: Life Election 1890, Google Books)', url: 'https://books.google.com/books?id=OyJFAQAAMAAJ&pg=PA3' },
+        { label: 'Haverhill Public Library 1907 Report — Whittier Centenary Exhibition Contributors (pp. 34–38, Google Books)', url: 'https://books.google.com/books?id=OyJFAQAAMAAJ&pg=RA2-PA38' },
+        { label: 'Shoe and Leather Encyclopedia (St. Louis, 1911, pp. 47 & 59: Geo. C. How, Internet Archive)', url: 'https://archive.org/download/shoeleatherencyc00sain/shoeleatherencyc00sain.pdf#page=59' },
+        { label: 'Congregational Library & Archives — RG5027 North Church Records Finding Aid (p. 22: 1908 Appreciation & Clerk Records)', url: 'https://www.congregationallibrary.org/wp-content/uploads/2023/08/HaverhillMAFirst-5027.pdf#page=25' },
+        { label: 'Haverhill Public Library — MSS 55, MSS-B, MSS 86 (George How House) & HG1 Finding Aids', url: 'https://haverhillpl.org/wp-content/uploads/2024/08/Winfield_Scott_Thomas_WPA_FA_rvsd2024.pdf#page=8' },
         { label: 'Massachusetts Certificate of Death — George C. How (#702, Dec. 14, 1912 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b132141-00357' },
         { label: 'Massachusetts Certificate of Death — Frances Seeley How (#3, Jan. 1, 1913 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b132251-00362' },
         { label: '1870 & 1900 Haverhill Censuses (Ward 1 / 82 Main St., Internet Archive)', url: 'https://archive.org/download/12thcensusofpopu641unit/12thcensusofpopu641unit.pdf#page=677' },
         { label: 'The Boston Globe — Death of George C. How(e) (Dec. 14, 1912, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/430647847/' }
       ],
-      chartNotes: 'The 1868 Haverhill marriage register and 1912 death certificate lock his parents as Moses How (Methuen) and Harriet N. Gale (Haverhill); note a 1-year age discrepancy on his 1912 death return (65y 11m 7d vs. July 13, 1846 birth in 1900 census & Haverhill births).',
+      nextLookups: [
+        'Congregational Library & Archives RG5027 (North Church, Haverhill): inspect Box 1 f. 17 (1908 George C. How appreciation), Box 1 f. 15 (clerk’s reports 1895–1910), and Box 2 vols. 2–3 (clerk’s records spanning 1878).',
+        'Haverhill Public Library Special Collections: inspect MSS 55 (North Church 1896–1916 record book, container 9), MSS-B (undated How folder, box 6), MSS 86 container 2 f. 38 (1934 Winfield Scott Thomas WPA artwork of George How House, 204–206 / formerly 82–84 Main St.), and HG1 (1/19 Whittier Centennial 1907 loan register; 9/145 Haverhill Board of Trade 1892–1905).'
+      ],
+      chartNotes: 'The 1868 Haverhill marriage register and 1912 death certificate lock his parents as Moses How (Methuen) and Harriet N. Gale (Haverhill); note a 1-year age discrepancy on his 1912 death return (65y 11m 7d vs. July 13, 1846 birth in 1900 census & Haverhill births). 1905–09 Haverhill Public Library Trustees’ Reports confirm his 1890 life election and Library Committee service (reports signed by secretary Albert L. Bartlett — no individual drafting attributed to How). Archival finding aids RG5027, MSS 55, MSS-B, MSS 86, and HG1 are recorded as manuscript lookups only.',
     },
 
     {
@@ -4237,12 +4367,16 @@
         { label: '1850 U.S. Federal Census — Springfield, MA Family 762 (Seeley Household, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4199348_00098' },
         { label: 'Massachusetts Marriage Register — George C. How & Frances H. Seeley (#122, Oct. 14, 1868 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139170-00189' },
         { label: '1880 U.S. Federal Census — Haverhill, MA ED 182, p. 53 (Internet Archive)', url: 'https://archive.org/download/10thcensus0529unit/page/n479.jpg' },
+        { label: 'Haverhill Public Library — MSS-B Biographical Files (How & Seeley) & MSS 86 (George How House 82–84 Main St.)', url: 'https://haverhillpl.org/wp-content/uploads/2023/09/Haverhill_Public_Library_Biographical_File_Collection.pdf#page=14' },
         { label: 'Massachusetts Certificate of Death — George C. How (#702, Dec. 14, 1912 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b132141-00357' },
         { label: 'Massachusetts Certificate of Death — Frances Seeley How (#3, Jan. 1, 1913 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b132251-00362' },
         { label: 'Essex North Association Sketch (1865, pp. 215–216 — Frances Hooker, b. Aug. 31, 1846, Internet Archive)', url: 'https://archive.org/download/contributionstoe00esse/contributionstoe00esse.pdf#page=231' },
         { label: 'The Boston Globe — Mrs. George C. How Obituary (Jan. 1, 1913, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/430621758/' }
       ],
-      chartNotes: 'The 1868 Haverhill marriage register directly proves Catharine L. Seeley (Cowles) as her mother (upgraded to verified parent), and the 1865 Essex North sketch supplies middle name "Hooker" and birth Aug. 31, 1846 (confirming 1850/1900 censuses against the 1847 typo on her 1913 death certificate).',
+      nextLookups: [
+        'Haverhill Public Library Special Collections: check MSS-B (box 6 How & box 9 Seeley undated surname folders), MSS 86 container 2 f. 38 (1934 WPA artwork of 82–84 / 204–206 Main St.), and Congregational Library RG5027 box 3 folders 10–11 for any North Church signatures.'
+      ],
+      chartNotes: 'The 1868 Haverhill marriage register directly proves Catharine L. Seeley (Cowles) as her mother (upgraded to verified parent), and the 1865 Essex North sketch supplies middle name "Hooker" and birth Aug. 31, 1846 (confirming 1850/1900 censuses against the 1847 typo on her 1913 death certificate). Note the 1882 Pentucket Housewife lists recipe credits for "Mrs. R. H. Seeley", "Phebe How", and "Mrs. M. C. How" — none securely identifies Frances (do NOT assign "Mrs. R. H. Seeley" on married name alone).',
     },
 
     // -----------------------------------------------------------------------
@@ -4293,11 +4427,15 @@
       ],
       sources: [
         { label: '1850 U.S. Federal Census — Lowndes District, AL Sheet 104 (William Rice, M.P. Clergyman, Internet Archive)', url: 'https://archive.org/download/7thcensus0007unit/7thcensus0007unit.pdf#page=453' },
+        { label: '1855 & 1866 Alabama State Census Leads — Lowndes Co. Wm Rice sen./Sr. (Tracking Your Roots DSC01147, 1166, 1181, 1237)', url: 'https://www.trackingyourroots.com/images/1855Lowndes/DSC01147.JPG' },
         { label: 'Lowndes County Chronicle Extracts (1841–43, Methodist-Protestant Church, Russell p. 78–79, Internet Archive)', url: 'https://archive.org/download/lowndescourthouse/lowndescourthouse.pdf#page=94' },
         { label: '1860 U.S. Federal Census — Escambia County, FL Family 88 (Wm. & Elizabeth Rice, Internet Archive)', url: 'https://archive.org/download/populationschedu106unit/populationschedu106unit.pdf#page=423' },
         { label: 'Alabama Christian Advocate Abstract (Feb. 18, 1909, FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SH-W367-6' }
       ],
-      chartNotes: 'The 1850 Lowndes census ("M P Clergyman") and 1841–43 Lowndes County Chronicle prove he was Methodist Protestant (not Baptist) and born c. 1787 in Virginia; check Escambia Co., FL probate or church minutes for his death date after 1860.',
+      nextLookups: [
+        'Check Lowndes County T12 R15 land/probate records alongside Escambia Co., FL probate and Methodist Protestant conference minutes to test whether the 1855/1866 Lowndes "Wm Rice sen./Sr." entries belong to Rev. William Rice and settle his post-1860 death date.'
+      ],
+      chartNotes: 'The 1850 Lowndes census ("M P Clergyman") and 1841–43 Lowndes County Chronicle prove he was Methodist Protestant (not Baptist) and born c. 1787 in Virginia. Candidate Lowndes County Alabama state census leads (NOT attached as scans): 1855 right page (DSC01147: "Wm Rice sen.", 1 adult white male, 1 adult white female, 6 enslaved, total 8) and 1866 Schedule 3 p. 26 T12 R15 (DSC01181: "Wm Rice Sr", 2 males & 2 females near Wesley P. Rice; matching 4-person Schedule 1 p. 27 DSC01237; Schedule 3 p. 1 T11 R16 DSC01166 is a struck-through cancellation — do NOT count as a second residence). Counts alone cannot confirm the minister or identify unnamed dependents.',
     },
 
     {
@@ -4850,10 +4988,12 @@
         { label: 'American & Foreign Christian Union Eleventh Annual Report (June 1860, p. 196 — Nov. 1859 Return)', url: 'https://archive.org/download/americanforeignc116amer/americanforeignc116amer.pdf#page=39' },
         { label: 'Essex North Association Sketch (1865, pp. 215–216, Internet Archive) & NYU 1894 Catalogue', url: 'https://archive.org/download/contributionstoe00esse/contributionstoe00esse.pdf#page=231' },
         { label: 'Boston Evening Transcript — Rev. Raymond H. Seeley Obituary (Sept. 8, 1885, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/735331327/' },
+        { label: 'Haverhill Public Library — MSS 55 North Congregational Church Finding Aid (p. 6: 1862 Autograph, 1874 Letter & Manuscript Sermons)', url: 'https://haverhillpl.org/wp-content/uploads/2024/08/North_Congregational_Church_Records_FA_rvsd2024.2.pdf#page=6' },
         { label: 'The Boston Globe — Daughter Mrs. George C. How Obituary (Jan. 1, 1913, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/430621758/' }
       ],
-      chartNotes: 'Four corrections/clarifications from primary scans: (1) mother was Nancy R. (Raymond), NOT Mary; (2) educated at NYU (1839, D.D. 1864) and Union Theological Seminary (1842), NOT Yale; (3) preached the Massachusetts Election Sermon Jan. 2, 1856 (Palmer Journal Jan. 5, 1856), NOT 1857; (4) returned from Paris in Nov. 1859 (not 1860) and was installed at North Church Haverhill Aug. 8, 1860.',
+      chartNotes: 'Four corrections/clarifications from primary scans: (1) mother was Nancy R. (Raymond), NOT Mary; (2) educated at NYU (1839, D.D. 1864) and Union Theological Seminary (1842), NOT Yale; (3) preached the Massachusetts Election Sermon Jan. 2, 1856 (Palmer Journal Jan. 5, 1856), NOT 1857; (4) returned from Paris in Nov. 1859 (not 1860) and was installed at North Church Haverhill Aug. 8, 1860. Archival manuscript locator: Haverhill Public Library MSS 55 (p. 6) inventories an 1862 autograph, an 1874 letter (container 2 f. 5), and handwritten sermons (2/6 & container 10; note folder list spells "Holt" while subject heading p. 4 reads "Hoyt" — originals unseen).',
       nextLookups: [
+        'Haverhill Public Library Special Collections, MSS 55 (North Congregational Church Records): inspect container 2 f. 5 (1862 autograph & 1874 letter) and containers 2/6 & 10 (manuscript sermons of Rev. R. H. Seeley).',
         'Locate the printed text of Rev. R. H. Seeley’s Jan. 2, 1856 Massachusetts Election Sermon (Boston: William White, 1856) via Simmons University Archives or the American Antiquarian Society',
         'Check Springfield Republican (1858–59) for Seeley’s Paris American Chapel correspondence'
       ]
@@ -9408,6 +9548,87 @@
         'Verdict Continuation: "CHARLES E. DAVIS NOT GUILTY (Continued from First Page)" — following p. 1 acquittal after 13 hours deliberation (signed by Foreman G. W. Barber at 6:14 a.m. Dec. 10); County Attorney English declined to comment on the verdict while defending the prosecution; "MRS. RICE CRIES WHEN FREED" reports Abbie Rice released from custody while choosing to remain briefly with Matron Gibson',
         'Grace’s Departure: "MRS. RUSTIN LEAVES OMAHA / Takes Two Children to Haverhill, Mass., to Make Home." — reports Mrs. Rustin, widow of Dr. Fred Rustin, left Omaha Tuesday (Dec. 8) with her two little girls for her old home in Haverhill, Mass., residence of her parents Mr. and Mrs. How (noting her father is an invalid and mother in poor health, and Mrs. How had stayed in Omaha after the tragedy)',
         'Audit Caveat: Morning edition distinct from Dec. 10 evening coverage; reported intention to reside permanently in Haverhill does not establish later residence (the 1910 census finds Grace back in Omaha with Mary W. Rustin before relocating to Charlottesville, VA by 1920).'
+      ].join('\n')
+    },
+    'sources/george-calvin-how-1889-board-of-trade.pdf': {
+      sourceUrl: 'https://archive.org/download/haverhillmassach00have/haverhillmassach00have.pdf#page=22',
+      transcript: [
+        '### HAVERHILL, MASSACHUSETTS — AN INDUSTRIAL AND COMMERCIAL CENTER (BOARD OF TRADE, 1889)',
+        'Publication: Published by the Board of Trade, Haverhill, Massachusetts, 1889 (Chase Brothers); selected title & pp. 7–10',
+        'Organization (p. 7): Formed at a March 30, 1888 meeting at George A. Hall’s office and confirmed April 11, 1888 (no claim George C. How attended the initial meeting)',
+        'Vice Presidents (p. 8): President Thomas Sanders; Vice Presidents list (right column, 8th line) explicitly names "George C. How"',
+        'Standing Committee (p. 10): Manufacturing and Mercantile Affairs — W. A. Brooks (Chairman), C. W. Morse (Secretary), Thomas S. Ruddock, F. C. Came, "George C. How", Ira O. Sawyer, and F. G. Richards (note separate W. E. How on Statistics and Information below).'
+      ].join('\n')
+    },
+    'sources/george-calvin-how-1907-whittier-exhibition.pdf': {
+      sourceUrl: 'https://books.google.com/books?id=OyJFAQAAMAAJ&pg=RA2-PA38',
+      transcript: [
+        '### HAVERHILL PUBLIC LIBRARY 33RD ANNUAL REPORT (FOR 1907, PUB. 1908) — PP. 34–38',
+        'Publication: Thirty-Third Annual Report of the Trustees of the Haverhill Public Library for the Year Ending Dec. 31, 1907 (The Nichols Print, Haverhill, 1908)',
+        'Section (pp. 34–38): "THE WHITTIER CENTENARY EXHIBITION" — explicitly reprints the librarian’s account from the Haverhill Gazette of April 25, 1908 describing over 400 Whittier first editions, manuscripts, portraits, and relics',
+        'Contributors List (p. 38): Lists those who "by gifts or loans, have helped to make the exhibition a success", naming "George C. How" and "James How" separately',
+        'Audit Caveat: Credits George C. How as a donor or lender without assigning any particular manuscript or relic in the exhibition to him.'
+      ].join('\n')
+    },
+    'sources/george-calvin-how-1911-shoe-leather-enc.pdf': {
+      sourceUrl: 'https://archive.org/download/shoeleatherencyc00sain/shoeleatherencyc00sain.pdf#page=59',
+      transcript: [
+        '### SHOE AND LEATHER ENCYCLOPEDIA (ST. LOUIS, 1911) — PP. 47 & 59',
+        'Publication: Issued by the Shoe and Leather Gazette, Saint Louis (Copyright 1911, Tradesmen’s Publishing Co.)',
+        'Section Heading (p. 47): "List of Shoe Manufacturers — Twelve Hundred American Manufacturers with Address of Headquarters"',
+        'Listing (p. 59): Line 4 "How, C. M., Haverhill, Mass."; Line 5 "How, Geo. C., Haverhill, Mass."',
+        'Audit Note: Trade headquarters directory listing only (distinct from C. M. How; supplies no authorship or specific operating date).'
+      ].join('\n')
+    },
+    'sources/seymour-h-powell-1855-lowndes-census.jpg': {
+      sourceUrl: 'https://www.trackingyourroots.com/images/1855Lowndes/DSC01152.JPG',
+      transcript: [
+        '### 1855 ALABAMA STATE CENSUS — LOWNDES COUNTY, P. 48 (LEFT LEAF, DSC01152)',
+        'Enumeration Block: First in a consecutive block of four Powell entries on p. 48 left leaf — S. H. Powell, M. U. Powell, J. W. Powell, and W. F. Powell',
+        'S. H. Powell Row: 1 white male under 21, 1 white male over 21, 1 white female under 21, 1 white female over 21 (4 Total Whites); 26 Slaves; 30 Total Inhabitants',
+        'Adjacent Powell Rows: M. U. Powell (2 whites, 7 enslaved, total 9); J. W. Powell (1 white male >21, 11 enslaved, total 12); W. F. Powell (1 white male >21, 12 enslaved, total 13)',
+        'Audit Caveat: Only household heads are named — tallies alone neither establish family relationships nor identify any of the 26 unnamed enslaved individuals.'
+      ].join('\n')
+    },
+    'sources/jennette-how-rustin-1924-penn-freshmen.jpg': {
+      sourceUrl: 'https://archives.upenn.edu/wp-content/uploads/2018/02/womens-yearbook-1924.pdf#page=138',
+      transcript: [
+        '### UNIVERSITY OF PENNSYLVANIA WOMEN’S YEARBOOK (1924) — PP. 133, 143, 145',
+        'Section & Class: THE SCHOOL OF EDUCATION (p. 133) — FRESHMEN (p. 143)',
+        'Directory Entry (p. 145): Name: Rustin, Jennette How | Residence: University, Va. | City Address: 2105 Chestnut St.',
+        'Audit Caveat: Four separated strips assembled from PDF pp. 126, 136, 138; confirms 1924 School of Education Freshman enrollment only and cannot establish graduation, degree, or the later reported UVA thesis.'
+      ].join('\n')
+    },
+    'sources/james-kast-whitman-sr-1854-appeal-note.jpg': {
+      sourceUrl: 'https://digital.archives.alabama.gov/digital/collection/supreme_court/id/42324',
+      transcript: [
+        '### ALABAMA SUPREME COURT CASE 4111 — LOWNDES CIRCUIT COURT TRANSCRIPT P. 3 (FALL 1854)',
+        'Caption: Henry G Duramus vs James Harrison & James K Whitman — In Lowndes County Circuit Court, Fall Term 1854 (Bill of Exceptions; ADAH SC00119)',
+        'Pleadings Top of Page: Plaintiff takes issue on defendant James Harrison’s first plea and joins issue on "plea Marked 3 Pleaded by James K Whitman" (Northington & Harris for Plff.)',
+        'Copied Promissory Note: "Dolls. 1500. On the first day of February Eighteen hundred and fifty four (1854) we promise to pay Henry G Doramus Fifteen hundred dollars for Value received; February 1st 1852. — James Harrison / Jas K Whitman"',
+        'Offset Claim & Outcome: Harrison attempted to offset ~$1,400 for wood cut & hauled for Eli Cook & James D. Ballard (Cook & Co., warehouse business, 1852–53) without firm consent; certified Dec. 6, 1854 (p. 8); reversed & remanded Jan. Term 1855 (26 Ala. 326–331)',
+        'Audit Caveat: Clerk’s certified transcript in copyist’s hand (NOT Whitman’s autograph); same instrument printed in 26 Ala. 326 ("Duramus"); final payment unknown.'
+      ].join('\n')
+    },
+    'sources/james-kast-whitman-sr-1855-lowndes-census.jpg': {
+      sourceUrl: 'https://www.trackingyourroots.com/images/1855Lowndes/DSC01150.JPG',
+      transcript: [
+        '### 1855 ALABAMA STATE CENSUS — LOWNDES COUNTY, P. 45 (RIGHT LEAF, DSC01150)',
+        'Location & Row: Right leaf marked p. 45, 18th entry, between Thos. Kennedy and E. A. Hearne (6 rows below P. N. Cilley; 2 rows above separate Priscilla Whitman)',
+        'J. K. Whitman Row: 5 children between 8 & [16/21], 5 white males under 21, 1 white male over 21, 2 white females under 21, 1 white female over 21 (9 Total Whites); 21 Slaves; 1 Free person of Color; 31 Total Inhabitants',
+        'Audit Caveat: Only the head is named; counts alone cannot link individuals to named family members or enslaved people in other census years.'
+      ].join('\n')
+    },
+    'sources/james-kast-whitman-sr-1870-lowndes-census.jpg': {
+      sourceUrl: 'https://archive.org/download/populationschedu0025unit/populationschedu0025unit.pdf#page=125',
+      transcript: [
+        '### 1870 U.S. FEDERAL CENSUS — BEAT NO. 2, LOWNDESBORO, LOWNDES CO., AL (SHEET 34)',
+        'Source: NARA M593 Roll 25, Beat No. 2, P.O. Lowndesboro, June 10, 1870, p. 34, Dwelling 267, Family 288, lines 33–40 (cont. p. 35 lines 1–4)',
+        'Line 33: Whitman, James K. — 56, M, W, Farmer, $500 personal estate, born Virginia (male citizen 21+)',
+        'Line 34: Whitman, Mary B. — 51, F, W, Keeping House, $1,200 real estate, born South Carolina',
+        'Lines 35–38: Whitman, William (18, M, W, At Home, AL); Harrison (16, M, W, Farm Labor, AL); Mary (11, F, W, Attending School, AL); Halifax (9, M, W, Attending School, AL)',
+        'Lines 39–40 & p. 35 Cont.: Whitman, Diana (60, F, B, Domestic Servant, GA) and Lucy (40, F, B, Domestic Servant, SC); p. 35 lines 1–4 list Matilda Whitman (32 B), Albert Whitman (11 B), Mary Robinson (24 B), and Sallie Robinson (5 B)',
+        'Audit Caveat: Four youths match Farnam #14122–14125 order (Mary 11 vs. 12 from Dec. 1857); 1870 has no relationship column or maiden names (parentage of Mary stays provisional, $1,200 valuation does not settle title, and Black workers’ ties are unestablished).'
       ].join('\n')
     }
   };

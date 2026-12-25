@@ -2582,12 +2582,17 @@
         },
         {
           title: 'Signed Aug. 3, 1865 Amnesty Petition to President Andrew Johnson & 1900 Scottish-Parentage Census',
-          text: 'In his own crisp handwriting dated Marion, S.C., August 3, 1865, Sidney E. McMillan petitioned President Andrew Johnson for special pardon under the May 29, 1865 Amnesty Proclamation, explaining he had been Postmaster at Marion since May 1857 and continued under the Confederacy (the accompanying certified oath describes him at age 33 as six feet tall, light complexion, dark hair, and blue eyes). On the 1900 Rowell Township census (lines 85–91), he is enumerated with wife Adelaide and daughter Lilly, reporting his father’s birthplace as Scotland.',
+          text: 'Dated Marion, S.C., August 3, 1865 and signed in full "Sidney E. McMillan" (body hand unassigned; request for pardon without approval shown on the sheet), his petition to President Andrew Johnson states he had been Postmaster at Marion since May 1857 and continued under the Confederacy (the accompanying certified oath describes him at age 33 as six feet tall, light complexion, dark hair, and blue eyes). On the 1900 Rowell Township census (lines 85–91), he is enumerated with wife Adelaide and daughter Lilly, reporting his father’s birthplace as Scotland.',
           confidence: 'verified'
         },
         {
-          title: 'Antebellum Militia Major (1857), Magistrate/Coroner (1860), First Wife Conflict (1858/1902) & Postwar Publisher (1866–69)',
-          text: 'Ten contemporary Carolina press notices illuminate his public career and marriages: on Aug. 29, 1857 S. E. McMillan was elected Major of the Lower Battalion, 33rd Regiment SC Militia by a 280–240 majority over R. F. Graham (Charleston Mercury, Sept. 14, 1857, p. 2 — supplying a prewar origin for the title "Major" prior to his wartime service as Captain of Co. L, 10th SC Infantry); on July 3, 1858 his first wife "Mrs. Mary A. McMillan," in her 22nd year, passed away at Marion C.H. (Charleston Mercury, July 31, 1858, p. 2), and eldest son Dr. John C. McMillan’s Dec. 18, 1902 State obituary names his mother as first wife "Mary Palmer" (conflicting with Sidney’s Oct. 17, 1902 obituary naming "Cary Richardson"); on Dec. 6, 1859 he wed "Miss Adelaide [Adelaid], daughter of D. Sherwood, Esq." of Wilmington before Rev. M. B. Grier (Wilmington Daily Journal & Daily Herald, Dec. 9, 1859, p. 2); in April 1860 he served as acting coroner and magistrate empaneling the Walter Worley inquest jury (Charleston Daily Courier, Apr. 14, p. 1; Mercury, Apr. 19, p. 3); and after the war he published both The Marion Crescent (Newberry Weekly Herald, Oct. 31, 1866, p. 2; Charleston Daily Courier, Aug. 25, 1869, p. 2) and the revived Horry Sentinel ("redivivus," Charleston Mercury, Oct. 9, 1868, p. 1).',
+          title: '1866 Marion Freedmen’s Board Service, Signed Letters to Capt. Hawkins & Six NMAAHC Indentures',
+          text: 'NARA M345 records (Fold3 288325650) preserve two signed May 1866 letters from S. E. McMillan (May 14 with "S. E. Mc" postscript; May 17 follow-up from Marion) to Capt. H. S. Hawkins at Darlington (recipient confirmed by June 1866 Smithsonian NMAAHC Darlington records) seeking unpaid Freedmen’s Board compensation after chairman Capt. B. M. Redlon left town, plus officer G. E. Pingree’s July 4, 1866 report quoting McMillan’s account of serving 19 days as magistrate on the Board at $3/day ($57 claim — Pingree’s reported speech, not an autograph, and referrals do not prove payment). Companion Smithsonian NMAAHC records (NARA M1910 roll 87, target 3) preserve six Jan. 1866 Marion District indentures naming Capt. B. M. Redlon, W. W. Durant, and S. E. McMillan as commissioners binding freed children into house service until age 18 or 21: Andrew (8) to J. H. Watson (frame 172), Alice (12), Jackson (12), and Cato (14) to Horatio McClenaghan (frames 175, 184, 188), and Harry (10) and Josephine (8) to R. F. Graham on Jan. 20, 1866 (frames 178, 181). None bears a McMillan signature, nor do the instruments establish the children’s consent or fulfillment of promised literacy instruction or $50 payments.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Antebellum Militia Major (1857), Magistrate/Coroner (1860), First Wife Conflict (1858/1902) & Postwar Press/Civic Roles (1866–69)',
+          text: 'Contemporary Carolina press documents his antebellum and Reconstruction public life: elected Major of the Lower Battalion, 33rd Regiment SC Militia on Aug. 29, 1857 by a 280–240 majority over R. F. Graham (Charleston Mercury, Sept. 14, 1857, p. 2 — supplying a prewar origin for "Major" prior to his wartime Capt., Co. L, 10th SC Infantry service); death of first wife "Mrs. Mary A. McMillan" in her 22nd year on July 3, 1858 (Mercury, July 31, 1858, p. 2) and eldest son Dr. John C. McMillan’s Dec. 18, 1902 State obituary naming first wife "Mary Palmer" (conflicting with Sidney’s Oct. 17, 1902 obit naming "Cary Richardson"); Dec. 6, 1859 Wilmington wedding to "Miss Adelaide [Adelaid], daughter of D. Sherwood, Esq." before Rev. M. B. Grier (Wilmington Journal & Herald, Dec. 9, 1859, p. 2); acting coroner and magistrate on the Apr. 1860 Walter Worley inquest (Charleston Courier, Apr. 14; Mercury, Apr. 19); observer "S. H. B." praising Crescent editor Maj. S. E. McMillan’s carriage hospitality, parsonage breakfast with wife and sister, and thanksgiving prayer (Newberry Herald, Feb. 27, 1867, p. 2); reviving The Horry Sentinel at Conwayboro (Charleston Daily News, Oct. 8, 1868, p. 3; Mercury, Oct. 9; Newberry Herald, Oct. 21, p. 2); election as Marion municipal warden (Columbia Daily Phoenix, Nov. 12, 1868, p. 2, reprinting Crescent); Columbia press visit (Daily Phoenix, Apr. 30, 1869, p. 2); and proprietor advertisements for The Marion Crescent (Newberry Herald, Oct. 31, 1866; Charleston Daily News, Aug. 12, 1869, p. 2; Courier, Aug. 25, 1869, p. 2).',
           confidence: 'verified'
         }
       ],
@@ -2598,8 +2603,35 @@
           title: 'Sidney E. McMillan — Signed Presidential Pardon Petition to Andrew Johnson (Aug. 3, 1865)',
           year: 1865,
           type: 'military',
-          citation: 'NARA Case Files of Applications from Former Confederates for Presidential Pardons ("Amnesty Papers"), 1865–1867 — South Carolina (Fold3)',
-          notes: 'Holograph petition dated Marion, S.C., Aug. 3, 1865, stating he served as Postmaster at Marion since May 1857 and continued under the Confederate government.'
+          citation: 'NARA M1003 Case Files of Applications from Former Confederates for Presidential Pardons ("Amnesty Papers"), South Carolina, PDF p. 3 (Fold3 22601960)',
+          notes: 'Petition dated Marion, S.C., Aug. 3, 1865, signed in full by Sidney E. McMillan (body hand unassigned; no pardon approval on this sheet), stating he served as Marion Postmaster since May 1857 and under the Confederacy.'
+        },
+        {
+          file: 'sources/sidney-mcmillan-1866-freedmens-indenture.jpg',
+          thumb: 'sources/thumbs/sidney-mcmillan-1866-freedmens-indenture.jpg',
+          title: 'Marion District Freedmen’s Board Indenture (Harry, Age 10, Naming Commissioner S. E. McMillan) — Jan. 20, 1866',
+          year: 1866,
+          type: 'vital',
+          citation: 'Smithsonian NMAAHC / NARA M1910 Roll 87, Target 3, Frame 178 (NMAAHC-007492083_00178)',
+          notes: 'Jan. 20, 1866 indenture naming Capt. B. M. Redlon, W. W. Durant, and S. E. McMillan as Marion District Freedmen’s Bureau commissioners binding Harry (age 10) to R. F. Graham until 21; signed only by Graham & witness J. A. Boyd (NO McMillan signature and no evidence of fulfillment).'
+        },
+        {
+          file: 'sources/sidney-mcmillan-1867-newberry-herald.jpg',
+          thumb: 'sources/thumbs/sidney-mcmillan-1867-newberry-herald.jpg',
+          title: 'Observer "S. H. B." on Maj. S. E. McMillan’s Marion Hospitality & Prayer — Feb. 27, 1867 Newberry Herald',
+          year: 1867,
+          type: 'newspaper',
+          citation: 'The Newberry Herald (Newberry, SC), Wednesday, February 27, 1867, p. 2, col. 2 (South Carolina Historic Newspapers)',
+          notes: 'Firsthand letter signed "S. H. B." identifying Maj. S. E. McMillan as editor of The Crescent and describing his carriage welcome, parsonage breakfast hosted by his wife and sister, and thanksgiving prayer (observer’s account; no prayer text or given names for wife/sister).'
+        },
+        {
+          file: 'sources/sidney-mcmillan-1869-marion-crescent.jpg',
+          thumb: 'sources/thumbs/sidney-mcmillan-1869-marion-crescent.jpg',
+          title: 'The Marion Crescent ("S. E. McMillan, Proprietor") Advertisement — Aug. 12, 1869 Charleston Daily News',
+          year: 1869,
+          type: 'newspaper',
+          citation: 'The Charleston Daily News (Charleston, SC), Thursday, August 12, 1869, p. 2, col. 5 (South Carolina Historic Newspapers)',
+          notes: 'Weekly newspaper advertisement naming S. E. McMillan as proprietor of The Marion Crescent ("Established, 1848" refers to the newspaper’s lineage, not McMillan’s acquisition; copy unsigned).'
         },
         {
           file: 'sources/sidney-mcmillan-1900-census.jpg',
@@ -2629,9 +2661,9 @@
           notes: 'The certificate gives Major Sidney McMillan and Adelaide Sherwood. No parental birthplaces appear.'
         }
       ],
-      chartNotes: 'Signed Aug. 3, 1865 amnesty petition (postmaster since May 1857; companion oath states age 33, 6 ft. tall), 1900 Rowell census (b. Feb. 1831, father born Scotland), 1857–69 militia/magistrate/newspaper notices, and Oct. 17, 1902 State obituary lock his career and family; note birth-year spread (Feb. 1831 vs. age 33 in Aug. 1865) and first-wife name conflict (Mary A. [d. July 3, 1858] / Mary Palmer in Dr. John C. McMillan’s Dec. 18, 1902 State obit vs. "Cary Richardson" in Sidney’s Oct. 17, 1902 obit). Keep Wall v. McMillan (44 S.C. 402, 1895) and Gregg v. McMillan (54 S.C. 378, 1899) — naming initials-only Marion executors S. E. and M. I. McMillan of W. C. McMillan’s estate — strictly caveated as unresolved leads pending original probate signatures.',
+      chartNotes: 'Signed Aug. 3, 1865 amnesty petition (body hand unassigned, no approval on sheet; companion oath age 33, 6 ft.), signed May 14 & 17, 1866 Freedmen’s Board letters to Capt. H. S. Hawkins (plus G. E. Pingree’s July 4, 1866 reported-speech $57/19-day claim — not an autograph or proof of payment), six Jan. 1866 NMAAHC Freedmen’s Board indentures (naming commissioner S. E. McMillan without his signature or proof of fulfillment), 1857–69 SC press notices, 1900 Rowell census (b. Feb. 1831, father born Scotland), and Oct. 17, 1902 State obituary lock his career and family; note birth-year spread (Feb. 1831 vs. age 33 in Aug. 1865) and first-wife name conflict (Mary A. [d. July 3, 1858] / Mary Palmer in Dr. John C. McMillan’s Dec. 18, 1902 State obit vs. "Cary Richardson" in Sidney’s Oct. 17, 1902 obit). Keep Wall v. McMillan (44 S.C. 402, 1895) and Gregg v. McMillan (54 S.C. 378, 1899) — naming initials-only Marion executors S. E. and M. I. McMillan of W. C. McMillan’s estate — strictly caveated as unresolved leads pending original probate signatures.',
       nextLookups: [
-        'Trace Sidney E. McMillan’s Scottish-born father in 1850 Marion District, SC census and estate records, verify his 1857 SC militia commission & 1860 Worley coroner return, and check W. C. McMillan’s 1876 Marion probate packet to test the 44/54 S.C. executor lead.'
+        'Trace Sidney E. McMillan’s Scottish-born father in 1850 Marion District, SC census and estate records, verify his 1857 SC militia commission & 1860 Worley coroner return, check Darlington/Florence Freedmen’s Bureau letters & Marion complaints register for 1866 indenture disputes, and inspect W. C. McMillan’s 1876 Marion probate packet.'
       ],
       sources: [
         { label: 'The Charleston Mercury — Militia Election for Major, Lower Battalion 33rd Regt. SCM (Sept. 14, 1857, p. 2)', url: 'https://www.newspapers.com/image/605542556/' },
@@ -2639,9 +2671,16 @@
         { label: 'The Daily Journal (Wilmington, NC) — McMillan–Sherwood Marriage Notice (Dec. 9, 1859, p. 2)', url: 'https://www.newspapers.com/image/95095660/' },
         { label: 'The Wilmington Daily Herald — McMillan–Sherwood Marriage Notice (Dec. 9, 1859, p. 2)', url: 'https://www.newspapers.com/image/56152434/' },
         { label: 'The Charleston Daily Courier (Apr. 14, 1860, p. 1) & Mercury (Apr. 19, 1860, p. 3) — Acting Coroner & Magistrate on Worley Inquest', url: 'https://www.newspapers.com/image/604528022/' },
-        { label: 'Fold3 / NARA — Presidential Pardon Petition of Sidney E. McMillan (Aug. 3, 1865)', url: 'https://www.fold3.com/file/22601960' },
+        { label: 'Fold3 / NARA M1003 — Presidential Pardon Petition of Sidney E. McMillan (Aug. 3, 1865)', url: 'https://www.fold3.com/file/22601960' },
+        { label: 'Smithsonian NMAAHC / NARA M1910 Roll 87 — Marion Freedmen’s Board Indenture (Harry, age 10, Jan. 20, 1866, frame 178)', url: 'https://ids.si.edu/ids/deliveryService?id=NMAAHC-007492083_00178' },
+        { label: 'Fold3 / NARA M345 — Signed May 14 & 17, 1866 Letters to Capt. H. S. Hawkins & July 4, 1866 Pingree Report', url: 'https://www.fold3.com/file/288325650' },
         { label: 'Newberry Weekly Herald (Oct. 31, 1866, p. 2) & Charleston Daily Courier (Aug. 25, 1869, p. 2) — Publisher/Proprietor of The Marion Crescent', url: 'https://www.newspapers.com/image/171844832/' },
-        { label: 'The Charleston Mercury — Publisher of Revived Horry Sentinel (Oct. 9, 1868, p. 1)', url: 'https://www.newspapers.com/image/605465986/' },
+        { label: 'The Newberry Herald — "S. H. B." Account of Maj. S. E. McMillan’s Marion Hospitality & Prayer (Feb. 27, 1867, seq. 2)', url: 'https://historicnewspapers.sc.edu/lccn/sn84026909/1867-02-27/ed-1/seq-2.pdf' },
+        { label: 'Charleston Daily News (Oct. 8, 1868, seq. 3), Mercury (Oct. 9) & Newberry Herald (Oct. 21, seq. 2) — Revived Horry Sentinel', url: 'https://historicnewspapers.sc.edu/lccn/sn84026994/1868-10-08/ed-1/seq-3.pdf' },
+        { label: 'The Newberry Herald — Receipt of Revived Horry Sentinel by Sidney E. McMillan (Oct. 21, 1868, seq. 2)', url: 'https://historicnewspapers.sc.edu/lccn/sn84026909/1868-10-21/ed-1/seq-2.pdf' },
+        { label: 'The Daily Phoenix (Columbia, SC) — Marion Municipal Election Naming Warden S. E. McMillan (Nov. 12, 1868, seq. 2)', url: 'https://historicnewspapers.sc.edu/lccn/sn84027008/1868-11-12/ed-1/seq-2.pdf' },
+        { label: 'The Daily Phoenix (Columbia, SC) — Press Visitors Naming S. E. McMillan of Marion Crescent (Apr. 30, 1869, seq. 2)', url: 'https://historicnewspapers.sc.edu/lccn/sn84027008/1869-04-30/ed-1/seq-2.pdf' },
+        { label: 'The Charleston Daily News — Marion Crescent Proprietor Advertisement (Aug. 12, 1869, seq. 2)', url: 'https://historicnewspapers.sc.edu/lccn/sn84026994/1869-08-12/ed-1/seq-2.pdf' },
         { label: 'SC Supreme Court — Wall v. McMillan, 44 S.C. 402 (1895, S. E. McMillan executor lead, CAP)', url: 'https://static.case.law/sc/44/case-pdfs/0402-01.pdf#page=1' },
         { label: '1900 U.S. Census — Rowell Twp., Marion Co., SC (Sidney E., Adelaide & Lilly McMillan, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7602/images/4120568_00704' },
         { label: 'The State (Columbia, SC) — Major Sidney E. McMillan Obituary (Oct. 17, 1902, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/746565297/' },
@@ -6091,9 +6130,40 @@
       transcript: [
         '### PRESIDENTIAL PARDON PETITION (AMNESTY PAPERS) • MARION, S.C., AUG. 3, 1865',
         'Addressee: His Excellency Andrew Johnson, President of the U.S.A.',
-        'Petitioner signature: Sidney E. McMillan',
+        'Petitioner signature: Sidney E. McMillan (signed in full; body hand unassigned; no pardon approval on this sheet)',
         '### VERBATIM PETITION',
         '> "The Petition of the undersigned respectfully Sheweth your Excellency that he is among the excepted Class Named in your Proclamation dated May 29th 1865, by having been a Post Master at Marion S.C. Since May 1857, and having Continued in that office under the appointment of the Government of the So Called Confederate States. This being the only obstacle to your Petitioner becoming a Citizen of the U.S.A. He therefore prays pardon and asks to be allowed all the privileges of the Said Proclamation. And will ever pray &c — Sidney E. McMillan"'
+      ].join('\n')
+    },
+    'sidney-mcmillan-1866-freedmens-indenture.jpg': {
+      sourceUrl: 'https://ids.si.edu/ids/deliveryService?id=NMAAHC-007492083_00178',
+      transcript: [
+        '### MARION DISTRICT FREEDMEN’S BUREAU INDENTURE • JAN. 20, 1866 (NMAAHC / NARA M1910 ROLL 87, FRAME 178)',
+        'Commissioners named: Capt. B. M. Redlon, W. W. Durant, and S. E. McMillan, Commissioners of the Freedmen’s Bureau for Marion District, S.C.',
+        'Instrument terms: Binds Harry, a freed minor aged 10 ("neither father nor mother living"), to R. F. Graham as house servant/apprentice until age 21; specifies food, clothing, humane treatment, reading/writing instruction, and $50 at end of apprenticeship',
+        'Execution (Jan. 20, 1866): Signed "R. F. Graham [Seal]" and witnessed by "J. A. Boyd" — NO signature of S. E. McMillan, Redlon, or Durant appears',
+        'Companion 1866 indentures: Five additional NMAAHC M1910 roll 87 target 3 indentures name S. E. McMillan with Redlon & Durant (Andrew 8 to J. H. Watson [fr. 172]; Alice 12, Jackson 12 & Cato 14 to Horatio McClenaghan [frs. 175, 184, 188]; Josephine 8 to R. F. Graham [fr. 181])',
+        'Archival caveat: Establishes McMillan’s named service on the Marion commission without providing his autograph, proof of the children’s consent, or evidence that obligations or $50 payments were fulfilled'
+      ].join('\n')
+    },
+    'sidney-mcmillan-1867-newberry-herald.jpg': {
+      sourceUrl: 'https://historicnewspapers.sc.edu/lccn/sn84026909/1867-02-27/ed-1/seq-2.pdf',
+      transcript: [
+        '### THE NEWBERRY HERALD (NEWBERRY, SC) • WEDNESDAY, FEB. 27, 1867, PAGE 2',
+        'Correspondent & placement: Letter "For the Newberry Herald" signed "S. H. B.", col. 2 (lower section)',
+        '### VERBATIM OBSERVER EXCERPT',
+        '> "Cold, freezing, and wet dark as was the morning, our friend Maj. S. E. McMillan, editor of \'the Crescent,\' with carriage, was ready and waiting to hurry us to a warm fire and breakfast at the parsonage, presided over by his amiable wife and sister. After warming we were called to a rich breakfast, spread by Mrs. McMillan. Yielding to my urgent request, Major McMillan offered thanks for my charge broke bread and sipped some excellent coffee with us."',
+        'Archival caveat: Firsthand observer report; preserves no words of McMillan’s prayer and gives no first names for his wife or sister'
+      ].join('\n')
+    },
+    'sidney-mcmillan-1869-marion-crescent.jpg': {
+      sourceUrl: 'https://historicnewspapers.sc.edu/lccn/sn84026994/1869-08-12/ed-1/seq-2.pdf',
+      transcript: [
+        '### THE CHARLESTON DAILY NEWS • THURSDAY, AUG. 12, 1869, PAGE 2, COL. 5',
+        'Advertisement heading: ESTABLISHED, 1848 — THE MARION CRESCENT, MARION, S. C.',
+        'Proprietor credit: PUBLISHED WEEKLY BY S. E. McMILLAN, Proprietor (insertion line "August 10 1mo")',
+        'Published claims: Styled "purchaser and successor of the old District paper" and "official advertiser of Marion County" circulating in the Pee Dee Country',
+        'Archival caveat: "Established, 1848" refers to the newspaper’s lineage rather than McMillan’s acquisition; commercial copy is unsigned'
       ].join('\n')
     },
     'sidney-mcmillan-1900-census.jpg': {
