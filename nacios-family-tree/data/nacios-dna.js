@@ -7,7 +7,7 @@
   }
 
   // =========================================================================
-  // 0. TYPED-PRINT EXTRACTS (79 Nacios & Wormelle Audited Primary Records)
+  // 0. TYPED-PRINT EXTRACTS (82 Nacios & Wormelle Audited Primary Records)
   // =========================================================================
   const TR = {
     'william-nacios-sr-1960-scranton-obit.jpg': `### HEADLINE & PUBLICATION
@@ -1071,7 +1071,66 @@ Archive: Library and Archives Canada, MG9-B8-28, Reel C-3026, Image 618 (left pa
 Date of Baptism: [November?] 10, 1801 [month margin darkened]
 Child: Isabel, Daughter of Bartholomew Musgrove and his wife Ann [Anne Sparling]
 Sponsors: Michael Kelly · Elisabeth Kelly [Elizabeth Musgrave] · Ann Musgrove
-Archival Note: Links newlywed Michael and Elizabeth Kelly directly as sponsors inside Bartholomew and Ann Musgrove’s household. Distinct from Michael & Elizabeth Kelly’s later proposed daughter Isabella (c. 1816).`
+Archival Note: Links newlywed Michael and Elizabeth Kelly directly as sponsors inside Bartholomew and Ann Musgrove’s household. Distinct from Michael & Elizabeth Kelly’s later proposed daughter Isabella (c. 1816).`,
+
+    'george-pratt-1922-gar-report-remarks.pdf': `### PUBLICATION & BIBLIOGRAPHIC DETAILS
+Publication: Journal of the Fifty-Sixth Annual Encampment, Department of Massachusetts, Grand Army of the Republic (1922)
+Pages & PDF Images: Printed pp. 72 & 139 (Archive.org PDF images 78 & 145)
+Author & Office: George W. Pratt, Department Junior Vice-Commander (elected Senior Vice-Commander)
+Dateline & Addressee: Stoughton, Mass., Feb. 25, 1922 · To Philip A. Nordell, Assistant Adjutant-General
+Transmission Caveat: Printed proceedings text and printed signature (no manuscript autograph); p. 139 remarks reflect speech as recorded by convention proceedings
+
+### REPORT OF DEPARTMENT JUNIOR VICE-COMMANDER (P. 72)
+> DEAR COMRADE: — As required by our Order I respectfully submit my report as a Department officer for the term now closing.
+> The various calls to duty have been cheerfully answered to the best of my ability, and while endeavoring to carry out the work which my office called for, the pleasure of meeting and greeting my Comrades on the various occasions during the year is beyond any expression of mine.
+> It has been my purpose to attend as many of our county association meetings as possible, for in them is found a realization of the deep fraternity that means so much to those whose comradeship rests on common service in a great cause.
+> While I have found the Comrades of our Department firmly united, there has also been shown a strong co-operation on the part of all the patriotic societies affiliated with the Grand Army of the Republic, thus enabling us, with their good help, “to strengthen our hands and to encourage us in our labors.”
+> To the Department Commander, and all other officers and Comrades of the Department, I am more than grateful for all the kindness shown me during the year, and hope that the good-will now abounding will ever continue.
+Closing & Signature: Respectfully submitted in F., C. and L., GEORGE W. PRATT, Department Junior Vice-Commander.
+
+### ELECTION AS SENIOR VICE-COMMANDER & RECORDED REMARKS (P. 139)
+Convention Action: Comrade Norcross (Post 143) moved that the Assistant Adjutant-General cast one ballot for George W. Pratt for Senior Vice-Commander (unanimous vote; ballot cast by Comrade Nordell; cries of "Pratt!" "Pratt!").
+Commander's Tribute: Praised Pratt as "not only loyal to me, but you have been loyal to every Comrade in the Department."
+> Comrade Pratt: “Commander and Comrades: As an officer chosen by you for the second time, I am hoping to be found worthy of the confidence you have placed in me; and while I will try to do my duty towards you all, will you not be as faithful to the officers of your Department by working in unison with us.”`,
+
+    'george-pratt-1923-gar-report-pike.pdf': `### PUBLICATION & BIBLIOGRAPHIC DETAILS
+Publication: Journal of the Fifty-Seventh Annual Encampment, Department of Massachusetts, Grand Army of the Republic (1923)
+Page & PDF Image: Printed p. 55 (Archive.org PDF image 61)
+Author & Office: George W. Pratt, Department Senior Vice-Commander
+Dateline & Addressee: Stoughton, Mass., Jan. 20, 1923 · To Eben W. Pike, Acting Assistant Adjutant General
+Transmission Caveat: Printed annual encampment report and printed signature (no manuscript autograph)
+
+### REPORT OF DEPARTMENT SENIOR VICE-COMMANDER (P. 55)
+> COMRADE: — In accordance with the requirements of our Order I tender you my report for the year now closing.
+> Many pleasant occasions have been mine where I found Comrades gathered together in the name of the Grand Army of the Republic, — in camp-fires, county associations, receptions, installations and in other meetings, while ever has prevailed the spirit of that Fraternity which has been so richly cherished by the Comrades in the past.
+> The National Encampment, held last September in Des Moines, Iowa, I attended, and was pleased with the fine showing our Department made.
+> Deep feelings of gratitude are mine, and too, with heart full of thankfulness, for the unfailing courtesies shown me by our Department Commander and by all his official family. Long shall I be reminded of the perfect harmony and fraternal friendship that I have so plainly witnessed while associated with the Comrades of our Department.
+Closing & Signature: Respectfully submitted in F., C. and L., GEORGE W. PRATT, Department Senior Vice-Commander.`,
+
+    'george-pratt-1923-gar-coolidge-letter.pdf': `### PUBLICATION & PRINTED CHRONOLOGY CONFLICT
+Publication: Journal of the Fifty-Eighth Annual Encampment, Department of Massachusetts, Grand Army of the Republic (1924)
+Pages & PDF Images: Printed pp. 132 & 136 (Archive.org PDF images 142 & 146)
+Printed Date Conflict: Pratt’s condolence letter to President Coolidge prints "Aug. 23, 1923," whereas E. T. Clark’s White House acknowledgment printed directly below is dated "Aug. 13, 1923" — ten days earlier! Pairing and actual dispatch date remain unresolved pending inspection of the incoming letter in the Coolidge papers.
+Transmission Caveat: Printed correspondence and official orders issued under Pratt’s authority (no manuscript autograph; Special Order p. 136 does not establish personal drafting).
+
+### "OUR LATE PRESIDENT" — LETTER TO PRESIDENT COOLIDGE (P. 132)
+Header & Dateline: Headquarters Grand Army of the Republic, State House, Boston, Mass., Aug. 23, 1923 [printed date conflicts with Aug. 13 reply below]
+Addressee: Hon. Calvin Coolidge, President of the United States
+> DEAR MR. PRESIDENT: — The great loss which has occurred to our Nation, in the passing away of our beloved and honored President WARREN G. HARDING, is keenly felt by the Grand Army of the Republic of Massachusetts, and while the Department has delayed in expressing its grief, you may rest in the assurance that the Comrades mourn for him who so lately filled the office of President.
+> While expressing our grief, we join in extending to you our hearty congratulations upon your accession to the Presidency of the United States. It is with feelings of great pride that the boys of ’61 to ’65, who answered the call of Father Abraham, can point with pleasure to the head of our Nation as a citizen of Massachusetts.
+Signature & Attestation: Sincerely yours, GEORGE W. PRATT, Department Commander · OFFICIAL: EBEN W. PIKE, Assistant Adjutant General.
+
+### WHITE HOUSE ACKNOWLEDGMENT (P. 132)
+Header & Dateline: White House, Aug. 13, 1923 [printed 10 days earlier than Pratt’s printed Aug. 23 date above]
+Addressee: Mr. George W. Pratt, Department Commander of Massachusetts, Grand Army of the Republic, State House, Boston, Mass.
+> MY DEAR MR. PRATT: — The President has received your kind letter and has asked me to express to you and through you to the members of the Grand Army of the Republic his sincere appreciation.
+> Such a message is a source of both encouragement and help at this time and only the press of other matters prevents a personal acknowledgment.
+Signature: Very truly yours, E. T. CLARK, Secretary.
+
+### SPECIAL ORDERS NO. 1 & 1923 DEPARTMENT ROSTER (P. 136)
+Special Orders No. 1: Headquarters Department of Massachusetts, State House, Boston, Aug. 23, 1923 — reminds Post Commanders that Rules & Regulations Sec. 2 forbid charter surrender while 5 members demand continuance (requiring 4 weeks' notice after stated-meeting proposition) and Sec. 3 allow a surrendering Post to deposit its record books and papers with the nearest historical society, public library, or G.A.R. memorial building managers (receipt forwarded to Department Commander; newspaper publication alone does not dissolve a Post).
+Order Signature: By order of GEORGE W. PRATT, Department Commander · OFFICIAL: EBEN W. PIKE, Assistant Adjt. Genl. (also closes Rules & Regulations amendment on p. 132 admitting Sons of Veterans without vote).
+1923 Department Roster: George W. Pratt, Commander — Post 72, Stoughton (with Benjamin A. Ham, Senior Vice-Commander, Post 2, South Boston; William L. Gage, Junior Vice-Commander, Post 87, So. Braintree; Henry O. Marcy, Medical Director, Post 30, Cambridge; Rev. George W. Mead, Chaplain, Post 169, Norwood).`
   };
 
   // =========================================================================
@@ -3113,7 +3172,8 @@ Archival Note: Links newlywed Michael and Elizabeth Kelly directly as sponsors i
     {
       id: 'george-pratt',
       nextLookups: [
-        "Inspect George W. Pratt’s Aug. 18, 1927 Stoughton death certificate and William & Phebe A. Pratt’s Chelsea marriage/death records to verify Phebe A.’s maiden name (reported as Clark in George’s 1927 obituary, absent from his 1843 birth and 1868 marriage)."
+        "Inspect George W. Pratt’s Aug. 18, 1927 Stoughton death certificate and William & Phebe A. Pratt’s Chelsea marriage/death records to verify Phebe A.’s maiden name (reported as Clark in George’s 1927 obituary, absent from his 1843 birth and 1868 marriage).",
+        "Inspect the original incoming letter in the Calvin Coolidge presidential papers to resolve the 10-day printed chronology conflict in the 1924 Mass. G.A.R. journal (Pratt’s letter printed Aug. 23, 1923 vs. White House secretary E. T. Clark’s acknowledgment printed Aug. 13, 1923)."
       ],
       chartNotes: 'PARENTAGE CONFLICT CONFIRMED BY TWO PRIMARY MA RETURNS: Both Chelsea birth p. 179 (July 10, 1843: "Geo. W. C. Pratt", parents "Will. & Phebe A.") AND Chelsea marriage #72 (May 26, 1868: parents "William, Phebe A.") directly contradict the Allen Pratt & Oriann Lawrence link! Preserve extra initial C. and do NOT supply Phebe’s maiden name from the 1843 return alone.',
       name: 'George William Pratt',
@@ -3136,7 +3196,12 @@ Archival Note: Links newlywed Michael and Elizabeth Kelly directly as sponsors i
         },
         {
           title: 'Civil War Veteran & Mass. State G.A.R. Department Commander (1923–24)',
-          text: 'Documented in Massachusetts G.A.R. journals (1923 election, 1924 commander’s address with portrait, 1928 memorial) and his Aug. 19, 1927 Boston Globe obituary: Co. H, 43rd Mass. Inf. at Kingston, Whitehall, Goldsboro, and Harper’s Ferry; 35 years Stoughton Post 72 G.A.R. adjutant; Mass. Department Commander 1923–24.',
+          text: 'Documented in Massachusetts G.A.R. journals (1922–24 reports, orders, election remarks, and 1928 memorial) and his Aug. 19, 1927 Boston Globe obituary: Co. H, 43rd Mass. Inf. at Kingston, Whitehall, Goldsboro, and Harper’s Ferry; 35 years Stoughton Post 72 G.A.R. adjutant; Junior Vice-Commander (1921–22), Senior Vice-Commander (1922–23), and Mass. Department Commander (1923–24).',
+          confidence: 'verified'
+        },
+        {
+          title: 'In His Own Words: 1922–1923 Mass. G.A.R. Reports & Coolidge Correspondence',
+          text: 'Three published Massachusetts G.A.R. Encampment journals preserve Pratt’s official writings from Stoughton and the Boston State House (printed text and signatures, no manuscript autographs): his Feb. 25, 1922 Junior Vice-Commander report and unanimous election remarks as Senior Vice-Commander; his Jan. 20, 1923 Senior Vice-Commander report noting attendance at the September 1922 Des Moines National Encampment; and his 1923 Department Commander letter to President Calvin Coolidge mourning Warren G. Harding’s passing and welcoming "a citizen of Massachusetts" for "the boys of ’61 to ’65, who answered the call of Father Abraham." Chronology conflict preserved: the 1924 journal prints Pratt’s letter as Aug. 23, 1923, while E. T. Clark’s White House reply immediately below prints Aug. 13, 1923 (ten days earlier).',
           confidence: 'verified'
         },
         {
@@ -3202,6 +3267,36 @@ Archival Note: Links newlywed Michael and Elizabeth Kelly directly as sponsors i
           transcript: TR['george-pratt-1903-globe-family.jpg']
         },
         {
+          file: 'sources/george-pratt-1922-gar-report-remarks.pdf',
+          title: 'Junior Vice-Commander Report & Election Remarks — 1922 Mass. G.A.R. Journal (pp. 72, 139)',
+          year: 1922,
+          type: 'military',
+          citation: 'Journal of the 56th Annual Encampment, Dept. of Massachusetts, G.A.R. (1922), pp. 72 & 139 (Archive.org)',
+          sourceUrl: 'https://archive.org/download/fiftysixthannual00gran/fiftysixthannual00gran.pdf?download=1#page=78',
+          notes: 'Printed Feb. 25, 1922 Stoughton report to Asst. Adj.-Gen. Philip A. Nordell plus convention-recorded remarks upon unanimous election as Senior Vice-Commander (printed text/signature, no autograph).',
+          transcript: TR['george-pratt-1922-gar-report-remarks.pdf']
+        },
+        {
+          file: 'sources/george-pratt-1923-gar-report-pike.pdf',
+          title: 'Senior Vice-Commander Report to Eben W. Pike — Jan. 20, 1923 Mass. G.A.R. Journal (p. 55)',
+          year: 1923,
+          type: 'military',
+          citation: 'Journal of the 57th Annual Encampment, Dept. of Massachusetts, G.A.R. (1923), p. 55 (Archive.org)',
+          sourceUrl: 'https://archive.org/download/fiftyseventhannu00gran/fiftyseventhannu00gran.pdf#page=61',
+          notes: 'Printed Jan. 20, 1923 Stoughton annual report to Acting Asst. Adj. Gen. Eben W. Pike recording attendance at the Sept. 1922 Des Moines National Encampment and statewide camp-fires.',
+          transcript: TR['george-pratt-1923-gar-report-pike.pdf']
+        },
+        {
+          file: 'sources/george-pratt-1923-gar-coolidge-letter.pdf',
+          title: 'Letter to President Coolidge, White House Reply & Special Orders No. 1 — 1923/24 Mass. G.A.R. Journal',
+          year: 1923,
+          type: 'military',
+          citation: 'Journal of the 58th Annual Encampment, Dept. of Massachusetts, G.A.R. (1924), pp. 132 & 136 (Archive.org)',
+          sourceUrl: 'https://archive.org/download/fiftyeighthannua00gran/fiftyeighthannua00gran.pdf#page=142',
+          notes: 'Printed Department Commander correspondence on Harding’s passing & Coolidge’s accession — preserves unresolved printed chronology conflict (Aug. 23 letter vs. Aug. 13 White House reply) — plus Special Orders No. 1 & Post 72 Stoughton roster.',
+          transcript: TR['george-pratt-1923-gar-coolidge-letter.pdf']
+        },
+        {
           file: 'sources/george-pratt-1927-globe-obit.jpg',
           thumb: 'sources/thumbs/george-pratt-1927-globe-obit.jpg',
           title: 'G. W. Pratt, Ex-Head of State G.A.R., Dies (with Portrait) — Aug. 19, 1927 Boston Globe',
@@ -3232,6 +3327,9 @@ Archival Note: Links newlywed Michael and Elizabeth Kelly directly as sponsors i
         { label: '1850 U.S. Census — Chelsea Pratt Households (William & Phebe A. / Allen & Oriann, Archive.org)', url: 'https://archive.org/download/populationschedu0339unix/populationschedu0339unix.pdf#page=336' },
         { label: '1860 U.S. Census — William, Phebe A. & Geo. W. Pratt, Chelsea (Archive.org)', url: 'https://archive.org/download/populationschedu526unit/populationschedu526unit.pdf#page=87' },
         { label: 'The Boston Globe — "Stoughton’s Interesting Family" (Mar. 19, 1903, p. 4)', url: 'https://www.newspapers.com/image/430674818/' },
+        { label: '56th Annual Encampment, Dept. of Mass. G.A.R. (1922), pp. 72 & 139 — Pratt Report & Remarks (Archive.org)', url: 'https://archive.org/download/fiftysixthannual00gran/fiftysixthannual00gran.pdf?download=1#page=78' },
+        { label: '57th Annual Encampment, Dept. of Mass. G.A.R. (1923), p. 55 — Pratt Report to Eben W. Pike (Archive.org)', url: 'https://archive.org/download/fiftyseventhannu00gran/fiftyseventhannu00gran.pdf#page=61' },
+        { label: '58th Annual Encampment, Dept. of Mass. G.A.R. (1924), pp. 132 & 136 — Pratt–Coolidge Letters & Roster (Archive.org)', url: 'https://archive.org/download/fiftyeighthannua00gran/fiftyeighthannua00gran.pdf#page=142' },
         { label: 'The Boston Globe — George W. Pratt Obituary (Aug. 19, 1927, p. 24)', url: 'https://www.newspapers.com/image/431068167/' },
         { label: 'Boston Evening Globe — George W. Pratt Funeral (Aug. 22, 1927, p. 7)', url: 'https://www.newspapers.com/image/431073768/' }
       ]

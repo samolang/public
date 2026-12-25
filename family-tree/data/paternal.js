@@ -1919,7 +1919,10 @@
         }
       ],
       dnaLinks: ['journey-munster', 'dna-munster', 'dna-england'],
-      chartNotes: 'Manhattan birth cert #27333 (June 6, 1906) and original Manhattan marriage cert #3516 (Dec. 30, 1925, filed Feb. 1926; clerical "Frank P." signed "F. R. Donovan" on reverse) lock both parents and his wedding to Muriel E. Fischer (overstating ages as 22 and 18 vs. true ages 19 and 16). The Danbury clipping credits Academy Awards to two RKO films without naming specific titles; check Stamford marriage records for Joan Douglas / Orner.',
+      chartNotes: 'Manhattan birth cert #27333 (June 6, 1906) and original Manhattan marriage cert #3516 (Dec. 30, 1925, filed Feb. 1926; clerical "Frank P." signed "F. R. Donovan" on reverse) lock both parents and his wedding to Muriel E. Fischer (overstating ages as 22 and 18 vs. true ages 19 and 16). The Danbury clipping credits Academy Awards to two RKO films without naming specific titles; check Stamford marriage records for Joan Douglas / Orner. Authorship disambiguation warning: do NOT treat Wheels for a Nation (Thomas Y. Crowell, 1965; LCCN 65-23776; Copyright A805589, Oct. 5, 1965, registered simply as "Frank Donovan") as a confirmed family book—Library of Congress, Columbia, and Harvard MARC records (authority n50026722) attribute it to Frank Robert Donovan (1906–1975), possibly via shared cataloging, whereas the Minnesota Historical Society finding aid attributes it to Frank Pierce Donovan Jr. (1909–1970); keep unresolved pending Copyright application A805589 or Crowell author files.',
+      nextLookups: [
+        'Disputed authorship of Wheels for a Nation (Crowell, 1965; LCCN 65-23776; Copyright A805589, Oct. 5, 1965): request the original U.S. Copyright Office registration application A805589 or Thomas Y. Crowell author contract/correspondence file to resolve the conflict between LC MARC authority n50026722 (Frank Robert Donovan, 1906–1975) and the Minnesota Historical Society finding aid (Frank Pierce Donovan Jr., 1909–1970)'
+      ],
       documents: [
         {
           file: 'sources/frank-donovan-1906-birth-cert.jpg',
@@ -2033,6 +2036,9 @@
         { label: '1910 Manhattan, 1930 Maplewood & 1940 South Orange Censuses + 1940 WWII Draft Card', url: 'https://www.ancestry.com/' },
         { label: 'A History of Walpole, New Hampshire, Vol. II (1963)', url: 'https://archive.org/' },
         { label: 'National Film Preservation Foundation — Pathé News', url: 'https://www.filmpreservation.org/' },
+        { label: 'U.S. Catalog of Copyright Entries (July–Dec. 1965, p. 1619) — Registration A805589, Wheels for a Nation ("Frank Donovan", Oct. 5, 1965 — disputed identity)', url: 'https://archive.org/download/catalogofcopy19653191libr/catalogofcopy19653191libr.pdf#page=267' },
+        { label: 'Open Library / LC, Columbia & Harvard MARC Records (LCCN 65-23776, authority n50026722) — Wheels for a Nation attribution to Frank Robert Donovan (1906–1975, unresolved)', url: 'https://openlibrary.org/books/OL5950978M.json' },
+        { label: 'Minnesota Historical Society Finding Aid (01465, Biographical Note) — Conflicting attribution of Wheels for a Nation to Frank Pierce Donovan Jr. (1909–1970)', url: 'https://storage.googleapis.com/mnhs-finding-aids-public/library/findaids/01465.html' },
         { label: 'American Heritage — Frank R. Donovan Bibliography', url: 'https://www.americanheritage.com/' },
         { label: 'AuthorAndBookInfo — Frank Robert Donovan (1906–1975)', url: 'https://www.authorandbookinfo.com/' }
       ]

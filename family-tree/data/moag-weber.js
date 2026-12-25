@@ -2434,6 +2434,11 @@
           confidence: 'strong-lead'
         },
         {
+          title: 'Coauthored 1999 Negotiation Matching Study (OBHDP, Vol. 80, No. 3)',
+          text: 'Coauthored "The Negotiation Matching Process: Relationships and Partner Selection" with Ann E. Tenbrunsel, Kimberly A. Wade-Benzoni, and Max H. Bazerman in Organizational Behavior and Human Decision Processes 80(3) (Dec. 1999, pp. 252–283; DOI 10.1006/obhd.1999.2861; MEDLINE 10579965; credited on p. 252 as Joseph Moag, Northwestern Kellogg, without middle initial). Across three experimental and market-simulation studies, the four-author paper examines how social relationships affect partner selection, search activity, market surplus, and individual profitability under varying negotiator power. Because the article and published abstract are jointly written, individual sentences cannot be assigned to Moag.',
+          confidence: 'verified'
+        },
+        {
           title: 'A Double-Grandfather Name Bridging Both Maternal Lines',
           text: 'His full name — Joseph Stewart Moag — directly combines maternal grandfather Joseph Baptist Weber with paternal grandfather Stewart Moag! He and wife Helen (née Thorn) raised four children in Evanston: Alicia (Scott) Stahlberg, Peter, Joseph, and late David Moag.',
           confidence: 'verified'
@@ -2451,6 +2456,8 @@
         { label: 'Chicago Tribune — Northwestern Business Faculty Appointment (Sept. 25, 1960, p. 23)', url: 'https://www.newspapers.com/image/374686992/' },
         { label: 'Alton Evening Telegraph — Dr. Joseph Moag Workshop (May 21, 1966, p. A-5)', url: 'https://www.newspapers.com/image/14793083/' },
         { label: 'Chicago Tribune — Prof. Joseph S. Moag Obituary (Oct. 31, 2010, Sec. 1, p. 32)', url: 'https://www.newspapers.com/image/233325682/' },
+        { label: 'Tenbrunsel, Wade-Benzoni, Moag & Bazerman (1999) — OBHDP 80(3), pp. 252–283 (DOI)', url: 'https://doi.org/10.1006/obhd.1999.2861' },
+        { label: 'EuropePMC / MEDLINE 10579965 — The Negotiation Matching Process (1999 Abstract)', url: 'https://europepmc.org/article/MED/10579965' },
         { label: 'Bies & Moag (1986) — Interactional Justice (MIT / ResearchGate)', url: 'https://www.researchgate.net/' },
         { label: 'Haben Funeral Home — Joseph S. "Joe" Moag Jr. Obituary (Dec. 2023)', url: 'https://www.habenfuneral.com/' }
       ]

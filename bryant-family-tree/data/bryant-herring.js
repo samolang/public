@@ -1512,6 +1512,11 @@
           title: 'Signed 1942 Davidson College Draft Registration Card',
           text: 'His signed WWII registration card (D.S.S. Form 1, Feb. 16, 1942 reverse) records Broad Street, Roseboro, birth June 11, 1921 in Roseboro, student at Davidson College (Mecklenburg County), and contact Mrs. Troy Isaiah Herring.',
           confidence: 'verified'
+        },
+        {
+          title: '1943 Chesapeake Bay Watch Logs Aboard USS LCI(L)-449 (NARA RG 38)',
+          text: 'Before LCI(L)-449’s conversion to rocket gunboat LCI(G)-449, its October 1943 War Diary (NARA RG 38, frames 6, 7, and 9) preserves official handwritten watch entries bearing Ens. R. G. Herring, U.S.N.R.’s name and rank (approved by CO Lt.(jg) W. V. Nash, USNR) — including the Oct. 5, 1943 0800–1200 underway watch steaming north up Chesapeake Bay past York Spit, New Point Comfort, Wolf Trap, and Smith Point lights to port on course 000° true at 9.7 knots (2/3 speed), plus anchored watches on Oct. 4 (0000–0400, 2000–2400) and Oct. 6 (0000–0800) before mooring at A.T.B. Solomons, Maryland. Because the scan cannot independently authenticate handwriting, it establishes official watch entries credited to Herring without proving every word is in his own hand.',
+          confidence: 'verified'
         }
       ],
       documents: [
@@ -1523,6 +1528,15 @@
           type: 'military',
           citation: 'U.S., WWII Draft Registration Cards for Young Men, 1940–1947 — Sampson/Mecklenburg Co., NC (Fold3)',
           notes: 'Signed registration card confirming June 11, 1921 Roseboro birth, Broad St. residence, Davidson College enrollment, and contact Mrs. Troy Isaiah Herring.'
+        },
+        {
+          file: 'sources/rufus-geddie-herring-1943-lci449-watch-log.jpg',
+          thumb: 'sources/thumbs/rufus-geddie-herring-1943-lci449-watch-log.jpg',
+          title: 'USS LCI(L)-449 War Diary Watch Log — Ens. R. G. Herring, USNR (Oct. 5, 1943)',
+          year: 1943,
+          type: 'military',
+          citation: 'National Archives (NARA), RG 38, USS LCI(L)-449 War Diary, October 1943, Frame 7 (NAID 135967097, objectPage=7)',
+          notes: 'Official handwritten operational remarks (BNP136, Part III) for Tues. Oct. 5, 1943 bearing Ens. R. G. Herring, U.S.N.R. under the 0800–1200 Chesapeake Bay underway watch (approved by CO Lt.(jg) W. V. Nash, USNR); scan cannot prove every word is in his own hand.'
         },
         {
           file: 'sources/rufus-herring-1945-lci449-casualty.jpg',
@@ -1571,12 +1585,13 @@
         }
       ],
       chartNotes:
-        'Identity, parents Troy Isaiah & Susan Geddie Herring, WWII service aboard USS LCI(G)-449, Medal of Honor presentation (NH 104043), and second-cousin kinship to Odie Boone Herring are now verified across primary NARA, NHHC, Sampson County probate (1880 & 1912), and NC press records.',
+        'Identity, parents Troy Isaiah & Susan Geddie Herring, WWII service aboard USS LCI(L)/LCI(G)-449 (including NARA RG 38 Oct. 4–6, 1943 war diary watch logs bearing Ens. R. G. Herring’s name/rank and approved by CO W. V. Nash; handwriting not independently authenticated), Medal of Honor presentation (NH 104043), and second-cousin kinship to Odie Boone Herring are now verified across primary NARA, NHHC, Sampson County probate (1880 & 1912), and NC press records.',
       nextLookups: [
-        'Archive full NARA deck logs of USS LCI(G)-449 (1943–1945) for supplemental naval history.'
+        'Review remaining NARA USS LCI(L)/LCI(G)-449 war diaries and deck logs (1943–1945) for additional watches or firsthand accounts beyond the October 1943 shakedown frames (frames 6, 7, and 9); the March 1945 war diary was compiled after his Feb. 17, 1945 wounding.'
       ],
       sources: [
         { label: 'Fold3 — WWII Draft Registration Card, Rufus Geddie Herring (Feb. 16, 1942)', url: 'https://www.fold3.com/file/299406584' },
+        { label: 'National Archives (NARA RG 38) — USS LCI(L)-449 October 1943 War Diary, Frame 7 (Ens. R. G. Herring Watch Log)', url: 'https://catalog.archives.gov/id/135967097?objectPage=7' },
         { label: 'Fold3 / NARA — USS LCI(G)-449 Battle Casualty Report (Feb. 1945)', url: 'https://www.fold3.com/image/295352974' },
         { label: 'Naval History and Heritage Command — Official Navy Photo NH 104043 (Medal of Honor Presentation)', url: 'https://www.history.navy.mil/our-collections/photography/numerical-list-of-images/nhhc-series/nh-series/NH-104000/NH-104043.html' },
         { label: 'The Fayetteville Observer — Front-Page Medal of Honor Coverage (Sept. 6, 1945, p. 1)', url: 'https://www.newspapers.com/image/1385726460/' },
@@ -5652,6 +5667,21 @@
         'Contact: Mrs. Troy Isaiah Herring, Roseboro, Sampson Co., N.C.',
         'Employer and status: Student, Davidson College, Davidson, Mecklenburg, N.C.',
         'Signature: Rufus Geddie Herring [reverse dated Feb. 16, 1942, Local Board 4 Mecklenburg / Local Board 2 Sampson]'
+      ].join('\n')
+    },
+    'rufus-geddie-herring-1943-lci449-watch-log.jpg': {
+      sourceUrl: 'https://catalog.archives.gov/id/135967097?objectPage=7',
+      transcript: [
+        '### USS LCI(L)-449 WAR DIARY (PART III, BNP136) • OCT. 5, 1943 (NARA RG 38, FRAME 7)',
+        'Vessel and date: UNITED STATES SHIP LCI(L) 449; Tues. 5 October, 1943 (Zone description +4)',
+        'Positions: 0800 Lat. 37° 06\' 42" N, Long. 76° 10\' 50" W; 1200 λ 76° 05\' W, L. 37° 55\' N; 2000 Anchored',
+        'Watch officer (8–12): Ens. R. G. Herring, U.S.N.R. (official handwritten entry; scan cannot prove every word is in his own hand)',
+        'Approving officer: W. V. Nash, Lt (jg) USNR, Commanding Officer (also signs 0–4, 4–8, 12–16, and 16–18 watches)',
+        '### 8–12 WATCH ENTRY (CHESAPEAKE BAY TRANSIT)',
+        '> "8-12 Underway as before. 0846 York Spit Light abeam to port. 0925 New Point Comfort Light abeam to port. 1012 Wolf Trap Light abeam to port. 1148 Smith Point Light abeam to port, course 000° true, speed 2/3, (9.7 knots). — Ens. R. G. Herring, U.S.N.R."',
+        '### CONTEXT & COMPANION FRAMES (OCT. 4–6, 1943)',
+        'Same-day context: Departed 0652 past Thimble Shoal Buoy; at 1459 Cmdr. T. Blanchard (Commander, LCI(L) Shakedown Group) transferred his flag from LCI(L) 457 to LCI(L) 449 off Pt. Lookout; passed Pt. No Pt. (1704) and Cedar Pt. (1755)',
+        'Adjacent watches (Frames 6 & 9): Ens. R. G. Herring, U.S.N.R. also appears below anchored watches on Oct. 4 (0–4 "No Remarks. Anchored as before." and 20–24 "Anchored as before.", Frame 6) and Oct. 6 (0–4 and 4–8 "Anchored as before.", Frame 9, prior to gunnery practice and mooring at A.T.B. Solomons, Md.)'
       ].join('\n')
     },
     'rufus-herring-1945-lci449-casualty.jpg': {

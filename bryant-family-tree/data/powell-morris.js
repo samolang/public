@@ -745,6 +745,11 @@
           title: 'Namesake Note: Dr. Philip Noble Cilley (1821–1912)',
           text: 'Lowndesboro’s longtime physician Dr. Philip Noble Cilley was married to Mary "Mamie" Whitman’s sister Sarah (1880 Lowndesboro Census p. 8), making him Mamie’s brother-in-law; while the family connection is clear, primary birth records do not explicitly state he attended the birth or that Noble was named after him.',
           confidence: 'strong-lead'
+        },
+        {
+          title: 'Surviving Public Voices: Virginia Councils (1921–30), U.S. Senate Prayers (1939–40) & Civic Statements (1945–63)',
+          text: 'Primary journals and the Congressional Record preserve his public voice across four decades: Virginia Diocesan Council resolutions and reports (1921–30, including the 1925 St. Paul’s UVA student-ministry request, 1926 ministry-shortage report with J. Y. Downman, 1929 Blue Ridge reorganization petition signed solely for the board, and 1930 joint placement proposal); two U.S. Senate opening prayers as National Cathedral dean (Oct. 12, 1939 & Sept. 18, 1940); a 1946 General Convention Clergy Placement report he chaired (pp. 385–387, chair/signatories on pp. 384 & 388) and the 1949 Seabury House joint report; his Oct. 4, 1951 protest to Sen. Herbert R. O’Conor against removing crosses from military graves in Hawaii; public stands against mandatory transport segregation (The Witness, Feb. 15, 1945, p. 4) and for peaceful school desegregation in Baltimore (The Witness, Oct. 21, 1954, p. 5; The Living Church, Oct. 31, 1954, pp. 9–10); and heading the Apr. 19, 1963 collective consecration instrument for Bishop Cedric Earl Mills of the Virgin Islands at St. James’ Church, Baltimore. (No handwriting specimen appears in these printed records; committee motions and consecration instruments reflect collective responsibility.)',
+          confidence: 'verified'
         }
       ],
       documents: [
@@ -776,6 +781,14 @@
           notes: 'Confirms birth date Oct. 27, 1891 in Lowndesboro, Alabama during his Auburn / Virginia seminary transition.'
         },
         {
+          file: 'sources/noble-cilley-powell-1921-va-council-notice.pdf',
+          title: 'Rev. Noble C. Powell Resolution on Advance Notice to Parishes — May 20, 1921 VA Council',
+          year: 1921,
+          type: 'vital',
+          citation: 'Diocese of Virginia, 126th Annual Council Journal (May 20, 1921), printed pp. 82–83 (PDF p. 43)',
+          notes: 'Presents resolution requiring Council business summaries to be sent to clergy and vacant-parish wardens two weeks in advance (lost; presentation does not prove sole authorship).'
+        },
+        {
           file: 'sources/noble-powell-1924-omaha-wedding.jpg',
           thumb: 'sources/thumbs/noble-powell-1924-omaha-wedding.jpg',
           title: 'Powell–Rustin Easter Monday Wedding Notice — Apr. 20, 1924 Omaha World-Herald',
@@ -794,6 +807,30 @@
           notes: 'Wedding-day report of Rev. Noble Cilley Powell and Mary Wilkins Rustin marrying at 4 p.m. at St. Paul’s Memorial Chapel, with sister Jennette Rustin as only attendant.'
         },
         {
+          file: 'sources/noble-cilley-powell-1925-va-council-stpauls.pdf',
+          title: 'St. Paul’s UVA Student-Ministry Budget Request (Led by Powell) — May 28, 1925 VA Council',
+          year: 1925,
+          type: 'vital',
+          citation: 'Diocese of Virginia, 130th Annual Council Journal (May 28, 1925), printed p. 83 (PDF p. 42)',
+          notes: 'Noble C. Powell heads four UVA delegates requesting $1,922 toward St. Paul’s Memorial Parish House maintenance in the 1926 budget; adopted (joint request, no individual drafter named).'
+        },
+        {
+          file: 'sources/noble-cilley-powell-1926-va-council-ministry.pdf',
+          title: 'Committee Report on Increase of the Ministry (Powell & Downman) — May 20, 1926 VA Council',
+          year: 1926,
+          type: 'vital',
+          citation: 'Diocese of Virginia, 131st Annual Council Journal (May 20, 1926), printed pp. 66–67 (PDF p. 34)',
+          notes: 'Presented by Mr. Powell and jointly signed Noble C. Powell & J. Y. Downman, calling for trained candidates, adequate clerical stipends, and hands-on parish experience.'
+        },
+        {
+          file: 'sources/noble-cilley-powell-1929-va-council-blueridge.pdf',
+          title: 'Blue Ridge Archdeaconry Advisory Board Petition (Submitted by Powell) — May 15, 1929 VA Council',
+          year: 1929,
+          type: 'vital',
+          citation: 'Diocese of Virginia, 134th Annual Council Journal (Richmond, May 15, 1929), printed pp. 44–45 (PDF p. 23)',
+          notes: 'Presented by Rev. Noble C. Powell as sole printed signatory acting for the Advisory Board, seeking reorganization under a three-member Diocesan Missionary Society Executive Committee.'
+        },
+        {
           file: 'sources/noble-powell-1930-census.jpg',
           thumb: 'sources/thumbs/noble-powell-1930-census.jpg',
           title: 'Noble C. & Mary R. Powell with Infant Philip — 1930 Census (Charlottesville)',
@@ -801,6 +838,24 @@
           type: 'census',
           citation: '1930 U.S. Federal Census, Charlottesville, Virginia (Chancellor St.)',
           notes: 'The infant’s age supports a birth early in 1930. No exact birthday appears.'
+        },
+        {
+          file: 'sources/noble-cilley-powell-1939-senate-prayer-p1.jpg',
+          thumb: 'sources/thumbs/noble-cilley-powell-1939-senate-prayer-p1.jpg',
+          title: 'Dean Noble Cilley Powell’s U.S. Senate Opening Prayer (Part 1, p. 308) — Oct. 12, 1939',
+          year: 1939,
+          type: 'vital',
+          citation: 'Congressional Record — Senate, Vol. 85, Thursday, Oct. 12, 1939 (legislative day Oct. 4), p. 308 (GovInfo)',
+          notes: 'Opening half of Dean Powell’s Senate prayer as Dean of the Cathedral of Saints Peter and Paul, Washington, D.C. (continues on p. 309).'
+        },
+        {
+          file: 'sources/noble-cilley-powell-1939-senate-prayer-p2.jpg',
+          thumb: 'sources/thumbs/noble-cilley-powell-1939-senate-prayer-p2.jpg',
+          title: 'Dean Noble Cilley Powell’s U.S. Senate Opening Prayer (Part 2, p. 309) — Oct. 12, 1939',
+          year: 1939,
+          type: 'vital',
+          citation: 'Congressional Record — Senate, Vol. 85, Thursday, Oct. 12, 1939 (legislative day Oct. 4), p. 309 (GovInfo)',
+          notes: 'Concluding half of Dean Powell’s Oct. 12, 1939 Senate prayer praying for freedom from prejudice and guidance into peace.'
         },
         {
           file: 'sources/noble-powell-1940-dc-census.jpg',
@@ -812,6 +867,15 @@
           notes: 'Records Noble C. Powell (48, Alabama, Dean at National Cathedral) with informant wife Mary (39) and sons Philip (10) & Thomas (7) at 4500 Cathedral Ave. NW.'
         },
         {
+          file: 'sources/noble-cilley-powell-1940-senate-prayer.jpg',
+          thumb: 'sources/thumbs/noble-cilley-powell-1940-senate-prayer.jpg',
+          title: 'Dean Noble C. Powell’s U.S. Senate Opening Prayer (p. 12234) — Sept. 18, 1940',
+          year: 1940,
+          type: 'vital',
+          citation: 'Congressional Record — Senate, Vol. 86, Wednesday, Sept. 18, 1940, p. 12234 (GovInfo)',
+          notes: 'Complete printed Senate invocation at lower right praying that senators discern righteous duty amid conflicting counsel (Speaker Bankhead memorial above is separate).'
+        },
+        {
           file: 'sources/noble-powell-1941-consecration-family.jpg',
           thumb: 'sources/thumbs/noble-powell-1941-consecration-family.jpg',
           title: 'Dean Powell’s scheduled consecration (Family Photo) — Oct. 17, 1941 Baltimore Sun',
@@ -819,6 +883,14 @@
           type: 'newspaper',
           citation: 'The Baltimore Sun, Oct. 17, 1941, p. 32',
           notes: 'Front-page/metro feature with portrait of Mary, Noble, Philip & Thomas Powell and report of 85-year-old mother Mrs. Benjamin S. Powell traveling from Lowndesboro, AL for Emmanuel Church consecration.'
+        },
+        {
+          file: 'sources/noble-cilley-powell-1946-clergy-placement.pdf',
+          title: 'General Convention Commission on Clergy Placement (Chaired by Powell, pp. 385–387) — 1946',
+          year: 1946,
+          type: 'vital',
+          citation: 'Episcopal General Convention Journal (1946), Appendix 9, printed pp. 385–387 (PDF pp. 430–432)',
+          notes: 'Core middle pages of the joint placement report (chair & signatory attribution appears on pp. 384 and 388 of the 1946 Journal), detailing returning-chaplain placement hurdles and proposing a national bureau.'
         },
         {
           file: 'sources/noble-powell-1950-census.jpg',
@@ -830,6 +902,15 @@
           notes: 'Records Bishop Noble C. Powell at age 58 (matching Oct. 27, 1891 birth and 1930 age 38), with wife Mary (50, 1 yr off 1930 age 29) and son Thomas H. (17).'
         },
         {
+          file: 'sources/noble-cilley-powell-1951-oconor-crosses.jpg',
+          thumb: 'sources/thumbs/noble-cilley-powell-1951-oconor-crosses.jpg',
+          title: 'Bishop Powell’s Message to Sen. Herbert R. O’Conor on Military Grave Crosses — Oct. 4, 1951',
+          year: 1951,
+          type: 'vital',
+          citation: 'Congressional Record — Senate, Vol. 97, Oct. 4, 1951, p. 12575, center column (GovInfo)',
+          notes: 'First-person protest by Noble C. Powell, Bishop of Maryland, read into the Congressional Record by Sen. O’Conor opposing removal of crosses from military graves in Hawaii.'
+        },
+        {
           file: 'sources/powell-morris-1954-va-marriage.jpg',
           thumb: 'sources/thumbs/powell-morris-1954-va-marriage.jpg',
           title: 'Philip Noble Powell & Margaret Glenn Morris — 1954 VA Marriage Certificate',
@@ -837,6 +918,32 @@
           type: 'marriage',
           citation: 'Virginia Certificate of Marriage (Richmond, VA, Aug. 28, 1954)',
           notes: 'Signed by Bishop Noble C. Powell as officiating clergyman at son Philip’s wedding to Margie Morris in Richmond.'
+        },
+        {
+          file: 'sources/noble-cilley-powell-1954-livingchurch-deseg-p1.jpg',
+          thumb: 'sources/thumbs/noble-cilley-powell-1954-livingchurch-deseg-p1.jpg',
+          title: '"Race Relations — Peace, Justice, Right" (Bishop Powell Appeal, p. 9) — Oct. 31, 1954 Living Church',
+          year: 1954,
+          type: 'newspaper',
+          citation: 'The Living Church, October 31, 1954, p. 9 (lower right; Living Church Back Issues)',
+          notes: 'Contemporary press quotation of Bishop Powell’s newspaper appeal during Baltimore school desegregation protests (portrait at center is Dean Leffler, NOT Bishop Powell; continues on p. 10).'
+        },
+        {
+          file: 'sources/noble-cilley-powell-1954-livingchurch-deseg-p2.jpg',
+          thumb: 'sources/thumbs/noble-cilley-powell-1954-livingchurch-deseg-p2.jpg',
+          title: '"Race Relations — Peace, Justice, Right" (Bishop Powell Appeal, p. 10) — Oct. 31, 1954 Living Church',
+          year: 1954,
+          type: 'newspaper',
+          citation: 'The Living Church, October 31, 1954, p. 10 (upper left; Living Church Back Issues)',
+          notes: 'Concluding lines of Bishop Powell’s appeal urging parents to set a sober, law-abiding example during school desegregation (Washington paragraph below is separate; ellipsis indicates omitted text).'
+        },
+        {
+          file: 'sources/noble-cilley-powell-1963-mills-consecration.pdf',
+          title: 'Consecration Instrument of Bishop Cedric Earl Mills (Headed by Bishop Powell) — Apr. 19, 1963',
+          year: 1963,
+          type: 'vital',
+          citation: 'Episcopal General Convention Journal (1964), Appendix 30, Entry DXCIII, pp. 863–864 (PDF pp. 901–902)',
+          notes: 'Collective consecration instrument for Cedric Earl Mills, Bishop of the Virgin Islands, at St. James’ Church, Baltimore; Noble Cilley Powell heads the text and signs first (printed seal markers, no autograph).'
         },
         {
           file: 'sources/noble-cilley-powell-1968-md-death-cert.jpg',
@@ -860,12 +967,33 @@
       sources: [
         { label: 'Baltimore City Death Certificate — Rev. Noble C. Powell (MSA CE502-493, n126, Internet Archive)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-ce-502-000388-523/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_ce502_000493/page/n126.jpg' },
         { label: '1940 U.S. Federal Census — Washington, D.C. ED 1-254, Sheet 5A (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/dc/district-of-columbia-county/ed/1-254/m-t0627-00561-00635.jpg' },
+        { label: 'Diocese of Virginia 126th Annual Council Journal (May 20, 1921, p. 82 — Advance Notice Resolution)', url: 'https://episcopalvirginia.org/wp-content/uploads/2024/04/1921-Diocese-Journal.pdf#page=43' },
+        { label: 'Diocese of Virginia 130th Annual Council Journal (May 28, 1925, p. 83 — St. Paul’s UVA Budget Request)', url: 'https://episcopalvirginia.org/wp-content/uploads/2024/04/1925-Diocese-Journal.pdf#page=42' },
+        { label: 'Diocese of Virginia 131st Annual Council Journal (May 20, 1926, pp. 66–67 — Increase of Ministry Report)', url: 'https://episcopalvirginia.org/wp-content/uploads/2024/04/1926-Diocese-Journal.pdf#page=34' },
+        { label: 'Diocese of Virginia 134th Annual Council Journal (May 15, 1929, pp. 44–45 — Blue Ridge Board Petition)', url: 'https://episcopalvirginia.org/wp-content/uploads/2024/04/1929-Diocese-Journal.pdf#page=23' },
+        { label: 'Diocese of Virginia 135th Annual Council Journal (May 21, 1930, pp. 32–35 — Joint Placement Proposal)', url: 'https://episcopalvirginia.org/wp-content/uploads/2024/04/1930-Diocese-Journal.pdf#page=17' },
+        { label: 'Congressional Record Vol. 85 — U.S. Senate Opening Prayer (Oct. 12, 1939, p. 308, GovInfo)', url: 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1939-pt1-v85/pdf/GPO-CRECB-1939-pt1-v85-12-1.pdf#page=1' },
+        { label: 'Congressional Record Vol. 85 — U.S. Senate Opening Prayer Continuation (Oct. 12, 1939, p. 309, GovInfo)', url: 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1939-pt1-v85/pdf/GPO-CRECB-1939-pt1-v85-12-1.pdf#page=2' },
+        { label: 'Congressional Record Vol. 86 — U.S. Senate Opening Prayer (Sept. 18, 1940, p. 12234, GovInfo)', url: 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1940-pt11-v86/pdf/GPO-CRECB-1940-pt11-v86-8-2.pdf#page=4' },
         { label: 'Episcopal General Convention Registrar — Oct. 17, 1941 Consecration Certificate CDXXVIII (1943 Journal, p. 503)', url: 'https://www.episcopalarchives.org/files/publications/1943_GC_Journal.pdf#page=554' },
+        { label: 'The Witness — "Maryland Bishop Speaks Out" on Transport Segregation Repeal (Feb. 15, 1945, p. 4; DFMS archive)', url: 'https://digitalarchives.episcopalarchives.org/the_witness/pdf/1945_Watermarked/Witness_19450215.pdf#page=4' },
+        { label: 'Episcopal General Convention Journal 1946 — Appendix 9, Clergy Placement Report (pp. 385–387)', url: 'https://www.episcopalarchives.org/files/publications/1946_GC_Journal.pdf#page=430' },
+        { label: 'Episcopal General Convention Journal 1949 — Appendix 22, Joint Seabury House Report (pp. 446–449)', url: 'https://www.episcopalarchives.org/files/publications/1949_GC_Journal.pdf#page=490' },
+        { label: 'Congressional Record Vol. 97 — Message to Sen. Herbert R. O’Conor on Military Grave Crosses (Oct. 4, 1951, p. 12575)', url: 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1951-pt10/pdf/GPO-CRECB-1951-pt10-2-1.pdf#page=4' },
+        { label: 'The Witness — "Washington-Baltimore Clergy Act On Segregation" (Oct. 21, 1954, p. 5; DFMS archive)', url: 'https://digitalarchives.episcopalarchives.org/the_witness/pdf/1954_Watermarked/Witness_19541021.pdf#page=5' },
+        { label: 'The Living Church — "Race Relations: Peace, Justice, Right" (Oct. 31, 1954, p. 9)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1954/10.31.1954.pdf#page=9' },
+        { label: 'The Living Church — "Race Relations: Peace, Justice, Right" Continuation (Oct. 31, 1954, p. 10)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1954/10.31.1954.pdf#page=10' },
+        { label: 'Episcopal General Convention Journal 1964 — Appendix 30, Entry DXCIII: Cedric Earl Mills Consecration (pp. 863–864)', url: 'https://www.episcopalarchives.org/files/publications/1964_GC_Journal.pdf#page=901' },
+        { label: 'Episcopal Maryland — From the Archives: Lambeth Conference, 1948 (Mary Klein, Aug. 21, 2018)', url: 'https://episcopalmaryland.org/2018/08/21/from-the-archives-lambeth-conference-1948/' },
         { label: 'The Living Church — VTS Degrees Conferred (June 21, 1930, p. 276) & Earlier D.D.s (June 19, 1920)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1930/6.21.1930.pdf#page=16' },
         { label: 'The Baltimore Sun Obituary (Nov. 30, 1968, p. 36 via Newspapers.com)', url: 'https://www.newspapers.com/image/377351138/' },
         { label: 'Omaha World-Herald (Apr. 20, 1924) & Daily Progress (Apr. 21, 1924) Wedding Notices', url: 'https://www.newspapers.com/image/862754310/' },
         { label: '1917 WWI Draft Card & 1910/1930/1950 Federal Censuses', url: 'https://www.ancestry.com/' },
         { label: 'David Hein, Noble Powell and the Episcopal Establishment in the Twentieth Century (Univ. of Illinois Press, 2001)', url: 'https://www.worldcat.org/' }
+      ],
+      nextLookups: [
+        'Diocese of Maryland Archives: check Bishop Noble C. Powell’s 1945 transport-desegregation correspondence, Oct. 1951 outgoing messages, Oct. 1954 school desegregation statements, and annual diocesan addresses',
+        'Washington National Cathedral Archives: check Dean Powell’s 1939–40 files for copies of the two Senate prayers and autumn 1939 Louisiana bishopric declination correspondence'
       ]
     },
 
@@ -893,6 +1021,11 @@
         {
           title: 'Proposed New England ancestry',
           text: 'The proposed connection through How and Seeley to Cowles, Hooker and Willett depends on successive town and probate entries. The saved twentieth-century records do not establish that chain.',
+          confidence: 'strong-lead'
+        },
+        {
+          title: '1948 Lambeth Conference Letter Excerpts (2018 Diocesan Archival Feature)',
+          text: 'In an Aug. 21, 2018 Episcopal Maryland archival feature, diocesan archivist Mary Klein quotes reminiscences attributed to Mary Rustin Powell thanking the women of Emmanuel Church, Baltimore for funding her 1948 crossing aboard the U.S.S. America (June 23 – Aug. 13) with Bishop Powell — recalling six days at sea, postwar British rationing, snapdragons blooming in Canterbury’s ruined stonework, and seeing Princess Margaret and the Churchills at Buckingham Palace’s garden party. (Cited as a lead: the original Maryland Churchman issue, original manuscript letter, exact writing date, and handwriting remain unverified, and the feature’s accompanying photo is uncaptioned/contextual only.)',
           confidence: 'strong-lead'
         },
         {
@@ -1005,10 +1138,14 @@
       sources: [
         { label: '1920 U.S. Federal Census — Albemarle Co., VA ED 2, Sheet 3A (Internet Archive)', url: 'https://archive.org/download/14thcensusofpopu1878unit/page/n35.jpg' },
         { label: '1940 U.S. Federal Census — Washington, D.C. ED 1-254, Sheet 5A (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/dc/district-of-columbia-county/ed/1-254/m-t0627-00561-00635.jpg' },
+        { label: 'Episcopal Maryland — From the Archives: Lambeth Conference, 1948 (Mary Klein, Aug. 21, 2018)', url: 'https://episcopalmaryland.org/2018/08/21/from-the-archives-lambeth-conference-1948/' },
         { label: 'The Baltimore Sun Obituary (May 29, 1974, p. 15 via Newspapers.com)', url: 'https://www.newspapers.com/image/377008458/' },
         { label: 'Omaha World-Herald (Apr. 20, 1924) & Daily Progress (Apr. 21, 1924) Wedding Reports', url: 'https://www.newspapers.com/image/862754310/' },
         { label: '1910 Omaha, 1930 Charlottesville & 1950 Baltimore Censuses', url: 'https://www.ancestry.com/' },
         { label: 'David Hein, Noble Powell and the Episcopal Establishment (2001)', url: 'https://www.worldcat.org/' }
+      ],
+      nextLookups: [
+        'Diocese of Maryland Archives: locate the autumn 1948 issue of The Maryland Churchman and any surviving original manuscript of Mary Rustin Powell’s Lambeth Conference letter to the women of Emmanuel Church, Baltimore'
       ]
     },
 
@@ -1098,10 +1235,14 @@
         { label: '1930 U.S. Federal Census — Albemarle Co., VA ED 2-1, Sheet 11B (Internet Archive)', url: 'https://archive.org/download/15thcensus2434unit/page/n24.jpg' },
         { label: '1940 U.S. Federal Census — Charlottesville, VA ED 104-8, Sheet 61A (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/va/charlottesville-city-county/ed/104-8/m-t0627-04305-00667.jpg' },
         { label: 'Garden Club of Virginia — Daffodil Day 2026 Horticulture Schedule (Jennette H. Rustin Trophy, p. 23)', url: 'https://gcvirginia.org/wp-content/uploads/2026/01/Daffodil-Day-2026-Horticulture-Schedule.pdf' },
+        { label: 'Smithsonian Institution Archives — RU 7335 S. Stillman Berry Papers Finding Aid (p. 39: unconfirmed 1942 "Jeannette H. Rustin" lead)', url: 'https://sirismm.si.edu/EADpdfs/SIA.FARU7335.pdf#page=41' },
         { label: 'The Daily Progress Obituary (Feb. 10, 1985, p. 26 via Newspapers.com)', url: 'https://www.newspapers.com/image/965535776/' },
         { label: '1900 & 1910 U.S. Federal Censuses (Omaha, NE)', url: 'https://www.ancestry.com/' }
       ],
-      chartNotes: 'Feb. 7, 1985 death in Lutherville, MD and 1899 New Canaan, CT birth are verified by The Daily Progress; check New Canaan birth registers for exact August 9 day.',
+      chartNotes: 'Feb. 7, 1985 death in Lutherville, MD and 1899 New Canaan, CT birth are verified by The Daily Progress; check New Canaan birth registers for exact August 9 day. Unconfirmed correspondence lead: Smithsonian Institution Archives RU 7335 (S. Stillman Berry Papers, Series 3 Horticultural Correspondence, Box 8 of 15, folder "Rud-Rus, general", p. 39) lists "Jeannette H. Rustin, 1942" (matching her 1937/1938 daffodil spelling, but town, direction, and identity remain unconfirmed until the physical letter is inspected).',
+      nextLookups: [
+        'Smithsonian Institution Archives, RU 7335 (S. Stillman Berry Papers), Series 3, Box 8 of 15, folder "Rud-Rus, general": inspect the 1942 "Jeannette H. Rustin" item for Charlottesville address, salutation, direction of correspondence, and signature'
+      ]
     },
 
     {
@@ -2276,6 +2417,11 @@
           confidence: 'verified'
         },
         {
+          title: 'Dec. 1–2, 1908 Omaha Murder Trial Testimony — Conflicting Press Attributions',
+          text: 'Contemporary Pacific Northwest wire dispatches (Morning Astorian Dec. 2 & Dec. 3, 1908; Morning Oregonian Dec. 3, 1908) place Mrs. Rustin on the witness stand Dec. 1–2, 1908 in State v. Charles E. Davis, calmly parrying defense cross-examination on suicide-incontestable life policies while household servant Hannah Dineen collapsed during direct examination. Two critical caveats apply: (1) the papers conflict on who sighted a man resembling Davis near the house before midnight — the Astorian attributes that sighting to Mrs. Rustin (corroborated by Dineen), whereas the Oregonian assigns it solely to Dineen as additional testimony; (2) the quoted line that she "heard a shot and found her husband outside" is neighbor Dr. Millard Langfeldt’s courtroom recollection, NOT a verbatim transcript of Grace’s own testimony.',
+          confidence: 'conflict'
+        },
+        {
           title: 'Estate “Pentucket” in Charlottesville (1920–40 Censuses) & Removal to Haverhill (Jan. 12, 1943)',
           text: 'Federal censuses trace her 1920 arrival in Albemarle County lodging with cousin Russell Bradford, her 1930 home on Meadowbrook Hills with daughter Jennette and 83-year-old widowed aunt Janet Hale, and her 1940 Charlottesville residence. Her Jan. 12, 1943 Virginia death certificate names estate “Pentucket,” parents George C. How & Frances Seeley, and removal to Haverhill, MA.',
           confidence: 'verified'
@@ -2344,6 +2490,33 @@
           type: 'newspaper',
           citation: 'Morning World-Herald (Omaha), Sept. 10, 1908, Front Page (p. 1)',
           notes: 'Quotes Grace Rustin’s measured reaction to the coroner’s jury verdict.'
+        },
+        {
+          file: 'sources/grace-rustin-1908-astorian-dec2-testifies.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1908-astorian-dec2-testifies.jpg',
+          title: '"Mrs. Rustin Testifies" (Omaha Trial Day 1 Dispatch) — Dec. 2, 1908 Morning Astorian',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Morning Astorian (Astoria, OR), Wednesday, Dec. 2, 1908, p. 1, col. 1 (Univ. of Oregon)',
+          notes: 'Omaha Dec. 1 dispatch placing Mrs. Rustin among the first witnesses in State v. Charles E. Davis and noting her alertness under cross-examination (no first name or direct quote).'
+        },
+        {
+          file: 'sources/grace-rustin-1908-astorian-dec3-completes.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1908-astorian-dec3-completes.jpg',
+          title: '"Mrs. Rustin Completes Her Testimony at Omaha" — Dec. 3, 1908 Morning Astorian',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Morning Astorian (Astoria, OR), Thursday, Dec. 3, 1908, p. 1, upper right (Univ. of Oregon)',
+          notes: 'Omaha Dec. 2 dispatch attributing the midnight sighting of a man resembling Davis to Mrs. Rustin (corroborated by servant Hannah Dineen) — directly conflicting with same day’s Oregonian.'
+        },
+        {
+          file: 'sources/grace-rustin-1908-oregonian-dec3-testimony.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1908-oregonian-dec3-testimony.jpg',
+          title: '"Widow Rustin Is Cool" (Insurance Cross-Examination & Dr. Langfeldt) — Dec. 3, 1908 Morning Oregonian',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Morning Oregonian (Portland, OR), Thursday, Dec. 3, 1908, p. 2, cols. 2–3 (Univ. of Oregon)',
+          notes: 'Reports cross-examination on life policies and Dr. Millard Langfeldt’s recollection (NOT Grace’s verbatim transcript), while attributing the midnight sighting solely to Hannah Dineen (conflicts with Astorian).'
         },
         {
           file: 'sources/frederick-rustin-1908-davis-acquitted.jpg',
@@ -2435,15 +2608,21 @@
           notes: 'Reports death at "Pentucket" on Meadowbrook Hills, parents George C. & Frances Seeley How of Haverhill, MA, St. Paul’s funeral conducted by Bishop Powell & Rev. Stephen Davenport, and Haverhill interment.'
         }
       ],
-      chartNotes: 'The 1880 Haverhill census (ED 182 p. 53) and Kentucky Court of Appeals opinion (151 Ky. 103, 1912) have now been visually audited and incorporated, verifying both her childhood household and the appellate affirmance of her Louisville accident-insurance verdict.',
+      chartNotes: 'The 1880 Haverhill census (ED 182 p. 53) and Kentucky Court of Appeals opinion (151 Ky. 103, 1912) verify her childhood household and accident-insurance affirmance. Note the unresolved Dec. 3, 1908 press conflict between the Morning Astorian and Morning Oregonian over whether Grace or servant Hannah Dineen testified to seeing a man resembling Davis near the home before midnight.',
       sources: [
         { label: '1880 U.S. Federal Census — Haverhill, MA ED 182, p. 53 (Internet Archive)', url: 'https://archive.org/download/10thcensus0529unit/page/n479.jpg' },
+        { label: 'Morning Astorian — "Mrs. Rustin Testifies" (Dec. 2, 1908, p. 1, Historic Oregon Newspapers)', url: 'https://oregonnews.uoregon.edu/lccn/sn85042400/1908-12-02/ed-1/seq-1.pdf' },
+        { label: 'Morning Astorian — "Mrs. Rustin Completes Her Testimony at Omaha" (Dec. 3, 1908, p. 1, Historic Oregon Newspapers)', url: 'https://oregonnews.uoregon.edu/lccn/sn85042400/1908-12-03/ed-1/seq-1.pdf' },
+        { label: 'Morning Oregonian — "Widow Rustin Is Cool" (Dec. 3, 1908, p. 2, Historic Oregon Newspapers)', url: 'https://oregonnews.uoregon.edu/lccn/sn83025138/1908-12-03/ed-1/seq-2.pdf' },
         { label: 'Aetna Life Insurance Co. v. Rustin — 151 Ky. 103 (Dec. 10, 1912, Caselaw Access Project PDF)', url: 'https://static.case.law/ky/151/case-pdfs/0103-01.pdf' },
         { label: '1920 U.S. Federal Census — Albemarle Co., VA ED 2, Sheet 3A (Internet Archive)', url: 'https://archive.org/download/14thcensusofpopu1878unit/page/n35.jpg' },
         { label: '1930 U.S. Federal Census — Albemarle Co., VA ED 2-1, Sheet 11B (Internet Archive)', url: 'https://archive.org/download/15thcensus2434unit/page/n24.jpg' },
         { label: '1940 U.S. Federal Census — Charlottesville, VA ED 104-8, Sheet 61A (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/va/charlottesville-city-county/ed/104-8/m-t0627-04305-00667.jpg' },
         { label: 'The Daily Progress Obituary (Jan. 12, 1943, p. 7 via Newspapers.com)', url: 'https://www.newspapers.com/image/1070034469/' }
       ],
+      nextLookups: [
+        'Douglas County District Court (Omaha, NE): locate original trial minutes or stenographic transcript for State v. Charles E. Davis (Dec. 1–2, 1908) to verify Grace’s exact words and resolve the Astorian vs. Oregonian conflict over the midnight sighting'
+      ]
     },
 
     {
@@ -2469,6 +2648,11 @@
         {
           title: 'Andover ’83, Yale Sheffield ’86, Portland Streetcars & 1894 Marriage to Lola Goodwin',
           text: 'His Feb. 28, 1906 obituary confirms exact birth date (Sept. 4, 1865), Phillips Andover (1883), Yale Sheffield Scientific School (1886), five years wiring Portland, Oregon’s electric streetcar network, and his 1894 Vancouver marriage to Miss Lola Goodwin (daughter of Capt. W. P. Goodwin [printed Goodman], 14th Infantry), leaving wife, two children, mother Mrs. C. B. Rustin, brother Dr. Frederick Rustin, and sister Mrs. J. H. McIntosh of New York.',
+          confidence: 'verified'
+        },
+        {
+          title: 'In His Own Words: 1903 Omaha Exposition "Machinery and Electricity" Report (UNL)',
+          text: 'The University of Nebraska–Lincoln electronic transcription of John A. Wakefield’s May 1903 History of the Trans-Mississippi & International Exposition preserves Henry Rustin’s complete 37-paragraph departmental report as Superintendent of Machinery and Electricity. Writing with dry wit, he recounts scavenging steam piping and "doctoring" assorted copper wire from Nashville’s closed exposition; executing the bold shift from arc lights to ~15,000 architectural incandescent bulbs (kept secret until opening night, when "the cheer which the first night crowd gave... meant more to me than any other occasion in my life"); abolishing wasteful belt countershafts in favor of individual electric motors; keeping two Government Building stations running 4,500 consecutive hours against "Nebraska zephyrs"; and tallying $119,273.81 total cost less $28,550.96 revenue = $90,722.85 net cost. (Electronic transcription; no scan of the original typescript or signature located.)',
           confidence: 'verified'
         },
         {
@@ -2527,6 +2711,7 @@
       chartNotes:
         'Collateral great-great-uncle: elder brother of Dr. Frederick Rustin (child of Charles Bradley Rustin & Mary Elizabeth Wilkins), NOT a direct ancestor.',
       sources: [
+        { label: 'Henry Rustin, "Machinery and Electricity" in John A. Wakefield’s 1903 Omaha Exposition History (UNL Transcription)', url: 'https://trans-mississippi.unl.edu/texts/view/transmiss.book.wakefield.1903.html' },
         { label: 'Evening World-Herald — St. Louis World’s Fair Feature (Nov. 9, 1901, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/859691343/' },
         { label: 'Morning World-Herald — Henry B. Rustin Portrait Obituary (Feb. 28, 1906, p. 5 via Newspapers.com)', url: 'https://www.newspapers.com/image/860061541/' },
         { label: 'Electrical World — Henry Rustin Obituary (Mar. 3, 1906, Vol. 47 No. 9, p. 505, Internet Archive)', url: 'https://archive.org/download/sim_electrical-world_1906-03-03_47_9/sim_electrical-world_1906-03-03_47_9.pdf#page=69' },
@@ -4057,6 +4242,11 @@
           title: '1850 Springfield Census & 1868 Officiant at Daughter Frances’s Wedding',
           text: 'The Aug. 8, 1850 Springfield census (family 762) enumerates Raymond H. (38, CT, $10,000), Catharine (33, CT), Jenett D. (6, CT), and Frances H. (4, CT); on Oct. 14, 1868 he personally officiated at daughter Frances H. Seeley’s Haverhill wedding to George C. How (Entry #122).',
           confidence: 'verified'
+        },
+        {
+          title: 'Published Sermons, 1856 Election Sermon Correction, Essex Farming Wit & Paris "M. Zilet" Footnote',
+          text: 'Surviving publications preserve Seeley’s distinctive voice: (1) Sermon DLX in The American National Preacher (Nov. 1851, pp. 253–268, on Hosea 6:4); (2) the Jan. 5, 1856 Palmer Journal reporting he preached the Massachusetts Annual Election Sermon at Old South Church, Boston on Wednesday, Jan. 2, 1856 — decisively correcting the erroneous 1857 year in the 1865 Essex North sketch (p. 216); (3) his Sept. 25, 1867 Haverhill Annual Address to the Essex Agricultural Society (pp. 3–35, asking "What shall I do with my Farm?" and recalling New York’s Brevoort House paying $19 plus express for five pecks of Boston pears) plus the 1868 fruit committee report (pp. 76–79, refusing to call sugared fruit or "Stalks of Rhubarb!" mixtures "Wine" — signed "For the Committee—R. H. Seeley", alongside Dr. George B. Loring’s p. 25 quotation); and (4) his posthumous Sketches and Notes on the Life and Times of Robert Seeley (pp. 8–31), whose p. 10 footnote laughs that Paris tradesmen billed him as "M. Zilet" (historical essay only; does not establish descent from Robert Seeley).',
+          confidence: 'verified'
         }
       ],
       documents: [
@@ -4068,6 +4258,22 @@
           type: 'census',
           citation: '1850 U.S. Federal Census, Springfield, Hampden County, MA, dwelling 666, family 762, lines 5–8 (Aug. 8, 1850)',
           notes: 'Enumerates Congregational clergyman Raymond H. Seeley (38, CT, $10,000 real estate) with Catharine (33) and daughters age 6 and Frances H. (4), all born Connecticut.'
+        },
+        {
+          file: 'sources/raymond-hoyt-seeley-1856-palmer-election-sermon.pdf',
+          title: 'Palmer Journal Report of Rev. R. H. Seeley’s Boston Election Sermon — Jan. 5, 1856',
+          year: 1856,
+          type: 'newspaper',
+          citation: 'The Journal (Palmer, MA), Saturday, January 5, 1856, col. 6 ("Massachusetts Legislature", Internet Archive)',
+          notes: 'Reports Rev. Raymond H. Seeley of Springfield preached the Annual Election Sermon at Old South Church, Boston on Wednesday (Jan. 2, 1856) — proving 1856 over the erroneous 1857 date in Essex North (1865).'
+        },
+        {
+          file: 'sources/raymond-hoyt-seeley-1868-essex-fruit-report.pdf',
+          title: 'Essex Agricultural Society 1868 Fruit Report (R. H. Seeley) & Dr. Loring on 1867 Address',
+          year: 1868,
+          type: 'vital',
+          citation: 'Transactions of the Essex Agricultural Society in Massachusetts for 1868 (Peabody, 1868), pp. 25, 76–79 (Internet Archive)',
+          notes: 'Dr. George B. Loring (p. 25) dates & quotes Seeley’s Sept. 25, 1867 Haverhill address; pp. 76–79 print the fruit committee report rejecting "Wine" labels for sugared/rhubarb mixtures ("For the Committee—R. H. Seeley").'
         },
         {
           file: 'sources/how-seeley-1868-ma-marriage.jpg',
@@ -4117,6 +4323,11 @@
       ],
       sources: [
         { label: '1850 U.S. Federal Census — Springfield, MA Family 762 (Seeley Household, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4199348_00098' },
+        { label: 'The American National Preacher Vol. XXV No. 11 (Nov. 1851, Sermon DLX, pp. 253–268, Internet Archive)', url: 'https://archive.org/download/sim_national-preacher-and-village-pulpit_1851-11_25_11/sim_national-preacher-and-village-pulpit_1851-11_25_11.pdf#page=9' },
+        { label: 'The Journal (Palmer, MA) — Jan. 5, 1856 Report of Boston Election Sermon (Internet Archive)', url: 'https://archive.org/download/janfeb1856images/JanFeb1856.pdf#page=2' },
+        { label: 'Transactions of the Essex Agricultural Society for 1867 — Annual Address by Rev. R. H. Seeley (pp. 3–35, Internet Archive)', url: 'https://archive.org/download/transactionsofes6670esse/transactionsofes6670esse.pdf#page=127' },
+        { label: 'Transactions of the Essex Agricultural Society for 1868 — Dr. Loring p. 25 & Fruit Committee Report pp. 76–79 (Internet Archive)', url: 'https://archive.org/download/transactionsofes6670esse/transactionsofes6670esse.pdf#page=346' },
+        { label: 'R. H. Seeley, Sketches and Notes on the Life and Times of Robert Seeley (pp. 8–31, Paris "M. Zilet" fn. p. 10, Internet Archive)', url: 'https://archive.org/download/sketchesnotesonl00seel/sketchesnotesonl00seel.pdf#page=18' },
         { label: 'Massachusetts Marriage Register — George C. How & Frances H. Seeley (#122, Oct. 14, 1868 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139170-00189' },
         { label: 'Massachusetts Vital Records — Haverhill Death Register #268 (Sept. 7, 1885 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b139326-00219' },
         { label: 'Massachusetts Certificate of Death — Frances Seeley How (#3, Jan. 1, 1913 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b132251-00362' },
@@ -4126,7 +4337,11 @@
         { label: 'Boston Evening Transcript — Rev. Raymond H. Seeley Obituary (Sept. 8, 1885, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/735331327/' },
         { label: 'The Boston Globe — Daughter Mrs. George C. How Obituary (Jan. 1, 1913, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/430621758/' }
       ],
-      chartNotes: 'Three errors corrected from primary scans: (1) mother was Nancy R. (Raymond), NOT Mary; (2) educated at NYU (1839, D.D. 1864) and Union Theological Seminary (1842), NOT Yale; (3) returned from Paris in Nov. 1859 (not 1860) and was installed at North Church Haverhill Aug. 8, 1860.',
+      chartNotes: 'Four corrections/clarifications from primary scans: (1) mother was Nancy R. (Raymond), NOT Mary; (2) educated at NYU (1839, D.D. 1864) and Union Theological Seminary (1842), NOT Yale; (3) preached the Massachusetts Election Sermon Jan. 2, 1856 (Palmer Journal Jan. 5, 1856), NOT 1857; (4) returned from Paris in Nov. 1859 (not 1860) and was installed at North Church Haverhill Aug. 8, 1860.',
+      nextLookups: [
+        'Locate the printed text of Rev. R. H. Seeley’s Jan. 2, 1856 Massachusetts Election Sermon (Boston: William White, 1856) via Simmons University Archives or the American Antiquarian Society',
+        'Check Springfield Republican (1858–59) for Seeley’s Paris American Chapel correspondence'
+      ]
     },
 
     {
@@ -5577,9 +5792,77 @@
           title: 'May 31, 1638 Sermon Shorthand Notes (Wolcott), 1638 Winthrop Letter & 1949 Bronze Statue',
           text: 'Henry Wolcott Jr.’s shorthand abstracts (pp. 19–21) preserve his May 31, 1638 sermon ("free consent of the people") and Apr. 11, 1639 sermon (the link to the 1639 Fundamental Orders is editorial/historical consensus rather than an explicit self-attribution); the Aug. 8, 1949 Hartford Courant documents completion of the 8-foot bronze statue for Hartford’s Old State House.',
           confidence: 'verified'
+        },
+        {
+          title: 'Surviving Winthrop Correspondence (1636–43) & London Printed Works (1638–48)',
+          text: 'Massachusetts Historical Society’s Winthrop Papers Vols. III–IV preserve six printed letters between Hooker and the Winthrops: c. July 1636 to John Winthrop Jr. urging mutual plantation action on trade (autograph held at Yale Beinecke GEN MSS 274, Box 1 Folder 32); c. May 1637 urging retaliation in the Pequot War (explicitly noting casualty hearsay); July 1637 joint Hartford church letter to Gov. Winthrop (body identified by MHS editors as Hooker’s hand, W. 1. 156; co-signed Th: Hooker, Sam: Stone, Will. Goodwin); c. Oct. 1637 on Cambridge Synod scribe Mr. Higginson and weighing evidence; the c. Dec. 1638 constitutional exchange with Gov. Winthrop (missing its close; note archival citation variance between Mass. Archives Colonial II, 196–203 in 1944 vs. Colonial I in 1860); and his July 15, 1643 [printed 1642, endorsed rec’d 1643] Sea-Brooke letter praising the New England Confederation ("to leave both [peace and truth], as a Legacy to those that come after"). Four London volumes also survive via Internet Archive: The Soules Exaltation (1638), The Christians Two Chiefe Lessons (1640, dedication signed Z. S. / Zachariah Symmes), and The Soules Implantation (1640) — all printed "By T. H." and attributed to Hooker by the Short-Title Catalogue (handwritten title-page expansions are NOT autographs) — plus his posthumous A Survey of the Summe of Church-Discipline (1648, printed with John Cotton; Hooker’s preface declares "Truth is the Daughter of Time", while editor T. Goodwin’s separate epistle notes an earlier manuscript copy was lost at sea).',
+          confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/rev-thomas-hooker-1636-winthrop-jr-letter.jpg',
+          thumb: 'sources/thumbs/rev-thomas-hooker-1636-winthrop-jr-letter.jpg',
+          title: 'Thomas Hooker to John Winthrop Jr. (p. 281, Trade & Mutual Action) — c. July 1636',
+          year: 1636,
+          type: 'vital',
+          citation: 'Winthrop Papers Vol. III (MHS, 1943), pp. 280–281 (printed transcription from Yale Beinecke GEN MSS 274, box 1 folder 32)',
+          notes: 'Printed close "T: Hooker" and John Winthrop Jr. endorsement "mr. Hooker 1636" (month editorial; printed transcription, not manuscript image).'
+        },
+        {
+          file: 'sources/rev-thomas-hooker-1637-may-winthrop-letter.jpg',
+          thumb: 'sources/thumbs/rev-thomas-hooker-1637-may-winthrop-letter.jpg',
+          title: 'Thomas Hooker to Gov. John Winthrop (p. 407, Pequot War & Native Guides) — c. May 1637',
+          year: 1637,
+          type: 'vital',
+          citation: 'Winthrop Papers Vol. III (MHS, 1943), pp. 407–408 (from Connecticut Historical Society original)',
+          notes: 'Editorial dating; reports sending a company with Native guides after the Wethersfield attack (casualties on p. 408 are explicitly hearsay; printed transcription, not manuscript image).'
+        },
+        {
+          file: 'sources/rev-thomas-hooker-1637-july-hartford-letter.jpg',
+          thumb: 'sources/thumbs/rev-thomas-hooker-1637-july-hartford-letter.jpg',
+          title: 'Hartford Church to Gov. John Winthrop (p. 520, Joint Cambridge Synod Letter) — July 1637',
+          year: 1637,
+          type: 'vital',
+          citation: 'Winthrop Papers Vol. III (MHS, 1943), Addendum pp. 520–521 (ms. W. 1. 156)',
+          notes: 'Joint church letter (p. 521 signed Th: Hooker, Sam: Stone, Will. Goodwin; day blank, year editorial); MHS editors identify the body handwriting as Thomas Hooker’s.'
+        },
+        {
+          file: 'sources/rev-thomas-hooker-1637-oct-winthrop-letter.jpg',
+          thumb: 'sources/thumbs/rev-thomas-hooker-1637-oct-winthrop-letter.jpg',
+          title: 'Thomas Hooker to Gov. John Winthrop (p. 499, Synod Records & Counsel) — c. Oct. 1637',
+          year: 1637,
+          type: 'vital',
+          citation: 'Winthrop Papers Vol. III (MHS, 1943), pp. 498–499 (ms. W. Au. 68)',
+          notes: 'Discusses scribe Mr. Higginson’s delayed copying of Cambridge Synod records and advises Winthrop on weighing evidence; editorial dating, printed transcription.'
+        },
+        {
+          file: 'sources/rev-thomas-hooker-1638-winthrop-exchange-p1.jpg',
+          thumb: 'sources/thumbs/rev-thomas-hooker-1638-winthrop-exchange-p1.jpg',
+          title: 'Hooker–Winthrop Constitutional Exchange (Opening p. 75 & Archival Note) — c. Dec. 1638',
+          year: 1638,
+          type: 'vital',
+          citation: 'Winthrop Papers Vol. IV (MHS, 1944), pp. 53–54, 75–84, 99–100 (p. 75 = PDF p. 124)',
+          notes: 'Opening of Hooker’s c. Dec. 1638 reply to Gov. Winthrop; fn. 2 cites Massachusetts Archives, Colonial II, 196–203 (contrast 1860 edition citing Colonial I).'
+        },
+        {
+          file: 'sources/rev-thomas-hooker-1638-winthrop-exchange-end.jpg',
+          thumb: 'sources/thumbs/rev-thomas-hooker-1638-winthrop-exchange-end.jpg',
+          title: 'Hooker–Winthrop Constitutional Exchange (Closing p. 84, Missing Remainder) — c. Dec. 1638',
+          year: 1638,
+          type: 'vital',
+          citation: 'Winthrop Papers Vol. IV (MHS, 1944), p. 84 (PDF p. 133)',
+          notes: 'Preserves the end of Hooker’s surviving text and MHS editorial note that the closing lines, original date, and signature are missing ([Ca. December, 1638]).'
+        },
+        {
+          file: 'sources/rev-thomas-hooker-1643-seabrooke-letter.jpg',
+          thumb: 'sources/thumbs/rev-thomas-hooker-1643-seabrooke-letter.jpg',
+          title: 'Thomas Hooker to Gov. John Winthrop from Sea-Brooke (p. 402, Confederation) — July 15, 1643',
+          year: 1643,
+          type: 'vital',
+          citation: 'Winthrop Papers Vol. IV (MHS, 1944), pp. 401–402 (p. 402 = PDF p. 451)',
+          notes: 'Praises Winthrop’s New England Confederation leadership; printed date reads "15th of the 5th mon: 1642 [1643]" while Winthrop’s endorsement records receipt "(5) 24, 1643."'
+        },
         {
           file: 'sources/rev-thomas-hooker-1647-will-inventory.pdf',
           title: 'Will (July 7, 1647) & Inventory (Apr. 21, 1649) of Rev. Thomas Hooker of Hartford',
@@ -5599,12 +5882,28 @@
         }
       ],
       sources: [
+        { label: 'Winthrop Papers Vol. III, pp. 280–281 — Hooker to John Winthrop Jr. (c. July 1636, Internet Archive)', url: 'https://archive.org/download/winthroppapersv3wint/page/n650.jpg' },
+        { label: 'Yale Beinecke Library — Winthrop Family Papers GEN MSS 274, Box 1 Folder 32 (1636 Autograph Locator, p. 6)', url: 'https://ead-pdfs.library.yale.edu/651.pdf#page=6' },
+        { label: 'Winthrop Papers Vol. III, pp. 407–408 — Hooker to Gov. John Winthrop (c. May 1637, Internet Archive)', url: 'https://archive.org/download/winthroppapersv3wint/page/n902.jpg' },
+        { label: 'Winthrop Papers Vol. III, pp. 520–521 — Hartford Church Joint Letter to Winthrop (July 1637, Internet Archive)', url: 'https://archive.org/download/winthroppapersv3wint/page/n1128.jpg' },
+        { label: 'Winthrop Papers Vol. III, pp. 498–499 — Hooker to Gov. John Winthrop (c. Oct. 1637, Internet Archive)', url: 'https://archive.org/download/winthroppapersv3wint/page/n1086.jpg' },
+        { label: 'Winthrop Papers Vol. IV, p. 75 — Hooker–Winthrop Constitutional Exchange Opening (c. Dec. 1638, Internet Archive)', url: 'https://archive.org/download/winthroppapersvo0004comm/winthroppapersvo0004comm.pdf#page=124' },
+        { label: 'Winthrop Papers Vol. IV, p. 84 — Hooker–Winthrop Exchange Closing / Missing Remainder (c. Dec. 1638, Internet Archive)', url: 'https://archive.org/download/winthroppapersvo0004comm/winthroppapersvo0004comm.pdf#page=133' },
+        { label: 'Winthrop Papers Vol. IV, pp. 401–402 — Hooker to Winthrop from Sea-Brooke (July 15, 1643, Internet Archive)', url: 'https://archive.org/download/winthroppapersvo0004comm/winthroppapersvo0004comm.pdf#page=451' },
+        { label: 'T. H. [Thomas Hooker], The Soules Exaltation (London, 1638; STC attribution, Internet Archive)', url: 'https://archive.org/download/soulesexaltation00hook/soulesexaltation00hook.pdf#page=5' },
+        { label: 'T. H. [Thomas Hooker], The Christians Two Chiefe Lessons (London, 1640; Z. S. dedication, Internet Archive)', url: 'https://archive.org/download/christianstwochi00hook/christianstwochi00hook.pdf#page=7' },
+        { label: 'T. H. [Thomas Hooker], The Soules Implantation into the Naturall Olive (London, 1640; STC attribution, Internet Archive)', url: 'https://archive.org/download/soulesimplantati00hook/soulesimplantati00hook.pdf#page=7' },
+        { label: 'Thomas Hooker & John Cotton, A Survey of the Summe of Church-Discipline (London, 1648, Internet Archive)', url: 'https://archive.org/download/surveyofsummeofc00hook/surveyofsummeofc00hook.pdf#page=5' },
         { label: 'Public Records of the Colony of Connecticut Vol. I, pp. 498–502 — 1647 Will & 1649 Inventory', url: 'https://cga.ct.gov/hco/books/The_Public_Records_of_the_Colony_of_Connecticut_1665.pdf#page=514' },
         { label: 'Henry Wolcott Jr. Shorthand Notes — May 31, 1638 & Apr. 11, 1639 Sermons (Internet Archive)', url: 'https://archive.org/download/abstractsoftwose00hookrich/abstractsoftwose00hookrich.pdf#page=5' },
         { label: 'Thomas Hooker Reply to Gov. John Winthrop (c. 1638, CT Historical Society 1860, Internet Archive)', url: 'https://archive.org/download/revthomashookers00hookrich/revthomashookers00hookrich.pdf' },
         { label: 'Hartford Courant — Cast Statue of Thomas Hooker Finished (Aug. 8, 1949, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/370038224/' }
       ],
-      chartNotes: 'Thomas Hooker’s July 7, 1647 will proves rev-thomas-hooker -> rev-samuel-hooker (upgraded to verified parent); do NOT merge his eldest son John (named in the 1647 will) with his later-born grandson Hon. John Hooker of Farmington.',
+      chartNotes: 'Thomas Hooker’s July 7, 1647 will proves rev-thomas-hooker -> rev-samuel-hooker (upgraded to verified parent); do NOT merge his eldest son John (named in the 1647 will) with his later-born grandson Hon. John Hooker of Farmington. Preserve printed-transcription and editorial-dating caveats on the 1636–43 Winthrop Papers letters and STC initial ("T. H.") attribution on the 1638–40 London editions.',
+      nextLookups: [
+        'Yale Beinecke Library, GEN MSS 274 (Winthrop Family Papers), Series I, Box 1, Folder 32: inspect original autograph letter signed by Rev. Thomas Hooker to John Winthrop Jr. [1636]',
+        'Massachusetts Archives, Colonial II, 196–203 (FamilySearch catalog 1055547): inspect original manuscript of Hooker’s c. Dec. 1638 letter to Gov. Winthrop (1860 introduction cited Colonial I)'
+      ]
     },
 
     {
@@ -8006,6 +8305,284 @@
         'Head: Timothy Cowles, 66, Farmer ($35,000 real estate), born Connecticut',
         'Household: Catharine Cowles (63, CT) and Cynthia Goodyear (36, CT)',
         'Audit Note: Confirms ages and Farmington residence of Timothy & Catharine Cowles (no relationship column or maiden name in 1850).'
+      ].join('\n')
+    },
+    'sources/rev-thomas-hooker-1636-winthrop-jr-letter.jpg': {
+      sourceUrl: 'https://archive.org/download/winthroppapersv3wint/page/n650.jpg',
+      transcript: [
+        '### WINTHROP PAPERS VOL. III (MHS) — THOMAS HOOKER TO JOHN WINTHROP JR. (PP. 280–281)',
+        'Publication: Massachusetts Historical Society, Winthrop Papers Vol. III (1943), printed p. 281 (continuing from p. 280)',
+        'Addressee (p. 280): Mr. John Wynthropp, Governor at the mouth of the river of Conitticut',
+        'Editorial Date: [Ca. July, 1636] — endorsed by John Winthrop Jr.: "mr. Hooker 1636" (month supplied by editors)',
+        '### KEY PASSAGE (PRINTED TRANSCRIPTION)',
+        '> "I heard but this day how likely the trade is to miscary, for want of care in setling of it. If you be pleased suddaynly to advise that a course may be taken by the mutuall agreement of all the plantations, and that execution may be speedy and through for the accomplishment of it, it may yet be recovered, but delay will breed a vtter and irrecoverable decay."',
+        'Printed Close: "Yours in all due respect / T: HOOKER"',
+        'Manuscript Locator: Yale University Library, Beinecke GEN MSS 274, Series I, Box 1, Folder 32',
+        'Audit Note: Printed editorial transcription (no manuscript image); stop above the separate servants’ grievances item below on p. 281.'
+      ].join('\n')
+    },
+    'sources/rev-thomas-hooker-1637-may-winthrop-letter.jpg': {
+      sourceUrl: 'https://archive.org/download/winthroppapersv3wint/page/n902.jpg',
+      transcript: [
+        '### WINTHROP PAPERS VOL. III (MHS) — THOMAS HOOKER TO GOV. JOHN WINTHROP (PP. 407–408)',
+        'Publication: Massachusetts Historical Society, Winthrop Papers Vol. III (1943), printed p. 407 (concluding on p. 408)',
+        'Addressee: "To his much honored and worthy freind John Wyntrop Esquier his house at Boston deliver"',
+        'Editorial Date: [Ca. May, 1637] — printed close on p. 408 reads "T: HOOKER"',
+        '### KEY PASSAGE (PRINTED TRANSCRIPTION)',
+        '> "Our brethren of Watertowne [Wethersfield] had diuers of ther familyes slayne, ther cattle kyld and they dryven from ther habitations and ymployments... we haue sent out a company of men with such Indians as are freinds and our guydes to them."',
+        'Casualty Caveat (p. 408): Hooker explicitly frames the Pequot casualty report as hearsay ("Only we heare, ther is six of the Pequoyts slayne by our Indians not far from the fort")',
+        'Manuscript Source: Footnote cites Connecticut Historical Society (printed transcription, not manuscript image); begins below Higginson’s letter on p. 407.'
+      ].join('\n')
+    },
+    'sources/rev-thomas-hooker-1637-july-hartford-letter.jpg': {
+      sourceUrl: 'https://archive.org/download/winthroppapersv3wint/page/n1128.jpg',
+      transcript: [
+        '### WINTHROP PAPERS VOL. III (MHS) — HARTFORD CHURCH TO GOV. JOHN WINTHROP (PP. 520–521)',
+        'Publication: Massachusetts Historical Society, Winthrop Papers Vol. III (1943), Addendum p. 520 (closing names on p. 521)',
+        'Document Role: Joint church letter agreeing to send both elders to the Cambridge Synod (convened Aug. 30, 1637)',
+        'Editorial Attribution (fn. 1): Manuscript W. 1. 156; MHS editors identify the body of the document as written in Thomas Hooker’s handwriting',
+        '### KEY PASSAGE (PRINTED TRANSCRIPTION)',
+        '> "Our church hath had consideration of the weighty businesse you sent to vs about... we shall willingly spare both our elders for the present to be helpfull to your selues and the rest of our brethren in this weighty worke."',
+        'Printed Close (p. 521): "TH: HOOKER / SAM: STONE / WILL. GOODWIN / In the name and with the consent of the wholl church" — dated "HARTFORD the [blank] of 5th month [1637]"',
+        'Audit Note: Joint church letter with day left blank and year editorially supplied; printed transcription, no manuscript image.'
+      ].join('\n')
+    },
+    'sources/rev-thomas-hooker-1637-oct-winthrop-letter.jpg': {
+      sourceUrl: 'https://archive.org/download/winthroppapersv3wint/page/n1086.jpg',
+      transcript: [
+        '### WINTHROP PAPERS VOL. III (MHS) — THOMAS HOOKER TO GOV. JOHN WINTHROP (PP. 498–499)',
+        'Publication: Massachusetts Historical Society, Winthrop Papers Vol. III (1943), printed p. 499 (opening 2 lines on p. 498)',
+        'Editorial Date: [Ca. October, 1637] — manuscript reference W. Au. 68 (follows Cambridge Synod, Aug. 30–Sept. 22, 1637)',
+        '### KEY PASSAGE (PRINTED TRANSCRIPTION)',
+        '> "Mr. Higginson hath not yet transcribed the thinges agreed vpon in our late meeting... If matters be well wayed, and soundly bottomed vpon cleare grounds, execution will be easy and comfortable."',
+        'Printed Close: "Yours in all due respect / T. HOOKER"',
+        'Audit Note: Editorial dating; printed transcription only, no manuscript image.'
+      ].join('\n')
+    },
+    'sources/rev-thomas-hooker-1638-winthrop-exchange-p1.jpg': {
+      sourceUrl: 'https://archive.org/download/winthroppapersvo0004comm/winthroppapersvo0004comm.pdf#page=124',
+      transcript: [
+        '### WINTHROP PAPERS VOL. IV (MHS, 1944) — HOOKER TO GOV. WINTHROP, OPENING (P. 75)',
+        'Publication: Massachusetts Historical Society, Winthrop Papers Vol. IV (1944), printed p. 75 (PDF p. 124; full exchange spans pp. 53–54, 75–84, 99–100)',
+        'Page Boundary: Begins below the close of William Spencer’s letter; Hooker’s reply opens at "THOMAS HOOKER TO JOHN WINTHROP"',
+        'Editorial Date: [Ca. December, 1638] (same underlying letter as the 1860 Connecticut Historical Society edition)',
+        'Archival Citation Variance: Footnote 2 cites Massachusetts Archives, Colonial, II, 196–203 (whereas the 1860 introduction p. 3 printed Colonial I; modern state list labels Vol. 2 Colonial)',
+        'Context: Responds to Winthrop’s summary (pp. 53–54) on Massachusetts–Connecticut disputes and magistracy, later answered by Winthrop (pp. 99–100, c. March 1638/39).'
+      ].join('\n')
+    },
+    'sources/rev-thomas-hooker-1638-winthrop-exchange-end.jpg': {
+      sourceUrl: 'https://archive.org/download/winthroppapersvo0004comm/winthroppapersvo0004comm.pdf#page=133',
+      transcript: [
+        '### WINTHROP PAPERS VOL. IV (MHS, 1944) — HOOKER TO GOV. WINTHROP, CLOSING (P. 84)',
+        'Publication: Massachusetts Historical Society, Winthrop Papers Vol. IV (1944), printed p. 84 (PDF p. 133)',
+        'Textual State: Surviving manuscript breaks off after Hooker’s constitutional argument; editors bracket "[The remainder of the letter is missing.]"',
+        'Editorial Attribution: Printed in brackets as "[THO: HOOKER]" and "[Ca. December, 1638]" because the original signature and date leaf are lost',
+        'Audit Note: Printed editorial transcription; check Massachusetts Archives Colonial II, 196–203 for manuscript inspection.'
+      ].join('\n')
+    },
+    'sources/rev-thomas-hooker-1643-seabrooke-letter.jpg': {
+      sourceUrl: 'https://archive.org/download/winthroppapersvo0004comm/winthroppapersvo0004comm.pdf#page=451',
+      transcript: [
+        '### WINTHROP PAPERS VOL. IV (MHS, 1944) — HOOKER TO WINTHROP FROM SEA-BROOKE (PP. 401–402)',
+        'Publication: Massachusetts Historical Society, Winthrop Papers Vol. IV (1944), printed p. 402 (continuing from p. 401; PDF p. 451)',
+        'Subject: Thanks Gov. John Winthrop for his leadership in forming the New England Confederation (May 19, 1643)',
+        '### KEY PASSAGE (PRINTED TRANSCRIPTION)',
+        '> "To be the repayrer of the breach, was of ould counted matter of highest prayse and acceptance with God and man: much more to be a meanes not only to mayntayne peace and truth in your dayes, but to leave both, as a Legacy to those that come after, vntill the coming of the Sonne of God in the clouds."',
+        'Printed Close & Date: "THO: HOOKER / The 15th of the 5th mon: 1642 [1643] SEA-BROOKE"',
+        'Winthrop Endorsement: "[Endorsed by Governor Winthrop:] mr. Hooker Grat[torn] Rec: (5) 24, 1643."',
+        'Audit Note: Preserve the year distinction (printed 1642 vs. editorial [1643] corroborated by Winthrop’s 1643 receipt endorsement); stop above John Winthrop’s separate letter to Richard Saltonstall below.'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1921-va-council-notice.pdf': {
+      sourceUrl: 'https://episcopalvirginia.org/wp-content/uploads/2024/04/1921-Diocese-Journal.pdf#page=43',
+      transcript: [
+        '### DIOCESE OF VIRGINIA — 126TH ANNUAL COUNCIL (MAY 20, 1921, P. 82)',
+        'Session: Friday, May 20, 1921, printed p. 82, lower half (PDF p. 43)',
+        'Presenter: "The Rev. Noble C. Powell presented the following:"',
+        '### VERBATIM RESOLUTION',
+        '> "Resolved, That a committee, composed of the Bishop, the Secretary and Treasurer of the Council and two others appointed by the Bishop, constitute a committee whose duty shall be to place before the clergy and wardens of vacant parishes the following information: First, a brief report of all unfinished business from last Council. Second, reports which have been referred back to committees. Third, all known new and proposed business, and Fourth, a brief resumé of the work of the Diocese... at least two weeks before the Council convenes."',
+        'Outcome: "This resolution was lost." (Adoption on p. 83 pertains to Mr. Mayo’s separate Rural Life resolution.)',
+        'Audit Note: Presentation on the Council floor does not establish sole authorship.'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1925-va-council-stpauls.pdf': {
+      sourceUrl: 'https://episcopalvirginia.org/wp-content/uploads/2024/04/1925-Diocese-Journal.pdf#page=42',
+      transcript: [
+        '### DIOCESE OF VIRGINIA — 130TH ANNUAL COUNCIL (MAY 28, 1925, P. 83)',
+        'Session: Thursday, May 28, 1925, printed p. 83, center and bottom (PDF p. 42)',
+        'Document Role: Joint written request from delegates of St. Paul’s Memorial Church, University of Virginia, to the Special Committee on the Budget Council of 1925',
+        '### VERBATIM REQUEST',
+        '> "We, the delegates of St. Paul’s Memorial Church, University of Virginia, do hereby make request that the committee recommend to the Council that there be set aside the sum of $1,922 in the item of Church Extension and Development in the budget of 1926 for the purpose of maintenance of the parish house at the University of Virginia. This being the amount most equitably arrived at as the portion which the Diocese might bear in this work among the students at the University."',
+        'Printed Signatories: Noble C. Powell, W. Allen Perkins, Ivey F. Lewis, Arthur B. Kinsolving II',
+        'Outcome: "The third item in the committee’s report, the recommendation in regard to appropriations to St. Paul’s Memorial Parish House, was then adopted."',
+        'Audit Note: Joint delegation text; no individual drafter is named.'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1926-va-council-ministry.pdf': {
+      sourceUrl: 'https://episcopalvirginia.org/wp-content/uploads/2024/04/1926-Diocese-Journal.pdf#page=34',
+      transcript: [
+        '### DIOCESE OF VIRGINIA — 131ST ANNUAL COUNCIL (MAY 20, 1926, PP. 66–67)',
+        'Session: Thursday, May 20, 1926, printed pp. 66–67 (PDF p. 34)',
+        'Heading: "Mr. Powell presented the REPORT OF COMMITTEE ON INCREASE OF THE MINISTRY."',
+        'Five Points: (1) Expressing Christian thought in contemporary terms; (2) Requiring trained B.A.-level candidates; (3) Adequate clerical stipends freeing clergy from financial distress; (4) Worthwhileness of the work; (5) Hands-on parish experience and visits to Virginia Theological Seminary ("the old Seminary on the Hill")',
+        '### KEY EXCERPT (P. 67)',
+        '> "The ministry must not be degenerated into a machinery oiling union. It must supply the power that will regenerate society. One life, really transformed is of greater power as an object lesson than any number of organizations for the making of kites or cakes."',
+        'Printed Signatories: Noble C. Powell, J. Y. Downman',
+        'Audit Note: Joint committee report; individual contributions of Powell and Downman are unspecified.'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1929-va-council-blueridge.pdf': {
+      sourceUrl: 'https://episcopalvirginia.org/wp-content/uploads/2024/04/1929-Diocese-Journal.pdf#page=23',
+      transcript: [
+        '### DIOCESE OF VIRGINIA — 134TH ANNUAL COUNCIL (MAY 15, 1929, PP. 44–45)',
+        'Session: Wednesday, May 15, 1929, St. Paul’s Church, Richmond, printed pp. 44–45 (PDF p. 23; starts below motion to continue on p. 44; preceding Canon XI is separate)',
+        'Presenter & Signatory: Rev. Noble C. Powell — sole printed signatory, acting "For the Advisory Board of the Archdeaconry of the Blue Ridge"',
+        'Six Findings: Lack of canonical standing, undefined geographical bounds overlapping settled parishes, unclear authority over field clergy, fundraising burden on the Archdeacon, and lack of direct Diocesan Missionary Society responsibility',
+        'Petition: Requests abolishing the Advisory Board and creating a three-member D.M.S. Executive Committee for Mountain Work meeting at least twice yearly with mission clergy',
+        'Action & Caveat: Referred to the Committee on Canons; submitted on behalf of the Advisory Board (printed name only, no autograph).'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1939-senate-prayer-p1.jpg': {
+      sourceUrl: 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1939-pt1-v85/pdf/GPO-CRECB-1939-pt1-v85-12-1.pdf#page=1',
+      transcript: [
+        '### CONGRESSIONAL RECORD — U.S. SENATE (OCTOBER 12, 1939, P. 308)',
+        'Publication: Congressional Record — Senate, Vol. 85, Thursday, October 12, 1939 (Legislative day of Wednesday, October 4, 1939), p. 308, lower right',
+        'Officiant: "The Very Reverend Noble Cilley Powell, dean of the Cathedral of Saints Peter and Paul, Washington, D. C., offered the following prayer:"',
+        '### VERBATIM OPENING (P. 308 — CONTINUES ON P. 309)',
+        '> "O Father Almighty, of whose righteous will all things are and were created: Thou hast gathered the peoples of this land into a great nation and set before them a noble heritage. Do Thou deepen and strengthen the roots of our life in everlasting righteousness. Make us equal to the solemn trusts committed to our hands, reverent and grateful in the enjoyment and exercise of our freedom, just in the use of our power, wise and generous in our every relation one with another."',
+        'Audit Note: U.S. Government record (public domain); sitting date Oct. 12 differs from legislative day Oct. 4; record supplies printed text only without certifying separate composition or handwriting.'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1939-senate-prayer-p2.jpg': {
+      sourceUrl: 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1939-pt1-v85/pdf/GPO-CRECB-1939-pt1-v85-12-1.pdf#page=2',
+      transcript: [
+        '### CONGRESSIONAL RECORD — U.S. SENATE (OCTOBER 12, 1939, P. 309)',
+        'Publication: Congressional Record — Senate, Vol. 85, October 12, 1939, p. 309, upper left (continuation of Dean Noble Cilley Powell’s prayer from p. 308)',
+        '### VERBATIM CONCLUSION (P. 309)',
+        '> "May Thy especial blessing rest upon these, Thy servants, laboring for the welfare of Thy people in days of restlessness and self-will. May no cloud of passion dim the light of Thy truth before their eyes. May no prejudice close their minds to Thy wisdom, and may knowledge of Thee be the stability of their consultations. Grant that, their trust being fixed in Thee, they may be guided by Thy strong hand to lead this Nation into the way of that peace which passeth all understanding. Through Jesus Christ, our Lord. Amen."',
+        'Audit Note: Prayer concludes at "Amen." above The Journal entry; delivered during the Senate’s Neutrality Act debate (Oct. 1939).'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1940-senate-prayer.jpg': {
+      sourceUrl: 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1940-pt11-v86/pdf/GPO-CRECB-1940-pt11-v86-8-2.pdf#page=4',
+      transcript: [
+        '### CONGRESSIONAL RECORD — U.S. SENATE (SEPTEMBER 18, 1940, P. 12234)',
+        'Publication: Congressional Record — Senate, Vol. 86, Wednesday, September 18, 1940, p. 12234, lower right under SENATE (William B. Bankhead memorial above is separate)',
+        'Officiant: "Very Reverend Noble C. Powell, D. D., dean of the Cathedral of SS. Peter and Paul, Washington, D. C., offered the following prayer:"',
+        '### VERBATIM PRAYER',
+        '> "O God, who through the ages hast inspired the hearts and minds of faithful men with the breath of Thy Holy Spirit, giving to them insight into Thy truth: Do Thou so inspire these Thy servants, granting to them grace and strength to conceive and to do that which is in accord with Thy righteous will for this people. In this hour of many voices and counsels, be Thou their guide in all things committed to their charge, that, under their leadership, this Nation may patiently and peacefully seek Thy kingdom and its righteousness, where alone may be found sure foundations and fullness of life. Grant that we, serving and obeying Thee, and Thee alone, as our Lord and God, may be worthy of the place which Thou hast given us, and do Thy will, that we may serve Thee amongst the nations of the earth. And to Thee shall be the honor and praise from generation to generation. Through Jesus Christ our Lord. Amen."',
+        'Audit Note: Complete printed U.S. Government text as delivered; does not establish exclusive composition or supply handwriting.'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1946-clergy-placement.pdf': {
+      sourceUrl: 'https://www.episcopalarchives.org/files/publications/1946_GC_Journal.pdf#page=430',
+      transcript: [
+        '### EPISCOPAL GENERAL CONVENTION JOURNAL (1946) — APPENDIX 9, PP. 385–387',
+        'Document: Middle pages (pp. 385–387) of the Joint Commission on Clergy Placement report (pp. 384 and 388 in the 1946 Journal identify Bishop Noble C. Powell as Chair and first printed signatory)',
+        'Critique (pp. 385–386): Enumerates nine defects of prevailing placement practices — including rural vacancies, vestries relying on "trial sermons," and returning WWII military chaplains facing "hit or miss" reentry',
+        'Principles (pp. 386–387): Advocates Constitutional Episcopacy balancing bishops, clergy, and laity ("When a man is ordained it is not to a living, but to an opportunity to serve")',
+        'Proposed Canon (p. 387): Recommends a National Council bureau for clergy placement maintaining factual service records under the Presiding Bishop plus diocesan advisory placement committees',
+        'Audit Note: Collective joint-commission report; no individual drafter of particular paragraphs is specified.'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1951-oconor-crosses.jpg': {
+      sourceUrl: 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1951-pt10/pdf/GPO-CRECB-1951-pt10-2-1.pdf#page=4',
+      transcript: [
+        '### CONGRESSIONAL RECORD — U.S. SENATE (OCTOBER 4, 1951, P. 12575)',
+        'Publication: Congressional Record — Senate, Vol. 97, October 4, 1951, p. 12575, center column ("Removal of Crosses From Graves in Government Cemeteries in Hawaii")',
+        'Introducer: Sen. Herbert R. O’Conor (Maryland), reading into the record a protest message from Bishop Noble C. Powell (senator’s remarks resume below signature)',
+        '### VERBATIM MESSAGE (CONGRESSIONAL RECORD)',
+        '> "HON. HERBERT R. O’CONOR: On behalf of the department of business administration comprising representative citizens and Episcopalians in the diocese of Maryland and on behalf of host of our membership and personally and officially as bishop I emphatically protest the removal of the Christian cross from the graves of fallen Americans who gave their lives for their country and who lie in foreign soil. To remove the symbol of that faith for which expressed in American life they gave their lives is most deplorable to countless citizens and the reason assigned, economy, is wholly unconvincing in the light of the vast expenditures made for far less important evidences of our American life. We most strongly urge the restoration of the crosses marking the graves. — NOBLE C. POWELL, Bishop of Maryland."',
+        'Audit Note: U.S. Government record (Oct. 4 is Senate sitting date checked on p. 12572); no separate dispatch date or handwritten original appears.'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1954-livingchurch-deseg-p1.jpg': {
+      sourceUrl: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1954/10.31.1954.pdf#page=9',
+      transcript: [
+        '### THE LIVING CHURCH (OCTOBER 31, 1954, P. 9) — CONCISE EXTRACT',
+        'Headline: "RACE RELATIONS — Peace, Justice, Right" (lower right column, p. 9; continues on p. 10)',
+        'Context: Covers Church disapproval of demonstrations protesting public-school desegregation following Brown v. Board of Education, including a march by 2,000 white students on Baltimore City Hall',
+        'Bishop Powell Appeal (Summary): Quotes Bishop Noble C. Powell of Maryland writing to Baltimore newspapers linking the commandment to love one’s neighbor with justice and legal rights guaranteed to all citizens',
+        'Visual Caveat: The large portrait in the center of p. 9 depicts Dean Leffler (accompanying a separate National Council budget story), NOT Bishop Powell; distinct partial excerpt from The Witness (Oct. 21, 1954).'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1954-livingchurch-deseg-p2.jpg': {
+      sourceUrl: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1954/10.31.1954.pdf#page=10',
+      transcript: [
+        '### THE LIVING CHURCH (OCTOBER 31, 1954, P. 10) — CONCISE EXTRACT',
+        'Placement: Upper left column, p. 10 (concluding Bishop Powell’s quoted statement from p. 9; ends above Bishop Dun’s separate Washington, D.C. schools report)',
+        'Bishop Powell Appeal (Summary): Emphasizes that law-abiding citizens preserve their own freedom by respecting the rights of others, and urges parents during a time of social change to discipline themselves as a sober example so children inherit peace, justice, and right',
+        'Audit Caveat: Closing ellipsis signals omitted text from the underlying newspaper statement; contemporary press quotation only.'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1963-mills-consecration.pdf': {
+      sourceUrl: 'https://www.episcopalarchives.org/files/publications/1964_GC_Journal.pdf#page=901',
+      transcript: [
+        '### EPISCOPAL GENERAL CONVENTION JOURNAL (1964) — APPENDIX 30, ENTRY DXCIII',
+        'Publication: 1964 General Convention Journal, Registrar Appendix 30, printed pp. 863–864 (PDF pp. 901–902)',
+        'Event: Consecration of The Rt. Rev. Cedric Earl Mills, D.D., as Bishop of the Virgin Islands, on Friday, April 19, 1963 at St. James’ Church, Baltimore, Maryland',
+        'Chief Consecrator: "Noble Cilley Powell, D.D., Bishop of Maryland" heads the instrument text and signs first ("Noble C. Powell, Bishop of Maryland (SEAL)")',
+        'Co-Consecrators Listed: John B. Bentley (National Council VP), A. Ervine Swift (Puerto Rico), Horace W. B. Donegan (NY), William F. Creighton (Washington), B. W. Harris & Dillard H. Brown (Liberia), William H. Brady, John M. Burgess, Harry Lee Doll (Maryland Coadjutor), J. Brooke Mosley, Donald Antigua; attested by Registrar Alexander M. Rodger',
+        'Audit Note: Formal collective ecclesiastical instrument with printed "(SEAL)" markers (no handwritten signature); preceding and following entries belong to other bishops.'
+      ].join('\n')
+    },
+    'sources/raymond-hoyt-seeley-1856-palmer-election-sermon.pdf': {
+      sourceUrl: 'https://archive.org/download/janfeb1856images/JanFeb1856.pdf#page=2',
+      transcript: [
+        '### THE JOURNAL (PALMER, MASSACHUSETTS) — SATURDAY, JANUARY 5, 1856',
+        'Placement: Masthead at upper left; "Massachusetts Legislature" report in sixth column, top right (PDF p. 2)',
+        '### VERBATIM NOTICE',
+        '> "The General Court of Massachusetts assembled at Boston on Wednesday... At about 2 o’clock, the two Houses adjourned and accompanied the Governor, with his Council and Staff under escort of the Cadets, to the old South Church, where the Annual Election Sermon was preached by Rev. Raymond H. Seeley of Springfield."',
+        'Date Resolution: The Wednesday prior to Saturday, January 5, 1856 was January 2, 1856 — decisively establishing 1856 over the erroneous 1857 year printed in Essex North (1865, p. 216)',
+        'Audit Note: Contemporary newspaper delivery notice; preserves no text of the sermon itself.'
+      ].join('\n')
+    },
+    'sources/raymond-hoyt-seeley-1868-essex-fruit-report.pdf': {
+      sourceUrl: 'https://archive.org/download/transactionsofes6670esse/transactionsofes6670esse.pdf#page=346',
+      transcript: [
+        '### TRANSACTIONS OF THE ESSEX AGRICULTURAL SOCIETY FOR 1868 (PEABODY, MA)',
+        'Pages Included: Title page, p. 25 (Dr. George B. Loring’s 1868 address), and pp. 76–79 ("Peaches, Assorted Fruits and Grapes", stopping above "Flowers" on p. 79)',
+        'Loring Citation (p. 25): Explicitly dates Seeley’s earlier address ("Rev. R. H. Seeley, D.D., addressed the Society at Haverhill, September 25, 1867") and quotes his defense of holding and skillfully working New England farms',
+        '### VERBATIM EXCERPT — "WINES." (PP. 78–79)',
+        '> "There is a collection of bottles, labelled ‘Wine’ on exhibition; but the Committee did not feel warranted in sanctioning (on the part of this Society), the application of this name to mixtures composed of the juices of fruits, and sugar and water—whether the fruits be Grapes, Currants, Elderberries, Blackberries, or Stalks of Rhubarb! The specimens of ‘pure juice of the grape,’ in the collection, did not seem to have been sufficiently well cared for in the ‘curing’ process, to demand either premium or gratuity."',
+        'Printed Credit (p. 79): "For the Committee—R. H. Seeley."',
+        'Audit Note: Shared society, initials, and Loring’s p. 25 reference support identification; printed committee credit does not establish sole authorship.'
+      ].join('\n')
+    },
+    'sources/grace-rustin-1908-astorian-dec2-testifies.jpg': {
+      sourceUrl: 'https://oregonnews.uoregon.edu/lccn/sn85042400/1908-12-02/ed-1/seq-1.pdf',
+      transcript: [
+        '### THE MORNING ASTORIAN (ASTORIA, OREGON) — WEDNESDAY, DECEMBER 2, 1908, P. 1',
+        'Placement: Front page, column 1 (above "Arkansas River Causing Damage")',
+        'Headline & Dateline: "MRS. RUSTIN TESTIFIES." — "OMAHA, Dec. 1."',
+        '### VERBATIM DISPATCH',
+        '> "The jury in the case of Charles E. Davis charged with the murder of Dr. Rustin was completed today and the arguments of counsel were finished by 3 o’clock when the introduction of testimony began. Mrs. Rustin was one of the witnesses. She showed an alertness in answering questions in such a manner as would tend to disprove the suicide theory. During her cross-examination she easily avoided falling into traps and pitfalls set for her by counsel for the defense."',
+        'Audit Note: Contemporary wire dispatch dating her initial courtroom appearance to Dec. 1, 1908; contains no given name, verbatim quote, or signed statement.'
+      ].join('\n')
+    },
+    'sources/grace-rustin-1908-astorian-dec3-completes.jpg': {
+      sourceUrl: 'https://oregonnews.uoregon.edu/lccn/sn85042400/1908-12-03/ed-1/seq-1.pdf',
+      transcript: [
+        '### THE MORNING ASTORIAN (ASTORIA, OREGON) — THURSDAY, DECEMBER 3, 1908, P. 1',
+        'Placement: Front page, upper right (columns 6–7)',
+        'Headline & Subheads: "MRS. RUSTIN COMPLETES HER TESTIMONY AT OMAHA / Unruffled by Cross-Examination of Attorney / Servant in Rustin House Also Testifies and Collapses on Witness Stand / Mrs. Rustin Testified That She Had Seen a Man Resembling Davis Near Rustin Home Just Before Midnight Corroborated by Servant"',
+        'Dateline: "OMAHA, Dec. 2."',
+        '### VERBATIM DISPATCH',
+        '> "Mrs. Rustin finished her testimony today in the case of Charles E. Davis, charged with the murder of Dr. Rustin without becoming unruffled by cross-examination. Miss Hannah Dineen, servant in the Rustin household, however, collapsed during the direct examination and the court suspended ten minutes awaiting her recovery. Her testimony corroborates Mrs. Rustin that she had seen a man resembling Davis near the Rustin home just before midnight. Over the objection of the defense, Dr. W. R. Lavender, who performed the autopsy on Dr. Rustin’s body was permitted to give expert testimony to the effect that the shot which killed Rustin could not have been self-inflicted."',
+        'Audit Conflict: Attributes the midnight sighting of a man resembling Davis to Mrs. Rustin (corroborated by Dineen) — directly conflicting with the same day’s Morning Oregonian, which assigns that sighting solely to Hannah Dineen; leave unresolved pending Douglas County court transcript.'
+      ].join('\n')
+    },
+    'sources/grace-rustin-1908-oregonian-dec3-testimony.jpg': {
+      sourceUrl: 'https://oregonnews.uoregon.edu/lccn/sn83025138/1908-12-03/ed-1/seq-2.pdf',
+      transcript: [
+        '### THE MORNING OREGONIAN (PORTLAND, OREGON) — THURSDAY, DECEMBER 3, 1908, P. 2',
+        'Placement: Page 2, bottom of columns 2 and 3',
+        'Headline & Dateline: "WIDOW RUSTIN IS COOL / TELLS CROS-EXAMINER [sic] ABOUT LIFE INSURANCE." — "OMAHA, Neb., Dec. 2."',
+        'Insurance Cross-Examination: Reports Mrs. Rustin "had little difficulty in parrying the severe cross-questions" requiring her to identify Dr. Frederick Rustin’s life insurance policies that were incontestable for suicide',
+        'Witness Attribution Conflict: States servant Miss Hannah Dineen collapsed during direct examination by State’s Attorney English and "in addition she testified to having seen a man who resembled the defendant standing near the Rustin home just before midnight, when she returned from a visit to her sister" (conflicting with the Astorian’s attribution of that sighting to Mrs. Rustin)',
+        '### PHYSICIAN’S RECOLLECTION ("WIFE’S STATEMENT TO DOCTOR")',
+        '> "Dr. Millard Langfeldt, who was a neighbor of Dr. Rustin, and was called by Mrs. Rustin soon after the shooting of her husband... said: ‘I asked Mrs. Rustin, "How did this happen?" and she answered that she heard a shot and found her husband outside.’ Nothing further was said on the subject."',
+        'Audit Note: The quoted exchange is Dr. Langfeldt’s courtroom recollection, NOT Grace’s verbatim trial testimony; also reports Dr. W. R. Lavender’s autopsy opinion that the wound could not have been self-inflicted.'
       ].join('\n')
     }
   };
