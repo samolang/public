@@ -7,7 +7,7 @@
   }
 
   // =========================================================================
-  // 0. TYPED-PRINT EXTRACTS (107 Nacios & Wormelle Audited Primary Records)
+  // 0. TYPED-PRINT EXTRACTS (111 Nacios & Wormelle Audited Primary Records)
   // =========================================================================
   const TR = {
     'william-nacios-sr-1960-scranton-obit.jpg': `### HEADLINE & PUBLICATION
@@ -1358,7 +1358,34 @@ Date & Page: Tuesday, September 22, 1885 · Image 3 · "Local and General Items,
 
 ### VERBATIM REPORT TEXT
 > The Boston yacht Puritan, which has now become famous the world over, was built by George Lawley, of Boston, a brother of James Lawley, of North Sydney, C.B. The builder of the Puritan, after coming from England, resided in North Sydney for three or four years. He was on a visit to his brother about four years ago.
-Archival Caveats: Contemporary report predating the June 26, 1897 Halifax Herald obituary by twelve years. The three-to-four-year North Sydney stay after coming from England and the visit ~4 years earlier (~1881) describe Boston builder George Lawley, not James Lawley's migration date. Neither a statement by James nor proof that James and George shared both parents (compare collateral Sept. 12, 1838 Mystic Seaport Coll. 279 indenture naming George's father Richard Lawley of Limehouse — not assigned to James without parish proof).`
+Archival Caveats: Contemporary report predating the June 26, 1897 Halifax Herald obituary by twelve years. The three-to-four-year North Sydney stay after coming from England and the visit ~4 years earlier (~1881) describe Boston builder George Lawley, not James Lawley's migration date. Neither a statement by James nor proof that James and George shared both parents (compare collateral Sept. 12, 1838 Mystic Seaport Coll. 279 indenture naming George's father Richard Lawley of Limehouse — not assigned to James without parish proof).`,
+
+    'allen-pratt-1848-chelsea-directory.pdf': `### CHELSEA BUSINESS DIRECTORY & TOWN OFFICERS (1848)
+Publication: George Adams, Environs of Boston: An Almanac and Business Directory... for the Year 1848 (Boston: David Clapp, Printer, 1848)
+Pages Excerpted: Title leaf, Chelsea Business Directory pp. [71]–74, Chelsea Town Officers p. 97 (Archive.org PDF leaves 11, 81–84, 107)
+Carpenters Listing (p. [71]): Pratt, Allen, Walnut [right column under Carpenters; distinct J. T. Pratt under Boots and Shoes on left]
+Street Key (p. 74): Walnut, Williams to Carter's farm (Williams, foot of Pearl to the Marsh)
+Town Officers (p. 97): Undertakers — Abel Bowen, Stephen Smith [distinct Samuel Pratt under Surveyors of Lumber]
+Archival Caveats: Earliest verified Chelsea directory entry for Allen Pratt (no house number, founding date, or appointment date). Because Abel Bowen and Stephen Smith appear as Chelsea's town undertakers in 1848 while Allen is listed solely as a carpenter, the 1910 newspaper claim calling him "Chelsea's first undertaker" remains unverified pending pre-1852 town appointment minutes.`,
+
+    'allen-pratt-1878-chelsea-justice.pdf': `### NEW ENGLAND OFFICIAL DIRECTORY (1878–79)
+Publication: Charles R. Tuttle, The Annual New England Official Directory and General Hand-Book for 1878–79, No. 1 (Boston: Jewett & Tuttle, 1878)
+Pages Excerpted: Title leaf & Suffolk County Justices of the Peace, printed pp. 216–217 (Google Books)
+Chelsea Roster Entry (pp. 216–217): Suffolk County · Justices of the Peace · Chelsea (begins lower right p. 216; continues upper left p. 217): "... Benjamin Phipps, Jr., Allen Pratt [split across lines], Benjamin C. Putnam ..." (no * or † designation; separate from Winthrop Trial Justice and Revere/Winthrop lists)
+Archival Caveats: Corroborates the cited 1869 (p. 66) and 1872 (p. 70) Massachusetts Register rosters listing Allen Pratt as a Chelsea Justice of the Peace, but printed rosters supply no commission/oath dates, signed acts, or proof of continuous service.`,
+
+    'oriann-lawrence-1899-chelsea-rent.pdf': `### CHELSEA CITY AUDITOR REPORT (1899)
+Publication: City Document: Inaugural Address of Hon. James Gould, Mayor, with the Annual Reports of the Officers of the City of Chelsea for the Year 1899 (Chelsea: Chas. H. Pike & Co., 1900)
+Pages Excerpted: Title leaf & Report of City Auditor, printed pp. 40–42 (Account: POOR · Debit; Google Books)
+Auditor Entry (p. 42): Pratt, Mrs. Oriann, rent — $96.00 (immediately below distinct line "Pratt, Hermon W. — $10.00")
+Archival Caveats: Municipal rent payment disbursed to Mrs. Oriann Pratt as a landlord housing city-assisted tenants (NOT relief paid to her as recipient; corroborates her 1900 Chelsea census occupation "Landlord" and compares with Allen Pratt's cited 1886 auditor rent line of $32.00). No tenant name, street address, or signature appears.`,
+
+    'oriann-lawrence-1908-chelsea-directory.pdf': `### CHELSEA, REVERE AND WINTHROP DIRECTORY (1908)
+Publication: The Chelsea, Revere and Winthrop Directory 1908, Regular Edition No. 33 (Methuen, MA: Union Publishing Company, 1908)
+Pages Excerpted: Title leaf, printed p. 210 (Hixon), printed p. 319 (Pratt) (Archive.org PDF leaves 5, 178, 285)
+Pratt Entry (p. 319): Pratt, Oriann, wid Allen, h 20 John (immediately below distinct "Mary D., wid Andrew M., h 15 John"; separate from Herman W., Charles H., and George W., real estate bds 166 Broadway)
+Hixon Entry (p. 210): Hixon, William E., real estate, bds 20 John
+Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with boarder William E. Hixon (matching her 1910 census & Dec. 3, 1910 death certificate address) while separating Andrew M.'s widow Mary D. at 15 John. Neither William E. Hixon's exact relationship nor the directory canvass date relative to the April 1908 Chelsea fire is stated.`
   };
 
   // =========================================================================
@@ -3528,7 +3555,7 @@ Archival Caveats: Contemporary report predating the June 26, 1897 Halifax Herald
           transcript: TR['edith-dalton-1900-census.jpg']
         }
       ],
-      chartNotes: 'Newark birth (Oct. 24, 1854), 1861/1871/1881 Leicester trajectory, Oct. 17, 1883 NY arrival, Nov. 6, 1889 Brockton naturalization, and 1906–09 Sons of St. George office (D.D.G.P., Earl Shaftesbury Lodge) verified by primary UK & MA records. 1900 Soundex D435 supports "150 Ford Street" (over "150 North Warren Ave."); 1920 Soundex D435 places Walter, Emma & Verna at 370 North Warren Ave. while distinguishing namesake Walter E. Dalton (29, 309 Belmont). Enumerated widowed in Brockton in April 1930; seek post-1930 MA death record.',
+      chartNotes: 'Newark birth (Oct. 24, 1854), 1861/1871/1881 Leicester trajectory (Leicester directories pp. 168 & 227 identify stepfather Thomas Spencer’s beerhouse at 42 Upper Conduit St. as the Tower Mill — Walter appears on the 1881 census only, not in the directory), Oct. 17, 1883 NY arrival, Nov. 6, 1889 Brockton naturalization, and 1906–09 Sons of St. George office (D.D.G.P., Earl Shaftesbury Lodge) verified by primary UK & MA records. 1900 Soundex D435 supports "150 Ford Street" (over "150 North Warren Ave."); 1920 Soundex D435 places Walter, Emma & Verna at 370 North Warren Ave. while distinguishing namesake Walter E. Dalton (29, 309 Belmont). Enumerated widowed in Brockton in April 1930; seek post-1930 MA death record.',
       nextLookups: [
         'Locate Walter Dalton’s post-April 1930 Massachusetts death record, Q2 1881 Leicester civil marriage certificate to Emma Bradbury, and Sons of St. George Earl Shaftesbury Lodge (Brockton) proceedings/returns.'
       ],
@@ -3537,6 +3564,8 @@ Archival Caveats: Contemporary report predating the June 26, 1897 Halifax Herald
         { label: '1861 England Census — William & Mary Ann Dalton with Walter (6), Leicester (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8767/images/LEIRG9_2282_2287-0475' },
         { label: '1871 England Census — Mary Ann & Walter Dalton, Leicester (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7619/images/LEIRG10_3268_3271-0290' },
         { label: '1881 England Census — Thomas & Mary Ann Spencer with Walter Dalton, Leicester (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7572/images/LEIRG11_3156_3159-0512' },
+        { label: 'Leicester Directory (LRO9018, p. 168) — Thomas Spencer, Tower Mill, 42 Upper Conduit St. (Univ. of Leicester)', url: 'https://leicester.contentdm.oclc.org/digital/collection/p15407coll9/id/11007' },
+        { label: 'Leicester Directory (LRO9018, p. 227) — Trade List: Thomas Spencer, Tower Mill (Univ. of Leicester)', url: 'https://leicester.contentdm.oclc.org/digital/collection/p15407coll9/id/11066' },
         { label: '1893 Sanborn Fire Insurance Map, Brockton Sheet 37 — Ford St. & Hub Gore Makers Context (Library of Congress)', url: 'https://www.loc.gov/resource/g3764bm.g036981893/?sp=39' },
         { label: '1900 MA Soundex D435 (T1051 Roll 78, p. 1388) — Walter Dalton Household, 150 Ford St. (Archive.org)', url: 'https://archive.org/download/soundex1900ma078/soundex1900ma078.pdf#page=1388' },
         { label: 'The Standard-Times (New Bedford) — Probable "Mr. & Mrs. Walter Dalton" Artillery Camp Visit (July 13, 1906, p. 8)', url: 'https://www.newspapers.com/image/1260434184/' },
@@ -4559,9 +4588,10 @@ Archival Caveats: Contemporary report predating the June 26, 1897 Halifax Herald
     {
       id: 'william-dalton',
       nextLookups: [
-        "Locate William Dalton’s civil death record between the April 1861 Leicester census (age 38, 7 East Goscote St.) and the April 1871 census (where Mary Ann is widowed), and trace proven parents Stephen & Ann Dalton of Newark."
+        "Check ages and trades in the historic GRO death index across all four 1861–65 Leicester William Dalton deaths (Q2 1861 7a 125, Q1 1863 7a 146, Q4 1863 7a 156, Q4 1865 7a 155) — testing the ageless Dec. 1865 entry against competing Q3 1864 infant birth William Dalton (Leicester 7a 197).",
+        "Compare Jane Dalton’s signature on her Apr. 29, 1850 Nottingham marriage (#434 to Thomas Daws; father Stephen Dalton, millwright) with witness Jane Dalton on William’s 1845 Newark marriage, and inspect the Dec. 1872 Leicester marriage (7a 400, kept separate from Coventry Q1 1872 6d 542) plus 1874/75/80 GRO Whetstone births to verify daughter Mary Ann Dalton’s marriage to David Whetstone."
       ],
-      chartNotes: 'MAJOR CORRECTION: Primary June 16, 1845 Newark marriage (#22) names father "Stephen Dalton, Mill-wright," matching the April 12, 1822 Newark St. Mary Magdalene baptism (#2354: Stephen & Ann Dalton, millwright) and 1841 Newark census (Stephen 50 & William 19, millwrights). The Dec. 19, 1819 St. Mary Nottingham baptism under Edward & Amy Dalton (whip maker) is an excluded namesake!',
+      chartNotes: 'MAJOR CORRECTION: Primary June 16, 1845 Newark marriage (#22) names father "Stephen Dalton, Mill-wright," matching the April 12, 1822 Newark St. Mary Magdalene baptism (#2354: Stephen & Ann Dalton, millwright) and 1841 Newark census (Stephen 50 & William 19, millwrights). The Dec. 19, 1819 St. Mary Nottingham baptism under Edward & Amy Dalton (whip maker) is an excluded namesake! Caveated collateral/index leads (cited only): (1) probable sister marriages naming father Stephen Dalton, millwright — Ann Dalton & George Miller (Newark, Dec. 27, 1849 #305, witness Stephen Dalton of unspecified generation) and Jane Dalton & Thomas Daws (Nottingham St. Mary, Apr. 29, 1850 #434, witness George Smith, candidate for William’s 1845 witness); (2) Q3 1864 Leicester infant birth William Dalton (7a 197) competes as an identity for the ageless Dec. 1865 death lead (7a 155); (3) daughter Mary Ann Dalton / David Whetstone leads — keep Leicester Q4 1872 marriage (7a 400) separate from Coventry Q1 1872 (6d 542), test GRO mother’s maiden name on Leicester births David Ernest (Q1 1874 7a 173), Elizabeth Mabel (Q4 1875 7a 172), & Gertrude Mary Whetstone (Q1 1880 7a 193), and check deaths David Whetstone (74, Q4 1920 7a 245) & Mary A. Whetstone (80, Q3 1928 7a 202).',
       name: 'William Dalton',
       dates: 'chr. Apr. 12, 1822 – bef. 1871',
       birthYear: 1822,
@@ -4618,15 +4648,19 @@ Archival Caveats: Contemporary report predating the June 26, 1897 Halifax Herald
         { label: 'Newark Parish Marriage #22 — William Dalton & Mary Ann Noble (June 16, 1845, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61840/images/i1653483-00018' },
         { label: '1841 England Census — Stephen & William Dalton, Millwrights, Newark (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8978/images/NTTHO107_867_869-0281' },
         { label: '1861 England Census — William & Mary Ann Dalton with Walter (6), Leicester (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8767/images/LEIRG9_2282_2287-0475' },
+        { label: 'Collateral Lead — Newark Marriage #305: Ann Dalton (Father Stephen, Millwright) & George Miller (Dec. 27, 1849, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61840/images/i1653483-00160' },
+        { label: 'Collateral Lead — Nottingham St. Mary Marriage #434: Jane Dalton (Father Stephen, Millwright) & Thomas Daws (Apr. 29, 1850, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61840/images/i2264887-00224' },
+        { label: 'FreeBMD England & Wales Civil Registration Index — Competing 1864 William Dalton Birth & 1872–1928 Whetstone Index Leads', url: 'https://images.freebmd.org.uk/cgi/choose.pl' },
         { label: 'Excluded Namesake Baptism — St. Mary Nottingham #989 (Dec. 19, 1819, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61839/images/i2265669-00319' }
       ]
     },
     {
       id: 'mary-ann-noble',
       nextLookups: [
-        "Locate Mary Ann (Noble) Dalton Spencer’s death record in Leicester after the April 1881 census."
+        "Check Leicestershire Record Office licensing index CD 5 (1879–83) for the Tower Mill (42 Upper Conduit St.) under Thomas Spencer / Bachelor for any widow’s licence transfer around candidate death Thomas Spencer (45, Q2 1882 Leicester 7a 121), and inspect original Q4 1871 Spencer–Dalton (7a 520) & Q4 1872 Whetstone–Dalton (7a 400) marriages.",
+        "Test all three competing Leicester death certificates (Mary Ann Spencer 48 Q2 1883 7a 114; Mary Spencer 62 Q2 1886 7a 125; Mary Spencer 74 Q4 1904 7a 154) and post-1882 marriages before fixing Mary Ann’s death date."
       ],
-      chartNotes: 'Verified by Oct. 7, 1823 Southwell Minster baptism (parents James & Ann Noble, farmer), June 16, 1845 Newark marriage to millwright William Dalton (father James Noble, farmer), 1851/1861 censuses, 1871 Leicester widowhood, and 1881 Leicester census as wife of Bedworth-born Thomas Spencer.',
+      chartNotes: 'Verified by Oct. 7, 1823 Southwell Minster baptism (parents James & Ann Noble, farmer), June 16, 1845 Newark marriage to millwright William Dalton (father James Noble, farmer), 1851/1861 censuses, 1871 Leicester widowhood, and 1881 Leicester census as wife of Bedworth-born beerhouse keeper Thomas Spencer at 42 Upper Conduit St. Caveated leads (cited only): (1) 1841 Newark census (HO 107/868/6 f. 39 p. 28, Stodman St.: Mary Noble, 17, F.S., lacks Ann & parents — test candidate only); (2) Leicester directories (LRO9018 pp. 168 & 227) name Thomas Spencer’s premises as the Tower Mill at 42 Upper Conduit St. (Mary Ann unnamed; no licence transfer proved; candidate death Thomas Spencer 45, Q2 1882 Leicester 7a 121); (3) three competing Leicester death candidates — Mary Ann Spencer 48 (Q2 1883 7a 114, weak vs. 1881 age 49), Mary Spencer 62 (Q2 1886 7a 125, fits 1823 baptism/1851 age), and Mary Spencer 74 (Q4 1904 7a 154, fits 1871/1881 ages); (4) daughter Mary Ann Dalton / David Whetstone leads (Leicester Q4 1872 7a 400 kept separate from Coventry Q1 1872 6d 542; 1874/75/80 Whetstone birth & 1920/28 death indexes).',
       name: 'Mary Ann Noble',
       maidenName: 'Noble',
       nicknames: ['Mary Ann Dalton', 'Mary Ann Spencer'],
@@ -4682,17 +4716,22 @@ Archival Caveats: Contemporary report predating the June 26, 1897 Halifax Herald
       ],
       sources: [
         { label: 'Southwell Minster Baptism #936 — Mary Ann Noble (Oct. 7, 1823, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61839/images/i1653553-00128' },
+        { label: '1841 England Census Lead — Mary Noble (17, F.S., Stodman St., Newark, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8978/images/NTTHO107_867_869-0325' },
         { label: 'Newark Parish Marriage #22 — William Dalton & Mary Ann Noble (June 16, 1845, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61840/images/i1653483-00018' },
         { label: '1871 England Census — Mary Ann Dalton Household, Leicester (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7619/images/LEIRG10_3268_3271-0290' },
-        { label: '1881 England Census — Thomas & Mary Ann Spencer Household, Leicester (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7572/images/LEIRG11_3156_3159-0512' }
+        { label: '1881 England Census — Thomas & Mary Ann Spencer Household, Leicester (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7572/images/LEIRG11_3156_3159-0512' },
+        { label: 'Leicester Directory (LRO9018, p. 168) — Thomas Spencer, Tower Mill, 42 Upper Conduit St. (Univ. of Leicester)', url: 'https://leicester.contentdm.oclc.org/digital/collection/p15407coll9/id/11007' },
+        { label: 'Leicester Directory (LRO9018, p. 227) — Trade List: Thomas Spencer, Tower Mill (Univ. of Leicester)', url: 'https://leicester.contentdm.oclc.org/digital/collection/p15407coll9/id/11066' },
+        { label: 'Leicestershire Record Office Searchable Databases — City Licensing Indexes CD 5 (1873–1936)', url: 'https://www.recordoffice.org.uk/resources/searchable-databases/' },
+        { label: 'FreeBMD England & Wales Civil Registration Index — 1882–1904 Spencer Death & 1872–1928 Whetstone Leads', url: 'https://images.freebmd.org.uk/cgi/choose.pl' }
       ]
     },
     {
       id: 'william-bradbury',
       nextLookups: [
-        "Verify the Nov. 20, 1814 Bedworth baptism lead and Q1 1890 Leicester death entry (age 76) for William Bradbury."
+        "Verify the Nov. 20, 1814 Bedworth baptism lead, Q1 1890 Leicester death certificate (age 76), 70/72 Metcalf Street rate books, Samuel’s Jan. 21, 1849 civil birth registration, and daughter Emma’s 1859 Foleshill birth & 1881 Leicester marriage certificates."
       ],
-      chartNotes: 'Verified by Aug. 21, 1836 Bedworth parish marriage (#610 to Emma Beasley), Sept. 4, 1859 Bedworth baptism of daughter Emma (#3250, miner), and 1841–1881 Bedworth/Leicester census sequence (d. Q1 1890 Leicester, age 76).',
+      chartNotes: 'Verified by Aug. 21, 1836 Bedworth parish marriage (#610 to Emma Beasley), primary Bedworth baptisms for Libra (Feb. 26, 1837 #513, Collier), Eliza Anne / William / Samuel (June 10–11, 1855 #4331/#4336/#4337, Miner, retrospective DOBs), and Emma (Sept. 4, 1859 #3250, Miner), plus 1841–1881 Bedworth/Leicester censuses. Leicester directory leads (1875–1891, Univ. of Leicester CC BY-NC-ND, cited only): 91 Church Gate shopkeeper (1875 p. 28, 1878 p. 118, 1880 p. 101 — keep separate from adjacent boot maker William Bradbury at 49 Burley Lane); 1883–84 Syston St. (pp. 84–85 confirm 1881 neighbors John Carr 58 & Charles Brown 60 beside David Cubitt at 56 and possible son Edward Bradbury at 55); 72 Metcalf St. shopkeeper (1887–88 pp. 67/125 & 1889–90 pp. 68/125, separating boot-factor & Co-op namesakes); Kelly’s 1891 (pp. 689/940) still prints William, which represents directory lag rather than disproving Q1 1890 death candidate (age 76) before 1892 switches 72 Metcalf to Mrs Emma Bradbury.',
       name: 'William Bradbury',
       dates: 'c. 1814 – 1890',
       birthYear: 1814,
@@ -4708,6 +4747,11 @@ Archival Caveats: Contemporary report predating the June 26, 1897 Halifax Herald
         {
           title: '1836 Bedworth Marriage, 1859 Baptism & Bedworth → Leicester Migration',
           text: 'Bedworth marriage #610 (Aug. 21, 1836), Bedworth baptism #3250 (1859), and the 1841–1881 English censuses (Bedworth The Grove in 1861, coal miner age 46; St. Margaret Leicester 1871–1881) directly prove the Bedworth Bradbury–Beasley household and explain how daughter Emma met Walter Dalton in Leicester.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Additional Bedworth Baptisms (1837 & 1855) & Leicester Shopkeeper Directories (1875–1891)',
+          text: 'Primary Warwickshire parish entries add four earlier children of William & Emma Bradbury of Bedworth (no maternal maiden surname): Feb. 26, 1837 (#513, Collier) baptizes "Libra" (distinct initial L, preserved without altering to Eliza/Elizabeth; matches 4-year-old in 1841), and June 10–11, 1855 (#4331, #4336, #4337, Miner) record retrospective birth dates for Eliza Anne (b. Feb. 19, 1854), William (b. Aug. 2, 1846), and Samuel (b. Jan. 21, 1849; adjacent Beesley baptism #4332 is not proof of kinship). Leicester directory leads (1875–1891, Univ. of Leicester, cited only) track shopkeeper William Bradbury at 91 Church Gate (1875, 1878, 1880 — distinct from boot maker William at 49 Burley Lane), corroborate 56 Syston St. in 1881 via 1883–84 neighbors John Carr (58) & Charles Brown (60) near Edward Bradbury (55), and place shopkeeper William at 72 Metcalf St. in 1887–88 and 1889–90 (still printed in Kelly’s 1891 due to directory lag, before 1892 lists Mrs Emma Bradbury at 72 Metcalf beside cowkeeper Thomas Smith at 66).',
           confidence: 'verified'
         }
       ],
@@ -4737,16 +4781,25 @@ Archival Caveats: Contemporary report predating the June 26, 1897 Halifax Herald
       ],
       sources: [
         { label: 'Bedworth Parish Marriage #610 — William Bradbury & Emma Beasley (Aug. 21, 1836, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2445/images/4290980_00662' },
+        { label: 'Bedworth Parish Baptism #513 — Libra, Child of William & Emma Bradbury, Collier (Feb. 26, 1837, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2446/images/4290979_00334' },
+        { label: 'Bedworth Parish Baptisms #4331/#4336/#4337 — Eliza Anne, William & Samuel Bradbury (June 10–11, 1855, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2446/images/4290980_00024' },
         { label: 'Bedworth Parish Baptism #3250 — Emma Bradbury (Mar. 16 / Sept. 4, 1859, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2446/images/4290980_00122' },
-        { label: '1861 England Census — William & Emma Bradbury, Bedworth (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8767/images/WARRG9_2197_2199-0537' }
+        { label: '1861 England Census — William & Emma Bradbury, Bedworth (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8767/images/WARRG9_2197_2199-0537' },
+        { label: '1875 Leicester Directory (p. 28) — William Bradbury, Shopkeeper, 91 Church Gate (Univ. of Leicester)', url: 'https://leicester.contentdm.oclc.org/digital/collection/p15407coll9/id/14516' },
+        { label: '1878 Leicester Directory (p. 118) — 91 Church Gate vs. 49 Burley Lane Namesake (Univ. of Leicester)', url: 'https://leicester.contentdm.oclc.org/digital/collection/p15407coll9/id/6912' },
+        { label: '1880 Leicester Directory (p. 101) — William Bradbury, 91 Church Gate (Univ. of Leicester)', url: 'https://leicester.contentdm.oclc.org/digital/collection/p15407coll9/id/10940' },
+        { label: '1883–84 Leicester Directory (pp. 84–85) — 55–60 Syston St. Comparison (Univ. of Leicester)', url: 'https://leicester.contentdm.oclc.org/digital/collection/p15407coll9/id/11629' },
+        { label: '1887–88 Leicester Directory (p. 67) — William Bradbury, 72 Metcalf St. (Univ. of Leicester)', url: 'https://leicester.contentdm.oclc.org/digital/collection/p15407coll9/id/24028' },
+        { label: '1889–90 Leicester Directory (p. 68) — William Bradbury, 72 Metcalf St. (Univ. of Leicester)', url: 'https://leicester.contentdm.oclc.org/digital/collection/p15407coll9/id/10283' },
+        { label: '1891 Kelly’s Directory (p. 689) — William Bradbury, 72 Metcalf St. [Directory Lag] (Univ. of Leicester)', url: 'https://leicester.contentdm.oclc.org/digital/collection/p15407coll9/id/20688' }
       ]
     },
     {
       id: 'emma-beasley',
       nextLookups: [
-        "Inspect Nuneaton parish baptisms (c. 1818–1820) for Emma Beasley’s parents and verify her Q1 1892 Leicester death certificate (age 72)."
+        "Inspect Nuneaton parish baptisms (c. 1818–1820) for Emma Beasley’s parents (keep May 30, 1819 Brinklow baptism of Emma Basley, dau. of cabinet maker Thomas & Mary Basley, strictly separate as an unproved candidate), test 70/72 Metcalf St. rate books, and verify her Q1 1892 Leicester death certificate (age 72) plus daughter Emma’s 1859 Foleshill birth certificate."
       ],
-      chartNotes: 'Verified by Aug. 21, 1836 Bedworth parish marriage (#610), Sept. 4, 1859 Bedworth baptism of daughter Emma, and 1841–1891 Bedworth/Leicester censuses (1861 Bedworth census gives Nuneaton, Warwickshire birthplace & silk-winder trade; widowed in Leicester 1891, d. Q1 1892).',
+      chartNotes: 'Verified by Aug. 21, 1836 Bedworth parish marriage (#610), primary Bedworth baptisms naming William & Emma Bradbury (1837 Libra #513; 1855 Eliza Anne/William/Samuel #4331/#4336/#4337; 1859 Emma #3250), and 1841–1891 Bedworth/Leicester censuses (1861 Bedworth census gives Nuneaton, Warwickshire birthplace & silk-winder trade; widowed grocer at 70 Metcalf St., Leicester in 1891 beside Thomas Smith at 66 and boarders at 72; Wright’s 1892 directory pp. 68 & 126 switches 72 Metcalf St. from William to "Mrs Emma Bradbury, shopkeeper" — preserve 70 vs. 72 difference; d. candidate Q1 1892). Caveated baptism lead (cited only): May 30, 1819 Brinklow baptism of Emma, dau. of Thomas & Mary Basley (Cabinet Maker, p. 32 no. 14) diverges in surname/abode and shows no Bedworth link.',
       name: 'Emma Beasley',
       maidenName: 'Beasley',
       dates: 'c. 1819 – 1892',
@@ -4763,6 +4816,11 @@ Archival Caveats: Contemporary report predating the June 26, 1897 Halifax Herald
         {
           title: '1861 Bedworth Census Records Nuneaton Birthplace & Silk-Winding Household',
           text: 'At The Grove, Bedworth in 1861 (RG 9/2199, p. 14), Emma (42, born Nuneaton) worked as a silk winder alongside daughters Sarah H. (17) and sons William (14) & Samuel (12) as silk throwsters, while 2-year-old daughter Emma was the youngest of six children at home.',
+          confidence: 'verified'
+        },
+        {
+          title: '1837/1855 Bedworth Baptisms, 1892 "Mrs Emma Bradbury" Shop & 1819 Brinklow Test Lead',
+          text: 'Primary Bedworth parish baptisms name William & Emma Bradbury for Libra (Feb. 26, 1837 #513) and retrospectively for Eliza Anne (b. Feb. 19, 1854), William (b. Aug. 2, 1846), and Samuel (b. Jan. 21, 1849; bap. June 10–11, 1855 #4331/#4336/#4337; no maternal maiden surname; adjacent Beesley entry #4332 does not prove kinship). In Leicester, Wright’s 1892 directory (pp. 68 & 126, cited only) changes the 72 Metcalf St. shopkeeper entry from William to "Mrs Emma Bradbury" beside cowkeeper Thomas Smith at 66 — matching the 1891 census where widowed grocer Emma appears at 70 Metcalf with boarders at 72 (preserve the 70 vs. 72 difference; 1883–84 pp. 84–85 also confirm her 1881 Syston St. neighbors). A May 30, 1819 Brinklow baptism for Emma, daughter of cabinet maker Thomas & Mary Basley (p. 32 no. 14), is retained strictly as an unproved test lead because neither surname nor abode matches Nuneaton/Beasley.',
           confidence: 'verified'
         }
       ],
@@ -4792,16 +4850,23 @@ Archival Caveats: Contemporary report predating the June 26, 1897 Halifax Herald
       ],
       sources: [
         { label: 'Bedworth Parish Marriage #610 — William Bradbury & Emma Beasley (Aug. 21, 1836, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2445/images/4290980_00662' },
+        { label: 'Caveated Lead — Brinklow Baptism #14: Emma Basley, Dau. of Thomas & Mary Basley (May 30, 1819, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2446/images/4291028_00127' },
+        { label: 'Bedworth Parish Baptism #513 — Libra, Child of William & Emma Bradbury (Feb. 26, 1837, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2446/images/4290979_00334' },
+        { label: 'Bedworth Parish Baptisms #4331/#4336/#4337 — Eliza Anne, William & Samuel Bradbury (June 10–11, 1855, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2446/images/4290980_00024' },
         { label: 'Bedworth Parish Baptism #3250 — Emma Bradbury (Mar. 16 / Sept. 4, 1859, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2446/images/4290980_00122' },
-        { label: '1861 England Census — William & Emma Bradbury, Bedworth (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8767/images/WARRG9_2197_2199-0537' }
+        { label: '1861 England Census — William & Emma Bradbury, Bedworth (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8767/images/WARRG9_2197_2199-0537' },
+        { label: '1883–84 Leicester Directory (pp. 84–85) — 55–60 Syston St. Comparison (Univ. of Leicester)', url: 'https://leicester.contentdm.oclc.org/digital/collection/p15407coll9/id/11630' },
+        { label: '1892 Leicester Directory (p. 68) — Mrs Emma Bradbury, 72 Metcalf St. (Univ. of Leicester)', url: 'https://leicester.contentdm.oclc.org/digital/collection/p15407coll9/id/9562' },
+        { label: '1892 Leicester Directory (p. 126) — Mrs Emma Bradbury, Shopkeeper, 72 Metcalf St. (Univ. of Leicester)', url: 'https://leicester.contentdm.oclc.org/digital/collection/p15407coll9/id/9620' }
       ]
     },
     {
       id: 'allen-pratt',
       nextLookups: [
-        "Because both 1843 Chelsea Birth p. 179 and 1868 Chelsea Marriage #72 prove George W. C. Pratt’s parents were William & Phebe A. Pratt (Allen’s brother’s household), trace brother William Pratt (b. Scituate 1812, son of Thomas & Lucy Turner) to preserve the Scituate/Phinehas Pratt connection accurately."
+        "Because both 1843 Chelsea Birth p. 179 and 1868 Chelsea Marriage #72 prove George W. C. Pratt’s parents were William & Phebe A. Pratt (Allen’s brother’s household), trace brother William Pratt (b. Scituate 1812, son of Thomas & Lucy Turner) to preserve the Scituate/Phinehas Pratt connection accurately.",
+        "Check pre-1852 Chelsea town appointment minutes / burial permits (testing the 1910 press claim of 'first undertaker' against 1848 undertakers Abel Bowen & Stephen Smith), Suffolk JP commissions/deeds for Allen’s autograph, and Chelsea 1874–1914 atlases for 76 Williams & 20 John St."
       ],
-      chartNotes: 'Chelsea marriage p. 149 verifies Feb. 23, 1843 marriage to Oriann Lawrence (correcting secondary Feb. 25), and Chelsea death #14 (Jan. 4, 1892, age 77y 3m 28d, real estate agent, Scituate, parents Thomas & Lucy Turner) verifies his life. HOWEVER, primary 1843 birth & 1868 marriage records prove George W. Pratt was son of William & Phebe A. Pratt (who shared a Chelsea dwelling with Allen & Oriann in 1850), NOT Allen & Oriann!',
+      chartNotes: 'Chelsea marriage p. 149 verifies Feb. 23, 1843 marriage to Oriann Lawrence (correcting secondary Feb. 25), Chelsea directories & civic rosters (1848 Walnut St. carpenter, 1852 town undertaker/carpenter, 1869/1872/1878–79 Justice of the Peace, 1872 real estate agent, 1886 auditor Poor-account landlord rent $32, caveated 1888 Luce & Bridge $462 tax assessment separate from William $486) document his 44-year Chelsea career, and Chelsea death #14 (Jan. 4, 1892, age 77y 3m 28d, real estate agent, Scituate, parents Thomas & Lucy Turner) verifies his death. Note: 1848 Town Officers list Abel Bowen & Stephen Smith as undertakers while Allen is a carpenter — keeping the 1910 press "first undertaker" claim unverified. HOWEVER, primary 1843 birth & 1868 marriage records prove George W. Pratt was son of William & Phebe A. Pratt (who shared a Chelsea dwelling with Allen & Oriann in 1850), NOT Allen & Oriann!',
       name: 'Allen Pratt',
       nicknames: ['C. Allen Pratt'],
       dates: 'Sept. 8, 1814 – Jan. 4, 1892',
@@ -4812,12 +4877,17 @@ Archival Caveats: Contemporary report predating the June 26, 1897 Halifax Herald
       branch: 'wormelle',
       generation: 5,
       status: 'conflict',
-      tagline: 'Scituate-born Chelsea undertaker & real estate agent (d. Jan. 4, 1892); DISPROVED as father of George W. Pratt',
-      summary: 'Born in Scituate, Massachusetts (parents Thomas Pratt and Lucy Turner per Chelsea death register #14, Jan. 4, 1892, age 77y 3m 28d; Boston Globe notice prints "C. Allen Pratt, 77y 3m 27d"). Married Oriann Lawrence in Boston on February 23, 1843 (Chelsea Marriages p. 149, correcting secondary Feb. 25), served as Chelsea’s first undertaker and later a real estate agent, and raised daughter Alice. Although secondary trees placed him as father of George W. Pratt, primary 1843/1868 Chelsea vital records and the 1850 census prove George was actually the son of Chelsea neighbor/brother William & Phebe A. Pratt.',
+      tagline: 'Scituate-born Chelsea undertaker, real estate agent & JP (d. Jan. 4, 1892); DISPROVED as father of George W. Pratt',
+      summary: 'Born in Scituate, Massachusetts (parents Thomas Pratt and Lucy Turner per Chelsea death register #14, Jan. 4, 1892, age 77y 3m 28d; Boston Globe notice prints "C. Allen Pratt, 77y 3m 27d"). Married Oriann Lawrence in Boston on February 23, 1843 (Chelsea Marriages p. 149, correcting secondary Feb. 25), worked in Chelsea as a carpenter (1848), town undertaker (1852), Justice of the Peace (1869–79), and real estate agent (1870–92), and raised daughter Alice. Although secondary trees placed him as father of George W. Pratt, primary 1843/1868 Chelsea vital records and the 1850 census prove George was actually the son of Chelsea neighbor/brother William & Phebe A. Pratt.',
       tidbits: [
         {
           title: '1843 Marriage Return, 1892 Chelsea Death & 1850 Shared-Dwelling Solution',
           text: 'Chelsea Marriages p. 149 proves Allen Pratt married Oriann Lawrence in Boston on Feb. 23, 1843 (Rev. Mr. Streeter). Chelsea Deaths 1892 #14 confirms his Scituate birth and parents Thomas Pratt & Lucy Turner (whose older son William Pratt was also born in Scituate). In the 1850 Chelsea census (families 119–120), Allen & Oriann Pratt lived in the exact same dwelling as William & Phebe A. Pratt (with son George W.) — showing why George W. Pratt is Allen’s nephew rather than son.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Chelsea Civic & Business Career (1848–1888): Carpenter, Undertaker, Real Estate & Justice of the Peace',
+          text: 'Primary Chelsea directories and Massachusetts registers trace Allen’s civic trajectory (printed entries only; no autographs): George Adams’s 1848 Environs of Boston lists "Pratt, Allen, Walnut" under Carpenters while Town Officers (p. 97) name Abel Bowen and Stephen Smith as Chelsea’s undertakers — cautioning that the 1910 newspaper claim calling Allen "Chelsea’s first undertaker" remains unverified pending pre-1852 appointment minutes. By 1852 (Massachusetts Register pp. 178, 213–214, cited only), Allen appears among four Chelsea town undertakers as well as under Carpenters and Undertakers (list order proves no priority). Later rosters list him as a Chelsea Justice of the Peace in 1869 (p. 66), 1872 (p. 70, plus Real Estate Agents p. 517), and Tuttle’s 1878–79 Official Directory (pp. 216–217; printed rosters do not establish commission dates or continuous service). The 1886 Chelsea City Auditor report (p. 202, Poor account Rent schedule, cited only) records a $32.00 landlord rent disbursement to Allen Pratt (separate from Caleb Pratt; NOT personal relief), and Luce & Bridge’s 1888 Chelsea $200+ taxpayers list (p. 19, lead) assesses Allen Pratt $462 separately from William Pratt ($486) and Charles H. Pratt ($233).',
           confidence: 'verified'
         },
         {
@@ -4837,6 +4907,26 @@ Archival Caveats: Contemporary report predating the June 26, 1897 Halifax Herald
           sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B138966-00149',
           notes: 'Primary town register proving Feb. 23, 1843 marriage in Boston by Rev. Mr. Streeter (correcting secondary Feb. 25, 1843 date).',
           transcript: TR['pratt-lawrence-1843-ma-marriage.jpg']
+        },
+        {
+          file: 'sources/allen-pratt-1848-chelsea-directory.pdf',
+          title: 'Allen Pratt (Carpenter, Walnut St.) & Chelsea Town Officers — 1848 Adams Directory',
+          year: 1848,
+          type: 'vital',
+          citation: 'George Adams, Environs of Boston: Almanac and Business Directory for 1848, Chelsea pp. [71]–74 & Town Officers p. 97 (Archive.org)',
+          sourceUrl: 'https://archive.org/download/environsofboston1848adam/environsofboston1848adam.pdf#page=81',
+          notes: 'Earliest verified Chelsea business entry ("Pratt, Allen, Walnut" under Carpenters); p. 97 lists Abel Bowen & Stephen Smith as 1848 town undertakers.',
+          transcript: TR['allen-pratt-1848-chelsea-directory.pdf']
+        },
+        {
+          file: 'sources/allen-pratt-1878-chelsea-justice.pdf',
+          title: 'Allen Pratt, Chelsea Justice of the Peace — 1878–79 New England Official Directory (pp. 216–217)',
+          year: 1878,
+          type: 'vital',
+          citation: 'Charles R. Tuttle, Annual New England Official Directory and General Hand-Book for 1878–79 (1878), pp. 216–217 (Google Books)',
+          sourceUrl: 'https://books.google.com/books?id=Qko9AQAAMAAJ&pg=PA217',
+          notes: 'Suffolk County roster naming Allen Pratt among Chelsea Justices of the Peace (corroborating cited 1869 & 1872 Massachusetts Register listings; no commission date).',
+          transcript: TR['allen-pratt-1878-chelsea-justice.pdf']
         },
         {
           file: 'sources/allen-pratt-1892-globe-obit.jpg',
@@ -4874,9 +4964,16 @@ Archival Caveats: Contemporary report predating the June 26, 1897 Halifax Herald
       ],
       sources: [
         { label: 'Massachusetts Marriage Register — Allen Pratt & Oriann Lawrence (Feb. 23, 1843, p. 149, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B138966-00149' },
+        { label: 'George Adams, Environs of Boston (1848), pp. [71]–74 & 97 — Allen Pratt, Walnut St. Carpenter (Archive.org)', url: 'https://archive.org/download/environsofboston1848adam/environsofboston1848adam.pdf#page=81' },
+        { label: '1850 U.S. Census — Chelsea Pratt Households (Archive.org)', url: 'https://archive.org/download/populationschedu0339unix/populationschedu0339unix.pdf#page=336' },
+        { label: 'The Massachusetts Register (1852), pp. 178, 213–214 — Chelsea Undertaker & Carpenter (Archive.org)', url: 'https://archive.org/download/massachusettsreg1852bost/page/n187.jpg' },
+        { label: 'The Massachusetts Register (1869), pp. 66–67 — Chelsea Justice of the Peace (Archive.org)', url: 'https://archive.org/download/massachusettsreg18691bost/page/n138.jpg' },
+        { label: 'The Massachusetts Register (1872), pp. 70 & 517 — Chelsea JP & Real Estate Agent (Archive.org)', url: 'https://archive.org/download/massachusettsreg1872bost/page/n73.jpg' },
+        { label: 'Tuttle, Annual New England Official Directory (1878–79), pp. 216–217 — Chelsea JP (Google Books)', url: 'https://books.google.com/books?id=Qko9AQAAMAAJ&pg=PA217' },
+        { label: 'Chelsea City Auditor Report (1886), p. 202 — Allen Pratt Landlord Rent $32.00 (Google Books)', url: 'https://books.google.com/books?id=q8FEAQAAMAAJ&pg=PA202' },
+        { label: 'Luce & Bridge, Twenty Thousand Rich New Englanders (1888), p. 19 — Chelsea Tax Lead $462 (Google Books)', url: 'https://books.google.com/books?id=aAkPAAAAYAAJ&pg=PA19' },
         { label: 'Massachusetts Death Register #14 — Allen Pratt (Chelsea, Jan. 4, 1892, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b139391-00493' },
         { label: 'Massachusetts Death Cert #673 — Oriann Pratt (Chelsea, Dec. 3, 1910, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b140280-00048' },
-        { label: '1850 U.S. Census — Chelsea Pratt Households (Archive.org)', url: 'https://archive.org/download/populationschedu0339unix/populationschedu0339unix.pdf#page=336' },
         { label: 'The Boston Globe — C. Allen Pratt Death Notice (Jan. 6, 1892, p. 6)', url: 'https://www.newspapers.com/image/430733146/' },
         { label: 'Boston Evening Transcript — Widow Oriann L. Pratt Obituary (Dec. 5, 1910, p. 3)', url: 'https://www.newspapers.com/image/735630815/' }
       ]
@@ -4884,9 +4981,10 @@ Archival Caveats: Contemporary report predating the June 26, 1897 Halifax Herald
     {
       id: 'oriann-lawrence',
       nextLookups: [
-        "Retained in the chart as a conflict/disproved candidate mother of George W. Pratt (1843 Chelsea birth & 1868 marriage prove George’s mother was Phebe A. Pratt, wife of William Pratt)."
+        "Retained in the chart as a conflict/disproved candidate mother of George W. Pratt (1843 Chelsea birth & 1868 marriage prove George’s mother was Phebe A. Pratt, wife of William Pratt).",
+        "Check Epping, NH town clerk records (March 1823, Lawrence / Labree), the Grace Bailey → Grace Hixon marriage record, and 1918 Chelsea water vouchers / 1874–1914 atlases for 20 John Street."
       ],
-      chartNotes: 'Chelsea marriage p. 149 (Feb. 23, 1843) and Chelsea Standard Death Cert #673 (Dec. 3, 1910, 8:55 p.m., age 87y 8m 26d -> b. c. Mar. 7, 1823, Epping NH, parents Josiah Lawrence & Sarah La Bree; Dec. 5 newspapers printed Dec. 4) verify Oriann’s life. Primary 1843/1868 Chelsea returns & 1850–1910 censuses prove she was NOT George W. Pratt’s mother (her child was daughter Alice; George’s parents were William & Phebe A. Pratt).',
+      chartNotes: 'Chelsea marriage p. 149 (Feb. 23, 1843), 1899 Chelsea Auditor Poor-account rent disbursement ("Mrs. Oriann Pratt, rent $96.00", corroborating 1900 "Landlord", separate from Hermon W. Pratt), 1908 Chelsea Directory (widow of Allen at 20 John St. with boarder William E. Hixon, separate from Mary D. wid. Andrew M. at 15 John), Chelsea Standard Death Cert #673 (Dec. 3, 1910, 8:55 p.m., age 87y 8m 26d -> b. c. Mar. 7, 1823, Epping NH, parents Josiah Lawrence & Sarah La Bree; Dec. 5 newspapers printed Dec. 4), and posthumous 1918 Chelsea water receipt ("Oriann Pratt Estate, $12.00", p. 86, cited only) verify Oriann’s life. Primary 1843/1868 Chelsea returns & 1850–1910 censuses prove she was NOT George W. Pratt’s mother (her child was daughter Alice; George’s parents were William & Phebe A. Pratt).',
       name: 'Oriann Lawrence',
       maidenName: 'Lawrence',
       nicknames: ['Oriana', 'Oriann L. Pratt'],
@@ -4899,8 +4997,13 @@ Archival Caveats: Contemporary report predating the June 26, 1897 Halifax Herald
       generation: 5,
       status: 'conflict',
       tagline: 'Epping, NH native (dau. of Josiah Lawrence & Sarah La Bree); widow of Allen Pratt (NOT George W. Pratt’s mother)',
-      summary: 'Born circa March 7, 1823 in Epping, New Hampshire, daughter of Josiah Lawrence and Sarah La Bree (per Chelsea Death Cert #673, age 87y 8m 26d). Married Chelsea’s first undertaker Allen Pratt in Boston on February 23, 1843 (Chelsea Marriages p. 149) and resided 67 years in Chelsea (enumerated with Allen and daughter Alice in 1850–1880 and with granddaughter Grace Hixon in 1900–1910). Died of pneumonia on December 3, 1910 at 8:55 p.m. at 20 John St., Chelsea (Dec. 5 newspapers printed Dec. 4). Primary 1843/1868 vital returns confirm George W. Pratt was her nephew by marriage (son of William & Phebe A. Pratt), not her son.',
+      summary: 'Born circa March 7, 1823 in Epping, New Hampshire, daughter of Josiah Lawrence and Sarah La Bree (per Chelsea Death Cert #673, age 87y 8m 26d). Married Chelsea undertaker and real estate agent Allen Pratt in Boston on February 23, 1843 (Chelsea Marriages p. 149) and resided 67 years in Chelsea (enumerated with Allen and daughter Alice in 1850–1880, as a landlord receiving city rental disbursements in 1899–1900, and at 20 John St. with the Hixon household in 1908–1910). Died of pneumonia on December 3, 1910 at 8:55 p.m. at 20 John St., Chelsea (Dec. 5 newspapers printed Dec. 4). Primary 1843/1868 vital returns confirm George W. Pratt was her nephew by marriage (son of William & Phebe A. Pratt), not her son.',
       tidbits: [
+        {
+          title: 'Chelsea Landlord & 20 John Street Household (1899–1918 City Accounts & Directory)',
+          text: 'Primary Chelsea municipal records verify Oriann’s post-widowhood property activity (no autographs): the 1899 Chelsea City Auditor report (p. 42, Poor account Debit) records a $96.00 rent payment to "Mrs. Oriann Pratt" (immediately below distinct Hermon W. Pratt, $10.00) — landlord rent reimbursement corroborating her 1900 census occupation "Landlord" (not personal aid; no tenant/address named). The 1908 Chelsea, Revere & Winthrop Directory (pp. 210, 319) independently lists "Oriann, wid Allen, h 20 John" alongside real-estate boarder William E. Hixon at 20 John, cleanly distinguishing neighbor "Mary D., wid Andrew M., h 15 John" (kinship of Hixon and canvass date relative to the April 1908 Chelsea fire are unstated). Eight years after her death, the 1918 Chelsea Water—Maintenance receipts (p. 86, cited only) still carry "Oriann Pratt Estate, $12.00" (account label alone does not prove payer, parcel, or open probate).',
+          confidence: 'verified'
+        },
         {
           title: 'Primary 1910 Death Certificate Corrects Date to Dec. 3 & Names Mother Sarah La Bree',
           text: 'Chelsea Standard Death Cert #673 (Dr. Charles Leeds, signed Dec. 4) records Oriann’s death at 8:55 p.m. on December 3, 1910 (while Monday’s Dec. 5 Globe and Transcript printed "yesterday [Dec. 4]"), supplies her mother’s maiden name Sarah La Bree (New Hampshire), and confirms burial at Woodlawn Cemetery.',
@@ -4923,6 +5026,26 @@ Archival Caveats: Contemporary report predating the June 26, 1897 Halifax Herald
           sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B138966-00149',
           notes: 'Primary town register proving Feb. 23, 1843 marriage in Boston by Rev. Mr. Streeter.',
           transcript: TR['pratt-lawrence-1843-ma-marriage.jpg']
+        },
+        {
+          file: 'sources/oriann-lawrence-1899-chelsea-rent.pdf',
+          title: 'Mrs. Oriann Pratt, Rent ($96.00) — 1899 Chelsea City Auditor Report (pp. 40–42)',
+          year: 1899,
+          type: 'vital',
+          citation: 'Chelsea City Documents, Annual Reports for 1899 (printed 1900), City Auditor’s Report pp. 40–42 (Google Books)',
+          sourceUrl: 'https://books.google.com/books?id=aMBEAQAAMAAJ&pg=PA42',
+          notes: 'Poor-account Debit rent disbursement ($96.00) to Mrs. Oriann Pratt as landlord (immediately below distinct Hermon W. Pratt; corroborates 1900 census occupation "Landlord").',
+          transcript: TR['oriann-lawrence-1899-chelsea-rent.pdf']
+        },
+        {
+          file: 'sources/oriann-lawrence-1908-chelsea-directory.pdf',
+          title: 'Oriann Pratt (Widow of Allen, 20 John St.) & William E. Hixon — 1908 Chelsea Directory',
+          year: 1908,
+          type: 'vital',
+          citation: 'The Chelsea, Revere and Winthrop Directory 1908, Regular Ed. 33, pp. 210 & 319 (Archive.org)',
+          sourceUrl: 'https://archive.org/download/chelseareverewin1908unse/chelseareverewin1908unse.pdf#page=178',
+          notes: 'Independently links widow Oriann Pratt at 20 John St. with boarder William E. Hixon (real estate) while separating Mary D., wid. Andrew M., at 15 John.',
+          transcript: TR['oriann-lawrence-1908-chelsea-directory.pdf']
         },
         {
           file: 'sources/oriann-lawrence-1910-ma-death.jpg',
@@ -4960,10 +5083,13 @@ Archival Caveats: Contemporary report predating the June 26, 1897 Halifax Herald
       ],
       sources: [
         { label: 'Massachusetts Marriage Register — Allen Pratt & Oriann Lawrence (Feb. 23, 1843, p. 149, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B138966-00149' },
-        { label: 'Massachusetts Death Cert #673 — Oriann Pratt (Chelsea, Dec. 3, 1910, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b140280-00048' },
         { label: '1850 U.S. Census — Chelsea Pratt Households (Archive.org)', url: 'https://archive.org/download/populationschedu0339unix/populationschedu0339unix.pdf#page=336' },
+        { label: 'Chelsea City Documents (1899), pp. 40–42 — Mrs. Oriann Pratt Rent $96.00 (Google Books)', url: 'https://books.google.com/books?id=aMBEAQAAMAAJ&pg=PA42' },
+        { label: 'Chelsea, Revere and Winthrop Directory (1908), pp. 210 & 319 — Oriann Pratt & Wm. E. Hixon, 20 John St. (Archive.org)', url: 'https://archive.org/download/chelseareverewin1908unse/chelseareverewin1908unse.pdf#page=178' },
+        { label: 'Massachusetts Death Cert #673 — Oriann Pratt (Chelsea, Dec. 3, 1910, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b140280-00048' },
         { label: 'The Boston Globe — Oriann L. Pratt Portrait Obituary (Dec. 5, 1910, p. 13)', url: 'https://www.newspapers.com/image/430873208/' },
-        { label: 'Boston Evening Transcript — Mrs. O. L. Pratt Obituary (Dec. 5, 1910, p. 3)', url: 'https://www.newspapers.com/image/735630815/' }
+        { label: 'Boston Evening Transcript — Mrs. O. L. Pratt Obituary (Dec. 5, 1910, p. 3)', url: 'https://www.newspapers.com/image/735630815/' },
+        { label: 'Chelsea City Documents (1918), pp. 85–86 — Oriann Pratt Estate Water Receipt $12.00 (Google Books)', url: 'https://books.google.com/books?id=HehMAAAAMAAJ&pg=PA86' }
       ]
     },
 

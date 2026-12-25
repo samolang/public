@@ -3752,7 +3752,7 @@
       ],
       dnaLinks: ['dna-ulster', 'dna-scotland'],
       chartNotes:
-        'Fully verified in Ontario across 1861, 1871, 1881 censuses, 1871 son Andrew’s marriage, 1897 Smiths Falls death registration (#013957), 1895 St. Francis No. 24 by-laws (CIHM 03253, Rule VI election / Rule XII secretary duties accompanying p. 11 attestation by S. Hislop & S. Moag — no claim he authored the rules), and Grand Lodge of Canada proceedings across 1860–61, 1863–64, 1875–80, 1884–97 (1892 p. 194 visibly prints "Stewart Moug"; 1886 prints S. M. Percival; 1888 heading looks like "21th"; 1894–96 reports name J. A. Houston assisting/assistant secretary, so distinguish their hands on surviving 1894–96 lodge minutes). Earlier 1868/1871 revival records caution against assuming 38 uninterrupted years. Keep separate from the May 10, 1852 Newry Lodge #77 entry (stewart-moag-1823) until a lodge demit or Irish parish record proves one-man identity. Archives of Ontario Research Guide 216 (p. 11, sec. 2.3) identifies RG 2-114-1 (teacher superannuation service accounts, 1820–1919) & RG 2-110 (payments) — use 1882 entry 684 strictly as a search key; no application inspected yet.',
+        'Fully verified in Ontario across 1861, 1871, 1881 censuses, 1871 son Andrew’s marriage, 1897 Smiths Falls death registration (#013957), 1895 St. Francis No. 24 by-laws (CIHM 03253, Rule VI election / Rule XII secretary duties accompanying p. 11 attestation by S. Hislop & S. Moag — no claim he authored the rules), and Grand Lodge of Canada proceedings across 1860–61, 1863–64, 1875–80, 1884–97 (1892 p. 194 visibly prints "Stewart Moug"; 1886 prints S. M. Percival; 1888 heading looks like "21th"; 1894–96 reports name J. A. Houston assisting/assistant secretary, so distinguish their hands on surviving 1894–96 lodge minutes). Earlier 1868/1871 revival records caution against assuming 38 uninterrupted years. Keep separate from the May 10, 1852 Newry Lodge #77 entry (stewart-moag-1823) until a lodge demit or Irish parish record proves one-man identity. Archives of Ontario Research Guide 216 (p. 11, sec. 2.3) identifies RG 2-114-1 (teacher superannuation service accounts, 1820–1919) & RG 2-110 (payments) — use 1882 entry 684 strictly as a search key; no application inspected yet. Family-recollection lead: an unsigned March 6, 1931 typed transcription attributed to James Moag of Pavilion, NY (published by Donna M. Moughty) recalls a namesake "James Moag who migrated to Smith Falls Ont. Canada" as a "school Teacher" — conflicting with contemporary Canadian records (1871 directory names Stewart Moag as schoolmaster; 1879 Ottawa marriage & 1891 Smiths Falls census list son James Moag as a cabinet maker), likely conflating father and son; cannot bridge the Irish and Canadian generations.',
       documents: [
         doc('stuartMoagGrandLodge1860'),
         doc('stuartMoagCensus1861'),
@@ -3781,7 +3781,8 @@
         { label: 'Ontario Death Registration #013957 — Stewart Moag (Apr. 1, 1897, Smiths Falls)', url: 'https://www.ancestry.com/imageviewer/collections/8946/images/ONMS935_84-0091' },
         { label: 'Grand Lodge of Canada Proceedings (1897, p. 231 — St. Francis Lodge No. 24, Archive.org)', url: 'https://archive.org/download/grandlodge1897onta/page/n234.jpg' },
         { label: 'Michigan Certificate of Death of Son Andrew Moag (Mar. 22, 1916, Detroit)', url: 'https://www.ancestry.com/' },
-        { label: 'Research Target: Archives of Ontario Research Guide 216 (p. 11, sec. 2.3 — RG 2-114-1 Teacher Superannuation, 1882 Entry 684 Lead)', url: 'https://www.archives.gov.on.ca/ao-content/media/uploads/2025/08/research_guide_216_student_and_teacher-1.pdf#page=11' }
+        { label: 'Research Target: Archives of Ontario Research Guide 216 (p. 11, sec. 2.3 — RG 2-114-1 Teacher Superannuation, 1882 Entry 684 Lead)', url: 'https://www.archives.gov.on.ca/ao-content/media/uploads/2025/08/research_guide_216_student_and_teacher-1.pdf#page=11' },
+        { label: 'Family-Recollection Lead: Mar. 6, 1931 Pavilion, NY Typed Transcription (Attributed to James Moag — Smith Falls Teacher Conflict, Irish Family Roots)', url: 'https://www.irishfamilyroots.com/post/re-read-everything' }
       ]
     },
     {
@@ -4184,7 +4185,8 @@
     {
       id: 'john-moag-ballycrune',
       nextLookups: [
-        "Compare original 1st Boardmills / Annahilt parish entries with Downshire estate rentals for Ballycrune and Ballymurphy to test kinship."
+        "Compare original 1st Boardmills / Annahilt parish entries with Downshire estate rentals for Ballycrune and Ballymurphy to test kinship.",
+        "Locate the original Mar. 6, 1931 Pavilion, NY letter (and envelope/recipient) and seek the County Down will spelled 'Moak' mentioned in James Moag’s recollection without substituting the 1901 Ballylintagh will on surname alone."
       ],
       name: 'John Moag of Ballycrune',
       dates: 'b. pre-1782 – d. after 1829',
@@ -4210,7 +4212,7 @@
         }
       ],
       chartNotes:
-        'Primary PRONI freeholder scans confirm Ballycrune tenancy in 1813 and 1824 separate from Ballymurphy. Remains a candidate relative only until a parish or estate record establishes kinship.',
+        'Primary PRONI freeholder scans confirm Ballycrune tenancy in 1813 and 1824 separate from Ballymurphy. Remains a candidate relative only until a parish or estate record establishes kinship. Family-recollection lead: an unsigned March 6, 1931 typed transcription attributed to James Moag (age 66) of Pavilion, NY (published by Donna M. Moughty) names father William S. Moag and grandfather John Moag ("spelled his name Moak in his Will"), tentatively recalls the earlier ancestor buried at Board Mills near Saintfield as "William am not shure" (disagreeing with the John Moak gravestone), mentions father’s cousins John and Alex in Ireland, and recalls a namesake "James Moag" teaching in Smith Falls, Ontario (conflicting with contemporary records showing Stewart Moag as schoolmaster and son James as cabinet maker). Contains no visible signature, lease number, or Mary Petticrew reference; treat strictly as unverified recollection.',
       documents: [
         doc('johnMoagFreeholders1813'),
         doc('johnMoagBallycruneFreeholders1824')
@@ -4218,6 +4220,7 @@
       sources: [
         { label: 'PRONI County Down Freeholders — D/654/A3/1H, p. 12, Nos. 27 & 37 (Jan. 15, 1813)', url: 'https://apps.proni.gov.uk/Freeholders/DetailedSearchResults.aspx?VolumeNo=85&PageNo=12&LineNum=50&Result=2' },
         { label: 'PRONI County Down Freeholders — D/654/A3/1T, p. 94, No. 388 (July 22, 1824)', url: 'https://apps.proni.gov.uk/Freeholders/DetailedSearchResults.aspx?VolumeNo=95&PageNo=18&LineNum=7&Result=1' },
+        { label: 'Family-Recollection Lead: Mar. 6, 1931 Pavilion, NY Typed Transcription (Attributed to James Moag — Irish Family Roots)', url: 'https://www.irishfamilyroots.com/post/re-read-everything' },
         { label: 'Ros Davies’ Co. Down Surname Index — Moag (Annahilt / Ballycrune)', url: 'https://freepages.rootsweb.com/~rosdavies/' },
         { label: 'Irish Family Roots / Moughty.com — Separating the John Moags', url: 'https://www.irishfamilyroots.com/' }
       ]
@@ -4225,7 +4228,7 @@
     {
       id: 'stewart-moag-1783',
       nextLookups: [
-        "Inspect the original 1st Boardmills Presbyterian register (PRONI MIC1P/72/2: July 1783 & Apr. 1786 entries, 1824–42 disciplinary/certificate records, 1823–44 marriages) and Loughaghery Presbyterian records (CR3/8/1 session minutes/accounts 1801–63; CR3/8/4 marriages 1859–82) for Stewart’s signature or family links.",
+        "Inspect the original 1st Boardmills Presbyterian register (PRONI MIC1P/72/2: July 1783 & Apr. 1786 entries, 1824–42 disciplinary/certificate records, 1823–44 marriages) alongside open microfilm PRONI MIC637/2 (open substitute for closed D1759/1/D/2 [Boardmills copies 1782–1889 with burial notes] & D1759/1/C/1 [1789–1923 inscriptions]; reject D1693/2 [Fitzsimmons/Edgar]) and Loughaghery records (CR3/8/1, CR3/8/4).",
         "Inspect Downshire/Kilwarlin estate records at PRONI: Ballymurphy leases (D671/L/8/13), lease books (D671/A/4/18, /22, /34, /39), rentals around Nov. 1830 (D671/R/8/11, /22, /31, /33, /34 & /34A [July 1830–Jan. 1831], /35), and later Ballymurphy/Ballylintagh rentals (D671/R/8/93, /99, /135, /136 & /136A [1895], /137, /149) to test both the 1830 succession and whether John Moag moved from Ballymurphy to Ballylintagh in 1895.",
         "Check the original Aug. 15, 1860 civil marriage return (John Moag, father Stewart, m. Eleanor McMaster, father James) and 1901 Ireland Census Form A for Ballylintagh to test whether that Stewart connects to the 1783 Boardmills child (do not equate them without a primary bridge)."
       ],
@@ -4261,13 +4264,15 @@
         { label: 'Collateral Lead: PRONI VAL/12/B/20/1C pp. 6–7 — Ballylintagh 1895, John Moag Added at 30, 31, 31a & 35', url: 'https://apps.proni.gov.uk/DCAL_PRONI_Val12b/Large%20JPeg/IRELBEL1D_036/IRELBEL1D_VAL12B-20-1C/IRELBEL1D_VAL12B-20-1C_M_00006.jpg' },
         { label: 'Collateral Lead: PRONI VAL/12/B/20/1D pp. 6–7 — Ballylintagh 1908, Red "Alexr" for "Jno" Moag at 30, 31, 31a & 35', url: 'https://apps.proni.gov.uk/DCAL_PRONI_Val12b/Large%20JPeg/IRELBEL1D_036/IRELBEL1D_VAL12B-20-1D/IRELBEL1D_VAL12B-20-1D_M_00006.jpg' },
         { label: 'Collateral Lead: PRONI Belfast Will #1681 — John Moag of Ballylintagh (Apr. 30, 1901; Probate Dec. 14, 1908)', url: 'https://apps.proni.gov.uk/DCAL_PRONI_WillsCalendar/B-0074-0443-0.png' },
-        { label: 'Collateral Lead: PRONI VAL/12/B/20/1D p. 15 — Ballymurphy Holding 36, Separate Alexander to Jas Rea Moag (Dec. 9, 1908 Admin.)', url: 'https://apps.proni.gov.uk/DCAL_PRONI_Val12b/Large%20JPeg/IRELBEL1D_036/IRELBEL1D_VAL12B-20-1D/IRELBEL1D_VAL12B-20-1D_M_00015.jpg' }
+        { label: 'Collateral Lead: PRONI VAL/12/B/20/1D p. 15 — Ballymurphy Holding 36, Separate Alexander to Jas Rea Moag (Dec. 9, 1908 Admin.)', url: 'https://apps.proni.gov.uk/DCAL_PRONI_Val12b/Large%20JPeg/IRELBEL1D_036/IRELBEL1D_VAL12B-20-1D/IRELBEL1D_VAL12B-20-1D_M_00015.jpg' },
+        { label: 'PRONI eCatalogue Locator: MIC637/2 (Open Boardmills Copy Replacing Closed D1759/1/D/2 & D1759/1/C/1)', url: 'https://apps.proni.gov.uk/eCatNI_IE/SearchPage.aspx' }
       ]
     },
     {
       id: 'john-moag-1747',
       nextLookups: [
-        "Verify the exact PRONI call number of Ballymurphy Lease Register p. 34 (Entry 28) and inspect original 1st Boardmills parish records and probate/deed memorials for family links."
+        "Compare PRONI MIC637/2 (open microfilm for closed D1759/1/D/2 [Boardmills 1782–1889 copies & burial notes] and D1759/1/C/1 [selected 1789–1923 inscriptions & Killaney-area Down diocesan wills 1734–1856]; reject D1693/2 [Fitzsimmons/Edgar]) against original 1st Boardmills register MIC1P/72/2 (checking July 4, 1783, Apr. 1, 1786, and any Nov. 1827 burial notes).",
+        "Verify the exact PRONI call number of Ballymurphy Lease Register p. 34 (Entry 28) against 1816 Kilwarlin lease book D671/A/4/18 and Ballymurphy lease bundle D671/L/8/13."
       ],
       name: 'John Moag (Moak) of Ballymurphy',
       nicknames: ['John Moak of Ballymurphy'],
@@ -4298,7 +4303,8 @@
           confidence: 'strong-lead'
         }
       ],
-      chartNotes: 'Keep John Moak of Carr (d. 1790), John Moak of Ballymurphy (age 58 in Nov. 1805, living 1816), John Maag/Moag of Ballycrune (1813/1824), and the John Moag of the 1941 Boardmills copy distinct until a record explicitly proves identity.',
+      chartNotes:
+        'Keep John Moak of Carr (d. 1790), John Moak of Ballymurphy (age 58 in Nov. 1805, living 1816), John Maag/Moag of Ballycrune (1813/1824), and the John Moag of the 1941 Boardmills copy distinct until a record explicitly proves identity. Family-recollection lead: an unsigned March 6, 1931 typed transcription attributed to James Moag (age 66) of Pavilion, NY (published by Donna M. Moughty) gives William S. as father and John as grandfather ("spelled his name Moak in his Will"), tentatively recalling the earlier ancestor buried at Board Mills as "William am not shure" — conflicting with the weathered stone ("John Moak of Ballymurphy"), lacking a signature, and unable to identify the gravestone man or bridge the Canadian line (its Smith Falls "James Moag" teacher recollection also conflicts with Stewart’s schoolmaster occupation). PRONI eCatalogue confirms MIC637/2 as the open microfilm substitute for closed Boardmills copies D1759/1/D/2 & D1759/1/C/1 (do not use D1693/2, which covers Fitzsimmons/Edgar).',
       documents: [
         doc('boardmillsBirths1783'),
         doc('johnMoagLease1805'),
@@ -4311,13 +4317,17 @@
         { label: 'PRONI County Down Freeholders — D/654/A3/1H, p. 12, No. 27 (Jan. 15, 1813)', url: 'https://apps.proni.gov.uk/Freeholders/DetailedSearchResults.aspx?VolumeNo=85&PageNo=12&LineNum=50&Result=2' },
         { label: 'PRONI County Down Freeholders — D/654/A3/1H, p. 14, No. 206 (Stewart Moak, life John Moak, Sept. 1, 1818)', url: 'https://apps.proni.gov.uk/Freeholders/DetailedSearchResults.aspx?VolumeNo=85&PageNo=14&LineNum=2&Result=3' },
         { label: '1st Boardmills Churchyard Gravestone ("John Moak of Ballymurphy" — Irish Family Roots)', url: 'https://www.irishfamilyroots.com/post/sometimes-you-need-to-re-evaluate' },
+        { label: 'Family-Recollection Lead: Mar. 6, 1931 Pavilion, NY Typed Transcription (Attributed to James Moag — Irish Family Roots)', url: 'https://www.irishfamilyroots.com/post/re-read-everything' },
+        { label: 'PRONI eCatalogue Locator: MIC637/2 (Open Boardmills Copy Replacing Closed D1759/1/D/2 & D1759/1/C/1)', url: 'https://apps.proni.gov.uk/eCatNI_IE/SearchPage.aspx' },
         { label: 'Moughty.com — John Moag County Down Pedigree', url: 'https://www.moughty.com/' }
       ]
     },
     {
       id: 'mary-petticrew',
       nextLookups: [
-        "Inspect original 1st Boardmills Presbyterian church registers to confirm the 1783 & 1786 entries independently of the 1941 Rev. David Stewart typescript copy."
+        "Compare PRONI MIC637/2 (open microfilm for closed D1759/1/D/2 [Boardmills copies 1782–1889 & burial notes] & D1759/1/C/1 [selected inscriptions 1789–1923]; reject D1693/2) against original 1st Boardmills register MIC1P/72/2 for the 1783 & 1786 entries independently of the 1941 Rev. David Stewart copy.",
+        "Inspect PRONI Castlereagh estate lease/rental records for Carricknaveagh (D671/A/1/30 Ledger Q 1766–70; D671/A/4/8A–8B 1802 lease books; D671/A/4/17 1816 Castlereagh lease book; rentals D671/R/4/2, /3, /6A & D671/D/4/9/2 [1810]; maps D671/M/4/21, /25) and the Sept. 4, 1809 Killaney tenants’ tithe-relief petition (D607/I/170 via open microfilm MIC565/15) for Petticrew names/marks.",
+        "Inspect PRONI D607/F/255 via open microfilm MIC565/12 (Thomas Lane to Lord Downshire, June 19, 1798, mentioning prisoner John Pettycrew of Carrickneveagh) alongside D607/F/251 (June 17) to test regional Pettycrew context without assuming kinship to Mary."
       ],
       name: 'Mary Petticrew',
       maidenName: 'Petticrew',
@@ -4343,12 +4353,14 @@
           confidence: 'strong-lead'
         }
       ],
-      chartNotes: 'The attached 1st Boardmills leaf is a 1941 typescript copy (Rev. David Stewart / Z. Mettam), not the original parish register. Original church entries are still needed.',
+      chartNotes:
+        'The attached 1st Boardmills leaf is a 1941 typescript copy (Rev. David Stewart / Z. Mettam), not the original parish register. PRONI eCatalogue investigative locators (none proves kinship to Mary or supplies verified signatories/images): (1) MIC637/2 is the open microfilm substitute for closed Boardmills copies D1759/1/D/2 & D1759/1/C/1 (compare against MIC1P/72/2; reject D1693/2 [Fitzsimmons/Edgar]). (2) D607/F/255 (via open microfilm MIC565/12, covering D607/F/1–260): June 19, 1798 letter from Thomas Lane at Hillsborough to Lord Downshire naming "John Pettycrew, a tenant of Carrickneveagh" among prisoners after Ballynahinch and attributing accusations against 33 neighbors to him (Lane’s account only — neither a signed deposition nor finding of guilt; compare June 17 D607/F/251 Stephenson criticizing Lane and 1790 freeholder John Peticrew of Cragnaveagh; proves no kinship to Mary). (3) Castlereagh estate lease/rental targets for Carricknaveagh (testing Ros Davies’s unverified 1769 Joseph/Matthew/Joseph lease lead & 1783 Joseph freeholder): D671/A/1/30 (Ledger Q 1766–70), D671/A/4/8A–8B (1802), D671/A/4/17 (1816 Castlereagh lease book), D671/R/4/2, /3, /6A, D671/D/4/9/2 (1810 rental), D671/M/4/21 & /25 (c. 1800 maps), and D607/I/170 (Sept. 4, 1809 Killaney tenants’ tithe-relief petition on open microfilm MIC565/15 — no signatories listed; do not conflate Killaney townland with parish).',
       documents: [
         doc('boardmillsBirths1783')
       ],
       sources: [
-        { label: 'Ros Davies’ Co. Down Surname Index — 1st Boardmills & Drumbo Petticrew/Pettigrew', url: 'https://freepages.rootsweb.com/~rosdavies/' },
+        { label: 'PRONI eCatalogue Locators: D607/F/255 (MIC565/12, 1798 John Pettycrew), MIC637/2 (Boardmills), Castlereagh D671/A/1/30, A/4/17, D/4/9/2 & D607/I/170 (MIC565/15)', url: 'https://apps.proni.gov.uk/eCatNI_IE/SearchPage.aspx' },
+        { label: 'Ros Davies’ Co. Down Surname Index — 1st Boardmills, Drumbo & Carricknaveagh Petticrew/Pettigrew', url: 'https://rosdavies.com/SURNAMES/P/Pe.htm' },
         { label: 'Irish Family Roots — Creating a Research Plan for John Moag', url: 'https://www.irishfamilyroots.com/' },
         { label: 'FamilyTreeDNA — Petticrew / Pettigrew Scottish Origins (1496)', url: 'https://www.familytreedna.com/' }
       ]

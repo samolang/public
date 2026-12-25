@@ -1385,7 +1385,7 @@
     {
       id: 'sonny-muhly',
       name: 'Edwin C. "Sonny" Muhly Jr.',
-      nicknames: ['Sonny'],
+      nicknames: ['Sonny', 'Ed Muhly'],
       dates: 'c. 1930 – Nov. 17, 2012',
       birthYear: 1930,
       deathYear: 2012,
@@ -1394,9 +1394,14 @@
       branch: 'muhly',
       generation: 2,
       status: 'verified',
-      tagline: 'President of Muhly’s Gem Bakery who led the 1855 Baltimore institution past its 125th year',
-      summary: 'Born circa 1930 in Baltimore and died November 17, 2012, at age 82 in Arnold, Maryland (verified in his Nov. 20, 2012 Baltimore Sun obituary). Served as President of Muhly’s Bakery on South Charles Street—profiled in The Evening Sun’s 1977 125th-anniversary feature alongside son Edwin Christian Muhly III (who was later quoted in Rafael Alvarez’s 1987 Baltimore Sun story on closing the North Charles St. eatery)—while Sonny’s wife of 40 years, Kathleen (d. Jan. 2021), and family carried Muhly’s Lexington Market stall forward into 2020–21.',
+      tagline: 'President of Muhly’s Gem Bakery, 1952 UVA USILA champion lacrosse squad member & WHG Bancshares board figure',
+      summary: 'Born circa 1930 in Baltimore and died November 17, 2012, at age 82 in Arnold, Maryland (verified in his Nov. 20, 2012 Baltimore Sun obituary). Captioned as "Ed Muhly" in the 1952 University of Virginia USILA National Champions men’s lacrosse team photograph (2018 UVA Fact Book, p. 63), served as President of Muhly’s Bakery on South Charles Street—profiled in The Evening Sun’s 1977 125th-anniversary feature alongside son Edwin Christian Muhly III (who was later quoted in Rafael Alvarez’s 1987 Baltimore Sun story on closing the North Charles St. eatery)—and appeared as "Edwin C. Muhly, Jr." among board/executive beneficial owners in WHG Bancshares Corporation’s May 13, 2002 SEC merger proxy (DEFM14A), while his wife of 40 years, Kathleen (d. Jan. 2021), and family carried Muhly’s Lexington Market stall forward into 2020–21.',
       tidbits: [
+        {
+          title: '1952 UVA USILA Champion Lacrosse Squad & WHG Bancshares Board Service (SEC DEFM14A, May 2002)',
+          text: 'The 2018 University of Virginia Men’s Lacrosse Fact Book (p. 63 / PDF p. 64) reprints the 1952 USILA National Champions team photograph (7–2 record, Coach Robert Fuller, Capt. Gordon Jones) with a later caption naming "Ed Muhly" first from left in the second row (no middle initial, suffix, or position given; do not infer individual game appearances from team results). Half a century later, WHG Bancshares Corporation’s May 13, 2002 SEC merger proxy (DEFM14A, CIK 1005018, accession 0000946275-02-000270, pp. 27–29, certified by corporate secretary Diana L. Rohrback) lists "Edwin C. Muhly, Jr." in its Beneficial Ownership of WHG Common Stock table between Philip W. Chase, Jr. and Urban P. Francis, Jr. (with footnote 1 repeating the surname with Jr.; financial amounts and residential addresses omitted, the combined ownership table alone does not fix his particular office, and p. 27 describes the voting agreement collectively without supplying his individual signature).',
+          confidence: 'verified'
+        },
         {
           title: '1977 "125 Years For Muhly’s" & Son Chris’s 1987 Charles St. Feature',
           text: 'Profiled alongside son Edwin C. "Christian" Muhly III in The Evening Sun (Aug. 18, 1977, "A Long Line Of Floury Hands") running production in white work suit and flour-dusted cap at 1115 S. Charles St.; a decade later, The Baltimore Sun (Jan. 9, 1987, by Rafael Alvarez) quoted sixth-generation VP Edwin Christian Muhly III when quadrupled rent forced the closure of the downtown 334 N. Charles St. coffee shop after 15 years.',
@@ -1409,6 +1414,14 @@
         }
       ],
       documents: [
+        {
+          file: 'sources/sonny-muhly-1952-uva-lacrosse.pdf',
+          title: '1952 UVA Men’s Lacrosse — USILA National Champions Team Photo & Caption ("Ed Muhly", 2018 Fact Book p. 63)',
+          year: 1952,
+          type: 'photo',
+          citation: 'University of Virginia Men’s Lacrosse 2018 Fact Book, printed p. 63 / PDF p. 64 ("All-Time Results" & "1952 USILA National Champions")',
+          notes: '2018 university fact-book reproduction of the 1952 USILA National Champions team photo (7–2 record, Coach Robert Fuller, Capt. Gordon Jones). Later university caption names "Ed Muhly" first from left in the second row (no middle initial, suffix, or position; do not infer individual appearances from team results).'
+        },
         {
           file: 'sources/sonny-muhly-1977-eveningsun-bakery.jpg',
           thumb: 'sources/thumbs/sonny-muhly-1977-eveningsun-bakery.jpg',
@@ -1437,7 +1450,15 @@
           notes: 'Verifies death on Nov. 17, 2012 at age 82 in Arnold, MD, naming wife Kathleen (40 years), sons Chris and Chuck, daughters Sonya and Dale Hall, and late sister Carol Allen.'
         }
       ],
+      chartNotes: 'Proposed lineal descent from Christian Muhly remains provisional. Caveated SEC search-excerpt leads pending uninterrupted full-filing verification (financial amounts and residential addresses intentionally omitted): (1) WHG Bancshares 2000 annual proxy (DEF 14A, accession 0000946275-00-000559) excerpts a continuing-director biography for Edwin C. Muhly, Jr. (between Philip W. Chase, Jr. and Peggy J. Stewart) reporting bank service since 1976 (cannot date holding-company service) and 1992 retirement as president and CEO of Muhly’s Bakery—a candidate identity bridge between his banking and bakery careers; (2) WHG Bancshares Form S-8 (accession 0000946275-01-000048) shows discontinuous typed signature lines "/s/Edwin C. Muhly, Jr." and left-column date "01/16/01" beside D. Edward Lauterbach, Jr. and Hugh P. McCormick ahead of the 2001 Stock Option Plan exhibits (typed collective filing notation, not handwritten ink or sole authorship). Disambiguation: a 1972 Syracuse lacrosse entry for an Edwin is a different year/school, and Federal Hill newsletter mentions of "Sonny" refer to a jewelry store.',
+      nextLookups: [
+        'Inspect uninterrupted copies of WHG Bancshares 2000 DEF 14A (p. 4 director biography), 2001 Form S-8 signature block, 1996–2001 Form 10-KSB signature pages, and the separate May 2002 voting agreement, plus UVA’s 1952 Corks and Curls yearbook and Cavalier Daily for roster/position details'
+      ],
       sources: [
+        { label: 'University of Virginia Men’s Lacrosse 2018 Fact Book (p. 63 / PDF p. 64) — 1952 USILA National Champions Photo ("Ed Muhly")', url: 'https://storage.googleapis.com/virginiasports-com-prod/2020/05/4fe4de11-va_m_lacros_2017_18_misc_non_event__2018mlaxfactbook-1_compressed-1.pdf#page=64' },
+        { label: 'SEC EDGAR — WHG Bancshares Corp. DEFM14A Merger Proxy (May 13, 2002, pp. 27–29: Edwin C. Muhly, Jr.)', url: 'https://www.sec.gov/Archives/edgar/data/1005018/000094627502000270/defm14a_051002-0162.txt' },
+        { label: 'SEC EDGAR — Caveated Lead: WHG Bancshares 2000 DEF 14A (Director & Muhly’s Bakery Biography Excerpt)', url: 'https://www.sec.gov/Archives/edgar/data/1005018/000094627500000559/0001.txt' },
+        { label: 'SEC EDGAR — Caveated Lead: WHG Bancshares 2001 Form S-8 (Typed Director Signature Excerpt)', url: 'https://www.sec.gov/Archives/edgar/data/1005018/000094627501000048/0001.txt' },
         { label: 'The Evening Sun — "125 Years For Muhly’s" (Aug. 18, 1977, p. C10)', url: 'https://www.newspapers.com/image/371944784/' },
         { label: 'The Baltimore Sun — Muhly’s Closing Charles St. Eatery (Jan. 9, 1987, p. C1)', url: 'https://www.newspapers.com/image/378137054/' },
         { label: 'The Baltimore Sun — Edwin C. "Sonny" Muhly Jr. Obituary (Nov. 20, 2012, p. A15)', url: 'https://www.newspapers.com/image/263590302/' },
@@ -4916,6 +4937,11 @@
           confidence: 'verified'
         },
         {
+          title: 'Easter 1764 Allendorf Confirmation List ("Anton Muli", Church Book 01, p. 269)',
+          text: 'Allendorf an der Lumda Church Book 01 (ARCHION 344222, image 141 of 257, p. 269) enters "Anton Muli" first in the left column of a 24-person confirmation list headed "1764 … den II. Ostertag" (second day of Easter). Although no age, parents, or occupation appear, Johann Anton (bapt. Jan. 24, 1750) would have been about fourteen—fitting his Jan. 1750 baptism and Aug. 1812 death age (62y 6m) while staying distinct from a different-surname Anton on the 1765 list (do not use this confirmation alone to assign the unnamed Oct. 31, 1748 infant burial).',
+          confidence: 'verified'
+        },
+        {
           title: 'Gießen Grenadier (1778–79) → Master Miller at the Kleinmühle',
           text: 'He married Anna Sabina Pickhardin of the Kleinmühle on Feb. 3, 1778 (#3) as a Gießen grenadier, bore that exact military description at son Johann Christoph’s July 1779 baptism (#15; sponsor: Anton’s brother Joh. Christoph Muli), and succeeded to the Kleinmühle as citizen and master miller—directly named as groom’s father at the Oct. 17, 1806 Darmstadt/Allendorf wedding (#5).',
           confidence: 'verified'
@@ -5001,12 +5027,13 @@
           notes: 'Anna Sabina, surviving widow of the late Kleinmüller Anton Muhly, died Jan. 2, 1816 at noon of Brustentzündung (inflammation of the chest), age 56 years 3 months; buried Jan. 4, 1816. Age fits her Oct. 14, 1759 baptism; maiden surname comes from the 1778 marriage.'
         }
       ],
-      chartNotes: 'Directly verified by ARCHION Allendorf Books 01 & 02: bapt. Jan. 24, 1750 (#2, son of councillor Johannes Muli), m. Feb. 3, 1778 (#3), father on July 1779 baptism (#15) and Oct. 17, 1806 marriage (#5), d. Aug. 1, 1812 (#9, age 62y 6m — eliminating earlier brother Antonius bapt. Apr. 10, 1748 / likely buried Oct. 31, 1748).',
+      chartNotes: 'Directly verified by ARCHION Allendorf Books 01 & 02: bapt. Jan. 24, 1750 (#2, son of councillor Johannes Muli), confirmed Easter 1764 ("Anton Muli," Book 01, image 141, p. 269; no age/parents/occupation stated), m. Feb. 3, 1778 (#3), father on July 1779 baptism (#15) and Oct. 17, 1806 marriage (#5), d. Aug. 1, 1812 (#9, age 62y 6m — eliminating earlier brother Antonius bapt. Apr. 10, 1748 / likely buried Oct. 31, 1748). Note that an apparent March 1748 Muli marriage on image 161 (p. 309) proved to be an abbreviation for a deceased father followed by Conrad and a different surname, leaving councillor Johannes Muli’s marriage still unlocated.',
       nextLookups: [
-        'Trace Gen 9 parents (citizen & town councillor Johannes Muli and wife) in earlier Allendorf a.d. Lumda church books on ARCHION'
+        'Search Allendorf a.d. Lumda marriages earlier than 1743 on ARCHION (Book 01 / prior register) to locate Gen 9 parents (citizen & town councillor Johannes Muli and wife)'
       ],
       sources: [
         { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 01 (Images 38, 40, 77, 168, 180, 188: 1748–1806 Muhly Entries)', url: 'https://www.archion.de/de/viewer/churchRegister/344222?cHash=fa0c3ab43fbba122a2ff559eb30539c7' },
+        { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 01 (Image 141, p. 269: Easter 1764 Confirmation List, "Anton Muli")', url: 'https://www.archion.de/de/alle-archive/hessen/zentralarchiv-der-evangelischen-kirche-in-hessen-und-nassau/dekanat-kirchberg/allendorf-adlumda/344222' },
         { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 02 (Images 223 & 256: 1812 & 1816 Deaths)', url: 'https://www.archion.de/de/viewer/churchRegister/344223?cHash=8e613710a6b972346fcc29c679719f71' },
         { label: 'CompGen OFB Gießen / Rabenau — Allendorf an der Lumda', url: 'https://www.online-ofb.de/rabenau/' },
         { label: 'WikiTree — Johann Anton Muhly', url: 'https://www.wikitree.com/' }
@@ -5031,6 +5058,11 @@
         {
           title: 'Kleinmühle Heiress Line: 1759 Baptism (#24), 1778 Marriage (#3) & 1816 Death (#2)',
           text: 'Her Oct. 14, 1759 baptism names father "Mstr. Johannes Pickards [?], Kleinmüllers alh." and her Feb. 3, 1778 marriage calls her "Anna Sabina Pickhardin aus der Kleinmühle"—showing how the Muhly family entered the Kleinmühle mill through her marriage to grenadier Anton Muhli. Her Jan. 2, 1816 death as widow of Kleinmüller Anton Muhly (age 56y 3m) matches October 1759 closely.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Pentecost 1774 Allendorf Confirmation List ("Anna Sabina Pickardin", Church Book 01, p. 271)',
+          text: 'Allendorf an der Lumda Church Book 01 (ARCHION 344222, image 142 of 257, p. 271, headed "Confirmirte") lists "Anna Sabina Pickardin" [ending slightly indistinct, possibly Pickartin] as No. 7 at the head of the right column in the bottom group headed "1774 auf den ersten h. Pfingsttag sind confirmirt worden" (first day of Pentecost—distinct from the separate Easter 1774 group above it). No birth date, parents, or mill are named, but the ~14-year, 7-month interval from her Oct. 14, 1759 baptism (#24) and her surname in the Feb. 3, 1778 marriage (#3) strongly align.',
           confidence: 'verified'
         },
         {
@@ -5068,12 +5100,15 @@
           notes: 'Anna Sabina, surviving widow of the late Kleinmüller Anton Muhly, died Jan. 2, 1816 at noon of Brustentzündung (inflammation of the chest), age 56 years 3 months; buried Jan. 4, 1816. Age fits her Oct. 14, 1759 baptism; maiden surname comes from the 1778 marriage.'
         }
       ],
-      chartNotes: 'Directly verified across ARCHION Allendorf Books 01 & 02: bapt. Oct. 14, 1759 (#24, daughter of Kleinmüller Johannes Pickard[t]), m. Feb. 3, 1778 (#3, as Pickhardin aus der Kleinmühle), d. Jan. 2, 1816 (#2, widow of Kleinmüller Anton Muhly, age 56y 3m). Kept as candidate-parent to Johann Christoph Muhly because the 1779 baptism lacks a mother column (strong indirect proof via 1778 marriage & 1779 Gießen grenadier match).',
+      chartNotes: 'Directly verified across ARCHION Allendorf Books 01 & 02: bapt. Oct. 14, 1759 (#24, daughter of Kleinmüller Johannes Pickard[t]), confirmed Pentecost 1774 ("Anna Sabina Pickardin," Book 01, image 142, p. 271, #7; no birth date/parents/mill named), m. Feb. 3, 1778 (#3, as Pickhardin aus der Kleinmühle), d. Jan. 2, 1816 (#2, widow of Kleinmüller Anton Muhly, age 56y 3m). Kept as candidate-parent to Johann Christoph Muhly because the 1779 baptism lacks a mother column (strong indirect proof via 1778 marriage & 1779 Gießen grenadier match). Caveated possible-parents lead: Allendorf Book 01 (ARCHION 344222, image 162, p. 311, 1753 #1, Feb. 22, 1753) records the marriage of "Johannes Pickard, Einwohner und Wittwer von Holtzhausen, und nunmehriger Müller, in der sogenannten Kleinmühl" to "Anna Catharina Frantzin," legitimate daughter of local Kleinmüller "Joh. Henrich Frantz" (working reading—surname endings, abbreviation before father’s name, and place spelling need a second reading; makes no claim of mill ownership/transfer). Neither Anna Sabina nor her 1759 sponsor (maternal aunt Anna Sabina, tentatively read as Franzin) appears by name; treat Johannes Pickard & Anna Catharina Frantzin strictly as possible parents pending Franz-sister baptisms and checks ruling out an intervening 1753–1759 burial/remarriage.',
       nextLookups: [
-        'Check Allendorf confirmation lists, Kleinmühle estate/inheritance records, or Anton Muhly’s 1812 probate to directly name Anna Sabina as mother of Johann Christoph and identify her mother’s given name (sister of Anna Sabina Franzin [?])'
+        'Test the Feb. 22, 1753 possible-parents marriage lead (Allendorf Book 01, p. 311: widower Johannes Pickard of Holtzhausen & Anna Catharina Frantzin, dau. of Kleinmüller Joh. Henrich Frantz) by checking Allendorf Franz-sister baptisms, ruling out a 1753–1759 Pickard burial/remarriage, and identifying which Holzhausen precedes Johannes Pickard’s first marriage',
+        'Check Kleinmühle estate/inheritance records or Anton Muhly’s 1812 probate to directly name Anna Sabina as mother of Johann Christoph'
       ],
       sources: [
         { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 01 (Images 52 & 168: 1759 Baptism #24 & 1778 Marriage #3)', url: 'https://www.archion.de/de/viewer/churchRegister/344222?cHash=fa0c3ab43fbba122a2ff559eb30539c7' },
+        { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 01 (Image 142, p. 271 #7: Pentecost 1774 Confirmation, "Anna Sabina Pickardin")', url: 'https://www.archion.de/de/alle-archive/hessen/zentralarchiv-der-evangelischen-kirche-in-hessen-und-nassau/dekanat-kirchberg/allendorf-adlumda/344222' },
+        { label: 'ARCHION — Caveated Possible-Parents Lead: Allendorf Book 01 (Image 162, p. 311, Feb. 22, 1753: Johannes Pickard & Anna Catharina Frantzin)', url: 'https://www.archion.de/de/alle-archive/hessen/zentralarchiv-der-evangelischen-kirche-in-hessen-und-nassau/dekanat-kirchberg/allendorf-adlumda/344222' },
         { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 02 (Image 256, p. 633, #2: Jan. 2, 1816 Death)', url: 'https://www.archion.de/de/viewer/churchRegister/344223?cHash=8e613710a6b972346fcc29c679719f71' },
         { label: 'WikiTree — Anna Sabine Pickhardt (1759–1816)', url: 'https://www.wikitree.com/' },
         { label: 'CompGen OFB Rabenau — Lumda Valley Families', url: 'https://www.online-ofb.de/rabenau/' }
@@ -7098,6 +7133,18 @@
         'Payments and disbursements: $7,505.75',
         'Account settled: 1. Account, 26 November 1888',
         'Evidentiary note: Clerk docket abstract only — no original signatures; seek will (MSA C2551-36) and bond (MSA C3353-20/21) for autographs'
+      ].join('\n')
+    },
+    'sonny-muhly-1952-uva-lacrosse.pdf': {
+      sourceUrl: 'https://storage.googleapis.com/virginiasports-com-prod/2020/05/4fe4de11-va_m_lacros_2017_18_misc_non_event__2018mlaxfactbook-1_compressed-1.pdf#page=64',
+      transcript: [
+        '### UNIVERSITY OF VIRGINIA MEN’S LACROSSE • 2018 FACT BOOK, PAGE 63 (1952 TEAM)',
+        'Publication: 2018 University of Virginia Men’s Lacrosse Fact Book, printed p. 63 (PDF p. 64), All-Time Results',
+        'Team photo heading: 1952 USILA NATIONAL CHAMPIONS (1952 season record 7-2, Head Coach Robert Fuller, Captain Gordon Jones)',
+        'Caption (second row): "Second row (from left): Ed Muhly, Gerry Furst, Al Nist, Bill Nickerson, Tony Leigh, Charles Howard, Dick Beall, Jim Grieves, Bo Moore, Bob Schlenger, David Place (Adj.)"',
+        'Subject placement: Ed Muhly — first from left in the second row of the posed championship team photograph',
+        'Team results (1952): 7-2 overall — wins over Williams (24-3), Princeton (10-7), Johns Hopkins (13-12), Washington & Lee (16-4), Navy (9-8), Baltimore (18-11), and Washington College (16-6); losses to Maryland (11-12) and Mt. Washington LC (8-16)',
+        'Evidentiary caveat: 2018 university reprint with later caption; omits middle initial, suffix, and position — do not infer individual game appearances from team results'
       ].join('\n')
     }
   };
