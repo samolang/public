@@ -793,8 +793,13 @@
         'Husband of Katharine Spalding "Kathy" (Morris) Loomis (married Nov. 14, 1964 at St. James’s Episcopal Church, Richmond, as Lt. Robert Charles Loomis Jr., USN, of Washington, before posting to Hawaii) and brother-in-law of Margie Morris Powell. Served 25 years as a U.S. Navy officer in remarkably varied theaters—from combat duty with the Mobile Riverine Force in Vietnam’s Mekong Delta to Antarctic logistical support based in Christchurch, New Zealand. Retired in Virginia Beach, where he was an active birder and member of the Virginia Beach Audubon Society.',
       tidbits: [
         {
-          title: 'From Vietnam’s Mekong Delta to Antarctica',
-          text: 'His 25-year naval career spanned opposite ends of the globe: beginning with a Hawaii posting after his Nov. 14, 1964 Richmond wedding, serving with the Mekong Delta Mobile Riverine Force in Vietnam (paralleling Dr. Thomas Hooker Powell’s 1967–68 surgical service in nearby Can Tho!) and supporting Antarctic operations out of Christchurch, New Zealand.',
+          title: 'U.S. Navy Register Progression: OCS Ensign (1959) to Regular Navy LCDR (1968)',
+          text: 'Six annual NAVPERS 15018 Navy Registers trace his active-duty rise: Line Ensign from Nov. 20, 1959 (Jan. 1, 1960, p. 467, OCS Source Code 06, USNR 1105), LTJG May 20, 1961 (1962), Unrestricted Line Lieutenant from Dec. 1, 1963 (Jan. 1, 1964), augmented to Regular Navy (Designator 1100, Source Code 51, Service Date 60) between Jan. 1964 and Jan. 1, 1965 (1965 p. 222 & 1968 p. 169), and Unrestricted Line Lieutenant Commander from Oct. 1, 1968 (Jan. 1, 1970 p. 133).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Second Vietnam Tour (1969) & Christchurch Operation Deep Freeze Command (1974–76)',
+          text: 'Following a Hawaii posting after his Nov. 14, 1964 Richmond wedding, a Feb. 12, 1969 Baltimore Sun Norfolk notice placed Lt. Cmdr. Robert C. Loomis Jr. on his second Vietnam tour (no unit or dates stated; family/obit accounts cite Mekong Delta Mobile Riverine Force service, paralleling Dr. Thomas Hooker Powell’s 1967–68 Navy surgical service in Vietnam). By Nov. 1, 1974 (Sarasota Journal; Nov. 3 Herald-Tribune), he had succeeded LCDR Toner C. Haskins Jr. as Officer in Charge of the U.S. Navy Communications Unit in Christchurch, New Zealand—supervising 20 enlisted personnel linking the staging base with the Operation Deep Freeze Antarctic task force (also pictured in the Christchurch office on Dec. 12, 1974, and quoted as Deep Freeze spokesman in an Aug. 30, 1976 UPI Wellington dispatch confirming unimpaired McMurdo communications after demonstrators toppled an antenna).',
           confidence: 'strong-lead'
         },
         {
@@ -805,13 +810,22 @@
       ],
       documents: [
         {
+          file: 'sources/bob-loomis-1960-navy-register.jpg',
+          thumb: 'sources/thumbs/bob-loomis-1960-navy-register.jpg',
+          title: 'Ens. Robert Charles Loomis Jr. — Jan. 1, 1960 U.S. Navy Register (OCS / USNR)',
+          year: 1960,
+          type: 'military',
+          citation: 'Register of Commissioned and Warrant Officers of the U.S. Navy and Marine Corps, Jan. 1, 1960 (NAVPERS 15,018, p. 467 / leaf n484, Internet Archive)',
+          notes: 'Official Navy Register excerpt under Line Ensigns listing Robert Charles Loomis Jr. (Source Code 06 = OCS, Service Date blank, Designator 1105 = USNR, Date of Present Rank Nov. 20, 1959). Predates his 1962 LTJG entry; names no relatives or duty station.'
+        },
+        {
           file: 'sources/bob-loomis-1964-navy-register.jpg',
           thumb: 'sources/thumbs/bob-loomis-1964-navy-register.jpg',
           title: 'Lt. Robert Charles Loomis Jr. — Jan. 1, 1964 U.S. Navy Register (OCS / USNR)',
           year: 1964,
           type: 'military',
           citation: 'Register of Commissioned and Warrant Officers of the U.S. Navy and Marine Corps, Jan. 1, 1964 (NAVPERS 15,018, Internet Archive)',
-          notes: 'Official Navy Register excerpt listing Robert Charles Loomis Jr., Unrestricted Line Lieutenant from Dec. 1, 1963 (Source Code 06 = OCS, Designator 1105 = USNR; augmented to Regular Navy 1100 by Jan. 1966 register).'
+          notes: 'Official Navy Register excerpt listing Robert Charles Loomis Jr., Unrestricted Line Lieutenant from Dec. 1, 1963 (Source Code 06 = OCS, Designator 1105 = USNR; augmented to Regular Navy 1100 between Jan. 1964 and Jan. 1, 1965 per the 1965 register).'
         },
         {
           file: 'sources/kathy-morris-loomis-1964-timesdispatch-wedding.jpg',
@@ -821,15 +835,36 @@
           type: 'newspaper',
           citation: 'Richmond Times-Dispatch, Sunday, November 15, 1964, p. 4-B / p. 104 (Newspapers.com)',
           notes: 'Reports Nov. 14, 1964 wedding of Lt. Robert Charles Loomis Jr., USN (son of Mr. & Mrs. Loomis of Washington, with father as best man) to Katharine Spalding Morris; couple moving to Hawaii.'
+        },
+        {
+          file: 'sources/bob-loomis-1970-navy-register.jpg',
+          thumb: 'sources/thumbs/bob-loomis-1970-navy-register.jpg',
+          title: 'Lt. Cmdr. Robert Charles Loomis Jr. — Jan. 1, 1970 U.S. Navy Register (USN 1100)',
+          year: 1970,
+          type: 'military',
+          citation: 'Register of Commissioned and Warrant Officers of the U.S. Navy and Marine Corps, Jan. 1, 1970 (NAVPERS 15,018, p. 133 / leaf n162, Internet Archive)',
+          notes: 'Official Navy Register excerpt under Unrestricted Line Lieutenant Commanders listing Robert Charles Loomis Jr. (Service Date 60, Designator 1100 = Regular Navy, Date of Present Rank Oct. 1, 1968). Confirms LCDR grade (distinct from full Commander) with no command assignment shown.'
         }
       ],
       sources: [
-        { label: 'U.S. Navy Officer Register (Jan. 1, 1964, leaf n271, Internet Archive)', url: 'https://archive.org/details/registerofcommis1964wash/page/n271' },
-        { label: 'U.S. Navy Officer Registers (1962 LTJG & 1966 Regular Navy Augmentation, Internet Archive)', url: 'https://archive.org/details/registerofcommi1966wash/page/n229' },
+        { label: 'U.S. Navy Officer Register (Jan. 1, 1960, p. 467 / leaf n484 — Ensign 11/20/1959, Internet Archive)', url: 'https://archive.org/details/registerofcommis1960wash/page/n484' },
+        { label: 'U.S. Navy Officer Register (Jan. 1, 1964, leaf n271 — LT 12/01/1963, Internet Archive)', url: 'https://archive.org/details/registerofcommis1964wash/page/n271' },
+        { label: 'U.S. Navy Officer Register (Jan. 1, 1965, p. 222 / leaf n247 — Regular Navy 1100 Augmentation, Internet Archive)', url: 'https://archive.org/details/registerofcommis1965wash/page/n247' },
+        { label: 'U.S. Navy Officer Registers (1966 leaf n229 & Jan. 1, 1968 p. 169 / leaf n192, Internet Archive)', url: 'https://archive.org/details/registerofcommis1968wash/page/n192' },
+        { label: 'U.S. Navy Officer Register (Jan. 1, 1970, p. 133 / leaf n162 — LCDR 10/01/1968, Internet Archive)', url: 'https://archive.org/details/registerofcommis1970wash/page/n162' },
         { label: 'Richmond Times-Dispatch — Loomis–Morris Wedding (Nov. 15, 1964, p. 104 via Newspapers.com)', url: 'https://www.newspapers.com/image/829033605/' },
+        { label: 'The Baltimore Sun — Norfolk Notice: Second Vietnam Tour (Feb. 12, 1969, p. 16 via Newspapers.com)', url: 'https://www.newspapers.com/image/377481168/' },
+        { label: 'Sarasota Journal — Christchurch Navy Communications Unit Command (Nov. 1, 1974, p. 26; cf. Nov. 3 Herald-Tribune p. 25, Newspapers.com)', url: 'https://www.newspapers.com/image/1246212617/' },
+        { label: 'The Star-Herald (Kosciusko, MS) — "A Promotion Smoke" Christchurch Office Photo (Dec. 12, 1974, p. 14 via Newspapers.com)', url: 'https://www.newspapers.com/image/314316693/' },
+        { label: 'The Herald-Mail (Hagerstown, MD) — UPI Wellington Dispatch on McMurdo Communications (Aug. 30, 1976, p. 5 via Newspapers.com)', url: 'https://www.newspapers.com/image/1359650625/' },
         { label: 'CDR Robert Charles "Bob" Loomis Obituary (Virginian-Pilot / Legacy.com, Jan. 2023)', url: 'https://www.legacy.com/' }
       ],
-      chartNotes: 'His 1962/1964/1966 U.S. Navy Officer Registers confirm his OCS commission (LTJG May 20, 1961; LT Dec. 1, 1963; Regular Navy augmentation by 1966) and Nov. 14, 1964 wedding notice confirms his marriage; vital dates and later naval postings await an original 2023 death notice and service records.',
+      chartNotes: 'Six U.S. Navy Officer Registers (1960, 1962, 1964, 1965, 1968, 1970) lock his progression from OCS Ensign (Nov. 20, 1959) and LTJG (May 20, 1961) to LT (Dec. 1, 1963), Regular Navy augmentation (1105 to 1100 between Jan. 1964 and Jan. 1, 1965), and LCDR (Oct. 1, 1968). Press notices add a 2nd Vietnam tour (Feb. 1969; no unit/dates or proof of 1st tour) and Christchurch, New Zealand Navy Communications Unit command for Operation Deep Freeze (Nov. 1974–Aug. 1976; count Sarasota Journal/Herald-Tribune appointment once; note Dec. 1974 photo’s promotion and May 1973 arrival date belong to the sailor on the right, and Christchurch postings do not prove a personal Antarctic landing). Full Commander promotion, retirement date, Mobile Riverine Force orders, and exact birth/death dates await post-1970 registers, Navy records, and the full 2023 obituary.',
+      nextLookups: [
+        'Check post-1970 U.S. Navy Officer Registers / promotion lists for full Commander (CDR) date of rank and retirement year.',
+        'Check Operation Deep Freeze 1974–1976 command histories and change-of-command records for exact Christchurch tenure and any personal Antarctic travel.',
+        'Consult official Navy service records for Vietnam tour dates/units (including Mobile Riverine Force) and retrieve the complete Jan. 2023 Virginian-Pilot obituary for exact birth date.'
+      ]
     },
 
     // -----------------------------------------------------------------------
@@ -3237,6 +3272,16 @@
           confidence: 'verified'
         },
         {
+          title: 'Grand Master of Tennessee (1886–87) & Jan. 25, 1887 Annual Address',
+          text: 'Elected Grand Master of the Grand Lodge of Tennessee at Nashville on Jan. 26–27, 1886 (NC Grand Lodge Jan. 1887 appendix pp. 141–142), succeeding Henry M. Aiken. His Jan. 25, 1887 73rd Annual Communication address—dated in NC’s 1888 appendix (p. 59) and extracted at length in Maryland’s May 1887 proceedings (pp. 132–134; one single address)—eulogized D. J. Pierce and Robert Thompson, issued 15 rulings (including separating church and Masonic jurisdiction), chided Masons for rushing out of lodge without shaking hands, and proposed a $2 annual tax on unaffiliated Masons (which the Jurisprudence Committee declined as too "heroic").',
+          confidence: 'verified'
+        },
+        {
+          title: 'Mayor of Nashville (Oct. 17, 1905 – Oct. 15, 1907): Inaugural Pledge, Railway Wit & Water Veto',
+          text: 'Sworn in Tuesday night, Oct. 17, 1905 by Judge William Hart (Oct. 18 Nashville American p. 9 & Banner p. 2), declaring "a public office is a public trust"—locking his 1905–07 term against later 1906–08 errors. Three days later (Oct. 21 Banner p. 5) he welcomed visiting railway officials with a crowd-pleasing pun on Illinois Central President Fish ("I thought he was a whale, thirty-seven yards wide and all wool"). Named "present mayor" in the 1907 Book of American Municipalities (p. 105), he closed his term on Oct. 15, 1907 (Oct. 16 Banner p. 2) with a unanimously sustained veto of Bill No. 405 opposing city water extensions outside city limits before Mayor J. S. Brown took the oath.',
+          confidence: 'verified'
+        },
+        {
           title: 'Born Near Saundersville to Merchant Henry Morris & Cumberland Lodge No. 8 Mason',
           text: 'Cumberland Lodge No. 8’s 1912 roster records initiation Dec. 17, 1866 (before his Mar. 4, 1867 raising reported in the Nov. 9, 1924 Tennessean); honorary pallbearers included Maxwell House founder Joel O. Cheek and Judge Litton Hickman.',
           confidence: 'verified'
@@ -3248,6 +3293,22 @@
         }
       ],
       documents: [
+        {
+          file: 'sources/thomas-owen-morris-sr-1887-masonic-address.pdf',
+          title: 'Grand Master Thomas O. Morris — Jan. 25, 1887 Tennessee Masonic Address (Maryland Grand Lodge Proceedings, May 1887)',
+          year: 1887,
+          type: 'vital',
+          citation: 'Proceedings of the Grand Lodge of Ancient Free & Accepted Masons of Maryland, Semi-Annual Communication, May 10–12, 1887, Report on Foreign Correspondence (Tennessee), pp. 132–134 (PDF pp. 10, 324, 455–457, Internet Archive)',
+          notes: 'Contemporary printed extracts of Grand Master Thomas O. Morris’s address at the 73rd Annual Communication in Nashville (dated Jan. 25, 1887 in NC Grand Lodge 1888 appendix p. 59 — same single address): tributes to D. J. Pierce & Robert Thompson, 2 new lodge dispensations, rulings 1/2/12 (separate church vs. Masonic jurisdiction), critique of hasty meetings, and proposed $2 annual tax on unaffiliated Masons (rejected by Jurisprudence Committee; Caswell A. Goodloe elected successor). Separate committee/reporter voices; no autograph.'
+        },
+        {
+          file: 'sources/thomas-owen-morris-sr-1907-municipalities.pdf',
+          title: 'Nashville Profile Naming "T. O. Morris ... present mayor" — 1907 Book of American Municipalities (p. 105)',
+          year: 1907,
+          type: 'vital',
+          citation: 'League of American Municipalities, The Book of American Municipalities: What Is What in Our Cities (1907), title & p. 105 (PDF pp. 5, 109, Internet Archive)',
+          notes: 'Contemporary national municipal handbook profiling Nashville (~125,000 pop., 9.88 sq. mi., 1883/1901 charter, Cumberland River waterworks, 1902 municipal electric plant) and closing with "T. O. Morris is the present mayor of the city." No byline or oath date; exact 1905–1907 term dates come from Nashville council coverage.'
+        },
         {
           file: 'sources/thomas-owen-morris-sr-1907-mayor-portrait.jpg',
           thumb: 'sources/thumbs/thomas-owen-morris-sr-1907-mayor-portrait.jpg',
@@ -3339,8 +3400,20 @@
           notes: 'Records Mary Snow Morris as widow of T. O. Morris at 605 Demonbreun St.'
         }
       ],
-      chartNotes: 'Verify the Aug. 2, 1845 birth date on his 1924 death certificate (where the year is overtyped and day/month match son Thomas O. Morris Jr.’s Aug. 2 birthday) against an earlier family or census record.',
+      chartNotes: 'Verify the Aug. 2, 1845 birth date on his 1924 death certificate (where the year is overtyped and day/month match son Thomas O. Morris Jr.’s Aug. 2 birthday) against an earlier family or census record. Contemporary Nashville council coverage (Oct. 17, 1905 oath; Oct. 15, 1907 outgoing veto & successor oath) locks his mayoral term to 1905–1907, refuting the secondary "1906–08" error in Ralph L. Scott Jr.’s Grand Masters of Tennessee Book 1 (p. 86). Portrait warning: the lower photograph on Scott p. 86 depicts Thomas O. Martin, Sr.—do NOT reassign it to Morris; Scott attributes Morris’s 1886 Grand Master oil portrait to W. A. Clendenning and points to the Aug. 6, 1886 Masonic Widows and Orphans Home charter.',
+      nextLookups: [
+        'Check Davidson County Marriage Book 5 p. 341 for the May 27, 1866 Thomas O. Morris – Mary Snow marriage cited in Scott’s secondary Grand Masters sketch.',
+        'Locate the original 1887 Tennessee Grand Lodge Proceedings for the full text of his Jan. 25, 1887 address and verify his Aug. 6, 1886 Masonic Widows and Orphans Home charter role.',
+        'Cross-check his Aug. 2, 1845 birth date against 1850–1870 Sumner/Davidson County censuses or family Bible records.'
+      ],
       sources: [
+        { label: 'Maryland Grand Lodge Proceedings (May 1887, pp. 132–134 — Grand Master Thomas O. Morris Jan. 25, 1887 Address, Internet Archive)', url: 'https://archive.org/download/proceedingsgran05freegoog/proceedingsgran05freegoog.pdf#page=455' },
+        { label: 'North Carolina Grand Lodge Proceedings (Jan. 1887 app. pp. 141–142 — Jan. 1886 Election as TN Grand Master, Internet Archive)', url: 'https://archive.org/download/proceedingsofgr1887free_0/proceedingsofgr1887free_0.pdf#page=144' },
+        { label: 'North Carolina Grand Lodge Proceedings (Jan. 1888 app. p. 59 — Dates 73rd TN Communication to Jan. 25, 1887, Internet Archive)', url: 'https://archive.org/download/proceedingsofgra1888free/proceedingsofgra1888free.pdf#page=149' },
+        { label: 'The Nashville American — Mayor T. O. Morris Inaugural Oath & Speech (Oct. 18, 1905, p. 9; cf. Oct. 18 Banner p. 2, Newspapers.com)', url: 'https://www.newspapers.com/image/119522535/' },
+        { label: 'Nashville Banner — First Official Function Welcoming Railway Officials (Oct. 21, 1905, p. 5 via Newspapers.com)', url: 'https://www.newspapers.com/image/603681996/' },
+        { label: 'The Book of American Municipalities (1907, p. 105 — Nashville Profile & Present Mayor T. O. Morris, Internet Archive)', url: 'https://archive.org/download/bookofamericanmu00leagrich/bookofamericanmu00leagrich.pdf#page=109' },
+        { label: 'Nashville Banner — Outgoing Veto of Bill No. 405 & Incoming Mayor Brown Oath (Oct. 16, 1907, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/604101266/' },
         { label: 'Tennessee State Fair Official Souvenir (1907, p. 95 — Mayor T. O. Morris Portrait, Internet Archive)', url: 'https://archive.org/download/officialsouvenir00tenn/page/n96.jpg' },
         { label: 'Tennessee Certificate of Death — Thomas Owen Morris (#2398, Nov. 8, 1924 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2376/images/33113_257858-00890' },
         { label: 'Tennessee Certificate of Death — Thomas Owen Morris Jr. (#22464, Oct. 10, 1930 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2376/images/33113_257937-02486' },
@@ -3350,7 +3423,8 @@
         { label: '1880 & 1900 Nashville Censuses (104 & 605 Demonbreun St., Internet Archive)', url: 'https://archive.org/download/populationsc18801250unit/populationsc18801250unit.pdf#page=45' },
         { label: 'Nashville Banner — Ex-Mayor T. O. Morris Sr. Front-Page Obituary (Nov. 8, 1924, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/604892949/' },
         { label: 'The Tennessean — Former Mayor’s Funeral & Masonry Sketch (Nov. 9, 1924, p. 9 via Newspapers.com)', url: 'https://www.newspapers.com/image/178421831/' },
-        { label: 'Nashville Banner — Thomas O. Morris Jr. Obituary (Oct. 13, 1930, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/604851837/' }
+        { label: 'Nashville Banner — Thomas O. Morris Jr. Obituary (Oct. 13, 1930, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/604851837/' },
+        { label: 'Lead (Caveated Secondary): Ralph L. Scott Jr., Grand Masters of Tennessee Book 1 (p. 86 — 1906–08 error; lower photo is Thomas O. Martin, Sr.)', url: 'https://www.unity95.org/storage/35179/01a0d163-8818-7157-b64b-bf2290ae2c30/grand_masters_of_tennessee_book1.pdf#page=86' }
       ]
     },
 
@@ -3371,8 +3445,8 @@
         'Lifelong Nashville resident born February 5, 1847 in Tennessee (per her 1934 Tennessee death certificate #5000, informant son E. L. Morris of Madison), daughter of Anthony Snow and Katherine Stratton; educated at Elliot Female Academy and longtime active member of Hillsboro Presbyterian Church. Married future Nashville Mayor Thomas Owen Morris Sr. and headed 605 Demonbreun Street as an 83-year-old widow in April 1930 alongside son Thomas Jr. Died at 5:50 p.m. on March 28, 1934 (age 87 years 1 month 23 days, cerebral hemorrhage) inside her lifelong 605 Demonbreun Street home; buried March 30 at Mount Olivet Cemetery.',
       tidbits: [
         {
-          title: 'Mar. 28, 1934 Tennessee Death Certificate (#5000) & Tennessean Obituary',
-          text: 'Tennessee Certificate of Death #5000 (informant son E. L. Morris) locks exact birth date (Feb. 5, 1847), exact age (87y 1m 23d), cause (cerebral hemorrhage / arteriosclerosis & hypertension), parents Anthony Snow & Katherine Stratton (TN), widowhood of T. O. Morris, and Mar. 30 Mt. Olivet burial (note: certificate enters "Mary Snow Morris" without "Ann"); the Mar. 29 Tennessean obituary adds Elliot Female Academy, Hillsboro Presbyterian Church, and grandson Owen Morris of Richmond, Va.',
+          title: 'Mar. 28, 1934 Tennessee Death Certificate (#5000), Tennessean Bio & Banner Death Notice',
+          text: 'Tennessee Certificate of Death #5000 (informant son E. L. Morris) locks exact birth date (Feb. 5, 1847), exact age (87y 1m 23d), cause (cerebral hemorrhage / arteriosclerosis & hypertension), parents Anthony Snow & Katherine Stratton (TN), widowhood of T. O. Morris, and Mar. 30 Mt. Olivet burial (note: certificate enters "Mary Snow Morris" without "Ann"). The Mar. 29 Tennessean obituary adds Elliot Female Academy, Hillsboro Presbyterian Church, and grandson Owen Morris of Richmond, Va.; a separate Mar. 29 Nashville Banner death notice (p. 23) independently confirms Wednesday Mar. 28 death at 605 Demonbreun St. (distinguishing death from the Friday Mar. 30 home service by Rev. Howard I. Kerr & Dr. E. P. Dandridge and clearing erroneous April search metadata).',
           confidence: 'verified'
         },
         {
@@ -3455,13 +3529,21 @@
           notes: 'Confirms Mar. 28, 1934 death at age 87 in her childhood home (605 Demonbreun St.), parents Anthony Snow & Catherine Stratton Snow, Mount Olivet burial, and grandson Owen Morris of Richmond, Va.'
         }
       ],
+      chartNotes: 'The Mar. 29, 1934 Nashville Banner death notice (p. 23) names officiating clergy (Rev. Howard I. Kerr and Dr. E. P. Dandridge), which alone does not prove denominational membership (Hillsboro Presbyterian comes from the separate Tennessean obituary). Two secondary/wartime leads remain provisional: (1) Ralph L. Scott Jr.’s Grand Masters of Tennessee Book 1 (p. 86) lists a May 27, 1866 marriage and reproduces a portrait of Mary Snow without archival provenance; (2) Rose Long Gilmore’s Davidson County Women in the World War, 1914–1919 (1923, pp. 203 & 210) lists "Mrs. T. O. Morris" (between Miss Mary Anne Morris and Mrs. C. C. Morrison) among general Nashville Red Cross Knitting Department supporters (distinct from exceptional knitters)—because it uses married initials without address, attribution remains unproved even though daughter-in-law Addie Glenn Morris died in 1910.',
+      nextLookups: [
+        'Verify the May 27, 1866 Thomas O. Morris – Mary Snow marriage in Davidson County Marriage Book 5 p. 341 and trace archival provenance for the portrait in Scott’s Grand Masters compilation.',
+        'Check original WWI Nashville Red Cross Knitting Department wool ledgers to see whether "Mrs. T. O. Morris" links to 605 Demonbreun St.'
+      ],
       sources: [
         { label: '1930 U.S. Federal Census — Nashville, TN ED 19-22, Sheet 2A (Internet Archive)', url: 'https://archive.org/download/15thcensus2239unit/page/n1040.jpg' },
         { label: 'Tennessee Certificate of Death — Mary Snow Morris (#5000, Mar. 28, 1934 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2376/images/33113_257983-02511' },
         { label: 'Tennessee Certificate of Death — Thomas Owen Morris Jr. (#22464, Oct. 10, 1930 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2376/images/33113_257937-02486' },
         { label: '1880 & 1900 Nashville Censuses (104 & 605 Demonbreun St., Internet Archive)', url: 'https://archive.org/download/12thcensusofpopu1564unit/12thcensusofpopu1564unit.pdf#page=198' },
         { label: 'The Tennessean — Mrs. Mary Snow Morris Obituary (Mar. 29, 1934, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/168072485/' },
-        { label: 'Nashville Banner — Thomas O. Morris Jr. Obituary (Oct. 13, 1930, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/604851837/' }
+        { label: 'Nashville Banner — Mary Snow Morris Death Notice (Mar. 29, 1934, p. 23 via Newspapers.com)', url: 'https://www.newspapers.com/image/605253237/' },
+        { label: 'Nashville Banner — Thomas O. Morris Jr. Obituary (Oct. 13, 1930, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/604851837/' },
+        { label: 'Lead (Caveated): Rose Long Gilmore, Davidson County Women in the World War (1923, pp. 203 & 210 — "Mrs. T. O. Morris" Knitting Lead, Internet Archive)', url: 'https://archive.org/download/davidsoncountywo01gilm/davidsoncountywo01gilm.pdf#page=218' },
+        { label: 'Lead (Caveated Secondary): Ralph L. Scott Jr., Grand Masters of Tennessee Book 1 (p. 86 — May 27, 1866 Marriage & Unprovenanced Portrait)', url: 'https://www.unity95.org/storage/35179/01a0d163-8818-7157-b64b-bf2290ae2c30/grand_masters_of_tennessee_book1.pdf#page=86' }
       ]
     },
     {
@@ -8731,7 +8813,7 @@
         '### U.S. NAVY REGISTER OF COMMISSIONED & WARRANT OFFICERS (JANUARY 1, 1964, LEAF N271)',
         'Officer: Robert Charles Loomis Jr.',
         'Rank & Date of Rank: Lieutenant (Unrestricted Line), date of rank December 1, 1963',
-        'Designator: 1105 (Naval Reserve unrestricted line officer; later augmented to Regular Navy 1100 by Jan. 1966 register)',
+        'Designator: 1105 (Naval Reserve unrestricted line officer; augmented to Regular Navy 1100 between Jan. 1964 and Jan. 1, 1965 per the 1965 register)',
         'Privacy Note: Pre-cropped extract showing heading and officer name/rank line only (zero service number or SSN).'
       ].join('\n')
     },
@@ -9629,6 +9711,55 @@
         'Lines 35–38: Whitman, William (18, M, W, At Home, AL); Harrison (16, M, W, Farm Labor, AL); Mary (11, F, W, Attending School, AL); Halifax (9, M, W, Attending School, AL)',
         'Lines 39–40 & p. 35 Cont.: Whitman, Diana (60, F, B, Domestic Servant, GA) and Lucy (40, F, B, Domestic Servant, SC); p. 35 lines 1–4 list Matilda Whitman (32 B), Albert Whitman (11 B), Mary Robinson (24 B), and Sallie Robinson (5 B)',
         'Audit Caveat: Four youths match Farnam #14122–14125 order (Mary 11 vs. 12 from Dec. 1857); 1870 has no relationship column or maiden names (parentage of Mary stays provisional, $1,200 valuation does not settle title, and Black workers’ ties are unestablished).'
+      ].join('\n')
+    },
+    'sources/thomas-owen-morris-sr-1887-masonic-address.pdf': {
+      sourceUrl: 'https://archive.org/download/proceedingsgran05freegoog/proceedingsgran05freegoog.pdf#page=455',
+      transcript: [
+        '### MARYLAND GRAND LODGE PROCEEDINGS (MAY 1887, PP. 132–134 — TENNESSEE REPORT)',
+        'Publication: Proceedings of the Grand Lodge of A.F. & A.M. of Maryland, Semi-Annual Communication (May 10–12, 1887), Report on Foreign Correspondence, TENNESSEE, pp. 132–134 (PDF pp. 10, 324, 455–457)',
+        'Communication: 73rd Annual Communication in Nashville; Grand Master Thomas O. Morris delivered his annual address (dated Jan. 25, 1887 in NC Grand Lodge 1888 appendix p. 59 — same single address)',
+        'Obituaries & Lodges: Paid tribute to deceased brothers D. J. Pierce ("To know him was to love him") and Robert Thompson ("Alas! we shall miss him"); granted dispensations for two new lodges',
+        'Quoted Rulings: Issued 15 decisions; Maryland prints Ruling 1 (Germantown Lodge 95: W. Master ex-officio may act with any committee at will), Ruling 2 (W. Master holds authority outside lodge sessions), and Ruling 12 (Cub Creek Lodge 502: Masonic relations are separate from Church relations; lodge takes no cognizance of purely church actions)',
+        'Hasty Meetings Critique: "In my opinion we have too many Lodges. Masonry is too easy to get... as soon as the Lodge closes make a break for the door seemingly afraid that we will have to stop long enough to shake hands with each other. Let us get rid of this habit at once and try the old way awhile."',
+        'Unaffiliated Tax Proposal: Urged taxing unaffiliated Masons at least $2 annually to curb non-affiliation',
+        'Committee Action & Successor: Jurisprudence Committee did not approve his "heroic remedy," laid the $2 resolution over, and Caswell A. Goodloe was elected Grand Master (p. 134)',
+        'Audit Caveat: Printed correspondence summary quoting Morris alongside separate reporter/committee voices (not an autograph).'
+      ].join('\n')
+    },
+    'sources/thomas-owen-morris-sr-1907-municipalities.pdf': {
+      sourceUrl: 'https://archive.org/download/bookofamericanmu00leagrich/bookofamericanmu00leagrich.pdf#page=109',
+      transcript: [
+        '### THE BOOK OF AMERICAN MUNICIPALITIES (1907, TITLE & P. 105 — NASHVILLE)',
+        'Publication: League of American Municipalities, The Book of American Municipalities: What Is What in Our Cities (1907), title & p. 105 (PDF pp. 5, 109)',
+        'City Overview: Nashville, Tennessee — 1906 estimated population ~125,000; area 9.88 sq. mi.',
+        'Charter & Mayor: 1883 charter revised 1901; mayor elected for a two-year term appointing park, civil service, health, and education boards with council concurrence',
+        'Public Utilities: Cumberland River sand-filtered waterworks with 100 miles of mains and a 1902 municipal electric lighting plant',
+        'Mayor Naming: Closing sentence states verbatim: "T. O. Morris is the present mayor of the city."',
+        'Audit Caveat: National reference handbook with no byline or inauguration date; exact 1905–1907 term boundaries rest on contemporary Nashville press coverage.'
+      ].join('\n')
+    },
+    'sources/bob-loomis-1960-navy-register.jpg': {
+      sourceUrl: 'https://archive.org/details/registerofcommis1960wash/page/n484',
+      transcript: [
+        '### U.S. NAVY REGISTER OF COMMISSIONED & WARRANT OFFICERS (JAN. 1, 1960, P. 467)',
+        'Section: LINE ENSIGNS (NAVPERS 15,018, Jan. 1, 1960, p. 467 / leaf n484)',
+        'Officer: LOOMIS ROBERT CHARLES JR',
+        'Source Code & Service Date: Source Code 06 (OCS); Service Date blank',
+        'Designator: 1105 (Naval Reserve unrestricted line officer)',
+        'Date of Present Rank: 11 20 59 (November 20, 1959)',
+        'Privacy & Audit Note: Pre-cropped extract showing heading and officer line only (zero service number or SSN); names no relatives or duty station.'
+      ].join('\n')
+    },
+    'sources/bob-loomis-1970-navy-register.jpg': {
+      sourceUrl: 'https://archive.org/details/registerofcommis1970wash/page/n162',
+      transcript: [
+        '### U.S. NAVY REGISTER OF COMMISSIONED & WARRANT OFFICERS (JAN. 1, 1970, P. 133)',
+        'Section: UNRESTRICTED LINE LIEUTENANT COMMANDERS (NAVPERS 15,018, Jan. 1, 1970, p. 133 / leaf n162)',
+        'Officer: LOOMIS ROBERT CHARLES JR',
+        'Service Date & Designator: Service Date 60; Designator 1100 (Regular Navy unrestricted line officer)',
+        'Date of Present Rank: 10 01 68 (October 1, 1968)',
+        'Privacy & Audit Note: Pre-cropped extract showing heading and officer line only (zero service number or SSN); confirms LCDR grade (distinct from full Commander) with no command assignment shown.'
       ].join('\n')
     }
   };

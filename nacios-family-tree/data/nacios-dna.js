@@ -7,7 +7,7 @@
   }
 
   // =========================================================================
-  // 0. TYPED-PRINT EXTRACTS (98 Nacios & Wormelle Audited Primary Records)
+  // 0. TYPED-PRINT EXTRACTS (100 Nacios & Wormelle Audited Primary Records)
   // =========================================================================
   const TR = {
     'william-nacios-sr-1960-scranton-obit.jpg': `### HEADLINE & PUBLICATION
@@ -1275,7 +1275,21 @@ Production Event: Centennial Celebration of the Incorporation of the Town of Nor
 Pages Excerpted: Title & production note, p. 39, and appended cast list p. 9 left (Archive.org PDF pp. 9, 45 & 65)
 Scene & Sponsor: Episode IV, Scene III — "Arrival of the City, 1881" (In charge of Woman's Club; Mrs. Ralph G. Swain, Leader)
 Cast Credit: Truth: Mrs. F. W. Wormelle (listed alongside Perseverance [Mrs. Henry Perkins], Charity [Mrs. C. F. Bachelder], Prosperity [Mrs. Emory C. Wixon], Temperance [Mrs. Harris Fleming], Faith, Tolerance, and Peace — civic virtues attending the City)
-Archival Caveats: Identifies the performer solely under married initials "Mrs. F. W. Wormelle" (contextual match to Edith Emily Dalton Wormelle in Brockton, 1921); Suzanne Cary Gruver holds sole writing credit, and a printed cast roster does not prove attendance, club membership, or a speaking part.`
+Archival Caveats: Identifies the performer solely under married initials "Mrs. F. W. Wormelle" (contextual match to Edith Emily Dalton Wormelle in Brockton, 1921); Suzanne Cary Gruver holds sole writing credit, and a printed cast roster does not prove attendance, club membership, or a speaking part.`,
+
+    'william-wormell-1883-boston-directory.jpg': `### BOSTON CITY DIRECTORY (1883)
+Publication: The Boston Directory (Sampson, Davenport, & Co., Publishers, 155 Franklin St., 1883)
+Page & Column: Printed p. 1152, right column under [W] (Archive.org leaf n1173)
+Entry Text: Wormell William C. seaman, h. 180 Bennington
+Adjacent Entries: Preceded by Wormell Nancy Mrs. (matron, Children's Home, 14 Tyler) and followed by distinct Wormelle Benjamin (master, Brighton High School, house Sparhawk, Br.)
+Archival Note: Confirms East Boston address "180 Bennington" omitted by directory OCR and corrects an earlier 1882 catalog misreading ("120" vs. enlarged 1882 reading "180 Bennington"); no household members named.`,
+
+    'william-wormell-1893-boston-directory.jpg': `### BOSTON CITY DIRECTORY (1893)
+Publication: The Boston Directory (Sampson, Murdock, & Co., Publishers, 155 Franklin St., 1893)
+Page & Column: Printed p. 1487, right column under WOR (Archive.org leaf n1500)
+Entry Text: Wormell William C. mariner, h. 288 Princeton, E.B. [continuation ditto under Wormell Nancy Mrs., 14 Tyler]
+Distinct Namesakes: Immediately followed by separate Brighton Wormelle entries — Benjamin (master Brighton high school, h. 6 Menlo), Charles B. (student, bds. 6 Menlo), and Wilson W. (clerk, bds. 6 Menlo)
+Archival Note: Verifies East Boston mariner residence at 288 Princeton (matching 1892, 1894, and 1895 directories) while cleanly distinguishing the unrelated Brighton Wormelle household; no other family members named.`
   };
 
   // =========================================================================
@@ -1969,9 +1983,9 @@ Archival Caveats: Identifies the performer solely under married initials "Mrs. F
     {
       id: 'mary-visotski',
       nextLookups: [
-        "Locate Mary’s first marriage to Louis Obell (enumerated in Jermyn in 1940 and Throop in 1950) and later marriage to Edward Visotski."
+        "Retrieve Lackawanna County marriage license application & return shortly before Sept. 14, 1934 (testing Scranton Republican lead 'Louis O’Bell, Mayfield / Mary Sabosky, Throop') and locate her later marriage to Edward Visotski."
       ],
-      chartNotes: 'Verified by Sept. 17, 1914 PA birth certificate 227931 (Mary Sukoski, 158 Brick St., Throop — Ancestry misreads July 17), 1920 Throop census, mother Theresa Baran’s 1955 PA death certificate (signed by Mrs. Mary Obell, 158 Brick St.) & obit, and Apr. 8, 2007 Philadelphia Inquirer funeral notice.',
+      chartNotes: 'Verified by Sept. 17, 1914 PA birth certificate 227931 (Mary Sukoski, 158 Brick St., Throop — Ancestry misreads July 17), 1920 Throop census, mother Theresa Baran’s 1955 PA death certificate (signed by Mrs. Mary Obell, 158 Brick St.) & obit, and Apr. 8, 2007 Philadelphia Inquirer funeral notice. Unresolved earlier-marriage lead: The Scranton Republican (Sept. 14, 1934, p. 6) prints marriage license "Louis O’Bell, Mayfield, / Mary Sabosky, Throop" (no parents, ages, or ceremony date — verify original Lackawanna application/return before confirming).',
       name: 'Mary Gloria Sakosky',
       maidenName: 'Sakosky',
       nicknames: ['Mary Visotski', 'Mary O’Bel', 'Mary Obell'],
@@ -2046,6 +2060,7 @@ Archival Caveats: Identifies the performer solely under married initials "Mrs. F
       sources: [
         { label: 'Pennsylvania Certificate of Birth 227931 — Mary Sukoski (Sept. 17, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_0766-00180' },
         { label: '1920 U.S. Census — Mike & Theresa Sukoskey Household, Throop, PA (Archive.org)', url: 'https://archive.org/download/14thcensusofpopu1581unit/page/n813.jpg' },
+        { label: 'The Scranton Republican — Marriage License Lead: Louis O’Bell & Mary Sabosky (Sept. 14, 1934, p. 6)', url: 'https://www.newspapers.com/image/527289386/' },
         { label: 'Pennsylvania Certificate of Death 60847 — Theresa Baran (July 23, 1955, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/42410_3421606189_0988-03533' },
         { label: 'The Philadelphia Inquirer — Mary Visotski Notice (Apr. 8, 2007, p. B13)', url: 'https://www.newspapers.com/image/201032670/' },
         { label: 'The Scrantonian — Theresa Baran Obituary (July 24, 1955, p. 14)', url: 'https://www.newspapers.com/image/527659169/' }
@@ -2149,12 +2164,13 @@ Archival Caveats: Identifies the performer solely under married initials "Mrs. F
           transcript: TR['frederick-wormelle-1918-wwi-draft.jpg']
         }
       ],
-      chartNotes: 'Both signed WWI (1918) and WWII (1942) draft cards plus 1904 marriage age confirm Jan. 7, 1881 (vs. Jan. 1882 on 1900 census; check 1881 Boston birth lead "Charles Frederick William Wormell"). Cemetery index lead: Lauderdale Memorial Park (Fort Lauderdale, FL, Block 3 Row 6) lists Frederick W. Wormelle (1881–1952, IMG0528) adjacent in transcription to Edith D. Wormelle (1883–1969, IMG0529); marker images & burial register not yet inspected.',
+      chartNotes: 'Both signed WWI (1918) and WWII (1942) draft cards plus 1904 marriage age confirm Jan. 7, 1881 (vs. Jan. 1882 on 1900 census & its NARA T1051 W654 Soundex abstract, roll 312 p. 1196 — no independent birth evidence; check 1881 Boston birth lead "Charles Frederick William Wormell"). Cemetery index lead: Lauderdale Memorial Park (Fort Lauderdale, FL, Block 3 Row 6) lists Frederick W. Wormelle (1881–1952, IMG0528) adjacent in transcription to Edith D. Wormelle (1883–1969, IMG0529); marker images & burial register not yet inspected.',
       nextLookups: [
         "Verify the 1881 Boston birth entry indexed as Charles Frederick William Wormell against marriage no. 347 in Brockton.",
         "Inspect Lauderdale Memorial Park (Block 3 Row 6) burial register/markers and Southeastern MA Optometrists 1907–08 minutes."
       ],
       sources: [
+        { label: '1900 U.S. Census Soundex Card (MA W654, NARA T1051 roll 312, p. 1196, Archive.org)', url: 'https://archive.org/download/soundex1900ma312/soundex1900ma312.pdf#page=1196' },
         { label: 'The Jewelers’ Circular—Weekly — Southeastern MA Optometrists Founded (Apr. 3, 1907, p. 70, Archive.org)', url: 'https://archive.org/download/jewelerscircular00unse_62/page/n1163.jpg' },
         { label: '1942 WWII Draft Card — Frederick William Wormelle (Brockton, Fold3)', url: 'https://www.fold3.com/file/276445510' },
         { label: 'Fort Lauderdale News — Dr. Frederick W. Wormelle Obituary (Dec. 31, 1952, p. 22)', url: 'https://www.newspapers.com/image/232433979/' },
@@ -3086,10 +3102,11 @@ Archival Caveats: Identifies the performer solely under married initials "Mrs. F
           transcript: TR['michael-sakosky-1926-pa-death-cert.jpg']
         }
       ],
-      chartNotes: 'Verified across nine primary PA/U.S. records (1910–1964) plus 1901 & July 1955 Scranton press, confirming Pendel maiden name, June 23, 1883 birth, 1900 immigration, 158 Brick St. household, father John Pendel, and July 23, 1955 death (note St. Anthony’s membership vs. St. John the Baptist funeral). Provisional collateral lead cited only: 1898 Lackawanna naturalization index entry for John Pendell (Austria, reel 32 file 6959; does not establish kinship or Theresa’s 1898 PA presence).',
+      chartNotes: 'Verified across nine primary PA/U.S. records (1910–1964) plus 1901 & July 1955 Scranton press, confirming Pendel maiden name, June 23, 1883 birth, 1900 immigration, 158 Brick St. household, father John Pendel, and July 23, 1955 death (note St. Anthony’s membership vs. St. John the Baptist funeral). Provisional collateral leads cited only: (1) 1898 Lackawanna naturalization index entry for John Pendell (Austria, reel 32 file 6959); (2) May 30, 1916 Reading Times p. 3 naturalization applicants list naming "Andrew John Pendel, Austrian, 27 years old, polisher, 1837 River Road" (implies b. ~1888–89 vs. 1891 on 1964 death cert; no grant/village/kinship stated).',
       sources: [
         { label: 'The Scranton Republican — Marriage License: Michael Sukorski (Dunmore) & Theresa Pendall (Pittston) (July 4, 1901, p. 4)', url: 'https://www.newspapers.com/image/48205357/' },
         { label: '1910 U.S. Census — Mike & Terease Sukofsky Household, Brick St., Throop (Archive.org)', url: 'https://archive.org/download/13thcensus1910po1358unit/13thcensus1910po1358unit.pdf#page=413' },
+        { label: 'Reading Times — Collateral Naturalization Lead: Andrew John Pendel, Reading (May 30, 1916, p. 3)', url: 'https://www.newspapers.com/image/45291947/' },
         { label: 'Pennsylvania Death Cert 60847 — Theresa Baran (July 23, 1955, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/42410_3421606189_0988-03533' },
         { label: 'Pennsylvania Death Cert 104080-64 — Andrew Pendel (Nov. 13, 1964, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/46628_520306900_0047-02580' },
         { label: 'The Scranton Times — "Theresa S. Baran, Throop, Is Dead" (July 23, 1955, p. 16)', url: 'https://www.newspapers.com/image/531408850/' },
@@ -3131,6 +3148,11 @@ Archival Caveats: Identifies the performer solely under married initials "Mrs. F
           title: '1867 Boston Marriage & 1908 Brockton Death Return',
           text: 'Boston marriage #2193 (Aug. 22, 1867, entered "William Womell", age 28, mariner, Prussia) names parents Charles & Anna and bride Elizabeth Lawley (24, Sydney C.B.). Brockton death #707 (Dec. 23, 1908) confirms acute lobar pneumonia and burial in Woodlawn Cemetery, Everett, while recording both parents as "Unknown" and age 68y 10m 11d.',
           confidence: 'verified'
+        },
+        {
+          title: 'East Boston Mariner Directory Sequence (1883–1900) & Brighton "Wormelle" Separation',
+          text: 'Primary Boston City Directories trace William C. Wormell across East Boston: seaman at 180 Bennington in 1883 (p. 1152, correcting an earlier 1882 OCR/catalog misreading of "120" to "180"), seaman on Homer near Moore in 1884 (p. 1162 — directly preceding the 1885–88 "Mrs. William C. Wormell, 2 Homer" married-name leads), and mariner at 288 Princeton, E.B. in 1893 (p. 1487) and 1895 (p. 1531; compare 1900 MA Soundex W654 card at 252 East Eagle, roll 312 p. 1196). Both 1883 and 1893 pages cleanly separate him from unrelated Brighton educator Benjamin Wormelle (Sparhawk / 6 Menlo).',
+          confidence: 'verified'
         }
       ],
       documents: [
@@ -3155,6 +3177,28 @@ Archival Caveats: Identifies the performer solely under married initials "Mrs. F
           sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2361/images/007775919_00394',
           notes: 'Signed petition establishing Feb. 12, 1839 Prussia birth and Boston arrival ~Feb. 29, 1856 (minor under 18), contradicting 1900 census arrival "1860."',
           transcript: TR['william-wormell-1878-naturalization.jpg']
+        },
+        {
+          file: 'sources/william-wormell-1883-boston-directory.jpg',
+          thumb: 'sources/thumbs/william-wormell-1883-boston-directory.jpg',
+          title: 'William C. Wormell (Seaman, 180 Bennington) — 1883 Boston City Directory (p. 1152)',
+          year: 1883,
+          type: 'vital',
+          citation: 'The Boston Directory (Sampson, Davenport, & Co., 1883), p. 1152 (Archive.org leaf n1173)',
+          sourceUrl: 'https://archive.org/download/bd-1883/page/n1173.jpg',
+          notes: 'Lists "Wormell William C. seaman, h. 180 Bennington" (correcting earlier 1882 catalog misreading 120 → 180) and separates unrelated Brighton master Benjamin Wormelle.',
+          transcript: TR['william-wormell-1883-boston-directory.jpg']
+        },
+        {
+          file: 'sources/william-wormell-1893-boston-directory.jpg',
+          thumb: 'sources/thumbs/william-wormell-1893-boston-directory.jpg',
+          title: 'William C. Wormell (Mariner, 288 Princeton, E.B.) — 1893 Boston City Directory (p. 1487)',
+          year: 1893,
+          type: 'vital',
+          citation: 'The Boston Directory (Sampson, Murdock, & Co., 1893), p. 1487 (Archive.org leaf n1500)',
+          sourceUrl: 'https://archive.org/download/bd-1893/page/n1500.jpg',
+          notes: 'Lists "William C. mariner, h. 288 Princeton, E.B." cleanly separated from adjacent Brighton Wormelle entries (Benjamin, Charles B., Wilson W. at 6 Menlo).',
+          transcript: TR['william-wormell-1893-boston-directory.jpg']
         },
         {
           file: 'sources/william-wormell-1908-ma-death.jpg',
@@ -3199,22 +3243,32 @@ Archival Caveats: Identifies the performer solely under married initials "Mrs. F
           transcript: TR['william-wormell-1900-census.jpg']
         }
       ],
-      chartNotes: 'Primary Boston marriage (1867), signed federal naturalization (1878), 1900 census, and Brockton death (1908) verify William’s life; arrival conflict (Feb. 29, 1856 petition vs. 1860 census) and 1839 vs. 1840 birth-year discrepancy remain flagged.',
+      chartNotes: 'Primary Boston marriage (1867), signed federal naturalization (1878), 1883–95 Boston directories, 1900 census & W654 Soundex abstract, and Brockton death (1908) verify William’s life; arrival conflict (Feb. 29, 1856 petition vs. 1860 census) and 1839 vs. 1840 birth-year discrepancy remain flagged. Caveated directory leads: 1874 p. 977 ("Womel W. C., mariner, 128 Decatur" — spelling/address to test) and 1886–87 pp. 1231 & 1303 ("Mrs. William C. Wormell, 2 Homer" — married-style listings following William’s 1884 Homer near Moore entry; listing shift alone does not imply absence or widowhood).',
       nextLookups: [
-        'Search Boston passenger arrival lists around Feb. 29–Mar. 1, 1856 to test the signed 1878 petition arrival against the 1900 census "1860" entry.'
+        'Search Boston passenger arrival lists around Feb. 29–Mar. 1, 1856 to test the signed 1878 petition arrival against the 1900 census "1860" entry.',
+        'Check City of Boston naturalized voter indexes I-1 and I-2 around Apr. 22, 1878 (Womel/Womell/Wormell at 160 & 206 Saratoga) for signature comparison.'
       ],
       sources: [
         { label: 'Massachusetts Marriage Register — William Womell & Elizabeth Lawley (Boston, Aug. 22, 1867, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139163-00122' },
+        { label: 'Boston Directory Lead (1874, p. 977) — Womel W. C., Mariner, 128 Decatur (Archive.org)', url: 'https://archive.org/download/bd-1874/page/n991.jpg' },
         { label: 'U.S. District Court Naturalization Petition — William C. Wormell (Boston, Apr. 22, 1878, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2361/images/007775919_00394' },
+        { label: 'Boston Directory (1883, p. 1152) — William C. Wormell, Seaman, 180 Bennington (Archive.org)', url: 'https://archive.org/download/bd-1883/page/n1173.jpg' },
+        { label: 'Boston Directory (1884, p. 1162) — William C. Wormell, Seaman, Homer near Moore (Archive.org)', url: 'https://archive.org/download/bd-1884/page/n1173.jpg' },
+        { label: 'Boston Directory Lead (1886, p. 1231) — Mrs. William C. Wormell, 2 Homer (Archive.org)', url: 'https://archive.org/download/bd-1886/page/n1263.jpg' },
+        { label: 'Boston Directory Lead (1887, p. 1303) — Mrs. William C. Wormell, 2 Homer (Archive.org)', url: 'https://archive.org/download/bd-1887/page/n1311.jpg' },
+        { label: 'Boston Directory (1893, p. 1487) — William C. Wormell, Mariner, 288 Princeton, E.B. (Archive.org)', url: 'https://archive.org/download/bd-1893/page/n1500.jpg' },
+        { label: 'Boston Directory (1895, p. 1531) — William C. Wormell, Mariner, 288 Princeton, E.B. (Archive.org)', url: 'https://archive.org/download/bd-1895/page/n1562.jpg' },
+        { label: 'Boston City Directories 1876–1901 — William C. Wormell, Mariner (Archive.org)', url: 'https://archive.org/download/bd-1899/page/n1699.jpg' },
+        { label: '1900 U.S. Census Soundex Card — William C. & Elizabeth Wormell, 252 East Eagle (Archive.org)', url: 'https://archive.org/download/soundex1900ma312/soundex1900ma312.pdf#page=1196' },
         { label: 'Massachusetts Death Return #707 — William C. Wormelle (Brockton, Dec. 23, 1908, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b140057-00075' },
-        { label: 'Boston Evening Globe — Elizabeth R. Lawley Wormelle Notice (Nov. 10, 1921, p. 17)', url: 'https://www.newspapers.com/image/430303805/' },
-        { label: 'Boston City Directories 1876–1901 — William C. Wormell, Mariner (Archive.org)', url: 'https://archive.org/download/bd-1899/page/n1699.jpg' }
+        { label: 'Boston Evening Globe — Elizabeth R. Lawley Wormelle Notice (Nov. 10, 1921, p. 17)', url: 'https://www.newspapers.com/image/430303805/' }
       ]
     },
     {
       id: 'elizabeth-lawley',
       nextLookups: [
-        "Compare North Sydney baptisms (1841–1848) with Elizabeth’s 1867 Boston marriage (age 24, b. c. 1842–43), 1900 census (June 1841), and Nov. 1921 Winthrop death register."
+        "Compare North Sydney baptisms (1841–1848, including 1842–43 from 1867 age 24) with Elizabeth’s 1867 Boston marriage, 1900 census (June 1841), and Nov. 1921 Winthrop death register (under Wormell/Wormelle).",
+        "Verify the marriage of William S. Hutchinson & Maud before assigning the younger Massachusetts-born Elizabeth Wormell (48, 61 Birch Rd., Winthrop in 1920 Soundex W654 p. 4733) to a specific daughter."
       ],
       name: 'Elizabeth Rachel Lawley',
       maidenName: 'Lawley',
@@ -3284,9 +3338,13 @@ Archival Caveats: Identifies the performer solely under married initials "Mrs. F
           transcript: TR['william-wormell-1900-census.jpg']
         }
       ],
-      chartNotes: '1867 Boston marriage confirms parents James & Isabella and Sydney, C.B. origin, while highlighting a 3-way birth-year conflict (1841 census vs. c. 1842–43 marriage age vs. 1848 secondary date). Obtain her 1921 Winthrop death certificate and Cape Breton baptism.',
+      chartNotes: '1867 Boston marriage confirms parents James & Isabella and Sydney, C.B. origin, while highlighting a 3-way birth-year conflict (1900 census & W654 Soundex June 1841 vs. 1867 marriage age 24 / 1880 age 37 vs. unsupported July 1848). Caveated leads: (1) 1886–87 Boston directories ("Mrs. William C. Wormell, 2 Homer", pp. 1231 & 1303 — married style only, no given name); (2) 1920 MA Soundex W654 card (NARA M1567 roll 323, p. 4733) listing a younger Elizabeth (48, Massachusetts-born, sister-in-law of Wm. S. Hutchinson) at 61 Birch Rd., Winthrop (same address as Elizabeth’s 1921 funeral notice — age, birthplace & relationship rule against equating this younger namesake with Cape Breton–born widow Elizabeth R. Lawley).',
       sources: [
         { label: 'Massachusetts Marriage Register — William Womell & Elizabeth Lawley (Boston, Aug. 22, 1867, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139163-00122' },
+        { label: 'Boston Directory Lead (1886, p. 1231) — Mrs. William C. Wormell, 2 Homer (Archive.org)', url: 'https://archive.org/download/bd-1886/page/n1263.jpg' },
+        { label: 'Boston Directory Lead (1887, p. 1303) — Mrs. William C. Wormell, 2 Homer (Archive.org)', url: 'https://archive.org/download/bd-1887/page/n1311.jpg' },
+        { label: '1900 U.S. Census Soundex Card — William C. & Elizabeth Wormell, 252 East Eagle (Archive.org)', url: 'https://archive.org/download/soundex1900ma312/soundex1900ma312.pdf#page=1196' },
+        { label: '1920 U.S. Census Soundex Lead — Younger Elizabeth Wormell (48, MA), 61 Birch Rd., Winthrop (Archive.org)', url: 'https://archive.org/download/soundex1920ma323/soundex1920ma323.pdf#page=4733' },
         { label: 'Boston Evening Globe — Elizabeth R. Lawley Wormelle Notice (Nov. 10, 1921, p. 17)', url: 'https://www.newspapers.com/image/430303805/' },
         { label: 'North Sydney Shipbuilding & Loyalist Families (Nova Scotia Historical Review / novascotia.ca)', url: 'https://novascotia.ca/' }
       ]
@@ -3941,12 +3999,13 @@ Archival Caveats: Identifies the performer solely under married initials "Mrs. F
           transcript: TR['andrew-pendel-1964-pa-death-cert.jpg']
         }
       ],
-      chartNotes: 'Primary 1955 & 1964 PA death returns confirm father "John Pendel" (with collateral maternal name Mary Fletcher), but middle name "Joseph," suffix "Sr.," and exact Austro-Hungarian village remain unverified.',
+      chartNotes: 'Primary 1955 & 1964 PA death returns confirm father "John Pendel" (with collateral maternal name Mary Fletcher), but middle name "Joseph," suffix "Sr.," and exact Austro-Hungarian village remain unverified. Collateral naturalization lead: Reading Times (May 30, 1916, p. 3) lists applicant "Andrew John Pendel, Austrian, 27 years old, polisher, 1837 River Road" (implies b. ~1888–89 vs. 1891 on 1964 death cert; no grant, village, or parents named).',
       nextLookups: [
-        'Inspect Andrew Pendel’s immigration/naturalization papers and Slovak/Austro-Hungarian parish registers for John Pendel’s village and dates.'
+        'Inspect Berks County naturalization declarations/petitions around May 1916 for Reading polisher Andrew John Pendel (using both 1888–89 and 1891 birth windows) and Slovak/Austro-Hungarian parish registers for John Pendel’s village.'
       ],
       sources: [
         { label: 'Pennsylvania Death Cert 60847 — Theresa Baran (July 23, 1955, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/42410_3421606189_0988-03533' },
+        { label: 'Reading Times — Collateral Naturalization Lead: Andrew John Pendel, Reading (May 30, 1916, p. 3)', url: 'https://www.newspapers.com/image/45291947/' },
         { label: 'Pennsylvania Death Cert 104080-64 — Andrew Pendel (Nov. 13, 1964, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/46628_520306900_0047-02580' },
         { label: 'Reading Eagle — A. J. Pendel Obituary (Nov. 14, 1964, p. 13)', url: 'https://news.google.com/newspapers?id=tFlWAAAAIBAJ&sjid=XkMNAAAAIBAJ&pg=1088,7120088' }
       ]
@@ -3983,11 +4042,12 @@ Archival Caveats: Identifies the performer solely under married initials "Mrs. F
           transcript: TR['andrew-pendel-1964-pa-death-cert.jpg']
         }
       ],
-      chartNotes: 'Corroborated via collateral son Andrew Pendel’s 1964 PA death cert (Theresa’s own 1955 cert leaves mother unknown). Keep distinct from Andrew’s wife Mary (Gombar) Pendel.',
+      chartNotes: 'Corroborated via collateral son Andrew Pendel’s 1964 PA death cert (Theresa’s own 1955 cert leaves mother unknown). Keep distinct from Andrew’s wife Mary (Gombar) Pendel. Collateral naturalization lead: Reading Times (May 30, 1916, p. 3) lists applicant "Andrew John Pendel, Austrian, 27 years old, polisher, 1837 River Road" (no village or parents printed; test Berks County naturalization papers).',
       nextLookups: [
-        'Locate Slovak/Austro-Hungarian baptismal records for Theresa (1883) and Andrew (1891) Pendel to verify Mary Fletcher’s original European surname.'
+        'Inspect Berks County naturalization papers (May 1916 lead for Andrew John Pendel) and Slovak/Austro-Hungarian baptismal records for Theresa (1883) and Andrew (1888–91) to verify Mary Fletcher’s original European surname.'
       ],
       sources: [
+        { label: 'Reading Times — Collateral Naturalization Lead: Andrew John Pendel, Reading (May 30, 1916, p. 3)', url: 'https://www.newspapers.com/image/45291947/' },
         { label: 'Pennsylvania Death Cert 104080-64 — Andrew Pendel (Nov. 13, 1964, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/46628_520306900_0047-02580' },
         { label: 'Reading Eagle — Mrs. Andrew (Mary Gombar) Pendel Notice (July 26, 1954, p. 22)', url: 'https://news.google.com/newspapers?id=PbleAAAAIBAJ&sjid=t2QNAAAAIBAJ&pg=448,2896972' },
         { label: 'Reading Eagle — A. J. Pendel Obituary (Nov. 14, 1964, p. 13)', url: 'https://news.google.com/newspapers?id=tFlWAAAAIBAJ&sjid=XkMNAAAAIBAJ&pg=1088,7120088' }
