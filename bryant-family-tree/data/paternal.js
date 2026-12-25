@@ -24,6 +24,11 @@
           confidence: 'verified'
         },
         {
+          title: 'Maryland Mathematics League — Five Perfect Score Listings (2005–2006, Hereford HS)',
+          text: 'Listed as "Sam Lang, Hereford HS" under "Students With a Perfect Score" in five Maryland Mathematics League high school score reports: March and April 2005, and January, March, and April 2006 (recording cumulative scores of 15, 26, and 32 across the 2005–06 season; no middle initial printed, matching Samuel O. Lang of Hereford High in the Jan. 2007 Presidential Scholars roster).',
+          confidence: 'verified'
+        },
+        {
           title: 'Four regional research leads',
           text: 'The DNA profile suggests broad research areas in Germany, Ireland and Norway. Connecting a specific ancestor to a parish or farm requires records naming that person and family.',
           confidence: 'strong-lead'
@@ -56,6 +61,11 @@
         'dna-munster'
       ],
       sources: [
+        { label: 'Maryland Mathematics League — March 2005 Perfect Score (Sam Lang, Hereford HS)', url: 'https://old.mathleague.com/reports/2004_05/MD5.HTM' },
+        { label: 'Maryland Mathematics League — April 2005 Perfect Score (Sam Lang, Hereford HS)', url: 'https://old.mathleague.com/reports/2004_05/MD6.HTM' },
+        { label: 'Maryland Mathematics League — January 2006 Perfect Score & Cumulative 15 (Sam Lang, Hereford HS)', url: 'https://old.mathleague.com/reports/2005_06/MD3.HTM' },
+        { label: 'Maryland Mathematics League — March 2006 Perfect Score & Cumulative 26 (Sam Lang, Hereford HS)', url: 'https://old.mathleague.com/reports/2005_06/MD5.HTM' },
+        { label: 'Maryland Mathematics League — April 2006 Perfect Score & Cumulative 32 (Sam Lang, Hereford HS)', url: 'https://old.mathleague.com/reports/2005_06/MD6.HTM' },
         { label: 'U.S. Dept. of Education — Candidates for the Presidential Scholars Program (Jan. 2007, p. 27, Internet Archive)', url: 'https://web.archive.org/web/20170125205654/https://www2.ed.gov/programs/psp/2007/candidates.pdf#page=27' },
         { label: 'The Baltimore Sun — "PRESIDENTIAL AWARD / 8 are candidates for scholarships" (Feb. 9, 2007, p. B4)', url: 'https://www.newspapers.com/image/248445524/' },
         { label: 'Michael Allen Lang Obituary (Evans Funeral Chapel, 2021)', url: 'https://www.evansfuneralchapel.com/' },
@@ -192,6 +202,11 @@
       summary: 'Son of Michael Allen Lang and Elizabeth "Beth" Moag. Worked alongside his father at Sparks/Cockeysville, Maryland semantic-web company Revelytix and participated in W3C semantic-data standards work.',
       tidbits: [
         {
+          title: '2009 W3C Linked Open Data Proposal — Knoodl Dataset_Registry (VoID)',
+          text: 'In a March 6, 2009 W3C public-lod mailing-list post (message 0084, explicitly sent from "Michael Lang(Jr.)" and signed "Mike Lang, Revelytix, Inc."), he proposed a semantic dataset registry community ("Dataset_Registry") on Knoodl using the imported VoID ontology (void:Dataset with OWL descriptions) to help users discover datasets and SPARQL endpoints (noting he had opened community editing with no dataset instances yet created; this signed post does not assign other unsuffixed projects to him).',
+          confidence: 'verified'
+        },
+        {
           title: 'Father–Son Semantic Web Collaboration (2010 W3C & PwC Disambiguation)',
           text: 'Public 2010 records explicitly separate father and son at Revelytix: a Feb. 22, 2010 W3C semantic-web@w3.org post signed "Michael Lang(Jr.), Ontology Architect, Revelytix, Inc." copies "Mike Lang Sr." (mlang@revelytix.com), and PricewaterhouseCoopers Technology Forecast (2010, Issue 1, p. 55) separately credits "Michael Lang, Jr., semantic solutions specialist, Revelytix" alongside "Michael Lang, Sr., co-founder and chairman, Revelytix."',
           confidence: 'verified'
@@ -199,6 +214,7 @@
       ],
       dnaLinks: ['journey-hesse', 'journey-munster'],
       sources: [
+        { label: 'W3C Public Mailing List (public-lod, msg 0084) — Michael Lang(Jr.) proposing Knoodl Dataset_Registry with VoID (Mar. 6, 2009)', url: 'https://lists.w3.org/Archives/Public/public-lod/2009Mar/0084.html' },
         { label: 'W3C Public Mailing List (semantic-web@w3.org) — Michael Lang(Jr.) copying Mike Lang Sr. (Feb. 22, 2010)', url: 'https://lists.w3.org/Archives/Public/semantic-web/2010Feb/0185.html' },
         { label: 'PwC Technology Forecast (2010, Issue 1, p. 55) — Separate Credits for Michael Lang, Jr. & Michael Lang, Sr.', url: 'https://www.pwc.co.uk/assets/pdf/technology-forecast-jan2010.pdf#page=57' },
         { label: 'W3C PROV Working Group Credits', url: 'https://www.w3.org/TR/prov-dm/' },
@@ -453,7 +469,7 @@
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: 'The signed registration records September 30, 1928. The form does not show the registration month.',
+      chartNotes: 'The signed registration records September 30, 1928. The form does not show the registration month. Namesake disambiguation warning (JHU Men’s Soccer): online Johns Hopkins men’s soccer rosters list a "Bob Lang" of Medford, Massachusetts as Fr./So. in 1947–48 and again as Fr./So./Jr. in 1951–53 (with 1947–48 links redirecting to the 1953 junior profile); the 1954 Hullabaloo (p. 55, lower center) explicitly credits "Robert W. Lang" of Medford 55, MA (Industrial Engineering) with soccer—do NOT assign Medford, MA or JHU soccer rosters to Robert Allen Lang (the earlier 1947–48 soccer entry remains unidentified).',
       documents: [
         {
           file: 'sources/charles-g-lang-1956-eveningsun-obit.jpg',
@@ -546,6 +562,14 @@
           notes: 'Team photograph (second row, fifth from left: Lang) and season summary praising Bob Lang for his skill against Loyola and Delaware opponents.'
         },
         {
+          file: 'sources/robert-a-lang-1948-hopkins-wrestling-record-book.pdf',
+          title: 'Johns Hopkins Wrestling Record Book (p. 22) — Bob Lang, 1948 Mason-Dixon 155-lb Champion',
+          year: 1948,
+          type: 'vital',
+          citation: 'Johns Hopkins University Athletics, Wrestling Record Book (Jan. 2026 retrospective compilation), p. 22',
+          notes: 'Retrospective university record book listing Bob Lang as the 1948 Mason-Dixon Conference champion at 155 lbs (1 title); aligns with contemporary Feb. 29 & Mar. 19, 1948 Baltimore Sun/Evening Sun reports. No middle initial or soccer link on this page; photo depicts a modern wrestler.'
+        },
+        {
           file: 'sources/charles-g-lang-1950-census.jpg',
           thumb: 'sources/thumbs/charles-g-lang-1950-census.jpg',
           title: 'Charles G., Jennie & Robert A. Lang (Glen Arm Rd.) — 1950 U.S. Census',
@@ -561,6 +585,8 @@
         { label: 'The Baltimore Sun — Hopkins Mason-Dixon 155-lb Champion (Feb. 29, 1948, p. 30)', url: 'https://www.newspapers.com/image/373608745/' },
         { label: 'The Evening Sun — South Atlantic AAU Meet vs. U.S. Navy Olympic Squad (Mar. 19, 1948, p. 47)', url: 'https://www.newspapers.com/image/369973342/' },
         { label: 'Johns Hopkins University — Hullabaloo 1948 Yearbook, p. 98 ("Rasslers")', url: 'https://jscholarship.library.jhu.edu/server/api/core/bitstreams/ebc582c0-2b92-499a-a772-eb0026c4e178/content#page=99' },
+        { label: 'Johns Hopkins University Athletics — Wrestling Record Book (Jan. 2026, p. 22: Bob Lang, 1948 Mason-Dixon 155 lb)', url: 'https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/hopkinssports.com/documents/2026/1/19/Wrestling_Records__01-18-26_.pdf#page=22' },
+        { label: 'Johns Hopkins University — Hullabaloo 1954 Yearbook, p. 55 (Disambiguation: Robert W. Lang of Medford, MA — Soccer namesake)', url: 'https://jscholarship.library.jhu.edu/server/api/core/bitstreams/544a0650-4638-4cf2-8ee7-707de3dc7e69/content#page=55' },
         { label: 'Ancestry U.S. Obituary Collection — Robert Allen Lang (Aug. 12, 2011)', url: 'https://www.ancestry.com/search/collections/7545/records/314305233' },
         { label: 'Selective Service Registration Card — Robert Allen Lang (1946)', url: 'https://www.ancestry.com/' },
         { label: 'Advertising Age, May 21, 1956 (Internet Archive)', url: 'https://archive.org/' },
@@ -6386,6 +6412,16 @@
         'Age at death: 56 years and 3 months (fits Oct. 14, 1759 baptism; maiden surname from Feb. 3, 1778 marriage)',
         'Cause of death: Brustentzündung (inflammation of the chest)',
         'Burial & witnesses: Buried January 4, 1816; witnesses Henrich Rabenau and Weigand Lotz; Pastor Brückmann'
+      ].join('\n')
+    },
+    'robert-a-lang-1948-hopkins-wrestling-record-book.pdf': {
+      sourceUrl: 'https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/hopkinssports.com/documents/2026/1/19/Wrestling_Records__01-18-26_.pdf#page=22',
+      transcript: [
+        '### JOHNS HOPKINS UNIVERSITY • WRESTLING RECORD BOOK (PAGE 22 · JAN. 2026 COMPILATION)',
+        'Heading: Individual Conference Champions - Mason Dixon & MAC (printed page - 22 -)',
+        'Chronological entry (1948): Bob Lang — 155 lbs (alongside 1948 teammates Ted Phillips 121, Harry Tighe 128, Bill Schaefer 136)',
+        'Title summary panel: All-Time Mason Dixon Titles (By Number Won) — 1: Bob Lang, 1948',
+        'Evidentiary note: January 2026 retrospective university compilation (no middle initial; top-right photo shows modern wrestler Marcello); aligns with contemporary Feb. 29 & Mar. 19, 1948 Baltimore Sun/Evening Sun coverage of 155-lb champion Robert A. Lang'
       ].join('\n')
     }
   };

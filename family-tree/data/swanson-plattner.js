@@ -27,8 +27,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Lone National Honor Society Inductee at Aquinas',
-          text: 'Attended Aquinas Dominican High School on Chicago’s South Shore and Loyola University Chicago; classmates writing in her 2011 Legacy.com guestbook remembered her as smart, fun, and the only member of her friend group inducted into the National Honor Society.',
+          title: 'Aquinas National Honor Society — May 4, 2011 Legacy.com Guestbook Recollection',
+          text: 'Attended Aquinas Dominican High School on Chicago’s South Shore and Loyola University Chicago. In a May 4, 2011 Legacy.com guestbook recollection addressed to John (personal recollection only, with no induction date or chapter size), an Aquinas friend wrote: “She was the only one in our group to be inducted in to the National Honor Society.”',
           confidence: 'strong-lead'
         },
         {
@@ -80,7 +80,7 @@
         }
       ],
       chartNotes:
-        'Chart DOB 03/19/1933 matches the Cook County birth index (file 6009771), the 1940 & 1950 censuses (ages 7 & 17), and her Apr. 23, 2011 Baltimore Sun obituary (d. Apr. 18, 2011, age 78). Cook County marriage index records license 2286697 (Sept. 9, 1953, John A. Moag & Joan C. Swanson), mirrored by Chicago White Pages shifting her 7946 S. Ingleside line from Joan C. Swanson (June 1952–53) to Joan C. Moag (June 1954). Conflation alert: distinct from St. Joseph, MO’s Nora “Joan” Swanson (also b. Mar. 19, 1933; d. Nov. 2, 2023).',
+        'Chart DOB 03/19/1933 matches the Cook County birth index (file 6009771), the 1940 & 1950 censuses (ages 7 & 17), her Apr. 20, 2011 Baltimore Sun Legacy.com notice (d. Apr. 18 aged 78; visiting hours Apr. 25 at Loyola Blakefield High School chapel; Mass Apr. 26, 10:30 a.m. at St. Ignatius Church), and her Apr. 23, 2011 Baltimore Sun feature obituary. The May 4, 2011 Aquinas National Honor Society comment is a Legacy.com guestbook recollection only (no induction date; check CPL 1951 Aquinas records). Cook County marriage index records license 2286697 (Sept. 9, 1953, John A. Moag & Joan C. Swanson), mirrored by Chicago White Pages shifting her 7946 S. Ingleside line from Joan C. Swanson (June 1952–53) to Joan C. Moag (June 1954). Conflation alert: distinct from St. Joseph, MO’s Nora “Joan” Swanson (also b. Mar. 19, 1933; d. Nov. 2, 2023).',
       nextLookups: [
         'Request Cook County birth return #6009771 (Mar. 19, 1933) and signed marriage return #2286697 (Sept. 9, 1953); check Chicago Public Library South Shore Community Collection (Box 8 Folder 5: 1951 Aquinas commencement program; Box 14 Folder 7: 1951 Taquin yearbook) for honor society confirmation.'
       ],
@@ -89,6 +89,7 @@
         { label: '1950 U.S. Federal Census (7946 Ingleside Ave., Chicago, IL)', url: 'https://www.ancestry.com/' },
         { label: 'Cook County Birth Index (#6009771, Mar. 19, 1933) & Marriage Index (#2286697, Sept. 9, 1953)', url: 'https://www.ancestry.com/search/collections/1500/records/5193140' },
         { label: 'Chicago White Pages — Joan C. Swanson (June 1952 p. 1876 & June 1953 p. 1883) → Joan C. Moag (June 1954 p. 1293, LoC)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04840x:usteledirec04840x_0121/full/4600,/0/default.jpg' },
+        { label: 'The Baltimore Sun (Legacy.com) — Joan C. Moag Notice (Apr. 20, 2011) & May 4, 2011 Guestbook Recollection', url: 'https://www.legacy.com/us/obituaries/baltimoresun/name/joan-moag-obituary?id=22593348' },
         { label: 'The Baltimore Sun — Joan C. Moag Feature Obituary (Apr. 23, 2011, p. A14)', url: 'https://www.newspapers.com/image/252931327/' },
         { label: 'Homewood-Flossmoor Star (Sept. 22, 1959 & Apr. 23, 1961 via NewspaperArchive)', url: 'https://newspaperarchive.com/' }
       ]

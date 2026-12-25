@@ -2109,7 +2109,7 @@
         'dna-france'
       ],
       chartNotes:
-        'Family chart gives Chicago, IL, 12/16/1955 — aligns cleanly with Maryvale Prep Class of 1973 (age 17½ at June 1973 graduation) and the family’s Chicago/Hazel Crest residency prior to the 1963 move to Baltimore. Contemporary Baltimore Sun records list her as "Beth Lang" (Apr. 1979 SR 475; Sept. 1988 Swanson notice), "Mrs. Michael Lang" (Sept. 1979), and "M. Elizabeth Lang" (Feb. 1980 realty transfers).',
+        'Family chart gives Chicago, IL, 12/16/1955 — aligns cleanly with Maryvale Prep Class of 1973 (age 17½ at June 1973 graduation) and the family’s Chicago/Hazel Crest residency prior to the 1963 move to Baltimore. Contemporary Baltimore Sun records list her as "Beth Lang" (Apr. 1979 SR 475; Sept. 1988 Swanson notice), "Mrs. Michael Lang" (Sept. 1979), and "M. Elizabeth Lang" (Feb. 1980 realty transfers). Disambiguation: two Nov. 1976 issues of The Drew Acorn (Drew University, Madison, NJ; Nov. 1 and Nov. 19, 1976) print the name "Beth Moag" in a joint letter, committee list, and staff box — identity with Baltimore’s Elizabeth "Beth" Moag is unestablished, and no campus writing or views are attributed to her.',
       documents: [
         doc('bethMoagSenateRes1979'),
         doc('bethMoagWeddingParty1979'),
@@ -2371,8 +2371,8 @@
           confidence: 'strong-lead'
         },
         {
-          title: 'Passed 57 Days After Joan; Deep Jesuit Ties',
-          text: 'Died June 14, 2011 — just 57 days after Joan (April 18, 2011) — survived by 6 children, 18 grandchildren, and 5 great-grandchildren. Endowed a $100,000 scholarship at St. Ignatius Academy and served on the Franciscan Center board.',
+          title: 'Passed 57 Days After Joan; Deep Jesuit Ties & June 16 Sun Notice',
+          text: 'Died June 14, 2011 — just 57 days after Joan (April 18, 2011) — survived by 6 children, 18 grandchildren, and 5 great-grandchildren. Endowed a $100,000 scholarship at St. Ignatius Academy and served on the Franciscan Center board. The June 16, 2011 Baltimore Sun death notice (Legacy.com, distinct from the June 20 feature) announced a June 20 Mass at St. Ignatius Church and gathering at the L’Hirondelle Club in Ruxton; in its Legacy.com guestbook (July 2, 2011), a commenter recalled working with John Moag at CSXT in Baltimore (guestbook recollection only — no title, project, or employment dates).',
           confidence: 'verified'
         }
       ],
@@ -2388,7 +2388,7 @@
         'dna-france'
       ],
       chartNotes:
-        'The 1950 Chicago schedule, Apr. 1949 St. Norbert HS baseball report, Sept. 9, 1953 Cook County marriage index (license #2286697), Sept. 1969 Baltimore Sun Auto-Trans article, and 2011 obituary confirm Detroit birth, Chicago youth, CSX career, and June 14, 2011 passing at age 80. Request the signed 1953 Cook County marriage return for ceremony details.',
+        'The 1950 Chicago schedule, Apr. 1949 St. Norbert HS baseball report, Sept. 9, 1953 Cook County marriage index (license #2286697), Sept. 1969 Baltimore Sun Auto-Trans article, June 16, 2011 Sun death notice (Legacy.com), and June 20, 2011 feature obituary confirm Detroit birth, Chicago youth, CSX career, and June 14, 2011 passing at age 80. Request the signed 1953 Cook County marriage return for ceremony details.',
       documents: [
         doc('johnMoagSrBaseball1949'),
         doc('marieMoagCensus1950'),
@@ -2402,6 +2402,7 @@
         { label: 'Cook County Marriage Index — John A. Moag & Joan C. Swanson, License #2286697 (Sept. 9, 1953)', url: 'https://www.ancestry.com/' },
         { label: 'The Baltimore Sun — John A. Moag on C&O/B&O Auto-Trans Plan (Sept. 30, 1969, p. C9)', url: 'https://www.newspapers.com/image/377196418/' },
         { label: 'The Evening Sun — Capital Holding Corp. Appointment (Apr. 10, 1989, p. C2)', url: 'https://www.newspapers.com/image/372717487/' },
+        { label: 'The Baltimore Sun (Legacy.com) — John A. Moag Sr. Death Notice & Guestbook (June 16, 2011)', url: 'https://www.legacy.com/us/obituaries/baltimoresun/name/john-moag-obituary?id=22455848' },
         { label: 'The Baltimore Sun — John A. Moag Sr. Feature Obituary (June 20, 2011, p. A12)', url: 'https://www.newspapers.com/image/252776537/' },
         { label: 'Homewood-Flossmoor Star (Sept. 22, 1959, p. 2) — Boy Scout Troop 302', url: 'https://newspaperarchive.com/' },
         { label: 'South Holland Tribune (July 12, 1960) & Harvey Tribune (Mar. 15, 1962)', url: 'https://newspaperarchive.com/' }

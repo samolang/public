@@ -27,8 +27,8 @@
         'Baltimore-area interior designer known professionally and to family as "Carter." Eldest child of Ric and Margaret (Powell) Bryant, she redesigned the kitchen and helped redesign some other rooms of the farmhouse at her parents’ 100-acre 3 Blessings Christmas Tree Farm in White Hall, Maryland — work highlighted in American Farmhouse Style — and married Samuel Lang on September 12, 2015, uniting the Lang–Moag and Bryant–Herring–Powell lineages.',
       tidbits: [
         {
-          title: 'Featured in American Farmhouse Style',
-          text: 'Redesigned the kitchen and helped redesign some other rooms of her parents’ White Hall farmhouse on the 100-acre 3 Blessings Christmas Tree Farm, earning a feature in American Farmhouse Style celebrating the family’s Maryland rural retreat.',
+          title: 'Featured in American Farmhouse Style (Oct. 20, 2026)',
+          text: 'Redesigned the kitchen — including a separate baking wall and bar shelving tailored for easy guest entertaining — and helped redesign some other rooms of her parents’ White Hall farmhouse on the 100-acre 3 Blessings Christmas Tree Farm, work highlighted in Emma Dorsey’s October 20, 2026 American Farmhouse Style feature "A Maryland Tree Farm Rooted in Tradition and Design" (photography by East & Lane / Keyanna Bowen).',
           confidence: 'verified'
         },
         {
@@ -45,11 +45,11 @@
       chartNotes:
         'Core anchor node on the Bryant–Herring–Powell side; linked to spouse Samuel Lang (defined in paternal.js) and father Ric Bryant here, while maternal edges to Margaret Powell Bryant are defined in powell-morris.js.',
       nextLookups: [
-        'Archive full print/PDF tearsheet of the American Farmhouse Style kitchen and room redesign feature for family records.'
+        'Archive full print/PDF tearsheet of the October 20, 2026 American Farmhouse Style kitchen and room redesign feature for family records.'
       ],
       sources: [
         { label: 'University of Maryland Athletics — Rustin Bryant 2014 Lacrosse Roster Bio (names parents & siblings)', url: 'https://umterps.com/sports/mens-lacrosse/roster/rustin-bryant/3104' },
-        { label: 'American Farmhouse Style (3 Blessings Kitchen & Room Redesign Feature)', url: 'https://www.americanfarmhousestyle.com/' },
+        { label: 'American Farmhouse Style — "A Maryland Tree Farm Rooted in Tradition and Design" by Emma Dorsey, photos by East & Lane / Keyanna Bowen (Oct. 20, 2026)', url: 'https://americanfarmhousestyle.com/a-maryland-tree-farm-rooted-in-tradition-and-design/' },
         { label: '3 Blessings Christmas Tree Farm (White Hall, MD)', url: 'https://www.3blessingstreefarm.com/' }
       ]
     },
