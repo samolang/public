@@ -3951,17 +3951,27 @@
       branch: 'muhly',
       generation: 6,
       status: 'verified',
-      tagline: 'Elberfeld cabinetmaker (1829–36) turned Baltimore baker & Light St. homeopathic practitioner; patriarch of Muhly’s Bakery',
-      summary: 'Born June 8, 1801, in Allendorf in Hesse ("Allendorf im Hessischen") to deceased miller Johann Christoph Muhly and Catharina Stroh (verified in Elberfeld Marriage Registration #113, May 17–18, 1829, Landesarchiv NRW). Worked as a Schreiner (joiner/cabinetmaker) in Elberfeld with first wife Johanna Carolina Klotz (where daughter Carolina Lisetta Maria was born March 7, 1830, and where Eberhard remained declarant through March 1836) before settling in Baltimore (~1836), marrying second wife Louisa Eitel (parents of Henry A. Muhly on his 1933 Baltimore death certificate; 1850 Ward 17 census "Mailey"), and practicing medicine on Light Street until his August 22, 1885 death (Baltimore Death Permit 86071 & Sun notice).',
+      tagline: 'Born June 8, 1801 in Allendorf a.d. Lumda (Kleinmühle baptism #14); Elberfeld cabinetmaker (1829–36) turned Baltimore baker & Light St. homeopathic practitioner',
+      summary: 'Born June 8, 1801, and baptized June 10, 1801, in Allendorf an der Lumda, Hesse-Darmstadt (Evangelical Church Book 01, p. 228, #14, ARCHION), where Catharina Stroh (daughter of late local forester Stroh) named Johann Christoph Muhli of the Kleinmühle as father, he acknowledged paternity, and a marginal note confirms their later marriage (October 17, 1806, #5). Elberfeld Civil Marriage #113 (May 17–18, 1829, Landesarchiv NRW) directly locks that exact June 8, 1801 Allendorf birth and parents as Eberhard worked as a Schreiner (joiner/cabinetmaker) with first wife Johanna Carolina Klotz (daughter Carolina Lisetta Maria born March 7, 1830; final Elberfeld declaration March 1836) before settling in Baltimore (~1836), marrying second wife Louisa Eitel (parents of Henry A. Muhly on his 1933 Baltimore death certificate; 1850 Ward 17 census "Mailey"), and practicing medicine on Light Street until his August 22, 1885 death (Baltimore Death Permit 86071 & Sun notice).',
       tidbits: [
         {
-          title: 'Elberfeld Civil Registers (1829–1836) Lock Exact DOB, Allendorf Origin & Parents',
-          text: 'Landesarchiv NRW civil marriage entry #113 (May 18, 1829; Lutheran ceremony May 17 by Pastor Döring) proves joiner Eberhard Muhly was born June 8, 1801 in Allendorf in Hesse to deceased miller Johann Christoph Muhly (died in Pillau, Prussia) and Catharina Stroh, marrying Johanna Carolina Klotz of Solingen. He registered daughter Carolina Lisetta Maria’s March 7, 1830 birth (#279) and remained in Elberfeld through March 23, 1836—matching the "49 years in Baltimore" (1836 arrival) on his 1885 death certificate.',
+          title: '1801 Allendorf Baptism (#14) Bridges Directly to 1829 Elberfeld Marriage (#113)',
+          text: 'Allendorf an der Lumda Church Book 01 (p. 228, #14, ARCHION) proves Eberhard was born June 8 and baptized June 10, 1801 (sponsor baker’s son Eberhard Mißner); Catharina Strohin named Johann Christoph Muhli aus der Kleinmühle as father, who acknowledged paternity ("welcher es auch eingestanden hat") and later married her ("NB. Muhli hat nachgehends die Strohin geheirathet," solemnized Oct. 17, 1806). Elberfeld Marriage #113 (May 18, 1829) matches the exact June 8, 1801 Allendorf birth and parents, sealing the Hesse → Elberfeld → Baltimore chain.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Elberfeld Civil Registers (1829–1836) Lock Johanna Carolina Klotz & 1836 Departure',
+          text: 'Landesarchiv NRW civil marriage entry #113 (May 18, 1829; Lutheran ceremony May 17 by Pastor Döring) records joiner Eberhard Muhly marrying Johanna Carolina Klotz of Solingen, noting father Johann Christoph Muhly had died in Pillau, Prussia. Eberhard registered daughter Carolina Lisetta Maria’s March 7, 1830 birth (#279) and remained in Elberfeld through March 23, 1836—matching the "49 years in Baltimore" (1836 arrival) on his 1885 death certificate.',
           confidence: 'verified'
         },
         {
           title: '1850 Cabinetmaker → 1879–80 "Dr. Eberhard Muhly" → 1885 Death Cert (Permit 86071)',
           text: 'Enumerated as a 49-year-old cabinetmaker in Baltimore Ward 17 in Aug. 1850 (indexed "Mailey" with Louisa, Caroline, and Christian) and as Everhart Muhley (69, Hesse Darmstadt) in Charles and Caroline Lang’s 1870 Ward 17 home (p. 254, dwelling 1228, family 1950). Woods’ 1879–80 Baltimore directories style him "Dr. Eberhard Muhly" on Light St. (without establishing a formal M.D. degree), and Baltimore Death Permit 86071 confirms his Aug. 22, 1885 death at 296 Light St. (49 yrs in Baltimore, "Practise Medicine," buried Druid Hill Park Cemetery).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Counterevidence Cleared: June 2, 1812 Christina Muhly Was NOT Eberhard’s Sister',
+          text: 'Secondary OFB Baltimore entries linked a Christina Muhly (b. June 2, 1812, Allendorf) as Eberhard’s sister. Direct inspection of Allendorf Church Book 02 (p. 78, #8, ARCHION) disproves that link: Christina was the first child of citizen/farmer Anton Muhly and Catharina née Nispel[in] (sponsor: paternal aunt Christina Muhly), NOT Johann Christoph Muhly and Catharina Stroh.',
           confidence: 'verified'
         },
         {
@@ -3972,6 +3982,24 @@
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
       documents: [
+        {
+          file: 'sources/eberhard-muhly-1801-allendorf-baptism.jpg',
+          thumb: 'sources/thumbs/eberhard-muhly-1801-allendorf-baptism.jpg',
+          title: 'Eberhard Muhly — June 8 / Bapt. June 10, 1801 Allendorf a.d. Lumda Baptism (#14)',
+          year: 1801,
+          type: 'birth',
+          citation: 'ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 121, p. 228, Entry #14 (June 8 / June 10, 1801)',
+          notes: 'Records Eberhard born June 8 and baptized June 10, 1801 to Catharina Strohin (daughter of late local forester Stroh) and acknowledged father Joh. Christoph Muhli of the Kleinmühle, with note confirming their subsequent marriage (Oct. 17, 1806); directly matches Elberfeld Marriage #113 (1829).'
+        },
+        {
+          file: 'sources/christina-muhly-nispel-1812-allendorf-baptism.jpg',
+          thumb: 'sources/thumbs/christina-muhly-nispel-1812-allendorf-baptism.jpg',
+          title: 'Counterevidence — Christina Muhly (Anton Muhly & Catharina Nispelin), June 2, 1812 Allendorf Baptism (#8)',
+          year: 1812,
+          type: 'birth',
+          citation: 'ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 02, Image 37, p. 78, Entry #8 (June 2 / June 4, 1812)',
+          notes: 'Counterevidence ruling out the secondary OFB Baltimore claim that Christina (b. June 2, 1812) was Eberhard’s sister or proved Johann Christoph alive in 1812: her parents were farmer Anton Muhly and Catharina née Nispel[in] (first child; sponsor: father’s sister Christina Muhly).'
+        },
         {
           file: 'sources/muhly-klotz-1829-elberfeld-marriage.jpg',
           thumb: 'sources/thumbs/muhly-klotz-1829-elberfeld-marriage.jpg',
@@ -4064,6 +4092,8 @@
         }
       ],
       sources: [
+        { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 01 (Image 121, p. 228, #14: Eberhard Muhly Baptism, June 8/10, 1801)', url: 'https://www.archion.de/de/viewer/churchRegister/344222?cHash=fa0c3ab43fbba122a2ff559eb30539c7' },
+        { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 02 (Image 37, p. 78, #8: Counterevidence Christina Muhly Nispel, June 2, 1812)', url: 'https://www.archion.de/de/viewer/churchRegister/344223?cHash=8e613710a6b972346fcc29c679719f71' },
         { label: 'Landesarchiv NRW — Elberfeld Civil Marriage #113, Eberhard Muhly & Johanna Carolina Klotz (May 17–18, 1829)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~013/01384/LAV_NRW_R_PA_2104_01384_0233.jpg' },
         { label: 'Landesarchiv NRW — Elberfeld Civil Birth #279, Carolina Lisetta Maria Muhly (Mar. 7, 1830)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~012/01256_Bd1/LAV_NRW_R_PA_2104_01256_Bd1_0301.jpg' },
         { label: 'Baltimore City Death Certificate Permit 86071 — Eberhart Muhly (Aug. 22, 1885, MSA CM1132-28)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-1875-1921-msa-cm-1132-00001-30/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_1875-1921_-_msa_cm1132_-_00028/page/n1783.jpg' },
@@ -4071,13 +4101,12 @@
         { label: 'Baltimore Sun — Dr. Eberhard Muhly Career & Funeral Notice (Aug. 25, 1885, p. 4)', url: 'https://www.newspapers.com/image/371778415/' },
         { label: '1850 Baltimore Ward 17 Census ("Everhart Mailey") & 1880 Census', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4199327_00601' },
         { label: 'CompGen OFB Rabenau — Allendorf an der Lumda (113 Muhly Entries)', url: 'https://www.online-ofb.de/rabenau/' },
-        { label: 'CompGen OFB Baltimore — Sister Christina Muhly (b. 1812 Allendorf)', url: 'https://www.online-ofb.de/baltimore/' },
         { label: 'Martini Lutheran Church — Heritage & Eberhard Muhly', url: 'https://www.martinilutheran.org/' },
         { label: 'German Marylanders — Eberhard Muhly & Muhly\'s Bakery', url: 'https://www.germanmarylanders.org/' },
         { label: 'FamilySearch — Eberhard Muhly (1801–1885)', url: 'https://www.familysearch.org/' },
         { label: 'Wikipedia — Murder of Cathy Cesnik (Edmondson Village Muhly\'s Buns)', url: 'https://en.wikipedia.org/wiki/Murder_of_Cathy_Cesnik' }
       ],
-      chartNotes: 'Elberfeld civil marriage #113 (1829) and birth #279 (1830) directly link to Caroline Lang’s 1908 Baltimore death cert C17309 (March 7, 1830; Eberhard Muhly & Caroline Klotz) and Eberhard’s 1885 death cert 86071 (49 yrs in Baltimore = 1836 arrival, consistent with his last Elberfeld declaration on March 23, 1836). Woods’ 1879–80 directories style him "Dr." without proving a medical degree.',
+      chartNotes: 'Allendorf a.d. Lumda baptism #14 (June 8/10, 1801, Kleinmühle; acknowledged paternity + subsequent-marriage note) matches Elberfeld civil marriage #113 (1829) and birth #279 (1830), which link to Caroline Lang’s 1908 Baltimore death cert C17309 and Eberhard’s 1885 death cert 86071 (49 yrs in Baltimore = 1836 arrival). Allendorf 1812 baptism #8 rules out Christina Muhly (b. June 2, 1812 to farmer Anton Muhly & Catharina Nispelin) as Eberhard’s sister. Woods’ 1879–80 directories style him "Dr." without proving a medical degree.',
     },
     {
       id: 'johanna-carolina-klotz',
@@ -4208,29 +4237,71 @@
     {
       id: 'johann-christoph-muhly',
       name: 'Johann Christoph Muhly',
+      nicknames: ['Johann Christoph Muhli', 'Christoph Muli'],
       dates: 'July 4, 1779 – bef. May 1829',
       birthYear: 1779,
       birthPlace: 'Allendorf an der Lumda, Hesse-Darmstadt',
-      deathPlace: 'Pillau, East Prussia (per 1829 & 1836 Elberfeld records)',
+      deathPlace: 'Pillau, East Prussia (after Oct. 17, 1806 & by May 18, 1829)',
       branch: 'muhly',
       generation: 7,
-      status: 'strong-lead',
-      tagline: 'Miller & soldier who died in Pillau, Prussia (1829 & 1836 Elberfeld Civil Registers); father of Eberhard Muhly',
-      summary: 'Born July 4, 1779, in Allendorf an der Lumda, Gießen district, Hesse-Darmstadt (CompGen OFB Rabenau/Gießen), son of Johann Anton Muhly and Anna Sabine Pickhardt. Two primary Elberfeld civil records (son Eberhard’s May 1829 marriage #113 and widow Catharina Stroh’s January 1836 death #67, Landesarchiv NRW) identify him as a deceased miller and soldier who died in Pillau in East Prussia (modern Baltiysk), likely during the Napoleonic era.',
+      status: 'verified',
+      tagline: 'Born July 4, 1779 in Allendorf a.d. Lumda (#15); Hessian Leibgarde guardsman & miller who married Catharina Stroh Oct. 17, 1806 and died at Pillau, Prussia',
+      summary: 'Born July 4 and baptized July 6, 1779, in Allendorf an der Lumda, Hesse-Darmstadt (Church Book 01, p. 144, #15, ARCHION), son of Gießen grenadier Anton Muly (sponsor: paternal uncle Joh. Christoph Muli; no mother column). Acknowledged paternity of son Eberhard in June 1801 (Book 01, p. 228, #14), appeared as musketeer in the 1st Battalion of the Leibregiment in a 1802 Gießen court case brought by Katharina Stroh (HStAD, G 26 A, 469/14), and married Catharina Stroh on October 17, 1806 (Book 01, p. 347, #5) as a Leibgarde guardsman and son of Kleinmühle miller Anton Muhli by special Grand Ducal dispensation (certificate presented from Garrison Preacher Wagner in Darmstadt). Two Elberfeld civil records (1829 marriage #113 and 1836 death #67) report that he later died at Pillau in East Prussia (undated between Oct. 17, 1806 and May 18, 1829).',
       tidbits: [
         {
-          title: '1829 Marriage & 1836 Death Registers: Deceased Miller & Soldier Who Died in Pillau, Prussia',
-          text: 'Son Eberhard Muhly’s 1829 Elberfeld marriage (#113) identifies his father as deceased miller Johann Christoph Muhly who died in "Pillau in Preußen," and widow Catharina Stroh’s Jan. 1836 Elberfeld death registration (#67) likewise calls her widow of soldier ("Soldaten") Johann Christoph Muhly who died in Pillau—adding a dramatic Baltic/Napoleonic military clue to the Hessian Muhly story.',
+          title: '1779 Baptism (#15), 1801 Acknowledgment (#14), 1802 Court Index & 1806 Marriage (#5)',
+          text: 'Allendorf Church Book 01 proves his July 4, 1779 birth (bapt. July 6) as son of Gießen grenadier Anton Muly, his June 1801 paternity acknowledgment of Eberhard ("welcher es auch eingestanden hat"), and his Oct. 17, 1806 marriage to Catharina Stroh under special permission of the Grand Duke of Hesse ("ob praeventas nuptias," Darmstadt certificate from Kirchenrat & Garnisons-Prediger Wagner). A Hessian State Archive catalogue entry (HStAD, G 26 A, 469/14, 1802) independently indexes a paternity suit: "Katharina Stroh zu Allendorf an der Lumda ./. Christoph Muli, Musketier im 1. Bataillon des Leibregiments: Schwängerung."',
           confidence: 'verified'
         },
         {
-          title: '113 Muhly Entries in OFB Rabenau & Sibling Chain Migration to Baltimore',
-          text: 'CompGen’s Ortsfamilienbuch Rabenau/Gießen corroborates his July 4, 1779 birth in Allendorf an der Lumda, while OFB Baltimore independently documents his daughter Christina Muhly (1812–1879) also emigrating from Allendorf to Baltimore.',
-          confidence: 'strong-lead'
+          title: 'Undated Death in Pillau, East Prussia (After Oct. 17, 1806 – By May 18, 1829)',
+          text: 'Son Eberhard’s May 18, 1829 Elberfeld marriage (#113) calls his father a deceased miller who died in "Pillau in Preußen," and widow Catharina’s Jan. 1836 death (#67) calls him a soldier who died in Pillau. Neither dates his death or proves a specific campaign; initial screening of Pillau burial register EZA 980/3343 images 56–62 (1812) found no confident match, leaving the full Oct. 1806–May 1829 interval open.',
+          confidence: 'verified'
+        },
+        {
+          title: '1812 Christina Muhly Baptism Disproved as Counterevidence',
+          text: 'Allendorf Church Book 02 (p. 78, #8, June 2, 1812) proves Christina Muhly was the first child of citizen/farmer Anton Muhly and Catharina née Nispel[in]—NOT Johann Christoph Muhly and Catharina Stroh. That 1812 entry neither establishes a sibling of Eberhard nor shows Johann Christoph alive in 1812.',
+          confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
       documents: [
+        {
+          file: 'sources/johann-christoph-muhly-1779-allendorf-baptism.jpg',
+          thumb: 'sources/thumbs/johann-christoph-muhly-1779-allendorf-baptism.jpg',
+          title: 'Johann Christoph Muhly — July 4 / Bapt. July 6, 1779 Allendorf a.d. Lumda Baptism (#15)',
+          year: 1779,
+          type: 'birth',
+          citation: 'ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 77 (left), p. 144, Entry #15 (July 4 / July 6, 1779)',
+          notes: 'Records Johann Christoph born July 4 and baptized July 6, 1779 to father Anton Muly ("p. t. Grenadier in Gießen"), sponsor paternal uncle Joh. Christoph Muli. No mother column; Anton’s exact grenadier description matches his Feb. 3, 1778 marriage to Anna Sabina Pickhardin.'
+        },
+        {
+          file: 'sources/eberhard-muhly-1801-allendorf-baptism.jpg',
+          thumb: 'sources/thumbs/eberhard-muhly-1801-allendorf-baptism.jpg',
+          title: 'Eberhard Muhly — June 8 / Bapt. June 10, 1801 Allendorf a.d. Lumda Baptism (#14)',
+          year: 1801,
+          type: 'birth',
+          citation: 'ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 121, p. 228, Entry #14 (June 8 / June 10, 1801)',
+          notes: 'Records Eberhard born June 8 and baptized June 10, 1801 to Catharina Strohin (daughter of late local forester Stroh) and acknowledged father Joh. Christoph Muhli of the Kleinmühle, with note confirming their subsequent marriage (Oct. 17, 1806); directly matches Elberfeld Marriage #113 (1829).'
+        },
+        {
+          file: 'sources/muhly-stroh-1806-allendorf-marriage.jpg',
+          thumb: 'sources/thumbs/muhly-stroh-1806-allendorf-marriage.jpg',
+          title: 'Johann Christoph Muhli & Catharina Stroh — Oct. 17, 1806 Allendorf / Darmstadt Marriage (#5)',
+          year: 1806,
+          type: 'marriage',
+          citation: 'ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 180, p. 347, Entry #5 (Oct. 17, 1806)',
+          notes: 'Direct proof of father: guardsman Johann Christoph Muhli (Leib-Garde-Regiment), legitimate son of citizen & Kleinmühle miller Anthon Muhli, married Catharina, surviving daughter of former local forester Stroh, by special Grand Ducal permission ("ob praeventas nuptias") on certificate from Garrison Preacher Wagner in Darmstadt. Neither mother is named.'
+        },
+        {
+          file: 'sources/christina-muhly-nispel-1812-allendorf-baptism.jpg',
+          thumb: 'sources/thumbs/christina-muhly-nispel-1812-allendorf-baptism.jpg',
+          title: 'Counterevidence — Christina Muhly (Anton Muhly & Catharina Nispelin), June 2, 1812 Allendorf Baptism (#8)',
+          year: 1812,
+          type: 'birth',
+          citation: 'ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 02, Image 37, p. 78, Entry #8 (June 2 / June 4, 1812)',
+          notes: 'Counterevidence ruling out the secondary OFB Baltimore claim that Christina (b. June 2, 1812) was Eberhard’s sister or proved Johann Christoph alive in 1812: her parents were farmer Anton Muhly and Catharina née Nispel[in] (first child; sponsor: father’s sister Christina Muhly).'
+        },
         {
           file: 'sources/muhly-klotz-1829-elberfeld-marriage.jpg',
           thumb: 'sources/thumbs/muhly-klotz-1829-elberfeld-marriage.jpg',
@@ -4250,20 +4321,27 @@
           notes: 'Records death of Catharina Muhly née Stroh (age 55, born Allendorf bei Gießen), parents Johann Wilhelm Stroh & Anna Maria Kraft, widow of soldier Johann Christoph Muhly who died in Pillau.'
         }
       ],
+      nextLookups: [
+        'Pillau burial register (ARCHION EZA 980/3343, book 7255): images 56–62 (1812) showed no confident match on first pass; recheck faint May–July 1812 & Dec. 1812–Jan. 1813 entries, then search the full Oct. 17, 1806–May 18, 1829 interval (plus EZA 980/3332 indices from 1827)',
+        'Darmstadt Militärgemeinde 01b (burials 1808–1829, ARCHION 280181 — not yet digitized) for a garrison death return sent back to Darmstadt',
+        'Hessian State Archive Darmstadt military rolls: HStAD G 61, 17/2 (1809 2nd Bn Leibgarde marksmen), HStAD O 59 Roeder, 3 (1812 Capt. Röder’s company, 1st Bn Leibgarde oversize roster), HStAD E 8 B, 125/2 (1811–12 Danzig reinforcement), and original 1802 court file HStAD G 26 A, 469/14'
+      ],
       sources: [
+        { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 01 (Images 77, 121, 180: 1779 Baptism, 1801 Eberhard Baptism & 1806 Marriage)', url: 'https://www.archion.de/de/viewer/churchRegister/344222?cHash=fa0c3ab43fbba122a2ff559eb30539c7' },
+        { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 02 (Image 37, p. 78, #8: Counterevidence Christina Muhly Nispel, 1812)', url: 'https://www.archion.de/de/viewer/churchRegister/344223?cHash=8e613710a6b972346fcc29c679719f71' },
+        { label: 'Hessisches Staatsarchiv Darmstadt (Arcinsys) — HStAD, G 26 A, 469/14 (1802: Katharina Stroh ./. Christoph Muli, Schwängerung)', url: 'https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=2401283' },
         { label: 'Landesarchiv NRW — Elberfeld Civil Marriage #113, Eberhard Muhly (May 18, 1829)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~013/01384/LAV_NRW_R_PA_2104_01384_0233.jpg' },
         { label: 'Landesarchiv NRW — Elberfeld Civil Death #67, Catharina Muhly geb. Stroh (Jan. 25, 1836)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~014/01478-a/LAV_NRW_R_PA_2104_01478-a_0084.jpg' },
         { label: 'CompGen OFB Rabenau / Gießen — Allendorf an der Lumda', url: 'https://www.online-ofb.de/rabenau/' },
-        { label: 'CompGen OFB Baltimore — Christina Muhly (1812–1879)', url: 'https://www.online-ofb.de/baltimore/' },
         { label: 'WikiTree — Johann Christoph Muhly (b. 1779)', url: 'https://www.wikitree.com/' }
       ],
-      chartNotes: '1829 and 1836 Elberfeld civil registers prove Johann Christoph Muhly was Eberhard’s father and Catharina Stroh’s husband (deceased miller/soldier who died in Pillau, Prussia); inspect the 1779 Allendorf parish register to verify his exact birth and parents Johann Anton Muhly & Anna Sabine Pickhardt.',
+      chartNotes: 'Allendorf Church Book 01 directly verifies his July 4/6, 1779 birth/baptism (father: Gießen grenadier Anton Muly), 1801 paternity acknowledgment of Eberhard, and Oct. 17, 1806 marriage to Catharina Stroh (father: Kleinmühle miller Anthon Muhli); 1802 HStAD G 26 A, 469/14 confirms his 1st Bn Leibregiment service. His Pillau death remains undated between Oct. 17, 1806 and May 18, 1829 (1812 Christina Nispel baptism #8 excluded as counterevidence). Maternal link to Anna Sabina Pickhardt stays candidate-parent because the 1779 baptism omits a mother column.',
     },
     {
       id: 'anna-catharina-stroh',
       name: 'Anna Catharina Stroh',
       maidenName: 'Stroh',
-      nicknames: ['Catharina Muhly'],
+      nicknames: ['Catharina Muhly', 'Catharina Strohin'],
       dates: 'Dec. 13, 1779 – Jan. 25, 1836',
       birthYear: 1779,
       deathYear: 1836,
@@ -4272,17 +4350,63 @@
       branch: 'muhly',
       generation: 7,
       status: 'verified',
-      tagline: 'Born Allendorf bei Gießen (OFB Dec. 13, 1779); died Jan. 25, 1836 in Elberfeld (#67, parents Johann Wilhelm Stroh & Anna Maria Kraft)',
-      summary: 'Born December 13, 1779, in Allendorf an der Lumda, Hesse-Darmstadt (CompGen OFB Rabenau) to Johann Wilhelm Stroh and Anna Maria Kraft, and died Monday, January 25, 1836 in Elberfeld, Rhineland, Prussia (Landesarchiv NRW Death Registration #67, age 55, born "Allendorf bei Gießen," widow of soldier Johann Christoph Muhly who died in Pillau). Her death in Elberfeld—just two months before Eberhard Muhly’s final Elberfeld civil appearance in March 1836—immediately preceded her son’s departure for Baltimore.',
+      tagline: 'Daughter of Allendorf forester Johann Wilhelm Stroh (b. Dec. 13, 1779 #28, 1-yr age variance at death); m. Johann Christoph Muhly Oct. 17, 1806; d. Jan. 25, 1836 in Elberfeld (#67)',
+      summary: 'Strong primary candidate born December 13 and baptized December 16 (or 14; final digit overwritten), 1779, in Allendorf an der Lumda (Church Book 01, facing p. 145, #28, ARCHION) to local forester "H. J. W. Stroh" (no mother column). Identified as daughter of the late local forester Stroh at son Eberhard’s June 1801 baptism (#14), plaintiff in the 1802 Gießen court case against musketeer Christoph Muli (HStAD, G 26 A, 469/14), and bride of Leibgarde guardsman Johann Christoph Muhli on October 17, 1806 (#5). Died Monday, January 25, 1836 in Elberfeld, Rhineland, Prussia (Landesarchiv NRW Death #67, born "Allendorf bei Gießen," widow of soldier Johann Christoph Muhly who died in Pillau, informant-reported parents forester Johann Wilhelm Stroh & Anna Maria Kraft)—reported age 55 vs. 56 from a Dec. 13, 1779 birth, just weeks before Eberhard emigrated to Baltimore.',
       tidbits: [
         {
-          title: 'Jan. 25, 1836 Elberfeld Death Register (#67) Reveals Parents Johann Wilhelm Stroh & Anna Maria Kraft',
-          text: 'Landesarchiv NRW civil death entry #67 (reg. Jan. 27, 1836) confirms "Catharina Muhly geborne Stroh" died in Elberfeld on Jan. 25, 1836, aged 55 (born Allendorf bei Gießen), naming her parents as Johann Wilhelm Stroh and Anna Maria Kraft and identifying her as widow of soldier Johann Christoph Muhly who died in Pillau. Her passing just weeks before March 1836 helps explain the timing of Eberhard Muhly’s 1836 emigration to Baltimore.',
+          title: 'Facing-Page 1779 Baptism (#28) & 1-Year Age Discrepancy at 1836 Elberfeld Death',
+          text: 'On the facing right page of the very same Allendorf register spread as Johann Christoph Muhly’s 1779 baptism (Book 01, Image 77, p. 145, #28), Anna Catharina, daughter of local forester H. J. W. Stroh, was born Dec. 13 and baptized Dec. 16 (digit heavy/overwritten, possibly 14), 1779 (sponsor Anna Catharina). The father’s initials, occupation, and locality closely match Elberfeld Death #67 (forester Johann Wilhelm Stroh & Anna Maria Kraft), though Elberfeld reports age 55 on Jan. 25, 1836 whereas a Dec. 13, 1779 birth yields age 56—keeping the 1779 baptism link strong but provisional pending forester Stroh’s estate record.',
+          confidence: 'verified'
+        },
+        {
+          title: '1801 Acknowledgment, 1802 HStAD Court File & Oct. 17, 1806 Darmstadt Marriage',
+          text: 'At Eberhard’s June 8/10, 1801 Allendorf baptism (#14), Catharina Strohin named Johann Christoph Muhli as father; in 1802 she pursued a Gießen court action against musketeer Christoph Muli (HStAD, G 26 A, 469/14, "Schwängerung"); and on Oct. 17, 1806 (#5) they married with Grand Ducal permission in Darmstadt. Note that June 2, 1812 Allendorf baptism #8 (Christina, daughter of Anton Muhly & Catharina Nispelin) belongs to a different couple.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Jan. 25, 1836 Elberfeld Death Register (#67) Precedes Eberhard’s Departure for Baltimore',
+          text: 'Landesarchiv NRW civil death entry #67 (reg. Jan. 27, 1836) confirms "Catharina Muhly geborne Stroh" died in Elberfeld on Jan. 25, 1836, naming parents Johann Wilhelm Stroh and Anna Maria Kraft and widowhood from soldier Johann Christoph Muhly who died in Pillau. Her death preceded Eberhard Muhly’s final Elberfeld declaration (March 1836) and Baltimore emigration by just two months.',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-hesse'],
       documents: [
+        {
+          file: 'sources/anna-catharina-stroh-1779-allendorf-baptism.jpg',
+          thumb: 'sources/thumbs/anna-catharina-stroh-1779-allendorf-baptism.jpg',
+          title: 'Anna Catharina Stroh — Dec. 13 / Bapt. Dec. 16 [or 14], 1779 Allendorf a.d. Lumda Baptism (#28)',
+          year: 1779,
+          type: 'birth',
+          citation: 'ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 77 (right), p. 145, Entry #28 (Dec. 13 / Dec. 16 [or 14], 1779)',
+          notes: 'Facing page to Johann Christoph Muhly’s 1779 baptism: Anna Catharina born Dec. 13, 1779 (baptized Dec. 16, overwritten digit possibly 14) to local forester H. J. W. Stroh ("H." likely honorific Herr; no mother column). Strong provisional match—note 1-year age variance against age 55 at her Jan. 25, 1836 Elberfeld death (would be 56).'
+        },
+        {
+          file: 'sources/eberhard-muhly-1801-allendorf-baptism.jpg',
+          thumb: 'sources/thumbs/eberhard-muhly-1801-allendorf-baptism.jpg',
+          title: 'Eberhard Muhly — June 8 / Bapt. June 10, 1801 Allendorf a.d. Lumda Baptism (#14)',
+          year: 1801,
+          type: 'birth',
+          citation: 'ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 121, p. 228, Entry #14 (June 8 / June 10, 1801)',
+          notes: 'Records Eberhard born June 8 and baptized June 10, 1801 to Catharina Strohin (daughter of late local forester Stroh) and acknowledged father Joh. Christoph Muhli of the Kleinmühle, with note confirming their subsequent marriage (Oct. 17, 1806); directly matches Elberfeld Marriage #113 (1829).'
+        },
+        {
+          file: 'sources/muhly-stroh-1806-allendorf-marriage.jpg',
+          thumb: 'sources/thumbs/muhly-stroh-1806-allendorf-marriage.jpg',
+          title: 'Johann Christoph Muhli & Catharina Stroh — Oct. 17, 1806 Allendorf / Darmstadt Marriage (#5)',
+          year: 1806,
+          type: 'marriage',
+          citation: 'ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 180, p. 347, Entry #5 (Oct. 17, 1806)',
+          notes: 'Direct proof of father: guardsman Johann Christoph Muhli (Leib-Garde-Regiment), legitimate son of citizen & Kleinmühle miller Anthon Muhli, married Catharina, surviving daughter of former local forester Stroh, by special Grand Ducal permission ("ob praeventas nuptias") on certificate from Garrison Preacher Wagner in Darmstadt. Neither mother is named.'
+        },
+        {
+          file: 'sources/christina-muhly-nispel-1812-allendorf-baptism.jpg',
+          thumb: 'sources/thumbs/christina-muhly-nispel-1812-allendorf-baptism.jpg',
+          title: 'Counterevidence — Christina Muhly (Anton Muhly & Catharina Nispelin), June 2, 1812 Allendorf Baptism (#8)',
+          year: 1812,
+          type: 'birth',
+          citation: 'ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 02, Image 37, p. 78, Entry #8 (June 2 / June 4, 1812)',
+          notes: 'Counterevidence ruling out the secondary OFB Baltimore claim that Christina (b. June 2, 1812) was Eberhard’s sister or proved Johann Christoph alive in 1812: her parents were farmer Anton Muhly and Catharina née Nispel[in] (first child; sponsor: father’s sister Christina Muhly).'
+        },
         {
           file: 'sources/muhly-klotz-1829-elberfeld-marriage.jpg',
           thumb: 'sources/thumbs/muhly-klotz-1829-elberfeld-marriage.jpg',
@@ -4303,15 +4427,18 @@
         }
       ],
       nextLookups: [
-        'Inspect Allendorf an der Lumda evangelical baptismal book (Dec. 1779, Archion) to corroborate informant-reported parents Johann Wilhelm Stroh & Anna Maria Kraft from Elberfeld death #67'
+        'Check forester Johann Wilhelm Stroh’s Allendorf estate/probate record and marriage to Anna Maria Kraft to confirm Anna Catharina (b. Dec. 13, 1779, #28) explicitly as Catharina Muhly and resolve the 1-year age variance (age 55 in Jan. 1836 Elberfeld death #67 vs. 56)'
       ],
       sources: [
+        { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 01 (Images 77, 121, 180: 1779 Stroh Baptism #28, 1801 Eberhard Baptism & 1806 Marriage)', url: 'https://www.archion.de/de/viewer/churchRegister/344222?cHash=fa0c3ab43fbba122a2ff559eb30539c7' },
+        { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 02 (Image 37, p. 78, #8: Counterevidence Christina Muhly Nispel, 1812)', url: 'https://www.archion.de/de/viewer/churchRegister/344223?cHash=8e613710a6b972346fcc29c679719f71' },
+        { label: 'Hessisches Staatsarchiv Darmstadt (Arcinsys) — HStAD, G 26 A, 469/14 (1802: Katharina Stroh ./. Christoph Muli, Schwängerung)', url: 'https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=2401283' },
         { label: 'Landesarchiv NRW — Elberfeld Civil Death #67, Catharina Muhly geb. Stroh (Jan. 25, 1836)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~014/01478-a/LAV_NRW_R_PA_2104_01478-a_0084.jpg' },
         { label: 'Landesarchiv NRW — Elberfeld Civil Marriage #113, Eberhard Muhly (May 18, 1829)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~013/01384/LAV_NRW_R_PA_2104_01384_0233.jpg' },
         { label: 'CompGen OFB Rabenau — Anna Catharina Stroh (Dec. 13, 1779)', url: 'https://www.online-ofb.de/rabenau/' },
         { label: 'FamilySearch — Eberhard Muhly Parents', url: 'https://www.familysearch.org/' }
       ],
-      chartNotes: '1829 Elberfeld marriage #113 and 1836 Elberfeld death #67 verify Catharina Stroh (born Allendorf bei Gießen; died Jan. 25, 1836 in Elberfeld, age 55; informant-reported parents Johann Wilhelm Stroh & Anna Maria Kraft). Note Elberfeld registers use "Catharina" alone while OFB Rabenau indexes "Anna Catharina" (Dec. 13, 1779).',
+      chartNotes: 'Allendorf Book 01 (#28, Dec. 13 / bapt. Dec. 16 [or 14], 1779, father forester H. J. W. Stroh), 1801 baptism #14, 1806 marriage #5, and Elberfeld 1829/1836 acts verify Catharina Stroh as Eberhard’s mother and Johann Christoph’s wife. Preserve the 1-year age discrepancy: Elberfeld Death #67 reports age 55 on Jan. 25, 1836, while a Dec. 13, 1779 birth yields age 56 (baptism #28 omits mother; Elberfeld names Anna Maria Kraft).',
     },
 
     // =========================================================================
@@ -4320,64 +4447,183 @@
     {
       id: 'johann-anton-muhly',
       name: 'Johann Anton Muhly',
-      dates: 'Apr. 10, 1748 – 1812',
-      birthYear: 1748,
+      nicknames: ['Anton Muhly', 'Anthon Muhli', 'Anton Muly'],
+      dates: 'bapt. Jan. 24, 1750 – Aug. 1, 1812',
+      birthYear: 1750,
       deathYear: 1812,
       birthPlace: 'Allendorf an der Lumda, Hesse-Darmstadt',
-      deathPlace: 'Lumda, Gießen, Hesse-Darmstadt',
+      deathPlace: 'Allendorf an der Lumda, Hesse-Darmstadt',
       branch: 'muhly',
       generation: 8,
-      status: 'strong-lead',
-      tagline: '1748 patriarch of the Allendorf an der Lumda Muhly clan; earliest dated ancestor on the paternal line',
-      summary: 'Born April 10, 1748, in Allendorf an der Lumda (Gießen district, Hesse-Darmstadt) and died in 1812 in Lumda. Corroborated across WikiTree and CompGen OFB Gießen/Rabenau as husband of Anna Sabine Pickhardt and father of Johann Christoph Muhly (b. July 4, 1779).',
+      status: 'verified',
+      tagline: 'Master miller at the Kleinmühle in Allendorf a.d. Lumda & former Gießen grenadier; baptized Jan. 24, 1750 (#2) — died Aug. 1, 1812 (#9)',
+      summary: 'Baptized January 24, 1750, in Allendorf an der Lumda, Hesse-Darmstadt (Church Book 01, p. 70, #2, ARCHION), son of citizen and town councillor Johannes Muli (distinguished by age at death from an earlier infant brother Antonius baptized April 10, 1748 and likely buried October 31, 1748). Served as a Gießen grenadier when he married Anna Sabina Pickhardin of the Kleinmühle on February 3, 1778 (Book 01, p. 322, #3) and when his son Johann Christoph (b. July 4, 1779) was baptized (#15), later becoming local citizen and master miller at the Kleinmühle (named as groom’s father on the October 17, 1806 marriage #5). Died at noon on August 1, 1812, of Auszehrung (wasting), aged 62 years and 6 months, and was buried August 3, 1812 (Book 02, p. 567, #9).',
       tidbits: [
         {
-          title: 'Allendorf Muhly Roots Dating Back to 1578',
-          text: 'Local Hessian records in Allendorf an der Lumda document Muhly taxpayers as early as 1578, establishing more than two and a half centuries of deep Lumda-valley ancestry prior to Eberhard Muhly\'s 1840 migration to Baltimore.',
-          confidence: 'strong-lead'
+          title: '1812 Death Age (62y 6m) Locks Jan. 24, 1750 Baptism — Overturning the 1748 Date',
+          text: 'Allendorf Church Book 02 (p. 567, #9, ARCHION) records citizen and master miller Anton Muhly dying Aug. 1, 1812 at age 62 years, 6 months—matching the Jan. 24, 1750 baptism (#2, son of councillor Johannes Muli, bearing a later pencil note "+ 1.8.1812") and disproving secondary trees that attached his earlier brother Antonius (bapt. Apr. 10, 1748, #5; likely the unnamed little son of councillor Johannes Muli buried Oct. 31, 1748, p. 363), who would have been over 64.',
+          confidence: 'verified'
         },
         {
-          title: 'Family Naming Echo in Baltimore',
-          text: 'His middle name Anton echoed across generations in Baltimore when grandson Eberhard Muhly named one of his American-born sons Henry Anton Muhly (1850–1933).',
+          title: 'Gießen Grenadier (1778–79) → Master Miller at the Kleinmühle',
+          text: 'He married Anna Sabina Pickhardin of the Kleinmühle on Feb. 3, 1778 (#3) as a Gießen grenadier, bore that exact military description at son Johann Christoph’s July 1779 baptism (#15; sponsor: Anton’s brother Joh. Christoph Muli), and succeeded to the Kleinmühle as citizen and master miller—directly named as groom’s father at the Oct. 17, 1806 Darmstadt/Allendorf wedding (#5).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Deep Allendorf Roots & Family Naming Echo in Baltimore',
+          text: 'Son of Allendorf citizen and councillor (Rathsverwandter) Johannes Muli—extending the verified paternal line to Gen 9 in Allendorf (where local Muhly taxpayers date back to 1578). His given name Anton echoed in Baltimore when grandson Eberhard Muhly named a son Henry Anton Muhly (1850–1933).',
           confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
-      chartNotes: 'Corroborated across WikiTree (exact lineage chain) and CompGen OFB Gießen/Rabenau (exact DOB 10.04.1748 & son\'s DOB 04.07.1779). Classified Strong Lead pending direct inspection of the July 1779 Allendorf parish baptismal book.',
+      documents: [
+        {
+          file: 'sources/antonius-muly-1748-allendorf-baptism.jpg',
+          thumb: 'sources/thumbs/antonius-muly-1748-allendorf-baptism.jpg',
+          title: 'Disambiguation — Earlier Brother Antonius Muly, Bapt. Apr. 10, 1748 Allendorf Baptism (#5)',
+          year: 1748,
+          type: 'birth',
+          citation: 'ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 38, p. 67, Entry #5 (Apr. 10, 1748)',
+          notes: 'Disambiguation scan: earlier son Antonius of councillor Johannes Muly baptized April 10, 1748 (no birth date). Separate infant from Johann Anton (bapt. Jan. 24, 1750); ruled out as the adult miller by his Aug. 1, 1812 age at death (62y 6m).'
+        },
+        {
+          file: 'sources/muli-infant-1748-allendorf-burial.jpg',
+          thumb: 'sources/thumbs/muli-infant-1748-allendorf-burial.jpg',
+          title: 'Disambiguation — Unnamed Infant Son of Councillor Johannes Muli, Buried Oct. 31, 1748',
+          year: 1748,
+          type: 'death',
+          citation: 'ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 188, p. 363 (Oct. 31, 1748)',
+          notes: 'Disambiguation scan: Christian burial on Oct. 31, 1748 of an unnamed little son ("Söhnl.") of councillor Johannes Muli. Father, office, and reuse of the name in Jan. 1750 strongly point to the April 10, 1748 infant Antonius (inference; no forename or age recorded).'
+        },
+        {
+          file: 'sources/johann-anton-muhly-1750-allendorf-baptism.jpg',
+          thumb: 'sources/thumbs/johann-anton-muhly-1750-allendorf-baptism.jpg',
+          title: 'Johann Anton Muhly — Bapt. Jan. 24, 1750 Allendorf a.d. Lumda Baptism (#2)',
+          year: 1750,
+          type: 'birth',
+          citation: 'ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 40, p. 70, Entry #2 (Jan. 24, 1750)',
+          notes: 'Primary baptism: Johann Anton, little son of citizen & town councillor Johannes Muli, baptized Jan. 24, 1750 (no birth date recorded; sponsor Wilhelm Mißner). Later pencil margin annotation reads "+ 1.8.1812", matching his Aug. 1, 1812 death at age 62y 6m.'
+        },
+        {
+          file: 'sources/muhly-pickhardt-1778-allendorf-marriage.jpg',
+          thumb: 'sources/thumbs/muhly-pickhardt-1778-allendorf-marriage.jpg',
+          title: 'Anton Muhli & Anna Sabina Pickhardin — Feb. 3, 1778 Allendorf a.d. Lumda Marriage (#3)',
+          year: 1778,
+          type: 'marriage',
+          citation: 'ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 168, p. 322, Entry #3 (Feb. 3, 1778)',
+          notes: 'Anton Muhli, a Gießen grenadier, married Anna Sabina Pickhardin (feminine suffix; normalized Pickhardt) of the Kleinmühle on Feb. 3, 1778. Neither spouse’s parents are named; provides strong indirect proof of maternity alongside Anton’s matching 1779 grenadier title.'
+        },
+        {
+          file: 'sources/johann-christoph-muhly-1779-allendorf-baptism.jpg',
+          thumb: 'sources/thumbs/johann-christoph-muhly-1779-allendorf-baptism.jpg',
+          title: 'Johann Christoph Muhly — July 4 / Bapt. July 6, 1779 Allendorf a.d. Lumda Baptism (#15)',
+          year: 1779,
+          type: 'birth',
+          citation: 'ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 77 (left), p. 144, Entry #15 (July 4 / July 6, 1779)',
+          notes: 'Records Johann Christoph born July 4 and baptized July 6, 1779 to father Anton Muly ("p. t. Grenadier in Gießen"), sponsor paternal uncle Joh. Christoph Muli. No mother column; Anton’s exact grenadier description matches his Feb. 3, 1778 marriage to Anna Sabina Pickhardin.'
+        },
+        {
+          file: 'sources/muhly-stroh-1806-allendorf-marriage.jpg',
+          thumb: 'sources/thumbs/muhly-stroh-1806-allendorf-marriage.jpg',
+          title: 'Johann Christoph Muhli & Catharina Stroh — Oct. 17, 1806 Allendorf / Darmstadt Marriage (#5)',
+          year: 1806,
+          type: 'marriage',
+          citation: 'ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 180, p. 347, Entry #5 (Oct. 17, 1806)',
+          notes: 'Direct proof of father: guardsman Johann Christoph Muhli (Leib-Garde-Regiment), legitimate son of citizen & Kleinmühle miller Anthon Muhli, married Catharina, surviving daughter of former local forester Stroh, by special Grand Ducal permission ("ob praeventas nuptias") on certificate from Garrison Preacher Wagner in Darmstadt. Neither mother is named.'
+        },
+        {
+          file: 'sources/johann-anton-muhly-1812-allendorf-death.jpg',
+          thumb: 'sources/thumbs/johann-anton-muhly-1812-allendorf-death.jpg',
+          title: 'Master Miller Anton Muhly — Aug. 1, 1812 Allendorf a.d. Lumda Death & Burial (#9)',
+          year: 1812,
+          type: 'death',
+          citation: 'ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 02, Image 223 (PDF Page 1 scan), p. 567, Entry #9 (Aug. 1 / buried Aug. 3, 1812)',
+          notes: 'Citizen and master miller Anton Muhly died Aug. 1, 1812 at noon of Auszehrung (wasting), age 62 years 6 months; buried Aug. 3, 1812. Age locks the Jan. 24, 1750 baptism and eliminates the Apr. 10, 1748 brother.'
+        },
+        {
+          file: 'sources/anna-sabine-pickhardt-1816-allendorf-death.jpg',
+          thumb: 'sources/thumbs/anna-sabine-pickhardt-1816-allendorf-death.jpg',
+          title: 'Anna Sabina (Pickhardt) Muhly — Jan. 2, 1816 Allendorf a.d. Lumda Death & Burial (#2)',
+          year: 1816,
+          type: 'death',
+          citation: 'ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 02, Image 256, p. 633, Entry #2 (Jan. 2 / buried Jan. 4, 1816)',
+          notes: 'Anna Sabina, surviving widow of the late Kleinmüller Anton Muhly, died Jan. 2, 1816 at noon of Brustentzündung (inflammation of the chest), age 56 years 3 months; buried Jan. 4, 1816. Age fits her Oct. 14, 1759 baptism; maiden surname comes from the 1778 marriage.'
+        }
+      ],
+      chartNotes: 'Directly verified by ARCHION Allendorf Books 01 & 02: bapt. Jan. 24, 1750 (#2, son of councillor Johannes Muli), m. Feb. 3, 1778 (#3), father on July 1779 baptism (#15) and Oct. 17, 1806 marriage (#5), d. Aug. 1, 1812 (#9, age 62y 6m — eliminating earlier brother Antonius bapt. Apr. 10, 1748 / likely buried Oct. 31, 1748).',
       nextLookups: [
-        'Inspect July 1779 Allendorf an der Lumda evangelical baptismal register (Archion / Hessisches Staatsarchiv Marburg) to lock Johann Anton Muhly\'s direct parentage of Johann Christoph Muhly and trace Gen 9'
+        'Trace Gen 9 parents (citizen & town councillor Johannes Muli and wife) in earlier Allendorf a.d. Lumda church books on ARCHION'
       ],
       sources: [
-        { label: 'CompGen OFB Gießen / Rabenau — Johann Anton Muhly (Apr. 10, 1748)', url: 'https://www.genealogy.net/' },
-        { label: 'WikiTree — Johann Anton Muhly (1748–1812)', url: 'https://www.wikitree.com/' }
+        { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 01 (Images 38, 40, 77, 168, 180, 188: 1748–1806 Muhly Entries)', url: 'https://www.archion.de/de/viewer/churchRegister/344222?cHash=fa0c3ab43fbba122a2ff559eb30539c7' },
+        { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 02 (Images 223 & 256: 1812 & 1816 Deaths)', url: 'https://www.archion.de/de/viewer/churchRegister/344223?cHash=8e613710a6b972346fcc29c679719f71' },
+        { label: 'CompGen OFB Gießen / Rabenau — Allendorf an der Lumda', url: 'https://www.online-ofb.de/rabenau/' },
+        { label: 'WikiTree — Johann Anton Muhly', url: 'https://www.wikitree.com/' }
       ]
     },
     {
       id: 'anna-sabine-pickhardt',
       name: 'Anna Sabine Pickhardt',
       maidenName: 'Pickhardt',
-      dates: '1759 – 1816',
+      nicknames: ['Anna Sabina Pickhardin', 'Anna Sabina Muhly'],
+      dates: 'bapt. Oct. 14, 1759 – Jan. 2, 1816',
       birthYear: 1759,
       deathYear: 1816,
-      birthPlace: 'Lumda (Allendorf an der Lumda), Hesse-Darmstadt',
-      deathPlace: 'Lumda, Gießen, Hesse-Darmstadt',
+      birthPlace: 'Allendorf an der Lumda (Kleinmühle), Hesse-Darmstadt',
+      deathPlace: 'Allendorf an der Lumda, Hesse-Darmstadt',
       branch: 'muhly',
       generation: 8,
-      status: 'strong-lead',
-      tagline: '18th-century Lumda, Hesse matriarch; wife of Johann Anton Muhly & grandmother of Eberhard Muhly',
-      summary: 'Born in 1759 in Lumda (Allendorf an der Lumda, Gießen district, Hesse-Darmstadt) and died there in 1816. Wife of Johann Anton Muhly (1748–1812) and mother of Johann Christoph Muhly (b. July 4, 1779) on WikiTree and regional Lumda genealogies.',
+      status: 'verified',
+      tagline: 'Daughter of Kleinmüller Johannes Pickard[t] (bapt. Oct. 14, 1759, #24); m. Anton Muhli Feb. 3, 1778 (#3); d. Jan. 2, 1816 (#2)',
+      summary: 'Baptized October 14, 1759, in Allendorf an der Lumda, Hesse-Darmstadt (Church Book 01, p. 94, #24, ARCHION), daughter of Kleinmühle miller Johannes Pickard[t] (sponsor: maternal aunt Anna Sabina Franzin [?]; birth date and mother’s given name not recorded). Married Gießen grenadier Anton Muhli on February 3, 1778 (Book 01, p. 322, #3, as "Anna Sabina Pickhardin aus der Kleinmühle"), bringing the Kleinmühle mill connection into the Muhly family. Died at noon on January 2, 1816, of Brustentzündung (inflammation of the chest) as surviving widow of Kleinmüller Anton Muhly, aged 56 years and 3 months, and was buried January 4, 1816 (Book 02, p. 633, #2). Because Johann Christoph’s July 1779 baptism lacks a mother column, her maternal link to him is modeled as candidate-parent supported by compelling indirect proof.',
       tidbits: [
         {
-          title: 'Lumda Valley Pickhardt–Muhly Union',
-          text: 'Both the Pickhardt and Muhly surnames appear extensively across the historic parish registers of the Lumda / Rabenau valley in Middle Hesse.',
+          title: 'Kleinmühle Heiress Line: 1759 Baptism (#24), 1778 Marriage (#3) & 1816 Death (#2)',
+          text: 'Her Oct. 14, 1759 baptism names father "Mstr. Johannes Pickards [?], Kleinmüllers alh." and her Feb. 3, 1778 marriage calls her "Anna Sabina Pickhardin aus der Kleinmühle"—showing how the Muhly family entered the Kleinmühle mill through her marriage to grenadier Anton Muhli. Her Jan. 2, 1816 death as widow of Kleinmüller Anton Muhly (age 56y 3m) matches October 1759 closely.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Evidentiary Note on Maternity of Johann Christoph (Strong Indirect Proof)',
+          text: 'Allendorf’s 1779 baptism register (#15) has no mother column and the 1806 wedding entry (#5) names only fathers. However, Anton Muhli married Anna Sabina on Feb. 3, 1778 as a Gießen grenadier and still carried that exact description 17 months later when Johann Christoph was born July 4, 1779—strong indirect proof of maternity kept conservatively as candidate-parent until a direct maternity record (such as an estate/confirmation list) is checked.',
           confidence: 'strong-lead'
         }
       ],
-      dnaLinks: ['journey-hesse', 'dna-nw-germany'],
+      documents: [
+        {
+          file: 'sources/anna-sabine-pickhardt-1759-allendorf-baptism.jpg',
+          thumb: 'sources/thumbs/anna-sabine-pickhardt-1759-allendorf-baptism.jpg',
+          title: 'Anna Sabina Pickhardt — Bapt. Oct. 14, 1759 Allendorf a.d. Lumda Baptism (#24)',
+          year: 1759,
+          type: 'birth',
+          citation: 'ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 52, p. 94, Entry #24 (Oct. 14, 1759)',
+          notes: 'Primary baptism: Anna Sabina, daughter of Kleinmühle miller Johannes Pickard[t], baptized Oct. 14, 1759; sponsor maternal aunt Anna Sabina Franzin [?]. Omits exact birth date and mother’s given name.'
+        },
+        {
+          file: 'sources/muhly-pickhardt-1778-allendorf-marriage.jpg',
+          thumb: 'sources/thumbs/muhly-pickhardt-1778-allendorf-marriage.jpg',
+          title: 'Anton Muhli & Anna Sabina Pickhardin — Feb. 3, 1778 Allendorf a.d. Lumda Marriage (#3)',
+          year: 1778,
+          type: 'marriage',
+          citation: 'ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 168, p. 322, Entry #3 (Feb. 3, 1778)',
+          notes: 'Anton Muhli, a Gießen grenadier, married Anna Sabina Pickhardin (feminine suffix; normalized Pickhardt) of the Kleinmühle on Feb. 3, 1778. Neither spouse’s parents are named; provides strong indirect proof of maternity alongside Anton’s matching 1779 grenadier title.'
+        },
+        {
+          file: 'sources/anna-sabine-pickhardt-1816-allendorf-death.jpg',
+          thumb: 'sources/thumbs/anna-sabine-pickhardt-1816-allendorf-death.jpg',
+          title: 'Anna Sabina (Pickhardt) Muhly — Jan. 2, 1816 Allendorf a.d. Lumda Death & Burial (#2)',
+          year: 1816,
+          type: 'death',
+          citation: 'ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 02, Image 256, p. 633, Entry #2 (Jan. 2 / buried Jan. 4, 1816)',
+          notes: 'Anna Sabina, surviving widow of the late Kleinmüller Anton Muhly, died Jan. 2, 1816 at noon of Brustentzündung (inflammation of the chest), age 56 years 3 months; buried Jan. 4, 1816. Age fits her Oct. 14, 1759 baptism; maiden surname comes from the 1778 marriage.'
+        }
+      ],
+      chartNotes: 'Directly verified across ARCHION Allendorf Books 01 & 02: bapt. Oct. 14, 1759 (#24, daughter of Kleinmüller Johannes Pickard[t]), m. Feb. 3, 1778 (#3, as Pickhardin aus der Kleinmühle), d. Jan. 2, 1816 (#2, widow of Kleinmüller Anton Muhly, age 56y 3m). Kept as candidate-parent to Johann Christoph Muhly because the 1779 baptism lacks a mother column (strong indirect proof via 1778 marriage & 1779 Gießen grenadier match).',
       nextLookups: [
-        'Inspect Allendorf an der Lumda marriage & baptismal registers (c. 1775–1779, Archion / Marburg) for her exact marriage date to Johann Anton Muhly and her parents\' names'
+        'Check Allendorf confirmation lists, Kleinmühle estate/inheritance records, or Anton Muhly’s 1812 probate to directly name Anna Sabina as mother of Johann Christoph and identify her mother’s given name (sister of Anna Sabina Franzin [?])'
       ],
       sources: [
+        { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 01 (Images 52 & 168: 1759 Baptism #24 & 1778 Marriage #3)', url: 'https://www.archion.de/de/viewer/churchRegister/344222?cHash=fa0c3ab43fbba122a2ff559eb30539c7' },
+        { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 02 (Image 256, p. 633, #2: Jan. 2, 1816 Death)', url: 'https://www.archion.de/de/viewer/churchRegister/344223?cHash=8e613710a6b972346fcc29c679719f71' },
         { label: 'WikiTree — Anna Sabine Pickhardt (1759–1816)', url: 'https://www.wikitree.com/' },
         { label: 'CompGen OFB Rabenau — Lumda Valley Families', url: 'https://www.online-ofb.de/rabenau/' }
       ]
@@ -5978,6 +6224,163 @@
         'Official Delegates (11 listed): Mary S. Akerley, Richard Beals, John A. Coffin, Vachel A. Downes Jr., Gertrude S. Galloway, Robert E. Johnson, Mara Lang (7th), Frances Lee, David B. Luby, Charles L. Vlcek, Lynn Weinberg',
         'Alternates: 11 alternates also listed alongside the 11 voting delegates'
       ].join('\n')
+    },
+    'antonius-muly-1748-allendorf-baptism.jpg': {
+      sourceUrl: 'https://www.archion.de/de/viewer/churchRegister/344222?cHash=fa0c3ab43fbba122a2ff559eb30539c7',
+      transcript: [
+        '### ALLENDORF A.D. LUMDA • EVANGELICAL BAPTISM #5 (APRIL 10, 1748 · DISAMBIGUATION)',
+        'Register: ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 38, p. 67, Anno 1748, Entry #5',
+        'German excerpt: "Antonius [?], H. Johannes Muly Rathsverwandten alh. Söhnl. ist getauft den 10. Aprill."',
+        'Child: Antonius [?] Muly (earlier infant son; no birth date recorded)',
+        'Baptism date: April 10, 1748',
+        'Father: H. Johannes Muly, Rathsverwandter (town councillor) in Allendorf',
+        'Sponsor: Mstr. Joh. Anton Krieb... [local craftsman]',
+        'Disambiguation note: Separate infant from Johann Anton (bapt. Jan. 24, 1750); ruled out as the adult Kleinmüller by Aug. 1, 1812 death age (62y 6m) and likely the unnamed son buried Oct. 31, 1748'
+      ].join('\n')
+    },
+    'muli-infant-1748-allendorf-burial.jpg': {
+      sourceUrl: 'https://www.archion.de/de/viewer/churchRegister/344222?cHash=fa0c3ab43fbba122a2ff559eb30539c7',
+      transcript: [
+        '### ALLENDORF A.D. LUMDA • EVANGELICAL BURIAL (OCTOBER 31, 1748 · DISAMBIGUATION)',
+        'Register: ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 188, p. 363, Anno 1748',
+        'German excerpt: "den 31ten Octob. ist H. Johannes Muli, Rathsverwand. Söhnl. chr[istlich] beerdiget w."',
+        'Burial date: October 31, 1748 (entered between Oct. 22 and Nov. 3 burials)',
+        'Deceased: Unnamed little son ("Söhnl.") of town councillor Johannes Muli (no forename, age, or death date stated)',
+        'Disambiguation note: Same father, council office, and reuse of the name in Jan. 1750 strongly point to the Apr. 10, 1748 infant Antonius (inference only)'
+      ].join('\n')
+    },
+    'johann-anton-muhly-1750-allendorf-baptism.jpg': {
+      sourceUrl: 'https://www.archion.de/de/viewer/churchRegister/344222?cHash=fa0c3ab43fbba122a2ff559eb30539c7',
+      transcript: [
+        '### ALLENDORF A.D. LUMDA • EVANGELICAL BAPTISM #2 (JANUARY 24, 1750)',
+        'Register: ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 40, p. 70, Anno 1750, Entry #2',
+        'German excerpt: "Johann Anton, H. Johannes Muli Bürgers und Rathsverwandts alh. Söhnl. ist getauft worden, den 24 Jan."',
+        'Child: Johann Anton Muli [Muhly]',
+        'Baptism date: January 24, 1750 (exact day of birth not stated)',
+        'Father: H. Johannes Muli, citizen and town councillor (Bürger und Rathsverwandter) in Allendorf',
+        'Sponsor: Mstr. Wilhelm Mißner, citizen and shopkeeper (B. und Kramer) in Allendorf',
+        'Margin annotation: Later pencil death note reads "+ 1.8.1812" (matches Aug. 1, 1812 death at age 62y 6m)'
+      ].join('\n')
+    },
+    'anna-sabine-pickhardt-1759-allendorf-baptism.jpg': {
+      sourceUrl: 'https://www.archion.de/de/viewer/churchRegister/344222?cHash=fa0c3ab43fbba122a2ff559eb30539c7',
+      transcript: [
+        '### ALLENDORF A.D. LUMDA • EVANGELICAL BAPTISM #24 (OCTOBER 14, 1759)',
+        'Register: ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 52, p. 94, 1759, Entry #24',
+        'German excerpt: "Anna Sabina, Mstr. Johannes Pickards [?], Kleinmüllers alh. Töchterl. ist getauft worden den 14ten Octobr."',
+        'Child: Anna Sabina Pickardt [Pickard/Pickhardt]',
+        'Baptism date: October 14, 1759 (birth date and mother’s given name not recorded)',
+        'Father: Mstr. Johannes Pickard[t], miller at the Kleinmühle (Kleinmüller) in Allendorf',
+        'Sponsor: Mother’s sister ("der Mutter Schwester"), Anna Sabina Franzin [?] in Allendorf'
+      ].join('\n')
+    },
+    'muhly-pickhardt-1778-allendorf-marriage.jpg': {
+      sourceUrl: 'https://www.archion.de/de/viewer/churchRegister/344222?cHash=fa0c3ab43fbba122a2ff559eb30539c7',
+      transcript: [
+        '### ALLENDORF A.D. LUMDA • EVANGELICAL MARRIAGE #3 (FEBRUARY 3, 1778)',
+        'Register: ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 168, p. 322, 1778, Entry #3',
+        'German excerpt: "den 3 Febr. ist Anton Muhli, ein Gießer Grenadier, mit Anna Sabina Pickhardin aus der Kleinmühle copulirt worden."',
+        'Date of marriage: February 3, 1778',
+        'Groom: Anton Muhli [Johann Anton Muhly], a Gießen grenadier ("ein Gießer Grenadier")',
+        'Bride: Anna Sabina Pickhardin [Pickhardt, feminine -in suffix] of the Kleinmühle',
+        'Evidentiary note: Neither spouse’s parents are named; Anton’s matching Gießen grenadier title 17 months later in July 1779 provides strong indirect proof of maternity for Johann Christoph'
+      ].join('\n')
+    },
+    'johann-christoph-muhly-1779-allendorf-baptism.jpg': {
+      sourceUrl: 'https://www.archion.de/de/viewer/churchRegister/344222?cHash=fa0c3ab43fbba122a2ff559eb30539c7',
+      transcript: [
+        '### ALLENDORF A.D. LUMDA • EVANGELICAL BAPTISM #15 (JULY 4 / 6, 1779)',
+        'Register: ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 77 (left), p. 144, Gebohrne u. Getaufte 1779, Entry #15',
+        'German excerpt: "Johann Christoph | Anton Muly, p. t. Grenadier in Gießen. | den 4 Jul. | 6 ej. | Joh. Xtoph [Christoph] Muli, des Vaters Bruder."',
+        'Child: Johann Christoph Muhly [Muly]',
+        'Date of birth: July 4, 1779',
+        'Baptism date: July 6, 1779 ("6 ej." = same month)',
+        'Father: Anton Muly, currently ("p. t.") grenadier in Gießen (matches Feb. 3, 1778 marriage)',
+        'Mother column: Omitted in this register format',
+        'Sponsor: Joh. Christoph Muli, the father’s brother ("des Vaters Bruder")'
+      ].join('\n')
+    },
+    'anna-catharina-stroh-1779-allendorf-baptism.jpg': {
+      sourceUrl: 'https://www.archion.de/de/viewer/churchRegister/344222?cHash=fa0c3ab43fbba122a2ff559eb30539c7',
+      transcript: [
+        '### ALLENDORF A.D. LUMDA • EVANGELICAL BAPTISM #28 (DECEMBER 13 / 16 [OR 14], 1779)',
+        'Register: ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 77 (right), p. 145, Gebohrne u. Getaufte 1779, Entry #28',
+        'German excerpt: "Anna Catharina | H. J. W. Stroh, f. Förster alh. | den 13 Dec. | 16 [or 14] ej. | Anna Catharina, Andreas Scherer..."',
+        'Child: Anna Catharina Stroh',
+        'Date of birth: December 13, 1779',
+        'Baptism date: December 16, 1779 (heavy/overwritten final digit could also read December 14)',
+        'Father: H. J. W. Stroh, local forester ("Förster alh."; H. likely honorific Herr; no mother column)',
+        'Sponsor: Anna Catharina (Andreas Scherer’s relative)',
+        'Age variance note: Strong provisional match to Catharina Muhly née Stroh, whose Jan. 25, 1836 Elberfeld death (#67) states age 55 vs. 56 from Dec. 13, 1779'
+      ].join('\n')
+    },
+    'eberhard-muhly-1801-allendorf-baptism.jpg': {
+      sourceUrl: 'https://www.archion.de/de/viewer/churchRegister/344222?cHash=fa0c3ab43fbba122a2ff559eb30539c7',
+      transcript: [
+        '### ALLENDORF A.D. LUMDA • EVANGELICAL BAPTISM #14 (JUNE 8 / 10, 1801)',
+        'Register: ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 121, p. 228, Gebohrne und getaufte 1801, Entry #14',
+        'German excerpt: "Eberhard | Catharina Strohin des ehemaligen hiesigen H. Försters Stroh hinterl. Tochter, giebt zum Vater dieses unehel. Kindes den Joh. Christoph Muhli aus der Kleinmühle an, welcher es auch eingestanden hat. NB. Muhli hat nachgehends die Strohin geheirathet."',
+        'Child: Eberhard Muhly',
+        'Date of birth: June 8, 1801 (matches Elberfeld Marriage #113 verbatim)',
+        'Baptism date: June 10, 1801 ("den 10ten ejusd.")',
+        'Mother: Catharina Strohin, surviving daughter of late local forester Stroh',
+        'Acknowledged father: Joh. Christoph Muhli of the Kleinmühle, who acknowledged paternity',
+        'Later note: "NB. Muhli later married Strohin" (solemnized Oct. 17, 1806, Book 01 #5)',
+        'Sponsor: Eberhard Mißner, legitimate son of a local baker ("Bäckers ehel. Sohn allhier")'
+      ].join('\n')
+    },
+    'muhly-stroh-1806-allendorf-marriage.jpg': {
+      sourceUrl: 'https://www.archion.de/de/viewer/churchRegister/344222?cHash=fa0c3ab43fbba122a2ff559eb30539c7',
+      transcript: [
+        '### ALLENDORF A.D. LUMDA / DARMSTADT • EVANGELICAL MARRIAGE #5 (OCTOBER 17, 1806)',
+        'Register: ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 180, p. 347, Hochzeitlich copulirte Personen 1806 et 1807, Entry #5',
+        'German excerpt: "Den 17ten Oktober 1806. sind Johann Christoph Muhli, Anthon Muhli, Bürgers und Müllers in der so genannten Kleinmühle ehel. Sohn, dermalen Gardist bey dem löbl. Leib-Garde-Regiment, und Catharina, des ehemaligen H. Försters Stroh allhier nachgelassene ehel. Tochter, auf Sr. Königl. Hoheit des Großherzogs von Hessen besondere gnädigste Erlaubnis, ob praeventas nuptias, zu Darmstadt, laut vorgezeigten Copulations-Schein, von dem Herrn Kirchenrath und Garnisons-Prediger Wagner, priesterlich getrauet worden."',
+        'Date of marriage: October 17, 1806 (ceremony in Darmstadt per presented marriage certificate)',
+        'Groom: Johann Christoph Muhli [Muhly], guardsman in the Leib-Garde-Regiment',
+        'Groom’s father: Anthon Muhli [Johann Anton Muhly], citizen and miller in the Kleinmühle (mother not named)',
+        'Bride: Catharina Stroh, surviving legitimate daughter of former local forester Stroh (mother not named)',
+        'Authorization & officiant: Special permission of the Grand Duke of Hesse ("ob praeventas nuptias"); officiated by Kirchenrat and Garrison Preacher Wagner in Darmstadt'
+      ].join('\n')
+    },
+    'christina-muhly-nispel-1812-allendorf-baptism.jpg': {
+      sourceUrl: 'https://www.archion.de/de/viewer/churchRegister/344223?cHash=8e613710a6b972346fcc29c679719f71',
+      transcript: [
+        '### ALLENDORF A.D. LUMDA • BAPTISM #8 (JUNE 2, 1812 · COUNTEREVIDENCE)',
+        'Register: ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 02, Image 37, p. 78, Gebohrne und getaufte 1812, Entry #8',
+        'German excerpt: "Christina, Anton Muhlys Tochter ... Vater: Anton Muhly, Bürger u. Ackermann dahier; Mutter: Catharina gebohrne Nispelin ... das erste Kind, eine Tochter ... Pathe: Christina Muhly, als des Vaters Schwester."',
+        'Child: Christina Muhly (first child, a daughter — NOT a sibling of Eberhard Muhly)',
+        'Birth & baptism: Born June 2, 1812 at 2:00 p.m.; baptized June 4, 1812',
+        'Father: Anton Muhly, local citizen and farmer (signed "Anton Muhly")',
+        'Mother: Catharina née Nispel[in] (NOT Catharina Stroh)',
+        'Sponsor: Christina Muhly, the father’s sister',
+        'Exclusion note: Disproves OFB Baltimore link to Johann Christoph Muhly & Catharina Stroh; cannot prove Johann Christoph was alive in 1812 or establish a sister for Eberhard'
+      ].join('\n')
+    },
+    'johann-anton-muhly-1812-allendorf-death.jpg': {
+      sourceUrl: 'https://www.archion.de/de/viewer/churchRegister/344223?cHash=8e613710a6b972346fcc29c679719f71',
+      transcript: [
+        '### ALLENDORF A.D. LUMDA • EVANGELICAL DEATH & BURIAL #9 (AUGUST 1, 1812)',
+        'Register: ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 02, Image 223 (PDF Page 1 manuscript scan), p. 567, Verstorbene Personen 1812, Entry #9',
+        'German excerpt: "den ersten August, Mittags zwölf Uhr, starb an einer Auszehrung der hiesige Bürger und Müllermeister Anton Muhly, alt zwey u. sechszig Jahre und sechs Monate, und wurde den dritten desselben Monats ... zur Erde bestattet."',
+        'Deceased: Anton Muhly [Johann Anton Muhly], local citizen and master miller (Bürger und Müllermeister)',
+        'Date of death: August 1, 1812 (12:00 noon)',
+        'Age at death: 62 years and 6 months (locks Jan. 24, 1750 baptism; eliminates Apr. 10, 1748 brother)',
+        'Cause of death: Auszehrung (wasting; no modern diagnosis inferred)',
+        'Burial & witnesses: Buried August 3, 1812; witnesses Weigand Lotz and Joh. Christoph Lotz; Pastor Brückmann'
+      ].join('\n')
+    },
+    'anna-sabine-pickhardt-1816-allendorf-death.jpg': {
+      sourceUrl: 'https://www.archion.de/de/viewer/churchRegister/344223?cHash=8e613710a6b972346fcc29c679719f71',
+      transcript: [
+        '### ALLENDORF A.D. LUMDA • EVANGELICAL DEATH & BURIAL #2 (JANUARY 2, 1816)',
+        'Register: ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 02, Image 256, p. 633, Verstorbene 1816, Entry #2',
+        'German excerpt: "den zweiten Januar Mittags zwölf Uhr, starb an einer Brustentzündung Anna Sabina, des dahier gewesenen Kleinmüllers Anton Muhly nachgelassene Wittwe, alt sechs und fünfzig Jahre und drey Monate, und wurde den vierten desselben Monats ... zur Erde bestattet."',
+        'Deceased: Anna Sabina [Pickhardt] Muhly, surviving widow of the late Kleinmüller Anton Muhly',
+        'Date of death: January 2, 1816 (12:00 noon)',
+        'Age at death: 56 years and 3 months (fits Oct. 14, 1759 baptism; maiden surname from Feb. 3, 1778 marriage)',
+        'Cause of death: Brustentzündung (inflammation of the chest)',
+        'Burial & witnesses: Buried January 4, 1816; witnesses Henrich Rabenau and Weigand Lotz; Pastor Brückmann'
+      ].join('\n')
     }
   };
 
@@ -6085,26 +6488,26 @@
     { from: 'christian-muhly', to: 'sonny-muhly', type: 'candidate-parent', label: 'Later-generation Muhly bakery descendant (multi-gen)' },
 
     // Gen 7 -> Gen 6 (Muhly)
-    { from: 'johann-christoph-muhly', to: 'anna-catharina-stroh', type: 'spouse' },
+    { from: 'johann-christoph-muhly', to: 'anna-catharina-stroh', type: 'spouse', label: 'm. Oct. 17, 1806 (Darmstadt / Allendorf a.d. Lumda)' },
     { from: 'johann-christoph-muhly', to: 'eberhard-muhly', type: 'parent' },
     { from: 'anna-catharina-stroh', to: 'eberhard-muhly', type: 'parent' },
 
     // Gen 8 -> Gen 7 (Muhly — Allendorf an der Lumda, Hesse)
-    { from: 'johann-anton-muhly', to: 'anna-sabine-pickhardt', type: 'spouse' },
-    { from: 'johann-anton-muhly', to: 'johann-christoph-muhly', type: 'parent' },
-    { from: 'anna-sabine-pickhardt', to: 'johann-christoph-muhly', type: 'parent' }
+    { from: 'johann-anton-muhly', to: 'anna-sabine-pickhardt', type: 'spouse', label: 'm. Feb. 3, 1778 (Allendorf a.d. Lumda)' },
+    { from: 'johann-anton-muhly', to: 'johann-christoph-muhly', type: 'parent', label: 'Proven by 1779 baptism & 1806 marriage' },
+    { from: 'anna-sabine-pickhardt', to: 'johann-christoph-muhly', type: 'candidate-parent', label: 'Strong indirect proof via 1778 marriage & 1779 Gießen grenadier match; 1779 baptism omits mother column' }
   ]);
 
   // ===========================================================================
-  // PATERNAL TIMELINE MILESTONES (1748 → 2023)
+  // PATERNAL TIMELINE MILESTONES (1750 → 2023)
   // ===========================================================================
   DATA.addTimeline([
     {
-      id: 'tl-pat-1748-johann-anton-muhly',
-      year: '1748',
-      sortYear: 1748,
-      title: 'Research lead · Johann Anton Muhly Born in Allendorf an der Lumda, Hesse',
-      text: 'Born April 10, 1748, in Allendorf an der Lumda (where Muhly taxpayers appear as early as 1578). With wife Anna Sabine Pickhardt (1759–1816), anchors Gen 8 of the paternal Hesse lineage.',
+      id: 'tl-pat-1750-johann-anton-muhly',
+      year: '1750',
+      sortYear: 1750,
+      title: 'Johann Anton Muhly Baptized in Allendorf an der Lumda (Jan. 24, 1750)',
+      text: 'Allendorf Church Book 01 (#2, ARCHION) verifies Johann Anton, son of citizen and councillor Johannes Muli, baptized Jan. 24, 1750—confirmed by his Aug. 1, 1812 death at age 62y 6m (distinguishing an earlier infant brother Antonius baptized Apr. 10, 1748). Married Anna Sabina Pickhardin of the Kleinmühle on Feb. 3, 1778.',
       branch: 'muhly',
       personIds: ['johann-anton-muhly', 'anna-sabine-pickhardt', 'johann-christoph-muhly']
     },
@@ -6113,18 +6516,27 @@
       year: '1801',
       sortYear: 1801,
       title: 'Eberhard Muhly Born in Allendorf, Hesse (June 8, 1801)',
-      text: 'Elberfeld Civil Marriage #113 (May 18, 1829) verifies Eberhard Muhly’s June 8, 1801 birth in Allendorf in Hesse to miller Johann Christoph Muhly and Catharina Stroh.',
+      text: 'Allendorf Church Book 01 (#14, ARCHION) records Eberhard born June 8 and baptized June 10, 1801 to Catharina Stroh and acknowledged father Johann Christoph Muhli of the Kleinmühle (who married Oct. 17, 1806 in Darmstadt, #5)—matching Elberfeld Civil Marriage #113 verbatim.',
       branch: 'muhly',
       personIds: ['eberhard-muhly', 'johann-christoph-muhly', 'anna-catharina-stroh']
     },
     {
       id: 'tl-pat-1829-elberfeld-marriage',
-      year: '1829–30',
+      year: '1829',
       sortYear: 1829,
-      title: 'Elberfeld Marriage of Eberhard Muhly & Johanna Klotz; Birth of Caroline',
-      text: 'Landesarchiv NRW Marriage #113 verifies their May 17, 1829 Lutheran wedding (civil registration May 18) and Birth #279 verifies daughter Carolina Lisetta Maria Muhly’s March 7, 1830 birth—matching her 1908 Baltimore death certificate.',
+      title: 'Elberfeld Marriage of Eberhard Muhly & Johanna Carolina Klotz (May 17–18, 1829)',
+      text: 'Landesarchiv NRW Marriage #113 verifies joiner Eberhard Muhly’s May 17, 1829 Lutheran wedding (civil entry May 18) to Johanna Carolina Klotz of Solingen, confirming his June 8, 1801 Allendorf birth and reporting that father Johann Christoph Muhly died in Pillau, Prussia.',
       branch: 'muhly',
-      personIds: ['eberhard-muhly', 'johanna-carolina-klotz', 'caroline-muhly-lang']
+      personIds: ['eberhard-muhly', 'johanna-carolina-klotz']
+    },
+    {
+      id: 'tl-pat-1830-caroline-muhly-birth',
+      year: '1830',
+      sortYear: 1830,
+      title: 'Caroline Muhly Born in Elberfeld (Mar. 7, 1830)',
+      text: 'Landesarchiv NRW Birth #279 verifies Carolina Lisetta Maria Muhly born March 7, 1830 in Elberfeld to Eberhard Muhly and Johanna Carolina Klotz—matching her November 21, 1908 Baltimore death certificate (C17309).',
+      branch: 'muhly',
+      personIds: ['caroline-muhly-lang', 'eberhard-muhly', 'johanna-carolina-klotz']
     },
     {
       id: 'tl-pat-1840-louisa-eitel',

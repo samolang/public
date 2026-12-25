@@ -40,7 +40,7 @@
               'samuel-lang', 'michael-allen-lang', 'robert-a-lang', 'charles-g-lang',
               'charles-conrad-lang', 'j-carl-lang', 'caroline-muhly-lang', 'eberhard-muhly',
               'johanna-carolina-klotz', 'johann-christoph-muhly', 'anna-catharina-stroh',
-              'johann-anton-muhly', 'anna-sabine-pickhardt',
+              'johann-anton-muhly',
               'elizabeth-kratz', 'genevieve-koenig', 'frederick-koenig', 'genevieve-koenig-sr',
               'mara-donovan', 'muriel-fischer', 'mathias-fischer', 'mathias-fischer-sr', 'ella-haas',
               'beth-moag', 'john-a-moag-sr', 'marie-weber', 'joseph-weber', 'ida-bies',
@@ -252,7 +252,7 @@
           'samuel-lang', 'michael-allen-lang', 'robert-a-lang', 'charles-g-lang',
           'charles-conrad-lang', 'j-carl-lang', 'caroline-muhly-lang', 'eberhard-muhly',
           'johann-christoph-muhly', 'anna-catharina-stroh', 'johann-anton-muhly',
-          'anna-sabine-pickhardt', 'elizabeth-kratz', 'genevieve-koenig', 'frederick-koenig',
+          'elizabeth-kratz', 'genevieve-koenig', 'frederick-koenig',
           'henry-plattner', 'phillip-plattner-ii', 'amalia-schlussel-plattner'
         ]
       },

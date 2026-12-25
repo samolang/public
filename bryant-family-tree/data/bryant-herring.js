@@ -24,16 +24,16 @@
       status: 'verified',
       tagline: 'Interior designer featured in American Farmhouse Style & wife of Samuel Lang',
       summary:
-        'Baltimore-area interior designer known professionally and to family as "Carter." Eldest child of Ric and Margaret (Powell) Bryant, she designed the farmhouse at her parents’ 100-acre 3 Blessings Christmas Tree Farm in White Hall, Maryland — work highlighted in American Farmhouse Style — and married Samuel Lang on February 25, 2017 in Baltimore, uniting the Lang–Moag and Bryant–Herring–Powell lineages.',
+        'Baltimore-area interior designer known professionally and to family as "Carter." Eldest child of Ric and Margaret (Powell) Bryant, she redesigned the kitchen and helped redesign some other rooms of the farmhouse at her parents’ 100-acre 3 Blessings Christmas Tree Farm in White Hall, Maryland — work highlighted in American Farmhouse Style — and married Samuel Lang on September 12, 2015, uniting the Lang–Moag and Bryant–Herring–Powell lineages.',
       tidbits: [
         {
           title: 'Featured in American Farmhouse Style',
-          text: 'Designed the interior of her parents’ White Hall farmhouse on the 100-acre 3 Blessings Christmas Tree Farm, earning a national feature in American Farmhouse Style celebrating the family’s Maryland rural retreat.',
+          text: 'Redesigned the kitchen and helped redesign some other rooms of her parents’ White Hall farmhouse on the 100-acre 3 Blessings Christmas Tree Farm, earning a feature in American Farmhouse Style celebrating the family’s Maryland rural retreat.',
           confidence: 'verified'
         },
         {
-          title: 'February 25, 2017 Baltimore Wedding',
-          text: 'Married Samuel Lang in Baltimore, Maryland on February 25, 2017, bridging Maryland’s Baltimore County / Carolina / Virginia Bryant–Herring–Powell lines with the Lang–Moag–Swanson–Plattner archive.',
+          title: 'September 12, 2015 Wedding',
+          text: 'Married Samuel Lang on September 12, 2015, bridging Maryland’s Baltimore County / Carolina / Virginia Bryant–Herring–Powell lines with the Lang–Moag–Swanson–Plattner archive.',
           confidence: 'verified'
         },
         {
@@ -45,11 +45,11 @@
       chartNotes:
         'Core anchor node on the Bryant–Herring–Powell side; linked to spouse Samuel Lang (defined in paternal.js) and father Ric Bryant here, while maternal edges to Margaret Powell Bryant are defined in powell-morris.js.',
       nextLookups: [
-        'Archive full print/PDF tearsheet of the American Farmhouse Style farmhouse design feature for family records.'
+        'Archive full print/PDF tearsheet of the American Farmhouse Style kitchen and room redesign feature for family records.'
       ],
       sources: [
         { label: 'University of Maryland Athletics — Rustin Bryant 2014 Lacrosse Roster Bio (names parents & siblings)', url: 'https://umterps.com/sports/mens-lacrosse/roster/rustin-bryant/3104' },
-        { label: 'American Farmhouse Style (3 Blessings Farmhouse Design Feature)', url: 'https://www.americanfarmhousestyle.com/' },
+        { label: 'American Farmhouse Style (3 Blessings Kitchen & Room Redesign Feature)', url: 'https://www.americanfarmhousestyle.com/' },
         { label: '3 Blessings Christmas Tree Farm (White Hall, MD)', url: 'https://www.3blessingstreefarm.com/' }
       ]
     },
@@ -5736,7 +5736,7 @@
 
   D.addEdges([
     // Cross-file marriage to Samuel Lang (defined in paternal.js)
-    { from: 'samuel-lang', to: 'caroline-bryant', type: 'spouse', label: 'm. Feb. 25, 2017' },
+    { from: 'samuel-lang', to: 'caroline-bryant', type: 'spouse', label: 'm. Sept. 12, 2015' },
 
     // Gen 1 -> Gen 0 (Ric Bryant's children; Margaret Powell Bryant's edges are in powell-morris.js)
     { from: 'ric-bryant', to: 'caroline-bryant', type: 'parent' },
@@ -5973,16 +5973,16 @@
       year: 'c. 2000',
       sortYear: 2000,
       title: 'Research lead · 3 Blessings Christmas Tree Farm Established in White Hall, Maryland',
-      text: 'Ric Bryant establishes the 100-acre Canaan and Concolor fir farm at 2605 Hunter Mill Rd. in White Hall, Maryland — named "3 Blessings" for children Carter, Rustin, and Freddy, with its farmhouse later designed by Carter and featured in American Farmhouse Style.',
+      text: 'Ric Bryant establishes the 100-acre Canaan and Concolor fir farm at 2605 Hunter Mill Rd. in White Hall, Maryland — named "3 Blessings" for children Carter, Rustin, and Freddy, where Carter later redesigned the kitchen and helped redesign some other rooms of the farmhouse, work featured in American Farmhouse Style.',
       branch: 'bryant',
       personIds: ['ric-bryant', 'caroline-bryant', 'rustin-bryant', 'jack-bryant']
     },
     {
-      id: 'tl-bh-2017-sam-carter-wedding',
-      year: '2017',
-      sortYear: 2017,
-      title: 'Marriage of Samuel Lang & Caroline "Carter" Bryant in Baltimore',
-      text: 'Samuel Lang and Caroline "Carter" Bryant marry in Baltimore, Maryland on February 25, 2017, uniting the Lang–Moag–Swanson–Plattner and Bryant–Herring–Powell family histories.',
+      id: 'tl-bh-2015-sam-carter-wedding',
+      year: '2015',
+      sortYear: 2015,
+      title: 'Marriage of Samuel Lang & Caroline "Carter" Bryant',
+      text: 'Samuel Lang and Caroline "Carter" Bryant marry on September 12, 2015, uniting the Lang–Moag–Swanson–Plattner and Bryant–Herring–Powell family histories.',
       branch: 'core',
       personIds: ['samuel-lang', 'caroline-bryant', 'ric-bryant']
     }
