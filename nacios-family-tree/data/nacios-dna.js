@@ -7,7 +7,7 @@
   }
 
   // =========================================================================
-  // 0. TYPED-PRINT EXTRACTS (34 / 34 Nacios & Wormelle Scans)
+  // 0. TYPED-PRINT EXTRACTS (79 Nacios & Wormelle Audited Primary Records)
   // =========================================================================
   const TR = {
     'william-nacios-sr-1960-scranton-obit.jpg': `### HEADLINE & PUBLICATION
@@ -34,9 +34,10 @@ Sex / Race / Status: Male · White · Widowed
 Date of Birth / Age: 1883 (recorded) · Age 77 years
 Birthplace / Citizenship: Poland · U.S.A.
 Usual Occupation: Retired mineworker
-Full Name of Spouse: Mary Metupski Nacios [reading uncertain. Compare the father named on Mary’s 1930 record.]
+Full Name of Spouse: Mary Nietupski [or Metupski] Nacios [compare 1911 Lackawanna license 2330 "Mary Anna Nertupska" and 1910/1915 PA death certs naming Mary Domyslowska]
 Father's Name: William Nacios
 Mother's Maiden Name: Don't Know
+Social Security No.: [Blank on original certificate]
 Informant: William Nacios Jr., 1258 Watson St., Scranton, Pa.
 
 ### MEDICAL CERTIFICATION & BURIAL
@@ -421,7 +422,656 @@ Portrait Caption: MRS ORIANN L. PRATT.
 Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City’s First Undertaker
 
 ### VERBATIM TEXT
-> "Mrs. Oriann L. Pratt, aged eighty-seven years, one of the oldest women residents of Chelsea, died yesterday [Dec. 4, 1910] at her home at 20 John street, that city. Mrs. Pratt had been in fairly good health until the first of last week, when she was stricken with a cold. Pleuro-pneumonia set in on Wednesday and she gradually failed. Mrs. Pratt was born in Epping, N. H., in 1823, and was the last surviving member of a family of ten children of the late Mr. and Mrs. Josiah Lawrence of Epping. She was the widow of Allen Pratt, who was the first undertaker in Chelsea. Mrs. Pratt had resided in Chelsea for sixty-seven years. At the time she went to Chelsea there were only a few houses there. She is survived by one daughter, Mrs. Frederick F. Marshall of Revere, and a granddaughter, Mrs. William E. Hixon of Chelsea."`
+> "Mrs. Oriann L. Pratt, aged eighty-seven years, one of the oldest women residents of Chelsea, died yesterday [Dec. 4, 1910] at her home at 20 John street, that city. Mrs. Pratt had been in fairly good health until the first of last week, when she was stricken with a cold. Pleuro-pneumonia set in on Wednesday and she gradually failed. Mrs. Pratt was born in Epping, N. H., in 1823, and was the last surviving member of a family of ten children of the late Mr. and Mrs. Josiah Lawrence of Epping. She was the widow of Allen Pratt, who was the first undertaker in Chelsea. Mrs. Pratt had resided in Chelsea for sixty-seven years. At the time she went to Chelsea there were only a few houses there. She is survived by one daughter, Mrs. Frederick F. Marshall of Revere, and a granddaughter, Mrs. William E. Hixon of Chelsea."`,
+
+    'george-pratt-1843-chelsea-birth.jpg': `### MASSACHUSETTS BIRTH REGISTER
+Registry: Births Registered in the Town of Chelsea for the Year Next Preceding May 1, 1844
+Page & Position: Page 179, third entry (certified by Ralph Beatley, Town Clerk)
+
+### CHILD & PARENTS
+Date of Birth: July 10, 1843
+Full Name of Child: Geo. W. C. Pratt [preserves middle initial C.]
+Sex: Male (ditto from preceding entry)
+Place of Birth: Chelsea (ditto)
+First Name of Father: Will. [William Pratt]
+Mother's Name: Phebe A. [maiden surname not recorded on this return]
+Archival Note: Directly contradicts the secondary 1897 genealogy assigning George W. Pratt to Allen Pratt and Oriann Lawrence; do not supply Phebe’s maiden name from this return alone.`,
+
+    'pratt-pierce-1868-ma-marriage.jpg': `### MASSACHUSETTS MARRIAGE REGISTER
+Registry: Marriages Registered in the City of Chelsea, 1868
+Entry No.: No. 72 (margin no. 90; bottom entry on page)
+Date of Marriage: May 26, 1868
+
+### GROOM
+Full Name: George W. Pratt
+Residence / Age: Chelsea · Age 24
+Occupation: Carpenter
+Place of Birth: Chelsea
+Parents: William & Phebe A. Pratt [confirms 1843 birth return against Allen & Oriann]
+Marriage No.: First
+
+### BRIDE & OFFICIANT
+Full Name: Clara I. Pierce
+Residence / Age: W. Townsend · Age 18
+Place of Birth: E. Boston
+Parents: Amos & Delaney Pierce
+Marriage No.: First
+Officiant: Wm. P. Everett, Pastor, Cary Ave. Church, Chelsea`,
+
+    'ethel-pratt-1883-ma-birth.jpg': `### MASSACHUSETTS BIRTH REGISTER
+Registry: Births Registered in the Town of Stoughton for the Year 1883
+Entry No.: No. 55
+
+### CHILD & PARENTS
+Date of Birth: July 19, 1883
+Full Name of Child: Ethel Alice Pratt
+Sex / Place of Birth: Female · Stoughton
+Names of Parents: George W. & Clara I. (Pierce) Pratt
+Residence of Parents: Stoughton
+Occupation of Father: Farmer
+Birthplace of Father: Chelsea
+Birthplace of Mother: Boston`,
+
+    'pratt-lawrence-1843-ma-marriage.jpg': `### MASSACHUSETTS MARRIAGE REGISTER
+Registry: Record of Marriages, Town of Chelsea (Page 149, seventh entry)
+Date of Marriage: February 23, 1843 [corrects secondary Feb. 25, 1843 date]
+
+### PARTIES & OFFICIANT
+Groom: Allen Pratt, of Chelsea
+Bride: Oriann Lawrence, of Chelsea (ditto)
+Solemnization: Married in Boston by Rev. Mr. Streeter`,
+
+    'oriann-lawrence-1910-ma-death.jpg': `### MASSACHUSETTS STANDARD CERTIFICATE OF DEATH
+Registry: City of Chelsea, Suffolk County, MA (Registered No. 673; stamped 48)
+Place of Death: 20 John St., 5th Ward, Chelsea, MA
+
+### PERSONAL PARTICULARS
+Full Name: Oriann Pratt
+Status / Husband: Female · White · Widowed (husband: Allen Pratt)
+Date of Death: December 3, 1910, at 8:55 P.M. [primary cert; Dec. 5 newspapers printed Dec. 4]
+Age: 87 years, 8 months, 26 days [implies birth c. March 7, 1823]
+Birthplace: Epping, N.H.
+Father: Josiah Lawrence (Birthplace: New Hampshire)
+Mother's Maiden Name: Sarah La Bree (Birthplace: New Hampshire)
+
+### MEDICAL & BURIAL
+Cause of Death: Pneumonia (duration: 4 days); contributory: Old age
+Physician: Charles Leeds, M.D., Chelsea (signed Dec. 4, 1910; attended Nov. 30–Dec. 3)
+Burial: Woodlawn Cemetery, December 6, 1910 (Undertaker: C. H. Faunce, Chelsea; filed Dec. 6, 1910)`,
+
+    'william-dalton-1822-newark-baptism.jpg': `### ENGLISH PARISH BAPTISM REGISTER
+Parish: St. Mary Magdalene, Newark, County of Nottingham, England
+Page & Entry: Page 295, Entry No. 2354 (margin no. 82)
+
+### BAPTISM ENTRY
+When Baptized: April 12, 1822
+Child's Christian Name: William, son of Stephen & Ann Dalton
+Abode: Newark
+Quality, Trade, or Profession: Millwright
+Officiant: W. T. Wild, Curate
+Archival Note: Matches William Dalton’s June 16, 1845 Newark marriage (father Stephen Dalton, millwright) and 1841 Newark census, disproving the 1819 Nottingham baptism under Edward & Amy Dalton.`,
+
+    'dalton-noble-1845-newark-marriage.jpg': `### ENGLISH PARISH MARRIAGE REGISTER
+Parish: Parish Church of Newark, County of Nottingham, England (by Banns)
+Page & Entry: Page 11, Entry No. 22
+Date of Marriage: June 16, 1845
+
+### GROOM
+Full Name: William Dalton
+Age / Condition: Of full age · Bachelor
+Rank or Profession: Mill-wright
+Residence: Newark
+Father: Stephen Dalton · Mill-wright [proves Newark millwright parentage, excluding Edward Dalton]
+
+### BRIDE & WITNESSES
+Full Name: Mary Ann Noble
+Age / Condition: Of full age · Spinster
+Residence: Newark
+Father: James Noble · Farmer
+Officiant: J. G. Bussell, Vicar
+Signatures: William Dalton; Mary Ann Noble (her X mark)
+Witnesses: William Bousard [reading uncertain] (his X mark); Jane Dalton`,
+
+    'edward-dalton-1819-nottingham-baptism.jpg': `### ENGLISH PARISH BAPTISM REGISTER (DISPROVED NAMESAKE)
+Parish: St. Mary, Nottingham, County of Nottingham, England
+Page & Entry: Page 314, Entry No. 989 (second from bottom; duplicate copy reads "Amey")
+
+### BAPTISM ENTRY
+When Baptized: December 19, 1819
+Child's Christian Name: William, son of Edward & Amy Dalton
+Abode: Pomfret Street, Nottingham
+Quality, Trade, or Profession: Whip Maker
+Officiant: Geo. Wilkins, Vicar
+Archival Note: Primary record for Edward and Amy Dalton (no maiden surname Taupin appears). Excluded from Newark millwright William Dalton, whose 1845 marriage names father Stephen Dalton, millwright.`,
+
+    'walter-dalton-1871-uk-census.jpg': `### 1871 CENSUS OF ENGLAND & WALES
+Reference: PRO RG 10/3270, Folio 17, Page 27, Schedule 162
+Location: 163 Upper Conduit St., Parish of St. Margaret, East Margaret Ward, Leicester
+
+### HOUSEHOLD MEMBERS
+- Dalton, Mary Ann (Head): Widow · Age 40 · Born Nottinghamshire, Newark
+- Dalton, Maryann (Daughter): Unmarried · Age 23 · Machinist · Born Lincolnshire, Grantham [Benjamin crossed out]
+- Dalton, Aaron (Son): Unmarried · Age 18 · Elastic Weaver · Born Nottinghamshire, Newark
+- Dalton, Walter (Son): Unmarried · Age 16 · Elastic Weaver · Born Nottinghamshire, Newark [corrected over Warwickshire, Bedworth]
+- Spencer, Thos. (Lodger): Unmarried · Age 34 · Elastic Weaver · Born Warwickshire, Bedworth [later married Mary Ann]
+- Whetstone, David [written Wilstone] (Lodger): Unmarried · Age 25 · Elastic Weaver · Born Warwickshire, Bedworth`,
+
+    'walter-dalton-1881-uk-census.jpg': `### 1881 CENSUS OF ENGLAND & WALES
+Reference: PRO RG 11/3158, Page 27, Schedule 161
+Location: 42 Upper Conduit St., Parish of St. Margaret, East St. Margaret Ward, Leicester
+
+### HOUSEHOLD MEMBERS
+- Spencer, Thomas (Head): Married · Age 44 · Beerhouse Keeper · Born Warwickshire, Bedworth
+- Spencer, Mary Ann (Wife): Married · Age 49 · Born Nottinghamshire, Newark [widow of William Dalton; remarried 1871]
+- Dalton, Walter (Son/Stepson): Unmarried · Age 25 · Greengrocer · Born Nottinghamshire, Newark
+- Bramaley, Eliza (Servant): Unmarried · Age 21 · General Servant · Born Staffordshire, Burton-on-Trent`,
+
+    'walter-dalton-1889-naturalization.jpg': `### NATURALIZATION PETITION & ADMISSION
+Court: Police Court of the City of Brockton, Plymouth County, Massachusetts
+Record: Vol. 1, Year 1889, Petition No. 182 (sworn & admitted November 6, 1889)
+
+### PETITIONER PARTICULARS
+Petitioner: Walter Dalton, Elastic Weaver, 393 Warren Ave., Brockton, MA
+Date & Place of Birth: October 24, 1854 · Newark, County of Nottingham, England (now about 35 yrs.)
+Arrival in U.S.: New York, on or about October 17, 1883 [corrects 1900 census "1882"]
+Declaration of Intention: Police Court of Brockton, October 12, 1887
+Former Sovereign: Victoria, Queen of Great Britain and Ireland
+Witnesses: Henry Turner (123 Battle St., Brockton) & William Ward (88 Richmond St., Brockton)
+Signature & Oath: Signed "Walter Dalton"; witnesses & oath sworn Nov. 6, 1889 before Charles W. Robinson, Clerk`,
+
+    'bradbury-beasley-1836-bedworth-marriage.jpg': `### ENGLISH PARISH MARRIAGE REGISTER
+Parish: Parish of Bedworth, County of Warwick, England
+Page & Entry: Page 204, Entry No. 610
+Date of Marriage: August 21, 1836 (by Banns)
+
+### PARTIES & WITNESSES
+Groom: William Bradbury, of this Parish, a Bachelor (signed by mark +)
+Bride: Emma Beasley, of this Parish, a Spinster (signed by mark +)
+Officiant: Edward C. Swainson
+Witnesses: James Jaques (by mark +); Thomas Weston`,
+
+    'emma-bradbury-1859-bedworth-baptism.jpg': `### ENGLISH PARISH BAPTISM REGISTER
+Parish: Parish of Bedworth, County of Warwick, England
+Entry No.: No. 3250 (bottom entry on page)
+
+### BAPTISM ENTRY
+Date of Birth: March 16, 1859
+When Baptized: September 4, 1859
+Child's Christian Name: Emma Bradbury
+Parents: William & Emma Bradbury
+Abode: Bedworth
+Quality, Trade, or Profession: Miner
+Officiant: W. J. [or W. S.] Crouch`,
+
+    'william-nacios-jr-1912-pa-birth-cert.jpg': `### PENNSYLVANIA CERTIFICATE OF BIRTH
+Issuer: Commonwealth of Pennsylvania — Bureau of Vital Statistics
+File No.: 110847 (Reg. Dist. No. 593 [blue pencil 6]; Registered No. 103)
+Place of Birth: Belmont [Bellman] St., Borough of Throop, Lackawanna County, PA
+
+### CHILD & PARENTS
+Full Name of Child: William Nacios [handwritten correction over crossed-out "Nachic"]
+Sex / Legitimate: Male · Yes
+Date of Birth: July 11, 1912, at 3:00 P.M. (3rd child of mother, 3 living)
+Father: Wicenty Nacios [corrected over "Wm Nachic"] · Belmont St., Throop · White · Age 33 · Born Poland · Miner
+Mother's Maiden Name: Mary Domalofski [Domislawska] · Throop · White · Age 35 · Born Poland · Housework
+
+### CERTIFICATION
+Attending Physician: Willard H. Peck, Physician, Scranton, Pa.
+Filed: July 12, 1912 · Registrar: M. J. McGowan`,
+
+    'william-nacios-jr-1933-pennstate-portrait.jpg': `### UNIVERSITY YEARBOOK PORTRAIT
+Publication: La Vie 1933 (The Pennsylvania State College), Page 126
+Subject: William A. Nacios (Senior Studio Portrait)
+
+### PRINTED BIOGRAPHICAL CAPTION
+Hometown: Throop
+Curriculum: Arts and Letters
+Activities & Athletics: Skull and Bones; International Relations Club; Golf (1, 2, 3), Captain (4)`,
+
+    'william-nacios-sr-1942-wwii-draft.jpg': `### WWII FOURTH REGISTRATION DRAFT CARD (D.S.S. FORM 1)
+Serial No.: U 1389 (Local Board No. 5, 729 Main St., Dickson City, Lackawanna County, PA)
+Date of Registration: April 27, 1942 (Registrar: Esther Needle)
+
+### REGISTRANT PARTICULARS
+Full Name: William Nacios (signed "William Nacios")
+Place of Residence: 110 Bellman St., Throop, Lackawanna County, PA
+Mailing Address: 110 Bellman St., Dickson City, PA
+Age / Date of Birth: Age 61 · December 15, 1880 [agrees with 1930–40 census ages; conflicts with 1960 death cert "1883"]
+Place of Birth: Poland
+Contact Person: William Nacios, 110 Bellman St., Throop, PA
+Employer: Unemployed
+Physical Description (reverse): White · 5 ft. 8 in. · 175 lb. · Gray eyes · Gray hair · Ruddy complexion · Scar on right side of neck`,
+
+    'mary-domislawska-1910-pa-nietupski-death.jpg': `### PENNSYLVANIA CERTIFICATE OF DEATH (CANDIDATE PRIOR-MARRIAGE CHILD)
+Issuer: Commonwealth of Pennsylvania — Bureau of Vital Statistics
+File No.: 60613 (Reg. Dist. No. 593; Registered No. 41)
+Place of Death: Bellman St., Borough of Throop, Lackawanna County, PA
+
+### PERSONAL PARTICULARS
+Full Name: Wicktor Nietupski
+Sex / Color / Status: Male · White · Single
+Date of Birth / Age: November 10, 1907 (Penn.) · 2 years, 6 months, 22 days
+Father: Wicktor Nietupski (Birthplace: Russia)
+Mother's Maiden Name: Mary Domyslawska (Birthplace: Russia) [exact surname & street match to Mary (Domislawska) Nacios]
+Informant: Wicktor Nietupski, Throop, PA
+
+### MEDICAL & BURIAL
+Date of Death: June 3, 1910, at 8:00 A.M.
+Cause of Death: Cerebro Spinal Meningitis (duration: 14 days)
+Physician: Hy Halpert, M.D., 317 Linden St. (signed June 3, 1910)
+Burial: Priceburg Polish, June 5, 1910 (Undertaker: Frank Kapalski, Scranton; filed 6/3/1910, Registrar M. J. McGowan)`,
+
+    'anna-nacios-1915-pa-death-cert.jpg': `### PENNSYLVANIA CERTIFICATE OF DEATH
+Issuer: Commonwealth of Pennsylvania — Department of Health, Bureau of Vital Statistics
+File No.: 28336 (Reg. Dist. No. 593 [blue pencil 6]; Registered No. 27)
+Place of Death: 110 Bellman St., Borough of Throop, Lackawanna County, PA
+
+### PERSONAL PARTICULARS
+Full Name: Anna Nacies [Anna Nacios, born Dec. 26, 1914]
+Sex / Color / Status: Female · White · Single
+Date of Birth / Age: December 26, 1914 (Penn.) · 2 months, 23 days
+Father: Wicenty Nacies [Wincenty / William Nacios] (Birthplace: Russia)
+Mother's Maiden Name: Mary Domyslowska (Birthplace: Russia) [matches 1910 Nietupski cert verbatim]
+Informant: Wicenty Nacies, 110 Bellman St.
+
+### MEDICAL & BURIAL
+Date of Death: March 22, 1915, at 12:30 A.M.
+Cause of Death: Broncho-pneumonia (17 days); contributory: Marasmus (2 1/2 months)
+Physician: W. H. Peck, M.D., Scranton (signed March 22, 1915)
+Burial: Dickson Cemetery, March 23, 1915 (Undertaker: Frank Kapalski, Scranton; filed 3/22/1915, Registrar M. J. McGowan)`,
+
+    'julia-sakosky-1912-pa-birth-cert.jpg': `### PENNSYLVANIA CERTIFICATE OF BIRTH
+Issuer: Commonwealth of Pennsylvania — Bureau of Vital Statistics
+File No.: 110859 (Reg. Dist. No. 593 [blue pencil 6]; Registered No. 106)
+Place of Birth: Borough of Throop, Lackawanna County, PA
+
+### CHILD & PARENTS
+Full Name of Child: Julley Sukosky [Julia "Jule L." Sakosky]
+Sex / Legitimate: Female · Yes
+Date of Birth: June 30, 1912, at 11:45 [A.M./P.M. unclear] (4th child of mother, 4 living)
+Father: Mike Sukosky · Brick Street · White · Age 41 · Birthplace Russia · Miner
+Mother's Maiden Name: Treassey Pendel [Theresa Pendel] · Brick Street · White · Age 30 · Birthplace Russia · H.W.
+Archival Note: Records Russia for both parents, conflicting with Austria/Austria-Hungary on 1914–1955 records; corrects chart copy-paste date June 23, 1912.
+
+### CERTIFICATION
+Midwife: Mrs. Margearet Hamilton, Bellman Street, Throop
+Filed: July 12, 1912 · Registrar: M. J. McGowan`,
+
+    'mary-visotski-1914-pa-birth-cert.jpg': `### PENNSYLVANIA CERTIFICATE OF BIRTH
+Issuer: Commonwealth of Pennsylvania — Bureau of Vital Statistics
+File No.: 227931 (Reg. Dist. No. 593; Registered No. 3)
+Place of Birth: 158 Brick St., Borough of Throop, Lackawanna County, PA
+
+### CHILD & PARENTS
+Full Name of Child: Mary Sukoski [Mary Gloria Sakosky O'Bel Visotski; penciled "Sukoski"]
+Sex / Legitimate: Female · Yes
+Date of Birth: September 17, 1914, at 3:00 P.M. [handwritten "Sept 17"; Ancestry misindexes July 17]
+Father: Michael Sukoski · 158 Brick St. · White · Age 44 · Birthplace Austria-Hungary · Miner
+Mother's Maiden Name: Teresa Pendal [Theresa Pendel] · 158 Brick St. · White · Age 31 · Birthplace Austria-Hungary · Housewife
+Children of Mother: 8 total born, 5 now living [as entered]
+
+### CERTIFICATION
+Physician: J. J. O'Connor, Dickson City, Pa.
+Filed: November 8, 1914 (11-8-14) · Registrar: M. J. McGowan`,
+
+    'theresa-sukosky-1916-pa-birth-cert.jpg': `### PENNSYLVANIA CERTIFICATE OF BIRTH
+Issuer: Commonwealth of Pennsylvania — Bureau of Vital Statistics
+File No.: 140030 (Reg. Dist. No. 593; Registered No. 216)
+Place of Birth: 158 Brick St., Borough of Throop [corrected over Dickson City], Lackawanna County, PA
+
+### CHILD & PARENTS
+Full Name of Child: Theresa Sukosky
+Sex / Legitimate: Female · Yes
+Date of Birth: August 14, 1916, at 3:30 P.M.
+Father: Michael Sukosky · Throop · White · Age 45 · Birthplace Austria-Hungary · Miner
+Mother's Maiden Name: Theresa Pindel [Theresa Pendel] · Throop · White · Age 33 · Birthplace Austria-Hungary · H.W.
+Children of Mother: Total overwritten; 6 now living
+
+### CERTIFICATION
+Physician: J. J. O'Connor, Dickson City
+Filed: August 18, 1916 (8/18/1916) · Registrar: M. J. McGowan`,
+
+    'michael-sakosky-1920-census.jpg': `### 1920 U.S. FEDERAL CENSUS
+Location: Borough of Throop, Lackawanna County, Pennsylvania
+Enumeration: SD 9 · ED 204 · Sheet 9A · Enumerated January 30, 1920 by J. R. Rosenfeld
+Address: 158 Brick Street (Dwelling 118 · Family 136 · Home Owned Free)
+
+### HOUSEHOLD MEMBERS (LINES 30–39)
+- Sukoskey, Mike (Head): Male · White · Age 48 · Married · Immig. 1895 (Naturalized 1902) · Born Austria (Slovak) · Labor, Coal Mines
+- Sukoskey, Theresa (Wife): Female · White · Age 37 · Married · Immig. 1900 (Alien) · Born Austria (Slovak)
+- Sukoskey, Anna (Daughter): Female · Age 17 · Single · Born Pennsylvania · Washing, Homes
+- Sukoskey, Veronica (Daughter): Female · Age 14 · Single · Born Pennsylvania · Winder, Silk Mill
+- Sukoskey, Margaret (Daughter): Female · Age 12 · Single · Born Pennsylvania · Silk Mill
+- Sukoskey, Julia (Daughter): Female · Age 7 · Single · Attended school · Born Pennsylvania
+- Sukoskey, Mary (Daughter): Female · Age 5 · Single · Attended school · Born Pennsylvania
+- Sukoskey, Theresa (Daughter): Female · Age 3 · Single · Born Pennsylvania
+- Sukoskey, Mike (Son): Male · Age 1 · Single · Born Pennsylvania
+- Krzyak [reading uncertain], Mike (Boarder): Male · Age 34 · Married · Immig. 1910 (Alien) · Born Austria (Slovak) · Labor, Coal Mines`,
+
+    'michael-sakosky-1926-pa-death-cert.jpg': `### PENNSYLVANIA CERTIFICATE OF DEATH
+Issuer: Commonwealth of Pennsylvania — Department of Health, Bureau of Vital Statistics
+File No.: 37082 (Primary Reg. Dist. No. 593; Registered No. 15)
+Place of Death: 158 Brick St., 3rd Ward, Borough of Throop, Lackawanna County, PA
+
+### PERSONAL PARTICULARS
+Full Name: Michael Sukovsky [Michael Sakosky]
+Sex / Color / Status: Male · White · Married [spouse line left blank]
+Age: About 50 years
+Occupation: Labor, Coal Mines
+Birthplace: Austria
+Father: Michael Sukovsky (Birthplace: Austria)
+Mother's Maiden Name: Mary Lukach (Birthplace: Austria)
+Informant: Terisa Sukowsky [Theresa Pendel], 158 Brick St.
+
+### MEDICAL & BURIAL
+Date of Death: March 11, 1926, at 10:30 A.M.
+Cause of Death: Pulmonary Tuberculosis (duration: 1 yr.); contributory: Myocarditis
+Physician: J. J. O'Connor, M.D., Olyphant, Pa. (attended Jan. 1–Mar. 11, 1926)
+Burial: Throop, Pa., March 14, 1926 (Undertaker: Daniel H. Tripak [reading uncertain], Scranton; filed Mar. 12, 1926, Registrar Arthur E. Jones)`,
+
+    'theresa-pendel-1955-pa-death-cert.jpg': `### PENNSYLVANIA CERTIFICATE OF DEATH
+Issuer: Commonwealth of Pennsylvania — Department of Health, Bureau of Vital Statistics
+File No.: 60847 (Primary Dist. No. 3511-327; Registered No. 963)
+Place of Death: State Hospital, Scranton, Lackawanna County, PA (stay: 19 days)
+Usual Residence: Clarks Summit State Hospital, Clarks Summit, Lackawanna County, PA
+
+### PERSONAL PARTICULARS
+Full Name: Theresa Baran [Theresa (Pendel) Sakosky Baran]
+Date of Death: July 23, 1955, at 7:02 A.M. D.S.T.
+Sex / Color / Status: Female · White · Married
+Date of Birth / Age: June 23, 1883 · Age 72 years
+Occupation: Housewife, Own Home
+Birthplace / Citizenship: Austria · U.S.
+Father's Name: John Pendel [no middle name or suffix given]
+Mother's Maiden Name: Don't Know
+Social Security No.: [Blank on original certificate]
+Informant: Mrs. Mary Obell [daughter Mary Sakosky Visotski], 158 Brick St., Throop, PA
+
+### MEDICAL & BURIAL
+Cause of Death: Chronic pyelonephritis with uremia; arteriosclerotic cardiovascular disease (Autopsy: No)
+Physician: M. Peter Farini [reading uncertain], M.D., Scranton State Hospital (signed 7-25-55)
+Burial: St. John's Cemetery, Throop, Lackawanna Co., PA, July 26, 1955 (Funeral Director: John F. Glinsky, Throop; rec'd 7-26-55, Registrar Helen J. Williams)`,
+
+    'andrew-pendel-1964-pa-death-cert.jpg': `### PENNSYLVANIA CERTIFICATE OF DEATH (COLLATERAL BROTHER)
+Issuer: Commonwealth of Pennsylvania — Department of Health, Vital Statistics
+File No.: 104080-64 (Primary Dist. No. 06001-085; Local Reg. No. 2252)
+Place of Death: St. Joseph's Hospital, Reading, Berks County, PA
+Residence: 521 Franklin St., Reading, PA
+
+### PERSONAL PARTICULARS
+Full Name: Andrew Pendel [named as Reading brother in Theresa Baran's 1955 obituary]
+Date of Death: November 13, 1964, at 7:30 P.M. E.S.T.
+Sex / Color / Status: Male · White · Widowed
+Date of Birth / Age: January 11, 1891 · Age 73 years
+Occupation: Polisher
+Birthplace / Citizenship: Czechoslovakia · U.S.A.
+Social Security No.: [Blank on original certificate]
+Full Name of Spouse: Mary Gombar
+Father's Name: John Pendel
+Mother's Maiden Name: Mary Fletcher [strong collateral primary evidence for Theresa's parents]
+Informant: Dr. Elmer Pendel
+
+### MEDICAL & BURIAL
+Cause of Death: Cerebral Hemorrhage (2 days) due to Arteriosclerosis
+Burial: Gethsemane Cemetery, Laureldale, Berks County, PA, November 17, 1964 (Funeral Director: Edward A. Kopicki, Reading; rec'd Nov. 16, 1964)`,
+
+    'wormell-lawley-1867-ma-marriage.jpg': `### MASSACHUSETTS MARRIAGE REGISTER
+Registry: Marriages Registered in the City of Boston for the Year 1867
+Entry No.: No. 2193 (entered as 93 beneath 2179)
+Date of Marriage: August 22, 1867
+
+### GROOM
+Full Name: William Womell [William Charles Wormell]
+Residence / Age: Boston · Age 28
+Occupation: Mariner
+Place of Birth: Prussia
+Parents: Charles & Anna [Wormell]
+Marriage No.: First
+
+### BRIDE & OFFICIANT
+Full Name: Elizabeth Lawley
+Residence / Age: Boston · Age 24 [implies birth c. 1842–43, vs. 1841 census & 1848 secondary date]
+Place of Birth: Sydney, C.B. [Cape Breton, Nova Scotia]
+Parents: James & Isabella [Lawley]
+Marriage No.: First
+Officiant: Rev. S. Lapham, Boston (ditto from entry 92)`,
+
+    'william-wormell-1878-naturalization.jpg': `### U.S. FEDERAL NATURALIZATION PETITION & ADMISSION
+Court: District Court of the United States, District of Massachusetts, Boston
+Page & Date: Pages 188 (petition) & 187 (witnesses, oath & admission) · April 22, 1878
+
+### PETITIONER STATEMENT (SIGNED)
+Petitioner: William C. Wormell, of Boston, Mariner
+Date & Place of Birth: February 12, 1839 · Prussia, Germany (age about 39)
+Arrival in U.S.: Boston, on or about February 29, 1856 ("being then a minor under the age of eighteen years") [conflicts with 1900 census arrival "1860"]
+Former Sovereign: William, Emperor of Germany
+Signature: Wm. C. Wormell (sworn April 22, 1878 before E. Bassett, Dep. Clerk)
+
+### WITNESSES & ADMISSION (PAGE 187)
+Witnesses: S. P. [or S. A.] Holm & Martin Adams (swore 5 years' Boston residency)
+Admission: Admitted a U.S. citizen at Special District Court, Boston, April 22, 1878`,
+
+    'william-wormell-1908-ma-death.jpg': `### MASSACHUSETTS RETURN OF A DEATH
+Registry: City of Brockton, Plymouth County, MA (Registered No. 707; stamped 75)
+Place of Death: 24 Douglas Ave., Brockton, MA
+
+### PERSONAL PARTICULARS
+Full Name: William C. Wormelle
+Date of Death: December 23, 1908
+Age: 68 years, 10 months, 11 days [implies Feb. 12, 1840 vs. Feb. 12, 1839 on 1878 petition]
+Sex / Color / Status: Male · White · Married
+Birthplace: Germany
+Father / Mother: Unknown / Unknown
+Occupation: Shoe operative
+Informant: Son
+
+### MEDICAL & BURIAL
+Cause of Death: Acute Lobar Pneumonia (attended Dec. 18–23, 1908)
+Physician: Daniel E. Brown, M.D., Brockton (signed Dec. 24, 1908)
+Burial: Woodlawn Cemetery, Everett, December 26, 1908 (Undertaker: F. S. Howard, Brockton; filed Jan. 1, 1909, Clerk DeWitt C. Packard)`,
+
+    'frederick-wormelle-sr-1942-wwii-draft.jpg': `### WWII FOURTH REGISTRATION DRAFT CARD (D.S.S. FORM 1)
+Serial No.: U 1944 (Local Board #42, Court House, Brockton, Plymouth County, MA)
+Date of Registration: April 27, 1942 (Registrar: Helen F. Mountfort)
+
+### REGISTRANT PARTICULARS
+Full Name: Frederick William Wormelle (signed "Frederick W. Wormelle")
+Place of Residence: 15 Oakdale St., Brockton, Plymouth County, MA
+Mailing / Business Address: 106 Main St., Brockton, MA (Employer: Self)
+Age / Date of Birth: Age 61 · January 7, 1881
+Place of Birth: Boston, Mass.
+Contact Person: Mrs. Edith Wormelle, 15 Oakdale St., Brockton, Mass.
+Physical Description (reverse): White · 5 ft. 10 in. · 182 lb. · Blue eyes · Gray hair · Light complexion · Scar right cheek, glasses`,
+
+    'frederick-wormelle-jr-1940-wwii-draft.jpg': `### WWII DRAFT REGISTRATION CARD (D.S.S. FORM 1)
+Serial / Order No.: Serial 20 · Order 803 (Local Board #66, Falmouth, Barnstable County, MA)
+Date of Registration: October 16, 1940 (Registrar: Madeline P. Broadbent; Board stamp Nov. 4, 1940)
+
+### REGISTRANT PARTICULARS
+Full Name: Frederick William Wormelle Jr. (signed "F. W. Wormelle, Jr.") [note middle name "William" vs. secondary "Walter"]
+Address: Scranton Ave., Falmouth, Barnstable County, MA
+Age / Date of Birth: Age 24 · April 16, 1916
+Place of Birth / Citizenship: Brockton, Mass. · U.S.A.
+Contact Person: Mrs. Beatrice Hall Wormelle (Wife), Scranton Ave., Falmouth, MA
+Employer & Business: Falmouth Marine Railways, Scranton Ave., Falmouth, MA
+Physical Description (reverse): White · 5 ft. 7 1/2 in. · 170 lb. · Blue eyes · Brown hair · Light complexion`,
+
+    'frederick-phillips-1964-patent-us3133363.pdf': `### U.S. PATENT & CERTIFICATE OF CORRECTION
+Patent No.: U.S. Patent 3,133,363 (Patented May 19, 1964; Filed Dec. 10, 1962, Ser. No. 243,393)
+Title: Receptacle for Athletic Shoe Cleat or Spike (Class 36-59, 4 Claims)
+
+### INVENTOR & EXECUTORS (PAGE 2)
+Inventor: Fred C. Phillips, Stoughton, Mass. (deceased; Attorneys: Morse & Altman)
+Executors of Will: Frederick W. Wormelle, Jr. (Falmouth), Robert B. Snow (Stoughton), and Robert C. Howard (East Bridgewater)
+
+### CERTIFICATE OF CORRECTION (PAGE 3)
+Date Signed: August 4, 1964 (Edward J. Brenner, Commissioner of Patents; Ernest W. Swider, Attesting Officer)
+Correction Text: In the grant and specification heading, for "Frederick W. Warmelle, Jr." read "Frederick W. Wormelle, Jr."`,
+
+    'george-lawley-1928-ns-death.jpg': `### NOVA SCOTIA DEATH REGISTRATION (COLLATERAL SON)
+Registry: Province of Nova Scotia — Cape Breton County, North Sydney (File 118, stamped 229, Reg. No. 2)
+Place of Death: Musgrave Street, North Sydney, Cape Breton, NS
+
+### PERSONAL PARTICULARS
+Full Name: George Lawley (Male · English · Widowed · Farmer)
+Date of Death: June 22, 1928
+Date of Birth / Age: June 1, 1845 · Age 82 yrs., 10 [or 11] mos., 30 days (as entered; life resident)
+Birthplace: Nova Scotia
+Father: James Lawley (Birthplace: England)
+Mother's Maiden Name: Isabella Kelly (Birthplace: Nova Scotia) [primary confirmation of Isabella's maiden surname]
+Informant: Tom Lawley, North Sydney (Relationship: Brother)
+
+### MEDICAL & BURIAL
+Cause of Death: Pneumonia (duration: 4 days; Autopsy: No; Physician: J. S. Munro, M.D.)
+Burial: North Sydney, June 24, 1928 (Undertaker: W. J. Dooley; filed July 7, 1928, Registrar A. R. Forbes)`,
+
+    'george-lawley-1880-ns-marriage.jpg': `### NOVA SCOTIA MARRIAGE REGISTER (COLLATERAL SON)
+Registry: Marriages Solemnized in the County of Inverness, 1880 (Book 1825, Page 100, Entry 35)
+Date & Place of Marriage: August 5, 1880 · River View (by License, Presbyterian)
+
+### GROOM & BRIDE
+Groom: George Lawley · Age 33 [implies b. c. 1846–47, vs. June 1, 1845 on 1928 death] · Bachelor · Farmer · Res. & born North Sydney
+Groom's Parents: James & Isabella Lawley (Father's trade: Carpenter)
+Bride: Mary A. McDonald · Age 32 · Spinster · Res. Cow Bay, born Mira · Parents: John & Annie (Tailor)
+Witnesses & Minister: Stanley O'Brien & B. S. McDougall · Rev. D. McDougall`,
+
+    'james-lawley-1871-ns-census.jpg': `### 1871 CENSUS OF CANADA
+Location: District No. 205 Cape Breton, Sub-District b (Sydney Mines), Division 2, Nova Scotia
+Pages & Household: Schedule 1, Pages 56–57 · Dwelling 207 · Family 210 (amended over 206/209)
+
+### LAWLEY HOUSEHOLD (P. 56 LINES 18–20 & P. 57 LINES 1–4)
+- Lawley, James: Male · Age 59 · Born England · Presbyterian (C.L.P.) · English origin · Boat-Builder · Married
+- Lawley, Isabella: Female · Age 56 · Born Nova Scotia · Presbyterian (C.L.P.) · English origin · Married
+- Lawley, George H.: Male · Age 25 · Born Nova Scotia · Boat-Builder
+- Lawley, John: Male · Age 22 · Born Nova Scotia · Boat-Builder
+- Lawley, Lydia E.: Female · Age 20 · Born Nova Scotia · Servant
+- Lawley, Isabella E.: Female · Age 18 · Born Nova Scotia · Servant
+- Lawley, Thomas A.: Male · Age 14 · Born Nova Scotia · Attending school
+Adjacent Note: Preceding household (p. 56, lines 9–17) is Henry Kelly, 48, Irish, Ship-Carpenter (adjacency does not establish kinship).`,
+
+    'frederick-phillips-1884-ma-birth.jpg': `### MASSACHUSETTS BIRTH REGISTER
+Registry: Births Registered in the Town of Wilbraham for the Year 1884 (Entry No. 12; recorded Feb. 6, 1885)
+
+### CHILD & PARENTS
+Date of Birth: July 16, 1884
+Full Name of Child: Frederick C. Phillips [middle initial partially in fold]
+Sex / Place of Birth: Male · Wilbraham
+Parents: Moses & Viola Phillips (Residence: Wilbraham)
+Occupation of Father: Paper Maker [conflicts with secondary account of lifelong barber]
+Birthplace of Father: Canada [conflicts with secondary Massachusetts birthplace claim]
+Birthplace of Mother: Monterey [Massachusetts]`,
+
+    'phillips-pratt-1914-ma-marriage.jpg': `### MASSACHUSETTS MARRIAGE REGISTER
+Registry: Marriages Registered in the Town of Stoughton for the Year 1914 (Page 133, Entry No. 40; recorded Jan. 1915)
+Date & Place of Marriage: August 15, 1914 · Stoughton [corrects secondary July 18, 1914 date]
+
+### GROOM
+Full Name: Fred C. Phillips
+Age / Marriage No.: Age 30 · 1st
+Residence / Occupation: Stoughton · Manufacturer
+Place of Birth: No. Wilbraham
+Parents: Moses Phillips & Viola L. Hall
+
+### BRIDE & OFFICIANT
+Full Name: Ethel A. Pratt
+Age / Marriage No.: Age 31 · 1st
+Residence / Occupation: Stoughton · Printer
+Place of Birth: Stoughton
+Parents: George W. Pratt & Clara Isabel Pierce
+Officiant: J. M. Olmsted, M.G., Brockton (certified by Geo. O. Wentworth, Town Clerk)`,
+
+    'viola-hall-1891-ma-marriage.jpg': `### MASSACHUSETTS MARRIAGE REGISTER (SECOND MARRIAGE)
+Registry: Marriages Registered in the City of Chicopee for the Year 1891 (Page 566, Entry No. 29)
+Date & Place of Marriage: February 10, 1891 · Palmer, MA
+
+### GROOM & BRIDE
+Groom: John Connors · Res. Chicopee · Age 38 · Bricklayer · Born Ireland · Parents: Timothy & Mary (Smith) · Second marriage
+Bride: Viola Phillips · Res. N. Wilbraham · Age 35 · At home · Born Lee · Parents: Jacob Hall & Ann D. · Second marriage
+Officiant: Thos. P. McDonnell, Catholic Priest, Palmer
+Archival Note: Explicitly links "Viola Phillips" to father Jacob Hall; compare mother "Ann D." (Ann Dee on Palmer/Wilbraham copies) against "Fidelia" on 1880 marriage and 1899 death.`,
+
+    'viola-hall-1899-ma-death.jpg': `### MASSACHUSETTS DEATH REGISTER
+Registry: Deaths Registered in the City of Chicopee for the Year 1899 (Page 84, Entry No. 124 / stamped 3197)
+
+### DECEASED & PARENTS
+Date of Death: April 13, 1899 (recorded May 12, 1899; Clerk John D. White)
+Full Name: Viola L. Connors (wife of John Connors)
+Sex / Condition / Age: Female · Married · Age 43
+Cause of Death: Pneumonia
+Residence / Occupation: Chicopee · Housewife
+Place of Birth: Tyringham, MA
+Father: Jacob Hall (Birthplace: [Mass. or Maine, unclear])
+Mother: Fidelia (Birthplace: Monterey, MA)`,
+
+    'viola-hall-1880-hoyle-marriage.jpg': `### MASSACHUSETTS MARRIAGE REGISTER (UNRESOLVED HOYLE / PHILLIPS PUZZLE)
+Registry: Marriages Registered in the Town of Wilbraham for the Year 1880 (Entry No. 9)
+Date of Marriage: August 1, 1880
+
+### GROOM & BRIDE
+Groom: Moses H. Hoyle [clearly "Hoyle", NOT Phillips] · Age 22 · First · Res. Wilbraham · Barber · Born Canada · Parents: Moses & Lizzie Hoyle
+Bride: Viola Hall · Age 24 · First · Res. Wilbraham · Operative · Born Tyringham · Parents: Jacob & Fidelia Hall
+Officiant: Rev. Thos. J. Sullivan, Palmer, Mass.
+Archival Note: Six weeks earlier (June 16, 1880 census, Wilbraham p. 23), 22-year-old Canada-born barber Moses Jr. (parents Moses & Elizabeth) appears as "Philips"; alias/clerical shift remains open pending Palmer Catholic register.`,
+
+    'moses-phillips-1880-census.jpg': `### 1880 U.S. FEDERAL CENSUS
+Location: Town of Wilbraham, Hampden County, Massachusetts
+Enumeration: SD 60 · ED 285 · Page 23 (stamped 191 C) · June 16, 1880 · Henry M. Bliss
+Household: Dwelling 203 · Family 232 (lines 31–37)
+
+### HOUSEHOLD MEMBERS
+- Philips, Moses (Head): White · Male · Age 53 · Married · Carpenter · Born Canada (parents Canada)
+- Philips, Elizabeth (Wife): White · Female · Age 51 · Married · Keeping house · Born New York (parents Canada)
+- Philips, Hattie [reading uncertain] (Daughter): Age 20 · Single · Works in paper mill · Born Canada
+- Philips, Elizabeth (Daughter): Age 18 · Single · Works in paper mill · Born Canada
+- Philips, Daniel (Son): Age 15 · Single · Works in paper mill · Born Canada
+- Philips, Joseph (Son): Age 13 · Single · At school · Born Canada
+- Philips, Moses Jr. (Son): Age 22 (overwritten) · Single · Barber · Born Canada (father Canada, mother N.Y.)
+Archival Note: Viola Hall (24, paper mill) appears one page earlier (p. 22, line 5); compare Aug. 1, 1880 marriage of Moses H. Hoyle (22, barber, Canada, parents Moses & Lizzie) to Viola Hall.`,
+
+    'bartholomew-musgrave-1782-loyalist-associates.jpg': `### PORT ROSEWAY ASSOCIATES LOYALIST ROLL (NEW YORK, 1782–83)
+Archive: Library and Archives Canada, MG 9, B 9-14, Vol. 1 (Shelburne, N.S. / Reel H-984, Image 20)
+Page & Section: Page (14), Section M (third entry from bottom)
+
+### ROLL ENTRY
+Name: Barthow. Musgrave [Bartholomew Musgrave]
+Trade or Profession: [Blank]
+Household Count: 1 Man · 1 Woman · 3 Children · 0 Servants · Total 5
+By Whom Recommended: Mr. Sparling [corroborates close New York Loyalist tie to the Sparling family]`,
+
+    'bartholomew-musgrave-1785-shelburne-baptism.jpg': `### CHRIST CHURCH, SHELBURNE ANGLICAN REGISTER (TYPED TRANSCRIPT)
+Archive: Library and Archives Canada, MG9-B8-27-2, Reel C-3026, Image 363
+Heading: Baptisms (Anglican), Shelburne, N.S., from the Rev. Dr. Walter's Records, p. (3) / 372
+
+### BAPTISM ENTRY
+Date of Baptism: September 18, 1785
+Entry Text: Anna, Daugr. of Barto. & Ann Musgrove [Bartholomew Musgrave & Anne (Sparling)]
+Archival Note: Confirms Bartholomew and Ann Musgrove in Shelburne in 1785 (followed by son Bartholomew baptized April 13, 1788, image 369); no birth date or maternal maiden surname stated.`,
+
+    'elizabeth-musgrave-1795-sydney-sponsors.jpg': `### ST. GEORGE'S, SYDNEY ANGLICAN REGISTER (CAPE BRETON, c. 1795)
+Archive: Library and Archives Canada, MG9-B8-28, Reel C-3026, Image 562 (pp. 10 & 9; adjacent right-page marriage dated March 17, 1795 by Rev. Ranna Cossit)
+
+### LEFT-PAGE SPONSOR GROUPS (TOP THREE ENTRIES)
+Group 1 Parents & Sponsors: [Adam] & Margaret Moore · Sponsors: Philip Sparling, George Green, Elisabeth Musgrove
+Group 2 Parents & Sponsors: Bartholomew & Ann Musgrove [Anne Sparling] · Sponsors: Philip Sparling, George Green, Elisabeth Musgrove
+Group 3 Parents & Sponsors: Peter & Eleanor Sparling · Sponsors: Philip Sparling, George Green, Elisabeth Musgrove
+Archival Note: Left edge obscures child names and exact dates, but proves Elisabeth Musgrove, George Green, and Philip Sparling stood together across the Moore, Musgrove, and Sparling households in Sydney.`,
+
+    'kelly-green-1800-sydney-marriage.jpg': `### ST. GEORGE'S, SYDNEY ANGLICAN MARRIAGE REGISTER
+Archive: Library and Archives Canada, MG9-B8-28, Reel C-3026, Image 628 (bottom right, 1800 sequence)
+Date of Marriage: May 4 [or 5], 1800
+
+### MARRIAGE ENTRY
+Entry Text: Married Michael Kelly [to] the Widow Elisabeth Green [provisional match to Elizabeth Musgrave]
+Archival Note: Explicitly identifies the bride as widow Elizabeth Green without birth surname or parents. Compare 1795 sponsors (image 562), Feb. 1796 marriage of George Green to Elizabeth M[...], Aug. 18, 1798 burial of George Green, and 1801 Musgrove baptism (image 618).`,
+
+    'bartholomew-musgrave-1801-sydney-baptism.jpg': `### ST. GEORGE'S, SYDNEY ANGLICAN BAPTISM REGISTER (1801)
+Archive: Library and Archives Canada, MG9-B8-28, Reel C-3026, Image 618 (left page, second entry; right page opens Dec. 8, 1801)
+
+### BAPTISM ENTRY
+Date of Baptism: [November?] 10, 1801 [month margin darkened]
+Child: Isabel, Daughter of Bartholomew Musgrove and his wife Ann [Anne Sparling]
+Sponsors: Michael Kelly · Elisabeth Kelly [Elizabeth Musgrave] · Ann Musgrove
+Archival Note: Links newlywed Michael and Elizabeth Kelly directly as sponsors inside Bartholomew and Ann Musgrove’s household. Distinct from Michael & Elizabeth Kelly’s later proposed daughter Isabella (c. 1816).`
   };
 
   // =========================================================================
@@ -600,10 +1250,11 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
     {
       id: 'frederick-wormelle-jr',
       nextLookups: [
-        "Obtain the 1916 Brockton and Stoughton birth returns and the couple’s 1939 Massachusetts marriage entry to confirm exact vital details alongside the 1963 Globe and 1999 Patriot Ledger records."
+        "Obtain the 1916 Brockton birth return, 1939 Massachusetts marriage entry, and Fred C. Phillips’s Norfolk County probate file to confirm middle-name usage (William vs. Walter) and estate distribution."
       ],
-      chartNotes: 'Verified by local 1963 Boston Globe boating feature and Dec. 22, 1999 Patriot Ledger obituary (identifying him as great-grandnephew of Boston shipbuilder George Lawley); civil 1916 birth and 1939 marriage returns remain useful supplements.',
+      chartNotes: 'Verified by signed Oct. 16, 1940 Falmouth WWII draft card ("Frederick William Wormelle Jr.", Apr. 16, 1916 Brockton, Falmouth Marine Railways, wife Beatrice Hall Wormelle), U.S. Patent 3,133,363 (with Aug. 4, 1964 Certificate of Correction Warmelle → Wormelle), 1963 Boston Globe feature, and Dec. 22, 1999 Patriot Ledger obituary.',
       name: 'Frederick Walter Wormelle Jr.',
+      nicknames: ['Frederick William Wormelle Jr.'],
       dates: 'Apr. 16, 1916 – Dec. 20, 1999',
       birthYear: 1916,
       deathYear: 1999,
@@ -613,11 +1264,11 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
       generation: 2,
       status: 'verified',
       tagline: 'Cape Cod marine & restaurant entrepreneur; owner of Falmouth Marine Railway & Flying Bridge',
-      summary: 'Born April 16, 1916 in Brockton, Massachusetts (Brockton HS Class of 1934); died December 20, 1999 at Royal Megansett Nursing Home in Falmouth, age 83. Married Beatrice Hall Phillips in 1939, moved to Falmouth, and purchased Hoyt’s Boatyard (renamed Falmouth Marine Railway, Inc.), later building The Flying Bridge Restaurant on Falmouth Harbor in 1958 and serving as president of the American Boat Builders and Repairers Association.',
+      summary: 'Born April 16, 1916 in Brockton, Massachusetts (Brockton HS Class of 1934; signed his Oct. 16, 1940 Falmouth draft card as "Frederick William Wormelle Jr."); died December 20, 1999 at Royal Megansett Nursing Home in Falmouth, age 83. Married Beatrice Hall Phillips in 1939, moved to Falmouth, and purchased Hoyt’s Boatyard (renamed Falmouth Marine Railway, Inc.), later building The Flying Bridge Restaurant on Falmouth Harbor in 1958 and serving as president of the American Boat Builders and Repairers Association.',
       tidbits: [
         {
           title: 'Falmouth Marine Railway & Flying Bridge Restaurant (1939–1982)',
-          text: 'Profiled in the April 14, 1963 Boston Globe and his Dec. 22, 1999 Patriot Ledger obituary: bought Hoyt’s Boatyard in 1939, built The Flying Bridge Restaurant in 1958, and sold the two businesses in 1981 and 1982. Founding member of the Falmouth Yacht Club and past master of Marine Lodge AF&AM.',
+          text: 'Profiled in the April 14, 1963 Boston Globe and his Dec. 22, 1999 Patriot Ledger obituary: bought Hoyt’s Boatyard in 1939, built The Flying Bridge Restaurant in 1958, and sold the two businesses in 1981 and 1982. Founding member of the Falmouth Yacht Club, served on Falmouth’s Waterways Committee (1957 & 1960 town reports), and past master of Marine Lodge AF&AM.',
           confidence: 'verified'
         },
         {
@@ -626,12 +1277,33 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
           confidence: 'verified'
         },
         {
-          title: 'Patent Holder',
-          text: 'Named inventor on U.S. patent filings for mechanical container/can-opener tooling in mid-20th-century Massachusetts.',
-          confidence: 'strong-lead'
+          title: 'U.S. Patents & 1964 Executor of Fred C. Phillips’s Will',
+          text: 'Named inventor on U.S. Patent 2,639,502 (Combined Can Opener and Handle) and named co-executor of father-in-law Fred C. Phillips’s will on posthumous U.S. Patents 3,133,363 and 3,133,364 (May 19, 1964), where an official August 4, 1964 USPTO Certificate of Correction amended the printed surname "Warmelle" to "Wormelle."',
+          confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/frederick-wormelle-jr-1940-wwii-draft.jpg',
+          thumb: 'sources/thumbs/frederick-wormelle-jr-1940-wwii-draft.jpg',
+          title: 'Frederick William Wormelle Jr. — Oct. 16, 1940 WWII Draft Card (Falmouth, MA)',
+          year: 1940,
+          type: 'military',
+          citation: 'U.S., WWII Draft Registration Cards for Young Men, 1940–1947 — Falmouth Local Board #66, Barnstable County, MA (NARA / Fold3)',
+          sourceUrl: 'https://www.fold3.com/file/688821345',
+          notes: 'Signed registration recording Apr. 16, 1916 Brockton birth, Scranton Ave. Falmouth residence, Falmouth Marine Railways employment, and wife Mrs. Beatrice Hall Wormelle.',
+          transcript: TR['frederick-wormelle-jr-1940-wwii-draft.jpg']
+        },
+        {
+          file: 'sources/frederick-phillips-1964-patent-us3133363.pdf',
+          title: 'U.S. Patent 3,133,363 & Aug. 4, 1964 Certificate of Correction (Warmelle → Wormelle)',
+          year: 1964,
+          type: 'vital',
+          citation: 'United States Patent Office, Patent No. 3,133,363 (May 19, 1964) & Certificate of Correction (Aug. 4, 1964)',
+          sourceUrl: 'https://patentimages.storage.googleapis.com/4f/0b/b9/bcdd209a9b9843/US3133363.pdf',
+          notes: 'Names Frederick W. Wormelle Jr. (Falmouth), Robert B. Snow, and Robert C. Howard as executors of Fred C. Phillips’s will; page 3 corrects printed "Warmelle" to "Wormelle."',
+          transcript: TR['frederick-phillips-1964-patent-us3133363.pdf']
+        },
         {
           file: 'sources/frederick-wormelle-jr-1963-globe-boating.jpg',
           thumb: 'sources/thumbs/frederick-wormelle-jr-1963-globe-boating.jpg',
@@ -656,19 +1328,21 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
         }
       ],
       sources: [
+        { label: '1940 WWII Draft Card — Frederick William Wormelle Jr. (Falmouth, Fold3)', url: 'https://www.fold3.com/file/688821345' },
+        { label: 'U.S. Patent 3,133,363 & Certificate of Correction (USPTO, May/Aug. 1964)', url: 'https://patentimages.storage.googleapis.com/4f/0b/b9/bcdd209a9b9843/US3133363.pdf' },
+        { label: 'U.S. Patent 2,639,502 — Combined Can Opener and Handle (USPTO)', url: 'https://patentimages.storage.googleapis.com/42/f8/24/993fa95d76704f/US2639502.pdf' },
         { label: 'The Boston Globe — "Fiberglass Boom No Problem to Boat Yards" (Apr. 14, 1963, p. 69)', url: 'https://www.newspapers.com/image/428555205/' },
         { label: 'The Patriot Ledger — Frederick W. Wormelle Obituary (Dec. 22, 1999, p. 37)', url: 'https://www.newspapers.com/image/1346653543/' },
-        { label: 'Hall Families of New England (johnlisle.com)', url: 'https://www.johnlisle.com/' },
-        { label: 'Brockton High School Class of 1934', url: 'https://www.brocktonhighschool.net/' },
-        { label: 'Google Patents (Frederick W. Wormelle Jr.)', url: 'https://patents.google.com/' }
+        { label: '1920 U.S. Census (Brockton, MA, ED 94, Archive.org)', url: 'https://archive.org/download/14thcensusofpopu725unit/14thcensusofpopu725unit.pdf#page=441' },
+        { label: 'Falmouth Town Reports 1957 & 1960 — Waterways Committee (Archive.org)', url: 'https://archive.org/download/ars-1957-12-31/ARS_1957_12_31.pdf#page=11' }
       ]
     },
     {
       id: 'beatrice-phillips',
       nextLookups: [
-        "Obtain the 1916 Stoughton birth return and 1939 Massachusetts marriage entry to supplement the 1963 Globe feature and 1998 Patriot Ledger obituary."
+        "Obtain the 1916 Stoughton birth return and 1939 Massachusetts marriage entry to supplement the 1940 draft card, 1963 Globe feature, and 1998 Patriot Ledger obituary."
       ],
-      chartNotes: 'Verified by local 1963 Boston Globe feature and June 16, 1998 Patriot Ledger obituary naming father Fred C. Phillips, husband Frederick W. Wormelle Jr., and all four children.',
+      chartNotes: 'Verified by husband’s Oct. 16, 1940 Falmouth draft card (naming Mrs. Beatrice Hall Wormelle), 1920 Stoughton census, 1934 Stoughton HS Semaphore, 1963 Boston Globe feature, and June 16, 1998 Patriot Ledger obituary.',
       name: 'Beatrice Hall Phillips',
       maidenName: 'Phillips',
       nicknames: ['Bea'],
@@ -681,7 +1355,7 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
       generation: 2,
       status: 'verified',
       tagline: 'Daughter of golf-spike industrialist Fred C. Phillips; Falmouth matriarch & Flying Bridge decorator',
-      summary: 'Born January 8, 1916 in Stoughton, Massachusetts, daughter of Frederick Camille "Fred" Phillips and Ethel Alice Pratt; graduated Stoughton High School (1934) and House In The Pines in Norton (1936). Married Frederick Walter Wormelle Jr. in 1939, moved to Falmouth to run Falmouth Marine Railways and decorate The Flying Bridge Restaurant, served as past matron of Falmouth Chapter Order of Eastern Star, and died June 14, 1998 at Falmouth Hospital.',
+      summary: 'Born January 8, 1916 in Stoughton, Massachusetts, daughter of Frederick Camille "Fred" Phillips and Ethel Alice Pratt; graduated Stoughton High School (1934, The Semaphore) and House In The Pines in Norton (1936). Married Frederick Walter Wormelle Jr. in 1939, moved to Falmouth to run Falmouth Marine Railways and decorate The Flying Bridge Restaurant, served as past matron of Falmouth Chapter Order of Eastern Star, and died June 14, 1998 at Falmouth Hospital.',
       tidbits: [
         {
           title: 'Decorator of Falmouth’s Flying Bridge Restaurant (1963 Globe)',
@@ -690,11 +1364,22 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
         },
         {
           title: 'Middle Name Preserves Hall Lineage',
-          text: 'Beatrice’s middle name "Hall" honors her paternal grandmother Viola Hall, linking the family into John Lisle’s Hall Families of New England database.',
-          confidence: 'strong-lead'
+          text: 'Beatrice’s middle name "Hall" (confirmed on husband Fred Jr.’s signed Oct. 16, 1940 Falmouth draft card) honors her paternal grandmother Viola L. (Hall) Phillips.',
+          confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/frederick-wormelle-jr-1940-wwii-draft.jpg',
+          thumb: 'sources/thumbs/frederick-wormelle-jr-1940-wwii-draft.jpg',
+          title: 'Frederick William Wormelle Jr. WWII Draft Card (Names Wife Beatrice Hall Wormelle) — 1940',
+          year: 1940,
+          type: 'military',
+          citation: 'U.S., WWII Draft Registration Cards for Young Men, 1940–1947 — Falmouth Local Board #66, Barnstable County, MA (NARA / Fold3)',
+          sourceUrl: 'https://www.fold3.com/file/688821345',
+          notes: 'Names "Mrs. Beatrice Hall Wormelle (Wife)" residing at Scranton Ave., Falmouth, MA on Oct. 16, 1940.',
+          transcript: TR['frederick-wormelle-jr-1940-wwii-draft.jpg']
+        },
         {
           file: 'sources/frederick-wormelle-jr-1963-globe-boating.jpg',
           thumb: 'sources/thumbs/frederick-wormelle-jr-1963-globe-boating.jpg',
@@ -719,9 +1404,11 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
         }
       ],
       sources: [
+        { label: '1940 WWII Draft Card — Frederick William Wormelle Jr. (Falmouth, Fold3)', url: 'https://www.fold3.com/file/688821345' },
         { label: 'The Patriot Ledger — Beatrice H. Wormelle Obituary (June 16, 1998, p. 16)', url: 'https://www.newspapers.com/image/1344956600/' },
         { label: 'The Boston Globe — "Fiberglass Boom No Problem to Boat Yards" (Apr. 14, 1963, p. 69)', url: 'https://www.newspapers.com/image/428555205/' },
-        { label: 'Hall Families of New England (johnlisle.com)', url: 'https://www.johnlisle.com/' }
+        { label: '1920 U.S. Census (Stoughton, MA, ED 269, Archive.org)', url: 'https://archive.org/download/14thcensusofpopu724unit/14thcensusofpopu724unit.pdf#page=722' },
+        { label: 'Stoughton High School, The Semaphore (June 1934, Archive.org)', url: 'https://archive.org/download/stoughtonhighsch1934stou/stoughtonhighsch1934stou.pdf#page=8' }
       ]
     },
 
@@ -736,27 +1423,49 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
       deathPlace: 'Scranton, PA',
       branch: 'nacios',
       generation: 2,
-      status: 'conflict',
-      tagline: 'Penn State golf captain, first UPenn golf letterman, Dickinson/UPenn Law alum & USF&G manager',
-      summary: 'William’s signed 1940 draft card reports July 11, 1912 in Throop, wife Juel L., and Dickinson School of Law. His Dec. 27, 1993 Scranton Times obituary records a Penn State BS (business) & master’s, Dickinson Law & UPenn Law, captaincy of the Penn State golf team, first UPenn varsity golf letter, and a longtime career as USF&G claims/office manager in Dickson City before his Dec. 26, 1993 death in Scranton.',
+      status: 'verified',
+      tagline: 'Penn State golf captain (La Vie 1933), first UPenn golf letterman, Dickinson/UPenn Law alum & USF&G manager',
+      summary: 'Born July 11, 1912 in Throop, Pennsylvania (PA birth certificate 110847, amended from "Nachic" to "Nacios", parents Wicenty Nacios and Mary Domalofski). Graduated from Penn State (1933 La Vie senior portrait: Arts and Letters, Skull and Bones, International Relations Club, varsity Golf 1–3 and Captain 4), attended Dickinson School of Law (1940 draft card) and UPenn Law (earning UPenn’s first varsity golf letter), and served as USF&G claims/office manager in Dickson City before dying December 26, 1993 in Scranton.',
       tidbits: [
         {
-          title: 'Penn State Golf Captain & First UPenn Golf Letterman',
-          text: 'His Dec. 27, 1993 Scranton Times obituary highlights an unexpected collegiate sports milestone: he captained the Penn State golf team and was "the first person to earn a letter in golf from the University of Pennsylvania."',
+          title: '1912 PA Birth Certificate 110847: July 11, 1912 & Mother Mary Domalofski',
+          text: 'Pennsylvania birth certificate 110847 (Throop reg. 103, filed July 12, 1912 by Dr. Willard H. Peck) proves his exact July 11, 1912 birth, shows contemporaneous handwritten corrections from "William Nachic" / "Wm Nachic" to "William Nacios" / "Wicenty Nacios," and records mother’s maiden name as "Mary Domalofski" (3rd child, 3 living).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Penn State 1933 La Vie Portrait, Golf Captain & First UPenn Golf Letterman',
+          text: 'Penn State’s 1933 La Vie yearbook (p. 126) preserves his studio portrait and lists Arts and Letters, Skull and Bones, International Relations Club, and Golf (1, 2, 3), Captain (4) — corroborated by his Dec. 27, 1993 Scranton Times obituary noting he was also "the first person to earn a letter in golf from the University of Pennsylvania."',
           confidence: 'verified'
         },
         {
           title: 'Dickinson School of Law (1940 Draft Card) & USF&G Manager (1960 & 1993 Obits)',
-          text: 'William reported July 11, 1912 and Dickinson School of Law on his 1940 draft card. Both his father’s 1960 obituary and his own 1993 obituary document his career with United States Fidelity & Guaranty (USF&G) in Dickson City and the PA State Welfare Office.',
-          confidence: 'verified'
-        },
-        {
-          title: 'Two generations at 110 Bellman Street',
-          text: 'William appears at 17 with William and Mary in 1930. In 1940 the younger William and Julia are both listed as 29. His draft card gives age 28 and a July 1912 birth.',
+          text: 'William reported July 11, 1912 and Dickinson School of Law on his 1940 draft card (while the 1940 census misstated his age as 29). Both his father’s 1960 obituary and his own 1993 obituary document his career with United States Fidelity & Guaranty (USF&G) in Dickson City and the PA State Welfare Office.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/william-nacios-jr-1912-pa-birth-cert.jpg',
+          thumb: 'sources/thumbs/william-nacios-jr-1912-pa-birth-cert.jpg',
+          title: 'William Nacios Jr. — July 11, 1912 Pennsylvania Certificate of Birth (File 110847)',
+          year: 1912,
+          type: 'birth',
+          citation: 'Pennsylvania, Birth Certificates, 1906–1914 — Throop, Lackawanna County, File No. 110847 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04309',
+          notes: 'Primary birth return verifying July 11, 1912 in Throop, handwritten surname corrections Nachic → Nacios / Wicenty Nacios, and mother’s maiden name Mary Domalofski.',
+          transcript: TR['william-nacios-jr-1912-pa-birth-cert.jpg']
+        },
+        {
+          file: 'sources/william-nacios-jr-1933-pennstate-portrait.jpg',
+          thumb: 'sources/thumbs/william-nacios-jr-1933-pennstate-portrait.jpg',
+          title: 'William A. Nacios Senior Portrait (Golf Captain) — 1933 Penn State La Vie',
+          year: 1933,
+          type: 'photo',
+          citation: 'La Vie 1933 (The Pennsylvania State College), p. 126 (Penn State University Libraries Digital Collections)',
+          sourceUrl: 'https://digital.libraries.psu.edu/iiif/2/lavie:51651/full/full/0/default.jpg',
+          notes: 'Senior studio portrait from Penn State’s 1933 La Vie confirming Throop hometown, Arts and Letters, Skull and Bones, International Relations Club, and varsity Golf Captain (4).',
+          transcript: TR['william-nacios-jr-1933-pennstate-portrait.jpg']
+        },
         {
           file: 'sources/william-nacios-jr-1993-scranton-obit.jpg',
           thumb: 'sources/thumbs/william-nacios-jr-1993-scranton-obit.jpg',
@@ -820,14 +1529,15 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
           transcript: TR['william-nacios-1940-census.jpg']
         }
       ],
-      chartNotes: 'The 1940 age differs from the birth date on the signed card. Check a Pennsylvania birth entry and school enrollment records.',
+      chartNotes: 'Exact July 11, 1912 Throop birth, parents Wicenty Nacios & Mary Domalofski, and Penn State golf captaincy verified by PA Birth Cert 110847, 1933 La Vie yearbook, 1940 draft card, and 1993 obituary (1940 census overstated age as 29).',
       nextLookups: [
-        "Look for a Throop birth return and baptism in 1910–12. Compare both parents, address and date with William’s signed 1940 registration."
+        "Obtain Lackawanna County marriage return (c. June 1934) for William A. Nacios Jr. and Julia Sakosky."
       ],
       sources: [
+        { label: 'Pennsylvania Certificate of Birth 110847 — William Nacios (July 11, 1912, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04309' },
+        { label: 'Penn State La Vie 1933, p. 126 — William A. Nacios Portrait (PSU Digital Collections)', url: 'https://digital.libraries.psu.edu/iiif/2/lavie:51651/full/full/0/default.jpg' },
         { label: 'The Scranton Times — William A. Nacios Obituary (Dec. 27, 1993, p. 8)', url: 'https://www.newspapers.com/image/531094903/' },
         { label: 'The Scrantonian Tribune — William Nacios Sr. Obituary (Feb. 21, 1960, p. 19)', url: 'https://www.newspapers.com/image/529356087/?article=411f247e-26fb-4a97-b8d7-a021d5c3cbf5' },
-        { label: '1940 WWII Draft Card & 1930–1940 U.S. Censuses (Throop, Lackawanna Co., PA)', url: 'https://www.ancestry.com/' },
         { label: 'The Times-Tribune — Jule L. Nacios Obituary (Mar. 17, 2008, p. B8)', url: 'https://www.newspapers.com/image/521020905/' }
       ]
     },
@@ -836,29 +1546,51 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
       name: 'Julia "Jule L." Sakosky',
       maidenName: 'Sakosky',
       nicknames: ['Jule', 'Juel', 'Julianne'],
-      dates: '1912 – Mar. 16, 2008',
+      dates: 'June 30, 1912 – Mar. 16, 2008',
       birthYear: 1912,
       deathYear: 2008,
-      birthPlace: 'Scranton / Throop, PA',
+      birthPlace: 'Throop, PA',
       deathPlace: 'Philadelphia, PA',
       branch: 'nacios',
       generation: 2,
-      status: 'conflict',
-      tagline: 'PA Commonwealth bookkeeper; chart misspelled maiden name as "Sukovsky"',
-      summary: 'Julia appears as William’s wife in the 1940 household at 110 Bellman Street. His card spells her first name Juel. The schedule gives age 29, inconsistent with a 1912 birth.',
+      status: 'verified',
+      tagline: 'PA Commonwealth bookkeeper; 1912 PA birth cert 110859 verifies June 30, 1912 Throop birth',
+      summary: 'Born June 30, 1912 on Brick Street in Throop, Lackawanna County, Pennsylvania (PA birth certificate 110859 as "Julley Sukosky", daughter of Mike Sukosky and Treassey Pendel). Enumerated in 1920 at 158 Brick St. (age 7) and 1930 in the Barron household before marrying William A. Nacios Jr. Retired bookkeeper for the Commonwealth of Pennsylvania; died March 16, 2008 at Sacred Heart Manor, Philadelphia.',
       tidbits: [
         {
-          title: 'Julia’s name and date require a birth entry',
-          text: 'The census and draft card do not give her maiden name. A birth registration and a marriage record are needed to verify the spelling and exact date.',
-          confidence: 'strong-lead'
+          title: '1912 PA Birth Certificate 110859 Resolves June 30 vs. June 23 Date',
+          text: 'Pennsylvania birth certificate 110859 (Throop reg. 106, midwife Mrs. Margaret Hamilton) proves her exact birth on June 30, 1912 to Mike Sukosky (41, miner) and Treassey Pendel (30) on Brick Street — correcting the chart’s June 23 copy-paste from her mother Theresa’s birthday. Note: the 1912 return lists both parents’ birthplace as Russia, conflicting with Austria/Austria-Hungary on 1914–1955 family records, and the 1940 census overstated her age as 29.',
+          confidence: 'verified'
         },
         {
-          title: 'Sister Link Independently Confirmed',
-          text: 'Sister Mary Gloria Sakosky (1914–2007) is independently confirmed by her April 8, 2007 Philadelphia Inquirer notice (died April 3, 2007, age 92; buried St. Anthony Cemetery, Dickson City), which names surviving sister "Jule Nacios."',
+          title: 'Sister Link & 1920 Throop Household Independently Confirmed',
+          text: 'The 1920 Throop census (158 Brick St., ED 204 sheet 9A) lists Julia (age 7) directly above sister Mary (age 5) in Mike and Theresa Sukoskey’s household — corroborated by Mary (Sakosky) Visotski’s April 8, 2007 Philadelphia Inquirer notice naming surviving sister "Jule Nacios."',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/julia-sakosky-1912-pa-birth-cert.jpg',
+          thumb: 'sources/thumbs/julia-sakosky-1912-pa-birth-cert.jpg',
+          title: 'Julley Sukosky [Julia Sakosky] — June 30, 1912 Pennsylvania Birth Cert (File 110859)',
+          year: 1912,
+          type: 'birth',
+          citation: 'Pennsylvania, Birth Certificates, 1906–1914 — Throop, Lackawanna County, File No. 110859 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04329',
+          notes: 'Primary birth return proving June 30, 1912 birth on Brick Street, Throop, parents Mike Sukosky and Treassey Pendel (4th child, 4 living).',
+          transcript: TR['julia-sakosky-1912-pa-birth-cert.jpg']
+        },
+        {
+          file: 'sources/michael-sakosky-1920-census.jpg',
+          thumb: 'sources/thumbs/michael-sakosky-1920-census.jpg',
+          title: 'Mike & Theresa Sukoskey with Julia (7) & Mary (5) — 1920 U.S. Census (Throop, PA)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Throop Borough, Lackawanna County, PA, ED 204, Sheet 9A, 158 Brick St. (NARA T625 roll 1581)',
+          sourceUrl: 'https://archive.org/download/14thcensusofpopu1581unit/page/n813.jpg',
+          notes: 'Enumerates 7-year-old Julia alongside parents Mike & Theresa and six siblings at 158 Brick St., Throop.',
+          transcript: TR['michael-sakosky-1920-census.jpg']
+        },
         {
           file: 'sources/julia-sakosky-2008-scranton-obit.jpg',
           thumb: 'sources/thumbs/julia-sakosky-2008-scranton-obit.jpg',
@@ -891,27 +1623,28 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
           transcript: TR['william-nacios-1940-census.jpg']
         }
       ],
-      chartNotes: 'Compare the spouse’s entry on William’s card with Julia on the census. The chart year is provisional.',
+      chartNotes: 'Exact June 30, 1912 birth and Sakosky/Pendel parentage verified by PA Birth Cert 110859 and 1920 Throop census (resolving chart June 23 typo and 1940 census age 29 discrepancy; 1912 birth gives parents’ birthplace as Russia vs. Austria-Hungary later).',
       nextLookups: [
-        "Compare the Throop birth and baptismal registers for Julia or Jule Sakosky in 1910–12 with the bride’s details on her marriage return."
+        "Obtain Lackawanna County marriage return (c. June 1934) for William A. Nacios Jr. and Julia Sakosky."
       ],
       sources: [
+        { label: 'Pennsylvania Certificate of Birth 110859 — Julley Sukosky (June 30, 1912, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04329' },
+        { label: '1920 U.S. Census — Mike & Theresa Sukoskey Household, Throop, PA (Archive.org)', url: 'https://archive.org/download/14thcensusofpopu1581unit/page/n813.jpg' },
         { label: 'The Times-Tribune — Jule L. Nacios Obituary (Mar. 17, 2008, p. B8)', url: 'https://www.newspapers.com/image/521020905/' },
         { label: 'The Scranton Times — William A. Nacios Obituary (Dec. 27, 1993, p. 8)', url: 'https://www.newspapers.com/image/531094903/' },
-        { label: '1940 U.S. Federal Census (Throop, Lackawanna Co., PA)', url: 'https://www.ancestry.com/' },
         { label: 'The Philadelphia Inquirer — Mary Visotski Notice (Apr. 8, 2007, p. B13)', url: 'https://www.newspapers.com/image/201032670/' }
       ]
     },
     {
       id: 'mary-visotski',
       nextLookups: [
-        "Compare the Sakosky baptisms in Throop with Mary’s earlier O’Bel marriage and later Visotski marriage."
+        "Locate Mary’s first marriage to Louis Obell (enumerated in Jermyn in 1940 and Throop in 1950) and later marriage to Edward Visotski."
       ],
-      chartNotes: 'Verified by local Apr. 8, 2007 Philadelphia Inquirer funeral notice (naming sister Jule Nacios) and mother Theresa Baran’s July 24, 1955 Scrantonian obituary (naming her "Mrs. Mary O’Bel" of Throop).',
+      chartNotes: 'Verified by Sept. 17, 1914 PA birth certificate 227931 (Mary Sukoski, 158 Brick St., Throop — Ancestry misreads July 17), 1920 Throop census, mother Theresa Baran’s 1955 PA death certificate (signed by Mrs. Mary Obell, 158 Brick St.) & obit, and Apr. 8, 2007 Philadelphia Inquirer funeral notice.',
       name: 'Mary Gloria Sakosky',
       maidenName: 'Sakosky',
-      nicknames: ['Mary Visotski', 'Mary O’Bel'],
-      dates: '1914 – Apr. 3, 2007',
+      nicknames: ['Mary Visotski', 'Mary O’Bel', 'Mary Obell'],
+      dates: 'Sept. 17, 1914 – Apr. 3, 2007',
       birthYear: 1914,
       deathYear: 2007,
       birthPlace: 'Throop, PA',
@@ -919,12 +1652,12 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
       branch: 'nacios',
       generation: 2,
       status: 'verified',
-      tagline: 'Sister of Jule Nacios; obituary bridge confirming the Sakosky family',
-      summary: 'Daughter of Michael Sakosky and Theresa Pendel, born c. 1914 in Throop, Lackawanna County, Pennsylvania. Named "Mrs. Mary O’Bel" of Throop in her mother’s 1955 obituary and later married Edward Visotski; died April 3, 2007 at age 92, with Mass at St. Timothy Church, Philadelphia, and burial at St. Anthony Cemetery, Dickson City.',
+      tagline: 'Sister of Jule Nacios; 1914 birth cert, 1955 informant & 2007 obit lock Sakosky family together',
+      summary: 'Born September 17, 1914 at 158 Brick St., Throop, Lackawanna County, Pennsylvania (PA birth certificate 227931 as "Mary Sukoski", daughter of Michael Sukoski and Teresa Pendal). Enumerated in 1920 at 158 Brick St. (age 5); married Louis Obell (enumerated in Jermyn 1940 and Throop 1950), signed her mother Theresa Baran’s July 1955 PA death certificate as informant "Mrs. Mary Obell, 158 Brick St., Throop," and later married Edward Visotski. Died April 3, 2007 at age 92, with Mass at St. Timothy Church, Philadelphia, and burial at St. Anthony Cemetery, Dickson City.',
       tidbits: [
         {
-          title: 'Key Genealogical Rosetta Stone',
-          text: 'Her April 8, 2007 Philadelphia Inquirer funeral notice names daughters Marie (Tim) Sullivan and Theresa (Joe) Zack, stepchildren Ed & Bill Visotski and Linda Cortozar, and surviving sister "Jule Nacios" — locking together Jule L. Nacios and Theresa (Pendel) Sakosky Baran’s 1955 household.',
+          title: 'Key Genealogical Rosetta Stone (1914 Birth, 1955 Death Informant & 2007 Obit)',
+          text: 'PA birth cert 227931 (Sept. 17, 1914; Ancestry misindexes July 17), her signature as informant "Mrs. Mary Obell, 158 Brick St., Throop" on mother Theresa Baran’s 1955 PA death certificate 60847, and her April 8, 2007 Philadelphia Inquirer notice naming sister "Jule Nacios" form a complete primary bridge across three generations.',
           confidence: 'verified'
         },
         {
@@ -934,6 +1667,39 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
         }
       ],
       documents: [
+        {
+          file: 'sources/mary-visotski-1914-pa-birth-cert.jpg',
+          thumb: 'sources/thumbs/mary-visotski-1914-pa-birth-cert.jpg',
+          title: 'Mary Sukoski [Mary Gloria Sakosky] — Sept. 17, 1914 Pennsylvania Birth Cert (File 227931)',
+          year: 1914,
+          type: 'birth',
+          citation: 'Pennsylvania, Birth Certificates, 1906–1914 — Throop, Lackawanna County, File No. 227931 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_0766-00180',
+          notes: 'Primary birth return recording Sept. 17, 1914 at 158 Brick St., Throop to Michael Sukoski (44) & Teresa Pendal (31), both Austria-Hungary.',
+          transcript: TR['mary-visotski-1914-pa-birth-cert.jpg']
+        },
+        {
+          file: 'sources/michael-sakosky-1920-census.jpg',
+          thumb: 'sources/thumbs/michael-sakosky-1920-census.jpg',
+          title: 'Mike & Theresa Sukoskey with Julia (7) & Mary (5) — 1920 U.S. Census (Throop, PA)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Throop Borough, Lackawanna County, PA, ED 204, Sheet 9A, 158 Brick St. (NARA T625 roll 1581)',
+          sourceUrl: 'https://archive.org/download/14thcensusofpopu1581unit/page/n813.jpg',
+          notes: 'Enumerates 5-year-old Mary alongside parents Mike & Theresa and sister Julia at 158 Brick St., Throop.',
+          transcript: TR['michael-sakosky-1920-census.jpg']
+        },
+        {
+          file: 'sources/theresa-pendel-1955-pa-death-cert.jpg',
+          thumb: 'sources/thumbs/theresa-pendel-1955-pa-death-cert.jpg',
+          title: 'Theresa Baran PA Death Certificate (Informant Mrs. Mary Obell) — July 23, 1955',
+          year: 1955,
+          type: 'death',
+          citation: 'Pennsylvania, Death Certificates, 1906–1970 — Scranton, Lackawanna County, File No. 60847 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/5164/images/42410_3421606189_0988-03533',
+          notes: 'Field 17 carries Mary’s signature as informant ("Mrs. Mary Obell, 158 Brick St., Throop Pa") for her mother Theresa (Pendel) Baran.',
+          transcript: TR['theresa-pendel-1955-pa-death-cert.jpg']
+        },
         {
           file: 'sources/mary-visotski-2007-inquirer-obit.jpg',
           thumb: 'sources/thumbs/mary-visotski-2007-inquirer-obit.jpg',
@@ -947,9 +1713,11 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
         }
       ],
       sources: [
+        { label: 'Pennsylvania Certificate of Birth 227931 — Mary Sukoski (Sept. 17, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_0766-00180' },
+        { label: '1920 U.S. Census — Mike & Theresa Sukoskey Household, Throop, PA (Archive.org)', url: 'https://archive.org/download/14thcensusofpopu1581unit/page/n813.jpg' },
+        { label: 'Pennsylvania Certificate of Death 60847 — Theresa Baran (July 23, 1955, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/42410_3421606189_0988-03533' },
         { label: 'The Philadelphia Inquirer — Mary Visotski Notice (Apr. 8, 2007, p. B13)', url: 'https://www.newspapers.com/image/201032670/' },
-        { label: 'The Scrantonian — Theresa Baran Obituary (July 24, 1955, p. 14)', url: 'https://www.newspapers.com/image/527659169/' },
-        { label: 'Sakosky–Pendel Family Group (FamilySearch)', url: 'https://www.familysearch.org/' }
+        { label: 'The Scrantonian — Theresa Baran Obituary (July 24, 1955, p. 14)', url: 'https://www.newspapers.com/image/527659169/' }
       ]
     },
 
@@ -966,17 +1734,17 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
       branch: 'wormelle',
       generation: 3,
       status: 'conflict',
-      tagline: 'Brockton optometrist (126 Main St.) & Masonic leader; retired to Hollywood, FL (d. 1952)',
-      summary: 'His 1904 Brockton marriage return gives Boston as birthplace and age 23; his 1918 draft card reports January 7, 1881, wife Edith, and his optometry practice at 126 Main St., Brockton (the 1900 census gives January 1882). Moved to Hollywood, Florida in late 1951 and died there December 31, 1952 at age 71.',
+      tagline: 'Brockton optometrist (106 & 126 Main St.) & Masonic leader; retired to Hollywood, FL (d. 1952)',
+      summary: 'His 1904 Brockton marriage return gives Boston as birthplace and age 23; both his 1918 WWI and signed April 27, 1942 WWII draft cards report January 7, 1881 in Boston, wife Edith at 15 Oakdale St., and his Brockton optometry practice (126 Main St. in 1918, 106 Main St. in 1942; the 1900 census gives January 1882). Moved to Hollywood, Florida in late 1951 and died there December 31, 1952 at age 71.',
       tidbits: [
         {
           title: 'Brockton Optometrist, Masonic Leader & 1952 Hollywood, FL Obituary',
-          text: 'His Dec. 31, 1952 Fort Lauderdale News obituary documents his retirement to 1635 Hayes St., Hollywood, FL, Masonic leadership in Brockton (Past Worshipful Master of Paul Revere Lodge F&AM, Past Eminent Commander of Bay State Commandery No. 38, Shedad Grotto), surviving wife Edith, son F. W. Jr. (Falmouth), three daughters (Mrs. Robert B. Nelson, Mrs. D. M. Ebberts, Mrs. Donald Holt), and 14 grandchildren.',
+          text: 'Featured in The Keystone (1907, Southeastern MA Association of Optometrists) and enumerated in Brockton in 1920 & 1930. His Dec. 31, 1952 Fort Lauderdale News obituary documents his retirement to 1635 Hayes St., Hollywood, FL, Masonic leadership in Brockton (Past Worshipful Master of Paul Revere Lodge F&AM, Past Eminent Commander of Bay State Commandery No. 38, Shedad Grotto), surviving wife Edith, son F. W. Jr. (Falmouth), three daughters (Mrs. Robert B. Nelson, Mrs. D. M. Ebberts, Mrs. Donald Holt), and 14 grandchildren.',
           confidence: 'verified'
         },
         {
-          title: 'Surname Evolution',
-          text: 'His parents’ 1867–1900 Boston records use "Wormell" (and variants Womell/Wornell), while the Brockton and Falmouth branch standardized on "Wormelle."',
+          title: 'Surname Evolution (Boston Directories 1898–1901)',
+          text: 'His parents’ 1867–1901 Boston records and 1898–1901 Boston directories (288 Princeton St.) use "Wormell" (and variants Womell/Wornell), while the Brockton and Falmouth branch standardized on "Wormelle."',
           confidence: 'verified'
         },
         {
@@ -996,6 +1764,17 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
           sourceUrl: 'https://www.newspapers.com/image/232433979/',
           notes: 'Verifies Dec. 31, 1952 death at 1635 Hayes St., Hollywood, FL (age 71), Boston birth, retired optometrist career, Brockton Masonic offices, wife Edith, son F. W. Jr. (Falmouth), and three daughters.',
           transcript: TR['frederick-wormelle-sr-1952-ftlauderdale-obit.jpg']
+        },
+        {
+          file: 'sources/frederick-wormelle-sr-1942-wwii-draft.jpg',
+          thumb: 'sources/thumbs/frederick-wormelle-sr-1942-wwii-draft.jpg',
+          title: 'Frederick William Wormelle — Apr. 27, 1942 WWII Draft Card (Brockton, MA)',
+          year: 1942,
+          type: 'military',
+          citation: 'U.S., WWII Draft Registration Cards (Fourth Registration), 1942 — Brockton Local Board #42, Plymouth County, MA (NARA / Fold3)',
+          sourceUrl: 'https://www.fold3.com/file/276445510',
+          notes: 'Signed registration confirming Jan. 7, 1881 Boston birth, 15 Oakdale St. residence, self-employed at 106 Main St. Brockton, and contact Mrs. Edith Wormelle.',
+          transcript: TR['frederick-wormelle-sr-1942-wwii-draft.jpg']
         },
         {
           file: 'sources/william-wormell-1900-census.jpg',
@@ -1028,14 +1807,15 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
           transcript: TR['frederick-wormelle-1918-wwi-draft.jpg']
         }
       ],
-      chartNotes: 'The signed draft card and marriage age favor 1881. Check the Boston birth register for exact date and recorded given names.',
+      chartNotes: 'Both signed WWI (1918) and WWII (1942) draft cards plus 1904 marriage age confirm Jan. 7, 1881 (vs. Jan. 1882 on 1900 census; check 1881 Boston birth lead "Charles Frederick William Wormell").',
       nextLookups: [
-        "Check Boston birth registers for January 1881 and January 1882 under Wormell and Wormelle. Compare both parents with marriage no. 347 in Brockton."
+        "Verify the 1881 Boston birth entry indexed as Charles Frederick William Wormell against marriage no. 347 in Brockton."
       ],
       sources: [
+        { label: '1942 WWII Draft Card — Frederick William Wormelle (Brockton, Fold3)', url: 'https://www.fold3.com/file/276445510' },
         { label: 'Fort Lauderdale News — Dr. Frederick W. Wormelle Obituary (Dec. 31, 1952, p. 22)', url: 'https://www.newspapers.com/image/232433979/' },
-        { label: 'Massachusetts Marriage Return (Brockton, Aug. 30, 1904) & 1918 WWI Draft Card', url: 'https://www.ancestry.com/' },
-        { label: 'Elizabeth Rachel Lawley & Family Profile (WikiTree)', url: 'https://www.wikitree.com/' }
+        { label: '1920 U.S. Census (Brockton, MA, ED 94, Archive.org)', url: 'https://archive.org/download/14thcensusofpopu725unit/14thcensusofpopu725unit.pdf#page=441' },
+        { label: 'The Keystone (Nov–Dec 1907, p. 147) — Southeastern MA Assn. of Optometrists', url: 'https://pubs.nawcc.org/images/stories/Keystone/Full_PDFs/Vol28_Nov-Dec1907.pdf#page=147' }
       ]
     },
     {
@@ -1049,11 +1829,11 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
       generation: 3,
       status: 'verified',
       tagline: 'Leicester-born daughter of Walter Dalton and Emma Bradbury',
-      summary: 'The 1900 census places Edith in Brockton, aged 17, working in dry goods. The 1904 marriage return names her parents and gives Leicester as her birthplace; she is recorded surviving husband Dr. Frederick W. Wormelle in Hollywood, FL on December 31, 1952.',
+      summary: 'The 1900 census places Edith in Brockton, aged 17, working in dry goods (matching GRO Q2 1883 Leicester birth index for Emily Edith Dalton and an April 1884 Boston arrival lead with mother Emma). The 1904 marriage return names her parents and gives Leicester as her birthplace; she appears on Frederick Sr.’s 1918 and 1942 draft cards and survived him in Hollywood, FL on December 31, 1952.',
       tidbits: [
         {
           title: 'Birth year and immigration year',
-          text: 'The 1900 schedule distinguishes the May 1883 birth from the 1884 immigration entry. Edith gave age 21 on her marriage return.',
+          text: 'The 1900 schedule distinguishes the May 1883 birth from the 1884 immigration entry (compare April 1884 Boston passenger lead for Emma Dalton with infant Emily E. aboard S.S. Marathon). Edith gave age 21 on her marriage return.',
           confidence: 'verified'
         }
       ],
@@ -1068,6 +1848,17 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
           sourceUrl: 'https://www.newspapers.com/image/232433979/',
           notes: 'Records Edith surviving her husband Dr. Frederick W. Wormelle at 1635 Hayes St., Hollywood, FL on Dec. 31, 1952.',
           transcript: TR['frederick-wormelle-sr-1952-ftlauderdale-obit.jpg']
+        },
+        {
+          file: 'sources/frederick-wormelle-sr-1942-wwii-draft.jpg',
+          thumb: 'sources/thumbs/frederick-wormelle-sr-1942-wwii-draft.jpg',
+          title: 'Frederick William Wormelle WWII Draft Card (Names Wife Mrs. Edith Wormelle) — 1942',
+          year: 1942,
+          type: 'military',
+          citation: 'U.S., WWII Draft Registration Cards (Fourth Registration), 1942 — Brockton Local Board #42, Plymouth County, MA (NARA / Fold3)',
+          sourceUrl: 'https://www.fold3.com/file/276445510',
+          notes: 'Names "Mrs. Edith Wormelle, 15 Oakdale St., Brockton, Mass." as person always knowing Frederick’s address.',
+          transcript: TR['frederick-wormelle-sr-1942-wwii-draft.jpg']
         },
         {
           file: 'sources/frederick-wormelle-1918-wwi-draft.jpg',
@@ -1100,23 +1891,22 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
           transcript: TR['edith-dalton-1900-census.jpg']
         }
       ],
-      chartNotes: 'The Brockton census and marriage entry agree on an 1883 birth. Seek the Leicester civil entry for the day.',
+      chartNotes: 'The Brockton census and marriage entry agree on an 1883 Leicester birth. Seek the Leicester civil birth certificate for exact day and Florida death record post-1952.',
       nextLookups: [
         'Locate Edith Emily (Dalton) Wormelle’s post-1952 Florida or Massachusetts death date and burial record.'
       ],
       sources: [
+        { label: '1942 WWII Draft Card — Frederick William Wormelle (Brockton, Fold3)', url: 'https://www.fold3.com/file/276445510' },
         { label: 'Fort Lauderdale News — Dr. Frederick W. Wormelle Obituary (Dec. 31, 1952, p. 22)', url: 'https://www.newspapers.com/image/232433979/' },
-        { label: 'England & Wales GRO Birth Index (Q2 1883, Leicester, Vol. 7a, p. 234) & 1900 Census', url: 'https://www.ancestry.com/' },
-        { label: 'Massachusetts Marriage Return (Brockton, Aug. 30, 1904)', url: 'https://www.ancestry.com/' },
-        { label: 'Daltons in History (Dalton Genealogical Society)', url: 'https://www.daltongenealogicalsociety.org/' }
+        { label: '1920 U.S. Census (Brockton, MA, ED 94, Archive.org)', url: 'https://archive.org/download/14thcensusofpopu725unit/14thcensusofpopu725unit.pdf#page=441' }
       ]
     },
     {
       id: 'frederick-phillips',
       nextLookups: [
-        "Check the 1884 Wilbraham birth register and 1914 Massachusetts Phillips–Pratt marriage return to document Moses Phillips and Viola Hall alongside the 1963 obituaries."
+        "Obtain Fred C. Phillips’s Norfolk County probate file to confirm will provisions for executors Frederick W. Wormelle Jr., Robert B. Snow, and Robert C. Howard."
       ],
-      chartNotes: 'Death, Wilbraham birth, Stoughton golf-spike company, wife Ethel Pratt, and three daughters verified by May 9, 1963 Boston Globe and Fort Lauderdale News obituaries (Globe prints age 79; Fort Lauderdale prints exact age 78).',
+      chartNotes: 'Birth (July 16, 1884 Wilbraham #12), marriage (Aug. 15, 1914 Stoughton #40 — correcting secondary July 18 date!), patents (incl. US3133363 with 1964 Warmelle → Wormelle correction), and May 7, 1963 Fort Lauderdale death verified by primary Massachusetts, USPTO, and newspaper scans.',
       name: 'Frederick Camille "Fred" Phillips',
       nicknames: ['Fred'],
       dates: 'July 16, 1884 – May 7, 1963',
@@ -1128,15 +1918,52 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
       generation: 3,
       status: 'verified',
       tagline: 'Founder of F.C. Phillips, Inc. (1911–2020) — "largest manufacturer of golf spikes in America"',
-      summary: 'Born July 16, 1884 in Wilbraham, Massachusetts, son of barber Moses Phillips and Viola Hall. Founded F.C. Phillips Screw Machine Co. in Stoughton in 1911 ("the largest manufacturer of golf spikes in America"), served as president of Stoughton Cooperative Bank and Stoughton Rotary Club, and was a charter member of the Falmouth Yacht Club and a member of the Fort Lauderdale Yacht Club. Married Ethel Alice Pratt on July 18, 1914; died May 7, 1963 at Broward General Hospital, Fort Lauderdale, with burial in Evergreen Cemetery, Stoughton.',
+      summary: 'Born July 16, 1884 in Wilbraham, Massachusetts (Wilbraham birth register #12, parents Moses Phillips, Canada-born paper maker, and Viola L. Hall). Founded F.C. Phillips Screw Machine Co. in Stoughton in 1911 ("the largest manufacturer of golf spikes in America"), held numerous U.S. athletic-cleat patents (1940–1964), served as president of Stoughton Cooperative Bank and Stoughton Rotary Club, and was a charter member of Falmouth Yacht Club. Married Ethel Alice Pratt on August 15, 1914 in Stoughton (correcting secondary July 18); died May 7, 1963 at Broward General Hospital, Fort Lauderdale, buried Evergreen Cemetery, Stoughton.',
       tidbits: [
         {
-          title: '"The Largest Manufacturer of Golf Spikes in America" (1911–2020)',
-          text: 'His May 9, 1963 Boston Globe obituary confirms F.C. Phillips Screw Machine Co. (founded 1911 in Stoughton) became the largest manufacturer of golf spikes in America — operating for over a century before closing in early 2020.',
+          title: 'Aug. 15, 1914 Stoughton Marriage Return Corrects Secondary Date',
+          text: 'Stoughton marriage register p. 133, no. 40 (recorded Jan. 1915) proves Fred C. Phillips (30, manufacturer, born No. Wilbraham, parents Moses & Viola L. Hall) married Ethel A. Pratt (31, printer, parents George W. & Clara Isabel Pierce) on August 15, 1914 — correcting July 18 in secondary biographies.',
+          confidence: 'verified'
+        },
+        {
+          title: '"The Largest Manufacturer of Golf Spikes in America" & U.S. Patents (1911–2020)',
+          text: 'Documented across nine USPTO athletic-cleat patents (US2194720A through US3133364A), 1946–59 Golfdom magazine ads for Phillips Cam Lock golf spikes, Stoughton Co-operative Bank director rosters (1944–63), and his May 9, 1963 Boston Globe obituary. Posthumous U.S. Patent 3,133,363 (May 19, 1964) names sons-in-law Frederick W. Wormelle Jr. (amended from "Warmelle" on Aug. 4, 1964), Robert B. Snow, and Robert C. Howard as executors.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/frederick-phillips-1884-ma-birth.jpg',
+          thumb: 'sources/thumbs/frederick-phillips-1884-ma-birth.jpg',
+          title: 'Frederick C. Phillips — July 16, 1884 Wilbraham, MA Birth Register',
+          year: 1884,
+          type: 'birth',
+          citation: 'Massachusetts, Birth Records, 1840–1915 — Town of Wilbraham, 1884, Entry No. 12 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139311-00495',
+          notes: 'Primary birth register recording July 16, 1884 in Wilbraham, parents Moses (Canada, Paper Maker) and Viola (Monterey).',
+          transcript: TR['frederick-phillips-1884-ma-birth.jpg']
+        },
+        {
+          file: 'sources/phillips-pratt-1914-ma-marriage.jpg',
+          thumb: 'sources/thumbs/phillips-pratt-1914-ma-marriage.jpg',
+          title: 'Fred C. Phillips & Ethel A. Pratt — Aug. 15, 1914 Stoughton, MA Marriage',
+          year: 1914,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — Town of Stoughton, 1914, p. 133, Entry No. 40 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132',
+          notes: 'Proves Aug. 15, 1914 marriage (correcting July 18), names parents Moses & Viola L. Hall and George W. & Clara Isabel Pierce.',
+          transcript: TR['phillips-pratt-1914-ma-marriage.jpg']
+        },
+        {
+          file: 'sources/frederick-phillips-1964-patent-us3133363.pdf',
+          title: 'U.S. Patent 3,133,363 & Aug. 4, 1964 Certificate of Correction (Warmelle → Wormelle)',
+          year: 1964,
+          type: 'vital',
+          citation: 'United States Patent Office, Patent No. 3,133,363 (May 19, 1964) & Certificate of Correction (Aug. 4, 1964)',
+          sourceUrl: 'https://patentimages.storage.googleapis.com/4f/0b/b9/bcdd209a9b9843/US3133363.pdf',
+          notes: 'Posthumous athletic shoe spike receptacle patent naming Fred C. Phillips (deceased) and executors Frederick W. Wormelle Jr., Robert B. Snow & Robert C. Howard.',
+          transcript: TR['frederick-phillips-1964-patent-us3133363.pdf']
+        },
         {
           file: 'sources/frederick-phillips-1963-globe-obit.jpg',
           thumb: 'sources/thumbs/frederick-phillips-1963-globe-obit.jpg',
@@ -1172,18 +1999,20 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
         }
       ],
       sources: [
+        { label: 'Massachusetts Birth Register — Frederick C. Phillips (Wilbraham, July 16, 1884, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139311-00495' },
+        { label: 'Massachusetts Marriage Register — Fred C. Phillips & Ethel A. Pratt (Stoughton, Aug. 15, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132' },
+        { label: 'U.S. Patent 3,133,363 & Certificate of Correction (USPTO, May/Aug. 1964)', url: 'https://patentimages.storage.googleapis.com/4f/0b/b9/bcdd209a9b9843/US3133363.pdf' },
+        { label: '1920 U.S. Census (Stoughton, MA, ED 269, Archive.org)', url: 'https://archive.org/download/14thcensusofpopu724unit/14thcensusofpopu724unit.pdf#page=722' },
         { label: 'The Boston Globe — Fred C. Phillips Obituary (May 9, 1963, p. 20)', url: 'https://www.newspapers.com/image/433901511/' },
-        { label: 'Fort Lauderdale News — Fred C. Phillips Notice (May 9, 1963, p. 14A)', url: 'https://www.newspapers.com/image/272287023/' },
-        { label: 'Fred C. Phillips Biography (Stoughton Historical Society)', url: 'https://stoughtonhistory.com/' },
-        { label: 'F.C. Phillips Closing History (Today’s Machining World, 2020)', url: 'https://www.todaysmachiningworld.com/' }
+        { label: 'Fort Lauderdale News — Fred C. Phillips Notice (May 9, 1963, p. 14A)', url: 'https://www.newspapers.com/image/272287023/' }
       ]
     },
     {
       id: 'ethel-pratt',
       nextLookups: [
-        "Check the 1883 Stoughton birth register and 1914 Massachusetts Phillips–Pratt marriage return to supplement the 1903 Globe feature and 1966 obituaries."
+        "Obtain Ethel’s Florida death certificate (Dec. 14, 1966, Broward County) if needed for maternal records."
       ],
-      chartNotes: 'Verified by local March 19, 1903 Boston Globe family feature (portrait & exact July 19, 1883 birth date) and Dec. 15, 1966 Patriot Ledger & Fort Lauderdale News obituaries.',
+      chartNotes: 'Verified by July 19, 1883 Stoughton birth register #55, March 19, 1903 Boston Globe portrait feature, Aug. 15, 1914 Stoughton marriage return #40 (correcting secondary July 18 date; occupation printer), and Dec. 15, 1966 Patriot Ledger & Fort Lauderdale News obituaries.',
       name: 'Ethel Alice Pratt',
       maidenName: 'Pratt',
       dates: 'July 19, 1883 – Dec. 14, 1966',
@@ -1194,9 +2023,14 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
       branch: 'wormelle',
       generation: 3,
       status: 'verified',
-      tagline: 'One of 12 surviving Pratt children in the 1903 Boston Globe; wife of Fred C. Phillips',
-      summary: 'Born July 19, 1883 in Stoughton, Massachusetts, seventh of twelve surviving children of Civil War veteran and Stoughton Selectmen Chair George William Pratt and Clara Isabelle "Carrie" Pierce. Married Stoughton manufacturer Fred C. Phillips on July 18, 1914, wintered in Fort Lauderdale for 25 years, and died December 14, 1966 at Broward Hospital, Fort Lauderdale (age 83), with burial in Evergreen Cemetery, Stoughton.',
+      tagline: 'One of 12 surviving Pratt children in the 1903 Boston Globe; printer & wife of Fred C. Phillips',
+      summary: 'Born July 19, 1883 in Stoughton, Massachusetts (Stoughton birth register #55), seventh of twelve surviving children of Civil War veteran and Stoughton Selectmen Chair George William Pratt and Clara Isabelle "Carrie" Pierce. Worked as a printer in Stoughton before marrying Stoughton manufacturer Fred C. Phillips on August 15, 1914 (Stoughton marriage #40, correcting secondary July 18); wintered in Fort Lauderdale for 25 years and died December 14, 1966 at Broward Hospital, Fort Lauderdale (age 83), buried Evergreen Cemetery, Stoughton.',
       tidbits: [
+        {
+          title: '1883 Stoughton Birth Return & 1914 Marriage Return (Printer)',
+          text: 'Stoughton birth entry #55 confirms her July 19, 1883 birth to farmer George W. Pratt (born Chelsea) and Clara I. Pierce (born Boston). Her August 15, 1914 Stoughton marriage entry #40 records her occupation as printer and corrects secondary July 18 marriage dates.',
+          confidence: 'verified'
+        },
         {
           title: 'Featured in the March 19, 1903 Boston Globe Family Portrait',
           text: 'Pictured and labeled "ETHEL A." alongside her parents and 11 siblings in the March 19, 1903 Boston Globe profile ("Stoughton’s Interesting Family"), which records her exact birth date, July 19, 1883.',
@@ -1204,6 +2038,28 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
         }
       ],
       documents: [
+        {
+          file: 'sources/ethel-pratt-1883-ma-birth.jpg',
+          thumb: 'sources/thumbs/ethel-pratt-1883-ma-birth.jpg',
+          title: 'Ethel Alice Pratt — July 19, 1883 Stoughton, MA Birth Register',
+          year: 1883,
+          type: 'birth',
+          citation: 'Massachusetts, Birth Records, 1840–1915 — Town of Stoughton, 1883, Entry No. 55 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139303-00319',
+          notes: 'Primary birth register verifying July 19, 1883 in Stoughton, parents George W. (Chelsea) & Clara I. Pierce (Boston).',
+          transcript: TR['ethel-pratt-1883-ma-birth.jpg']
+        },
+        {
+          file: 'sources/phillips-pratt-1914-ma-marriage.jpg',
+          thumb: 'sources/thumbs/phillips-pratt-1914-ma-marriage.jpg',
+          title: 'Fred C. Phillips & Ethel A. Pratt — Aug. 15, 1914 Stoughton, MA Marriage',
+          year: 1914,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — Town of Stoughton, 1914, p. 133, Entry No. 40 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132',
+          notes: 'Primary marriage return proving Aug. 15, 1914 wedding in Stoughton (occupation printer) and parents George W. Pratt & Clara Isabel Pierce.',
+          transcript: TR['phillips-pratt-1914-ma-marriage.jpg']
+        },
         {
           file: 'sources/george-pratt-1903-globe-family.jpg',
           thumb: 'sources/thumbs/george-pratt-1903-globe-family.jpg',
@@ -1239,10 +2095,12 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
         }
       ],
       sources: [
+        { label: 'Massachusetts Birth Register — Ethel Alice Pratt (Stoughton, July 19, 1883, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139303-00319' },
+        { label: 'Massachusetts Marriage Register — Fred C. Phillips & Ethel A. Pratt (Stoughton, Aug. 15, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132' },
         { label: 'The Boston Globe — "Stoughton’s Interesting Family" (Mar. 19, 1903, p. 4)', url: 'https://www.newspapers.com/image/430674818/' },
         { label: 'The Patriot Ledger — Mrs. Fred C. Phillips Obituary (Dec. 15, 1966, p. 4)', url: 'https://www.newspapers.com/image/1345232420/' },
         { label: 'Fort Lauderdale News — Mrs. Ethel A. Phillips Notice (Dec. 15, 1966, p. 13C)', url: 'https://www.newspapers.com/image/272514486/' },
-        { label: 'Hall Families of New England (johnlisle.com)', url: 'https://www.johnlisle.com/' }
+        { label: '1920 U.S. Census (Stoughton, MA, ED 269, Archive.org)', url: 'https://archive.org/download/14thcensusofpopu724unit/14thcensusofpopu724unit.pdf#page=722' }
       ]
     },
 
@@ -1250,8 +2108,8 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
     {
       id: 'william-nacios-sr',
       name: 'William "Vincenty" Nacios Sr.',
-      nicknames: ['Vincenty Nacios', 'Wincenty Nacios'],
-      dates: 'c. 1880 – Feb. 20, 1960',
+      nicknames: ['Vincenty Nacios', 'Wincenty Nacios', 'Wicenty Nacios'],
+      dates: 'Dec. 15, 1880 – Feb. 20, 1960',
       birthYear: 1880,
       deathYear: 1960,
       birthPlace: 'Poland (partitioned)',
@@ -1259,26 +2117,59 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
       branch: 'nacios',
       generation: 3,
       status: 'conflict',
-      tagline: 'Polish-born Throop mineworker, later of Scranton',
-      summary: 'The 1914 return gives William’s age as 34, the 1930 census 50 and the 1940 census 59. The 1960 certificate instead gives 1883 and age 77. He died at 1258 Watson Street in Scranton, where his son was the informant.',
+      tagline: 'Polish-born Throop mineworker (b. Dec. 15, 1880 per 1942 draft card), later of Scranton',
+      summary: 'His signed April 27, 1942 WWII fourth-registration draft card gives exact birth date December 15, 1880 in Poland and residence at 110 Bellman St., Throop (consistent with 1930 census age 50 and 1940 age 59; William Jr.’s 1912 birth cert gives age 33 and his 1960 death cert gives 1883 / age 77). Lackawanna County marriage license index 2330 (1911, vol. 103, p. 311) records Wincenty Nacios marrying widow Mary Anna Nertupska. Died February 20, 1960 at 1258 Watson Street, Scranton.',
       tidbits: [
         {
-          title: '1960 Scrantonian Tribune Obit: >54 Years in Throop & Sister Julie Ann Sienkiewicz in Poland!',
-          text: 'His February 21, 1960 Scrantonian Tribune obituary (p. 19) adds extraordinary new family clues: he lived over 54 years in Throop (matching his 1906 immigration year in the 1930 Census!), was one of the oldest members of St. Anthony’s Church in Throop, lived his final year with son William Jr. (a superintendent of the United States Fidelity & Guaranty Co.), and was survived by a sister still living in Poland — Mrs. Julie Ann Sienkiewicz!',
+          title: '1942 Signed Draft Card (Dec. 15, 1880) & 1911 Lackawanna Marriage License 2330',
+          text: 'His April 27, 1942 draft card (Local Board 5, Dickson City) gives his own signed testimony of birth on December 15, 1880 in Poland. Lackawanna County Marriage License Index Vol. 103, p. 311 (License 2330, 1911) lists Wincenty Nacios and Mary Anna Nertupska (prior marriage ended by death 07/11/1911) — explaining both the 1912 correction "Wm Nachic → Wicenty Nacios" and the "Mary Nietupski Nacios" spouse entry on his 1960 death certificate.',
           confidence: 'verified'
         },
         {
-          title: 'Vincenty and William at 110 Bellman Street',
-          text: 'Mary’s certificate names Vincenty Nacios as husband and informant. William appears at the same address with Mary in the census. The address supports the identification but gives no original Polish spelling.',
-          confidence: 'strong-lead'
+          title: '1960 Scrantonian Tribune Obit: >54 Years in Throop & Sister Julie Ann Sienkiewicz in Poland!',
+          text: 'His February 21, 1960 Scrantonian Tribune obituary (p. 19) confirms he lived over 54 years in Throop (matching his 1906 immigration year in the 1930 Census), was one of the oldest members of St. Anthony’s Church in Throop, lived his final year with son William Jr. (a superintendent of USF&G), and was survived by a sister in Poland, Mrs. Julie Ann Sienkiewicz.',
+          confidence: 'verified'
         },
         {
-          title: 'Throop & Scranton Anthracite Household Proven Across 1914–1960',
-          text: 'The birth certificate, 1930 schedule and 1940 schedule all give 110 Bellman Street. Anna’s form gives Russia for both parents. The 1930 schedule gives Poland.',
+          title: 'Infant Children Anna (1914–1915) & Antoni (d. Jan. 3, 1916) at 110 Bellman St.',
+          text: 'PA death cert 28336 (Anna Nacies, Mar. 22, 1915, age 2m 23d, informant Wicenty Nacies, mother Mary Domyslowska) and PA death cert 8856 (Antoni Nacies, Jan. 3, 1916) document two infant children alongside surviving son William Jr. at 110 Bellman St., Throop.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/william-nacios-jr-1912-pa-birth-cert.jpg',
+          thumb: 'sources/thumbs/william-nacios-jr-1912-pa-birth-cert.jpg',
+          title: 'William Nacios Jr. Birth Cert (Father Corrected to Wicenty Nacios) — July 11, 1912',
+          year: 1912,
+          type: 'birth',
+          citation: 'Pennsylvania, Birth Certificates, 1906–1914 — Throop, Lackawanna County, File No. 110847 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04309',
+          notes: 'Records father corrected from "Wm Nachic" to "Wicenty Nacios" (age 33, Poland, miner) with wife Mary Domalofski on Belmont [Bellman] St., Throop.',
+          transcript: TR['william-nacios-jr-1912-pa-birth-cert.jpg']
+        },
+        {
+          file: 'sources/anna-nacios-1915-pa-death-cert.jpg',
+          thumb: 'sources/thumbs/anna-nacios-1915-pa-death-cert.jpg',
+          title: 'Anna Nacies PA Death Cert (Informant Wicenty Nacies & Mary Domyslowska) — Mar. 22, 1915',
+          year: 1915,
+          type: 'death',
+          citation: 'Pennsylvania, Death Certificates, 1906–1970 — Throop, Lackawanna County, File No. 28336 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/5164/images/41381_620305176_0829-01563',
+          notes: 'Names father and informant Wicenty Nacies at 110 Bellman St., Throop, and mother Mary Domyslowska (undertaker Frank Kapalski, Dickson Cemetery).',
+          transcript: TR['anna-nacios-1915-pa-death-cert.jpg']
+        },
+        {
+          file: 'sources/william-nacios-sr-1942-wwii-draft.jpg',
+          thumb: 'sources/thumbs/william-nacios-sr-1942-wwii-draft.jpg',
+          title: 'William Nacios Sr. — Apr. 27, 1942 WWII Draft Card (DOB Dec. 15, 1880)',
+          year: 1942,
+          type: 'military',
+          citation: 'U.S., WWII Draft Registration Cards (Fourth Registration), 1942 — Lackawanna County Local Board No. 5, Dickson City, PA (NARA / Fold3)',
+          sourceUrl: 'https://www.fold3.com/file/289945811',
+          notes: 'Signed registration supplying exact birth date Dec. 15, 1880 in Poland, 110 Bellman St. Throop address, and physical description.',
+          transcript: TR['william-nacios-sr-1942-wwii-draft.jpg']
+        },
         {
           file: 'sources/william-nacios-sr-1960-scranton-obit.jpg',
           thumb: 'sources/thumbs/william-nacios-sr-1960-scranton-obit.jpg',
@@ -1341,20 +2232,23 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
           transcript: TR['anna-nacios-1914-pa-birth-cert.jpg']
         }
       ],
-      chartNotes: 'Birth year is estimated from census ages. The death record gives 1883. Compare a naturalization petition and passenger list before assigning a village.',
+      chartNotes: 'Signed 1942 draft card supplies Dec. 15, 1880 (agreeing with 1930/1940 census ages; 1960 death cert gives 1883). Retrieve full Lackawanna marriage application 2330 (1911, vol. 103, p. 311) and naturalization petition for Polish parish of origin.',
       nextLookups: [
-        'Search Lackawanna County naturalization petitions under William, Vincenty and Wincenty. Match the port and ship to the manifest near 1906 and check last residence and family contact.'
+        'Inspect Lackawanna County marriage application #2330 (1911, Vol. 103, p. 311: Wincenty Nacios & Mary Anna Nertupska) and naturalization petition for Polish village.'
       ],
       sources: [
-        { label: 'The Scrantonian Tribune Obituary — William Nacios Sr. (Feb. 21, 1960, p. 19)', url: 'https://www.newspapers.com/image/529356087/?article=411f247e-26fb-4a97-b8d7-a021d5c3cbf5' },
-        { label: 'Pennsylvania Certificates of Death (Feb. 20, 1960 & Nov. 11, 1930) & 1914 Birth Cert', url: 'https://www.ancestry.com/' },
-        { label: '1930 & 1940 U.S. Federal Censuses (Throop, Lackawanna Co., PA)', url: 'https://www.ancestry.com/' }
+        { label: '1942 WWII Draft Card — William Nacios (Lackawanna Co., Fold3)', url: 'https://www.fold3.com/file/289945811' },
+        { label: 'Pennsylvania Birth Cert 110847 (July 11, 1912) — William Nacios (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04309' },
+        { label: 'Pennsylvania Death Cert 28336 (Mar. 22, 1915) — Anna Nacies (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/41381_620305176_0829-01563' },
+        { label: 'Lackawanna County Marriage License Index Vol. 103, p. 311 (1911 #2330, PAGenWeb)', url: 'https://lackawanna.pagenweb.org/marriages/marriage412.html' },
+        { label: 'The Scrantonian Tribune Obituary — William Nacios Sr. (Feb. 21, 1960, p. 19)', url: 'https://www.newspapers.com/image/529356087/?article=411f247e-26fb-4a97-b8d7-a021d5c3cbf5' }
       ]
     },
     {
       id: 'mary-domislawska',
       name: 'Mary Domislawska',
       maidenName: 'Domisławska',
+      nicknames: ['Mary Domyslowska', 'Mary Anna Nertupska'],
       dates: 'Aug. 1882 – Nov. 11, 1930',
       birthYear: 1882,
       deathYear: 1930,
@@ -1363,16 +2257,54 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
       branch: 'nacios',
       generation: 3,
       status: 'conflict',
-      tagline: 'Mary Nacios of Throop, daughter of Joseph according to the 1930 death record',
-      summary: 'Mary’s death record gives August 1882 and age 48. The 1930 census gives 53 and Anna’s 1914 birth record gives 30. Her father’s surname appears to read Domislawski. Domislawska is an inferred form, and the 1960 certificate gives another surname for William’s spouse.',
+      tagline: 'Mary (Domyslowska) Nacios of 110 Bellman St., Throop; strong evidence of prior Nietupski marriage',
+      summary: 'Mary’s 1930 death certificate names father Joseph Domislawski and records August 1882 / age 48 (vs. age 35 on William Jr.’s 1912 birth cert and 53 on the 1930 census). Daughter Anna’s 1915 death cert (file 28336) explicitly records her maiden name as "Mary Domyslowska" at 110 Bellman St., matching the exact surname and street on the 1910 death cert (file 60613) of infant Wicktor Nietupski — corroborated by 1911 Lackawanna marriage license 2330 ("Wincenty Nacios & Mary Anna Nertupska", prior marriage ended by death).',
       tidbits: [
         {
-          title: 'Comparing surname evidence',
-          text: 'The 1914 return fills the maiden-name space with Mary Nacios. The 1930 return gives her father’s name. Check the church marriage register for Mary’s own maiden name and birthplace.',
+          title: 'Prior Nietupski Marriage Evidence (1910–1915 PA Certificates & 1911 License 2330)',
+          text: 'Four independent Lackawanna records converge: (1) PA death cert 60613 (June 3, 1910, Bellman St., Throop) names "Mary Domyslawska" and "Wicktor Nietupski" as parents of 2-year-old Wicktor Nietupski; (2) PA death cert 70054 (July 13, 1911, Pancoast Mines premature blast) names informant "Mary Nietopski" of Throop (same undertaker Frank Kapalski as Anna Nacies 1915); (3) 1911 Lackawanna License 2330 (Vol. 103, p. 311) records Wincenty Nacios & widow Mary Anna Nertupska (prior marriage ended by death 07/11/1911); and (4) Anna Nacies’s 1915 death cert (110 Bellman St.) again gives "Mary Domyslowska," explaining "Mary Nietupski Nacios" on William Sr.’s 1960 death certificate.',
+          confidence: 'strong-lead'
+        },
+        {
+          title: 'Wigry Parish 1898 Index Lead (Requires Original Act & Supplements)',
+          text: 'A public Geneteka index (AP Suwałki, Wigry parish, Podlaskie, 1898 marriage act 32) lists "Wiktor Nietupski" and "Marianna Domysłowski" without parents’ names. Treat Wigry strictly as an unverified research lead until original act 32 and AP Suwałki aneksy (63/167/0/2/56) are inspected and compared against Lackawanna application #2330 and PA cert 60613.',
           confidence: 'conflict'
         }
       ],
       documents: [
+        {
+          file: 'sources/mary-domislawska-1910-pa-nietupski-death.jpg',
+          thumb: 'sources/thumbs/mary-domislawska-1910-pa-nietupski-death.jpg',
+          title: 'Wicktor Nietupski PA Death Cert (Mother Mary Domyslawska, Bellman St.) — June 3, 1910',
+          year: 1910,
+          type: 'death',
+          citation: 'Pennsylvania, Death Certificates, 1906–1970 — Throop, Lackawanna County, File No. 60613 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/5164/images/41381_645856_0500-00885',
+          notes: 'Candidate prior-marriage child on Bellman St., Throop naming mother "Mary Domyslawska" and father "Wicktor Nietupski" (Russia), undertaker Frank Kapalski.',
+          transcript: TR['mary-domislawska-1910-pa-nietupski-death.jpg']
+        },
+        {
+          file: 'sources/william-nacios-jr-1912-pa-birth-cert.jpg',
+          thumb: 'sources/thumbs/william-nacios-jr-1912-pa-birth-cert.jpg',
+          title: 'William Nacios Jr. Birth Cert (Mother Mary Domalofski) — July 11, 1912',
+          year: 1912,
+          type: 'birth',
+          citation: 'Pennsylvania, Birth Certificates, 1906–1914 — Throop, Lackawanna County, File No. 110847 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04309',
+          notes: 'Records mother’s maiden name as "Mary Domalofski" (age 35, Poland; 3rd child, 3 living) alongside father Wicenty Nacios on Belmont [Bellman] St.',
+          transcript: TR['william-nacios-jr-1912-pa-birth-cert.jpg']
+        },
+        {
+          file: 'sources/anna-nacios-1915-pa-death-cert.jpg',
+          thumb: 'sources/thumbs/anna-nacios-1915-pa-death-cert.jpg',
+          title: 'Anna Nacies PA Death Cert (Mother Mary Domyslowska) — Mar. 22, 1915',
+          year: 1915,
+          type: 'death',
+          citation: 'Pennsylvania, Death Certificates, 1906–1970 — Throop, Lackawanna County, File No. 28336 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/5164/images/41381_620305176_0829-01563',
+          notes: 'Records mother’s maiden name verbatim as "Mary Domyslowska" (Russia) with father/informant Wicenty Nacies at 110 Bellman St., Throop.',
+          transcript: TR['anna-nacios-1915-pa-death-cert.jpg']
+        },
         {
           file: 'sources/william-nacios-sr-1960-pa-death-cert.jpg',
           thumb: 'sources/thumbs/william-nacios-sr-1960-pa-death-cert.jpg',
@@ -1380,7 +2312,7 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
           year: 1960,
           type: 'death',
           citation: 'Pennsylvania, Death Certificates, 1906–1970 — Scranton, Lackawanna County (Feb. 20, 1960)',
-          notes: 'Records death on Feb. 20, 1960 in Scranton, PA (1258 Watson St.), occupation retired mineworker, and burial at St. Anthony’s Cemetery, Dickson City.',
+          notes: 'Records death on Feb. 20, 1960 in Scranton, PA (1258 Watson St.), naming spouse "Mary Nietupski [or Metupski] Nacios."',
           transcript: TR['william-nacios-sr-1960-pa-death-cert.jpg']
         },
         {
@@ -1390,7 +2322,7 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
           year: 1930,
           type: 'death',
           citation: 'Pennsylvania, Death Certificates, 1906–1970 — Throop, Lackawanna County (Nov. 11, 1930)',
-          notes: 'Mary died November 11, 1930, age 48 according to the return. The informant gives Poland for Mary and her father.',
+          notes: 'Mary died November 11, 1930, age 48 according to the return. The informant gives Poland for Mary and her father Joseph Domislawski.',
           transcript: TR['mary-domislawska-nacios-1930-pa-death-cert.jpg']
         },
         {
@@ -1414,79 +2346,162 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
           transcript: TR['anna-nacios-1914-pa-birth-cert.jpg']
         }
       ],
-      chartNotes: 'Birth year and maiden name remain disputed. The death certificate supplies the displayed month and year.',
+      chartNotes: 'Maiden name Domyslowska/Domalofski verified on 1912 & 1915 PA vital returns; age (b. 1877–1884) and prior Nietupski marriage (1910 cert 60613, 1911 cert 70054, 1911 license 2330, Wigry 1898 lead) require Lackawanna application #2330 and Wigry act 32 inspection.',
       nextLookups: [
-        'Search St. Anthony’s marriage register and baptismal entries for William and Anna at 110 Bellman Street, then match a passenger entry near 1908.'
+        'Inspect Lackawanna County marriage application #2330 (1911, Vol. 103, p. 311) and AP Suwałki Wigry 1898 marriage act 32 + supplements (63/167/0/2/56) before asserting Wigry origin.'
       ],
       sources: [
-        { label: 'Pennsylvania Certificate of Death — Mary (Domislawska) Nacios (Nov. 11, 1930)', url: 'https://www.ancestry.com/' },
-        { label: '1930 U.S. Census (Throop, PA) & 1914 PA Birth Certificate of Anna Nacios', url: 'https://www.ancestry.com/' }
+        { label: 'Pennsylvania Death Cert 60613 — Wicktor Nietupski (June 3, 1910, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/41381_645856_0500-00885' },
+        { label: 'Pennsylvania Death Cert 70054 — Wiktor Nietopski (July 13, 1911, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/41381_645856_0504-03048' },
+        { label: 'Pennsylvania Birth Cert 110847 — William Nacios (July 11, 1912, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04309' },
+        { label: 'Pennsylvania Death Cert 28336 — Anna Nacies (Mar. 22, 1915, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/41381_620305176_0829-01563' },
+        { label: 'Lackawanna County Marriage License Index Vol. 103, p. 311 (1911 #2330, PAGenWeb)', url: 'https://lackawanna.pagenweb.org/marriages/marriage412.html' },
+        { label: 'Geneteka Index Lead — Wigry 1898 Marriage Act 32 (Nietupski–Domysłowski)', url: 'https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=S&w=10pl&rid=S&search_lastname=Nietupski&search_name=Wiktor&search_lastname2=Domyslawska&search_name2=&pair=1&from_date=1888&to_date=1910' }
       ]
     },
     {
       id: 'michael-sakosky',
       nextLookups: [
-        "Compare the Sakosky baptisms in Throop with the civil marriage and the parents’ Pennsylvania death certificates. Search surname variants before assigning a European parish."
+        "Retrieve Lackawanna County marriage application #22493 (Vol. 57, p. 193, July–Sept. 1901: Michael Surkowsky & Teressa Pendell) and Michael’s c. 1902 naturalization papers to identify his Slovak/Austro-Hungarian village."
       ],
       name: 'Michael Sakosky',
-      dates: 'c. 1872 – 1926',
+      nicknames: ['Mike Sukosky', 'Michael Sukovsky', 'Michael Sukoski'],
+      dates: 'c. 1872 – Mar. 11, 1926',
       birthYear: 1872,
       deathYear: 1926,
-      birthPlace: 'Austria-Hungary',
+      birthPlace: 'Austria-Hungary (Slovak)',
       deathPlace: 'Throop, PA',
       branch: 'nacios',
       generation: 3,
-      status: 'strong-lead',
-      tagline: 'Throop, PA coal-region patriarch; chart typo spelled surname "Sukovsky"',
-      summary: 'Born circa 1872 in Austria-Hungary; married Theresa Pendel around 1901 and settled in Throop, Lackawanna County, Pennsylvania, where they raised eight children (Anna, Veronica "Vera", Margaret, Julia, Mary Gloria, Theresa, Michael, and Joseph). Died circa 1926.',
+      status: 'verified',
+      tagline: 'Throop, PA coal miner (158 Brick St.); 1912–1926 PA vital returns & 1920 census verify family',
+      summary: 'Born circa 1871–1875 in Austria-Hungary (1920 census reports Slovak mother tongue, 1895 immigration, 1902 naturalization; 1912 birth cert gives Russia). Appears with wife Theresa Pendel on Brick Street / 158 Brick St., Throop across 1912–1916 PA birth returns (Julia, Mary, Theresa) and the 1920 U.S. census (coal mine laborer with seven children). Died March 11, 1926 at 158 Brick St. of pulmonary tuberculosis (PA death certificate 37082, naming parents Michael Sukovsky and Mary Lukach, informant Terisa Sukowsky).',
       tidbits: [
         {
-          title: 'Chart Spelling Correction ("Sukovsky" → "Sakosky")',
-          text: 'reported across FamilySearch family records of all eight Throop-born children that the family used the spelling Sakosky (occasionally Sakovsky), not "Sukovsky."',
+          title: '1926 PA Death Certificate 37082 Names Parents Michael Sukovsky & Mary Lukach',
+          text: 'Pennsylvania death cert 37082 (Mar. 11, 1926, 158 Brick St., Throop, pulmonary tuberculosis) confirms his death date, links him to informant "Terisa Sukowsky" at the family’s 158 Brick St. address, and identifies his Austrian-born parents as Michael Sukovsky and Mary Lukach. Note: estimated age "about 50" (b. ~1876) differs slightly from 1912–1920 ages (b. ~1870–72).',
+          confidence: 'verified'
+        },
+        {
+          title: '1901 Marriage License Lead & Surname Variants',
+          text: 'Lackawanna County Marriage License Index Vol. 57, p. 193 (License #22493, July–Sept. 1901) pairs "Michael Surkowsky" and "Teressa Pendell." Primary PA certificates spell the surname Sukosky, Sukoski, Sukoskey, and Sukovsky; a 1919 PA birth index entry (#9667, Jan. 1, 1919, Throop) lists candidate son Michael Sukasky (mother "Theresa Bender").',
           confidence: 'strong-lead'
         }
       ],
-      chartNotes: 'Chart misspelled surname as "Michael Sukovsky" (reported as Michael Sakosky, c. 1872–1926).',
+      documents: [
+        {
+          file: 'sources/julia-sakosky-1912-pa-birth-cert.jpg',
+          thumb: 'sources/thumbs/julia-sakosky-1912-pa-birth-cert.jpg',
+          title: 'Julley Sukosky — June 30, 1912 Pennsylvania Birth Cert (File 110859)',
+          year: 1912,
+          type: 'birth',
+          citation: 'Pennsylvania, Birth Certificates, 1906–1914 — Throop, Lackawanna County, File No. 110859 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04329',
+          notes: 'Names father Mike Sukosky (41, miner, Brick St., birthplace entered as Russia) and mother Treassey Pendel (30).',
+          transcript: TR['julia-sakosky-1912-pa-birth-cert.jpg']
+        },
+        {
+          file: 'sources/mary-visotski-1914-pa-birth-cert.jpg',
+          thumb: 'sources/thumbs/mary-visotski-1914-pa-birth-cert.jpg',
+          title: 'Mary Sukoski — Sept. 17, 1914 Pennsylvania Birth Cert (File 227931)',
+          year: 1914,
+          type: 'birth',
+          citation: 'Pennsylvania, Birth Certificates, 1906–1914 — Throop, Lackawanna County, File No. 227931 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_0766-00180',
+          notes: 'Names father Michael Sukoski (44, miner, 158 Brick St., Austria-Hungary) and mother Teresa Pendal (31).',
+          transcript: TR['mary-visotski-1914-pa-birth-cert.jpg']
+        },
+        {
+          file: 'sources/theresa-sukosky-1916-pa-birth-cert.jpg',
+          thumb: 'sources/thumbs/theresa-sukosky-1916-pa-birth-cert.jpg',
+          title: 'Theresa Sukosky — Aug. 14, 1916 Pennsylvania Birth Cert (File 140030)',
+          year: 1916,
+          type: 'birth',
+          citation: 'Pennsylvania, Birth Certificates, 1906–1917 — Throop, Lackawanna County, File No. 140030 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_2133-00171',
+          notes: 'Names father Michael Sukosky (45, miner, Austria-Hungary) and mother Theresa Pindel (33) at 158 Brick St., Throop.',
+          transcript: TR['theresa-sukosky-1916-pa-birth-cert.jpg']
+        },
+        {
+          file: 'sources/michael-sakosky-1920-census.jpg',
+          thumb: 'sources/thumbs/michael-sakosky-1920-census.jpg',
+          title: 'Mike & Theresa Sukoskey Household (158 Brick St., Throop) — 1920 U.S. Census',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Throop Borough, Lackawanna County, PA, ED 204, Sheet 9A, 158 Brick St. (NARA T625 roll 1581)',
+          sourceUrl: 'https://archive.org/download/14thcensusofpopu1581unit/page/n813.jpg',
+          notes: 'Enumerates Mike Sukoskey (48, Austria/Slovak, immig. 1895, Na 1902, coal mine laborer) with wife Theresa and seven children at 158 Brick St.',
+          transcript: TR['michael-sakosky-1920-census.jpg']
+        },
+        {
+          file: 'sources/michael-sakosky-1926-pa-death-cert.jpg',
+          thumb: 'sources/thumbs/michael-sakosky-1926-pa-death-cert.jpg',
+          title: 'Michael Sukovsky — Mar. 11, 1926 Pennsylvania Certificate of Death (File 37082)',
+          year: 1926,
+          type: 'death',
+          citation: 'Pennsylvania, Death Certificates, 1906–1970 — Throop, Lackawanna County, File No. 37082 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/5164/images/42342_2421406260_0635-00089',
+          notes: 'Records March 11, 1926 death at 158 Brick St., Throop (pulmonary tuberculosis), parents Michael Sukovsky & Mary Lukach, informant Terisa Sukowsky.',
+          transcript: TR['michael-sakosky-1926-pa-death-cert.jpg']
+        }
+      ],
+      chartNotes: 'Verified by five primary PA scans (1912/1914/1916 births, 1920 census, and Mar. 11, 1926 death cert 37082). Note birthplace conflict (1912 Russia vs. 1914–26 Austria/Austria-Hungary/Slovak) and age spread (b. c. 1870–1876).',
       sources: [
-        { label: 'Michael Sakosky & Theresa Pendel Family (FamilySearch)', url: 'https://www.familysearch.org/' }
+        { label: 'Pennsylvania Death Cert 37082 — Michael Sukovsky (Mar. 11, 1926, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/42342_2421406260_0635-00089' },
+        { label: '1920 U.S. Census — Mike & Theresa Sukoskey Household, Throop, PA (Archive.org)', url: 'https://archive.org/download/14thcensusofpopu1581unit/page/n813.jpg' },
+        { label: 'Pennsylvania Birth Cert 110859 — Julley Sukosky (June 30, 1912, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04329' },
+        { label: 'Pennsylvania Birth Cert 227931 — Mary Sukoski (Sept. 17, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_0766-00180' },
+        { label: 'Pennsylvania Birth Cert 140030 — Theresa Sukosky (Aug. 14, 1916, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_2133-00171' },
+        { label: 'Lackawanna County Marriage License Index Vol. 57, p. 193 (1901 #22493, PAGenWeb)', url: 'https://lackawanna.pagenweb.org/marriages/marriage228.html' }
       ]
     },
     {
       id: 'theresa-pendel',
       nextLookups: [
-        "Obtain Theresa Sukosky Baran’s July 23, 1955 PA death certificate to verify her exact birthplace in Austria-Hungary and parents’ names."
+        "Retrieve Lackawanna County marriage application #22493 (1901, Vol. 57, p. 193) and Theresa’s second marriage to Stephen Baran to identify her exact Austro-Hungarian village."
       ],
       name: 'Theresa Pendel',
       maidenName: 'Pendel',
-      nicknames: ['Theresa Sukosky Baran'],
+      nicknames: ['Theresa Sukosky Baran', 'Terisa Sukowsky', 'Treassey Pendel'],
       dates: 'June 23, 1883 – July 23, 1955',
       birthYear: 1883,
       deathYear: 1955,
-      birthPlace: 'Austria-Hungary',
-      deathPlace: 'Throop, PA',
+      birthPlace: 'Austria-Hungary (Slovak)',
+      deathPlace: 'Scranton, PA',
       branch: 'nacios',
       generation: 3,
       status: 'verified',
-      tagline: 'Immigrated c. 1900 to Olyphant/Throop, PA; remarried surname Baran; mother of 8 Sakosky children',
-      summary: 'Born June 23, 1883 in Austria-Hungary, daughter of John Joseph Pendel Sr. and Mary Fletcher. Lived 55 years in Olyphant and Throop, PA (immigrating c. 1900), raised eight Sakosky/Sukosky children including Julia (Mrs. William Nacios) and Mary (O’Bel / Visotski), later remarried under the surname Baran, and died July 23, 1955 at State Hospital while residing at 158 Brick St., Throop.',
+      tagline: 'Immigrated 1900 to Olyphant/Throop, PA; 1955 PA death cert 60847 confirms father John Pendel',
+      summary: 'Born June 23, 1883 in Austria-Hungary (1920 census reports Slovak mother tongue and 1900 immigration), daughter of John Pendel (per her 1955 PA death certificate 60847; collateral brother Andrew Pendel’s 1964 PA death cert names mother Mary Fletcher). Raised eight Sakosky/Sukosky children at 158 Brick St., Throop including Julia (Mrs. William Nacios) and Mary (Obell / Visotski), remarried under the surname Baran by 1930, and died July 23, 1955 at Scranton State Hospital (usual residence Clarks Summit State Hospital; informant daughter Mrs. Mary Obell).',
       tidbits: [
         {
-          title: '1955 Scrantonian Obit Breakthrough: Remarried "Baran" & Confirmed Pendel Siblings',
-          text: 'Her July 24, 1955 Scrantonian obituary ("Theresa Baran, Throop, Is Dead", printing first married surname "Sukosky") independently verifies her brother Andrew Pendel (Reading, PA), sisters Wasilko and Mary Scepanik (Czechoslovakia), and all eight children — including Mrs. William Nacios and Mrs. Mary O’Bel (later Visotski).',
+          title: '1955 PA Death Certificate 60847 & Brother Andrew’s 1964 Death Certificate',
+          text: 'Theresa Baran’s PA death cert 60847 (July 23, 1955, signed by daughter Mrs. Mary Obell of 158 Brick St., Throop) confirms exact birth June 23, 1883 in Austria, father "John Pendel," and mother "Don’t Know." Her July 24, 1955 Scrantonian obituary explicitly names brother Andrew Pendel of Reading, whose Nov. 13, 1964 Reading PA death cert 104080-64 names both parents John Pendel and Mary Fletcher.',
           confidence: 'verified'
         },
         {
-          title: 'Two Clear Chart Fixes ("Peudel" → "Pendel"; No Czechoslovakia in 1883)',
-          text: 'The chart’s "Peudel" is a misreading of handwritten "n" as "u" for Pendel (confirmed by brother Andrew Pendel in her 1955 obituary). Likewise, her 1955 obituary explicitly calls her a "native of Austria Hungary" (Czechoslovakia was formed in 1918).',
+          title: 'Two Clear Chart Fixes ("Peudel" → "Pendel"; June 30 vs. June 23 Birthday)',
+          text: 'Primary PA vital certificates from 1912–1955 confirm the maiden name Pendel (variants Pendal/Pindel, not chart "Peudel") and confirm Theresa’s own June 23, 1883 birthday — whereas daughter Julia’s 1912 PA birth certificate 110859 proves Julia was born June 30, 1912.',
           confidence: 'verified'
         },
         {
-          title: 'Source of the June 23 Birthday Flag',
-          text: 'Theresa’s reported birthday is June 23, 1883 — identical in month and day to the chart’s 06/23/1912 entry for daughter Julia, suggesting a possible copy-paste slip on the chart.',
+          title: '1901 License Lead & 1919 Birth Index Lead',
+          text: 'Lackawanna County Marriage License Index #22493 (July–Sept. 1901, Vol. 57, p. 193) pairs Teressa Pendell and Michael Surkowsky; PA 1919 birth index #9667 (Jan. 1, 1919, Throop) lists candidate son Michael Sukasky with mother "Theresa Bender."',
           confidence: 'strong-lead'
         }
       ],
       documents: [
+        {
+          file: 'sources/theresa-pendel-1955-pa-death-cert.jpg',
+          thumb: 'sources/thumbs/theresa-pendel-1955-pa-death-cert.jpg',
+          title: 'Theresa Baran — July 23, 1955 Pennsylvania Certificate of Death (File 60847)',
+          year: 1955,
+          type: 'death',
+          citation: 'Pennsylvania, Death Certificates, 1906–1970 — Scranton, Lackawanna County, File No. 60847 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/5164/images/42410_3421606189_0988-03533',
+          notes: 'Verifies July 23, 1955 death at Scranton State Hospital, June 23, 1883 Austria birth, father John Pendel, informant daughter Mrs. Mary Obell (158 Brick St., Throop), and St. John’s Cemetery burial.',
+          transcript: TR['theresa-pendel-1955-pa-death-cert.jpg']
+        },
         {
           file: 'sources/theresa-pendel-1955-scranton-obit.jpg',
           thumb: 'sources/thumbs/theresa-pendel-1955-scranton-obit.jpg',
@@ -1497,12 +2512,86 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
           sourceUrl: 'https://www.newspapers.com/image/527659169/',
           notes: 'Verifies July 23, 1955 death, 55-year Olyphant/Throop residency, Austria-Hungary birth, remarried surname Baran, brother Andrew Pendel, sisters Wasilko & Mary Scepanik, and all 8 children including Mrs. William Nacios & Mrs. Mary O’Bel.',
           transcript: TR['theresa-pendel-1955-scranton-obit.jpg']
+        },
+        {
+          file: 'sources/andrew-pendel-1964-pa-death-cert.jpg',
+          thumb: 'sources/thumbs/andrew-pendel-1964-pa-death-cert.jpg',
+          title: 'Andrew Pendel (Brother) PA Death Cert — Nov. 13, 1964 (Parents John Pendel & Mary Fletcher)',
+          year: 1964,
+          type: 'death',
+          citation: 'Pennsylvania, Death Certificates, 1906–1970 — Reading, Berks County, File No. 104080-64 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/5164/images/46628_520306900_0047-02580',
+          notes: 'Collateral brother named in Theresa’s 1955 obituary; Field 17–18 identify parents John Pendel & Mary Fletcher (distinguished from Andrew’s wife Mary Gombar).',
+          transcript: TR['andrew-pendel-1964-pa-death-cert.jpg']
+        },
+        {
+          file: 'sources/julia-sakosky-1912-pa-birth-cert.jpg',
+          thumb: 'sources/thumbs/julia-sakosky-1912-pa-birth-cert.jpg',
+          title: 'Julley Sukosky — June 30, 1912 Pennsylvania Birth Cert (File 110859)',
+          year: 1912,
+          type: 'birth',
+          citation: 'Pennsylvania, Birth Certificates, 1906–1914 — Throop, Lackawanna County, File No. 110859 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04329',
+          notes: 'Records mother as Treassey Pendel (age 30, Brick St., Throop; 4th child, 4 living).',
+          transcript: TR['julia-sakosky-1912-pa-birth-cert.jpg']
+        },
+        {
+          file: 'sources/mary-visotski-1914-pa-birth-cert.jpg',
+          thumb: 'sources/thumbs/mary-visotski-1914-pa-birth-cert.jpg',
+          title: 'Mary Sukoski — Sept. 17, 1914 Pennsylvania Birth Cert (File 227931)',
+          year: 1914,
+          type: 'birth',
+          citation: 'Pennsylvania, Birth Certificates, 1906–1914 — Throop, Lackawanna County, File No. 227931 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_0766-00180',
+          notes: 'Records mother as Teresa Pendal (31, Austria-Hungary) at 158 Brick St., Throop.',
+          transcript: TR['mary-visotski-1914-pa-birth-cert.jpg']
+        },
+        {
+          file: 'sources/theresa-sukosky-1916-pa-birth-cert.jpg',
+          thumb: 'sources/thumbs/theresa-sukosky-1916-pa-birth-cert.jpg',
+          title: 'Theresa Sukosky — Aug. 14, 1916 Pennsylvania Birth Cert (File 140030)',
+          year: 1916,
+          type: 'birth',
+          citation: 'Pennsylvania, Birth Certificates, 1906–1917 — Throop, Lackawanna County, File No. 140030 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_2133-00171',
+          notes: 'Records mother as Theresa Pindel (33, Austria-Hungary) at 158 Brick St., Throop.',
+          transcript: TR['theresa-sukosky-1916-pa-birth-cert.jpg']
+        },
+        {
+          file: 'sources/michael-sakosky-1920-census.jpg',
+          thumb: 'sources/thumbs/michael-sakosky-1920-census.jpg',
+          title: 'Mike & Theresa Sukoskey Household (158 Brick St., Throop) — 1920 U.S. Census',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Throop Borough, Lackawanna County, PA, ED 204, Sheet 9A, 158 Brick St. (NARA T625 roll 1581)',
+          sourceUrl: 'https://archive.org/download/14thcensusofpopu1581unit/page/n813.jpg',
+          notes: 'Enumerates Theresa (37, Austria/Slovak, immig. 1900) with husband Mike and seven children at 158 Brick St.',
+          transcript: TR['michael-sakosky-1920-census.jpg']
+        },
+        {
+          file: 'sources/michael-sakosky-1926-pa-death-cert.jpg',
+          thumb: 'sources/thumbs/michael-sakosky-1926-pa-death-cert.jpg',
+          title: 'Michael Sukovsky PA Death Cert (Informant Terisa Sukowsky) — Mar. 11, 1926',
+          year: 1926,
+          type: 'death',
+          citation: 'Pennsylvania, Death Certificates, 1906–1970 — Throop, Lackawanna County, File No. 37082 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/5164/images/42342_2421406260_0635-00089',
+          notes: 'Lists informant Terisa Sukowsky at 158 Brick St., Throop for first husband Michael Sukovsky.',
+          transcript: TR['michael-sakosky-1926-pa-death-cert.jpg']
         }
       ],
-      chartNotes: 'July 24, 1955 Scrantonian obituary verifies "Pendel" (not chart "Peudel"), Austria-Hungary nativity, remarried surname Baran, and links to Mrs. William Nacios and Mary O’Bel/Visotski.',
+      chartNotes: 'Verified across eight primary PA/U.S. records (1912–1964), confirming Pendel maiden name, June 23, 1883 birth, 1900 immigration, 158 Brick St. household, father John Pendel, and July 23, 1955 death.',
       sources: [
+        { label: 'Pennsylvania Death Cert 60847 — Theresa Baran (July 23, 1955, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/42410_3421606189_0988-03533' },
+        { label: 'Pennsylvania Death Cert 104080-64 — Andrew Pendel (Nov. 13, 1964, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/46628_520306900_0047-02580' },
         { label: 'The Scrantonian — Theresa Baran Obituary (July 24, 1955, p. 14)', url: 'https://www.newspapers.com/image/527659169/' },
-        { label: 'Theresa Pendel Profile (FamilySearch)', url: 'https://www.familysearch.org/' }
+        { label: '1920 U.S. Census — Mike & Theresa Sukoskey Household, Throop, PA (Archive.org)', url: 'https://archive.org/download/14thcensusofpopu1581unit/page/n813.jpg' },
+        { label: 'Pennsylvania Birth Cert 110859 — Julley Sukosky (June 30, 1912, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04329' },
+        { label: 'Pennsylvania Birth Cert 227931 — Mary Sukoski (Sept. 17, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_0766-00180' },
+        { label: 'Pennsylvania Birth Cert 140030 — Theresa Sukosky (Aug. 14, 1916, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_2133-00171' },
+        { label: 'Pennsylvania Death Cert 37082 — Michael Sukovsky (Mar. 11, 1926, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/42342_2421406260_0635-00089' },
+        { label: 'Lackawanna County Marriage License Index Vol. 57, p. 193 (1901 #22493, PAGenWeb)', url: 'https://lackawanna.pagenweb.org/marriages/marriage228.html' },
+        { label: 'PA 1919 Birth Index Lead #9667 — Michael Sukasky (PA State Archives)', url: 'https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/1919-S.pdf#page=1109' }
       ]
     },
 
@@ -1510,25 +2599,63 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
     {
       id: 'william-wormell',
       name: 'William Charles Wormell',
-      nicknames: ['William Wormelle'],
+      nicknames: ['William Wormelle', 'William Womell'],
       dates: 'Feb. 12, 1839 – Dec. 23, 1908',
       birthYear: 1839,
       deathYear: 1908,
-      birthPlace: 'Germany',
+      birthPlace: 'Prussia, Germany',
       deathPlace: 'Brockton, MA',
       branch: 'wormelle',
       generation: 4,
       status: 'verified',
-      tagline: 'German-born mariner enumerated in Boston in 1900',
-      summary: 'The 1900 return gives February 1839, Germany, arrival in 1860 and occupation mariner. His son’s marriage entry gives William C. as father and Elizabeth R. Lawley as mother, and Elizabeth’s Nov. 10, 1921 Boston Evening Globe death notice identifies her as "widow of William C. Wormelle, formerly of East Boston."',
+      tagline: 'Prussian-born Boston mariner (1878 naturalization: arrived ~Feb. 29, 1856 vs. 1860 census)',
+      summary: 'Born February 12, 1839 in Prussia, Germany (per his signed April 22, 1878 Boston federal naturalization petition; his Dec. 23, 1908 Brockton death return age 68y 10m 11d implies Feb. 12, 1840). Married Elizabeth Lawley in Boston on August 22, 1867 (Boston entry #2193, naming parents Charles and Anna), worked as a Boston mariner across 1876–1901 directories and 1880/1900 censuses, and died December 23, 1908 at 24 Douglas Ave., Brockton (shoe operative; buried Woodlawn Cemetery, Everett).',
       tidbits: [
         {
-          title: 'Prussian Mariner in East Boston',
-          text: 'Despite the English-sounding surname, both his 1867 marriage record and 1880/1900 Boston Ward 1 census entries verify Prussian/German birth and his livelihood as a Boston mariner.',
+          title: '1878 Signed Naturalization Petition: Arrival ~Feb. 29, 1856 vs. 1900 Census "1860"',
+          text: 'His signed April 22, 1878 U.S. District Court petition in Boston (pp. 187–188, witnesses S. P. Holm & Martin Adams) states birth in Prussia on Feb. 12, 1839 and arrival at Boston on or about February 29, 1856 as a minor under age 18 — directly conflicting with the 1900 census arrival year "1860." Search Boston passenger manifests around Feb. 29–Mar. 1, 1856 before resolving the discrepancy.',
+          confidence: 'conflict'
+        },
+        {
+          title: '1867 Boston Marriage & 1908 Brockton Death Return',
+          text: 'Boston marriage #2193 (Aug. 22, 1867, entered "William Womell", age 28, mariner, Prussia) names parents Charles & Anna and bride Elizabeth Lawley (24, Sydney C.B.). Brockton death #707 (Dec. 23, 1908) confirms acute lobar pneumonia and burial in Woodlawn Cemetery, Everett, while recording both parents as "Unknown" and age 68y 10m 11d.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/wormell-lawley-1867-ma-marriage.jpg',
+          thumb: 'sources/thumbs/wormell-lawley-1867-ma-marriage.jpg',
+          title: 'William Womell [Wormell] & Elizabeth Lawley — Aug. 22, 1867 Boston Marriage (#2193)',
+          year: 1867,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — City of Boston, 1867, Entry No. 2193 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139163-00122',
+          notes: 'Primary marriage return recording Aug. 22, 1867 Boston wedding of William Womell (28, mariner, Prussia, parents Charles & Anna) and Elizabeth Lawley (24, Sydney C.B., parents James & Isabella).',
+          transcript: TR['wormell-lawley-1867-ma-marriage.jpg']
+        },
+        {
+          file: 'sources/william-wormell-1878-naturalization.jpg',
+          thumb: 'sources/thumbs/william-wormell-1878-naturalization.jpg',
+          title: 'William C. Wormell — Signed Apr. 22, 1878 Boston Federal Naturalization Petition',
+          year: 1878,
+          type: 'vital',
+          citation: 'U.S. District Court, District of Massachusetts (Boston) Naturalization Petitions, Apr. 22, 1878, pp. 187–188 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2361/images/007775919_00394',
+          notes: 'Signed petition establishing Feb. 12, 1839 Prussia birth and Boston arrival ~Feb. 29, 1856 (minor under 18), contradicting 1900 census arrival "1860."',
+          transcript: TR['william-wormell-1878-naturalization.jpg']
+        },
+        {
+          file: 'sources/william-wormell-1908-ma-death.jpg',
+          thumb: 'sources/thumbs/william-wormell-1908-ma-death.jpg',
+          title: 'William C. Wormelle — Dec. 23, 1908 Brockton, MA Return of a Death (#707)',
+          year: 1908,
+          type: 'death',
+          citation: 'Massachusetts, Death Records, 1841–1915 — City of Brockton, 1908, Registered No. 707 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b140057-00075',
+          notes: 'Verifies Dec. 23, 1908 death at 24 Douglas Ave., Brockton (acute lobar pneumonia, shoe operative, Woodlawn Cem. Everett); age 68y 10m 11d implies Feb. 1840.',
+          transcript: TR['william-wormell-1908-ma-death.jpg']
+        },
         {
           file: 'sources/elizabeth-lawley-1921-globe-obit.jpg',
           thumb: 'sources/thumbs/elizabeth-lawley-1921-globe-obit.jpg',
@@ -1561,42 +2688,59 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
           transcript: TR['william-wormell-1900-census.jpg']
         }
       ],
+      chartNotes: 'Primary Boston marriage (1867), signed federal naturalization (1878), 1900 census, and Brockton death (1908) verify William’s life; arrival conflict (Feb. 29, 1856 petition vs. 1860 census) and 1839 vs. 1840 birth-year discrepancy remain flagged.',
+      nextLookups: [
+        'Search Boston passenger arrival lists around Feb. 29–Mar. 1, 1856 to test the signed 1878 petition arrival against the 1900 census "1860" entry.'
+      ],
       sources: [
+        { label: 'Massachusetts Marriage Register — William Womell & Elizabeth Lawley (Boston, Aug. 22, 1867, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139163-00122' },
+        { label: 'U.S. District Court Naturalization Petition — William C. Wormell (Boston, Apr. 22, 1878, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2361/images/007775919_00394' },
+        { label: 'Massachusetts Death Return #707 — William C. Wormelle (Brockton, Dec. 23, 1908, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b140057-00075' },
         { label: 'Boston Evening Globe — Elizabeth R. Lawley Wormelle Notice (Nov. 10, 1921, p. 17)', url: 'https://www.newspapers.com/image/430303805/' },
-        { label: '1900 U.S. Federal Census (Boston Ward 1, Suffolk Co., MA)', url: 'https://www.ancestry.com/' },
-        { label: 'William Charles (Wormell) Wormelle Profile (WikiTree)', url: 'https://www.wikitree.com/' }
+        { label: 'Boston City Directories 1876–1901 — William C. Wormell, Mariner (Archive.org)', url: 'https://archive.org/download/bd-1899/page/n1699.jpg' }
       ]
     },
     {
       id: 'elizabeth-lawley',
       nextLookups: [
-        "Compare North Sydney baptisms around June 1841 and July 1848 with Elizabeth’s marriage return and the November 1921 Winthrop death register."
+        "Compare North Sydney baptisms (1841–1848) with Elizabeth’s 1867 Boston marriage (age 24, b. c. 1842–43), 1900 census (June 1841), and Nov. 1921 Winthrop death register."
       ],
       name: 'Elizabeth Rachel Lawley',
       maidenName: 'Lawley',
       dates: 'July 1, 1848 – Nov. 8, 1921',
       birthYear: 1848,
       deathYear: 1921,
-      birthPlace: 'North Sydney, Cape Breton, Nova Scotia',
+      birthPlace: 'Sydney, Cape Breton, Nova Scotia',
       deathPlace: 'Winthrop, MA',
       branch: 'wormelle',
       generation: 4,
       status: 'conflict',
-      tagline: 'Cape Breton, Nova Scotia native; matriarch of the Boston/Brockton Wormelles',
-      summary: 'The 1904 marriage return names Elizabeth R. Lawley as Frederick’s mother, and her Nov. 10, 1921 Boston Evening Globe death notice verifies her Nov. 8, 1921 death in Winthrop (61 Birch Rd., widow of William C. Wormelle, formerly of East Boston). The 1900 Boston census reports June 1841 and age 58.',
+      tagline: 'Cape Breton, Nova Scotia native; 1867 Boston marriage names parents James & Isabella (age conflict 1841–48)',
+      summary: 'Her August 22, 1867 Boston marriage return (#2193) records Elizabeth Lawley, age 24 (implying birth c. 1842–43), born in Sydney, Cape Breton, daughter of James and Isabella. The 1900 East Boston census reports June 1841 (age 58) while secondary trees give July 1, 1848. Her Nov. 10, 1921 Boston Evening Globe death notice verifies her Nov. 8, 1921 death in Winthrop (61 Birch Rd., widow of William C. Wormelle, formerly of East Boston).',
       tidbits: [
         {
-          title: 'Lawley in the Brockton marriage register & 1921 Winthrop Death Notice',
-          text: 'The 1904 return identifies Frederick’s mother as Elizabeth R. Lawley; her Nov. 10, 1921 Boston Evening Globe notice confirms her Nov. 8, 1921 death in Winthrop (printing maiden name "Lauley"). Grandson Fred Jr.’s 1999 obituary also links the family to Boston shipbuilder George Lawley.',
-          confidence: 'verified'
+          title: '1867 Boston Marriage Names James & Isabella (Three-Way Birth-Year Conflict)',
+          text: 'Boston marriage entry #2193 (Aug. 22, 1867) establishes parents James & Isabella and Sydney, C.B. birthplace without supplying the mother’s maiden surname. Elizabeth’s reported age 24 favors 1842–43 — conflicting with both June 1841 (1900 census) and secondary July 1, 1848.',
+          confidence: 'conflict'
         },
         {
-          title: 'Proposed parents James and Isabella',
-          text: 'Check the Boston marriage return for the names of Elizabeth’s parents and a Cape Breton baptism for her mother’s maiden name.',
-          confidence: 'strong-lead'
+          title: 'Lawley in Brockton (1904) & Winthrop Death Notice (1921)',
+          text: 'Son Frederick’s 1904 Brockton marriage identifies her as Elizabeth R. Lawley; her Nov. 10, 1921 Boston Evening Globe notice confirms her Nov. 8, 1921 death in Winthrop (printing "Lauley"). Enumerated with William in East Boston in 1880 & 1900, and listed as "Mrs. William C. Wormell" in 1885–89 Boston directories.',
+          confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/wormell-lawley-1867-ma-marriage.jpg',
+          thumb: 'sources/thumbs/wormell-lawley-1867-ma-marriage.jpg',
+          title: 'William Womell [Wormell] & Elizabeth Lawley — Aug. 22, 1867 Boston Marriage (#2193)',
+          year: 1867,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — City of Boston, 1867, Entry No. 2193 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139163-00122',
+          notes: 'Primary marriage return recording Elizabeth Lawley, age 24, born Sydney C.B., parents James & Isabella (no maternal maiden surname given).',
+          transcript: TR['wormell-lawley-1867-ma-marriage.jpg']
+        },
         {
           file: 'sources/elizabeth-lawley-1921-globe-obit.jpg',
           thumb: 'sources/thumbs/elizabeth-lawley-1921-globe-obit.jpg',
@@ -1629,32 +2773,70 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
           transcript: TR['william-wormell-1900-census.jpg']
         }
       ],
+      chartNotes: '1867 Boston marriage confirms parents James & Isabella and Sydney, C.B. origin, while highlighting a 3-way birth-year conflict (1841 census vs. c. 1842–43 marriage age vs. 1848 secondary date). Obtain her 1921 Winthrop death certificate and Cape Breton baptism.',
       sources: [
+        { label: 'Massachusetts Marriage Register — William Womell & Elizabeth Lawley (Boston, Aug. 22, 1867, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139163-00122' },
         { label: 'Boston Evening Globe — Elizabeth R. Lawley Wormelle Notice (Nov. 10, 1921, p. 17)', url: 'https://www.newspapers.com/image/430303805/' },
-        { label: '1900 U.S. Federal Census (Boston Ward 1, Suffolk Co., MA)', url: 'https://www.ancestry.com/' },
-        { label: 'Elizabeth Rachel Lawley Profile (WikiTree)', url: 'https://www.wikitree.com/' },
         { label: 'North Sydney Shipbuilding & Loyalist Families (Nova Scotia Historical Review / novascotia.ca)', url: 'https://novascotia.ca/' }
       ]
     },
     {
       id: 'walter-dalton',
       name: 'Walter Dalton',
-      dates: 'b. c. 1855',
-      birthYear: 1855,
-      birthPlace: 'England',
+      dates: 'Oct. 24, 1854 – post-Apr. 1930',
+      birthYear: 1854,
+      birthPlace: 'Newark, Nottinghamshire, England',
       branch: 'wormelle',
       generation: 4,
       status: 'verified',
-      tagline: 'English-born mill worker living in Brockton',
-      summary: 'The 1900 schedule gives October 1855 and an immigration year of 1882. Emma and Edith are both listed with 1884. Edith’s marriage return names Walter Dalton and Emma Bradbury as parents.',
+      tagline: 'Newark-born elastic weaver; 1889 Brockton naturalization proves Oct. 24, 1854 birth & Oct. 17, 1883 arrival',
+      summary: 'Born October 24, 1854 in Newark, Nottinghamshire, England (per his signed 1889 Brockton Police Court naturalization petition #182; GRO Q4 1854 Newark 7b 256), son of millwright William Dalton and Mary Ann Noble. Enumerated in Leicester with his parents in 1861 (age 6), with his widowed mother and Bedworth lodger Thomas Spencer in 1871 (age 16, elastic weaver), and as Spencer’s stepson in 1881 (age 25, greengrocer). Married Emma Bradbury (Q2 1881, Leicester), arrived in New York October 17, 1883, naturalized in Brockton November 6, 1889, and appears as a widowed hotel clerk in Brockton in April 1930.',
       tidbits: [
         {
-          title: 'Reading the Brockton household',
-          text: 'Walter’s occupation appears to end in “Mill Weaver.” The boarder Wm. Bradbury is listed as a salesman of hats. No kinship to the boarder is specified.',
+          title: '1889 Brockton Naturalization Resolves Birth Date, Arrival & "Elastic Weaver" Trade',
+          text: 'Brockton Police Court Petition #182 (Vol. 1, 1889; oath Nov. 6, 1889) gives his signed testimony: born Oct. 24, 1854 in Newark, Nottinghamshire, arrived at New York Oct. 17, 1883 (matching the Oct. 1883 Persian Monarch lead and correcting the 1900 census’s "Oct. 1855 / 1882"), and practiced the trade of "Elastic Weaver" — matching both the 1871 Leicester census and the unclear first word of his 1900 Brockton occupation.',
+          confidence: 'verified'
+        },
+        {
+          title: '1871–1881 Leicester Household Connects Newark Daltons to Bedworth, Warwickshire',
+          text: 'In 1871 (163 Upper Conduit St., Leicester), widowed Mary Ann Dalton and sons Aaron (18) & Walter (16, both elastic weavers) boarded Bedworth-born elastic weaver Thomas Spencer, whom Mary Ann subsequently married — explaining how Walter met Bedworth-born wife Emma Bradbury in St. Margaret, Leicester.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/walter-dalton-1871-uk-census.jpg',
+          thumb: 'sources/thumbs/walter-dalton-1871-uk-census.jpg',
+          title: 'Mary Ann & Walter Dalton (16, Elastic Weaver) — 1871 England Census (Leicester)',
+          year: 1871,
+          type: 'census',
+          citation: '1871 Census of England & Wales — St. Margaret, Leicester, RG 10/3270, f. 17, p. 27, 163 Upper Conduit St. (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/7619/images/LEIRG10_3268_3271-0290',
+          notes: 'Enumerates Walter (16, Elastic Weaver, born Newark, Notts.) with widowed mother Mary Ann Dalton, brother Aaron, and Bedworth lodger Thomas Spencer.',
+          transcript: TR['walter-dalton-1871-uk-census.jpg']
+        },
+        {
+          file: 'sources/walter-dalton-1881-uk-census.jpg',
+          thumb: 'sources/thumbs/walter-dalton-1881-uk-census.jpg',
+          title: 'Thomas & Mary Ann Spencer with Walter Dalton (25) — 1881 England Census (Leicester)',
+          year: 1881,
+          type: 'census',
+          citation: '1881 Census of England & Wales — St. Margaret, Leicester, RG 11/3158, p. 27, 42 Upper Conduit St. (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/7572/images/LEIRG11_3156_3159-0512',
+          notes: 'Shows Walter Dalton (25, unmarried, Greengrocer, born Newark) living with mother Mary Ann and stepfather Thomas Spencer just before his Q2 1881 marriage.',
+          transcript: TR['walter-dalton-1881-uk-census.jpg']
+        },
+        {
+          file: 'sources/walter-dalton-1889-naturalization.jpg',
+          thumb: 'sources/thumbs/walter-dalton-1889-naturalization.jpg',
+          title: 'Walter Dalton — 1889 Brockton Police Court Naturalization Petition (#182)',
+          year: 1889,
+          type: 'vital',
+          citation: 'Massachusetts, State & Federal Naturalization Records — Police Court of Brockton, Plymouth County, Vol. 1, 1889, No. 182 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2361/images/007187264_00389',
+          notes: 'Signed petition proving Oct. 24, 1854 Newark birth, Oct. 17, 1883 New York arrival, Elastic Weaver trade, and Nov. 6, 1889 citizenship oath.',
+          transcript: TR['walter-dalton-1889-naturalization.jpg']
+        },
         {
           file: 'sources/wormelle-dalton-1904-ma-marriage.jpg',
           thumb: 'sources/thumbs/wormelle-dalton-1904-ma-marriage.jpg',
@@ -1676,34 +2858,50 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
           transcript: TR['edith-dalton-1900-census.jpg']
         }
       ],
+      chartNotes: 'Newark birth (Oct. 24, 1854), 1861/1871/1881 Leicester trajectory, Oct. 17, 1883 NY arrival, and Nov. 6, 1889 Brockton naturalization verified by primary UK & MA records. Enumerated widowed in Brockton in April 1930; seek post-1930 MA death record.',
+      nextLookups: [
+        'Locate Walter Dalton’s post-April 1930 Massachusetts death record and Q2 1881 Leicester civil marriage certificate to Emma Bradbury.'
+      ],
       sources: [
-        { label: '1900 U.S. Federal Census (Brockton, Plymouth Co., MA)', url: 'https://www.ancestry.com/' },
-        { label: 'Daltons in History (Dalton Genealogical Society)', url: 'https://www.daltongenealogicalsociety.org/' },
-        { label: 'Dalton Data Bank', url: 'https://www.daltondatabank.org/' }
+        { label: 'Brockton Police Court Naturalization Petition #182 — Walter Dalton (1889, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2361/images/007187264_00389' },
+        { label: '1861 England Census — William & Mary Ann Dalton with Walter (6), Leicester (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8767/images/LEIRG9_2282_2287-0475' },
+        { label: '1871 England Census — Mary Ann & Walter Dalton, Leicester (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7619/images/LEIRG10_3268_3271-0290' },
+        { label: '1881 England Census — Thomas & Mary Ann Spencer with Walter Dalton, Leicester (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7572/images/LEIRG11_3156_3159-0512' }
       ]
     },
     {
       id: 'emma-bradbury',
       name: 'Emma Bradbury',
       maidenName: 'Bradbury',
-      dates: '1859 – 1930',
+      dates: 'Mar. 16, 1859 – 1930',
       birthYear: 1859,
       deathYear: 1930,
-      birthPlace: 'England',
+      birthPlace: 'Bedworth, Warwickshire, England',
       deathPlace: 'Brockton, MA',
       branch: 'wormelle',
       generation: 4,
       status: 'verified',
-      tagline: 'Emma Bradbury, mother of Edith Emily Dalton',
-      summary: 'The 1900 household lists Emma’s birth in March 1859 and arrival in 1884. Edith’s 1904 marriage return supplies Emma’s maiden name.',
+      tagline: 'Bedworth-born daughter of miner William Bradbury & Emma Beasley; married Walter Dalton in Leicester',
+      summary: 'Born March 16, 1859 and baptized September 4, 1859 in Bedworth, Warwickshire, England (Bedworth parish register #3250, daughter of miner William Bradbury and Emma Beasley; GRO Q1 1859 Foleshill). Enumerated in Bedworth (1861) and St. Margaret, Leicester (1871, 1881) before marrying Walter Dalton (Q2 1881 Leicester), immigrating to Brockton, Massachusetts in 1884 with infant Edith, and dying in Brockton in early 1930 (prior to the April 14, 1930 census).',
       tidbits: [
         {
-          title: 'English birthplace',
-          text: 'The census gives England. Seek a civil birth record or baptism before assigning Bedworth.',
+          title: '1859 Bedworth Baptism Confirms Exact Birth Date (March 16, 1859) & Parents',
+          text: 'Bedworth Parish Baptism #3250 (Sept. 4, 1859) explicitly enters "Born March 16th [1859]" for Emma, daughter of William and Emma Bradbury, miner of Bedworth — matching the 1900 Brockton census ("March 1859"), 1861 Bedworth census (age 2 at The Grove), and 1871/1881 St. Margaret, Leicester households.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/emma-bradbury-1859-bedworth-baptism.jpg',
+          thumb: 'sources/thumbs/emma-bradbury-1859-bedworth-baptism.jpg',
+          title: 'Emma Bradbury — Mar. 16 / Sept. 4, 1859 Bedworth, Warwickshire Parish Baptism (#3250)',
+          year: 1859,
+          type: 'birth',
+          citation: 'Warwickshire, England, Church of England Baptisms — Parish of Bedworth, 1859, Entry No. 3250 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2446/images/4290980_00122',
+          notes: 'Primary baptism register recording exact birth March 16, 1859, baptism Sept. 4, 1859, and parents William & Emma Bradbury (Miner, Bedworth).',
+          transcript: TR['emma-bradbury-1859-bedworth-baptism.jpg']
+        },
         {
           file: 'sources/wormelle-dalton-1904-ma-marriage.jpg',
           thumb: 'sources/thumbs/wormelle-dalton-1904-ma-marriage.jpg',
@@ -1725,70 +2923,201 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
           transcript: TR['edith-dalton-1900-census.jpg']
         }
       ],
-      chartNotes: 'Bedworth is a research lead. Compare the marriage record of Walter and Emma with a birth register.',
+      chartNotes: 'Bedworth origin, exact March 16, 1859 birth, and parentage verified by Bedworth baptism #3250 and 1861–1920 UK/US censuses; obtain Q2 1881 Leicester marriage certificate and 1930 Brockton death certificate.',
       sources: [
-        { label: '1900 U.S. Federal Census (Brockton, Plymouth Co., MA)', url: 'https://www.ancestry.com/' },
-        { label: 'Daltons in History (Dalton Genealogical Society)', url: 'https://www.daltongenealogicalsociety.org/' },
-        { label: 'Emma Bradbury Profile (WikiTree)', url: 'https://www.wikitree.com/' }
+        { label: 'Bedworth Parish Baptism #3250 — Emma Bradbury (Mar. 16 / Sept. 4, 1859, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2446/images/4290980_00122' },
+        { label: '1861 England Census — William & Emma Bradbury with Emma (2), Bedworth (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8767/images/WARRG9_2197_2199-0537' },
+        { label: 'Daltons in History (Dalton Genealogical Society)', url: 'https://www.daltongenealogicalsociety.org/' }
       ]
     },
     {
       id: 'moses-phillips',
       name: 'Moses Phillips',
+      nicknames: ['Moses Philips Jr.'],
       dates: 'c. 1856 – 1887',
       birthYear: 1856,
       deathYear: 1887,
-      birthPlace: 'Massachusetts',
+      birthPlace: 'Canada (per 1880–84 MA records)',
       deathPlace: 'Massachusetts',
       branch: 'wormelle',
       generation: 4,
-      status: 'strong-lead',
-      tagline: 'Massachusetts barber; died young in 1887 when son Fred C. Phillips was 3',
-      summary: 'Native of Massachusetts who worked as a barber throughout his life until his early death in 1887. Married fellow Massachusetts native Viola Hall; father of Stoughton industrialist Frederick Camille "Fred" Phillips (1884–1963).',
+      status: 'conflict',
+      tagline: 'Canada-born Wilbraham barber & paper maker; unresolved 1880 "Moses H. Hoyle" surname puzzle',
+      summary: 'Recorded as a Canada-born paper maker on son Frederick C. Phillips’s July 16, 1884 Wilbraham birth register (and on a Feb. 8, 1883 Wilbraham stillbirth), conflicting with secondary accounts of a Massachusetts-born lifelong barber. Six weeks before the August 1, 1880 Wilbraham marriage of "Moses H. Hoyle" (22, barber, born Canada, parents Moses & Lizzie) to Viola Hall, the June 16, 1880 Wilbraham census (p. 23) enumerates single 22-year-old Canada-born barber "Moses Philips Jr." with parents Moses (53, carpenter, Canada) and Elizabeth (51, NY) — one page away from Viola Hall.',
       tidbits: [
         {
-          title: 'Early Loss Shaped His Son’s Grit',
-          text: 'Moses died in 1887 when Fred was just three years old, and Viola died in 1899 — leaving young Fred to forge his own path as a machinist and launch F.C. Phillips, Inc. at age 27.',
+          title: 'The 1880 Wilbraham "Phillips" vs. "Hoyle" Puzzle',
+          text: 'On June 16, 1880 (Wilbraham ED 285 p. 23), 22-year-old Canada-born barber Moses Jr. appears under "Philips" with parents Moses & Elizabeth; on August 1, 1880 (Wilbraham marriage #9, Rev. Thos. J. Sullivan of Palmer), 22-year-old Canada-born barber "Moses H. Hoyle" (parents Moses & Lizzie Hoyle) marries Viola Hall (24, Tyringham, Jacob & Fidelia Hall); yet their 1883 stillbirth, 1884 birth of Frederick, and Viola’s 1891 remarriage all use "Phillips." Inspect the Palmer Catholic church register to test whether Hoyle was an alias, dit-name, or clerical shift.',
+          confidence: 'conflict'
+        },
+        {
+          title: 'Candidate Oct. 22, 1886 South Hadley Death (vs. Secondary 1887)',
+          text: 'South Hadley death register #47 (Oct. 22, 1886) records "Moses Philips," married barber age 30 (b. c. 1856), born Canada, parents Moses Philips & Eliza, died of typhoid fever — matching trade, age, nativity, and parents but naming no spouse and falling one year before the secondary 1887 death date.',
           confidence: 'strong-lead'
         }
       ],
-      chartNotes: 'Name, Massachusetts nativity, barber trade, and 1887 death reported via Stoughton Historical Society; exact 1856 birth year not yet reported in open snippets.',
+      documents: [
+        {
+          file: 'sources/moses-phillips-1880-census.jpg',
+          thumb: 'sources/thumbs/moses-phillips-1880-census.jpg',
+          title: 'Moses Philips Jr. (22, Barber, Canada) with Moses & Elizabeth — 1880 U.S. Census (Wilbraham)',
+          year: 1880,
+          type: 'census',
+          citation: '1880 U.S. Federal Census, Wilbraham, Hampden County, MA, ED 285, p. 23 (stamped 191 C), lines 31–37 (NARA T9 roll 534)',
+          sourceUrl: 'https://archive.org/download/10thcensus0534unit/page/n383.jpg',
+          notes: 'Enumerates 22-year-old single Canada-born barber Moses Philips Jr. with parents Moses (53, Canada) & Elizabeth (51, NY), one page after Viola Hall.',
+          transcript: TR['moses-phillips-1880-census.jpg']
+        },
+        {
+          file: 'sources/viola-hall-1880-hoyle-marriage.jpg',
+          thumb: 'sources/thumbs/viola-hall-1880-hoyle-marriage.jpg',
+          title: 'Moses H. Hoyle & Viola Hall — Aug. 1, 1880 Wilbraham Marriage (#9, Surname Puzzle)',
+          year: 1880,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — Town of Wilbraham, 1880, Entry No. 9 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_b139278-00438',
+          notes: 'Groom surname clearly reads "Hoyle" (22, barber, Canada, parents Moses & Lizzie) marrying Viola Hall (24, Tyringham, Jacob & Fidelia); Hoyle → Phillips shift unresolved.',
+          transcript: TR['viola-hall-1880-hoyle-marriage.jpg']
+        },
+        {
+          file: 'sources/frederick-phillips-1884-ma-birth.jpg',
+          thumb: 'sources/thumbs/frederick-phillips-1884-ma-birth.jpg',
+          title: 'Frederick C. Phillips — July 16, 1884 Wilbraham, MA Birth Register',
+          year: 1884,
+          type: 'birth',
+          citation: 'Massachusetts, Birth Records, 1840–1915 — Town of Wilbraham, 1884, Entry No. 12 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139311-00495',
+          notes: 'Records parents Moses (Paper Maker, born Canada) and Viola (born Monterey) Phillips.',
+          transcript: TR['frederick-phillips-1884-ma-birth.jpg']
+        },
+        {
+          file: 'sources/phillips-pratt-1914-ma-marriage.jpg',
+          thumb: 'sources/thumbs/phillips-pratt-1914-ma-marriage.jpg',
+          title: 'Fred C. Phillips & Ethel A. Pratt — Aug. 15, 1914 Stoughton, MA Marriage',
+          year: 1914,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — Town of Stoughton, 1914, p. 133, Entry No. 40 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132',
+          notes: 'Names groom’s parents as Moses Phillips and Viola L. Hall.',
+          transcript: TR['phillips-pratt-1914-ma-marriage.jpg']
+        }
+      ],
+      chartNotes: 'Primary 1880–1884 Massachusetts records show Canada birthplace and both barber & paper-maker trades, while raising an unresolved surname shift between Moses Philips Jr. (June 1880 census) and Moses H. Hoyle (Aug. 1, 1880 marriage to Viola Hall), plus the Oct. 22, 1886 South Hadley death candidate.',
       nextLookups: [
-        'Verify Moses Phillips’s exact 1856 birth record and Hampden County marriage to Viola Hall in Massachusetts Vital Records (1841–1910).'
+        'Inspect Palmer Catholic parish records (Rev. Thos. J. Sullivan, Aug. 1, 1880) and South Hadley probate/obituaries (Oct. 1886) to resolve the Hoyle/Phillips surname shift and confirm exact 1886 vs. 1887 death.'
       ],
       sources: [
-        { label: 'Fred C. Phillips Biography (Stoughton Historical Society)', url: 'https://stoughtonhistory.com/' }
+        { label: '1880 U.S. Census — Moses Philips Jr. (Barber), Wilbraham, MA, ED 285 p. 23 (Archive.org)', url: 'https://archive.org/download/10thcensus0534unit/page/n383.jpg' },
+        { label: 'Massachusetts Marriage Register — Moses H. Hoyle & Viola Hall (Wilbraham, Aug. 1, 1880, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_b139278-00438' },
+        { label: 'Massachusetts Birth Register — Frederick C. Phillips (Wilbraham, July 16, 1884, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139311-00495' },
+        { label: 'Massachusetts Marriage Register — Fred C. Phillips & Ethel A. Pratt (Stoughton, Aug. 15, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132' },
+        { label: 'Candidate Death Lead — Moses Philips (South Hadley, Oct. 22, 1886, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b139336-00035' }
       ]
     },
     {
       id: 'viola-hall',
-      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
-      name: 'Viola Hall',
+      chartNotes: 'Verified across five primary MA vital scans (1880–1914): Tyringham/Lee birth c. 1856, father Jacob Hall, 1880 marriage to Moses H. Hoyle (surname puzzle), 1884 birth of Frederick C. Phillips, Feb. 10, 1891 remarriage as "Viola Phillips" to John Connors, and Apr. 13, 1899 Chicopee death (pneumonia, age 43). Maternal name differs between Fidelia (1870/1880/1899) and Ann D./Ann Dee (1891).',
+      name: 'Viola L. Hall',
       maidenName: 'Hall',
-      dates: 'd. 1899',
+      nicknames: ['Viola Phillips', 'Viola L. Connors'],
+      dates: 'c. 1856 – Apr. 13, 1899',
+      birthYear: 1856,
       deathYear: 1899,
-      birthPlace: 'Massachusetts',
-      deathPlace: 'Massachusetts',
+      birthPlace: 'Tyringham / Lee, MA',
+      deathPlace: 'Chicopee, MA',
       branch: 'wormelle',
       generation: 4,
-      status: 'strong-lead',
-      tagline: 'Massachusetts native; mother of golf-spike founder Fred C. Phillips',
-      summary: 'Native of Massachusetts who married barber Moses Phillips and outlived him by twelve years before passing away in 1899. Her maiden surname "Hall" was passed down as the middle name of her granddaughter Beatrice Hall Phillips.',
-      tidbits: [],
+      status: 'verified',
+      tagline: 'Berkshire-born paper mill operative; 1891 marriage & 1899 Chicopee death prove Hall–Phillips–Connors chain',
+      summary: 'Born circa 1856 in Tyringham (or Lee), Berkshire County, Massachusetts, daughter of Jacob Hall and Fidelia Hall (1870 Lee census shows Viola L. Hall, 14, working in a paper mill; 1880 Wilbraham census p. 22 shows boarder Viola Hall, 24, paper mill). Married "Moses H. Hoyle" in Wilbraham on August 1, 1880, bore son Frederick C. Phillips with Moses Phillips on July 16, 1884, remarried bricklayer John Connors in Palmer on February 10, 1891 under the surname "Viola Phillips," and died of pneumonia in Chicopee on April 13, 1899 at age 43.',
+      tidbits: [
+        {
+          title: '1891 Remarriage & 1899 Chicopee Death Lock Together Hall, Phillips & Connors',
+          text: 'Chicopee marriage #29 (Feb. 10, 1891, Palmer ceremony) records "Viola Phillips" (35, N. Wilbraham, 2nd marriage, father Jacob Hall) marrying John Connors — directly linking her Phillips and Hall surnames. Chicopee death #124/3197 (Apr. 13, 1899) confirms "Viola L. Connors" (43, wife of John Connors, pneumonia, born Tyringham, parents Jacob Hall & Fidelia of Monterey).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Two Open Conflicts: 1880 Groom "Hoyle" & Mother "Fidelia" vs. "Ann D."',
+          text: 'While 1870 Lee, 1880 Wilbraham marriage #9, and 1899 Chicopee death all identify her mother as Fidelia (married Jacob Hall in Tyringham July 3, 1853), all three 1891 town copies of her Connors marriage print her mother as "Ann D." or "Ann Dee." Her 1880 marriage also names the groom "Moses H. Hoyle" rather than Phillips.',
+          confidence: 'conflict'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/viola-hall-1880-hoyle-marriage.jpg',
+          thumb: 'sources/thumbs/viola-hall-1880-hoyle-marriage.jpg',
+          title: 'Viola Hall & Moses H. Hoyle — Aug. 1, 1880 Wilbraham Marriage (#9)',
+          year: 1880,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — Town of Wilbraham, 1880, Entry No. 9 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_b139278-00438',
+          notes: 'Records Viola Hall (24, operative, born Tyringham, parents Jacob & Fidelia Hall) marrying Moses H. Hoyle (22, barber, Canada).',
+          transcript: TR['viola-hall-1880-hoyle-marriage.jpg']
+        },
+        {
+          file: 'sources/frederick-phillips-1884-ma-birth.jpg',
+          thumb: 'sources/thumbs/frederick-phillips-1884-ma-birth.jpg',
+          title: 'Frederick C. Phillips — July 16, 1884 Wilbraham, MA Birth Register',
+          year: 1884,
+          type: 'birth',
+          citation: 'Massachusetts, Birth Records, 1840–1915 — Town of Wilbraham, 1884, Entry No. 12 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139311-00495',
+          notes: 'Records parents Moses and Viola Phillips (mother’s birthplace entered as Monterey).',
+          transcript: TR['frederick-phillips-1884-ma-birth.jpg']
+        },
+        {
+          file: 'sources/viola-hall-1891-ma-marriage.jpg',
+          thumb: 'sources/thumbs/viola-hall-1891-ma-marriage.jpg',
+          title: 'Viola Phillips & John Connors — Feb. 10, 1891 Chicopee Marriage Register (#29)',
+          year: 1891,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — City of Chicopee, 1891, p. 566, Entry No. 29 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_b139377-00566',
+          notes: 'Second marriage explicitly pairing surname "Viola Phillips" (35, N. Wilbraham) with father Jacob Hall (mother entered Ann D.).',
+          transcript: TR['viola-hall-1891-ma-marriage.jpg']
+        },
+        {
+          file: 'sources/viola-hall-1899-ma-death.jpg',
+          thumb: 'sources/thumbs/viola-hall-1899-ma-death.jpg',
+          title: 'Viola L. Connors — Apr. 13, 1899 Chicopee, MA Death Register (#124 / 3197)',
+          year: 1899,
+          type: 'death',
+          citation: 'Massachusetts, Death Records, 1841–1915 — City of Chicopee, 1899, p. 84, No. 124 / 3197 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b139455-00084',
+          notes: 'Proves Apr. 13, 1899 death (pneumonia, age 43, wife of John Connors), Tyringham birth, and parents Jacob Hall & Fidelia (Monterey).',
+          transcript: TR['viola-hall-1899-ma-death.jpg']
+        },
+        {
+          file: 'sources/phillips-pratt-1914-ma-marriage.jpg',
+          thumb: 'sources/thumbs/phillips-pratt-1914-ma-marriage.jpg',
+          title: 'Fred C. Phillips & Ethel A. Pratt — Aug. 15, 1914 Stoughton, MA Marriage',
+          year: 1914,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — Town of Stoughton, 1914, p. 133, Entry No. 40 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132',
+          notes: 'Names groom Fred C. Phillips’s parents as Moses Phillips and Viola L. Hall.',
+          transcript: TR['phillips-pratt-1914-ma-marriage.jpg']
+        }
+      ],
       nextLookups: [
-        'Locate Viola Hall’s exact birth year and parents in Massachusetts Vital Records (Hampden/Berkshire counties).'
+        'Inspect Tyringham/Lee birth records (1855–56) and Palmer Catholic marriage registers (1880 & 1891) to explain the "Ann Dee" vs. "Fidelia" maternal discrepancy and Moses Hoyle/Phillips alias.'
       ],
       sources: [
-        { label: 'Fred C. Phillips Biography (Stoughton Historical Society)', url: 'https://stoughtonhistory.com/' }
+        { label: 'Massachusetts Marriage Register — Moses H. Hoyle & Viola Hall (Wilbraham, Aug. 1, 1880, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_b139278-00438' },
+        { label: 'Massachusetts Birth Register — Frederick C. Phillips (Wilbraham, July 16, 1884, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139311-00495' },
+        { label: 'Massachusetts Marriage Register — Viola Phillips & John Connors (Chicopee, Feb. 10, 1891, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_b139377-00566' },
+        { label: 'Massachusetts Death Register — Viola L. Connors (Chicopee, Apr. 13, 1899, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b139455-00084' },
+        { label: 'Massachusetts Marriage Register — Fred C. Phillips & Ethel A. Pratt (Stoughton, Aug. 15, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132' }
       ]
     },
     {
       id: 'george-pratt',
       nextLookups: [
-        "Inspect George W. Pratt’s 1843 Chelsea birth record and 1927 Stoughton death return to resolve the parent-name discrepancy between the 1897 genealogy (Allen Pratt & Oriann Lawrence) and his Aug. 19, 1927 Boston Globe obituary ('William and Phebe (Clark) Pratt')."
+        "Inspect George W. Pratt’s Aug. 18, 1927 Stoughton death certificate and William & Phebe A. Pratt’s Chelsea marriage/death records to verify Phebe A.’s maiden name (reported as Clark in George’s 1927 obituary, absent from his 1843 birth and 1868 marriage)."
       ],
-      chartNotes: 'Life, portrait, Civil War service, 12 children, and Aug. 18, 1927 death are verified by three Boston Globe scans (1903 & 1927). Parent-name conflict flagged: the 1927 Globe obituary prints "William and Phebe (Clark) Pratt", conflicting with the 1897 Phinehas Pratt genealogy (Allen Pratt & Oriann Lawrence).',
+      chartNotes: 'PARENTAGE CONFLICT CONFIRMED BY TWO PRIMARY MA RETURNS: Both Chelsea birth p. 179 (July 10, 1843: "Geo. W. C. Pratt", parents "Will. & Phebe A.") AND Chelsea marriage #72 (May 26, 1868: parents "William, Phebe A.") directly contradict the Allen Pratt & Oriann Lawrence link! Preserve extra initial C. and do NOT supply Phebe’s maiden name from the 1843 return alone.',
       name: 'George William Pratt',
+      nicknames: ['Geo. W. C. Pratt'],
       dates: 'July 10, 1843 – Aug. 18, 1927',
       birthYear: 1843,
       deathYear: 1927,
@@ -1797,26 +3126,70 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
       branch: 'wormelle',
       generation: 4,
       status: 'conflict',
-      tagline: 'Civil War veteran, Mass. G.A.R. Dept. Commander (1923–24), 19-yr Stoughton Selectman & father of 12',
-      summary: 'Born July 10, 1843 in Chelsea, Massachusetts; lineal descendant of 1622/1623 Plymouth settler Phineas Pratt. Enlisted at 19 in Company H, 43rd Massachusetts Infantry during the Civil War (fighting in NC and volunteering to intercept Lee’s retreat at Harper’s Ferry). Married Clara Isabelle "Carrie" Pierce on May 26, 1868, moved to Stoughton in 1878, served a record 19 years on the Board of Selectmen (1903–1922) and as Massachusetts Department Commander of the G.A.R. (1923–24), and died August 18, 1927 at 630 Washington St., Stoughton (buried Evergreen Cemetery).',
+      tagline: 'Civil War vet, Mass. G.A.R. Commander (1923–24), father of 12; 1843 birth & 1868 marriage prove parents William & Phebe A.',
+      summary: 'Born July 10, 1843 in Chelsea, Massachusetts — entered on Chelsea Births p. 179 as "Geo. W. C. Pratt," son of "Will. and Phebe A." (and naming parents "William & Phebe A." on his own May 26, 1868 Chelsea marriage return, contradicting the secondary Allen Pratt & Oriann Lawrence assignment). Enlisted at 19 in Co. H, 43rd Mass. Infantry during the Civil War; married Clara Isabelle "Carrie" Pierce on May 26, 1868, moved to Stoughton in 1878, served 19 years on the Board of Selectmen (1903–1922) and as Mass. Department Commander of the G.A.R. (1923–24), and died August 18, 1927 at 630 Washington St., Stoughton.',
       tidbits: [
         {
+          title: 'Primary 1843 Birth & 1868 Marriage Confirm Parents William & Phebe A. (Against Allen & Oriann)',
+          text: 'Chelsea Births p. 179 (July 10, 1843) enters "Geo. W. C. Pratt" (preserving the middle initial C.) with parents "Will. & Phebe A." (no maternal maiden name given). Chelsea Marriages 1868 #72 (May 26, 1868) independently repeats parents "William, Phebe A." Furthermore, the 1850 Chelsea census enumerates William & Phebe A. Pratt (with George W.) sharing a single Chelsea dwelling with brother Allen & Oriann Pratt (both sons of Thomas & Lucy Turner of Scituate) — explaining how secondary trees conflated the two Chelsea brothers’ families.',
+          confidence: 'conflict'
+        },
+        {
           title: 'Civil War Veteran & Mass. State G.A.R. Department Commander (1923–24)',
-          text: 'His Aug. 19, 1927 Boston Globe obituary details his Co. H, 43rd Mass. Inf. battles at Kingston, Whitehall, and Goldsboro, NC, his 1863 volunteer service at Sandy Hook & Harper’s Ferry, 35 years as Stoughton Post 72 G.A.R. adjutant, and election as Massachusetts Department Commander of the G.A.R. in 1923.',
+          text: 'Documented in Massachusetts G.A.R. journals (1923 election, 1924 commander’s address with portrait, 1928 memorial) and his Aug. 19, 1927 Boston Globe obituary: Co. H, 43rd Mass. Inf. at Kingston, Whitehall, Goldsboro, and Harper’s Ferry; 35 years Stoughton Post 72 G.A.R. adjutant; Mass. Department Commander 1923–24.',
           confidence: 'verified'
         },
         {
           title: 'Father of 12 Surviving Children (March 19, 1903 Boston Globe Portrait)',
           text: 'The March 19, 1903 Boston Globe ran an illustrated 3-column feature ("Stoughton’s Interesting Family") photographing George, Carrie, and all 12 living children with exact birth dates — and all 12 still survived him at his death in August 1927.',
           confidence: 'verified'
-        },
-        {
-          title: 'Parent-Name Discrepancy in 1927 Obituary',
-          text: 'While the 1897 Phinehas Pratt genealogy names his parents as Allen Pratt and Oriann Lawrence of Chelsea, his Aug. 19, 1927 Boston Globe obituary prints "son of William and Phebe (Clark) Pratt" — requiring a primary Chelsea birth or Stoughton death return check.',
-          confidence: 'conflict'
         }
       ],
       documents: [
+        {
+          file: 'sources/george-pratt-1843-chelsea-birth.jpg',
+          thumb: 'sources/thumbs/george-pratt-1843-chelsea-birth.jpg',
+          title: 'Geo. W. C. Pratt — July 10, 1843 Chelsea, MA Birth Register (Parents Will. & Phebe A.)',
+          year: 1843,
+          type: 'birth',
+          citation: 'Massachusetts, Birth Records, 1840–1915 — Town of Chelsea, Year Next Preceding May 1, 1844, p. 179 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_B138968-00179',
+          notes: 'Primary Chelsea birth return recording "Geo. W. C. Pratt" (July 10, 1843), parents "Will." & "Phebe A." — confirming conflict against Allen Pratt & Oriann Lawrence (no maiden name shown for Phebe A.).',
+          transcript: TR['george-pratt-1843-chelsea-birth.jpg']
+        },
+        {
+          file: 'sources/pratt-pierce-1868-ma-marriage.jpg',
+          thumb: 'sources/thumbs/pratt-pierce-1868-ma-marriage.jpg',
+          title: 'George W. Pratt & Clara I. Pierce — May 26, 1868 Chelsea, MA Marriage (#72)',
+          year: 1868,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — City of Chelsea, 1868, Entry No. 72 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139172-00179',
+          notes: 'Primary marriage return proving George W. Pratt (24, carpenter, Chelsea) named his parents "William, Phebe A." when marrying Clara I. Pierce (18, born E. Boston, parents Amos & Delaney).',
+          transcript: TR['pratt-pierce-1868-ma-marriage.jpg']
+        },
+        {
+          file: 'sources/ethel-pratt-1883-ma-birth.jpg',
+          thumb: 'sources/thumbs/ethel-pratt-1883-ma-birth.jpg',
+          title: 'Ethel Alice Pratt — July 19, 1883 Stoughton, MA Birth Register (#55)',
+          year: 1883,
+          type: 'birth',
+          citation: 'Massachusetts, Birth Records, 1840–1915 — Town of Stoughton, 1883, Entry No. 55 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139303-00319',
+          notes: 'Records George W. Pratt (farmer, born Chelsea) and Clara I. Pierce (born Boston) as parents of Ethel Alice Pratt.',
+          transcript: TR['ethel-pratt-1883-ma-birth.jpg']
+        },
+        {
+          file: 'sources/phillips-pratt-1914-ma-marriage.jpg',
+          thumb: 'sources/thumbs/phillips-pratt-1914-ma-marriage.jpg',
+          title: 'Fred C. Phillips & Ethel A. Pratt — Aug. 15, 1914 Stoughton, MA Marriage (#40)',
+          year: 1914,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — Town of Stoughton, 1914, p. 133, Entry No. 40 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132',
+          notes: 'Names bride’s parents George W. Pratt and Clara Isabel Pierce.',
+          transcript: TR['phillips-pratt-1914-ma-marriage.jpg']
+        },
         {
           file: 'sources/george-pratt-1903-globe-family.jpg',
           thumb: 'sources/thumbs/george-pratt-1903-globe-family.jpg',
@@ -1852,39 +3225,82 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
         }
       ],
       sources: [
+        { label: 'Massachusetts Birth Register — Geo. W. C. Pratt (Chelsea, July 10, 1843, p. 179, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_B138968-00179' },
+        { label: 'Massachusetts Marriage Register — George W. Pratt & Clara I. Pierce (Chelsea, May 26, 1868, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139172-00179' },
+        { label: 'Massachusetts Birth Register — Ethel Alice Pratt (Stoughton, July 19, 1883, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139303-00319' },
+        { label: 'Massachusetts Marriage Register — Fred C. Phillips & Ethel A. Pratt (Stoughton, Aug. 15, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132' },
+        { label: '1850 U.S. Census — Chelsea Pratt Households (William & Phebe A. / Allen & Oriann, Archive.org)', url: 'https://archive.org/download/populationschedu0339unix/populationschedu0339unix.pdf#page=336' },
+        { label: '1860 U.S. Census — William, Phebe A. & Geo. W. Pratt, Chelsea (Archive.org)', url: 'https://archive.org/download/populationschedu526unit/populationschedu526unit.pdf#page=87' },
         { label: 'The Boston Globe — "Stoughton’s Interesting Family" (Mar. 19, 1903, p. 4)', url: 'https://www.newspapers.com/image/430674818/' },
         { label: 'The Boston Globe — George W. Pratt Obituary (Aug. 19, 1927, p. 24)', url: 'https://www.newspapers.com/image/431068167/' },
-        { label: 'Boston Evening Globe — George W. Pratt Funeral (Aug. 22, 1927, p. 7)', url: 'https://www.newspapers.com/image/431073768/' },
-        { label: 'George W. Pratt Biography (Stoughton Historical Society)', url: 'https://stoughtonhistory.com/' }
+        { label: 'Boston Evening Globe — George W. Pratt Funeral (Aug. 22, 1927, p. 7)', url: 'https://www.newspapers.com/image/431073768/' }
       ]
     },
     {
       id: 'carrie-pierce',
       nextLookups: [
-        "Locate Clara Isabelle Pierce’s May 26, 1868 Massachusetts marriage entry and c. 1922 Stoughton death return."
+        "Locate Clara Isabelle (Pierce) Pratt’s c. 1922 Stoughton death certificate and verify parents Amos & Delaney Pierce’s marriage and earlier East Boston residence."
       ],
-      chartNotes: 'Verified by local March 19, 1903 Boston Globe portrait/profile ("Clara Isabelle Pierce of West Townsend") and husband George’s Aug. 19, 1927 Globe obituary (recording May 26, 1868 marriage and death "about five years ago" after 54 years of marriage, c. 1922).',
+      chartNotes: 'Verified by May 26, 1868 Chelsea marriage return #72 (age 18, resident W. Townsend, born East Boston, parents Amos & Delaney Pierce), 1860 Townsend census, 1883 Ethel birth, 1903 Boston Globe portrait, and 1914 Phillips–Pratt marriage ("Clara Isabel Pierce").',
       name: 'Clara Isabelle "Carrie" Pierce',
       maidenName: 'Pierce',
-      nicknames: ['Carrie'],
-      dates: 'c. 1850 – c. 1922',
-      birthYear: 1850,
+      nicknames: ['Carrie', 'Clara Isabel Pierce'],
+      dates: 'c. 1849 – c. 1922',
+      birthYear: 1849,
       deathYear: 1922,
-      birthPlace: 'West Townsend, MA',
+      birthPlace: 'East Boston / West Townsend, MA',
       deathPlace: 'Stoughton, MA',
       branch: 'wormelle',
       generation: 4,
       status: 'verified',
-      tagline: 'West Townsend native; mother of 12 surviving Pratt children in Stoughton',
-      summary: 'Born circa 1850 in West Townsend, Massachusetts as Clara Isabelle Pierce (known as "Carrie"). Married Civil War veteran George William Pratt on May 26, 1868 and moved to Stoughton in 1878, raising twelve children who all reached adulthood and were photographed together in The Boston Globe (March 19, 1903). Died circa 1922 after 54 years of marriage.',
+      tagline: 'East Boston–born daughter of Amos & Delaney Pierce of Townsend; mother of 12 surviving Pratt children',
+      summary: 'Born circa 1849 in East Boston, Massachusetts (per her May 26, 1868 Chelsea marriage return #72, age 18, and daughter Ethel’s 1883 birth return), daughter of painter Amos Pierce and New Hampshire–born Delaney Pierce (enumerated in Townsend, MA in 1860 as Clara I., age 11). Married Civil War veteran George William Pratt on May 26, 1868, moved to Stoughton in 1878, raised twelve children who all reached adulthood and were photographed in The Boston Globe (March 19, 1903), and died circa 1922 after 54 years of marriage.',
       tidbits: [
         {
+          title: '1868 Chelsea Marriage & 1860 Townsend Census Identify Parents Amos & Delaney Pierce',
+          text: 'Chelsea marriage #72 (May 26, 1868) records bride "Clara I. Pierce" (18, residence W. Townsend, birthplace E. Boston) as daughter of Amos & Delaney Pierce — matching the July 24, 1860 Townsend, MA census (p. 169, Amos Pierce 44 painter born MA, Delaney 30 born NH, children Frank B. 13, Clara I. 11, Lilyian 6, Ida A. 3, Cora 1).',
+          confidence: 'verified'
+        },
+        {
           title: '1903 Boston Globe Portrait & c. 1922 Passing',
-          text: 'Photographed as "MOTHER" in the March 19, 1903 Boston Globe, which names her "Clara Isabelle Pierce of West Townsend." George’s 1927 obituary notes they were married 54 years (from May 26, 1868) before she died "about five years ago" (c. 1922).',
+          text: 'Photographed as "MOTHER" in the March 19, 1903 Boston Globe ("Clara Isabelle Pierce of West Townsend"). Enumerated with George in Chelsea (1870) and Stoughton (1880, 1900, 1920); George’s 1927 obituary notes she died "about five years ago" (c. 1922).',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/pratt-pierce-1868-ma-marriage.jpg',
+          thumb: 'sources/thumbs/pratt-pierce-1868-ma-marriage.jpg',
+          title: 'George W. Pratt & Clara I. Pierce — May 26, 1868 Chelsea, MA Marriage (#72)',
+          year: 1868,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — City of Chelsea, 1868, Entry No. 72 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139172-00179',
+          notes: 'Primary marriage return proving May 26, 1868 wedding, East Boston birthplace, W. Townsend residence, and parents Amos & Delaney Pierce.',
+          transcript: TR['pratt-pierce-1868-ma-marriage.jpg']
+        },
+        {
+          file: 'sources/ethel-pratt-1883-ma-birth.jpg',
+          thumb: 'sources/thumbs/ethel-pratt-1883-ma-birth.jpg',
+          title: 'Ethel Alice Pratt — July 19, 1883 Stoughton, MA Birth Register (#55)',
+          year: 1883,
+          type: 'birth',
+          citation: 'Massachusetts, Birth Records, 1840–1915 — Town of Stoughton, 1883, Entry No. 55 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139303-00319',
+          notes: 'Names mother Clara I. (Pierce) Pratt, born Boston.',
+          transcript: TR['ethel-pratt-1883-ma-birth.jpg']
+        },
+        {
+          file: 'sources/phillips-pratt-1914-ma-marriage.jpg',
+          thumb: 'sources/thumbs/phillips-pratt-1914-ma-marriage.jpg',
+          title: 'Fred C. Phillips & Ethel A. Pratt — Aug. 15, 1914 Stoughton, MA Marriage (#40)',
+          year: 1914,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — Town of Stoughton, 1914, p. 133, Entry No. 40 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132',
+          notes: 'Names bride Ethel A. Pratt’s mother as "Clara Isabel Pierce."',
+          transcript: TR['phillips-pratt-1914-ma-marriage.jpg']
+        },
         {
           file: 'sources/george-pratt-1903-globe-family.jpg',
           thumb: 'sources/thumbs/george-pratt-1903-globe-family.jpg',
@@ -1898,9 +3314,11 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
         }
       ],
       sources: [
-        { label: 'The Boston Globe — "Stoughton’s Interesting Family" (Mar. 19, 1903, p. 4)', url: 'https://www.newspapers.com/image/430674818/' },
-        { label: 'The Boston Globe — George W. Pratt Obituary (Aug. 19, 1927, p. 24)', url: 'https://www.newspapers.com/image/431068167/' },
-        { label: 'George W. Pratt Family Feature (Stoughton Historical Society)', url: 'https://stoughtonhistory.com/' }
+        { label: 'Massachusetts Marriage Register — George W. Pratt & Clara I. Pierce (Chelsea, May 26, 1868, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139172-00179' },
+        { label: '1860 U.S. Census — Amos & Delaney Pierce with Clara I. (11), Townsend, MA (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7667/images/4232240_00176' },
+        { label: 'Massachusetts Birth Register — Ethel Alice Pratt (Stoughton, July 19, 1883, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139303-00319' },
+        { label: 'Massachusetts Marriage Register — Fred C. Phillips & Ethel A. Pratt (Stoughton, Aug. 15, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132' },
+        { label: 'The Boston Globe — "Stoughton’s Interesting Family" (Mar. 19, 1903, p. 4)', url: 'https://www.newspapers.com/image/430674818/' }
       ]
     },
 
@@ -1908,26 +3326,54 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
     {
       id: 'john-joseph-pendel-sr',
       name: 'John Joseph Pendel Sr.',
+      nicknames: ['John Pendel'],
       dates: 'b. c. 1850',
       birthYear: 1850,
       birthPlace: 'Austria-Hungary',
       branch: 'nacios',
       generation: 4,
       status: 'strong-lead',
-      tagline: 'Austro-Hungarian patriarch of the Pendel family (father of Theresa & 4 siblings)',
-      summary: 'Born circa 1850 in the Austro-Hungarian Empire. Married Mary Fletcher; FamilySearch family records link them as parents of Theresa (Pendel) Sakosky (1883–1955, who immigrated c. 1900 to Throop, PA) alongside siblings John Joseph Pendel Jr., Andrew John Pendel, Elizabeth V. Pendel, and Mary (Pendel) Scepanik.',
+      tagline: 'Father "John Pendel" corroborated by Theresa’s 1955 & brother Andrew’s 1964 PA death certificates',
+      summary: 'Recorded directly as father "John Pendel" on daughter Theresa (Pendel) Baran’s July 23, 1955 Pennsylvania death certificate (#60847) and alongside wife "Mary Fletcher" on son Andrew Pendel’s November 13, 1964 Reading, PA death certificate (#104080-64; Andrew is named as Theresa’s Reading brother in her July 24, 1955 Scrantonian obituary). Neither primary death certificate supplies the middle name "Joseph," the suffix "Sr.," or a specific village in Austria-Hungary.',
       tidbits: [
         {
-          title: 'Five-Child Pendel Sibling Cluster',
-          text: 'FamilySearch links Theresa with four siblings — John Joseph Pendel Jr., Andrew John Pendel, Elizabeth V. Pendel, and Mary (Pendel) Scepanik — anchoring the family in the Lackawanna County anthracite region.',
-          confidence: 'strong-lead'
+          title: 'Two Primary PA Death Certificates Confirm "John Pendel"',
+          text: 'Theresa Baran’s 1955 PA death cert (Field 13) names father "John Pendel" (mother unknown). Her brother Andrew Pendel’s 1964 Reading PA death cert (Field 18) and Nov. 14, 1964 Reading Eagle obituary corroborate father John Pendel and mother Mary Fletcher (distinguished from Andrew’s own wife, Mary Gombar Pendel, d. July 26, 1954).',
+          confidence: 'verified'
         }
       ],
+      documents: [
+        {
+          file: 'sources/theresa-pendel-1955-pa-death-cert.jpg',
+          thumb: 'sources/thumbs/theresa-pendel-1955-pa-death-cert.jpg',
+          title: 'Theresa Baran PA Death Certificate (Names Father John Pendel) — July 23, 1955',
+          year: 1955,
+          type: 'death',
+          citation: 'Pennsylvania, Death Certificates, 1906–1970 — Scranton, Lackawanna County, File No. 60847 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/5164/images/42410_3421606189_0988-03533',
+          notes: 'Field 13 names father "John Pendel" (mother’s maiden name recorded as "Dont Know"); does not supply middle name Joseph or suffix Sr.',
+          transcript: TR['theresa-pendel-1955-pa-death-cert.jpg']
+        },
+        {
+          file: 'sources/andrew-pendel-1964-pa-death-cert.jpg',
+          thumb: 'sources/thumbs/andrew-pendel-1964-pa-death-cert.jpg',
+          title: 'Andrew Pendel PA Death Certificate (Names Parents John Pendel & Mary Fletcher) — Nov. 13, 1964',
+          year: 1964,
+          type: 'death',
+          citation: 'Pennsylvania, Death Certificates, 1906–1970 — Reading, Berks County, File No. 104080-64 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/5164/images/46628_520306900_0047-02580',
+          notes: 'Collateral confirmation for Theresa’s Reading brother Andrew Pendel naming parents John Pendel & Mary Fletcher (informant Dr. Elmer Pendel).',
+          transcript: TR['andrew-pendel-1964-pa-death-cert.jpg']
+        }
+      ],
+      chartNotes: 'Primary 1955 & 1964 PA death returns confirm father "John Pendel" (with collateral maternal name Mary Fletcher), but middle name "Joseph," suffix "Sr.," and exact Austro-Hungarian village remain unverified.',
       nextLookups: [
-        'Inspect Theresa Pendel’s 1955 PA death certificate and her siblings’ Lackawanna County marriage/naturalization records to verify exact village of origin in Austria-Hungary.'
+        'Inspect Andrew Pendel’s immigration/naturalization papers and Slovak/Austro-Hungarian parish registers for John Pendel’s village and dates.'
       ],
       sources: [
-        { label: 'John Joseph Pendel Sr. & Family (FamilySearch)', url: 'https://www.familysearch.org/' }
+        { label: 'Pennsylvania Death Cert 60847 — Theresa Baran (July 23, 1955, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/42410_3421606189_0988-03533' },
+        { label: 'Pennsylvania Death Cert 104080-64 — Andrew Pendel (Nov. 13, 1964, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/46628_520306900_0047-02580' },
+        { label: 'Reading Eagle — A. J. Pendel Obituary (Nov. 14, 1964, p. 13)', url: 'https://news.google.com/newspapers?id=tFlWAAAAIBAJ&sjid=XkMNAAAAIBAJ&pg=1088,7120088' }
       ]
     },
     {
@@ -1940,27 +3386,43 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
       branch: 'nacios',
       generation: 4,
       status: 'strong-lead',
-      tagline: 'Mother of Theresa Pendel; "Fletcher" may anglicize Fleischer or Fleszar',
-      summary: 'Born circa 1855 in Austria-Hungary; married John Joseph Pendel Sr. and mothered Theresa (Pendel) Sakosky plus siblings John Joseph Jr., Andrew John, Elizabeth V., and Mary Scepanik.',
+      tagline: 'Named "Mary Fletcher" on son Andrew Pendel’s 1964 PA death cert (collateral support for Theresa)',
+      summary: 'Identified as "Mary Fletcher" alongside husband "John Pendel" on Field 17–18 of Andrew Pendel’s November 13, 1964 Reading, Pennsylvania death certificate (#104080-64; informant Dr. Elmer Pendel). Theresa (Pendel) Baran’s 1955 obituary names Andrew of Reading as her brother, providing strong collateral primary support for Mary Fletcher as Theresa’s mother (though Theresa’s own 1955 death cert leaves the mother’s maiden name "Don’t Know").',
       tidbits: [
         {
-          title: 'Possible Anglicization of Fleischer or Fleszar',
-          text: 'For an Austro-Hungarian mother recorded in U.S. records as "Mary Fletcher," the surname frequently represents an anglicization of Central European Fleischer (German) or Fleszar (Polish/Slovak).',
+          title: 'Collateral Confirmation & Wife Disambiguation (1954 & 1964 Reading Records)',
+          text: 'Andrew Pendel’s 1964 PA death cert (#104080-64) explicitly distinguishes his wife Mary Gombar (Field 16; Reading Eagle obit July 26, 1954, p. 22) from his mother Mary Fletcher (Field 17). For an Austro-Hungarian mother, "Fletcher" may anglicize Fleischer or Fleszar; European parish lookup is still needed.',
           confidence: 'strong-lead'
         }
       ],
+      documents: [
+        {
+          file: 'sources/andrew-pendel-1964-pa-death-cert.jpg',
+          thumb: 'sources/thumbs/andrew-pendel-1964-pa-death-cert.jpg',
+          title: 'Andrew Pendel PA Death Certificate (Names Mother Mary Fletcher) — Nov. 13, 1964',
+          year: 1964,
+          type: 'death',
+          citation: 'Pennsylvania, Death Certificates, 1906–1970 — Reading, Berks County, File No. 104080-64 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/5164/images/46628_520306900_0047-02580',
+          notes: 'Field 17 explicitly records mother’s maiden name "Mary Fletcher" alongside father John Pendel (Field 18) for Theresa’s Reading brother Andrew Pendel.',
+          transcript: TR['andrew-pendel-1964-pa-death-cert.jpg']
+        }
+      ],
+      chartNotes: 'Corroborated via collateral son Andrew Pendel’s 1964 PA death cert (Theresa’s own 1955 cert leaves mother unknown). Keep distinct from Andrew’s wife Mary (Gombar) Pendel.',
       nextLookups: [
-        'Verify original European maiden spelling on Theresa (Pendel) Sakosky’s 1955 PA death certificate or her siblings’ parish records.'
+        'Locate Slovak/Austro-Hungarian baptismal records for Theresa (1883) and Andrew (1891) Pendel to verify Mary Fletcher’s original European surname.'
       ],
       sources: [
-        { label: 'Mary Fletcher & Pendel Family (FamilySearch)', url: 'https://www.familysearch.org/' }
+        { label: 'Pennsylvania Death Cert 104080-64 — Andrew Pendel (Nov. 13, 1964, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/46628_520306900_0047-02580' },
+        { label: 'Reading Eagle — Mrs. Andrew (Mary Gombar) Pendel Notice (July 26, 1954, p. 22)', url: 'https://news.google.com/newspapers?id=PbleAAAAIBAJ&sjid=t2QNAAAAIBAJ&pg=448,2896972' },
+        { label: 'Reading Eagle — A. J. Pendel Obituary (Nov. 14, 1964, p. 13)', url: 'https://news.google.com/newspapers?id=tFlWAAAAIBAJ&sjid=XkMNAAAAIBAJ&pg=1088,7120088' }
       ]
     },
 
     // --- Gen 5 (Pink: Wormell, Lawley/Kelly, Dalton/Noble, Bradbury/Beasley, Pratt/Lawrence) ---
     {
       id: 'charles-wormell',
-      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
+      chartNotes: 'Named as "Charles" alongside wife "Anna" on son William Womell [Wormell]’s Aug. 22, 1867 Boston marriage return (#2193; son born Prussia); William’s 1908 Brockton death lists both parents Unknown.',
       name: 'Charles Wormell',
       nicknames: ['Charles Womell'],
       dates: 'fl. 1839',
@@ -1968,71 +3430,130 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
       branch: 'wormelle',
       generation: 5,
       status: 'strong-lead',
-      tagline: 'Prussian-born father of Boston mariner William Charles Wormell',
-      summary: 'Named alongside his wife Anna as the parents of Prussian-born Boston mariner William Charles Wormell (b. Feb. 12, 1839) on William’s August 22, 1867 Boston, Massachusetts marriage record (surname indexed as both Wormell and Womell).',
+      tagline: 'Prussian-born father of Boston mariner William Charles Wormell (named on 1867 Boston marriage)',
+      summary: 'Named alongside his wife Anna as the parents of Prussian-born Boston mariner William Charles Wormell (b. Feb. 12, 1839) on William’s August 22, 1867 Boston, Massachusetts marriage register (#2193, surname entered "Womell"). Both parents are listed as "Unknown" on William’s 1908 Brockton death certificate.',
       tidbits: [
         {
-          title: 'reported on 1867 Boston Marriage Record',
-          text: 'Massachusetts vital records from William’s August 22, 1867 wedding to Elizabeth Rachel Lawley establish Charles and Anna Wormell as Prussian/German parents.',
-          confidence: 'strong-lead'
+          title: 'Verified on Aug. 22, 1867 Boston Marriage Return (#2193)',
+          text: 'Boston marriage register entry #2193 establishes Charles and Anna as parents of Prussia-born mariner William Wormell ("Womell"), linked by given names only without a Prussian locality.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/wormell-lawley-1867-ma-marriage.jpg',
+          thumb: 'sources/thumbs/wormell-lawley-1867-ma-marriage.jpg',
+          title: 'William Womell [Wormell] & Elizabeth Lawley — Aug. 22, 1867 Boston Marriage (#2193)',
+          year: 1867,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — City of Boston, 1867, Entry No. 2193 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139163-00122',
+          notes: 'Primary Boston marriage return naming groom William Womell’s parents as "Charles & Anna" (Prussia).',
+          transcript: TR['wormell-lawley-1867-ma-marriage.jpg']
         }
       ],
       nextLookups: [
-        'Check William Charles Wormell’s 1908 Brockton death certificate and Prussian emigration/church lists for Charles’s original German given name (Karl) and home province.'
+        'Search Boston passenger arrivals around Feb. 29, 1856 and Prussian parish lists for Charles (Karl) Wormell’s German province and surname spelling.'
       ],
       sources: [
-        { label: 'William Charles Wormell 1867 Marriage & Parents (WikiTree)', url: 'https://www.wikitree.com/' }
+        { label: 'Massachusetts Marriage Register — William Womell & Elizabeth Lawley (Boston, Aug. 22, 1867, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139163-00122' }
       ]
     },
     {
       id: 'anna-wormell',
-      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
+      chartNotes: 'Named as "Anna" alongside husband "Charles" on son William Womell [Wormell]’s Aug. 22, 1867 Boston marriage return (#2193); maiden surname and Prussian town remain open.',
       name: 'Anna (Wormell)',
       dates: 'fl. 1839',
       birthPlace: 'Prussia, Germany',
       branch: 'wormelle',
       generation: 5,
       status: 'strong-lead',
-      tagline: 'Prussian-born mother of Boston mariner William Charles Wormell',
-      summary: 'Named as "Anna" alongside husband Charles Wormell on son William Charles Wormell’s August 22, 1867 Boston marriage record. Her maiden surname and Prussian hometown remain open for primary German archive lookup.',
+      tagline: 'Prussian-born mother of Boston mariner William Charles Wormell (named on 1867 Boston marriage)',
+      summary: 'Named as "Anna" alongside husband Charles on son William Charles Wormell’s August 22, 1867 Boston marriage register (#2193). Her maiden surname and Prussian hometown remain open (William’s 1908 Brockton death certificate lists both parents as "Unknown").',
       tidbits: [],
+      documents: [
+        {
+          file: 'sources/wormell-lawley-1867-ma-marriage.jpg',
+          thumb: 'sources/thumbs/wormell-lawley-1867-ma-marriage.jpg',
+          title: 'William Womell [Wormell] & Elizabeth Lawley — Aug. 22, 1867 Boston Marriage (#2193)',
+          year: 1867,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — City of Boston, 1867, Entry No. 2193 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139163-00122',
+          notes: 'Primary Boston marriage return naming groom William Womell’s parents as "Charles & Anna" (Prussia).',
+          transcript: TR['wormell-lawley-1867-ma-marriage.jpg']
+        }
+      ],
       nextLookups: [
-        'Inspect William Charles Wormell’s Dec. 23, 1908 Brockton, MA death record for Anna’s maiden surname.'
+        'Search Prussian emigration and parish records once William’s exact Prussian hometown is identified.'
       ],
       sources: [
-        { label: 'William Charles Wormell 1867 Marriage & Parents (WikiTree)', url: 'https://www.wikitree.com/' }
+        { label: 'Massachusetts Marriage Register — William Womell & Elizabeth Lawley (Boston, Aug. 22, 1867, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139163-00122' }
       ]
     },
     {
       id: 'james-lawley',
       nextLookups: [
-        "Obtain the original Cape Breton Lawley–Kelly marriage and baptisms of their children, checking sponsors and the maiden surname."
+        "Obtain Cape Breton parish baptisms for Elizabeth Lawley (1841–48) and the original Lawley–Kelly marriage entry."
       ],
-      chartNotes: 'June 26, 1897 Halifax Herald (reprinting North Sydney Herald) verifies his death on Friday, June 18, 1897 at age 86 (correcting secondary Nov. 9, 1897 date), 1811 London birth, 1832 Canadian emigration, North Sydney boat-building business, and brotherhood to East Boston yacht-builder George Lawley; obtain Cape Breton parish entries for marriage to Isabella Kelly and parentage of Elizabeth Rachel Lawley.',
+      chartNotes: 'Verified across five primary scans: 1867 Boston marriage of Elizabeth Lawley (parents James & Isabella), 1871 Sydney Mines census (boat-builder, 59, England), 1880 River View marriage & 1928 North Sydney death of son George Lawley (confirming parents James Lawley & Isabella Kelly), and June 26, 1897 Halifax Herald obituary (d. June 18, 1897, age 86, brother of Boston yacht builder George Lawley).',
       name: 'James Lawley',
       dates: '1811 – June 18, 1897',
       birthYear: 1811,
       deathYear: 1897,
-      birthPlace: 'Stepney, Middlesex (London), England',
+      birthPlace: 'London, England',
       deathPlace: 'North Sydney, Cape Breton, Nova Scotia',
       branch: 'wormelle',
       generation: 5,
       status: 'verified',
       tagline: 'London-born North Sydney shipbuilder & brother of East Boston’s George Lawley (builders of America’s Cup winner Puritan)',
-      summary: 'Born in London, England in 1811 (Stepney) and emigrated to Canada in 1832, living in North Sydney, Cape Breton for nearly half a century. His June 26, 1897 Halifax Herald obituary (reprinting the North Sydney Herald) corrects his death date to Friday, June 18, 1897 at age 86 and confirms he was a shipbuilder and brother of George Lawley of East Boston (head of George Lawley & Son, builders of America’s Cup winner Puritan)—explaining the family bridge to East Boston, where daughter Elizabeth Rachel Lawley married William Charles Wormell. Operated a successful boat-building business in North Sydney with several sons, served as Presbyterian elder, and left four sons and three daughters.',
+      summary: 'Born in London, England in 1811 and emigrated to Canada in 1832, settling in North Sydney, Cape Breton for nearly half a century. Enumerated as an English-born Presbyterian boat-builder with wife Isabella and children across the 1861, 1871 (with industrial boatbuilding schedule), 1881, and 1891 Cape Breton censuses, and named with Isabella Kelly on son George Lawley’s 1928 death registration. His June 26, 1897 Halifax Herald obituary verifies his death on Friday, June 18, 1897 at age 86 and confirms brotherhood to East Boston yacht-builder George Lawley (George Lawley & Son, builders of America’s Cup winner Puritan).',
       tidbits: [
         {
-          title: 'June 26, 1897 Halifax Herald Obituary: Brother of America’s Cup Yacht Builder George Lawley',
-          text: 'Reprinting the North Sydney Herald, the June 26, 1897 Halifax Herald confirms James Lawley died Friday, June 18, 1897 at age 86 (correcting Nov. 9, 1897), born London 1811, emigrated 1832, North Sydney boatbuilder & Presbyterian elder, and brother of George Lawley of East Boston (George Lawley & Son, builders of the America’s Cup–winning yacht Puritan)—corroborating great-grandson Fred Wormelle Jr.’s 1999 obituary!',
+          title: '1871 Sydney Mines Census & Son George’s 1880 Marriage / 1928 Death',
+          text: 'The 1871 Sydney Mines census (pp. 56–57, plus Schedule 6 industrial return for his boatbuilding establishment) enumerates James (59, England, Boat-Builder), Isabella (56, NS), and five children (George H. 25, John 22, Lydia E. 20, Isabella E. 18, Thomas A. 14). Son George Lawley’s 1880 marriage (age 33 vs. 1845 DOB on his 1928 death) and 1928 North Sydney death registration (informant brother Tom Lawley) directly document parents James Lawley (England) and Isabella Kelly (Nova Scotia); collateral marriages/deaths also document sons Richard (1868) and John (1894/1932) and daughter Isabella Eunice (1873).',
           confidence: 'verified'
         },
         {
-          title: 'North Sydney Shipbuilder (Isabella & Alert) & East London Roots',
-          text: 'Nova Scotia maritime histories record him building the Isabella (1842) and brig Alert (1843) after Stepney parish origins in East London.',
-          confidence: 'strong-lead'
+          title: 'June 26, 1897 Halifax Herald Obituary: Brother of America’s Cup Yacht Builder George Lawley',
+          text: 'Reprinting the North Sydney Herald, the June 26, 1897 Halifax Herald confirms James Lawley died Friday, June 18, 1897 at age 86 (correcting Nov. 9, 1897), born London 1811, emigrated 1832, North Sydney boatbuilder & Presbyterian elder, and brother of George Lawley of East Boston (George Lawley & Son, builders of Puritan) — corroborating great-grandson Fred Wormelle Jr.’s 1999 obituary.',
+          confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/wormell-lawley-1867-ma-marriage.jpg',
+          thumb: 'sources/thumbs/wormell-lawley-1867-ma-marriage.jpg',
+          title: 'William Womell [Wormell] & Elizabeth Lawley — Aug. 22, 1867 Boston Marriage (#2193)',
+          year: 1867,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — City of Boston, 1867, Entry No. 2193 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139163-00122',
+          notes: 'Names James & Isabella as parents of Sydney, C.B.–born bride Elizabeth Lawley.',
+          transcript: TR['wormell-lawley-1867-ma-marriage.jpg']
+        },
+        {
+          file: 'sources/james-lawley-1871-ns-census.jpg',
+          thumb: 'sources/thumbs/james-lawley-1871-ns-census.jpg',
+          title: 'James & Isabella Lawley Household (Boat-Builder) — 1871 Canada Census (Sydney Mines, NS)',
+          year: 1871,
+          type: 'census',
+          citation: '1871 Census of Canada, Nova Scotia, Cape Breton (205), Sydney Mines Div. 2, pp. 56–57 (LAC)',
+          sourceUrl: 'https://data2.collectionscanada.gc.ca/1871/jpg/4396282_00634.jpg',
+          notes: 'Enumerates James Lawley (59, England, Boat-Builder), Isabella (56, NS), and five children next door to ship-carpenter Henry Kelly.',
+          transcript: TR['james-lawley-1871-ns-census.jpg']
+        },
+        {
+          file: 'sources/george-lawley-1880-ns-marriage.jpg',
+          thumb: 'sources/thumbs/george-lawley-1880-ns-marriage.jpg',
+          title: 'George Lawley & Mary A. MacDonald (Parents James & Isabella) — Aug. 5, 1880 Inverness Co., NS Marriage',
+          year: 1880,
+          type: 'marriage',
+          citation: 'Nova Scotia Historical Vital Statistics — Inverness County Marriages, Book 1825, p. 100, Entry 35 (Nova Scotia Archives)',
+          sourceUrl: 'https://archives.novascotia.ca/vital-statistics/marriage/?ID=56224',
+          notes: 'Names groom George Lawley’s parents as James (Carpenter) & Isabella Lawley of North Sydney (note age 33 vs. June 1, 1845 birth on 1928 death).',
+          transcript: TR['george-lawley-1880-ns-marriage.jpg']
+        },
         {
           file: 'sources/james-lawley-1897-halifax-obit.jpg',
           thumb: 'sources/thumbs/james-lawley-1897-halifax-obit.jpg',
@@ -2043,174 +3564,389 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
           sourceUrl: 'https://www.newspapers.com/image/774527390/',
           notes: 'Corrects death date to Friday, June 18, 1897 (age 86), confirms 1811 London birth, 1832 emigration, North Sydney boatbuilding business, Presbyterian eldership, 4 sons & 3 daughters, and brotherhood to East Boston yacht-builder George Lawley.',
           transcript: TR['james-lawley-1897-halifax-obit.jpg']
+        },
+        {
+          file: 'sources/george-lawley-1928-ns-death.jpg',
+          thumb: 'sources/thumbs/george-lawley-1928-ns-death.jpg',
+          title: 'George Lawley North Sydney Death (Parents James Lawley & Isabella Kelly) — June 22, 1928',
+          year: 1928,
+          type: 'death',
+          citation: 'Nova Scotia Historical Vital Statistics — Cape Breton Deaths, File 118, No. 229 (Nova Scotia Archives)',
+          sourceUrl: 'https://archives.novascotia.ca/vital-statistics/death/?ID=220960',
+          notes: 'Son Tom Lawley reported brother George’s parents as James Lawley (born England) and Isabella Kelly (born Nova Scotia).',
+          transcript: TR['george-lawley-1928-ns-death.jpg']
         }
       ],
       sources: [
         { label: 'The Halifax Herald — James Lawley Obituary (June 26, 1897, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/774527390/' },
-        { label: 'North Sydney Shipbuilding & Lawley Family (Nova Scotia Historical Review / novascotia.ca)', url: 'https://novascotia.ca/' },
-        { label: 'James Lawley Profile (WikiTree)', url: 'https://www.wikitree.com/' },
-        { label: 'Cape Breton Genealogy & Historical Association', url: 'https://www.capebretongenealogy.com/' }
+        { label: '1871 Canada Census — James & Isabella Lawley, Sydney Mines, NS (LAC)', url: 'https://data2.collectionscanada.gc.ca/1871/jpg/4396282_00634.jpg' },
+        { label: 'Nova Scotia Death #220960 — George Lawley (June 22, 1928, NS Archives)', url: 'https://archives.novascotia.ca/vital-statistics/death/?ID=220960' },
+        { label: 'Nova Scotia Marriage #56224 — George Lawley & Mary A. MacDonald (Aug. 5, 1880, NS Archives)', url: 'https://archives.novascotia.ca/vital-statistics/marriage/?ID=56224' },
+        { label: 'Massachusetts Marriage Register — William Womell & Elizabeth Lawley (Boston, Aug. 22, 1867, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139163-00122' },
+        { label: '1881 Canada Census — James & Isabella Lawley, North Sydney, NS (LAC)', url: 'https://data2.collectionscanada.gc.ca/e/e325/e008115721.jpg' }
       ]
     },
     {
       id: 'isabella-kelly',
       nextLookups: [
-        "Obtain the original Cape Breton Lawley–Kelly marriage and baptisms of their children, checking sponsors and the maiden surname."
+        "Obtain a Cape Breton baptism, marriage, or probate record explicitly connecting Isabella (Kelly) Lawley to Michael Kelly & Elizabeth Musgrave and confirming Elizabeth Lawley’s baptism."
       ],
-      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
+      chartNotes: 'Maiden surname "Isabella Kelly" (born Nova Scotia) and marriage to James Lawley are directly confirmed by son George Lawley’s June 22, 1928 North Sydney death registration (informant son Tom Lawley), 1871 & 1881 Cape Breton censuses, and collateral children’s marriages; Elizabeth Lawley’s 1867 Boston marriage names James & Isabella without maternal surname, and Isabella’s own parentage link to Michael Kelly & Elizabeth Musgrave remains a lead.',
       name: 'Isabella Kelly',
       maidenName: 'Kelly',
-      dates: 'c. 1816 – Dec. 20, 1881',
-      birthYear: 1816,
+      dates: 'c. 1815 – Dec. 20, 1881',
+      birthYear: 1815,
       deathYear: 1881,
-      birthPlace: 'Cape Breton, Nova Scotia',
+      birthPlace: 'Nova Scotia',
       deathPlace: 'North Sydney, Cape Breton, Nova Scotia',
       branch: 'wormelle',
       generation: 5,
-      status: 'strong-lead',
-      tagline: 'Cape Breton wife of shipbuilder James Lawley; namesake of his 1842 vessel Isabella',
-      summary: 'Proposed wife of James Lawley and mother of Elizabeth. Verify each generation using parish or civil entries.',
+      status: 'verified',
+      tagline: 'Nova Scotia–born wife of shipbuilder James Lawley; 1928 death cert of son George proves maiden name Kelly',
+      summary: 'Born circa 1815–1816 in Nova Scotia (age 56 in 1871 Sydney Mines census; age 65 in 1881 North Sydney census). Married English-born shipbuilder James Lawley; her maiden surname "Isabella Kelly" is directly established on son George Lawley’s June 22, 1928 North Sydney death registration (reported by brother Tom Lawley), while Boston marriage #2193 (1867) names James and Isabella as parents of Sydney-born Elizabeth Lawley. Still awaiting a Cape Breton baptism or estate record proving Isabella’s parentage under Michael Kelly & Elizabeth Musgrave.',
       tidbits: [
         {
-          title: 'Namesake Vessel & Maternity Verification',
-          text: 'Check the 1867 marriage return and Elizabeth’s baptism for the names of both parents. A ship name cannot establish maternity.',
-          confidence: 'strong-lead'
+          title: '1928 North Sydney Death Registration Proves Maiden Name "Isabella Kelly"',
+          text: 'Nova Scotia death registration #220960 (June 22, 1928, George Lawley of Musgrave Street, North Sydney) records father James Lawley (England) and mother "Isabella Kelly" (Nova Scotia) on the testimony of George’s brother Tom Lawley — corroborated by the 1871 & 1881 Cape Breton censuses and marriages of children Richard (1868), Isabella Eunice (1873), George (1880), and John (1894). Note: Henry Kelly (48, ship carpenter) lived immediately adjacent in 1871, but adjacency alone cannot prove kinship.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/wormell-lawley-1867-ma-marriage.jpg',
+          thumb: 'sources/thumbs/wormell-lawley-1867-ma-marriage.jpg',
+          title: 'William Womell [Wormell] & Elizabeth Lawley — Aug. 22, 1867 Boston Marriage (#2193)',
+          year: 1867,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — City of Boston, 1867, Entry No. 2193 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139163-00122',
+          notes: 'Names James & Isabella as parents of Sydney, C.B.–born Elizabeth Lawley (no maternal maiden surname entered).',
+          transcript: TR['wormell-lawley-1867-ma-marriage.jpg']
+        },
+        {
+          file: 'sources/james-lawley-1871-ns-census.jpg',
+          thumb: 'sources/thumbs/james-lawley-1871-ns-census.jpg',
+          title: 'James & Isabella Lawley Household — 1871 Canada Census (Sydney Mines, NS)',
+          year: 1871,
+          type: 'census',
+          citation: '1871 Census of Canada, Nova Scotia, Cape Breton (205), Sydney Mines Div. 2, pp. 56–57 (LAC)',
+          sourceUrl: 'https://data2.collectionscanada.gc.ca/1871/jpg/4396282_00634.jpg',
+          notes: 'Enumerates Isabella Lawley (56, born NS, Presbyterian) with husband James (59) and five children.',
+          transcript: TR['james-lawley-1871-ns-census.jpg']
+        },
+        {
+          file: 'sources/george-lawley-1880-ns-marriage.jpg',
+          thumb: 'sources/thumbs/george-lawley-1880-ns-marriage.jpg',
+          title: 'George Lawley & Mary A. MacDonald (Parents James & Isabella) — Aug. 5, 1880 Inverness Co., NS Marriage',
+          year: 1880,
+          type: 'marriage',
+          citation: 'Nova Scotia Historical Vital Statistics — Inverness County Marriages, Book 1825, p. 100, Entry 35 (Nova Scotia Archives)',
+          sourceUrl: 'https://archives.novascotia.ca/vital-statistics/marriage/?ID=56224',
+          notes: 'Names groom George Lawley’s parents as James & Isabella Lawley of North Sydney.',
+          transcript: TR['george-lawley-1880-ns-marriage.jpg']
+        },
+        {
+          file: 'sources/george-lawley-1928-ns-death.jpg',
+          thumb: 'sources/thumbs/george-lawley-1928-ns-death.jpg',
+          title: 'George Lawley North Sydney Death (Proves Mother Isabella Kelly) — June 22, 1928',
+          year: 1928,
+          type: 'death',
+          citation: 'Nova Scotia Historical Vital Statistics — Cape Breton Deaths, File 118, No. 229 (Nova Scotia Archives)',
+          sourceUrl: 'https://archives.novascotia.ca/vital-statistics/death/?ID=220960',
+          notes: 'Primary confirmation of maiden surname "Isabella Kelly" (born Nova Scotia) on informant testimony of son Tom Lawley.',
+          transcript: TR['george-lawley-1928-ns-death.jpg']
         }
       ],
       sources: [
-        { label: 'North Sydney Shipbuilding & Kelly/Lawley Lineage (Nova Scotia Historical Review / novascotia.ca)', url: 'https://novascotia.ca/' },
-        { label: 'Isabella Kelly Profile (WikiTree)', url: 'https://www.wikitree.com/' },
-        { label: 'Cape Breton Genealogy & Historical Association', url: 'https://www.capebretongenealogy.com/' }
+        { label: 'Nova Scotia Death #220960 — George Lawley (June 22, 1928, NS Archives)', url: 'https://archives.novascotia.ca/vital-statistics/death/?ID=220960' },
+        { label: 'Nova Scotia Marriage #56224 — George Lawley & Mary A. MacDonald (Aug. 5, 1880, NS Archives)', url: 'https://archives.novascotia.ca/vital-statistics/marriage/?ID=56224' },
+        { label: '1871 Canada Census — James & Isabella Lawley, Sydney Mines, NS (LAC)', url: 'https://data2.collectionscanada.gc.ca/1871/jpg/4396282_00634.jpg' },
+        { label: 'Massachusetts Marriage Register — William Womell & Elizabeth Lawley (Boston, Aug. 22, 1867, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139163-00122' },
+        { label: '1881 Canada Census — James & Isabella Lawley, North Sydney, NS (LAC)', url: 'https://data2.collectionscanada.gc.ca/e/e325/e008115721.jpg' }
       ]
     },
     {
       id: 'william-dalton',
       nextLookups: [
-        "Obtain Walter Dalton’s English civil birth entry around October 1855 and compare the mother’s maiden name with the Nottinghamshire marriage register."
+        "Locate William Dalton’s civil death record between the April 1861 Leicester census (age 38, 7 East Goscote St.) and the April 1871 census (where Mary Ann is widowed), and trace proven parents Stephen & Ann Dalton of Newark."
       ],
-      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
+      chartNotes: 'MAJOR CORRECTION: Primary June 16, 1845 Newark marriage (#22) names father "Stephen Dalton, Mill-wright," matching the April 12, 1822 Newark St. Mary Magdalene baptism (#2354: Stephen & Ann Dalton, millwright) and 1841 Newark census (Stephen 50 & William 19, millwrights). The Dec. 19, 1819 St. Mary Nottingham baptism under Edward & Amy Dalton (whip maker) is an excluded namesake!',
       name: 'William Dalton',
-      dates: 'chr. Dec. 19, 1819',
-      birthYear: 1819,
-      birthPlace: 'Mansfield Woodhouse, Nottinghamshire, England',
+      dates: 'chr. Apr. 12, 1822 – bef. 1871',
+      birthYear: 1822,
+      birthPlace: 'Newark, Nottinghamshire, England',
       branch: 'wormelle',
       generation: 5,
-      status: 'strong-lead',
-      tagline: 'Nottinghamshire millwright; father of Brockton hatter Walter Dalton',
-      summary: 'Born in Mansfield Woodhouse, Nottinghamshire, England and christened December 19, 1819 at St. Mary’s, Nottingham, son of Edward Dalton and Amy Taupin. Worked as a millwright in Nottinghamshire, married Mary Ann Noble, and fathered Walter Dalton (b. c. 1854, Newark-on-Trent), who emigrated to Brockton, Massachusetts.',
+      status: 'verified',
+      tagline: 'Newark millwright (son of Stephen & Ann Dalton, chr. Apr. 12, 1822) — disproves 1819 Edward/Amy link',
+      summary: 'Baptized April 12, 1822 at St. Mary Magdalene, Newark, Nottinghamshire (p. 295, #2354), son of Newark millwright Stephen Dalton and his wife Ann — correcting the secondary 2004 DGS conflation with an unrelated Dec. 19, 1819 St. Mary Nottingham baptism under whip maker Edward Dalton & Amy. Enumerated as a 19-year-old millwright with Stephen & Ann in Newark (1841), married Mary Ann Noble in Newark on June 16, 1845 (naming father Stephen Dalton, millwright), enumerated in Newark (1851) and Leicester (1861, age 38, millwright born Newark, with wife Mary Ann and son Walter age 6), and died before the 1871 census.',
       tidbits: [
         {
-          title: 'Traced by the Dalton Genealogical Society',
-          text: 'Documented in the Dalton Genealogical Society’s Daltons in History (Vol. 7, No. 12, Dec. 2004), connecting his St. Mary’s Nottingham baptism to Walter Dalton’s Newark-on-Trent and Brockton family.',
-          confidence: 'strong-lead'
+          title: '1822 Newark Baptism & 1845 Marriage Disprove the 1819 Edward & Amy Dalton Branch',
+          text: 'William’s June 16, 1845 Newark marriage (#22) explicitly records his father as "Stephen Dalton, Mill-wright" — matching Newark St. Mary Magdalene baptism #2354 (Apr. 12, 1822: William son of Stephen & Ann Dalton, Newark, Millwright) and the 1841 Newark census (HO 107/868/5, f. 36, p. 26: Stephen 50 & William 19, both millwrights). By contrast, St. Mary Nottingham baptism #989 (Dec. 19, 1819) belongs to whip maker Edward & Amy Dalton of Pomfret Street — a separate family whose son remained a Nottingham whip maker in 1861.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/william-dalton-1822-newark-baptism.jpg',
+          thumb: 'sources/thumbs/william-dalton-1822-newark-baptism.jpg',
+          title: 'William Dalton (Son of Stephen & Ann, Millwright) — Apr. 12, 1822 Newark Baptism (#2354)',
+          year: 1822,
+          type: 'birth',
+          citation: 'Nottinghamshire, England, Church of England Baptisms — St. Mary Magdalene, Newark, 1822, p. 295, Entry 2354 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/61839/images/i1653474-00308',
+          notes: 'Primary baptism proving parents Stephen & Ann Dalton, millwright of Newark, matching the 1845 marriage and 1841 census.',
+          transcript: TR['william-dalton-1822-newark-baptism.jpg']
+        },
+        {
+          file: 'sources/dalton-noble-1845-newark-marriage.jpg',
+          thumb: 'sources/thumbs/dalton-noble-1845-newark-marriage.jpg',
+          title: 'William Dalton & Mary Ann Noble — June 16, 1845 Newark Marriage (#22)',
+          year: 1845,
+          type: 'marriage',
+          citation: 'Nottinghamshire, England, Church of England Marriages — Parish of Newark, 1845, p. 11, Entry 22 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/61840/images/i1653483-00018',
+          notes: 'Smokes out the 1819 error: William Dalton (Mill-wright) names father Stephen Dalton (Mill-wright) and marries Mary Ann Noble (father James Noble, Farmer).',
+          transcript: TR['dalton-noble-1845-newark-marriage.jpg']
+        },
+        {
+          file: 'sources/edward-dalton-1819-nottingham-baptism.jpg',
+          thumb: 'sources/thumbs/edward-dalton-1819-nottingham-baptism.jpg',
+          title: 'Excluded Namesake: William, Son of Edward & Amy Dalton (Whip Maker) — Dec. 19, 1819 Nottingham',
+          year: 1819,
+          type: 'birth',
+          citation: 'Nottinghamshire, England, Church of England Baptisms — St. Mary, Nottingham, 1819, p. 314, Entry 989 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/61839/images/i2265669-00319',
+          notes: 'Retained as primary disproof of the 2004 DGS conflation: Pomfret St. whip maker Edward & Amy Dalton are NOT the parents of Newark millwright William Dalton.',
+          transcript: TR['edward-dalton-1819-nottingham-baptism.jpg']
         }
       ],
       sources: [
-        { label: 'Daltons in History Vol. 7 No. 12 (Dalton Genealogical Society, Dec. 2004)', url: 'https://www.daltongenealogicalsociety.org/' }
+        { label: 'Newark St. Mary Magdalene Baptism #2354 — William Dalton (Apr. 12, 1822, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61839/images/i1653474-00308' },
+        { label: 'Newark Parish Marriage #22 — William Dalton & Mary Ann Noble (June 16, 1845, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61840/images/i1653483-00018' },
+        { label: '1841 England Census — Stephen & William Dalton, Millwrights, Newark (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8978/images/NTTHO107_867_869-0281' },
+        { label: '1861 England Census — William & Mary Ann Dalton with Walter (6), Leicester (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8767/images/LEIRG9_2282_2287-0475' },
+        { label: 'Excluded Namesake Baptism — St. Mary Nottingham #989 (Dec. 19, 1819, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61839/images/i2265669-00319' }
       ]
     },
     {
       id: 'mary-ann-noble',
       nextLookups: [
-        "Obtain Walter Dalton’s English civil birth entry around October 1855 and compare the mother’s maiden name with the Nottinghamshire marriage register."
+        "Locate Mary Ann (Noble) Dalton Spencer’s death record in Leicester after the April 1881 census."
       ],
-      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
+      chartNotes: 'Verified by Oct. 7, 1823 Southwell Minster baptism (parents James & Ann Noble, farmer), June 16, 1845 Newark marriage to millwright William Dalton (father James Noble, farmer), 1851/1861 censuses, 1871 Leicester widowhood, and 1881 Leicester census as wife of Bedworth-born Thomas Spencer.',
       name: 'Mary Ann Noble',
       maidenName: 'Noble',
-      dates: 'fl. 1854',
-      birthPlace: 'Nottinghamshire, England',
+      nicknames: ['Mary Ann Dalton', 'Mary Ann Spencer'],
+      dates: 'chr. Oct. 7, 1823 – post-1881',
+      birthYear: 1823,
+      birthPlace: 'Southwell, Nottinghamshire, England',
       branch: 'wormelle',
       generation: 5,
-      status: 'strong-lead',
-      tagline: 'Nottinghamshire wife of millwright William Dalton; mother of Walter Dalton',
-      summary: 'Married Nottinghamshire millwright William Dalton and mothered Walter Dalton (born circa 1854 in Newark-on-Trent, Nottinghamshire), maternal great-grandfather of Gail (Wormelle) Nacios.',
-      tidbits: [],
+      status: 'verified',
+      tagline: 'Southwell-born daughter of farmer James Noble; married William Dalton (1845) & Thomas Spencer (1871)',
+      summary: 'Baptized October 7, 1823 at Southwell Minster, Nottinghamshire (p. 117, #936), daughter of farmer James Noble and Ann. Married Newark millwright William Dalton on June 16, 1845 in Newark (signing by mark; naming father James Noble, farmer); enumerated with William in Newark (1851) and Leicester (1861, age 36, born Southwell, with 6-year-old son Walter). Widowed by 1871 at 163 Upper Conduit St., Leicester, where she later married Bedworth-born lodger Thomas Spencer (Q4 1871) and resided with him and Walter at 42 Upper Conduit St. in 1881.',
+      tidbits: [
+        {
+          title: '1823 Southwell Baptism, 1845 Newark Marriage & 1871 Remarriage to Thomas Spencer',
+          text: 'Southwell Minster baptism #936 (Oct. 7, 1823: Mary Ann, dr. of James & Ann Noble, Farmer) matches her June 16, 1845 Newark marriage (father James Noble, Farmer) and 1861 Leicester census birthplace ("Southwell"). After William Dalton’s death, she remarried Bedworth-born elastic weaver/beerhouse keeper Thomas Spencer in Leicester (Q4 1871).',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/dalton-noble-1845-newark-marriage.jpg',
+          thumb: 'sources/thumbs/dalton-noble-1845-newark-marriage.jpg',
+          title: 'William Dalton & Mary Ann Noble — June 16, 1845 Newark Marriage (#22)',
+          year: 1845,
+          type: 'marriage',
+          citation: 'Nottinghamshire, England, Church of England Marriages — Parish of Newark, 1845, p. 11, Entry 22 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/61840/images/i1653483-00018',
+          notes: 'Primary marriage return identifying Mary Ann Noble (full age, spinster, Newark) as daughter of farmer James Noble.',
+          transcript: TR['dalton-noble-1845-newark-marriage.jpg']
+        },
+        {
+          file: 'sources/walter-dalton-1871-uk-census.jpg',
+          thumb: 'sources/thumbs/walter-dalton-1871-uk-census.jpg',
+          title: 'Widowed Mary Ann Dalton with Walter (16) & Lodger Thomas Spencer — 1871 Census (Leicester)',
+          year: 1871,
+          type: 'census',
+          citation: '1871 Census of England & Wales — St. Margaret, Leicester, RG 10/3270, f. 17, p. 27, 163 Upper Conduit St. (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/7619/images/LEIRG10_3268_3271-0290',
+          notes: 'Enumerates widowed Mary Ann Dalton (40, Newark) with children Maryann (23), Aaron (18), Walter (16) and Bedworth lodger Thomas Spencer (34).',
+          transcript: TR['walter-dalton-1871-uk-census.jpg']
+        },
+        {
+          file: 'sources/walter-dalton-1881-uk-census.jpg',
+          thumb: 'sources/thumbs/walter-dalton-1881-uk-census.jpg',
+          title: 'Thomas & Mary Ann Spencer with Stepson Walter Dalton (25) — 1881 Census (Leicester)',
+          year: 1881,
+          type: 'census',
+          citation: '1881 Census of England & Wales — St. Margaret, Leicester, RG 11/3158, p. 27, 42 Upper Conduit St. (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/7572/images/LEIRG11_3156_3159-0512',
+          notes: 'Shows Mary Ann (49) remarried to Bedworth-born beerhouse keeper Thomas Spencer (44) with unmarried son Walter Dalton (25).',
+          transcript: TR['walter-dalton-1881-uk-census.jpg']
+        }
+      ],
       sources: [
-        { label: 'Daltons in History Vol. 7 No. 12 (Dalton Genealogical Society, Dec. 2004)', url: 'https://www.daltongenealogicalsociety.org/' }
+        { label: 'Southwell Minster Baptism #936 — Mary Ann Noble (Oct. 7, 1823, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61839/images/i1653553-00128' },
+        { label: 'Newark Parish Marriage #22 — William Dalton & Mary Ann Noble (June 16, 1845, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61840/images/i1653483-00018' },
+        { label: '1871 England Census — Mary Ann Dalton Household, Leicester (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7619/images/LEIRG10_3268_3271-0290' },
+        { label: '1881 England Census — Thomas & Mary Ann Spencer Household, Leicester (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7572/images/LEIRG11_3156_3159-0512' }
       ]
     },
     {
       id: 'william-bradbury',
       nextLookups: [
-        "Check the civil birth entry and Bedworth baptism for Emma Bradbury around March 1859. Check the mother’s maiden name against the marriage register."
+        "Verify the Nov. 20, 1814 Bedworth baptism lead and Q1 1890 Leicester death entry (age 76) for William Bradbury."
       ],
-      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
+      chartNotes: 'Verified by Aug. 21, 1836 Bedworth parish marriage (#610 to Emma Beasley), Sept. 4, 1859 Bedworth baptism of daughter Emma (#3250, miner), and 1841–1881 Bedworth/Leicester census sequence (d. Q1 1890 Leicester, age 76).',
       name: 'William Bradbury',
-      dates: 'c. 1814 – c. 1890',
+      dates: 'c. 1814 – 1890',
       birthYear: 1814,
       deathYear: 1890,
       birthPlace: 'Bedworth, Warwickshire, England',
-      deathPlace: 'Bedworth, Warwickshire, England',
+      deathPlace: 'Leicester, Leicestershire, England',
       branch: 'wormelle',
       generation: 5,
-      status: 'strong-lead',
-      tagline: 'Bedworth, Warwickshire patriarch; father of Emma (Bradbury) Dalton',
-      summary: 'Born circa 1814 in Bedworth, Warwickshire, England and died there circa 1890. Married Emma Beasley; father of Emma Bradbury (1859–1930), who married Walter Dalton and emigrated to Brockton, Massachusetts around 1885.',
+      status: 'verified',
+      tagline: 'Bedworth coal miner (m. Emma Beasley Aug. 21, 1836); later moved to St. Margaret, Leicester',
+      summary: 'Born circa 1814 in Bedworth, Warwickshire, England. Married Emma Beasley by banns at Bedworth Parish Church on August 21, 1836 (#610, both signing by mark). Worked as a coal miner in Bedworth (1841, 1851, and 1861 censuses at The Grove; recorded as "Miner" on daughter Emma’s March 16 / Sept. 4, 1859 Bedworth baptism #3250) before moving with his family to St. Margaret, Leicester by 1871–1881; indexed dying in Leicester in Q1 1890 (age 76).',
       tidbits: [
         {
-          title: 'reported Against Conflated Bedworth Families',
-          text: 'WikiTree links William Bradbury and Emma Beasley directly to daughter Emma’s 1930 Brockton, Massachusetts death — distinguishing them from an unrelated same-town Bedworth Bradbury family.',
-          confidence: 'strong-lead'
+          title: '1836 Bedworth Marriage, 1859 Baptism & Bedworth → Leicester Migration',
+          text: 'Bedworth marriage #610 (Aug. 21, 1836), Bedworth baptism #3250 (1859), and the 1841–1881 English censuses (Bedworth The Grove in 1861, coal miner age 46; St. Margaret Leicester 1871–1881) directly prove the Bedworth Bradbury–Beasley household and explain how daughter Emma met Walter Dalton in Leicester.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/bradbury-beasley-1836-bedworth-marriage.jpg',
+          thumb: 'sources/thumbs/bradbury-beasley-1836-bedworth-marriage.jpg',
+          title: 'William Bradbury & Emma Beasley — Aug. 21, 1836 Bedworth, Warwickshire Marriage (#610)',
+          year: 1836,
+          type: 'marriage',
+          citation: 'Warwickshire, England, Church of England Marriages — Parish of Bedworth, 1836, p. 204, Entry 610 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2445/images/4290980_00662',
+          notes: 'Primary parish register recording the Aug. 21, 1836 marriage by banns of William Bradbury (bachelor) and Emma Beasley (spinster), both of Bedworth.',
+          transcript: TR['bradbury-beasley-1836-bedworth-marriage.jpg']
+        },
+        {
+          file: 'sources/emma-bradbury-1859-bedworth-baptism.jpg',
+          thumb: 'sources/thumbs/emma-bradbury-1859-bedworth-baptism.jpg',
+          title: 'Emma Bradbury — Mar. 16 / Sept. 4, 1859 Bedworth Baptism (#3250)',
+          year: 1859,
+          type: 'birth',
+          citation: 'Warwickshire, England, Church of England Baptisms — Parish of Bedworth, 1859, Entry No. 3250 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2446/images/4290980_00122',
+          notes: 'Records William Bradbury (Miner, Bedworth) and wife Emma as parents of daughter Emma, born March 16, 1859.',
+          transcript: TR['emma-bradbury-1859-bedworth-baptism.jpg']
         }
       ],
       sources: [
-        { label: 'William Bradbury & Emma Beasley Family (WikiTree)', url: 'https://www.wikitree.com/' }
+        { label: 'Bedworth Parish Marriage #610 — William Bradbury & Emma Beasley (Aug. 21, 1836, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2445/images/4290980_00662' },
+        { label: 'Bedworth Parish Baptism #3250 — Emma Bradbury (Mar. 16 / Sept. 4, 1859, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2446/images/4290980_00122' },
+        { label: '1861 England Census — William & Emma Bradbury, Bedworth (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8767/images/WARRG9_2197_2199-0537' }
       ]
     },
     {
       id: 'emma-beasley',
       nextLookups: [
-        "Check the civil birth entry and Bedworth baptism for Emma Bradbury around March 1859. Check the mother’s maiden name against the marriage register."
+        "Inspect Nuneaton parish baptisms (c. 1818–1820) for Emma Beasley’s parents and verify her Q1 1892 Leicester death certificate (age 72)."
       ],
-      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
+      chartNotes: 'Verified by Aug. 21, 1836 Bedworth parish marriage (#610), Sept. 4, 1859 Bedworth baptism of daughter Emma, and 1841–1891 Bedworth/Leicester censuses (1861 Bedworth census gives Nuneaton, Warwickshire birthplace & silk-winder trade; widowed in Leicester 1891, d. Q1 1892).',
       name: 'Emma Beasley',
       maidenName: 'Beasley',
-      dates: 'c. 1820 – 1892',
-      birthYear: 1820,
+      dates: 'c. 1819 – 1892',
+      birthYear: 1819,
       deathYear: 1892,
-      birthPlace: 'Bedworth, Warwickshire, England',
-      deathPlace: 'Bedworth, Warwickshire, England',
+      birthPlace: 'Nuneaton / Bedworth, Warwickshire, England',
+      deathPlace: 'Leicester, Leicestershire, England',
       branch: 'wormelle',
       generation: 5,
-      status: 'strong-lead',
-      tagline: 'Bedworth, Warwickshire matriarch; mother & namesake of Emma (Bradbury) Dalton',
-      summary: 'Born circa 1820 in Bedworth, Warwickshire, England and died there in 1892. Married William Bradbury; mother and namesake of Emma Bradbury (1859–1930), who emigrated to Brockton, Massachusetts with husband Walter Dalton.',
-      tidbits: [],
+      status: 'verified',
+      tagline: 'Warwickshire silk winder (b. Nuneaton); married William Bradbury in Bedworth Aug. 21, 1836',
+      summary: 'Born circa 1819 in Nuneaton, Warwickshire, England (per the 1861 Bedworth census, age 42, silk winder). Married Bedworth coal miner William Bradbury by banns on August 21, 1836 (#610), raised their children in Bedworth (including daughter Emma, born March 16, 1859) and St. Margaret, Leicester (1871–1891, widowed by April 1891), and died in Leicester in Q1 1892 (age 72).',
+      tidbits: [
+        {
+          title: '1861 Bedworth Census Records Nuneaton Birthplace & Silk-Winding Household',
+          text: 'At The Grove, Bedworth in 1861 (RG 9/2199, p. 14), Emma (42, born Nuneaton) worked as a silk winder alongside daughters Sarah H. (17) and sons William (14) & Samuel (12) as silk throwsters, while 2-year-old daughter Emma was the youngest of six children at home.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/bradbury-beasley-1836-bedworth-marriage.jpg',
+          thumb: 'sources/thumbs/bradbury-beasley-1836-bedworth-marriage.jpg',
+          title: 'William Bradbury & Emma Beasley — Aug. 21, 1836 Bedworth, Warwickshire Marriage (#610)',
+          year: 1836,
+          type: 'marriage',
+          citation: 'Warwickshire, England, Church of England Marriages — Parish of Bedworth, 1836, p. 204, Entry 610 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2445/images/4290980_00662',
+          notes: 'Primary parish register verifying Emma Beasley’s marriage by banns to William Bradbury on Aug. 21, 1836 in Bedworth.',
+          transcript: TR['bradbury-beasley-1836-bedworth-marriage.jpg']
+        },
+        {
+          file: 'sources/emma-bradbury-1859-bedworth-baptism.jpg',
+          thumb: 'sources/thumbs/emma-bradbury-1859-bedworth-baptism.jpg',
+          title: 'Emma Bradbury — Mar. 16 / Sept. 4, 1859 Bedworth Baptism (#3250)',
+          year: 1859,
+          type: 'birth',
+          citation: 'Warwickshire, England, Church of England Baptisms — Parish of Bedworth, 1859, Entry No. 3250 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2446/images/4290980_00122',
+          notes: 'Names parents William & Emma Bradbury for daughter Emma (born March 16, 1859, Bedworth).',
+          transcript: TR['emma-bradbury-1859-bedworth-baptism.jpg']
+        }
+      ],
       sources: [
-        { label: 'Emma Beasley Profile (WikiTree)', url: 'https://www.wikitree.com/' }
+        { label: 'Bedworth Parish Marriage #610 — William Bradbury & Emma Beasley (Aug. 21, 1836, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2445/images/4290980_00662' },
+        { label: 'Bedworth Parish Baptism #3250 — Emma Bradbury (Mar. 16 / Sept. 4, 1859, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2446/images/4290980_00122' },
+        { label: '1861 England Census — William & Emma Bradbury, Bedworth (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8767/images/WARRG9_2197_2199-0537' }
       ]
     },
     {
       id: 'allen-pratt',
       nextLookups: [
-        "Inspect the Chelsea birth register for George Pratt in 1843 and the parents’ Massachusetts marriage return to resolve George’s 1927 obit ('William and Phebe (Clark) Pratt') and Oriann’s 1910 survivor list."
+        "Because both 1843 Chelsea Birth p. 179 and 1868 Chelsea Marriage #72 prove George W. C. Pratt’s parents were William & Phebe A. Pratt (Allen’s brother’s household), trace brother William Pratt (b. Scituate 1812, son of Thomas & Lucy Turner) to preserve the Scituate/Phinehas Pratt connection accurately."
       ],
-      chartNotes: 'Jan. 6, 1892 Boston Globe notice verifies Jan. 4, 1892 death in Chelsea as "C. Allen Pratt, 77 yrs. 3 mos. 27 ds." (DOB Sept. 7–8, 1814), and Oriann’s Dec. 5, 1910 obituaries identify him as Chelsea’s first undertaker; however, George W. Pratt’s parentage remains conflicted between the 1897 genealogy (Allen Pratt & Oriann Lawrence), George’s 1927 obit (William & Phebe Clark Pratt), and Oriann’s 1910 obits (omitting George).',
+      chartNotes: 'Chelsea marriage p. 149 verifies Feb. 23, 1843 marriage to Oriann Lawrence (correcting secondary Feb. 25), and Chelsea death #14 (Jan. 4, 1892, age 77y 3m 28d, real estate agent, Scituate, parents Thomas & Lucy Turner) verifies his life. HOWEVER, primary 1843 birth & 1868 marriage records prove George W. Pratt was son of William & Phebe A. Pratt (who shared a Chelsea dwelling with Allen & Oriann in 1850), NOT Allen & Oriann!',
       name: 'Allen Pratt',
       nicknames: ['C. Allen Pratt'],
       dates: 'Sept. 8, 1814 – Jan. 4, 1892',
       birthYear: 1814,
       deathYear: 1892,
-      birthPlace: 'Massachusetts',
+      birthPlace: 'Scituate, MA',
       deathPlace: 'Chelsea, MA',
       branch: 'wormelle',
       generation: 5,
       status: 'conflict',
-      tagline: 'First undertaker in Chelsea, MA (d. Jan. 4, 1892, age 77y 3m 27d); proposed 6th-gen Phinehas Pratt descendant',
-      summary: 'Recorded in his January 1892 Boston Globe death notice as "C. Allen Pratt," dying in Chelsea, Massachusetts on January 4, 1892 at age 77 years, 3 months, and 27 days (yielding birth Sept. 7–8, 1814). Widow Oriann L. Pratt’s December 5, 1910 obituaries identify Allen Pratt as "the first undertaker in Chelsea." The 1897 Phinehas Pratt genealogy records his Feb. 25, 1843 marriage to Oriann Lawrence and places him in a 6-generation Mayflower/Plymouth First Comer line (Phinehas Pratt & Mary Priest) as father of George William Pratt—a parent link requiring Chelsea civil verification due to conflicting 1910/1927 obituaries.',
+      tagline: 'Scituate-born Chelsea undertaker & real estate agent (d. Jan. 4, 1892); DISPROVED as father of George W. Pratt',
+      summary: 'Born in Scituate, Massachusetts (parents Thomas Pratt and Lucy Turner per Chelsea death register #14, Jan. 4, 1892, age 77y 3m 28d; Boston Globe notice prints "C. Allen Pratt, 77y 3m 27d"). Married Oriann Lawrence in Boston on February 23, 1843 (Chelsea Marriages p. 149, correcting secondary Feb. 25), served as Chelsea’s first undertaker and later a real estate agent, and raised daughter Alice. Although secondary trees placed him as father of George W. Pratt, primary 1843/1868 Chelsea vital records and the 1850 census prove George was actually the son of Chelsea neighbor/brother William & Phebe A. Pratt.',
       tidbits: [
         {
-          title: 'Jan. 1892 Globe Death Notice & "First Undertaker in Chelsea"',
-          text: 'The Jan. 5–6, 1892 Boston Globe confirms death in Chelsea on Jan. 4, 1892 at 77 yrs. 3 mos. 27 ds. as C. Allen Pratt; both Dec. 5, 1910 obituaries of widow Oriann L. Pratt explicitly remember him as "the first undertaker in Chelsea."',
+          title: '1843 Marriage Return, 1892 Chelsea Death & 1850 Shared-Dwelling Solution',
+          text: 'Chelsea Marriages p. 149 proves Allen Pratt married Oriann Lawrence in Boston on Feb. 23, 1843 (Rev. Mr. Streeter). Chelsea Deaths 1892 #14 confirms his Scituate birth and parents Thomas Pratt & Lucy Turner (whose older son William Pratt was also born in Scituate). In the 1850 Chelsea census (families 119–120), Allen & Oriann Pratt lived in the exact same dwelling as William & Phebe A. Pratt (with son George W.) — showing why George W. Pratt is Allen’s nephew rather than son.',
           confidence: 'verified'
         },
         {
           title: 'Reported Mayflower & 1623 Plymouth First Comer Chain (1897 Genealogy)',
-          text: 'Eleazer Franklin Pratt’s 1897 genealogy documents the six-generation line: Allen⁶ ← Thomas⁵ ← Thomas⁴ ← Aaron³ ← Aaron² ← Phinehas Pratt¹ (c. 1593–1680, arrived 1622 on the Sparrow; Plymouth First Comer 1623), who married Mary Priest, daughter of Mayflower passenger Degory Priest.',
+          text: 'Eleazer Franklin Pratt’s 1897 genealogy documents the Scituate line of Thomas⁵ & Lucy Turner (parents of both William and Allen⁶): Thomas⁵ ← Thomas⁴ ← Aaron³ ← Aaron² ← Phinehas Pratt¹ (c. 1593–1680, arrived 1622 on the Sparrow; Plymouth First Comer 1623), who married Mary Priest, daughter of Mayflower passenger Degory Priest.',
           confidence: 'strong-lead'
         }
       ],
       documents: [
+        {
+          file: 'sources/pratt-lawrence-1843-ma-marriage.jpg',
+          thumb: 'sources/thumbs/pratt-lawrence-1843-ma-marriage.jpg',
+          title: 'Allen Pratt & Oriann Lawrence — Feb. 23, 1843 Chelsea/Boston Marriage Record (p. 149)',
+          year: 1843,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — Town of Chelsea Record of Marriages, p. 149 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B138966-00149',
+          notes: 'Primary town register proving Feb. 23, 1843 marriage in Boston by Rev. Mr. Streeter (correcting secondary Feb. 25, 1843 date).',
+          transcript: TR['pratt-lawrence-1843-ma-marriage.jpg']
+        },
         {
           file: 'sources/allen-pratt-1892-globe-obit.jpg',
           thumb: 'sources/thumbs/allen-pratt-1892-globe-obit.jpg',
@@ -2221,6 +3957,17 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
           sourceUrl: 'https://www.newspapers.com/image/430733146/',
           notes: 'Verifies Jan. 4, 1892 death in Chelsea as "C. Allen Pratt, 77 yrs. 3 mos. 27 ds." (exact DOB Sept. 7–8, 1814).',
           transcript: TR['allen-pratt-1892-globe-obit.jpg']
+        },
+        {
+          file: 'sources/oriann-lawrence-1910-ma-death.jpg',
+          thumb: 'sources/thumbs/oriann-lawrence-1910-ma-death.jpg',
+          title: 'Oriann Pratt Chelsea Death Cert (Widow of Allen Pratt) — Dec. 3, 1910',
+          year: 1910,
+          type: 'death',
+          citation: 'Massachusetts, Death Records, 1841–1915 — City of Chelsea, 1910, Registered No. 673 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b140280-00048',
+          notes: 'Identifies Oriann Pratt (d. Dec. 3, 1910, 20 John St., Chelsea) as widow of Allen Pratt.',
+          transcript: TR['oriann-lawrence-1910-ma-death.jpg']
         },
         {
           file: 'sources/oriann-lawrence-1910-transcript-obit.jpg',
@@ -2235,22 +3982,24 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
         }
       ],
       sources: [
-        { label: 'The Boston Globe — C. Allen Pratt Death Notice (Jan. 6, 1892, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/430733146/' },
-        { label: 'Boston Evening Transcript — Widow Oriann L. Pratt Obituary (Dec. 5, 1910, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/735630815/' },
-        { label: 'Eleazer Franklin Pratt, Phinehas Pratt and Some of His Descendants (Boston, 1897 / archive.org)', url: 'https://archive.org/' },
-        { label: 'Suffolk County / Boston Marriage Records (Genealogy Trails)', url: 'https://www.genealogytrails.com/' }
+        { label: 'Massachusetts Marriage Register — Allen Pratt & Oriann Lawrence (Feb. 23, 1843, p. 149, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B138966-00149' },
+        { label: 'Massachusetts Death Register #14 — Allen Pratt (Chelsea, Jan. 4, 1892, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b139391-00493' },
+        { label: 'Massachusetts Death Cert #673 — Oriann Pratt (Chelsea, Dec. 3, 1910, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b140280-00048' },
+        { label: '1850 U.S. Census — Chelsea Pratt Households (Archive.org)', url: 'https://archive.org/download/populationschedu0339unix/populationschedu0339unix.pdf#page=336' },
+        { label: 'The Boston Globe — C. Allen Pratt Death Notice (Jan. 6, 1892, p. 6)', url: 'https://www.newspapers.com/image/430733146/' },
+        { label: 'Boston Evening Transcript — Widow Oriann L. Pratt Obituary (Dec. 5, 1910, p. 3)', url: 'https://www.newspapers.com/image/735630815/' }
       ]
     },
     {
       id: 'oriann-lawrence',
       nextLookups: [
-        "Inspect the Chelsea birth register for George Pratt in 1843, the 1843 Pratt–Lawrence marriage return, and the 1900 Chelsea census to resolve Oriann’s 1823 vs. 1814 age conflict and 1910 survivor list."
+        "Retained in the chart as a conflict/disproved candidate mother of George W. Pratt (1843 Chelsea birth & 1868 marriage prove George’s mother was Phebe A. Pratt, wife of William Pratt)."
       ],
-      chartNotes: 'Dec. 5, 1910 Boston Globe (with portrait) and Evening Transcript obituaries verify her Dec. 4, 1910 death at 20 John St., Chelsea (age 87, born Epping, NH in 1823, dau. of Josiah Lawrence, widow of Chelsea’s first undertaker Allen Pratt, 67 yrs in Chelsea since 1843). Conflict flagged: both 1910 obits give age 87 (b. 1823) and name only daughter Mrs. Frederick F. Marshall (Revere) & granddaughter Mrs. William E. Hixon (Chelsea)—conflicting with George W. Pratt’s 1903 Globe profile (mother aged 89 in Chelsea) and his 1927 obit ("William and Phebe (Clark) Pratt").',
+      chartNotes: 'Chelsea marriage p. 149 (Feb. 23, 1843) and Chelsea Standard Death Cert #673 (Dec. 3, 1910, 8:55 p.m., age 87y 8m 26d -> b. c. Mar. 7, 1823, Epping NH, parents Josiah Lawrence & Sarah La Bree; Dec. 5 newspapers printed Dec. 4) verify Oriann’s life. Primary 1843/1868 Chelsea returns & 1850–1910 censuses prove she was NOT George W. Pratt’s mother (her child was daughter Alice; George’s parents were William & Phebe A. Pratt).',
       name: 'Oriann Lawrence',
       maidenName: 'Lawrence',
       nicknames: ['Oriana', 'Oriann L. Pratt'],
-      dates: '1823? – Dec. 4, 1910',
+      dates: '1823 – Dec. 3, 1910',
       birthYear: 1823,
       deathYear: 1910,
       birthPlace: 'Epping, NH',
@@ -2258,21 +4007,43 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
       branch: 'wormelle',
       generation: 5,
       status: 'conflict',
-      tagline: 'Epping, NH native (dau. of Josiah Lawrence), 67-yr Chelsea settler & widow of Allen Pratt (1910 Globe portrait obit)',
-      summary: 'Born in Epping, New Hampshire in 1823 (last surviving of 10 children of Mr. and Mrs. Josiah Lawrence of Epping, per her illustrated Dec. 5, 1910 Boston Globe and Evening Transcript obituaries). Moved to Chelsea, Massachusetts 67 years before her death (1843, when there were "but very few houses in the city") as wife of Chelsea’s first undertaker, Allen Pratt. Died of pleuropneumonia on Sunday, December 4, 1910 at 20 John Street, Chelsea, aged 87—raising an important genealogical conflict with George W. Pratt’s 1903 Globe profile ("aged 89") and 1927 obituary.',
+      tagline: 'Epping, NH native (dau. of Josiah Lawrence & Sarah La Bree); widow of Allen Pratt (NOT George W. Pratt’s mother)',
+      summary: 'Born circa March 7, 1823 in Epping, New Hampshire, daughter of Josiah Lawrence and Sarah La Bree (per Chelsea Death Cert #673, age 87y 8m 26d). Married Chelsea’s first undertaker Allen Pratt in Boston on February 23, 1843 (Chelsea Marriages p. 149) and resided 67 years in Chelsea (enumerated with Allen and daughter Alice in 1850–1880 and with granddaughter Grace Hixon in 1900–1910). Died of pneumonia on December 3, 1910 at 8:55 p.m. at 20 John St., Chelsea (Dec. 5 newspapers printed Dec. 4). Primary 1843/1868 vital returns confirm George W. Pratt was her nephew by marriage (son of William & Phebe A. Pratt), not her son.',
       tidbits: [
         {
-          title: 'Dec. 5, 1910 Boston Globe Portrait Obituary & Evening Transcript Tribute',
-          text: 'Features a halftone portrait of Mrs. Oriann L. Pratt (d. Dec. 4, 1910 at 20 John St., Chelsea of pleuropneumonia, age 87), identifying her Epping, NH birth (1823), parents Mr. & Mrs. Josiah Lawrence (10 children), 67-year Chelsea residency since 1843, late husband Allen Pratt ("the first undertaker in Chelsea"), and survivors Mrs. Frederick F. Marshall (Revere) and granddaughter Mrs. William E. Hixon (Chelsea).',
+          title: 'Primary 1910 Death Certificate Corrects Date to Dec. 3 & Names Mother Sarah La Bree',
+          text: 'Chelsea Standard Death Cert #673 (Dr. Charles Leeds, signed Dec. 4) records Oriann’s death at 8:55 p.m. on December 3, 1910 (while Monday’s Dec. 5 Globe and Transcript printed "yesterday [Dec. 4]"), supplies her mother’s maiden name Sarah La Bree (New Hampshire), and confirms burial at Woodlawn Cemetery.',
           confidence: 'verified'
         },
         {
-          title: 'Key Genealogical Conflict With George W. Pratt’s 1903 & 1927 Obituaries',
-          text: 'Both 1910 obituaries state Oriann was born in 1823 (age 87) and survived by one daughter (Mrs. Marshall), omitting Stoughton’s George W. Pratt—whose 1903 Globe feature claimed his Chelsea mother was aged 89 and whose 1927 Globe obituary named "William and Phebe (Clark) Pratt" as his parents. Inspect Chelsea 1843 vital registers to settle whether George was Oriann’s son or from a parallel Chelsea Pratt family.',
+          title: 'Parentage Conflict Resolved Against George W. Pratt',
+          text: 'Chelsea Births p. 179 (July 10, 1843: Geo. W. C. Pratt, parents Will. & Phebe A.) and Chelsea Marriages 1868 #72 (parents William & Phebe A.) confirm why Oriann’s 1860–1910 censuses and 1910 obituaries name only daughter Alice (Mrs. Frederick F. Marshall) and granddaughter Grace (Mrs. William E. Hixon).',
           confidence: 'conflict'
         }
       ],
       documents: [
+        {
+          file: 'sources/pratt-lawrence-1843-ma-marriage.jpg',
+          thumb: 'sources/thumbs/pratt-lawrence-1843-ma-marriage.jpg',
+          title: 'Allen Pratt & Oriann Lawrence — Feb. 23, 1843 Chelsea/Boston Marriage Record (p. 149)',
+          year: 1843,
+          type: 'marriage',
+          citation: 'Massachusetts, Marriage Records, 1840–1915 — Town of Chelsea Record of Marriages, p. 149 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B138966-00149',
+          notes: 'Primary town register proving Feb. 23, 1843 marriage in Boston by Rev. Mr. Streeter.',
+          transcript: TR['pratt-lawrence-1843-ma-marriage.jpg']
+        },
+        {
+          file: 'sources/oriann-lawrence-1910-ma-death.jpg',
+          thumb: 'sources/thumbs/oriann-lawrence-1910-ma-death.jpg',
+          title: 'Oriann Pratt — Dec. 3, 1910 Chelsea Standard Certificate of Death (#673)',
+          year: 1910,
+          type: 'death',
+          citation: 'Massachusetts, Death Records, 1841–1915 — City of Chelsea, 1910, Registered No. 673 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b140280-00048',
+          notes: 'Official death cert recording Dec. 3, 1910 (8:55 p.m.), age 87y 8m 26d, Epping NH birth, and parents Josiah Lawrence & Sarah La Bree.',
+          transcript: TR['oriann-lawrence-1910-ma-death.jpg']
+        },
         {
           file: 'sources/oriann-lawrence-1910-globe-obit.jpg',
           thumb: 'sources/thumbs/oriann-lawrence-1910-globe-obit.jpg',
@@ -2281,7 +4052,7 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
           type: 'newspaper',
           citation: 'The Boston Globe, Monday, December 5, 1910, p. 13 (Newspapers.com)',
           sourceUrl: 'https://www.newspapers.com/image/430873208/',
-          notes: 'Illustrated halftone portrait obituary confirming Dec. 4, 1910 death at 20 John St., Chelsea (age 87, pleuropneumonia), 1823 Epping NH birth, parents Josiah Lawrence, widow of Allen Pratt (first undertaker in Chelsea), and 67-year Chelsea residency.',
+          notes: 'Illustrated halftone portrait obituary (printing Dec. 4 death at 20 John St., Chelsea, age 87), 1823 Epping NH birth, parents Josiah Lawrence, widow of Allen Pratt, and 67-year Chelsea residency.',
           transcript: TR['oriann-lawrence-1910-globe-obit.jpg']
         },
         {
@@ -2297,10 +4068,11 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
         }
       ],
       sources: [
-        { label: 'The Boston Globe — Oriann L. Pratt Portrait Obituary (Dec. 5, 1910, p. 13 via Newspapers.com)', url: 'https://www.newspapers.com/image/430873208/' },
-        { label: 'Boston Evening Transcript — Mrs. O. L. Pratt Obituary (Dec. 5, 1910, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/735630815/' },
-        { label: 'Suffolk County / Boston Marriage Records (Genealogy Trails)', url: 'https://www.genealogytrails.com/' },
-        { label: 'Phinehas Pratt and Some of His Descendants (1897 / archive.org)', url: 'https://archive.org/' }
+        { label: 'Massachusetts Marriage Register — Allen Pratt & Oriann Lawrence (Feb. 23, 1843, p. 149, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B138966-00149' },
+        { label: 'Massachusetts Death Cert #673 — Oriann Pratt (Chelsea, Dec. 3, 1910, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b140280-00048' },
+        { label: '1850 U.S. Census — Chelsea Pratt Households (Archive.org)', url: 'https://archive.org/download/populationschedu0339unix/populationschedu0339unix.pdf#page=336' },
+        { label: 'The Boston Globe — Oriann L. Pratt Portrait Obituary (Dec. 5, 1910, p. 13)', url: 'https://www.newspapers.com/image/430873208/' },
+        { label: 'Boston Evening Transcript — Mrs. O. L. Pratt Obituary (Dec. 5, 1910, p. 3)', url: 'https://www.newspapers.com/image/735630815/' }
       ]
     },
 
@@ -2308,31 +4080,65 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
     {
       id: 'michael-kelly',
       nextLookups: [
-        "Find an original baptism or marriage naming Isabella Kelly’s parents in Cape Breton and compare the family with probate distributions."
+        "Search post-1811 St. George’s Sydney registers and Cape Breton probate distributions for daughter Isabella (c. 1815–16) and test the April 14, 1867 North Sydney death lead for Michael Kelly."
       ],
-      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
+      chartNotes: 'St. George’s, Sydney Anglican register (LAC reel C-3026) proves Michael Kelly married "the Widow Elisabeth Green" on May 4 [or 5], 1800 (image 628), stood as sponsor with Elisabeth Kelly for Bartholomew & Ann Musgrove’s daughter Isabel in 1801 (image 618), and baptized children Mary (1802, Musgrove sponsors), Michael (1806), Jane (1810), and Hannah (1811); also signed the July 22, 1802 Northwest Arm gristmill petition. Link to Isabella (Kelly) Lawley (c. 1815) still needs baptism or probate proof.',
       name: 'Michael Kelly',
+      nicknames: ['Michal Kelley'],
       dates: 'b. c. 1780',
       birthYear: 1780,
       branch: 'wormelle',
       generation: 6,
       status: 'strong-lead',
-      tagline: 'Cape Breton patriarch; married Loyalist daughter Elizabeth Musgrave in 1800',
-      summary: 'Born circa 1780; married Elizabeth Musgrave (daughter of United Empire Loyalists Bartholomew Musgrave and Anne Sparling) in 1800 in Cape Breton, Nova Scotia. Father of Isabella (Kelly) Lawley (c. 1816–1881).',
-      tidbits: [],
+      tagline: 'Cape Breton settler (1802 NW Arm petition); married widow Elizabeth Green at St. George’s Sydney May 4, 1800',
+      summary: 'Married "the Widow Elisabeth Green" at St. George’s Anglican Church, Sydney, Cape Breton on May 4 [or 5], 1800 (LAC C-3026, image 628). Signed the July 22, 1802 Northwest Arm of Sydney River petition for a Seal Brook gristmill (alongside Bartholomew Musgrave on p. 2), stood with wife Elisabeth Kelly as sponsors for Bartholomew & Ann Musgrove’s daughter Isabel in 1801 (image 618), and baptized children Mary (July 4, 1802, sponsored by Margaret Musgrove), Michael (June 1806), Jane (1810), and Hannah (Nov. 1811) at St. George’s. Proposed father of Isabella (Kelly) Lawley pending a direct baptism or estate record.',
+      tidbits: [
+        {
+          title: 'St. George’s, Sydney Anglican Registers (1800–1811) & 1802 Seal Brook Petition',
+          text: 'LAC reel C-3026 preserves Michael & Elizabeth Kelly’s May 1800 marriage (image 628), their 1801 sponsorship inside Bartholomew & Ann Musgrove’s household (image 618), and baptisms of Mary (1802, image 614, with Musgrove sponsors), candidate Margaret Kielly (1804, image 599), Michael (1806, image 641), Jane (1810, image 644), and Hannah (1811, image 645). Note: the 1801 child Isabel is Bartholomew & Ann Musgrove’s daughter, NOT Michael Kelly’s later proposed daughter Isabella.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/kelly-green-1800-sydney-marriage.jpg',
+          thumb: 'sources/thumbs/kelly-green-1800-sydney-marriage.jpg',
+          title: 'Michael Kelly & Widow Elizabeth Green — May 4, 1800 St. George’s, Sydney Marriage',
+          year: 1800,
+          type: 'marriage',
+          citation: 'Library and Archives Canada, MG9-B8-28, St. George’s Anglican Register, Sydney, Cape Breton, Reel C-3026, Image 628',
+          sourceUrl: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/628',
+          notes: 'Primary Anglican register entry recording the May 4 [or 5], 1800 marriage of Michael Kelly and the widow Elizabeth ("Elisabeth") Green.',
+          transcript: TR['kelly-green-1800-sydney-marriage.jpg']
+        },
+        {
+          file: 'sources/bartholomew-musgrave-1801-sydney-baptism.jpg',
+          thumb: 'sources/thumbs/bartholomew-musgrave-1801-sydney-baptism.jpg',
+          title: 'Isabel Musgrove Baptism (Sponsors Michael & Elizabeth Kelly) — 1801 St. George’s, Sydney',
+          year: 1801,
+          type: 'birth',
+          citation: 'Library and Archives Canada, MG9-B8-28, St. George’s Anglican Register, Sydney, Cape Breton, Reel C-3026, Image 618',
+          sourceUrl: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/618',
+          notes: 'Shows Michael Kelly and Elisabeth Kelly standing with Ann Musgrove as sponsors for Bartholomew & Ann Musgrove’s daughter Isabel (distinct from Isabella Kelly).',
+          transcript: TR['bartholomew-musgrave-1801-sydney-baptism.jpg']
+        }
+      ],
       sources: [
-        { label: 'Cape Breton Genealogy & Historical Association', url: 'https://www.capebretongenealogy.com/' },
-        { label: 'Musgrave & Kelly Cape Breton Lineage (simonhoyt.com)', url: 'https://www.simonhoyt.com/' }
+        { label: 'St. George’s, Sydney Anglican Register — Kelly–Green Marriage (May 4, 1800, LAC C-3026/628)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/628' },
+        { label: 'St. George’s, Sydney Anglican Register — Isabel Musgrove Baptism & Kelly Sponsors (1801, LAC C-3026/618)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/618' },
+        { label: 'St. George’s, Sydney Anglican Register — Mary Kelly Baptism (July 4, 1802, LAC C-3026/614)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/614' },
+        { label: 'Cape Breton Land Petition #25 — Northwest Arm Gristmill (July 22, 1802, NS Archives)', url: 'https://archives.novascotia.ca/cape-breton-land/archives/?ID=43&Doc=document&Page=202514133' }
       ]
     },
     {
       id: 'elizabeth-musgrave',
       nextLookups: [
-        "Find an original baptism or marriage naming Isabella Kelly’s parents in Cape Breton and compare the family with probate distributions."
+        "Locate Cape Breton probate or deed records explicitly confirming that Widow Elizabeth Green (m. Michael Kelly May 4, 1800) was Elizabeth Musgrave and identifying Isabella (Kelly) Lawley among her heirs."
       ],
-      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
+      chartNotes: 'Primary St. George’s, Sydney Anglican registers (LAC reel C-3026) document Elisabeth Musgrove sponsoring with George Green & Philip Sparling in c. 1795 (image 562), candidate Feb. 1796 marriage of George Green to Elizabeth M[...], Aug. 18, 1798 George Green burial, May 4, 1800 marriage of Widow Elisabeth Green to Michael Kelly (image 628), and 1801 sponsorship of Bartholomew & Ann Musgrove’s child Isabel (image 618). Link from Widow Elizabeth Green to Elizabeth Musgrave is strongly corroborated yet formally provisional; Trinity Church NY index (Mar. 11, 1781) also notes candidate "Elizabeth Mulgrove."',
       name: 'Elizabeth Musgrave',
       maidenName: 'Musgrave',
+      nicknames: ['Elisabeth Musgrove', 'Widow Elizabeth Green', 'Elizabeth Kelly'],
       dates: '1781 – 1865',
       birthYear: 1781,
       deathYear: 1865,
@@ -2340,58 +4146,136 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
       branch: 'wormelle',
       generation: 6,
       status: 'strong-lead',
-      tagline: 'Daughter of United Empire Loyalists Bartholomew Musgrave & Anne Sparling',
-      summary: 'Born in 1781 to United Empire Loyalists Bartholomew Musgrave (1757–1837) and Anne Sparling (1760–1833), who fled Revolutionary New York for Cape Breton, Nova Scotia in the 1780s. Married Michael Kelly in 1800, mothered Isabella (Kelly) Lawley, and died in 1865.',
+      tagline: 'Musgrove–Sparling–Green–Kelly sponsor bridge in 1795–1802 St. George’s, Sydney Anglican registers',
+      summary: 'Proposed daughter of United Empire Loyalists Bartholomew Musgrave and Anne Sparling (compare Trinity Church, NY baptism database #909: Elizabeth Mulgrove, born Feb. 22 / bapt. Mar. 11, 1781 to Bartholomew & Ann Mulgrove, sponsored by George, Catharine & Margaret Sparling). Appears as "Elisabeth Musgrove" standing repeatedly beside George Green and Philip Sparling in c. 1795 St. George’s, Sydney baptisms (image 562); after George Green’s 1796 marriage to "Elizabeth M[...]" and Aug. 18, 1798 burial, "the Widow Elisabeth Green" married Michael Kelly on May 4 [or 5], 1800 (image 628) and stood with him as sponsor for Bartholomew & Ann Musgrove’s daughter Isabel in 1801 (image 618).',
       tidbits: [
         {
-          title: 'Proposed Kelly connection',
-          text: 'Obtain the marriage of Michael Kelly and Elizabeth Musgrave, then look for Isabella’s baptism naming both parents.',
+          title: '1795–1802 St. George’s, Sydney Sponsor & Widowhood Chain (Green → Kelly)',
+          text: 'Image 562 (c. 1795) shows Elisabeth Musgrove, George Green, and Philip Sparling standing together as sponsors for three consecutive households (Moore, Bartholomew & Ann Musgrove, Peter & Eleanor Sparling). Subsequent Sydney entries record George Green marrying Elizabeth M[...] (Feb. 1796, image 561, margin cut), George Green’s burial (Aug. 18, 1798, image 635), Widow Elisabeth Green marrying Michael Kelly (May 4, 1800, image 628), Michael & Elisabeth Kelly sponsoring Bartholomew & Ann Musgrove’s child Isabel (1801, image 618), and Margaret Musgrove sponsoring Michael & Elizabeth Kelly’s daughter Mary (July 4, 1802, image 614). Because the 1800 marriage omits her birth surname, the Green → Musgrave identity remains carefully flagged as provisional.',
           confidence: 'strong-lead'
         }
       ],
+      documents: [
+        {
+          file: 'sources/elizabeth-musgrave-1795-sydney-sponsors.jpg',
+          thumb: 'sources/thumbs/elizabeth-musgrave-1795-sydney-sponsors.jpg',
+          title: 'Elisabeth Musgrove, George Green & Philip Sparling as Sponsors — c. 1795 St. George’s, Sydney',
+          year: 1795,
+          type: 'vital',
+          citation: 'Library and Archives Canada, MG9-B8-28, St. George’s Anglican Register, Sydney, Cape Breton, Reel C-3026, Image 562',
+          sourceUrl: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/562',
+          notes: 'Three consecutive baptism groups (Moore, Bartholomew & Ann Musgrove, Peter & Eleanor Sparling) all sponsored by Philip Sparling, George Green, and Elisabeth Musgrove.',
+          transcript: TR['elizabeth-musgrave-1795-sydney-sponsors.jpg']
+        },
+        {
+          file: 'sources/kelly-green-1800-sydney-marriage.jpg',
+          thumb: 'sources/thumbs/kelly-green-1800-sydney-marriage.jpg',
+          title: 'Michael Kelly & Widow Elizabeth Green — May 4, 1800 St. George’s, Sydney Marriage',
+          year: 1800,
+          type: 'marriage',
+          citation: 'Library and Archives Canada, MG9-B8-28, St. George’s Anglican Register, Sydney, Cape Breton, Reel C-3026, Image 628',
+          sourceUrl: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/628',
+          notes: 'Provisional marriage entry naming "the Widow Elisabeth Green" without birth surname; compare 1795 sponsor group (image 562) and 1801 Musgrove baptism (image 618).',
+          transcript: TR['kelly-green-1800-sydney-marriage.jpg']
+        },
+        {
+          file: 'sources/bartholomew-musgrave-1801-sydney-baptism.jpg',
+          thumb: 'sources/thumbs/bartholomew-musgrave-1801-sydney-baptism.jpg',
+          title: 'Isabel Musgrove Baptism (Sponsors Michael & Elizabeth Kelly) — 1801 St. George’s, Sydney',
+          year: 1801,
+          type: 'birth',
+          citation: 'Library and Archives Canada, MG9-B8-28, St. George’s Anglican Register, Sydney, Cape Breton, Reel C-3026, Image 618',
+          sourceUrl: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/618',
+          notes: 'Newlyweds Michael Kelly and Elisabeth Kelly stand alongside Ann Musgrove as sponsors for Bartholomew & Ann Musgrove’s daughter Isabel.',
+          transcript: TR['bartholomew-musgrave-1801-sydney-baptism.jpg']
+        }
+      ],
       sources: [
-        { label: 'Nova Scotia Historical Review & Archives (novascotia.ca)', url: 'https://novascotia.ca/' },
-        { label: 'Cape Breton Genealogy & Historical Association', url: 'https://www.capebretongenealogy.com/' },
-        { label: 'Musgrave & Kelly Lineage (simonhoyt.com)', url: 'https://www.simonhoyt.com/' }
+        { label: 'St. George’s, Sydney Anglican Register — Musgrove/Green/Sparling Sponsors (c. 1795, LAC C-3026/562)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/562' },
+        { label: 'St. George’s, Sydney Anglican Register — Kelly–Green Marriage (May 4, 1800, LAC C-3026/628)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/628' },
+        { label: 'St. George’s, Sydney Anglican Register — Isabel Musgrove Baptism & Kelly Sponsors (1801, LAC C-3026/618)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/618' },
+        { label: 'St. George’s, Sydney Anglican Register — Mary Kelly Baptism (July 4, 1802, LAC C-3026/614)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/614' },
+        { label: 'Trinity Church, New York Baptism Index #909 — Elizabeth Mulgrove (Mar. 11, 1781)', url: 'https://registers.trinitywallstreet.org/registers/display_detail.php?id=909&sacr=baptism' }
       ]
     },
     {
       id: 'edward-dalton',
       nextLookups: [
-        "Inspect the December 1819 Mansfield Woodhouse baptism of William Dalton for the parents, occupation and abode. Match those details to the couple’s marriage."
+        "DISPROVED ANCESTOR OF WILLIAM DALTON: Newark millwright William Dalton’s proven parents are Stephen & Ann Dalton of Newark (1822 baptism #2354 & 1845 marriage #22). Do not reconnect Edward & Amy to this branch."
       ],
-      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
+      chartNotes: 'CONFLICT / DISPROVED LINK: St. Mary Nottingham baptism #989 (Dec. 19, 1819, both copies checked) confirms Edward & Amy (Amey) Dalton of Pomfret Street, whip maker, baptized a different William Dalton. Newark millwright William Dalton’s June 16, 1845 marriage explicitly names father Stephen Dalton, millwright (matching Apr. 12, 1822 Newark baptism).',
       name: 'Edward Dalton',
       dates: 'fl. 1819',
-      birthPlace: 'Nottinghamshire, England',
+      birthPlace: 'Nottingham, Nottinghamshire, England',
       branch: 'wormelle',
       generation: 6,
-      status: 'strong-lead',
-      tagline: 'Nottinghamshire ancestor; father of millwright William Dalton (chr. 1819)',
-      summary: 'Recorded alongside wife Amy Taupin in Nottinghamshire parish registers (via the Dalton Genealogical Society) as the parents of millwright William Dalton, born in Mansfield Woodhouse and christened December 19, 1819 at St. Mary’s, Nottingham.',
-      tidbits: [],
+      status: 'conflict',
+      tagline: 'Nottingham whip maker (Pomfret St., 1819) — EXCLUDED from our Newark millwright Dalton line',
+      summary: 'Recorded with wife Amy (duplicate copy "Amey") at St. Mary’s, Nottingham (p. 314, entry #989, Dec. 19, 1819) as a whip maker of Pomfret Street baptizing a son William. Secondary 2004 Dalton Genealogical Society notes conflated that Nottingham child with our Newark millwright William Dalton — but primary June 16, 1845 Newark marriage #22 and April 12, 1822 Newark baptism #2354 prove our William Dalton’s parents were Stephen and Ann Dalton, millwrights of Newark. Retained here strictly as a flagged conflict/excluded candidate.',
+      tidbits: [
+        {
+          title: 'Primary Parish Registers Exclude Edward Dalton (Whip Maker) From Our Branch',
+          text: 'Both copies of St. Mary Nottingham baptism #989 (Dec. 19, 1819) identify Edward Dalton as a Nottingham whip maker on Pomfret Street (whose son William appears as a Nottingham whip maker in 1861), whereas our ancestor William Dalton’s 1845 Newark marriage names father Stephen Dalton, millwright.',
+          confidence: 'conflict'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/edward-dalton-1819-nottingham-baptism.jpg',
+          thumb: 'sources/thumbs/edward-dalton-1819-nottingham-baptism.jpg',
+          title: 'William, Son of Edward & Amy Dalton (Whip Maker) — Dec. 19, 1819 St. Mary, Nottingham (#989)',
+          year: 1819,
+          type: 'birth',
+          citation: 'Nottinghamshire, England, Church of England Baptisms — St. Mary, Nottingham, 1819, p. 314, Entry 989 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/61839/images/i2265669-00319',
+          notes: 'Primary register for whip maker Edward & Amy Dalton of Pomfret St., Nottingham — proves this 1819 child is NOT Newark millwright William Dalton (son of Stephen & Ann).',
+          transcript: TR['edward-dalton-1819-nottingham-baptism.jpg']
+        }
+      ],
       sources: [
-        { label: 'Daltons in History Vol. 7 No. 12 (Dalton Genealogical Society, Dec. 2004)', url: 'https://www.daltongenealogicalsociety.org/' }
+        { label: 'St. Mary, Nottingham Baptism #989 — William, Son of Edward & Amy Dalton (Dec. 19, 1819, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61839/images/i2265669-00319' },
+        { label: 'Newark Parish Marriage #22 — Proving Stephen Dalton, Millwright (June 16, 1845, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61840/images/i1653483-00018' }
       ]
     },
     {
       id: 'amy-taupin',
       nextLookups: [
-        "Inspect the December 1819 Mansfield Woodhouse baptism of William Dalton for the parents, occupation and abode. Match those details to the couple’s marriage."
+        "DISPROVED ANCESTOR OF WILLIAM DALTON: Newark millwright William Dalton’s proven mother is Ann (wife of Stephen Dalton, millwright of Newark). Also note the maiden surname 'Taupin' does not appear on the 1819 St. Mary Nottingham baptism."
       ],
-      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
+      chartNotes: 'CONFLICT / DISPROVED LINK: St. Mary Nottingham baptism #989 (Dec. 19, 1819) names "Edward & Amy" (2nd copy "Amey") Dalton of Pomfret St., whip maker — with NO maiden surname "Taupin" — and belongs to a different Nottingham family, excluded from Newark millwright William Dalton (son of Stephen & Ann Dalton).',
       name: 'Amy Taupin',
       maidenName: 'Taupin',
+      nicknames: ['Amy Dalton', 'Amey Dalton'],
       dates: 'fl. 1819',
-      birthPlace: 'Nottinghamshire, England',
+      birthPlace: 'Nottingham, Nottinghamshire, England',
       branch: 'wormelle',
       generation: 6,
-      status: 'strong-lead',
-      tagline: 'Nottinghamshire mother of millwright William Dalton (chr. 1819)',
-      summary: 'Married Edward Dalton in Nottinghamshire, England; documented in St. Mary’s, Nottingham parish records (Dalton Genealogical Society) as the mother of millwright William Dalton (christened December 19, 1819).',
-      tidbits: [],
+      status: 'conflict',
+      tagline: 'Wife of Nottingham whip maker Edward Dalton (1819) — EXCLUDED from our Newark Dalton line; "Taupin" unproven',
+      summary: 'Named "Amy" (and "Amey" in the duplicate copy) alongside husband Edward Dalton, whip maker of Pomfret Street, Nottingham on St. Mary’s baptism #989 (December 19, 1819) for a son William. The maiden surname "Taupin" does not appear in the baptismal register and remains unproven. More importantly, primary 1822/1845 Newark records prove our millwright William Dalton’s parents were Stephen and Ann Dalton of Newark, excluding Edward and Amy from this lineage.',
+      tidbits: [
+        {
+          title: 'Excluded From Newark Dalton Line & Maiden Name "Taupin" Unproven',
+          text: 'Both copies of St. Mary Nottingham #989 (Dec. 19, 1819) give only "Edward & Amy/Amey Dalton, Pomfret Street, Whip Maker" (no surname Taupin; a June 15, 1828 St. Mary burial of Amy Dalton, age 31, Snenton Street gives no husband or maiden name). Our Newark millwright William Dalton was baptized Apr. 12, 1822 to Stephen & Ann Dalton.',
+          confidence: 'conflict'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/edward-dalton-1819-nottingham-baptism.jpg',
+          thumb: 'sources/thumbs/edward-dalton-1819-nottingham-baptism.jpg',
+          title: 'William, Son of Edward & Amy Dalton (Whip Maker) — Dec. 19, 1819 St. Mary, Nottingham (#989)',
+          year: 1819,
+          type: 'birth',
+          citation: 'Nottinghamshire, England, Church of England Baptisms — St. Mary, Nottingham, 1819, p. 314, Entry 989 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/61839/images/i2265669-00319',
+          notes: 'Records mother as "Amy" (2nd copy "Amey") with no maiden surname Taupin; excluded from Newark millwright William Dalton.',
+          transcript: TR['edward-dalton-1819-nottingham-baptism.jpg']
+        }
+      ],
       sources: [
-        { label: 'Daltons in History Vol. 7 No. 12 (Dalton Genealogical Society, Dec. 2004)', url: 'https://www.daltongenealogicalsociety.org/' }
+        { label: 'St. Mary, Nottingham Baptism #989 — William, Son of Edward & Amy Dalton (Dec. 19, 1819, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61839/images/i2265669-00319' },
+        { label: 'Candidate Burial Lead — Amy Dalton, Age 31, St. Mary Nottingham (June 15, 1828, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61841/images/i2265725-00241' }
       ]
     },
 
@@ -2399,10 +4283,11 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
     {
       id: 'bartholomew-musgrave',
       nextLookups: [
-        "Inspect Cape Breton probate papers for the proposed Musgrave couple for a daughter Elizabeth or a named Kelly heir."
+        "Inspect Cape Breton probate papers and the original Sept. 27, 1778 New York marriage bond (indexed as Bartholomew Mercereau & Ann Sparling) to verify Ann’s maiden name and confirm Elizabeth (Musgrave) Kelly as an heir."
       ],
-      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
+      chartNotes: 'Verified by four primary LAC archival scans (1782–83 Port Roseway Associates NY roll showing "Barthow: Musgrave" with household of 5 recommended by "Mr. Sparling"; 1785 Shelburne & 1795/1801 Sydney Anglican registers with wife Ann) plus 1785 McNutt’s Island lot 33 grant, 1788 Shelburne baptism of son Bartholomew Jr., 1802 NW Arm petition, and son Peter’s 1866 North Sydney death (born NY c. 1783, father Bartholomew Musgrave, Seaman).',
       name: 'Bartholomew Musgrave',
+      nicknames: ['Bartholomew Musgrove', 'Barthow. Musgrave'],
       dates: '1757 – 1837',
       birthYear: 1757,
       deathYear: 1837,
@@ -2410,30 +4295,80 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
       deathPlace: 'Cape Breton, Nova Scotia',
       branch: 'wormelle',
       generation: 7,
-      status: 'strong-lead',
-      tagline: 'United Empire Loyalist from Penrith, England → Revolutionary NY → Cape Breton settler',
-      summary: 'Born in 1757 in Penrith, Cumberland, England. Married Anne Sparling on September 27, 1778 in New York during the American Revolution; relocated as a United Empire Loyalist to Upper North Sydney, Cape Breton, Nova Scotia in the 1780s, where he died in 1837.',
+      status: 'verified',
+      tagline: 'United Empire Loyalist seaman (1782 NY Port Roseway roll recommended by Mr. Sparling → Shelburne → Sydney)',
+      summary: 'United Empire Loyalist seaman who appears on the 1782–83 New York Port Roseway Associates roll ("Barthow: Musgrave," household of 5 — 1 man, 1 woman, 3 children — recommended by "Mr. Sparling") prior to evacuating to Shelburne, Nova Scotia (McNutt’s Island lot 33 in 1785; Christ Church baptisms of Anna Sept. 18, 1785 and Bartholomew Jr. Apr. 13, 1788). Relocated to Sydney / Northwest Arm, Cape Breton by 1792–1802 (St. George’s Anglican baptisms of Sarah 1792, c. 1795 child, and Isabel 1801 with Michael & Elizabeth Kelly as sponsors; 1802 Seal Brook petition; distinguished from son Bartholomew Jr. in an 1818 caveat).',
       tidbits: [
         {
-          title: 'United Empire Loyalist Founder on Sydney Harbour',
-          text: 'Following the Revolutionary War evacuation from New York in the 1780s, Bartholomew and Anne settled at Upper North Sydney on Cape Breton Island — planting the Loyalist family root later linked to shipbuilder James Lawley and the Boston Wormelles.',
-          confidence: 'strong-lead'
+          title: '1782–83 Port Roseway Roll ("Recommended by Mr. Sparling") & Shelburne/Sydney Registers',
+          text: 'LAC MG 9, B 9-14 Vol. 1 p. (14) lists "Barthow: Musgrave" with 1 man, 1 woman, and 3 children (total 5) recommended directly by "Mr. Sparling" — corroborated by son Peter Musgrave’s Aug. 1, 1866 North Sydney death (age 83, born New York, parents Bartholomew Musgrave, Seaman & Ann). Subsequent Christ Church Shelburne (1785, 1788) and St. George’s Sydney (1792, c. 1795, 1801) Anglican registers track Bartholomew & Ann Musgrove from Shelburne to Cape Breton, while distinguishing Bartholomew Sr. from son Bartholomew Jr. (bapt. Apr. 13, 1788; m. Hannah 1807).',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/bartholomew-musgrave-1782-loyalist-associates.jpg',
+          thumb: 'sources/thumbs/bartholomew-musgrave-1782-loyalist-associates.jpg',
+          title: 'Bartholomew Musgrave (Household of 5, Recommended by Mr. Sparling) — 1782–83 Port Roseway Associates',
+          year: 1782,
+          type: 'vital',
+          citation: 'Library and Archives Canada, MG 9, B 9-14, Vol. 1, Port Roseway Associates (New York / Shelburne), Reel H-984, Image 20, p. (14)',
+          sourceUrl: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_h984/20',
+          notes: 'Primary Loyalist evacuation list showing "Barthow: Musgrave" (1 man, 1 woman, 3 children, total 5) recommended by "Mr. Sparling."',
+          transcript: TR['bartholomew-musgrave-1782-loyalist-associates.jpg']
+        },
+        {
+          file: 'sources/bartholomew-musgrave-1785-shelburne-baptism.jpg',
+          thumb: 'sources/thumbs/bartholomew-musgrave-1785-shelburne-baptism.jpg',
+          title: 'Anna, Daughter of Bartholomew & Ann Musgrove — Sept. 18, 1785 Shelburne Baptism',
+          year: 1785,
+          type: 'birth',
+          citation: 'Library and Archives Canada, MG9-B8-27-2, Christ Church Anglican Register, Shelburne, NS, Reel C-3026, Image 363, p. (3)',
+          sourceUrl: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/363',
+          notes: 'Records Sept. 18, 1785 baptism of Anna, daughter of Barto. & Ann Musgrove in Shelburne (followed by son Bartholomew Apr. 13, 1788, image 369).',
+          transcript: TR['bartholomew-musgrave-1785-shelburne-baptism.jpg']
+        },
+        {
+          file: 'sources/elizabeth-musgrave-1795-sydney-sponsors.jpg',
+          thumb: 'sources/thumbs/elizabeth-musgrave-1795-sydney-sponsors.jpg',
+          title: 'Bartholomew & Ann Musgrove with Sparling/Green/Musgrove Sponsors — c. 1795 St. George’s, Sydney',
+          year: 1795,
+          type: 'vital',
+          citation: 'Library and Archives Canada, MG9-B8-28, St. George’s Anglican Register, Sydney, Cape Breton, Reel C-3026, Image 562',
+          sourceUrl: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/562',
+          notes: 'Bartholomew & Ann Musgrove appear alongside Peter & Eleanor Sparling and Moore parents, all sponsored by Philip Sparling, George Green & Elisabeth Musgrove.',
+          transcript: TR['elizabeth-musgrave-1795-sydney-sponsors.jpg']
+        },
+        {
+          file: 'sources/bartholomew-musgrave-1801-sydney-baptism.jpg',
+          thumb: 'sources/thumbs/bartholomew-musgrave-1801-sydney-baptism.jpg',
+          title: 'Isabel, Daughter of Bartholomew & Ann Musgrove (Sponsors Michael & Elizabeth Kelly) — 1801 Sydney',
+          year: 1801,
+          type: 'birth',
+          citation: 'Library and Archives Canada, MG9-B8-28, St. George’s Anglican Register, Sydney, Cape Breton, Reel C-3026, Image 618',
+          sourceUrl: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/618',
+          notes: 'Records baptism of daughter Isabel to Bartholomew Musgrove & wife Ann, sponsored by Michael Kelly, Elisabeth Kelly & Ann Musgrove.',
+          transcript: TR['bartholomew-musgrave-1801-sydney-baptism.jpg']
         }
       ],
       sources: [
-        { label: 'Nova Scotia Historical Review & Archives (novascotia.ca)', url: 'https://novascotia.ca/' },
-        { label: 'Cape Breton Genealogy & Historical Association', url: 'https://www.capebretongenealogy.com/' },
-        { label: 'Musgrave Loyalist Genealogy (simonhoyt.com)', url: 'https://www.simonhoyt.com/' }
+        { label: 'Port Roseway Associates Roll (1782–83) — Bartholomew Musgrave (LAC H-984/20)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_h984/20' },
+        { label: 'Christ Church, Shelburne Anglican Register — Anna (1785, C-3026/363) & Bartholomew Jr. (1788, C-3026/369)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/363' },
+        { label: 'St. George’s, Sydney Anglican Register — Musgrove/Sparling Sponsors (c. 1795, C-3026/562)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/562' },
+        { label: 'St. George’s, Sydney Anglican Register — Isabel Musgrove Baptism (1801, C-3026/618)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/618' },
+        { label: 'Nova Scotia Death #4620 — Peter Musgrave (Aug. 1, 1866, NS Archives)', url: 'https://archives.novascotia.ca/vital-statistics/death/?ID=4620' },
+        { label: 'Cape Breton Land Petition #25 — Northwest Arm Gristmill (July 22, 1802, NS Archives)', url: 'https://archives.novascotia.ca/cape-breton-land/archives/?ID=43&Doc=document&Page=202514133' }
       ]
     },
     {
       id: 'anne-sparling',
       nextLookups: [
-        "Inspect Cape Breton probate papers for the proposed Musgrave couple for a daughter Elizabeth or a named Kelly heir."
+        "Inspect the original Sept. 27, 1778 New York marriage license/bond (printed index reads 'Bartholomew Mercereau and Ann Sparling') and Cape Breton probate papers to establish Ann’s maiden surname directly."
       ],
-      chartNotes: 'No local image verifies this generation. Treat the dates and family links as research leads pending a civil, parish or probate record.',
+      chartNotes: 'Confirmed as "Ann" (wife of Bartholomew Musgrave/Musgrove) across Shelburne (1785 Anna, 1788 Bartholomew Jr.) and Sydney (1792 Sarah, c. 1795 child, 1801 Isabel) Anglican registers, closely embedded with Philip, Peter & Eleanor Sparling (plus "Mr. Sparling" recommending Bartholomew in 1782 NY). None of the Nova Scotia parish registers explicitly writes her maiden surname; the 1778 NY marriage index spells the groom "Mercereau."',
       name: 'Anne Sparling',
       maidenName: 'Sparling',
+      nicknames: ['Ann Musgrove', 'Ann Musgrave'],
       dates: '1760 – 1833',
       birthYear: 1760,
       deathYear: 1833,
@@ -2441,13 +4376,55 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
       branch: 'wormelle',
       generation: 7,
       status: 'strong-lead',
-      tagline: 'Married Loyalist Bartholomew Musgrave in 1778 NY; settled Cape Breton in the 1780s',
-      summary: 'Born in 1760; married Bartholomew Musgrave in New York on September 27, 1778 during the American Revolution. Accompanied him as a United Empire Loyalist to Upper North Sydney, Cape Breton, Nova Scotia in the 1780s, mothered Elizabeth (Musgrave) Kelly (1781–1865), and died in 1833.',
-      tidbits: [],
+      tagline: 'Wife "Ann" of Loyalist Bartholomew Musgrave (1785–1801 Shelburne & Sydney Anglican registers; Sparling sponsor network)',
+      summary: 'Documented as "Ann" alongside husband Bartholomew Musgrave/Musgrove across Christ Church Shelburne (1785, 1788) and St. George’s Sydney (1792, c. 1795, 1801) Anglican registers and on son Peter Musgrave’s 1866 North Sydney death registration (born NY c. 1783). Her close Sparling kinship is strongly corroborated by New York Trinity Church sponsor entries (1779–1781), "Mr. Sparling" recommending Bartholomew on the 1782–83 Port Roseway roll, and Philip/Peter/Eleanor Sparling sharing baptismal sponsorships in 1792–1795 Sydney — though no Nova Scotia register explicitly prints her birth surname.',
+      tidbits: [
+        {
+          title: 'Sparling Kinship Network Across New York (1779–83) & Sydney (1792–95)',
+          text: 'Bartholomew & Ann Musgrove sponsored Jacob Sparling at Trinity Church, NY (Oct. 31, 1779), Sparling godparents sponsored Elizabeth Mulgrove in 1781, "Mr. Sparling" recommended Bartholomew on the 1782–83 Port Roseway Associates roll, Philip Sparling sponsored Sarah Musgrove (Oct. 1792, C-3026/573) and Bartholomew & Ann’s c. 1795 child (image 562) alongside Peter & Eleanor Sparling. The printed NY marriage index for Sept. 27, 1778 lists "Ann Sparling" with "Bartholomew Mercereau" (requiring inspection of the original bond to test for clerical misreading).',
+          confidence: 'strong-lead'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/bartholomew-musgrave-1785-shelburne-baptism.jpg',
+          thumb: 'sources/thumbs/bartholomew-musgrave-1785-shelburne-baptism.jpg',
+          title: 'Anna, Daughter of Bartholomew & Ann Musgrove — Sept. 18, 1785 Shelburne Baptism',
+          year: 1785,
+          type: 'birth',
+          citation: 'Library and Archives Canada, MG9-B8-27-2, Christ Church Anglican Register, Shelburne, NS, Reel C-3026, Image 363, p. (3)',
+          sourceUrl: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/363',
+          notes: 'Primary Shelburne register naming parents Barto. & Ann Musgrove (no maiden surname stated).',
+          transcript: TR['bartholomew-musgrave-1785-shelburne-baptism.jpg']
+        },
+        {
+          file: 'sources/elizabeth-musgrave-1795-sydney-sponsors.jpg',
+          thumb: 'sources/thumbs/elizabeth-musgrave-1795-sydney-sponsors.jpg',
+          title: 'Bartholomew & Ann Musgrove with Sparling Sponsors — c. 1795 St. George’s, Sydney',
+          year: 1795,
+          type: 'vital',
+          citation: 'Library and Archives Canada, MG9-B8-28, St. George’s Anglican Register, Sydney, Cape Breton, Reel C-3026, Image 562',
+          sourceUrl: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/562',
+          notes: 'Bartholomew & Ann Musgrove grouped directly between Moore (Margaret Sparling) and Peter & Eleanor Sparling, all sponsored by Philip Sparling, George Green & Elisabeth Musgrove.',
+          transcript: TR['elizabeth-musgrave-1795-sydney-sponsors.jpg']
+        },
+        {
+          file: 'sources/bartholomew-musgrave-1801-sydney-baptism.jpg',
+          thumb: 'sources/thumbs/bartholomew-musgrave-1801-sydney-baptism.jpg',
+          title: 'Isabel, Daughter of Bartholomew & Ann Musgrove — 1801 St. George’s, Sydney',
+          year: 1801,
+          type: 'birth',
+          citation: 'Library and Archives Canada, MG9-B8-28, St. George’s Anglican Register, Sydney, Cape Breton, Reel C-3026, Image 618',
+          sourceUrl: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/618',
+          notes: 'Records Ann Musgrove as mother and co-sponsor alongside Michael & Elisabeth Kelly for daughter Isabel.',
+          transcript: TR['bartholomew-musgrave-1801-sydney-baptism.jpg']
+        }
+      ],
       sources: [
-        { label: 'Nova Scotia Historical Review & Archives (novascotia.ca)', url: 'https://novascotia.ca/' },
-        { label: 'Cape Breton Genealogy & Historical Association', url: 'https://www.capebretongenealogy.com/' },
-        { label: 'Musgrave & Sparling Lineage (simonhoyt.com)', url: 'https://www.simonhoyt.com/' }
+        { label: 'Christ Church, Shelburne Anglican Register — Anna (1785, LAC C-3026/363)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/363' },
+        { label: 'St. George’s, Sydney Anglican Register — Musgrove/Sparling Sponsors (c. 1795, LAC C-3026/562)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/562' },
+        { label: 'St. George’s, Sydney Anglican Register — Isabel Musgrove Baptism (1801, LAC C-3026/618)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/618' },
+        { label: 'Nova Scotia Death #4620 — Peter Musgrave (Aug. 1, 1866, NS Archives)', url: 'https://archives.novascotia.ca/vital-statistics/death/?ID=4620' }
       ]
     }
   ]);
@@ -2505,12 +4482,12 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
     { from: 'elizabeth-lawley', to: 'frederick-wormelle-sr', type: 'parent' },
 
     // Gen 4 Pink -> Gen 3 (Walter Dalton & Emma Bradbury -> Edith Dalton)
-    { from: 'walter-dalton', to: 'emma-bradbury', type: 'spouse' },
+    { from: 'walter-dalton', to: 'emma-bradbury', type: 'spouse', label: 'm. Q2 1881' },
     { from: 'walter-dalton', to: 'edith-dalton', type: 'parent' },
     { from: 'emma-bradbury', to: 'edith-dalton', type: 'parent' },
 
     // Gen 3 Pink -> Gen 2 (Frederick Phillips & Ethel Pratt -> Beatrice Phillips)
-    { from: 'frederick-phillips', to: 'ethel-pratt', type: 'spouse', label: 'm. July 18, 1914' },
+    { from: 'frederick-phillips', to: 'ethel-pratt', type: 'spouse', label: 'm. Aug. 15, 1914' },
     { from: 'frederick-phillips', to: 'beatrice-phillips', type: 'parent' },
     { from: 'ethel-pratt', to: 'beatrice-phillips', type: 'parent' },
 
@@ -2530,12 +4507,12 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
     { from: 'julia-sakosky', to: 'edward-nacios', type: 'parent' },
 
     // Gen 3 Green -> Gen 2 (William Nacios Sr. & Mary Domislawska -> William Nacios Jr.)
-    { from: 'william-nacios-sr', to: 'mary-domislawska', type: 'spouse' },
+    { from: 'william-nacios-sr', to: 'mary-domislawska', type: 'spouse', label: 'lic. 1911 (#2330)' },
     { from: 'william-nacios-sr', to: 'william-nacios-jr', type: 'parent' },
     { from: 'mary-domislawska', to: 'william-nacios-jr', type: 'parent' },
 
     // Gen 3 Green -> Gen 2 (Michael Sakosky & Theresa Pendel -> Julia Sakosky & Mary Visotski)
-    { from: 'michael-sakosky', to: 'theresa-pendel', type: 'spouse', label: 'm. c. 1901' },
+    { from: 'michael-sakosky', to: 'theresa-pendel', type: 'spouse', label: 'lic. 1901 (#22493)' },
     { from: 'michael-sakosky', to: 'julia-sakosky', type: 'parent' },
     { from: 'theresa-pendel', to: 'julia-sakosky', type: 'parent' },
     { from: 'michael-sakosky', to: 'mary-visotski', type: 'parent' },
@@ -2557,41 +4534,53 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
     { from: 'isabella-kelly', to: 'elizabeth-lawley', type: 'parent' },
 
     // Gen 5 Pink -> Gen 4 (William Dalton & Mary Ann Noble -> Walter Dalton)
-    { from: 'william-dalton', to: 'mary-ann-noble', type: 'spouse' },
+    { from: 'william-dalton', to: 'mary-ann-noble', type: 'spouse', label: 'm. June 16, 1845' },
     { from: 'william-dalton', to: 'walter-dalton', type: 'parent' },
     { from: 'mary-ann-noble', to: 'walter-dalton', type: 'parent' },
 
     // Gen 5 Pink -> Gen 4 (William Bradbury & Emma Beasley -> Emma Bradbury)
-    { from: 'william-bradbury', to: 'emma-beasley', type: 'spouse' },
+    { from: 'william-bradbury', to: 'emma-beasley', type: 'spouse', label: 'm. Aug. 21, 1836' },
     { from: 'william-bradbury', to: 'emma-bradbury', type: 'parent' },
     { from: 'emma-beasley', to: 'emma-bradbury', type: 'parent' },
 
-    // Gen 5 Pink -> Gen 4 (Allen Pratt & Oriann Lawrence -> George William Pratt; disputed parent link)
-    { from: 'allen-pratt', to: 'oriann-lawrence', type: 'spouse', label: 'm. Feb. 25, 1843' },
+    // Gen 5 Pink -> Gen 4 (Allen Pratt & Oriann Lawrence -> George William Pratt; disproved by 1843 birth & 1868 marriage)
+    { from: 'allen-pratt', to: 'oriann-lawrence', type: 'spouse', label: 'm. Feb. 23, 1843' },
     {
       from: 'allen-pratt',
       to: 'george-pratt',
       type: 'candidate-parent',
-      label: 'Disputed parent (1897 genealogy vs. 1903/1910/1927 obits)',
-      note: '1897 Phinehas Pratt genealogy names Allen Pratt & Oriann Lawrence, but George’s 1903 Globe profile gives his living Chelsea mother as age 89 (b. ~1814), Oriann’s 1910 obits give b. 1823 and name only daughter Mrs. Frederick F. Marshall + granddaughter Mrs. William E. Hixon, and George’s 1927 obit names "William and Phebe (Clark) Pratt".'
+      label: 'Disproved parent (1843 Chelsea birth & 1868 marriage prove Will. & Phebe A. Pratt)',
+      note: 'Both Chelsea Births p. 179 (July 10, 1843: Geo. W. C. Pratt, parents Will. & Phebe A.) and Chelsea Marriages 1868 #72 (parents William & Phebe A.) prove George W. Pratt was son of William & Phebe A. Pratt (who shared a Chelsea dwelling with Allen & Oriann in 1850), NOT Allen Pratt & Oriann Lawrence.'
     },
     {
       from: 'oriann-lawrence',
       to: 'george-pratt',
       type: 'candidate-parent',
-      label: 'Disputed parent (1897 genealogy vs. 1903/1910/1927 obits)',
-      note: '1897 Phinehas Pratt genealogy names Allen Pratt & Oriann Lawrence, but George’s 1903 Globe profile gives his living Chelsea mother as age 89 (b. ~1814), Oriann’s 1910 obits give b. 1823 and name only daughter Mrs. Frederick F. Marshall + granddaughter Mrs. William E. Hixon, and George’s 1927 obit names "William and Phebe (Clark) Pratt".'
+      label: 'Disproved parent (1843 Chelsea birth & 1868 marriage prove Will. & Phebe A. Pratt)',
+      note: 'Both Chelsea Births p. 179 (July 10, 1843: Geo. W. C. Pratt, parents Will. & Phebe A.) and Chelsea Marriages 1868 #72 (parents William & Phebe A.) prove George W. Pratt was son of William & Phebe A. Pratt (who shared a Chelsea dwelling with Allen & Oriann in 1850), NOT Allen Pratt & Oriann Lawrence.'
     },
 
     // Gen 6 Pink -> Gen 5 (Michael Kelly & Elizabeth Musgrave -> Isabella Kelly)
-    { from: 'michael-kelly', to: 'elizabeth-musgrave', type: 'spouse', label: 'm. 1800' },
+    { from: 'michael-kelly', to: 'elizabeth-musgrave', type: 'spouse', label: 'm. May 4, 1800 (provisional)' },
     { from: 'michael-kelly', to: 'isabella-kelly', type: 'parent' },
     { from: 'elizabeth-musgrave', to: 'isabella-kelly', type: 'parent' },
 
-    // Gen 6 Pink -> Gen 5 (Edward Dalton & Amy Taupin -> William Dalton)
+    // Gen 6 Pink -> Gen 5 (Edward Dalton & Amy Taupin -> William Dalton; DISPROVED by 1822 Newark baptism & 1845 marriage!)
     { from: 'edward-dalton', to: 'amy-taupin', type: 'spouse' },
-    { from: 'edward-dalton', to: 'william-dalton', type: 'parent' },
-    { from: 'amy-taupin', to: 'william-dalton', type: 'parent' },
+    {
+      from: 'edward-dalton',
+      to: 'william-dalton',
+      type: 'candidate-parent',
+      label: 'Disproved parent (1845 Newark marriage & 1822 baptism prove Stephen & Ann Dalton)',
+      note: 'Secondary 2004 DGS note attached the Dec. 19, 1819 St. Mary Nottingham baptism (William, son of whip maker Edward & Amy Dalton of Pomfret St.). However, William Dalton’s June 16, 1845 Newark marriage (#22) explicitly names father Stephen Dalton, millwright, matching the Apr. 12, 1822 Newark St. Mary Magdalene baptism (#2354: Stephen & Ann Dalton, millwright) and 1841 Newark census.'
+    },
+    {
+      from: 'amy-taupin',
+      to: 'william-dalton',
+      type: 'candidate-parent',
+      label: 'Disproved parent (1845 Newark marriage & 1822 baptism prove Stephen & Ann Dalton)',
+      note: 'Secondary 2004 DGS note attached the Dec. 19, 1819 St. Mary Nottingham baptism (William, son of whip maker Edward & Amy/Amey Dalton; no surname Taupin appears). However, William Dalton’s June 16, 1845 Newark marriage (#22) explicitly names father Stephen Dalton, millwright, matching the Apr. 12, 1822 Newark baptism (#2354: Stephen & Ann Dalton, millwright).'
+    },
 
     // Gen 7 Pink -> Gen 6 (Bartholomew Musgrave & Anne Sparling -> Elizabeth Musgrave)
     { from: 'bartholomew-musgrave', to: 'anne-sparling', type: 'spouse', label: 'm. Sept. 27, 1778' },
@@ -2605,28 +4594,28 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
   D.addTimeline([
     {
       id: 'tl-musgrave-loyalists-1778',
-      year: '1778',
-      sortYear: 1778,
-      title: 'Proposed Musgrave–Sparling marriage',
-      text: 'Verify the reported September 27, 1778 marriage in a New York register and compare the couple with Cape Breton land petitions.',
+      year: '1782–85',
+      sortYear: 1782,
+      title: 'Bartholomew & Ann Musgrave Evacuate NY for Shelburne & Sydney',
+      text: 'The 1782–83 Port Roseway Associates roll in New York lists "Barthow: Musgrave" (household of 5) recommended by "Mr. Sparling," followed by Christ Church Shelburne baptisms (1785, 1788) and St. George’s Sydney Anglican registers (1792–1801) alongside the Sparling and Kelly families.',
       branch: 'wormelle',
       personIds: ['bartholomew-musgrave', 'anne-sparling', 'elizabeth-musgrave']
     },
     {
       id: 'tl-allen-pratt-1814',
-      year: '1814',
-      sortYear: 1814,
-      title: 'Reported birth of Allen Pratt',
-      text: 'The proposed September 1814 birth and earlier generations need separate Massachusetts vital and probate evidence.',
+      year: '1843',
+      sortYear: 1843,
+      title: 'Chelsea Pratt Birth & Marriage Records Uncover Parentage Conflict',
+      text: 'Chelsea Marriages p. 149 verifies Allen Pratt & Oriann Lawrence wed Feb. 23, 1843, while Chelsea Births p. 179 (July 10, 1843) enters "Geo. W. C. Pratt" under parents "Will. & Phebe A." — confirmed again on George’s May 26, 1868 marriage return.',
       branch: 'wormelle',
-      personIds: ['allen-pratt', 'oriann-lawrence', 'george-pratt']
+      personIds: ['george-pratt', 'allen-pratt', 'oriann-lawrence']
     },
     {
       id: 'tl-lawley-shipbuilding-1842',
-      year: '1842–43',
-      sortYear: 1842,
-      title: 'Lawley shipbuilding leads in North Sydney',
-      text: 'Check Sydney shipping registers for the Isabella and Alert in 1842 and 1843. The proposed connection to James Lawley needs the original builder entries.',
+      year: '1871',
+      sortYear: 1871,
+      title: 'James & Isabella (Kelly) Lawley Boat-Building Family in Cape Breton',
+      text: 'The 1871 Sydney Mines census (pp. 56–57 & industrial schedule) documents English-born boat-builder James Lawley (brother of East Boston yacht-builder George Lawley) and Nova Scotia–born wife Isabella Kelly (maiden name verified on son George’s 1928 death cert).',
       branch: 'wormelle',
       personIds: ['james-lawley', 'isabella-kelly', 'elizabeth-lawley']
     },
@@ -2634,28 +4623,28 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
       id: 'tl-wormell-marriage-1867',
       year: '1867',
       sortYear: 1867,
-      title: 'Reported Boston marriage of Wormell and Lawley',
-      text: 'Check the return for August 22, 1867. Frederick’s 1904 marriage record names his parents, but Elizabeth’s birth year remains disputed.',
+      title: 'William Wormell & Elizabeth Lawley Marry in Boston (#2193)',
+      text: 'Boston marriage register #2193 (August 22, 1867) unites Prussian-born mariner William Womell [Wormell] (parents Charles & Anna; signed 1878 naturalization gives ~Feb. 29, 1856 arrival) and Sydney, C.B.–born Elizabeth Lawley (parents James & Isabella).',
       branch: 'wormelle',
       personIds: ['william-wormell', 'elizabeth-lawley']
     },
     {
       id: 'tl-dalton-emigration-1885',
-      year: '1882–84',
-      sortYear: 1882,
-      title: 'Immigration years reported by the Daltons',
-      text: 'In 1900 Walter reported 1882, while Emma and Edith appear with 1884. Neither a shared sailing nor a particular ship is established.',
+      year: '1883–89',
+      sortYear: 1883,
+      title: 'Walter Dalton Arrives in New York & Naturalizes in Brockton',
+      text: 'Walter Dalton’s signed 1889 Brockton Police Court naturalization petition (#182, oath Nov. 6, 1889) proves his Oct. 24, 1854 Newark birth, Elastic Weaver trade, and Oct. 17, 1883 arrival at New York (followed by wife Emma Bradbury & infant Edith in 1884).',
       branch: 'wormelle',
       personIds: ['walter-dalton', 'emma-bradbury', 'edith-dalton']
     },
     {
       id: 'tl-pendel-immigration-1900',
-      year: 'c. 1900',
+      year: '1900–12',
       sortYear: 1900,
-      title: 'Pendel and Sakosky in Pennsylvania',
-      text: 'Search Lackawanna County marriage returns around 1901 for Theresa Pendel and Michael Sakosky. Their immigration dates and places of origin remain open.',
+      title: 'Sakosky, Pendel & Nacios Households Establish in Throop, PA',
+      text: 'Michael Sakosky & Theresa Pendel (1901 license #22493; 158 Brick St.) and William "Wincenty" Nacios & Mary Domyslowska (1911 license #2330; 110 Bellman St.) anchor the next generation in Throop, documented by 1912 PA birth certificates for William Jr. (July 11) and Julia (June 30).',
       branch: 'nacios',
-      personIds: ['theresa-pendel', 'michael-sakosky']
+      personIds: ['theresa-pendel', 'michael-sakosky', 'william-nacios-sr', 'mary-domislawska']
     },
     {
       id: 'tl-pratt-globe-1903',
@@ -2668,12 +4657,12 @@ Headline: OLD-TIME RESIDENT OF CHELSEA / Mrs. O. L. Pratt the Widow of That City
     },
     {
       id: 'tl-fc-phillips-1911',
-      year: '1911',
+      year: '1911–14',
       sortYear: 1911,
-      title: 'Reported founding of F.C. Phillips',
-      text: 'Check the 1911 Massachusetts corporate and Stoughton business registers for Fred Phillips and the reported founding date.',
+      title: 'Fred C. Phillips Founds Stoughton Spike Plant & Weds Ethel Pratt',
+      text: 'Fred C. Phillips founded F.C. Phillips Screw Machine Co. in Stoughton in 1911 ("largest manufacturer of golf spikes in America"), married printer Ethel A. Pratt on Aug. 15, 1914 (Stoughton #40), and secured athletic-cleat patents through 1964 (US3133363).',
       branch: 'wormelle',
-      personIds: ['frederick-phillips']
+      personIds: ['frederick-phillips', 'ethel-pratt']
     },
     {
       id: 'tl-flying-bridge-1958',

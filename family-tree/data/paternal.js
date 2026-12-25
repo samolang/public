@@ -19,8 +19,8 @@
       summary: 'Subject of the family atlas and AncestryDNA profile (45% Western Europe, 23% Celtic & Gaelic, 17% Nordic, 6% Northern Italy, 5% England, 4% Central & Eastern Europe). Son of software entrepreneur Michael Allen Lang and nurse Elizabeth "Beth" Moag, and brother of Brooke, Cara, Meaghy, and Michael Jr.',
       tidbits: [
         {
-          title: '2007 U.S. Presidential Scholars Academic Candidate (Baltimore Sun)',
-          text: 'Named in The Baltimore Sun (Feb. 9, 2007, p. B4, "PRESIDENTIAL AWARD — 8 are candidates for scholarships") as Samuel O. Lang of Hereford High School, one of only two Baltimore County public school academic candidates—and among 2,700 nationwide competing for 121 academic slots—in the 2007 U.S. Presidential Scholars Program.',
+          title: '2007 U.S. Presidential Scholars Academic Candidate (Baltimore Sun & U.S. Dept. of Education)',
+          text: 'Listed in the U.S. Department of Education’s January 2007 Candidates for the Presidential Scholars Program roster (p. 27, Maryland: "MD - Sparks Glencoe - Samuel O. Lang, Hereford High") and in The Baltimore Sun (Feb. 9, 2007, p. B4, "PRESIDENTIAL AWARD — 8 are candidates for scholarships") as one of only two Baltimore County public school academic candidates—and among 2,700 nationwide competing for 121 academic slots.',
           confidence: 'verified'
         },
         {
@@ -56,6 +56,7 @@
         'dna-munster'
       ],
       sources: [
+        { label: 'U.S. Dept. of Education — Candidates for the Presidential Scholars Program (Jan. 2007, p. 27, Internet Archive)', url: 'https://web.archive.org/web/20170125205654/https://www2.ed.gov/programs/psp/2007/candidates.pdf#page=27' },
         { label: 'The Baltimore Sun — "PRESIDENTIAL AWARD / 8 are candidates for scholarships" (Feb. 9, 2007, p. B4)', url: 'https://www.newspapers.com/image/248445524/' },
         { label: 'Michael Allen Lang Obituary (Evans Funeral Chapel, 2021)', url: 'https://www.evansfuneralchapel.com/' },
         { label: 'Tribute Archive — Michael Allen Lang', url: 'https://www.tributearchive.com/' }
@@ -191,13 +192,15 @@
       summary: 'Son of Michael Allen Lang and Elizabeth "Beth" Moag. Worked alongside his father at Sparks/Cockeysville, Maryland semantic-web company Revelytix and participated in W3C semantic-data standards work.',
       tidbits: [
         {
-          title: 'Father–Son Semantic Web Collaboration',
-          text: 'Worked directly with his father at Revelytix on enterprise semantic-data tooling and ontology engineering prior to Teradata\'s 2014 acquisition.',
-          confidence: 'strong-lead'
+          title: 'Father–Son Semantic Web Collaboration (2010 W3C & PwC Disambiguation)',
+          text: 'Public 2010 records explicitly separate father and son at Revelytix: a Feb. 22, 2010 W3C semantic-web@w3.org post signed "Michael Lang(Jr.), Ontology Architect, Revelytix, Inc." copies "Mike Lang Sr." (mlang@revelytix.com), and PricewaterhouseCoopers Technology Forecast (2010, Issue 1, p. 55) separately credits "Michael Lang, Jr., semantic solutions specialist, Revelytix" alongside "Michael Lang, Sr., co-founder and chairman, Revelytix."',
+          confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-hesse', 'journey-munster'],
       sources: [
+        { label: 'W3C Public Mailing List (semantic-web@w3.org) — Michael Lang(Jr.) copying Mike Lang Sr. (Feb. 22, 2010)', url: 'https://lists.w3.org/Archives/Public/semantic-web/2010Feb/0185.html' },
+        { label: 'PwC Technology Forecast (2010, Issue 1, p. 55) — Separate Credits for Michael Lang, Jr. & Michael Lang, Sr.', url: 'https://www.pwc.co.uk/assets/pdf/technology-forecast-jan2010.pdf#page=57' },
         { label: 'W3C PROV Working Group Credits', url: 'https://www.w3.org/TR/prov-dm/' },
         { label: 'Michael Allen Lang Obituary (Tribute Archive, 2021)', url: 'https://www.tributearchive.com/' }
       ]
@@ -239,6 +242,11 @@
           title: 'Revelytix → Teradata Acquisition (2014)',
           text: 'Co-founder and CEO of Revelytix (Sparks/Cockeysville, MD), building Knoodl (an Amazon EC2 semantic wiki and OWL/RDF ontology registry used by DoD communities of interest) and Loom (Hadoop dataset management, provenance, and SQL/SPARQL/HiveQL/R analytics). Acquired by Teradata in July 2014 alongside Hadapt.',
           confidence: 'strong-lead'
+        },
+        {
+          title: '2010 PwC Technology Forecast Interview: NSA, MetaMatrix, Knoodl & DoD OWL Adoption',
+          text: 'In PricewaterhouseCoopers Technology Forecast (2010, Issue 1, pp. 48–55, "Overcoming transformation obstacles with semantic wikis"), co-founder and chairman Michael Lang Sr. recounted how the NSA became MetaMatrix’s unexpected first customer and pointed the team toward W3C’s Web Ontology Language (OWL), leading to Revelytix’s founding, Knoodl.com, and a DoD Business Transformation Agency contract; p. 55 and a Feb. 22, 2010 W3C semantic-web mailing-list thread explicitly distinguish Michael Lang Sr. from son Michael Lang Jr. at Revelytix.',
+          confidence: 'verified'
         },
         {
           title: 'Credited Across 8 W3C PROV Specifications',
@@ -365,6 +373,8 @@
         { label: 'Dayton Daily News — Teradata Acquires Revelytix (July 23, 2014, p. A8)', url: 'https://www.newspapers.com/image/430494911/' },
         { label: 'InformationWeek — Teradata Acquires Hadapt, Revelytix (2014)', url: 'https://www.informationweek.com/big-data/teradata-acquires-hadapt-revelytix-for-big-data-boost' },
         { label: 'PCWorld — Teradata Acquires Assets of Hadapt, Revelytix (2014)', url: 'https://www.pcworld.com/article/433095/teradata-acquires-assets-of-hadapt-revelytix-for-big-data.html' },
+        { label: 'PwC Technology Forecast (2010, Issue 1, pp. 48–55) — Interview with Michael Lang, Sr. (Revelytix)', url: 'https://www.pwc.co.uk/assets/pdf/technology-forecast-jan2010.pdf#page=50' },
+        { label: 'W3C Public Mailing List (semantic-web@w3.org) — Feb. 22, 2010 (Mike Lang Sr. & Jr.)', url: 'https://lists.w3.org/Archives/Public/semantic-web/2010Feb/0185.html' },
         { label: 'W3C PROV-DM Specification Credits', url: 'https://www.w3.org/TR/prov-dm/' },
         { label: 'Evans Funeral Chapel — Michael Allen Lang (2021)', url: 'https://www.evansfuneralchapel.com/' },
         { label: 'Tribute Archive — Michael Allen Lang', url: 'https://www.tributearchive.com/' }
@@ -527,6 +537,15 @@
           notes: 'Previews the South Atlantic AAU Wrestling Championships at Central Y.M.C.A. pitting Johns Hopkins’ four Mason-Dixon champs—including 155-lb entrant Robert A. Lang ("Bob Lang")—against Baltimore Y.M.C.A. and the 26-man U.S. Navy Olympic squad.'
         },
         {
+          file: 'sources/robert-a-lang-1948-hopkins-wrestling.jpg',
+          thumb: 'sources/thumbs/robert-a-lang-1948-hopkins-wrestling.jpg',
+          title: 'Bob Lang & Johns Hopkins Wrestling Squad ("Rasslers") — 1948 Hullabaloo Yearbook (p. 98)',
+          year: 1948,
+          type: 'photo',
+          citation: 'Johns Hopkins University, Hullabaloo 1948, p. 98 (JScholarship / Sheridan Libraries)',
+          notes: 'Team photograph (second row, fifth from left: Lang) and season summary praising Bob Lang for his skill against Loyola and Delaware opponents.'
+        },
+        {
           file: 'sources/charles-g-lang-1950-census.jpg',
           thumb: 'sources/thumbs/charles-g-lang-1950-census.jpg',
           title: 'Charles G., Jennie & Robert A. Lang (Glen Arm Rd.) — 1950 U.S. Census',
@@ -541,6 +560,7 @@
         { label: 'The Baltimore Sun — M.S.A. 165-lb Champion & Co-Outstanding Wrestler (Mar. 2, 1947, p. 31)', url: 'https://www.newspapers.com/image/374270247/' },
         { label: 'The Baltimore Sun — Hopkins Mason-Dixon 155-lb Champion (Feb. 29, 1948, p. 30)', url: 'https://www.newspapers.com/image/373608745/' },
         { label: 'The Evening Sun — South Atlantic AAU Meet vs. U.S. Navy Olympic Squad (Mar. 19, 1948, p. 47)', url: 'https://www.newspapers.com/image/369973342/' },
+        { label: 'Johns Hopkins University — Hullabaloo 1948 Yearbook, p. 98 ("Rasslers")', url: 'https://jscholarship.library.jhu.edu/server/api/core/bitstreams/ebc582c0-2b92-499a-a772-eb0026c4e178/content#page=99' },
         { label: 'Ancestry U.S. Obituary Collection — Robert Allen Lang (Aug. 12, 2011)', url: 'https://www.ancestry.com/search/collections/7545/records/314305233' },
         { label: 'Selective Service Registration Card — Robert Allen Lang (1946)', url: 'https://www.ancestry.com/' },
         { label: 'Advertising Age, May 21, 1956 (Internet Archive)', url: 'https://archive.org/' },
@@ -562,7 +582,7 @@
       generation: 2,
       status: 'verified',
       tagline: 'Friends School \'50 lifelong Class Secretary, First & Franklin Presbyterian mainstay, and Homewood "Treasure Corner" leader',
-      summary: 'Born September 23, 1932, in New Jersey to Frank Robert Donovan and Muriel Ethel Fischer. Grew up in South Orange, NJ (240 Thorndon St., 1940 Census) before moving to Roland Park, Baltimore (4 Upland Rd., Apt. 57, Park Lynn Apartments, June 1, 1950 Census, steps from Friends School) with her divorced mother Muriel and brother Robert F. Graduated from Friends School of Baltimore (Class of 1950), married Robert Allen Lang c. 1950–51, and raised Michael Allen Lang and his siblings. Around 1979–80 she married Louis A. "Lou" Dudrow for 43 years, passing away July 31, 2023, at age 90 in Frederick, Maryland—less than six months after Lou.',
+      summary: 'Born September 23, 1932, in New Jersey to Frank Robert Donovan and Muriel Ethel Fischer. Grew up in South Orange, NJ (240 Thorndon St., 1940 Census) before moving to Roland Park, Baltimore (4 Upland Rd., Apt. 57, Park Lynn Apartments, June 1, 1950 Census, steps from Friends School) with her divorced mother Muriel and brother Robert F. Graduated from Friends School of Baltimore (Class of 1950), married Robert Allen Lang prior to April 28, 1951 (divorced 1965 per her 1980 marriage certificate), and raised Michael Allen Lang and his siblings. On February 9, 1980, in Columbia, Maryland, she married Louis Albert "Lou" Dudrow (Howard County Certificate 80-04027), sharing 43 years together before passing away July 31, 2023, at age 90 in Frederick, Maryland—less than six months after Lou.',
       tidbits: [
         {
           title: 'From South Orange to Baltimore',
@@ -570,8 +590,13 @@
           confidence: 'verified'
         },
         {
-          title: '1977 Evening Sun Feature: Foster Mother, School for the Blind & White House Delegate',
-          text: 'Featured on the front page of The Evening Sun’s Accent section on May 17, 1977 ("If Mara Lang Dies, What Of Wayne?"), chronicling her devoted care in Roland Park for her blind, severely disabled foster son Wayne, her work as a parent liaison at the Maryland School for the Blind, and her selection as one of Maryland’s 24 delegates to the White House Conference on Handicapped Individuals.',
+          title: '1977 Evening Sun Feature & Official White House Conference Delegate Roster',
+          text: 'Featured on the front page of The Evening Sun’s Accent section on May 17, 1977 ("If Mara Lang Dies, What Of Wayne?"), chronicling her care in Roland Park for her blind, severely disabled foster son Wayne and her work as a parent liaison at the Maryland School for the Blind. The official U.S. Government Printing Office Final Report of the White House Conference on Handicapped Individuals (Vol. II, Part C, p. 308, May 23–27, 1977) confirms "Mara Lang" seventh among Maryland’s 11 voting Delegates (alongside 11 Alternates and State Director William T. Snyder).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Feb. 9, 1980 Marriage to Louis Albert Dudrow (Howard County Cert. 80-04027)',
+          text: 'Maryland State Department of Health Certificate of Marriage 80-04027 (License No. 9690, MSA SM259-478) confirms Mara Lang (47, born N.J., Baltimore City, div. 1965) married Louis Albert Dudrow (55, born Md., Ellicott City, div. Nov. 1979) on February 9, 1980, in Columbia, Maryland, officiated by Rev. William Geiger III of First Presbyterian Church of Howard County.',
           confidence: 'verified'
         },
         {
@@ -665,9 +690,29 @@
           type: 'newspaper',
           citation: 'The Evening Sun (Baltimore), May 17, 1977, p. B2 / p. 12 (Newspapers.com)',
           notes: 'Continuation detailing Mara Lang’s service as parent liaison at the Maryland School for the Blind and as a Maryland delegate to the White House Conference on Handicapped Individuals.'
+        },
+        {
+          file: 'sources/mara-lang-1977-white-house-delegates.jpg',
+          thumb: 'sources/thumbs/mara-lang-1977-white-house-delegates.jpg',
+          title: 'White House Conference on Handicapped Individuals — Official Maryland Delegates Roster (May 1977, p. 308)',
+          year: 1977,
+          type: 'vital',
+          citation: 'The White House Conference on Handicapped Individuals, Vol. II: Final Report, Part C (Washington, D.C., May 23–27, 1977), p. 308 (U.S. GPO / Internet Archive)',
+          notes: 'Lists Mara Lang seventh among Maryland’s 11 official Delegates (alongside 11 Alternates and State Director William T. Snyder) just prior to the May 1977 conference.'
+        },
+        {
+          file: 'sources/dudrow-lang-1980-md-marriage.jpg',
+          thumb: 'sources/thumbs/dudrow-lang-1980-md-marriage.jpg',
+          title: 'Louis Albert Dudrow & Mara Lang — Feb. 9, 1980 Maryland Marriage Certificate (80-04027)',
+          year: 1980,
+          type: 'marriage',
+          citation: 'Maryland State Dept. of Health Certificate of Marriage 80-04027, License 9690, Howard County (MSA SM259-478, p. 1030)',
+          notes: 'Confirms February 9, 1980 marriage in Columbia, Maryland between Louis Albert Dudrow (55, born Md., Ellicott City) and Mara Lang (47, born N.J., Baltimore City, div. 1965).'
         }
       ],
       sources: [
+        { label: 'Maryland Marriage Certificate 80-04027 — Louis Albert Dudrow & Mara Lang (Feb. 9, 1980, MSA SM259-478)', url: 'https://archive.org/download/reclaim-the-records-maryland-marriage-certificates-1951-1981-msa-sm-259-00460/Reclaim_The_Records_-_Maryland_Marriage_Certificates_1951-1981_-_msa_sm259_-_00478.pdf#page=1030' },
+        { label: 'White House Conference on Handicapped Individuals Final Report, Vol. II, Part C, p. 308 (May 1977)', url: 'https://archive.org/download/whitehousefinac02whit/page/n315.jpg' },
         { label: 'The Baltimore Sun — Friends School Graduation List (June 12, 1950, p. 7)', url: 'https://www.newspapers.com/image/373205719/' },
         { label: 'The Baltimore Sun — Muriel Donovan Wedding (May 6, 1951, p. 110)', url: 'https://www.newspapers.com/image/373967238/' },
         { label: 'The Evening Sun — "If Mara Lang Dies, What Of Wayne?" (May 17, 1977, pp. B1–B2)', url: 'https://www.newspapers.com/image/372059734/' },
@@ -683,30 +728,53 @@
     {
       id: 'lou-dudrow',
       name: 'Louis A. "Lou" Dudrow',
-      nicknames: ['Lou'],
-      dates: '1924 – Feb. 2, 2023',
+      nicknames: ['Lou', 'Louis Albert Dudrow'],
+      dates: 'May 11, 1924 – Feb. 2, 2023',
       birthYear: 1924,
       deathYear: 2023,
-      birthPlace: 'Granville, Ohio',
+      birthPlace: 'New Windsor, Maryland',
       deathPlace: 'Frederick, Maryland',
       branch: 'donovan',
       generation: 2,
-      status: 'strong-lead',
+      status: 'verified',
       tagline: 'Denison \'45 grad, Naval Reserve officer, Maryland banking executive, and Mara Donovan\'s husband of 43 years',
-      summary: 'Born in 1924 in Granville, Ohio, and died February 2, 2023, at age 98 in Frederick, Maryland. Married Mara Donovan c. 1979–80 and shared 43 years of marriage with her across Baltimore\'s First & Franklin Presbyterian community and Homewood at Frederick.',
+      summary: 'Born May 11, 1924, in New Windsor, Carroll County, Maryland (verified on both his signed June 30, 1942 WWII draft card and the 1940 Granville, Ohio census—correcting earlier Granville birthplace assumptions), and died February 2, 2023, at age 98 in Frederick, Maryland. Raised as a ward at the Baptist Home for Missionaries’ Children in Granville, Ohio (1940 Census, with younger brother Robert), graduated from Denison University (1945, Navy V-12), and built a banking career at Union Trust Company of Maryland. Married Mara (Donovan) Lang on February 9, 1980, in Columbia, Maryland (Howard County Certificate 80-04027), sharing 43 years across Baltimore’s First & Franklin Presbyterian community and Homewood at Frederick.',
       tidbits: [
+        {
+          title: 'Born in New Windsor, MD; Baptist Home for Missionaries’ Children in Granville (1940–42)',
+          text: 'Both the 1940 Licking County, Ohio census (ED 45-9, Sheet 17A, line 54, Baptist Home for Missionaries’ Children, Granville—listing Louis Dudrow, ward, 16, born New Windsor, Md., alongside Robert Dudrow, 13, born Taneytown, Md.) and his signed June 30, 1942 WWII draft card (526 W. Broadway, Granville; summer job at Lakeside Association, Ottawa County, OH) confirm his May 11, 1924 birth in New Windsor, Maryland.',
+          confidence: 'verified'
+        },
         {
           title: 'Granville High School to Denison ’45 & Navy V-12 Blue Key Honorary',
           text: 'Earned Ohio state scholarship honors in chemistry and physics at Granville High School (Class of 1941), graduated from Denison University (Class of 1945, Lambda Chi Alpha), and was elected to the Blue Key national honorary fraternity in April 1944 while serving as an Apprentice Seaman in Denison’s Navy V-12 unit (Newark Advocate, Apr. 4, 1944).',
           confidence: 'verified'
         },
         {
-          title: 'Vice President & Treasurer of Union Trust Company of Maryland',
-          text: 'Joined Union Trust Company of Maryland in 1948, was elected Vice President in July 1969 while continuing as corporate secretary (Evening Sun, July 2, 1969), and served as Vice President & Treasurer and public trustee on Baltimore’s Employees Retirement System board (Baltimore Sun, May 31, 1973).',
+          title: 'Union Trust Company Executive & Feb. 9, 1980 Marriage to Mara Lang',
+          text: 'Joined Union Trust Company of Maryland in 1948 (enumerated as assistant branch manager at a trust company on Midwood Rd., Baltimore in the 1950 Census), was elected Vice President in July 1969 while continuing as corporate secretary (Evening Sun, July 2, 1969), and served as VP & Treasurer and Baltimore Employees Retirement System trustee (Baltimore Sun, May 31, 1973). Married Mara Lang on February 9, 1980, in Columbia, Maryland (Certificate 80-04027).',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/lou-dudrow-1940-granville-census.jpg',
+          thumb: 'sources/thumbs/lou-dudrow-1940-granville-census.jpg',
+          title: 'Louis Dudrow (Baptist Home for Missionaries’ Children, Granville, OH) — 1940 U.S. Census',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Granville Twp., Licking County, Ohio (ED 45-9, Sheet 17A, line 54, May 29, 1940)',
+          notes: 'Enumerates Louis Dudrow (ward, age 16, H-3, born New Windsor, Md.) and Robert Dudrow (13, born Taneytown, Md.) at the Baptist Home for Missionaries’ Children in Granville.'
+        },
+        {
+          file: 'sources/lou-dudrow-1942-wwii-draft.jpg',
+          thumb: 'sources/thumbs/lou-dudrow-1942-wwii-draft.jpg',
+          title: 'Louis Albert Dudrow — June 30, 1942 WWII Draft Registration Card',
+          year: 1942,
+          type: 'military',
+          citation: 'U.S., World War II Draft Registration Cards, Granville, Licking County / Ottawa County, Ohio (June 30, 1942, Fold3)',
+          notes: 'Signed registration locking May 11, 1924 birth in New Windsor, Maryland, Granville residence (526 W. Broadway), and summer student work at Lakeside Association.'
+        },
         {
           file: 'sources/lou-dudrow-1944-newark-bluekey.jpg',
           thumb: 'sources/thumbs/lou-dudrow-1944-newark-bluekey.jpg',
@@ -733,9 +801,22 @@
           type: 'newspaper',
           citation: 'The Baltimore Sun, May 31, 1973, p. A18 / p. 18 (Newspapers.com)',
           notes: 'Published letter to the editor signed by Louis A. Dudrow as Vice President & Treasurer of Union Trust Company of Maryland and public trustee of Baltimore’s Employees Retirement System.'
+        },
+        {
+          file: 'sources/dudrow-lang-1980-md-marriage.jpg',
+          thumb: 'sources/thumbs/dudrow-lang-1980-md-marriage.jpg',
+          title: 'Louis Albert Dudrow & Mara Lang — Feb. 9, 1980 Maryland Marriage Certificate (80-04027)',
+          year: 1980,
+          type: 'marriage',
+          citation: 'Maryland State Dept. of Health Certificate of Marriage 80-04027, License 9690, Howard County (MSA SM259-478, p. 1030)',
+          notes: 'Confirms February 9, 1980 marriage in Columbia, Maryland between Louis Albert Dudrow (55, born Md., Ellicott City) and Mara Lang (47, born N.J., Baltimore City, div. 1965).'
         }
       ],
       sources: [
+        { label: 'Maryland Marriage Certificate 80-04027 — Louis Albert Dudrow & Mara Lang (Feb. 9, 1980, MSA SM259-478)', url: 'https://archive.org/download/reclaim-the-records-maryland-marriage-certificates-1951-1981-msa-sm-259-00460/Reclaim_The_Records_-_Maryland_Marriage_Certificates_1951-1981_-_msa_sm259_-_00478.pdf#page=1030' },
+        { label: '1940 U.S. Federal Census — Granville Twp., Licking Co., OH (ED 45-9, Sheet 17A, NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/oh/licking-county/ed/45-9/m-t0627-03098-00214.jpg' },
+        { label: 'WWII Draft Registration Card — Louis Albert Dudrow (June 30, 1942, Fold3)', url: 'https://www.fold3.com/file/678659038' },
+        { label: '1950 U.S. Federal Census — Baltimore, MD (Midwood Rd., ED 4-1411B, Sheet 81, NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Maryland/43290879-Maryland-233911/43290879-Maryland-233911-0083.jpg' },
         { label: 'The Newark Advocate — Navy V-12 & Blue Key Honorary (Apr. 4, 1944, p. 7)', url: 'https://www.newspapers.com/image/287614496/' },
         { label: 'The Evening Sun — Elected VP, Union Trust Co. of Maryland (July 2, 1969, p. D9)', url: 'https://www.newspapers.com/image/372137823/' },
         { label: 'The Baltimore Sun — Letter as VP & Treasurer, Union Trust Co. (May 31, 1973, p. A18)', url: 'https://www.newspapers.com/image/377047412/' },
@@ -743,7 +824,7 @@
         { label: 'Denison Magazine Alumni Notes (Issuu)', url: 'https://issuu.com/' },
         { label: 'Homewood Living Ministries — The Fireside', url: 'https://www.homewoodlivingministries.com/' }
       ],
-      chartNotes: 'Attached 1944, 1969, and 1973 scans verify his Granville origin, Denison Navy V-12 service, and Union Trust executive career; exact life dates and marriage to Mara Donovan rely on church and obituary leads.',
+      chartNotes: '1940 Granville census and signed 1942 WWII draft card lock his May 11, 1924 birth in New Windsor, Maryland (correcting earlier Granville birthplace assumptions); 1980 Howard County Certificate 80-04027 verifies his Feb. 9, 1980 marriage to Mara Lang.',
     },
     {
       id: 'charles-e-lang',
@@ -811,6 +892,24 @@
           notes: 'Enumerates Charles E. "Bud" Lang in the 309 Pontiac Ave. Baltimore household of Charles G. and Jennie Lang.'
         },
         {
+          file: 'sources/charles-e-lang-1917-birth-cert.jpg',
+          thumb: 'sources/thumbs/charles-e-lang-1917-birth-cert.jpg',
+          title: 'Charles Edwin Lang — July 9, 1917 Maryland Birth Certificate (#15227, Brooklyn)',
+          year: 1917,
+          type: 'birth',
+          citation: 'Maryland Birth Certificate #15227, Anne Arundel County (Brooklyn, 309 Potomac Ave.), July 9, 1917 (MSA SM35-29)',
+          notes: 'Verifies July 9, 1917 birth at 309 Potomac Ave., Brooklyn (annexed into Baltimore City in 1918), second child of "Sour Kraut Packer" Charles Lang (27) and Jennie Koenig (26).'
+        },
+        {
+          file: 'sources/charles-e-lang-1940-wwii-draft.jpg',
+          thumb: 'sources/thumbs/charles-e-lang-1940-wwii-draft.jpg',
+          title: 'Charles Edwin Lang — Oct. 16, 1940 WWII Draft Card (C.C. Lang & Son, 725 N. Haven St.)',
+          year: 1940,
+          type: 'military',
+          citation: 'U.S., World War II Draft Registration Cards, Baltimore, Maryland (Oct. 16, 1940, Fold3)',
+          notes: 'Signed Charles E. Lang; lists July 9, 1917 Baltimore birth, 305 Northfield Place residence with father Charles G. Lang, and employment at C.C. Lang & Son Inc., 725 N. Haven St.'
+        },
+        {
           file: 'sources/charles-e-lang-1942-sun-engagement.jpg',
           thumb: 'sources/thumbs/charles-e-lang-1942-sun-engagement.jpg',
           title: 'Charles E. Lang & Gertrude Garman Betrothal — Apr. 5, 1942 Baltimore Sun',
@@ -830,6 +929,9 @@
         }
       ],
       sources: [
+        { label: 'Maryland Birth Certificate #15227 — Charles Edwin Lang (July 9, 1917, Anne Arundel Co., MSA SM35-29)', url: 'https://archive.org/download/reclaim-the-records-maryland-birth-certificates-1914-1922-sm-35-1/Reclaim_The_Records_-_Maryland_Birth_Certificates_-_1914-1922_-_SM35-sr3279/page/n255.jpg' },
+        { label: 'WWII Draft Registration Card — Charles Edwin Lang (Oct. 16, 1940, Fold3)', url: 'https://www.fold3.com/file/539911494' },
+        { label: '1950 U.S. Federal Census — Baltimore County, MD (Long Green Rd., ED 3-155, Sheet 2, NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Maryland/43290879-Maryland-216497/43290879-Maryland-216497-0003.jpg' },
         { label: 'The Baltimore Sun — Lang–Garman Betrothal (Apr. 5, 1942, p. 62)', url: 'https://www.newspapers.com/image/373596058/' },
         { label: 'The Star-Democrat (Easton, MD) — Charles E. Lang Obituary (Jan. 12, 2011, p. 11)', url: 'https://www.newspapers.com/image/116049906/' },
         { label: 'U.S. Patent US2302701A — Pickle Pricker (Google Patents)', url: 'https://patents.google.com/patent/US2302701A/en' },
@@ -840,7 +942,7 @@
     {
       id: 'elizabeth-mary-lang',
       name: 'Elizabeth Mary Lang',
-      dates: '1915 – Apr. 29, 1963',
+      dates: 'Apr. 2, 1915 – Apr. 29, 1963',
       birthYear: 1915,
       deathYear: 1963,
       birthPlace: 'Baltimore, Maryland',
@@ -849,11 +951,11 @@
       generation: 2,
       status: 'verified',
       tagline: 'Eldest child of Charles Gottlieb Lang & Genevieve Koenig; wife of Harold W. Stewart of Lang Valley Farm',
-      summary: 'Born in 1915 in Baltimore, Maryland, and died April 29, 1963, at age ~48 (verified in her April 30, 1963 Baltimore Sun death notice). Eldest of the four children of pickle magnate Charles Gottlieb Lang and Genevieve I. "Jennie" Koenig; married Harold W. Stewart of Lang Valley Farm, Glen Arm, MD, mother of Virginia L. Stewart, and buried at Loudon Park Cemetery.',
+      summary: 'Born April 2, 1915, in Baltimore, Maryland (Birth Certificate B12015, Ward 16, 2306 Harlem Ave.), and died April 29, 1963, at Union Memorial Hospital at age 48 (Baltimore City Death Certificate 63-04999 and April 30, 1963 Baltimore Sun notice). Eldest of the four children of pickle magnate Charles Gottlieb Lang and Genevieve I. "Jennie" (recorded as Johannah on her 1915 birth return) Koenig; married Harold W. Stewart of Lang Valley Farm, Glen Arm, MD, mother of Virginia L. Stewart, and buried May 1, 1963 at Loudon Park Cemetery.',
       tidbits: [
         {
-          title: 'Apr. 29, 1963 Death Notice & Lang Valley Farm Ties',
-          text: 'Her April 30, 1963 Baltimore Sun death notice identifies Elizabeth M. Stewart (née Lang) as beloved wife of Harold W. Stewart of Lang Valley Farm, Glen Arm, MD, mother of Virginia L. Stewart, daughter of Jennie and the late Charles G. Lang, and sister of Charlotte Downey, Charles E., and Robert A. Lang, with interment at Loudon Park Cemetery.',
+          title: 'Apr. 2, 1915 Birth Return (B12015) & Apr. 29, 1963 Death Certificate (63-04999)',
+          text: 'Baltimore City Birth Certificate B12015 records first child Elizabeth Lang born April 2, 1915 (3:00 a.m.) to packer Charles Lang (25) and "Johannah Koenig" (23) at 2306 Harlem Ave. Her Baltimore City Death Certificate (MSA CE502-342, No. 63-04999, Box 16 SSN masked) and April 30, 1963 Sun death notice confirm her death at Union Memorial Hospital on April 29, 1963 (residence Glen Arm — Long Valley Farm / Lang Valley Farm) and Loudon Park Cemetery burial.',
           confidence: 'verified'
         }
       ],
@@ -896,6 +998,24 @@
           notes: 'Enumerates eldest daughter Elizabeth Mary Lang with parents Charles G. and Jennie Lang at 309 Pontiac Ave.'
         },
         {
+          file: 'sources/elizabeth-lang-1915-birth-cert.jpg',
+          thumb: 'sources/thumbs/elizabeth-lang-1915-birth-cert.jpg',
+          title: 'Elizabeth Lang — Apr. 2, 1915 Baltimore Birth Certificate (B12015)',
+          year: 1915,
+          type: 'birth',
+          citation: 'Baltimore City Birth Certificate B12015, Ward 16, April 2, 1915 (MSA CM1135-106, n360)',
+          notes: 'Records first child Elizabeth Lang born April 2, 1915 at 2306 Harlem Ave. to packer Charles Lang (25) and Johannah [Jennie] Koenig (23).'
+        },
+        {
+          file: 'sources/elizabeth-stewart-1963-death-cert.jpg',
+          thumb: 'sources/thumbs/elizabeth-stewart-1963-death-cert.jpg',
+          title: 'Mrs. Elizabeth M. Stewart — Apr. 29, 1963 Baltimore Death Certificate (63-04999)',
+          year: 1963,
+          type: 'death',
+          citation: 'Baltimore City Health Dept. Certificate of Death 63-04999, April 29, 1963 (MSA CE502-342, n996; Box 16 SSN masked)',
+          notes: 'Confirms April 2, 1915 birth, April 29, 1963 death at Union Memorial Hospital, parents Charles Lang and Jennie Koenig, residence Glen Arm (Long Valley Farm), and Loudon Park Cemetery burial.'
+        },
+        {
           file: 'sources/elizabeth-mary-lang-1963-sun-obit.jpg',
           thumb: 'sources/thumbs/elizabeth-mary-lang-1963-sun-obit.jpg',
           title: 'Elizabeth M. (Lang) Stewart — Apr. 30, 1963 Baltimore Sun Death Notice',
@@ -906,6 +1026,8 @@
         }
       ],
       sources: [
+        { label: 'Baltimore City Birth Certificate B12015 — Elizabeth Lang (Apr. 2, 1915, MSA CM1135-106)', url: 'https://archive.org/download/reclaim-the-records-baltimore-maryland-birth-certificates-1875-1922-cm-1135-101/Reclaim_The_Records_-_Baltimore_Maryland_Birth_Certificates_-_1875-1922_-_CM1135-106/page/n360.jpg' },
+        { label: 'Baltimore City Death Certificate 63-04999 — Elizabeth M. Stewart (Apr. 29, 1963, MSA CE502-342)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-ce-502-000095-387/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_ce502_000342/page/n996.jpg' },
         { label: 'The Baltimore Sun — Elizabeth M. (Lang) Stewart Death Notice (Apr. 30, 1963, p. 36)', url: 'https://www.newspapers.com/image/376385421/' },
         { label: 'FamilySearch — Charles Gottlieb Lang Family', url: 'https://www.familysearch.org/' },
         { label: 'German Marylanders — Charles Gottlieb Lang', url: 'https://www.germanmarylanders.org/' }
@@ -930,6 +1052,11 @@
         {
           title: '1922 Baltimore Birth Certificate & NUMIDENT',
           text: 'Her 1922 Baltimore Birth Certificate verifies her full name as Charlotte Emma Lang, daughter of Charles Gottlieb Lang and Genevieve Koenig; she later appears as Charlotte Lang Downey in federal NUMIDENT vital records.',
+          confidence: 'verified'
+        },
+        {
+          title: '1941 Roland Park Country School Diploma (June 4, 1941 Baltimore Sun)',
+          text: 'The June 4, 1941 Baltimore Sun (p. 10, "15 Diplomas Presented At Roland Park School") lists full name Charlotte Emma Lang among the fifteen June 3 commencement graduates of Roland Park Country School.',
           confidence: 'verified'
         },
         {
@@ -986,6 +1113,15 @@
           notes: 'Enumerates Charlotte Lang in the 309 Pontiac Ave. Baltimore household of Charles G. and Jennie Lang.'
         },
         {
+          file: 'sources/charlotte-lang-1941-sun-rpcs-grad.jpg',
+          thumb: 'sources/thumbs/charlotte-lang-1941-sun-rpcs-grad.jpg',
+          title: 'Charlotte Emma Lang — June 4, 1941 Baltimore Sun Roland Park Country School Diploma',
+          year: 1941,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, Wednesday, June 4, 1941, p. 10 (Newspapers.com)',
+          notes: 'Lists full name Charlotte Emma Lang among the fifteen June 3, 1941 graduates of Roland Park Country School.'
+        },
+        {
           file: 'sources/charlotte-lang-downey-1983-sun-husband-obit.jpg',
           thumb: 'sources/thumbs/charlotte-lang-downey-1983-sun-husband-obit.jpg',
           title: 'William F. Downey Jr. Obituary (Names Wife Charlotte Lang) — Sept. 20, 1983 Baltimore Sun',
@@ -996,6 +1132,7 @@
         }
       ],
       sources: [
+        { label: 'The Baltimore Sun — Roland Park Country School Commencement (June 4, 1941, p. 10)', url: 'https://www.newspapers.com/image/374033199/' },
         { label: 'The Baltimore Sun — William F. Downey Jr. Obituary (Sept. 20, 1983, p. B5)', url: 'https://www.newspapers.com/image/369808674/' },
         { label: 'Baltimore City Birth Certificate — Charlotte Emma Lang (1922)', url: 'https://www.ancestry.com/' },
         { label: 'FamilySearch — Charlotte E. Lang Downey', url: 'https://www.familysearch.org/' },
@@ -1005,18 +1142,23 @@
     {
       id: 'robert-donovan-1928',
       name: 'Robert F. "Bob" Donovan',
-      nicknames: ['Bob Donovan', 'Robert Donovan'],
+      nicknames: ['Bob Donovan', 'Robert Donovan', 'Robert Fischer Donovan'],
       dates: 'May 25, 1928 – June 9, 2020',
       birthYear: 1928,
       deathYear: 2020,
-      birthPlace: 'New York / New Jersey area',
+      birthPlace: 'East Orange, New Jersey',
       deathPlace: 'Bozeman, Montana',
       branch: 'donovan',
       generation: 2,
       status: 'verified',
       tagline: 'Eldest brother of Mara Donovan; Baltimore-based executor of mother Muriel E. Dayhoff\'s 1965–66 NH estate who later settled in Big Sky / Bozeman, MT',
-      summary: 'Born May 25, 1928, eldest child of Frank Robert Donovan and Muriel Ethel Fischer; died June 9, 2020, at age 92 in Bozeman, Montana (Dokken-Nelson Funeral Service). Raised in Maplewood (1930) and South Orange, NJ (1940) before moving to Roland Park, Baltimore (4 Upland Rd., Apt. 57, Park Lynn Apartments, June 1, 1950 Census, listed as Robert F., age 22) with mother Muriel and sister Mara. Served as informant on his mother\'s April 20, 1965 NH death certificate and as Baltimore-based executor of her Walpole estate in 1965–66 before relocating to Big Sky, Gallatin County, Montana.',
+      summary: 'Born May 25, 1928, in East Orange, New Jersey (verified on his signed May 27, 1946 Selective Service registration card as Robert Fischer Donovan), eldest child of Frank Robert Donovan and Muriel Ethel Fischer; died June 9, 2020, at age 92 in Bozeman, Montana (Dokken-Nelson Funeral Service). Raised in Maplewood (1930) and South Orange, NJ (1940) before moving to Baltimore County (RFD 7, Pikesville in May 1946; McDonogh rifle squad alongside Robert Lang) and Roland Park (4 Upland Rd., Apt. 57, Park Lynn Apartments, June 1, 1950 Census, age 22) with mother Muriel and sister Mara. Served as informant on his mother\'s April 20, 1965 NH death certificate and as Baltimore-based executor of her Walpole estate in 1965–66 before relocating to Big Sky, Gallatin County, Montana.',
       tidbits: [
+        {
+          title: 'May 27, 1946 Draft Card Confirms Full Name & East Orange, NJ Birthplace',
+          text: 'Signed May 27, 1946 at age 18 before Local Board No. 2, Reisterstown, Baltimore County, MD (Serial W 676, Order 13242), recording full name Robert Fischer Donovan, birth May 25, 1928 in East Orange, New Jersey, residence RFD 7, Pikesville, MD, contact "Mrs. M. E. Donovan - Mother," and employer "School."',
+          confidence: 'verified'
+        },
         {
           title: 'Informant & Executor for Mother Muriel E. Dayhoff (1965–66)',
           text: 'Robert Donovan of Baltimore was informant on his mother’s death record. The fiduciary deed identifies Robert as executor.',
@@ -1031,6 +1173,15 @@
       dnaLinks: ['journey-munster', 'dna-bavaria-austria'],
       chartNotes: 'The June 11, 2020 Bozeman Daily Chronicle death notice is a 2-line Dokken-Nelson announcement naming no relatives or origin; linking Bozeman 2020 to Baltimore 1975 rests on name, May 1928 age match, and the external Dokken-Nelson/Tribute Archive listing.',
       documents: [
+        {
+          file: 'sources/robert-donovan-1946-draft.jpg',
+          thumb: 'sources/thumbs/robert-donovan-1946-draft.jpg',
+          title: 'Robert Fischer Donovan — May 27, 1946 Selective Service Registration Card',
+          year: 1946,
+          type: 'military',
+          citation: 'U.S., World War II / Post-War Selective Service Registration Cards, Baltimore County Local Board No. 2 (May 27, 1946, Fold3)',
+          notes: 'Signed Robert F. Donovan; locks May 25, 1928 birth in East Orange, New Jersey, RFD 7 Pikesville residence, and contact Mrs. M. E. Donovan (mother).'
+        },
         {
           file: 'sources/robert-a-lang-1946-eveningsun-rifle.jpg',
           thumb: 'sources/thumbs/robert-a-lang-1946-eveningsun-rifle.jpg',
@@ -1114,6 +1265,7 @@
         }
       ],
       sources: [
+        { label: 'Selective Service Registration Card — Robert Fischer Donovan (May 27, 1946, Fold3)', url: 'https://www.fold3.com/file/540729387' },
         { label: 'The Baltimore Sun — Muriel Donovan Wedding (May 6, 1951, p. 110)', url: 'https://www.newspapers.com/image/373967238/' },
         { label: 'Bozeman Daily Chronicle — Robert Donovan Death Notice (June 11, 2020, p. A7)', url: 'https://www.newspapers.com/image/956561550/' },
         { label: 'Cheshire County Registry of Deeds (NH) — Vol. 748 p. 98 & Fiduciary/Warranty Deeds', url: 'https://www.nhdeeds.org/' },
@@ -1285,6 +1437,11 @@
           confidence: 'strong-lead'
         },
         {
+          title: 'Apr. 27, 1914 Marriage & Aug. 27, 1956 Baltimore Death Certificate (7844)',
+          text: 'Maryland Dept. of Health Report of Marriage (MSA S1738-1, corroborated by Baltimore Marriage Register CM206-34) verifies his April 27, 1914 marriage to Jennie Koenig (22) by Rev. Edwin E. Ide. Baltimore City Death Certificate 56-7844 (MSA CE502-168, Box 16 SSN withheld) confirms "Mr. Charles Gotlieb Lang, Sr." died August 27, 1956 (8:55 a.m., age 66) at Union Memorial Hospital of arteriosclerotic heart disease (usual residence Glen Arm; parents Charles C. Lang and Elizabeth Kratz; informant Mrs. Jennie Lang; Loudon Park burial Aug. 31).',
+          confidence: 'verified'
+        },
+        {
           title: 'The Orioles, Long Valley Farm and the 1950 census',
           text: 'The 1956 newspaper reports describe cattle at Long Valley Farm and an Orioles box. The single displaced-person annotation is on the 1950 census.',
           confidence: 'verified'
@@ -1447,6 +1604,60 @@
           notes: 'The card names his wife as contact and lists Self as employer. The workplace address is blank.'
         },
         {
+          file: 'sources/lang-koenig-1914-md-marriage.jpg',
+          thumb: 'sources/thumbs/lang-koenig-1914-md-marriage.jpg',
+          title: 'Chas. G. Lang & Jennie Koenig — Apr. 27, 1914 Maryland Report of Marriage',
+          year: 1914,
+          type: 'marriage',
+          citation: 'Maryland Dept. of Health Report of Marriage, Baltimore (MSA S1738-001-012, n6; cf. CM206-34 folio 115)',
+          notes: 'Records license and Baltimore marriage of Chas. G. Lang (24) and Jennie Koenig (22) by Edwin E. Ide (ceremony date digit resembles 27 or 29; register CM206-34 confirms April 27, 1914).'
+        },
+        {
+          file: 'sources/elizabeth-lang-1915-birth-cert.jpg',
+          thumb: 'sources/thumbs/elizabeth-lang-1915-birth-cert.jpg',
+          title: 'Elizabeth Lang — Apr. 2, 1915 Baltimore Birth Certificate (B12015)',
+          year: 1915,
+          type: 'birth',
+          citation: 'Baltimore City Birth Certificate B12015, Ward 16, April 2, 1915 (MSA CM1135-106, n360)',
+          notes: 'Records first child Elizabeth Lang born April 2, 1915 at 2306 Harlem Ave. to packer Charles Lang (25) and Johannah [Jennie] Koenig (23).'
+        },
+        {
+          file: 'sources/charles-e-lang-1917-birth-cert.jpg',
+          thumb: 'sources/thumbs/charles-e-lang-1917-birth-cert.jpg',
+          title: 'Charles Edwin Lang — July 9, 1917 Maryland Birth Certificate (#15227, Brooklyn)',
+          year: 1917,
+          type: 'birth',
+          citation: 'Maryland Birth Certificate #15227, Anne Arundel County (Brooklyn, 309 Potomac Ave.), July 9, 1917 (MSA SM35-29)',
+          notes: 'Verifies July 9, 1917 birth at 309 Potomac Ave., Brooklyn (annexed into Baltimore City in 1918), second child of "Sour Kraut Packer" Charles Lang (27) and Jennie Koenig (26).'
+        },
+        {
+          file: 'sources/charles-e-lang-1940-wwii-draft.jpg',
+          thumb: 'sources/thumbs/charles-e-lang-1940-wwii-draft.jpg',
+          title: 'Charles Edwin Lang — Oct. 16, 1940 WWII Draft Card (C.C. Lang & Son, 725 N. Haven St.)',
+          year: 1940,
+          type: 'military',
+          citation: 'U.S., World War II Draft Registration Cards, Baltimore, Maryland (Oct. 16, 1940, Fold3)',
+          notes: 'Signed Charles E. Lang; lists July 9, 1917 Baltimore birth, 305 Northfield Place residence with father Charles G. Lang, and employment at C.C. Lang & Son Inc., 725 N. Haven St.'
+        },
+        {
+          file: 'sources/charles-g-lang-1956-death-cert.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1956-death-cert.jpg',
+          title: 'Charles Gotlieb Lang, Sr. — Aug. 27, 1956 Baltimore Death Certificate (56-7844)',
+          year: 1956,
+          type: 'death',
+          citation: 'Baltimore City Health Dept. Certificate of Death 56-7844, August 27, 1956 (MSA CE502-168, p. 687; Box 16 SSN masked)',
+          notes: 'Confirms Feb. 6, 1890 birth, Aug. 27, 1956 death at Union Memorial Hospital (age 66, Glen Arm residence), parents Charles C. Lang and Elizabeth Kratz, informant Mrs. Jennie Lang, and Loudon Park burial.'
+        },
+        {
+          file: 'sources/elizabeth-stewart-1963-death-cert.jpg',
+          thumb: 'sources/thumbs/elizabeth-stewart-1963-death-cert.jpg',
+          title: 'Mrs. Elizabeth M. Stewart — Apr. 29, 1963 Baltimore Death Certificate (63-04999)',
+          year: 1963,
+          type: 'death',
+          citation: 'Baltimore City Health Dept. Certificate of Death 63-04999, April 29, 1963 (MSA CE502-342, n996; Box 16 SSN masked)',
+          notes: 'Confirms April 2, 1915 birth, April 29, 1963 death at Union Memorial Hospital, parents Charles Lang and Jennie Koenig, residence Glen Arm (Long Valley Farm), and Loudon Park Cemetery burial.'
+        },
+        {
           file: 'sources/charles-g-lang-1950-census.jpg',
           thumb: 'sources/thumbs/charles-g-lang-1950-census.jpg',
           title: 'Charles G., Jennie & Robert A. Lang (Glen Arm Rd.) — 1950 U.S. Census',
@@ -1457,6 +1668,8 @@
         }
       ],
       sources: [
+        { label: 'Maryland Marriage Report — Chas. G. Lang & Jennie Koenig (Apr. 27, 1914, MSA S1738-001-012 & CM206-34)', url: 'https://archive.org/download/reclaim-the-records-baltimore-maryland-marriage-certificates-1914-1940-s-1738-001-030/Reclaim_The_Records_-_Baltimore_Maryland_Marriage_Certificates_-_1914-1940_-_S1738-001-012/page/n6.jpg' },
+        { label: 'Baltimore City Death Certificate 56-7844 — Charles G. Lang Sr. (Aug. 27, 1956, MSA CE502-168)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-ce-502-000095-387/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_ce502_000168.pdf#page=687' },
         { label: 'Baltimore Sun — 725 Haven St. Plant Purchase (Dec. 5, 1930, p. 19)', url: 'https://www.newspapers.com/image/373478135/' },
         { label: 'Baltimore Sun — C. C. Lang & Son $300K Incorporation (Apr. 4, 1934, p. 20)', url: 'https://www.newspapers.com/image/373828184/' },
         { label: 'Evening Sun — World-Record $37,000 Guernsey Bull (Dec. 13, 1945, p. 39)', url: 'https://www.newspapers.com/image/369688565/' },
@@ -1484,8 +1697,13 @@
       generation: 3,
       status: 'verified',
       tagline: 'Wife of Charles Gottlieb Lang who outlived him by 27 years; daughter of William F. Koenig & Mary Jenny Kummer',
-      summary: 'Born May 1, 1891, in Baltimore, Maryland, daughter of William Frederick Koenig and Mary Jenny Kummer (verified via 1900 & 1910 Baltimore Censuses); died April 25, 1983, at age 91 in Baltimore. Married industrialist Charles Gottlieb Lang around 1914 and raised Elizabeth Mary (1915), Charles Edwin "Bud" (1917), Charlotte Emma (1922), and Robert Allen (1928). Outlived Charles by 27 years and is buried alongside him in Loudon Park Cemetery, Baltimore.',
+      summary: 'Born May 1, 1891, in Baltimore, Maryland (Birth Return A30769 at 1305 Eager St., naming German-born mother Marie Kummer and Baltimore-born tailor "Willie Koenig"; given name "Jennie Koenig" formally stamped March 17, 1965), and died April 25, 1983, at age 91 in Baltimore. Married industrialist Charles Gottlieb Lang on April 27, 1914, in Baltimore (MSA S1738-001-012 / CM206-34) and raised Elizabeth Mary (1915), Charles Edwin "Bud" (1917), Charlotte Emma (1922), and Robert Allen (1928). Outlived Charles by 27 years and is buried alongside him in Loudon Park Cemetery, Baltimore.',
       tidbits: [
+        {
+          title: 'May 1, 1891 Birth Return (A30769) & Apr. 27, 1914 Marriage to Charles G. Lang',
+          text: 'Baltimore City Birth Return A30769 (filed June 5, 1891 by midwife Anna Walter) records her May 1, 1891 ("1 Mai 1891") birth at 1305 Eager St. as second child of Marie Koenig née Kummer (Germany) and tailor Willie Koenig (Baltimore)—with "JENNIE KOENIG" formally added on March 17, 1965 ("GIVEN NAME ADDED 3/17/65"). Maryland marriage records (S1738-001-012 & CM206-34) verify her April 27, 1914 marriage to Charles G. Lang.',
+          confidence: 'verified'
+        },
         {
           title: '27 Years as Family Matriarch After 1956',
           text: 'Survived Charles Gottlieb Lang by nearly three decades, witnessing the post-1956 winding down of C.C. Lang & Son and the birth of grandchildren including Michael Allen Lang.',
@@ -1498,7 +1716,7 @@
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
-      chartNotes: 'Exact vital dates (May 1, 1891 – Apr. 25, 1983) locked via headstone photograph and April 27, 1983 Baltimore Sun obituary; parents verified via 1900 & 1910 Baltimore Censuses as William Frederick Koenig & Mary Jenny Kummer.',
+      chartNotes: 'Exact vital dates (May 1, 1891 – Apr. 25, 1983), parents (Willie/William Frederick Koenig & Marie/Mary Jenny Kummer), and Apr. 27, 1914 marriage to Charles G. Lang are verified across Birth Return A30769, Marriage Report S1738, 1900–1950 censuses, headstone, and April 27, 1983 Sun obituary. Note 1915 birth cert B12015 records her given name as "Johannah Koenig."',
       documents: [
         {
           file: 'sources/charles-g-lang-1942-wwii-draft.jpg',
@@ -1591,6 +1809,60 @@
           notes: 'Lines 29–34 include the four children.'
         },
         {
+          file: 'sources/jennie-koenig-1891-birth-cert.jpg',
+          thumb: 'sources/thumbs/jennie-koenig-1891-birth-cert.jpg',
+          title: 'Jennie Koenig — May 1, 1891 Baltimore Birth Return (A30769)',
+          year: 1891,
+          type: 'birth',
+          citation: 'Baltimore City Return of a Birth A30769, May 1, 1891 (MSA CM1135-035, n1759)',
+          notes: 'Records female 2nd child born "1 Mai 1891" at 1305 Eager St. to Marie Koenig née Kummer (Germany) and tailor Willie Koenig (Balt.); stamped "GIVEN NAME ADDED 3/17/65" for Jennie Koenig.'
+        },
+        {
+          file: 'sources/lang-koenig-1914-md-marriage.jpg',
+          thumb: 'sources/thumbs/lang-koenig-1914-md-marriage.jpg',
+          title: 'Chas. G. Lang & Jennie Koenig — Apr. 27, 1914 Maryland Report of Marriage',
+          year: 1914,
+          type: 'marriage',
+          citation: 'Maryland Dept. of Health Report of Marriage, Baltimore (MSA S1738-001-012, n6; cf. CM206-34 folio 115)',
+          notes: 'Records license and Baltimore marriage of Chas. G. Lang (24) and Jennie Koenig (22) by Edwin E. Ide (ceremony date digit resembles 27 or 29; register CM206-34 confirms April 27, 1914).'
+        },
+        {
+          file: 'sources/elizabeth-lang-1915-birth-cert.jpg',
+          thumb: 'sources/thumbs/elizabeth-lang-1915-birth-cert.jpg',
+          title: 'Elizabeth Lang — Apr. 2, 1915 Baltimore Birth Certificate (B12015)',
+          year: 1915,
+          type: 'birth',
+          citation: 'Baltimore City Birth Certificate B12015, Ward 16, April 2, 1915 (MSA CM1135-106, n360)',
+          notes: 'Records first child Elizabeth Lang born April 2, 1915 at 2306 Harlem Ave. to packer Charles Lang (25) and Johannah [Jennie] Koenig (23).'
+        },
+        {
+          file: 'sources/charles-e-lang-1917-birth-cert.jpg',
+          thumb: 'sources/thumbs/charles-e-lang-1917-birth-cert.jpg',
+          title: 'Charles Edwin Lang — July 9, 1917 Maryland Birth Certificate (#15227, Brooklyn)',
+          year: 1917,
+          type: 'birth',
+          citation: 'Maryland Birth Certificate #15227, Anne Arundel County (Brooklyn, 309 Potomac Ave.), July 9, 1917 (MSA SM35-29)',
+          notes: 'Verifies July 9, 1917 birth at 309 Potomac Ave., Brooklyn (annexed into Baltimore City in 1918), second child of "Sour Kraut Packer" Charles Lang (27) and Jennie Koenig (26).'
+        },
+        {
+          file: 'sources/charles-g-lang-1956-death-cert.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1956-death-cert.jpg',
+          title: 'Charles Gotlieb Lang, Sr. — Aug. 27, 1956 Baltimore Death Certificate (56-7844)',
+          year: 1956,
+          type: 'death',
+          citation: 'Baltimore City Health Dept. Certificate of Death 56-7844, August 27, 1956 (MSA CE502-168, p. 687; Box 16 SSN masked)',
+          notes: 'Confirms Feb. 6, 1890 birth, Aug. 27, 1956 death at Union Memorial Hospital (age 66, Glen Arm residence), parents Charles C. Lang and Elizabeth Kratz, informant Mrs. Jennie Lang, and Loudon Park burial.'
+        },
+        {
+          file: 'sources/elizabeth-stewart-1963-death-cert.jpg',
+          thumb: 'sources/thumbs/elizabeth-stewart-1963-death-cert.jpg',
+          title: 'Mrs. Elizabeth M. Stewart — Apr. 29, 1963 Baltimore Death Certificate (63-04999)',
+          year: 1963,
+          type: 'death',
+          citation: 'Baltimore City Health Dept. Certificate of Death 63-04999, April 29, 1963 (MSA CE502-342, n996; Box 16 SSN masked)',
+          notes: 'Confirms April 2, 1915 birth, April 29, 1963 death at Union Memorial Hospital, parents Charles Lang and Jennie Koenig, residence Glen Arm (Long Valley Farm), and Loudon Park Cemetery burial.'
+        },
+        {
           file: 'sources/charles-g-lang-1950-census.jpg',
           thumb: 'sources/thumbs/charles-g-lang-1950-census.jpg',
           title: 'Charles G., Jennie & Robert A. Lang (Glen Arm Rd.) — 1950 U.S. Census',
@@ -1601,6 +1873,8 @@
         }
       ],
       sources: [
+        { label: 'Baltimore City Birth Return A30769 — Jennie Koenig (May 1, 1891, MSA CM1135-035)', url: 'https://archive.org/download/reclaim-the-records-baltimore-maryland-birth-certificates-1875-1922-cm-1135-001/Reclaim_The_Records_-_Baltimore_Maryland_Birth_Certificates_-_1875-1922_-_CM1135-035/page/n1759.jpg' },
+        { label: 'Maryland Marriage Report — Chas. G. Lang & Jennie Koenig (Apr. 27, 1914, MSA S1738-001-012)', url: 'https://archive.org/download/reclaim-the-records-baltimore-maryland-marriage-certificates-1914-1940-s-1738-001-030/Reclaim_The_Records_-_Baltimore_Maryland_Marriage_Certificates_-_1914-1940_-_S1738-001-012/page/n6.jpg' },
         { label: 'Baltimore Sun Obituary — Jennie (Koenig) Lang (Apr. 27, 1983, p. 47)', url: 'https://www.newspapers.com/image/377525163/?article=8432d5bd-2cb6-44e8-b7b0-cc91c8fbefa3' },
         { label: 'Loudon Park Cemetery Headstone — Genevieve Koenig Lang (1891–1983)', url: 'https://www.ancestry.com/' },
         { label: '1900 & 1910 Baltimore Federal Censuses (William F. Koenig)', url: 'https://www.ancestry.com/' },
@@ -1639,14 +1913,32 @@
           confidence: 'verified'
         },
         {
-          title: '1925 NYC Marriage Index & 1947 Remarriage Lead',
-          text: 'The Dec. 1925 NYC alphabetical Groom index (Vol. 15, Cert. 35921, Dec. 30, 1925) records Frank R [or G] Donovan without naming the bride; Frank and Muriel appear married in the 1930 Maplewood and 1940 South Orange censuses prior to his reported Nov. 15, 1947 Stamford remarriage.',
-          confidence: 'strong-lead'
+          title: 'Original 1906 Birth Cert (#27333) & Dec. 30, 1925 Manhattan Marriage Cert (#3516)',
+          text: 'Manhattan Birth Certificate #27333 confirms Frank R. Donovan born June 6, 1906 at 511 W. 168th St. to chauffeur Frank T. Donovan (25) and Lottie Jean Donovan née O’Donnell (26). Original Manhattan Marriage Certificate #3516 (paired with City Clerk License #35921) locks his December 30, 1925 Municipal Building wedding to Muriel E. Fischer (naming all four parents: Frank Donovan & Lottie J. O’Donnell; Mathias Fischer & Ella Haas). Notably, both overstated their ages on the certificate—22 and 18—when their birth certificates prove they were 19 and 16!',
+          confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-munster', 'dna-munster', 'dna-england'],
-      chartNotes: 'The 1910 census gives plain Donovan, Frank (no middle initial) and Lottie J.; expanded names Frank Timothy and Margaret Charlotte require vital records. The 1925 groom index (Vol. 15, Cert. 35921, Dec. 30) has no bride on the page, and the Danbury clipping credits Academy Awards to two RKO films without naming specific titles or confirming personal statuettes. Check Stamford marriage records for Joan Douglas / Orner.',
+      chartNotes: 'Manhattan birth cert #27333 (June 6, 1906) and original Manhattan marriage cert #3516 (Dec. 30, 1925, filed Feb. 1926; clerical "Frank P." signed "F. R. Donovan" on reverse) lock both parents and his wedding to Muriel E. Fischer (overstating ages as 22 and 18 vs. true ages 19 and 16). The Danbury clipping credits Academy Awards to two RKO films without naming specific titles; check Stamford marriage records for Joan Douglas / Orner.',
       documents: [
+        {
+          file: 'sources/frank-donovan-1906-birth-cert.jpg',
+          thumb: 'sources/thumbs/frank-donovan-1906-birth-cert.jpg',
+          title: 'Frank R. Donovan — June 6, 1906 Manhattan Birth Certificate (#27333)',
+          year: 1906,
+          type: 'birth',
+          citation: 'NYC Dept. of Health Certificate of Birth #27333, Manhattan, June 6, 1906 (NYC Historical Vital Records)',
+          notes: 'Verifies June 6, 1906 birth at 511 West 168th St., Manhattan to chauffeur Frank T. Donovan (25) and Lottie Jean Donovan née O’Donnell (26).'
+        },
+        {
+          file: 'sources/donovan-fischer-cert-1925-nyc-marriage.jpg',
+          thumb: 'sources/thumbs/donovan-fischer-cert-1925-nyc-marriage.jpg',
+          title: 'Frank R. Donovan & Muriel E. Fischer — Dec. 30, 1925 Manhattan Marriage Certificate (#3516)',
+          year: 1925,
+          type: 'marriage',
+          citation: 'NYC Dept. of Health Certificate of Marriage #3516 (Dec. 30, 1925, Municipal Building, Manhattan; filed Feb. 3, 1926; NYC Historical Vital Records)',
+          notes: 'Original marriage return (clerical "Frank P.", signed "F. R. Donovan" & "M. E. Fischer" on reverse) naming all four parents (Frank & Lottie J. O’Donnell; Mathias & Ella Haas); stated ages 22 & 18 overstate true ages 19 & 16.'
+        },
         {
           file: 'sources/frank-donovan-1975-danbury-obit.jpg',
           thumb: 'sources/thumbs/frank-donovan-1975-danbury-obit.jpg',
@@ -1730,6 +2022,9 @@
         }
       ],
       sources: [
+        { label: 'NYC Historical Vital Records — Birth Cert #27333, Frank R. Donovan (June 6, 1906, Manhattan)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/1760534' },
+        { label: 'NYC Historical Vital Records — Marriage Cert #3516, Frank Donovan & Muriel E. Fischer (Dec. 30, 1925)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/9228215' },
+        { label: 'NYC Marriage License Index — Paired Entries #35921 (Dec. 30, 1925, Reclaim The Records)', url: 'https://archive.org/download/NYC_Marriage_Index_Manhattan_1925/Reclaim_The_Records_-_NYC_Marriage_Index_-_Microfilm_Roll_18_-_Manhattan_-_1925.pdf#page=494' },
         { label: 'Brooklyn Eagle — RKO Pathé News Production Manager (Apr. 8, 1938, p. 19)', url: 'https://www.newspapers.com/image/686098919/' },
         { label: 'Bridgeport Sunday Post — "5 Area Authors to Speak At YW Book Luncheon" (Oct. 28, 1962, p. C-7)', url: 'https://www.newspapers.com/image/1249996370/' },
         { label: 'Baltimore Sun Feature — Frank Donovan Filming Dionne Quints at −20°F (Jan. 30, 1938, p. 40)', url: 'https://www.newspapers.com/image/374038827/' },
@@ -1740,8 +2035,7 @@
         { label: 'National Film Preservation Foundation — Pathé News', url: 'https://www.filmpreservation.org/' },
         { label: 'American Heritage — Frank R. Donovan Bibliography', url: 'https://www.americanheritage.com/' },
         { label: 'AuthorAndBookInfo — Frank Robert Donovan (1906–1975)', url: 'https://www.authorandbookinfo.com/' }
-      ],
-      nextLookups: ["Obtain the original 1925 New York marriage license and return. Match the couple and both sets of parents before assigning a wedding date."],
+      ]
     },
     {
       id: 'gwendolyn-joan-orner',
@@ -1816,14 +2110,46 @@
           confidence: 'verified'
         },
         {
+          title: 'May 9, 1909 Brooklyn Birth Cert (#14183) & Dec. 30, 1925 Marriage Cert (#3516)',
+          text: 'Original Brooklyn Birth Certificate #14183 confirms "Muriel Elenor Fischer" born May 9, 1909 at 775 Washington Ave. to bank clerk Mathias J. Fischer (23) and Ella Amelia Haas (20) of 390 Crescent St. Original Manhattan Marriage Certificate #3516 confirms her Dec. 30, 1925 marriage at Municipal Building to Frank R. Donovan (giving age 18 vs. true age 16); Green-Wood Cemetery Vol. 56 p. 118 (lot 27263, grave 2156) also records a stillborn son of Muriel Donovan on Sept. 9, 1926 at Orange Memorial Hospital, buried in the O’Donnell family grave.',
+          confidence: 'verified'
+        },
+        {
           title: '1951 Nashua Remarriage & 1961–1966 Walpole Land Extracts',
           text: 'Resided at Buck Hill Falls, PA with father Mathias J. Fischer when she married Don Richard Dayhoff on July 26, 1951 in Nashua, NH (State File 51-3719, five-day waiver by Judge Emile Lemelin); widowed March 25, 1958 in Vermont. Saved Cheshire County deed extracts record her 5.9-acre Walpole purchase from Guy H. and Marion K. Bemis (while living in Saxtons River, VT) and son Robert F. Donovan’s $14,000 executor deed to Penelope R. Otis under a March 18, 1966 probate license.',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: 'Identity locked across 13 scans (1910–1950 censuses, 1940 draft, 1951 marriage, 1958 obituary/death cert, 1961/1966 deeds, 1965 NH death cert & Ridgefield Press obituary). Clerical variants noted: NH 65-2421 spells her name Murial and enters Brookline, New Hampshire (conflicting with New York on censuses and 1951 marriage); middle name appears as Elinor (1951 marriage) and Eleanor (1940 draft). Obtain Brooklyn birth entry 14183 to confirm the original middle spelling.',
+      chartNotes: 'Identity locked across 16 scans including Brooklyn birth cert #14183 ("Muriel Elenor Fischer," May 9, 1909) and Manhattan marriage cert #3516 (Dec. 30, 1925, age stated as 18 vs. actual age 16). Clerical variants noted: NH 65-2421 spells her name Murial and enters Brookline, New Hampshire (conflicting with Brooklyn, New York); middle name appears as Elenor (1909 birth), Elinor (1951 marriage), and Eleanor (1940 draft).',
       documents: [
+        {
+          file: 'sources/muriel-fischer-1909-birth-cert.jpg',
+          thumb: 'sources/thumbs/muriel-fischer-1909-birth-cert.jpg',
+          title: 'Muriel Elenor Fischer — May 9, 1909 Brooklyn Birth Certificate (#14183)',
+          year: 1909,
+          type: 'birth',
+          citation: 'NYC Dept. of Health Certificate of Birth #14183, Brooklyn, May 9, 1909 (NYC Historical Vital Records)',
+          notes: 'Original birth return confirming May 9, 1909 birth at 775 Washington Ave., Brooklyn ("Muriel Elenor Fischer") to bank clerk Mathias J. Fischer (23) and Ella Amelia Haas (20) of 390 Crescent St.'
+        },
+        {
+          file: 'sources/donovan-fischer-cert-1925-nyc-marriage.jpg',
+          thumb: 'sources/thumbs/donovan-fischer-cert-1925-nyc-marriage.jpg',
+          title: 'Frank R. Donovan & Muriel E. Fischer — Dec. 30, 1925 Manhattan Marriage Certificate (#3516)',
+          year: 1925,
+          type: 'marriage',
+          citation: 'NYC Dept. of Health Certificate of Marriage #3516 (Dec. 30, 1925, Municipal Building, Manhattan; filed Feb. 3, 1926; NYC Historical Vital Records)',
+          notes: 'Original marriage return (clerical "Frank P.", signed "F. R. Donovan" & "M. E. Fischer" on reverse) naming all four parents (Frank & Lottie J. O’Donnell; Mathias & Ella Haas); stated ages 22 & 18 overstate true ages 19 & 16.'
+        },
+        {
+          file: 'sources/robert-donovan-1946-draft.jpg',
+          thumb: 'sources/thumbs/robert-donovan-1946-draft.jpg',
+          title: 'Robert Fischer Donovan — May 27, 1946 Selective Service Registration Card',
+          year: 1946,
+          type: 'military',
+          citation: 'U.S., World War II / Post-War Selective Service Registration Cards, Baltimore County Local Board No. 2 (May 27, 1946, Fold3)',
+          notes: 'Signed Robert F. Donovan; locks May 25, 1928 birth in East Orange, New Jersey, RFD 7 Pikesville residence, and contact Mrs. M. E. Donovan (mother).'
+        },
         {
           file: 'sources/frank-donovan-1940-wwii-draft.jpg',
           thumb: 'sources/thumbs/frank-donovan-1940-wwii-draft.jpg',
@@ -1945,12 +2271,13 @@
       sources: [
         { label: 'The Ridgefield Press — "Mrs. Dayhoff Dies, Resident’s Mother" (Apr. 29, 1965, p. 6)', url: 'https://www.newspapers.com/image/1301241936/' },
         { label: 'New Hampshire Certificate of Death — State File 65-2421 (Apr. 20, 1965)', url: 'https://www.ancestry.com/' },
-        { label: 'New York City Birth Certificate #14183 — Muriel Elenor Fischer (May 9, 1909)', url: 'https://a860-historicalvitalrecords.nyc.gov/' },
+        { label: 'NYC Historical Vital Records — Birth Cert #14183, Muriel Elenor Fischer (May 9, 1909, Brooklyn)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/2121471' },
+        { label: 'NYC Historical Vital Records — Marriage Cert #3516, Frank Donovan & Muriel E. Fischer (Dec. 30, 1925)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/9228215' },
+        { label: 'Green-Wood Cemetery Burial Register Vol. 56 p. 118 — Stillborn Son of Muriel Donovan (Sept. 1926)', url: 'https://www.green-wood.com/scans/Volume%2056/Volume%2056_118.jpg' },
         { label: 'Cheshire County Registry of Deeds (NH) — Vols. 686 p. 34, 719 p. 226, 748 p. 98 & Estate Deeds', url: 'https://www.nhdeeds.org/' },
         { label: 'UNH Scholars\' Repository — 1965 Walpole Annual Town Report (p. 110)', url: 'https://scholars.unh.edu/walpole_nh_reports/' },
         { label: 'A History of Walpole, New Hampshire, Vols. I–II (1963)', url: 'https://archive.org/' }
-      ],
-      nextLookups: ["Inspect Brooklyn birth entry 14183 for the full name, date, parents and birthplace."],
+      ]
     },
     {
       id: 'don-richard-dayhoff',
@@ -1977,12 +2304,35 @@
           confidence: 'verified'
         },
         {
+          title: '1900 Hutchinson Census (Jan. 1898) vs. 1917 WWI Draft Card (Jan. 3, 1895)',
+          text: 'The June 5, 1900 Hutchinson, Kansas census (ED 208, Sheet 8A, lines 12–15, 101 7th Ave. East) enumerates school superintendent Insley L. Dayhoff, wife Almira, son Lamar (8), and 2-year-old son Don ("Jan 1898"), agreeing with his 1940/1950 censuses, 1942 Madison NJ draft card, 1951 marriage, and 1958 VT death certificate. By contrast, his signed June 5, 1917 Kansas City, MO WWI draft card (Standard Oil Co. agent, wife & 1 child) records January 3, 1895 (age 22)—leaving a three-year birth-year discrepancy.',
+          confidence: 'conflict'
+        },
+        {
           title: 'Mother’s Name & Birthplace Conflict (1951 vs. 1958)',
           text: 'Nashua marriage record 51-3719 (July 26, 1951, residence Lees Hill Rd., New Vernon, NJ) lists his mother as Almira M. Bordeaux (b. Kansas), whereas both his 1958 VT death certificate and Brattleboro obituary name Almira Mossman (b. Indiana on the death certificate).',
           confidence: 'conflict'
         }
       ],
       documents: [
+        {
+          file: 'sources/don-dayhoff-1900-census.jpg',
+          thumb: 'sources/thumbs/don-dayhoff-1900-census.jpg',
+          title: 'Insley L., Almira & Don Dayhoff (Jan. 1898, Age 2) — 1900 U.S. Census (Hutchinson, KS)',
+          year: 1900,
+          type: 'census',
+          citation: '1900 U.S. Federal Census, Hutchinson Ward 6, Reno County, Kansas (ED 208, Sheet 8A, lines 12–15, June 5, 1900)',
+          notes: 'Enumerates 2-year-old Don Dayhoff (Jan. 1898, Kansas) with school superintendent father Insley L., mother Almira (Kansas), and brother Lamar—favoring 1898 over the 1917 draft card.'
+        },
+        {
+          file: 'sources/don-dayhoff-1917-wwi-draft.jpg',
+          thumb: 'sources/thumbs/don-dayhoff-1917-wwi-draft.jpg',
+          title: 'Don Richard Dayhoff — June 5, 1917 WWI Draft Registration Card (Kansas City, MO)',
+          year: 1917,
+          type: 'military',
+          citation: 'U.S., World War I Draft Registration Cards, Kansas City Ward 13, Missouri (June 5, 1917, Fold3)',
+          notes: 'Signed D. R. Dayhoff (Standard Oil Co. agent, wife & 1 child), recording birth January 3, 1895 in Hutchinson, Kansas (age 22)—conflicting with Jan. 1898 on the 1900 census and later records.'
+        },
         {
           file: 'sources/don-dayhoff-1958-vt-death-cert.jpg',
           thumb: 'sources/thumbs/don-dayhoff-1958-vt-death-cert.jpg',
@@ -2012,12 +2362,16 @@
         }
       ],
       sources: [
+        { label: '1900 U.S. Federal Census — Hutchinson, Reno County, KS (ED 208, Sheet 8A, Internet Archive)', url: 'https://archive.org/download/12thcensusofpopu496unit/page/n644.jpg' },
+        { label: 'WWI Draft Registration Card — Don Richard Dayhoff (June 5, 1917, Kansas City, MO, Fold3)', url: 'https://www.fold3.com/file/550266372' },
+        { label: '1940 Hempstead, NY Census & 1942 Madison, NJ WWII Draft Card (Don Richard Dayhoff)', url: 'https://www.fold3.com/file/674763189' },
+        { label: '1950 U.S. Federal Census — Harding Twp., Morris Co., NJ (Don R. & Gertrude Dayhoff, NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-New_Jersey/43290879-New_Jersey-201721/43290879-New_Jersey-201721-0003.jpg' },
         { label: 'Brattleboro Reformer Obituary — Don R. Dayhoff (Mar. 26, 1958, p. 12)', url: 'https://www.newspapers.com/image/547980143/' },
         { label: 'Vermont Certificate of Death — State File #0798 (Mar. 25, 1958)', url: 'https://www.ancestry.com/' },
         { label: 'New Hampshire Marriage Record — Nashua, NH (July 26, 1951)', url: 'https://www.ancestry.com/' },
         { label: 'A History of Walpole, New Hampshire, Vol. II (1963)', url: 'https://archive.org/' }
       ],
-      chartNotes: 'His mother appears as Almira M. Bordeaux on the marriage and Almira Mossman on the death return. The stated birthplaces also differ. Obtain his Kansas birth or parents’ marriage entry.',
+      chartNotes: 'Two conflicts remain documented: (1) his mother appears as Almira M. Bordeaux (Kansas) on the 1951 marriage and Almira Mossman (Indiana) on the 1958 death return (1900 Hutchinson census gives Almira, born Kansas); (2) the 1900 census (Jan. 1898, age 2) and 1942–1958 records favor 1898, whereas his 1917 WWI draft card states Jan. 3, 1895.',
     },
 
     // =========================================================================
@@ -2044,13 +2398,13 @@
           confidence: 'verified'
         },
         {
-          title: 'March 16, 1926 Baltimore Sun Notice & Loudon Park Burial',
-          text: 'Died March 14, 1926; the Baltimore Sun death notice identifies him as husband of the late Elizabeth Lang, with funeral March 17 from son Charles G. Lang’s residence at 309 Potomac Street, Brooklyn (Baltimore) and interment at Loudon Park Cemetery. Secondary histories credit him with founding C.C. Lang & Son in 1881.',
+          title: 'Apr. 26, 1882 Marriage, 1909 Estate Account & Mar. 14, 1926 Death Certificate (E08449)',
+          text: 'Baltimore Marriage Register CM206-7 records single fruit dealer Chas. C. Lang (28) marrying widow Elizabeth Eckhard (34) on April 26, 1882; Woods’ 1883–86 directories list him in Pickling and Preserving (614 Light St. & Cross Street Market). As executor of mother Caroline Lang’s June 17, 1909 estate account (BES 198, pp. 442–443), he settled her $5,000 estate. Baltimore City Death Certificate E08449 confirms his Baltimore birth (July 29, 1853), pickle-packer trade, parents John Charles Lang and Caroline Muhly, and March 14, 1926 death at 309 Potomac Ave., Brooklyn.',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
-      chartNotes: 'Check Baltimore baptisms in 1853–54. The 1910 page does not show the rest of the household.',
+      chartNotes: '1926 Baltimore death cert E08449 confirms Baltimore birth July 29, 1853 (matching headstone 1853 vs. 1900 census July 1854), pickle-packing business, and parents John Charles Lang & Caroline Muhly; check 1853–54 Baltimore baptisms to reconcile the 1-year census difference.',
       documents: [
         {
           file: 'sources/charles-j-lang-1870-census.jpg',
@@ -2058,8 +2412,44 @@
           title: 'Charles J. & Caroline Lang (Hesse-Darmstadt) — 1870 U.S. Census (Baltimore Ward 17)',
           year: 1870,
           type: 'census',
-          citation: '1870 U.S. Federal Census, Baltimore Ward 17, Maryland (p. 154, Dwelling 1228)',
+          citation: '1870 U.S. Federal Census, Baltimore Ward 17, Maryland (p. 254, Dwelling 1228, Family 1950)',
           notes: 'The last name and age suggest a possible match with Eberhard Muhly. No relationship is specified.'
+        },
+        {
+          file: 'sources/caroline-lang-1909-estate-account.jpg',
+          thumb: 'sources/thumbs/caroline-lang-1909-estate-account.jpg',
+          title: 'Caroline Lang Estate First Account (Executor Charles C. Lang) — June 17, 1909',
+          year: 1909,
+          type: 'probate',
+          citation: 'Baltimore City Register of Wills, Administration Accounts BES 198, pp. 442–443 (MSA CM193-142, image 255, June 17, 1909)',
+          notes: 'Identifies executor Charles C. Lang as son, divides $5,000 estate into five $592.96 shares, and corrects beneficiary Carrie Cooper from an erroneous "niece" in the will to granddaughter.'
+        },
+        {
+          file: 'sources/elizabeth-lang-1917-death-cert.jpg',
+          thumb: 'sources/thumbs/elizabeth-lang-1917-death-cert.jpg',
+          title: 'Elizabeth (Kratz) Lang — May 7, 1917 Baltimore Death Certificate (D5123)',
+          year: 1917,
+          type: 'death',
+          citation: 'Baltimore City Health Dept. Certificate of Death D5123, May 7, 1917 (MSA CM1132-129, n99)',
+          notes: 'Informant Charles C. Lang (1215 Hanover St.); confirms July 30, 1847 German birth, May 7, 1917 death (age 69y 9m 8d), parents Henry Kratz and Louisa Stein, and Loudon Park Cemetery burial.'
+        },
+        {
+          file: 'sources/charles-c-lang-1926-death-cert.jpg',
+          thumb: 'sources/thumbs/charles-c-lang-1926-death-cert.jpg',
+          title: 'Charles Conrad Lang — Mar. 14, 1926 Baltimore Death Certificate (E08449)',
+          year: 1926,
+          type: 'death',
+          citation: 'Baltimore City Health Dept. Certificate of Death E08449, March 14, 1926 (MSA CM1132-162, n948)',
+          notes: 'Confirms Baltimore birth (July 29, 1853), pickle manufacturer/packer occupation, parents John Charles Lang and Caroline Muhly, late wife Elizabeth Lang, and March 14, 1926 death at 309 Potomac Ave.'
+        },
+        {
+          file: 'sources/charles-g-lang-1956-death-cert.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1956-death-cert.jpg',
+          title: 'Charles Gotlieb Lang, Sr. — Aug. 27, 1956 Baltimore Death Certificate (56-7844)',
+          year: 1956,
+          type: 'death',
+          citation: 'Baltimore City Health Dept. Certificate of Death 56-7844, August 27, 1956 (MSA CE502-168, p. 687; Box 16 SSN masked)',
+          notes: 'Confirms Feb. 6, 1890 birth, Aug. 27, 1956 death at Union Memorial Hospital (age 66, Glen Arm residence), parents Charles C. Lang and Elizabeth Kratz, informant Mrs. Jennie Lang, and Loudon Park burial.'
         },
         {
           file: 'sources/charles-j-lang-1860-census.jpg',
@@ -2117,6 +2507,10 @@
         }
       ],
       sources: [
+        { label: 'Baltimore City Death Certificate E08449 — Charles Conrad Lang (Mar. 14, 1926, MSA CM1132-162)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-cm-1132-000150-248/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_cm1132_000162/page/n948.jpg' },
+        { label: 'Baltimore Marriage Register CM206-7, folio 175 — Chas. C. Lang & Elizabeth Eckhard (Apr. 26, 1882)', url: 'https://msa.maryland.gov/megafile/msa/coagserm/cm200/cm206/000000/000007/pdf/mdsa_cm206_7.pdf#page=172' },
+        { label: 'Baltimore Register of Wills — Caroline Lang First Account (BES 198, pp. 442–443, June 17, 1909)', url: 'https://guide.msa.maryland.gov/pages/item.aspx?ID=CM193-142#image=255' },
+        { label: 'Woods’ Baltimore Business Directory — Chas. C. Lang, Pickling & Preserving (1883, p. 1230)', url: 'https://archive.org/download/woodsbaltimoreci1883balt/page/n1239.jpg' },
         { label: 'Baltimore Sun Death Notice — Charles Conrad Lang (Mar. 16, 1926, p. 24)', url: 'https://www.newspapers.com/article/the-baltimore-sun-obituary-for-charles-c/212790974/' },
         { label: '1880, 1900 & 1910 Baltimore Federal Censuses + Headstone Photo', url: 'https://www.ancestry.com/' },
         { label: 'FamilySearch — Charles Conrad Lang & Elizabeth Kratz', url: 'https://www.familysearch.org/' },
@@ -2135,24 +2529,51 @@
       deathPlace: 'Baltimore, Maryland',
       branch: 'lang',
       generation: 4,
-      status: 'strong-lead',
-      tagline: 'Elizabeth in the 1900 Lang household & May 8, 1917 Baltimore Sun death notice',
-      summary: 'The 1900 return records July 1848, age 51, and 11 children born, eight living. Her May 8, 1917 Baltimore Sun death notice records her death on May 7, 1917 in her 70th year at 1215 Hanover Street as wife of Charles C. Lang (interment Loudon Park Cemetery), and Charles C.’s 1926 death notice also names Elizabeth.',
+      status: 'verified',
+      tagline: 'Born July 30, 1847 in Germany to Henry Kratz & Louisa Stein (1917 Baltimore Death Cert D5123); wife of Charles Conrad Lang',
+      summary: 'Born July 30, 1847, in Germany to Henry Kratz and Louisa Stein, and died May 7, 1917, at 1215 Hanover Street, Baltimore (age 69 years, 9 months, 8 days; Baltimore City Death Certificate D5123, informant Charles C. Lang, and May 8, 1917 Sun death notice; buried Loudon Park Cemetery). Married Charles Conrad Lang on April 26, 1882 in Baltimore as widow Elizabeth Eckhard (CM206-7, folio 175), matching the 1900 census (married 18 years, 11 children born, 8 living, with stepsons William E. and George).',
       tidbits: [
         {
-          title: '1900 Baltimore Census: 11 Children Born, 8 Living',
-          text: 'Recorded at 1213 Hanover St. as Elizabeth (July 1848, age 51, married 18 years to Charles C. Lang, 11 children born / 8 living, with stepsons William E., 26, and George, 23, visible on the sheet) and named as the late Elizabeth Lang in Charles C. Lang’s March 1926 Baltimore Sun notice.',
+          title: '1917 Death Cert (D5123) Names Parents Henry Kratz & Louisa Stein; 1882 Marriage Confirms Widow Eckhard',
+          text: 'Baltimore City Death Certificate D5123 (informant husband Charles C. Lang, 1215 Hanover St.) verifies her exact birth date (July 30, 1847, Germany), 55 years in Baltimore, parents Henry Kratz and Louisa Stein (both Germany), and death May 7, 1917 from valvular heart disease. Baltimore Marriage Register CM206-7 (Apr. 26, 1882) records her prior widowed surname as Elizabeth Eckhard (34), matching stepsons William E. and George in 1900.',
           confidence: 'verified'
         },
         {
           title: 'Namesake Conflation Guard',
-          text: 'Distinct from Baltimore’s Mary Elizabeth Kratz (1870–1962), who married Thomas Albert Pietsch in 1894; an original Baltimore marriage record is needed to verify Elizabeth’s maiden surname Kratz and prior Eckhardt marriage.',
-          confidence: 'strong-lead'
+          text: 'Distinct from Baltimore’s Mary Elizabeth Kratz (1870–1962), who married Thomas Albert Pietsch in 1894; Elizabeth Kratz’s parents (Henry Kratz and Louisa Stein) are confirmed directly on her 1917 Baltimore death certificate.',
+          confidence: 'verified'
         }
       ],
       dnaLinks: ['dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: 'A marriage record is needed for the prior marriage and maiden surname.',
+      chartNotes: '1917 Baltimore death certificate D5123 (informant Charles C. Lang) verifies exact vital dates and parents Henry Kratz & Louisa Stein; 1882 marriage register CM206-7 confirms prior widowed surname Eckhard. Note 1900 census entered July 1848 (one year later than D5123).',
       documents: [
+        {
+          file: 'sources/elizabeth-lang-1917-death-cert.jpg',
+          thumb: 'sources/thumbs/elizabeth-lang-1917-death-cert.jpg',
+          title: 'Elizabeth (Kratz) Lang — May 7, 1917 Baltimore Death Certificate (D5123)',
+          year: 1917,
+          type: 'death',
+          citation: 'Baltimore City Health Dept. Certificate of Death D5123, May 7, 1917 (MSA CM1132-129, n99)',
+          notes: 'Informant Charles C. Lang (1215 Hanover St.); confirms July 30, 1847 German birth, May 7, 1917 death (age 69y 9m 8d), parents Henry Kratz and Louisa Stein, and Loudon Park Cemetery burial.'
+        },
+        {
+          file: 'sources/charles-c-lang-1926-death-cert.jpg',
+          thumb: 'sources/thumbs/charles-c-lang-1926-death-cert.jpg',
+          title: 'Charles Conrad Lang — Mar. 14, 1926 Baltimore Death Certificate (E08449)',
+          year: 1926,
+          type: 'death',
+          citation: 'Baltimore City Health Dept. Certificate of Death E08449, March 14, 1926 (MSA CM1132-162, n948)',
+          notes: 'Confirms Baltimore birth (July 29, 1853), pickle manufacturer/packer occupation, parents John Charles Lang and Caroline Muhly, late wife Elizabeth Lang, and March 14, 1926 death at 309 Potomac Ave.'
+        },
+        {
+          file: 'sources/charles-g-lang-1956-death-cert.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1956-death-cert.jpg',
+          title: 'Charles Gotlieb Lang, Sr. — Aug. 27, 1956 Baltimore Death Certificate (56-7844)',
+          year: 1956,
+          type: 'death',
+          citation: 'Baltimore City Health Dept. Certificate of Death 56-7844, August 27, 1956 (MSA CE502-168, p. 687; Box 16 SSN masked)',
+          notes: 'Confirms Feb. 6, 1890 birth, Aug. 27, 1956 death at Union Memorial Hospital (age 66, Glen Arm residence), parents Charles C. Lang and Elizabeth Kratz, informant Mrs. Jennie Lang, and Loudon Park burial.'
+        },
         {
           file: 'sources/charles-c-lang-1926-sun-obit.jpg',
           thumb: 'sources/thumbs/charles-c-lang-1926-sun-obit.jpg',
@@ -2182,6 +2603,8 @@
         }
       ],
       sources: [
+        { label: 'Baltimore City Death Certificate D5123 — Elizabeth Lang (May 7, 1917, MSA CM1132-129)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-1875-1921-msa-cm-1132-00121-130/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_1875-1921_-_msa_cm1132_-_00129/page/n99.jpg' },
+        { label: 'Baltimore Marriage Register CM206-7, folio 175 — Chas. C. Lang & Elizabeth Eckhard (Apr. 26, 1882)', url: 'https://msa.maryland.gov/megafile/msa/coagserm/cm200/cm206/000000/000007/pdf/mdsa_cm206_7.pdf#page=172' },
         { label: 'The Baltimore Sun — Elizabeth Lang Death Notice (May 8, 1917, p. 6)', url: 'https://www.newspapers.com/image/373399857/' },
         { label: '1900 & 1910 Baltimore Federal Censuses (1213–1216 Hanover St.)', url: 'https://www.ancestry.com/' },
         { label: 'FamilySearch — Elizabeth Kratz & Charles Conrad Lang', url: 'https://www.familysearch.org/' },
@@ -2191,32 +2614,59 @@
     {
       id: 'frederick-koenig',
       name: 'William Frederick Koenig',
-      nicknames: ['Frederick Koenig', 'Fred Koenig'],
-      dates: 'Feb. 1865 – bef. Mar. 1927',
+      nicknames: ['Frederick Koenig', 'Fred Koenig', 'Willie Koenig'],
+      dates: 'Feb. 1865 – Feb. 1, 1927',
       birthYear: 1865,
       deathYear: 1927,
-      birthPlace: 'Maryland',
+      birthPlace: 'Baltimore, Maryland',
       deathPlace: 'Baltimore, Maryland',
       branch: 'lang',
       generation: 4,
-      status: 'verified',
-      tagline: 'Baltimore watchman (1900) & ladies’ garment tailor (1910); father of Genevieve "Jennie" Koenig Lang',
-      summary: 'The 1900 Baltimore schedule (2102 Frederick Ave.) lists Frederick W. Koenig (Feb. 1865, age 35, watchman, married 12 years) with Jenny M. and children Charles W., Jennie, and Minie. The 1910 schedule (59 S. Payson St.) lists William F. Koenig (45, ladies’ garment tailor, married 22 years) with Mary J. and five children including Jennie I. (18), Alverta R., and Lillian. Wife Mary J. (Kummer) Koenig’s March 1927 Sun notice names late husband Frederick W.',
+      status: 'conflict',
+      tagline: 'Baltimore tailor (d. Feb. 1, 1927, E18626); father of Jennie Koenig Lang — father-name conflict on death cert',
+      summary: 'Married Jennie M. Kummer on February 14, 1888 in Baltimore (CM206-9, pp. 251–252, as Fredk. Wm. Koenig, 23). Recorded as tailor "Willie Koenig" on daughter Jennie’s May 1, 1891 birth return (A30769), Frederick W. (watchman) in 1900, and William F. (tailor) in 1910. Baltimore City Death Certificate E18626 locks his death on February 1, 1927 at Maryland General Hospital (residence 1120 8th St., Morrell Park; age 62, tailor; Loudon Park burial Feb. 4)—46 days before wife Mary—but informant son Charles Koenig named his father as "Frederick Koenig," conflicting with the proposed 1880 George Koenig household.',
       tidbits: [
         {
-          title: '1900 Watchman & 1910 Ladies’ Garment Tailor in Baltimore',
-          text: 'Exact 10-year age progression (35 to 45), marriage duration (12 to 22 years), and matching elder children (Charles, Jennie, Minnie) plus younger daughters Alverta and Lillian (named in Jennie Lang’s 1983 obituary) tie both censuses to the same couple despite the Frederick W. / William F. given-name inversion.',
+          title: 'Feb. 14, 1888 Marriage & Feb. 1, 1927 Death Certificate (E18626)',
+          text: 'Baltimore Marriage Register CM206-9 verifies Fredk. Wm. Koenig (23) marrying Jennie M. Kummer (18) on Feb. 14, 1888 (officiant Ed. Huber). Death Certificate E18626 confirms he died Feb. 1, 1927 of streptococcus peritonitis at Maryland General Hospital (b. Feb. 1865 [day blotted, resembles 2], Baltimore, tailor, husband of Mary Koenig, Loudon Park burial).',
           confidence: 'verified'
         },
         {
-          title: 'Strong-Lead 1880 Parental Household (25 N. Caroline St.)',
-          text: 'The 1880 Baltimore census enumerates Württemberg-born George Koenig and Bavaria-born Margaret with 16-year-old Maryland-born cooper son William Koenig—a strong candidate household pending a Baltimore marriage or baptismal record.',
-          confidence: 'strong-lead'
+          title: 'Father-Name Conflict: Frederick Koenig (1927 Death Cert) vs. George Koenig (1880 Census)',
+          text: 'On E18626, informant son Charles Koenig listed Frederick’s father as "Frederick Koenig" (Germany; mother not known, Germany), conflicting directly with the 1880 Baltimore census candidate household (George & Margaret Koenig at 25 N. Caroline St. with 16-year-old cooper son William). Do not merge the two fathers without a baptismal or estate record.',
+          confidence: 'conflict'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: 'The names and occupations vary. Match addresses, children and the original marriage record before assigning a German parish or parents.',
+      chartNotes: '1888 marriage register CM206-9, 1891 birth return A30769, 1900/1910 censuses, and 1927 death cert E18626 lock his life dates and marriage to Mary/Jennie Kummer. However, E18626 names his father as Frederick Koenig (Germany), conflicting with candidate parent George Koenig in 1880; inspect 1865 Baltimore German Lutheran baptisms before confirming his parents.',
       documents: [
+        {
+          file: 'sources/jennie-koenig-1891-birth-cert.jpg',
+          thumb: 'sources/thumbs/jennie-koenig-1891-birth-cert.jpg',
+          title: 'Jennie Koenig — May 1, 1891 Baltimore Birth Return (A30769)',
+          year: 1891,
+          type: 'birth',
+          citation: 'Baltimore City Return of a Birth A30769, May 1, 1891 (MSA CM1135-035, n1759)',
+          notes: 'Records female 2nd child born "1 Mai 1891" at 1305 Eager St. to Marie Koenig née Kummer (Germany) and tailor Willie Koenig (Balt.); stamped "GIVEN NAME ADDED 3/17/65" for Jennie Koenig.'
+        },
+        {
+          file: 'sources/frederick-koenig-1927-death-cert.jpg',
+          thumb: 'sources/thumbs/frederick-koenig-1927-death-cert.jpg',
+          title: 'Frederick Koenig — Feb. 1, 1927 Baltimore Death Certificate (E18626)',
+          year: 1927,
+          type: 'death',
+          citation: 'Baltimore City Health Dept. Certificate of Death E18626, February 1, 1927 (MSA CM1132-165, n1073)',
+          notes: 'Confirms Feb. 1, 1927 death at Maryland General Hospital (1120 8th St., Morrell Park, tailor, age 62, husband of Mary Koenig, Loudon Park burial); informant Charles Koenig enters father as Frederick Koenig (conflicting with 1880 George Koenig lead).'
+        },
+        {
+          file: 'sources/mary-kummer-koenig-1927-death-cert.jpg',
+          thumb: 'sources/thumbs/mary-kummer-koenig-1927-death-cert.jpg',
+          title: 'Mary J. (Kummer) Koenig — Mar. 19, 1927 Baltimore Death Certificate (E20392)',
+          year: 1927,
+          type: 'death',
+          citation: 'Baltimore City Health Dept. Certificate of Death E20392, March 19, 1927 (MSA CM1132-165, n2840)',
+          notes: 'Confirms March 19, 1927 death at 1120 Eighth St., Morrell Park (widow of Frederick W. Koenig, Loudon Park burial), Jan. 24, 1870 German birth, and parents August Kummer and Johanna Koch (informant Charles Koenig).'
+        },
         {
           file: 'sources/mary-kummer-koenig-1927-sun-obit.jpg',
           thumb: 'sources/thumbs/mary-kummer-koenig-1927-sun-obit.jpg',
@@ -2255,41 +2705,70 @@
         }
       ],
       sources: [
+        { label: 'Baltimore City Death Certificate E18626 — Frederick Koenig (Feb. 1, 1927, MSA CM1132-165)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-cm-1132-000150-248/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_cm1132_000165/page/n1073.jpg' },
+        { label: 'Baltimore Marriage Register CM206-9, pp. 251–252 — Fredk. Wm. Koenig & Jennie M. Kummer (Feb. 14, 1888)', url: 'https://msa.maryland.gov/megafile/msa/coagserm/cm200/cm206/000000/000009/pdf/mdsa_cm206_9.pdf#page=130' },
         { label: '1880, 1900 & 1910 Baltimore Federal Censuses — Koenig Households', url: 'https://www.ancestry.com/' },
         { label: 'FamilySearch — Genevieve I. Koenig Lang', url: 'https://www.familysearch.org/' }
       ],
-      nextLookups: ["Check Baltimore marriage registers for Koenig or König and Kummer. Match parents, addresses and the children’s baptisms to both schedules."],
+      nextLookups: ["Check 1865 Baltimore German Lutheran baptismal registers to resolve whether Frederick William Koenig’s father was Frederick Koenig (per 1927 death cert E18626) or George Koenig (per 1880 census)."],
     },
     {
       id: 'genevieve-koenig-sr',
       name: 'Mary Jenny Kummer',
       maidenName: 'Kummer',
-      nicknames: ['Mary J. Koenig', 'Jenny Kummer', 'Genevieve Koenig'],
-      dates: 'Jan. 1870 – Mar. 19, 1927',
+      nicknames: ['Mary J. Koenig', 'Jenny Kummer', 'Marie Koenig', 'Genevieve Koenig'],
+      dates: 'Jan. 24, 1870 – Mar. 19, 1927',
       birthYear: 1870,
       deathYear: 1927,
-      birthPlace: 'Maryland',
+      birthPlace: 'Germany (1891 & 1927 vitals) or Maryland (census)',
       deathPlace: 'Baltimore, Maryland',
       branch: 'lang',
       generation: 4,
-      status: 'verified',
-      tagline: 'Maiden name Kummer verified in March 20, 1927 Baltimore Sun; mother of Jennie Koenig Lang',
-      summary: 'Enumerated in Baltimore as Jenny M. (Jan. 1870, age 30) in 1900 and Mary J. (age 40, five living children including Jennie I., Alverta R., and Lillian) in 1910. Her March 20, 1927 Baltimore Sun death notice names “Mary J. Koenig nee Kummer,” widow of Frederick W. Koenig, who died March 19, 1927 at 1120 Eighth St., Morrell Park, with interment at Loudon Park Cemetery.',
+      status: 'conflict',
+      tagline: 'Daughter of August Kummer & Johanna Koch (1927 Death Cert E20392); mother of Jennie Koenig Lang',
+      summary: 'Married Frederick William Koenig on February 14, 1888 in Baltimore (CM206-9, pp. 251–252, as Jennie M. Kummer, 18). Recorded as German-born Marie Koenig née Kummer on daughter Jennie’s May 1, 1891 birth return (A30769), and in the 1900–1910 censuses with five living children. Baltimore City Death Certificate E20392 (March 19, 1927, 1120 Eighth St., Morrell Park; pernicious anemia; Loudon Park burial) confirms her January 24, 1870 birth in Germany and names parents August Kummer and Johanna Koch (conflicting with earlier census Maryland birthplace readings).',
       tidbits: [
         {
-          title: 'Maiden Name Kummer Confirmed in March 20, 1927 Baltimore Sun',
-          text: 'Her Baltimore Sun death notice (p. 29) identifies “Mary J. Koenig nee Kummer,” widow of Frederick W. Koenig, died March 19, 1927 at 1120 Eighth St., Morrell Park, buried Loudon Park Cemetery—resolving the earlier chart’s missing maiden surname.',
+          title: '1927 Death Cert (E20392) Names Parents August Kummer & Johanna Koch',
+          text: 'Baltimore City Death Certificate E20392 (informant son Charles Koenig, 1135 Union Ave.) records Mary J. Koenig (widow of Frederick W. Koenig, d. March 19, 1927—46 days after Frederick—of pernicious anemia) as born January 24, 1870 in Germany (40 years in Baltimore) to August Kummer and Johanna Koch (both Germany).',
           confidence: 'verified'
         },
         {
-          title: '1900–1910 Baltimore Censuses Match Surviving Sisters in 1983 Obituary',
-          text: 'Recorded with three children (Charles W., Jennie, Minie) in 1900 and five living children (Charles, Jennie I., Minnie, Alverta R., Lillian) in 1910, directly matching surviving sisters Alverta Narer and Lillian Braun in daughter Jennie Lang’s 1983 obituary.',
-          confidence: 'verified'
+          title: '1888 Marriage & Birthplace Conflict (Germany vs. Maryland)',
+          text: 'Baltimore Marriage Register CM206-9 confirms her Feb. 14, 1888 marriage to Fredk. Wm. Koenig. Both daughter Jennie’s 1891 birth return ("Germanie") and Mary’s 1927 death certificate ("Germany") report German birth, conflicting with Maryland entries on later census abstracts.',
+          confidence: 'conflict'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
-      chartNotes: 'The names and occupations vary. Match addresses, children and the original marriage record before assigning a German parish or parents.',
+      chartNotes: '1888 marriage register CM206-9, 1891 birth return A30769, 1927 death cert E20392, and 1927 Sun notice verify maiden name Kummer, exact dates (Jan. 24, 1870 – Mar. 19, 1927), and informant-reported parents August Kummer & Johanna Koch; reconcile Germany (1891/1927 vitals) vs. Maryland (census) via Kummer arrival records.',
       documents: [
+        {
+          file: 'sources/jennie-koenig-1891-birth-cert.jpg',
+          thumb: 'sources/thumbs/jennie-koenig-1891-birth-cert.jpg',
+          title: 'Jennie Koenig — May 1, 1891 Baltimore Birth Return (A30769)',
+          year: 1891,
+          type: 'birth',
+          citation: 'Baltimore City Return of a Birth A30769, May 1, 1891 (MSA CM1135-035, n1759)',
+          notes: 'Records female 2nd child born "1 Mai 1891" at 1305 Eager St. to Marie Koenig née Kummer (Germany) and tailor Willie Koenig (Balt.); stamped "GIVEN NAME ADDED 3/17/65" for Jennie Koenig.'
+        },
+        {
+          file: 'sources/frederick-koenig-1927-death-cert.jpg',
+          thumb: 'sources/thumbs/frederick-koenig-1927-death-cert.jpg',
+          title: 'Frederick Koenig — Feb. 1, 1927 Baltimore Death Certificate (E18626)',
+          year: 1927,
+          type: 'death',
+          citation: 'Baltimore City Health Dept. Certificate of Death E18626, February 1, 1927 (MSA CM1132-165, n1073)',
+          notes: 'Confirms Feb. 1, 1927 death at Maryland General Hospital (1120 8th St., Morrell Park, tailor, age 62, husband of Mary Koenig, Loudon Park burial); informant Charles Koenig enters father as Frederick Koenig (conflicting with 1880 George Koenig lead).'
+        },
+        {
+          file: 'sources/mary-kummer-koenig-1927-death-cert.jpg',
+          thumb: 'sources/thumbs/mary-kummer-koenig-1927-death-cert.jpg',
+          title: 'Mary J. (Kummer) Koenig — Mar. 19, 1927 Baltimore Death Certificate (E20392)',
+          year: 1927,
+          type: 'death',
+          citation: 'Baltimore City Health Dept. Certificate of Death E20392, March 19, 1927 (MSA CM1132-165, n2840)',
+          notes: 'Confirms March 19, 1927 death at 1120 Eighth St., Morrell Park (widow of Frederick W. Koenig, Loudon Park burial), Jan. 24, 1870 German birth, and parents August Kummer and Johanna Koch (informant Charles Koenig).'
+        },
         {
           file: 'sources/mary-kummer-koenig-1927-sun-obit.jpg',
           thumb: 'sources/thumbs/mary-kummer-koenig-1927-sun-obit.jpg',
@@ -2319,38 +2798,76 @@
         }
       ],
       sources: [
+        { label: 'Baltimore City Death Certificate E20392 — Mary J. Koenig (Mar. 19, 1927, MSA CM1132-165)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-cm-1132-000150-248/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_cm1132_000165/page/n2840.jpg' },
+        { label: 'Baltimore Marriage Register CM206-9, pp. 251–252 — Fredk. Wm. Koenig & Jennie M. Kummer (Feb. 14, 1888)', url: 'https://msa.maryland.gov/megafile/msa/coagserm/cm200/cm206/000000/000009/pdf/mdsa_cm206_9.pdf#page=130' },
         { label: 'Baltimore Sun Death Notice — Mary J. Koenig nee Kummer (Mar. 20, 1927, p. 29)', url: 'https://www.newspapers.com/image/373106161/?article=bd45b688-fbdb-45f5-bfe3-fdbe1fd34be3' },
         { label: '1900 & 1910 Baltimore Federal Censuses — William F. Koenig', url: 'https://www.ancestry.com/' }
       ],
-      nextLookups: ["Check Baltimore marriage registers for Koenig or König and Kummer. Match parents, addresses and the children’s baptisms to both schedules."],
+      nextLookups: ["Check Baltimore passenger arrivals and 1880 census for August Kummer and Johanna Koch to confirm Mary Jenny Kummer’s German birthplace."],
     },
     {
       id: 'frank-donovan-1884',
       name: 'Frank Timothy Donovan',
-      nicknames: ['Frank Donovan'],
+      nicknames: ['Frank Donovan', 'Francis T. Donovan'],
       dates: 'b. July 6, 1884',
       birthYear: 1884,
-      birthPlace: 'Wilbraham, Massachusetts',
+      birthPlace: 'Springfield / Wilbraham, Massachusetts',
       branch: 'donovan',
       generation: 4,
-      status: 'strong-lead',
-      tagline: 'Massachusetts-born Frank / Francis T. Donovan (Garage Manager) in 1910 Manhattan & 1940 Brooklyn Eagle',
-      summary: 'The 474 West 146th Street household (ED 609, Sheet 4B, lines 73–76) includes Donovan, Frank (26, born in Massachusetts, Garage Manager—no middle initial written), wife Lottie J. (30, Garage Bookkeeper), son Frank (4), and mother-in-law Sarah J. O’Donnell (59). Wife Lottie J. Donovan’s February 21, 1940 Brooklyn Eagle death notice names surviving husband Francis T. Donovan and son Frank R. Donovan, confirming the middle initial T.',
+      status: 'conflict',
+      tagline: 'Signed 1905 Manhattan marriage as Frank Timothy Donovan (son of Thomas Donovan & Margaret Kennedy); electrician, chauffeur & garage manager',
+      summary: 'Signed his January 10, 1905 Manhattan marriage certificate (#1491, St. Michael’s) in full as Frank Timothy Donovan—age 24, electrician, born Springfield, Massachusetts, son of Thomas Donovan and Margaret Kennedy—marrying Lottie Jean O’Donnell. Recorded as chauffeur Frank T. Donovan (25) on son Frank R.’s June 6, 1906 birth certificate (#27333), garage manager Frank Donovan (26, Mass.) in the 1910 Manhattan census, and husband/informant Francis T. Donovan on Lottie’s Feb. 20, 1940 Bronx death certificate (#1850).',
       tidbits: [
         {
-          title: '1910 Manhattan Census: Garage Manager on West 146th St.',
-          text: 'Enumerated on line 73 as Donovan, Frank (age 26, b. Massachusetts, both parents Irish-born, married 5 years, Man [Manager] at a Garage) with wife Lottie J. (30, Garage Bookkeeper), son Frank (4, NY), and widowed mother-in-law Sarah J. O’Donnell (59).',
+          title: 'Jan. 10, 1905 Marriage Cert (#1491) Locks Full Name & Parents Thomas Donovan & Margaret Kennedy',
+          text: 'NYC Marriage Certificate #1491 (St. Michael’s Church, Manhattan; both at 257 W. 112th St.) bears his autograph signature "Frank Timothy Donovan," naming parents Thomas Donovan and Margaret Kennedy (given name corrected over Ellen) and birthplace Springfield, Massachusetts—eliminating any doubt over his middle name.',
           confidence: 'verified'
         },
         {
-          title: 'Francis T. Confirmed in 1940 Notice & Wilbraham Birth Lead',
-          text: 'While 1910 census line 73 writes plain Frank, wife Lottie J. Donovan’s Feb. 21, 1940 Brooklyn Eagle death notice explicitly names husband Francis T. Donovan and son Frank R. Donovan; the Wilbraham, Massachusetts birth register (July 6, 1884) and New York marriage return remain needed to confirm full middle name Timothy and exact dates.',
-          confidence: 'strong-lead'
+          title: 'Birth-Year & Town Discrepancy (~1880–81 Springfield vs. July 6, 1884 Wilbraham)',
+          text: 'Age 24 in Jan. 1905 and 25 in June 1906 imply birth circa 1880–81 in Springfield, MA, whereas his 1910 census age (26) aligns with the proposed July 6, 1884 birth in neighboring Wilbraham, MA. Obtain the 1880–84 Hampden County, MA birth registers to resolve the gap.',
+          confidence: 'conflict'
         }
       ],
       dnaLinks: ['journey-munster', 'dna-munster'],
-      chartNotes: 'Line 73 of the 1910 schedule reads plain Donovan, Frank, while wife Lottie J. Donovan’s Feb. 21, 1940 Brooklyn Eagle death notice confirms Francis T. Check Massachusetts births and the New York marriage return for full middle name Timothy and exact dates.',
+      chartNotes: '1905 NYC marriage #1491 (signed Frank Timothy Donovan, naming parents Thomas Donovan & Margaret Kennedy) and 1906/1940 NYC vitals lock his full name and parentage. Retain conflict status until Hampden County MA birth records resolve Springfield ~1880–81 (1905/1906 vitals) vs. Wilbraham July 6, 1884 (1910 census/prior lead).',
       documents: [
+        {
+          file: 'sources/donovan-odonnell-1905-nyc-marriage.jpg',
+          thumb: 'sources/thumbs/donovan-odonnell-1905-nyc-marriage.jpg',
+          title: 'Frank Timothy Donovan & Lottie Jean O’Donnell — Jan. 10, 1905 Manhattan Marriage Certificate (#1491)',
+          year: 1905,
+          type: 'marriage',
+          citation: 'NYC Dept. of Health Certificate of Marriage #1491, St. Michael’s, Manhattan, Jan. 10, 1905 (NYC Historical Vital Records)',
+          notes: 'Original marriage return (signed in full on reverse); names Thomas Donovan & Margaret Kennedy (groom’s parents) and Robert O’Donnell & Sarah McCartney (bride’s parents).'
+        },
+        {
+          file: 'sources/frank-donovan-1906-birth-cert.jpg',
+          thumb: 'sources/thumbs/frank-donovan-1906-birth-cert.jpg',
+          title: 'Frank R. Donovan — June 6, 1906 Manhattan Birth Certificate (#27333)',
+          year: 1906,
+          type: 'birth',
+          citation: 'NYC Dept. of Health Certificate of Birth #27333, Manhattan, June 6, 1906 (NYC Historical Vital Records)',
+          notes: 'Verifies June 6, 1906 birth at 511 West 168th St., Manhattan to chauffeur Frank T. Donovan (25) and Lottie Jean Donovan née O’Donnell (26).'
+        },
+        {
+          file: 'sources/donovan-fischer-cert-1925-nyc-marriage.jpg',
+          thumb: 'sources/thumbs/donovan-fischer-cert-1925-nyc-marriage.jpg',
+          title: 'Frank R. Donovan & Muriel E. Fischer — Dec. 30, 1925 Manhattan Marriage Certificate (#3516)',
+          year: 1925,
+          type: 'marriage',
+          citation: 'NYC Dept. of Health Certificate of Marriage #3516 (Dec. 30, 1925, Municipal Building, Manhattan; filed Feb. 3, 1926; NYC Historical Vital Records)',
+          notes: 'Original marriage return (clerical "Frank P.", signed "F. R. Donovan" & "M. E. Fischer" on reverse) naming all four parents (Frank & Lottie J. O’Donnell; Mathias & Ella Haas); stated ages 22 & 18 overstate true ages 19 & 16.'
+        },
+        {
+          file: 'sources/lotti-odonnell-1940-death-cert.jpg',
+          thumb: 'sources/thumbs/lotti-odonnell-1940-death-cert.jpg',
+          title: 'Lottie J. (O’Donnell) Donovan — Feb. 20, 1940 Bronx Death Certificate (#1850)',
+          year: 1940,
+          type: 'death',
+          citation: 'NYC Dept. of Health Certificate of Death #1850, Bronx, February 20, 1940 (NYC Historical Vital Records)',
+          notes: 'Informant husband Francis T. Donovan (2540 Cambrelling Ave.); confirms March 5, 1880 NY birth, Feb. 20, 1940 death at Home for Incurables, parents Robert O’Donnell (Ireland) & Sarah Jane McCartney (NY), and Green-Wood burial.'
+        },
         {
           file: 'sources/frank-donovan-1910-census.jpg',
           thumb: 'sources/thumbs/frank-donovan-1910-census.jpg',
@@ -2371,42 +2888,90 @@
         }
       ],
       sources: [
+        { label: 'NYC Historical Vital Records — Marriage Cert #1491, Frank Timothy Donovan & Lottie Jean O’Donnell (Jan. 10, 1905)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/8353531' },
+        { label: 'NYC Historical Vital Records — Birth Cert #27333, Frank R. Donovan (June 6, 1906)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/1760534' },
+        { label: 'NYC Historical Vital Records — Death Cert #1850, Lottie J. Donovan (Feb. 20, 1940)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/6836749' },
         { label: 'Brooklyn Eagle — Lottie J. Donovan Death Notice (Feb. 21, 1940, p. 11)', url: 'https://www.newspapers.com/image/685900319/' },
         { label: '1910 U.S. Federal Census — Manhattan, NY (West 146th St.)', url: 'https://www.ancestry.com/' },
-        { label: 'Massachusetts Vital Records — Wilbraham Birth (July 6, 1884)', url: 'https://www.ancestry.com/' }
+        { label: 'Massachusetts Vital Records — Wilbraham / Springfield Birth Lead', url: 'https://www.ancestry.com/' }
       ],
-      nextLookups: ["Check the Wilbraham birth register in July 1884 for the full name and parents. Compare the New York marriage return with the 1910 census."],
+      nextLookups: ["Check Hampden County (Springfield & Wilbraham, MA) birth registers for 1880–1884 under parents Thomas Donovan & Margaret Kennedy to resolve the 1880–81 vs. July 6, 1884 age discrepancy."],
     },
     {
       id: 'lotti-odonnell',
-      name: 'Margaret Charlotte "Lottie" O\'Donnell',
+      name: 'Lottie Jean O\'Donnell',
       maidenName: 'O\'Donnell',
-      nicknames: ['Lottie O\'Donnell', 'Lotti O\'Donnell'],
-      dates: 'Sept. 1876 – Feb. 20, 1940',
-      birthYear: 1876,
+      nicknames: ['Lottie J. Donovan', 'Lottie O\'Donnell', 'Lotti O\'Donnell', 'Margaret Charlotte O\'Donnell (prior chart lead)'],
+      dates: 'Mar. 5, 1880 – Feb. 20, 1940',
+      birthYear: 1880,
       deathYear: 1940,
       birthPlace: 'New York, New York',
-      deathPlace: 'New York, New York',
+      deathPlace: 'Bronx, New York',
       branch: 'donovan',
       generation: 4,
       status: 'conflict',
-      tagline: 'Lottie J. Donovan (Garage Bookkeeper) in the 1910 Manhattan household; buried Green-Wood Cemetery (1940)',
-      summary: 'Lottie J. (age 30, Garage Bookkeeper) is the wife in household 98 at 474 West 146th St., with husband Frank (26) and son Frank (4). Sarah J. O’Donnell (59) is recorded as mother-in-law. Her February 21, 1940 Brooklyn Eagle death notice confirms her passing on February 20, 1940, naming husband Francis T. Donovan, son Frank R. Donovan, and interment at Green-Wood Cemetery.',
+      tagline: 'Signed 1905 NYC marriage as Lottie Jean O’Donnell (parents Robert O’Donnell & Sarah McCartney); d. Feb. 20, 1940',
+      summary: 'Signed her January 10, 1905 Manhattan marriage certificate (#1491, St. Michael’s) as Lottie Jean O’Donnell (age 25, born NYC, daughter of Robert O’Donnell and Sarah McCartney), marrying Frank Timothy Donovan. Recorded as Lottie Jean Donovan née O’Donnell (26) on son Frank R.’s 1906 birth certificate (#27333), Garage Bookkeeper Lottie J. (30) in the 1910 Manhattan census, and Lottie J. Donovan on Bronx Death Certificate #1850 (d. Feb. 20, 1940 at Home for Incurables, age 59 years 11 months 15 days, birth March 5, 1880; buried Green-Wood Cemetery).',
       tidbits: [
         {
-          title: 'Three-Generation 1910 Household on West 146th St.',
-          text: 'Enumerated on line 74 as Lottie J. (age 30, b. New York, father Irish-born, mother NY-born, married 5 years, 1 child born / 1 living, Bookkeeper at a Garage) alongside husband Frank Donovan (26), son Frank (4), and widowed mother Sarah J. O’Donnell (59).',
-          confidence: 'verified'
+          title: 'Four Primary NYC Vitals Support "Lottie Jean" & March 5, 1880 Over Prior "Sept. 1876" Lead',
+          text: 'Her 1905 marriage signature ("Lottie Jean O’Donnell," age 25), son Frank’s 1906 birth return ("Lottie Jean Donovan," age 26), the 1910 census (age 30), and her 1940 Bronx death certificate #1850 (DOB March 5, 1880, age 59y 11m 15d) all independently place her birth in 1880 and record "Lottie Jean"—contradicting earlier secondary entries citing Sept. 1876 and "Margaret Charlotte."',
+          confidence: 'conflict'
         },
         {
-          title: 'Birth-Year Discrepancy (~1880 vs. Sept. 1876)',
-          text: 'Age 30 in April 1910 implies birth circa 1880 rather than the proposed September 1876 date; original New York birth and marriage records are needed to confirm her exact birthdate and full name Margaret Charlotte.',
-          confidence: 'conflict'
+          title: 'Confirms Mother’s Maiden Name as Sarah Jane McCartney (Not Mayfield)',
+          text: 'Both Lottie’s 1905 marriage certificate (#1491: "Sarah McCartney") and her 1940 death certificate (#1850: "Sarah Jane McCartney," NY; father Robert O’Donnell, Ireland)—alongside Sarah’s own 1915 Bronx death certificate (#3481)—refute the earlier unverified "Mayfield" surname.',
+          confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-munster', 'dna-munster', 'dna-england'],
-      chartNotes: 'Line 74 writes Lottie J., age 30 (implying ~1880). The Feb. 21, 1940 Brooklyn Eagle confirms death Feb. 20, 1940, husband Francis T., son Frank R., and Green-Wood Cemetery burial; Margaret Charlotte expansion needs a NY vital record.',
+      chartNotes: 'Original NYC vital certificates (#1491, #27333, #3516, #1850) lock Lottie Jean O’Donnell, parents Robert O’Donnell & Sarah Jane McCartney, Jan. 10, 1905 marriage, Feb. 20, 1940 death, and Green-Wood burial. Retained conflict status because March 5, 1880 (supported by all four NYC primary records) contradicts an earlier secondary Sept. 1876 / Margaret Charlotte claim.',
       documents: [
+        {
+          file: 'sources/donovan-odonnell-1905-nyc-marriage.jpg',
+          thumb: 'sources/thumbs/donovan-odonnell-1905-nyc-marriage.jpg',
+          title: 'Frank Timothy Donovan & Lottie Jean O’Donnell — Jan. 10, 1905 Manhattan Marriage Certificate (#1491)',
+          year: 1905,
+          type: 'marriage',
+          citation: 'NYC Dept. of Health Certificate of Marriage #1491, St. Michael’s, Manhattan, Jan. 10, 1905 (NYC Historical Vital Records)',
+          notes: 'Original marriage return (signed in full on reverse); names Thomas Donovan & Margaret Kennedy (groom’s parents) and Robert O’Donnell & Sarah McCartney (bride’s parents).'
+        },
+        {
+          file: 'sources/frank-donovan-1906-birth-cert.jpg',
+          thumb: 'sources/thumbs/frank-donovan-1906-birth-cert.jpg',
+          title: 'Frank R. Donovan — June 6, 1906 Manhattan Birth Certificate (#27333)',
+          year: 1906,
+          type: 'birth',
+          citation: 'NYC Dept. of Health Certificate of Birth #27333, Manhattan, June 6, 1906 (NYC Historical Vital Records)',
+          notes: 'Verifies June 6, 1906 birth at 511 West 168th St., Manhattan to chauffeur Frank T. Donovan (25) and Lottie Jean Donovan née O’Donnell (26).'
+        },
+        {
+          file: 'sources/sarah-odonnell-1915-death-cert.jpg',
+          thumb: 'sources/thumbs/sarah-odonnell-1915-death-cert.jpg',
+          title: 'Sarah J. (McCartney) O’Donnell — May 25, 1915 Bronx Death Certificate (#3481)',
+          year: 1915,
+          type: 'death',
+          citation: 'NYC Dept. of Health Standard Certificate of Death #3481, Bronx, May 25, 1915 (NYC Historical Vital Records)',
+          notes: 'Confirms Nov. 5, 1849 NYC birth, May 25, 1915 death at 1671 Nelson Ave., Bronx (age 65y 6m 20d), parents George McCartney & Elizabeth Hobson (Ireland), Green-Wood burial, and daughter Mrs. Donovan on reverse.'
+        },
+        {
+          file: 'sources/donovan-fischer-cert-1925-nyc-marriage.jpg',
+          thumb: 'sources/thumbs/donovan-fischer-cert-1925-nyc-marriage.jpg',
+          title: 'Frank R. Donovan & Muriel E. Fischer — Dec. 30, 1925 Manhattan Marriage Certificate (#3516)',
+          year: 1925,
+          type: 'marriage',
+          citation: 'NYC Dept. of Health Certificate of Marriage #3516 (Dec. 30, 1925, Municipal Building, Manhattan; filed Feb. 3, 1926; NYC Historical Vital Records)',
+          notes: 'Original marriage return (clerical "Frank P.", signed "F. R. Donovan" & "M. E. Fischer" on reverse) naming all four parents (Frank & Lottie J. O’Donnell; Mathias & Ella Haas); stated ages 22 & 18 overstate true ages 19 & 16.'
+        },
+        {
+          file: 'sources/lotti-odonnell-1940-death-cert.jpg',
+          thumb: 'sources/thumbs/lotti-odonnell-1940-death-cert.jpg',
+          title: 'Lottie J. (O’Donnell) Donovan — Feb. 20, 1940 Bronx Death Certificate (#1850)',
+          year: 1940,
+          type: 'death',
+          citation: 'NYC Dept. of Health Certificate of Death #1850, Bronx, February 20, 1940 (NYC Historical Vital Records)',
+          notes: 'Informant husband Francis T. Donovan (2540 Cambrelling Ave.); confirms March 5, 1880 NY birth, Feb. 20, 1940 death at Home for Incurables, parents Robert O’Donnell (Ireland) & Sarah Jane McCartney (NY), and Green-Wood burial.'
+        },
         {
           file: 'sources/frank-donovan-1910-census.jpg',
           thumb: 'sources/thumbs/frank-donovan-1910-census.jpg',
@@ -2427,15 +2992,16 @@
         }
       ],
       sources: [
+        { label: 'NYC Historical Vital Records — Death Cert #1850, Lottie J. Donovan (Feb. 20, 1940, Bronx)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/6836749' },
+        { label: 'NYC Historical Vital Records — Marriage Cert #1491, Frank Timothy Donovan & Lottie Jean O’Donnell (Jan. 10, 1905)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/8353531' },
         { label: 'Brooklyn Eagle — Lottie J. Donovan Death Notice (Feb. 21, 1940, p. 11)', url: 'https://www.newspapers.com/image/685900319/' },
-        { label: '1910 U.S. Federal Census — Manhattan, NY (West 146th St.)', url: 'https://www.ancestry.com/' },
-        { label: 'NYC Vital Death Index — Margaret Charlotte Donovan (Feb. 20, 1940)', url: 'https://a860-historicalvitalrecords.nyc.gov/' }
+        { label: '1910 U.S. Federal Census — Manhattan, NY (West 146th St.)', url: 'https://www.ancestry.com/' }
       ]
     },
     {
       id: 'mathias-fischer',
       name: 'Mathias Joseph Fischer',
-      nicknames: ['Mathias J. Fischer', 'Mathias Fischer'],
+      nicknames: ['Mathias J. Fischer', 'Mathias Fischer', 'Matthias Joseph Fischer'],
       dates: 'Apr. 23, 1886 – July 30, 1965',
       birthYear: 1886,
       deathYear: 1965,
@@ -2443,13 +3009,13 @@
       deathPlace: 'Buck Hill Falls, Monroe County, Pennsylvania',
       branch: 'fischer',
       generation: 4,
-      status: 'conflict',
+      status: 'verified',
       tagline: 'Retired VP & Controller of Chemical Corn Exchange Bank (NYC); died July 30, 1965 in Buck Hill Falls, PA',
-      summary: 'The death return records April 23, 1886 in New York City and July 30, 1965 in Buck Hill Falls, Pennsylvania. It names Mathias J. Fischer Sr. and Louies Draeger. Starting as a bank clerk in 1910, he rose to Vice President and Controller of Chemical Corn Exchange Bank in New York (confirmed by his Aug. 1, 1965 Albany Times-Union obituary).',
+      summary: 'Born April 23, 1886 in New York City to Austrian-born butcher Mathias Fischer Jr. and Baltimore-born Louise Draeger (confirmed by their May 11, 1882 Manhattan marriage #13634 and Mathias’s April 2, 1907 Brooklyn marriage #2949 to Ella Amelia Haas). Starting as a Brooklyn bank clerk (1907–1920), he rose to Bank Executive in East Orange, NJ (1940 Census, 481 Springdale Ave.) and retired as Vice President and Controller of Chemical Corn Exchange Bank in New York before passing away July 30, 1965 in Buck Hill Falls, Pennsylvania.',
       tidbits: [
         {
-          title: 'From Brooklyn Bank Clerk to VP & Controller of Chemical Corn Exchange Bank',
-          text: 'Seven primary scans—1910 Brooklyn census (390 Crescent St., bank clerk with Ella A. and 11-month-old Muriel), Sept. 10, 1918 WWI draft card (63 Essex Ave., Orange, NJ), 1920 Bloomfield census, Muriel’s 1951 NH marriage, PA Death Cert #070409-65, and his Aug. 1, 1965 Albany Times-Union obituary—confirm his April 23, 1886 NYC birth and executive career as Vice President and Controller of Chemical Corn Exchange Bank in New York.',
+          title: 'Apr. 2, 1907 Brooklyn Marriage (#2949) & Career to VP of Chemical Corn Exchange Bank',
+          text: 'Original Brooklyn Marriage Certificate #2949 confirms "Matthias Joseph Fischer" (21, bank clerk, b. NYC, 58 Doscher St., son of Matthias Fischer & Louisa Drager) married Ella Amelia Haas (18, b. Brooklyn) on April 2, 1907; later records—1910–1940 censuses (East Orange bank executive, $5,000+), 1918 WWI draft, PA Death Cert #070409-65, and his Aug. 1, 1965 Albany Times-Union obituary—trace his rise to VP & Controller of Chemical Corn Exchange Bank.',
           confidence: 'verified'
         },
         {
@@ -2458,14 +3024,41 @@
           confidence: 'verified'
         },
         {
-          title: 'Conflicting Parental Birthplaces (1910 vs. 1920)',
-          text: 'The 1965 PA death certificate has no parent birthplace fields; his 1910 Brooklyn census lists Germany (father) and Maryland (mother), while his 1920 Bloomfield census lists German-speaking Austria for both parents.',
-          confidence: 'conflict'
+          title: 'Solved: Parental Birthplace Discrepancy (1882 Marriage #13634)',
+          text: 'His parents’ original May 11, 1882 Manhattan marriage return (#13634) resolves the 1910 (Germany/Maryland) vs. 1920 (Austria/Austria) census discrepancy: his father Mathias Fischer Jr. was born in Austria and his mother Louise Drager was born in Baltimore, Maryland.',
+          confidence: 'verified'
         }
       ],
       dnaLinks: ['dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: 'The death certificate supplies no parental birthplaces. The census reports Germany and Maryland in 1910 and Austria for both in 1920. Obtain the New York birth entry before assigning a German or Austrian parish.',
+      chartNotes: 'Brooklyn marriage #2949 (1907), Brooklyn birth #14183 (1909), Manhattan marriage #3516 (1925), 1910–1940 censuses, PA death cert #070409-65, and his parents’ 1882 Manhattan marriage #13634 lock his NYC birth (Apr. 23, 1886) and parental origins (father Austria; mother Baltimore, Maryland).',
       documents: [
+        {
+          file: 'sources/fischer-haas-1907-nyc-marriage.jpg',
+          thumb: 'sources/thumbs/fischer-haas-1907-nyc-marriage.jpg',
+          title: 'Matthias Joseph Fischer & Ella Amelia Haas — Apr. 2, 1907 Brooklyn Marriage Certificate (#2949)',
+          year: 1907,
+          type: 'marriage',
+          citation: 'NYC Dept. of Health Certificate of Marriage #2949, Brooklyn, April 2, 1907 (NYC Historical Vital Records)',
+          notes: 'Original marriage return at 58 Doscher St., Brooklyn; names Matthias Fischer & Louisa Drager (groom’s parents) and Louis Haas & Sophie Gland [Galant] (bride’s parents).'
+        },
+        {
+          file: 'sources/muriel-fischer-1909-birth-cert.jpg',
+          thumb: 'sources/thumbs/muriel-fischer-1909-birth-cert.jpg',
+          title: 'Muriel Elenor Fischer — May 9, 1909 Brooklyn Birth Certificate (#14183)',
+          year: 1909,
+          type: 'birth',
+          citation: 'NYC Dept. of Health Certificate of Birth #14183, Brooklyn, May 9, 1909 (NYC Historical Vital Records)',
+          notes: 'Original birth return confirming May 9, 1909 birth at 775 Washington Ave., Brooklyn ("Muriel Elenor Fischer") to bank clerk Mathias J. Fischer (23) and Ella Amelia Haas (20) of 390 Crescent St.'
+        },
+        {
+          file: 'sources/donovan-fischer-cert-1925-nyc-marriage.jpg',
+          thumb: 'sources/thumbs/donovan-fischer-cert-1925-nyc-marriage.jpg',
+          title: 'Frank R. Donovan & Muriel E. Fischer — Dec. 30, 1925 Manhattan Marriage Certificate (#3516)',
+          year: 1925,
+          type: 'marriage',
+          citation: 'NYC Dept. of Health Certificate of Marriage #3516 (Dec. 30, 1925, Municipal Building, Manhattan; filed Feb. 3, 1926; NYC Historical Vital Records)',
+          notes: 'Original marriage return (clerical "Frank P.", signed "F. R. Donovan" & "M. E. Fischer" on reverse) naming all four parents (Frank & Lottie J. O’Donnell; Mathias & Ella Haas); stated ages 22 & 18 overstate true ages 19 & 16.'
+        },
         {
           file: 'sources/muriel-dayhoff-1965-nh-death-cert.jpg',
           thumb: 'sources/thumbs/muriel-dayhoff-1965-nh-death-cert.jpg',
@@ -2531,6 +3124,8 @@
         }
       ],
       sources: [
+        { label: 'NYC Historical Vital Records — Marriage Cert #2949, Matthias J. Fischer & Ella A. Haas (Apr. 2, 1907)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/8143410' },
+        { label: '1940 U.S. Federal Census — East Orange, Essex Co., NJ (481 Springdale Ave., ED 7-83, Sheet 9A, NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/nj/essex-county/ed/7-83/m-t0627-02331-00142.jpg' },
         { label: 'The Times-Union (Albany, NY) — Mathias J. Fischer Obituary (Aug. 1, 1965, p. B-6)', url: 'https://www.newspapers.com/image/1400960709/' },
         { label: 'Pennsylvania Certificate of Death #070409-65 — Mathias J. Fischer (July 30, 1965)', url: 'https://www.ancestry.com/' },
         { label: '1910 Brooklyn, 1918 WWI Draft & 1920 Bloomfield Censuses', url: 'https://www.ancestry.com/' },
@@ -2551,8 +3146,13 @@
       generation: 4,
       status: 'verified',
       tagline: 'Ella A. Fischer of Orange, New Jersey (d. March 4, 1919)',
-      summary: 'The newspaper notice records Ella A., wife of Mathias J. Fischer, dying at home in Orange on March 4, 1919. The 1918 draft card gives Ella Amelia Fischer. Muriel’s later marriage record gives Ella Haas.',
+      summary: 'Born December 28, 1888 in Brooklyn, New York (Certificate of Birth #12803, 19th Ward, 225 Lynch St., second child of Brooklyn-born traveling agent Louis Haas and England-born Sophie Galant) and married Matthias Joseph Fischer on April 2, 1907 in Brooklyn (Certificate #2949, mother’s maiden name written Sophie Gland). Died March 4, 1919 at home (63 Essex Ave., Orange, New Jersey) in her 31st year.',
       tidbits: [
+        {
+          title: 'Dec. 28, 1888 Brooklyn Birth (#12803) & Apr. 2, 1907 Marriage (#2949) Name Parents Louis Haas & Sophie Galant',
+          text: 'Original Brooklyn Birth Certificate #12803 (Form B, filed Jan. 2, 1889) confirms Ella Haas born Dec. 28, 1888 at 225 Lynch St., 19th Ward to traveling agent Louis Haas (30, born Brooklyn) and Sophie Haas née Galant (27, born England). Original Brooklyn Marriage Certificate #2949 (Apr. 2, 1907, 58 Doscher St.) records her marriage to Matthias Joseph Fischer, spelling her mother’s maiden surname "Sophie Gland."',
+          confidence: 'verified'
+        },
         {
           title: 'March 4, 1919 Death Confirmed in NYT & NJ Death Index',
           text: 'The March 6, 1919 New York Times death notice (p. 11) and March 1919 New Jersey Death Index confirm Ella A., wife of Mathias J. Fischer, died March 4, 1919 at home (63 Essex Av., Orange, NJ) in her 31st year, with services March 6 at Weatherhead’s Funeral Parlor, East Orange; neither record specifies a medical cause of death.',
@@ -2567,6 +3167,42 @@
       dnaLinks: ['dna-nw-germany', 'dna-bavaria-austria'],
       chartNotes: 'The death index and obituary support the date and place. Neither supplies a medical cause.',
       documents: [
+        {
+          file: 'sources/ella-haas-1888-birth-cert.jpg',
+          thumb: 'sources/thumbs/ella-haas-1888-birth-cert.jpg',
+          title: 'Ella Haas — Dec. 28, 1888 Brooklyn Birth Certificate (#12803)',
+          year: 1888,
+          type: 'birth',
+          citation: 'Brooklyn Dept. of Health Certificate of Birth #12803, Dec. 28, 1888 (NYC Historical Vital Records)',
+          notes: 'Original Form B birth return confirming Dec. 28, 1888 birth in Brooklyn Ward 19 (225 Lynch St.) to Brooklyn-born traveling agent Louis Haas (30) and England-born Sophie Galant (27).'
+        },
+        {
+          file: 'sources/fischer-haas-1907-nyc-marriage.jpg',
+          thumb: 'sources/thumbs/fischer-haas-1907-nyc-marriage.jpg',
+          title: 'Matthias Joseph Fischer & Ella Amelia Haas — Apr. 2, 1907 Brooklyn Marriage Certificate (#2949)',
+          year: 1907,
+          type: 'marriage',
+          citation: 'NYC Dept. of Health Certificate of Marriage #2949, Brooklyn, April 2, 1907 (NYC Historical Vital Records)',
+          notes: 'Original marriage return at 58 Doscher St., Brooklyn; names Matthias Fischer & Louisa Drager (groom’s parents) and Louis Haas & Sophie Gland [Galant] (bride’s parents).'
+        },
+        {
+          file: 'sources/muriel-fischer-1909-birth-cert.jpg',
+          thumb: 'sources/thumbs/muriel-fischer-1909-birth-cert.jpg',
+          title: 'Muriel Elenor Fischer — May 9, 1909 Brooklyn Birth Certificate (#14183)',
+          year: 1909,
+          type: 'birth',
+          citation: 'NYC Dept. of Health Certificate of Birth #14183, Brooklyn, May 9, 1909 (NYC Historical Vital Records)',
+          notes: 'Original birth return confirming May 9, 1909 birth at 775 Washington Ave., Brooklyn ("Muriel Elenor Fischer") to bank clerk Mathias J. Fischer (23) and Ella Amelia Haas (20) of 390 Crescent St.'
+        },
+        {
+          file: 'sources/donovan-fischer-cert-1925-nyc-marriage.jpg',
+          thumb: 'sources/thumbs/donovan-fischer-cert-1925-nyc-marriage.jpg',
+          title: 'Frank R. Donovan & Muriel E. Fischer — Dec. 30, 1925 Manhattan Marriage Certificate (#3516)',
+          year: 1925,
+          type: 'marriage',
+          citation: 'NYC Dept. of Health Certificate of Marriage #3516 (Dec. 30, 1925, Municipal Building, Manhattan; filed Feb. 3, 1926; NYC Historical Vital Records)',
+          notes: 'Original marriage return (clerical "Frank P.", signed "F. R. Donovan" & "M. E. Fischer" on reverse) naming all four parents (Frank & Lottie J. O’Donnell; Mathias & Ella Haas); stated ages 22 & 18 overstate true ages 19 & 16.'
+        },
         {
           file: 'sources/dayhoff-donovan-1951-nh-marriage.jpg',
           thumb: 'sources/thumbs/dayhoff-donovan-1951-nh-marriage.jpg',
@@ -2614,9 +3250,11 @@
         }
       ],
       sources: [
+        { label: 'NYC Historical Vital Records — Birth Cert #12803, Ella Haas (Dec. 28, 1888, Brooklyn)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/314747' },
+        { label: 'NYC Historical Vital Records — Marriage Cert #2949, Matthias J. Fischer & Ella A. Haas (Apr. 2, 1907)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/8143410' },
+        { label: 'NYC Historical Vital Records — Birth Cert #14183, Muriel Elenor Fischer (May 9, 1909)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/2121471' },
         { label: 'New York Times Death Notice — Ella A. (Haas) Fischer (Mar. 6, 1919, p. 11)', url: 'https://www.newspapers.com/image/20480242/?article=51b6df37-8523-4567-a10d-662414a6deb8' },
         { label: 'New Jersey Death Index — Ella A. Fischer (Mar. 1919, Orange, NJ)', url: 'https://www.ancestry.com/' },
-        { label: 'NYC Marriage Index (Apr. 2, 1907) & Birth Cert #14183 (May 9, 1909)', url: 'https://a860-historicalvitalrecords.nyc.gov/' },
         { label: '1910 Brooklyn Census & 1918 Orange, NJ WWI Draft Card', url: 'https://www.ancestry.com/' },
         { label: 'A History of Walpole, New Hampshire, Vol. II (1963)', url: 'https://archive.org/' }
       ]
@@ -2639,13 +3277,27 @@
       summary: 'Born circa 1823 in Württemberg, Germany; enumerated in the 1880 Baltimore Federal Census at 25 N. Caroline St. with Bavarian-born wife Margaret (b. c. 1832) and Maryland-born son William Koenig (age 16, Cooper)—closely matching William Frederick Koenig\'s February 1865 Maryland birth. Classified Strong Lead pending direct marriage-record confirmation.',
       tidbits: [
         {
-          title: '1880 Baltimore Census Match (25 N. Caroline St.)',
-          text: 'Enumerates George Koenig (Württemberg) and wife Margaret (Bavaria) raising 16-year-old cooper William Koenig in Baltimore—aligning seamlessly with Samuel Lang\'s Baden-Württemberg & Hesse Journey and Bavaria & Western Austria DNA.',
-          confidence: 'strong-lead'
+          title: '1879 Baltimore Directory Lists Both "King George" & "Koenig George" at 31 N. Caroline St.',
+          text: 'Under "Coopers" in Woods’ 1879 Baltimore Business Directory (p. 987), consecutive lines list "King George, (oak) 31 n Caroline" and "Koenig George, 31 n Caroline"—directly documenting the German-to-English surname translation (König/King) at the same cooper shop. Baltimore Death Permit 51001 records cooper Geo. Koenig (59, Germany) dying Sept. 5, 1881 at 27 N. Caroline, followed by widow Margaret King at 25 N. Caroline in 1882.',
+          confidence: 'verified'
+        },
+        {
+          title: '1880 Baltimore Census Match vs. 1927 Father-Name Conflict',
+          text: 'Enumerates George Koenig (Württemberg) and wife Margaret (Bavaria) raising 16-year-old cooper William Koenig at 25 N. Caroline St. However, William Frederick Koenig’s 1927 death certificate (E18626, informant Charles Koenig) names his father as "Frederick Koenig"—keeping the parental link provisional until a baptismal record is checked.',
+          confidence: 'conflict'
         }
       ],
-      chartNotes: 'Strong-lead Gen 5 father of William Frederick Koenig via the 1880 Baltimore Census (25 N. Caroline St.); verify via Baltimore marriage/church records.',
+      chartNotes: '1879 Woods Directory (p. 987) documents the King/Koenig cooper variant at 31 N. Caroline St., and Baltimore Death Permit 51001 records cooper Geo. Koenig dying Sept. 5, 1881 at 27 N. Caroline. However, Frederick Koenig’s 1927 death certificate (E18626) lists father "Frederick Koenig," so retain candidate-parent status pending baptismal verification.',
       documents: [
+        {
+          file: 'sources/george-koenig-1879-coopers-dir.jpg',
+          thumb: 'sources/thumbs/george-koenig-1879-coopers-dir.jpg',
+          title: 'George King & George Koenig (Coopers, 31 N. Caroline St.) — 1879 Woods’ Baltimore Directory (p. 987)',
+          year: 1879,
+          type: 'vital',
+          citation: 'Woods’ Baltimore City Business Directory, 1879, p. 987 ("Coopers", Internet Archive n1000)',
+          notes: 'Consecutive entries list "King George, (oak) 31 n Caroline" and "Koenig George, 31 n Caroline," documenting the anglicized King/Koenig surname variant at the same cooper shop.'
+        },
         {
           file: 'sources/william-koenig-1880-census.jpg',
           thumb: 'sources/thumbs/william-koenig-1880-census.jpg',
@@ -2657,6 +3309,9 @@
         }
       ],
       sources: [
+        { label: 'Woods’ Baltimore Business Directory (1879, p. 987) — King George & Koenig George, Coopers, 31 N. Caroline', url: 'https://archive.org/download/woodsbaltimoreci1879balt/page/n1000.jpg' },
+        { label: 'Baltimore City Death Certificate Permit 51001 — Geo. Koenig, Cooper (Sept. 5, 1881, MSA CM1132-16)', url: 'https://msa.maryland.gov/megafile/msa/coagserm/cm1100/cm1132/000000/000016/pdf/msa_cm1132_000016.pdf#page=2503' },
+        { label: 'Woods’ Baltimore Directory (1882, p. 494) — Margaret King, widow of Geo., 25 N. Caroline', url: 'https://archive.org/download/woodsbaltimoreci1882balt/page/n495.jpg' },
         { label: '1880 U.S. Federal Census — Baltimore, MD (25 N. Caroline St.)', url: 'https://www.ancestry.com/' }
       ]
     },
@@ -2698,53 +3353,117 @@
     {
       id: 'robert-odonnell',
       name: 'Robert O\'Donnell',
-      dates: 'c. 1837 – Jan. 18, 1893',
-      birthYear: 1837,
+      dates: 'c. 1839 – Jan. 18, 1893',
+      birthYear: 1839,
       deathYear: 1893,
-      birthPlace: 'Ireland',
+      birthPlace: 'Ireland or New York (record conflict)',
       deathPlace: 'Manhattan, New York',
       branch: 'donovan',
       generation: 5,
-      status: 'strong-lead',
-      tagline: 'Irish-born Manhattan ancestor; father of Margaret Charlotte "Lottie" O\'Donnell',
-      summary: 'Born circa 1837 in Ireland and died January 18, 1893, in Manhattan, New York. Married NYC-born Sarah J. Mayfield; father of Margaret Charlotte "Lottie" O\'Donnell (1876–1940) and maternal grandfather of Frank Robert Donovan (1906–1975).',
+      status: 'conflict',
+      tagline: 'Father of Lottie Jean O’Donnell; Green-Wood Cemetery burial register (Jan. 18, 1893, lot 27263 grave 2156) conflicts on birthplace',
+      summary: 'Named as father of Lottie Jean O’Donnell on both her January 10, 1905 Manhattan marriage certificate (#1491) and her February 20, 1940 Bronx death certificate (#1850, listing his birthplace as Ireland alongside wife Sarah Jane McCartney). Green-Wood Cemetery Burial Register Vol. 37, p. 51 (interment #271612, Jan. 20, 1893, lot 27263 grave 2156—the same grave later shared by Sarah J. O’Donnell in 1915) records married Robert O’Donnell of 400 East 53rd St., New York, dying January 18, 1893 of meningitis at age 53 years 3 months 19 days (implying birth c. Sept. 1839), but enters "New York" as his birthplace.',
       tidbits: [
         {
-          title: 'Irish Immigrant Ancestor of the Donovan–O\'Donnell Line',
-          text: 'Emigrated from Ireland to Manhattan, where he married New York native Sarah J. Mayfield and raised daughter Lottie O\'Donnell.',
-          confidence: 'strong-lead'
+          title: 'Green-Wood Burial Register (1893) vs. Ireland Origin Conflict',
+          text: 'Green-Wood Vol. 37, p. 51 (interment 271612, lot 27263 grave 2156) confirms his January 18, 1893 death of meningitis at 400 E. 53rd St., age 53y 3m 19d (~Sept. 1839), and links directly to wife Sarah J. O’Donnell (buried in the exact same lot and grave in May 1915). However, the burial register enters birthplace "New York," conflicting with "Ireland" reported in the 1910 census and on Lottie’s 1940 death certificate.',
+          confidence: 'conflict'
         }
       ],
       dnaLinks: ['journey-munster', 'dna-munster'],
-      sources: [
-        { label: 'NYC Vital Death Index — Robert O\'Donnell (Jan. 18, 1893, Manhattan)', url: 'https://a860-historicalvitalrecords.nyc.gov/' }
+      documents: [
+        {
+          file: 'sources/robert-odonnell-1893-greenwood-burial.jpg',
+          thumb: 'sources/thumbs/robert-odonnell-1893-greenwood-burial.jpg',
+          title: 'Robert O’Donnell — Jan. 20, 1893 Green-Wood Cemetery Burial Register (Vol. 37, p. 51)',
+          year: 1893,
+          type: 'vital',
+          citation: 'Green-Wood Cemetery Burial Register, Vol. 37, p. 51, Interment #271612 (Jan. 20, 1893)',
+          notes: 'Records married Robert O’Donnell (400 E. 53rd St., NY), died Jan. 18, 1893 of meningitis, age 53y 3m 19d, buried lot 27263 grave 2156 (same grave as Sarah J. O’Donnell in 1915); enters birthplace "New York" (conflicting with Ireland in 1910/1940 records).'
+        },
+        {
+          file: 'sources/donovan-odonnell-1905-nyc-marriage.jpg',
+          thumb: 'sources/thumbs/donovan-odonnell-1905-nyc-marriage.jpg',
+          title: 'Frank Timothy Donovan & Lottie Jean O’Donnell — Jan. 10, 1905 Manhattan Marriage Certificate (#1491)',
+          year: 1905,
+          type: 'marriage',
+          citation: 'NYC Dept. of Health Certificate of Marriage #1491, St. Michael’s, Manhattan, Jan. 10, 1905 (NYC Historical Vital Records)',
+          notes: 'Original marriage return (signed in full on reverse); names Thomas Donovan & Margaret Kennedy (groom’s parents) and Robert O’Donnell & Sarah McCartney (bride’s parents).'
+        },
+        {
+          file: 'sources/lotti-odonnell-1940-death-cert.jpg',
+          thumb: 'sources/thumbs/lotti-odonnell-1940-death-cert.jpg',
+          title: 'Lottie J. (O’Donnell) Donovan — Feb. 20, 1940 Bronx Death Certificate (#1850)',
+          year: 1940,
+          type: 'death',
+          citation: 'NYC Dept. of Health Certificate of Death #1850, Bronx, February 20, 1940 (NYC Historical Vital Records)',
+          notes: 'Informant husband Francis T. Donovan (2540 Cambrelling Ave.); confirms March 5, 1880 NY birth, Feb. 20, 1940 death at Home for Incurables, parents Robert O’Donnell (Ireland) & Sarah Jane McCartney (NY), and Green-Wood burial.'
+        }
       ],
-      chartNotes: 'No attached scan establishes these life dates and relationships. Confirm the proposed family with the relevant civil, church or estate records.',
+      sources: [
+        { label: 'Green-Wood Cemetery Burial Register Vol. 37, p. 51 — Robert O’Donnell (#271612, Jan. 20, 1893)', url: 'https://www.green-wood.com/scans/Volume%2037/Volume%2037_051.jpg' },
+        { label: 'NYC Historical Vital Records — Marriage Cert #1491, Donovan & O’Donnell (Jan. 10, 1905)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/8353531' },
+        { label: 'NYC Historical Vital Records — Death Cert #1850, Lottie J. Donovan (Feb. 20, 1940)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/6836749' }
+      ],
+      chartNotes: 'Green-Wood Cemetery Vol. 37 p. 51 (lot 27263 grave 2156, shared with Sarah J. O’Donnell) verifies Jan. 18, 1893 death at age 53y 3m 19d (~1839), but enters birthplace "New York" versus "Ireland" on 1910 census and Lottie’s 1940 death cert. Inspect Manhattan Jan. 1893 civil death return to reconcile birthplace and parents.',
     },
     {
       id: 'sarah-mayfield',
-      name: 'Sarah J. Mayfield',
-      maidenName: 'Mayfield',
-      nicknames: ['Sarah J. O\'Donnell'],
-      dates: 'c. 1851 – May 25, 1915',
-      birthYear: 1851,
+      name: 'Sarah Jane McCartney',
+      maidenName: 'McCartney',
+      nicknames: ['Sarah J. O\'Donnell', 'Sarah J. Mayfield (prior chart lead)'],
+      dates: 'Nov. 5, 1849 – May 25, 1915',
+      birthYear: 1849,
       deathYear: 1915,
       birthPlace: 'New York, New York',
       deathPlace: 'Bronx, New York',
       branch: 'donovan',
       generation: 5,
-      status: 'verified',
-      tagline: 'NYC-born mother of Lottie O\'Donnell; lived with Frank & Lottie J. Donovan on West 146th St. in 1910',
-      summary: 'Born circa 1851 in New York City and died May 25, 1915, in the Bronx, New York. Wife of Irish-born Robert O\'Donnell (c. 1837–1893) and mother of Margaret Charlotte "Lottie" O\'Donnell. Enumerated at age 59 in the 1910 Manhattan Census at 474 West 146th St. as mother-in-law inside the household of Frank Donovan, Lottie J., and 4-year-old grandson Frank.',
+      status: 'conflict',
+      tagline: 'NYC-born daughter of Irish immigrants George McCartney & Elizabeth Hobson (1915 Death Cert #3481; corrects prior "Mayfield" lead)',
+      summary: 'Born November 5, 1849 in New York City to Irish-born parents George McCartney and Elizabeth Hobson, and died May 25, 1915 at 1671 Nelson Ave., Bronx at age 65 years 6 months 20 days (Bronx Death Certificate #3481; buried May 28 in Green-Wood Cemetery, lot 27263 grave 2156 alongside Robert O’Donnell). Three independent NYC vital records (1905 marriage #1491, 1915 death #3481, and 1940 death #1850) establish her maiden surname as McCartney rather than the unverified "Mayfield" from earlier charts.',
       tidbits: [
         {
-          title: 'Three-Generation West 146th St. Household (1910 Census)',
-          text: 'Her presence as widowed mother-in-law "Odonnell, Sarah J." (age 59) in the 1910 West 146th St. Manhattan household of Frank and Lottie J. Donovan directly bridges the O\'Donnell–Mayfield and Donovan lines.',
+          title: 'Maiden Name Corrected to McCartney Across Three Original NYC Vital Records',
+          text: 'Her own 1915 Bronx death certificate (#3481, naming parents George McCartney and Elizabeth Hobson, both Ireland, and daughter Mrs. Donovan on reverse), Lottie’s 1905 marriage (#1491: "Sarah McCartney"), and Lottie’s 1940 death (#1850: "Sarah Jane McCartney") converge on McCartney—replacing the earlier "Mayfield" chart lead.',
+          confidence: 'conflict'
+        },
+        {
+          title: 'Three-Generation West 146th St. Household (1910 Census) & Green-Wood Shared Grave',
+          text: 'Enumerated as widowed mother-in-law "Odonnell, Sarah J." (59) in the 1910 West 146th St. Manhattan household of Frank and Lottie J. Donovan; buried May 1915 in Green-Wood Cemetery lot 27263, grave 2156—the exact same grave as Robert O’Donnell (1893).',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['dna-england'],
+      chartNotes: 'Profile ID sarah-mayfield retained for stable links, while three original NYC vital certificates (#1491, #3481, #1850) verify her maiden surname as Sarah Jane McCartney (parents George McCartney & Elizabeth Hobson, Ireland) and exact vital dates Nov. 5, 1849 – May 25, 1915.',
       documents: [
+        {
+          file: 'sources/sarah-odonnell-1915-death-cert.jpg',
+          thumb: 'sources/thumbs/sarah-odonnell-1915-death-cert.jpg',
+          title: 'Sarah J. (McCartney) O’Donnell — May 25, 1915 Bronx Death Certificate (#3481)',
+          year: 1915,
+          type: 'death',
+          citation: 'NYC Dept. of Health Standard Certificate of Death #3481, Bronx, May 25, 1915 (NYC Historical Vital Records)',
+          notes: 'Confirms Nov. 5, 1849 NYC birth, May 25, 1915 death at 1671 Nelson Ave., Bronx (age 65y 6m 20d), parents George McCartney & Elizabeth Hobson (Ireland), Green-Wood burial, and daughter Mrs. Donovan on reverse.'
+        },
+        {
+          file: 'sources/donovan-odonnell-1905-nyc-marriage.jpg',
+          thumb: 'sources/thumbs/donovan-odonnell-1905-nyc-marriage.jpg',
+          title: 'Frank Timothy Donovan & Lottie Jean O’Donnell — Jan. 10, 1905 Manhattan Marriage Certificate (#1491)',
+          year: 1905,
+          type: 'marriage',
+          citation: 'NYC Dept. of Health Certificate of Marriage #1491, St. Michael’s, Manhattan, Jan. 10, 1905 (NYC Historical Vital Records)',
+          notes: 'Original marriage return (signed in full on reverse); names Thomas Donovan & Margaret Kennedy (groom’s parents) and Robert O’Donnell & Sarah McCartney (bride’s parents).'
+        },
+        {
+          file: 'sources/lotti-odonnell-1940-death-cert.jpg',
+          thumb: 'sources/thumbs/lotti-odonnell-1940-death-cert.jpg',
+          title: 'Lottie J. (O’Donnell) Donovan — Feb. 20, 1940 Bronx Death Certificate (#1850)',
+          year: 1940,
+          type: 'death',
+          citation: 'NYC Dept. of Health Certificate of Death #1850, Bronx, February 20, 1940 (NYC Historical Vital Records)',
+          notes: 'Informant husband Francis T. Donovan (2540 Cambrelling Ave.); confirms March 5, 1880 NY birth, Feb. 20, 1940 death at Home for Incurables, parents Robert O’Donnell (Ireland) & Sarah Jane McCartney (NY), and Green-Wood burial.'
+        },
         {
           file: 'sources/frank-donovan-1910-census.jpg',
           thumb: 'sources/thumbs/frank-donovan-1910-census.jpg',
@@ -2756,31 +3475,52 @@
         }
       ],
       sources: [
-        { label: '1910 U.S. Federal Census — Manhattan, NY (West 146th St.)', url: 'https://www.ancestry.com/' },
-        { label: 'NYC Vital Death Index — Sarah J. O\'Donnell (May 25, 1915, Bronx)', url: 'https://a860-historicalvitalrecords.nyc.gov/' }
+        { label: 'NYC Historical Vital Records — Death Cert #3481, Sarah J. O’Donnell (May 25, 1915, Bronx)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/4957813' },
+        { label: 'Green-Wood Cemetery Burial Register Vol. 51, p. 120 — Sarah J. O’Donnell (#370156, May 1915)', url: 'https://www.green-wood.com/scans/Volume%2051/Volume%2051_120.jpg' },
+        { label: '1910 U.S. Federal Census — Manhattan, NY (West 146th St.)', url: 'https://www.ancestry.com/' }
       ]
     },
     {
       id: 'mathias-fischer-sr',
       name: 'Mathias J. Fischer Sr.',
-      dates: '19th c.',
-      birthPlace: 'Germany or Austria (conflicting census reports)',
+      nicknames: ['Mathias Fischer Jr. (1882 marriage)'],
+      dates: 'c. 1846 – aft. 1886',
+      birthYear: 1846,
+      birthPlace: 'Austria',
       deathPlace: 'New York',
       branch: 'fischer',
       generation: 5,
-      status: 'conflict',
-      tagline: 'Parent named in the 1965 Fischer certificate',
-      summary: 'The certificate gives Mathias J. Fischer Sr. and Louies Draeger [as typed]. The 1910 census reports Germany and Maryland, while the 1920 census gives Austria for both.',
+      status: 'verified',
+      tagline: 'Austrian-born Manhattan butcher (1882 Marriage #13634); son of Mathias Fischer & Josephine Blat/Blas',
+      summary: 'Born circa 1845–46 in Austria to Mathias Fischer and Josephine (surname written Blat or Blas), and worked as a butcher in Manhattan (267 Seventh Ave.). Married Baltimore-born Louise Drager on May 11, 1882 in Manhattan (NYC Marriage Certificate #13634, signed Mathias Fischer Jr., age next birthday 37), resolving the 1910 vs. 1920 census parental birthplace discrepancy for son Mathias Joseph Fischer (b. 1886).',
       tidbits: [
         {
-          title: 'Named on Son’s 1965 PA Death Certificate (Germany vs. Austria)',
-          text: 'Identified as Mathias J. Fischer Sr. on son Mathias J. Fischer’s 1965 Pennsylvania Certificate of Death (#070409-65), which has no parent birthplace fields; his son’s census entries conflict between Germany (1910) and German-speaking Austria (1920).',
-          confidence: 'conflict'
+          title: 'May 11, 1882 Manhattan Marriage (#13634) Locks Austrian Birth & Parents',
+          text: 'Original NYC Return of a Marriage #13634 (May 11, 1882, Alderman Frederick Finck) identifies groom "Mathias Fischer Jr." (age next birthday 37, butcher, 267 Seventh Ave., born Austria, first marriage) as son of Mathias Fischer and Josephine Blat/Blas—extending the Fischer line back another generation without specifying an Austrian town.',
+          confidence: 'verified'
         }
       ],
       dnaLinks: ['dna-nw-germany', 'dna-bavaria-austria'],
       documents: [
         {
+          file: 'sources/fischer-draeger-1882-nyc-marriage.jpg',
+          thumb: 'sources/thumbs/fischer-draeger-1882-nyc-marriage.jpg',
+          title: 'Mathias Fischer Jr. & Louise Drager — May 11, 1882 Manhattan Marriage Return (#13634)',
+          year: 1882,
+          type: 'marriage',
+          citation: 'NYC Dept. of Health Return of a Marriage #13634, May 11, 1882 (NYC Historical Vital Records)',
+          notes: 'Reverse return signed by Mathias Fischer and Louise Drager (267 Seventh Ave.): groom age next birthday 37, butcher, born Austria (parents Mathias Fischer & Josephine Blat/Blas); bride age next birthday 22, born Baltimore, Md. (parents Charles Drager & Caroline Peterson).'
+        },
+        {
+          file: 'sources/fischer-haas-1907-nyc-marriage.jpg',
+          thumb: 'sources/thumbs/fischer-haas-1907-nyc-marriage.jpg',
+          title: 'Matthias Joseph Fischer & Ella Amelia Haas — Apr. 2, 1907 Brooklyn Marriage Certificate (#2949)',
+          year: 1907,
+          type: 'marriage',
+          citation: 'NYC Dept. of Health Certificate of Marriage #2949, Brooklyn, April 2, 1907 (NYC Historical Vital Records)',
+          notes: 'Original marriage return at 58 Doscher St., Brooklyn; names Matthias Fischer & Louisa Drager (groom’s parents) and Louis Haas & Sophie Gland [Galant] (bride’s parents).'
+        },
+        {
           file: 'sources/mathias-fischer-1965-pa-death-cert.jpg',
           thumb: 'sources/thumbs/mathias-fischer-1965-pa-death-cert.jpg',
           title: 'Mathias J. Fischer — 1965 PA Certificate of Death',
@@ -2791,32 +3531,53 @@
         }
       ],
       sources: [
+        { label: 'NYC Historical Vital Records — Marriage Cert #13634, Mathias Fischer Jr. & Louise Drager (May 11, 1882)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/7920861' },
+        { label: 'NYC Historical Vital Records — Marriage Cert #2949, Matthias J. Fischer & Ella A. Haas (Apr. 2, 1907)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/8143410' },
         { label: 'Pennsylvania Certificate of Death #070409-65 — Mathias J. Fischer (1965)', url: 'https://www.ancestry.com/' }
       ],
-      chartNotes: 'The 1965 certificate does not name a parish or birthplace for either parent. Verify their marriage and their son’s New York City birth return.',
+      chartNotes: '1882 Manhattan marriage #13634 confirms he signed as Mathias Fischer Jr. (age next birthday 37, butcher, born Austria, parents Mathias Fischer & Josephine Blat/Blas). No Austrian town or parish is stated.',
     },
     {
       id: 'louise-draeger',
       name: 'Louise Draeger',
       maidenName: 'Draeger',
-      nicknames: ['Louisa Draeger', 'Louise Fischer'],
-      dates: '19th c.',
-      birthPlace: 'Maryland or Austria (conflicting census reports)',
+      nicknames: ['Louisa Draeger', 'Louise Drager', 'Louise Fischer'],
+      dates: 'c. 1861 – aft. 1886',
+      birthYear: 1861,
+      birthPlace: 'Baltimore, Maryland',
       deathPlace: 'New York',
       branch: 'fischer',
       generation: 5,
-      status: 'conflict',
-      tagline: 'Parent named in the 1965 Fischer certificate',
-      summary: 'The certificate gives Mathias J. Fischer Sr. and Louies Draeger [as typed]. The 1910 census reports Germany and Maryland, while the 1920 census gives Austria for both.',
+      status: 'verified',
+      tagline: 'Baltimore-born daughter of Charles Drager & Caroline Peterson (1882 Marriage #13634); unexpected Maryland link on the Fischer branch',
+      summary: 'Born circa 1860–61 in Baltimore, Maryland to Charles Drager and Caroline Peterson. Married Austrian-born Manhattan butcher Mathias Fischer Jr. on May 11, 1882 in Manhattan (NYC Marriage Certificate #13634, age next birthday 22, 267 Seventh Ave.)—confirming her Maryland birthplace from the 1910 census and revealing an unexpected Baltimore tie on the Fischer–Donovan side.',
       tidbits: [
         {
-          title: 'Named on Son’s 1965 PA Death Certificate (Maryland vs. Austria)',
-          text: 'Recorded as Louies Draeger [as typed] on son Mathias J. Fischer’s 1965 Pennsylvania Certificate of Death (#070409-65), which lacks a parent birthplace field; his son’s censuses conflict between Maryland (1910) and German-speaking Austria (1920).',
-          confidence: 'conflict'
+          title: 'May 11, 1882 Marriage (#13634) Confirms Baltimore Birth & Parents Charles Drager & Caroline Peterson',
+          text: 'Signed "Louise Drager" on Manhattan Marriage Certificate #13634 (May 11, 1882, age next birthday 22, first marriage), recording her birthplace as Baltimore, Maryland and parents as Charles Drager and Caroline Peterson—solving the 1910 (Maryland) vs. 1920 (Austria) census contradiction.',
+          confidence: 'verified'
         }
       ],
       dnaLinks: ['dna-nw-germany'],
       documents: [
+        {
+          file: 'sources/fischer-draeger-1882-nyc-marriage.jpg',
+          thumb: 'sources/thumbs/fischer-draeger-1882-nyc-marriage.jpg',
+          title: 'Mathias Fischer Jr. & Louise Drager — May 11, 1882 Manhattan Marriage Return (#13634)',
+          year: 1882,
+          type: 'marriage',
+          citation: 'NYC Dept. of Health Return of a Marriage #13634, May 11, 1882 (NYC Historical Vital Records)',
+          notes: 'Reverse return signed by Mathias Fischer and Louise Drager (267 Seventh Ave.): groom age next birthday 37, butcher, born Austria (parents Mathias Fischer & Josephine Blat/Blas); bride age next birthday 22, born Baltimore, Md. (parents Charles Drager & Caroline Peterson).'
+        },
+        {
+          file: 'sources/fischer-haas-1907-nyc-marriage.jpg',
+          thumb: 'sources/thumbs/fischer-haas-1907-nyc-marriage.jpg',
+          title: 'Matthias Joseph Fischer & Ella Amelia Haas — Apr. 2, 1907 Brooklyn Marriage Certificate (#2949)',
+          year: 1907,
+          type: 'marriage',
+          citation: 'NYC Dept. of Health Certificate of Marriage #2949, Brooklyn, April 2, 1907 (NYC Historical Vital Records)',
+          notes: 'Original marriage return at 58 Doscher St., Brooklyn; names Matthias Fischer & Louisa Drager (groom’s parents) and Louis Haas & Sophie Gland [Galant] (bride’s parents).'
+        },
         {
           file: 'sources/mathias-fischer-1965-pa-death-cert.jpg',
           thumb: 'sources/thumbs/mathias-fischer-1965-pa-death-cert.jpg',
@@ -2828,9 +3589,11 @@
         }
       ],
       sources: [
+        { label: 'NYC Historical Vital Records — Marriage Cert #13634, Mathias Fischer Jr. & Louise Drager (May 11, 1882)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/7920861' },
+        { label: 'NYC Historical Vital Records — Marriage Cert #2949, Matthias J. Fischer & Ella A. Haas (Apr. 2, 1907)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/8143410' },
         { label: 'Pennsylvania Certificate of Death #070409-65 — Mathias J. Fischer (1965)', url: 'https://www.ancestry.com/' }
       ],
-      chartNotes: 'The 1965 certificate does not name a parish or birthplace for either parent. Verify their marriage and their son’s New York City birth return.',
+      chartNotes: '1882 Manhattan marriage #13634 confirms Baltimore, Maryland birthplace (age next birthday 22 -> b. c. 1860–61) and parents Charles Drager & Caroline Peterson.',
     },
     {
       id: 'j-carl-lang',
@@ -2858,13 +3621,13 @@
           confidence: 'verified'
         },
         {
-          title: 'Tentative 1860 Match & Origin Discrepancy',
-          text: 'A possible 1860 Baltimore household (Dwelling 450, Chas Long [?], 30, confectioner, with Prussia-born Caroline and children Louisa 8 and Charles 6) and the 1870 Hesse Darmstadt vs. 1880 Prussia discrepancy await original Baltimore German church marriage and baptismal registers.',
+          title: 'Dec. 11, 1880 Baltimore Death Certificate (Permit 44697) — Three-Way German Origin Conflict',
+          text: 'Baltimore Board of Health Death Certificate Permit 44697 ("John C Lange," 294 S. Light St., confectioner & baker, age 50 years 10 months, d. Dec. 11, 1880 of necrosis of the lower jaw / prostration, buried German Lutheran Druid Hill Park) matches his Dec. 13, 1880 Sun death notice—but records birthplace as "Sachsen Germany" and 48 years in Baltimore, creating a three-way origin conflict with Hesse Darmstadt (1870 census) and Prussia (1880 census).',
           confidence: 'conflict'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
-      chartNotes: 'The Dec. 13, 1880 Baltimore Sun notice locks his Dec. 11, 1880 death, age 50y 10m, 294 Light St. residence, and Martini German Lutheran funeral. The 1870 schedule gives Hesse Darmstadt while 1880 gives Prussia; search original Baltimore church records for origin town.',
+      chartNotes: 'Baltimore Death Certificate 44697 and Dec. 13, 1880 Sun notice lock Dec. 11, 1880 death, age 50y 10m, 294 Light St., and Martini German Lutheran funeral. Three-way birthplace conflict remains: 1870 census gives Hesse Darmstadt, 1880 census gives Prussia, and 1880 death cert gives Sachsen, Germany (with 48 years in Baltimore).',
       documents: [
         {
           file: 'sources/charles-j-lang-1860-census.jpg',
@@ -2881,7 +3644,7 @@
           title: 'Charles J. & Caroline Lang (Hesse-Darmstadt) — 1870 U.S. Census (Baltimore Ward 17)',
           year: 1870,
           type: 'census',
-          citation: '1870 U.S. Federal Census, Baltimore Ward 17, Maryland (p. 154, Dwelling 1228)',
+          citation: '1870 U.S. Federal Census, Baltimore Ward 17, Maryland (p. 254, Dwelling 1228, Family 1950)',
           notes: 'The last name and age suggest a possible match with Eberhard Muhly. No relationship is specified.'
         },
         {
@@ -2894,6 +3657,24 @@
           notes: 'Four Lang entries on the visible page. Compare the older resident on the 1870 return.'
         },
         {
+          file: 'sources/j-carl-lang-1880-death-cert.jpg',
+          thumb: 'sources/thumbs/j-carl-lang-1880-death-cert.jpg',
+          title: 'John C. Lange [Lang] — Dec. 11, 1880 Baltimore Death Certificate (Permit 44697)',
+          year: 1880,
+          type: 'death',
+          citation: 'Baltimore City Board of Health Death Certificate Permit 44697, Dec. 11, 1880 (MSA CM1132-15, n2904)',
+          notes: 'Confirms Dec. 11, 1880 death at 294 S. Light St., age 50y 10m, confectioner & baker, buried German Lutheran Druid Hill Park; enters birthplace "Sachsen Germany" and 48 yrs in Baltimore (conflicting with 1870 Hesse Darmstadt & 1880 Prussia).'
+        },
+        {
+          file: 'sources/charles-c-lang-1926-death-cert.jpg',
+          thumb: 'sources/thumbs/charles-c-lang-1926-death-cert.jpg',
+          title: 'Charles Conrad Lang — Mar. 14, 1926 Baltimore Death Certificate (E08449)',
+          year: 1926,
+          type: 'death',
+          citation: 'Baltimore City Health Dept. Certificate of Death E08449, March 14, 1926 (MSA CM1132-162, n948)',
+          notes: 'Confirms Baltimore birth (July 29, 1853), pickle manufacturer/packer occupation, parents John Charles Lang and Caroline Muhly, late wife Elizabeth Lang, and March 14, 1926 death at 309 Potomac Ave.'
+        },
+        {
           file: 'sources/j-carl-lang-1880-sun-obit.jpg',
           thumb: 'sources/thumbs/j-carl-lang-1880-sun-obit.jpg',
           title: 'J. Chas. Lang (294 Light St., Martini Lutheran) — Dec. 13, 1880 Baltimore Sun Death Notice',
@@ -2904,6 +3685,7 @@
         }
       ],
       sources: [
+        { label: 'Baltimore City Death Certificate Permit 44697 — John C. Lange (Dec. 11, 1880, MSA CM1132-15)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-1875-1921-msa-cm-1132-00001-30/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_1875-1921_-_msa_cm1132_-_00015/page/n2904.jpg' },
         { label: 'The Baltimore Sun — J. Chas. Lang Death Notice (Dec. 13, 1880, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/373025199/' },
         { label: '1860, 1870 (Ward 17) & 1880 (294 Light St.) Baltimore Federal Censuses', url: 'https://www.ancestry.com/' },
         { label: 'Maryland State Archives — 1870 Baltimore Census Index (MSA S 453)', url: 'https://msa.maryland.gov/msa/speccol/sc5800/sc5881/000001/html/s453.html' },
@@ -2935,6 +3717,11 @@
         {
           title: 'Solved: "C. Lang\'s Wife" vs. "C.C. Lang\'s Wife"',
           text: 'German Marylanders quotes earlier sources calling her "C Lang\'s wife, Caroline", which later retellings erroneously turned into "wife of C.C. Lang" (or even "Charles Gottlieb Lang"). Impossible in 1892: Charles Gottlieb was 2 years old and Charles Conrad was married to Elizabeth Kratz! "C. Lang" was her late husband Charles John Lang—making her C.C. Lang\'s MOTHER.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Exact Lock: 1830 Elberfeld Birth (#279) → 1908 Baltimore Death Cert (C17309) → 1909 Estate Account',
+          text: 'Elberfeld Birth Registration #279 (Landesarchiv NRW) proves joiner Eberhard Muhly registered daughter "Carolina Lisetta Maria Muhly" born Sunday, March 7, 1830 to wife Johanna Carolina Klotz. Seventy-eight years later, Baltimore City Death Certificate C17309 (Nov. 21, 1908, 916 Light St., informant Wm. Lang) records the exact same March 7, 1830 birth date and parents "Eberhard Muhley" and "Caroline Klutz." Her June 17, 1909 estate account (BES 198, pp. 442–443, executor son Charles C. Lang, $5,000 estate split five ways @ $592.96) explicitly corrects beneficiary Carrie Cooper from an erroneous "niece" in her will to granddaughter.',
           confidence: 'verified'
         },
         {
@@ -2972,12 +3759,57 @@
           notes: 'The occupation and ages fit the later Lang household, but this identification remains tentative.'
         },
         {
+          file: 'sources/caroline-muhly-1830-elberfeld-birth.jpg',
+          thumb: 'sources/thumbs/caroline-muhly-1830-elberfeld-birth.jpg',
+          title: 'Carolina Lisetta Maria Muhly — Mar. 7, 1830 Elberfeld Civil Birth Registration (#279)',
+          year: 1830,
+          type: 'birth',
+          citation: 'Landesarchiv NRW, Abt. Rheinland, PA 2104 Nr. 1256 Bd. 1, Scan 301, Entry #279 (Elberfeld, Mar. 7 / reg. Mar. 11, 1830)',
+          notes: 'Signed by father Eberhard Muhly (Schreiner); locks Sunday March 7, 1830 birth of Carolina Lisetta Maria Muhly to wife Johanna Carolina Klotz—matching her 1908 Baltimore death certificate.'
+        },
+        {
+          file: 'sources/eberhard-muhly-1850-census.jpg',
+          thumb: 'sources/thumbs/eberhard-muhly-1850-census.jpg',
+          title: 'Everhart, Louisa, Caroline & Christian "Mailey" [Muhly] — 1850 U.S. Census (Baltimore Ward 17)',
+          year: 1850,
+          type: 'census',
+          citation: '1850 U.S. Federal Census, Baltimore Ward 17, Maryland (stamped p. 594, Dwelling 2036, Family 2582, lines 29–38, Aug. 26, 1850)',
+          notes: 'Indexed "Mailey"; enumerates German-born cabinetmaker Everhart (49), Louisa (35), Caroline (20), Fred. (18), Wm. (13), and MD-born Herman (11), Christian (9), George (7), Louisa (5), and infant Henry (6/12).'
+        },
+        {
+          file: 'sources/caroline-lang-1908-death-cert.jpg',
+          thumb: 'sources/thumbs/caroline-lang-1908-death-cert.jpg',
+          title: 'Caroline L. (Muhly) Lang — Nov. 21, 1908 Baltimore Death Certificate (C17309)',
+          year: 1908,
+          type: 'death',
+          citation: 'Baltimore City Health Dept. Certificate of Death C17309, Nov. 21, 1908 (MSA CM1132-100, n1021)',
+          notes: 'Confirms March 7, 1830 German birth, 70 yrs in Baltimore, confectioner at 916 Light St., parents Eberhard Muhley and Caroline Klutz (exact lock to 1830 Elberfeld birth #279), and Druid Hill Park burial.'
+        },
+        {
+          file: 'sources/caroline-lang-1909-estate-account.jpg',
+          thumb: 'sources/thumbs/caroline-lang-1909-estate-account.jpg',
+          title: 'Caroline Lang Estate First Account (Executor Charles C. Lang) — June 17, 1909',
+          year: 1909,
+          type: 'probate',
+          citation: 'Baltimore City Register of Wills, Administration Accounts BES 198, pp. 442–443 (MSA CM193-142, image 255, June 17, 1909)',
+          notes: 'Identifies executor Charles C. Lang as son, divides $5,000 estate into five $592.96 shares, and corrects beneficiary Carrie Cooper from an erroneous "niece" in the will to granddaughter.'
+        },
+        {
+          file: 'sources/charles-c-lang-1926-death-cert.jpg',
+          thumb: 'sources/thumbs/charles-c-lang-1926-death-cert.jpg',
+          title: 'Charles Conrad Lang — Mar. 14, 1926 Baltimore Death Certificate (E08449)',
+          year: 1926,
+          type: 'death',
+          citation: 'Baltimore City Health Dept. Certificate of Death E08449, March 14, 1926 (MSA CM1132-162, n948)',
+          notes: 'Confirms Baltimore birth (July 29, 1853), pickle manufacturer/packer occupation, parents John Charles Lang and Caroline Muhly, late wife Elizabeth Lang, and March 14, 1926 death at 309 Potomac Ave.'
+        },
+        {
           file: 'sources/charles-j-lang-1870-census.jpg',
           thumb: 'sources/thumbs/charles-j-lang-1870-census.jpg',
           title: 'Charles J. & Caroline Lang (Hesse-Darmstadt) — 1870 U.S. Census (Baltimore Ward 17)',
           year: 1870,
           type: 'census',
-          citation: '1870 U.S. Federal Census, Baltimore Ward 17, Maryland (p. 154, Dwelling 1228)',
+          citation: '1870 U.S. Federal Census, Baltimore Ward 17, Maryland (p. 254, Dwelling 1228, Family 1950)',
           notes: 'The last name and age suggest a possible match with Eberhard Muhly. No relationship is specified.'
         },
         {
@@ -2991,6 +3823,9 @@
         }
       ],
       sources: [
+        { label: 'Landesarchiv NRW — Elberfeld Civil Birth #279, Carolina Lisetta Maria Muhly (Mar. 7, 1830)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~012/01256_Bd1/LAV_NRW_R_PA_2104_01256_Bd1_0301.jpg' },
+        { label: 'Baltimore City Death Certificate C17309 — Caroline L. Lang (Nov. 21, 1908, MSA CM1132-100)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-1875-1921-msa-cm-1132-00091-100/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_1875-1921_-_msa_cm1132_-_00100/page/n1021.jpg' },
+        { label: 'Baltimore Register of Wills — Caroline Lang First Account (BES 198, pp. 442–443, June 17, 1909)', url: 'https://guide.msa.maryland.gov/pages/item.aspx?ID=CM193-142#image=255' },
         { label: 'Baltimore Sun Death Notice — Caroline L. (Muhly) Lang (Nov. 22, 1908, p. 4)', url: 'https://www.newspapers.com/image/372970689/?article=a80a2759-5039-4569-8414-09b0fce415fc' },
         { label: '1860, 1870 & 1880 Baltimore Federal Censuses + Archival Portrait', url: 'https://www.ancestry.com/' },
         { label: 'German Marylanders — Augsburg Home & C.C. Lang', url: 'https://www.germanmarylanders.org/' },
@@ -3000,29 +3835,74 @@
     {
       id: 'christian-muhly',
       name: 'Christian Muhly',
-      dates: 'Feb. 9, 1841 – Nov. 27, 1887',
+      dates: 'Feb. 1841 – Nov. 27, 1887',
       birthYear: 1841,
       deathYear: 1887,
       birthPlace: 'Baltimore, Maryland',
       deathPlace: 'Baltimore, Maryland',
       branch: 'muhly',
       generation: 5,
-      status: 'verified',
-      tagline: 'Muhly’s Bakery successor at 1115 S. Charles St. (d. Nov. 27, 1887, age 46y 9m 18d; Martini Lutheran)',
-      summary: 'Eldest Baltimore-born son of Eberhard Muhly and Louisa Eitel, and younger half-brother of Caroline Muhly Lang. His Nov. 29, 1887 Baltimore Sun death notice locks his exact death date (Nov. 27, 1887 at 7:50 p.m.), computed birthdate (Feb. 9, 1841 from age 46 years 9 months 18 days), wife Sarah Muhly, residence at 1115 South Charles Street (the Muhly Bakery flagship), and funeral at Martini Evangelical Lutheran Church; his Orphans’ Court estate inventory was filed Feb. 1888.',
+      status: 'conflict',
+      tagline: 'Muhly’s Bakery successor at 1115 S. Charles St. (d. Nov. 27, 1887, Permit A4612) — age & 1880 jail-baker conflicts',
+      summary: 'Baltimore-born son in Eberhard and Louisa Muhly’s 1850 Ward 17 household (indexed "Mailey," age 9), and bakery proprietor at 391 / 1115 South Charles Street (1879–1880 Woods Directories and 1887 death records). Baltimore City Death Certificate Permit A4612 confirms his November 27, 1887 death at 1115 S. Charles St. (Immanuel Cemetery burial Nov. 30), while flagging two primary-source conflicts: age 46y 9m 13d (certificate) vs. 46y 9m 18d (Sun notice), and an 1880 Baltimore City Jail baker contradiction between Woods’ Directory ("Christian W.") and the official municipal roster ("Charles W. Muhly").',
       tidbits: [
         {
-          title: 'Nov. 29, 1887 Sun Notice Locks 1115 S. Charles St., Wife Sarah & Exact DOB (Feb. 9, 1841)',
-          text: 'The Nov. 29, 1887 Baltimore Sun records Christian Muhly dying Nov. 27, 1887 at 7:50 p.m. aged 46 years, 9 months, and 18 days (Feb. 9, 1841), husband of Sarah Muhly, with funeral from No. 1115 South Charles Street to Martini Evangelical Lutheran Church (Sharp & Henrietta Sts.). His Orphans’ Court inventory was noted Feb. 2, 1888.',
-          confidence: 'verified'
+          title: 'Nov. 27, 1887 Death Cert (A4612) vs. Sun Obit: 5-Day Age Difference',
+          text: 'Baltimore Death Certificate Permit A4612 records married baker Christian Muhly dying Nov. 27, 1887 at 1115 S. Charles St. aged 46 years, 9 months, 13 days (buried Immanuel Cemetery Nov. 30), whereas the Nov. 29, 1887 Baltimore Sun notice reports 46 years, 9 months, 18 days—leaving a 5-day gap between Feb. 9 and Feb. 14, 1841.',
+          confidence: 'conflict'
         },
         {
-          title: 'Proof of Pre-1841 Muhly Immigration & Federal Hill Bakery Succession',
-          text: 'Christian’s Feb. 9, 1841 Baltimore birth proves Eberhard Muhly settled in Maryland by early 1840 (more than a decade earlier than German Marylanders’ "~1852" claim), and his 1115 South Charles Street address links him directly to the family bakery dynasty.',
-          confidence: 'verified'
+          title: '1880 City Jail Baker Contradiction: Woods’ Directory ("Christian W.") vs. Municipal Roster ("Charles W.")',
+          text: 'Woods’ 1880 Baltimore Directory (p. 568) prints "Muhly Christian W. baker, jail, 391 s Charles" directly below "Muhly Chas. W. baker, 168 Hamburg." However, the official 1880 Baltimore Mayor’s Message ("Officers of Baltimore City Jail, 1880") names "CHARLES W. MUHLY, Baker"—counterevidence warning against assigning the City Jail post or middle initial W. to Christian without independent proof.',
+          confidence: 'conflict'
         }
       ],
       documents: [
+        {
+          file: 'sources/eberhard-muhly-1850-census.jpg',
+          thumb: 'sources/thumbs/eberhard-muhly-1850-census.jpg',
+          title: 'Everhart, Louisa, Caroline & Christian "Mailey" [Muhly] — 1850 U.S. Census (Baltimore Ward 17)',
+          year: 1850,
+          type: 'census',
+          citation: '1850 U.S. Federal Census, Baltimore Ward 17, Maryland (stamped p. 594, Dwelling 2036, Family 2582, lines 29–38, Aug. 26, 1850)',
+          notes: 'Indexed "Mailey"; enumerates German-born cabinetmaker Everhart (49), Louisa (35), Caroline (20), Fred. (18), Wm. (13), and MD-born Herman (11), Christian (9), George (7), Louisa (5), and infant Henry (6/12).'
+        },
+        {
+          file: 'sources/muhly-1879-woods-directory.jpg',
+          thumb: 'sources/thumbs/muhly-1879-woods-directory.jpg',
+          title: 'Christian Muhly (Baker, 391 S. Charles) & Dr. Eberhard Muhly — 1879 Woods’ Baltimore Directory (p. 547)',
+          year: 1879,
+          type: 'vital',
+          citation: 'Woods’ Baltimore City Directory, 1879, p. 547 (Internet Archive n554)',
+          notes: 'Lists Christian Muhly (baker, 391 S. Charles St.) and "Muhly Dr. Eberhard, Light and Williamson al"—an early printed use of "Dr." that does not establish a medical degree.'
+        },
+        {
+          file: 'sources/muhly-1880-woods-directory.jpg',
+          thumb: 'sources/thumbs/muhly-1880-woods-directory.jpg',
+          title: 'Christian W. Muhly (Baker, Jail?) & Dr. Eberhard Muhly — 1880 Woods’ Baltimore Directory (p. 568)',
+          year: 1880,
+          type: 'vital',
+          citation: 'Woods’ Baltimore City Directory, 1880, p. 568 (Internet Archive n567)',
+          notes: 'Prints "Muhly Christian W. baker, jail, 391 s Charles" directly below "Muhly Chas. W. baker, 168 Hamburg" and above "Muhly Dr. Eberhard, 294 Light"—contradicted on the jail post by the 1880 municipal roster.'
+        },
+        {
+          file: 'sources/muhly-1880-jail-officers.jpg',
+          thumb: 'sources/thumbs/muhly-1880-jail-officers.jpg',
+          title: 'Counterevidence: Officers of Baltimore City Jail (Names Charles W. Muhly, Baker) — 1880 Mayor’s Message',
+          year: 1880,
+          type: 'vital',
+          citation: 'Baltimore Mayor’s Message, Part 2 (1880), "Officers of Baltimore City Jail" (Internet Archive n174)',
+          notes: 'Official municipal roster naming "CHARLES W. MUHLY, Baker"—direct counterevidence contradicting Woods’ 1880 directory attribution of the jail post to Christian W. Muhly.'
+        },
+        {
+          file: 'sources/christian-muhly-1887-death-cert.jpg',
+          thumb: 'sources/thumbs/christian-muhly-1887-death-cert.jpg',
+          title: 'Christian Muhly — Nov. 27, 1887 Baltimore Death Certificate (Permit A4612)',
+          year: 1887,
+          type: 'death',
+          citation: 'Baltimore City Board of Health Death Certificate Permit A4612, Nov. 27, 1887 (MSA CM1132-32, n2651)',
+          notes: 'Confirms Nov. 27, 1887 death at 1115 S. Charles St., married Baltimore-born baker, burial Immanuel Cemetery Nov. 30; records age 46y 9m 13d (5-day conflict with Sun obit 46y 9m 18d).'
+        },
         {
           file: 'sources/christian-muhly-1887-sun-obit.jpg',
           thumb: 'sources/thumbs/christian-muhly-1887-sun-obit.jpg',
@@ -3043,13 +3923,17 @@
         }
       ],
       sources: [
+        { label: 'Baltimore City Death Certificate Permit A4612 — Christian Muhly (Nov. 27, 1887, MSA CM1132-32)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-1875-1921-msa-cm-1132-00032-40/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_1875-1921_-_msa_cm1132_-_00032/page/n2651.jpg' },
+        { label: 'Woods’ Baltimore City Directories (1879 p. 547 & 1880 p. 568, Internet Archive)', url: 'https://archive.org/download/woodsbaltimoreci1880balt/page/n567.jpg' },
+        { label: 'Baltimore Mayor’s Message (1880) — Officers of Baltimore City Jail: Charles W. Muhly, Baker', url: 'https://archive.org/download/mayorsmessage18802balt/page/n174.jpg' },
+        { label: '1850 U.S. Federal Census — Baltimore Ward 17 ("Everhart Mailey" household, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4199327_00601' },
         { label: 'The Baltimore Sun — Christian Muhly Death Notice (Nov. 29, 1887, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/371101420/' },
         { label: 'The Baltimore Sun — Orphans’ Court Estate Inventory (Feb. 2, 1888, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/371729839/' },
         { label: 'FamilySearch — Christian Muhly (1841–1887)', url: 'https://www.familysearch.org/' },
         { label: 'WikiTree — Muhly Family of Baltimore', url: 'https://www.wikitree.com/' },
         { label: 'German Marylanders — Eberhard Muhly', url: 'https://www.germanmarylanders.org/' }
       ],
-      chartNotes: 'Exact death date (Nov. 27, 1887), age (46y 9m 18d -> Feb. 9, 1841), wife Sarah, 1115 S. Charles St. residence, Martini Lutheran funeral, and Feb. 1888 Orphans’ Court inventory are verified by Baltimore Sun scans; verify direct parentage to Eberhard Muhly & Louisa Eitel via Baltimore baptismal/estate records.',
+      chartNotes: 'Two conflicts flagged: (1) Death Cert A4612 gives age 46y 9m 13d vs. Sun notice 46y 9m 18d (do not fix day within Feb. 1841 without a baptismal entry); (2) 1880 Woods Dir p. 568 assigns "jail" to Christian W., whereas the official 1880 municipal roster names Charles W. Muhly as Baltimore City Jail baker.',
     },
 
     // =========================================================================
@@ -3058,44 +3942,98 @@
     {
       id: 'eberhard-muhly',
       name: 'Eberhard Muhly',
-      nicknames: ['Everhart Muhley'],
+      nicknames: ['Everhart Muhley', 'Everhart Mailey'],
       dates: 'June 8, 1801 – Aug. 22, 1885',
       birthYear: 1801,
       deathYear: 1885,
-      birthPlace: 'Germany (parish unconfirmed)',
+      birthPlace: 'Allendorf an der Lumda, Hesse-Darmstadt',
       deathPlace: 'Baltimore, Maryland',
       branch: 'muhly',
       generation: 6,
-      status: 'strong-lead',
-      tagline: 'South Baltimore homeopathic physician (1885 Sun notice) & reported Muhly’s Bakery patriarch',
-      summary: 'The funeral notice reports a German birth in June 1801 and arrival in Baltimore in 1836. A possible match appears in the Lang household in 1870, aged 69.',
+      status: 'verified',
+      tagline: 'Elberfeld cabinetmaker (1829–36) turned Baltimore baker & Light St. homeopathic practitioner; patriarch of Muhly’s Bakery',
+      summary: 'Born June 8, 1801, in Allendorf in Hesse ("Allendorf im Hessischen") to deceased miller Johann Christoph Muhly and Catharina Stroh (verified in Elberfeld Marriage Registration #113, May 17–18, 1829, Landesarchiv NRW). Worked as a Schreiner (joiner/cabinetmaker) in Elberfeld with first wife Johanna Carolina Klotz (where daughter Carolina Lisetta Maria was born March 7, 1830, and where Eberhard remained declarant through March 1836) before settling in Baltimore (~1836), marrying second wife Louisa Eitel (parents of Henry A. Muhly on his 1933 Baltimore death certificate; 1850 Ward 17 census "Mailey"), and practicing medicine on Light Street until his August 22, 1885 death (Baltimore Death Permit 86071 & Sun notice).',
       tidbits: [
         {
-          title: 'Dr. Eberhard Muhly: 30 Years as Homeopathic Physician (Aug. 25, 1885 Sun)',
-          text: 'His August 25, 1885 Baltimore Sun career and funeral notice (p. 4, 296 Light St.) reports German birth in June 1801, arrival in Baltimore in 1836, continuous practice as a South Baltimore homeopathic physician from 1855 until his August 22, 1885 death, services at St. Paul’s German Lutheran Church, and burial in German Lutheran Cemetery (Druid Hill Park).',
+          title: 'Elberfeld Civil Registers (1829–1836) Lock Exact DOB, Allendorf Origin & Parents',
+          text: 'Landesarchiv NRW civil marriage entry #113 (May 18, 1829; Lutheran ceremony May 17 by Pastor Döring) proves joiner Eberhard Muhly was born June 8, 1801 in Allendorf in Hesse to deceased miller Johann Christoph Muhly (died in Pillau, Prussia) and Catharina Stroh, marrying Johanna Carolina Klotz of Solingen. He registered daughter Carolina Lisetta Maria’s March 7, 1830 birth (#279) and remained in Elberfeld through March 23, 1836—matching the "49 years in Baltimore" (1836 arrival) on his 1885 death certificate.',
           confidence: 'verified'
         },
         {
-          title: '1870 Ward 17 Lang Household Resident',
-          text: 'A 69-year-old Everhart Muhley (born Hesse Darmstadt) appears inside Charles J. and Caroline Lang’s 1870 Baltimore Ward 17 household (no relationship column appears on the 1870 census schedule).',
-          confidence: 'strong-lead'
+          title: '1850 Cabinetmaker → 1879–80 "Dr. Eberhard Muhly" → 1885 Death Cert (Permit 86071)',
+          text: 'Enumerated as a 49-year-old cabinetmaker in Baltimore Ward 17 in Aug. 1850 (indexed "Mailey" with Louisa, Caroline, and Christian) and as Everhart Muhley (69, Hesse Darmstadt) in Charles and Caroline Lang’s 1870 Ward 17 home (p. 254, dwelling 1228, family 1950). Woods’ 1879–80 Baltimore directories style him "Dr. Eberhard Muhly" on Light St. (without establishing a formal M.D. degree), and Baltimore Death Permit 86071 confirms his Aug. 22, 1885 death at 296 Light St. (49 yrs in Baltimore, "Practise Medicine," buried Druid Hill Park Cemetery).',
+          confidence: 'verified'
         },
         {
-          title: 'Muhly’s Bakery, Martini Lutheran & Allendorf Origin Leads',
-          text: 'Secondary Baltimore histories and regional church indexes credit him with founding South Charles Street’s Muhly’s Bakery (~1855), serving as first president of Martini German Evangelical Lutheran Church (1867), and originating in Allendorf an der Lumda, Hesse—pending original Baltimore directories, church registers, and reconciliation of the 1836 arrival notice with proposed Elberfeld records.',
+          title: 'Muhly’s Bakery & Martini Lutheran Founding Context',
+          text: 'Secondary Baltimore histories and church records credit him with founding South Charles Street’s Muhly’s Bakery (~1855; Woods’ 1864–65 directories list Eberhard as baker at 391–393 S. Charles St. alongside son Christian) and serving as first president of Martini German Evangelical Lutheran Church (1867).',
           confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
       documents: [
         {
+          file: 'sources/muhly-klotz-1829-elberfeld-marriage.jpg',
+          thumb: 'sources/thumbs/muhly-klotz-1829-elberfeld-marriage.jpg',
+          title: 'Eberhard Muhly & Johanna Carolina Klotz — May 17–18, 1829 Elberfeld Civil Marriage (#113)',
+          year: 1829,
+          type: 'marriage',
+          citation: 'Landesarchiv NRW, Abt. Rheinland, PA 2104 Nr. 1384, Scan 233, Entry #113 (Elberfeld, May 18, 1829; Lutheran ceremony May 17 on Scan 234)',
+          notes: 'Locks Eberhard Muhly’s June 8, 1801 birth in Allendorf in Hesse, parents Johann Christoph Muhly (deceased miller, died in Pillau) & Catharina Stroh, and bride Johanna Carolina Klotz (b. Jan. 9, 1804, Solingen, dau. of Johann Klotz).'
+        },
+        {
+          file: 'sources/caroline-muhly-1830-elberfeld-birth.jpg',
+          thumb: 'sources/thumbs/caroline-muhly-1830-elberfeld-birth.jpg',
+          title: 'Carolina Lisetta Maria Muhly — Mar. 7, 1830 Elberfeld Civil Birth Registration (#279)',
+          year: 1830,
+          type: 'birth',
+          citation: 'Landesarchiv NRW, Abt. Rheinland, PA 2104 Nr. 1256 Bd. 1, Scan 301, Entry #279 (Elberfeld, Mar. 7 / reg. Mar. 11, 1830)',
+          notes: 'Signed by father Eberhard Muhly (Schreiner); locks Sunday March 7, 1830 birth of Carolina Lisetta Maria Muhly to wife Johanna Carolina Klotz—matching her 1908 Baltimore death certificate.'
+        },
+        {
+          file: 'sources/eberhard-muhly-1850-census.jpg',
+          thumb: 'sources/thumbs/eberhard-muhly-1850-census.jpg',
+          title: 'Everhart, Louisa, Caroline & Christian "Mailey" [Muhly] — 1850 U.S. Census (Baltimore Ward 17)',
+          year: 1850,
+          type: 'census',
+          citation: '1850 U.S. Federal Census, Baltimore Ward 17, Maryland (stamped p. 594, Dwelling 2036, Family 2582, lines 29–38, Aug. 26, 1850)',
+          notes: 'Indexed "Mailey"; enumerates German-born cabinetmaker Everhart (49), Louisa (35), Caroline (20), Fred. (18), Wm. (13), and MD-born Herman (11), Christian (9), George (7), Louisa (5), and infant Henry (6/12).'
+        },
+        {
           file: 'sources/charles-j-lang-1870-census.jpg',
           thumb: 'sources/thumbs/charles-j-lang-1870-census.jpg',
           title: 'Charles J. & Caroline Lang (Hesse-Darmstadt) — 1870 U.S. Census (Baltimore Ward 17)',
           year: 1870,
           type: 'census',
-          citation: '1870 U.S. Federal Census, Baltimore Ward 17, Maryland (p. 154, Dwelling 1228)',
+          citation: '1870 U.S. Federal Census, Baltimore Ward 17, Maryland (p. 254, Dwelling 1228, Family 1950)',
           notes: 'The last name and age suggest a possible match with Eberhard Muhly. No relationship is specified.'
+        },
+        {
+          file: 'sources/muhly-1879-woods-directory.jpg',
+          thumb: 'sources/thumbs/muhly-1879-woods-directory.jpg',
+          title: 'Christian Muhly (Baker, 391 S. Charles) & Dr. Eberhard Muhly — 1879 Woods’ Baltimore Directory (p. 547)',
+          year: 1879,
+          type: 'vital',
+          citation: 'Woods’ Baltimore City Directory, 1879, p. 547 (Internet Archive n554)',
+          notes: 'Lists Christian Muhly (baker, 391 S. Charles St.) and "Muhly Dr. Eberhard, Light and Williamson al"—an early printed use of "Dr." that does not establish a medical degree.'
+        },
+        {
+          file: 'sources/muhly-1880-woods-directory.jpg',
+          thumb: 'sources/thumbs/muhly-1880-woods-directory.jpg',
+          title: 'Christian W. Muhly (Baker, Jail?) & Dr. Eberhard Muhly — 1880 Woods’ Baltimore Directory (p. 568)',
+          year: 1880,
+          type: 'vital',
+          citation: 'Woods’ Baltimore City Directory, 1880, p. 568 (Internet Archive n567)',
+          notes: 'Prints "Muhly Christian W. baker, jail, 391 s Charles" directly below "Muhly Chas. W. baker, 168 Hamburg" and above "Muhly Dr. Eberhard, 294 Light"—contradicted on the jail post by the 1880 municipal roster.'
+        },
+        {
+          file: 'sources/eberhard-muhly-1885-death-cert.jpg',
+          thumb: 'sources/thumbs/eberhard-muhly-1885-death-cert.jpg',
+          title: 'Eberhart Muhly — Aug. 22, 1885 Baltimore Death Certificate (Permit 86071)',
+          year: 1885,
+          type: 'death',
+          citation: 'Baltimore City Board of Health Death Certificate Permit 86071, Aug. 22, 1885 (MSA CM1132-28, n1783)',
+          notes: 'Confirms Aug. 22, 1885 death at 296 Light St., widower, age 84y 1m, Germany, 49 years in Baltimore (1836 arrival), "Practise Medicine," and Druid Hill Park Cemetery burial.'
         },
         {
           file: 'sources/eberhard-muhly-1885-sun-obit.jpg',
@@ -3106,10 +4044,32 @@
           citation: 'The Baltimore Sun, August 25, 1885, p. 4 (Newspapers.com)',
           notes: 'Major career notice for "Dr. Eberhard Muhly" (296 Light St.): born June 1801 in Germany, came to Baltimore in 1836, practiced as a South Baltimore homeopathic physician from 1855 until his death Aug. 22, 1885 (in his 84th year); funeral at St. Paul\'s German Lutheran Church, interment German Lutheran Cemetery (Druid Hill Park).'
         },
+        {
+          file: 'sources/caroline-lang-1908-death-cert.jpg',
+          thumb: 'sources/thumbs/caroline-lang-1908-death-cert.jpg',
+          title: 'Caroline L. (Muhly) Lang — Nov. 21, 1908 Baltimore Death Certificate (C17309)',
+          year: 1908,
+          type: 'death',
+          citation: 'Baltimore City Health Dept. Certificate of Death C17309, Nov. 21, 1908 (MSA CM1132-100, n1021)',
+          notes: 'Confirms March 7, 1830 German birth, 70 yrs in Baltimore, confectioner at 916 Light St., parents Eberhard Muhley and Caroline Klutz (exact lock to 1830 Elberfeld birth #279), and Druid Hill Park burial.'
+        },
+        {
+          file: 'sources/henry-a-muhly-1933-death-cert.jpg',
+          thumb: 'sources/thumbs/henry-a-muhly-1933-death-cert.jpg',
+          title: 'Henry A. Muhly (Names Parents Eberhardt Muhly & Louisa Eitel) — Apr. 7, 1933 Baltimore Death Cert (E89319)',
+          year: 1933,
+          type: 'death',
+          citation: 'Baltimore City Health Dept. Certificate of Death E89319, April 7, 1933 (MSA CM1132-186, n3034)',
+          notes: 'Death certificate of Baltimore-born son Henry A. Muhly (b. Feb. 12, 1850; 1514 S. Charles St.) explicitly naming German-born parents Eberhardt Muhly and Louisa Eitel.'
+        }
       ],
       sources: [
+        { label: 'Landesarchiv NRW — Elberfeld Civil Marriage #113, Eberhard Muhly & Johanna Carolina Klotz (May 17–18, 1829)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~013/01384/LAV_NRW_R_PA_2104_01384_0233.jpg' },
+        { label: 'Landesarchiv NRW — Elberfeld Civil Birth #279, Carolina Lisetta Maria Muhly (Mar. 7, 1830)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~012/01256_Bd1/LAV_NRW_R_PA_2104_01256_Bd1_0301.jpg' },
+        { label: 'Baltimore City Death Certificate Permit 86071 — Eberhart Muhly (Aug. 22, 1885, MSA CM1132-28)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-1875-1921-msa-cm-1132-00001-30/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_1875-1921_-_msa_cm1132_-_00028/page/n1783.jpg' },
+        { label: 'Woods’ Baltimore City Directories (1864 p. 287, 1879 p. 547 & 1880 p. 568, Internet Archive)', url: 'https://archive.org/download/woodsbaltimoreci1879balt/page/n554.jpg' },
         { label: 'Baltimore Sun — Dr. Eberhard Muhly Career & Funeral Notice (Aug. 25, 1885, p. 4)', url: 'https://www.newspapers.com/image/371778415/' },
-        { label: '1880 Baltimore Federal Census (294 Light St.)', url: 'https://www.ancestry.com/' },
+        { label: '1850 Baltimore Ward 17 Census ("Everhart Mailey") & 1880 Census', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4199327_00601' },
         { label: 'CompGen OFB Rabenau — Allendorf an der Lumda (113 Muhly Entries)', url: 'https://www.online-ofb.de/rabenau/' },
         { label: 'CompGen OFB Baltimore — Sister Christina Muhly (b. 1812 Allendorf)', url: 'https://www.online-ofb.de/baltimore/' },
         { label: 'Martini Lutheran Church — Heritage & Eberhard Muhly', url: 'https://www.martinilutheran.org/' },
@@ -3117,48 +4077,77 @@
         { label: 'FamilySearch — Eberhard Muhly (1801–1885)', url: 'https://www.familysearch.org/' },
         { label: 'Wikipedia — Murder of Cathy Cesnik (Edmondson Village Muhly\'s Buns)', url: 'https://en.wikipedia.org/wiki/Murder_of_Cathy_Cesnik' }
       ],
-      chartNotes: 'The 1836 arrival requires comparison with the proposed Elberfeld family. The 1870 return supplies no relationship. The saved notice does not identify Allendorf.',
+      chartNotes: 'Elberfeld civil marriage #113 (1829) and birth #279 (1830) directly link to Caroline Lang’s 1908 Baltimore death cert C17309 (March 7, 1830; Eberhard Muhly & Caroline Klotz) and Eberhard’s 1885 death cert 86071 (49 yrs in Baltimore = 1836 arrival, consistent with his last Elberfeld declaration on March 23, 1836). Woods’ 1879–80 directories style him "Dr." without proving a medical degree.',
     },
     {
       id: 'johanna-carolina-klotz',
       name: 'Johanna Carolina Klotz',
       maidenName: 'Klotz',
-      dates: 'm. May 17, 1829 – d. 1839',
+      nicknames: ['Caroline Klutz', 'Johana Karoline Muhly'],
+      dates: 'Jan. 9, 1804 – c. 1839',
+      birthYear: 1804,
       deathYear: 1839,
-      birthPlace: 'Elberfeld (Wuppertal), Rhineland, Prussia',
+      birthPlace: 'Solingen, Rhineland, Prussia',
       deathPlace: 'Elberfeld (Wuppertal), Rhineland, Prussia',
       branch: 'muhly',
       generation: 6,
-      status: 'strong-lead',
-      tagline: 'First wife of Eberhard Muhly & biological 4x great-grandmother of the Lang line via daughter Caroline Muhly',
-      summary: 'Married cabinetmaker (Schreiner) Eberhard Muhly on May 17, 1829, in Elberfeld, Rhineland, Prussia (now Wuppertal, an early industrial textile and craft center in North Rhine-Westphalia). Died in Elberfeld in 1839 without immigrating to Baltimore, leaving young daughter Caroline Muhly (~1830) as the biological bridge to the Lang family.',
+      status: 'verified',
+      tagline: 'Born Jan. 9, 1804 in Solingen (Elberfeld Marriage #113); first wife of Eberhard Muhly & biological mother of Caroline Muhly Lang',
+      summary: 'Born January 9, 1804, in Solingen, Rhineland, Prussia, daughter of Johann Klotz and Johanna Maria (verified in Elberfeld Marriage Registration #113, Landesarchiv NRW). Married joiner (Schreiner) Eberhard Muhly in a Lutheran ceremony on Sunday, May 17, 1829 (civil registration May 18, 1829; signed "Johana Karoline Muhly geborne Klotz" on scan 234), and bore daughter Carolina Lisetta Maria Muhly on March 7, 1830 (Elberfeld Birth #279)—explicitly matching mother "Caroline Klutz" on Caroline Lang’s 1908 Baltimore death certificate C17309.',
       tidbits: [
         {
-          title: 'Biological Ancestor (Distinct From Stepmother Louisa Eitel)',
-          text: 'Because Caroline Muhly Lang was born c. 1830 near Wuppertal/Elberfeld—a year after Johanna Carolina Klotz\'s May 17, 1829 Elberfeld marriage and a decade before Eberhard married Louisa Eitel in Baltimore—Johanna Carolina Klotz is the true biological ancestor of the Lang line.',
-          confidence: 'strong-lead'
+          title: 'Elberfeld Civil Registers Lock Solingen Birth (Jan. 9, 1804) & Biological Link to Baltimore',
+          text: 'Landesarchiv NRW Marriage #113 (May 17–18, 1829) confirms her Solingen birth (Jan. 9, 1804) and father Johann Klotz; Birth #279 (Mar. 7, 1830) records daughter Carolina Lisetta Maria Muhly (later sons Carl Eberhard 1834 and Eberhard Carl 1835 died in infancy in Elberfeld); and Baltimore Death Certificate C17309 (1908) names "Caroline Klutz" as Caroline Lang’s mother—closing the transatlantic biological link.',
+          confidence: 'verified'
         },
         {
-          title: 'NW Germany DNA Anchor',
-          text: 'Her roots in Elberfeld / Wuppertal (Bergisches Land, North Rhine-Westphalia) directly support Samuel Lang\'s 15% Northwestern Germany ancestry. Local 1829–30 Elberfeld maps even mark a Klotzbach/Klotzbahn district (familial link unproven).',
-          confidence: 'strong-lead'
+          title: 'NW Germany DNA Anchor (Solingen / Elberfeld)',
+          text: 'Her documented Bergisches Land roots in Solingen and Elberfeld (North Rhine-Westphalia) directly support Samuel Lang’s Northwestern Germany ancestry.',
+          confidence: 'verified'
         }
       ],
       dnaLinks: ['dna-nw-germany'],
-      nextLookups: [
-        'Inspect Elberfeld Zivilstandsregister (May 17, 1829 marriage record via Stadtarchiv Wuppertal / FamilySearch film) for Johanna Carolina Klotz\'s parents and Caroline\'s exact 1830 birth record'
+      documents: [
+        {
+          file: 'sources/muhly-klotz-1829-elberfeld-marriage.jpg',
+          thumb: 'sources/thumbs/muhly-klotz-1829-elberfeld-marriage.jpg',
+          title: 'Eberhard Muhly & Johanna Carolina Klotz — May 17–18, 1829 Elberfeld Civil Marriage (#113)',
+          year: 1829,
+          type: 'marriage',
+          citation: 'Landesarchiv NRW, Abt. Rheinland, PA 2104 Nr. 1384, Scan 233, Entry #113 (Elberfeld, May 18, 1829; Lutheran ceremony May 17 on Scan 234)',
+          notes: 'Locks Eberhard Muhly’s June 8, 1801 birth in Allendorf in Hesse, parents Johann Christoph Muhly (deceased miller, died in Pillau) & Catharina Stroh, and bride Johanna Carolina Klotz (b. Jan. 9, 1804, Solingen, dau. of Johann Klotz).'
+        },
+        {
+          file: 'sources/caroline-muhly-1830-elberfeld-birth.jpg',
+          thumb: 'sources/thumbs/caroline-muhly-1830-elberfeld-birth.jpg',
+          title: 'Carolina Lisetta Maria Muhly — Mar. 7, 1830 Elberfeld Civil Birth Registration (#279)',
+          year: 1830,
+          type: 'birth',
+          citation: 'Landesarchiv NRW, Abt. Rheinland, PA 2104 Nr. 1256 Bd. 1, Scan 301, Entry #279 (Elberfeld, Mar. 7 / reg. Mar. 11, 1830)',
+          notes: 'Signed by father Eberhard Muhly (Schreiner); locks Sunday March 7, 1830 birth of Carolina Lisetta Maria Muhly to wife Johanna Carolina Klotz—matching her 1908 Baltimore death certificate.'
+        },
+        {
+          file: 'sources/caroline-lang-1908-death-cert.jpg',
+          thumb: 'sources/thumbs/caroline-lang-1908-death-cert.jpg',
+          title: 'Caroline L. (Muhly) Lang — Nov. 21, 1908 Baltimore Death Certificate (C17309)',
+          year: 1908,
+          type: 'death',
+          citation: 'Baltimore City Health Dept. Certificate of Death C17309, Nov. 21, 1908 (MSA CM1132-100, n1021)',
+          notes: 'Confirms March 7, 1830 German birth, 70 yrs in Baltimore, confectioner at 916 Light St., parents Eberhard Muhley and Caroline Klutz (exact lock to 1830 Elberfeld birth #279), and Druid Hill Park burial.'
+        }
       ],
       sources: [
-        { label: 'FamilySearch — May 17, 1829 Elberfeld Marriage', url: 'https://www.familysearch.org/' },
-        { label: 'Wuppertal Historical Archive Context (mi-wuppertal.de)', url: 'https://www.mi-wuppertal.de/' }
+        { label: 'Landesarchiv NRW — Elberfeld Civil Marriage #113 (May 17–18, 1829, Scans 233–234)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~013/01384/LAV_NRW_R_PA_2104_01384_0233.jpg' },
+        { label: 'Landesarchiv NRW — Elberfeld Civil Birth #279, Carolina Lisetta Maria Muhly (Mar. 7, 1830)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~012/01256_Bd1/LAV_NRW_R_PA_2104_01256_Bd1_0301.jpg' },
+        { label: 'Baltimore City Death Certificate C17309 — Caroline L. Lang (Nov. 21, 1908, MSA CM1132-100)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-1875-1921-msa-cm-1132-00091-100/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_1875-1921_-_msa_cm1132_-_00100/page/n1021.jpg' }
       ],
-      chartNotes: 'No attached scan establishes these life dates and relationships. Confirm the proposed family with the relevant civil, church or estate records.',
+      chartNotes: 'Elberfeld civil marriage #113 (May 17–18, 1829) and birth #279 (Mar. 7, 1830) lock her Jan. 9, 1804 Solingen birth, father Johann Klotz, and maternity of Caroline Muhly Lang (confirmed on C17309). Verify her exact death date (~1836–39) and maternal maiden name in Solingen/Elberfeld registers.',
     },
     {
       id: 'louisa-eitel',
       name: 'Louisa Eitel',
       maidenName: 'Eitel',
-      nicknames: ['Luisa Eitel', 'Louisa Muhly'],
+      nicknames: ['Luisa Eitel', 'Louisa Muhly', 'Louisa Mailey'],
       dates: 'c. 1815 – 1861',
       birthYear: 1815,
       deathYear: 1861,
@@ -3167,28 +4156,50 @@
       branch: 'muhly',
       generation: 6,
       status: 'strong-lead',
-      tagline: 'Second wife of Eberhard Muhly (m. Mar. 29, 1840 Baltimore); raised Caroline & bore 9 Baltimore-born Muhly children',
-      summary: 'Born around 1815 in Germany and died in 1861 in Baltimore at age ~46. Married widower Eberhard Muhly on March 29, 1840, in Baltimore, Maryland, becoming stepmother to young Caroline Muhly and mother of nine American-born children—including Christian Muhly, who took over the family bakery.',
+      tagline: 'Second wife of Eberhard Muhly (1850 Baltimore Census & 1933 Henry A. Muhly Death Cert E89319); mother of the Baltimore Muhly children',
+      summary: 'Born around 1815 in Germany and enumerated at age 35 beside cabinetmaker Everhart Muhly (indexed "Mailey") in Baltimore Ward 17 on August 26, 1850, with Caroline (20), Christian (9), and infant Henry (6/12). Son Henry A. Muhly’s April 7, 1933 Baltimore City Death Certificate (E89319, b. Feb. 12, 1850) explicitly names his parents as "Eberhardt Muhly" and "Louisa Eitel" (both Germany), anchoring her maiden surname in primary Baltimore vital records.',
       tidbits: [
         {
-          title: 'Matriarch of Nine Baltimore-Born Children (1841–1858)',
-          text: 'Bore Christian (1841–1887), George Heinrich (1843–1874), Louiza Caroline (Sept. 4, 1845 – 1926), Catherine (1847–1850), Henry Anton (1850–1933), John Eberhard (1852–1933), Eberhard (1854–1854), Catherine (1855–1879), and Elizabeth Maria (1858–1936).',
-          confidence: 'strong-lead'
+          title: '1933 Death Cert (E89319) Anchors Maiden Name "Louisa Eitel"; 1850 Ward 17 Household',
+          text: 'Baltimore Death Certificate E89319 for Henry A. Muhly (Feb. 12, 1850 – Apr. 7, 1933, 1514 S. Charles St.) directly identifies his mother as German-born "Louisa Eitel" and father as "Eberhardt Muhly," aligning with the August 26, 1850 Ward 17 census showing 35-year-old German-born Louisa with 6-month-old Henry and 9-year-old Christian.',
+          confidence: 'verified'
         },
         {
-          title: 'Poignant 1861 Passing on the Eve of Federal Hill\'s Occupation',
-          text: 'Died in 1861 at approximately age 46—the very year the Civil War broke out and Union Gen. Benjamin Butler\'s army occupied Federal Hill and commandeered Eberhard\'s bakery.',
+          title: 'Matriarch of the Baltimore-Born Muhly Children',
+          text: 'Reported in family registers as marrying Eberhard Muhly on March 29, 1840 in Baltimore and bearing nine American-born children (including Christian, Henry Anton, and John Eberhard) prior to her reported 1861 death—exact marriage and burial dates still await church-register inspection.',
           confidence: 'strong-lead'
         }
       ],
+      documents: [
+        {
+          file: 'sources/eberhard-muhly-1850-census.jpg',
+          thumb: 'sources/thumbs/eberhard-muhly-1850-census.jpg',
+          title: 'Everhart, Louisa, Caroline & Christian "Mailey" [Muhly] — 1850 U.S. Census (Baltimore Ward 17)',
+          year: 1850,
+          type: 'census',
+          citation: '1850 U.S. Federal Census, Baltimore Ward 17, Maryland (stamped p. 594, Dwelling 2036, Family 2582, lines 29–38, Aug. 26, 1850)',
+          notes: 'Indexed "Mailey"; enumerates German-born cabinetmaker Everhart (49), Louisa (35), Caroline (20), Fred. (18), Wm. (13), and MD-born Herman (11), Christian (9), George (7), Louisa (5), and infant Henry (6/12).'
+        },
+        {
+          file: 'sources/henry-a-muhly-1933-death-cert.jpg',
+          thumb: 'sources/thumbs/henry-a-muhly-1933-death-cert.jpg',
+          title: 'Henry A. Muhly (Names Parents Eberhardt Muhly & Louisa Eitel) — Apr. 7, 1933 Baltimore Death Cert (E89319)',
+          year: 1933,
+          type: 'death',
+          citation: 'Baltimore City Health Dept. Certificate of Death E89319, April 7, 1933 (MSA CM1132-186, n3034)',
+          notes: 'Death certificate of Baltimore-born son Henry A. Muhly (b. Feb. 12, 1850; 1514 S. Charles St.) explicitly naming German-born parents Eberhardt Muhly and Louisa Eitel.'
+        }
+      ],
       nextLookups: [
-        'Check 1840 Baltimore German Lutheran/Reformed marriage registers and 1861 burial ledgers for Louisa Eitel\'s exact German hometown, parents, and exact death date'
+        'Check 1840 Baltimore German Lutheran/Reformed marriage registers and 1861 burial ledgers for Louisa Eitel’s exact German hometown, marriage date, and exact death date'
       ],
       sources: [
+        { label: 'Baltimore City Death Certificate E89319 — Henry A. Muhly (Apr. 7, 1933, MSA CM1132-186)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-cm-1132-000150-248/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_cm1132_000186/page/n3034.jpg' },
+        { label: '1850 U.S. Federal Census — Baltimore Ward 17 ("Everhart Mailey" household, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4199327_00601' },
         { label: 'FamilySearch — Louisa (Luisa) Eitel & Eberhard Muhly', url: 'https://www.familysearch.org/' },
         { label: 'WikiTree — Baltimore Muhly Children', url: 'https://www.wikitree.com/' }
       ],
-      chartNotes: 'No attached scan establishes these life dates and relationships. Confirm the proposed family with the relevant civil, church or estate records.',
+      chartNotes: '1850 Baltimore census ("Mailey") and son Henry A. Muhly’s 1933 Baltimore death cert E89319 confirm Louisa Eitel (born c. 1815, Germany) as mother of Henry A. Muhly alongside Eberhardt Muhly; exact 1840 marriage and 1861 death dates still need Baltimore church registers.',
     },
 
     // =========================================================================
@@ -3197,65 +4208,110 @@
     {
       id: 'johann-christoph-muhly',
       name: 'Johann Christoph Muhly',
-      dates: 'b. July 4, 1779',
+      dates: 'July 4, 1779 – bef. May 1829',
       birthYear: 1779,
       birthPlace: 'Allendorf an der Lumda, Hesse-Darmstadt',
-      deathPlace: 'Hesse-Darmstadt, Germany',
+      deathPlace: 'Pillau, East Prussia (per 1829 & 1836 Elberfeld records)',
       branch: 'muhly',
       generation: 7,
       status: 'strong-lead',
-      tagline: 'Born July 4, 1779 in Allendorf an der Lumda, Hesse; father of Baltimore bakery founder Eberhard Muhly',
-      summary: 'Born July 4, 1779, in Allendorf an der Lumda, Gießen district, Hesse-Darmstadt (corroborated across CompGen OFB Rabenau/Gießen and WikiTree), son of Johann Anton Muhly and Anna Sabine Pickhardt. Married Anna Catharina Stroh and fathered Eberhard Muhly (b. June 8, 1801) and sister Christina Muhly (1812–1879, who also emigrated to Baltimore).',
+      tagline: 'Miller & soldier who died in Pillau, Prussia (1829 & 1836 Elberfeld Civil Registers); father of Eberhard Muhly',
+      summary: 'Born July 4, 1779, in Allendorf an der Lumda, Gießen district, Hesse-Darmstadt (CompGen OFB Rabenau/Gießen), son of Johann Anton Muhly and Anna Sabine Pickhardt. Two primary Elberfeld civil records (son Eberhard’s May 1829 marriage #113 and widow Catharina Stroh’s January 1836 death #67, Landesarchiv NRW) identify him as a deceased miller and soldier who died in Pillau in East Prussia (modern Baltiysk), likely during the Napoleonic era.',
       tidbits: [
         {
-          title: '113 Muhly Entries in OFB Rabenau & Exact 1779 DOB',
-          text: 'CompGen\'s Ortsfamilienbuch Rabenau/Gießen corroborates his exact birth date (July 4, 1779—age 21 years 11 months at Eberhard\'s June 8, 1801 birth) among 113 Muhly entries anchored in Allendorf an der Lumda, dead-center inside Samuel Lang\'s AncestryDNA Hesse Journey.',
-          confidence: 'strong-lead'
+          title: '1829 Marriage & 1836 Death Registers: Deceased Miller & Soldier Who Died in Pillau, Prussia',
+          text: 'Son Eberhard Muhly’s 1829 Elberfeld marriage (#113) identifies his father as deceased miller Johann Christoph Muhly who died in "Pillau in Preußen," and widow Catharina Stroh’s Jan. 1836 Elberfeld death registration (#67) likewise calls her widow of soldier ("Soldaten") Johann Christoph Muhly who died in Pillau—adding a dramatic Baltic/Napoleonic military clue to the Hessian Muhly story.',
+          confidence: 'verified'
         },
         {
-          title: 'Sibling Chain Migration to Baltimore',
-          text: 'OFB Baltimore independently documents his daughter Christina Muhly (b. June 2, 1812, Allendorf an der Lumda; d. 1879 Baltimore City), showing Eberhard was not the only Allendorf Muhly sibling to settle in Baltimore.',
+          title: '113 Muhly Entries in OFB Rabenau & Sibling Chain Migration to Baltimore',
+          text: 'CompGen’s Ortsfamilienbuch Rabenau/Gießen corroborates his July 4, 1779 birth in Allendorf an der Lumda, while OFB Baltimore independently documents his daughter Christina Muhly (1812–1879) also emigrating from Allendorf to Baltimore.',
           confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
+      documents: [
+        {
+          file: 'sources/muhly-klotz-1829-elberfeld-marriage.jpg',
+          thumb: 'sources/thumbs/muhly-klotz-1829-elberfeld-marriage.jpg',
+          title: 'Eberhard Muhly & Johanna Carolina Klotz — May 17–18, 1829 Elberfeld Civil Marriage (#113)',
+          year: 1829,
+          type: 'marriage',
+          citation: 'Landesarchiv NRW, Abt. Rheinland, PA 2104 Nr. 1384, Scan 233, Entry #113 (Elberfeld, May 18, 1829; Lutheran ceremony May 17 on Scan 234)',
+          notes: 'Locks Eberhard Muhly’s June 8, 1801 birth in Allendorf in Hesse, parents Johann Christoph Muhly (deceased miller, died in Pillau) & Catharina Stroh, and bride Johanna Carolina Klotz (b. Jan. 9, 1804, Solingen, dau. of Johann Klotz).'
+        },
+        {
+          file: 'sources/catharina-stroh-muhly-1836-elberfeld-death.jpg',
+          thumb: 'sources/thumbs/catharina-stroh-muhly-1836-elberfeld-death.jpg',
+          title: 'Catharina (Stroh) Muhly — Jan. 25, 1836 Elberfeld Civil Death Registration (#67)',
+          year: 1836,
+          type: 'death',
+          citation: 'Landesarchiv NRW, Abt. Rheinland, PA 2104 Nr. 1478-a, Scan 84, Entry #67 (Elberfeld, Jan. 25 / reg. Jan. 27, 1836)',
+          notes: 'Records death of Catharina Muhly née Stroh (age 55, born Allendorf bei Gießen), parents Johann Wilhelm Stroh & Anna Maria Kraft, widow of soldier Johann Christoph Muhly who died in Pillau.'
+        }
+      ],
       sources: [
+        { label: 'Landesarchiv NRW — Elberfeld Civil Marriage #113, Eberhard Muhly (May 18, 1829)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~013/01384/LAV_NRW_R_PA_2104_01384_0233.jpg' },
+        { label: 'Landesarchiv NRW — Elberfeld Civil Death #67, Catharina Muhly geb. Stroh (Jan. 25, 1836)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~014/01478-a/LAV_NRW_R_PA_2104_01478-a_0084.jpg' },
         { label: 'CompGen OFB Rabenau / Gießen — Allendorf an der Lumda', url: 'https://www.online-ofb.de/rabenau/' },
         { label: 'CompGen OFB Baltimore — Christina Muhly (1812–1879)', url: 'https://www.online-ofb.de/baltimore/' },
-        { label: 'WikiTree — Johann Christoph Muhly (b. 1779)', url: 'https://www.wikitree.com/' },
-        { label: 'FamilySearch — Johann Christoph Muhly', url: 'https://www.familysearch.org/' }
+        { label: 'WikiTree — Johann Christoph Muhly (b. 1779)', url: 'https://www.wikitree.com/' }
       ],
-      chartNotes: 'No attached scan establishes these life dates and relationships. Confirm the proposed family with the relevant civil, church or estate records.',
+      chartNotes: '1829 and 1836 Elberfeld civil registers prove Johann Christoph Muhly was Eberhard’s father and Catharina Stroh’s husband (deceased miller/soldier who died in Pillau, Prussia); inspect the 1779 Allendorf parish register to verify his exact birth and parents Johann Anton Muhly & Anna Sabine Pickhardt.',
     },
     {
       id: 'anna-catharina-stroh',
       name: 'Anna Catharina Stroh',
       maidenName: 'Stroh',
-      dates: 'b. Dec. 13, 1779',
+      nicknames: ['Catharina Muhly'],
+      dates: 'Dec. 13, 1779 – Jan. 25, 1836',
       birthYear: 1779,
+      deathYear: 1836,
       birthPlace: 'Allendorf an der Lumda, Hesse-Darmstadt',
-      deathPlace: 'Hesse-Darmstadt, Germany',
+      deathPlace: 'Elberfeld (Wuppertal), Rhineland, Prussia',
       branch: 'muhly',
       generation: 7,
-      status: 'strong-lead',
-      tagline: 'Born Dec. 13, 1779 in Allendorf an der Lumda, Hesse; mother of Eberhard Muhly',
-      summary: 'Born December 13, 1779, in Allendorf an der Lumda, Hesse-Darmstadt (indexed verbatim in CompGen\'s OFB Rabenau as "STROH, Anna Catharina ✶ 13.12.1779 in Allendorf/Lumda"—age 21.5 at Eberhard\'s June 8, 1801 birth). Wife of Johann Christoph Muhly and mother of Baltimore bakery founder Eberhard Muhly.',
+      status: 'verified',
+      tagline: 'Born Allendorf bei Gießen (OFB Dec. 13, 1779); died Jan. 25, 1836 in Elberfeld (#67, parents Johann Wilhelm Stroh & Anna Maria Kraft)',
+      summary: 'Born December 13, 1779, in Allendorf an der Lumda, Hesse-Darmstadt (CompGen OFB Rabenau) to Johann Wilhelm Stroh and Anna Maria Kraft, and died Monday, January 25, 1836 in Elberfeld, Rhineland, Prussia (Landesarchiv NRW Death Registration #67, age 55, born "Allendorf bei Gießen," widow of soldier Johann Christoph Muhly who died in Pillau). Her death in Elberfeld—just two months before Eberhard Muhly’s final Elberfeld civil appearance in March 1836—immediately preceded her son’s departure for Baltimore.',
       tidbits: [
         {
-          title: 'Middle Hesse Ancestral Anchor (OFB Rabenau)',
-          text: 'With her husband Johann Christoph Muhly (also born 1779 in Allendorf an der Lumda), anchors the paternal Hessian lineage ~65 km north of Frankfurt.',
-          confidence: 'strong-lead'
+          title: 'Jan. 25, 1836 Elberfeld Death Register (#67) Reveals Parents Johann Wilhelm Stroh & Anna Maria Kraft',
+          text: 'Landesarchiv NRW civil death entry #67 (reg. Jan. 27, 1836) confirms "Catharina Muhly geborne Stroh" died in Elberfeld on Jan. 25, 1836, aged 55 (born Allendorf bei Gießen), naming her parents as Johann Wilhelm Stroh and Anna Maria Kraft and identifying her as widow of soldier Johann Christoph Muhly who died in Pillau. Her passing just weeks before March 1836 helps explain the timing of Eberhard Muhly’s 1836 emigration to Baltimore.',
+          confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-hesse'],
+      documents: [
+        {
+          file: 'sources/muhly-klotz-1829-elberfeld-marriage.jpg',
+          thumb: 'sources/thumbs/muhly-klotz-1829-elberfeld-marriage.jpg',
+          title: 'Eberhard Muhly & Johanna Carolina Klotz — May 17–18, 1829 Elberfeld Civil Marriage (#113)',
+          year: 1829,
+          type: 'marriage',
+          citation: 'Landesarchiv NRW, Abt. Rheinland, PA 2104 Nr. 1384, Scan 233, Entry #113 (Elberfeld, May 18, 1829; Lutheran ceremony May 17 on Scan 234)',
+          notes: 'Locks Eberhard Muhly’s June 8, 1801 birth in Allendorf in Hesse, parents Johann Christoph Muhly (deceased miller, died in Pillau) & Catharina Stroh, and bride Johanna Carolina Klotz (b. Jan. 9, 1804, Solingen, dau. of Johann Klotz).'
+        },
+        {
+          file: 'sources/catharina-stroh-muhly-1836-elberfeld-death.jpg',
+          thumb: 'sources/thumbs/catharina-stroh-muhly-1836-elberfeld-death.jpg',
+          title: 'Catharina (Stroh) Muhly — Jan. 25, 1836 Elberfeld Civil Death Registration (#67)',
+          year: 1836,
+          type: 'death',
+          citation: 'Landesarchiv NRW, Abt. Rheinland, PA 2104 Nr. 1478-a, Scan 84, Entry #67 (Elberfeld, Jan. 25 / reg. Jan. 27, 1836)',
+          notes: 'Records death of Catharina Muhly née Stroh (age 55, born Allendorf bei Gießen), parents Johann Wilhelm Stroh & Anna Maria Kraft, widow of soldier Johann Christoph Muhly who died in Pillau.'
+        }
+      ],
       nextLookups: [
-        'Request the Allendorf an der Lumda Stroh Familienbogen (OFB Rabenau compiler / Archion Hesse parish churchbooks) to identify Anna Catharina Stroh\'s parents'
+        'Inspect Allendorf an der Lumda evangelical baptismal book (Dec. 1779, Archion) to corroborate informant-reported parents Johann Wilhelm Stroh & Anna Maria Kraft from Elberfeld death #67'
       ],
       sources: [
+        { label: 'Landesarchiv NRW — Elberfeld Civil Death #67, Catharina Muhly geb. Stroh (Jan. 25, 1836)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~014/01478-a/LAV_NRW_R_PA_2104_01478-a_0084.jpg' },
+        { label: 'Landesarchiv NRW — Elberfeld Civil Marriage #113, Eberhard Muhly (May 18, 1829)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~013/01384/LAV_NRW_R_PA_2104_01384_0233.jpg' },
         { label: 'CompGen OFB Rabenau — Anna Catharina Stroh (Dec. 13, 1779)', url: 'https://www.online-ofb.de/rabenau/' },
         { label: 'FamilySearch — Eberhard Muhly Parents', url: 'https://www.familysearch.org/' }
       ],
-      chartNotes: 'No attached scan establishes these life dates and relationships. Confirm the proposed family with the relevant civil, church or estate records.',
+      chartNotes: '1829 Elberfeld marriage #113 and 1836 Elberfeld death #67 verify Catharina Stroh (born Allendorf bei Gießen; died Jan. 25, 1836 in Elberfeld, age 55; informant-reported parents Johann Wilhelm Stroh & Anna Maria Kraft). Note Elberfeld registers use "Catharina" alone while OFB Rabenau indexes "Anna Catharina" (Dec. 13, 1779).',
     },
 
     // =========================================================================
@@ -4062,12 +5118,12 @@
     'charles-j-lang-1870-census.jpg': {
       transcript: [
         '### BALTIMORE • 1870',
-        'Ward: 17, dwelling 1228, family 1250, lines 27–35',
-        'Charles Lang: 40, confectioner, Hesse Darmstadt',
+        'Ward & page: Ward 17, handwritten page 254 (stamped 514), dwelling 1228, family 1950, lines 27–35',
+        'Charles Lang: 40, confectioner, $500, Hesse Darmstadt',
         'Caroline: 40, same birthplace',
         'Children in household: Charles 17, Frederick 14, Henry 10, Edward 8, Amelia 5, William 1',
-        'Additional resident: Muhley, Everhart [?], 69, Hesse Darmstadt',
-        '[The schedule provides no relationship column.]'
+        'Additional resident: Muhley, Everhart [?], 69, $2,000, Hesse Darmstadt',
+        '[The schedule provides no relationship column; neighboring families are 1949 and 1951.]'
       ].join('\n')
     },
     'charles-j-lang-1880-census.jpg': {
@@ -4378,6 +5434,550 @@
         '### VERBATIM EXTRACT',
         '> "ORPHANS’ COURT—Judges Lindsay, Gans and Jenkins.—... In the estates of Dominick Schillenberg, Christian Muhly, Jacob Kessler, Benjamin Davis, Annie E. Frederick, inventories were filed..."'
       ].join('\n')
+    },
+    'muhly-klotz-1829-elberfeld-marriage.jpg': {
+      sourceUrl: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~013/01384/LAV_NRW_R_PA_2104_01384_0233.jpg',
+      transcript: [
+        '### ELBERFELD CIVIL MARRIAGE REGISTER • ENTRY #113 (1829)',
+        'Archive: Landesarchiv NRW, Abt. Rheinland, PA 2104 Nr. 1384, Scan 233 (Lutheran ceremony on Scan 234)',
+        'Date of marriage: May 17, 1829 (Lutheran ceremony, Pastor Doring; civil registration May 18, 1829)',
+        'Groom: Eberhard Muhly, Schreiner (joiner), born June 8, 1801 in Allendorf in Hesse',
+        'Groom parents: Johann Christoph Muhly (deceased miller, died in Pillau, Prussia) and Catharina Stroh',
+        'Bride: Johanna Carolina Klotz, born January 9, 1804 in Solingen',
+        'Bride parents: Johann Klotz and Johanna Maria [surname faint]',
+        'Signatures (Scan 234): Eberhard Muhly and Johana Karoline Muhly geborne Klotz'
+      ].join('\n')
+    },
+    'caroline-muhly-1830-elberfeld-birth.jpg': {
+      sourceUrl: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~012/01256_Bd1/LAV_NRW_R_PA_2104_01256_Bd1_0301.jpg',
+      transcript: [
+        '### ELBERFELD CIVIL BIRTH REGISTER • ENTRY #279 (1830)',
+        'Archive: Landesarchiv NRW, Abt. Rheinland, PA 2104 Nr. 1256 Bd. 1, Scan 301',
+        'Child: Carolina Lisetta Maria Muhly (female)',
+        'Date of birth: March 7, 1830 (Sunday; registered March 11, 1830)',
+        'Father & declarant: Eberhard Muhly, Schreiner (joiner), Elberfeld (signed)',
+        'Mother: Johanna Carolina Klotz, wife'
+      ].join('\n')
+    },
+    'catharina-stroh-muhly-1836-elberfeld-death.jpg': {
+      sourceUrl: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~014/01478-a/LAV_NRW_R_PA_2104_01478-a_0084.jpg',
+      transcript: [
+        '### ELBERFELD CIVIL DEATH REGISTER • ENTRY #67 (1836)',
+        'Archive: Landesarchiv NRW, Abt. Rheinland, PA 2104 Nr. 1478-a, Scan 84',
+        'Deceased: Catharina Muhly geborne Stroh (widow)',
+        'Date of death: January 25, 1836 (Monday; registered January 27, 1836)',
+        'Reported age: 55 years',
+        'Birthplace: Allendorf bei Giessen (Hesse)',
+        'Parents (informant report): Johann Wilhelm Stroh and Anna Maria Kraft',
+        'Late husband: Johann Christoph Muhly, soldier (Soldaten), died in Pillau, Prussia'
+      ].join('\n')
+    },
+    'eberhard-muhly-1850-census.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/8054/images/4199327_00601',
+      transcript: [
+        '### BALTIMORE WARD 17 • 1850 U.S. CENSUS (AUGUST 26, 1850)',
+        'Schedule: Stamped p. 594, Dwelling 2036, Family 2582, lines 29–38 (indexed Mailey)',
+        'Head: Everhart Mailey [Muhly], 49, cabinet maker, born Germany',
+        'Adult female: Louisa, 35, born Germany',
+        'German-born children: Caroline 20, Fred. 18 (carpenter), Wm. 13',
+        'Maryland-born children: Herman 11, Christian 9, George 7, Louisa 5, Henry 6/12',
+        '[The 1850 census schedule records no explicit relationship column.]'
+      ].join('\n')
+    },
+    'henry-a-muhly-1933-death-cert.jpg': {
+      sourceUrl: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-cm-1132-000150-248/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_cm1132_000186/page/n3034.jpg',
+      transcript: [
+        '### BALTIMORE CITY • CERTIFICATE OF DEATH E89319 (1933)',
+        'Deceased: Henry A. Muhly (widower of Catherine Muhly, retired)',
+        'Residence: 1514 S. Charles St., Baltimore',
+        'Date of birth: February 12, 1850, Baltimore, Maryland',
+        'Date of death: April 7, 1933 (age 83 years, 1 month, 26 days)',
+        'Father: Eberhardt Muhly (born Germany)',
+        'Mother: Louisa Eitel (born Germany)',
+        'Informant: Miss Florence Muhly',
+        'Cause & burial: Bulbar paralysis / senility; Emanuel Cemetery, April 10, 1933'
+      ].join('\n')
+    },
+    'eberhard-muhly-1885-death-cert.jpg': {
+      sourceUrl: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-1875-1921-msa-cm-1132-00001-30/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_1875-1921_-_msa_cm1132_-_00028/page/n1783.jpg',
+      transcript: [
+        '### BALTIMORE BOARD OF HEALTH • DEATH CERTIFICATE PERMIT 86071 (1885)',
+        'Deceased: Eberhart Muhly (widower)',
+        'Date of death: August 22, 1885',
+        'Age: 84 years, 1 month',
+        'Occupation: Practise Medicine',
+        'Birthplace & stay: Germany; 49 years in Baltimore (1836 arrival)',
+        'Place of death: 296 Light St., Baltimore',
+        'Cause of death: Stenosis of mitrals / heart failure (Dr. L. H. Barclay)',
+        'Burial: Druid Hill Park Cemetery, August 24, 1885 (undertaker A. Rohde)'
+      ].join('\n')
+    },
+    'muhly-1879-woods-directory.jpg': {
+      sourceUrl: 'https://archive.org/download/woodsbaltimoreci1879balt/page/n554.jpg',
+      transcript: [
+        '### WOODS’ BALTIMORE CITY DIRECTORY • 1879 (PAGE 547)',
+        'Christian Muhly: Muhly Christian, baker, 391 s Charles',
+        'Eberhard Muhly: Muhly Dr. Eberhard, Light and Williamson al [alley]',
+        'Other Muhly listings: Harman (baker) and Henry A. (cabinetmaker)',
+        '[Directory styling "Dr." precedes the 1880 census but does not prove an M.D. degree.]'
+      ].join('\n')
+    },
+    'muhly-1880-woods-directory.jpg': {
+      sourceUrl: 'https://archive.org/download/woodsbaltimoreci1880balt/page/n567.jpg',
+      transcript: [
+        '### WOODS’ BALTIMORE CITY DIRECTORY • 1880 (PAGE 568)',
+        'Charles W. Muhly: Muhly Chas. W. baker, 168 Hamburg',
+        'Christian W. Muhly: Muhly Christian W. baker, jail, 391 s Charles',
+        'Eberhard Muhly: Muhly Dr. Eberhard, 294 Light',
+        'Other Muhly listings: Harman, Henry A., and John (baker, 391 s Charles)',
+        '[Contradicted on the jail baker assignment by the official 1880 municipal roster naming Charles W. Muhly.]'
+      ].join('\n')
+    },
+    'muhly-1880-jail-officers.jpg': {
+      sourceUrl: 'https://archive.org/download/mayorsmessage18802balt/page/n174.jpg',
+      transcript: [
+        '### OFFICERS OF BALTIMORE CITY JAIL • 1880 (MAYOR’S MESSAGE, PART 2)',
+        'Heading: Officers of Baltimore City Jail, 1880',
+        'Baker entry: CHARLES W. MUHLY, Baker',
+        'Audit note: Counterevidence against Woods’ 1880 directory listing "Christian W. baker, jail" — do not assign the City Jail baker role or middle initial W. to Christian Muhly without independent proof.'
+      ].join('\n')
+    },
+    'christian-muhly-1887-death-cert.jpg': {
+      sourceUrl: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-1875-1921-msa-cm-1132-00032-40/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_1875-1921_-_msa_cm1132_-_00032/page/n2651.jpg',
+      transcript: [
+        '### BALTIMORE BOARD OF HEALTH • DEATH CERTIFICATE PERMIT A4612 (1887)',
+        'Deceased: Christian Muhley (Muhly), married, baker',
+        'Date of death: November 27, 1887',
+        'Age: 46 years, 9 months, 13 days [conflicts by 5 days with Sun notice 46y 9m 18d]',
+        'Birthplace & stay: Baltimore (life)',
+        'Residence: 1115 S. Charles St., Baltimore',
+        'Cause of death: Epithelioma of penis and abdominal wall / sepsis, 5 months (W. DeLancey H. Barclay, M.D.)',
+        'Burial: Immanuel Cemetery, November 30, 1887 (undertaker Andrew Rohde)'
+      ].join('\n')
+    },
+    'j-carl-lang-1880-death-cert.jpg': {
+      sourceUrl: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-1875-1921-msa-cm-1132-00001-30/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_1875-1921_-_msa_cm1132_-_00015/page/n2904.jpg',
+      transcript: [
+        '### BALTIMORE BOARD OF HEALTH • DEATH CERTIFICATE PERMIT 44697 (1880)',
+        'Deceased: John C. Lange [Lang], married, confectioner & baker',
+        'Date of death: December 11, 1880',
+        'Age: 50 years, 10 months',
+        'Birthplace & stay: Sachsen, Germany; 48 years in Baltimore [conflicts with 1870 Hesse Darmstadt & 1880 Prussia]',
+        'Residence: 294 S. Light St., Baltimore',
+        'Cause of death: Necrosis of lower jaw / prostration, 6 months',
+        'Burial: German Lutheran Druid Hill Park Cemetery, December 13, 1880'
+      ].join('\n')
+    },
+    'caroline-lang-1908-death-cert.jpg': {
+      sourceUrl: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-1875-1921-msa-cm-1132-00091-100/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_1875-1921_-_msa_cm1132_-_00100/page/n1021.jpg',
+      transcript: [
+        '### BALTIMORE CITY • CERTIFICATE OF DEATH C17309 (1908)',
+        'Deceased: Caroline L. Lang, widow, confectioner',
+        'Residence: 916 Light St., Baltimore (70 years in city)',
+        'Date of birth: March 7, 1830, Germany',
+        'Date of death: November 21, 1908 (age 78 years, 8 months, 14 days)',
+        'Father: Eberhard Muhley [Muhly]',
+        'Mother: Caroline Klutz [Johanna Carolina Klotz]',
+        'Informant: Wm. Lang',
+        'Cause & burial: Collapse from breaking two ribs falling from vertigo; Druid Hill Park Cemetery, Nov. 23, 1908'
+      ].join('\n')
+    },
+    'caroline-lang-1909-estate-account.jpg': {
+      sourceUrl: 'https://guide.msa.maryland.gov/pages/item.aspx?ID=CM193-142#image=255',
+      transcript: [
+        '### BALTIMORE REGISTER OF WILLS • FIRST ADMINISTRATION ACCOUNT (1909)',
+        'Reference: BES 198, pp. 442–443 (MSA CM193-142, image 255), June 17, 1909',
+        'Estate: Caroline Lang, deceased',
+        'Executor: Charles C. Lang, son',
+        'Estate total: $5,000.00 ($4,800 inventory + $200 gain on sale of 916 Light St. leasehold)',
+        'Five equal shares: $592.96 each — son Charles C. Lang; son Eberhardt C. Lang; Eberhardt C. Lang substituted for son Harry Lang; daughter Amelia Feka; and granddaughter Carrie Cooper',
+        'Relationship correction: Explicitly identifies Carrie Cooper as "a granddaughter of the deceased, erroneously named Carrie Cooper in the will and erroneously called a niece"'
+      ].join('\n')
+    },
+    'elizabeth-lang-1917-death-cert.jpg': {
+      sourceUrl: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-1875-1921-msa-cm-1132-00121-130/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_1875-1921_-_msa_cm1132_-_00129/page/n99.jpg',
+      transcript: [
+        '### BALTIMORE CITY • CERTIFICATE OF DEATH D5123 (1917)',
+        'Deceased: Elizabeth Lang, married, housekeeper',
+        'Residence: 1215 Hanover St., Ward 23, Baltimore (55 years in city)',
+        'Date of birth: July 30, 1847, Germany',
+        'Date of death: May 7, 1917 (age 69 years, 9 months, 8 days)',
+        'Father: Henry Kratz (born Germany)',
+        'Mother: Louisa Stein (born Germany)',
+        'Informant: Charles C. Lang, 1215 Hanover St.',
+        'Cause & burial: Valvular lesion of heart (4 years) / rheumatism; Loudon Park Cemetery, May 10, 1917'
+      ].join('\n')
+    },
+    'charles-c-lang-1926-death-cert.jpg': {
+      sourceUrl: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-cm-1132-000150-248/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_cm1132_000162/page/n948.jpg',
+      transcript: [
+        '### BALTIMORE CITY • CERTIFICATE OF DEATH E08449 (1926)',
+        'Deceased: Charles Conrad Lang, widower of Elizabeth Lang',
+        'Residence: 309 Potomac Ave., Brooklyn, Ward 25, Baltimore',
+        'Date of birth: July 29, 1853, Baltimore, Maryland',
+        'Date of death: March 14, 1926 (age 72 years, 7 months, 15 days)',
+        'Occupation: Manufacturer / Packer of Pickles (Self)',
+        'Father: John Charles Lang (born Germany)',
+        'Mother: Caroline Muhly (born Germany)',
+        'Informant: Mrs. Feka',
+        'Cause & burial: Senility / neurasthenia; Loudon Park Cemetery, March 17, 1926'
+      ].join('\n')
+    },
+    'george-koenig-1879-coopers-dir.jpg': {
+      sourceUrl: 'https://archive.org/download/woodsbaltimoreci1879balt/page/n1000.jpg',
+      transcript: [
+        '### WOODS’ BALTIMORE BUSINESS DIRECTORY • 1879 (PAGE 987)',
+        'Trade heading: Coopers',
+        'Entry 1: King George, (oak) 31 n Caroline',
+        'Entry 2: Koenig George, 31 n Caroline',
+        '[Consecutive listings at 31 N. Caroline St. document the anglicized King/Koenig surname translation at the same cooper shop.]'
+      ].join('\n')
+    },
+    'jennie-koenig-1891-birth-cert.jpg': {
+      sourceUrl: 'https://archive.org/download/reclaim-the-records-baltimore-maryland-birth-certificates-1875-1922-cm-1135-001/Reclaim_The_Records_-_Baltimore_Maryland_Birth_Certificates_-_1875-1922_-_CM1135-035/page/n1759.jpg',
+      transcript: [
+        '### BALTIMORE CITY • RETURN OF A BIRTH A30769 (1891)',
+        'Child name: Jennie Koenig (stamped GIVEN NAME ADDED 3/17/65)',
+        'Sex & birth order: Girl, 2nd child of mother',
+        'Date of birth: May 1, 1891 ("1 Mai 1891")',
+        'Place of birth: 1305 Eager St., Baltimore',
+        'Mother: Marie Koenig, maiden name Kummer, born Germany ("Germanie")',
+        'Father: Willie Koenig [William Frederick Koenig], Taylor (tailor), born Baltimore',
+        'Attendant & filing: Anna Walter, 928 N. Central Ave.; stamped June 5, 1891'
+      ].join('\n')
+    },
+    'frederick-koenig-1927-death-cert.jpg': {
+      sourceUrl: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-cm-1132-000150-248/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_cm1132_000165/page/n1073.jpg',
+      transcript: [
+        '### BALTIMORE CITY • CERTIFICATE OF DEATH E18626 (1927)',
+        'Deceased: Mr. Frederick Koenig, married, husband of Mrs. Mary Koenig',
+        'Place of death: Maryland General Hospital, Baltimore',
+        'Residence: 1120 8th Street, Morrell Park (life in Baltimore)',
+        'Date of birth: February 1865 [day blotted, resembles 2], Baltimore, Md.',
+        'Date of death: February 1, 1927, 1:30 p.m. (age 62)',
+        'Occupation: Tailor',
+        'Father (informant report): Frederick Koenig, Germany [conflicts with 1880 George Koenig lead]',
+        'Mother: Not known, Germany',
+        'Informant: Charles Koenig',
+        'Cause & burial: Streptococcus peritonitis / toxemia; Loudon Park Cemetery, Feb. 4, 1927'
+      ].join('\n')
+    },
+    'mary-kummer-koenig-1927-death-cert.jpg': {
+      sourceUrl: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-cm-1132-000150-248/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_cm1132_000165/page/n2840.jpg',
+      transcript: [
+        '### BALTIMORE CITY • CERTIFICATE OF DEATH E20392 (1927)',
+        'Deceased: Mary J. Koenig, widow of Frederick W. Koenig',
+        'Residence & death place: 1120 Eighth St., Morrell Park, Ward 25 (40 years in city)',
+        'Date of birth: January 24, 1870, Germany',
+        'Date of death: March 19, 1927, 6:15 a.m. (age 57 years, 1 month, 23 days)',
+        'Father: August Kummer (born Germany)',
+        'Mother: Johanna Koch (born Germany)',
+        'Informant: Charles Koenig, 1135 Union Ave.',
+        'Cause & burial: Pernicious anemia (8 months, confirmed by blood count); Loudon Park Cemetery, March 22, 1927'
+      ].join('\n')
+    },
+    'lang-koenig-1914-md-marriage.jpg': {
+      sourceUrl: 'https://archive.org/download/reclaim-the-records-baltimore-maryland-marriage-certificates-1914-1940-s-1738-001-030/Reclaim_The_Records_-_Baltimore_Maryland_Marriage_Certificates_-_1914-1940_-_S1738-001-012/page/n6.jpg',
+      transcript: [
+        '### MARYLAND DEPT. OF HEALTH • REPORT OF MARRIAGE (1914)',
+        'Archive: MSA S1738-001-012, image n6 (corroborated by Baltimore Marriage Register CM206-34, folio 115)',
+        'Groom: Chas. G. Lang, age 24, white, Baltimore, no prior marriage',
+        'Bride: Jennie Koenig, age 22, white, Baltimore, no prior marriage',
+        'License issued: April 27, 1914, Baltimore',
+        'Date of marriage: April 27, 1914, Baltimore [ceremony digit resembles 27 or 29; register CM206-34 confirms April 27, 1914]',
+        'Officiant & clerk: Edwin E. Ide; Clerk Adam Deupert'
+      ].join('\n')
+    },
+    'elizabeth-lang-1915-birth-cert.jpg': {
+      sourceUrl: 'https://archive.org/download/reclaim-the-records-baltimore-maryland-birth-certificates-1875-1922-cm-1135-101/Reclaim_The_Records_-_Baltimore_Maryland_Birth_Certificates_-_1875-1922_-_CM1135-106/page/n360.jpg',
+      transcript: [
+        '### BALTIMORE CITY • BIRTH CERTIFICATE B12015 (1915)',
+        'Child: Elizabeth Lang (female, first child)',
+        'Date of birth: April 2, 1915, 3:00 a.m.',
+        'Place of birth: 2306 Harlem Ave., Ward 16, Baltimore',
+        'Father: Charles Lang, 25, packer, born Baltimore',
+        'Mother: Johannah Koenig [Jennie Koenig], 23, housewife, born Baltimore',
+        'Attendant: John A. Evans, M.D.'
+      ].join('\n')
+    },
+    'charles-e-lang-1917-birth-cert.jpg': {
+      sourceUrl: 'https://archive.org/download/reclaim-the-records-maryland-birth-certificates-1914-1922-sm-35-1/Reclaim_The_Records_-_Maryland_Birth_Certificates_-_1914-1922_-_SM35-sr3279/page/n255.jpg',
+      transcript: [
+        '### MARYLAND • BIRTH CERTIFICATE #15227 (1917)',
+        'Child: Charles Edwin Lang (male, 2nd child, 2 living; given names added in supplemental notation)',
+        'Date of birth: July 9, 1917, 4:30 p.m. (filed July 17, 1917)',
+        'Place of birth: 309 Potomac Ave., Brooklyn, Anne Arundel County, Maryland',
+        'Father: Charles G. Lang [written with apparent Jr.], 27, born Baltimore, "Sour Kraut Packer"',
+        'Mother: Genevieve / Jennie Koenig, 26, born Baltimore, housewife'
+      ].join('\n')
+    },
+    'charles-e-lang-1940-wwii-draft.jpg': {
+      sourceUrl: 'https://www.fold3.com/file/539911494',
+      transcript: [
+        '### SELECTIVE SERVICE REGISTRATION • OCTOBER 16, 1940',
+        'Serial & order: Serial 2142, Order 2940',
+        'Registrant: Charles Edwin Lang (signed Charles E. Lang)',
+        'Residence: 305 Northfield Place, Baltimore, Maryland (tel. UN. 8722)',
+        'Date & place of birth: July 9, 1917, Baltimore, Maryland (age 23)',
+        'Contact: Charles G. Lang, father, 305 Northfield Place',
+        'Employer: C. C. Lang & Son Inc., 725 N. Haven St., Baltimore, Md.',
+        'Registrar details (reverse): 5 ft. 10 in., 175 lbs., blue eyes, blonde hair; registered Oct. 16, 1940, Precinct 35 Ward 27 (Local Board No. 11 stamp Nov. 9, 1945)'
+      ].join('\n')
+    },
+    'charlotte-lang-1941-sun-rpcs-grad.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/374033199/',
+      transcript: [
+        '### THE BALTIMORE SUN • WEDNESDAY, JUNE 4, 1941 (PAGE 10)',
+        'Headline: 15 Diplomas Presented At Roland Park School',
+        'Event: Commencement exercises of Roland Park Country School held June 3, 1941 (speaker Rev. Dr. Donald B. Aldrich)',
+        'Graduate listed: Charlotte Emma Lang (first name in right column of the fifteen graduates)'
+      ].join('\n')
+    },
+    'robert-a-lang-1948-hopkins-wrestling.jpg': {
+      sourceUrl: 'https://jscholarship.library.jhu.edu/server/api/core/bitstreams/ebc582c0-2b92-499a-a772-eb0026c4e178/content#page=99',
+      transcript: [
+        '### JOHNS HOPKINS UNIVERSITY • HULLABALOO 1948 (PAGE 98)',
+        'Section: Rasslers (Coach George Wackenhut, Mason-Dixon Championship team)',
+        'Mention: "Bob Lang also received recognition for his ability and skill in his matches against Loyola and Delaware foes"',
+        'Team photograph: Second row, fifth from left — Lang (between Tighe and Brown)'
+      ].join('\n')
+    },
+    'charles-g-lang-1956-death-cert.jpg': {
+      sourceUrl: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-ce-502-000095-387/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_ce502_000168.pdf#page=687',
+      transcript: [
+        '### BALTIMORE CITY • CERTIFICATE OF DEATH 56-7844 (1956)',
+        'Deceased: Mr. Charles Gotlieb Lang, Sr. [spelled with one t]',
+        'Date of death: August 27, 1956, 8:55 a.m.',
+        'Place of death: Union Memorial Hospital, Baltimore',
+        'Residence: Glen Arm, Baltimore County, Maryland',
+        'Date of birth: February 6, 1890, Maryland (age 66)',
+        'Occupation: Pickle Ind. - retired',
+        'Parents: Charles C. Lang and Elizabeth Kratz',
+        'Informant: Mrs. Jennie Lang',
+        'Privacy note: [Box 16 SSN withheld in archival image]',
+        'Cause & burial: Arteriosclerotic heart disease due to generalized arteriosclerosis; Loudon Park Cemetery, Aug. 31, 1956 (Henry Sander & Sons Inc.)'
+      ].join('\n')
+    },
+    'elizabeth-stewart-1963-death-cert.jpg': {
+      sourceUrl: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-ce-502-000095-387/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_ce502_000342/page/n996.jpg',
+      transcript: [
+        '### BALTIMORE CITY • CERTIFICATE OF DEATH 63-04999 (1963)',
+        'Deceased: Mrs. Elizabeth M. Stewart, married, housewife',
+        'Date of death: April 29, 1963, 3:30 a.m.',
+        'Place of death: Union Memorial Hospital, Baltimore',
+        'Residence: Glen Arm — Long Valley Farm, Baltimore County, Maryland',
+        'Date of birth: April 2, 1915, Baltimore, Maryland (age 48)',
+        'Parents: Charles Lang and Jennie Koenig',
+        'Informant: Union Memorial Chart',
+        'Privacy note: [Box 16 SSN withheld in archival image]',
+        'Cause & burial: Pulmonary metastases (autopsy yes); Loudon Park Cemetery, May 1, 1963 (Henry Sander & Sons Inc.)'
+      ].join('\n')
+    },
+    'robert-donovan-1946-draft.jpg': {
+      sourceUrl: 'https://www.fold3.com/file/540729387',
+      transcript: [
+        '### SELECTIVE SERVICE REGISTRATION • MAY 27, 1946',
+        'Serial & order: Serial W 676, Order 13242',
+        'Registrant: Robert Fischer Donovan (signed Robert F. Donovan)',
+        'Residence: RFD 7, Pikesville, Baltimore County, Maryland (tel. Pikes 1180)',
+        'Date & place of birth: May 25, 1928, East Orange, New Jersey (age 18)',
+        'Contact: Mrs. M. E. Donovan — Mother',
+        'Employer: School',
+        'Registrar details (reverse): 5 ft. 10 1/2 in., 145 lbs., blue eyes, blonde hair, appendectomy scar & scar on right arm; Local Board No. 2, Reisterstown, Md., May 27, 1946'
+      ].join('\n')
+    },
+    'frank-donovan-1906-birth-cert.jpg': {
+      sourceUrl: 'https://a860-historicalvitalrecords.nyc.gov/view/1760534',
+      transcript: [
+        '### NEW YORK CITY (MANHATTAN) • CERTIFICATE OF BIRTH #27333 (1906)',
+        'Child: Frank R. Donovan (male, white)',
+        'Date of birth: June 6, 1906 (reported June 8, stamped June 9, 1906)',
+        'Place of birth: 511 West 168th St., Manhattan',
+        'Father: Frank T. Donovan, 25, born U.S., chauffeur, 511 West 168th St.',
+        'Mother: Lottie Jean Donovan nee O’Donnell, 26, born U.S., 0 previous children, 1 living',
+        'Attendant: Edward N. Roeser, 240 West 130th St.'
+      ].join('\n')
+    },
+    'donovan-fischer-cert-1925-nyc-marriage.jpg': {
+      sourceUrl: 'https://a860-historicalvitalrecords.nyc.gov/view/9228215',
+      transcript: [
+        '### NEW YORK CITY (MANHATTAN) • CERTIFICATE OF MARRIAGE #3516 (DEC. 30, 1925)',
+        'Date of marriage: December 30, 1925, Municipal Building, Manhattan (received Feb. 3, 1926)',
+        'Groom: Frank P. Donovan [clerical P., signed F. R. Donovan on reverse], 502 W. 145th St., stated age 22 [actual age 19], advertising, born N.Y.C., first marriage',
+        'Groom parents: Frank Donovan and Lottie J. O’Donnell',
+        'Bride: Muriel E. Fischer [signed M. E. Fischer on reverse], 502 W. 145th St., stated age 18 [actual age 16], born N.Y.C., first marriage',
+        'Bride parents: Mathias Fischer and Ella Haas',
+        'Officiant & witnesses: J. J. McCormick, Deputy City Clerk; Marion R. Butler & Bertram Cunningham'
+      ].join('\n')
+    },
+    'muriel-fischer-1909-birth-cert.jpg': {
+      sourceUrl: 'https://a860-historicalvitalrecords.nyc.gov/view/2121471',
+      transcript: [
+        '### NEW YORK CITY (BROOKLYN) • CERTIFICATE OF BIRTH #14183 (1909)',
+        'Child: Muriel Elenor Fischer (female, white)',
+        'Date of birth: May 9, 1909 (reported May 10, 1909)',
+        'Place of birth: 775 Washington Ave., Brooklyn',
+        'Father: Mathias J. Fischer, 23, born N.Y., bank clerk, 390 Crescent St.',
+        'Mother: Ella Amelia Fischer nee Ella Amelia Haas, 20, born N.Y., 0 previous children, 1 living',
+        'Attendant: Herbert C. Allen, 304 Clermont Ave.'
+      ].join('\n')
+    },
+    'fischer-haas-1907-nyc-marriage.jpg': {
+      sourceUrl: 'https://a860-historicalvitalrecords.nyc.gov/view/8143410',
+      transcript: [
+        '### NEW YORK CITY (BROOKLYN) • CERTIFICATE OF MARRIAGE #2949 (1907)',
+        'Date of marriage: April 2, 1907, 58 Doscher Street, Brooklyn',
+        'Groom: Matthias Joseph Fischer, 58 Doscher St., age 21, bank clerk, born New York City, first marriage',
+        'Groom parents: Matthias Fischer and Louisa Drager',
+        'Bride: Ella Amelia Haas, 458 Linwood St., age 18, born Brooklyn, first marriage',
+        'Bride parents: Louis Haas and Sophie Gland [spelled Galant on 1888 birth cert]',
+        'Officiant & witnesses: A. H. Rennie, Pastor Glenmore Ave. Presbyterian Church; Sophie L. A. MacLauchlan & Carrie Greene'
+      ].join('\n')
+    },
+    'ella-haas-1888-birth-cert.jpg': {
+      sourceUrl: 'https://a860-historicalvitalrecords.nyc.gov/view/314747',
+      transcript: [
+        '### BROOKLYN • CERTIFICATE OF BIRTH #12803 (1888)',
+        'Child: Ella Haas (female, white, 2nd child of mother)',
+        'Date of birth: December 28, 1888, 12 a.m. (returned Jan. 1, stamped Jan. 2, 1889)',
+        'Residence: 225 Lynch St., 19th Ward, Brooklyn',
+        'Father: Louis Haas, age 30, traveling agent, born Brooklyn',
+        'Mother: Sophie Haas, maiden name Galant, age 27, born England',
+        'Medical attendant: W. Wagner, 108 Meserole St.'
+      ].join('\n')
+    },
+    'fischer-draeger-1882-nyc-marriage.jpg': {
+      sourceUrl: 'https://a860-historicalvitalrecords.nyc.gov/view/7920861',
+      transcript: [
+        '### NEW YORK CITY • RETURN OF A MARRIAGE #13634 (1882)',
+        'Date of marriage: May 11, 1882, City of New York (Alderman Frederick Finck, 170 Eldridge St.)',
+        'Groom: Mathias Fischer Jr., 267 Seventh Ave., age next birthday 37, butcher, born Austria, first marriage',
+        'Groom parents: Mathias Fischer and Josephine Blat [or Blas]',
+        'Bride: Louise Drager, 267 Seventh Ave., age next birthday 22, born Baltimore, Md., first marriage',
+        'Bride parents: Charles Drager and Caroline Peterson',
+        'Signatures & witnesses: Mathias Fischer & Louise Drager; Emil B. Luger & James H. McGowan'
+      ].join('\n')
+    },
+    'donovan-odonnell-1905-nyc-marriage.jpg': {
+      sourceUrl: 'https://a860-historicalvitalrecords.nyc.gov/view/8353531',
+      transcript: [
+        '### NEW YORK CITY (MANHATTAN) • CERTIFICATE OF MARRIAGE #1491 (1905)',
+        'Date of marriage: January 10, 1905, St. Michael’s Church, Manhattan',
+        'Groom: Frank Timothy Donovan, 257 W. 112th St., age 24, electrician, born Springfield, Mass., first marriage',
+        'Groom parents: Thomas Donovan and Margaret Kennedy [given name corrected over Ellen]',
+        'Bride: Lottie Jean O’Donnell, 257 W. 112th St., age 25, born N.Y. City, first marriage',
+        'Bride parents: Robert O’Donnell and Sarah McCartney',
+        'Officiant & witnesses: Appleton Grannis, Curate St. Michael’s Church; Wm. F. Tynan & Margaret M. Tynan (signed in full on reverse)'
+      ].join('\n')
+    },
+    'lotti-odonnell-1940-death-cert.jpg': {
+      sourceUrl: 'https://a860-historicalvitalrecords.nyc.gov/view/6836749',
+      transcript: [
+        '### NEW YORK CITY (BRONX) • CERTIFICATE OF DEATH #1850 (1940)',
+        'Deceased: Lottie J. Donovan, married, wife of Francis T. Donovan, housewife (35 years)',
+        'Usual residence: 2540 Cambrelling Ave., Bronx',
+        'Place of death: Home for Incurables, Bronx',
+        'Date of birth: March 5, 1880, New York (life in NYC)',
+        'Date of death: February 20, 1940, 2:15 p.m. (age 59 years, 11 months, 15 days)',
+        'Father: Robert O’Donnell (born Ireland)',
+        'Mother: Sarah Jane McCartney (born New York)',
+        'Informant: Francis T. Donovan, husband, 2540 Cambrelling Ave.',
+        'Cause & burial: Malignant cachexia / adenocarcinoma corpus uteri (8 yrs); Green-Wood Cemetery, Feb. 22, 1940 (Walter B. Cooke)'
+      ].join('\n')
+    },
+    'sarah-odonnell-1915-death-cert.jpg': {
+      sourceUrl: 'https://a860-historicalvitalrecords.nyc.gov/view/4957813',
+      transcript: [
+        '### NEW YORK CITY (BRONX) • CERTIFICATE OF DEATH #3481 (1915)',
+        'Deceased: Sarah J. O’Donnell, widow',
+        'Place of death: 1671 Nelson Ave., Bronx (tenement)',
+        'Date of birth: November 5, 1849, N.Y. City (life in NYC)',
+        'Date of death: May 25, 1915, 7:00 a.m. (age 65 years, 6 months, 20 days)',
+        'Father: George McCartney (born Ireland)',
+        'Mother: Elizabeth Hobson (born Ireland)',
+        'Cause & burial: Mitral stenosis (10 yrs) / cardiac dilatation & pulmonary oedema (L. R. Hallock, M.D.); Green-Wood Cemetery, May 28, 1915 (reverse names daughter Mrs. Donovan)'
+      ].join('\n')
+    },
+    'robert-odonnell-1893-greenwood-burial.jpg': {
+      sourceUrl: 'https://www.green-wood.com/scans/Volume%2037/Volume%2037_051.jpg',
+      transcript: [
+        '### GREEN-WOOD CEMETERY BURIAL REGISTER • VOL. 37, P. 51 (1893)',
+        'Interment no.: 271612 (buried January 20, 1893)',
+        'Deceased: Robert O’Donnell, married',
+        'Lot & grave: Lot 27263, Grave 2156 [shared later with Sarah J. O’Donnell in 1915]',
+        'Date of death: January 18, 1893, New York (cause: meningitis)',
+        'Age: 53 years, 3 months, 19 days [implies birth c. Sept. 29, 1839]',
+        'Late residence: 400 East 53rd St., New York',
+        'Reported birthplace: New York [conflicts with Ireland in 1910 census and Lottie’s 1940 death cert]',
+        'Undertaker: Thomas Brady'
+      ].join('\n')
+    },
+    'don-dayhoff-1900-census.jpg': {
+      sourceUrl: 'https://archive.org/download/12thcensusofpopu496unit/page/n644.jpg',
+      transcript: [
+        '### HUTCHINSON, RENO COUNTY, KANSAS • 1900 U.S. CENSUS (JUNE 5, 1900)',
+        'District & sheet: Ward 6, ED 208, Sheet 8A (stamped 221), lines 12–15, 101 7th Ave. East',
+        'Head: Dayhoff, Insley L., Oct. 1867 (32), married 10 yrs, born Indiana, Sup. of Schools',
+        'Wife: Almira, July 1870 (29), 2 children / 2 living, born Kansas (father Illinois, mother Ohio)',
+        'Son (line 14): Lamar, Oct. 1891 (8), born Kansas, at school',
+        'Son (line 15): Don, Jan. 1898 (2), born Kansas [favors 1898 over 1895 on 1917 draft card]'
+      ].join('\n')
+    },
+    'don-dayhoff-1917-wwi-draft.jpg': {
+      sourceUrl: 'https://www.fold3.com/file/550266372',
+      transcript: [
+        '### WORLD WAR I DRAFT REGISTRATION • JUNE 5, 1917 (KANSAS CITY, MO)',
+        'Card number: No. 103 (1076), Precinct 10, Ward 13, Kansas City, Missouri',
+        'Registrant: Don Richard Dayhoff (signed D. R. Dayhoff)',
+        'Residence: 4238 Woodland Ave., Kansas City, Missouri',
+        'Reported birth: January 3, 1895, Hutchinson, Kansas (age 22; conflicts with Jan. 1898 in 1900 census & 1942–58 records)',
+        'Occupation & employer: Agent, Standard Oil Company, 1810 McGee Street',
+        'Family: Married, wife and 1 child (claimed exemption for dependents)',
+        'Physical description: Medium height, medium build, gray eyes, light brown hair'
+      ].join('\n')
+    },
+    'dudrow-lang-1980-md-marriage.jpg': {
+      sourceUrl: 'https://archive.org/download/reclaim-the-records-maryland-marriage-certificates-1951-1981-msa-sm-259-00460/Reclaim_The_Records_-_Maryland_Marriage_Certificates_1951-1981_-_msa_sm259_-_00478.pdf#page=1030',
+      transcript: [
+        '### MARYLAND • CERTIFICATE OF MARRIAGE 80-04027 (HOWARD COUNTY, 1980)',
+        'License & filing: License No. 9690 (Jan. 28, 1980); certified Feb. 13, 1980 by Clerk C. Merritt Pumphrey',
+        'Date of marriage: February 9, 1980, Columbia, Maryland',
+        'Groom: Louis Albert Dudrow, age 55, born Md., residence Ellicott City, Howard County, div. Nov. 1979',
+        'Bride: Mara Lang [Mara Donovan], age 47, born N.J., residence Baltimore City, Maryland, div. 1965',
+        'Officiant: Rev. William Geiger, III, First Presbyterian Church of Howard County, Columbia, Md.'
+      ].join('\n')
+    },
+    'lou-dudrow-1940-granville-census.jpg': {
+      sourceUrl: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/oh/licking-county/ed/45-9/m-t0627-03098-00214.jpg',
+      transcript: [
+        '### GRANVILLE TOWNSHIP, LICKING COUNTY, OHIO • 1940 U.S. CENSUS (MAY 29, 1940)',
+        'Institution: Baptist Home for Missionaries’ Children (Superintendent Maud Brook), ED 45-9, Sheet 17A',
+        'Line 54: Louis Dudrow, ward, male, white, age 16, single, H-3, born New Windsor, Maryland (1935 res. Granville, Ohio)',
+        'Line 55: Robert Dudrow, ward, male, white, age 13, single, 8th grade, born Taneytown, Maryland'
+      ].join('\n')
+    },
+    'lou-dudrow-1942-wwii-draft.jpg': {
+      sourceUrl: 'https://www.fold3.com/file/678659038',
+      transcript: [
+        '### SELECTIVE SERVICE REGISTRATION • JUNE 30, 1942 (OHIO)',
+        'Serial & order: Serial N 348, Order 11,411',
+        'Registrant: Louis Albert Dudrow (signed Louis Albert Dudrow)',
+        'Residence: 526 West Broadway, Granville, Licking County, Ohio (summer mail: Hotel Lakeside, Lakeside, Ohio)',
+        'Date & place of birth: May 11, 1924, New Windsor, Maryland (age 18)',
+        'Contact: Stanley W. Cummings, 526 W. Broadway, Granville, Ohio',
+        'Employer: G. A. Hoyt / Lakeside Association, Lakeside, Ottawa County, Ohio (Student)',
+        'Registrar details (reverse): 6 ft. 1 in., 150 lbs., blue eyes, brown hair; registered June 30, 1942 (Licking County Local Board No. 3, Granville)'
+      ].join('\n')
+    },
+    'mara-lang-1977-white-house-delegates.jpg': {
+      sourceUrl: 'https://archive.org/download/whitehousefinac02whit/page/n315.jpg',
+      transcript: [
+        '### WHITE HOUSE CONFERENCE ON HANDICAPPED INDIVIDUALS • FINAL REPORT (1977)',
+        'Publication: Volume Two: Final Report, Part C (Washington, D.C., May 23–27, 1977), p. 308 (U.S. GPO)',
+        'State delegation: Maryland — William T. Snyder, State Director',
+        'Official Delegates (11 listed): Mary S. Akerley, Richard Beals, John A. Coffin, Vachel A. Downes Jr., Gertrude S. Galloway, Robert E. Johnson, Mara Lang (7th), Frances Lee, David B. Luby, Charles L. Vlcek, Lynn Weinberg',
+        'Alternates: 11 alternates also listed alongside the 11 voting delegates'
+      ].join('\n')
     }
   };
 
@@ -4408,13 +6008,13 @@
     { from: 'michael-allen-lang', to: 'kathryn-asam', type: 'spouse', label: 'Remarriage' },
 
     // Gen 2 -> Gen 1
-    { from: 'robert-a-lang', to: 'mara-donovan', type: 'spouse', label: 'm. c. 1950–51 (div.)' },
-    { from: 'mara-donovan', to: 'lou-dudrow', type: 'spouse', label: 'Remarriage ~1979–80 (43 yrs)' },
+    { from: 'robert-a-lang', to: 'mara-donovan', type: 'spouse', label: 'm. bef. Apr. 28, 1951 (div. 1965)' },
+    { from: 'mara-donovan', to: 'lou-dudrow', type: 'spouse', label: 'm. Feb. 9, 1980 (Columbia, MD; 43 yrs)' },
     { from: 'robert-a-lang', to: 'michael-allen-lang', type: 'parent' },
     { from: 'mara-donovan', to: 'michael-allen-lang', type: 'parent' },
 
     // Gen 3 -> Gen 2 (Lang)
-    { from: 'charles-g-lang', to: 'genevieve-koenig', type: 'spouse', label: 'm. c. 1914' },
+    { from: 'charles-g-lang', to: 'genevieve-koenig', type: 'spouse', label: 'm. Apr. 27, 1914 (Baltimore, MD)' },
     { from: 'charles-g-lang', to: 'elizabeth-mary-lang', type: 'parent' },
     { from: 'genevieve-koenig', to: 'elizabeth-mary-lang', type: 'parent' },
     { from: 'charles-g-lang', to: 'charles-e-lang', type: 'parent' },
@@ -4425,7 +6025,7 @@
     { from: 'genevieve-koenig', to: 'robert-a-lang', type: 'parent' },
 
     // Gen 3 -> Gen 2 (Donovan & Fischer)
-    { from: 'frank-robert-donovan', to: 'muriel-fischer', type: 'spouse', label: 'Married by the 1930 census (later divorced)' },
+    { from: 'frank-robert-donovan', to: 'muriel-fischer', type: 'spouse', label: 'm. Dec. 30, 1925 (Manhattan, NY; div.)' },
     { from: 'frank-robert-donovan', to: 'gwendolyn-joan-orner', type: 'spouse', label: 'Reported Stamford remarriage, 1947. Check bride’s identity.' },
     { from: 'muriel-fischer', to: 'don-richard-dayhoff', type: 'spouse', label: 'Remarriage July 26, 1951 (Nashua, NH)' },
     { from: 'frank-robert-donovan', to: 'robert-donovan-1928', type: 'parent' },
@@ -4436,17 +6036,17 @@
     { from: 'muriel-fischer', to: 'mara-donovan', type: 'parent' },
 
     // Gen 4 -> Gen 3 (Lang)
-    { from: 'charles-conrad-lang', to: 'elizabeth-kratz', type: 'spouse' },
+    { from: 'charles-conrad-lang', to: 'elizabeth-kratz', type: 'spouse', label: 'm. Apr. 26, 1882 (Baltimore, MD)' },
     { from: 'charles-conrad-lang', to: 'charles-g-lang', type: 'parent' },
     { from: 'elizabeth-kratz', to: 'charles-g-lang', type: 'parent' },
 
     // Gen 4 -> Gen 3 (Koenig & Kummer)
-    { from: 'frederick-koenig', to: 'genevieve-koenig-sr', type: 'spouse' },
+    { from: 'frederick-koenig', to: 'genevieve-koenig-sr', type: 'spouse', label: 'm. Feb. 14, 1888 (Baltimore, MD)' },
     { from: 'frederick-koenig', to: 'genevieve-koenig', type: 'parent' },
     { from: 'genevieve-koenig-sr', to: 'genevieve-koenig', type: 'parent' },
 
-    // Gen 4 -> Gen 3 (Donovan — Verified via 1910 Manhattan Census)
-    { from: 'frank-donovan-1884', to: 'lotti-odonnell', type: 'spouse' },
+    // Gen 4 -> Gen 3 (Donovan — Verified via 1905 Marriage, 1906 Birth & 1910 Census)
+    { from: 'frank-donovan-1884', to: 'lotti-odonnell', type: 'spouse', label: 'm. Jan. 10, 1905 (Manhattan, NY)' },
     { from: 'frank-donovan-1884', to: 'frank-robert-donovan', type: 'parent' },
     { from: 'lotti-odonnell', to: 'frank-robert-donovan', type: 'parent' },
 
@@ -4457,14 +6057,14 @@
 
     // Gen 5 -> Gen 4 (Koenig Strong Lead via 1880 Baltimore Census)
     { from: 'george-koenig-wurttemberg', to: 'margaret-koenig-bavaria', type: 'candidate-spouse', label: '1880 Baltimore Census (25 N. Caroline St.)' },
-    { from: 'george-koenig-wurttemberg', to: 'frederick-koenig', type: 'candidate-parent', label: 'Strong lead (1880 Census: William, 16, Cooper)' },
+    { from: 'george-koenig-wurttemberg', to: 'frederick-koenig', type: 'candidate-parent', label: 'Strong lead (1880 Census; conflicts with 1927 death cert)' },
     { from: 'margaret-koenig-bavaria', to: 'frederick-koenig', type: 'candidate-parent', label: 'Strong lead (1880 Census: Bavaria)' },
 
-    // Gen 5 -> Gen 4 (O'Donnell / Mayfield & Fischer / Draeger)
+    // Gen 5 -> Gen 4 (O'Donnell / McCartney & Fischer / Draeger)
     { from: 'robert-odonnell', to: 'sarah-mayfield', type: 'spouse' },
     { from: 'robert-odonnell', to: 'lotti-odonnell', type: 'parent' },
     { from: 'sarah-mayfield', to: 'lotti-odonnell', type: 'parent' },
-    { from: 'mathias-fischer-sr', to: 'louise-draeger', type: 'spouse' },
+    { from: 'mathias-fischer-sr', to: 'louise-draeger', type: 'spouse', label: 'm. May 11, 1882 (Manhattan, NY)' },
     { from: 'mathias-fischer-sr', to: 'mathias-fischer', type: 'parent' },
     { from: 'louise-draeger', to: 'mathias-fischer', type: 'parent' },
 
@@ -4512,17 +6112,17 @@
       id: 'tl-pat-1801-eberhard-muhly',
       year: '1801',
       sortYear: 1801,
-      title: 'Eberhard Muhly’s reported German birth',
-      text: 'The 1885 notice reports Germany and June 1801. Check the baptismal register for the exact date and locality.',
+      title: 'Eberhard Muhly Born in Allendorf, Hesse (June 8, 1801)',
+      text: 'Elberfeld Civil Marriage #113 (May 18, 1829) verifies Eberhard Muhly’s June 8, 1801 birth in Allendorf in Hesse to miller Johann Christoph Muhly and Catharina Stroh.',
       branch: 'muhly',
       personIds: ['eberhard-muhly', 'johann-christoph-muhly', 'anna-catharina-stroh']
     },
     {
       id: 'tl-pat-1829-elberfeld-marriage',
-      year: '1829',
+      year: '1829–30',
       sortYear: 1829,
-      title: 'Proposed Elberfeld marriage of Eberhard Muhly and Johanna Klotz',
-      text: 'The proposed May 17, 1829 marriage requires inspection of the original civil entry.',
+      title: 'Elberfeld Marriage of Eberhard Muhly & Johanna Klotz; Birth of Caroline',
+      text: 'Landesarchiv NRW Marriage #113 verifies their May 17, 1829 Lutheran wedding (civil registration May 18) and Birth #279 verifies daughter Carolina Lisetta Maria Muhly’s March 7, 1830 birth—matching her 1908 Baltimore death certificate.',
       branch: 'muhly',
       personIds: ['eberhard-muhly', 'johanna-carolina-klotz', 'caroline-muhly-lang']
     },
@@ -4584,8 +6184,8 @@
       id: 'tl-pat-1909-muriel-fischer',
       year: '1909',
       sortYear: 1909,
-      title: 'Muriel Fischer’s reported birth date',
-      text: 'Her death certificate gives May 9, 1909. The 1951 New Hampshire marriage entry and census evidence point to New York. Verify the place with an original birth entry.',
+      title: 'Muriel Elenor Fischer Born in Brooklyn (May 9, 1909)',
+      text: 'Original Brooklyn Birth Certificate #14183 confirms Muriel Elenor Fischer born May 9, 1909 at 775 Washington Ave. to bank clerk Mathias J. Fischer and Ella Amelia Haas.',
       branch: 'fischer',
       personIds: ['muriel-fischer', 'mathias-fischer', 'ella-haas']
     },
@@ -4593,8 +6193,8 @@
       id: 'tl-pat-1925-donovan-marriage-index',
       year: '1925',
       sortYear: 1925,
-      title: 'Frank Donovan in the New York marriage index',
-      text: 'A December index entry (Vol. 15, Cert. 35921, Dec. 30, 1925) names Frank R [or G] Donovan. The bride cannot be read from this alphabetical groom page. Frank and Muriel appear together in the 1930 census.',
+      title: 'Frank R. Donovan & Muriel E. Fischer Marry in Manhattan (Dec. 30, 1925)',
+      text: 'Original Manhattan Marriage Certificate #3516 (paired with License #35921) verifies their Dec. 30, 1925 Municipal Building marriage and all four parents, while revealing stated ages 22 and 18 over actual ages 19 and 16.',
       branch: 'donovan',
       personIds: ['frank-robert-donovan', 'muriel-fischer', 'mara-donovan']
     },

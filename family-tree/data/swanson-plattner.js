@@ -52,6 +52,15 @@
       ],
       documents: [
         {
+          file: 'sources/vernon-swanson-1940-chicago-census.jpg',
+          thumb: 'sources/thumbs/vernon-swanson-1940-chicago-census.jpg',
+          title: 'Vernon, Josephine & Joan Swanson (7921 S. Drexel Ave.) — 1940 Chicago Census',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Chicago Ward 8, Cook County, Illinois (ED 103-545, Sheet 7A, lines 35–37)',
+          notes: 'Records 7-year-old Joan (1st grade) at 7921 South Drexel Avenue with parents Vernon (41, express clerk) and Josephine (41). Indexed under "John Sevanson" in search databases.'
+        },
+        {
           file: 'sources/vernon-swanson-1950-census.jpg',
           thumb: 'sources/thumbs/vernon-swanson-1950-census.jpg',
           title: 'Vernon, Josephine & Joan Swanson (7946 Ingleside Ave.) — 1950 Census',
@@ -71,9 +80,15 @@
         }
       ],
       chartNotes:
-        'Chart DOB 03/19/1933 matches both the 1950 Census (age 17 in April 1950) and her attached April 23, 2011 Baltimore Sun obituary (died Apr. 18, 2011, age 78). Conflation alert: distinct from St. Joseph, MO’s Nora “Joan” Swanson (also born Mar. 19, 1933; d. Nov. 2, 2023).',
+        'Chart DOB 03/19/1933 matches the Cook County birth index (file 6009771), the 1940 & 1950 censuses (ages 7 & 17), and her Apr. 23, 2011 Baltimore Sun obituary (d. Apr. 18, 2011, age 78). Cook County marriage index records license 2286697 (Sept. 9, 1953, John A. Moag & Joan C. Swanson), mirrored by Chicago White Pages shifting her 7946 S. Ingleside line from Joan C. Swanson (June 1952–53) to Joan C. Moag (June 1954). Conflation alert: distinct from St. Joseph, MO’s Nora “Joan” Swanson (also b. Mar. 19, 1933; d. Nov. 2, 2023).',
+      nextLookups: [
+        'Request Cook County birth return #6009771 (Mar. 19, 1933) and signed marriage return #2286697 (Sept. 9, 1953); check Chicago Public Library South Shore Community Collection (Box 8 Folder 5: 1951 Aquinas commencement program; Box 14 Folder 7: 1951 Taquin yearbook) for honor society confirmation.'
+      ],
       sources: [
+        { label: '1940 U.S. Federal Census — Chicago Ward 8, ED 103-545, Sheet 7A (7921 S. Drexel Ave.)', url: 'https://www.ancestry.com/imageviewer/collections/2442/images/M-T0627-00938-00238' },
         { label: '1950 U.S. Federal Census (7946 Ingleside Ave., Chicago, IL)', url: 'https://www.ancestry.com/' },
+        { label: 'Cook County Birth Index (#6009771, Mar. 19, 1933) & Marriage Index (#2286697, Sept. 9, 1953)', url: 'https://www.ancestry.com/search/collections/1500/records/5193140' },
+        { label: 'Chicago White Pages — Joan C. Swanson (June 1952 p. 1876 & June 1953 p. 1883) → Joan C. Moag (June 1954 p. 1293, LoC)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04840x:usteledirec04840x_0121/full/4600,/0/default.jpg' },
         { label: 'The Baltimore Sun — Joan C. Moag Feature Obituary (Apr. 23, 2011, p. A14)', url: 'https://www.newspapers.com/image/252931327/' },
         { label: 'Homewood-Flossmoor Star (Sept. 22, 1959 & Apr. 23, 1961 via NewspaperArchive)', url: 'https://newspaperarchive.com/' }
       ]
@@ -92,32 +107,32 @@
       status: 'conflict',
       tagline: 'Express company accountant in San Francisco and railway express clerk in Chicago',
       summary:
-        'Vernon’s signed draft card gives December 13, 1898. The 1900 census gives January 1899. In 1930 he and Josephine were renting in San Francisco. In 1950 the family was back in Chicago.',
+        'Vernon’s signed 1918 and 1942 draft cards both give December 13, 1898 in Chicago, whereas the 1900 census gives January 1899. Newly recovered primary scans confirm him heading his sister Clara’s 1920 Argyle Street household, working for Railway Express Agency in San Francisco (1930–33), living at 7921 S. Drexel Avenue in 1940, and settling at 7946 S. Ingleside Avenue by February 1942 through at least 1959.',
       tidbits: [
         {
-          title: 'Two dates for Vernon',
-          text: 'The draft card names sister Clara at the same address. Both appear in the 1900 census with their mother. Compare a Cook County birth entry with the dates on these records.',
+          title: 'Two dates for Vernon (Dec. 13, 1898 vs. Jan. 1899)',
+          text: 'Both his 1918 WWI and Feb. 16, 1942 WWII signed draft registrations give December 13, 1898 in Chicago, while the 1900 census (and Soundex card explicitly reading "Carrie Svenson, 56 North Ann") gives January 1899. Compare a Cook County birth entry to reconcile the 1-month gap.',
           confidence: 'conflict'
         },
         {
-          title: '1930 San Francisco Chapter (2136 California St.)',
-          text: 'The 1930 U.S. Federal Census reveals an unexpected California interlude: Vernon and Josephine were living in San Francisco at 2136 California St., where Vernon had advanced from railway express clerk to Accountant for an Express Company, before returning to Chicago ahead of Joan’s March 1933 birth.',
+          title: '1920 Head-of-Household Page Found (1432 Argyle St.)',
+          text: 'Sheet 8A line 50 of the Jan. 7, 1920 Chicago census (Ward 25, ED 1447) resolves the missing head of Clara Swanson’s Sheet 8B continuation: Vernon Swanson, age 21, single, clerical worker for an express company, born Illinois, reporting father born U.S. and mother born Norway (Norwegian tongue).',
           confidence: 'verified'
         },
         {
-          title: '1950 Ingleside Ave. Neighbor to the Moag Family & Towson Retirement',
-          text: 'Vernon, Josephine and Joan lived at 7946 Ingleside Avenue in 1950. Compare the Moag household at 7926 in the same district.',
+          title: '1930–1933 San Francisco Chapter (Railway Express Agency)',
+          text: 'The 1930 census (2136 California St.) and Polk’s San Francisco city directories (1931 p. 1231: acct, Ry Exp Agcy, h 3149 California; 1932 p. 1186 & 1933 p. 1138: accountant with wife Josephine P., 300 Stanyan, plus a separate "Vernon Mrs" listing at 2430 Geary in 1933) document the couple’s California years before returning to Chicago.',
           confidence: 'verified'
         },
         {
-          title: 'Parents’ birthplaces',
-          text: 'The 1900, 1930 and 1950 returns support Norway for both parents. The 1910 enumerator gave Illinois for the father of all three children. None gives a farm or a father’s name.',
+          title: '1940 Drexel Ave., 1942 WWII Draft Card & 1943–1959 Ingleside Ave.',
+          text: 'The April 1940 census (ED 103-545, Sheet 7A, indexed "John Sevanson") and June 1940 White Pages place Vernon, Josephine, and 7-year-old Joan at 7921 S. Drexel Ave. (both parents H-4 high school graduates; Vernon express clerk earning $1,900/52 wks). By his Feb. 16, 1942 WWII draft card (Local Board 14; 5 ft 10 in, 120 lb, blue eyes, blond hair, mole on left leg above knee; Railway Express Agency at 817 S. Wells St.), the family had moved to 7946 S. Ingleside Ave., remaining on the same line across Chicago White Pages from 1943 through June 1959.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Parents’ birthplaces (Norway vs. Illinois vs. U.S.)',
+          text: 'The 1900, 1930 and 1950 returns report Norway for both parents, the 1910 enumerator wrote Illinois for the father of all three children, and Vernon’s newly recovered 1920 head row gives U.S. for his father and Norway for his mother. None gives a farm or a father’s name.',
           confidence: 'conflict'
-        },
-        {
-          title: 'Identifying the registrant',
-          text: 'Match the address and the sister named on the signed 1918 card with the Chicago census household before using another Vernon Swanson record.',
-          confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-norway', 'dna-norway', 'dna-denmark'],
@@ -150,6 +165,15 @@
           notes: 'The card gives December 13, 1898, the address 5050 Glenwood, clerk, employer “Amer. Railway Co.” and sister Clara as nearest relative.'
         },
         {
+          file: 'sources/vernon-swanson-1920-census-head.jpg',
+          thumb: 'sources/thumbs/vernon-swanson-1920-census-head.jpg',
+          title: 'Vernon Swanson (Head, 1432 Argyle St., Sheet 8A) — 1920 Chicago Census',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Chicago Ward 25, Cook County, Illinois (ED 1447, Sheet 8A, line 50, Dwelling 80, Family 212)',
+          notes: 'Preceding page to Clara Swanson’s Sheet 8B continuation: lists Vernon Swanson, 21, single, head, clerical at Express Co., born Illinois, father U.S., mother Norway.'
+        },
+        {
           file: 'sources/vernon-swanson-1930-sf-census.jpg',
           thumb: 'sources/thumbs/vernon-swanson-1930-sf-census.jpg',
           title: 'Vernon & Josephine Swanson — 1930 U.S. Census (San Francisco, CA)',
@@ -157,6 +181,33 @@
           type: 'census',
           citation: '1930 U.S. Federal Census, San Francisco, San Francisco County, California (2136 California St.)',
           notes: 'Shows Vernon and Josephine living at 2136 California St. in San Francisco, with Vernon working as an Accountant for an Express Company.'
+        },
+        {
+          file: 'sources/vernon-swanson-1931-sf-directory.jpg',
+          thumb: 'sources/thumbs/vernon-swanson-1931-sf-directory.jpg',
+          title: 'Vernon & Josephine Swanson (Ry Exp Agcy, 3149 California) — 1931 San Francisco Directory',
+          year: 1931,
+          type: 'vital',
+          citation: 'Polk’s Crocker-Langley San Francisco City Directory, 1931, p. 1231 (Internet Archive)',
+          notes: 'Names Vernon’s San Francisco employer explicitly as Railway Express Agency (accountant), home 3149 California Street.'
+        },
+        {
+          file: 'sources/vernon-swanson-1940-chicago-census.jpg',
+          thumb: 'sources/thumbs/vernon-swanson-1940-chicago-census.jpg',
+          title: 'Vernon, Josephine & Joan Swanson (7921 S. Drexel Ave.) — 1940 Chicago Census',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Chicago Ward 8, Cook County, Illinois (ED 103-545, Sheet 7A, lines 35–37)',
+          notes: 'Records Vernon (41, Express clerk, H-4, $1,900 wages), Josephine (41, H-4, informant), and daughter Joan (7) renting at 7921 S. Drexel Ave. ($45/mo).'
+        },
+        {
+          file: 'sources/vernon-swanson-1942-wwii-draft.jpg',
+          thumb: 'sources/thumbs/vernon-swanson-1942-wwii-draft.jpg',
+          title: 'Vernon Swanson — Feb. 16, 1942 WWII Draft Registration Card (Chicago, IL)',
+          year: 1942,
+          type: 'military',
+          citation: 'U.S. WWII Draft Registration Cards, Chicago Local Board No. 14, Feb. 16, 1942 (Ancestry 2238)',
+          notes: 'Signed card confirming Dec. 13, 1898 Chicago birth, 7946 Ingleside address, wife Josephine Swanson, and Railway Express Agency (817 S. Wells St.).'
         },
         {
           file: 'sources/vernon-swanson-1950-census.jpg',
@@ -178,11 +229,15 @@
         }
       ],
       chartNotes:
-        'December 13, 1898 is the self-reported date, and his Aug. 31, 1973 Baltimore Sun death notice verifies his August 30, 1973 passing and Dulaney Valley Memorial Cemetery burial.',
+        'December 13, 1898 is repeatedly self-reported on both his 1918 and 1942 signed draft cards (vs. Jan. 1899 on 1900 census/Soundex), and his Aug. 31, 1973 Baltimore Sun death notice verifies his August 30, 1973 passing and Dulaney Valley Memorial Cemetery burial. Unverified lead: 1970–75 Baltimore White Pages list a Vernon Swanson at 124 Dumbarton Rd. (continued 1973–75 printings reflect directory carryover; lacks proof of identity).',
       sources: [
+        { label: '1920 U.S. Federal Census — Chicago Ward 25, ED 1447, Sheet 8A (Vernon Swanson, Head)', url: 'https://archive.org/download/14thcensusofpopu342unit/page/n207.jpg' },
+        { label: 'Polk’s San Francisco City Directory (1931 p. 1231; also 1932 p. 1186 & 1933 p. 1138)', url: 'https://archive.org/download/polkscrockerlang1931dire/page/n1228.jpg' },
+        { label: '1940 U.S. Federal Census — Chicago Ward 8, ED 103-545, Sheet 7A (7921 S. Drexel Ave.)', url: 'https://www.ancestry.com/imageviewer/collections/2442/images/M-T0627-00938-00238' },
+        { label: '1942 WWII Draft Registration Card — Chicago Local Board 14 (Front & Reverse, Feb. 16, 1942)', url: 'https://www.ancestry.com/imageviewer/collections/2238/images/44008_05_00277-01358' },
+        { label: 'Chicago White Pages — Vernon Swanson (June 1940 p. 1338 at 7921 S. Drexel; 1943–1959 at 7946 S. Ingleside, LoC)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04807x:usteledirec04807x_0324/full/4600,/0/default.jpg' },
         { label: 'The Baltimore Sun — Vernon Swanson Death Notice (Aug. 31, 1973, p. C14)', url: 'https://www.newspapers.com/image/377344374/' },
-        { label: '1918 WWI Draft Registration Card (Chicago, IL)', url: 'https://www.ancestry.com/' },
-        { label: '1900, 1910, 1920 & 1950 U.S. Federal Censuses (Chicago, IL) & 1930 Census (San Francisco, CA)', url: 'https://www.ancestry.com/' },
+        { label: '1918 WWI Draft Registration Card & 1900/1910/1930/1950 Censuses (Chicago & San Francisco)', url: 'https://www.ancestry.com/' },
         { label: 'AncestryDNA Pro Tools ThruLines (Bygland, Aust-Agder / Bode, IA Shared Match Cluster)', url: 'https://www.ancestry.com/' },
         { label: 'Donnellan Funeral Home (Elimination of Evanston’s Vernon Salem Swanson, 1926–2014)', url: 'https://www.donnellanfuneral.com/' }
       ]
@@ -199,28 +254,37 @@
       branch: 'swanson',
       generation: 3,
       status: 'verified',
-      tagline: 'Vernon’s older brother, born in Bode, Iowa',
+      tagline: 'Vernon’s older brother, baptized Mar. 10, 1895 at St. Olaf Lutheran, Bode, Iowa',
       summary:
-        'Herbert’s 1917 registration gives Bode, Iowa, February 11, 1895, and 5050 Glenwood Avenue, Chicago. Vernon used this address in 1918. The 1910 census lists both boys with Carrie.',
+        'Herbert’s signed 1917 and 1942 draft cards both give February 11, 1895 in Bode, Iowa. St. Olaf Lutheran Church’s ministerial register in Bode (1895, entry #10) records the baptism of "Herbert Leo" (b. Feb. 11, bapt. Mar. 10, 1895) to unmarried parents ("uægte") "John Smith med pigen Kari Svensen." Later Chicago and Oak Park schedules (1930–1950) document him as a salesman living with wife Mae E. and five children.',
       tidbits: [
         {
-          title: 'Iowa birthplace',
-          text: 'The census reports Iowa. The draft card narrows the search for a baptism to Bode.',
+          title: 'Breakthrough 1895 St. Olaf Lutheran Baptism (Bode, Iowa) — Strict Evidentiary Limit',
+          text: 'St. Olaf Lutheran Church’s Norwegian ministerial register (Bode, Humboldt Co., IA, pp. 32–33, 1895 entry #10; indexed on Ancestry 60722/2337199 as "Herbert Lee Smith" / "Kari Sveresen") records child "Herbert Leo," born Feb. 11 and baptized Mar. 10, 1895, parents "John Smith med pigen Kari Svensen" (unmarried; marked "(uægte)" in remarks), sponsors Amund Pedersen & wife, Berthe L. Kinseth, and Lauritz Larsen. Strict limit: this baptism names a reported father solely for Herbert — it supplies NO father for Vernon or Clara, NO marriage to Carrie, and NO Norwegian farm or parish.',
+          confidence: 'verified'
+        },
+        {
+          title: '1930 Oak Park & 1940–1950 Chicago Households with Wife Mae E.',
+          text: 'Primary schedules (1930 Oak Park, 1154 S. Harvey Ave., bond salesman, marked WWI veteran; 1940 Chicago, 4110 Washington Blvd., advertising salesman; April 27, 1942 WWII draft card at 4246 Washington Blvd. naming Mrs. Mae Swanson & Goldblatt Bros.; 1950 Chicago & March 1947 White Pages at 4246 Washington Blvd.) document wife Mae E. (b. Illinois, parents Northern Ireland) and five children (Herbert L. Jr., Donald J., Janet/Janette M., Jeanne/June C., and Gerald F.) — conflicting with an unverified secondary 1923 Lillian Bulkey lead. Note also age/parentage discrepancies (1930 reports age 33 and both parents Iowa-born; 1950 reports age 54 vs. 55).',
           confidence: 'verified'
         },
         {
           title: 'Norwegian farm still unidentified',
-          text: 'A birthplace in Iowa cannot identify the parents’ Norwegian parish. Look for both parents on the baptism before searching Norwegian departure lists.',
-          confidence: 'strong-lead'
-        },
-        {
-          title: '1923 Augustana Lutheran Marriage & Family',
-          text: 'Married Lillian Bulkey in 1923 at Augustana Lutheran Church; lived until 1968.',
+          text: 'Check Humboldt County birth registers (State Historical Society of Iowa holdings: naturalization index 1870–1906, probate index 1857–1950) and the 1895 baptismal sponsors before linking Kari Svensen definitively to Carrie and searching Norwegian parish registers.',
           confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-norway', 'dna-norway', 'dna-denmark'],
       documents: [
+        {
+          file: 'sources/herbert-leo-swanson-1895-bode-baptism.jpg',
+          thumb: 'sources/thumbs/herbert-leo-swanson-1895-bode-baptism.jpg',
+          title: 'Herbert Leo (b. Feb. 11, bapt. Mar. 10, 1895, uægte) — St. Olaf Lutheran, Bode, IA',
+          year: 1895,
+          type: 'birth',
+          citation: 'St. Olaf Lutheran Church Ministerial Records, 1881–1903, Bode, Humboldt County, Iowa, pp. 32–33, 1895 entry #10 (Ancestry 60722/2337199)',
+          notes: 'Records Herbert Leo, born Feb. 11 and baptized Mar. 10, 1895, parents "John Smith med pigen Kari Svensen" (unmarried, marked uægte). Applies strictly to Herbert; proves no father for Vernon or Clara.'
+        },
         {
           file: 'sources/carrie-swenson-1910-census.jpg',
           thumb: 'sources/thumbs/carrie-swenson-1910-census.jpg',
@@ -238,14 +302,57 @@
           type: 'military',
           citation: 'U.S. World War I Draft Registration Cards, 1917–1918 (5050 Glenwood Ave., Chicago, IL)',
           notes: 'Herbert gave Bode, Iowa as his birthplace. The card supplies no Norwegian parish or farm.'
+        },
+        {
+          file: 'sources/herbert-swanson-1930-oakpark-census.jpg',
+          thumb: 'sources/thumbs/herbert-swanson-1930-oakpark-census.jpg',
+          title: 'Herbert L. & Mae Swanson (1154 S. Harvey Ave.) — 1930 Oak Park Census',
+          year: 1930,
+          type: 'census',
+          citation: '1930 U.S. Federal Census, Oak Park Village, Cook County, Illinois (ED 16-2284, Sheet 12B, lines 87–91)',
+          notes: 'Bond salesman (marked WWI veteran) with wife Mae and children Herbert Jr., Donald & Janet; reports age 33 (vs. 35) and both parents Iowa-born (conflicting with 1910).'
+        },
+        {
+          file: 'sources/herbert-swanson-1940-chicago-census.jpg',
+          thumb: 'sources/thumbs/herbert-swanson-1940-chicago-census.jpg',
+          title: 'Herbert L. & Mae E. Swanson (4110 Washington Blvd.) — 1940 Chicago Census',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Chicago Ward 30, Cook County, Illinois (ED 103-1927, Sheet 8A, lines 6–12)',
+          notes: 'Lists Herbert L. (45, born Iowa, salesman), wife Mae E. (44, informant), and five children (ages 21, 20, 18, 10, 8) at 4110 Washington Blvd.'
+        },
+        {
+          file: 'sources/herbert-swanson-1942-wwii-draft.jpg',
+          thumb: 'sources/thumbs/herbert-swanson-1942-wwii-draft.jpg',
+          title: 'Herbert Leo Swanson — Apr. 27, 1942 WWII Draft Registration Card (Chicago, IL)',
+          year: 1942,
+          type: 'military',
+          citation: 'U.S. WWII Draft Registration Cards, Chicago Local Board No. 45, April 27, 1942 (NARA M2097 roll 286; Fold3)',
+          notes: 'Signed card confirming Feb. 11, 1895 birth in Bode, Iowa, 4246 Washington Blvd., contact Mrs. Mae Swanson, and employer Goldblatt Bros. (629 W. Cermak Rd.).'
+        },
+        {
+          file: 'sources/herbert-swanson-1950-chicago-census.jpg',
+          thumb: 'sources/thumbs/herbert-swanson-1950-chicago-census.jpg',
+          title: 'Herbert L. & Mae Swanson (4246 Washington Blvd.) — 1950 Chicago Census',
+          year: 1950,
+          type: 'census',
+          citation: '1950 U.S. Federal Census, Chicago, Cook County, Illinois (ED 103-2852, Sheet 6, lines 1–4)',
+          notes: 'At 4246 Washington Blvd. (2nd floor, matching 1942 draft card): specialty salesman for wholesale paint factory, wife Mae, Jeanne C. (19), and Gerald F. (17); recorded age 54 conflicts with Feb. 1895 birth (55).'
         }
       ],
       chartNotes:
-        'The draft card establishes Herbert’s reported birthplace. It gives no parental names.',
+        'The 1895 St. Olaf Lutheran baptism in Bode, Iowa matches Herbert’s exact self-reported Feb. 11, 1895 Bode birth on both his 1917 and 1942 draft cards, naming unmarried parents "John Smith med pigen Kari Svensen" (uægte). Limit John Smith strictly to Herbert — never infer him as father of Vernon or Clara or carry him into Samuel’s direct line. Note also the 1920 N. Crawford Ave. candidate census (Herbert L. 25, May 24, Herbert Jr., bond salesman) corroborating his Mae/May household.',
+      nextLookups: [
+        'Check Humboldt County, Iowa birth registers (1895) and State Historical Society of Iowa Humboldt County naturalization (1870–1906) and probate (1857–1950) indexes to corroborate Kari Svensen and the 1895 Bode sponsors.'
+      ],
       sources: [
-        { label: '1917 WWI Draft Registration Card (Herbert Leo Swanson, b. Bode, IA)', url: 'https://www.ancestry.com/' },
-        { label: '1910 U.S. Federal Census (411 Campbell Ave., Chicago, IL)', url: 'https://www.ancestry.com/' },
-        { label: 'AncestryDNA Pro Tools ThruLines & Augustana Lutheran Marriage Record (1923)', url: 'https://www.ancestry.com/' }
+        { label: 'St. Olaf Lutheran Church (Bode, IA) Ministerial Register — 1895 Baptism #10 (Ancestry 60722/2337199)', url: 'https://www.ancestry.com/imageviewer/collections/60722/images/41742_314813-00684' },
+        { label: '1930 U.S. Federal Census — Oak Park, IL, ED 16-2284, Sheet 12B (Herbert L. & Mae Swanson)', url: 'https://www.ancestry.com/imageviewer/collections/6224/images/4584586_00830' },
+        { label: '1940 U.S. Federal Census — Chicago Ward 30, ED 103-1927, Sheet 8A (4110 Washington Blvd.)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/il/cook-county/ed/103-1927/m-t0627-00982-00634.jpg' },
+        { label: '1942 WWII Draft Registration Card — Chicago Local Board 45 (Apr. 27, 1942, Fold3)', url: 'https://www.fold3.com/file/272251664' },
+        { label: '1950 U.S. Federal Census — Chicago, ED 103-2852, Sheet 6 (4246 Washington Blvd.)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Illinois/43290879-Illinois-073882/43290879-Illinois-073882-0007.jpg' },
+        { label: 'Chicago White Pages (Mar. 1947, p. 1765 — 4246 W. Washington, LoC)', url: 'https://tile.loc.gov/storage-services/public/gdcmassbookdig/usteledirec04808x/usteledirec04808x.pdf#page=396' },
+        { label: '1917 WWI Draft Card & 1910 Chicago Census (411 Campbell Ave.)', url: 'https://www.ancestry.com/' }
       ]
     },
 
@@ -260,11 +367,11 @@
       status: 'verified',
       tagline: 'Sister named by Vernon in his 1918 registration',
       summary:
-        'Clara was born in January 1891 according to the 1900 schedule. She appears with Carrie in 1900 and 1910 and is Vernon’s nearest relative in 1918.',
+        'Clara was born in January 1891 according to the 1900 schedule. She appears with Carrie in 1900 and 1910, holds the October 1912 telephone listing at 411 S. Campbell Avenue under "Swanson," is Vernon’s nearest relative in 1918, and shares his 1432 Argyle Street household in January 1920.',
       tidbits: [
         {
-          title: 'Anchor Sister Across Three Decades of Chicago Censuses (1900–1920)',
-          text: 'The 1920 sheet begins with Clara, a 28-year-old stenographer. Her relationship reads sister, but her sibling’s name is on a different sheet.',
+          title: 'Anchor Sister Across Three Decades of Chicago Records (1900–1920)',
+          text: 'The October 1912 Chicago telephone directory (p. 787) lists "Swanson Clara M r 411 S Campbell Av" (Seeley 431), locking the exact 1910 census address and spelling shift to Swanson. On the January 7, 1920 census (ED 1447, 1432 Argyle St.), newly recovered Sheet 8A line 50 confirms brother Vernon Swanson (21) as head of Family 212 immediately preceding Clara (28, sister, stenographer) on Sheet 8B line 51.',
           confidence: 'verified'
         }
       ],
@@ -289,6 +396,15 @@
           notes: 'Shows 19-year-old Clara Swenson with mother Carrie and younger brothers Herbert (15) and Vernon (11).'
         },
         {
+          file: 'sources/clara-swanson-1912-chicago-directory.jpg',
+          thumb: 'sources/thumbs/clara-swanson-1912-chicago-directory.jpg',
+          title: 'Clara M. Swanson (411 S. Campbell Ave.) — Oct. 1912 Chicago Telephone Directory',
+          year: 1912,
+          type: 'vital',
+          citation: 'Chicago Telephone Directory, October 1912, p. 787 (Library of Congress usteledirec04770x, frame 398)',
+          notes: 'Lists "Seeley 431 — Swanson Clara M r 411 S Campbell Av," matching the exact 1910 census street number and documenting the Swanson spelling.'
+        },
+        {
           file: 'sources/vernon-swanson-1918-wwi-draft.jpg',
           thumb: 'sources/thumbs/vernon-swanson-1918-wwi-draft.jpg',
           title: 'Vernon Swanson — 1918 WWI Draft Card (Names Sister Clara)',
@@ -298,19 +414,30 @@
           notes: 'Vernon Swanson names sister Clara Swanson as his nearest relative.'
         },
         {
+          file: 'sources/vernon-swanson-1920-census-head.jpg',
+          thumb: 'sources/thumbs/vernon-swanson-1920-census-head.jpg',
+          title: 'Vernon Swanson (Head, 1432 Argyle St., Sheet 8A) — 1920 Chicago Census',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Chicago Ward 25, Cook County, Illinois (ED 1447, Sheet 8A, line 50, Dwelling 80, Family 212)',
+          notes: 'Preceding page establishing brother Vernon Swanson (21, head) at 1432 Argyle St. directly ahead of Clara’s Sheet 8B continuation line.'
+        },
+        {
           file: 'sources/vernon-swanson-1920-census.jpg',
           thumb: 'sources/thumbs/vernon-swanson-1920-census.jpg',
           title: 'Clara Swanson — 1920 Chicago census, continuation sheet',
           year: 1920,
           type: 'census',
-          citation: '1920 U.S. census, Chicago, Cook County, line 51, dwelling 80, family 212.',
-          notes: 'Clara is listed as sister, age 28. The head of household is on the preceding page. This scan does not name Vernon.'
+          citation: '1920 U.S. census, Chicago, Cook County, ED 1447, Sheet 8B, line 51, dwelling 80, family 212.',
+          notes: 'Clara is listed as sister, age 28, stenographer. Companion Sheet 8A line 50 confirms brother Vernon Swanson (21) as head of Family 212 at 1432 Argyle Street.'
         }
       ],
       chartNotes:
-        'Collateral great-aunt (elder sister of Vernon and Herbert Leo Swanson).',
+        'Collateral great-aunt (elder sister of Vernon and Herbert Leo Swanson). No confirmed post-1920 Chicago marriage or death record has yet been recovered; keep separate from unrelated Chicago Clara Swansons.',
       sources: [
-        { label: '1900, 1910 & 1920 U.S. Federal Censuses (Chicago, IL) & 1918 WWI Draft Card', url: 'https://www.ancestry.com/' }
+        { label: 'Chicago Telephone Directory — Clara M. Swanson at 411 S. Campbell Ave. (Oct. 1912, p. 787, LoC)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04770x:usteledirec04770x_0398/full/3800,/0/default.jpg' },
+        { label: '1920 U.S. Federal Census — Chicago Ward 25, ED 1447, Sheet 8A (Vernon Swanson, Head)', url: 'https://archive.org/download/14thcensusofpopu342unit/page/n207.jpg' },
+        { label: '1900, 1910 & 1920 (Sheet 8B) U.S. Federal Censuses & 1918 WWI Draft Card', url: 'https://www.ancestry.com/' }
       ]
     },
 
@@ -341,8 +468,8 @@
           confidence: 'verified'
         },
         {
-          title: 'From San Francisco (1930) to 7946 Ingleside Ave. (1950) to Towson, MD',
-          text: 'Vernon, Josephine and Joan lived at 7946 Ingleside Avenue in 1950. Compare the Moag household at 7926 in the same district.',
+          title: 'From 1923 Bank Operator to San Francisco (1930–33), Drexel Ave. (1940) & Ingleside Ave. (1942–59)',
+          text: 'Polk’s 1923 Chicago directory (p. 2241) lists Josephine still at 5234 S. Maplewood as a telephone operator at Market Trust & Savings Bank. After marrying Vernon, they lived in San Francisco (1930 census at 2136 California St.; 1931–33 Polk directories at 3149 California and 300 Stanyan as "Josephine P."), returned to Chicago by April 1940 (7921 S. Drexel Ave., where Josephine was census informant and completed 4 years of high school), and settled at 7946 S. Ingleside Ave. by Vernon’s Feb. 16, 1942 draft card through at least 1959.',
           confidence: 'verified'
         },
         {
@@ -390,6 +517,33 @@
           notes: 'Documents Josephine living in San Francisco with husband Vernon Swanson (Accountant, Express Co.).'
         },
         {
+          file: 'sources/vernon-swanson-1931-sf-directory.jpg',
+          thumb: 'sources/thumbs/vernon-swanson-1931-sf-directory.jpg',
+          title: 'Vernon & Josephine Swanson (Ry Exp Agcy, 3149 California) — 1931 San Francisco Directory',
+          year: 1931,
+          type: 'vital',
+          citation: 'Polk’s Crocker-Langley San Francisco City Directory, 1931, p. 1231 (Internet Archive)',
+          notes: 'Lists Vernon (Josephine), accountant, Railway Express Agency, home 3149 California Street.'
+        },
+        {
+          file: 'sources/vernon-swanson-1940-chicago-census.jpg',
+          thumb: 'sources/thumbs/vernon-swanson-1940-chicago-census.jpg',
+          title: 'Vernon, Josephine & Joan Swanson (7921 S. Drexel Ave.) — 1940 Chicago Census',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Chicago Ward 8, Cook County, Illinois (ED 103-545, Sheet 7A, lines 35–37)',
+          notes: 'Records Josephine (41, H-4 education, marked informant) at 7921 S. Drexel Ave. with Vernon (41) and daughter Joan (7).'
+        },
+        {
+          file: 'sources/vernon-swanson-1942-wwii-draft.jpg',
+          thumb: 'sources/thumbs/vernon-swanson-1942-wwii-draft.jpg',
+          title: 'Vernon Swanson — Feb. 16, 1942 WWII Draft Registration Card (Chicago, IL)',
+          year: 1942,
+          type: 'military',
+          citation: 'U.S. WWII Draft Registration Cards, Chicago Local Board No. 14, Feb. 16, 1942 (Ancestry 2238)',
+          notes: 'Vernon lists Josephine Swanson at 7946 Ingleside Ave., Chicago as his emergency contact.'
+        },
+        {
           file: 'sources/vernon-swanson-1950-census.jpg',
           thumb: 'sources/thumbs/vernon-swanson-1950-census.jpg',
           title: 'Vernon, Josephine & Joan Swanson (7946 Ingleside Ave.) — 1950 Census',
@@ -411,6 +565,10 @@
       chartNotes:
         'The 1900 household gives October 1898 in Illinois, and her Sept. 23, 1988 Baltimore Sun death notice verifies her Sept. 20, 1988 death, maiden name Plattner, and Dulaney Valley Memorial Gardens interment.',
       sources: [
+        { label: 'Polk’s Chicago Directory (1923, p. 2241 — Market Trust & Savings Bank, 5234 S. Maplewood, Newberry)', url: 'https://collections.newberry.org/asset-management/2KXJ8ZSLUR0G8' },
+        { label: 'Polk’s San Francisco City Directory (1931 p. 1231; also 1932 p. 1186 & 1933 p. 1138)', url: 'https://archive.org/download/polkscrockerlang1931dire/page/n1228.jpg' },
+        { label: '1940 U.S. Federal Census — Chicago Ward 8, ED 103-545, Sheet 7A (7921 S. Drexel Ave.)', url: 'https://www.ancestry.com/imageviewer/collections/2442/images/M-T0627-00938-00238' },
+        { label: '1942 WWII Draft Registration Card — Vernon Swanson Naming Josephine at 7946 Ingleside', url: 'https://www.ancestry.com/imageviewer/collections/2238/images/44008_05_00277-01358' },
         { label: 'The Baltimore Sun — Josephine A. Swanson Death Notice (Sept. 23, 1988, p. C13)', url: 'https://www.newspapers.com/image/378183895/' },
         { label: '1900, 1910, 1920 & 1950 Chicago Censuses & 1930 San Francisco Census', url: 'https://www.ancestry.com/' },
         { label: 'FamilySearch Ancestors (Plattner–Dorigalie Family Group)', url: 'https://ancestors.familysearch.org/' }
@@ -445,10 +603,10 @@
         }
       ],
       chartNotes:
-        'The spelling comes from the household surname. No given name, farm or divorce decree is documented.',
+        'Unresolved open gap. The spelling comes from the household surname; no given name, farm, or divorce decree is documented. Strict evidentiary boundary: Herbert Leo Swanson’s newly recovered 1895 St. Olaf Lutheran baptism in Bode, Iowa ("John Smith med pigen Kari Svensen," uægte) names a reported unmarried father strictly for Herbert and supplies NO father for Vernon or Clara, NO marriage to Carrie, and NO basis to carry John Smith into Samuel’s direct line.',
       nextLookups: [
-        'Locate Herbert’s Bode-area baptism in 1895 and compare the parents with the Iowa state census. Record all names as written before searching Norway.',
-        'Search Cook County Circuit/Superior Court divorce dockets (c. 1898–1900) and Chicago Norwegian Lutheran baptisms for Vernon (Dec. 13, 1898).'
+        'Search Cook County Circuit/Superior Court divorce dockets (c. 1898–1900) and Chicago Norwegian Lutheran baptisms for Vernon (Dec. 13, 1898) and Clara (Jan. 1891).',
+        'Review State Historical Society of Iowa Humboldt County holdings (naturalization index 1870–1906; probate general index 1857–1950) alongside Bode-area Lutheran records before searching Norwegian departure lists.'
       ],
       sources: [
         { label: '1900 U.S. Federal Census (Carrie Svenson marked Divorced, Chicago, IL)', url: 'https://www.ancestry.com/' },
@@ -483,8 +641,18 @@
           confidence: 'verified'
         },
         {
+          title: 'Strong Lead: 1895 St. Olaf Lutheran Baptism in Bode, Iowa ("Pigen Kari Svensen")',
+          text: 'The St. Olaf Lutheran Church register in Bode, Humboldt County, Iowa (1895, entry #10, attached to Herbert Leo Swanson) records the baptism of "Herbert Leo" (b. Feb. 11, bapt. Mar. 10, 1895) to unmarried parents ("uægte") "John Smith med pigen Kari Svensen" (sponsors Amund Pedersen & wife, Berthe L. Kinseth, Lauritz Larsen). Because Herbert’s 1917 and 1942 draft cards independently report Feb. 11, 1895 in Bode, Kari Svensen is a strong candidate for Carrie — pending Humboldt County birth register & sponsor corroboration. Strict limit: this entry provides no marriage to John Smith, no father for Vernon or Clara, and no Norwegian parish.',
+          confidence: 'strong-lead'
+        },
+        {
+          title: 'Chicago Directory Leads (1900 Soundex & 1910–1911 "Mrs. Chas. Swenson")',
+          text: 'The 1900 Illinois Soundex clarifies the 1900 schedule as "Carrie Svenson" at "56 North Ann" (leaving a 1902 directory entry for "Carrie Mrs h rear 18 S Ann" an uncertain namesake). Chicago’s 1910 and 1911 Lakeside directories list "Swenson Chas Mrs h 411 S Campbell av" at Carrie’s exact 1910 census address (corroborated as South Campbell by neighbor Dittus at 427 S. Campbell), just before daughter Clara M. Swanson held the 1912 telephone line there — a notable lead to check in marriage/divorce dockets, though it gives neither Carrie’s first name nor proof of a father.',
+          confidence: 'strong-lead'
+        },
+        {
           title: 'Tracing the family to Norway',
-          text: 'The 1900 schedule names Norway but gives no parish. The 1910 immigration year is hard to read. Start with an Iowa baptism for Herbert.',
+          text: 'The 1900 schedule names Norway (immig. 1882) but gives no parish; the 1910 immigration year is hard to read. Corroborate Kari Svensen’s 1895 Bode sponsors and Humboldt County records before searching Norwegian emigration lists.',
           confidence: 'strong-lead'
         }
       ],
@@ -510,12 +678,15 @@
         }
       ],
       chartNotes:
-        'Compare a Chicago marriage or divorce record with the 1895 Iowa records. Setesdal remains a search area only.',
+        'Compare the 1895 Bode, IA baptism ("pigen Kari Svensen," uægte — strong lead for Carrie pending Humboldt Co. birth register corroboration; supplies no father for Vernon or Clara) with Cook County marriage/divorce records (checking the 1910–11 "Mrs. Chas. Swenson" 411 S. Campbell lead). Setesdal remains a DNA-guided search area only.',
       nextLookups: [
-        'Locate Carrie’s Chicago death record and compare the parents and birth date with a Norwegian baptism and emigration entry.'
+        'Check Humboldt County, Iowa birth registers (1895) and St. Olaf Bode sponsors (Amund Pedersen, Berthe L. Kinseth, Lauritz Larsen) to verify Kari Svensen as Carrie.',
+        'Locate Carrie’s Chicago death record and Cook County marriage/divorce dockets (testing the 1910–11 "Mrs. Chas. Swenson" lead at 411 S. Campbell Ave.) before searching Norwegian parish registers.'
       ],
       sources: [
-        { label: '1900 & 1910 U.S. Federal Censuses (Chicago, Cook Co., IL)', url: 'https://www.ancestry.com/' },
+        { label: 'St. Olaf Lutheran Church (Bode, IA) — 1895 Baptism #10 ("pigen Kari Svensen", strong lead, Ancestry 60722/2337199)', url: 'https://www.ancestry.com/imageviewer/collections/60722/images/41742_314813-00684' },
+        { label: '1900 & 1910 U.S. Federal Censuses & 1900 Illinois Soundex (56 N. Ann & 411 S. Campbell, Chicago)', url: 'https://www.ancestry.com/' },
+        { label: 'Lakeside Chicago Directories (1910 p. 1294 & 1911 p. 1339 — "Mrs. Chas. Swenson" 411 S. Campbell lead)', url: 'https://archive.org/' },
         { label: 'Setesdalswiki (Amerikafeber i Setesdal & Bygland/Valle Emigration)', url: 'https://setesdalswiki.no/' },
         { label: 'Digitalarkivet & Historisk befolkningsregister (Histreg.no)', url: 'https://histreg.no/' }
       ]
@@ -535,75 +706,39 @@
       status: 'verified',
       tagline: 'Chicago tinsmith and later resident of DeMotte, Indiana',
       summary:
-        'Henry’s death certificate gives May 17, 1870 in Germany and names his parents. He naturalized in Cook County on October 6, 1892. His 1900 occupation was tinsmith. The 1910 schedule lists a clerk in Cook County employment.',
+        'Henry’s 1947 Indiana death certificate gives May 17, 1870 in Germany and names his parents. The Sept. 17, 1892 Chicago Tribune prints his marriage license permit with Josephine Doriget, he naturalized in Cook County on Oct. 6, 1892 (witness Rudolph Plattner), worked as a tinsmith (1893–1900), deputy clerk at the County Building (1910–11), and sheet-metal worker (1920) at 5234 S. Maplewood Ave., and retired with second wife Frieda and stepson Arthur to a farm in Wheatfield Township / DeMotte, Jasper County, Indiana by 1940.',
       tidbits: [
         {
-          title: 'Cook County naturalization',
-          text: 'The index card lists Germany and witness Rudolph Plattner. Neither the birth town nor a kinship with Rudolph is stated.',
+          title: 'Sept. 1892 Marriage Permit, Oct. 1892 Naturalization & 1893–1911 Chicago Directories',
+          text: 'The Sept. 17, 1892 Chicago Tribune reports a marriage permit issued Sept. 16 for "Henry Plattner, Josephine Doriget, 23–25" (matching the derivative Illinois Marriage Index entry for Sept. 17, 1892 as "Dorigell," though a permit does not prove the ceremony and both ages differ from 22/28 implied by later dates). Three weeks later he naturalized (Oct. 6, 1892, 4805 Justine St., witness Rudolph Plattner at 4736 Frazer St.). The 1893 Lakeside Directory (p. 1313 — title page confirms 1893 despite a misleading 1882 collection label) matches both Henry (tinsmith, 4805 Justine) and Rudolph (tinsmith, 4736 Frazier) alongside unverified leads Barney, Martin (tinner), and Philip (mason) at 4846 Frazier. Later directories track him from 4815 Loomis (1894) and 1425 W. 49th Pl. [Bronson St.] (1900) to deputy clerk, 412 County Bldg., living at 5234 S. Maplewood Ave. (1910–14, 1923 Polk, 1932 White Pages).',
           confidence: 'verified'
         },
         {
-          title: '1947 Indiana Death Certificate Solves Parents & Death Place (DeMotte, IN)',
-          text: 'The certificate gives Henry’s death in DeMotte, August 2, 1947, and St. Mary’s Cemetery in Evergreen Park for burial. His son Martin is the informant. The form supplies no grave number.',
+          title: '1930 Chicago & 1940 Jasper County, Indiana Censuses → 1947 DeMotte Death Certificate',
+          text: 'The April 10, 1930 census shows Henry (59, immig. 1884, owned home valued at $6,600 with radio), wife Freda (42), and stepson Arthur E. (21, telephone cable splicer) at 5234 S. Maplewood Ave. By April 30, 1940 they had moved to a farm in Wheatfield Township, Jasper County, Indiana (ED 37-19, Sheet 8A; Henry 70, farm operator; 1935 residence mis-entered "Chicago, Cook, Indiana"), bridging directly to his August 2, 1947 DeMotte death certificate (informant son Martin R. Plattner; St. Mary’s Cemetery, Evergreen Park).',
           confidence: 'verified'
         },
         {
-          title: 'Multi-Generational Home (1900–1910) & Second Wife Frieda (1920)',
-          text: 'The 1900 and 1910 Chicago Censuses show Henry’s widowed mother Amalia (Amelia) Plattner living right in his household with Josephina and their children. Following Josephina’s June 1916 death, the 1920 Census reveals Henry had remarried a second wife named Frieda while daughter Josephine remained at home.',
+          title: 'Multi-Generational Home (1900–1910) & Maplewood Cluster (5338 S. Maplewood)',
+          text: 'The 1900 and 1910 Chicago Censuses show Henry’s widowed mother Amalia (Amelia) Plattner in his household, while the 1910–11 Chicago directories place Rudolph Plattner (Henry’s 1892 naturalization witness), Bernhard Plattner (both foremen at Libby, McNeill & Libby), and stenographer Rose Plattner right down the block at 5338 S. Maplewood Ave. — the exact residence Henry John Plattner gave on his June 1918 WWI draft card. Unverified lead (1900 Chicago ED 912 sheet 1A & Soundex): tinsmith Rudolph Plattner (b. Sept. 1864 Germany, 1438 Bronson / W. 49th Pl., wife Hulda) had a daughter Rosa (b. Sept. 1891 IL), warning against conflating "Miss Rosa/Rose" on Maplewood with Henry’s mother Amalia.',
           confidence: 'verified'
         },
         {
-          title: '5234 S. Maplewood Ave. (Built 1893) & Latinized Catholic Register',
-          text: 'His Gage Park single-family home at 5234 S. Maplewood Ave. (~954 sq. ft.) was built in 1893 (World’s Columbian Exposition year), and son Martin’s Jan. 16, 1895 Cook County birth register records him in Catholic Latin as Henricus Plattner.',
+          title: '5234 S. Maplewood Ave. (Built 1893) & St. Augustine Catholic Parish Lead',
+          text: 'His Gage Park home at 5234 S. Maplewood Ave. (~954 sq. ft.) was built in 1893, and paired Cook County birth indexes record son Martin (Jan. 16, 1895, "Heinrick/Heinrich") and Henry John (Nov. 21, 1896). Because the family lived on Bronson (W. 49th Place) in 1900 and spoke German, St. Augustine German Catholic Church (5037 S. Laflin, FHL films 1711274–1711275) is a prime geographically plausible parish target for 1892–98 marriages and baptisms (unverified lead).',
           confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['dna-bavaria-austria', 'dna-switzerland', 'dna-n-italy'],
       documents: [
         {
-          file: 'sources/josephine-plattner-1916-il-death-cert.jpg',
-          thumb: 'sources/thumbs/josephine-plattner-1916-il-death-cert.jpg',
-          title: 'Josephine (Dorigelie) Plattner — June 21, 1916 Illinois Certificate of Death',
-          year: 1916,
-          type: 'death',
-          citation: 'Illinois Certificate of Death #17831 (5234 S. Maplewood Ave., Chicago, June 21, 1916; FamilySearch ARK)',
-          notes: 'Records cause of death (Apoplexy & Mitral regurgitation, 3 yrs 2 mos), Father Dorigelie (Austria), Mother Unknown (Austria), informant Henry Plattner, and St. Mary’s Cemetery burial via undertaker Joseph A. Kowske.'
-        },
-        {
-          file: 'sources/martin-plattner-1918-euripides-outgoing.jpg',
-          thumb: 'sources/thumbs/martin-plattner-1918-euripides-outgoing.jpg',
-          title: 'Pvt. Martin R. Plattner — June 20, 1918 SS Euripides Outgoing Transport (Fold3)',
-          year: 1918,
-          type: 'military',
-          citation: 'U.S. Army Transport Service Outgoing Passenger Lists (SS Euripides, Hoboken, June 20, 1918; Fold3)',
-          notes: 'Documents Martin R. Plattner (#2095962) departing Hoboken for France aboard SS Euripides on June 20, 1918.'
-        },
-        {
-          file: 'sources/martin-plattner-1919-maui-return.jpg',
-          thumb: 'sources/thumbs/martin-plattner-1919-maui-return.jpg',
-          title: 'Wagoner Martin R. Plattner (109th Inf., 28th Div.) — 1919 USS Maui Return Manifest',
-          year: 1919,
-          type: 'military',
-          citation: 'U.S. Army Transport Service Incoming Passenger Lists (USS Maui, St. Nazaire Apr. 21 → Philadelphia May 3, 1919)',
-          notes: 'Lists Wagoner Martin R. Plattner (#2095962), Supply Co., 109th Infantry, 28th Division returning home from France aboard USS Maui.'
-        },
-        {
-          file: 'sources/henry-j-plattner-1918-wwi-draft.jpg',
-          thumb: 'sources/thumbs/henry-j-plattner-1918-wwi-draft.jpg',
-          title: 'Henry John Plattner — 1918 WWI Draft Card (Chicago, IL)',
-          year: 1918,
-          type: 'military',
-          citation: 'U.S. World War I Draft Registration Cards, 1917–1918 (Chicago, Cook County, Illinois)',
-          notes: 'The registrant reported November 22, 1896 and Chicago. The unit appears on his burial card.'
-        },
-        {
-          file: 'sources/henry-j-plattner-1919-burial-front.jpg',
-          thumb: 'sources/thumbs/henry-j-plattner-1919-burial-front.jpg',
-          title: 'Pvt. Henry John Plattner — 1919 WWI Burial Card Front (Drowned in Ahr River, Germany)',
-          year: 1919,
-          type: 'military',
-          citation: 'U.S. Army WWI Burial Case File Card (Front), Service #4246159, Co. C, 54th Inf. (Fold3)',
-          notes: 'The burial card lists Pvt. Henry J. Plattner (#4246159, Co. C, 54th Inf.) “Rep’d drowned in Ahr River” May 14, 1919 and buried Grave #500, German Communal Cemetery, Adenau, Germany.'
+          file: 'sources/plattner-doriget-1892-tribune-license.jpg',
+          thumb: 'sources/thumbs/plattner-doriget-1892-tribune-license.jpg',
+          title: 'Henry Plattner & Josephine Doriget (Marriage License) — Sept. 17, 1892 Chicago Tribune',
+          year: 1892,
+          type: 'newspaper',
+          citation: 'The Chicago Tribune, Saturday, September 17, 1892, p. 3, col. 6 (Marriage Licenses, Newspapers.com)',
+          notes: 'Lists marriage permit issued Sept. 16, 1892 for "Henry Plattner, Josephine Doriget, 23–25" (both Chicago); compare Sept. 17 Illinois Marriage Index ("Dorigell"). Permit does not prove ceremony.'
         },
         {
           file: 'sources/henry-plattner-1892-naturalization.jpg',
@@ -613,6 +748,15 @@
           type: 'vital',
           citation: 'Cook County, Illinois Naturalization Index Card (Oct. 6, 1892)',
           notes: 'Henry’s index card names witness Rudolph Plattner and gives October 6, 1892. It has no date or port of arrival.'
+        },
+        {
+          file: 'sources/henry-plattner-1893-chicago-directory.jpg',
+          thumb: 'sources/thumbs/henry-plattner-1893-chicago-directory.jpg',
+          title: 'Henry Plattner (4805 Justine) & Frazier St. Plattners — 1893 Lakeside Chicago Directory',
+          year: 1893,
+          type: 'vital',
+          citation: 'The Lakeside Annual Directory of the City of Chicago, 1893, p. 1313 (Ancestry 2469; title leaf corrects 1882 index label)',
+          notes: 'Matches both addresses from Henry’s Oct. 1892 naturalization card: Henry, tinsmith, 4805 Justine, and Rudolph, tinsmith, 4736 Frazier; also lists Barney, Martin (tinner), and Philip (mason) at 4846 Frazier (kinship unstated).'
         },
         {
           file: 'sources/henry-plattner-1900-census.jpg',
@@ -633,6 +777,69 @@
           notes: 'Henry’s occupation reads clerk, Cook County. The household includes Josephine, three children and his widowed mother.'
         },
         {
+          file: 'sources/henry-plattner-1911-chicago-directory.jpg',
+          thumb: 'sources/thumbs/henry-plattner-1911-chicago-directory.jpg',
+          title: 'Henry Plattner (Dep. Clerk, 5234 S. Maplewood) — 1911 Lakeside Chicago Directory',
+          year: 1911,
+          type: 'vital',
+          citation: 'The Lakeside Annual Directory of the City of Chicago, 1911, p. 1095 (Internet Archive)',
+          notes: 'Clarifies Henry as deputy clerk, 412 County Bldg., home 5234 S. Maplewood Ave., and lists Bernhard, Rudolph, and Rose Plattner at 5338 S. Maplewood (Henry John’s 1918 draft residence).'
+        },
+        {
+          file: 'sources/josephine-plattner-1916-il-death-cert.jpg',
+          thumb: 'sources/thumbs/josephine-plattner-1916-il-death-cert.jpg',
+          title: 'Josephine (Dorigelie) Plattner — June 21, 1916 Illinois Certificate of Death',
+          year: 1916,
+          type: 'death',
+          citation: 'Illinois Certificate of Death #17831 (5234 S. Maplewood Ave., Chicago, June 21, 1916; FamilySearch ARK)',
+          notes: 'Records cause of death (Apoplexy & Mitral regurgitation, 3 yrs 2 mos), Father Dorigelie (Austria), Mother Unknown (Austria), informant Henry Plattner, and St. Mary’s Cemetery burial via undertaker Joseph A. Kowske.'
+        },
+        {
+          file: 'sources/martin-plattner-1918-euripides-outgoing.jpg',
+          thumb: 'sources/thumbs/martin-plattner-1918-euripides-outgoing.jpg',
+          title: 'Pvt. Martin R. Plattner — June 20, 1918 SS Euripides Outgoing Transport (Fold3)',
+          year: 1918,
+          type: 'military',
+          citation: 'U.S. Army Transport Service Outgoing Passenger Lists (SS Euripides, Hoboken, June 20, 1918; Fold3)',
+          notes: 'Documents Martin R. Plattner (#2095962) departing Hoboken for France aboard SS Euripides on June 20, 1918.'
+        },
+        {
+          file: 'sources/henry-j-plattner-1918-wwi-draft.jpg',
+          thumb: 'sources/thumbs/henry-j-plattner-1918-wwi-draft.jpg',
+          title: 'Henry John Plattner — 1918 WWI Draft Card (Chicago, IL)',
+          year: 1918,
+          type: 'military',
+          citation: 'U.S. World War I Draft Registration Cards, 1917–1918 (Chicago, Cook County, Illinois)',
+          notes: 'The registrant reported November 22, 1896 and Chicago. The unit appears on his burial card.'
+        },
+        {
+          file: 'sources/henry-j-plattner-1918-embarkation-roster.jpg',
+          thumb: 'sources/thumbs/henry-j-plattner-1918-embarkation-roster.jpg',
+          title: 'Pvt. Henry J. Plattner (Co. D, 4th Pioneer Inf.) — 1918 Newport News Embarkation Roster',
+          year: 1918,
+          type: 'military',
+          citation: 'U.S. Army Transport Service Passenger Lists, Port of Embarkation Newport News, VA, Sheet 11, line 159 (Ancestry 61174)',
+          notes: 'Lists Pvt. Henry J. Plattner (#4246159), Co. D, 4th Pioneer Infantry, naming father Mr. Henry Plattner at 5234 South Maplewood Avenue, Chicago (vessel/sailing date fields blank).'
+        },
+        {
+          file: 'sources/martin-plattner-1919-maui-return.jpg',
+          thumb: 'sources/thumbs/martin-plattner-1919-maui-return.jpg',
+          title: 'Wagoner Martin R. Plattner (109th Inf., 28th Div.) — 1919 USS Maui Return Manifest',
+          year: 1919,
+          type: 'military',
+          citation: 'U.S. Army Transport Service Incoming Passenger Lists (USS Maui, St. Nazaire Apr. 21 → Philadelphia May 3, 1919)',
+          notes: 'Lists Wagoner Martin R. Plattner (#2095962), Supply Co., 109th Infantry, 28th Division returning home from France aboard USS Maui.'
+        },
+        {
+          file: 'sources/henry-j-plattner-1919-burial-front.jpg',
+          thumb: 'sources/thumbs/henry-j-plattner-1919-burial-front.jpg',
+          title: 'Pvt. Henry John Plattner — 1919 WWI Burial Card Front (Drowned in Ahr River, Germany)',
+          year: 1919,
+          type: 'military',
+          citation: 'U.S. Army WWI Burial Case File Card (Front), Service #4246159, Co. C, 54th Inf. (Fold3)',
+          notes: 'The burial card lists Pvt. Henry J. Plattner (#4246159, Co. C, 54th Inf.) “Rep’d drowned in Ahr River” May 14, 1919 and buried Grave #500, German Communal Cemetery, Adenau, Germany.'
+        },
+        {
           file: 'sources/henry-plattner-1920-census.jpg',
           thumb: 'sources/thumbs/henry-plattner-1920-census.jpg',
           title: 'Henry, Frieda & Josephine Plattner — 1920 U.S. Census (Chicago)',
@@ -640,6 +847,24 @@
           type: 'census',
           citation: '1920 U.S. Federal Census, Chicago, Cook County, Illinois',
           notes: 'Reveals Henry remarried to second wife Frieda following Josephina’s 1916 death, with daughter Josephine still living at home.'
+        },
+        {
+          file: 'sources/henry-plattner-1930-chicago-census.jpg',
+          thumb: 'sources/thumbs/henry-plattner-1930-chicago-census.jpg',
+          title: 'Henry, Freda & Arthur E. Plattner (5234 S. Maplewood) — 1930 Chicago Census',
+          year: 1930,
+          type: 'census',
+          citation: '1930 U.S. Federal Census, Chicago Ward 15, Cook County, Illinois (ED 16-555, Sheet 18B, lines 52–54)',
+          notes: 'Lists Henry (59, Germany, immig. 1884, owned $6,600 home with radio), Freda (42), and Arthur E. (21, telephone cable splicer) at 5234 S. Maplewood Ave.'
+        },
+        {
+          file: 'sources/henry-plattner-1940-indiana-census.jpg',
+          thumb: 'sources/thumbs/henry-plattner-1940-indiana-census.jpg',
+          title: 'Henry, Freda & Arthur Plattner (Wheatfield Twp., Jasper Co.) — 1940 Indiana Census',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Wheatfield Township, Jasper County, Indiana (ED 37-19, Sheet 8A, lines 20–22)',
+          notes: 'Bridges 1930 Chicago to 1947 DeMotte, IN: Henry (70, Germany, farm operator), Freda (52), and Arthur (31, farm help); 1935 residence mis-entered "Chicago, Cook, Indiana."'
         },
         {
           file: 'sources/henry-plattner-1947-in-death-cert.jpg',
@@ -661,19 +886,25 @@
         }
       ],
       chartNotes:
-        'Seek Henry’s May 1870 baptism and the marriage of his parents. Zornheim and Nieder-Olm are search leads only.',
+        'Seek Henry’s May 1870 German baptism, his Sept. 1892 Cook County marriage return / St. Augustine Catholic parish entry (5037 S. Laflin, FHL 1711274), and the marriage of his parents. Zornheim, Nieder-Olm, and Elder Martin’s 1930 Hessen report remain unverified leads only.',
       sources: [
+        { label: 'The Chicago Tribune — Plattner–Doriget Marriage License (Sept. 17, 1892, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/349492842/' },
+        { label: 'Illinois Marriage Index — Henry Plattner & Josephine Dorigell (Sept. 17, 1892, Ancestry 60984)', url: 'https://www.ancestry.com/search/collections/60984/records/593127' },
+        { label: 'Lakeside Chicago Directory (1893, p. 1313 — Henry 4805 Justine & Rudolph 4736 Frazier; corrects 1882 label)', url: 'https://www.ancestry.com/imageviewer/collections/2469/images/i4200877-02971' },
+        { label: 'Lakeside Chicago Directory (1911, p. 1095 — Dep. Clerk 5234 S. Maplewood; also 1900, 1910, 1912, 1914, 1923 & 1932 dirs)', url: 'https://archive.org/download/lakesideannualdi1911unse/page/1095/large.jpg' },
+        { label: 'U.S. Army Transport Embarkation Roster — Pvt. Henry J. Plattner Naming Father Henry (Newport News, Ancestry 61174)', url: 'https://www.ancestry.com/imageviewer/collections/61174/images/44509_3421606189_0219-01137' },
+        { label: '1930 U.S. Federal Census — Chicago Ward 15, ED 16-555, Sheet 18B (5234 S. Maplewood Ave.)', url: 'https://archive.org/download/illinoiscensus00reel439/page/n348.jpg' },
+        { label: '1940 U.S. Federal Census — Wheatfield Twp., Jasper Co., IN, ED 37-19, Sheet 8A', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/in/jasper-county/ed/37-19/m-t0627-01057-00433.jpg' },
         { label: 'Chicago Tribune — Henry Plattner Death Notice (Aug. 4, 1947, p. 24)', url: 'https://www.newspapers.com/image/370459533/' },
-        { label: 'Indiana Certificate of Death (DeMotte, Jasper Co., IN, Aug. 2, 1947)', url: 'https://www.ancestry.com/' },
-        { label: 'Cook County Naturalization Index (Oct. 6, 1892) & 1900/1910/1920 Chicago Censuses', url: 'https://www.ancestry.com/' },
-        { label: 'FamilySearch Ancestors (Henricus Plattner / Martin Robert Plattner)', url: 'https://ancestors.familysearch.org/' }
+        { label: '1900 Chicago Census (ED 912 Sheet 1A — Unverified Witness Lead Rudolph & Hulda Plattner at 1438 Bronson)', url: 'https://archive.org/download/12thcensusofpopu282unit/page/n3.jpg' },
+        { label: 'Indiana Certificate of Death (Aug. 2, 1947), 1892 Naturalization Card & 1900/1910/1920 Censuses', url: 'https://www.ancestry.com/' }
       ]
     },
 
     {
       id: 'josephine-dorigalie',
       name: 'Josephina (Dorigelie) Plattner',
-      maidenName: 'Dorigelie (Dorigalie and Dorigell are search variants)',
+      maidenName: 'Dorigelie (Doriget, Dorigell, Dorigali are record variants)',
       dates: 'Nov. 1, 1863 – June 21, 1916',
       birthYear: 1863,
       deathYear: 1916,
@@ -684,26 +915,26 @@
       status: 'conflict',
       tagline: 'Chicago resident at 5234 Maplewood, birthplace disputed',
       summary:
-        'Josephine’s death certificate reports Austria and November 1, 1863. The 1910 census also records Austria. The 1900 schedule gives Germany for her and both parents. The passenger identification is uncertain.',
+        'Josephine’s 1916 death certificate reports Austria and November 1, 1863, matching Austria in 1910 against Germany in 1900 (and Germany on son Martin’s 1930 census). The Sept. 17, 1892 Chicago Tribune prints a marriage permit for "Henry Plattner, Josephine Doriget, 23–25," while the 1889 La Bourgogne passenger identification remains unproved due to a 5-year age gap.',
       tidbits: [
         {
-          title: 'An age discrepancy on line 397',
-          text: 'The Austrian passenger Josephine Dorighelli is 30. The Chicago woman would have been 25. A similar surname and an immigration year are insufficient to identify her.',
+          title: 'Sept. 16, 1892 Marriage Permit ("Doriget") vs. Illinois Index ("Dorigell")',
+          text: 'The Sept. 17, 1892 Chicago Tribune (p. 3, col. 6) lists a Cook County marriage permit issued Sept. 16 for "Henry Plattner, Josephine Doriget, 23–25," matching the derivative Illinois Marriage Index entry for Sept. 17, 1892 ("Josephine Dorigell"). Caveats: a permit does not prove the ceremony, and printed ages 23/25 diverge from 22/28 implied by later dates (May 1870 / Nov. 1863). Paired Cook County birth indexes for sons Martin (1895) and Henry John (1896) render her surname "Dorigelie," "Dorigali," and "?Ephine Dougale."',
+          confidence: 'verified'
+        },
+        {
+          title: 'An age discrepancy on line 397 (La Bourgogne Verified, Identity Still Unproved)',
+          text: 'Inspection of the full 13-page NARA M237 roll 536 manifest confirms SS La Bourgogne arrived New York July 29, 1889 (list 1020, 716 passengers) with steerage passenger #397 Josephine Dorighelli, age 30, Austria — confirming the vessel and date, but leaving the 5-year conflict unresolved (a Nov. 1, 1863 birth implies age 25). No Chicago address, parents, or parish link this passenger to Josephine Plattner.',
           confidence: 'conflict'
         },
         {
           title: 'June 21, 1916 Illinois Death Certificate #17831 & Undertaker Joseph A. Kowske',
-          text: 'Henry Plattner was informant on the certificate. It gives the father’s surname and describes the mother as unknown. The medical entries read apoplexy and mitral regurgitation.',
+          text: 'Henry Plattner was informant on the certificate. It gives the father’s surname ("Dorigelie") and describes the mother as unknown. The medical entries read apoplexy and mitral regurgitation.',
           confidence: 'verified'
         },
         {
-          title: 'Parish still unknown',
-          text: 'Neither Austria nor the surname establishes Tyrol or Trentino. Compare the Chicago marriage entry with a parish baptism before assigning a village.',
-          confidence: 'strong-lead'
-        },
-        {
-          title: 'Surname on the death certificate',
-          text: 'The certificate gives Dorigelie. Compare the spellings in the original marriage and children’s birth entries before identifying the passenger as the same woman.',
+          title: 'Parish still unknown — St. Augustine Catholic Church Lead',
+          text: 'Neither Austria nor the surname establishes Tyrol or Trentino. Check the original Sept. 1892 Cook County marriage return and St. Augustine German Catholic Church registers (5037 S. Laflin, FHL film 1711274: marriages 1881–1915, baptisms 1881–1908) before assigning a European village.',
           confidence: 'strong-lead'
         }
       ],
@@ -715,8 +946,17 @@
           title: 'Josephine Dorighelli — possible 1889 manifest match, line 397',
           year: 1889,
           type: 'vital',
-          citation: 'New York Passenger Arrival Lists, SS La Bourgogne from Le Havre (July 29, 1889)',
-          notes: 'Passenger 397 is Josephine Dorighelli, 30, from Austria. The age is several years too high for a November 1863 birth. The page lacks the vessel heading. Treat this as a possible match.'
+          citation: 'New York Passenger Arrival Lists, SS La Bourgogne from Le Havre (July 29, 1889, NARA M237 roll 536, list 1020)',
+          notes: 'Passenger 397 is Josephine Dorighelli, 30, from Austria. Full 13-page manifest verifies ship and date, but age 30 conflicts with 25 expected for Nov. 1863. Treat as unproved possible match.'
+        },
+        {
+          file: 'sources/plattner-doriget-1892-tribune-license.jpg',
+          thumb: 'sources/thumbs/plattner-doriget-1892-tribune-license.jpg',
+          title: 'Henry Plattner & Josephine Doriget (Marriage License) — Sept. 17, 1892 Chicago Tribune',
+          year: 1892,
+          type: 'newspaper',
+          citation: 'The Chicago Tribune, Saturday, September 17, 1892, p. 3, col. 6 (Marriage Licenses, Newspapers.com)',
+          notes: 'Contemporary permit list printing "Henry Plattner, Josephine Doriget, 23–25" (issued Sept. 16, 1892); compare Sept. 17 Illinois Marriage Index ("Dorigell").'
         },
         {
           file: 'sources/henry-plattner-1900-census.jpg',
@@ -747,13 +987,15 @@
         }
       ],
       chartNotes:
-        'Passenger age and reported birthplace need reconciliation. The informant did not give either parent’s first name.',
+        'Passenger age (30 vs. 25), 1892 permit age (25 vs. 28), and reported birthplace (Austria 1910/1916 vs. Germany 1900 & 1930 Martin R. census) need reconciliation. Informant gave neither parent’s first name.',
       nextLookups: [
-        'Obtain the Chicago church marriage entry for Henry and Josephine, then search the named parish for a baptism near November 1, 1863. Check the La Bourgogne manifest header and adjacent pages.'
+        'Obtain the signed Sept. 1892 Cook County marriage return and inspect St. Augustine German Catholic Church registers (5037 S. Laflin, FHL film 1711274: marriages 1881–1915, baptisms 1881–1908) for the European parish and maiden spelling.'
       ],
       sources: [
+        { label: 'The Chicago Tribune — Plattner–Doriget Marriage License (Sept. 17, 1892, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/349492842/' },
+        { label: 'Illinois Marriage Index — Henry Plattner & Josephine Dorigell (Sept. 17, 1892, Ancestry 60984)', url: 'https://www.ancestry.com/search/collections/60984/records/1740421' },
         { label: 'Illinois Certificate of Death #17831 (June 21, 1916, FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-89GX-BKD1' },
-        { label: 'SS La Bourgogne NY Passenger Arrival (July 29, 1889) & 1900/1910 Chicago Censuses', url: 'https://www.ancestry.com/' },
+        { label: 'SS La Bourgogne NY Passenger Arrival (July 29, 1889, NARA M237 roll 536) & 1900/1910 Chicago Censuses', url: 'https://www.ancestry.com/' },
         { label: 'Trentino Genealogy (Dorighelli / Dorigatti / Dorigo Surname Origins)', url: 'https://trentinogenealogy.com/' },
         { label: 'Degree of Honor Protective Association History', url: 'https://www.degreeofhonor.com/' }
       ]
@@ -783,6 +1025,11 @@
           confidence: 'verified'
         },
         {
+          title: '1892–1895 Chicago Directory Leads (Frazier St. & W. 50th) & 1919 Spouse Index',
+          text: 'Lakeside Chicago directories place a Philipp/Philip Plattner on the same Frazier Street corridor as Henry’s 1892 naturalization witness Rudolph Plattner (4736 Frazier): 1892 p. 1202 (Philipp, laborer, 4751 Frazier), 1893 p. 1313 (Philip, mason, 4846 Frazier with Barney & Martin — title leaf corrects misleading 1882 index label), and 1895 p. 1394 (Philip, laborer, 1530 W. 50th — title leaf confirms 1895). Cook County’s June 12, 1919 death index for Rosalia Plattner (file 6017940) also names spouse Phillip Plattner. All remain research leads until the original 1895 death return and German parish records are checked.',
+          confidence: 'strong-lead'
+        },
+        {
           title: 'Possible Chicago death and burial',
           text: 'Check the Cook County death register for July 4, 1895 and the Mount Greenwood burial ledger for an address or next of kin linking this man to Henry.',
           confidence: 'strong-lead'
@@ -802,6 +1049,8 @@
       ],
       sources: [
         { label: 'Henry Plattner 1947 Indiana Certificate of Death (Naming Phillip Plattner)', url: 'https://www.ancestry.com/' },
+        { label: 'Lakeside Chicago Directories — Frazier St. Leads (1892 p. 1202 Newberry; 1893 p. 1313 & 1895 p. 1394 Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2469/images/i4200877-02971' },
+        { label: 'Illinois Deaths Index — Rosalia Plattner Naming Spouse Phillip Plattner (File 6017940, June 12, 1919)', url: 'https://www.ancestry.com/search/collections/2542/records/2767812' },
         { label: 'Chicago / Mount Greenwood Cemetery Burial Record (July 4, 1895)', url: 'https://www.ancestry.com/' }
       ]
     },
@@ -835,6 +1084,11 @@
           title: 'Two Decades Inside Son Henry’s Household (1900 & 1910 Censuses)',
           text: 'The 1900 census gives 1884 as the immigration year for both Amelia and Henry. It does not say that they travelled together. Amelia is still listed in his household in 1910.',
           confidence: 'verified'
+        },
+        {
+          title: '1919 Cook County Death Index ("Rosalia Plattner", File 6017940) — Identity Caveat',
+          text: 'Illinois and Cook County death indexes (file 6017940, FHL film 1852773) record a June 12, 1919 Chicago death strictly under "Rosalia Plattner" (NOT indexed under Amalia or Amelia), age 84, widow, born Oct. 1, 1834 Germany, father John Schlissel (Germany), spouse Phillip Plattner, buried June 17 at St. Mary’s. Although birth month/year, spouse, and Schlissel surname align closely with Amelia Schlussel, inspect the original death certificate before treating Rosalia and Amelia as proved identical. Conflation alert: 1910–11 Chicago directory entries for "Miss Rosa/Rose Plattner" on S. Maplewood belong to witness Rudolph Plattner’s young daughter Rosa (b. Sept. 1891), not Henry’s mother.',
+          confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['dna-bavaria-austria'],
@@ -868,8 +1122,8 @@
         }
       ],
       sources: [
+        { label: 'Illinois & Cook County Deaths Indexes — Rosalia Plattner (File 6017940, June 12, 1919, FHL 1852773)', url: 'https://www.ancestry.com/search/collections/2542/records/2767812' },
         { label: '1900 & 1910 U.S. Federal Censuses (Chicago, IL)', url: 'https://www.ancestry.com/' },
-        { label: 'Illinois Deaths & Stillbirths Index (Amalia Plattner, June 12, 1919, father John Schlissel)', url: 'https://www.ancestry.com/' },
         { label: 'Henry Plattner 1947 Indiana Certificate of Death', url: 'https://www.ancestry.com/' }
       ]
     },
@@ -900,6 +1154,11 @@
           confidence: 'verified'
         },
         {
+          title: '1930–1950 Homan Ave. Household, 1942 WWII Draft Card & Disambiguation',
+          text: 'Newly incorporated primary scans trace Martin R. and Alice B. across three decades on South Homan Ave.: the 1930 census (ornamental iron worker, WWI veteran, $8,000 owned home with radio, children Robert W. [7] and Marylyn J. [1 3/12]; note both parental birthplaces recorded as Germany vs. mother Josephine’s Austria), his signed April 27, 1942 WWII draft card (5617 S. Homan Ave., PROspect 8825, E. M. Weymer Co., 2820 W. Grand Ave.; 5 ft 8 in, 145 lb, glasses), and the 1950 census (architectural iron erector, Alice B. 52, daughter Marilyn J. 21 railroad stenographer). Chicago White Pages (1932, 1940, 1947) consistently list Martin R. at 5617 S. Homan separately from elder Martin Plattner at 6107 S. Artesian.',
+          confidence: 'verified'
+        },
+        {
           title: 'American Legion Couple at 5617 S. Homan Ave. (Three Links Post No. 361)',
           text: 'Moved just 8 blocks west of his childhood home to 5617 S. Homan Ave. in Gage Park. On Sept. 15, 1938 (Southtown Economist), wife Alice Plattner was slated for installation as 2nd Vice President of Three Links Unit No. 361, American Legion Auxiliary (Pythian Temple, 6455 S. Marshfield); on Sept. 24, 1941 (Suburbanite Economist, p. 24), Martin served as installing officer at Three Links American Legion Hall for Outrite Inc., Council No. 3.',
           confidence: 'strong-lead'
@@ -912,24 +1171,6 @@
       ],
       dnaLinks: ['dna-n-italy', 'dna-switzerland', 'dna-bavaria-austria'],
       documents: [
-        {
-          file: 'sources/henry-plattner-1920-census.jpg',
-          thumb: 'sources/thumbs/henry-plattner-1920-census.jpg',
-          title: 'Henry, Frieda & Josephine Plattner — 1920 U.S. Census (Chicago)',
-          year: 1920,
-          type: 'census',
-          citation: '1920 U.S. Federal Census, Chicago, Cook County, Illinois',
-          notes: 'Records unmarried Josephine living with father Henry Plattner and his second wife Frieda prior to her marriage to Vernon Swanson.'
-        },
-        {
-          file: 'sources/henry-plattner-1947-in-death-cert.jpg',
-          thumb: 'sources/thumbs/henry-plattner-1947-in-death-cert.jpg',
-          title: 'Henry Plattner — 1947 Indiana Certificate of Death (DeMotte, IN)',
-          year: 1947,
-          type: 'death',
-          citation: 'Indiana State Board of Health Certificate of Death (DeMotte, Jasper County, IN, Aug. 2, 1947)',
-          notes: 'The certificate records death on August 2, 1947 in DeMotte. The informant reported May 17, 1870 in Germany and named Phillipp Plattner and Amelia Schlussel as the parents.'
-        },
         {
           file: 'sources/henry-plattner-1900-census.jpg',
           thumb: 'sources/thumbs/henry-plattner-1900-census.jpg',
@@ -976,6 +1217,51 @@
           notes: 'Lists Wagoner Martin R. Plattner (#2095962), Supply Co., 109th Infantry, 28th Division returning home from France aboard USS Maui.'
         },
         {
+          file: 'sources/henry-plattner-1920-census.jpg',
+          thumb: 'sources/thumbs/henry-plattner-1920-census.jpg',
+          title: 'Henry, Frieda & Josephine Plattner — 1920 U.S. Census (Chicago)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Chicago, Cook County, Illinois',
+          notes: 'Lists 25-year-old single Martin Plattner at home with father Henry, stepmother Frieda, and sister Josephine.'
+        },
+        {
+          file: 'sources/martin-plattner-1930-chicago-census.jpg',
+          thumb: 'sources/thumbs/martin-plattner-1930-chicago-census.jpg',
+          title: 'Martin R. & Alice B. Plattner (Homan Ave.) — 1930 Chicago Census',
+          year: 1930,
+          type: 'census',
+          citation: '1930 U.S. Federal Census, Chicago Ward 15, Cook County, Illinois (ED 16-562, Sheet 11B, lines 67–70)',
+          notes: 'Ornamental iron worker, WWI veteran, wife Alice B. (32), children Robert W. (7) and Marylyn J. (1 3/12); reports both parents born Germany (conflicting with Josephine’s Austria).'
+        },
+        {
+          file: 'sources/martin-plattner-1942-wwii-draft.jpg',
+          thumb: 'sources/thumbs/martin-plattner-1942-wwii-draft.jpg',
+          title: 'Martin Robert Plattner — Apr. 27, 1942 WWII Draft Registration Card (Chicago, IL)',
+          year: 1942,
+          type: 'military',
+          citation: 'U.S. WWII Draft Registration Cards, Chicago Local Board No. 100, April 27, 1942 (NARA M2097 roll 230; Fold3)',
+          notes: 'Signed card confirming Jan. 15, 1895 Chicago birth, 5617 S. Homan Ave., contact Mrs. Alice Plattner, and employer E. M. Weymer Co. (2820 W. Grand Ave.).'
+        },
+        {
+          file: 'sources/henry-plattner-1947-in-death-cert.jpg',
+          thumb: 'sources/thumbs/henry-plattner-1947-in-death-cert.jpg',
+          title: 'Henry Plattner — 1947 Indiana Certificate of Death (DeMotte, IN)',
+          year: 1947,
+          type: 'death',
+          citation: 'Indiana State Board of Health Certificate of Death (DeMotte, Jasper County, IN, Aug. 2, 1947)',
+          notes: 'Martin R. Plattner (5617 S. Homan Ave., Chicago) served as informant on his father’s death certificate, naming Phillipp Plattner and Amelia Schlussel.'
+        },
+        {
+          file: 'sources/martin-plattner-1950-chicago-census.jpg',
+          thumb: 'sources/thumbs/martin-plattner-1950-chicago-census.jpg',
+          title: 'Martin R., Alice B. & Marilyn J. Plattner (5617 S. Homan Ave.) — 1950 Chicago Census',
+          year: 1950,
+          type: 'census',
+          citation: '1950 U.S. Federal Census, Chicago, Cook County, Illinois (ED 103-1375, Sheet 4, lines 20–22)',
+          notes: 'Lists Martin R. (55, architectural iron erector), wife Alice B. (52, sample line 21: parents Germany, S10), and daughter Marilyn J. (21, railroad stenographer; sex col. mis-marked M) at 5617 S. Homan.'
+        },
+        {
           file: 'sources/martin-robert-plattner-1963-tribune-obit.jpg',
           thumb: 'sources/thumbs/martin-robert-plattner-1963-tribune-obit.jpg',
           title: 'Martin R. Plattner — July 14, 1963 Chicago Tribune Death Notice',
@@ -986,12 +1272,16 @@
         }
       ],
       chartNotes:
-        'Both manifests identify Martin. Use January 15 as the date he reported, pending comparison with the original Chicago birth register.',
+        'Both WWI manifests and both signed draft cards (1917 & 1942) give January 15, 1895; paired Cook County birth indexes (Ancestry 2545/805540 & 1938788, mother Josephina Dorigelie) record January 16, 1895 — inspect original Cook County birth return before preferring one day.',
       sources: [
+        { label: '1930 U.S. Federal Census — Chicago Ward 15, ED 16-562, Sheet 11B (Homan Ave.)', url: 'https://archive.org/download/illinoiscensus00reel439/page/n851.jpg' },
+        { label: '1942 WWII Draft Registration Card — Chicago Local Board 100 (Apr. 27, 1942, Fold3)', url: 'https://www.fold3.com/file/272470354' },
+        { label: '1950 U.S. Federal Census — Chicago, ED 103-1375, Sheet 4 (5617 S. Homan Ave.)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Illinois/43290879-Illinois-138845/43290879-Illinois-138845-0005.jpg' },
+        { label: 'Chicago White Pages (1932 p. 936, 1940 p. 1078 & 1947 p. 1423 — 5617 S. Homan vs. Elder Martin at 6107 S. Artesian, LoC)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04773x:usteledirec04773x_0122/full/4600,/0/default.jpg' },
+        { label: 'Cook County Birth Indexes — Jan. 16, 1895 (FHL 1287978 & 1287741, Ancestry 2545)', url: 'https://www.ancestry.com/search/collections/2545/records/805540' },
         { label: 'Chicago Tribune — Martin R. Plattner Death Notice (July 14, 1963, p. 48)', url: 'https://www.newspapers.com/image/374667227/' },
         { label: 'Fold3 — SS Euripides Outgoing Army Transport Manifest (June 20, 1918)', url: 'https://www.fold3.com/sub-image/623220491' },
         { label: '1917 WWI Draft Card & 1919 USS Maui Return Manifest (Ancestry/NARA)', url: 'https://www.ancestry.com/' },
-        { label: 'The Twenty-Eighth Division: Pennsylvania’s Guard in the World War (Internet Archive)', url: 'https://archive.org/' },
         { label: 'Southtown Economist (Sept. 15, 1938) & Suburbanite Economist (Sept. 24, 1941, p. 24) via NewspaperArchive', url: 'https://newspaperarchive.com/' }
       ]
     },
@@ -1027,8 +1317,13 @@
           confidence: 'verified'
         },
         {
+          title: '4th Pioneer Infantry Embarkation Roster & Posthumous Princess Matoika Manifest',
+          text: 'Two newly recovered Army Transport Service rosters frame his overseas service: a Newport News embarkation list (Sheet 11, line 159) shows Pvt. Henry J. Plattner (#4246159) initially assigned to Company D, 4th Pioneer Infantry (naming father Mr. Henry Plattner at 5234 S. Maplewood; ship and sailing date blank) prior to his transfer to Co. C, 54th Infantry; and the USAT Princess Matoika return manifest (Antwerp Aug. 18 → Hoboken Sept. 4, 1920, line 262) records his posthumous return (note burial card back gives Sept. 5, 1920 for Hoboken arrival — preserve both dates).',
+          confidence: 'verified'
+        },
+        {
           title: 'Two Maplewood addresses on the 1918 card',
-          text: 'Henry John recorded 5338 S. Maplewood for himself and 5234 for his nearest relative Henry. The burial card identifies the elder Henry as his father.',
+          text: 'Henry John recorded 5338 S. Maplewood for himself and 5234 for his nearest relative Henry. The 1911 Chicago directory explains 5338 S. Maplewood as the home of Bernhard, Rudolph, and Rose Plattner (Rudolph was Henry Sr.’s 1892 naturalization witness).',
           confidence: 'verified'
         }
       ],
@@ -1062,6 +1357,15 @@
           notes: 'The registrant reported November 22, 1896 and Chicago. The unit appears on his burial card.'
         },
         {
+          file: 'sources/henry-j-plattner-1918-embarkation-roster.jpg',
+          thumb: 'sources/thumbs/henry-j-plattner-1918-embarkation-roster.jpg',
+          title: 'Pvt. Henry J. Plattner (Co. D, 4th Pioneer Inf.) — 1918 Newport News Embarkation Roster',
+          year: 1918,
+          type: 'military',
+          citation: 'U.S. Army Transport Service Passenger Lists, Port of Embarkation Newport News, VA, Sheet 11, line 159 (Ancestry 61174)',
+          notes: 'Records Pvt. Henry J. Plattner (#4246159), Co. D, 4th Pioneer Infantry, naming father Mr. Henry Plattner at 5234 S. Maplewood Ave., Chicago (vessel & sailing date blank).'
+        },
+        {
           file: 'sources/henry-j-plattner-1919-burial-front.jpg',
           thumb: 'sources/thumbs/henry-j-plattner-1919-burial-front.jpg',
           title: 'Pvt. Henry John Plattner — 1919 WWI Burial Card Front (Drowned in Ahr River, Germany)',
@@ -1078,6 +1382,15 @@
           type: 'military',
           citation: 'U.S. Army WWI Burial Case File Card (Back), Service #4246159 (Fold3)',
           notes: 'The card traces shipment via Antwerp and Hoboken to Chicago. Joseph A. Kowske is the consignee. The reburial and cemetery fields are blank.'
+        },
+        {
+          file: 'sources/henry-j-plattner-1920-matoika-manifest.jpg',
+          thumb: 'sources/thumbs/henry-j-plattner-1920-matoika-manifest.jpg',
+          title: 'Pvt. Henry J. Plattner (Posthumous Return, USAT Princess Matoika) — Sept. 1920 Manifest',
+          year: 1920,
+          type: 'military',
+          citation: 'U.S. Army Transport Service Returning Personnel List, USAT Princess Matoika (Antwerp Aug. 18 → Hoboken Sept. 4, 1920, line 262; Ancestry 61174)',
+          notes: 'Lists Pvt. Henry J. Plattner (#4246159, Co. C, 54th Inf.) arriving Hoboken Sept. 4, 1920 (compare Sept. 5 on burial card back).'
         },
         {
           file: 'sources/henry-john-plattner-1919-minneapolis-casualties.jpg',
@@ -1099,8 +1412,12 @@
         }
       ],
       chartNotes:
-        'Obtain the cemetery interment register or Chicago burial permit for the final resting place.',
+        'Paired Cook County birth indexes (Ancestry 2545/698187 & 2153711, mother Josephine Dorigali Plattner) record November 21, 1896 vs. November 22 on his signed 1918 draft card. A compiled St. Mary Cemetery, Evergreen Park burial list includes "Plattner, Henry J - WW1 Vet" without date or lot; check St. Mary’s interment register from Sept. 24, 1920 to confirm final reburial.',
       sources: [
+        { label: 'U.S. Army Transport Embarkation Roster — Co. D, 4th Pioneer Inf. (Newport News, Ancestry 61174)', url: 'https://www.ancestry.com/imageviewer/collections/61174/images/44509_3421606189_0219-01137' },
+        { label: 'U.S. Army Returning List — USAT Princess Matoika (Antwerp → Hoboken, Sept. 4, 1920, Ancestry 61174)', url: 'https://www.ancestry.com/imageviewer/collections/61174/images/46920_3421606189_0170-00659' },
+        { label: 'Cook County Birth Indexes — Nov. 21, 1896 (FHL 1288002 & 1287743, Ancestry 2545)', url: 'https://www.ancestry.com/search/collections/2545/records/698187' },
+        { label: 'Illinois Genealogy Trails — St. Mary Cemetery, Evergreen Park Candidate Burial Listing', url: 'https://genealogytrails.com/ill/cook/cem/stmaria_cem.html' },
         { label: 'The Minneapolis Journal — U.S. Army Casualty List (July 14, 1919, p. 6)', url: 'https://www.newspapers.com/image/810807495/' },
         { label: 'The Come-Back (Walter Reed) — "The Port of Missing Men" Inquiry (Aug. 6, 1919, p. 10)', url: 'https://www.newspapers.com/image/1141880026/' },
         { label: 'Fold3 — WWI Burial Card Front (#4246159, Drowned in Ahr River, May 14, 1919)', url: 'https://www.fold3.com/image/705196847' },
@@ -1131,17 +1448,40 @@
           confidence: 'verified'
         },
         {
+          title: '1930 Census Breakthrough: "Germany-Hessen" Birthplace & 1884 Immigration',
+          text: 'The 1930 Chicago census (6107 S. Artesian Ave., owned $8,000, motorman on surface lines) records "Germany-Hessen" for Martin (58, immig. 1884) and BOTH of his parents, alongside wife Christina M. (55, Germany-Schleswig-Holstein, immig. 1891) and daughter Anna H. (33, railroad stenographer). Earlier records track the household from 2563 W. 45th (1902 directory, renumbered to 2463 W. 45th by 1909) through the 1910 census (ED 1266, indexed "Palttner," children John 14, Anna 13, Fred 11, Thomas 4), 1920 census (ED 1794, 6107 S. Artesian), 1923 Polk directory, 1932/1940/1947 White Pages, and 1940 census (Martin 68, Christine 65, Ann 43). Caution: neither the shared 1884 immigration year nor the Hessen region alone proves he was Henry Plattner’s brother without a record naming his parents.',
+          confidence: 'verified'
+        },
+        {
           title: 'Proposed family connection',
-          text: 'A shared surname and neighboring South Side Chicago addresses (6107 S. Artesian vs. 5234 S. Maplewood) make kinship plausible, but his 1948 Cook County death certificate or German baptismal entry is needed to verify whether his parents were Phillip Plattner and Amelia Schlussel.',
+          text: 'A shared surname, 1884 immigration year, and neighboring South Side addresses (6107 S. Artesian vs. 5234 S. Maplewood; plus an unverified 1893 directory lead placing a tinner Martin at 4846 Frazier with Philip) make kinship plausible, but his July 1948 Cook County death certificate or a Hessen baptismal entry is needed to verify whether his parents were Phillip Plattner and Amelia Schlussel.',
           confidence: 'strong-lead'
         },
         {
           title: 'Martin Robert Plattner',
-          text: 'The military transport records identify Martin R. Plattner by service number 2095962. They supply no evidence of the older Martin’s parentage.',
+          text: 'The military transport records identify Martin R. Plattner by service number 2095962, and 1932–47 Chicago White Pages list Martin (6107 S. Artesian) and Martin R. (5617 S. Homan) side by side. They supply no evidence of the older Martin’s parentage.',
           confidence: 'strong-lead'
         }
       ],
       documents: [
+        {
+          file: 'sources/elder-martin-plattner-1930-hessen-census.jpg',
+          thumb: 'sources/thumbs/elder-martin-plattner-1930-hessen-census.jpg',
+          title: 'Martin & Christina Plattner (6107 S. Artesian; Germany-Hessen) — 1930 Chicago Census',
+          year: 1930,
+          type: 'census',
+          citation: '1930 U.S. Federal Census, Chicago Ward 15, Cook County, Illinois (ED 16-2563, Sheet 2A, lines 3–5)',
+          notes: 'Records Martin (58, motorman, immig. 1884) and both parents born in Germany-Hessen, wife Christina M. (55, Germany-Schleswig-Holstein, immig. 1891), and daughter Anna H. (33) at 6107 S. Artesian Ave.'
+        },
+        {
+          file: 'sources/elder-martin-plattner-1940-chicago-census.jpg',
+          thumb: 'sources/thumbs/elder-martin-plattner-1940-chicago-census.jpg',
+          title: 'Martin, Christine & Ann Plattner (6107 S. Artesian) — 1940 Chicago Census',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Chicago Ward 15, Cook County, Illinois (ED 103-1029, Sheet 9A, lines 7–9)',
+          notes: 'Lists Martin (68, motorman on surface lines, owned $5,500 home), wife Christine (65), and daughter Ann (43, secretary at locomotive co.) at 6107 S. Artesian Ave.'
+        },
         {
           file: 'sources/elder-martin-plattner-1948-tribune-obit.jpg',
           thumb: 'sources/thumbs/elder-martin-plattner-1948-tribune-obit.jpg',
@@ -1153,11 +1493,15 @@
         }
       ],
       chartNotes:
-        'The July 16, 1948 Tribune notice places his death in mid-July 1948 and confirms his address, wife Christine, and four children. The dashed line to Henry Plattner remains a proposed sibling relationship until a record naming his parents is checked.',
+        'The 1910–1940 censuses and July 16, 1948 Tribune notice confirm his Chicago household, four children, and 1930 "Germany-Hessen" / 1884 immigration testimony. The dashed line to Henry Plattner remains a proposed sibling relationship until a record naming his parents is checked.',
       nextLookups: [
         'Pull the July 1948 Cook County death certificate for Martin Plattner (6107 S. Artesian Ave.) to verify his exact death day and parents’ names against Henry Plattner’s parents.'
       ],
       sources: [
+        { label: '1930 U.S. Federal Census — Chicago Ward 15, ED 16-2563, Sheet 2A (Germany-Hessen, 6107 S. Artesian)', url: 'https://archive.org/download/illinoiscensus00reel441/page/n805.jpg' },
+        { label: '1940 U.S. Federal Census — Chicago Ward 15, ED 103-1029, Sheet 9A (6107 S. Artesian)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/il/cook-county/ed/103-1029/m-t0627-00952-00206.jpg' },
+        { label: '1902 Directory (2563→2463 W. 45th), 1910 Census (ED 1266) & 1920 Census (ED 1794, 6107 S. Artesian)', url: 'https://archive.org/download/14thcensusofpopu346unit/14thcensusofpopu346unit.pdf#page=494' },
+        { label: 'Chicago Directories & White Pages (1923 Polk; 1932, 1940 & 1947 LoC — 6107 S. Artesian)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04773x:usteledirec04773x_0122/full/4600,/0/default.jpg' },
         { label: 'Chicago Tribune — Martin Plattner Death Notice (July 16, 1948, p. 29 via Newspapers.com)', url: 'https://www.newspapers.com/image/371947015/' },
         { label: 'Southtown Economist (Dec. 6, 1944, p. 23 via NewspaperArchive)', url: 'https://newspaperarchive.com/' },
         { label: 'FamilySearch Ancestors (Son Thomas Albert Plattner, 1905–1976)', url: 'https://ancestors.familysearch.org/' }
@@ -1243,21 +1587,21 @@
     },
     {
       id: 'tl-sp-marriage-1892',
-      year: 'Oct. 6, 1892',
+      year: 'Sept.–Oct. 1892',
       sortYear: 1892,
-      title: 'Henry Plattner naturalizes in Cook County',
-      text: 'The naturalization card gives October 6 and names Rudolph Plattner as witness. It records no marriage date or relationship to Rudolph.',
+      title: 'Plattner–Doriget marriage permit & Henry Plattner’s naturalization',
+      text: 'The Sept. 17, 1892 Chicago Tribune reports a Cook County marriage permit issued Sept. 16 for "Henry Plattner, Josephine Doriget, 23–25" (compare Sept. 17 Illinois Marriage Index as "Dorigell"). On Oct. 6, 1892 Henry naturalized in Cook County with witness Rudolph Plattner.',
       branch: 'plattner',
       personIds: ['henry-plattner', 'josephine-dorigalie']
     },
     {
       id: 'tl-sp-bode-1895',
-      year: 'Feb. 11, 1895',
+      year: 'Feb.–Mar. 1895',
       sortYear: 1895,
-      title: 'Herbert Leo Swanson born in Bode, Iowa',
-      text: 'His June 1917 draft registration gives February 11, 1895 and Bode, Iowa. The 1910 census reports Iowa for Herbert.',
+      title: 'Herbert Leo Swanson baptized at St. Olaf Lutheran, Bode, Iowa',
+      text: 'Born Feb. 11 and baptized Mar. 10, 1895 (entry #10) as "Herbert Leo" to unmarried parents ("uægte") "John Smith med pigen Kari Svensen," matching his 1917 and 1942 signed draft cards. Limit inference strictly to Herbert; supplies no father for Vernon or Clara.',
       branch: 'swanson',
-      personIds: ['herbert-leo-swanson', 'carrie-norway', 'svenson-norway']
+      personIds: ['herbert-leo-swanson', 'carrie-norway']
     },
     {
       id: 'tl-sp-gagepark-1895',
@@ -1379,7 +1723,7 @@
   ]);
 
   // =========================================================================
-  // TYPED PRINT EXTRACTS (20/20 SWANSON & PLATTNER SCANS)
+  // TYPED PRINT EXTRACTS (50/50 SWANSON & PLATTNER SCANS)
   // =========================================================================
   const DOC_PRINTS = {
     'sources/carrie-svenson-1900-census.jpg': {
@@ -1459,13 +1803,13 @@
     'sources/vernon-swanson-1920-census.jpg': {
       transcript: [
         '### FOURTEENTH CENSUS OF THE UNITED STATES — 1920',
-        'Location: Chicago, Cook County, Illinois',
-        'Household: Dwelling 80, family 212 [continuation]',
+        'Location: Chicago Ward 25, Cook County, Illinois (ED 1447, Sheet 8B)',
+        'Household: 1432 Argyle Street, Dwelling 80, Family 212 [continuation from Sheet 8A]',
         '### HOUSEHOLD SCHEDULE',
         'Clara Swanson: Sister [corrected above the relationship field], age 28, single, born Illinois, stenographer',
         'Parents’ birthplaces: U.S. and Norway',
         '### ARCHIVAL NOTE',
-        '- Only Clara appears here, on line 51. Check the previous sheet for the head of household.'
+        '- Only Clara appears on Sheet 8B line 51; companion Sheet 8A line 50 confirms brother Vernon Swanson (age 21, head) at 1432 Argyle Street.'
       ].join('\n')
     },
     'sources/vernon-swanson-1930-sf-census.jpg': {
@@ -1802,6 +2146,291 @@
         'Residence & Family: 6107 S. Artesian Ave., Chicago; widower of the late Christine; father of John, Ann, Fred, and Thomas; grandfather of six',
         'Fraternal Office: Past Master of John B. Sherman Lodge No. 880, A.F. & A.M.',
         'Service & Burial: Resting at chapel, 7030 S. Halsted St., until 12 noon Saturday, July 17; service at Auburn Park Masonic Temple, 7832 S. Union Ave., at 2 p.m.; interment Fairmount Cemetery'
+      ].join('\n')
+    },
+    'sources/herbert-leo-swanson-1895-bode-baptism.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/60722/images/41742_314813-00684',
+      transcript: [
+        '### ST. OLAF LUTHERAN CHURCH (BODE, IOWA) — MINISTERIALBOG 1881–1903',
+        'Register Location: Pages 32–33 (Døbte / Baptisms), Year 1895, Entry No. 10',
+        'Date of Birth: February 11, 1895 (written "11 Feb")',
+        'Date of Baptism: March 10, 1895 (written "10 Mars")',
+        'Child’s Name: Herbert Leo [no surname entered in child cell]',
+        'Parents’ Names: "John Smith med pigen Kari Svensen" [unmarried woman Kari Svensen; mother’s surname ending slightly tight]',
+        'Sponsors (Faddere): Amund Pedersen og Kone [and wife], Berthe L. Kinseth, Lauritz Larsen',
+        'Remarks: (uægte) [parents unmarried to each other; Anmærkning column]',
+        '### EVIDENTIARY BOUNDARY',
+        '- Indexed on Ancestry (60722/2337199) as "Herbert Lee Smith" / "Kari Sveresen." Exact date, Bode, and name match Herbert’s 1917 & 1942 signed draft cards. Kari Svensen is a strong candidate for Carrie pending Humboldt County birth register corroboration. Strict limit: identifies a reported father solely for Herbert; supplies no father for Vernon or Clara, no marriage to Carrie, and no Norwegian parish.'
+      ].join('\n')
+    },
+    'sources/herbert-swanson-1930-oakpark-census.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/6224/images/4584586_00830',
+      transcript: [
+        '### FIFTEENTH CENSUS OF THE UNITED STATES — 1930',
+        'Location: Oak Park Village, Cook County, Illinois (ED 16-2284, Sheet 12B, lines 87–91, April 15, 1930)',
+        'Street Address: 1154 S. Harvey Avenue (Family 310; Owned home, $9,700, Radio)',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Swanson, Herbert L. — Male, White, Age 33 [vs. 35 from Feb. 1895 DOB], Married (first married age 23), born Iowa, Father Iowa, Mother Iowa, Bond Salesman, Veteran: Yes (WW)',
+        'Wife: Mae — Female, White, Age 32, Married (first married age 22), born Illinois, Father Northern Ireland, Mother Northern Ireland',
+        'Children: Herbert L. Jr. (son, 10), Donald (son, 8), Janet (daughter, 6) — all born Illinois',
+        '### ARCHIVAL NOTE',
+        '- Reports both parents of Herbert as Iowa-born (conflicting with 1910 Chicago Illinois/Norway) and age 33 vs. 35.'
+      ].join('\n')
+    },
+    'sources/herbert-swanson-1940-chicago-census.jpg': {
+      sourceUrl: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/il/cook-county/ed/103-1927/m-t0627-00982-00634.jpg',
+      transcript: [
+        '### SIXTEENTH CENSUS OF THE UNITED STATES — 1940',
+        'Location: Chicago Ward 30, Cook County, Illinois (ED 103-1927, Sheet 8A, lines 6–12, April 6, 1940)',
+        'Street Address: 4110 Washington Blvd. (Household 164; Rented, $42/mo)',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Swanson, Herbert L. — Age 45, Married, H-4, born Iowa, Salesman, Advertising Co. [40 hrs/wk]',
+        'Wife (Informant): Mae E. — Age 44, Married, Grade 8, born Illinois, Homemaker',
+        'Children: Herbert L. (son, 21, assembler, Radio Co.), Donald J. (son, 20, office work, Mail Order House), Janette M. (daughter, 18, typist, Mail Order House), June C. [Jeanne C.] (daughter, 10), Gerald F. (son, 8) — all born Illinois'
+      ].join('\n')
+    },
+    'sources/herbert-swanson-1942-wwii-draft.jpg': {
+      sourceUrl: 'https://www.fold3.com/file/272251664',
+      transcript: [
+        '### U.S. WORLD WAR II DRAFT REGISTRATION CARD (D.S.S. FORM 1)',
+        'Registration Date: April 27, 1942 [from reverse; Chicago Local Board No. 45, 4752 W. Washington Blvd.]',
+        'Full Name: Herbert Leo Swanson (Age 47)',
+        'Residence: 4246 Washington Blvd., Chicago, Cook County, Illinois (Telephone: Kedzie 8948)',
+        'Date & Place of Birth: Feb. 11, 1895 — Bode, Iowa',
+        'Emergency Contact: Mrs. Mae Swanson, 4246 Washington Blvd., Chicago',
+        'Employer: Goldblatt Bros., 629 W. Cermak Road, Chicago, Cook, Ill.',
+        'Signature: Herbert L. Swanson',
+        'Physical Description (Reverse): White, 5 ft 11 in, 200 lb, Blue eyes, Brown hair, Light complexion (Registrar: Marie G. Cyr)'
+      ].join('\n')
+    },
+    'sources/herbert-swanson-1950-chicago-census.jpg': {
+      sourceUrl: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Illinois/43290879-Illinois-073882/43290879-Illinois-073882-0007.jpg',
+      transcript: [
+        '### SEVENTEENTH CENSUS OF THE UNITED STATES — 1950',
+        'Location: Chicago, Cook County, Illinois (ED 103-2852, Sheet 6, lines 1–4, April 5, 1950)',
+        'Street Address: 4246 Washington Blvd., 2nd floor (Serial 67; matches 1942 draft card)',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Swanson [indexed Swansan], Herbert L. — Age 54 [conflicts with 55 from Feb. 1895 DOB], Married, born Iowa, Specialty Salesman, Wholesale Paint Factory (50 hrs)',
+        'Wife: Mae — Age 54, Married, born Illinois',
+        'Children: Jeanne C. (daughter, 19, correspondence clerk, Mail Order Co.) and Gerald F. (son, 17) — both born Illinois'
+      ].join('\n')
+    },
+    'sources/vernon-swanson-1920-census-head.jpg': {
+      sourceUrl: 'https://archive.org/download/14thcensusofpopu342unit/page/n207.jpg',
+      transcript: [
+        '### FOURTEENTH CENSUS OF THE UNITED STATES — 1920',
+        'Location: Chicago Ward 25, Cook County, Illinois (ED 1447, Sheet 8A, stamped p. 103, line 50, Jan. 7, 1920)',
+        'Household: 1432 Argyle Street, Dwelling 80 [starts line 41], Family 212',
+        '### HEAD OF HOUSEHOLD (PRECEDING CLARA ON SHEET 8B)',
+        'Head: Swanson, Vernon — Male, White, Age 21, Single, Renting (R)',
+        'Birthplace & Parentage: Born Illinois; Father U.S.; Mother Norway (Mother tongue: Norwegian)',
+        'Occupation: Clerical, Express Co. (Wage worker)',
+        '### ARCHIVAL NOTE',
+        '- Directly precedes Sheet 8B line 51 (Clara Swanson, sister, age 28, Family 212), corroborating Vernon’s 1918 draft card. Father’s U.S. birthplace differs from Norway (1900/1930/1950) and Illinois (1910).'
+      ].join('\n')
+    },
+    'sources/vernon-swanson-1931-sf-directory.jpg': {
+      sourceUrl: 'https://archive.org/download/polkscrockerlang1931dire/page/n1228.jpg',
+      transcript: [
+        '### POLK’S CROCKER-LANGLEY SAN FRANCISCO CITY DIRECTORY — 1931, P. 1231',
+        'Column & Section: Right column, SWANSON',
+        'Entry: "Vernon (Josephine) acct Ry Exp Agcy h3149 Calif"',
+        'Expanded Reading: Vernon Swanson (wife Josephine), accountant, Railway Express Agency, home 3149 California Street, San Francisco',
+        '### ARCHIVAL NOTE',
+        '- Names Vernon’s San Francisco employer explicitly; 1932 (p. 1186) and 1933 (p. 1138) editions list Vernon & Josephine P. at 300 Stanyan.'
+      ].join('\n')
+    },
+    'sources/vernon-swanson-1940-chicago-census.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2442/images/M-T0627-00938-00238',
+      transcript: [
+        '### SIXTEENTH CENSUS OF THE UNITED STATES — 1940',
+        'Location: Chicago Ward 8, Cook County, Illinois (ED 103-545, Sheet 7A, lines 35–37, April 17–18, 1940)',
+        'Street Address: 7921 [South Drexel Avenue] (Household 242; Rented, $45/mo)',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Swanson, Vernon — Age 41, Married, H-4, born Illinois, Same Place 1935, Express Clerk (44 hrs/wk; 52 wks in 1939, $1,900 wages)',
+        'Wife (Informant): Josephine — Age 41, Married, H-4, born Illinois, Same Place 1935, Homemaker',
+        'Daughter: Joan — Age 7, Single, Grade 1, born Illinois, Same Place 1935',
+        '### ARCHIVAL NOTE',
+        '- Mis-indexed in search databases as "John Sevanson." Corroborated by June 1940 Chicago White Pages (p. 1338) listing Vernon Swanson at 7921 S. Drexel.'
+      ].join('\n')
+    },
+    'sources/vernon-swanson-1942-wwii-draft.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2238/images/44008_05_00277-01358',
+      transcript: [
+        '### U.S. WORLD WAR II DRAFT REGISTRATION CARD (D.S.S. FORM 1)',
+        'Registration Date: February 16, 1942 [from reverse; Chicago Local Board No. 14, 231 E. 79th St.]',
+        'Serial / Order No.: T 1808 / T 12324',
+        'Full Name: Vernon Swanson (Age 43)',
+        'Residence: 7946 Ingleside, Chicago, Cook County, Illinois (Telephone: Triangle 4267)',
+        'Date & Place of Birth: Dec. 13, 1898 (written "12-13-1898") — Chicago, Ill.',
+        'Emergency Contact: Josephine Swanson, 7946 Ingleside',
+        'Employer: Railway Express Agency, 817 So. Wells St., Chicago, Cook, Ill.',
+        'Signature: Vernon Swanson',
+        'Physical Description (Reverse): White, 5 ft 10 in, 120 lb, Blue eyes, Blonde hair, Light complexion, "mold [mole] on left leg above knee" (Registrar: Wm. E. Anderson)'
+      ].join('\n')
+    },
+    'sources/clara-swanson-1912-chicago-directory.jpg': {
+      sourceUrl: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04770x:usteledirec04770x_0398/full/3800,/0/default.jpg',
+      transcript: [
+        '### CHICAGO TELEPHONE DIRECTORY • OCTOBER 1912, P. 787',
+        'Source: Library of Congress (usteledirec04770x, frame 398, col. 1)',
+        'Entry: "Seeley 431  Swanson Clara M r 411 S Campbell Av"',
+        '### ARCHIVAL NOTE',
+        '- Matches daughter Clara M.’s initial and exact street number from Carrie Swenson’s 1910 Chicago census (411 Campbell Ave.), documenting the shift to "Swanson." Names no parents.'
+      ].join('\n')
+    },
+    'sources/plattner-doriget-1892-tribune-license.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/349492842/',
+      transcript: [
+        '### THE CHICAGO TRIBUNE • SATURDAY, SEPTEMBER 17, 1892, P. 3 (COL. 6)',
+        'Section: MARRIAGE LICENSES [permits issued yesterday, September 16, 1892; both Chicago where no residence given]',
+        'Entry (4th pair from bottom): "Henry Plattner, Josephine Doriget............23–25"',
+        '### ARCHIVAL NOTE',
+        '- Compare the derivative Illinois Marriage Index entry for Sept. 17, 1892 ("Josephine Dorigell"). A license permit does not independently prove the ceremony, and ages 23/25 differ from 22/28 implied by later family dates (May 1870 / Nov. 1863).'
+      ].join('\n')
+    },
+    'sources/henry-plattner-1893-chicago-directory.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2469/images/i4200877-02971',
+      transcript: [
+        '### THE LAKESIDE ANNUAL DIRECTORY OF THE CITY OF CHICAGO — 1893, P. 1313',
+        'Title-Leaf Verification: Companion title page confirms 1893 (copyright 1893), correcting Ancestry’s misleading 1882 collection label',
+        'Henry Plattner: "Plattner — Henry, tinsmith, h. 4805 Justine" [matches Oct. 6, 1892 naturalization card]',
+        'Rudolph Plattner: "— Rudolph, tinsmith, h. 4736 Frazier" [matches 1892 naturalization witness at 4736 Frazer St.]',
+        'Frazier Street Leads: "Plattner Barney, lab. h. 4846 Frazier"; "— Martin, tinner, h. 4846 Frazier"; "— Philip, mason, h. 4846 Frazier" [also "— Charles, lab. h. 155 North av."]',
+        '### ARCHIVAL NOTE',
+        '- Direct address confirmation for Henry and witness Rudolph; Barney, Martin, and Philip at 4846 Frazier are unverified leads with no relationship stated.'
+      ].join('\n')
+    },
+    'sources/henry-plattner-1911-chicago-directory.jpg': {
+      sourceUrl: 'https://archive.org/download/lakesideannualdi1911unse/page/1095/large.jpg',
+      transcript: [
+        '### THE LAKESIDE ANNUAL DIRECTORY OF THE CITY OF CHICAGO — 1911, P. 1095',
+        'Column & Section: Column 3, top — PLATTNER',
+        'Henry Plattner: "Henry dep clk 412 county bldg h 5234 S Maplewood av" [clarifies 1910 census Cook County clerk entry]',
+        '5338 S. Maplewood Entries: "Bernhard foreman Libby, McNeill & Libby h 5338 S Maplewood av"; "Rose stenog r 5338 S Maplewood av"; "Rudolph foreman Libby, McNeill & Libby h 5338 S Maplewood av"',
+        'Other Plattner Listings: "August switchman h 3342 Prairie av"; "Bernhard lab h 4346 S Mozart"; "Martin motorman h 2463 W 45th" [Elder Martin Plattner]',
+        '### ARCHIVAL NOTE',
+        '- Explains why Henry John Plattner listed 5338 S. Maplewood Ave. as his own address and 5234 S. Maplewood (father Henry) on his 1918 WWI draft card. No kinship stated.'
+      ].join('\n')
+    },
+    'sources/henry-plattner-1930-chicago-census.jpg': {
+      sourceUrl: 'https://archive.org/download/illinoiscensus00reel439/page/n348.jpg',
+      transcript: [
+        '### FIFTEENTH CENSUS OF THE UNITED STATES — 1930',
+        'Location: Chicago Ward 15, Cook County, Illinois (ED 16-555, Sheet 18B, lines 52–54, April 10, 1930)',
+        'Street Address: 5234 S. Maplewood Avenue (Dwelling 172, Family 235; Owned, $6,600, Radio)',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Plattner, Henry — Age 59, Married (first married age 22), born Germany, parents Germany, German tongue, immig. 1884, Naturalized, Occupation: None',
+        'Wife: Freda — Age 42, Married (first married age 19), born Illinois, parents Illinois',
+        'Son [Stepson]: Arthur E. — Age 21, Single, born Illinois, Father Germany, Mother Illinois, Cable Splicer, Telephone [identified as stepson in 1947 death notice]'
+      ].join('\n')
+    },
+    'sources/henry-plattner-1940-indiana-census.jpg': {
+      sourceUrl: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/in/jasper-county/ed/37-19/m-t0627-01057-00433.jpg',
+      transcript: [
+        '### SIXTEENTH CENSUS OF THE UNITED STATES — 1940',
+        'Location: Wheatfield Township, Jasper County, Indiana (ED 37-19, Sheet 8A, lines 20–22, April 30, 1940)',
+        'Household: Household 151; Owned farm, $150',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Plattner, Henry — Age 70, Married, H-3, born Germany, Naturalized, Farm Operator (70 hrs/wk, 52 wks, own account)',
+        'Wife: Freda — Age 52, Married, Grade 6, born Chicago [Illinois]',
+        'Son [Stepson]: Arthur — Age 31, Single, Grade 7, born Chicago [Illinois], Farm Help (unpaid family worker)',
+        '1935 Residence: Literally entered "Chicago, Cook, Indiana" [geographical error in original for Chicago, Cook, Illinois]'
+      ].join('\n')
+    },
+    'sources/henry-j-plattner-1918-embarkation-roster.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/61174/images/44509_3421606189_0219-01137',
+      transcript: [
+        '### U.S. ARMY TRANSPORT SERVICE — EMBARKATION PASSENGER LIST',
+        'Port of Embarkation: Headquarters Port of Embarkation, Newport News, Virginia',
+        'Sheet & Organization: Sheet No. 11 (3rd Class), Company D, 4th Pioneer Infantry (Item Q-104-4th Phase)',
+        'Transport & Sailing Date: [both fields left blank on form; roster alone cannot prove sailing]',
+        '### ENTRY (LINE 159)',
+        'Name & Serial No.: PLATTNER, HENRY J. — Army Serial No. 4246159',
+        'Rank: PVT',
+        'Emergency Contact: MR. HENRY PLATTNER (FATHER) — 5234 SOUTH MAPLEWOOD AVENUE, CHICAGO, ILLINOIS',
+        'Company Commander: Jeremiah J. McDowell, Captain, 4th Pioneer Infantry',
+        '### ARCHIVAL NOTE',
+        '- Matches serial #4246159 and father’s address on his burial card while documenting his earlier assignment to 4th Pioneer Infantry prior to Co. C, 54th Infantry.'
+      ].join('\n')
+    },
+    'sources/henry-j-plattner-1920-matoika-manifest.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/61174/images/46920_3421606189_0170-00659',
+      transcript: [
+        '### U.S. ARMY TRANSPORT SERVICE — RETURNING MILITARY PERSONNEL LIST',
+        'Vessel: PRINCESS MATOIKA [USAT Princess Matoika]',
+        'Sailed From: ANTWERP BELG. — 8/18/20 (August 18, 1920)',
+        'Arrived At: HOBOKEN NEW JERSEY — SEPT. 4, 1920',
+        '### ENTRY (LINE 262 — POSTHUMOUS RETURN)',
+        'Name & Serial No.: PLATTNER HENRY J. — Army Serial No. 4246159',
+        'Rank & Organization: PVT., CO. C, 54TH INF.',
+        '### ARCHIVAL NOTE',
+        '- Posthumous repatriation manifest (emergency contact columns blank). Preserves Sept. 4, 1920 Hoboken arrival alongside Sept. 5, 1920 recorded on his Graves Registration burial card back.'
+      ].join('\n')
+    },
+    'sources/martin-plattner-1930-chicago-census.jpg': {
+      sourceUrl: 'https://archive.org/download/illinoiscensus00reel439/page/n851.jpg',
+      transcript: [
+        '### FIFTEENTH CENSUS OF THE UNITED STATES — 1930',
+        'Location: Chicago Ward 15, Cook County, Illinois (ED 16-562, Block 141, Sheet 11B, lines 67–70, April 8, 1930)',
+        'Street & Home: Homan Avenue [house number blank on line 67; 5646 on line 64 above], Family 177; Owned, $8,000, Radio',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Plattner, Martin R. — Age 35, Married (age 26), born Illinois, Father Germany, Mother Germany [conflicts with Austria on Josephine’s 1916 death cert], Ornamental Iron Worker, Veteran: Yes (WW)',
+        'Wife: Alice B. — Age 32, Married (age 23), born Illinois, Father Germany, Mother Germany',
+        'Children: Robert W. [sic: Robert Martin in 1963 obit] (son, 7) and Marylyn J. (daughter, 1 3/12) — both born Illinois'
+      ].join('\n')
+    },
+    'sources/martin-plattner-1942-wwii-draft.jpg': {
+      sourceUrl: 'https://www.fold3.com/file/272470354',
+      transcript: [
+        '### U.S. WORLD WAR II DRAFT REGISTRATION CARD (D.S.S. FORM 1)',
+        'Registration Date: April 27, 1942 [from reverse; Chicago Local Board No. 100, 5034 So. Archer Ave.]',
+        'Serial No.: U 2004',
+        'Full Name: Martin Robert Plattner (Age 47)',
+        'Residence: 5617 S. Homan Ave., Chicago, Cook County, Illinois (Telephone: PROSPECT 8825)',
+        'Date & Place of Birth: Jan. 15, 1895 — Chicago, Illinois',
+        'Emergency Contact: Mrs. Alice Plattner, 5617 S. Homan Ave., Chicago',
+        'Employer: E. M. Weymer Co., 2820 W. Grand Ave., Chicago, Cook, Ill.',
+        'Signature: Martin R. Plattner',
+        'Physical Description (Reverse): White, 5 ft 8 in, 145 lb, Brown eyes, Brown hair, Light complexion, Glasses (Registrar: Mary M. Kontny)'
+      ].join('\n')
+    },
+    'sources/martin-plattner-1950-chicago-census.jpg': {
+      sourceUrl: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Illinois/43290879-Illinois-138845/43290879-Illinois-138845-0005.jpg',
+      transcript: [
+        '### SEVENTEENTH CENSUS OF THE UNITED STATES — 1950',
+        'Location: Chicago, Cook County, Illinois (ED 103-1375, Sheet 4, lines 20–22, April 12, 1950)',
+        'Street Address: 5617 S. Homan Avenue (Serial 33; matches 1942 draft card)',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Plattner, Martin R. — Age 55, Married, born Illinois, Architectural Iron Erector, Architectural Iron Factory (40 hrs)',
+        'Wife (Sample Line 21): Alice B. — Age 52, Married, born Illinois (Sample Line 21: Father Germany, Mother Germany, Grade S10)',
+        'Daughter: Marilyn J. — Age 21, Never Married [sex column mis-marked M], born Illinois, Stenographer, Railroad (40 hrs)'
+      ].join('\n')
+    },
+    'sources/elder-martin-plattner-1930-hessen-census.jpg': {
+      sourceUrl: 'https://archive.org/download/illinoiscensus00reel441/page/n805.jpg',
+      transcript: [
+        '### FIFTEENTH CENSUS OF THE UNITED STATES — 1930',
+        'Location: Chicago Ward 15, Cook County, Illinois (ED 16-2563, Sheet 2A, lines 3–5, April 1930)',
+        'Street Address: 6107 South Artesian Avenue (Dwelling 14, Family 27; Owned, $8,000, Radio)',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Plattner, Martin — Age 58, Married (age 23), born Germany-Hessen, Father Germany-Hessen, Mother Germany-Hessen, German tongue, immig. 1884, Naturalized, Motorman, Surface Lines',
+        'Wife: Christina M. — Age 55, Married (age 20), born Germany-Schleswig-Holstein, parents Germany-Schleswig-Holstein, German tongue, immig. 1891, Naturalized',
+        'Daughter: Anna H. — Age 33, Single, born Illinois, Father Germany-Hessen, Mother Germany-Schleswig-Holstein, Stenographer, Railroad Office',
+        '### ARCHIVAL NOTE',
+        '- Documents Hessen regional origin and 1884 immigration year for Martin’s unnamed parents; does not independently prove kinship to Henry Plattner.'
+      ].join('\n')
+    },
+    'sources/elder-martin-plattner-1940-chicago-census.jpg': {
+      sourceUrl: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/il/cook-county/ed/103-1029/m-t0627-00952-00206.jpg',
+      transcript: [
+        '### SIXTEENTH CENSUS OF THE UNITED STATES — 1940',
+        'Location: Chicago Ward 15, Cook County, Illinois (ED 103-1029, Sheet 9A, lines 7–9, April 19, 1940)',
+        'Street Address: 6107 S. Artesian Avenue (Household 179; Owned, $5,500)',
+        '### HOUSEHOLD SCHEDULE',
+        'Head: Plattner, Martin — Age 68, Married, Grade 8, born Germany, Naturalized, Same House 1935, Motorman, Surface Lines (46 hrs/wk; 52 wks in 1939, $1,900 wages)',
+        'Wife: Christine — Age 65, Married, Grade 8, born Germany, Naturalized, Same House 1935, Homemaker',
+        'Daughter: Ann — Age 43, Single, H-4, born Illinois, Same House 1935, Secretary, Locomotive Co. (38 hrs/wk; 52 wks, $1,800 wages)'
       ].join('\n')
     }
   };

@@ -79,6 +79,7 @@
         { label: 'The Baltimore Sun — "Children’s Fun At Easter" Photo with Lambchop (Apr. 14, 1963, p. 64)', url: 'https://www.newspapers.com/image/376366108/' },
         { label: 'The Baltimore Sun — Bryant–Powell Engagement (July 14, 1985, p. 10G)', url: 'https://www.newspapers.com/image/377784721/' },
         { label: 'The Baltimore Sun — Bryant–Powell Wedding (Oct. 20, 1985, p. 14G)', url: 'https://www.newspapers.com/image/377758480/' },
+        { label: 'University of Maryland — 2014 Men’s Lacrosse Roster (Rustin Bryant Bio)', url: 'https://umterps.com/sports/mens-lacrosse/roster/rustin-bryant/3104' },
         { label: 'Margaret Glenn "Margie" Morris Powell Obituary (2026)', url: 'https://www.legacy.com/' },
         { label: 'Priscilla "Missy" Powell Adams Obituary (Apr. 2026)', url: 'https://www.legacy.com/' }
       ]
@@ -139,10 +140,12 @@
       ],
       sources: [
         { label: 'The Baltimore Sun — Adams–Powell Engagement Portrait (May 30, 1982, p. 90 via Newspapers.com)', url: 'https://www.newspapers.com/image/377730571/' },
+        { label: 'Sweet Briar College — The Briar Patch (1978 Senior Portrait & 1979 Admission Office, Internet Archive)', url: 'https://archive.org/download/briarpatch1978swee/briarpatch1978swee.pdf#page=6' },
+        { label: 'Sweet Briar College Alumnae Magazine — Alumnae Daughters & Admissions Staff (1976–79, Internet Archive)', url: 'https://archive.org/download/alumnaemagazine4548swee/alumnaemagazine4548swee.pdf#page=303' },
         { label: 'Priscilla "Missy" Powell Adams Obituary (Apr. 2026)', url: 'https://www.legacy.com/' },
         { label: 'Themis Bar Review Leadership History', url: 'https://www.themisbar.com/' }
       ],
-      chartNotes: 'Her 1982 engagement notice verifies her full maiden name, education, and spouse; her 2026 death date and Themis Bar Review biography await an original death notice and professional records.',
+      chartNotes: 'Her 1982 engagement notice and Sweet Briar College 1976–79 yearbooks and alumnae magazines verify her full maiden name, nickname "Missy," class of 1978, and Admission Counselor role; her 2026 death date and Themis Bar Review biography await an original death notice and professional records.',
     },
 
     {
@@ -183,7 +186,7 @@
       ],
       sources: [
         { label: 'The Baltimore Sun — Powell–Berndt Wedding Notice (June 29, 1986, p. 123 via Newspapers.com)', url: 'https://www.newspapers.com/image/378233366/' },
-        { label: 'Maury, Donnelly & Parr Leadership Profile', url: 'https://www.mdpins.com/' }
+        { label: 'Maury, Donnelly & Parr — Meet Our Team Staff Directory', url: 'https://www.mdpins.com/about-our-agency/meet-our-team/' }
       ]
     },
 
@@ -280,6 +283,15 @@
           notes: 'The infant’s age supports a birth early in 1930. No exact birthday appears.'
         },
         {
+          file: 'sources/noble-powell-1940-dc-census.jpg',
+          thumb: 'sources/thumbs/noble-powell-1940-dc-census.jpg',
+          title: 'Dean Noble C. & Mary Powell with Philip (10) — 1940 U.S. Census (Washington, D.C.)',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Washington, D.C., ED 1-254, sheet 5A, lines 26–30 (4500 Cathedral Ave. NW)',
+          notes: 'Enumerates 10-year-old Virginia-born son Philip alongside parents Dean Noble C. & Mary Powell at 4500 Cathedral Ave. NW (1935 residence: Baltimore, MD).'
+        },
+        {
           file: 'sources/noble-powell-1941-consecration-family.jpg',
           thumb: 'sources/thumbs/noble-powell-1941-consecration-family.jpg',
           title: 'Dean Powell’s scheduled consecration (Family Photo) — Oct. 17, 1941 Baltimore Sun',
@@ -287,6 +299,15 @@
           type: 'newspaper',
           citation: 'The Baltimore Sun, Oct. 17, 1941, p. 32',
           notes: 'Features a family portrait of 11-year-old Philip N. Powell alongside Bishop Noble C. Powell, Mary Rustin Powell, and brother Thomas H. Powell on consecration morning.'
+        },
+        {
+          file: 'sources/philip-noble-powell-1948-andover-yearbook.jpg',
+          thumb: 'sources/thumbs/philip-noble-powell-1948-andover-yearbook.jpg',
+          title: 'Philip Noble "Phil" Powell — 1948 Phillips Academy, Andover Yearbook (Pot Pourri, p. 80)',
+          year: 1948,
+          type: 'photo',
+          citation: 'Phillips Academy, Andover, The 1948 Pot Pourri, p. 80 (Internet Archive)',
+          notes: 'Senior portrait and biography listing 3601 N. Charles St., Baltimore, Jan. 12, 1930 birth in Charlottesville, VA, Glee Club, J.V. Football, and J.V. Lacrosse (notes prospective college Princeton; he matriculated at UVA).'
         },
         {
           file: 'sources/powell-morris-1954-va-marriage.jpg',
@@ -316,12 +337,14 @@
           notes: 'The notice says Saturday. September 29, 2018 is the preceding Saturday based on the October 3 issue date.'
         }
       ],
-      chartNotes: 'The obituary reports death on a Saturday. The date September 29, 2018 follows from the October 3 issue date. Check the death return for independent confirmation.',
+      chartNotes: 'The obituary reports death on a Saturday (Sept. 29, 2018 from the Oct. 3 issue date); Phillips Academy 1948 Pot Pourri (p. 80) and Johns Hopkins Conferring of Degrees (June 14, 1960, p. 12, B.S. in Engineering) directly corroborate his Andover and Hopkins milestones. Check the death return for independent confirmation.',
       sources: [
         { label: 'The Baltimore Sun Obituary (Oct. 3, 2018, p. A14 via Newspapers.com)', url: 'https://www.newspapers.com/image/491319266/?article=53174b35-87da-4572-8f09-a14ec6593da2' },
+        { label: '1940 U.S. Federal Census — Washington, D.C. ED 1-254, Sheet 5A (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/dc/district-of-columbia-county/ed/1-254/m-t0627-00561-00635.jpg' },
+        { label: 'Phillips Academy, Andover — The 1948 Pot Pourri, p. 80 (Internet Archive)', url: 'https://archive.org/download/potpourri00unse_55/potpourri00unse_55.pdf#page=84' },
+        { label: 'Johns Hopkins University — Conferring of Degrees, June 14, 1960, p. 12 (JScholarship)', url: 'https://jscholarship.library.jhu.edu/server/api/core/bitstreams/4591f3d1-fb51-485d-84aa-9e0147118616/content#page=14' },
         { label: 'Richmond Times-Dispatch Wedding Report (Aug. 30, 1954 via Newspapers.com)', url: 'https://www.newspapers.com/image/828637025/' },
-        { label: 'Virginia Birth Certificate #1930000068 (Jan. 12, 1930) & 1954 VA Marriage Certificate', url: 'https://www.ancestry.com/' },
-        { label: 'Phillips Academy, Andover Alumni Directory (Class of 1948)', url: 'https://www.andover.edu/' }
+        { label: 'Virginia Birth Certificate #1930000068 (Jan. 12, 1930) & 1954 VA Marriage Certificate', url: 'https://www.ancestry.com/' }
       ]
     },
 
@@ -432,6 +455,15 @@
           notes: 'Four household members aged 36, 34, eight and four. Street name uncertain.'
         },
         {
+          file: 'sources/owen-morris-1950-richmond-census.jpg',
+          thumb: 'sources/thumbs/owen-morris-1950-richmond-census.jpg',
+          title: 'Owen & Priscilla Morris with Margaret G. (18) — 1950 U.S. Census (2118 Stuart Ave., Richmond)',
+          year: 1950,
+          type: 'census',
+          citation: '1950 U.S. Federal Census, Richmond, Virginia, ED 119-253, sheet 8, lines 15–19 (NARA)',
+          notes: 'Enumerates Margaret G. Morris (18, single, attending school) with parents Owen Sr. & Priscilla S. Morris and siblings at 2118 Stuart Ave.'
+        },
+        {
           file: 'sources/powell-morris-1954-va-marriage.jpg',
           thumb: 'sources/thumbs/powell-morris-1954-va-marriage.jpg',
           title: 'Philip Noble Powell & Margaret Glenn Morris — 1954 VA Marriage Certificate',
@@ -469,14 +501,17 @@
         }
       ],
       chartNotes:
-        'The 1954 certificate and press notices verify her parentage, wedding, and decades of MHGP leadership. Exact 2026 death date and Colonial Dames application details remain to be confirmed from primary records.',
+        'The 1950 census, 1954 certificate, Sweet Briar College 1951–95 yearbooks/directories, Boxwood Bulletin (Jan. 1999), and press notices verify her parentage, wedding, Sweet Briar Class of 1954 affiliation, and decades of MHGP leadership. Exact 2026 death date and Colonial Dames application details remain to be confirmed from primary records.',
       nextLookups: [
         'Request Margie Morris Powell’s qualifying ancestor record from NSCDA-MD (Mount Clare Museum House / Baltimore archives).'
       ],
       sources: [
+        { label: '1950 U.S. Federal Census — Richmond, VA ED 119-253, Sheet 8 (NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Virginia/43290879-Virginia-028019/43290879-Virginia-028019-0009.jpg' },
         { label: 'Richmond Times-Dispatch Wedding Report (Aug. 30, 1954 via Newspapers.com)', url: 'https://www.newspapers.com/image/828637025/' },
         { label: 'The Baltimore Sun — MHGP Central Committee (Apr. 22, 1979, p. 66 via Newspapers.com)', url: 'https://www.newspapers.com/image/373458905/' },
+        { label: 'The Boxwood Bulletin (Jan. 1999, p. 63) & Ruxton Newsletter (Spring 2003) — MHGP Executive Director', url: 'https://boxwoodsociety.org/uploads/38_3_1999_January.pdf#page=23' },
         { label: 'Bay Times & Record Observer — MHGP Executive Director Feature (Feb. 1, 2008, p. A6 via Newspapers.com)', url: 'https://www.newspapers.com/image/115890387/' },
+        { label: 'Sweet Briar College — Briar Patch (1951–52) & Alumnae Directories (1960–95, Internet Archive)', url: 'https://archive.org/download/sweetbriaralumna1995unse/sweetbriaralumna1995unse.pdf#page=185' },
         { label: 'Virginia Certificate of Marriage (Aug. 28, 1954) & 1940 Richmond Census', url: 'https://www.ancestry.com/' },
         { label: 'Margaret Glenn "Margie" Morris Powell Obituary (Oct. 2026)', url: 'https://www.legacy.com/' }
       ]
@@ -549,9 +584,20 @@
           type: 'census',
           citation: '1940 U.S. Federal Census, Richmond, Virginia (street uncertain)',
           notes: 'Four household members aged 36, 34, eight and four. Street name uncertain.'
+        },
+        {
+          file: 'sources/owen-morris-1950-richmond-census.jpg',
+          thumb: 'sources/thumbs/owen-morris-1950-richmond-census.jpg',
+          title: 'Owen & Priscilla Morris with Owen Jr. (14) — 1950 U.S. Census (2118 Stuart Ave., Richmond)',
+          year: 1950,
+          type: 'census',
+          citation: '1950 U.S. Federal Census, Richmond, Virginia, ED 119-253, sheet 8, lines 15–19 (NARA)',
+          notes: 'Enumerates Owen Morris Jr. (14, b. Virginia) at 2118 Stuart Ave. with parents Owen Sr. & Priscilla S. Morris.'
         }
       ],
       sources: [
+        { label: '1950 U.S. Federal Census — Richmond, VA ED 119-253, Sheet 8 (NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Virginia/43290879-Virginia-028019/43290879-Virginia-028019-0009.jpg' },
+        { label: 'Thomas Jefferson High School — The Monticello (1953 Junior Roster, p. 70, Internet Archive)', url: 'https://archive.org/download/classmates-yearbook-24968-1953-thomas-jefferson-high-school/24968.pdf#page=76' },
         { label: 'Richmond Times-Dispatch Obituary — Owen Morris Jr. (Nov. 27, 2011, p. B11 via Newspapers.com)', url: 'https://www.newspapers.com/image/838148668/' },
         { label: '1940 U.S. Federal Census (Richmond, VA)', url: 'https://www.ancestry.com/' },
         { label: 'Hollywood Cemetery, Richmond, VA Interment Records', url: 'https://www.hollywoodcemetery.org/' }
@@ -629,6 +675,15 @@
       ],
       documents: [
         {
+          file: 'sources/bob-loomis-1964-navy-register.jpg',
+          thumb: 'sources/thumbs/bob-loomis-1964-navy-register.jpg',
+          title: 'Lt. Robert Charles Loomis Jr. — Jan. 1, 1964 U.S. Navy Register (OCS / USNR)',
+          year: 1964,
+          type: 'military',
+          citation: 'Register of Commissioned and Warrant Officers of the U.S. Navy and Marine Corps, Jan. 1, 1964 (NAVPERS 15,018, Internet Archive)',
+          notes: 'Official Navy Register excerpt listing Robert Charles Loomis Jr., Unrestricted Line Lieutenant from Dec. 1, 1963 (Source Code 06 = OCS, Designator 1105 = USNR; augmented to Regular Navy 1100 by Jan. 1966 register).'
+        },
+        {
           file: 'sources/kathy-morris-loomis-1964-timesdispatch-wedding.jpg',
           thumb: 'sources/thumbs/kathy-morris-loomis-1964-timesdispatch-wedding.jpg',
           title: 'Loomis–Morris Wedding (Portrait) — Nov. 15, 1964 Richmond Times-Dispatch',
@@ -639,10 +694,12 @@
         }
       ],
       sources: [
+        { label: 'U.S. Navy Officer Register (Jan. 1, 1964, leaf n271, Internet Archive)', url: 'https://archive.org/details/registerofcommis1964wash/page/n271' },
+        { label: 'U.S. Navy Officer Registers (1962 LTJG & 1966 Regular Navy Augmentation, Internet Archive)', url: 'https://archive.org/details/registerofcommi1966wash/page/n229' },
         { label: 'Richmond Times-Dispatch — Loomis–Morris Wedding (Nov. 15, 1964, p. 104 via Newspapers.com)', url: 'https://www.newspapers.com/image/829033605/' },
         { label: 'CDR Robert Charles "Bob" Loomis Obituary (Virginian-Pilot / Legacy.com, Jan. 2023)', url: 'https://www.legacy.com/' }
       ],
-      chartNotes: 'His Nov. 14, 1964 marriage and USN commission are verified by the Times-Dispatch; vital dates and later naval postings await an original 2023 death notice and service records.',
+      chartNotes: 'His 1962/1964/1966 U.S. Navy Officer Registers confirm his OCS commission (LTJG May 20, 1961; LT Dec. 1, 1963; Regular Navy augmentation by 1966) and Nov. 14, 1964 wedding notice confirms his marriage; vital dates and later naval postings await an original 2023 death notice and service records.',
     },
 
     // -----------------------------------------------------------------------
@@ -662,17 +719,17 @@
       status: 'verified',
       tagline: 'Beloved UVA "Parson Powell," Dean of Washington National Cathedral (1937–41) & 9th Bishop of Maryland (1943–63)',
       summary:
-        'Born in Lowndesboro, Alabama to Benjamin Shelley Powell and Mary "Mamie" Irving Whitman and raised Baptist before entering the Episcopal Church. Educated at Alabama Polytechnic Institute (Auburn — where he signed his 1917 WWI Draft Card), the University of Virginia (1915–17), and Virginia Theological Seminary (B.D. 1920; recipient of VTS’s very first honorary D.D. in 1930). As chaplain and rector of St. Paul’s Memorial Church at UVA (1920–31; 1930 Census at Chancellor St.), "Parson Powell" became an institutional legend, winning the 1929 Algernon Sydney Sullivan Award. He subsequently served as Rector of Emmanuel Church in Baltimore (1931–37), Dean of Washington National Cathedral (1937–41; 1940 Census at 4500 Cathedral Ave NW), and 9th Episcopal Bishop of Maryland (1943–63; 1950 Census at 3601 N. Charles St., Baltimore), chronicled in historian David Hein’s 2001 biography. Officiated son Philip’s 1954 Richmond wedding; buried beside Mary at St. Thomas’ Episcopal Church in Owings Mills.',
+        'Born October 27, 1891 in Lowndesboro, Alabama to Benjamin Shelley Powell and Mary "Mamie" Irving Whitman and raised Baptist before entering the Episcopal Church. Educated at Alabama Polytechnic Institute (Auburn — where he signed his 1917 WWI Draft Card), the University of Virginia (1915–17), and Virginia Theological Seminary (ordained deacon June 4, 1920, priest Jan. 9, 1921; honorary D.D. June 4, 1930). As chaplain and rector of St. Paul’s Memorial Church at UVA (1920–31; 1930 Census at Chancellor St.), "Parson Powell" became an institutional legend, winning the 1929 Algernon Sydney Sullivan Award. He subsequently served as Rector of Emmanuel Church in Baltimore (1931–37), Dean of Washington National Cathedral (1937–41; 1940 Census at 4500 Cathedral Ave NW), and 9th Episcopal Bishop of Maryland (consecrated Coadjutor Oct. 17, 1941; Diocesan 1943–63; 1950 Census at 3601 N. Charles St., Baltimore), chronicled in historian David Hein’s 2001 biography. Officiated son Philip’s 1954 Richmond wedding; died November 28, 1968 at Church Home & Hospital, Baltimore (Maryland death cert CE502-493; cremated Dec. 2, 1968 at Greenmount Crematory; interred beside Mary at St. Thomas’ Episcopal Church, Owings Mills).',
       tidbits: [
         {
-          title: 'Beloved "Parson Powell" of UVA & Prohibition-Era Defense',
-          text: 'The 1930 census lists Noble, Mary and their infant son in Charlottesville. The 1941 newspaper describes Noble’s work as rector.',
-          confidence: 'strong-lead'
+          title: 'Beloved "Parson Powell" of UVA & Episcopal Ordination Records (1920–31)',
+          text: 'Diocese of Virginia journals and The Living Church document his diaconal ordination at Immanuel Chapel, VTS (June 4, 1920), priesthood ordination at St. Paul’s Memorial Church, University (Jan. 9, 1921), rectorate beginning July 1, 1920, 1926 Virginia Bishop Coadjutor nomination, and 1930 Charlottesville household on Chancellor St.',
+          confidence: 'verified'
         },
         {
-          title: 'Dean of Washington National Cathedral & 9th Bishop of Maryland',
-          text: 'Called from Baltimore’s Emmanuel Church (1931–37) to serve as Dean of Washington National Cathedral (1937–41; 4500 Cathedral Ave NW in the 1940 Census), then elected Bishop Coadjutor (1941) and 9th Episcopal Bishop of Maryland (1943–63; 3601 N. Charles St. in the 1950 Census, listed simply as “Bishop, Church”).',
-          confidence: 'strong-lead'
+          title: 'Dean of Washington National Cathedral (1940 Census) & 9th Bishop of Maryland',
+          text: 'Called from Baltimore’s Emmanuel Church (1931–37) to serve as Dean of Washington National Cathedral (1937–41; enumerated at 4500 Cathedral Ave NW in the 1940 D.C. Census; twice elected and declined Bishop of Louisiana in 1939), then consecrated Bishop Coadjutor Oct. 17, 1941 (General Convention Registrar instrument CDXXVIII) and 9th Episcopal Bishop of Maryland (1943–63; 3601 N. Charles St. in 1950).',
+          confidence: 'verified'
         },
         {
           title: 'Plans for the October 17, 1941 consecration',
@@ -680,13 +737,13 @@
           confidence: 'verified'
         },
         {
-          title: 'First Honorary D.D. of Virginia Theological Seminary & 2001 Biography',
-          text: 'Earned his B.D. from VTS in 1920 and received the seminary’s inaugural honorary Doctor of Divinity in 1930. Officiated son Philip Noble Powell’s August 28, 1954 wedding at St. James’s, Richmond. His leadership is chronicled in David Hein’s scholarly biography (2001).',
-          confidence: 'strong-lead'
+          title: 'Virginia Theological Seminary D.D. (June 4, 1930) & 1968 Maryland Death Certificate',
+          text: 'The Living Church (June 21, 1930, p. 276) confirms VTS conferred his honorary D.D. on June 4, 1930 (earlier June 19, 1920 issue lists three prior VTS D.D. recipients, correcting secondary claims that his was the seminary’s very first). His Baltimore City death certificate (MSA CE502-493) verifies death Nov. 28, 1968 at 9:05 p.m. at Church Home & Hospital (cerebrovascular accident / severe dehydration), parents Benjamin Powell & Mary Whitman, and Dec. 2 cremation at Greenmount Crematory.',
+          confidence: 'verified'
         },
         {
-          title: 'Namesake Inference: Dr. Philip Noble Cilley (1821–1912)',
-          text: 'Almost certainly named for Lowndesboro’s prominent longtime physician Dr. Philip Noble Cilley (1821–1912), a family neighbor and probable attending doctor—explaining how both "Philip" and "Noble" entered the Powell family naming tradition.',
+          title: 'Namesake Note: Dr. Philip Noble Cilley (1821–1912)',
+          text: 'Lowndesboro’s longtime physician Dr. Philip Noble Cilley was married to Mary "Mamie" Whitman’s sister Sarah (1880 Lowndesboro Census p. 8), making him Mamie’s brother-in-law; while the family connection is clear, primary birth records do not explicitly state he attended the birth or that Noble was named after him.',
           confidence: 'strong-lead'
         }
       ],
@@ -746,6 +803,15 @@
           notes: 'The infant’s age supports a birth early in 1930. No exact birthday appears.'
         },
         {
+          file: 'sources/noble-powell-1940-dc-census.jpg',
+          thumb: 'sources/thumbs/noble-powell-1940-dc-census.jpg',
+          title: 'Dean Noble C. & Mary Powell with Philip (10) — 1940 U.S. Census (Washington, D.C.)',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Washington, D.C., ED 1-254, sheet 5A, lines 26–30 (4500 Cathedral Ave. NW)',
+          notes: 'Records Noble C. Powell (48, Alabama, Dean at National Cathedral) with informant wife Mary (39) and sons Philip (10) & Thomas (7) at 4500 Cathedral Ave. NW.'
+        },
+        {
           file: 'sources/noble-powell-1941-consecration-family.jpg',
           thumb: 'sources/thumbs/noble-powell-1941-consecration-family.jpg',
           title: 'Dean Powell’s scheduled consecration (Family Photo) — Oct. 17, 1941 Baltimore Sun',
@@ -773,6 +839,15 @@
           notes: 'Signed by Bishop Noble C. Powell as officiating clergyman at son Philip’s wedding to Margie Morris in Richmond.'
         },
         {
+          file: 'sources/noble-cilley-powell-1968-md-death-cert.jpg',
+          thumb: 'sources/thumbs/noble-cilley-powell-1968-md-death-cert.jpg',
+          title: 'Rev. Noble C. Powell — Nov. 28, 1968 Baltimore City Death Certificate Extract',
+          year: 1968,
+          type: 'death',
+          citation: 'Maryland State Archives, Baltimore City Death Certificates, CE502-493, image n126 (Nov. 28, 1968; privacy-masked extract)',
+          notes: 'Confirms death Nov. 28, 1968 at 9:05 p.m. at Church Home & Hospital (age 77, b. Oct. 27, 1891 AL), parents Benjamin Powell & Mary Whitman, cerebrovascular accident/dehydration, and Dec. 2 cremation at Greenmount Crematory.'
+        },
+        {
           file: 'sources/noble-cilley-powell-1968-sun-obit.jpg',
           thumb: 'sources/thumbs/noble-cilley-powell-1968-sun-obit.jpg',
           title: '"Episcopal Bishop Dies — Rt. Rev. Noble C. Powell, 77" — Nov. 30, 1968 Baltimore Sun',
@@ -783,12 +858,14 @@
         }
       ],
       sources: [
+        { label: 'Baltimore City Death Certificate — Rev. Noble C. Powell (MSA CE502-493, n126, Internet Archive)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-ce-502-000388-523/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_ce502_000493/page/n126.jpg' },
+        { label: '1940 U.S. Federal Census — Washington, D.C. ED 1-254, Sheet 5A (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/dc/district-of-columbia-county/ed/1-254/m-t0627-00561-00635.jpg' },
+        { label: 'Episcopal General Convention Registrar — Oct. 17, 1941 Consecration Certificate CDXXVIII (1943 Journal, p. 503)', url: 'https://www.episcopalarchives.org/files/publications/1943_GC_Journal.pdf#page=554' },
+        { label: 'The Living Church — VTS Degrees Conferred (June 21, 1930, p. 276) & Earlier D.D.s (June 19, 1920)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1930/6.21.1930.pdf#page=16' },
         { label: 'The Baltimore Sun Obituary (Nov. 30, 1968, p. 36 via Newspapers.com)', url: 'https://www.newspapers.com/image/377351138/' },
         { label: 'Omaha World-Herald (Apr. 20, 1924) & Daily Progress (Apr. 21, 1924) Wedding Notices', url: 'https://www.newspapers.com/image/862754310/' },
-        { label: 'The Baltimore Sun Consecration Feature & Portrait (Oct. 17, 1941, p. 32)', url: 'https://www.newspapers.com/' },
-        { label: '1917 WWI Draft Card & 1910/1930/1940/1950 Federal Censuses', url: 'https://www.ancestry.com/' },
-        { label: 'David Hein, Noble Powell and the Episcopal Establishment in the Twentieth Century (Univ. of Illinois Press, 2001)', url: 'https://www.worldcat.org/' },
-        { label: 'Episcopal Diocese of Maryland — Historical Bishops Archive', url: 'https://episcopalmaryland.org/' }
+        { label: '1917 WWI Draft Card & 1910/1930/1950 Federal Censuses', url: 'https://www.ancestry.com/' },
+        { label: 'David Hein, Noble Powell and the Episcopal Establishment in the Twentieth Century (Univ. of Illinois Press, 2001)', url: 'https://www.worldcat.org/' }
       ]
     },
 
@@ -853,6 +930,15 @@
           notes: 'Jennette’s birthplace reads Connecticut. Compare the 1900 return.'
         },
         {
+          file: 'sources/grace-rustin-1920-albemarle-census.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1920-albemarle-census.jpg',
+          title: 'Grace H., Jeanette & Mary Rustin (at Cousin Russell Bradford’s) — 1920 Census (Albemarle Co., VA)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Charlottesville Dist., Albemarle Co., VA, ED 2, sheet 3A, lines 7–9',
+          notes: 'Lodging with cousin Russell Bradford; enumerates Mary (indexed "Rastin", age 20 — 1 yr high for Mar. 1901 birth, b. Nebraska) beside widowed Grace H. and sister Jeanette.'
+        },
+        {
           file: 'sources/noble-powell-1930-census.jpg',
           thumb: 'sources/thumbs/noble-powell-1930-census.jpg',
           title: 'Noble C. & Mary R. Powell with Infant Philip — 1930 Census (Charlottesville)',
@@ -860,6 +946,15 @@
           type: 'census',
           citation: '1930 U.S. Federal Census, Charlottesville, Virginia (Chancellor St.)',
           notes: 'The infant’s age supports a birth early in 1930. No exact birthday appears.'
+        },
+        {
+          file: 'sources/noble-powell-1940-dc-census.jpg',
+          thumb: 'sources/thumbs/noble-powell-1940-dc-census.jpg',
+          title: 'Dean Noble C. & Mary Powell with Philip (10) — 1940 U.S. Census (Washington, D.C.)',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Washington, D.C., ED 1-254, sheet 5A, lines 26–30 (4500 Cathedral Ave. NW)',
+          notes: 'Enumerates Mary Powell (39, b. Nebraska, marked informant) at 4500 Cathedral Ave. NW with Dean Noble C. Powell and sons Philip (10) & Thomas (7).'
         },
         {
           file: 'sources/noble-powell-1941-consecration-family.jpg',
@@ -908,9 +1003,11 @@
         }
       ],
       sources: [
+        { label: '1920 U.S. Federal Census — Albemarle Co., VA ED 2, Sheet 3A (Internet Archive)', url: 'https://archive.org/download/14thcensusofpopu1878unit/page/n35.jpg' },
+        { label: '1940 U.S. Federal Census — Washington, D.C. ED 1-254, Sheet 5A (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/dc/district-of-columbia-county/ed/1-254/m-t0627-00561-00635.jpg' },
         { label: 'The Baltimore Sun Obituary (May 29, 1974, p. 15 via Newspapers.com)', url: 'https://www.newspapers.com/image/377008458/' },
         { label: 'Omaha World-Herald (Apr. 20, 1924) & Daily Progress (Apr. 21, 1924) Wedding Reports', url: 'https://www.newspapers.com/image/862754310/' },
-        { label: '1910 Omaha, 1930 Charlottesville, 1940 DC & 1950 Baltimore Censuses', url: 'https://www.ancestry.com/' },
+        { label: '1910 Omaha, 1930 Charlottesville & 1950 Baltimore Censuses', url: 'https://www.ancestry.com/' },
         { label: 'David Hein, Noble Powell and the Episcopal Establishment (2001)', url: 'https://www.worldcat.org/' }
       ]
     },
@@ -960,6 +1057,33 @@
           notes: 'Jennette’s birthplace reads Connecticut. Compare the 1900 return.'
         },
         {
+          file: 'sources/grace-rustin-1920-albemarle-census.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1920-albemarle-census.jpg',
+          title: 'Grace H., Jeanette & Mary Rustin (at Cousin Russell Bradford’s) — 1920 Census (Albemarle Co., VA)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Charlottesville Dist., Albemarle Co., VA, ED 2, sheet 3A, lines 7–9',
+          notes: 'Lodging with cousin Russell Bradford; records Jeanette (22, single; birthplace erroneously given as Nebraska here vs. Connecticut in 1900, 1910, 1930 & 1940).'
+        },
+        {
+          file: 'sources/grace-rustin-1930-albemarle-census.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1930-albemarle-census.jpg',
+          title: 'Grace H. & Jennette Rustin (Meadowbrook Hills) — 1930 Census (Albemarle Co., VA)',
+          year: 1930,
+          type: 'census',
+          citation: '1930 U.S. Federal Census, Charlottesville Dist., Albemarle Co., VA, ED 2-1, sheet 11B, lines 89–92',
+          notes: 'Enumerates Janette [Jennette] (30, single, b. Connecticut) with mother Grace H. Rustin and 83-year-old widowed aunt Janet Hale at Meadowbrook Hills.'
+        },
+        {
+          file: 'sources/grace-rustin-1940-charlottesville-census.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1940-charlottesville-census.jpg',
+          title: 'Grace H. & Jennette Rustin — 1940 U.S. Census (Charlottesville, VA)',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Charlottesville, Virginia, ED 104-8, sheet 61A, lines 26–28 (NARA)',
+          notes: 'Enumerates Jennette (40, single, C-4 education, b. Connecticut, office secretary) as census respondent living with widowed mother Grace H. Rustin.'
+        },
+        {
           file: 'sources/jennette-how-rustin-1985-dailyprogress-obit.jpg',
           thumb: 'sources/thumbs/jennette-how-rustin-1985-dailyprogress-obit.jpg',
           title: 'Jennette How Rustin — Feb. 10, 1985 Charlottesville Daily Progress Obituary',
@@ -970,10 +1094,12 @@
         }
       ],
       sources: [
+        { label: '1920 U.S. Federal Census — Albemarle Co., VA ED 2, Sheet 3A (Internet Archive)', url: 'https://archive.org/download/14thcensusofpopu1878unit/page/n35.jpg' },
+        { label: '1930 U.S. Federal Census — Albemarle Co., VA ED 2-1, Sheet 11B (Internet Archive)', url: 'https://archive.org/download/15thcensus2434unit/page/n24.jpg' },
+        { label: '1940 U.S. Federal Census — Charlottesville, VA ED 104-8, Sheet 61A (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/va/charlottesville-city-county/ed/104-8/m-t0627-04305-00667.jpg' },
+        { label: 'Garden Club of Virginia — Daffodil Day 2026 Horticulture Schedule (Jennette H. Rustin Trophy, p. 23)', url: 'https://gcvirginia.org/wp-content/uploads/2026/01/Daffodil-Day-2026-Horticulture-Schedule.pdf' },
         { label: 'The Daily Progress Obituary (Feb. 10, 1985, p. 26 via Newspapers.com)', url: 'https://www.newspapers.com/image/965535776/' },
-        { label: '1900 & 1910 U.S. Federal Censuses (Omaha, NE)', url: 'https://www.ancestry.com/' },
-        { label: 'Garden Club of Virginia — Daffodil Show Trophies & Awards', url: 'https://www.gcvirginia.org/' },
-        { label: 'University of Virginia Graduate Theses (M.S. Economics, 1930)', url: 'https://search.lib.virginia.edu/' }
+        { label: '1900 & 1910 U.S. Federal Censuses (Omaha, NE)', url: 'https://www.ancestry.com/' }
       ],
       chartNotes: 'Feb. 7, 1985 death in Lutherville, MD and 1899 New Canaan, CT birth are verified by The Daily Progress; check New Canaan birth registers for exact August 9 day.',
     },
@@ -1073,6 +1199,15 @@
           notes: 'The registration names the employer and location, without a job title.'
         },
         {
+          file: 'sources/owen-morris-1950-richmond-census.jpg',
+          thumb: 'sources/thumbs/owen-morris-1950-richmond-census.jpg',
+          title: 'Owen & Priscilla Morris — 1950 U.S. Census (2118 Stuart Ave., Richmond, VA)',
+          year: 1950,
+          type: 'census',
+          citation: '1950 U.S. Federal Census, Richmond, Virginia, ED 119-253, sheet 8, lines 15–19 (NARA)',
+          notes: 'Lists Owen Morris Sr. (45, b. Tennessee) as District Manager for Fiber glass Corp. at 2118 Stuart Ave., Richmond with wife Priscilla S. and children Margaret G., Owen Jr., and Georgia-born Katharine S.'
+        },
+        {
           file: 'sources/powell-morris-1954-va-marriage.jpg',
           thumb: 'sources/thumbs/powell-morris-1954-va-marriage.jpg',
           title: 'Philip Noble Powell & Margaret Glenn Morris — 1954 VA Marriage Certificate',
@@ -1100,8 +1235,11 @@
           notes: 'Obituary confirming 2118 Stuart Ave., Vanderbilt University graduation, St. James’s Episcopal Church, Commonwealth Club, Sigma Chi, Hollywood Cemetery service, and surviving family.'
         }
       ],
-      chartNotes: 'The 1960 Times-Dispatch obituary corroborates his Vanderbilt graduation, Commonwealth Club, and Sigma Chi ties; mother’s given name is resolved as Addie Martin Glenn by her 1910 Nashville obituary.',
+      chartNotes: 'The 1950 Richmond census (district manager, Fiber glass Corp.), 1941–47 Atlanta telephone directories (Norris & Whitehead Bldgs. alongside Owens-Corning Fiberglas Corp.), and May 23, 1941 internal company report corroborate his Owens-Corning career; Vanderbilt graduation awaits university rolls.',
       sources: [
+        { label: '1950 U.S. Federal Census — Richmond, VA ED 119-253, Sheet 8 (NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Virginia/43290879-Virginia-028019/43290879-Virginia-028019-0009.jpg' },
+        { label: 'Atlanta Telephone Directories (1941–47, Owen Morris & Owens-Corning Fiberglas Corp., Library of Congress)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec06215:usteledirec06215_0366/full/4600,/0/default.jpg' },
+        { label: 'Owens-Corning Fiberglas Corp. Internal Report (May 23, 1941, Toxic Docs OC068)', url: 'https://www.toxicdocs.org/d/g2kyXLbv2yMgKqbgpB6dNV2gJ' },
         { label: 'Richmond Times-Dispatch Obituary (Jan. 28, 1960, p. 8 via Newspapers.com)', url: 'https://www.newspapers.com/image/828749469/' },
         { label: 'Richmond Times-Dispatch Wedding Report (June 8, 1930, p. 45 via Newspapers.com)', url: 'https://www.newspapers.com/image/827822510/' },
         { label: '1930 & 1940 Richmond Censuses, 1930 VA Marriage, 1942 WWII Draft & 1960 VA Death Cert', url: 'https://www.ancestry.com/' },
@@ -1171,6 +1309,15 @@
           notes: 'The district is listed. The incorporated-place field is blank.'
         },
         {
+          file: 'sources/basil-spalding-1930-richmond-census.jpg',
+          thumb: 'sources/thumbs/basil-spalding-1930-richmond-census.jpg',
+          title: 'Basil D., Margaret & Priscilla M. Spalding (1108 Grove Ave.) — 1930 Census (Richmond, VA)',
+          year: 1930,
+          type: 'census',
+          citation: '1930 U.S. Federal Census, Richmond, Virginia, ED 116-33, sheet 5B, lines 84–88',
+          notes: 'Two months before her June wedding: Priscilla M. Spalding (23, single, attending school) in parents Dr. Basil D. & Margaret Spalding’s home at 1108 Grove Ave.'
+        },
+        {
           file: 'sources/morris-spalding-1930-va-marriage.jpg',
           thumb: 'sources/thumbs/morris-spalding-1930-va-marriage.jpg',
           title: 'Owen Morris & Priscilla Moore Spalding — 1930 Richmond, VA Marriage Register',
@@ -1196,6 +1343,15 @@
           type: 'census',
           citation: '1940 U.S. Federal Census, Richmond, Virginia (street uncertain)',
           notes: 'Four household members aged 36, 34, eight and four. Street name uncertain.'
+        },
+        {
+          file: 'sources/owen-morris-1950-richmond-census.jpg',
+          thumb: 'sources/thumbs/owen-morris-1950-richmond-census.jpg',
+          title: 'Owen & Priscilla Morris — 1950 U.S. Census (2118 Stuart Ave., Richmond, VA)',
+          year: 1950,
+          type: 'census',
+          citation: '1950 U.S. Federal Census, Richmond, Virginia, ED 119-253, sheet 8, lines 15–19 (NARA)',
+          notes: 'Lists Priscilla S. Morris (43, b. Virginia; misindexed "Davis" from preceding household) at 2118 Stuart Ave. with husband Owen Sr. and children Margaret G., Owen Jr., and Katharine S.'
         },
         {
           file: 'sources/powell-morris-1954-va-marriage.jpg',
@@ -1236,6 +1392,8 @@
       ],
       chartNotes: 'The birth card supplies no town. The death record gives Richmond. Ovarian cancer appears in Part II after the entry in Part I was struck through.',
       sources: [
+        { label: '1930 U.S. Federal Census — Richmond, VA ED 116-33, Sheet 5B (Internet Archive)', url: 'https://archive.org/download/15thcensus2477unit/page/n209.jpg' },
+        { label: '1950 U.S. Federal Census — Richmond, VA ED 119-253, Sheet 8 (NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Virginia/43290879-Virginia-028019/43290879-Virginia-028019-0009.jpg' },
         { label: 'Richmond Times-Dispatch Wedding Report (June 8, 1930, p. 45 via Newspapers.com)', url: 'https://www.newspapers.com/image/827822510/' },
         { label: '1906 VA Birth Reg #764, 1910 Richmond & 1920 Harford County MD Censuses, 1930 Marriage & 1978 VA Death Cert', url: 'https://www.ancestry.com/' },
         { label: 'Hollywood Cemetery, Richmond, VA Interment Records', url: 'https://www.hollywoodcemetery.org/' }
@@ -1248,26 +1406,26 @@
     {
       id: 'basil-d-spalding',
       name: 'Dr. Basil Dennis Spalding, M.D.',
-      dates: 'c. 1864 – Feb. 17, 1934',
-      birthYear: 1864,
+      dates: 'Aug. 23, 1863 – Feb. 17, 1934',
+      birthYear: 1863,
       deathYear: 1934,
-      birthPlace: 'Maryland',
+      birthPlace: 'Charles County, Maryland',
       deathPlace: 'Richmond, Virginia',
       branch: 'morris',
       generation: 4,
       status: 'verified',
-      tagline: 'Richmond & Harford County physician (1108 Grove Ave., Richmond)',
+      tagline: 'University of Maryland M.D. (1891); Richmond & Harford County specialist physician',
       summary:
-        'Born in Maryland c. 1864; enumerated as a general-practice physician in Richmond (1910, age 46) and as a doctor in Harford County, Maryland (1920, age 53) with wife Margaret Cannon and children. Returned to Richmond (1108 Grove Ave.), where he hosted daughter Priscilla’s June 1930 wedding reception. Died at 11:30 p.m. on Saturday, February 17, 1934 at 1108 Grove Avenue in his 71st year (age 70), leaving his widow, two sons, two daughters, two grandchildren, and a sister.',
+        'Born August 23, 1863 in Charles County, Maryland (per 1934 Virginia death certificate; AMA medical directories list birth year 1864), son of Basil D. Spalding and Sarah Ann P. Moore of Charles County. Graduated from the University of Maryland School of Medicine in 1891 (licensed 1892) and practiced in Richmond (208 E. Franklin St., 113 E. Grace St., 1108 Grove Ave.) and Harford County, Maryland (Churchville/Aberdeen, 1920–23). Died at 11:30 p.m. on February 17, 1934 at 1108 Grove Avenue, Richmond (age 70 yrs 5 mos 24 days, myocardial degeneration); buried February 19 at Hollywood Cemetery.',
       tidbits: [
         {
-          title: 'Physician in Richmond (1910) & Harford County, Maryland (1920)',
-          text: 'Documented as a general-practice physician in Richmond (1910, age 46) and as “B. D. Spalding, doctor” (age 53) in Harford County, Maryland (1920 ED 92, District 3, Precinct 2; incorporated-place field blank) with wife Margaret C. and four children including Priscilla.',
+          title: 'Feb. 17, 1934 Virginia Death Certificate Names Charles County Parents',
+          text: 'Virginia Certificate of Death #3103 (informant son Dr. H. C. Spalding, Memorial Hospital) identifies parents Basil D. Spalding and Sarah Ann P. Moore (Charles County, MD), wife Margaret Cannon, residence 1108 Grove Ave., myocardial degeneration with bundle branch block, Hollywood Cemetery burial, and birth date Aug. 23, 1863 (vs. 1864 in 1906–23 AMA medical directories).',
           confidence: 'verified'
         },
         {
-          title: 'Full Name & Feb. 17, 1934 Death Verified (Richmond Times-Dispatch)',
-          text: 'Both the Feb. 18 ("Too Late to Classify") and Feb. 19, 1934 Richmond Times-Dispatch notices supply his full name—Dr. Basil Dennis Spalding—and confirm his death at 11:30 p.m. on Feb. 17, 1934 at his 1108 Grove Avenue home in Richmond at age 70 (71st year).',
+          title: 'University of Maryland M.D. (1891): Richmond & Harford County Medical Practice',
+          text: 'American Medical Directories (1906, 1912, 1921, 1923) confirm graduation from University of Maryland School of Medicine (Md. 1, 1891; licensed 1892) and trace his practice from 208 E. Franklin St. & 113 E. Grace St., Richmond to Churchville/Aberdeen in Harford County, MD (1920 census) and back to 1108 Grove Ave., Richmond (1930 census, specialist).',
           confidence: 'verified'
         }
       ],
@@ -1309,6 +1467,24 @@
           notes: 'The district is listed. The incorporated-place field is blank.'
         },
         {
+          file: 'sources/basil-spalding-1930-richmond-census.jpg',
+          thumb: 'sources/thumbs/basil-spalding-1930-richmond-census.jpg',
+          title: 'Basil D., Margaret & Priscilla M. Spalding (1108 Grove Ave.) — 1930 Census (Richmond, VA)',
+          year: 1930,
+          type: 'census',
+          citation: '1930 U.S. Federal Census, Richmond, Virginia, ED 116-33, sheet 5B, lines 84–88',
+          notes: 'Records Basil D. Spalding (64, Maryland, specialist physician, $22,500 home at 1108 Grove Ave.) with Margaret (51), Priscilla M. (23), Mary H. (19), and Basil D. Jr. (13).'
+        },
+        {
+          file: 'sources/basil-d-spalding-1934-va-death-cert.jpg',
+          thumb: 'sources/thumbs/basil-d-spalding-1934-va-death-cert.jpg',
+          title: 'Dr. Basil Dennis Spalding — Feb. 17, 1934 Virginia Certificate of Death (#3103)',
+          year: 1934,
+          type: 'death',
+          citation: 'Virginia Department of Health Certificate of Death, Richmond #3103 / local 412 (Feb. 17, 1934)',
+          notes: 'Names wife Margaret Cannon, parents Basil D. Spalding & Sarah Ann P. Moore (Charles Co., MD), birth Aug. 23, 1863 (conflicts with 1864 in AMA directories), informant son Dr. H. C. Spalding, and Hollywood Cemetery burial.'
+        },
+        {
           file: 'sources/basil-spalding-1934-timesdispatch-brief.jpg',
           thumb: 'sources/thumbs/basil-spalding-1934-timesdispatch-brief.jpg',
           title: 'Dr. Basil Dennis Spalding Death Notice — Feb. 18, 1934 Richmond Times-Dispatch',
@@ -1336,9 +1512,12 @@
           notes: 'The return names Margaret Cannon. Compare the father’s name with the initials on the birth card.'
         }
       ],
+      chartNotes: 'Birth year conflict: his 1934 Virginia death certificate (informant son Dr. H. C. Spalding) gives Aug. 23, 1863 in Charles County, MD, whereas the 1906, 1912, 1921, and 1923 American Medical Directories print 1864; seek Charles County baptismal register to settle the year.',
       sources: [
-        { label: 'Richmond Times-Dispatch — Dr. Basil Dennis Spalding Death & Funeral Notices (Feb. 18–19, 1934 via Newspapers.com)', url: 'https://www.newspapers.com/image/827795127/' },
-        { label: '1906 VA Birth Reg #764, 1910 Richmond & 1920 Harford County MD Censuses & 1978 VA Death Cert', url: 'https://www.ancestry.com/' }
+        { label: 'Virginia Certificate of Death — Basil Dennis Spalding (#3103, Feb. 17, 1934 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9278/images/43004_172028008151_0103-00169' },
+        { label: '1930 U.S. Federal Census — Richmond, VA ED 116-33, Sheet 5B (Internet Archive)', url: 'https://archive.org/download/15thcensus2477unit/page/n209.jpg' },
+        { label: 'American Medical Directories (1906, 1912, 1921 Churchville & 1923 Aberdeen — Md. 1 ’91, Internet Archive)', url: 'https://archive.org/download/americanmedicald1921ameruoft/page/n716.jpg' },
+        { label: 'Richmond Times-Dispatch — Dr. Basil Dennis Spalding Death & Funeral Notices (Feb. 18–19, 1934 via Newspapers.com)', url: 'https://www.newspapers.com/image/827795127/' }
       ]
     },
 
@@ -1407,6 +1586,33 @@
           notes: 'The district is listed. The incorporated-place field is blank.'
         },
         {
+          file: 'sources/basil-spalding-1930-richmond-census.jpg',
+          thumb: 'sources/thumbs/basil-spalding-1930-richmond-census.jpg',
+          title: 'Basil D., Margaret & Priscilla M. Spalding (1108 Grove Ave.) — 1930 Census (Richmond, VA)',
+          year: 1930,
+          type: 'census',
+          citation: '1930 U.S. Federal Census, Richmond, Virginia, ED 116-33, sheet 5B, lines 84–88',
+          notes: 'Enumerates Margaret Spalding (51, Virginia) at 1108 Grove Ave. with husband Dr. Basil D. Spalding and three children.'
+        },
+        {
+          file: 'sources/basil-d-spalding-1934-va-death-cert.jpg',
+          thumb: 'sources/thumbs/basil-d-spalding-1934-va-death-cert.jpg',
+          title: 'Dr. Basil Dennis Spalding — Feb. 17, 1934 Virginia Certificate of Death (#3103)',
+          year: 1934,
+          type: 'death',
+          citation: 'Virginia Department of Health Certificate of Death, Richmond #3103 / local 412 (Feb. 17, 1934)',
+          notes: 'Names Margaret Cannon as wife of Dr. Basil Dennis Spalding.'
+        },
+        {
+          file: 'sources/margaret-cannon-spalding-1940-richmond-census.jpg',
+          thumb: 'sources/thumbs/margaret-cannon-spalding-1940-richmond-census.jpg',
+          title: 'Widowed Margaret Spaulding with Osterman & Cannon Relatives — 1940 Census (Richmond, VA)',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Richmond, Virginia, ED 118-151, sheet 9B, lines 74–79 (329 N. Harrison St.)',
+          notes: 'Lists widowed head Margaret C. [indexed G.] Spaulding (age 59 vs. ~61–62 implied by 1878 birth) with daughter Margaret S. & J. Harold Osterman, grandson, brother Thomas B. Cannon, and sister Elizabeth Christian.'
+        },
+        {
           file: 'sources/margaret-cannon-spalding-1943-timesdispatch-obit.jpg',
           thumb: 'sources/thumbs/margaret-cannon-spalding-1943-timesdispatch-obit.jpg',
           title: 'Margaret Cannon Spalding — Oct. 10, 1943 Richmond Times-Dispatch Obituary & Notice',
@@ -1426,15 +1632,17 @@
         }
       ],
       sources: [
-        { label: 'Richmond Times-Dispatch Obituary & Death Notice (Oct. 10, 1943, p. 28 via Newspapers.com)', url: 'https://www.newspapers.com/image/828037125/' },
-        { label: '1906 VA Birth Reg #764, 1910 Richmond & 1920 Harford County MD Censuses & 1978 VA Death Cert', url: 'https://www.ancestry.com/' }
+        { label: '1930 U.S. Federal Census — Richmond, VA ED 116-33, Sheet 5B (Internet Archive)', url: 'https://archive.org/download/15thcensus2477unit/page/n209.jpg' },
+        { label: 'Virginia Certificate of Death — Basil Dennis Spalding (#3103, Feb. 17, 1934 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9278/images/43004_172028008151_0103-00169' },
+        { label: '1940 U.S. Federal Census — Richmond, VA ED 118-151, Sheet 9B (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/va/richmond-city-county/ed/118-151/m-t0627-04324-00541.jpg' },
+        { label: 'Richmond Times-Dispatch Obituary & Death Notice (Oct. 10, 1943, p. 28 via Newspapers.com)', url: 'https://www.newspapers.com/image/828037125/' }
       ]
     },
 
     {
       id: 'thomas-owen-morris-jr',
       name: 'Thomas Owen Morris Jr.',
-      dates: 'c. 1871–72 – Oct. 10, 1930',
+      dates: 'Aug. 2, 1871 – Oct. 10, 1930',
       birthYear: 1871,
       deathYear: 1930,
       birthPlace: 'Nashville, Tennessee',
@@ -1442,22 +1650,31 @@
       branch: 'morris',
       generation: 4,
       status: 'verified',
-      tagline: 'Prominent Nashville broker, produce merchant & son of former Nashville Mayor T. O. Morris',
+      tagline: 'Prominent Nashville merchandise & fruit broker; son of former Nashville Mayor T. O. Morris',
       summary:
-        'Born and reared in Nashville, son of former Nashville Mayor Thomas Owen Morris Sr. and Mary Snow Morris. Married Addie Martin Glenn (c. 1900; widowed Jan. 9, 1910), raising sons Glenn S. and Owen Morris at 605 Demonbreun Street while working as a Nashville merchandise broker (1910) and produce merchant (1920). Died suddenly Friday night, October 10, 1930 at age 59 after a few hours’ illness; buried at Mount Olivet Cemetery, Nashville.',
+        'Born August 2, 1871 in Nashville (corroborated by his 1930 Tennessee death certificate and 1900 Nashville census), son of former Nashville Mayor Thomas Owen Morris Sr. and Mary Snow Morris. Married Addie Martin Glenn on May 29, 1901 at Dr. Frank Glenn’s home on West Broad Street in Nashville (Nashville Banner, May 30, 1901; widowed Jan. 9, 1910), raising sons Glenn S. and Owen Morris at 605 Demonbreun Street while working as a merchandise/fruit broker (1910–30). Died of angina pectoris at 11:20 p.m. on Friday, October 10, 1930 at 605 Demonbreun Street, age 59 years 2 months 8 days; buried October 13 at Mount Olivet Cemetery.',
       tidbits: [
         {
-          title: 'Oct. 13, 1930 Front-Page Obituary Reveals Former Mayor Father & Mother’s Maiden Name',
-          text: 'The Nashville Banner’s Oct. 13, 1930 front-page obituary ("Services Held for Thomas O. Morris") resolves his death date (Friday night, Oct. 10, 1930, age 59; burial Mt. Olivet Cemetery; services at 605 Demonbreun St. by Dr. James I. Vance) and identifies him as son of the late former Nashville Mayor T. O. Morris and surviving mother Mrs. Mary Snow Morris, leaving sons Owen and Glenn, brothers E. L. and Dr. Henry Morris, and sister Miss Katherine Morris.',
+          title: 'Oct. 10, 1930 Tennessee Death Certificate & May 29, 1901 Nashville Banner Wedding',
+          text: 'Tennessee Certificate of Death #22464 (informant son Glenn Morris) verifies exact birth (Aug. 2, 1871), death (Oct. 10, 1930, 11:20 p.m., angina pectoris, 605 Demonbreun St., age 59y 2m 8d), deceased wife Mrs. Addie G. Morris, and parents Thomas O. Morris & Mary Snow; the May 30, 1901 Nashville Banner locks his quiet wedding to Addie Glenn on May 29, 1901 at Dr. Frank Glenn’s West Broad St. residence.',
           confidence: 'verified'
         },
         {
-          title: 'Nashville Merchandise Broker (1910) & Produce Merchant (1920) at 605 Demonbreun',
-          text: 'Both the 1910 (merchandise broker) and 1920 (produce merchant, age 48) Nashville censuses place widowed Thomas Owen Morris Jr. in his parents’ household at 605 Demonbreun Street alongside sons Glenn S. (8 / 17) and Owen T. Morris (5 / 15).',
+          title: 'Nashville Merchandise & Fruit Broker Across 1910, 1920 & 1930 Censuses',
+          text: 'Enumerated at 605 Demonbreun Street across 1910 (merchandise broker), 1920 (produce merchant, 48), and April 1930 (fruit broker, 58, living with 83-year-old widowed mother Mary Morris and son Glenn S.).',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/morris-glenn-1901-banner-wedding.jpg',
+          thumb: 'sources/thumbs/morris-glenn-1901-banner-wedding.jpg',
+          title: 'Morris–Glenn Wedding Report (May 29, 1901) — May 30, 1901 Nashville Banner',
+          year: 1901,
+          type: 'newspaper',
+          citation: 'Nashville Banner, Thursday, May 30, 1901, p. 5 (Society, Newspapers.com)',
+          notes: 'Reports quiet May 29, 1901 wedding of Thomas O. Morris Jr. and Addie Glenn at Dr. Frank Glenn’s West Broad St. residence, officiated by Dr. W. M. Anderson.'
+        },
         {
           file: 'sources/thomas-owen-morris-1910-nashville-census.jpg',
           thumb: 'sources/thumbs/thomas-owen-morris-1910-nashville-census.jpg',
@@ -1486,6 +1703,15 @@
           notes: 'The grandsons appear on sheet 9B.'
         },
         {
+          file: 'sources/mary-ann-morris-1930-nashville-census.jpg',
+          thumb: 'sources/thumbs/mary-ann-morris-1930-nashville-census.jpg',
+          title: 'Mary & Thomas Morris (605 Demonbreun St.) — April 3, 1930 Census (Nashville, TN)',
+          year: 1930,
+          type: 'census',
+          citation: '1930 U.S. Federal Census, Nashville, Davidson County, Tennessee, ED 19-22, sheet 2A, lines 47–50',
+          notes: 'Six months before his death: widowed Thomas Morris (58, Fruit Broker) living with 83-year-old mother Mary Morris and Glenn S. at 605 Demonbreun St.'
+        },
+        {
           file: 'sources/morris-spalding-1930-va-marriage.jpg',
           thumb: 'sources/thumbs/morris-spalding-1930-va-marriage.jpg',
           title: 'Owen Morris & Priscilla Moore Spalding — 1930 Richmond, VA Marriage Register',
@@ -1493,6 +1719,15 @@
           type: 'marriage',
           citation: 'Virginia Marriage Register (Richmond, VA, June 7, 1930)',
           notes: 'The handwritten return names both sets of parents. The groom’s mother is Annie here and Addie on his death record.'
+        },
+        {
+          file: 'sources/thomas-owen-morris-jr-1930-tn-death-cert.jpg',
+          thumb: 'sources/thumbs/thomas-owen-morris-jr-1930-tn-death-cert.jpg',
+          title: 'Thomas Owen Morris Jr. — Oct. 10, 1930 Tennessee Certificate of Death (#22464)',
+          year: 1930,
+          type: 'death',
+          citation: 'Tennessee State Department of Health Certificate of Death, Davidson Co. #22464 / local 2284 (Oct. 10, 1930)',
+          notes: 'Confirms birth Aug. 2, 1871 (age 59y 2m 8d), widower of Addie G. Morris, merchandise broker, parents Thomas O. Morris & Mary Snow, angina pectoris at 605 Demonbreun, informant Glenn Morris, Mt. Olivet burial.'
         },
         {
           file: 'sources/thomas-owen-morris-jr-1930-banner-obit.jpg',
@@ -1514,8 +1749,11 @@
         }
       ],
       sources: [
-        { label: 'Nashville Banner Front-Page Obituary (Oct. 13, 1930, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/604851837/' },
-        { label: '1910 & 1920 Nashville Censuses (605 Demonbreun St.), 1930 VA Marriage & 1960 VA Death Cert', url: 'https://www.ancestry.com/' }
+        { label: 'Tennessee Certificate of Death — Thomas Owen Morris Jr. (#22464, Oct. 10, 1930 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2376/images/33113_257937-02486' },
+        { label: 'Nashville Banner — Morris–Glenn Wedding (May 30, 1901, p. 5 via Newspapers.com)', url: 'https://www.newspapers.com/image/603723896/' },
+        { label: '1930 U.S. Federal Census — Nashville, TN ED 19-22, Sheet 2A (Internet Archive)', url: 'https://archive.org/download/15thcensus2239unit/page/n1040.jpg' },
+        { label: '1880 & 1900 Nashville Censuses (Demonbreun St., Internet Archive)', url: 'https://archive.org/download/12thcensusofpopu1564unit/12thcensusofpopu1564unit.pdf#page=198' },
+        { label: 'Nashville Banner Front-Page Obituary (Oct. 13, 1930, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/604851837/' }
       ]
     },
 
@@ -1532,11 +1770,11 @@
       generation: 4,
       status: 'verified',
       tagline: 'Daughter of John L. Glenn & wife of Thomas O. Morris Jr.; died of pneumonia Jan. 9, 1910',
-      summary: 'Born Addie Martin Glenn, daughter of the late Mr. and Mrs. John L. Glenn of Nashville (sister of Dr. W. F. Glenn, C. B. Glenn, and Mrs. Joseph Olwill). Married Thomas Owen Morris Jr. (son of ex-Mayor T. O. Morris) around 1900 and raised two young sons, Glenn and Owen. Died at 8:15 p.m. on Sunday, January 9, 1910 at her Linden Avenue home in Nashville after a two-week illness with pneumonia—just three months before her husband was enumerated as widowed in the April 1910 census.',
+      summary: 'Born Addie Martin Glenn, daughter of the late Mr. and Mrs. John L. Glenn of Nashville (sister of Dr. W. F. Glenn, C. B. Glenn, and Mrs. Joseph Olwill). Married Thomas Owen Morris Jr. (son of ex-Mayor T. O. Morris) on May 29, 1901 at Dr. Frank Glenn’s West Broad Street residence (Nashville Banner, May 30, 1901) and raised two young sons, Glenn and Owen. Died at 8:15 p.m. on Sunday, January 9, 1910 at her Linden Avenue home in Nashville after a two-week illness with pneumonia—just three months before her husband was enumerated as widowed in the April 1910 census.',
       tidbits: [
         {
-          title: 'Resolved: Full Legal Name "Addie Martin Glenn" & Jan. 9, 1910 Death',
-          text: 'The Tennessean’s Jan. 10, 1910 obituary and death notice resolve the clerical discrepancy between son Owen’s 1930 Richmond marriage ("Annie Glenn") and 1960 death certificate ("Addie Glenn"): her full name was Addie Martin Glenn Morris, who died Jan. 9, 1910 at 8:15 p.m. on Linden Avenue of pneumonia, leaving husband T. O. Morris Jr. and young sons Glenn (aged 8) and Owen.',
+          title: 'Resolved: Full Legal Name "Addie Martin Glenn," May 29, 1901 Wedding & Jan. 9, 1910 Death',
+          text: 'The May 30, 1901 Nashville Banner dates her quiet wedding to Thomas O. Morris Jr. to May 29, 1901 (at Dr. Frank Glenn’s home on West Broad St., officiated by Dr. W. M. Anderson); the Jan. 10, 1910 Tennessean resolves "Addie" vs. "Annie" and confirms her pneumonia death Jan. 9, 1910 on Linden Ave.',
           confidence: 'verified'
         },
         {
@@ -1546,6 +1784,15 @@
         }
       ],
       documents: [
+        {
+          file: 'sources/morris-glenn-1901-banner-wedding.jpg',
+          thumb: 'sources/thumbs/morris-glenn-1901-banner-wedding.jpg',
+          title: 'Morris–Glenn Wedding Report (May 29, 1901) — May 30, 1901 Nashville Banner',
+          year: 1901,
+          type: 'newspaper',
+          citation: 'Nashville Banner, Thursday, May 30, 1901, p. 5 (Society, Newspapers.com)',
+          notes: 'Reports quiet May 29, 1901 wedding of Addie Glenn and Thomas O. Morris Jr. at Dr. Frank Glenn’s residence on West Broad St., followed by a trip to Cincinnati before living on Demonbreun St.'
+        },
         {
           file: 'sources/addie-glenn-morris-1910-tennessean-obit.jpg',
           thumb: 'sources/thumbs/addie-glenn-morris-1910-tennessean-obit.jpg',
@@ -1565,6 +1812,15 @@
           notes: 'Clerically renders the groom’s deceased mother as "Annie Glenn" (resolved as Addie Martin Glenn by her 1910 Tennessean obituary).'
         },
         {
+          file: 'sources/thomas-owen-morris-jr-1930-tn-death-cert.jpg',
+          thumb: 'sources/thumbs/thomas-owen-morris-jr-1930-tn-death-cert.jpg',
+          title: 'Thomas Owen Morris Jr. — Oct. 10, 1930 Tennessee Certificate of Death (#22464)',
+          year: 1930,
+          type: 'death',
+          citation: 'Tennessee State Department of Health Certificate of Death, Davidson Co. #22464 / local 2284 (Oct. 10, 1930)',
+          notes: 'Identifies decedent Thomas Owen Morris Jr. as widower of "Mrs Addie G. Morris."'
+        },
+        {
           file: 'sources/owen-morris-1960-va-death-cert.jpg',
           thumb: 'sources/thumbs/owen-morris-1960-va-death-cert.jpg',
           title: 'Owen Morris — 1960 VA Certificate of Death (Richmond, VA)',
@@ -1575,8 +1831,9 @@
         }
       ],
       sources: [
+        { label: 'Nashville Banner — Morris–Glenn Wedding (May 30, 1901, p. 5 via Newspapers.com)', url: 'https://www.newspapers.com/image/603723896/' },
         { label: 'The Nashville Tennessean Obituary & Death Notice (Jan. 10, 1910, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/604192669/' },
-        { label: '1910 Nashville Census (Husband Widowed), 1930 VA Marriage & 1960 VA Death Cert', url: 'https://www.ancestry.com/' }
+        { label: 'Tennessee Certificate of Death — Thomas Owen Morris Jr. (#22464, Oct. 10, 1930 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2376/images/33113_257937-02486' }
       ],
       chartNotes: 'Previously flagged as a given-name conflict ("Annie" in 1930 vs. "Addie" in 1960); resolved by her Jan. 10, 1910 Tennessean obituary naming Mrs. Addie Martin Glenn Morris, daughter of Mr. & Mrs. John L. Glenn.',
     },
@@ -1645,6 +1902,24 @@
           notes: 'Confirms Dec. 18, 1890 marriage of B. S. Powell and Mamie Whitman.'
         },
         {
+          file: 'sources/powell-whitman-1891-alabama-baptist-wedding.jpg',
+          thumb: 'sources/thumbs/powell-whitman-1891-alabama-baptist-wedding.jpg',
+          title: 'B. S. Powell & Mamie I. Whitman Wedding — Jan. 8, 1891 The Alabama Baptist',
+          year: 1891,
+          type: 'newspaper',
+          citation: 'The Alabama Baptist (Montgomery, AL), Vol. 18 No. 2, January 8, 1891, p. 2, col. 6 (Samford Univ.)',
+          notes: 'Reports Dec. 18, 1890 wedding in the Lowndesboro Baptist church by Rev. G. S. Anderson (vs. "G. L. Anderson" in marriage book) and supplies Mamie’s middle initial "I."'
+        },
+        {
+          file: 'sources/benjamin-shelley-powell-1920-al-census.jpg',
+          thumb: 'sources/thumbs/benjamin-shelley-powell-1920-al-census.jpg',
+          title: 'Shelly B. & Mamie Powell Household — 1920 U.S. Census (Lowndesboro, AL)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Lowndesboro, Lowndes County, Alabama, ED 117, sheet 7B, lines 82–86',
+          notes: 'Enumerates Shelly B. Powell (62, general farm manager) with wife Mamie (62), daughters Louise (23) & Josephine (21), and boarder Cavis Cilly (66).'
+        },
+        {
           file: 'sources/benjamin-shelley-powell-1928-advertiser-obit.jpg',
           thumb: 'sources/thumbs/benjamin-shelley-powell-1928-advertiser-obit.jpg',
           title: 'Benjamin Shelly Powell — Oct. 4, 1928 Montgomery Advertiser Obituary',
@@ -1653,17 +1928,26 @@
           citation: 'The Montgomery Advertiser, Thursday, October 4, 1928, p. 6 (Newspapers.com)',
           notes: 'Reports his Oct. 3, 1928 death at 5:40 p.m. at a Montgomery infirmary (age 69), naming wife, Rev. Noble Powell of Charlottesville, daughters Mrs. A. C. Mitchell Jr. & Miss Josephine Powell, brothers Gaston & Frank C. Powell, and sister Miss Kate Powell.'
         },
+        {
+          file: 'sources/noble-cilley-powell-1968-md-death-cert.jpg',
+          thumb: 'sources/thumbs/noble-cilley-powell-1968-md-death-cert.jpg',
+          title: 'Rev. Noble C. Powell — Nov. 28, 1968 Baltimore City Death Certificate Extract',
+          year: 1968,
+          type: 'death',
+          citation: 'Maryland State Archives, Baltimore City Death Certificates, CE502-493, image n126 (Nov. 28, 1968; privacy-masked extract)',
+          notes: 'Names Benjamin Powell and Mary Whitman as parents of Bishop Noble C. Powell.'
+        }
       ],
-      chartNotes: 'Parentage to Seymour H. Powell and Josephine Judson Rice is triangulated across the saved 1860, 1870, 1880, 1890, and 1910 Lowndesboro records and corroborated by his 1928 Montgomery Advertiser obituary (naming siblings Gaston, Frank C., and Kate Powell). Inspect the original Oct. 3, 1928 Alabama death certificate (#25130) at an FSC/affiliate for cause of death and informant.',
+      chartNotes: 'Parentage to Seymour H. Powell and Josephine Judson Rice is triangulated across the 1860, 1870, 1880 (pp. 6–7), 1890, 1910, and 1920 Lowndesboro records and corroborated by his 1928 Montgomery Advertiser obituary (naming siblings Gaston, Frank C., and Kate Powell). Inspect the original Oct. 3, 1928 Alabama death certificate (#25130) at an FSC/affiliate for cause of death and informant.',
       nextLookups: [
         '[FSC/Affiliate Lookup] View scanned Oct. 3, 1928 Alabama Certificate of Death (FHL Film 1908458, DGS 004025729, Image 2780, Cert #25130, ARK https://www.familysearch.org/ark:/61903/1:1:JDNM-9R9) for medical cause of death and informant.'
       ],
       sources: [
+        { label: 'The Alabama Baptist — Powell–Whitman Wedding (Jan. 8, 1891, p. 2 via Samford University)', url: 'https://library.samford.edu/digitallibrary/tab/1891/1891010801rc.pdf#page=2' },
+        { label: '1920 U.S. Federal Census — Lowndesboro, AL ED 117, Sheet 7B (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/6061/images/4294325-00995' },
+        { label: 'Baltimore City Death Certificate — Rev. Noble C. Powell (MSA CE502-493, n126, Internet Archive)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-ce-502-000388-523/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_ce502_000493/page/n126.jpg' },
         { label: 'The Montgomery Advertiser Obituary (Oct. 4, 1928, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/413598459/' },
-        { label: 'Alabama Deaths Index (Oct. 3, 1928, Cert #25130, FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/1:1:JDNM-9R9' },
-        { label: '1860, 1870, 1880 & 1910 Lowndes Co. Censuses & 1890 AL Marriage', url: 'https://www.ancestry.com/' },
-        { label: 'Oakview Cemetery, Lowndesboro, AL Memorials (Find a Grave)', url: 'https://www.findagrave.com/' },
-        { label: 'David Hein, Noble Powell and the Episcopal Establishment (2001)', url: 'https://www.worldcat.org/' }
+        { label: 'Alabama Deaths Index (Oct. 3, 1928, Cert #25130, FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/1:1:JDNM-9R9' }
       ]
     },
 
@@ -1705,6 +1989,15 @@
           notes: 'The child’s identification as Mamie needs another record.'
         },
         {
+          file: 'sources/mary-whitman-1880-lowndesboro-census.jpg',
+          thumb: 'sources/thumbs/mary-whitman-1880-lowndesboro-census.jpg',
+          title: 'Mary Whitman (22, Sister-in-Law of Dr. Philip Cilley) — 1880 Census (Lowndesboro, AL)',
+          year: 1880,
+          type: 'census',
+          citation: '1880 U.S. Federal Census, Village of Lowndesboro, Lowndes County, AL, ED 111, p. 8, lines 33–38',
+          notes: 'Lists single Mary Whitman (22, Alabama; father b. Virginia, mother b. South Carolina) as sister-in-law in physician Philip Cilley and wife Sarah’s Lowndesboro home.'
+        },
+        {
           file: 'sources/powell-whitman-1890-al-marriage.jpg',
           thumb: 'sources/thumbs/powell-whitman-1890-al-marriage.jpg',
           title: 'B. S. Powell & Mamie Whitman — 1890 Lowndes County, AL Marriage',
@@ -1714,6 +2007,15 @@
           notes: 'Confirms Mamie Whitman’s Dec. 18, 1890 wedding to B. S. Powell in Lowndes County.'
         },
         {
+          file: 'sources/powell-whitman-1891-alabama-baptist-wedding.jpg',
+          thumb: 'sources/thumbs/powell-whitman-1891-alabama-baptist-wedding.jpg',
+          title: 'B. S. Powell & Mamie I. Whitman Wedding — Jan. 8, 1891 The Alabama Baptist',
+          year: 1891,
+          type: 'newspaper',
+          citation: 'The Alabama Baptist (Montgomery, AL), Vol. 18 No. 2, January 8, 1891, p. 2, col. 6 (Samford Univ.)',
+          notes: 'Names "Miss Mamie I. Whitman" marrying B. S. Powell on Dec. 18, 1890 in the Lowndesboro Baptist church by Rev. G. S. Anderson.'
+        },
+        {
           file: 'sources/mamie-powell-1910-census.jpg',
           thumb: 'sources/thumbs/mamie-powell-1910-census.jpg',
           title: 'Mamie W. Powell and household — 1910 Lowndesboro census',
@@ -1721,6 +2023,33 @@
           type: 'census',
           citation: '1910 U.S. Federal Census, Lowndesboro, Lowndes County, Alabama',
           notes: 'Mamie W. is head of household. Benjamin is not listed on this page.'
+        },
+        {
+          file: 'sources/benjamin-shelley-powell-1920-al-census.jpg',
+          thumb: 'sources/thumbs/benjamin-shelley-powell-1920-al-census.jpg',
+          title: 'Shelly B. & Mamie Powell Household — 1920 U.S. Census (Lowndesboro, AL)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Lowndesboro, Lowndes County, Alabama, ED 117, sheet 7B, lines 82–86',
+          notes: 'Lists Mamie Powell (62) with husband Shelly B. (62), daughters Louise (23) & Josephine (21), and boarder Cavis Cilly (66); reports father born Georgia (vs. Virginia in 1880 & 1910).'
+        },
+        {
+          file: 'sources/mary-whitman-powell-1930-al-census.jpg',
+          thumb: 'sources/thumbs/mary-whitman-powell-1930-al-census.jpg',
+          title: 'Widowed Mamie Powell & Daughter Josephine — 1930 Census (Lowndesboro, AL)',
+          year: 1930,
+          type: 'census',
+          citation: '1930 U.S. Federal Census, Lowndesboro, Lowndes County, Alabama, ED 43-19, sheet 13B, lines 87–89',
+          notes: 'Records widowed Mamie Powell (72, first married at 32, home $3,000) with daughter Josephine (31) and Davis Cilly (75, listed as stepsister).'
+        },
+        {
+          file: 'sources/mary-whitman-powell-1940-al-census.jpg',
+          thumb: 'sources/thumbs/mary-whitman-powell-1940-al-census.jpg',
+          title: 'Mamie W. Powell (Age 82) — 1940 U.S. Census (Lowndesboro, AL)',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Lowndesboro, Lowndes County, Alabama, ED 43-20, sheet 2A, lines 8–9 (NARA)',
+          notes: 'Lists widowed head Mamie W. Powell (82, informant, owned home $2,500) with widowed niece Louise C. Cilly (70).'
         },
         {
           file: 'sources/noble-powell-1941-consecration-family.jpg',
@@ -1739,14 +2068,27 @@
           type: 'newspaper',
           citation: 'The Baltimore Sun, Wednesday, April 22, 1942, p. 4 (Newspapers.com)',
           notes: 'Reports Bishop Noble C. Powell attending funeral rites in Lowndesboro, AL for his mother Mrs. Mary Whitman Powell, age 85, who died Sunday, April 19, 1942.'
+        },
+        {
+          file: 'sources/noble-cilley-powell-1968-md-death-cert.jpg',
+          thumb: 'sources/thumbs/noble-cilley-powell-1968-md-death-cert.jpg',
+          title: 'Rev. Noble C. Powell — Nov. 28, 1968 Baltimore City Death Certificate Extract',
+          year: 1968,
+          type: 'death',
+          citation: 'Maryland State Archives, Baltimore City Death Certificates, CE502-493, image n126 (Nov. 28, 1968; privacy-masked extract)',
+          notes: 'Names Mary Whitman alongside Benjamin Powell as parents of Bishop Noble C. Powell.'
         }
       ],
       sources: [
-        { label: 'The Baltimore Sun — "Bishop N. C. Powell At Mother’s Rites" (Apr. 22, 1942, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/373842602/' },
-        { label: '1860 & 1910 Lowndes Co. Censuses, 1890 AL Marriage & Apr. 19, 1942 AL Death Record', url: 'https://www.ancestry.com/' },
-        { label: 'Charles H. Farnam, History of the Descendants of John Whitman of Weymouth, Mass. (1889)', url: 'https://archive.org/' }
+        { label: '1880 U.S. Federal Census — Lowndesboro, AL ED 111, p. 8 (Mary Whitman in Cilley Home, Internet Archive)', url: 'https://archive.org/download/10thcensus0021unit/page/n4.jpg' },
+        { label: 'The Alabama Baptist — Powell–Whitman Wedding (Jan. 8, 1891, p. 2 via Samford University)', url: 'https://library.samford.edu/digitallibrary/tab/1891/1891010801rc.pdf#page=2' },
+        { label: '1920 U.S. Federal Census — Lowndesboro, AL ED 117, Sheet 7B (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/6061/images/4294325-00995' },
+        { label: '1930 U.S. Federal Census — Lowndesboro, AL ED 43-19, Sheet 13B (Internet Archive)', url: 'https://archive.org/download/15thcensus36usce/page/n552.jpg' },
+        { label: '1940 U.S. Federal Census — Lowndesboro, AL ED 43-20, Sheet 2A (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/al/lowndes-county/ed/43-20/m-t0627-00054-00545.jpg' },
+        { label: 'Baltimore City Death Certificate — Rev. Noble C. Powell (MSA CE502-493, n126, Internet Archive)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-ce-502-000388-523/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_ce502_000493/page/n126.jpg' },
+        { label: 'The Baltimore Sun — "Bishop N. C. Powell At Mother’s Rites" (Apr. 22, 1942, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/373842602/' }
       ],
-      chartNotes: 'The 1860 entry gives only M. B., age three. The identification and both parental links require another source.',
+      chartNotes: 'The 1880 Lowndesboro household of physician Philip Cilley & wife Sarah (matching Virginia/South Carolina parental birthplaces) strongly bridges 1860 child M. B. Whitman (3) to Mamie I. Whitman (m. 1890) and 1910–40 Mamie W. Powell; original 1942 Alabama death certificate or Whitman estate distribution is still needed to lock parentage conclusively.',
     },
 
     {
@@ -1779,8 +2121,13 @@
           confidence: 'verified'
         },
         {
-          title: 'Louisville Insurance Litigation ($31,200 Jury Verdict, 1910)',
-          text: 'Following five insurers’ suicide defenses, widow Grace Rustin brought consolidated actions in Louisville, Kentucky ($33,170 across five companies) and won a $31,200 jury verdict on Nov. 15, 1910 (with appeal still possible, later reflected in Nebraska appellate proceedings).',
+          title: 'Louisville Insurance Litigation & Kentucky Court of Appeals Affirmance (151 Ky. 103, 1912)',
+          text: 'Following five insurers’ suicide defenses, widow Grace Rustin won a $31,200 Louisville jury verdict on Nov. 15, 1910; on Dec. 10, 1912 the Kentucky Court of Appeals (151 Ky. 103, Chief Justice Hobson; rehearing denied 152 Ky. 42, Feb. 4, 1913) affirmed her judgment on the accident policies (a separate life-policy dispute reached the Nebraska Supreme Court in 98 Neb. 426, 1915).',
+          confidence: 'verified'
+        },
+        {
+          title: 'NYU M.D. (1897), Presbyterian Hospital NY & Creighton Medical College Surgery Chair',
+          text: 'Institutional rosters confirm Yale Sheffield Ph.B. (1895), NYU University Medical College M.D. (1897), Presbyterian Hospital surgical house surgeon (1898–1900), and Professor of Surgical & Regional Anatomy and Clinical Surgery at John A. Creighton Medical College, Omaha (1900–04), where he and Dr. J. P. Lord installed St. Joseph’s Hospital’s new X-ray machine in 1900.',
           confidence: 'verified'
         }
       ],
@@ -1883,16 +2230,24 @@
           type: 'newspaper',
           citation: 'The Omaha Daily News, Nov. 15, 1910, Front Page (p. 1)',
           notes: 'Front-page announcement of widow Grace Rustin winning the full $31,200 accident-indemnity verdict after an eight-day Louisville trial.'
+        },
+        {
+          file: 'sources/frederick-rustin-1912-ky-appeal.pdf',
+          title: 'Aetna Life Insurance Co. v. Rustin (151 Ky. 103, Affirming Judgment) — Dec. 10, 1912',
+          year: 1912,
+          type: 'probate',
+          citation: 'Kentucky Reports, Vol. 151, pp. 103–109 (Court of Appeals of Kentucky, Dec. 10, 1912; Caselaw Access Project)',
+          notes: 'Official appellate opinion by Chief Justice Hobson affirming Grace H. Rustin’s Louisville jury verdict against four accident insurers on Dr. Frederick Rustin’s Sept. 2, 1908 shooting.'
         }
       ],
       sources: [
-        { label: 'The Omaha Evening Bee Front-Page Report (Sept. 2, 1908 via Newspapers.com)', url: 'https://www.newspapers.com/image/743890110/?match=1&terms=%22Frederick%20Rustin%22' },
-        { label: 'Hartford Courant — Rustin v. Aetna Nebraska Supreme Court Appeal (1915 via Newspapers.com)', url: 'https://www.newspapers.com/image/369091910/' },
-        { label: '1880 & 1900 Omaha Censuses & 1898 Haverhill, MA Marriage Register', url: 'https://www.ancestry.com/' },
-        { label: 'Yale University Obituary Record / Class of 1894S', url: 'https://elischolar.library.yale.edu/' },
-        { label: 'Rustin v. Aetna Life Insurance Co. (Nebraska Supreme Court Reports)', url: 'https://www.courtlistener.com/' }
+        { label: 'Aetna Life Insurance Co. v. Rustin — 151 Ky. 103 (Dec. 10, 1912, Caselaw Access Project PDF)', url: 'https://static.case.law/ky/151/case-pdfs/0103-01.pdf' },
+        { label: 'Aetna Life v. Rustin Rehearing (152 Ky. 42, 1913) & Rustin v. Aetna Life (98 Neb. 426, 1915)', url: 'https://static.case.law/neb/98/case-pdfs/0426-01.pdf' },
+        { label: 'NYU Medical Alumni Catalogue (Class of 1897) & Creighton Medical College Bulletins (1900–04)', url: 'https://archive.org/download/alumnicat00generalnewyrich/alumnicat00generalnewyrich.pdf#page=542' },
+        { label: 'Yale Sheffield Class of 1895 Quindecennial Record (1912, Portrait & Bio, Internet Archive)', url: 'https://archive.org/download/quindecennialrec00yalerich/quindecennialrec00yalerich.pdf#page=148' },
+        { label: 'The Omaha Evening Bee Front-Page Report (Sept. 2, 1908 via Newspapers.com)', url: 'https://www.newspapers.com/image/743890110/?match=1&terms=%22Frederick%20Rustin%22' }
       ],
-      chartNotes: 'The newspaper accounts include conflicting testimony. The inquest did not identify a shooter. The 1910 newspaper reports a civil verdict, with an appeal still possible.',
+      chartNotes: 'The newspaper accounts include conflicting testimony and the inquest did not identify a shooter. Kentucky Court of Appeals decision 151 Ky. 103 (Dec. 10, 1912; reh’g denied 152 Ky. 42, Feb. 4, 1913) confirms Grace H. Rustin’s accident-insurance judgment was affirmed; Nebraska Supreme Court decision 98 Neb. 426 (1915) resolved the separate life-policy loan dispute.',
     },
 
     {
@@ -1916,17 +2271,26 @@
           confidence: 'verified'
         },
         {
-          title: 'Louisville Accident-Insurance Litigation ($31,200 Verdict, Nov. 15, 1910)',
-          text: 'In March 1909 the Evening World-Herald reported four Louisville circuit-court actions across five insurers totaling $33,170; on Nov. 15, 1910 the Omaha Daily News reported a jury verdict awarding her $31,200 after an eight-day trial (with appeal still possible).',
+          title: 'Louisville Accident-Insurance Litigation & 1912 Kentucky Appellate Affirmance (151 Ky. 103)',
+          text: 'In March 1909 Grace filed consolidated Louisville circuit-court suits totaling $33,170 and won a $31,200 jury verdict on Nov. 15, 1910; on Dec. 10, 1912 the Kentucky Court of Appeals (151 Ky. 103; reh’g 152 Ky. 42, 1913) affirmed her judgment against the four accident insurers (separate life-policy appeal decided in 98 Neb. 426, 1915).',
           confidence: 'verified'
         },
         {
-          title: 'Estate “Pentucket” in Charlottesville & Removal to Haverhill (Jan. 12, 1943)',
-          text: 'Her primary Jan. 12, 1943 Virginia Certificate of Death confirms exact dates (July 18, 1871 – Jan. 12, 1943), parents George C. How (Haverhill, MA) & Frances Seeley (Farmington, CT), usual residence “Pentucket” in Charlottesville (named for Haverhill’s indigenous name), and removal to Haverhill, Massachusetts.',
+          title: 'Estate “Pentucket” in Charlottesville (1920–40 Censuses) & Removal to Haverhill (Jan. 12, 1943)',
+          text: 'Federal censuses trace her 1920 arrival in Albemarle County lodging with cousin Russell Bradford, her 1930 home on Meadowbrook Hills with daughter Jennette and 83-year-old widowed aunt Janet Hale, and her 1940 Charlottesville residence. Her Jan. 12, 1943 Virginia death certificate names estate “Pentucket,” parents George C. How & Frances Seeley, and removal to Haverhill, MA.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/george-calvin-how-1880-haverhill-census.jpg',
+          thumb: 'sources/thumbs/george-calvin-how-1880-haverhill-census.jpg',
+          title: 'George & Frances How(e) with Grace F. (8) — 1880 U.S. Census (Haverhill, MA)',
+          year: 1880,
+          type: 'census',
+          citation: '1880 U.S. Federal Census, Ward 1, Haverhill, Essex County, MA, ED 182, p. 53, lines 2–5 (82 Main St.)',
+          notes: 'Enumerates 8-year-old Grace F. How(e) at 82 Main St. with parents George & Frances and 2-year-old sister Jennette (distinct generation from granddaughter Jennette How Rustin).'
+        },
         {
           file: 'sources/rustin-how-1898-ma-marriage.jpg',
           thumb: 'sources/thumbs/rustin-how-1898-ma-marriage.jpg',
@@ -2018,6 +2382,41 @@
           notes: 'Jennette’s birthplace reads Connecticut. Compare the 1900 return.'
         },
         {
+          file: 'sources/frederick-rustin-1912-ky-appeal.pdf',
+          title: 'Aetna Life Insurance Co. v. Rustin (151 Ky. 103, Affirming Judgment) — Dec. 10, 1912',
+          year: 1912,
+          type: 'probate',
+          citation: 'Kentucky Reports, Vol. 151, pp. 103–109 (Court of Appeals of Kentucky, Dec. 10, 1912; Caselaw Access Project)',
+          notes: 'Kentucky Court of Appeals affirms Grace H. Rustin’s Louisville jury verdict against four accident insurers.'
+        },
+        {
+          file: 'sources/grace-rustin-1920-albemarle-census.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1920-albemarle-census.jpg',
+          title: 'Grace H., Jeanette & Mary Rustin (at Cousin Russell Bradford’s) — 1920 Census (Albemarle Co., VA)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Charlottesville Dist., Albemarle Co., VA, ED 2, sheet 3A, lines 7–9',
+          notes: 'Documents widowed Grace H. Rustin (43, MA) with Jeanette & Mary lodging at cousin Russell Bradford’s residence in Charlottesville district.'
+        },
+        {
+          file: 'sources/grace-rustin-1930-albemarle-census.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1930-albemarle-census.jpg',
+          title: 'Grace H. & Jennette Rustin (Meadowbrook Hills) — 1930 Census (Albemarle Co., VA)',
+          year: 1930,
+          type: 'census',
+          citation: '1930 U.S. Federal Census, Charlottesville Dist., Albemarle Co., VA, ED 2-1, sheet 11B, lines 89–92',
+          notes: 'Documents Grace H. Rustin (58, widow, owned $25,000 home on Meadowbrook Hills) with daughter Jennette (30) and 83-year-old widowed aunt Janet Hale.'
+        },
+        {
+          file: 'sources/grace-rustin-1940-charlottesville-census.jpg',
+          thumb: 'sources/thumbs/grace-rustin-1940-charlottesville-census.jpg',
+          title: 'Grace H. & Jennette Rustin — 1940 U.S. Census (Charlottesville, VA)',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Charlottesville, Virginia, ED 104-8, sheet 61A, lines 26–28 (NARA)',
+          notes: 'Enumerates widowed Grace H. Rustin (68, MA, owned $10,000 home) with daughter Jennette (40, CT, office secretary).'
+        },
+        {
           file: 'sources/grace-rustin-1943-va-death-cert.jpg',
           thumb: 'sources/thumbs/grace-rustin-1943-va-death-cert.jpg',
           title: 'Grace How Rustin (“Pentucket”) — 1943 VA Certificate of Death (Charlottesville)',
@@ -2036,15 +2435,15 @@
           notes: 'Reports death at "Pentucket" on Meadowbrook Hills, parents George C. & Frances Seeley How of Haverhill, MA, St. Paul’s funeral conducted by Bishop Powell & Rev. Stephen Davenport, and Haverhill interment.'
         }
       ],
-      chartNotes: 'Pentucket appears as the usual residence. The earlier newspaper’s explanation of venue is conjecture. The saved reports do not establish the outcome of an appeal.',
+      chartNotes: 'The 1880 Haverhill census (ED 182 p. 53) and Kentucky Court of Appeals opinion (151 Ky. 103, 1912) have now been visually audited and incorporated, verifying both her childhood household and the appellate affirmance of her Louisville accident-insurance verdict.',
       sources: [
-        { label: 'The Daily Progress Obituary (Jan. 12, 1943, p. 7 via Newspapers.com)', url: 'https://www.newspapers.com/image/1070034469/' },
-        { label: 'Hartford Courant — Rustin v. Aetna Nebraska Supreme Court Appeal (1915 via Newspapers.com)', url: 'https://www.newspapers.com/image/369091910/' },
-        { label: '1900/1910 Omaha Censuses, 1898 MA Marriage & Jan. 12, 1943 VA Death Cert', url: 'https://www.ancestry.com/' },
-        { label: 'Rustin v. Aetna Life Insurance Co. Case File', url: 'https://www.courtlistener.com/' },
-        { label: 'First Congregational Church, Haverhill, MA — How Memorial Window Records', url: 'https://archive.org/' }
+        { label: '1880 U.S. Federal Census — Haverhill, MA ED 182, p. 53 (Internet Archive)', url: 'https://archive.org/download/10thcensus0529unit/page/n479.jpg' },
+        { label: 'Aetna Life Insurance Co. v. Rustin — 151 Ky. 103 (Dec. 10, 1912, Caselaw Access Project PDF)', url: 'https://static.case.law/ky/151/case-pdfs/0103-01.pdf' },
+        { label: '1920 U.S. Federal Census — Albemarle Co., VA ED 2, Sheet 3A (Internet Archive)', url: 'https://archive.org/download/14thcensusofpopu1878unit/page/n35.jpg' },
+        { label: '1930 U.S. Federal Census — Albemarle Co., VA ED 2-1, Sheet 11B (Internet Archive)', url: 'https://archive.org/download/15thcensus2434unit/page/n24.jpg' },
+        { label: '1940 U.S. Federal Census — Charlottesville, VA ED 104-8, Sheet 61A (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/va/charlottesville-city-county/ed/104-8/m-t0627-04305-00667.jpg' },
+        { label: 'The Daily Progress Obituary (Jan. 12, 1943, p. 7 via Newspapers.com)', url: 'https://www.newspapers.com/image/1070034469/' }
       ],
-      nextLookups: ["Locate the How household on an original Haverhill 1880 schedule, checking names, ages, district, sheet and line numbers. Obtain the Louisville court judgment and appellate disposition."],
     },
 
     {
@@ -2130,8 +2529,9 @@
       sources: [
         { label: 'Evening World-Herald — St. Louis World’s Fair Feature (Nov. 9, 1901, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/859691343/' },
         { label: 'Morning World-Herald — Henry B. Rustin Portrait Obituary (Feb. 28, 1906, p. 5 via Newspapers.com)', url: 'https://www.newspapers.com/image/860061541/' },
-        { label: '1880 U.S. Federal Census (Omaha, NE)', url: 'https://www.ancestry.com/' },
-        { label: 'Electrical World & Engineer — Henry B. Rustin Tribute (1906)', url: 'https://archive.org/' }
+        { label: 'Electrical World — Henry Rustin Obituary (Mar. 3, 1906, Vol. 47 No. 9, p. 505, Internet Archive)', url: 'https://archive.org/download/sim_electrical-world_1906-03-03_47_9/sim_electrical-world_1906-03-03_47_9.pdf#page=69' },
+        { label: '1898 Omaha Exposition Staff Roster (p. 12) & 1901 Pan-American Exposition Guide (Internet Archive)', url: 'https://archive.org/download/reportofgenerals00tranrich/reportofgenerals00tranrich.pdf#page=20' },
+        { label: 'Yale Sheffield Catalogues (1883–86) & Yale Obituary Record (1906, Internet Archive)', url: 'https://archive.org/download/1900t10obituary00yaleuoft/1900t10obituary00yaleuoft.pdf#page=659' }
       ]
     },
 
@@ -2141,7 +2541,7 @@
     {
       id: 'thomas-owen-morris-sr',
       name: 'Thomas Owen Morris Sr.',
-      dates: 'c. 1845 – Nov. 8, 1924',
+      dates: 'Aug. 2, 1845 – Nov. 8, 1924',
       birthYear: 1845,
       deathYear: 1924,
       birthPlace: 'Near Saundersville, Sumner County, TN',
@@ -2149,27 +2549,36 @@
       branch: 'morris',
       generation: 5,
       status: 'verified',
-      tagline: 'Mayor of Nashville (1905–1907), TN legislator, Board of Education president, County Court magistrate & Mason',
+      tagline: 'Mayor of Nashville (1905–1907), TN House (1889–90), County Court magistrate & 57-year Mason',
       summary:
-        'Mayor of Nashville (1905–1907), Tennessee state legislator, Board of Education president, Davidson County Court magistrate, and prominent Nashville wholesale grocer (Morris & Stratton; Morris, Grantland & ...). Born near Saundersville, Sumner County, TN to prominent Nashville merchant Henry Morris; educated in Nashville public schools and Crocker School near Nashville; raised Master Mason in Cumberland Lodge No. 8 on March 4, 1867. Died suddenly at 7 a.m. on November 8, 1924 at his 605 Demonbreun Street residence, age 79, survived by widow Mary Snow Morris, daughter Miss Katherine Morris, and four sons (Dr. Henry S., E. L., K. J., and T. O. Morris Jr.).',
+        'Mayor of Nashville (1905–1907; pictured in the 1907 Tennessee State Fair Official Souvenir), 46th Tennessee General Assembly representative (1889–90), Board of Education president, Davidson County Court magistrate, and wholesale grocer (Morris & Stratton). His Nov. 8, 1924 Tennessee death certificate (#2398, informant daughter Miss Kittie Morris) names parents Henry Morris and Cornelie Wills (both Tennessee) and enters birth Aug. 2, 1845 (with overtyped year — matching his son’s Aug. 2 birthday, worth cross-checking). Initiated Dec. 17, 1866 and raised Master Mason Mar. 4, 1867 in Cumberland Lodge No. 8; died suddenly of angina pectoris at 7 a.m. on Nov. 8, 1924 at 605 Demonbreun St., Nashville, age 79; buried Nov. 9 at Mount Olivet Cemetery.',
       tidbits: [
         {
-          title: 'Mayor of Nashville (1905–07), Legislator & County Court Magistrate (Nov. 1924 Obituaries)',
-          text: 'Both his Nov. 8, 1924 Nashville Banner front-page obituary and Nov. 9, 1924 Tennessean obituary confirm his exact death (Nov. 8, 1924, ~7 a.m. at 605 Demonbreun St., age 79; Banner cites angina pectoris, Tennessean acute indigestion), 1905–1907 mayoral term, one term in the Tennessee Legislature, presidency of the Board of Education, and 6-year Davidson County Court tenure.',
+          title: 'Nov. 8, 1924 Tennessee Death Certificate (#2398) & 1907 Mayoral Portrait',
+          text: 'Tennessee Certificate of Death #2398 confirms death at 605 Demonbreun St. on Nov. 8, 1924 (age 79, justice of the peace, angina pectoris, burial Nov. 9 at Mt. Olivet) and supplies parents Henry Morris & Cornelie Wills (informant Miss Kittie Morris); the 1907 Tennessee State Fair souvenir (p. 95) preserves his contemporary portrait captioned "Mayor T. O. Morris," and the 46th General Assembly composite (1889–90) documents his Tennessee House service.',
           confidence: 'verified'
         },
         {
-          title: 'Born Near Saundersville to Merchant Henry Morris & 57-Year Mason (Cumberland Lodge No. 8)',
-          text: 'Born near Saundersville, Sumner County, TN (where parents were residing temporarily), son of prominent Nashville merchant Henry Morris; raised to Master Mason in Cumberland Lodge No. 8 on March 4, 1867. Honorary pallbearers included Maxwell House Coffee founder Joel O. Cheek and Judge Litton Hickman.',
+          title: 'Born Near Saundersville to Merchant Henry Morris & Cumberland Lodge No. 8 Mason',
+          text: 'Cumberland Lodge No. 8’s 1912 roster records initiation Dec. 17, 1866 (before his Mar. 4, 1867 raising reported in the Nov. 9, 1924 Tennessean); honorary pallbearers included Maxwell House founder Joel O. Cheek and Judge Litton Hickman.',
           confidence: 'verified'
         },
         {
-          title: 'Produce Merchant (1910) & Magistrate (1920) at 605 Demonbreun St.',
-          text: 'Enumerated at 605 Demonbreun St. as a produce merchant in 1910 and as a 74-year-old magistrate ("Own Office") in 1920 alongside wife Mary, widowed son Thomas O. Jr., and grandsons Glenn S. and Owen T.',
+          title: 'Demonbreun Street Household Across Five Censuses (1880–1920)',
+          text: 'Enumerated at 104 Demonbreun St. in 1880 (35, salesman, with brother H. Baxter Morris) and at 605 Demonbreun St. across 1900 (wholesale grocer), 1910 (produce merchant), and 1920 (74, magistrate, "Own Office") alongside wife Mary, widowed son Thomas O. Jr., and grandsons Glenn S. and Owen T.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/thomas-owen-morris-sr-1907-mayor-portrait.jpg',
+          thumb: 'sources/thumbs/thomas-owen-morris-sr-1907-mayor-portrait.jpg',
+          title: 'Mayor T. O. Morris Portrait — 1907 Tennessee State Fair Official Souvenir (p. 95)',
+          year: 1907,
+          type: 'photo',
+          citation: 'Tennessee State Fair Official Souvenir (1907), p. 95 ("Nashville — Queen City of the South", Internet Archive)',
+          notes: 'Contemporary mayoral portrait captioned "Mayor T. O. Morris."'
+        },
         {
           file: 'sources/thomas-owen-morris-1910-nashville-census.jpg',
           thumb: 'sources/thumbs/thomas-owen-morris-1910-nashville-census.jpg',
@@ -2196,6 +2605,15 @@
           type: 'census',
           citation: '1920 U.S. Federal Census, Nashville, Davidson County, Tennessee (Sheet 9B)',
           notes: 'The grandsons appear on sheet 9B.'
+        },
+        {
+          file: 'sources/thomas-owen-morris-sr-1924-tn-death-cert.jpg',
+          thumb: 'sources/thumbs/thomas-owen-morris-sr-1924-tn-death-cert.jpg',
+          title: 'Thomas Owen Morris — Nov. 8, 1924 Tennessee Certificate of Death (#2398)',
+          year: 1924,
+          type: 'death',
+          citation: 'Tennessee State Department of Health Certificate of Death, Davidson Co. Reg. Dist. 21901, File #2398 (Nov. 8, 1924)',
+          notes: 'Confirms Nov. 8, 1924 death at 605 Demonbreun St. (age 79, Justice of Peace, angina pectoris), parents Henry Morris & Cornelie Wills (TN), Mt. Olivet burial Nov. 9, and overtyped birth Aug. 2, 1845.'
         },
         {
           file: 'sources/thomas-owen-morris-sr-1924-banner-obit.jpg',
@@ -2216,6 +2634,15 @@
           notes: 'Details 1905 mayoral election, Board of Education presidency, state legislature term, Master Mason Cumberland Lodge No. 8 (Mar. 4, 1867), widow & five children, and honorary/active pallbearers including Joel O. Cheek.'
         },
         {
+          file: 'sources/thomas-owen-morris-jr-1930-tn-death-cert.jpg',
+          thumb: 'sources/thumbs/thomas-owen-morris-jr-1930-tn-death-cert.jpg',
+          title: 'Thomas Owen Morris Jr. — Oct. 10, 1930 Tennessee Certificate of Death (#22464)',
+          year: 1930,
+          type: 'death',
+          citation: 'Tennessee State Department of Health Certificate of Death, Davidson Co. #22464 / local 2284 (Oct. 10, 1930)',
+          notes: 'Names Thomas O. Morris and Mary Snow as parents of Thomas Owen Morris Jr.'
+        },
+        {
           file: 'sources/thomas-owen-morris-jr-1930-banner-obit.jpg',
           thumb: 'sources/thumbs/thomas-owen-morris-jr-1930-banner-obit.jpg',
           title: '"Services Held for Thomas O. Morris" — Oct. 13, 1930 Nashville Banner (Front Page)',
@@ -2223,13 +2650,29 @@
           type: 'newspaper',
           citation: 'Nashville Banner, Monday, October 13, 1930, p. 1 (Newspapers.com)',
           notes: 'Identifies Thomas Owen Morris Jr. as "son of the late T. O. Morris, former mayor here."'
+        },
+        {
+          file: 'sources/mary-ann-morris-1934-tn-death-cert.jpg',
+          thumb: 'sources/thumbs/mary-ann-morris-1934-tn-death-cert.jpg',
+          title: 'Mary Snow Morris — Mar. 28, 1934 Tennessee Certificate of Death (#5000)',
+          year: 1934,
+          type: 'death',
+          citation: 'Tennessee State Department of Health Certificate of Death, Davidson Co. #5000 / local 757 (Mar. 28, 1934)',
+          notes: 'Records Mary Snow Morris as widow of T. O. Morris at 605 Demonbreun St.'
         }
       ],
+      chartNotes: 'Verify the Aug. 2, 1845 birth date on his 1924 death certificate (where the year is overtyped and day/month match son Thomas O. Morris Jr.’s Aug. 2 birthday) against an earlier family or census record.',
       sources: [
+        { label: 'Tennessee State Fair Official Souvenir (1907, p. 95 — Mayor T. O. Morris Portrait, Internet Archive)', url: 'https://archive.org/download/officialsouvenir00tenn/page/n96.jpg' },
+        { label: 'Tennessee Certificate of Death — Thomas Owen Morris (#2398, Nov. 8, 1924 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2376/images/33113_257858-00890' },
+        { label: 'Tennessee Certificate of Death — Thomas Owen Morris Jr. (#22464, Oct. 10, 1930 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2376/images/33113_257937-02486' },
+        { label: 'Tennessee Certificate of Death — Mary Snow Morris (#5000, Mar. 28, 1934 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2376/images/33113_257983-02511' },
+        { label: 'Tennessee House 46th General Assembly Composite (1889–90, T. O. Morris of Davidson)', url: 'https://capitol.tn.gov/house/archives/46GA/46composite.jpg' },
+        { label: 'Cumberland Lodge No. 8 Roster (1912, p. 19 — Initiated Dec. 17, 1866, Internet Archive)', url: 'https://archive.org/download/rosterofcumberla00free/page/n22.jpg' },
+        { label: '1880 & 1900 Nashville Censuses (104 & 605 Demonbreun St., Internet Archive)', url: 'https://archive.org/download/populationsc18801250unit/populationsc18801250unit.pdf#page=45' },
         { label: 'Nashville Banner — Ex-Mayor T. O. Morris Sr. Front-Page Obituary (Nov. 8, 1924, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/604892949/' },
         { label: 'The Tennessean — Former Mayor’s Funeral & Masonry Sketch (Nov. 9, 1924, p. 9 via Newspapers.com)', url: 'https://www.newspapers.com/image/178421831/' },
-        { label: 'Nashville Banner — Thomas O. Morris Jr. Obituary (Oct. 13, 1930, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/604851837/' },
-        { label: '1910 & 1920 U.S. Federal Censuses (Nashville, Davidson County, TN)', url: 'https://www.ancestry.com/' }
+        { label: 'Nashville Banner — Thomas O. Morris Jr. Obituary (Oct. 13, 1930, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/604851837/' }
       ]
     },
 
@@ -2237,7 +2680,7 @@
       id: 'mary-ann-morris',
       name: 'Mary Ann "Mary" (Snow) Morris',
       maidenName: 'Snow',
-      dates: 'c. 1847 – Mar. 28, 1934',
+      dates: 'Feb. 5, 1847 – Mar. 28, 1934',
       birthYear: 1847,
       deathYear: 1934,
       birthPlace: 'Nashville, TN',
@@ -2245,18 +2688,18 @@
       branch: 'morris',
       generation: 5,
       status: 'verified',
-      tagline: 'Widow of Nashville Mayor T. O. Morris Sr., dau. of Anthony & Catherine Stratton Snow; lived & died at 605 Demonbreun St.',
+      tagline: 'Widow of Nashville Mayor T. O. Morris Sr., dau. of Anthony & Katherine Stratton Snow; lived & died at 605 Demonbreun St.',
       summary:
-        'Lifelong Nashville resident born circa 1847 to Anthony Snow and Catherine Stratton Snow; educated at Elliot Female Academy and longtime active member of Hillsboro Presbyterian Church. Married future Nashville Mayor Thomas Owen Morris Sr. and remarkably died on March 28, 1934 (at 5:50 p.m., age 87, after a Tuesday-night stroke of paralysis) inside the very 605 Demonbreun Street house where she spent her childhood. Buried in Mount Olivet Cemetery; her March 29, 1934 Tennessean obituary explicitly names grandson Owen Morris of Richmond, Va.',
+        'Lifelong Nashville resident born February 5, 1847 in Tennessee (per her 1934 Tennessee death certificate #5000, informant son E. L. Morris of Madison), daughter of Anthony Snow and Katherine Stratton; educated at Elliot Female Academy and longtime active member of Hillsboro Presbyterian Church. Married future Nashville Mayor Thomas Owen Morris Sr. and headed 605 Demonbreun Street as an 83-year-old widow in April 1930 alongside son Thomas Jr. Died at 5:50 p.m. on March 28, 1934 (age 87 years 1 month 23 days, cerebral hemorrhage) inside her lifelong 605 Demonbreun Street home; buried March 30 at Mount Olivet Cemetery.',
       tidbits: [
         {
-          title: 'Mar. 29, 1934 Tennessean Obituary: Parents Anthony & Catherine Stratton Snow + Childhood Home',
-          text: 'Her Mar. 29, 1934 Tennessean obituary (p. 3) locks her death date (Wed., Mar. 28, 1934, 5:50 p.m., age 87), names her parents Anthony Snow and Catherine Stratton Snow, notes she died in the 605 Demonbreun St. house of her childhood (after 15 years as an invalid), cites Elliot Female Academy and Hillsboro Presbyterian Church, burial at Mount Olivet Cemetery, and names surviving daughter Miss Katherine Morris (Y.W.C.A. secretary), sons Dr. Henry S. & E. L. Morris, and five grandsons including Owen Morris of Richmond, Va.',
+          title: 'Mar. 28, 1934 Tennessee Death Certificate (#5000) & Tennessean Obituary',
+          text: 'Tennessee Certificate of Death #5000 (informant son E. L. Morris) locks exact birth date (Feb. 5, 1847), exact age (87y 1m 23d), cause (cerebral hemorrhage / arteriosclerosis & hypertension), parents Anthony Snow & Katherine Stratton (TN), widowhood of T. O. Morris, and Mar. 30 Mt. Olivet burial (note: certificate enters "Mary Snow Morris" without "Ann"); the Mar. 29 Tennessean obituary adds Elliot Female Academy, Hillsboro Presbyterian Church, and grandson Owen Morris of Richmond, Va.',
           confidence: 'verified'
         },
         {
-          title: 'Three-Generation Nashville Household (1910 & 1920 Censuses)',
-          text: 'Recorded as “Mary Ann” in 1910 and “Mary” (age 72) in 1920 (ED 30, Sheet 9A) at 605 Demonbreun St., Nashville alongside husband Thomas O. Morris Sr., widowed son Thomas O. Jr., adult children Katherine and Kindred J., and grandsons Glenn S. (8 / 17) and Owen T. (5 / 15).',
+          title: 'Four-Decade 605 Demonbreun Street Matriarch (1900, 1910, 1920 & 1930 Censuses)',
+          text: 'Enumerated at 605 Demonbreun St. in 1900 ("Mollie", 5 children born / 5 living), 1910 ("Mary Ann"), 1920 ("Mary", 72), and April 3, 1930 (83-year-old widowed head of household with widowed son Thomas Jr., 58, six months before his death).',
           confidence: 'verified'
         }
       ],
@@ -2289,6 +2732,24 @@
           notes: 'The grandsons appear on sheet 9B.'
         },
         {
+          file: 'sources/mary-ann-morris-1930-nashville-census.jpg',
+          thumb: 'sources/thumbs/mary-ann-morris-1930-nashville-census.jpg',
+          title: 'Mary & Thomas Morris (605 Demonbreun St.) — April 3, 1930 Census (Nashville, TN)',
+          year: 1930,
+          type: 'census',
+          citation: '1930 U.S. Federal Census, Nashville, Davidson County, Tennessee, ED 19-22, sheet 2A, lines 47–50',
+          notes: 'Enumerates 83-year-old widowed head Mary Morris at 605 Demonbreun St. with widowed son Thomas (58, Fruit Broker).'
+        },
+        {
+          file: 'sources/thomas-owen-morris-jr-1930-tn-death-cert.jpg',
+          thumb: 'sources/thumbs/thomas-owen-morris-jr-1930-tn-death-cert.jpg',
+          title: 'Thomas Owen Morris Jr. — Oct. 10, 1930 Tennessee Certificate of Death (#22464)',
+          year: 1930,
+          type: 'death',
+          citation: 'Tennessee State Department of Health Certificate of Death, Davidson Co. #22464 / local 2284 (Oct. 10, 1930)',
+          notes: 'Names Mary Snow (born Tennessee) alongside Thomas O. Morris as parents of Thomas Owen Morris Jr.'
+        },
+        {
           file: 'sources/thomas-owen-morris-jr-1930-banner-obit.jpg',
           thumb: 'sources/thumbs/thomas-owen-morris-jr-1930-banner-obit.jpg',
           title: '"Services Held for Thomas O. Morris" — Oct. 13, 1930 Nashville Banner (Front Page)',
@@ -2296,6 +2757,15 @@
           type: 'newspaper',
           citation: 'Nashville Banner, Monday, October 13, 1930, p. 1 (Newspapers.com)',
           notes: 'Names surviving mother "Mrs. Mary Snow Morris," supplying maiden surname Snow.'
+        },
+        {
+          file: 'sources/mary-ann-morris-1934-tn-death-cert.jpg',
+          thumb: 'sources/thumbs/mary-ann-morris-1934-tn-death-cert.jpg',
+          title: 'Mary Snow Morris — Mar. 28, 1934 Tennessee Certificate of Death (#5000)',
+          year: 1934,
+          type: 'death',
+          citation: 'Tennessee State Department of Health Certificate of Death, Davidson Co. #5000 / local 757 (Mar. 28, 1934)',
+          notes: 'Locks birth Feb. 5, 1847 (age 87y 1m 23d), widow of T. O. Morris at 605 Demonbreun St., parents Anthony Snow & Katherine Stratton, cerebral hemorrhage, and Mt. Olivet burial Mar. 30.'
         },
         {
           file: 'sources/mary-ann-morris-1934-tennessean-obit.jpg',
@@ -2308,9 +2778,12 @@
         }
       ],
       sources: [
+        { label: '1930 U.S. Federal Census — Nashville, TN ED 19-22, Sheet 2A (Internet Archive)', url: 'https://archive.org/download/15thcensus2239unit/page/n1040.jpg' },
+        { label: 'Tennessee Certificate of Death — Mary Snow Morris (#5000, Mar. 28, 1934 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2376/images/33113_257983-02511' },
+        { label: 'Tennessee Certificate of Death — Thomas Owen Morris Jr. (#22464, Oct. 10, 1930 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2376/images/33113_257937-02486' },
+        { label: '1880 & 1900 Nashville Censuses (104 & 605 Demonbreun St., Internet Archive)', url: 'https://archive.org/download/12thcensusofpopu1564unit/12thcensusofpopu1564unit.pdf#page=198' },
         { label: 'The Tennessean — Mrs. Mary Snow Morris Obituary (Mar. 29, 1934, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/168072485/' },
-        { label: 'Nashville Banner — Thomas O. Morris Jr. Obituary (Oct. 13, 1930, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/604851837/' },
-        { label: '1910 & 1920 U.S. Federal Censuses (Nashville, Davidson County, TN)', url: 'https://www.ancestry.com/' }
+        { label: 'Nashville Banner — Thomas O. Morris Jr. Obituary (Oct. 13, 1930, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/604851837/' }
       ]
     },
     {
@@ -2324,26 +2797,44 @@
       branch: 'powell',
       generation: 5,
       status: 'verified',
-      tagline: 'Lowndesboro pioneer planter since 1819 (83 yrs in AL); 1852 marriage & 1902 Montgomery Advertiser obit',
-      summary: 'Born in Oglethorpe County, Georgia in January 1817 and brought by his parents in 1819 to the dense woodland site of Lowndesboro, Alabama, where he spent the remaining 83 years of his life as a respected planter. Married Josephine Rice on August 24, 1852 (48 years married in 1900; 7 surviving children) and died at Lowndesboro on Sunday, March 16, 1902 (corroborated by his March 18, 1902 Montgomery Advertiser obituary).',
+      tagline: 'Lowndesboro pioneer planter since 1819 (83 yrs in AL); grandson & executor in Slaughter Cowling’s 1837/38 will',
+      summary: 'Born in Oglethorpe County, Georgia in January 1817 and brought in 1819 to Lowndesboro, Alabama, where he spent the next 83 years as a planter. Maternal grandfather Slaughter Cowling’s July 23, 1837 Lowndes County will (proved Feb. 5, 1838; recorded Mar. 14, 1838) explicitly names him first among the seven children of "my beloved daughter Martha U Powell" and appoints "my grandson Seymour H Powell" co-executor alongside his mother and Joseph H. Howard (proving maternal lineage without naming his father). Registered to vote in Lowndes Precinct 2 on June 27, 1867; married Josephine Rice on August 24, 1852 (48 years married in 1900; 7 surviving children) and died at Lowndesboro on Sunday, March 16, 1902.',
       tidbits: [
         {
-          title: 'Mar. 18, 1902 Montgomery Advertiser Obituary: 83 Years in Lowndesboro Since 1819',
-          text: 'Reports his Sunday, Mar. 16, 1902 death at home in Lowndesboro—born in Oglethorpe Co., GA in 1817, brought to Alabama by his parents in 1819 to the wooded site of Lowndesboro, where he spent 83 years as a planter—survived by widow, five sons and two daughters (including Gaston Powell and Mrs. Arthur Tyson of Montgomery), with Methodist funeral by Rev. A. Hood.',
+          title: 'Slaughter Cowling’s July 23, 1837 Will Proves Maternal Lineage & Co-Executorship',
+          text: 'Lowndes County Will Book pp. 63–65 (will dated July 23, 1837, proved Feb. 5, 1838 by C. T. Oliver, recorded Mar. 14, 1838 by clerk John Varner) leaves Slaughter Cowling’s estate (including 35 named enslaved people) for four years to daughter Martha U. Powell and her seven children — listing Seymour H. Powell first — and appoints "my grandson Seymour H Powell" co-executor. It proves his mother Martha U. Powell and maternal grandfather without naming his father or expanding "U."',
           confidence: 'verified'
         },
         {
-          title: 'Aug. 24, 1852 Lowndes County Marriage & 48-Year Partnership (1900 Census)',
-          text: 'Lowndes County Marriage Book p. 138 records the Aug. 19 license and Aug. 24, 1852 wedding of Seymour H. Powell and Josephine Rice (officiated by David B. Smedley, M.G.); the 1900 Lowndesboro census confirms 48 years married (Seymour 83, b. Jan. 1817 GA; Josephine 66, 8 children born, 7 living).',
+          title: '1867 Alabama Voter Registration & Complete 1850–1900 Lowndesboro Census Run',
+          text: 'Registered as "S. H. Powell" in Lowndes County Precinct 2 on June 27, 1867 (Vol. 1 p. 44, Oath Book B p. 88, on the same page as brother Wm. F. Powell). The newly recovered 1880 Lowndesboro p. 6 (lines 46–50: Seymour 63 GA, Josephine 48 AL, William 26, Kate 24, Sallie 22) joins directly across the reel boundary to p. 7 line 1 ("Shelley", 20, son), locking the 1850–1900 household sequence (noting 1860 Schedule 2 also records 39 unnamed enslaved people under S. H. Powell).',
           confidence: 'verified'
         },
         {
-          title: '1860–1910 Lowndesboro Triangulation Proves Son Benjamin Shelley Powell',
-          text: 'The 1870 Lowndesboro schedule lists Seymour H. (53), Josephine J. (37), William S. (17), Benjamen (11), Frank C. (6), and Marion (1/12) — matching the 1860 continuation (B. S. 7/12 & W. S. 7), the 1880 continuation (Shelley 20, Frank, Marion), and Mamie Whitman Powell’s 1910 household naming William S. (57) as Brother-in-law.',
+          title: 'Aug. 24, 1852 Marriage & Mar. 18, 1902 Montgomery Advertiser Obituary',
+          text: 'Married Josephine Rice on Aug. 24, 1852 (Lowndes Book p. 138; 48 years married in 1900, 8 born / 7 living); his Mar. 18, 1902 Montgomery Advertiser obituary confirms death Mar. 16, 1902 at Lowndesboro after 83 years in Alabama, survived by widow, five sons (incl. Gaston), and two daughters (incl. Mrs. Arthur Tyson).',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/slaughter-cowling-1837-will-p1.jpg',
+          thumb: 'sources/thumbs/slaughter-cowling-1837-will-p1.jpg',
+          title: 'Will of Slaughter Cowling (Names Daughter Martha U. & Grandson Seymour H. Powell) — July 23, 1837',
+          year: 1837,
+          type: 'probate',
+          citation: 'Lowndes County, Alabama Will Book, pp. 63–64 (Ancestry Film 005175961, image 59; dated July 23, 1837)',
+          notes: 'Proves Martha U. Powell is mother of Seymour H. Powell (listed first of her seven children) and appoints grandson Seymour H. Powell co-executor; does NOT expand middle initial U. or name Seymour’s father.'
+        },
+        {
+          file: 'sources/slaughter-cowling-1838-will-proof.jpg',
+          thumb: 'sources/thumbs/slaughter-cowling-1838-will-proof.jpg',
+          title: 'Slaughter Cowling Will — Codicil, Witness Proof (Feb. 5, 1838) & Clerk Recording (Mar. 14, 1838)',
+          year: 1838,
+          type: 'probate',
+          citation: 'Lowndes County, Alabama Will Book, pp. 64–65 (Ancestry Film 005175961, image 60; proved Feb. 5 / recorded Mar. 14, 1838)',
+          notes: 'Confirms execution date July 23, 1837 (refuting Ancestry’s July 22 index), witness C. T. Oliver’s Feb. 5, 1838 proof, clerk John Varner’s Mar. 14, 1838 recording, and codicil referencing Camden Co. GA Satilla River grants.'
+        },
         {
           file: 'sources/powell-rice-1852-al-marriage.jpg',
           thumb: 'sources/thumbs/powell-rice-1852-al-marriage.jpg',
@@ -2354,6 +2845,15 @@
           notes: 'Proves exact marriage date Aug. 24, 1852 in Lowndes County, AL (settling earlier 1852 vs. 1853 uncertainty).'
         },
         {
+          file: 'sources/seymour-h-powell-1867-al-voter-reg.jpg',
+          thumb: 'sources/thumbs/seymour-h-powell-1867-al-voter-reg.jpg',
+          title: 'S. H. Powell (Precinct 2, June 27, 1867) — Alabama Reconstruction Voter Registration',
+          year: 1867,
+          type: 'vital',
+          citation: 'Alabama 1867 Voter Registration Books, Lowndes County Vol. 1, p. 44, Oath Book B p. 88 (ADAH image 3717)',
+          notes: 'Registers S. H. Powell (White, June 27, 1867) on the same Lowndes County page as brothers Wm. F. Powell and J. W. Powell.'
+        },
+        {
           file: 'sources/seymour-powell-1870-census.jpg',
           thumb: 'sources/thumbs/seymour-powell-1870-census.jpg',
           title: 'Seymour H. & Josephine Powell with Benjamin (11) — 1870 Census (Lowndesboro)',
@@ -2361,6 +2861,15 @@
           type: 'census',
           citation: '1870 U.S. Federal Census, Lowndesboro, Lowndes County, Alabama',
           notes: 'Confirms 11-year-old son “Benjamen” in Seymour H. & Josephine Powell’s Lowndesboro household.'
+        },
+        {
+          file: 'sources/seymour-h-powell-1880-lowndesboro-census-p6.jpg',
+          thumb: 'sources/thumbs/seymour-h-powell-1880-lowndesboro-census-p6.jpg',
+          title: 'Seymour & Josephine Powell (Head Page, Lines 46–50) — 1880 Census (Lowndesboro, AL)',
+          year: 1880,
+          type: 'census',
+          citation: '1880 U.S. Federal Census, Lowndesboro, Lowndes County, AL, ED 111, p. 6, lines 46–50 (continues to p. 7)',
+          notes: 'Supplies the missing head sheet for the 1880 Lowndesboro household: Seymour Powell (63, GA), Josephine (48, AL), William (26), Kate (24), and Sallie (22), continuing onto p. 7 line 1 ("Shelley", 20).'
         },
         {
           file: 'sources/seymour-powell-1900-census.jpg',
@@ -2381,12 +2890,14 @@
           notes: 'Confirms Mar. 16, 1902 death at Lowndesboro, 1817 Oglethorpe Co. GA birth, 1819 arrival in Alabama, widow, five sons & two daughters (incl. Gaston Powell & Mrs. Arthur Tyson of Montgomery), and Methodist funeral.'
         }
       ],
-      chartNotes: 'Mar. 18, 1902 Montgomery Advertiser obituary corroborates Oglethorpe Co. GA birth (1817), 1819 migration to Lowndesboro, Mar. 16, 1902 death, and son Gaston Powell (brother of Benjamin Shelley Powell); keep separate from Seymour Powell Jr. via Lowndes probate.',
+      chartNotes: 'Slaughter Cowling’s July 23, 1837 will (Lowndes Will Book pp. 63–65) proves maternal parentage to Martha U. Powell (upgraded to verified parent), while paternal parentage to Seymour Powell Jr. remains candidate-parent pending Lowndes estate distribution naming Seymour H. as son of Seymour Powell dec’d. Note 1850 Lowndes census sheet 167A lists Seymour H. at age 31 (vs. 33 for Jan. 1817) in brother Wm. F. Powell’s household with "Martha A." (50), whereas 1860 p. 503 lists S. H. Powell (43, GA) near a separate 65-yr-old Georgia-born "M. U. Powell."',
       sources: [
+        { label: 'Lowndes County, AL Will Book pp. 63–65 — Will of Slaughter Cowling (July 23, 1837 / Mar. 14, 1838 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/005175961_00059' },
+        { label: 'Alabama 1867 Voter Registration — Lowndes Co. Vol. 1, p. 44 (S. H. Powell, ADAH)', url: 'https://digital.archives.alabama.gov/iiif/2/voter1867:3717/full/full/0/default.jpg' },
+        { label: '1880 U.S. Federal Census — Lowndesboro, AL ED 111, p. 6 (Internet Archive)', url: 'https://archive.org/download/10thcensus0020unit/page/n820.jpg' },
+        { label: '1850 & 1860 Lowndes County, AL Censuses (Sheet 167A, Sheet 503 & 1860 Schedule 2, Internet Archive)', url: 'https://archive.org/download/7thcensus0007unit/7thcensus0007unit.pdf#page=579' },
         { label: 'The Montgomery Advertiser — Seymour Powell Obituary (Mar. 18, 1902, p. 5 via Newspapers.com)', url: 'https://www.newspapers.com/image/412297890/' },
-        { label: '1852 Lowndes Co. Marriage & 1860, 1870, 1880, 1900 Lowndes Co. Censuses', url: 'https://www.ancestry.com/' },
-        { label: 'Lowndes County, AL Probate — Estate of Slaughter Cowling (1837/38)', url: 'https://www.familysearch.org/' },
-        { label: 'Oakview Cemetery, Lowndesboro, AL Gravestone (1817–1902)', url: 'https://www.findagrave.com/' }
+        { label: '1852 Lowndes Co. Marriage & 1870, 1900 Lowndes Co. Censuses', url: 'https://www.ancestry.com/' }
       ]
     },
 
@@ -2401,13 +2912,18 @@
       deathPlace: 'Lowndesboro, AL',
       branch: 'powell',
       generation: 5,
-      status: 'strong-lead',
-      tagline: 'Josephine Rice in the 1852 Lowndes County marriage record',
-      summary: 'The 1900 census reports June 1833 and eight children born, seven living. A handwritten obituary abstract names Rev. William Rice and Charlotte Huddleston. It reports death on January 3, 1909.',
+      status: 'verified',
+      tagline: 'Daughter of Methodist Protestant minister Rev. William Rice & Charlotte Huddleston; 1850–1900 Lowndes records',
+      summary: 'Enumerated at age 17 (Alabama-born) in Methodist Protestant clergyman William Rice and Charlotte’s Lowndes District household in September 1850, two years before her August 24, 1852 Lowndes County marriage to Seymour H. Powell. Head-page 1880 Lowndesboro (p. 6) and 1900 schedules record June 1833 birth and eight children born, seven living; a handwritten Feb. 18, 1909 Alabama Christian Advocate obituary abstract names parents Rev. William Rice and first wife Charlotte Huddleston and dates her death to January 3, 1909.',
       tidbits: [
         {
+          title: '1850 Lowndes District Household of Rev. William & Charlotte Rice',
+          text: 'The Sept. 17, 1850 Lowndes District census (sheet 104, family 16) lists "Josephine J." (age 17, born Alabama) in the household of Virginia-born "M P Clergyman" [Methodist Protestant] William Rice (63) and Georgia-born Charlotte (57) alongside Wesley P. (22) and Rebecca C. (19) — directly corroborating her 1909 obituary abstract.',
+          confidence: 'verified'
+        },
+        {
           title: '1852 Marriage & 1860–1900 Lowndesboro Family Records',
-          text: 'Married Seymour H. Powell on Aug. 24, 1852 (Lowndes Co. p. 138); enumerated across 1860 (J. J. Powell 27 with W. S. 7 & infant B. S. 7/12), 1870 (Josephine J. 37 with William S. 17 & Benjamen 11), and 1900 (b. June 1833 AL, married 48 yrs, 8 born, 7 living).',
+          text: 'Married Seymour H. Powell on Aug. 24, 1852 (Lowndes Co. p. 138); enumerated across 1860 (J. J. Powell 27 with infant B. S. 7/12), 1870 (Josephine J. 37 with Benjamen 11), 1880 (p. 6: Josephine 48, wife of Seymour 63, continuing to Shelley 20 on p. 7), and 1900 (b. June 1833 AL, married 48 yrs, 8 born, 7 living).',
           confidence: 'verified'
         },
         {
@@ -2417,6 +2933,14 @@
         }
       ],
       documents: [
+        {
+          file: 'sources/william-rice-1850-lowndes-census.pdf',
+          title: 'Rev. William & Charlotte Rice with Josephine J. (17) — Sept. 17, 1850 Census (Lowndes Dist., AL)',
+          year: 1850,
+          type: 'census',
+          citation: '1850 U.S. Federal Census, Lowndes District, Lowndes County, AL, sheet 104, family 16 (Sept. 17, 1850; Internet Archive)',
+          notes: 'Lists 17-year-old Josephine J. [Rice] (born Alabama) in the Lowndes household of Virginia-born M.P. [Methodist Protestant] Clergyman William Rice (63) and Georgia-born Charlotte (57).'
+        },
         {
           file: 'sources/powell-rice-1852-al-marriage.jpg',
           thumb: 'sources/thumbs/powell-rice-1852-al-marriage.jpg',
@@ -2445,6 +2969,15 @@
           notes: 'Lists Josephine Powell with 11-year-old son Benjamen in Lowndesboro.'
         },
         {
+          file: 'sources/seymour-h-powell-1880-lowndesboro-census-p6.jpg',
+          thumb: 'sources/thumbs/seymour-h-powell-1880-lowndesboro-census-p6.jpg',
+          title: 'Seymour & Josephine Powell (Head Page, Lines 46–50) — 1880 Census (Lowndesboro, AL)',
+          year: 1880,
+          type: 'census',
+          citation: '1880 U.S. Federal Census, Lowndesboro, Lowndes County, AL, ED 111, p. 6, lines 46–50 (continues to p. 7)',
+          notes: 'Lists Josephine Powell (48, wife, AL) with Seymour (63, GA) and older children William, Kate, and Sallie before Shelley (20) on p. 7.'
+        },
+        {
           file: 'sources/seymour-powell-1900-census.jpg',
           thumb: 'sources/thumbs/seymour-powell-1900-census.jpg',
           title: 'Seymour H. & Josephine Powell — 1900 U.S. Census (Lowndesboro, AL)',
@@ -2463,11 +2996,12 @@
           notes: 'The handwritten abstract reports a birth near Prattville in June 1833 with the day left blank.'
         }
       ],
-      chartNotes: 'The day of birth is blank in the abstract. Check the complete Alabama Christian Advocate notice and the original Rice family entries.',
+      chartNotes: 'The 1850 Lowndes census (sheet 104, family 16) independently places 17-year-old Josephine J. in Rev. William & Charlotte Rice’s home (showing M.P. Clergyman, not Baptist); the day of birth remains blank in the 1909 abstract.',
       sources: [
+        { label: '1850 U.S. Federal Census — Lowndes District, AL Sheet 104 (William Rice Household, Internet Archive)', url: 'https://archive.org/download/7thcensus0007unit/7thcensus0007unit.pdf#page=453' },
+        { label: '1880 U.S. Federal Census — Lowndesboro, AL ED 111, p. 6 (Internet Archive)', url: 'https://archive.org/download/10thcensus0020unit/page/n820.jpg' },
         { label: 'Alabama Christian Advocate Abstract (Feb. 18, 1909, FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SH-W367-6' },
-        { label: '1852 Lowndes Co. Marriage & 1860, 1870, 1880, 1900 Lowndes Co. Censuses', url: 'https://www.ancestry.com/' },
-        { label: 'Oakview Cemetery, Lowndesboro, AL Memorial (1833–1909)', url: 'https://www.findagrave.com/' }
+        { label: '1852 Lowndes Co. Marriage & 1860, 1870, 1900 Lowndes Co. Censuses', url: 'https://www.ancestry.com/' }
       ]
     },
 
@@ -2482,22 +3016,30 @@
       branch: 'powell',
       generation: 5,
       status: 'strong-lead',
-      tagline: 'Halifax, VA–born father of Mary "Mamie" Whitman Powell; preserved Salem apothecary Sarah Kast’s surname in Alabama',
+      tagline: 'Virginia-born Lowndesboro merchant (1850–60 censuses, Whitman & Tatum 1846–47); proposed father of Mamie Whitman Powell',
       summary:
-        'Born December 13, 1813 in Halifax, Virginia (confirmed on daughter Mamie’s 1942 Alabama death record) to New England transplant Daniel Whitman (of Stow, Massachusetts) and Sarah Kast (of Salem, Massachusetts). Preserved his mother’s distinctive colonial surname as his middle name and settled in Lowndesboro, Alabama. Married Mary Brown McCall of Camden, South Carolina; parents of Mary "Mamie" Irving (Whitman) Powell.',
+        'Virginia-born Lowndesboro merchant documented in the 1840 Lowndes census (J. K. Whitman), 1843 Lowndes County Chronicle ("J. K. Whitman, Esq."), 1850 Lowndes District census (sheet 123B: "James K Whitmon", 37, merchant, Virginia, with South Carolina-born Mary B., 31, and five children including Sarah K.), 1860 census (with 3-year-old M. B.), and April 1, 1880 Greenville Advocate death brief ("died at Lowndesboro last week, aged 68"). Proposed son of Daniel Whitman and Sarah Kast and proposed father of Mary "Mamie" Irving (Whitman) Powell.',
       tidbits: [
         {
-          title: 'Preserving the Colonial Kast Surname (Birthplace Confirmed: Halifax, VA)',
-          text: 'His middle name directly honors his mother Sarah (Kast) Whitman and maternal grandfather Dr. Philip Godfrid Kast, colonial Salem’s noted apothecary and merchant; Mamie’s 1942 Alabama death record specifies his birthplace as Halifax, Virginia.',
-          confidence: 'strong-lead'
+          title: '1850 Lowndes District Census & 1843–47 Local Merchant Records (With Namesake Warning)',
+          text: 'The Oct. 21, 1850 Lowndes census (sheet 123B, lines 34–40) lists "James K Whitmon" (37, merchant, VA), "Mary B" (31, SC), and children Sarah K. (9), Hugh B. (7), Cecil (5), Margaret (3), and James (1) — matching the Virginia/South Carolina parental birthplaces of Mary Whitman (1880, sister-in-law of Dr. Philip Cilley & Sarah) and Mamie W. Powell (1910). Note also 1850/1860 Schedule 2 entries (36 unnamed enslaved people in 1850) and two Lowndes probate vouchers signed "J. K. Whitman" (1846–47 Caroline M. Powell account via Whitman & Tatum; plus two 1843 accounts misfiled under Seymour Powell’s tab that actually belong to an unrelated decedent James Powell!).',
+          confidence: 'verified'
         },
         {
-          title: 'North-to-South Migration Bridge',
-          text: 'Born in Halifax, Virginia during his parents’ southward migration from Massachusetts and New Hampshire to Tennessee, before planting the Whitman line firmly in Lowndesboro, Alabama.',
+          title: 'Preserving the Colonial Kast Surname & Apr. 1, 1880 Greenville Advocate Notice',
+          text: 'Middle initial "K." and eldest daughter "Sarah K." echo proposed mother Sarah (Kast) Whitman (b. Salem, MA 1772, d. New Market, AL 1863); the Apr. 1, 1880 Greenville Advocate confirms death at Lowndesboro in late March 1880 (printing age 68 vs. Dec. 1813 birth).',
           confidence: 'strong-lead'
         }
       ],
       documents: [
+        {
+          file: 'sources/james-kast-whitman-1850-lowndes-census.pdf',
+          title: 'James K. & Mary B. Whitmon [Whitman] Household — Oct. 21, 1850 Census (Lowndes Co., AL)',
+          year: 1850,
+          type: 'census',
+          citation: '1850 U.S. Federal Census, Lowndes District, Lowndes County, AL, sheet 123B, lines 34–40 (Internet Archive)',
+          notes: 'Enumerates James K. Whitmon (37, merchant, Virginia) and Mary B. (31, South Carolina) with Sarah K. (9), Hugh B. (7), Cecil (5), Margaret (3), and James (1) — predating 1857 birth of Mamie.'
+        },
         {
           file: 'sources/mary-whitman-1860-census.jpg',
           thumb: 'sources/thumbs/mary-whitman-1860-census.jpg',
@@ -2518,11 +3060,13 @@
         }
       ],
       sources: [
-        { label: 'The Greenville Advocate — Lowndes County News Death Brief (Apr. 1, 1880, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/244614479/' },
-        { label: 'Charles H. Farnam, History of the Descendants of John Whitman of Weymouth, Mass. (1889)', url: 'https://archive.org/' },
-        { label: 'Lowndes County, AL 1860 Census & Mamie Powell 1942 AL Death Record', url: 'https://www.ancestry.com/' }
+        { label: '1850 U.S. Federal Census — Lowndes District, AL Sheet 123B (Whitman Household, Internet Archive)', url: 'https://archive.org/download/7thcensus0007unit/7thcensus0007unit.pdf#page=492' },
+        { label: 'Lowndes County, AL Probate Vouchers — Caroline M. Powell / Whitman & Tatum (1846–47, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/007736899_02879' },
+        { label: 'Namesake Warning — 1843 Estate of James Powell (Misfiled under Seymour Powell Tab, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/007736899_03118' },
+        { label: 'Lowndes Court House (1843 J. K. Whitman, Esq., p. 89) & 1840–60 Lowndes Censuses (Internet Archive)', url: 'https://archive.org/download/lowndescourthouse/lowndescourthouse.pdf#page=105' },
+        { label: 'The Greenville Advocate — Lowndes County News Death Brief (Apr. 1, 1880, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/244614479/' }
       ],
-      chartNotes: 'The Apr. 1, 1880 Greenville Advocate confirms James K. Whitman died at Lowndesboro in late March 1880 (printing age 68 vs. 1813 birth). The 1860 schedule supplies initials and no relationships; verify parentage and children via probate distribution.',
+      chartNotes: 'The 1850 Lowndes census (sheet 123B) confirms James K. (37, VA), Mary B. (31, SC), and daughter Sarah K. (matching Sarah Cilley in 1880 with sister-in-law Mary Whitman, 22). Namesake caution: 1843 Lowndes probate accounts naming merchant James K. Whitman (frames 3118–3121) belong to decedent James Powell, NOT Seymour Powell. Probate distribution is still needed to lock parentage to Daniel/Sarah and to Mamie.',
     },
 
     {
@@ -2537,17 +3081,25 @@
       branch: 'powell',
       generation: 5,
       status: 'strong-lead',
-      tagline: 'South Carolina–born wife of James Kast Whitman Sr. & grandmother of Bishop Noble Cilley Powell',
+      tagline: 'South Carolina–born wife of James Kast Whitman Sr. (1850 & 1860 Lowndes censuses)',
       summary:
-        'Born January 15, 1818 in Camden, Kershaw County, South Carolina (corroborated on daughter Mamie’s 1942 Alabama death record) to Hugh McCall and Mary Brown. Married James Kast Whitman Sr. and settled in Lowndesboro, Alabama, appearing with 3-year-old daughter Mary "Mamie" Irving (Whitman) Powell in the 1860 Lowndes County Census.',
+        'South Carolina–born Mary B. Whitman enumerated in Lowndes County, Alabama in 1850 (sheet 123B, age 31, born South Carolina, with Virginia-born merchant James K. Whitmon and children Sarah K., Hugh B., Cecil, Margaret, and James) and 1860 (age 37, with 3-year-old M. B.). Secondary Whitman genealogy and daughter Mamie’s 1942 death index identify her as Mary Brown McCall, born January 15, 1818 in Camden, Kershaw County, South Carolina.',
       tidbits: [
         {
-          title: 'Camden, South Carolina Roots & 1860 Lowndes County Census',
-          text: 'Daughter of Hugh McCall and Mary Brown of historic Camden, Kershaw County, South Carolina (confirmed as Camden, SC on Mamie’s 1942 death record), linking Scots-Irish Carolina stock with the Massachusetts Whitman–Kast lineage in Alabama.',
+          title: '1850 & 1860 Lowndes County Censuses & Camden, SC Roots',
+          text: 'The 1850 Lowndes District census (sheet 123B, lines 34–40) lists South Carolina–born Mary B. (31) alongside merchant James K. Whitmon (37, VA) and five children — including Hugh B. (echoing proposed father Hugh McCall) and Sarah K. (matching 1880 sister-in-law Sarah Cilley).',
           confidence: 'strong-lead'
         }
       ],
       documents: [
+        {
+          file: 'sources/james-kast-whitman-1850-lowndes-census.pdf',
+          title: 'James K. & Mary B. Whitmon [Whitman] Household — Oct. 21, 1850 Census (Lowndes Co., AL)',
+          year: 1850,
+          type: 'census',
+          citation: '1850 U.S. Federal Census, Lowndes District, Lowndes County, AL, sheet 123B, lines 34–40 (Internet Archive)',
+          notes: 'Lists South Carolina-born Mary B. (31) with merchant James K. Whitmon (37, VA) and five children.'
+        },
         {
           file: 'sources/mary-whitman-1860-census.jpg',
           thumb: 'sources/thumbs/mary-whitman-1860-census.jpg',
@@ -2559,10 +3111,11 @@
         }
       ],
       sources: [
+        { label: '1850 U.S. Federal Census — Lowndes District, AL Sheet 123B (Whitman Household, Internet Archive)', url: 'https://archive.org/download/7thcensus0007unit/7thcensus0007unit.pdf#page=492' },
         { label: '1860 Lowndes County, AL Census & Mamie Powell 1942 AL Death Record', url: 'https://www.ancestry.com/' },
         { label: 'Charles H. Farnam, History of the Descendants of John Whitman (1889)', url: 'https://archive.org/' }
       ],
-      chartNotes: 'The 1860 schedule supplies initials and no relationships. Verify the identification with a marriage record and probate distribution.',
+      chartNotes: 'The 1850 and 1860 schedules confirm South Carolina-born Mary B. alongside James K. Whitman without stating maiden surname McCall or explicit relationships; verify via marriage record and probate distribution.',
     },
 
     {
@@ -2577,27 +3130,45 @@
       branch: 'rustin',
       generation: 5,
       status: 'verified',
-      tagline: 'Charles B. Rustin of Omaha, reported dead in Nome on July 18, 1900',
+      tagline: 'Vermont-born Sioux City pioneer, 1875 Nebraska State Senator, Omaha smelter capitalist & Nome Gold Rush fatality',
       summary:
-        'The 1880 Omaha household includes Charles, Mary and sons Henry, Fred and Wilkins. The Omaha Daily Bee reported that Charles died of pneumonia in Nome on July 18, 1900. The saved 1900 Omaha schedule is a continuation and does not show Charles.',
+        'Born March 1836 in Vermont (Mt. Holly 1850 census places 15-year-old Charles Rustin in farmer Orlando B. Dickerman’s household; Sioux City June 6, 1860 census records 24-year-old Vermont-born C. B. Rustin and Ohio-born Mary, married within the year). Served as District 5 Nebraska State Senator and smelter in 1875, signed the 1880 Omaha branch-mint Senate memorial, and headed the 205 S. 37th St. household as "Broker, Cap’t’list" on Sheet 1A of the June 1, 1900 Omaha census (married 41 years) while sailing north to Cape Nome, Alaska — where he died of pneumonia on July 18, 1900 (buried Forest Lawn Cemetery, Omaha, Aug. 6, 1900).',
       tidbits: [
         {
-          title: 'Builder of Omaha Industry (ASARCO, Tramways & White Lead)',
-          text: 'Co-founded and directed major pillars of Omaha’s industrial boom, including the Omaha Smelting & Refining Co. (later merged into the American Smelting and Refining Company / ASARCO), the Omaha Cable Tramway Co., and the Omaha White Lead Co.',
-          confidence: 'strong-lead'
+          title: 'Mount Holly, VT (1850) → Sioux City Newlyweds (1860) → 1875 Nebraska Senator & 1900 Sheet 1A',
+          text: 'Newly audited primary schedules bridge his entire westward arc: age 15 with Orlando B. Dickerman in Mt. Holly, VT (Sept. 7, 1850) → newlywed farmer C. B. Rustin (24, VT) & Mary (24, OH, married within year) in Sioux City, IA (June 6, 1860, one sheet after brother Gilbert & mother Sarah) → 1875 Nebraska State Senator & smelter (age 39, District 5) → 1880 & 1900 Omaha (Sheet 1A line 50: "Chas B.", b. Mar. 1836, age 64, M-41, Broker / Capitalist at 205 S. 37th St.).',
+          confidence: 'verified'
         },
         {
-          title: 'Civil War Service on the Iowa Frontier (1862–63)',
-          text: 'Commissioned 1st Lieutenant of Company E, Iowa Northern Border Brigade (1862–63), protecting northwestern Iowa settlements during the Civil War; later widely known in Nebraska by the honorific "Capt. C. B. Rustin."',
-          confidence: 'strong-lead'
+          title: 'Builder of Omaha Industry (Smelting, Board of Trade, Tramways & Iowa Frontier Service)',
+          text: 'Listed as Omaha smelter in the 1875 Nebraska Legislative Manual (serving on Finance, Incorporations, and Railroads committees) and signer of the May 3, 1880 Omaha Board of Trade U.S. Senate mint memorial; regional histories also credit him with the Omaha Smelting & Refining Co. (ASARCO), Cable Tramway Co., and 1862–63 service as 1st Lt., Co. E, Iowa Northern Border Brigade.',
+          confidence: 'verified'
         },
         {
           title: '“Back From Frozen North” — Died of Pneumonia in Nome City (July 18, 1900)',
-          text: 'The Omaha Daily Bee (Aug. 6, 1900, p. 1) recounted his dramatic final voyage: sailing north in May 1900 as adviser to three Omaha prospectors (John Coad, Ned French, and A. K. Lipe), quarantined 8–10 days offshore during a smallpox scare, trekking to Anvil Creek for mining claims, falling ill July 13, and dying of pneumonia July 18 in Nome City before his three companions escorted his embalmed remains home to 205 S. 37th St., Omaha (Forest Lawn Cemetery).',
+          text: 'The Omaha Daily Bee (Aug. 6 front page & Aug. 7 p. 7 funeral report) recounted his final voyage north in May 1900 with John Coad, Ned French, and A. K. Lipe, offshore smallpox quarantine, Anvil Creek trek, fatal pneumonia July 18 in Nome City, and Aug. 6 funeral by Rev. H. C. Herring at 205 S. 37th St. with Forest Lawn interment.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/charles-bradley-rustin-1850-mt-holly-census.jpg',
+          thumb: 'sources/thumbs/charles-bradley-rustin-1850-mt-holly-census.jpg',
+          title: 'Charles Rustin (15, in Orlando B. Dickerman Household) — Sept. 7, 1850 Census (Mt. Holly, VT)',
+          year: 1850,
+          type: 'census',
+          citation: '1850 U.S. Federal Census, Mount Holly, Rutland County, Vermont, dwelling 1087, family 1110, lines 40–42 (Ancestry)',
+          notes: 'Enumerates Vermont-born schoolboy Charles Rustin (15; ~1 yr high for Mar. 1836 birth) in the Mount Holly home of farmer Orlando B. Dickerman (54) — bridging Wallingford/Mt. Holly Rustin and Dickerman families.'
+        },
+        {
+          file: 'sources/charles-bradley-rustin-1860-sioux-city-census.jpg',
+          thumb: 'sources/thumbs/charles-bradley-rustin-1860-sioux-city-census.jpg',
+          title: 'C. B. & Mary Rustin (Married Within Year) — June 6, 1860 Census (Sioux City, IA)',
+          year: 1860,
+          type: 'census',
+          citation: '1860 U.S. Federal Census, Sioux City, Woodbury County, Iowa, p. 9, dwelling 99, family 80, lines 27–28 (Ancestry)',
+          notes: 'Lists C. B. Rustin (24, farmer, Vermont) and Mary (24, Ohio) marked married within the year, one page after brother Gilbert and mother Sarah Rustin.'
+        },
         {
           file: 'sources/charles-rustin-1880-census.jpg',
           thumb: 'sources/thumbs/charles-rustin-1880-census.jpg',
@@ -2615,6 +3186,15 @@
           type: 'marriage',
           citation: 'Massachusetts Marriage Register, Haverhill, Essex County (June 14, 1898)',
           notes: 'Names Charles B. Rustin and Mary W. Wilkins as parents of groom Dr. Frederick Rustin.'
+        },
+        {
+          file: 'sources/charles-bradley-rustin-1900-omaha-census-1a.jpg',
+          thumb: 'sources/thumbs/charles-bradley-rustin-1900-omaha-census-1a.jpg',
+          title: 'Chas. B. Rustin (Head, 205 S. 37th St., Sheet 1A) — June 1, 1900 Census (Omaha, NE)',
+          year: 1900,
+          type: 'census',
+          citation: '1900 U.S. Federal Census, Omaha Ward 9, Douglas County, NE, ED 96, sheet 1A, line 50 (continues on sheet 1B)',
+          notes: 'Supplies the previously missing head line of Family 9: Chas. B. Rustin (b. Mar. 1836, 64, M-41, Vermont, "Broker / Cap’t’list"); wife Mary W. & sons continue on Sheet 1B.'
         },
         {
           file: 'sources/charles-rustin-1900-nome-alaska.jpg',
@@ -2636,10 +3216,12 @@
         }
       ],
       sources: [
-        { label: '1880 & 1900 Omaha Censuses & 1898 Haverhill, MA Marriage Register', url: 'https://www.ancestry.com/' },
-        { label: 'Roster and Record of Iowa Soldiers in the War of the Rebellion (Northern Border Brigade)', url: 'https://archive.org/' },
-        { label: 'Omaha World-Herald / Omaha Daily Bee Obituary (July 1900) & Forest Lawn Cemetery', url: 'https://chroniclingamerica.loc.gov/' },
-        { label: 'Arthur C. Wakeley, Omaha: The Gate City and Douglas County, Nebraska (1917)', url: 'https://archive.org/' }
+        { label: '1850 U.S. Federal Census — Mount Holly, VT (Charles Rustin in Orlando Dickerman Home, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4206190_00731' },
+        { label: '1860 U.S. Federal Census — Sioux City, IA p. 9 (C. B. & Mary Rustin, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7667/images/4230555_00451' },
+        { label: '1900 U.S. Federal Census — Omaha Ward 9, ED 96, Sheet 1A (Chas. B. Rustin, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7602/images/4119887_00341' },
+        { label: 'Nebraska Legislative Manual (1875, p. 6 — Senator C. B. Rustin, Smelter)', url: 'https://govdocs.nebraska.gov/epubs/L3000/H001-1875.pdf#page=5' },
+        { label: 'Omaha Daily Bee — Funeral of Capt. C. B. Rustin (Aug. 7, 1900, p. 7 via Library of Congress)', url: 'https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_julius_ver01:data:sn99021999:00237284975:1900080701:0166/full/full/0/default.jpg' },
+        { label: 'Congressional Record, U.S. Senate (May 3, 1880, p. 2942 — Omaha Mint Memorial, GovInfo)', url: 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1880-pt3-v10/pdf/GPO-CRECB-1880-pt3-v10-28.pdf' }
       ]
     },
 
@@ -2655,21 +3237,30 @@
       branch: 'rustin',
       generation: 5,
       status: 'conflict',
-      tagline: 'Mary W. Wilkins on Frederick’s marriage return',
-      summary: 'The 1880 household lists Mary at 44. The 1900 schedule records February 1836, age 64, and the 1910 schedule gives age 75.',
+      tagline: 'Ohio-born Sioux City newlywed (1860) & Omaha matriarch; Mary W. Wilkins on Frederick’s 1898 marriage return',
+      summary: 'Enumerated in Sioux City, Iowa on June 6, 1860 (age 24, born Ohio, marked married within the year alongside C. B. Rustin, 24, Vermont) and across three Omaha censuses: 1880 (age 44), 1900 (recorded as Feb. 1836, age 64, married 41 years, 5 children born / 3 living), and 1910 (age 75). Named Mary W. (Wilkins) on son Frederick’s 1898 Haverhill marriage register.',
       tidbits: [
         {
-          title: 'Omaha Matriarch Across Three Censuses & Birth-Year Conflict (1835 vs. 1836)',
-          text: 'Named “Mary W. (Wilkins)” on son Dr. Frederick Rustin’s 1898 Haverhill marriage register; enumerated in Omaha in 1880 (44), 1900 (recorded as Feb. 1836, age 64 — conflicting by one year with the reported Feb. 4, 1835 birth date), and 1910 (age 75, living with widowed daughter-in-law Grace and granddaughters Jennette and Mary).',
+          title: 'Sioux City Newlyweds (1860) & Birth-Year Conflict (1835 vs. 1836)',
+          text: 'The June 6, 1860 Sioux City census (p. 9, dwelling 99) captures Ohio-born Mary (24) and C. B. Rustin (24, VT) marked married within the year, corroborating their 41-year marriage count in 1900. Across censuses her implied birth year favors Feb. 1836 (1860 age 24, 1880 age 44, 1900 "Feb. 1836, age 64"), conflicting by one year with her reported Feb. 4, 1835 birth date and 1910 age 75.',
           confidence: 'conflict'
         },
         {
           title: 'Frontier Teacher Lead (Sioux City 1857 & Blue Book of Nebraska Women)',
-          text: 'Regional histories and the 1916 Blue Book of Nebraska Women credit Ohio-born Mary Elizabeth Wilkins with a 27-day 1857 Missouri River steamboat passage to open Sioux City’s first school before marrying Charles Bradley Rustin.',
+          text: 'Regional histories and the 1916 Blue Book of Nebraska Women credit Ohio-born Mary Elizabeth Wilkins with an 1857 Missouri River steamboat passage to open Sioux City’s first school before marrying Charles Bradley Rustin.',
           confidence: 'strong-lead'
         }
       ],
       documents: [
+        {
+          file: 'sources/charles-bradley-rustin-1860-sioux-city-census.jpg',
+          thumb: 'sources/thumbs/charles-bradley-rustin-1860-sioux-city-census.jpg',
+          title: 'C. B. & Mary Rustin (Married Within Year) — June 6, 1860 Census (Sioux City, IA)',
+          year: 1860,
+          type: 'census',
+          citation: '1860 U.S. Federal Census, Sioux City, Woodbury County, Iowa, p. 9, dwelling 99, family 80, lines 27–28 (Ancestry)',
+          notes: 'Lists Ohio-born Mary (24, $75 personal estate) with Vermont-born C. B. Rustin (24), both marked married within the year.'
+        },
         {
           file: 'sources/charles-rustin-1880-census.jpg',
           thumb: 'sources/thumbs/charles-rustin-1880-census.jpg',
@@ -2726,11 +3317,11 @@
         }
       ],
       sources: [
+        { label: '1860 U.S. Federal Census — Sioux City, IA p. 9 (C. B. & Mary Rustin, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7667/images/4230555_00451' },
         { label: '1880, 1900 & 1910 Omaha Censuses & 1898 Haverhill, MA Marriage Register', url: 'https://www.ancestry.com/' },
-        { label: 'Winona Evans Reeves, The Blue Book of Nebraska Women (1916)', url: 'https://archive.org/' },
-        { label: 'Sioux City Public Museum — Early Pioneer Schools History', url: 'https://www.siouxcitymuseum.org/' }
+        { label: 'Yale Sheffield Class of 1895 Quindecennial Record (1912, Internet Archive)', url: 'https://archive.org/download/quindecennialrec00yalerich/quindecennialrec00yalerich.pdf#page=148' }
       ],
-      chartNotes: 'Check the Ohio birth entry or a family register for the reported 1835 date.',
+      chartNotes: 'The 1860 Sioux City census (age 24, married within year) aligns with the 1880 and 1900 Omaha schedules favoring a Feb. 1836 birth year over 1835; seek the 1859–60 Woodbury County marriage return and Ohio birth record.',
     },
 
     {
@@ -2744,21 +3335,48 @@
       branch: 'rustin',
       generation: 5,
       status: 'verified',
-      tagline: '40-year Haverhill, MA shoe manufacturer (Main St.) & father of Grace Frances (How) Rustin',
-      summary: 'Veteran Haverhill, Massachusetts shoe manufacturer for 40 years (verified by his Dec. 14, 1912 Boston Globe obituary, which spells the surname "Howe" and reports his sudden death at his Main Street residence after returning from a New York business trip). Named George C. How on daughter Grace’s 1898 Haverhill marriage register and 1943 Charlottesville death certificate.',
+      tagline: '40-year Haverhill shoe manufacturer (82 Main St.), North Church clerk & library trustee; son of Moses How & Harriet Gale',
+      summary: 'Born July 13, 1846 in Haverhill, Massachusetts to Methuen-born Moses How and Haverhill-born Harriet N. Gale (verified by his Oct. 14, 1868 Haverhill marriage register #122 and Dec. 14, 1912 Massachusetts death certificate #702). Married Frances H. Seeley on October 14, 1868 (officiated by bride’s father Rev. R. H. Seeley). Manufactured shoes in Haverhill for 40 years (Kimball Block in 1880; 23 Essex St. by 1889–1902) while residing at 82 Main Street, serving as North Congregational Church clerk and Haverhill Public Library trustee. Died Dec. 14, 1912 at 82 Main Street of heart disease/chronic myocarditis; buried Dec. 17 at Linwood Cemetery.',
       tidbits: [
         {
-          title: 'Dec. 14, 1912 Boston Globe Obituary: 40 Years in Haverhill Shoe Manufacturing',
-          text: 'The Dec. 14, 1912 Boston Globe ("Death of George C. Howe", p. 3) identifies him as one of Haverhill’s oldest active shoe manufacturers (40 years in the business), taken ill at his Main St. home after returning from a New York business trip and dying 10 hours later.',
+          title: 'Oct. 14, 1868 Haverhill Marriage (#122) & Dec. 14, 1912 Death Certificate (#702)',
+          text: 'Both primary Massachusetts vital returns lock his parents as Moses How (Methuen) and Harriet N. Gale (Haverhill), his Oct. 14, 1868 marriage to Frances H. Seeley (both 22, officiated by Rev. R. H. Seeley), his 82 Main St. residence, heart-disease death Dec. 14, 1912 (informant Mrs. George C. How), and Dec. 17 burial at Linwood Cemetery (note: death cert enters age 65y 11m 7d vs. July 13, 1846 birth, age 66).',
           confidence: 'verified'
         },
         {
-          title: 'Father of Grace Frances (How) Rustin in 1898 & 1943 Primary Records',
-          text: 'Named “George C. How” on daughter Grace’s June 14, 1898 Haverhill marriage register (#195) and again as “George C. How” (birthplace Haverhill, Massachusetts) on Grace’s Jan. 12, 1943 Charlottesville death certificate. (An unrelated 1880 census page formerly linked here has been quarantined.)',
+          title: '1880 Haverhill Census (p. 53) & Business Directories (1880–1902)',
+          text: 'The true 1880 Haverhill Ward 1 census (ED 182 p. 53, 82 Main St., spelled "Howe") enumerates George (34, shoe manufacturer), Frances (33, CT), Grace (8), and Jennett[e] (2); Greenough’s 1880 directory (p. 260) lists George C. How at Kimball Block, Washington St., and 1879–1902 directories document his 23 Essex St. factory, North Church clerkship, and Public Library trusteeship.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/how-seeley-1868-ma-marriage.jpg',
+          thumb: 'sources/thumbs/how-seeley-1868-ma-marriage.jpg',
+          title: 'George C. How & Frances H. Seeley — Oct. 14, 1868 Haverhill Marriage Register (#122)',
+          year: 1868,
+          type: 'marriage',
+          citation: 'Massachusetts Marriage Register, Haverhill, Essex County, p. 7 / archival p. 189, #122 (Oct. 14, 1868)',
+          notes: 'Locks Oct. 14, 1868 marriage of George C. How (22, shoe mfr., parents Moses & Harriet N. How) and Frances H. Seeley (22, parents Raymond H. & Catharine L. Seeley), officiated by Rev. R. H. Seeley.'
+        },
+        {
+          file: 'sources/george-calvin-how-1880-haverhill-census.jpg',
+          thumb: 'sources/thumbs/george-calvin-how-1880-haverhill-census.jpg',
+          title: 'George & Frances How(e) with Grace F. (8) — 1880 U.S. Census (Haverhill, MA)',
+          year: 1880,
+          type: 'census',
+          citation: '1880 U.S. Federal Census, Ward 1, Haverhill, Essex County, MA, ED 182, p. 53, lines 2–5 (82 Main St.)',
+          notes: 'Replaces quarantined census page with true 82 Main St. family (spelled Howe): George 34 shoe manufacturer, Frances 33 CT, Grace 8, Jennett[e] 2.'
+        },
+        {
+          file: 'sources/george-calvin-how-1880-haverhill-directory.jpg',
+          thumb: 'sources/thumbs/george-calvin-how-1880-haverhill-directory.jpg',
+          title: 'George C. How (Shoe Manufacturer, Kimball Block) — 1880 Haverhill Directory (p. 260)',
+          year: 1880,
+          type: 'vital',
+          citation: 'Greenough’s Haverhill City Directory (1880), p. 260 ("Shoe Manufacturers", Internet Archive)',
+          notes: 'Lists George C. How among Haverhill shoe manufacturers at Kimball Block, Washington Street.'
+        },
         {
           file: 'sources/rustin-how-1898-ma-marriage.jpg',
           thumb: 'sources/thumbs/rustin-how-1898-ma-marriage.jpg',
@@ -2769,6 +3387,15 @@
           notes: 'Names George C. How and Frances (Seeley) as parents of bride Grace F. How.'
         },
         {
+          file: 'sources/george-calvin-how-1912-ma-death-cert.jpg',
+          thumb: 'sources/thumbs/george-calvin-how-1912-ma-death-cert.jpg',
+          title: 'George C. How — Dec. 14, 1912 Massachusetts Certificate of Death (#702)',
+          year: 1912,
+          type: 'death',
+          citation: 'Massachusetts Vital Records, Haverhill Deaths 1912, p. 357, #702 (Dec. 14, 1912; Ancestry)',
+          notes: 'Names parents Moses How (Methuen) & Harriet Gale (Haverhill), informant Mrs. George C. How, residence 82 Main St., chronic myocarditis, and Linwood Cemetery burial Dec. 17.'
+        },
+        {
           file: 'sources/george-calvin-how-1912-globe-obit.jpg',
           thumb: 'sources/thumbs/george-calvin-how-1912-globe-obit.jpg',
           title: '"Death of George C. Howe [How]" (40-Year Haverhill Shoe Manufacturer) — Dec. 14, 1912 Boston Globe',
@@ -2776,6 +3403,15 @@
           type: 'newspaper',
           citation: 'The Boston Globe, Saturday, December 14, 1912, p. 3 (Newspapers.com)',
           notes: 'Confirms Dec. 14, 1912 death at Main St., Haverhill and 40-year career as a Haverhill shoe manufacturer (prints surname as "Howe").'
+        },
+        {
+          file: 'sources/frances-hooker-seeley-1913-ma-death-cert.jpg',
+          thumb: 'sources/thumbs/frances-hooker-seeley-1913-ma-death-cert.jpg',
+          title: 'Frances Seeley How — Jan. 1, 1913 Massachusetts Certificate of Death (#3)',
+          year: 1913,
+          type: 'death',
+          citation: 'Massachusetts Vital Records, Haverhill Deaths 1913, p. 362, #3 (Jan. 1, 1913; Ancestry)',
+          notes: 'Identifies Frances Seeley How as widow of George Calvin How at 82 Main St.'
         },
         {
           file: 'sources/grace-rustin-1943-va-death-cert.jpg',
@@ -2788,12 +3424,15 @@
         }
       ],
       sources: [
-        { label: 'The Boston Globe — Death of George C. How(e) (Dec. 14, 1912, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/430647847/' },
-        { label: '1898 MA Marriage Register & 1943 VA Death Cert', url: 'https://www.ancestry.com/' },
-        { label: 'Massachusetts Vital Records (Haverhill Births 1846 & Deaths 1912)', url: 'https://www.familysearch.org/' },
-        { label: 'Daniel Wait Howe, Howe Genealogies (1929)', url: 'https://archive.org/' }
+        { label: 'Massachusetts Marriage Register — George C. How & Frances H. Seeley (#122, Oct. 14, 1868 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139170-00189' },
+        { label: '1880 U.S. Federal Census — Haverhill, MA ED 182, p. 53 (Internet Archive)', url: 'https://archive.org/download/10thcensus0529unit/page/n479.jpg' },
+        { label: 'Greenough’s 1880 Haverhill Directory (p. 260 — Shoe Manufacturers, Internet Archive)', url: 'https://archive.org/download/greenoughsdirect1880unse/page/n564.jpg' },
+        { label: 'Massachusetts Certificate of Death — George C. How (#702, Dec. 14, 1912 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b132141-00357' },
+        { label: 'Massachusetts Certificate of Death — Frances Seeley How (#3, Jan. 1, 1913 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b132251-00362' },
+        { label: '1870 & 1900 Haverhill Censuses (Ward 1 / 82 Main St., Internet Archive)', url: 'https://archive.org/download/12thcensusofpopu641unit/12thcensusofpopu641unit.pdf#page=677' },
+        { label: 'The Boston Globe — Death of George C. How(e) (Dec. 14, 1912, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/430647847/' }
       ],
-      chartNotes: 'Dec. 14, 1912 Boston Globe obituary confirms death date, Main St. Haverhill residence, and 40-year shoe-manufacturing career (spelling "Howe"). Confirm George’s parents from his own marriage return.',
+      chartNotes: 'The 1868 Haverhill marriage register and 1912 death certificate lock his parents as Moses How (Methuen) and Harriet N. Gale (Haverhill); note a 1-year age discrepancy on his 1912 death return (65y 11m 7d vs. July 13, 1846 birth in 1900 census & Haverhill births).',
     },
 
     {
@@ -2808,21 +3447,48 @@
       branch: 'rustin',
       generation: 5,
       status: 'verified',
-      tagline: 'Daughter of Rev. Raymond H. Seeley & widow of George C. How; died Jan. 1, 1913 in Haverhill',
-      summary: 'Born in Farmington, Connecticut (per daughter Grace’s 1943 death certificate) and married Haverhill shoe manufacturer George Calvin How. Her January 1, 1913 Boston Globe obituary confirms her death at the Main Street home just over two weeks after her husband, explicitly identifying "Mrs. Frances H. How" as daughter of the late Rev. Raymond H. Seeley (pastor of North Congregational Church) and mother of two daughters — Mrs. [Grace, misprinted Mary] Rustin of Omaha (then living in Paris) and Mrs. Albert Douglas of Columbia, S.C.',
+      tagline: 'Daughter of Rev. Raymond H. Seeley & Catharine L. Cowles; wife of George C. How (1868 marriage & 1913 MA death cert)',
+      summary: 'Born August 31, 1846 in Farmington, Connecticut (corroborated by the 1850 Springfield census, 1865 Essex North sketch, and 1900 Haverhill census; her 1913 death certificate enters Aug. 31, 1847 / "Farrington, Conn."), daughter of Rev. Raymond Hoyt Seeley and Catharine Lucina Cowles (both parents proved directly by her Oct. 14, 1868 Haverhill marriage register #122, officiated by her father). Married shoe manufacturer George Calvin How and raised their family at 82 Main Street, Haverhill (four children born, two living in 1900). Died January 1, 1913 at 9:30 a.m. at 82 Main Street of arteriosclerosis/chronic myocarditis, just 18 days after her husband; buried January 4 at Linwood Cemetery.',
       tidbits: [
         {
-          title: 'Jan. 1, 1913 Boston Globe Obituary Proves Paternity of Rev. Raymond H. Seeley',
-          text: 'The Jan. 1, 1913 Boston Globe ("Mrs. George C. How Dead", p. 4) directly links Mrs. Frances H. How (widow of George C. How, died Main St. after 10 hours’ illness of heart trouble) as daughter of the late Rev. Raymond H. Seeley of North Congregational Church, survived by daughters Mrs. [Grace, misprinted Mary] Rustin of Omaha (then residing in Paris) and Mrs. Albert Douglas of Columbia, S.C.',
+          title: 'Oct. 14, 1868 Haverhill Marriage Register (#122) Proves Both Parents',
+          text: 'Haverhill Marriage Entry #122 (Oct. 14, 1868, officiated by bride’s father Rev. R. H. Seeley) names Frances H. Seeley (age 22, favoring 1846) as daughter of Raymond H. & Catharine L. Seeley (clerically entering birthplace "Farmington NH" vs. Connecticut on the 1850/1880/1900 censuses and 1913/1943 death certificates) — directly upgrading Catharine L. Cowles to verified mother.',
           confidence: 'verified'
         },
         {
-          title: 'Named on Grace’s 1898 Marriage & 1943 Death Certificate (Farmington, CT)',
-          text: 'Recorded as “Frances (Seeley)” on daughter Grace’s June 14, 1898 Haverhill marriage register (#195) and as “Frances Seeley” (birthplace Farmington, Connecticut) on Grace’s Jan. 12, 1943 Virginia death certificate.',
+          title: '1850 Springfield Childhood, 1865 Essex North Sketch & 1913 Death Certificate (#3)',
+          text: 'Appears at age 4 (CT) with Raymond H. & Catharine Seeley in 1850 Springfield; the 1865 Essex North ministerial sketch supplies full name "Frances Hooker" and birth Aug. 31, 1846; her Jan. 1, 1913 Haverhill death certificate (#3, informant Miss Caroline T. How, Linwood Cemetery Jan. 4) records widowhood of George Calvin How and parents Raymond H. Seeley (Norwalk) & "Catherine C. Coles" [clerical for Catharine L. Cowles] while printing birth year Aug. 31, 1847.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/raymond-hoyt-seeley-1850-springfield-census.jpg',
+          thumb: 'sources/thumbs/raymond-hoyt-seeley-1850-springfield-census.jpg',
+          title: 'Rev. Raymond H. & Catharine Seeley with Frances H. (4) — Aug. 8, 1850 Census (Springfield, MA)',
+          year: 1850,
+          type: 'census',
+          citation: '1850 U.S. Federal Census, Springfield, Hampden County, MA, dwelling 666, family 762, lines 5–8 (Aug. 8, 1850)',
+          notes: 'Lists Frances H. Seeley (age 4, born Connecticut — supporting 1846 over 1847) in parents Raymond H. (38) and Catharine’s (33) Springfield household.'
+        },
+        {
+          file: 'sources/how-seeley-1868-ma-marriage.jpg',
+          thumb: 'sources/thumbs/how-seeley-1868-ma-marriage.jpg',
+          title: 'George C. How & Frances H. Seeley — Oct. 14, 1868 Haverhill Marriage Register (#122)',
+          year: 1868,
+          type: 'marriage',
+          citation: 'Massachusetts Marriage Register, Haverhill, Essex County, p. 7 / archival p. 189, #122 (Oct. 14, 1868)',
+          notes: 'Proves Frances H. Seeley (22) is daughter of Raymond H. and Catharine L. Seeley; officiated by Rev. R. H. Seeley (clerically enters birthplace "Farmington NH").'
+        },
+        {
+          file: 'sources/george-calvin-how-1880-haverhill-census.jpg',
+          thumb: 'sources/thumbs/george-calvin-how-1880-haverhill-census.jpg',
+          title: 'George & Frances How(e) with Grace F. (8) — 1880 U.S. Census (Haverhill, MA)',
+          year: 1880,
+          type: 'census',
+          citation: '1880 U.S. Federal Census, Ward 1, Haverhill, Essex County, MA, ED 182, p. 53, lines 2–5 (82 Main St.)',
+          notes: 'Lists Frances How(e) (33, CT) with husband George (34) and daughters Grace (8) and Jennett[e] (2) at 82 Main St.'
+        },
         {
           file: 'sources/rustin-how-1898-ma-marriage.jpg',
           thumb: 'sources/thumbs/rustin-how-1898-ma-marriage.jpg',
@@ -2831,6 +3497,24 @@
           type: 'marriage',
           citation: 'Massachusetts Marriage Register, Haverhill, Essex County (June 14, 1898)',
           notes: 'Confirms Frances (Seeley) as mother of bride Grace F. How.'
+        },
+        {
+          file: 'sources/george-calvin-how-1912-ma-death-cert.jpg',
+          thumb: 'sources/thumbs/george-calvin-how-1912-ma-death-cert.jpg',
+          title: 'George C. How — Dec. 14, 1912 Massachusetts Certificate of Death (#702)',
+          year: 1912,
+          type: 'death',
+          citation: 'Massachusetts Vital Records, Haverhill Deaths 1912, p. 357, #702 (Dec. 14, 1912; Ancestry)',
+          notes: 'Records Mrs. George C. How as informant on husband George C. How’s Dec. 14, 1912 death certificate.'
+        },
+        {
+          file: 'sources/frances-hooker-seeley-1913-ma-death-cert.jpg',
+          thumb: 'sources/thumbs/frances-hooker-seeley-1913-ma-death-cert.jpg',
+          title: 'Frances Seeley How — Jan. 1, 1913 Massachusetts Certificate of Death (#3)',
+          year: 1913,
+          type: 'death',
+          citation: 'Massachusetts Vital Records, Haverhill Deaths 1913, p. 362, #3 (Jan. 1, 1913; Ancestry)',
+          notes: 'Records widow of George Calvin How dying Jan. 1, 1913 at 82 Main St., parents Raymond H. Seeley & "Catherine C. Coles", Linwood Cemetery Jan. 4; prints Aug. 31, 1847 / "Farrington, Conn." (conflicting with 1846 in 1850/1900 censuses & 1865 sketch).'
         },
         {
           file: 'sources/frances-hooker-seeley-1913-globe-obit.jpg',
@@ -2852,12 +3536,15 @@
         }
       ],
       sources: [
-        { label: 'The Boston Globe — Mrs. George C. How Obituary (Jan. 1, 1913, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/430621758/' },
-        { label: '1898 MA Marriage Register & 1943 VA Death Cert', url: 'https://www.ancestry.com/' },
-        { label: 'Calvin Duvall Cowles, Genealogy of the Cowles Families in America (1929)', url: 'https://archive.org/' },
-        { label: 'Massachusetts Vital Records (Deaths 1913)', url: 'https://www.familysearch.org/' }
+        { label: '1850 U.S. Federal Census — Springfield, MA Family 762 (Seeley Household, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4199348_00098' },
+        { label: 'Massachusetts Marriage Register — George C. How & Frances H. Seeley (#122, Oct. 14, 1868 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139170-00189' },
+        { label: '1880 U.S. Federal Census — Haverhill, MA ED 182, p. 53 (Internet Archive)', url: 'https://archive.org/download/10thcensus0529unit/page/n479.jpg' },
+        { label: 'Massachusetts Certificate of Death — George C. How (#702, Dec. 14, 1912 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b132141-00357' },
+        { label: 'Massachusetts Certificate of Death — Frances Seeley How (#3, Jan. 1, 1913 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b132251-00362' },
+        { label: 'Essex North Association Sketch (1865, pp. 215–216 — Frances Hooker, b. Aug. 31, 1846, Internet Archive)', url: 'https://archive.org/download/contributionstoe00esse/contributionstoe00esse.pdf#page=231' },
+        { label: 'The Boston Globe — Mrs. George C. How Obituary (Jan. 1, 1913, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/430621758/' }
       ],
-      chartNotes: 'Jan. 1, 1913 Boston Globe obituary directly confirms middle initial H., Jan. 1, 1913 death in Haverhill, and paternity of Rev. Raymond H. Seeley; obtain the How–Seeley marriage return and Farmington birth entry to verify full middle name "Hooker" and maternal link to Catharine Cowles.',
+      chartNotes: 'The 1868 Haverhill marriage register directly proves Catharine L. Seeley (Cowles) as her mother (upgraded to verified parent), and the 1865 Essex North sketch supplies middle name "Hooker" and birth Aug. 31, 1846 (confirming 1850/1900 censuses against the 1847 typo on her 1913 death certificate).',
     },
 
     // -----------------------------------------------------------------------
@@ -2866,22 +3553,36 @@
     {
       id: 'rev-william-rice',
       name: 'Rev. William Rice',
-      dates: 'fl. 1833 (Autauga Co., AL)',
-      birthPlace: 'Alabama / Southern States',
+      dates: 'c. 1787 – after 1860',
+      birthYear: 1787,
+      birthPlace: 'Virginia',
       branch: 'powell',
       generation: 6,
-      status: 'strong-lead',
-      tagline: 'Pioneer Alabama Baptist minister (Prattville / Autauga Co.) & great-grandfather of Bishop Noble Cilley Powell',
+      status: 'verified',
+      tagline: 'Virginia-born Methodist Protestant minister (NOT Baptist!) in Lowndes Co., AL (1840–50) & Escambia Co., FL (1860)',
       summary:
-        'The 1909 obituary abstract identifies Josephine Judson Powell’s parents as Rev. William Rice and his first wife Charlotte Huddleston. Obtain the original notice and a contemporary birth or baptism entry.',
+        'Virginia-born Methodist Protestant clergyman (correcting the earlier Baptist label!) documented in the 1840 Lowndes County census, 1841–43 Lowndes County Chronicle extracts ("Methodist-Protestant church"), and the Sept. 17, 1850 Lowndes District census (sheet 104, family 16: William Rice, 63, "M P Clergyman", Virginia, with Georgia-born Charlotte, 57, Wesley P., 22, Rebecca C., 19, and Josephine J., 17). Named with first wife Charlotte Huddleston in Josephine Judson (Rice) Powell’s 1909 Alabama Christian Advocate obituary abstract; by June 1860 a matching Virginia-born Wm. Rice (73) appears in Escambia County, Florida with second wife Elizabeth (25, GA) near W. P. Rice.',
       tidbits: [
         {
-          title: 'Parents in the 1909 obituary abstract',
-          text: 'Josephine Judson (Rice) Powell’s Feb. 18, 1909 obituary abstract in the Alabama Christian Advocate explicitly identifies her as daughter of Rev. William Rice and his first wife Charlotte Huddleston, born near Prattville, Autauga County, Alabama.',
-          confidence: 'strong-lead'
+          title: 'Denomination Corrected: Methodist Protestant Clergyman (1841–43 Chronicle & 1850 Census)',
+          text: 'Both the Sept. 17, 1850 Lowndes District census (explicitly reading "M P Clergyman") and 1841–43 Lowndes County Chronicle church reports (quoted in Russell, Lowndes Court House pp. 78–79) identify Rev. William Rice as a Methodist Protestant minister — refuting the earlier Baptist attribution. (1850 Lowndes and 1860 Escambia Schedule 2 returns also record 8 and 5 unnamed enslaved people under his name.)',
+          confidence: 'verified'
+        },
+        {
+          title: '1850 Lowndes Household Corroborates 1909 Obituary & 1860 Escambia Co., FL Continuation',
+          text: 'The 1850 Lowndes household places Josephine J. (17, AL) directly with William (63, VA) and Charlotte (57, GA), matching the Feb. 18, 1909 Alabama Christian Advocate abstract calling Charlotte his first wife; by June 29, 1860 (Escambia Co., FL, family 88, near son W. P. Rice), Virginia-born Wm. Rice (73) is enumerated with younger wife Elizabeth (25, GA) and two young children.',
+          confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/william-rice-1850-lowndes-census.pdf',
+          title: 'Rev. William & Charlotte Rice with Josephine J. (17) — Sept. 17, 1850 Census (Lowndes Dist., AL)',
+          year: 1850,
+          type: 'census',
+          citation: '1850 U.S. Federal Census, Lowndes District, Lowndes County, AL, sheet 104, family 16 (Sept. 17, 1850; Internet Archive)',
+          notes: 'Records William Rice (63, "M P Clergyman" [Methodist Protestant], born Virginia) with Charlotte (57, GA), Wesley P. (22), Rebecca C. (19), and Josephine J. (17, AL).'
+        },
         {
           file: 'sources/josephine-rice-powell-1909-advocate-abstract.jpg',
           thumb: 'sources/thumbs/josephine-rice-powell-1909-advocate-abstract.jpg',
@@ -2893,31 +3594,43 @@
         }
       ],
       sources: [
+        { label: '1850 U.S. Federal Census — Lowndes District, AL Sheet 104 (William Rice, M.P. Clergyman, Internet Archive)', url: 'https://archive.org/download/7thcensus0007unit/7thcensus0007unit.pdf#page=453' },
+        { label: 'Lowndes County Chronicle Extracts (1841–43, Methodist-Protestant Church, Russell p. 78–79, Internet Archive)', url: 'https://archive.org/download/lowndescourthouse/lowndescourthouse.pdf#page=94' },
+        { label: '1860 U.S. Federal Census — Escambia County, FL Family 88 (Wm. & Elizabeth Rice, Internet Archive)', url: 'https://archive.org/download/populationschedu106unit/populationschedu106unit.pdf#page=423' },
         { label: 'Alabama Christian Advocate Abstract (Feb. 18, 1909, FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SH-W367-6' }
       ],
-      chartNotes: 'The derivative obituary abstract identifies the couple. Check the original notice and a marriage or probate file before extending either line.',
+      chartNotes: 'The 1850 Lowndes census ("M P Clergyman") and 1841–43 Lowndes County Chronicle prove he was Methodist Protestant (not Baptist) and born c. 1787 in Virginia; check Escambia Co., FL probate or church minutes for his death date after 1860.',
     },
 
     {
       id: 'charlotte-huddleston-rice',
       name: 'Charlotte (Huddleston) Rice',
       maidenName: 'Huddleston',
-      dates: 'fl. 1833 (Autauga Co., AL)',
-      birthPlace: 'Alabama / Southern States',
+      dates: 'c. 1793 – 1850s',
+      birthYear: 1793,
+      birthPlace: 'Georgia',
       branch: 'powell',
       generation: 6,
-      status: 'strong-lead',
-      tagline: 'First wife of Baptist minister Rev. William Rice & mother of Josephine Judson (Rice) Powell',
+      status: 'verified',
+      tagline: 'Georgia-born first wife of Methodist Protestant minister Rev. William Rice (1850 Lowndes census)',
       summary:
-        'The abstract of Josephine Judson Powell’s 1909 obituary identifies Charlotte Huddleston as her mother and as Rev. William Rice’s first wife. Check the original notice against a marriage entry.',
+        'Georgia-born first wife of Methodist Protestant minister Rev. William Rice, enumerated at age 57 in the Sept. 17, 1850 Lowndes District, Alabama census (sheet 104, family 16) alongside William (63, VA) and Alabama-born children Wesley P. (22), Rebecca C. (19), and Josephine J. (17). Named as Charlotte Huddleston, first wife of Rev. William Rice, in daughter Josephine Judson (Rice) Powell’s Feb. 18, 1909 Alabama Christian Advocate obituary abstract; apparently deceased before William’s 1860 Escambia County, Florida household with younger wife Elizabeth.',
       tidbits: [
         {
-          title: 'Documented in 1909 Alabama Christian Advocate',
-          text: 'Named explicitly as the first wife of Rev. William Rice and mother of Josephine Judson (Rice) Powell in the Feb. 18, 1909 Alabama Christian Advocate obituary abstract.',
-          confidence: 'strong-lead'
+          title: '1850 Lowndes Census (Born Georgia, c. 1793) & 1909 Obituary Abstract',
+          text: 'The Sept. 17, 1850 Lowndes census supplies her approximate birth year (c. 1793, age 57) and Georgia birthplace alongside daughter Josephine J. (17), corroborating the Feb. 18, 1909 Alabama Christian Advocate abstract identifying her as Charlotte Huddleston, Rev. William Rice’s first wife.',
+          confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/william-rice-1850-lowndes-census.pdf',
+          title: 'Rev. William & Charlotte Rice with Josephine J. (17) — Sept. 17, 1850 Census (Lowndes Dist., AL)',
+          year: 1850,
+          type: 'census',
+          citation: '1850 U.S. Federal Census, Lowndes District, Lowndes County, AL, sheet 104, family 16 (Sept. 17, 1850; Internet Archive)',
+          notes: 'Records Charlotte (57, born Georgia) with M.P. Clergyman William Rice (63, VA) and Josephine J. (17, AL).'
+        },
         {
           file: 'sources/josephine-rice-powell-1909-advocate-abstract.jpg',
           thumb: 'sources/thumbs/josephine-rice-powell-1909-advocate-abstract.jpg',
@@ -2929,38 +3642,98 @@
         }
       ],
       sources: [
+        { label: '1850 U.S. Federal Census — Lowndes District, AL Sheet 104 (William & Charlotte Rice, Internet Archive)', url: 'https://archive.org/download/7thcensus0007unit/7thcensus0007unit.pdf#page=453' },
         { label: 'Alabama Christian Advocate Abstract (Feb. 18, 1909, FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SH-W367-6' }
       ],
-      chartNotes: 'The derivative obituary abstract identifies the couple. Check the original notice and a marriage or probate file before extending either line.',
+      chartNotes: 'The 1850 Lowndes census establishes Georgia birthplace (~1793) and household with William & Josephine J. Rice; seek a Georgia/Alabama marriage record confirming maiden surname Huddleston and her exact 1850s death date.',
     },
     {
       id: 'seymour-powell-jr',
       name: 'Seymour Powell Jr.',
-      dates: 'fl. 1814–1838',
+      dates: 'fl. 1814 – d. before 1845',
       birthPlace: 'Virginia / Oglethorpe Co., GA',
       deathPlace: 'Lowndes County, AL',
       branch: 'powell',
       generation: 6,
-      status: 'strong-lead',
-      tagline: 'First Clerk of the Circuit Court of Lowndes County, AL (1830–31) who recorded the 1831 Hayneville town deed',
+      status: 'conflict',
+      tagline: 'Columbia Co., GA groom (Oct. 4, 1814); Lowndes Co., AL Circuit Clerk (1830), Hayneville commissioner (1831) & surety',
       summary:
-        'Proposed family history pending verification. Son of Seymour Powell Sr. (named in his 1816/1818 Oglethorpe County, Georgia will). Married Martha Ursula Cowling on October 1, 1814 in Oglethorpe County, Georgia, before pioneering west to Alabama’s Black Belt. Upon the creation of Lowndes County in 1830, Seymour Powell Jr. became its very first Clerk of the Circuit Court (1830–31) and officially recorded the foundational 1831 Hayneville town square deed. Father of seven children—including Seymour H. Powell and Confederate soldier Josiah Whittaker Powell—Reported in Slaughter Cowling’s 1837/38 will.',
+        'Visually audited Columbia County, Georgia Marriage Book A (p. 80) corrects the long-repeated Oglethorpe Oct. 1 marriage error: license issued Oct. 1, 1814, marriage of Seymour Powell and Martha U. [possibly W.] Cowling solemnized Oct. 4, 1814 by Drury Powell and registered Oct. 11, 1814 (no "Jr." suffix, expanded "Ursula", or parents stated). In Lowndes County, Alabama, Seymour Powell served as circuit court clerk on the Aug. 17, 1830 venire, surety on a Nov. 15, 1830 $800 guardianship bond (described as "since deceased" in Alabama Supreme Court case 2674, Turner & Wife v. Esselman, Jan. 1849), and Hayneville incorporation commissioner (Dec. 15, 1831) — though the Aug. 1831 town square deed extract does NOT name him. Candidate son of Seymour Powell Sr. (Oglethorpe will May 24, 1816 / proved June 15, 1818) and candidate father of Seymour H. Powell.',
       tidbits: [
         {
-          title: 'First Circuit Court Clerk of Lowndes County, Alabama (1830–31)',
-          text: 'Helped organize Lowndes County’s earliest judicial administration and officially recorded the landmark 1831 Hayneville town square deed when the county seat was established.',
-          confidence: 'strong-lead'
+          title: 'Columbia County, GA Marriage Corrected: License Oct. 1, Wedding Oct. 4, 1814',
+          text: 'Georgia Archives Columbia County Ordinary Court Book A p. 80 (indexed under Cowling->Powell) proves license Oct. 1, 1814 (A. Crawford Clk), marriage Oct. 4, 1814 returned by Drury Powell, and registration Oct. 11, 1814 — correcting the erroneous "Oglethorpe County, Oct. 1, 1814" claim. Neither parents, "Jr.", nor "Ursula" appear on the return.',
+          confidence: 'verified'
         },
         {
-          title: 'October 1, 1814 Oglethorpe County Marriage & Alabama Migration',
-          text: 'Married Martha Ursula Cowling in Oglethorpe County, Georgia on October 1, 1814; named in father Seymour Powell Sr.’s 1816/1818 Oglethorpe will before moving his family into newly opened Lowndes County, Alabama.',
-          confidence: 'strong-lead'
+          title: 'Lowndes County Public Offices (1830–31) & 1849 Alabama Supreme Court Bond Proof',
+          text: 'Named clerk on the Aug. 17, 1830 Lowndes Circuit Court venire (Russell p. 20; the Aug. 1831 town square deed extract on pp. 19–20 does NOT name him), appointed Hayneville incorporation commissioner on Dec. 15, 1831 (Acts of AL 1831–32 pp. 56–57), and identified in Alabama Supreme Court Case 2674 (Jan. 1849, p. 4; 15 Ala. 690) as "one Seymour Powell, since deceased," surety on Hugh P. Caffey’s Nov. 15, 1830 guardianship bond — distinguishing this adult Seymour from Seymour H. Powell (b. 1817). (Federal land patent cert. 2637 also names assignee Howell Tatum of Seymour Powell for SE¼ s.13 T15N R14E.)',
+          confidence: 'verified'
+        },
+        {
+          title: 'Critical Conflicts & Namesake Warning (1834 vs. 1844; Martha U. vs. Martha A.; James Powell Misfiling)',
+          text: 'Three archival traps require strict caution: (1) Ancestry mislabels a Nov. 26, 1835 $160 horse receipt to Martha U. Powell as "petition papers" implying an 1835 death, though it names NO decedent; (2) Alabama Supreme Court appeals 7 Ala. 582 (1845) & 10 Ala. 900 (1846) name "Martha A. / M. A. Powell" as administratrix of deceased Seymour Powell (sole executor of Drury Powell’s will) while giving conflicting death years 1834 (bill, p. 902) vs. 1844 (answer, p. 903); (3) Lowndes probate images 3118–3121 under the Seymour Powell tab actually belong to an unrelated decedent James Powell (admr. George E. Harbison) — do NOT attach those 1843 accounts to Seymour!',
+          confidence: 'conflict'
         }
       ],
-      chartNotes: 'The proposed link to Seymour H. Powell lacks a local primary record. Compare the Oglethorpe and Lowndes estate files, including the Cowling distribution. Distinguish each Seymour by spouse, residence and heirs.',
+      documents: [
+        {
+          file: 'sources/seymour-powell-martha-cowling-1814-ga-marriage.jpg',
+          thumb: 'sources/thumbs/seymour-powell-martha-cowling-1814-ga-marriage.jpg',
+          title: 'Seymour Powell & Martha U. Cowling — Oct. 4, 1814 Columbia County, GA Marriage (Book A, p. 80)',
+          year: 1814,
+          type: 'marriage',
+          citation: 'Georgia Archives, Columbia County Ordinary Court Marriage Book A (1806–29), p. 80, GRG 1-5666/5667 (Oct. 1/4/11, 1814)',
+          notes: 'Corrects Oglethorpe Oct. 1 error: Columbia County license Oct. 1, marriage Oct. 4, 1814 by Drury Powell, registered Oct. 11; clerk writes "Martha U. [possibly W.] Cowling" with no Jr. suffix or parents.'
+        },
+        {
+          file: 'sources/seymour-powell-sr-1816-oglethorpe-will.jpg',
+          thumb: 'sources/thumbs/seymour-powell-sr-1816-oglethorpe-will.jpg',
+          title: 'Will of Seymour Powell Sr. (8th Clause Naming Son Seymour Powell) — May 24, 1816 (Oglethorpe Co., GA)',
+          year: 1816,
+          type: 'probate',
+          citation: 'Oglethorpe County, Georgia Estate Packet, Film 007702317, p. 4 / image 1056 (dated May 24, 1816; proved June 15, 1818)',
+          notes: '8th clause devises the 300-acre home tract (after wife Elizabeth’s death/remarriage), named enslaved people, and still to "my beloved son Seymour Powell"; does not name son’s wife or Alabama move.'
+        },
+        {
+          file: 'sources/martha-u-powell-1835-horse-receipt.jpg',
+          thumb: 'sources/thumbs/martha-u-powell-1835-horse-receipt.jpg',
+          title: 'Martha U. Powell $160 Sorrel-Horse Receipt (Seymour Powell Jacket) — Nov. 26, 1835 (Lowndesboro)',
+          year: 1835,
+          type: 'probate',
+          citation: 'Lowndes County, Alabama Estate Files (Seymour Powell jacket), Film 007736899, frame 2547 (Nov. 26, 1835; Ancestry)',
+          notes: 'Lowndesboro receipt for $160 from Martha U. Powell for two sorrel horses; names NO decedent or death date (refuting Ancestry’s 1835 "petition papers" inference) while independently proving initial "U."'
+        },
+        {
+          file: 'sources/caroline-powell-1847-whitman-voucher.jpg',
+          thumb: 'sources/thumbs/caroline-powell-1847-whitman-voucher.jpg',
+          title: 'Miss Caroline M. Powell Account (Whitman & Tatum / Guardian J. H. Howard) — 1846–47 (Lowndes Co., AL)',
+          year: 1847,
+          type: 'probate',
+          citation: 'Lowndes County, Alabama Estate Files (Seymour Powell jacket), Film 007736899, frame 2879 (Jan. 1847; Ancestry)',
+          notes: 'Voucher in Seymour Powell jacket showing Miss Caroline M. Powell’s 1846 Whitman & Tatum account ($15.39) paid Jan. 1847 via guardian J. H. Howard and signed J. K. Whitman (compare Caroline M. Powell & Joseph H. Howard in Slaughter Cowling’s will).'
+        },
+        {
+          file: 'sources/seymour-powell-jr-1849-al-supreme-court.jpg',
+          thumb: 'sources/thumbs/seymour-powell-jr-1849-al-supreme-court.jpg',
+          title: 'Turner & Wife v. Esselman (Case 2674, p. 4 — "Seymour Powell, Since Deceased") — Jan. 1849',
+          year: 1849,
+          type: 'probate',
+          citation: 'Alabama Supreme Court Case Files, SC00082, Case 2674 (Jan. 1849), manuscript p. 4 (ADAH)',
+          notes: 'Names "one Seymour Powell, since deceased" as surety on Hugh P. Caffey’s Nov. 15, 1830 Lowndes County guardianship bond ($800), separating this adult Seymour from Seymour H. Powell (b. 1817).'
+        }
+      ],
+      chartNotes: 'Keep BOTH edges (seymour-powell-sr -> seymour-powell-jr and seymour-powell-jr -> seymour-h-powell) as candidate-parent: Oglethorpe 1816 will does not follow son Seymour to Columbia Co./Alabama, and Slaughter Cowling’s 1837/38 will proves Martha U. -> Seymour H. without naming Seymour H.’s father. Resolve 1834 vs. 1844 death year and Martha U. vs. Martha A. in full Lowndes probate packet (excluding misfiled frames 3118–3121 of James Powell).',
       sources: [
-        { label: 'Oglethorpe County, GA Marriage & Will Records (1814, 1816–18)', url: 'https://www.familysearch.org/' },
-        { label: 'Lowndes County, AL Deed Book A (1831 Hayneville Town Square Deed)', url: 'https://archives.alabama.gov/' }
+        { label: 'Georgia Archives — Columbia County Marriage Book A, p. 80 (Oct. 1/4, 1814)', url: 'https://vault.georgiaarchives.org/digital/collection/countyfilm/id/41562/' },
+        { label: 'Oglethorpe County, GA Estate Packet — Will of Seymour Powell Sr. (1816–18 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8635/images/007702317_01056' },
+        { label: 'Lowndes County Estate Jacket — Martha U. Powell Horse Receipt (Nov. 26, 1835 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/007736899_02547' },
+        { label: 'Lowndes County Estate Jacket — Caroline M. Powell / J. K. Whitman Voucher (Jan. 1847 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/007736899_02879' },
+        { label: 'Alabama Supreme Court Case 2674 — Turner & Wife v. Esselman, p. 4 (Jan. 1849, ADAH)', url: 'https://digital.archives.alabama.gov/iiif/2/supreme_court:6659/full/full/0/default.jpg' },
+        { label: 'Lowndes Circuit Court Venire (Aug. 17, 1830, Russell p. 20) & Hayneville Incorporation Act (Dec. 15, 1831)', url: 'https://archive.org/download/lowndescourthouse/lowndescourthouse.pdf#page=36' },
+        { label: 'Powell v. Powell Administratrix — 7 Ala. 582 (1845) & 10 Ala. 900 (1846) (Martha A. / 1834 vs. 1844, Caselaw)', url: 'https://static.case.law/ala/10/case-pdfs/0900-01.pdf' },
+        { label: 'Namesake Warning — 1843 Estate of James Powell Misfiled Under Seymour Powell Tab (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/007736899_03118' },
+        { label: 'Alabama Secretary of State — Patent Cert. 2637 (Howell Tatum, Assignee of Seymour Powell; cite-only)', url: 'https://arc-sos.state.al.us/ucp/B03043AA.C02.PDF' }
       ]
     },
 
@@ -2973,26 +3746,76 @@
       deathPlace: 'Lowndes County, AL',
       branch: 'powell',
       generation: 6,
-      status: 'strong-lead',
-      tagline: 'Daughter of Slaughter Cowling (1837/38 will proves 7 children); colonial Isle of Wight/Nansemond VA Cowling roots',
+      status: 'verified',
+      tagline: 'Daughter of Slaughter Cowling (July 23, 1837 will proves 7 children incl. Seymour H. Powell); Columbia Co., GA bride (Oct. 4, 1814)',
       summary:
-        'Proposed family history pending verification. Daughter of Slaughter Cowling, descending from colonial Cowling families of Isle of Wight and Nansemond Counties, Virginia. Married Seymour Powell Jr. on October 1, 1814 in Oglethorpe County, Georgia, and moved with him to Lowndes County, Alabama. Her father Slaughter Cowling’s 1837/38 Lowndes County will provides ironclad genealogical proof naming her seven children, including Seymour H. Powell and CSA soldier Josiah Whittaker Powell.',
+        'Columbia County, Georgia Marriage Book A (p. 80) records license Oct. 1, 1814 and marriage Oct. 4, 1814 (by Drury Powell, registered Oct. 11) of Seymour Powell and "Martha U. [possibly W.] Cowling" — correcting the earlier Oglethorpe Co. Oct. 1 error. In Lowndes County, Alabama, a Nov. 26, 1835 Lowndesboro horse receipt ($160) independently confirms initial "U.", and her father Slaughter Cowling’s July 23, 1837 will (Lowndes Will Book pp. 63–65; proved Feb. 5, 1838; recorded Mar. 14, 1838) explicitly names "my beloved daughter Martha U Powell" as executrix and lists her seven children — headed by "my grandson Seymour H Powell" — proving her maternity of Seymour H. Powell while never expanding "U." to "Ursula" or naming Seymour H.’s father.',
       tidbits: [
         {
-          title: 'Locate Slaughter Cowling’s 1837–38 estate file',
-          text: 'Her father’s Lowndes County estate settlement explicitly enumerates her seven Powell children—including Seymour H. Powell and Josiah Whittaker Powell—making the Cowling probate the keystone proof for this generation.',
-          confidence: 'strong-lead'
+          title: 'Slaughter Cowling’s July 23, 1837 Will (Lowndes Will Book pp. 63–65) Proves Seven Children',
+          text: 'Visually audited register copy (dated July 23, 1837 by mark, refuting Ancestry’s July 22 index; witness C. T. Oliver proof Feb. 5, 1838; clerk John Varner recording Mar. 14, 1838) devises estate and 35 named enslaved people for four years to daughter Martha U. Powell and her seven children — Seymour H., William F., James [H.?], Clementine M., Josiah W., Caroline M. Powell, and Rebecca E. Howard — appointing Martha U. executrix and grandson Seymour H. & Joseph H. Howard executors (upgrading martha-ursula-cowling -> seymour-h-powell to verified parent).',
+          confidence: 'verified'
         },
         {
-          title: 'Tidewater Virginia Cowling Ancestry',
-          text: 'The Cowling line traces from Georgia and Alabama back to early colonial planters of Isle of Wight and Nansemond Counties, Virginia.',
-          confidence: 'strong-lead'
+          title: 'Middle Initial Evidence & Conflicts ("Martha U." vs. "Martha A. / M. A." — "Ursula" Unproved)',
+          text: 'Three primary records support initial "U." (1814 Columbia Co. marriage index & p. 80 [U. or W.], Nov. 26, 1835 Lowndesboro $160 horse receipt, and 1837/38 Cowling will), while none expands "U." to "Ursula." By contrast, 1845–46 Alabama Supreme Court appeals (7 Ala. 582; 10 Ala. 900) call deceased Seymour Powell’s administratrix "Martha A. / M. A. Powell," and the 1850 Lowndes census lists a 50-year-old "Martha A." with Wm. F. & Seymour H. Powell while 1860 lists a separate 65-year-old "M. U. Powell" nearby — preserve both initials until original estate settlements resolve the discrepancy.',
+          confidence: 'conflict'
         }
       ],
-      chartNotes: 'The proposed link to Seymour H. Powell lacks a local primary record. Compare the Oglethorpe and Lowndes estate files, including the Cowling distribution. Distinguish each Seymour by spouse, residence and heirs.',
+      documents: [
+        {
+          file: 'sources/seymour-powell-martha-cowling-1814-ga-marriage.jpg',
+          thumb: 'sources/thumbs/seymour-powell-martha-cowling-1814-ga-marriage.jpg',
+          title: 'Seymour Powell & Martha U. Cowling — Oct. 4, 1814 Columbia County, GA Marriage (Book A, p. 80)',
+          year: 1814,
+          type: 'marriage',
+          citation: 'Georgia Archives, Columbia County Ordinary Court Marriage Book A (1806–29), p. 80, GRG 1-5666/5667 (Oct. 1/4/11, 1814)',
+          notes: 'Corrects Oglethorpe Oct. 1 error: Columbia Co., GA license Oct. 1, marriage Oct. 4, 1814 by Drury Powell; reads "Martha U. [possibly W.] Cowling" without expanding middle name.'
+        },
+        {
+          file: 'sources/martha-u-powell-1835-horse-receipt.jpg',
+          thumb: 'sources/thumbs/martha-u-powell-1835-horse-receipt.jpg',
+          title: 'Martha U. Powell $160 Sorrel-Horse Receipt (Seymour Powell Jacket) — Nov. 26, 1835 (Lowndesboro)',
+          year: 1835,
+          type: 'probate',
+          citation: 'Lowndes County, Alabama Estate Files (Seymour Powell jacket), Film 007736899, frame 2547 (Nov. 26, 1835; Ancestry)',
+          notes: 'Receipt from Martha U. Powell for $160 for two sorrel horses; names NO decedent or death date (refuting Ancestry’s 1835 probate inference) while proving initial "U."'
+        },
+        {
+          file: 'sources/slaughter-cowling-1837-will-p1.jpg',
+          thumb: 'sources/thumbs/slaughter-cowling-1837-will-p1.jpg',
+          title: 'Will of Slaughter Cowling (Names Daughter Martha U. & Grandson Seymour H. Powell) — July 23, 1837',
+          year: 1837,
+          type: 'probate',
+          citation: 'Lowndes County, Alabama Will Book, pp. 63–64 (Ancestry Film 005175961, image 59; dated July 23, 1837)',
+          notes: 'Proves Martha U. Powell is daughter of Slaughter Cowling and mother of seven Powell/Howard children headed by Seymour H. Powell; does not expand "U." or name Seymour H.’s father.'
+        },
+        {
+          file: 'sources/slaughter-cowling-1838-will-proof.jpg',
+          thumb: 'sources/thumbs/slaughter-cowling-1838-will-proof.jpg',
+          title: 'Slaughter Cowling Will — Codicil, Witness Proof (Feb. 5, 1838) & Clerk Recording (Mar. 14, 1838)',
+          year: 1838,
+          type: 'probate',
+          citation: 'Lowndes County, Alabama Will Book, pp. 64–65 (Ancestry Film 005175961, image 60; proved Feb. 5 / recorded Mar. 14, 1838)',
+          notes: 'Confirms will date July 23, 1837, witness proof Feb. 5, 1838, recording Mar. 14, 1838, and Camden Co. GA codicil.'
+        },
+        {
+          file: 'sources/caroline-powell-1847-whitman-voucher.jpg',
+          thumb: 'sources/thumbs/caroline-powell-1847-whitman-voucher.jpg',
+          title: 'Miss Caroline M. Powell Account (Whitman & Tatum / Guardian J. H. Howard) — 1846–47 (Lowndes Co., AL)',
+          year: 1847,
+          type: 'probate',
+          citation: 'Lowndes County, Alabama Estate Files (Seymour Powell jacket), Film 007736899, frame 2879 (Jan. 1847; Ancestry)',
+          notes: 'Lowndes voucher for daughter Caroline M. Powell paid via guardian J. H. Howard (executor Joseph H. Howard of Slaughter Cowling’s will) and signed J. K. Whitman.'
+        }
+      ],
+      chartNotes: 'Slaughter Cowling’s July 23, 1837 will proves martha-ursula-cowling -> seymour-h-powell (upgraded to verified parent), though no primary document yet expands "U." to "Ursula" or reconciles "Martha U." with "Martha A. / M. A. Powell" in 7 Ala. 582, 10 Ala. 900, and the 1850 census.',
       sources: [
-        { label: 'Lowndes County, AL Probate — Will of Slaughter Cowling (1837/38)', url: 'https://www.familysearch.org/' },
-        { label: 'Oglethorpe County, GA Marriage Book (Oct. 1, 1814)', url: 'https://www.familysearch.org/' }
+        { label: 'Georgia Archives — Columbia County Marriage Book A, p. 80 (Oct. 1/4, 1814)', url: 'https://vault.georgiaarchives.org/digital/collection/countyfilm/id/41562/' },
+        { label: 'Lowndes County Estate Jacket — Martha U. Powell Horse Receipt (Nov. 26, 1835 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/007736899_02547' },
+        { label: 'Lowndes County, AL Will Book pp. 63–65 — Will of Slaughter Cowling (July 23, 1837 / Mar. 14, 1838 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/005175961_00059' },
+        { label: 'Lowndes County Estate Jacket — Caroline M. Powell / J. K. Whitman Voucher (Jan. 1847 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/007736899_02879' },
+        { label: 'Powell v. Powell Administratrix — 7 Ala. 582 (1845) & 10 Ala. 900 (1846) (Martha A. Discrepancy, Caselaw)', url: 'https://static.case.law/ala/7/case-pdfs/0582-01.pdf' }
       ]
     },
 
@@ -3006,28 +3829,31 @@
       deathPlace: 'Bedford County, TN',
       branch: 'powell',
       generation: 6,
-      status: 'strong-lead',
-      tagline: 'Stow, Massachusetts native who wed Sarah Kast in New Hampshire & carried the Whitman line south to Tennessee',
+      status: 'conflict',
+      tagline: 'Born Mar. 7, 1765 in Stow, MA (parents Zachariah & Elizabeth) & "Capt. Daniel Whitman" d. Bedford Co., TN (1834) — Henniker 1750 conflict flagged',
       summary:
-        'Proposed family history pending verification. Born March 7, 1765 in Stow, Massachusetts to Revolutionary War patriot Pvt. Zachariah Whitman II and Elizabeth Gates. Married Sarah Kast on May 6, 1792 in Henniker, New Hampshire. In a dramatic post-Revolutionary migration, Daniel and Sarah left New England, living in Virginia (where son James Kast Whitman Sr. was born in 1813) before settling in Bedford County, Tennessee, where Daniel died in 1834.',
+        'Stow Vital Records (p. 98) record "Daniel, s. Zachariah and Elizabeth, Mar. 7, 1765," and the Oct. 1, 1834 National Banner and Daily Advertiser (Nashville) notices the death "In Bedford county, Captain Daniel Whitman." However, Leander W. Cogswell’s 1880 History of Henniker, NH (pp. 778–779) assigns the May 6, 1792 marriage to Sally Kast of Hopkinton to a DIFFERENT Daniel Whitman — a Boston-born merchant (June 8, 1750) first married June 15, 1773 (impossible for the 1765 Stow child!) who allegedly died in Virginia. Original Henniker marriage/land records and Bedford County probate are required before merging these identities.',
       tidbits: [
         {
-          title: 'Oct. 1, 1834 Nashville Death Notice ("Captain Daniel Whitman")',
-          text: 'The October 1, 1834 National Banner and Daily Advertiser (Nashville, TN, p. 3) carries a brief contemporary death notice: "In Bedford county, Captain Daniel Whitman"—corroborating his September 1834 death in Bedford County, Tennessee and preserving his title Captain.',
+          title: 'Stow Birth Register (Mar. 7, 1765) & Oct. 1, 1834 Bedford County, TN Death Notice',
+          text: 'Stow Vital Records p. 98 directly confirm Daniel born Mar. 7, 1765 to Zachariah and Elizabeth (no maternal maiden name printed); the Oct. 1, 1834 Nashville National Banner and Daily Advertiser confirms "In Bedford county, Captain Daniel Whitman."',
           confidence: 'verified'
         },
         {
-          title: 'Uniting Rebel & Loyalist Households (1792)',
-          text: 'Son of Massachusetts Revolutionary War militia patriot Zachariah Whitman II, Daniel married Sarah Kast—daughter of Salem Loyalist apothecary Dr. Philip Godfrid Kast—in Henniker, New Hampshire on May 6, 1792, symbolically healing the Revolution’s divide within one family.',
-          confidence: 'strong-lead'
-        },
-        {
-          title: 'From Stow, Massachusetts to Bedford County, Tennessee',
-          text: 'Carried the 1638 Weymouth Puritan Whitman line down the Appalachian corridor through Virginia to Middle Tennessee, setting the stage for his son’s move to Lowndesboro, Alabama.',
-          confidence: 'strong-lead'
+          title: 'Major Identity Conflict: 1880 Henniker History Assigns Sally Kast to Boston-Born 1750 Daniel',
+          text: 'Cogswell’s History of Henniker (1880, pp. 778–779) claims Sally Kast of Hopkinton married on May 6, 1792 (as second wife) a Daniel Whitman born in Boston June 8, 1750 (1st marriage June 15, 1773, died in Virginia), while a Daniel Whitman already heads a 5-person Henniker household in the 1790 NH census. Do not combine the 1765 Stow son, the 1792 Henniker groom, and the 1834 Tennessee captain without original marriage, deed, and probate proofs.',
+          confidence: 'conflict'
         }
       ],
       documents: [
+        {
+          file: 'sources/stow-whitman-1765-births.pdf',
+          title: 'Stow Vital Records — Daniel (Mar. 7, 1765), Zacheriah (1722) & Zechariah (1747) Whitman Births',
+          year: 1765,
+          type: 'vital',
+          citation: 'Vital Records of Stow, Massachusetts, to the Year 1850 (NEHGS, 1911), pp. 98–100 (Internet Archive)',
+          notes: 'Records "Daniel, s. Zachariah and Elizabeth, Mar. 7, 1765" alongside older generations Zacheriah (1722) and John Esq. (1688, Hull); no maternal maiden names stated.'
+        },
         {
           file: 'sources/daniel-whitman-1834-nashville-obit.jpg',
           thumb: 'sources/thumbs/daniel-whitman-1834-nashville-obit.jpg',
@@ -3039,40 +3865,66 @@
         }
       ],
       sources: [
+        { label: 'Vital Records of Stow, MA — Whitman Births (pp. 98–100, Daniel Mar. 7, 1765, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=100' },
         { label: 'National Banner & Daily Advertiser — Capt. Daniel Whitman Notice (Oct. 1, 1834, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/603624843/' },
-        { label: 'Charles H. Farnam, History of the Descendants of John Whitman of Weymouth, Mass. (1889)', url: 'https://archive.org/' },
-        { label: 'New Hampshire Marriage Records (Henniker, May 6, 1792)', url: 'https://www.familysearch.org/' }
+        { label: 'Conflict Lead — L. W. Cogswell, History of Henniker, NH (1880, pp. 778–779 — Boston 1750 Daniel, Internet Archive)', url: 'https://archive.org/download/historyoftownofh00cogs/historyoftownofh00cogs.pdf#page=829' },
+        { label: '1790 U.S. Federal Census — Henniker, Hillsborough Co., NH (Daniel Whitman, Internet Archive)', url: 'https://archive.org/download/populationsc17900005unit/populationsc17900005unit.pdf#page=171' }
       ],
-      chartNotes: 'Oct. 1, 1834 Nashville notice corroborates Captain Daniel Whitman’s death in Bedford County, TN; the proposed link to James Kast Whitman Sr. still awaits probate distribution and town records.',
+      chartNotes: 'Identity conflict flagged: Stow VRs prove Daniel b. Mar. 7, 1765 to Zachariah & Elizabeth, and 1834 press confirms Capt. Daniel Whitman d. Bedford Co., TN, but Cogswell’s 1880 Henniker history gives Sally Kast’s 1792 husband as a Boston-born 1750 Daniel Whitman. Keep parent and child links as candidate-parent until NH marriage/land and TN probate records resolve both identities.',
     },
 
     {
       id: 'sarah-kast',
       name: 'Sarah (Kast) Whitman',
       maidenName: 'Kast',
-      dates: '1772 – 1863',
+      dates: 'Apr. 3, 1772 – May 6, 1863',
       birthYear: 1772,
       deathYear: 1863,
       birthPlace: 'Salem, MA',
-      deathPlace: 'Tennessee or Alabama',
+      deathPlace: 'New Market, Madison Co., AL',
       branch: 'powell',
       generation: 6,
-      status: 'strong-lead',
-      tagline: 'Salem-born daughter of Loyalist apothecary Dr. Philip Godfrid Kast; lived 91 years from colonial Salem to the Civil War',
+      status: 'verified',
+      tagline: 'Born Apr. 3, 1772 in Salem, MA (dau. of Philip Godfrid & Sally Kast) & died May 6, 1863 in New Market, AL (gravestone)',
       summary:
-        'Proposed family history pending verification. Born in Salem, Massachusetts in 1772 to prominent apothecary Dr. Philip Godfrid Kast and Sarah McHard, just two years before her father’s famous "Sign of the Lion and Mortar" broadside and political departure from Salem. Raised in New Hampshire after her father’s 1781 fatal horse accident, she married Daniel Whitman in Henniker, New Hampshire on May 6, 1792 and accompanied him south to Virginia and Tennessee, living to age 91.',
+        'Salem Vital Records (p. 480) record "Sarah, d. Philip Godfrid and Sally [Kast], Apr. 3, 1772," matching verbatim the surviving Whitman Cemetery headstone in New Market, Madison County, Alabama: "Sarah K. Whitman, Born in Salem Mass April 3, 1772 and died at New market Ala. May 6, 1863." That exact 91-year lifespan directly bridges colonial Salem apothecary Dr. Philip Godfrid Kast’s household to northern Alabama (though her headstone does not name her husband or children, and Cogswell’s 1880 Henniker history conflicts on which Daniel Whitman Sally Kast married in May 1792).',
       tidbits: [
         {
-          title: 'A 91-Year Life Spanning Colonial Salem to the Civil War',
-          text: 'Born under King George III in pre-Revolutionary Salem (1772) and lived until 1863—passing her rare surname Kast on to her son James Kast Whitman Sr.',
-          confidence: 'strong-lead'
+          title: 'Exact Birth-to-Grave Match: Salem Register (Apr. 3, 1772) → New Market, AL Headstone (May 6, 1863)',
+          text: 'Salem Vital Records p. 480 ("Sarah, d. Philip Godfrid and Sally, Apr. 3, 1772") matches word-for-word her carved marker in Whitman Cemetery, New Market, Madison County, Alabama ("Born in Salem Mass April 3, 1772 and died at New market Ala. May 6, 1863") — proving the Massachusetts-to-Alabama migration of Sarah K. Whitman across 91 years (headstone carves middle initial "K." only and names no spouse or child).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Henniker 1792 Marriage Conflict Preserved',
+          text: 'Secondary sources place her May 6, 1792 marriage in Henniker, NH to Daniel Whitman, but Cogswell’s 1880 Henniker history (pp. 778–779) identifies Sally Kast’s husband as a 1750 Boston-born Daniel Whitman rather than the 1765 Stow man; obtain original NH marriage and Madison/Lowndes estate records to confirm husband and son James Kast Whitman Sr.',
+          confidence: 'conflict'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/salem-kast-1772-births.pdf',
+          title: 'Salem Vital Records — Sarah, Daughter of Philip Godfrid & Sally Kast (Apr. 3, 1772)',
+          year: 1772,
+          type: 'vital',
+          citation: 'Vital Records of Salem, Massachusetts, to the End of the Year 1849, Vol. I (Essex Institute, 1916), pp. 479–480 (Internet Archive)',
+          notes: 'Records "Sarah, d. Philip Godfrid and Sally, Apr. 3, 1772" alongside 1770 entries for Margaret McHard Kast and Elisabeth McHard Kast; mother’s maiden name unstated.'
+        },
+        {
+          file: 'sources/sarah-kast-whitman-1863-gravestone.jpg',
+          thumb: 'sources/thumbs/sarah-kast-whitman-1863-gravestone.jpg',
+          title: 'Sarah K. Whitman Gravestone (Apr. 3, 1772 Salem, MA – May 6, 1863 New Market, AL)',
+          year: 1863,
+          type: 'photo',
+          citation: 'Whitman Cemetery, New Market, Madison County, Alabama — Image 9643 (Southern Madison / SMTC Cemetery Listing)',
+          notes: 'Carved stone reads: "Sarah K. Whitman / Born in Salem Mass April 3, 1772 and died at New market Ala. May 6, 1863." Matches Salem birth entry verbatim; names no husband, parents, or children.'
         }
       ],
       sources: [
-        { label: 'Charles H. Farnam, History of the Descendants of John Whitman (1889)', url: 'https://archive.org/' },
-        { label: 'Salem, Massachusetts Vital Records (Births, 1772)', url: 'https://ma-vitalrecords.org/' }
+        { label: 'Vital Records of Salem, MA, Vol. I — Kast Births (pp. 479–480, Apr. 3, 1772, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofsa01sale/vitalrecordsofsa01sale.pdf#page=483' },
+        { label: 'Whitman Cemetery, New Market, Madison Co., AL — Sarah K. Whitman Gravestone (Image 9643)', url: 'https://jparkes.github.io/smtc-website/AlabamaCemeteriesWeb/MadisonCounty/WhitmanCem/WhitmanCemListing.html' },
+        { label: 'Conflict Lead — L. W. Cogswell, History of Henniker, NH (1880, pp. 778–779, Internet Archive)', url: 'https://archive.org/download/historyoftownofh00cogs/historyoftownofh00cogs.pdf#page=829' }
       ],
-      chartNotes: 'The proposed link to James Kast Whitman Sr. lacks a local primary record. Check town births, marriage intentions and probate distributions for the couple and the named child.',
+      chartNotes: 'Exact April 3, 1772 Salem birth and May 6, 1863 New Market, AL death are now visually verified; keep parent link to James Kast Whitman Sr. as candidate-parent pending probate/deed linking Sarah K. Whitman of Madison Co. to James K. Whitman of Lowndesboro.',
     },
 
     {
@@ -3085,18 +3937,18 @@
       branch: 'rustin',
       generation: 6,
       status: 'strong-lead',
-      tagline: 'Wallingford, VT hatter & landowner (1848 Rutland Probate Court notice); proposed father of Capt. C. B. Rustin',
+      tagline: 'Wallingford, VT hatter, Aqueduct Society incorporator (1820) & landowner (1848 Rutland Probate Court notice)',
       summary:
-        'Settled in Wallingford, Rutland County, Vermont, where a July 12, 1848 Rutland Weekly Herald probate notice (Special Probate Court, July 8, 1848, Judge Wm. Hall) documents "James Rustin, late of Wallingford, in said District, deceased intestate," with administrator Harvey Button petitioning to convey the 16-acre Hulett Lot and the north part of his house lot "with the hatter’s shop, barns and other buildings thereon." Married Sarah Louise Dickerman; father of Omaha industrialist Charles Bradley Rustin.',
+        'Settled in Wallingford, Rutland County, Vermont, where the Vermont Legislature named him an incorporator of the Wallingford Aqueduct Society (Oct. 27, 1820, Ch. 118), the 1840 Wallingford census recorded his 7-person household (1 in manufactures/trades), and a July 12, 1848 Rutland Weekly Herald probate notice (Special Probate Court, July 8, 1848, Judge Wm. Hall) documented "James Rustin, late of Wallingford, in said District, deceased intestate," conveying his 16-acre Hulett Lot and house lot "with the hatter’s shop, barns and other buildings thereon." Wife Sarah L. Rustin’s March 11, 1890 Omaha Daily Bee profile recounts their 1830 marriage, his 1848 death, and children Sarah, Gilbert, and Charles B. Rustin.',
       tidbits: [
         {
-          title: 'July 12, 1848 Rutland Weekly Herald Probate Notice: Wallingford Hatter’s Shop',
-          text: 'Special Probate Court notice of July 8, 1848 (published July 12, 1848, p. 3) establishes James Rustin, late of Wallingford, deceased intestate, with administrator Harvey Button conveying the 16-acre Hulett Lot and house lot with "the hatter’s shop, barns and other buildings thereon" to Abraham and Warren Adams of Ludlow, Vt.',
+          title: 'Wallingford Aqueduct Incorporator (1820), 1840 Census & 1848 Hatter’s Shop Probate Notice',
+          text: 'Named among six incorporators of the Wallingford Aqueduct Society (Oct. 27, 1820, VT Session Laws Ch. 118), enumerated in Wallingford in 1840 (5 males incl. 50–59, 2 females incl. 40–49 [note: Sarah b. Dec. 1801 would be 38]), and confirmed deceased intestate by July 8, 1848 in the July 12 Rutland Weekly Herald conveying his 16-acre Hulett Lot and house lot with hatter’s shop.',
           confidence: 'verified'
         },
         {
-          title: 'Wallingford, Vermont Origin of the Omaha Rustins',
-          text: 'Anchored the Rustin surname in Rutland County, Vermont in the early 1800s before son Charles Bradley Rustin carried the name westward to Iowa, Omaha, and Cape Nome, Alaska.',
+          title: 'Mar. 11, 1890 Omaha Daily Bee Retrospective Sketch of Widow Sarah L. Rustin',
+          text: 'Wife Sarah L. Rustin’s Mar. 11, 1890 Omaha Daily Bee obituary ("Honorable Old Age," p. 8) retrospectively names James Rustin as her husband (m. 1830, d. 1848) and father of Sarah (1832), Gilbert (1833), and Charles B. (1836) — though its "over fifty years" widowhood wording internally conflicts with 1848.',
           confidence: 'strong-lead'
         }
       ],
@@ -3113,10 +3965,11 @@
       ],
       sources: [
         { label: 'Rutland Weekly Herald — Estate of James Rustin Probate Notice (July 12, 1848, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/533693313/' },
-        { label: 'Vermont Vital Records & Wallingford Cemetery Inscriptions (1848)', url: 'https://www.familysearch.org/' },
-        { label: 'Edward Dwight Dickerman & George Sherwood Dickerman, Families of Dickerman Ancestry (1897)', url: 'https://archive.org/' }
+        { label: 'Vermont Session Laws (Oct. 27, 1820, Ch. 118 — Wallingford Aqueduct Society Incorporator)', url: 'https://www.waterworkshistory.us/VT/Wallingford/1820VTchap118.pdf' },
+        { label: '1840 U.S. Federal Census — Wallingford, Rutland Co., VT (James Rustin, Internet Archive)', url: 'https://archive.org/download/populationsch1840545unit/populationsch1840545unit.pdf#page=321' },
+        { label: 'Omaha Daily Bee — "Honorable Old Age" (Sarah L. Rustin, Mar. 11, 1890, p. 8 via Library of Congress)', url: 'https://www.loc.gov/resource/sn99021999/1890-03-11/ed-1/?sp=8' }
       ],
-      chartNotes: 'July 12, 1848 Rutland probate notice verifies his death intestate in Wallingford by July 8, 1848 and hatter’s shop property; verify his direct link to Charles Bradley Rustin via Rutland probate distribution and Wallingford town records.',
+      chartNotes: '1820 Vermont act, 1840 Wallingford census, and July 12, 1848 Rutland probate notice anchor James Rustin in Wallingford; verify his direct paternity of Charles Bradley Rustin via Rutland probate heir distribution (keep candidate-parent until distribution is inspected).',
     },
 
     {
@@ -3131,22 +3984,31 @@
       branch: 'rustin',
       generation: 6,
       status: 'verified',
-      tagline: 'Mother of Capt. C. B. & Gilbert Rustin; died Mar. 9, 1890 at 1622 Harney St., Omaha, age 88',
+      tagline: 'Mother of Capt. C. B. & Gilbert Rustin; Sioux City (1860) & Omaha (1880–90); died Mar. 9, 1890 at 1622 Harney St., age 88',
       summary:
-        'Born December 3, 1801 in Vermont (daughter of Simeon Dickerman and granddaughter of Revolutionary War officer Lt. Isaac Dickerman per Dickerman Ancestry) and married James Rustin of Wallingford, Vermont. Moved west to live with her son in Omaha, Nebraska (enumerated as 79-year-old mother Sarah in Charles B. Rustin’s 1880 household). Her March 10, 1890 Omaha Daily World-Herald front-page notice proves she died Sunday morning, March 9, 1890 at age 88 at Capt. C. B. Rustin’s home, 1622 Harney Street, having attended Omaha’s First Baptist Church regularly until a week before her death.',
+        'Born December 3, 1801 near Wallingford, Vermont (per March 11, 1890 Omaha Daily Bee sketch printing maiden surname "Dickermann"; proposed daughter of Simeon Dickerman). After husband James Rustin’s 1848 death in Wallingford, she moved west to Ohio and then Sioux City, Iowa — where the June 6, 1860 census enumerates Vermont-born Sarah (entered age 52, conflicting with age 58 for Dec. 1801, holding $2,000 personal estate) in son Gilbert Rustin’s household, one sheet before son C. B. Rustin — and settled in Omaha (1880 census, age 79). Died Sunday morning, March 9, 1890 at age 88 at Capt. C. B. Rustin’s home, 1622 Harney Street, Omaha.',
       tidbits: [
         {
-          title: 'Mar. 10, 1890 Omaha World-Herald Proves Omaha Death & Motherhood of Capt. C. B. Rustin',
-          text: 'Front-page notice reports "Mrs. Sarah L. Rustin, mother of Captain C. B. Rustin and Gilbert Rustin, died yesterday morning [Mar. 9, 1890] at the captain’s residence, 1622 Harney street," age 88, regular attendee of First Baptist Church—correcting secondary claims of a Wallingford, VT death place and corroborating the 1880 Omaha census.',
+          title: 'Sioux City (1860), Omaha (1880) & Four March 1890 Omaha Notices',
+          text: 'The June 6, 1860 Sioux City census (p. 8, family 71) shows Vermont-born Sarah (age 52 — 6-year conflict with Dec. 1801 — with $2,000 personal estate) in Gilbert Rustin’s home right beside newlywed C. B. Rustin on p. 9; both the Mar. 10 Omaha World-Herald and three Omaha Daily Bee notices (Mar. 10, 11, 13, 1890) confirm her Mar. 9, 1890 death at 1622 Harney St. (age 88), First Baptist attendance, and motherhood of Capt. C. B. and Gilbert Rustin.',
           confidence: 'verified'
         },
         {
-          title: 'Documented in Families of Dickerman Ancestry (1897)',
-          text: 'Connects the Vermont–Omaha Rustin line to New Haven/Hamden’s colonial Dickerman family and Revolutionary War veteran Lt. Isaac Dickerman.',
+          title: 'Dickerman Connection & 1850 Mount Holly Clue',
+          text: 'The Mar. 11, 1890 Omaha Daily Bee names her maiden surname "Dickermann" and traces her Wallingford birth (Dec. 3, 1801), 1830 marriage to James Rustin, and moves to Ohio (1851), Sioux City (1859), and Omaha (1864); five months before that Ohio move, son Charles Rustin (15) was living with farmer Orlando B. Dickerman in Mount Holly, VT (Sept. 7, 1850 census).',
           confidence: 'strong-lead'
         }
       ],
       documents: [
+        {
+          file: 'sources/sarah-louise-dickerman-1860-sioux-city-census.jpg',
+          thumb: 'sources/thumbs/sarah-louise-dickerman-1860-sioux-city-census.jpg',
+          title: 'Sarah Rustin (in Son Gilbert Rustin’s Household) — June 6, 1860 Census (Sioux City, IA)',
+          year: 1860,
+          type: 'census',
+          citation: '1860 U.S. Federal Census, Sioux City, Woodbury County, Iowa, p. 8, dwelling 89, family 71, lines 33–37 (Ancestry)',
+          notes: 'Enumerates Vermont-born Sarah (entered age 52 vs. 58 implied by Dec. 1801 birth; $2,000 personal estate) in Gilbert Rustin’s household, one page before C. B. Rustin.'
+        },
         {
           file: 'sources/sarah-louise-dickerman-1890-omaha-obit.jpg',
           thumb: 'sources/thumbs/sarah-louise-dickerman-1890-omaha-obit.jpg',
@@ -3158,11 +4020,12 @@
         }
       ],
       sources: [
+        { label: '1860 U.S. Federal Census — Sioux City, IA p. 8 (Gilbert & Sarah Rustin, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7667/images/4230555_00450' },
         { label: 'Omaha Daily World-Herald — Mrs. Sarah L. Rustin Death Notice (Mar. 10, 1890, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/857828444/' },
-        { label: 'Families of Dickerman Ancestry (New Haven, 1897)', url: 'https://archive.org/' },
-        { label: 'Vermont Vital Records & 1880 Omaha Federal Census', url: 'https://www.familysearch.org/' }
+        { label: 'Omaha Daily Bee — "Honorable Old Age" (Mar. 11, 1890, p. 8 via Library of Congress)', url: 'https://www.loc.gov/resource/sn99021999/1890-03-11/ed-1/?sp=8' },
+        { label: '1850 U.S. Federal Census — Mount Holly, VT (Son Charles with Orlando B. Dickerman, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4206190_00731' }
       ],
-      chartNotes: 'Mar. 10, 1890 Omaha World-Herald directly proves her death in Omaha (correcting Wallingford, VT) and confirms her as mother of Capt. C. B. Rustin; check Vermont marriage/town records for maiden surname Dickerman.',
+      chartNotes: '1860 Sioux City census (flagging age 52 vs. 58 conflict), 1880 Omaha census, and four March 1890 Omaha press reports establish her Omaha death and motherhood of Capt. C. B. & Gilbert Rustin; verify parentage to Simeon Dickerman via Vermont vital/probate records.',
     },
 
     {
@@ -3171,32 +4034,59 @@
       dates: 'Feb. 19, 1812 – Sept. 7, 1885',
       birthYear: 1812,
       deathYear: 1885,
-      birthPlace: 'South Norwalk, CT',
+      birthPlace: 'Norwalk, CT',
       deathPlace: 'Haverhill, MA',
       branch: 'rustin',
       generation: 6,
       status: 'verified',
-      tagline: 'Founding pastor of North Church, Haverhill (1859–85), American Chapel in Paris & father of Frances H. How',
+      tagline: 'NYU ’39 (D.D. ’64) & Union Seminary ’42; Paris American Chapel chaplain (1858–59) & North Church Haverhill pastor (1860–85)',
       summary:
-        'Born February 19, 1812 in Norwalk, Connecticut, son of Rufus and Mary Seeley and direct descendant of early colonist Capt. Robert Seeley (confirmed by his Sept. 8, 1885 Boston Evening Transcript obituary). Educated at Yale, NYU, and Union Theological Seminary (D.D.); married Catharine Lucina Cowles of Farmington, CT (1843). Preached at North Congregational Church in Springfield, MA, served as pastor of the American Chapel in Paris (1858–60), and in 1859/60 became founding pastor of North Congregational Church in Haverhill, MA until his death on September 7, 1885. Confirmed father of Mrs. Frances H. How in her 1913 Boston Globe obituary.',
+        'Born February 19, 1812 in Norwalk, Connecticut, son of Rufus Seeley (New York) and Nancy Raymond (Norwalk) — verified by his Sept. 7, 1885 Haverhill death register (#268, "Rufus & Nancy R.") and his own 1865 Essex North sketch, correcting "Mary" in the Boston Evening Transcript. Educated at the University of the City of New York / NYU (A.B. 1839, A.M. 1842, D.D. 1864; Alpha Delta Phi Urban chapter) and Union Theological Seminary (1839–42) — NOT Yale! Married Catharine Lucina Cowles in Oct. 1843 (Oct. 7 in Essex North/NYU vs. Oct. 9 in Bristol Church; widowed May 19, 1854 in Springfield; remarried Frances B. Stiles Nov. 18, 1857). Served as chaplain of the American Chapel in Paris from Feb. 1858 until returning to the U.S. in Nov. 1859 (correcting 1860), and installed Aug. 8, 1860 as first pastor of North Congregational Church in Haverhill (d. Sept. 7, 1885, age 73y 6m 19d, cerebral anaemia; commemorated by a 1904 Tiffany Ascension window).',
       tidbits: [
         {
-          title: 'Sept. 8, 1885 Boston Evening Transcript Obituary: Norwalk Birth, Parents & Haverhill Pastorate',
-          text: 'Reports the death of Rev. Raymond H. Seeley, D.D. on Sept. 7, 1885 at his Haverhill residence; formerly preached at Springfield, became first pastor of North Church, Haverhill upon its 1859 formation (assisted in his final year by Rev. Nehemiah Boynton); born in Norwalk, CT, son of Rufus and Mary Seeley, direct descendant of Capt. Robert Seeley.',
+          title: 'Sept. 7, 1885 Haverhill Death Register (#268) Corrects Mother’s Name to Nancy R.',
+          text: 'Haverhill Death Entry #268 (recorded Sept. 9, 1885: age 73y 6m 19d, Norwalk CT, cerebral anaemia) enters parents Rufus (NY) and Nancy R. (Norwalk) — matching his own 1865 Essex North sketch ("Rufus and Nancy (Raymond)") and correcting the Sept. 8, 1885 Boston Evening Transcript error printing "Mary."',
           confidence: 'verified'
         },
         {
-          title: 'Confirmed Father of Mrs. Frances H. (Seeley) How (1913 Boston Globe)',
-          text: 'Daughter Frances H. How’s Jan. 1, 1913 Boston Globe obituary explicitly identifies her as "a daughter of the late Rev. Raymond H. Seeley, who for many years served as pastor of the North Congregational Church."',
+          title: 'Education & Paris Timeline Corrected: NYU ’39 / UTS ’42 (Not Yale) & Paris 1858–Nov. 1859',
+          text: 'Union Theological Seminary’s 1865 triennial catalogue (p. 16), Alpha Delta Phi’s 1851 catalogue (Urban = NYU, separate from Yale), and NYU’s 1894 alumni catalogue prove NYU A.B. 1839 / A.M. 1842 / D.D. 1864 and UTS 1842 with ZERO Yale affiliation. Likewise, the American and Foreign Christian Union’s June 1860 Annual Report (p. 196) proves he sailed Feb. 6, 1858 aboard the Fulton, dedicated the Paris chapel May 2, 1858, and returned to the U.S. in November 1859 (not 1860) before his Aug. 8, 1860 installation at North Church, Haverhill.',
           confidence: 'verified'
         },
         {
-          title: 'Pastor of the American Chapel in Paris (1858–60)',
-          text: 'Ministered to the American expatriate community in Napoleon III’s Paris from 1858 to 1860—an extraordinary nineteenth-century transatlantic chapter later echoed in the family’s cosmopolitan ministry.',
-          confidence: 'strong-lead'
+          title: '1850 Springfield Census & 1868 Officiant at Daughter Frances’s Wedding',
+          text: 'The Aug. 8, 1850 Springfield census (family 762) enumerates Raymond H. (38, CT, $10,000), Catharine (33, CT), Jenett D. (6, CT), and Frances H. (4, CT); on Oct. 14, 1868 he personally officiated at daughter Frances H. Seeley’s Haverhill wedding to George C. How (Entry #122).',
+          confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/raymond-hoyt-seeley-1850-springfield-census.jpg',
+          thumb: 'sources/thumbs/raymond-hoyt-seeley-1850-springfield-census.jpg',
+          title: 'Rev. Raymond H. & Catharine Seeley with Frances H. (4) — Aug. 8, 1850 Census (Springfield, MA)',
+          year: 1850,
+          type: 'census',
+          citation: '1850 U.S. Federal Census, Springfield, Hampden County, MA, dwelling 666, family 762, lines 5–8 (Aug. 8, 1850)',
+          notes: 'Enumerates Congregational clergyman Raymond H. Seeley (38, CT, $10,000 real estate) with Catharine (33) and daughters age 6 and Frances H. (4), all born Connecticut.'
+        },
+        {
+          file: 'sources/how-seeley-1868-ma-marriage.jpg',
+          thumb: 'sources/thumbs/how-seeley-1868-ma-marriage.jpg',
+          title: 'George C. How & Frances H. Seeley — Oct. 14, 1868 Haverhill Marriage Register (#122)',
+          year: 1868,
+          type: 'marriage',
+          citation: 'Massachusetts Marriage Register, Haverhill, Essex County, p. 7 / archival p. 189, #122 (Oct. 14, 1868)',
+          notes: 'Names Raymond H. and Catharine L. Seeley as parents of bride Frances H. Seeley and records Rev. R. H. Seeley as officiating clergyman.'
+        },
+        {
+          file: 'sources/raymond-hoyt-seeley-1885-ma-death-cert.jpg',
+          thumb: 'sources/thumbs/raymond-hoyt-seeley-1885-ma-death-cert.jpg',
+          title: 'Raymond Hoyt Seeley — Sept. 7, 1885 Haverhill, MA Death Register (#268)',
+          year: 1885,
+          type: 'death',
+          citation: 'Massachusetts Vital Records, Haverhill Deaths 1885, p. 219, #268 (Sept. 7, 1885; Ancestry)',
+          notes: 'Records death Sept. 7, 1885 (age 73y 6m 19d, Norwalk CT, Cerebral Anaemia) and proves parents Rufus (NY) & Nancy R. (Norwalk), correcting "Mary" in the Boston Evening Transcript.'
+        },
         {
           file: 'sources/raymond-hoyt-seeley-1885-transcript-obit.jpg',
           thumb: 'sources/thumbs/raymond-hoyt-seeley-1885-transcript-obit.jpg',
@@ -3204,7 +4094,16 @@
           year: 1885,
           type: 'newspaper',
           citation: 'Boston Evening Transcript, Tuesday, September 8, 1885, p. 4 (Newspapers.com)',
-          notes: 'Confirms Sept. 7, 1885 death in Haverhill, MA, former Springfield ministry, founding 1859 pastorate of North Church Haverhill, Norwalk CT birth, parents Rufus & Mary Seeley, and descent from Capt. Robert Seeley.'
+          notes: 'Confirms Sept. 7, 1885 death in Haverhill, MA, former Springfield ministry, and North Church pastorate (erroneously prints mother’s name as "Mary" vs. "Nancy R." on the civil death register).'
+        },
+        {
+          file: 'sources/frances-hooker-seeley-1913-ma-death-cert.jpg',
+          thumb: 'sources/thumbs/frances-hooker-seeley-1913-ma-death-cert.jpg',
+          title: 'Frances Seeley How — Jan. 1, 1913 Massachusetts Certificate of Death (#3)',
+          year: 1913,
+          type: 'death',
+          citation: 'Massachusetts Vital Records, Haverhill Deaths 1913, p. 362, #3 (Jan. 1, 1913; Ancestry)',
+          notes: 'Names Raymond H. Seeley (Norwalk, CT) as father of Frances Seeley How.'
         },
         {
           file: 'sources/frances-hooker-seeley-1913-globe-obit.jpg',
@@ -3217,12 +4116,17 @@
         }
       ],
       sources: [
+        { label: '1850 U.S. Federal Census — Springfield, MA Family 762 (Seeley Household, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4199348_00098' },
+        { label: 'Massachusetts Marriage Register — George C. How & Frances H. Seeley (#122, Oct. 14, 1868 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139170-00189' },
+        { label: 'Massachusetts Vital Records — Haverhill Death Register #268 (Sept. 7, 1885 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b139326-00219' },
+        { label: 'Massachusetts Certificate of Death — Frances Seeley How (#3, Jan. 1, 1913 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b132251-00362' },
+        { label: 'Union Theological Seminary 1865 Triennial Catalogue (p. 16 — NYU ’39 / D.D. ’64, UTS ’42, Paris 1858–59)', url: 'https://archive.org/download/triennialcatalog00unio/triennialcatalog00unio.pdf#page=26' },
+        { label: 'American & Foreign Christian Union Eleventh Annual Report (June 1860, p. 196 — Nov. 1859 Return)', url: 'https://archive.org/download/americanforeignc116amer/americanforeignc116amer.pdf#page=39' },
+        { label: 'Essex North Association Sketch (1865, pp. 215–216, Internet Archive) & NYU 1894 Catalogue', url: 'https://archive.org/download/contributionstoe00esse/contributionstoe00esse.pdf#page=231' },
         { label: 'Boston Evening Transcript — Rev. Raymond H. Seeley Obituary (Sept. 8, 1885, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/735331327/' },
-        { label: 'The Boston Globe — Daughter Mrs. George C. How Obituary (Jan. 1, 1913, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/430621758/' },
-        { label: 'Union Theological Seminary Alumni Catalogue & Yale Biographical Sketches', url: 'https://archive.org/' },
-        { label: 'North Congregational Church, Haverhill, MA — Memorial Discourse for Rev. R. H. Seeley (1885)', url: 'https://archive.org/' }
+        { label: 'The Boston Globe — Daughter Mrs. George C. How Obituary (Jan. 1, 1913, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/430621758/' }
       ],
-      chartNotes: '1885 Boston Evening Transcript and 1913 Boston Globe obituaries confirm his death, parents Rufus & Mary Seeley, Haverhill pastorate, and paternity of Frances H. (Seeley) How.',
+      chartNotes: 'Three errors corrected from primary scans: (1) mother was Nancy R. (Raymond), NOT Mary; (2) educated at NYU (1839, D.D. 1864) and Union Theological Seminary (1842), NOT Yale; (3) returned from Paris in Nov. 1859 (not 1860) and was installed at North Church Haverhill Aug. 8, 1860.',
     },
 
     {
@@ -3237,22 +4141,40 @@
       branch: 'rustin',
       generation: 6,
       status: 'verified',
-      tagline: 'Wife of Rev. R. H. Seeley (d. May 19, 1854, age 37, Springfield, MA) & dau. of Amistad host Maj. Timothy Cowles',
+      tagline: 'Daughter of Maj. Timothy Cowles; died in childbirth May 19, 1854 in Springfield, MA (age 37)',
       summary:
-        'Born March 21, 1817 in Farmington, Connecticut to Maj. Timothy Cowles and Catherine Deming, growing up inside Farmington’s 1815 Timothy Cowles House on Main Street. Married Rev. Raymond Hoyt Seeley on October 9, 1843 in Farmington and accompanied him to Springfield, Massachusetts, where the May 20, 1854 Springfield Daily Republican confirms her death on May 19, 1854 at age 37 as wife of Rev. R. H. Seeley, pastor of the North Congregational Church.',
+        'Born March 21, 1817 in Farmington, Connecticut to Maj. Timothy Cowles (verified directly on her May 19, 1854 Springfield death register #40) and Catherine Deming (1865 Essex North sketch). Married Rev. Raymond Hoyt Seeley in October 1843 (Oct. 9 in the 1852 Bristol Church history vs. Oct. 7 in the 1865 Essex North sketch) and enumerated in Springfield in August 1850 (age 33, CT) with daughters age 6 and Frances H. (4). Her May 19, 1854 Springfield civil death register (#40, misindexed "Catharin L Suley, Southwick") proves she died of "Child Birth" at age 37; her Oct. 14, 1868 Haverhill marriage register for daughter Frances H. Seeley proves her maternity.',
       tidbits: [
         {
-          title: 'May 20, 1854 Springfield Daily Republican Death Notice',
-          text: 'Verifies exact death date (May 19, 1854 in Springfield, MA), age 37, name "Catharine L.", marriage to Rev. R. H. Seeley (pastor of the North Congregational church), and Sabbath funeral from North Church at 3:30 p.m.',
+          title: 'May 19, 1854 Springfield Death Register (#40): Died in Childbirth; Names Father Timothy Cowles',
+          text: 'Massachusetts Vital Records (Springfield 1854, Entry #40 — misindexed online as "Catharin L Suley, Southwick") confirms "Catharin L Seeley", age 37, born Farmington, CT, dying May 19, 1854 in Springfield of "Child Birth," naming parent "Timothy Cowles" — directly upgrading timothy-cowles -> catharine-lucina-cowles to verified parent.',
           confidence: 'verified'
         },
         {
-          title: 'Raised in Farmington’s 1815 Timothy Cowles House',
-          text: 'Spent her young adulthood at 87 Main Street in Farmington (today part of Miss Porter’s School), during the very years her father Maj. Timothy Cowles welcomed the freed Mende child Kagne from the Amistad.',
-          confidence: 'strong-lead'
+          title: 'Maternity of Frances H. Seeley Proved (1868 Marriage) & Oct. 7 vs. Oct. 9, 1843 Marriage Conflict',
+          text: 'Daughter Frances H. Seeley’s Oct. 14, 1868 Haverhill marriage register (#122, officiated by Rev. R. H. Seeley) names parents Raymond H. & Catharine L. Seeley (upgrading catharine-lucina-cowles -> frances-hooker-seeley to verified parent). Note a 2-day conflict on Catharine’s wedding date: Oct. 9, 1843 in the 1852 Bristol Congregational Church history (pp. 15–16, which also records her Aug. 2, 1847 letter from Farmington) vs. Oct. 7, 1843 in the 1865 Essex North sketch.',
+          confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/raymond-hoyt-seeley-1850-springfield-census.jpg',
+          thumb: 'sources/thumbs/raymond-hoyt-seeley-1850-springfield-census.jpg',
+          title: 'Rev. Raymond H. & Catharine Seeley with Frances H. (4) — Aug. 8, 1850 Census (Springfield, MA)',
+          year: 1850,
+          type: 'census',
+          citation: '1850 U.S. Federal Census, Springfield, Hampden County, MA, dwelling 666, family 762, lines 5–8 (Aug. 8, 1850)',
+          notes: 'Enumerates Catharine Seeley (33, CT) with husband Raymond H. (38) and daughters age 6 and Frances H. (4).'
+        },
+        {
+          file: 'sources/catharine-lucina-cowles-1854-ma-death-cert.jpg',
+          thumb: 'sources/thumbs/catharine-lucina-cowles-1854-ma-death-cert.jpg',
+          title: 'Catharine L. Seeley (Childbirth, Father Timothy Cowles) — May 19, 1854 Springfield Death Register (#40)',
+          year: 1854,
+          type: 'death',
+          citation: 'Massachusetts Vital Records, Springfield Deaths 1854, p. 237, #40 (May 19, 1854; Ancestry)',
+          notes: 'Proves father Timothy Cowles, Farmington CT birthplace, May 19, 1854 death in Springfield at age 37, and explicit cause "Child Birth" (misindexed "Catharin L Suley").'
+        },
         {
           file: 'sources/catharine-lucina-cowles-1854-republican-obit.jpg',
           thumb: 'sources/thumbs/catharine-lucina-cowles-1854-republican-obit.jpg',
@@ -3261,14 +4183,36 @@
           type: 'newspaper',
           citation: 'Springfield Daily Republican (Springfield, MA), Saturday, May 20, 1854, p. 2 (Newspapers.com)',
           notes: 'Confirms May 19, 1854 death in Springfield, MA at age 37 as wife of Rev. R. H. Seeley, pastor of the North Congregational Church.'
+        },
+        {
+          file: 'sources/how-seeley-1868-ma-marriage.jpg',
+          thumb: 'sources/thumbs/how-seeley-1868-ma-marriage.jpg',
+          title: 'George C. How & Frances H. Seeley — Oct. 14, 1868 Haverhill Marriage Register (#122)',
+          year: 1868,
+          type: 'marriage',
+          citation: 'Massachusetts Marriage Register, Haverhill, Essex County, p. 7 / archival p. 189, #122 (Oct. 14, 1868)',
+          notes: 'Proves Catharine L. Seeley alongside Raymond H. Seeley as mother of bride Frances H. Seeley.'
+        },
+        {
+          file: 'sources/frances-hooker-seeley-1913-ma-death-cert.jpg',
+          thumb: 'sources/thumbs/frances-hooker-seeley-1913-ma-death-cert.jpg',
+          title: 'Frances Seeley How — Jan. 1, 1913 Massachusetts Certificate of Death (#3)',
+          year: 1913,
+          type: 'death',
+          citation: 'Massachusetts Vital Records, Haverhill Deaths 1913, p. 362, #3 (Jan. 1, 1913; Ancestry)',
+          notes: 'Lists Frances’s mother as "Catherine C. Coles" of "Farrington" [clerical garbling of Catharine L. Cowles of Farmington].'
         }
       ],
       sources: [
-        { label: 'Springfield Daily Republican — Catharine L. Seeley Death Notice (May 20, 1854, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/1061587633/' },
-        { label: 'Calvin Duvall Cowles, Genealogy of the Cowles Families in America (1929)', url: 'https://archive.org/' },
-        { label: 'Farmington, Connecticut Vital Records (Marriage, Oct. 9, 1843)', url: 'https://www.familysearch.org/' }
+        { label: '1850 U.S. Federal Census — Springfield, MA Family 762 (Seeley Household, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4199348_00098' },
+        { label: 'Massachusetts Vital Records — Springfield Death Register #40 (May 19, 1854 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_B139047-00237' },
+        { label: 'Massachusetts Marriage Register — George C. How & Frances H. Seeley (#122, Oct. 14, 1868 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139170-00189' },
+        { label: 'Massachusetts Certificate of Death — Frances Seeley How (#3, Jan. 1, 1913 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b132251-00362' },
+        { label: 'Bristol Congregational Church History (1852, pp. 15–16, 68–70 — Oct. 9, 1843 Marriage, Internet Archive)', url: 'https://archive.org/download/historicalsketch00firs_2/historicalsketch00firs_2.pdf#page=37' },
+        { label: 'Essex North Association Sketch (1865, pp. 215–216 — Oct. 7, 1843 Marriage & Mother Catharine Deming)', url: 'https://archive.org/download/contributionstoe00esse/contributionstoe00esse.pdf#page=231' },
+        { label: 'Springfield Daily Republican — Catharine L. Seeley Death Notice (May 20, 1854, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/1061587633/' }
       ],
-      chartNotes: 'May 20, 1854 Springfield Daily Republican confirms her death date, age 37, and marriage to Rev. R. H. Seeley; obtain Farmington birth/marriage records to lock maternity of Frances H. (Seeley) How and parentage to Maj. Timothy Cowles.',
+      chartNotes: 'Both timothy-cowles -> catharine-lucina-cowles (1854 death register) and catharine-lucina-cowles -> frances-hooker-seeley (1868 marriage register) are now verified parents; keep catherine-deming -> catharine-lucina-cowles as candidate-parent pending Farmington birth/probate record. Note Oct. 7 vs. Oct. 9, 1843 marriage date conflict.',
     },
 
     // -----------------------------------------------------------------------
@@ -3277,56 +4221,102 @@
     {
       id: 'seymour-powell-sr',
       name: 'Seymour Powell Sr.',
-      dates: 'c. 1748 – 1818',
+      dates: 'c. 1748 – by June 15, 1818',
       birthYear: 1748,
       deathYear: 1818,
       birthPlace: 'York / Surry County, VA',
       deathPlace: 'Oglethorpe County, GA',
       branch: 'powell',
       generation: 7,
-      status: 'strong-lead',
-      tagline: 'Virginia-born Oglethorpe County, Georgia planter whose 1816/1818 will names son Seymour Powell Jr.',
+      status: 'verified',
+      tagline: 'Oglethorpe County, Georgia planter whose May 24, 1816 will (proved June 15, 1818) names son Seymour Powell',
       summary:
-        'Proposed family history pending verification. Born c. 1748 in York or Surry County, Virginia to Edward Powell Sr. (c. 1720–1798) and Mary Jefferys. Migrated from Tidewater Virginia southward into frontier Oglethorpe County, Georgia, where his 1816 will (probated 1818) explicitly names son Seymour Powell Jr., founding the distinctive "Seymour Powell" naming chain carried into Alabama.',
+        'Oglethorpe County, Georgia planter ("Seymour Powell senior" in his estate packet) whose will dated May 24, 1816 and codicil were proved before the Court of Ordinary on June 15, 1818 (establishing death by June 15, 1818; estate appraised June 30, 1818). Names wife Elizabeth and sons Thomas, Edward W., Drury, Hudson, and in the eighth clause "my beloved son Seymour Powell" (devising the 300-acre home tract after Elizabeth’s death or remarriage, enslaved people Jim, Sterling, Nan & children, Jinny, and Pharo, and a 69-gallon still). Because the packet does not name son Seymour’s wife or Alabama move, the bridge to Lowndes County remains a candidate-parent link.',
       tidbits: [
         {
-          title: '1816/1818 Oglethorpe County Will Anchors the Virginia–Georgia–Alabama Chain',
-          text: 'Son of Edward Powell Sr. (c. 1720–1798) & Mary Jefferys of York/Surry Co., Virginia; his Oglethorpe County, Georgia will (written 1816, proved 1818) directly documents son Seymour Powell Jr.',
-          confidence: 'strong-lead'
+          title: 'May 24, 1816 Oglethorpe County Will (Proved June 15, 1818) — Clause 8 Names Son Seymour',
+          text: 'Visually audited Oglethorpe estate packet (Film 007702317, pp. 2–9) identifies testator "Seymour Powell senior," wife Elizabeth, sons Thomas, Edward W., Drury, Hudson, and in Clause 8 "my beloved son Seymour Powell" receiving the 300-acre home tract after his mother’s death/remarriage, named enslaved people, and a 69-gallon still. Court testimony June 15, 1818 locks his death by that date.',
+          confidence: 'verified'
         }
       ],
-      chartNotes: 'The proposed link to Seymour Powell Jr. lacks a local primary record. Compare the Oglethorpe and Lowndes estate files, including the Cowling distribution. Distinguish each Seymour by spouse, residence and heirs.',
+      documents: [
+        {
+          file: 'sources/seymour-powell-sr-1816-oglethorpe-will.jpg',
+          thumb: 'sources/thumbs/seymour-powell-sr-1816-oglethorpe-will.jpg',
+          title: 'Will of Seymour Powell Sr. (8th Clause Naming Son Seymour Powell) — May 24, 1816 (Oglethorpe Co., GA)',
+          year: 1816,
+          type: 'probate',
+          citation: 'Oglethorpe County, Georgia Estate Packet, Film 007702317, p. 4 / image 1056 (dated May 24, 1816; proved June 15, 1818)',
+          notes: 'Clause 8 devises the 300-acre home tract (after wife Elizabeth’s death/remarriage), named enslaved people, and 69-gallon still to "my beloved son Seymour Powell"; does not name son’s wife or Alabama migration.'
+        }
+      ],
+      chartNotes: 'The Oglethorpe will proves Seymour Powell Sr. had a son Seymour Powell and died by June 15, 1818, but does not name the son’s wife or trace him to Columbia County or Lowndes County, AL — keep seymour-powell-sr -> seymour-powell-jr as candidate-parent pending Oglethorpe estate receipts/deeds.',
       sources: [
-        { label: 'Oglethorpe County, GA Will Book B (Will of Seymour Powell Sr., 1816/1818)', url: 'https://www.familysearch.org/' }
+        { label: 'Oglethorpe County, GA Estate Packet — Will of Seymour Powell Sr. (1816–18 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8635/images/007702317_01056' }
       ]
     },
 
     {
       id: 'zachariah-whitman-ii',
       name: 'Pvt. Zachariah Whitman II',
-      dates: '1722 – 1793',
+      dates: 'Nov. 18, 1722 – 1793',
       birthYear: 1722,
       deathYear: 1793,
       birthPlace: 'Stow, MA',
       deathPlace: 'Stow, MA',
       branch: 'powell',
       generation: 7,
-      status: 'strong-lead',
-      tagline: 'Proposed Revolutionary War Patriot (Massachusetts Militia; DAR Patriot #A124947)',
+      status: 'verified',
+      tagline: 'Born Nov. 18, 1722 in Stow (proved son of John Whitman in 1767/72 will); 1776 Middlesex alarm list (ages 50–60)',
       summary:
-        'Proposed family history pending verification. Born in Stow, Massachusetts in 1722 to Deacon John Whitman and Margaret Clark. Served in the Massachusetts Militia during the American Revolution—Reported in the Daughters of the American Revolution as Patriot Ancestor #A124947. Married Elizabeth Gates on February 14, 1746; father of Daniel Whitman.',
+        'Born November 18, 1722 in Stow, Massachusetts ("Zacheriah, s. John and Margret," Stow VRs p. 100) and directly proved as son of Deacon John Whitman in John’s Oct. 15, 1767 will (Middlesex file 24574, proved Sept. 8, 1772, leaving "my Son Zechariah Whitman" half his pine land east of Boons Pond plus livestock and furnishings). Published marriage intention (NOT wedding date!) with Elizabeth Gates in Stow on February 14, 1746/47; Stow VRs p. 98 record son Daniel born March 7, 1765 to Zachariah and Elizabeth (distinguish from his son Zechariah b. Aug. 22, 1747 and Westminster namesakes). Listed on Capt. Benjamin Munroe’s Middlesex alarm list (ages 50–60, probably 1776 — no rank "Private" printed; separate from the Bristol alarm sergeant).',
       tidbits: [
         {
-          title: 'Proposed DAR Revolutionary War Patriot (#A124947)',
-          text: 'Served as a Private in the Massachusetts Militia during the American Revolutionary War; fully documented in DAR Patriot Index #A124947 and Massachusetts Soldiers and Sailors of the Revolutionary War.',
-          confidence: 'strong-lead'
+          title: 'Proved Son of Deacon John Whitman in 1767/72 Middlesex Will (#24574)',
+          text: 'Middlesex Probate File 24574 (will Oct. 15, 1767, proved Sept. 8, 1772) explicitly bequeaths to "my Son Zechariah Whitman" half the pine land east of Boons Pond, bed, looking glass, desk, large table, cow, half the sheep, and a pair of two-year-old steers — upgrading deacon-john-whitman-1688 -> zachariah-whitman-ii to verified parent.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Stow Intention (Feb. 14, 1746/47) & 1776 Middlesex Alarm List Distinction',
+          text: 'Stow Vital Records p. 222 record "Zechariah and Elizabeth Gates, int. Feb. 14, 1746–7" (an intention ONLY, not the wedding date!). Massachusetts Soldiers & Sailors Vol. XVII p. 193 places Zachariah on Capt. Benjamin Munroe’s 6th Co., 4th Middlesex Regt. alarm list (ages 50–60, c. 1776 — fitting 1722 and excluding 1747, without printing rank "Private" — keep separate from Lt. Joshua Alden’s Bristol alarm sergeant and the 1790 Westminster namesake).',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/whitman-gates-1747-stow-intention.pdf',
+          title: 'Stow Vital Records — Zechariah Whitman & Elizabeth Gates Marriage Intention (Feb. 14, 1746/47)',
+          year: 1747,
+          type: 'vital',
+          citation: 'Vital Records of Stow, Massachusetts, to the Year 1850 (NEHGS, 1911), pp. 37, 222 (Internet Archive)',
+          notes: 'Records marriage intention (NOT wedding date) published Feb. 14, 1746/47 in Stow; p. 37 also lists candidate Elizabeth Gates b. May 30, 1724 alongside other Elizabeths.'
+        },
+        {
+          file: 'sources/stow-whitman-1765-births.pdf',
+          title: 'Stow Vital Records — Daniel (Mar. 7, 1765), Zacheriah (1722) & Zechariah (1747) Whitman Births',
+          year: 1765,
+          type: 'vital',
+          citation: 'Vital Records of Stow, Massachusetts, to the Year 1850 (NEHGS, 1911), pp. 98–100 (Internet Archive)',
+          notes: 'Documents Zacheriah (s. John & Margret, Nov. 18, 1722), son Zechariah (s. Zechariah & Elizabeth, Aug. 22, 1747), and son Daniel (s. Zachariah & Elizabeth, Mar. 7, 1765).'
+        },
+        {
+          file: 'sources/deacon-john-whitman-1772-will.jpg',
+          thumb: 'sources/thumbs/deacon-john-whitman-1772-will.jpg',
+          title: 'Will of Deacon John Whitman of Stow (Names Son Zechariah & Orders Boston’s Freedom) — 1767/1772',
+          year: 1772,
+          type: 'probate',
+          citation: 'Middlesex County, MA Probate File 24574, image 000896 / p. 3 (will dated Oct. 15, 1767; proved Sept. 8, 1772; Ancestry)',
+          notes: 'Proves "my Son Zechariah Whitman" (half pine land east of Boons Pond & personal property) and contains interlined clause directing executor Charles Whitman to support and free enslaved man Boston after John’s death.'
         }
       ],
       sources: [
-        { label: 'DAR Genealogical Research System — Patriot #A124947 (Zachariah Whitman)', url: 'https://services.dar.org/' },
-        { label: 'Charles H. Farnam, History of the Descendants of John Whitman (1889)', url: 'https://archive.org/' }
+        { label: 'Middlesex County Probate File 24574 — Will of John Whitman of Stow (1767/1772 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9069/images/007553818_00895' },
+        { label: 'Vital Records of Stow, MA — Whitman Births (pp. 98–100, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=100' },
+        { label: 'Vital Records of Stow, MA — Gates Birth & Whitman Intention (pp. 37, 222, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=39' },
+        { label: 'Massachusetts Soldiers & Sailors of the Revolutionary War Vol. XVII, p. 193 (1776 Alarm List, Internet Archive)', url: 'https://archive.org/download/massachusettssol17mass/massachusettssol17mass.pdf#page=203' },
+        { label: '1790 U.S. Federal Census — Stow (p. 561) vs. Westminster (p. 663) Zachariah Whitmans (Internet Archive)', url: 'https://archive.org/download/populationsc17900004unit/populationsc17900004unit.pdf#page=606' }
       ],
-      chartNotes: 'The proposed link to Daniel Whitman lacks a local primary record. Compare original town births and probate distributions. Distinguish the repeated John and Zachariah names by spouse and residence.',
+      chartNotes: 'Middlesex file 24574 proves deacon-john-whitman-1688 -> zachariah-whitman-ii (upgraded to verified parent). Keep zachariah-whitman-ii -> daniel-whitman as candidate-parent until the Henniker 1750 vs. Stow 1765 Daniel Whitman identity conflict is resolved.',
     },
 
     {
@@ -3341,58 +4331,121 @@
       branch: 'powell',
       generation: 7,
       status: 'strong-lead',
-      tagline: 'Wife of Revolutionary War Patriot Pvt. Zachariah Whitman II; descendant of 1638 settler Stephen Gates',
+      tagline: 'Published marriage intention with Zechariah Whitman in Stow on Feb. 14, 1746/47; mother of Daniel (b. Mar. 7, 1765)',
       summary:
-        'Proposed family history pending verification. Born in 1724, daughter of Daniel Gates and descendant of 1638 Massachusetts Bay settler Stephen Gates (who arrived aboard the Diligent from Hingham, Norfolk). Married Pvt. Zachariah Whitman II on February 14, 1746 in Stow, Massachusetts; mother of Daniel Whitman.',
+        'Stow Vital Records (p. 222) record the marriage intention (not wedding date) of Zechariah Whitman and Elizabeth Gates on February 14, 1746/47, and Stow births (pp. 98–100) list children of Zachariah/Zechariah and Elizabeth including Zechariah (Aug. 22, 1747) and Daniel (Mar. 7, 1765). Stow p. 37 lists a candidate Elizabeth born May 30, 1724 to Daniel and Anna Gates alongside other Stow Elizabeths (note: Middlesex will #8942 of 1778 belongs to a younger Daniel Gates in U.S. service, NOT the Daniel who died in 1759, and an inscribed family spoon fails to prove maiden name "Eveleth" for Anna).',
       tidbits: [
         {
-          title: '1638 Diligent Immigrant Heritage',
-          text: 'Through her father Daniel Gates, she traces to early Massachusetts Bay colonist Stephen Gates, who sailed to Hingham, Massachusetts in 1638—the same year Deacon John Whitman settled neighboring Weymouth.',
+          title: 'Stow Intention (Feb. 14, 1746/47) & Candidate Daniel & Anna Gates Birth (May 30, 1724)',
+          text: 'Stow VRs p. 222 confirm the Feb. 14, 1746/47 marriage intention to Zechariah Whitman (correcting earlier claims that Feb. 14, 1746 was the wedding date). Stow p. 37 records Elizabeth, daughter of Daniel & Anna Gates, May 30, 1724 alongside other Elizabeths; caution: do NOT cite 1778 Middlesex probate #8942 (a younger soldier Daniel Gates, brother of Oliver) as the 1759 decedent Daniel Gates.',
           confidence: 'strong-lead'
         }
       ],
-      sources: [
-        { label: 'Stow, Massachusetts Vital Records (Marriage, Feb. 14, 1746)', url: 'https://ma-vitalrecords.org/' },
-        { label: 'Charles Otis Gates, Stephen Gates of Hingham and Lancaster, Mass. (1898)', url: 'https://archive.org/' }
+      documents: [
+        {
+          file: 'sources/whitman-gates-1747-stow-intention.pdf',
+          title: 'Stow Vital Records — Zechariah Whitman & Elizabeth Gates Marriage Intention (Feb. 14, 1746/47)',
+          year: 1747,
+          type: 'vital',
+          citation: 'Vital Records of Stow, Massachusetts, to the Year 1850 (NEHGS, 1911), pp. 37, 222 (Internet Archive)',
+          notes: 'Records marriage intention Feb. 14, 1746/47 (not wedding date) and candidate Elizabeth, d. Daniel & Anna Gates, May 30, 1724.'
+        },
+        {
+          file: 'sources/stow-whitman-1765-births.pdf',
+          title: 'Stow Vital Records — Daniel (Mar. 7, 1765), Zacheriah (1722) & Zechariah (1747) Whitman Births',
+          year: 1765,
+          type: 'vital',
+          citation: 'Vital Records of Stow, Massachusetts, to the Year 1850 (NEHGS, 1911), pp. 98–100 (Internet Archive)',
+          notes: 'Names Elizabeth alongside Zachariah/Zechariah as mother of Zechariah (1747) and Daniel (Mar. 7, 1765) without stating maternal maiden name.'
+        }
       ],
-      chartNotes: 'The proposed link to Daniel Whitman lacks a local primary record. Compare original town births and probate distributions. Distinguish the repeated John and Zachariah names by spouse and residence.',
+      sources: [
+        { label: 'Vital Records of Stow, MA — Gates Birth & Whitman Intention (pp. 37, 222, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=39' },
+        { label: 'Vital Records of Stow, MA — Whitman Births (pp. 98–100, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=100' },
+        { label: 'Vital Records of Stow, MA — Gates Family Birth Group (pp. 41–42, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=43' }
+      ],
+      chartNotes: 'Feb. 14, 1746/47 is a marriage intention only. Keep elizabeth-gates -> daniel-whitman as candidate-parent pending resolution of the Henniker 1750 vs. Stow 1765 Daniel Whitman conflict; verify which Stow Elizabeth Gates married Zechariah via Middlesex deeds/heir releases.',
     },
 
     {
       id: 'philip-godfrid-kast',
       name: 'Dr. Philip Godfrid Kast',
-      dates: 'c. 1739 – Sept. 6, 1781',
+      dates: 'c. 1739 – 1781',
       birthYear: 1739,
       deathYear: 1781,
       birthPlace: 'Massachusetts / German-American heritage',
       deathPlace: 'Londonderry / East Derry, NH',
       branch: 'powell',
       generation: 7,
-      status: 'strong-lead',
-      tagline: 'Colonial Salem apothecary ("At the Sign of the Lion & Mortar"), Loyalist & Masonic gravestone mystery',
+      status: 'verified',
+      tagline: 'Salem apothecary ("At the Sign of the Lion & Mortar", 1766–75) & Londonderry, NH physician (1781 insolvent estate #4740)',
       summary:
-        'Proposed family history pending verification. Prominent colonial apothecary, physician, and importer operating in Boston, Haverhill, and Salem, Massachusetts—where his renowned 1774 broadside (preserved at the New York Public Library) and trade card engraved by master silversmith Nathaniel Hurd advertised medicines “At the Sign of the Lion and Mortar.” A Loyalist who signed the 1774 address welcoming Royal Governor Thomas Gage, he relocated inland to Londonderry, New Hampshire. On September 6, 1781, he died tragically from a fall off his horse while riding to visit a patient, and lies beneath an ornate Masonic gravestone in East Derry’s Forest Hill Cemetery.',
+        'Colonial apothecary and physician at "the Sign of the Lion and Mortar" on King Street, Salem (documented in 1766–73 Boston/Salem press ads, his 1772 Essex Gazette note citing an unnamed brother in London purchasing drugs, and his c. 1774 trade card; by April 25, 1775 Jonathan Waldo advertised the shop "lately improved by Dr. Kast"). Haverhill records show a Jan. 22, 1770 marriage license for Philip Godfrid Kast, Salem physician (age 31), and Sarah Duncan (age 29), and Salem VRs p. 480 record daughter Sarah born Apr. 3, 1772 to Philip Godfrid & Sally Kast. Relocated to Londonderry, New Hampshire, where Rockingham Probate #4740 (bond Sept. 26, 1781, £2,000, insolvent) names widow Sally Kast and Boston physician Thomas Kast as administrators with James McHard of Haverhill as co-surety.',
       tidbits: [
         {
-          title: '“At the Sign of the Lion and Mortar” (1774 Broadside & Nathaniel Hurd Trade Card)',
-          text: 'His famous 1774 Salem shop broadside survives in the New York Public Library’s rare collections, complemented by an engraved trade card executed by famed Boston engraver Nathaniel Hurd (contemporary of Paul Revere).',
-          confidence: 'strong-lead'
+          title: '“At the Sign of the Lion and Mortar” (1766–75) & Brother in London (June 9, 1772 Essex Gazette)',
+          text: 'Contemporary Boston Post-Boy (1766) and Essex Gazette (1770–73) advertisements plus his surviving 1774 Lion & Mortar trade card document his Salem import apothecary; the June 9, 1772 Essex Gazette N.B. ("P. G. Kast") adds that his unnamed brother resided in London buying drugs for cash. Jonathan Waldo’s Apr. 25, 1775 ad confirms Kast had left the King St. shop by spring 1775.',
+          confidence: 'verified'
         },
         {
-          title: 'Loyalist Signatory to Gov. Thomas Gage',
-          text: 'Signed the Loyalist address of Salem merchants to General Thomas Gage in 1774; as revolutionary fervor mounted, he moved his apothecary practice north to Londonderry, New Hampshire.',
-          confidence: 'strong-lead'
-        },
-        {
-          title: 'Fatal 1781 Horse Fall & The Uncarved Masonic Gravestone Error',
-          text: 'Killed September 6, 1781 after falling from his horse on a house call. Because the stonecutter in East Derry left the final digits of his death year uncarved on his ornate Masonic headstone, numerous secondary online trees wrongly print 1791 instead of his verified 1781 probate/newspaper death date.',
-          confidence: 'strong-lead'
+          title: 'Sept. 26, 1781 Londonderry Probate Bond (#4740) — Co-Surety James McHard of Haverhill',
+          text: 'Rockingham County Estate #4740 (Sept. 26, 1781 £2,000 bond; Mar. 1782 inventory of surgical instruments, medicine drawers, Conway lots & 1/4 Hopkinton sawmill; Nov. 1784 insolvent accounts) confirms he died physician late of Londonderry before Sept. 26, 1781, administered by widow Sally Kast & Boston physician Thomas Kast — with Haverhill merchant James McHard signing co-surety! (Note: the published photograph of his Forest Hill Cemetery Derry stone is too faint to verify Sept. 6, 1781 or the traditional horse-fall story; keep Boston King’s Chapel 1757/67 Philip Godfrid & Anna Kast separate pending study.)',
+          confidence: 'verified'
         }
       ],
-      chartNotes: 'The proposed link to Sarah (Kast) Whitman lacks a local primary record. Check town births, marriage intentions and probate distributions for the couple and the named child.',
+      documents: [
+        {
+          file: 'sources/kast-mchard-1770-haverhill-marriages.pdf',
+          title: 'Haverhill Vital Records — Sarah McHard/Duncan (1764) & Dr. Philip G. Kast License (Jan. 22, 1770)',
+          year: 1770,
+          type: 'vital',
+          citation: 'Vital Records of Haverhill, Massachusetts, to the End of the Year 1849, Vol. II (Topsfield, 1911), pp. 95–96, 186, 210 (Internet Archive)',
+          notes: 'Records Jan. 22, 1770 license of Philip Godfrid Kast (Salem physician, 31) and Sarah Duncan (29), alongside earlier Jan. 21, 1764 marriage of Sarah McHard and George Duncan of Boston.'
+        },
+        {
+          file: 'sources/salem-kast-1772-births.pdf',
+          title: 'Salem Vital Records — Sarah, Daughter of Philip Godfrid & Sally Kast (Apr. 3, 1772)',
+          year: 1772,
+          type: 'vital',
+          citation: 'Vital Records of Salem, Massachusetts, to the End of the Year 1849, Vol. I (Essex Institute, 1916), pp. 479–480 (Internet Archive)',
+          notes: 'Records Sarah born Apr. 3, 1772 to Philip Godfrid & Sally Kast (matching Sarah K. Whitman’s New Market, AL headstone) plus 1770 Margaret & Elisabeth McHard Kast entries.'
+        },
+        {
+          file: 'sources/philip-godfrid-kast-1772-essex-gazette.jpg',
+          thumb: 'sources/thumbs/philip-godfrid-kast-1772-essex-gazette.jpg',
+          title: 'P. G. Kast Advertisement (Brother in London Buying Drugs) — June 9, 1772 Essex Gazette',
+          year: 1772,
+          type: 'newspaper',
+          citation: 'The Essex Gazette (Salem, MA), June 9, 1772 (reproduced by The Adverts 250 Project)',
+          notes: 'Signed "P. G. Kast" at the Sign of the Lion & Mortar in Salem, reporting his unnamed brother resides in London purchasing drugs for cash, with Ipswich agent Joseph Gowen.'
+        },
+        {
+          file: 'sources/philip-godfrid-kast-1774-trade-card.jpg',
+          thumb: 'sources/thumbs/philip-godfrid-kast-1774-trade-card.jpg',
+          title: 'Philip Godfrid Kast Engraved Salem Apothecary Trade Card ("Lion & Mortar") — c. 1774',
+          year: 1774,
+          type: 'photo',
+          citation: 'Philip Godfrid Kast Trade Card, Salem, MA (c. 1774, Readex Report Apr. 2011)',
+          notes: 'Shop sign and printed heading advertising Philip Godfrid Kast’s Salem apothecary and medicines imported from London.'
+        },
+        {
+          file: 'sources/philip-godfrid-kast-1781-probate-bond.jpg',
+          thumb: 'sources/thumbs/philip-godfrid-kast-1781-probate-bond.jpg',
+          title: 'Administration Bond for Dr. Philip Godfrid Kast (Sally Kast, Dr. Thomas Kast & James McHard) — Sept. 26, 1781',
+          year: 1781,
+          type: 'probate',
+          citation: 'Rockingham County, New Hampshire Probate File 4740, Film 007129595, frame 431 (Sept. 26, 1781; Ancestry)',
+          notes: '£2,000 bond naming widow Sally Kast (Londonderry) & physician Thomas Kast (Boston) administrators of physician Philip Godfrid Kast late of Londonderry, with co-sureties John Calfe & Haverhill merchant James McHard.'
+        }
+      ],
+      chartNotes: 'Salem VRs (Apr. 3, 1772) match Sarah K. Whitman’s Alabama headstone verbatim, though no explicit probate legacy yet links the 1772 Salem child to the 1863 Alabama widow — keep philip-godfrid-kast -> sarah-kast as candidate-parent pending estate/deed confirmation. Note: 1757/67 Boston King’s Chapel entries (Philip Godfrid & Anna Kast) remain an unmerged identity lead.',
       sources: [
-        { label: 'New York Public Library Digital Collections — Philip Godfrid Kast 1774 Salem Broadside', url: 'https://digitalcollections.nypl.org/' },
-        { label: 'Forest Hill Cemetery, East Derry, NH — Masonic Gravestone & Rockingham Probate (1781)', url: 'https://www.findagrave.com/' }
+        { label: 'Vital Records of Haverhill, MA Vol. II — Duncan/McHard/Kast Marriages (pp. 95–96, 186, 210, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofha02have/vitalrecordsofha02have.pdf#page=101' },
+        { label: 'Vital Records of Salem, MA Vol. I — Kast Births (pp. 479–480, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofsa01sale/vitalrecordsofsa01sale.pdf#page=483' },
+        { label: 'The Essex Gazette — P. G. Kast Advertisement (June 9, 1772, Adverts 250 Project)', url: 'https://adverts250project.org/wp-content/uploads/2022/06/Jun-9-1772-Essex-Gazette.jpg' },
+        { label: 'Philip Godfrid Kast Salem Trade Card (c. 1774, Readex)', url: 'https://www.readex.com/sites/default/files/Readex/newsletters/The%20Readex%20Report/April2011/images/kast.jpg' },
+        { label: 'Rockingham County, NH Probate File 4740 — Administration Bond & Estate (1781–84 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8996/images/007129595_00430' },
+        { label: 'Old Hopkinton Cemetery Survey (Section D, Row 5 Pos. 20 — Widow Sarah Kast d. May 17, 1835)', url: 'https://www.hopkinton-nh.gov/sites/g/files/vyhlif716/f/uploads/06-section_d.pdf#page=26' }
       ]
     },
 
@@ -3400,28 +4453,63 @@
       id: 'sarah-mchard',
       name: 'Sarah (McHard) Kast',
       maidenName: 'McHard',
-      dates: '1738 – 1835',
+      dates: 'c. 1738 – May 17, 1835',
       birthYear: 1738,
       deathYear: 1835,
       birthPlace: 'Haverhill, MA',
-      deathPlace: 'New Hampshire',
+      deathPlace: 'Hopkinton, NH',
       branch: 'powell',
       generation: 7,
-      status: 'strong-lead',
-      tagline: 'Wife of Dr. Philip Godfrid Kast who weathered his 1781 sudden death and lived to age 97',
+      status: 'verified',
+      tagline: 'Widow of Dr. Philip Godfrid Kast (1781 Londonderry probate bond w/ James McHard); died May 17, 1835 in Hopkinton, NH (98th yr)',
       summary:
-        'Proposed family history pending verification. Born in 1738 and married Dr. Philip Godfrid Kast c. 1770, sharing his Salem and Londonderry, New Hampshire years before his sudden 1781 horse-fall fatality. Raised daughter Sarah (Kast) Whitman and lived an extraordinary 97 years until 1835.',
+        'Haverhill Vital Records record Sarah McHard marrying George Duncan of Boston on Jan. 21, 1764 and a Jan. 22, 1770 license for Dr. Philip Godfrid Kast (31) and Sarah Duncan (29); Salem VRs p. 480 list Margaret & Elisabeth McHard Kast (1770) and Sarah (Apr. 3, 1772, parents Philip Godfrid & Sally Kast). On Sept. 26, 1781 in Rockingham County, NH (File 4740), widow "Sally Kast" of Londonderry administered her late husband’s insolvent estate alongside Dr. Thomas Kast of Boston — with Haverhill merchant James McHard signing her £2,000 bond as co-surety! Town of Hopkinton’s Old Hopkinton Cemetery survey (Section D, row 5 pos. 20) records Mrs. Sarah Kast, widow of Dr. Philip G. Kast, dying May 17, 1835 in her 98th year (implying c. 1737–38; distinct from adjacent pos. 21 Sarah, wife of Thomas Kast, d. Apr. 10, 1836).',
       tidbits: [
         {
-          title: 'Nearly a Full Century of American History (1738–1835)',
-          text: 'Widowed suddenly at age 43 in 1781, she outlived her Loyalist apothecary husband by 54 years—witnessing the French and Indian War, the Revolution, and Andrew Jackson’s presidency.',
-          confidence: 'strong-lead'
+          title: 'Visual Discovery on 1781 Probate Bond: Haverhill Merchant James McHard Signs Co-Surety for Sally Kast',
+          text: 'Rockingham Probate File 4740 (Sept. 26, 1781 bond) shows "Sally Kast, widow of Londonderry" and "Thomas Kast, physician of Boston" bonded for £2,000 alongside co-sureties John Calfe and "James McHard of Haverhill, Merchant" — directly linking Sally Kast to the Haverhill McHard family (reinforcing the 1764 Sarah McHard -> Duncan and 1770 Sarah Duncan -> Kast marriage entries and 1770 Salem McHard middle names).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Old Hopkinton Cemetery Grave (May 17, 1835, 98th Year) — Distinguish From Adjacent Sarah Kast',
+          text: 'The official Town of Hopkinton Old Hopkinton Cemetery survey (Section D, p. 26, row 5 pos. 20) transcribes the grave of Mrs. Sarah Kast, widow of Dr. Philip G. Kast, died May 17, 1835 in her 98th year (c. 1737–38). Caution: adjacent position 21 belongs to a DIFFERENT Sarah Kast, wife of Thomas Kast, who died April 10, 1836 — never merge them.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/kast-mchard-1770-haverhill-marriages.pdf',
+          title: 'Haverhill Vital Records — Sarah McHard/Duncan (1764) & Dr. Philip G. Kast License (Jan. 22, 1770)',
+          year: 1770,
+          type: 'vital',
+          citation: 'Vital Records of Haverhill, Massachusetts, to the End of the Year 1849, Vol. II (Topsfield, 1911), pp. 95–96, 186, 210 (Internet Archive)',
+          notes: 'Pairs Jan. 21, 1764 marriage of Sarah McHard & George Duncan with Jan. 22, 1770 license of Philip Godfrid Kast (31) & Sarah Duncan (29).'
+        },
+        {
+          file: 'sources/salem-kast-1772-births.pdf',
+          title: 'Salem Vital Records — Sarah, Daughter of Philip Godfrid & Sally Kast (Apr. 3, 1772)',
+          year: 1772,
+          type: 'vital',
+          citation: 'Vital Records of Salem, Massachusetts, to the End of the Year 1849, Vol. I (Essex Institute, 1916), pp. 479–480 (Internet Archive)',
+          notes: 'Names Sally Kast with Philip Godfrid Kast as parents of Sarah (Apr. 3, 1772) alongside 1770 McHard-middle-named Kast children.'
+        },
+        {
+          file: 'sources/philip-godfrid-kast-1781-probate-bond.jpg',
+          thumb: 'sources/thumbs/philip-godfrid-kast-1781-probate-bond.jpg',
+          title: 'Administration Bond for Dr. Philip Godfrid Kast (Sally Kast, Dr. Thomas Kast & James McHard) — Sept. 26, 1781',
+          year: 1781,
+          type: 'probate',
+          citation: 'Rockingham County, New Hampshire Probate File 4740, Film 007129595, frame 431 (Sept. 26, 1781; Ancestry)',
+          notes: 'Signed by widow Sally Kast (Londonderry) and Dr. Thomas Kast (Boston) with co-surety James McHard of Haverhill, Merchant.'
         }
       ],
       sources: [
-        { label: 'Haverhill, MA & Londonderry, NH Vital & Probate Records', url: 'https://www.familysearch.org/' }
+        { label: 'Vital Records of Haverhill, MA Vol. II — McHard/Duncan/Kast Entries (Internet Archive)', url: 'https://archive.org/download/vitalrecordsofha02have/vitalrecordsofha02have.pdf#page=101' },
+        { label: 'Vital Records of Salem, MA Vol. I — Kast Births (pp. 479–480, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofsa01sale/vitalrecordsofsa01sale.pdf#page=483' },
+        { label: 'Rockingham County, NH Probate File 4740 — Administration Bond (Sept. 26, 1781 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8996/images/007129595_00430' },
+        { label: 'Town of Hopkinton, NH — Old Hopkinton Cemetery Survey Section D, Row 5 Pos. 20 (May 17, 1835)', url: 'https://www.hopkinton-nh.gov/sites/g/files/vyhlif716/f/uploads/06-section_d.pdf#page=26' }
       ],
-      chartNotes: 'The proposed link to Sarah (Kast) Whitman lacks a local primary record. Check town births, marriage intentions and probate distributions for the couple and the named child.',
+      chartNotes: '1764/1770 Haverhill entries, 1770 Salem McHard middle names, and James McHard’s 1781 co-surety signature strongly triangulate Sarah McHard -> Sarah Duncan -> Sally Kast; note age 29 in Jan. 1770 (~1740) vs. 98th year in May 1835 (~1737–38). Keep sarah-mchard -> sarah-kast as candidate-parent pending estate record naming daughter Sarah Whitman.',
     },
 
     {
@@ -3430,27 +4518,35 @@
       dates: 'July 20, 1766 – Sept. 27, 1841',
       birthYear: 1766,
       deathYear: 1841,
-      birthPlace: 'Mt. Carmel / Hamden, CT',
+      birthPlace: 'New Haven (Mt. Carmel / Hamden), CT',
       deathPlace: 'Norton, Summit County, OH (res. Mt. Holly, VT)',
       branch: 'rustin',
       generation: 7,
       status: 'verified',
-      tagline: 'Mt. Holly, VT resident who died of typhus in Norton, OH (Sept. 27, 1841); son of Lt. Isaac Dickerman',
+      tagline: 'Born July 20, 1766 in New Haven (son of Isaac Dickerman); 1810–40 Mt. Holly, VT resident who died of typhus in Norton, OH (1841)',
       summary:
-        'Born July 20, 1766 in Mount Carmel (Hamden), Connecticut to Revolutionary War officer Lt. Isaac Dickerman and Sybil Sperry; resided in Mount Holly, Rutland County, Vermont. Contemporary Ohio and Vermont notices verify his death of typhus fever on September 27, 1841 in his 77th year in Norton, Summit County, Ohio (while still a resident of Mt. Holly, Vt.), followed 17 days later by second wife Mrs. Lydia Dickerman dying of chill fever in Norton on October 14, 1841.',
+        'New Haven Vital Records (p. 377) record "Simeon ye Son of Isaac Dickerman" born July 20, 1766 (no mother named in that entry). Enumerated continuously in Mount Holly, Rutland County, Vermont across four federal censuses (1810, 1820, 1830, and 1840). Contemporary Ohio and Vermont notices verify his death of typhus fever on September 27, 1841 in Norton, Summit County, Ohio (printing "in the 77th year of his age" — 1 yr high for July 1766 — "a resident of Mt. Holly Vt."), followed 17 days later by consort Mrs. Lydia Dickerman dying of chill fever in Norton on October 14, 1841.',
       tidbits: [
+        {
+          title: 'New Haven Birth Register (July 20, 1766) & 1810–1840 Mount Holly, VT Censuses',
+          text: 'New Haven Vital Records Part I p. 377 confirm "Simeon ye Son of Isaac Dickerman was born July 20th A.D. 1766" (omitting his mother’s name, while later pp. 390 & 433 list children of Isaac & Sibel alongside a separate Isaac & Hannah). Four consecutive federal schedules (1810–40) trace Simeon Dickerman in Mount Holly, Rutland Co., VT.',
+          confidence: 'verified'
+        },
         {
           title: '1841 Akron & Rutland Notices: Died of Typhus in Norton, Ohio (Sept. 27, 1841)',
           text: 'The Sept. 29, 1841 Summit County Beacon (Akron, OH, p. 2) reports Simeon Dickerman died of typhus fever in Norton, Summit Co. on Sept. 27, 1841 in his 77th year ("a resident of Mt. Holly Vt."); the Nov. 2, 1841 Rutland Weekly Herald confirms his consort Mrs. Lydia Dickerman died in Norton 17 days later (Oct. 14, 1841, 57th year) of chill fever.',
           confidence: 'verified'
-        },
-        {
-          title: 'Connecticut-to-Vermont Pioneer Link',
-          text: 'Carried the colonial New Haven Dickerman line northward into Rutland County, Vermont, where daughter Sarah Louise married James Rustin.',
-          confidence: 'strong-lead'
         }
       ],
       documents: [
+        {
+          file: 'sources/dickerman-1766-new-haven-births.pdf',
+          title: 'New Haven Vital Records — Simeon, Son of Isaac Dickerman (July 20, 1766) & Siblings',
+          year: 1766,
+          type: 'vital',
+          citation: 'Vital Records of New Haven, 1649–1850, Part I (CT Historical Society, 1917), pp. 377, 390, 433 (Internet Archive)',
+          notes: 'Records Simeon born July 20, 1766 as son of Isaac Dickerman (mother omitted in this entry; pp. 390 & 433 name Isaac & Sibel on later children and a distinct Isaac & Hannah).'
+        },
         {
           file: 'sources/simeon-dickerman-1841-beacon-obit.jpg',
           thumb: 'sources/thumbs/simeon-dickerman-1841-beacon-obit.jpg',
@@ -3471,11 +4567,12 @@
         }
       ],
       sources: [
+        { label: 'Vital Records of New Haven Part I — Dickerman Births (pp. 377, 390, 433, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofne01orde/vitalrecordsofne01orde.pdf#page=395' },
+        { label: '1810–1840 U.S. Federal Censuses — Mount Holly, Rutland Co., VT (Simeon Dickerman, Internet Archive)', url: 'https://archive.org/download/populationsch1840545unit/populationsch1840545unit.pdf#page=201' },
         { label: 'The Summit County Beacon — Simeon Dickerman Death Notice (Sept. 29, 1841, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/228843403/' },
-        { label: 'Rutland Weekly Herald — Mrs. Lydia Dickerman Notice (Nov. 2, 1841, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/534063917/' },
-        { label: 'Edward Dwight Dickerman, Families of Dickerman Ancestry (1897)', url: 'https://archive.org/' }
+        { label: 'Rutland Weekly Herald — Mrs. Lydia Dickerman Notice (Nov. 2, 1841, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/534063917/' }
       ],
-      chartNotes: '1841 Summit County Beacon and Rutland Weekly Herald lock his exact death date (Sept. 27, 1841), typhus cause, Norton OH death location, and Mt. Holly VT residence (note 1-year age gap: Beacon prints "in the 77th year of his age" vs. secondary July 20, 1766 birth date, age 75 / 76th yr; Rutland Herald calls Lydia his "consort," without specifying second wife); check town/probate records for link to Sarah Louise (Dickerman) Rustin.',
+      chartNotes: 'New Haven VRs p. 377 lock Simeon b. July 20, 1766 to Isaac Dickerman (without naming mother Sybil, and distinct Isaac & Hannah also appear on p. 433); 1810–40 Mt. Holly censuses and 1841 press lock his VT–OH life. Keep parent/child links as candidate-parent pending probate distribution linking New Haven Simeon -> Mt. Holly Simeon -> Sarah Louise (Dickerman) Rustin.',
     },
 
     {
@@ -3489,22 +4586,48 @@
       branch: 'rustin',
       generation: 7,
       status: 'verified',
-      tagline: 'Builder of Farmington’s 1815 Cowles House (d. Apr. 26, 1858, age 74) who sheltered freed Amistad survivor Kagne',
+      tagline: 'CT militia Major (1811–18), builder of 1815 Farmington Cowles House, Amistad host & proved father of Catharine L. Seeley',
       summary:
-        'Born April 24, 1784 in Farmington, Connecticut to Lt. Col. Isaac Cowles and Lucina Hooker; died April 26, 1858 in Farmington at age 74 (verified by the April 29, 1858 Hartford Courant). A leading merchant, militia Major, and civic pillar of Farmington, he built the landmark 1815 Timothy Cowles House at 87 Main Street (today part of Miss Porter’s School). In 1841—following the U.S. Supreme Court’s ruling freeing the African captives of La Amistad—Maj. Timothy Cowles sheltered Kagne, one of the three young Mende girls among the survivors, while brother Horace sheltered Teme.',
+        'Born April 24, 1784 in Farmington, Connecticut (proposed son of Lt. Col. Isaac Cowles and Lucina Hooker); died April 26, 1858 in Farmington at age 74 (Hartford Courant, Apr. 29, 1858). Connecticut Registers (1811–18) trace his militia rise from Lieutenant and Captain of the Grenadier Company (15th Regt.) to Major of the 15th/14th Regiment, and clockmaker Chauncey Jerome’s 1860 autobiography (p. 29) explicitly recalls helping build Major Timothy Cowles’s Farmington house c. 1815. Enumerated in Farmington from 1810 through 1850 (dwelling 380: Timothy 66, Farmer $35,000, Catharine 63, Cynthia Goodyear 36); directly proved as father of Catharine L. (Cowles) Seeley on her May 19, 1854 Springfield death register (#40).',
       tidbits: [
         {
-          title: 'Apr. 29, 1858 Hartford Courant Death Notice (Age 74, Farmington)',
-          text: 'Verifies his exact death date (April 26, 1858 in Farmington, Æ 74) and funeral at his late residence on Thursday, April 29, 1858 at 1 p.m. (family/Cowles genealogy places his birth on April 24, 1784).',
+          title: 'Proved Father of Catharine L. Seeley (1854 Death Register) & 1810–50 Farmington Censuses',
+          text: 'Daughter Catharine L. Seeley’s May 19, 1854 Springfield death register (#40) explicitly names parent "Timothy Cowles" (upgrading timothy-cowles -> catharine-lucina-cowles to verified parent). Five federal schedules (1810–50, including 1830 p. 299 with 7 persons and Aug. 20, 1850 dwelling 380: Timothy 66, $35,000 farm, Catharine 63) place him continuously in Farmington.',
           confidence: 'verified'
         },
         {
-          title: 'Sheltered Freed Amistad Child Kagne (1841) & 1815 Cowles House',
-          text: 'After John Quincy Adams argued the Amistad captives’ freedom before the U.S. Supreme Court in March 1841, abolitionist Farmington became their refuge before returning to Sierra Leone; his 1815 residence at 87 Main Street still stands as part of Miss Porter’s School and the Amistad Freedom Trail.',
-          confidence: 'strong-lead'
+          title: 'Connecticut Militia Major (1811–18), 1815 Cowles House (Chauncey Jerome) & 1841 Amistad Refuge',
+          text: 'Green’s Connecticut Registers document Timothy Cowles rising from Grenadier Lt. (1811–12) and Capt. (1813–15) to 2nd Major / Major of the 15th & 14th Regiments (1816–18); Chauncey Jerome (1860, p. 29) recounts working for Capt. Selah Porter building Major Timothy Cowles’s house at the close of the War of 1812 (87 Main St., today part of Miss Porter’s School, celebrated on the Connecticut Freedom Trail for sheltering freed Amistad child Kagne in 1841).',
+          confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/timothy-cowles-1830-farmington-census.jpg',
+          thumb: 'sources/thumbs/timothy-cowles-1830-farmington-census.jpg',
+          title: 'Timothy Cowles Household (7 Persons) — 1830 U.S. Census (Farmington, CT)',
+          year: 1830,
+          type: 'census',
+          citation: '1830 U.S. Federal Census, Farmington, Hartford County, CT, M19 roll 7, sheet 299, household 17 (Internet Archive)',
+          notes: 'Lists Timothy Cowles below Gad Cowles and above Selah Porter with 7 household members (incl. male 40–49 and female 40–49).'
+        },
+        {
+          file: 'sources/timothy-cowles-1850-farmington-census.pdf',
+          title: 'Timothy (66, $35,000) & Catharine (63) Cowles — Aug. 20, 1850 Census (Farmington, CT)',
+          year: 1850,
+          type: 'census',
+          citation: '1850 U.S. Federal Census, Farmington, Hartford County, CT, M432 roll 34, dwelling 380, family 415, lines 35–37 (Internet Archive)',
+          notes: 'Enumerates Timothy Cowles (66, Farmer, $35,000 real estate, CT), Catharine (63, CT), and Cynthia Goodyear (36, CT).'
+        },
+        {
+          file: 'sources/catharine-lucina-cowles-1854-ma-death-cert.jpg',
+          thumb: 'sources/thumbs/catharine-lucina-cowles-1854-ma-death-cert.jpg',
+          title: 'Catharine L. Seeley (Childbirth, Father Timothy Cowles) — May 19, 1854 Springfield Death Register (#40)',
+          year: 1854,
+          type: 'death',
+          citation: 'Massachusetts Vital Records, Springfield Deaths 1854, p. 237, #40 (May 19, 1854; Ancestry)',
+          notes: 'Names Timothy Cowles as father of Farmington-born Catharine L. Seeley (age 37, d. Springfield May 19, 1854 in childbirth).'
+        },
         {
           file: 'sources/timothy-cowles-1858-courant-obit.jpg',
           thumb: 'sources/thumbs/timothy-cowles-1858-courant-obit.jpg',
@@ -3516,12 +4639,14 @@
         }
       ],
       sources: [
-        { label: 'Hartford Courant — Timothy Cowles Death Notice (Apr. 29, 1858, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/369034190/' },
-        { label: 'National Park Service — Amistad: Farmington, Connecticut (Timothy Cowles House)', url: 'https://www.nps.gov/' },
-        { label: 'Connecticut Freedom Trail (CT.gov) — Farmington Amistad Sites', url: 'https://portal.ct.gov/' },
-        { label: 'Calvin Duvall Cowles, Genealogy of the Cowles Families in America (1929)', url: 'https://archive.org/' }
+        { label: '1830 U.S. Federal Census — Farmington, CT Sheet 299 (Timothy Cowles, Internet Archive)', url: 'https://archive.org/download/populationsc18300007unit/page/n563.jpg' },
+        { label: '1850 U.S. Federal Census — Farmington, CT Dwelling 380 (Timothy & Catharine Cowles, Internet Archive)', url: 'https://archive.org/download/7thcensus0034unit/7thcensus0034unit.pdf#page=240' },
+        { label: 'Massachusetts Vital Records — Springfield Death Register #40 (Catharine L. Seeley, May 19, 1854 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_B139047-00237' },
+        { label: 'Connecticut Registers (1811–1819 — Lt., Capt. & Maj. Timothy Cowles, Internet Archive)', url: 'https://archive.org/download/greensconnectic181620gree/greensconnectic181620gree.pdf#page=5' },
+        { label: 'Chauncey Jerome, History of the American Clock Business (1860, p. 29 — Building Maj. Timothy Cowles’s House)', url: 'https://archive.org/download/historyofamerica00jero/historyofamerica00jero.pdf#page=33' },
+        { label: 'Hartford Courant — Timothy Cowles Death Notice (Apr. 29, 1858, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/369034190/' }
       ],
-      chartNotes: 'Apr. 29, 1858 Hartford Courant locks exact death date (Apr. 26, 1858, Æ 74, Farmington); compare Farmington town birth and probate distributions for direct link to Catharine Lucina (Cowles) Seeley.',
+      chartNotes: '1854 Springfield death register proves timothy-cowles -> catharine-lucina-cowles (upgraded to verified parent); 1811–18 CT Registers and Chauncey Jerome (1860) corroborate his Major rank and c. 1815 house. Keep isaac-cowles/lucina-hooker -> timothy-cowles as candidate-parent pending Farmington birth/probate distribution.',
     },
 
     {
@@ -3536,22 +4661,30 @@
       branch: 'rustin',
       generation: 7,
       status: 'verified',
-      tagline: 'Widow of Timothy Cowles, Esq. (d. Oct. 30, 1859, age 73, Farmington) & 1841 Amistad refuge hostess',
+      tagline: 'Widow of Timothy Cowles, Esq. (1850 Farmington census; d. Oct. 30, 1859, age 73) & 1841 Amistad refuge hostess',
       summary:
-        'Born February 5, 1787 in Connecticut; married Maj. Timothy Cowles on November 5, 1809, presiding over the 1815 Timothy Cowles House on Main Street in Farmington—including the 1841 months when the household cared for freed Amistad child Kagne. Her November 1, 1859 Hartford Courant death notice confirms her exact death date as October 30, 1859 in Farmington at age 73 ("Catharine, widow of the late Timothy Cowles, Esq.").',
+        'Born February 5, 1787 in Connecticut (named Catharine Deming in son-in-law Rev. Raymond H. Seeley’s 1865 Essex North sketch and the 1886 Congregational Year-Book). Enumerated at age 63 with Timothy Cowles (66) in Farmington, CT on August 20, 1850 (dwelling 380, family 415; earlier 1810/1820 schedules place Timothy right beside Chauncey Deming). Her November 1, 1859 Hartford Courant death notice confirms her exact death date as October 30, 1859 in Farmington at age 73 ("Catharine, widow of the late Timothy Cowles, Esq.").',
       tidbits: [
         {
-          title: 'Nov. 1, 1859 Hartford Courant Confirms Exact Death Date (Oct. 30, 1859, Æ 73)',
-          text: 'Verifies death in Farmington on Oct. 30, 1859 at age 73 ("Catharine, widow of the late Timothy Cowles, Esq.") with funeral Wednesday, Nov. 2 at 1 p.m.',
+          title: '1850 Farmington Census & Nov. 1, 1859 Hartford Courant Death Notice (Oct. 30, 1859, Æ 73)',
+          text: 'The Aug. 20, 1850 Farmington census lists Catharine (63, CT) in Timothy Cowles’s household (dwelling 380), and the Nov. 1, 1859 Hartford Courant locks her Oct. 30, 1859 death in Farmington at age 73 as widow of Timothy Cowles, Esq. (funeral Nov. 2 at 1 p.m.).',
           confidence: 'verified'
         },
         {
-          title: 'Hostess of the 1841 Farmington Refuge',
-          text: 'Alongside husband Maj. Timothy Cowles, welcomed and cared for young Mende survivor Kagne at 87 Main Street while the Amistad Africans studied and raised funds for their return to Sierra Leone.',
+          title: 'Maiden Surname Deming & Daughter Catharine L. Seeley in 1865 Essex North Sketch',
+          text: 'Rev. Raymond Hoyt Seeley’s 1865 Essex North Association sketch (pp. 215–216) and the 1886 Congregational Year-Book identify his first wife Catharine L. as daughter of Timothy and Catharine (Deming) Cowles; obtain Farmington vital/probate records to verify directly.',
           confidence: 'strong-lead'
         }
       ],
       documents: [
+        {
+          file: 'sources/timothy-cowles-1850-farmington-census.pdf',
+          title: 'Timothy (66, $35,000) & Catharine (63) Cowles — Aug. 20, 1850 Census (Farmington, CT)',
+          year: 1850,
+          type: 'census',
+          citation: '1850 U.S. Federal Census, Farmington, Hartford County, CT, M432 roll 34, dwelling 380, family 415, lines 35–37 (Internet Archive)',
+          notes: 'Enumerates Catharine Cowles (63, CT) alongside Timothy Cowles (66, Farmer) and Cynthia Goodyear (36) in Farmington.'
+        },
         {
           file: 'sources/catherine-deming-1859-courant-obit.jpg',
           thumb: 'sources/thumbs/catherine-deming-1859-courant-obit.jpg',
@@ -3563,11 +4696,11 @@
         }
       ],
       sources: [
-        { label: 'Hartford Courant — Catharine Cowles Death Notice (Nov. 1, 1859, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/367416329/' },
-        { label: 'Calvin Duvall Cowles, Genealogy of the Cowles Families in America (1929)', url: 'https://archive.org/' },
-        { label: 'Connecticut Vital Records (Marriage, Nov. 5, 1809)', url: 'https://www.familysearch.org/' }
+        { label: '1850 U.S. Federal Census — Farmington, CT Dwelling 380 (Timothy & Catharine Cowles, Internet Archive)', url: 'https://archive.org/download/7thcensus0034unit/7thcensus0034unit.pdf#page=240' },
+        { label: 'Essex North Association Sketch (1865, pp. 215–216 — Timothy & Catharine Deming Cowles, Internet Archive)', url: 'https://archive.org/download/contributionstoe00esse/contributionstoe00esse.pdf#page=231' },
+        { label: 'Hartford Courant — Catharine Cowles Death Notice (Nov. 1, 1859, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/367416329/' }
       ],
-      chartNotes: 'Nov. 1, 1859 Hartford Courant confirms Oct. 30, 1859 death in Farmington (Æ 73) as widow of Timothy Cowles, Esq.; check Farmington vital/probate entries for maiden surname Deming and daughter Catharine Seeley.',
+      chartNotes: '1850 Farmington census and Nov. 1, 1859 Hartford Courant confirm Catharine (b. c. 1787, d. Oct. 30, 1859 Æ 73) as wife/widow of Timothy Cowles; keep catherine-deming -> catharine-lucina-cowles as candidate-parent pending Farmington birth or probate distribution.',
     },
 
     // -----------------------------------------------------------------------
@@ -3576,57 +4709,135 @@
     {
       id: 'deacon-john-whitman-1688',
       name: 'Deacon John Whitman',
-      dates: '1688 – 1772',
+      dates: '1688 – Aug. 3, 1772',
       birthYear: 1688,
       deathYear: 1772,
       birthPlace: 'Hull, MA',
       deathPlace: 'Stow, MA',
       branch: 'powell',
       generation: 8,
-      status: 'strong-lead',
-      tagline: 'Magistrate and long-serving church deacon of Stow, Massachusetts; son of Harvard grad Rev. Zachariah Whitman',
+      status: 'verified',
+      tagline: 'Stow justice & deacon (1688 Hull – Aug. 3, 1772 Stow); 1767/72 will proves son Zechariah & orders servant Boston’s freedom',
       summary:
-        'Proposed family history pending verification. Born in Hull, Massachusetts in 1688 to Rev. Zachariah Whitman (Harvard 1668) and Sarah Alcock. Settled in Stow, Massachusetts, where he served as town magistrate and church deacon for decades. Married his third wife Margaret Clark on March 5, 1718/19; parents of Revolutionary War patriot Pvt. Zachariah Whitman II.',
+        'Born in Hull, Massachusetts in 1688 ("John Esq., —, 1688, in Hull. G.R.1." in Stow VRs p. 99; died Aug. 3, 1772 in Stow, p. 267; proposed son of Rev. Zachariah Whitman & Sarah Alcock). Married "Mrs. Margeret Damon, of Lex." in Lexington on March 5, 1718/19 (Town Book I p. 15; Stow G.R.1 names wife Margaret, daughter of Rev. Thomas Clark, d. Oct. 16, 1758). Served as Stow magistrate ("Justice Whitman" in Rev. Ebenezer Parkman’s July 19, 1749 diary). His Oct. 15, 1767 will (Middlesex Probate File 24574, proved Sept. 8, 1772; £400 bond by son/executor Dr. Charles Whitman) explicitly names "my Son Zechariah Whitman" — proving paternity — AND contains an interlined clause directing Charles to support "my Negro servant named Boston" in sickness and health and ordering Boston "to be free and at liberty after my Death" (noting separate proof is required to verify that freedom was carried out).',
       tidbits: [
         {
-          title: 'Magistrate & Deacon of Stow, Massachusetts',
-          text: 'Carried his grandfather Deacon John Whitman’s title and public civic spirit into interior Middlesex County, serving Stow as both civil magistrate and church deacon.',
-          confidence: 'strong-lead'
+          title: 'Oct. 15, 1767 Will (Middlesex #24574): Proves Son Zechariah & Orders Servant Boston’s Freedom',
+          text: 'Visually audited Middlesex File 24574 (pp. 1–5; will Oct. 15, 1767, proved Sept. 8, 1772 before S. Danforth) names children of deceased son John, son Jacob, daughter Lucy Harris, "my Son Zechariah Whitman" (half pine land east of Boons Pond, bed, looking glass, desk, large table, cow, half sheep, steers — upgrading deacon-john-whitman-1688 -> zachariah-whitman-ii to verified parent), and youngest son/executor Dr. Charles Whitman. An interlined clause orders Charles to support "my Negro servant named Boston both in Sickness & Health Suitable, the sd Negro to be free and at liberty after my Death" — a crucial primary emancipation directive whose actual execution requires separate archival proof.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Lexington Marriage (Mar. 5, 1718/19), Stow Cemetery Epitaphs & Parkman’s 1749 Diary',
+          text: 'Lexington VRs (pp. 109, 159) record "Mr. John Whitman, of Stow" marrying "Mrs. Margeret Damon, of Lex." on Mar. 5, 1718/19; Stow VRs p. 100 list son Zacheriah born Nov. 18, 1722 to John & Margret; Stow G.R.1 (p. 267) records Margaret’s death Oct. 16, 1758 and John Esq.’s death Aug. 3, 1772; Rev. Ebenezer Parkman recorded visiting "Justice Whitman’s" in Stow on July 19, 1749.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/whitman-damon-1719-lexington-marriage.pdf',
+          title: 'Lexington Vital Records — Mr. John Whitman of Stow & Mrs. Margeret Damon (Mar. 5, 1718/19)',
+          year: 1719,
+          type: 'marriage',
+          citation: 'Lexington, Mass. Record of Births, Marriages, and Deaths to January 1, 1898 (1898), pp. 20, 109, 159 (Town Book I p. 15; Internet Archive)',
+          notes: 'Records March 5, 1718/19 marriage of Mr. John Whitman of Stow and Mrs. Margeret Damon of Lexington (no maiden name Clark or marriage order stated).'
+        },
+        {
+          file: 'sources/stow-whitman-1765-births.pdf',
+          title: 'Stow Vital Records — Daniel (Mar. 7, 1765), Zacheriah (1722) & Zechariah (1747) Whitman Births',
+          year: 1765,
+          type: 'vital',
+          citation: 'Vital Records of Stow, Massachusetts, to the Year 1850 (NEHGS, 1911), pp. 98–100 (Internet Archive)',
+          notes: 'Records "John Esq., —, 1688, in Hull. G.R.1." (p. 99) and "Zacheriah, s. John and Margret, Nov. 18, 1722" (p. 100).'
+        },
+        {
+          file: 'sources/whitman-clark-1758-stow-cemetery.pdf',
+          title: 'Stow Old Cemetery (G.R.1) — John Whitman Esq. (Aug. 3, 1772) & Wife Margaret (Oct. 16, 1758)',
+          year: 1758,
+          type: 'vital',
+          citation: 'Vital Records of Stow, Massachusetts, to the Year 1850 (NEHGS, 1911), p. 267 (G.R.1 Old Cemetery; Internet Archive)',
+          notes: 'Records Margaret (wife of John Esq., d. Rev. Thomas Clark, Oct. 16, 1758, in 66th y.) and nearby John Esq. (Aug. 3, 1772).'
+        },
+        {
+          file: 'sources/deacon-john-whitman-1772-will.jpg',
+          thumb: 'sources/thumbs/deacon-john-whitman-1772-will.jpg',
+          title: 'Will of Deacon John Whitman of Stow (Names Son Zechariah & Orders Boston’s Freedom) — 1767/1772',
+          year: 1772,
+          type: 'probate',
+          citation: 'Middlesex County, MA Probate File 24574, image 000896 / p. 3 (will dated Oct. 15, 1767; proved Sept. 8, 1772; Ancestry)',
+          notes: 'Proves son Zechariah Whitman and orders executor Dr. Charles Whitman to support and free enslaved man Boston after John’s death (caveat: order alone does not verify execution of freedom).'
         }
       ],
       sources: [
-        { label: 'Charles H. Farnam, History of the Descendants of John Whitman (1889)', url: 'https://archive.org/' },
-        { label: 'Stow, Massachusetts Vital Records (1718/19–1772)', url: 'https://ma-vitalrecords.org/' }
+        { label: 'Middlesex County Probate File 24574 — Will of John Whitman of Stow (1767/1772 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9069/images/007553818_00895' },
+        { label: 'Lexington, MA Vital Records — Whitman–Damon Marriage (Mar. 5, 1718/19, pp. 109, 159, Internet Archive)', url: 'https://archive.org/download/recordofbirthsma01lexi/recordofbirthsma01lexi.pdf#page=173' },
+        { label: 'Vital Records of Stow, MA — Whitman Births (pp. 98–100, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=100' },
+        { label: 'Vital Records of Stow, MA — Old Cemetery G.R.1 (p. 267, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=269' },
+        { label: 'Ebenezer Parkman’s Diary (July 19, 1749 — Justice Whitman in Stow, AAS Proceedings p. 80)', url: 'https://www.americanantiquarian.org/proceedings/44517709.pdf#page=44' }
       ],
-      chartNotes: 'The proposed link to Pvt. Zachariah Whitman II lacks a local primary record. Compare original town births and probate distributions. Distinguish the repeated John and Zachariah names by spouse and residence.',
+      chartNotes: 'Middlesex file 24574 proves deacon-john-whitman-1688 -> zachariah-whitman-ii (upgraded to verified parent). Keep zachariah-whitman-1644/sarah-alcock -> deacon-john-whitman-1688 as candidate-parent pending Hull probate/will of Rev. Zachariah Whitman (1725) naming son John.',
     },
 
     {
       id: 'margaret-clark',
       name: 'Margaret (Clark) Whitman',
       maidenName: 'Clark',
-      dates: '1687 – 1758',
+      dates: '1687/c. 1692 – Oct. 16, 1758',
       birthYear: 1687,
       deathYear: 1758,
-      birthPlace: 'Massachusetts',
+      birthPlace: 'Chelmsford / Massachusetts',
       deathPlace: 'Stow, MA',
       branch: 'powell',
       generation: 8,
-      status: 'strong-lead',
-      tagline: 'Daughter of Thomas Clark & third wife of Stow Magistrate Deacon John Whitman',
+      status: 'conflict',
+      tagline: 'Wife of John Whitman Esq. (d. Oct. 16, 1758, 66th yr — Stow G.R.1 names Rev. Thomas Clark); 1687 vs. 1692–93 age conflict & Damon marriage',
       summary:
-        'Proposed family history pending verification. Born in 1687, daughter of Thomas Clark. Married Deacon John Whitman of Stow, Massachusetts as his third wife on March 5, 1718/19, becoming the mother of Revolutionary War patriot Pvt. Zachariah Whitman II.',
+        'Stow Old Cemetery (G.R.1, Stow VRs p. 267) identifies "Margaret, w. John Esq., d. Rev. Thomas Clark, Oct. 16, 1758, in 66th y." (implying birth c. 1692–93) — conflicting by ~5 years with Chelmsford VRs p. 46 ("Margaret, d. Thomas and Mary [Clarke], Oct. 28, 1687. CT. R.", which would make her 70 in Oct. 1758). Lexington VRs (pp. 109, 159) record "Mr. John Whitman, of Stow" marrying "Mrs. Margeret Damon, of Lex." on March 5, 1718/19 (no maiden name Clark stated), and Stow VRs p. 100 list Zacheriah, son of John & Margret, Nov. 18, 1722. Visually audited Middlesex estate file #4569 of Rev. Thomas Clark of Chelmsford (d. Dec. 7, 1704; inventory Dec. 10, 1704, sworn Mar. 31, 1705) proves his estate was INSOLVENT — payments went pro rata to creditors (so the payment to "Mr Samuel Clarke" proves a creditor, NOT kinship!) and Margaret is NOT named anywhere in the nine estate images.',
       tidbits: [
         {
-          title: 'Mother of Stow’s Revolutionary Whitman Branch',
-          text: 'Her marriage to Deacon John Whitman on March 5, 1718/19 established the Stow branch that fought in the Revolution and later migrated to Alabama.',
-          confidence: 'strong-lead'
+          title: 'Stow Epitaph (Oct. 16, 1758, 66th Yr) vs. Chelmsford 1687 Birth & Lexington Damon Marriage',
+          text: 'Stow G.R.1 (p. 267) explicitly calls Margaret "w. John Esq., d. Rev. Thomas Clark, Oct. 16, 1758, in 66th y." (~1692–93), at odds with the Oct. 28, 1687 Chelmsford birth of Margaret, daughter of Thomas & Mary Clarke (age 70 in 1758). Lexington’s Mar. 5, 1718/19 marriage names bride "Mrs. Margeret Damon" (compare Charlestown/Lexington 1714 birth of Margret to John & Margret Damon), without stating her maiden surname or previous marriage.',
+          confidence: 'conflict'
+        },
+        {
+          title: 'Audit Correction on Rev. Thomas Clark’s 1704–08 Chelmsford Estate (Middlesex File #4569)',
+          text: 'High-resolution inspection of all nine pages of Middlesex #4569 (Dec. 10, 1704 inventory £218 10s + library £32 7s; sworn Mar. 31, 1705 by Edward Emerson) corrects prior misreadings: the estate was INSOLVENT (debts £255 0s 9d vs. £195 10s 0d available after unnamed widow’s £53 6s 8d thirds and lying-in expenses). Payment to "Mr Samuel Clarke" (£3 16s 7 4/5d on a £5 debt) proves a creditor, NOT a son/brother; Margaret is NEVER named in the packet; and Chelmsford VRs (pp. 378–379) show wife Mary died Dec. 2, 1700 (four years before Rev. Thomas died Dec. 7, 1704), so the unnamed 1706–08 widow was NOT Mary.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/whitman-damon-1719-lexington-marriage.pdf',
+          title: 'Lexington Vital Records — Mr. John Whitman of Stow & Mrs. Margeret Damon (Mar. 5, 1718/19)',
+          year: 1719,
+          type: 'marriage',
+          citation: 'Lexington, Mass. Record of Births, Marriages, and Deaths to January 1, 1898 (1898), pp. 20, 109, 159 (Town Book I p. 15; Internet Archive)',
+          notes: 'Records March 5, 1718/19 marriage of Mr. John Whitman of Stow & Mrs. Margeret Damon of Lexington (no maiden surname Clark stated).'
+        },
+        {
+          file: 'sources/stow-whitman-1765-births.pdf',
+          title: 'Stow Vital Records — Daniel (Mar. 7, 1765), Zacheriah (1722) & Zechariah (1747) Whitman Births',
+          year: 1765,
+          type: 'vital',
+          citation: 'Vital Records of Stow, Massachusetts, to the Year 1850 (NEHGS, 1911), pp. 98–100 (Internet Archive)',
+          notes: 'Lists "Zacheriah, s. John and Margret, Nov. 18, 1722" (p. 100) without maternal maiden name.'
+        },
+        {
+          file: 'sources/whitman-clark-1758-stow-cemetery.pdf',
+          title: 'Stow Old Cemetery (G.R.1) — John Whitman Esq. (Aug. 3, 1772) & Wife Margaret (Oct. 16, 1758)',
+          year: 1758,
+          type: 'vital',
+          citation: 'Vital Records of Stow, Massachusetts, to the Year 1850 (NEHGS, 1911), p. 267 (G.R.1 Old Cemetery; Internet Archive)',
+          notes: 'Calls Margaret "w. John Esq., d. Rev. Thomas Clark, Oct. 16, 1758, in 66th y." — conflicting with Oct. 28, 1687 Chelmsford birth.'
         }
       ],
       sources: [
-        { label: 'Charles H. Farnam, History of the Descendants of John Whitman (1889)', url: 'https://archive.org/' }
+        { label: 'Lexington, MA Vital Records — Whitman–Damon Marriage (Mar. 5, 1718/19, pp. 20, 109, 159, Internet Archive)', url: 'https://archive.org/download/recordofbirthsma01lexi/recordofbirthsma01lexi.pdf#page=173' },
+        { label: 'Vital Records of Stow, MA — Whitman Births (pp. 98–100, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=100' },
+        { label: 'Vital Records of Stow, MA — Old Cemetery G.R.1 (p. 267, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=269' },
+        { label: 'Middlesex Probate File 4569 — Rev. Thomas Clarke Insolvent Estate (1704–08, Ancestry — Margaret NOT named)', url: 'https://www.ancestry.com/imageviewer/collections/9069/images/007553415_00179' },
+        { label: 'Vital Records of Chelmsford, MA — Birth of Margaret Clarke (Oct. 28, 1687, p. 46) & Deaths (1700/1704, pp. 378–379)', url: 'https://archive.org/download/vitalrecordsofch00chel/vitalrecordsofch00chel.pdf#page=54' }
       ],
-      chartNotes: 'The proposed link to Pvt. Zachariah Whitman II lacks a local primary record. Check town births, marriage intentions and probate distributions for the couple and the named child.',
+      chartNotes: 'Do NOT claim Rev. Thomas Clark’s insolvent 1704–08 estate proves Margaret or Samuel’s kinship (Samuel was a creditor; Margaret is absent). Keep margaret-clark -> zachariah-whitman-ii as candidate-parent pending probate/guardianship or deed bridging Margaret Damon (1719) -> Margaret wife of John Whitman (1722, 1758) -> Rev. Thomas Clark.',
     },
 
     {
@@ -3639,27 +4850,47 @@
       deathPlace: 'Hamden, CT',
       branch: 'rustin',
       generation: 8,
-      status: 'strong-lead',
-      tagline: 'Proposed Revolutionary War Patriot: 2nd Lieutenant in Wadsworth’s Brigade during the 1776 New York Campaign',
+      status: 'verified',
+      tagline: 'Married Cibel Sperry at North Haven (Aug. 21, 1765); father of Simeon (1766); Hamden selectman (1786–99) & Rev. War 2nd Lt. lead',
       summary:
-        'Proposed family history pending verification. Born in 1740 in the New Haven / Hamden area of Connecticut, descending from early New Haven Colony settlers. Served as a verified Revolutionary War Patriot—commissioned 2nd Lieutenant in Capt. Samuel Peck’s Company, Col. William Douglas’s Regiment, Gen. James Wadsworth’s Brigade during the desperate 1776 New York Campaign (Long Island, Kip’s Bay, and White Plains). Married Sybil Sperry; father of Simeon Dickerman.',
+        'North Haven Congregational Church records (Bailey Book 6 pp. 15–16) record "Isaac Dickerman & Cibel Sperry, M. C. [Mt. Carmel], Aug. 21, 1765," and New Haven Vital Records (p. 377) enter "Simeon ye Son of Isaac Dickerman" born July 20, 1766 (without naming his mother; later 1771 & 1783 births name Isaac & Sibel alongside a distinct Isaac & Hannah). Public Records of Connecticut and Hamden town votes document Isaac Dickerman dividing town property with New Haven upon Hamden’s incorporation (June 1786), serving on poor-relief committees (1795), and petitioning the General Assembly as Hamden selectman (May 1799); enumerated in Hamden in 1790 and 1800. Secondary military rolls credit him as 2nd Lieutenant in Wadsworth’s Brigade during the 1776 New York Campaign.',
       tidbits: [
         {
-          title: '1776 New York Campaign Officer (Wadsworth’s Brigade)',
-          text: 'Commissioned 2nd Lieutenant under Capt. Samuel Peck and Col. William Douglas in Gen. James Wadsworth’s Connecticut Brigade, marching to reinforce General George Washington in the critical summer–autumn 1776 defense of New York.',
-          confidence: 'strong-lead'
+          title: 'Aug. 21, 1765 North Haven Marriage to Cibel Sperry & July 20, 1766 Birth of Simeon',
+          text: 'Bailey’s Early Connecticut Marriages (Book 6, pp. 15–16) verifies Isaac Dickerman and Cibel Sperry of Mount Carmel marrying Aug. 21, 1765; eleven months later New Haven VRs (p. 377) record Simeon born July 20, 1766 to Isaac Dickerman (mother omitted in Simeon’s line, while Amasia 1771 and Sibel 1783 name Isaac & Sibel).',
+          confidence: 'verified'
         },
         {
-          title: 'Second Proposed Revolutionary War Patriot in the Powell–Rustin Tree',
-          text: 'Alongside Pvt. Zachariah Whitman II on the Powell side, Lt. Isaac Dickerman gives the Bryant–Powell descendants documented Revolutionary War officer lineage on both maternal great-grandparent branches.',
-          confidence: 'strong-lead'
+          title: 'Founding Hamden Town Officer & Selectman (1786–99) + 1776 Wadsworth’s Brigade Lead',
+          text: 'Named at Hamden’s inaugural June 1786 town meeting to divide property with New Haven, in Sept. 1795 poor-relief votes, in the May 1799 CT General Assembly selectmen’s petition (Public Records IX p. 361), and in the 1790 & 1800 Hamden censuses. Secondary Connecticut Revolutionary rolls identify Lt. Isaac Dickerman as 2nd Lt. in Capt. Samuel Peck’s Co., Col. William Douglas’s Regt., Gen. Wadsworth’s Brigade (1776).',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/dickerman-sperry-1765-north-haven-marriage.pdf',
+          title: 'North Haven Congregational Church — Isaac Dickerman & Cibel Sperry Marriage (Aug. 21, 1765)',
+          year: 1765,
+          type: 'marriage',
+          citation: 'Frederic W. Bailey, Early Connecticut Marriages, Sixth Book (1904), pp. 15–16, North Haven Congregational Church (Internet Archive)',
+          notes: 'Records "Isaac Dickerman & Cibel Sperry, M. C. [Mount Carmel], Aug. 21, 1765" — supplying Sybil’s maiden surname Sperry.'
+        },
+        {
+          file: 'sources/dickerman-1766-new-haven-births.pdf',
+          title: 'New Haven Vital Records — Simeon, Son of Isaac Dickerman (July 20, 1766) & Siblings',
+          year: 1766,
+          type: 'vital',
+          citation: 'Vital Records of New Haven, 1649–1850, Part I (CT Historical Society, 1917), pp. 377, 390, 433 (Internet Archive)',
+          notes: 'Records Simeon born July 20, 1766 to Isaac Dickerman (no mother listed), Amasia (1771) & Sibel (1783) to Isaac & Sibel, and a separate Isaac & Hannah on p. 433.'
         }
       ],
       sources: [
-        { label: 'Record of Service of Connecticut Men in the War of the Revolution (Wadsworth’s Brigade, 1776)', url: 'https://archive.org/' },
-        { label: 'Edward Dwight Dickerman, Families of Dickerman Ancestry (1897)', url: 'https://archive.org/' }
+        { label: 'Bailey, Early Connecticut Marriages Book 6 — North Haven (Aug. 21, 1765, pp. 15–16, Internet Archive)', url: 'https://archive.org/download/cu31924092205867/cu31924092205867.pdf#page=22' },
+        { label: 'Vital Records of New Haven Part I — Dickerman Births (pp. 377, 390, 433, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofne01orde/vitalrecordsofne01orde.pdf#page=395' },
+        { label: 'Public Records of the State of Connecticut Vol. IX, p. 361 (May 1799 Hamden Selectman, Internet Archive)', url: 'https://archive.org/download/publicrecordsofs09hoad/publicrecordsofs09hoad.pdf#page=387' },
+        { label: 'History of Hamden (1786/1795 Town Votes) & 1790/1800 Hamden Censuses (Internet Archive)', url: 'https://archive.org/download/populationsc17900001unix/populationsc17900001unix.pdf#page=179' }
       ],
-      chartNotes: 'The proposed link to Simeon Dickerman lacks a local primary record. Check town births, marriage intentions and probate distributions for the couple and the named child.',
+      chartNotes: '1765 North Haven marriage and 1766 New Haven birth prove Isaac Dickerman married Cibel Sperry and had son Simeon in 1766, while a separate Isaac & Hannah appear on p. 433; verify New Haven/Hamden probate distribution before upgrading isaac-dickerman -> simeon-dickerman from candidate-parent to parent.',
     },
 
     {
@@ -3673,27 +4904,46 @@
       deathPlace: 'Hamden, CT',
       branch: 'rustin',
       generation: 8,
-      status: 'strong-lead',
-      tagline: 'Wife of Revolutionary War officer Lt. Isaac Dickerman & descendant of early New Haven Sperrys',
+      status: 'verified',
+      tagline: 'Married Isaac Dickerman at North Haven Congregational Church (Aug. 21, 1765, "Cibel Sperry, M. C.")',
       summary:
-        'Proposed family history pending verification. Born in 1744 into the early New Haven Colony Sperry family. Married Revolutionary War Patriot Lt. Isaac Dickerman and raised their family in Mount Carmel / Hamden, Connecticut; mother of Simeon Dickerman.',
+        'North Haven Congregational Church marriage records (Bailey Book 6 pp. 15–16) directly establish her maiden surname and marriage: "Isaac Dickerman & Cibel Sperry, M. C. [Mt. Carmel], Aug. 21, 1765." New Haven Vital Records list children Amasia (1771, p. 390) and Sibel (1783, p. 433) born to Isaac and Sibel Dickerman — though Simeon’s July 20, 1766 birth entry (p. 377) names only father Isaac Dickerman.',
       tidbits: [
         {
-          title: 'Colonial New Haven Heritage',
-          text: 'Represented the historic Sperry family of New Haven and Woodbridge, Connecticut, marrying Lt. Isaac Dickerman prior to the Revolutionary War.',
-          confidence: 'strong-lead'
+          title: 'Aug. 21, 1765 North Haven Marriage ("Cibel Sperry, M. C.") & New Haven Children',
+          text: 'Bailey’s Early Connecticut Marriages Book 6 (pp. 15–16) verifies her Aug. 21, 1765 marriage as Cibel Sperry of Mount Carmel to Isaac Dickerman; New Haven VRs pp. 390 & 433 name Isaac and Sibel on later births, while Simeon’s July 20, 1766 entry omits the mother’s name.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/dickerman-sperry-1765-north-haven-marriage.pdf',
+          title: 'North Haven Congregational Church — Isaac Dickerman & Cibel Sperry Marriage (Aug. 21, 1765)',
+          year: 1765,
+          type: 'marriage',
+          citation: 'Frederic W. Bailey, Early Connecticut Marriages, Sixth Book (1904), pp. 15–16, North Haven Congregational Church (Internet Archive)',
+          notes: 'Establishes maiden name Cibel [Sybil] Sperry of Mount Carmel marrying Isaac Dickerman on Aug. 21, 1765.'
+        },
+        {
+          file: 'sources/dickerman-1766-new-haven-births.pdf',
+          title: 'New Haven Vital Records — Simeon, Son of Isaac Dickerman (July 20, 1766) & Siblings',
+          year: 1766,
+          type: 'vital',
+          citation: 'Vital Records of New Haven, 1649–1850, Part I (CT Historical Society, 1917), pp. 377, 390, 433 (Internet Archive)',
+          notes: 'Names Isaac & Sibel on 1771/1783 children; Simeon’s July 20, 1766 entry omits the mother’s name.'
         }
       ],
       sources: [
-        { label: 'Edward Dwight Dickerman, Families of Dickerman Ancestry (1897)', url: 'https://archive.org/' }
+        { label: 'Bailey, Early Connecticut Marriages Book 6 — North Haven (Aug. 21, 1765, pp. 15–16, Internet Archive)', url: 'https://archive.org/download/cu31924092205867/cu31924092205867.pdf#page=22' },
+        { label: 'Vital Records of New Haven Part I — Dickerman Births (pp. 377, 390, 433, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofne01orde/vitalrecordsofne01orde.pdf#page=395' }
       ],
-      chartNotes: 'The proposed link to Simeon Dickerman lacks a local primary record. Check town births, marriage intentions and probate distributions for the couple and the named child.',
+      chartNotes: 'Simeon’s July 20, 1766 New Haven birth entry names only father Isaac Dickerman (though dated 11 months after the Aug. 21, 1765 marriage to Cibel Sperry); keep sybil-sperry -> simeon-dickerman as candidate-parent pending probate distribution.',
     },
 
     {
       id: 'isaac-cowles',
       name: 'Lt. Col. Isaac Cowles',
-      dates: 'July 29, 1756 – June 5, 1837',
+      dates: 'July 31, 1756 – June 5, 1837',
       birthYear: 1756,
       deathYear: 1837,
       birthPlace: 'Farmington, CT',
@@ -3701,22 +4951,40 @@
       branch: 'rustin',
       generation: 8,
       status: 'verified',
-      tagline: 'Connecticut militia Colonel (d. June 1837, age 81, Farmington) & father of Amistad host Maj. Timothy Cowles',
+      tagline: 'Revolutionary War Saratoga veteran (S.16089), postwar CT 15th Regt. Lt. Col. Comdt. & 1835 War Dept. protestor',
       summary:
-        'Born July 29, 1756 in Farmington, Connecticut, where he spent his 80-year life as a farmer, tavern keeper, and Connecticut militia Lieutenant Colonel ("Col. Isaac Cowles, aged 81" in his June 15, 1837 Litchfield Enquirer death notice). Married Lucina Hooker on December 27, 1781, joining two of Farmington’s foremost founding families; parents of Amistad host Maj. Timothy Cowles.',
+        'Revolutionary War pension file S.16089 (28 sheets, Farmington, CT) captures Isaac Cowles in his own words: citing a family Bible birth of July 31, 1756 (conflicting with secondary July 29), recounting his October 7, 1777 Saratoga action and witness of Gen. Burgoyne’s Oct. 17, 1777 surrender, and delivering a fiery August 6, 1835 letter written "free of glasses" at age 79 to Secretary of War Lewis Cass protesting his low $20.88 private’s pension and detailing every commission — 4th Sgt. (1776), Lt. (May 19, 1785), Capt. (Jan. 13, 1789), Maj. (May 17, 1793), Lt. Col. Comdt. of CT’s 15th Regt. (May 27, 1796 — corroborated in CT Public Records VI & VIII), and War of 1812 Capt./Lt. Col. (Jan./June 1813). Treasury p. 28 confirms death June 5, 1837 (corroborating his June 15, 1837 Litchfield Enquirer notice).',
       tidbits: [
         {
-          title: 'June 15, 1837 Litchfield Enquirer Death Notice ("Col. Isaac Cowles, aged 81")',
-          text: 'Contemporary Connecticut death listing confirms "In Farmington, ... Col. Isaac Cowles, aged 81," corroborating his June 1837 death and militia colonel rank.',
+          title: 'Revolutionary Pension File S.16089: Saratoga, Burgoyne’s Surrender & Bible Birth July 31, 1756',
+          text: 'Sworn 1832 pension declaration (S.16089 p. 4) records birth July 31, 1756 per family Bible (correcting secondary July 29) and his march to Saratoga, fighting in the Oct. 7, 1777 battle, and witnessing Burgoyne’s surrender Oct. 17, 1777. Treasury p. 28 confirms death June 5, 1837 and arrears paid to unnamed children.',
           confidence: 'verified'
         },
         {
-          title: 'Farmington Militia Commander & Tavern Keeper',
-          text: 'Rose to Lieutenant Colonel in the Connecticut militia while running a respected Farmington farm and tavern—passing both civic stature and abolitionist independence to his sons Timothy and Horace Cowles.',
-          confidence: 'strong-lead'
+          title: 'Fiery Aug. 6, 1835 Protest to Secretary of War Lewis Cass Written "Free of Glasses" at 79',
+          text: 'Rated only a private at $20.88/year, Isaac Cowles penned a spirited two-page protest directly to War Secretary Lewis Cass on Aug. 6, 1835 ("written by myself free of glasses" at age 79), itemizing every commission from 1776 4th Sergeant through Lt. Col. Commandant (May 27, 1796, postwar militia) and 1813 War of 1812 service — independently corroborated by Connecticut General Assembly Public Records (1785, 1789, 1793, 1796) and Green’s Connecticut Registers (1786–1800).',
+          confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/isaac-cowles-1832-rev-pension-saratoga.jpg',
+          thumb: 'sources/thumbs/isaac-cowles-1832-rev-pension-saratoga.jpg',
+          title: 'Isaac Cowles Revolutionary Pension S.16089 (Saratoga, Burgoyne’s Surrender & Bible Birth July 31, 1756) — 1832',
+          year: 1832,
+          type: 'military',
+          citation: 'U.S. Revolutionary War Pension & Bounty-Land Warrant Application File S.16089 (Isaac Cowles, Farmington, CT), p. 4 (Fold3)',
+          notes: 'Sworn declaration giving family Bible birth July 31, 1756 (vs. July 29), Oct. 7, 1777 Saratoga service, and Burgoyne’s Oct. 17, 1777 surrender.'
+        },
+        {
+          file: 'sources/isaac-cowles-1835-cass-protest.jpg',
+          thumb: 'sources/thumbs/isaac-cowles-1835-cass-protest.jpg',
+          title: 'Isaac Cowles Signed Protest to Sec. of War Lewis Cass ("Free of Glasses" at 79) — Aug. 6, 1835',
+          year: 1835,
+          type: 'military',
+          citation: 'U.S. Revolutionary War Pension File S.16089 (Isaac Cowles, Farmington, CT), p. 25 (Aug. 6, 1835; Fold3)',
+          notes: 'Autograph letter protesting $20.88 private’s rating and detailing commissions: 4th Sgt. 1776, Lt. May 19, 1785, Capt. Jan. 13, 1789, Maj. May 17, 1793, Lt. Col. Comdt. May 27, 1796 (postwar!), and War of 1812 Capt./Lt. Col. 1813.'
+        },
         {
           file: 'sources/isaac-cowles-1837-litchfield-obit.jpg',
           thumb: 'sources/thumbs/isaac-cowles-1837-litchfield-obit.jpg',
@@ -3728,40 +4996,67 @@
         }
       ],
       sources: [
-        { label: 'Litchfield Enquirer — Col. Isaac Cowles Death Notice (June 15, 1837, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/884030329/' },
-        { label: 'Calvin Duvall Cowles, Genealogy of the Cowles Families in America (1929)', url: 'https://archive.org/' },
-        { label: 'Farmington, Connecticut Vital Records (Marriage, Dec. 27, 1781)', url: 'https://www.familysearch.org/' }
+        { label: 'Revolutionary War Pension File S.16089 — Isaac Cowles (Farmington, CT, 28 sheets via Fold3)', url: 'https://www.fold3.com/file/12680964' },
+        { label: 'Public Records of the State of Connecticut Vol. VI (1785/89) & Vol. VIII (1793/96 — Lt. Col. Comdt. 15th Regt.)', url: 'https://archive.org/download/publicrecordsofs08hoad/publicrecordsofs08hoad.pdf#page=58' },
+        { label: 'U.S. Senate Pension Roll (1835, Serial Set 249, CT p. 97) & 1790–1820 Farmington Censuses', url: 'https://www.govinfo.gov/content/pkg/SERIALSET-00249_00_00/pdf/SERIALSET-00249_00_00.pdf#page=807' },
+        { label: 'Litchfield Enquirer — Col. Isaac Cowles Death Notice (June 15, 1837, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/884030329/' }
       ],
-      chartNotes: 'June 15, 1837 Litchfield Enquirer confirms death in Farmington at age 81 and militia title Col.; compare town birth and probate distribution for direct link to Maj. Timothy Cowles.',
+      chartNotes: 'Pension file S.16089 establishes Saratoga service, July 31, 1756 family Bible birth (vs. July 29), postwar 1796 Lt. Col. commission (do not claim Revolutionary War Colonel rank!), and June 5, 1837 death (Treasury p. 28). Keep isaac-cowles -> timothy-cowles as candidate-parent until Farmington probate distribution names Timothy.',
     },
 
     {
       id: 'lucina-hooker',
       name: 'Lucina (Hooker) Cowles',
       maidenName: 'Hooker',
-      dates: 'Mar. 11, 1758 – Apr. 5, 1817',
+      dates: 'Mar. 11/14, 1758 – Apr. 5, 1817',
       birthYear: 1758,
       deathYear: 1817,
       birthPlace: 'Farmington, CT',
       deathPlace: 'Farmington, CT',
       branch: 'rustin',
       generation: 8,
-      status: 'strong-lead',
-      tagline: 'Daughter of Roger Hooker & Anna Kellogg who bridged Connecticut’s Hooker dynasty into the Cowles family',
+      status: 'verified',
+      tagline: 'Proved daughter of Roger Hooker in his Oct. 25, 1773 Farmington will (proved Dec. 15, 1774)',
       summary:
-        'Proposed family history pending verification. Born March 11, 1758 in Farmington, Connecticut to Roger Hooker and Anna Kellogg, and great-great-granddaughter of Rev. Thomas Hooker. Married Lt. Col. Isaac Cowles on December 27, 1781 in Farmington, uniting the Hooker–Willett colonial lineage with the Cowles family and becoming mother of Maj. Timothy Cowles.',
+        'Directly proved as daughter of Roger Hooker in his Oct. 25, 1773 Farmington will (Farmington Probate Book pp. 165–167; proved & inventoried Dec. 15, 1774), leaving daughters Mercy, Lucina Hooker (written phonetically "[Sinah?]" in the loose original will and clearly "Lucina Hooker" in the clerk’s register p. 165), and Cynthia £25 each within one year after reaching age eighteen. Secondary genealogies conflict by three days on her birth (March 11 vs. March 14, 1758 in Hopkins’s Kellogg genealogy) and place her marriage to Lt. Col. Isaac Cowles on Dec. 27, 1781 in Farmington.',
       tidbits: [
         {
-          title: 'Keystone Bridge Between Hooker and Cowles',
-          text: 'Her 1781 Farmington marriage to Lt. Col. Isaac Cowles carried the verified line of Judge John Hooker, Rev. Samuel Hooker, Rev. Thomas Hooker, and Capt. Thomas Willett down into the Cowles–Seeley–How–Rustin–Powell chain.',
+          title: 'Proved Daughter of Roger Hooker in Oct. 25, 1773 Farmington Will (Proved Dec. 15, 1774)',
+          text: 'Farmington Probate Register pp. 165–167 (File 1513) explicitly bequeaths £25 to unmarried daughter "Lucina Hooker" within one year of turning eighteen — upgrading roger-hooker -> lucina-hooker to verified parent (while keeping mother Anna Kellogg as candidate-parent because Roger’s will names wife Anne without stating which wife bore Lucina).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Keystone Bridge Between Hooker and Cowles (Mar. 11 vs. Mar. 14, 1758 Conflict)',
+          text: 'Timothy Hopkins’s Kellogg genealogy (Vol. I, entry 847) prints her birth as March 14, 1758 vs. March 11 in Cowles/Hooker sketches; check Farmington town birth/baptism registers and her 1781 marriage to Isaac Cowles.',
           confidence: 'strong-lead'
         }
       ],
-      sources: [
-        { label: 'Edward Hooker, The Descendants of Rev. Thomas Hooker, Hartford, Connecticut, 1586–1908 (1909)', url: 'https://archive.org/' },
-        { label: 'Calvin Duvall Cowles, Genealogy of the Cowles Families in America (1929)', url: 'https://archive.org/' }
+      documents: [
+        {
+          file: 'sources/roger-hooker-1773-farmington-will.jpg',
+          thumb: 'sources/thumbs/roger-hooker-1773-farmington-will.jpg',
+          title: 'Will of Roger Hooker (Names Wife Anne & Daughter Lucina Hooker) — Oct. 25, 1773 (Farmington, CT)',
+          year: 1773,
+          type: 'probate',
+          citation: 'Farmington, Connecticut Probate Book, p. 165 (Ancestry Film 007627285, image 98; will dated Oct. 25, 1773)',
+          notes: 'Clearly names "Lucina Hooker" (bottom line of p. 165) alongside wife Anne, sons Thomas H., Elnathan & Roger Jr., and daughters Sarah Levett & Mercy — proving paternity of Roger Hooker.'
+        },
+        {
+          file: 'sources/roger-hooker-1774-farmington-probate.jpg',
+          thumb: 'sources/thumbs/roger-hooker-1774-farmington-probate.jpg',
+          title: 'Roger Hooker Will Continuation (£25 Legacy) & Court Probate Order — Dec. 15, 1774 (Farmington, CT)',
+          year: 1774,
+          type: 'probate',
+          citation: 'Farmington, Connecticut Probate Book, pp. 166–167 (Ancestry Film 007627285, image 99; proved Dec. 15, 1774)',
+          notes: 'Completes the £25 legacy (within one year of turning 18) to Mercy, Lucina, and Cynthia, and settles probate/inventory date unequivocally as Dec. 15, 1774.'
+        }
       ],
-      chartNotes: 'The proposed link to Maj. Timothy Cowles lacks a local primary record. Compare the town birth entry with the family named in the original will or distribution. A shared surname or public office cannot establish this connection.',
+      sources: [
+        { label: 'Farmington, CT Probate Book pp. 165–167 — Will & Probate of Roger Hooker (1773–74 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627285_00098' },
+        { label: 'Farmington Probate Book p. 166–167 — Probate Order (Dec. 15, 1774 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627285_00099' },
+        { label: 'Timothy Hopkins, The Kelloggs Vol. I, Entry 847 (Mar. 14 vs. Mar. 11, 1758 Conflict)', url: 'https://archive.org/' }
+      ],
+      chartNotes: 'Roger Hooker’s 1773/74 will proves roger-hooker -> lucina-hooker (upgraded to verified parent); keep anna-kellogg -> lucina-hooker and lucina-hooker -> timothy-cowles as candidate-parent pending Farmington birth/marriage/probate proofs.',
     },
 
     // -----------------------------------------------------------------------
@@ -3777,82 +5072,159 @@
       deathPlace: 'Hull, MA',
       branch: 'powell',
       generation: 9,
-      status: 'strong-lead',
-      tagline: 'Harvard College Class of 1668 & first settled minister of Hull, Massachusetts (56-year pastorate)',
+      status: 'verified',
+      tagline: 'Harvard College Class of 1668, 1670 marriage contract w/ Sarah Alcock & 56-year Hull, MA minister (d. Nov. 5, 1726)',
       summary:
-        'Proposed family history pending verification. Born in Weymouth, Massachusetts in 1644, son of 1638 Puritan settler Deacon John Whitman. Graduated from Harvard College in the Class of 1668—just 32 years after Harvard’s founding—and was ordained as the very first settled minister of Hull, Massachusetts on the outer rim of Boston Harbor, serving that coastal congregation for an astonishing 56 years until his death in 1726. Married Sarah Alcock; parents of Stow magistrate Deacon John Whitman.',
+        'Harvard College Book I records "Zecharias Whitman" in the Class of 1668, and Massachusetts Bay Records (IV pt. II p. 587) admit "Mr. Zecha: Whitman" of Hull as freeman on May 7, 1673. Suffolk Deeds VI (fols. 243–246, Oct. 25, 1670) preserve his prenuptial marriage contract with Sarah Alcock, daughter of late Roxbury physician Dr. John Alcock (reciting his late uncle Zachariah Whitman’s Milford, CT bequest; confirmed as married wife in Suffolk Deeds VIII fols. 244–245, Sept. 4, 1673). Hull Vital Records (pp. 38, 75) record daughter Eunice (b. Apr. 10, 1696, d. Oct. 5, 1703) and the death of "Rev. Zacariah Whitman" on November 5, 1726.',
       tidbits: [
         {
-          title: 'Harvard College Class of 1668',
-          text: 'Educated in seventeenth-century Cambridge, Massachusetts as a member of Harvard’s Class of 1668 (documented in Sibley’s Harvard Graduates), joining Rev. Samuel Hooker (Harvard 1653) as the second 1600s Harvard alumnus in this tree.',
-          confidence: 'strong-lead'
+          title: 'Oct. 25, 1670 Marriage Contract (Suffolk Deeds VI) & 1673 Freeman Admission at Hull',
+          text: 'Suffolk Deeds VI fols. 243–246 (Oct. 25, 1670; followed by Sarah’s Sept. 4, 1673 release in Vol. VIII) establish Zachariah Whitman of Hull contracting marriage with Sarah Alcock, daughter of the late Roxbury physician Dr. John Alcock, and explicitly cite his late uncle Zachariah Whitman’s Milford, CT bequest. Admitted freeman of Hull May 7, 1673 and noted in Samuel Sewall’s diary praying as pallbearer at Weymouth on Apr. 23, 1707.',
+          confidence: 'verified'
         },
         {
-          title: '56 Years as Hull’s First Settled Minister',
-          text: 'Called to the windswept peninsula of Hull, Massachusetts in 1670 and faithfully led the town’s church for 56 uninterrupted years until age 82.',
-          confidence: 'strong-lead'
+          title: 'Harvard Class of 1668 & Hull Vital Records Death (Nov. 5, 1726)',
+          text: 'Listed in Harvard College Book I (1668) between Johannes Cullick and Abrahamus Peirson, and recorded in Hull Vital Records (p. 75) as dying "Rev. Zacariah Whitman, Nov. 5, 1726" (note: Sibley’s Harvard Graduates II pp. 251–252 points to an uninspected 1725 will naming sons John and Samuel).',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/whitman-alcock-1670-marriage-contract.pdf',
+          title: 'Marriage Contract of Zachariah Whitman of Hull & Sarah Alcock (Suffolk Deeds VI) — Oct. 25, 1670',
+          year: 1670,
+          type: 'deed',
+          citation: 'Suffolk Deeds, Liber VI (Boston, 1892), fols. 243–246 (dated Oct. 25, 1670; acknowledged Oct. 26, 1670; Internet Archive)',
+          notes: 'Prenuptial articles linking Zachariah Whitman of Hull (citing late uncle Zachariah Whitman of Milford, CT) and Sarah Alcock, daughter of late Roxbury physician Dr. John Alcock.'
+        },
+        {
+          file: 'sources/zachariah-whitman-1726-hull-vitals.pdf',
+          title: 'Hull Vital Records — Rev. Zacariah Whitman Death (Nov. 5, 1726) & Daughter Eunice (1696/1703)',
+          year: 1726,
+          type: 'vital',
+          citation: 'Vital Records of Hull, Massachusetts, to the Year 1850 (NEHGS, 1911), pp. 38, 75 (Internet Archive)',
+          notes: 'Records Eunice (d. Zacariah & Sarah, Apr. 10, 1696; d. Oct. 5, 1703) and death of Rev. Zacariah Whitman on Nov. 5, 1726.'
         }
       ],
       sources: [
-        { label: 'John Langdon Sibley, Biographical Sketches of Graduates of Harvard University (Class of 1668)', url: 'https://archive.org/' },
-        { label: 'Charles H. Farnam, History of the Descendants of John Whitman (1889)', url: 'https://archive.org/' }
+        { label: 'Suffolk Deeds Liber VI, fols. 243–246 — Whitman–Alcock Marriage Contract (Oct. 25, 1670, Internet Archive)', url: 'https://archive.org/download/suffolkdeeds06suff/suffolkdeeds06suff.pdf#page=289' },
+        { label: 'Vital Records of Hull, MA — Whitman Birth & Deaths (pp. 38, 75, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofhu00hull/vitalrecordsofhu00hull.pdf#page=42' },
+        { label: 'Harvard College Book I (1668 Register — Zecharias Whitman, Colonial Society of Mass.)', url: 'https://www.colonialsociety.org/node/595' },
+        { label: 'Massachusetts Bay Records IV pt. II p. 587 (May 7, 1673 Freeman) & Suffolk Deeds VIII/XIV (Internet Archive)', url: 'https://archive.org/download/recordsofgoverno42mass/recordsofgoverno42mass.pdf#page=602' },
+        { label: 'Diary of Samuel Sewall Vol. II, pp. 185–186 (Apr. 23, 1707 Weymouth Funeral, Internet Archive)', url: 'https://archive.org/download/samuel06sewa/samuel06sewa.pdf#page=333' }
       ],
-      chartNotes: 'The proposed link to Deacon John Whitman lacks a local primary record. Compare original town births and probate distributions. Distinguish the repeated John and Zachariah names by spouse and residence.',
+      chartNotes: '1670 marriage contract, 1673 freeman admission, 1668 Harvard register, and 1726 Hull VRs verify his career and marriage to Sarah Alcock; keep deacon-john-whitman-1602 -> zachariah-whitman-1644 and zachariah-whitman-1644 -> deacon-john-whitman-1688 as candidate-parent until original Milford/Suffolk probate files are examined.',
     },
 
     {
       id: 'sarah-alcock',
       name: 'Sarah (Alcock) Whitman',
       maidenName: 'Alcock',
-      dates: '1650 – 1715',
+      dates: 'bapt. May 26, 1650 – 1715',
       birthYear: 1650,
       deathYear: 1715,
-      birthPlace: 'Massachusetts Bay',
+      birthPlace: 'Roxbury, Massachusetts Bay',
       deathPlace: 'Hull, MA',
       branch: 'powell',
       generation: 9,
-      status: 'strong-lead',
-      tagline: 'Wife of Harvard-educated Rev. Zachariah Whitman & parsonage matriarch of Hull, Massachusetts',
+      status: 'verified',
+      tagline: 'Daughter of Roxbury physician Dr. John Alcock (bapt. May 26, 1650 O.S.); 1670 marriage contract w/ Rev. Zachariah Whitman',
       summary:
-        'Proposed family history pending verification. Born in 1650 in Massachusetts Bay Colony and married Rev. Zachariah Whitman, presiding over Hull’s first parsonage across four decades of coastal New England life. Mother of Deacon John Whitman of Stow.',
+        'Roxbury Church Records (pp. 118–119) record "Anna and Sarah, daughters of Mr. John Alcocke" baptized together on Month 3, Day 26 [May 26, 1650 O.S.] (no exact birth date or twin status stated). Suffolk Deeds VI (fols. 243–246, Oct. 25, 1670) and VIII (fols. 244–245, Sept. 4, 1673) directly prove her parentage and marriage — naming Sarah Alcock, daughter of late Roxbury physician Dr. John Alcock (with sisters Anna and Mary and uncle Samuel Alcock), as contracting with and married to Zachariah Whitman of Hull. Appeared alongside Zechariah as witness on a Dec. 14, 1682 Hull deed and named mother of Eunice (b. Apr. 10, 1696) in Hull Vital Records.',
       tidbits: [
         {
-          title: 'First Parsonage of Hull, Massachusetts',
-          text: 'Partnered with Rev. Zachariah Whitman throughout the formative decades of Hull’s first settled church (1670–1715).',
-          confidence: 'strong-lead'
+          title: 'Roxbury Baptism (May 26, 1650 O.S.) & 1670/1673 Suffolk Deeds Proving Dr. John Alcock’s Daughter',
+          text: 'Roxbury Church Records (p. 119) record the May 26, 1650 O.S. baptism of Anna and Sarah, daughters of Mr. John Alcocke; Suffolk Deeds VI (Oct. 25, 1670) and VIII (Sept. 4, 1673) directly confirm Sarah Alcock, daughter of late Roxbury physician Dr. John Alcock, as married wife of Zachariah Whitman of Hull (and Sibley II p. 251 notes a gravestone fragment giving April 3, 1715, age 65, pending original inspection).',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/sarah-alcock-1650-roxbury-baptism.pdf',
+          title: 'Roxbury Church Records — Baptism of Anna & Sarah, Daughters of Mr. John Alcocke (May 26, 1650 O.S.)',
+          year: 1650,
+          type: 'birth',
+          citation: 'Boston Record Commissioners Report Vol. 6, Roxbury Land and Church Records (1881), pp. 118–119 (Internet Archive)',
+          notes: 'Records Month 3, Day 26 [May 26, 1650 O.S.] baptism of Anna and Sarah, daughters of Mr. John Alcocke (no birth date or twin claim stated).'
+        },
+        {
+          file: 'sources/whitman-alcock-1670-marriage-contract.pdf',
+          title: 'Marriage Contract of Zachariah Whitman of Hull & Sarah Alcock (Suffolk Deeds VI) — Oct. 25, 1670',
+          year: 1670,
+          type: 'deed',
+          citation: 'Suffolk Deeds, Liber VI (Boston, 1892), fols. 243–246 (dated Oct. 25, 1670; acknowledged Oct. 26, 1670; Internet Archive)',
+          notes: 'Directly identifies Sarah Alcock as daughter of the late Roxbury physician Dr. John Alcock (with sisters Anna & Mary) contracting marriage with Zachariah Whitman of Hull.'
+        },
+        {
+          file: 'sources/zachariah-whitman-1726-hull-vitals.pdf',
+          title: 'Hull Vital Records — Rev. Zacariah Whitman Death (Nov. 5, 1726) & Daughter Eunice (1696/1703)',
+          year: 1726,
+          type: 'vital',
+          citation: 'Vital Records of Hull, Massachusetts, to the Year 1850 (NEHGS, 1911), pp. 38, 75 (Internet Archive)',
+          notes: 'Names Sarah alongside Zacariah Whitman as mother of Eunice (Apr. 10, 1696).'
         }
       ],
       sources: [
-        { label: 'Charles H. Farnam, History of the Descendants of John Whitman (1889)', url: 'https://archive.org/' }
+        { label: 'Boston Record Commissioners — Roxbury Church Records (pp. 118–119, May 26, 1650 O.S., Internet Archive)', url: 'https://archive.org/download/reportofrecordco06bost_0/reportofrecordco06bost_0.pdf#page=130' },
+        { label: 'Suffolk Deeds Liber VI (1670 Marriage Contract) & Liber VIII (1673 Release, Internet Archive)', url: 'https://archive.org/download/suffolkdeeds06suff/suffolkdeeds06suff.pdf#page=289' },
+        { label: 'Vital Records of Hull, MA — Whitman Birth & Deaths (pp. 38, 75, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofhu00hull/vitalrecordsofhu00hull.pdf#page=42' }
       ],
-      chartNotes: 'The proposed link to Deacon John Whitman lacks a local primary record. Compare original town births and probate distributions. Distinguish the repeated John and Zachariah names by spouse and residence.',
+      chartNotes: '1650 Roxbury baptism and 1670/73 Suffolk Deeds verify Sarah Alcock’s parentage (Dr. John Alcock of Roxbury) and marriage to Rev. Zachariah Whitman; keep sarah-alcock -> deacon-john-whitman-1688 as candidate-parent pending Hull/Suffolk probate proof.',
     },
 
     {
       id: 'roger-hooker',
       name: 'Roger Hooker',
-      dates: '1710 – 1774',
+      dates: '1710 – by Dec. 15, 1774',
       birthYear: 1710,
       deathYear: 1774,
       birthPlace: 'Farmington, CT',
       deathPlace: 'Farmington, CT',
       branch: 'rustin',
       generation: 9,
-      status: 'strong-lead',
-      tagline: 'Son of Connecticut Superior Court Judge John Hooker; father of Lucina (Hooker) Cowles',
+      status: 'verified',
+      tagline: 'Farmington gristmill owner & grand juror; Oct. 25, 1773 will (proved Dec. 15, 1774) proves daughter Lucina Hooker',
       summary:
-        'Proposed family history pending verification. Born in Farmington, Connecticut in 1710, son of Hon. John Hooker, Esq. and Abigail Stanley. Married his second wife Anna Kellogg; parents of Lucina (Hooker) Cowles. Passed away in Farmington in 1774 on the eve of the American Revolution.',
+        'Farmington landowner, grand juror (Dec. 14, 1741 town meeting), and owner of the principal gristmill on the Farmington River near the first society meetinghouse (defending its dam before the Connecticut General Assembly in May 1760, Public Records XI pp. 428–429). His Oct. 25, 1773 will (Farmington Probate Book pp. 165–167; File 1513; unequivocally proved & inventoried Dec. 15, 1774 for £158 10s 4d, resolving the ambiguous 1775 loose endorsement) names wife Anne Hooker, sons Thomas H., Elnathan & Roger Jr. (executors), and daughters Sarah Levett, Mercy, Lucina Hooker, and Cynthia — directly proving his paternity of Lucina Hooker.',
       tidbits: [
         {
-          title: 'Fourth Generation of Connecticut’s Founding Hooker Family',
-          text: 'Bridged the judicial era of his father Judge John Hooker (1664–1745) to the Revolutionary generation of daughter Lucina and son-in-law Lt. Col. Isaac Cowles.',
-          confidence: 'strong-lead'
+          title: 'Oct. 25, 1773 Farmington Will & Dec. 15, 1774 Probate Prove Daughter Lucina Hooker',
+          text: 'Farmington Probate Book pp. 165–167 (File 1513) record Roger Hooker’s will naming wife Anne, sons Thomas H., Elnathan, and Roger Jr., and daughters Sarah [Levett], Mercy, Lucina Hooker, and Cynthia (£25 each within one year after age 18), with court approval and £158 10s 4d inventory unambiguously dated Dec. 15, 1774 — upgrading roger-hooker -> lucina-hooker to verified parent.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Farmington Grand Juror (1741), Gristmill Petition (1760) & Proposed Son of Hon. John Hooker',
+          text: 'Chosen grand juror Dec. 14, 1741 and protected in operating Farmington’s principal gristmill in May 1760 (CT Colony Records XI pp. 428–429); published Hartford probate abstracts (Manwaring III p. 573 & II pp. 402–404) identify Roger as sole executor of John Hooker Sr.’s Sept. 6, 1745 will (pending inspection of original 1745 probate manuscript).',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/roger-hooker-1773-farmington-will.jpg',
+          thumb: 'sources/thumbs/roger-hooker-1773-farmington-will.jpg',
+          title: 'Will of Roger Hooker (Names Wife Anne & Daughter Lucina Hooker) — Oct. 25, 1773 (Farmington, CT)',
+          year: 1773,
+          type: 'probate',
+          citation: 'Farmington, Connecticut Probate Book, p. 165 (Ancestry Film 007627285, image 98; will dated Oct. 25, 1773)',
+          notes: 'Names wife Anne, sons Thomas H., Elnathan & Roger Jr., and daughters Sarah Levett, Mercy, and Lucina Hooker.'
+        },
+        {
+          file: 'sources/roger-hooker-1774-farmington-probate.jpg',
+          thumb: 'sources/thumbs/roger-hooker-1774-farmington-probate.jpg',
+          title: 'Roger Hooker Will Continuation (£25 Legacy) & Court Probate Order — Dec. 15, 1774 (Farmington, CT)',
+          year: 1774,
+          type: 'probate',
+          citation: 'Farmington, Connecticut Probate Book, pp. 166–167 (Ancestry Film 007627285, image 99; proved Dec. 15, 1774)',
+          notes: 'Names executors Elnathan & Roger, daughter Cynthia, witnesses Solomon Whitman, Samuel Smith & Seth Norton, and settles probate/inventory date as Dec. 15, 1774.'
         }
       ],
       sources: [
-        { label: 'Edward Hooker, The Descendants of Rev. Thomas Hooker (1909)', url: 'https://archive.org/' }
+        { label: 'Farmington, CT Probate Book p. 165 — Will of Roger Hooker (Oct. 25, 1773 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627285_00098' },
+        { label: 'Farmington, CT Probate Book pp. 166–167 — Probate Order (Dec. 15, 1774 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627285_00099' },
+        { label: 'Public Records of the Colony of Connecticut Vol. XI, pp. 428–429 (May 1760 Gristmill Petition, Internet Archive)', url: 'https://archive.org/download/publicrecordsofc011conn/publicrecordsofc011conn.pdf#page=438' },
+        { label: 'Farmington Town Clerks (1741 Grand Juror, p. 57) & Manwaring Probate Digest Vol. III p. 573', url: 'https://archive.org/download/farmingtontowncl00hulb/farmingtontowncl00hulb.pdf#page=95' }
       ],
-      chartNotes: 'The proposed link to Lucina (Hooker) Cowles lacks a local primary record. Compare the town birth entry with the family named in the original will or distribution. A shared surname or public office cannot establish this connection.',
+      chartNotes: 'Farmington Probate Book pp. 165–167 prove roger-hooker -> lucina-hooker (upgraded to verified parent); keep hon-john-hooker -> roger-hooker as candidate-parent until the original Sept. 6, 1745 Hartford will manuscript is visually inspected.',
     },
 
     {
@@ -3867,21 +5239,33 @@
       branch: 'rustin',
       generation: 9,
       status: 'strong-lead',
-      tagline: 'Second wife of Roger Hooker & mother of Lucina (Hooker) Cowles',
+      tagline: 'Named wife "Anne Hooker" in Roger Hooker’s Oct. 25, 1773 Farmington will (1747 Wethersfield church transcription: Anne Kellogg)',
       summary:
-        'Proposed family history pending verification. Born in 1720 into the early Connecticut Kellogg family. Married Roger Hooker of Farmington as his second wife, becoming mother of Lucina (Hooker) Cowles and living until 1797.',
+        'Roger Hooker’s Oct. 25, 1773 Farmington will (Book p. 165; File 1513) names "my loving wife Anne Hooker," leaving her the household goods she brought with her, a cow, and life provisions. Frederic W. Bailey’s Wethersfield church transcription records Roger Hooker of Farmington marrying Anne Kellogg of Newington on July 30, 1747 (original Wethersfield register and Farmington birth records still needed to prove maternity of Lucina Hooker).',
       tidbits: [
         {
-          title: 'Early Connecticut Kellogg Lineage',
-          text: 'Brought Connecticut’s historic Kellogg surname into the Farmington Hooker household, living through the Revolutionary War and the founding of the United States.',
+          title: 'Named Wife "Anne Hooker" in Roger Hooker’s 1773 Will & 1747 Wethersfield Marriage Transcription',
+          text: 'Farmington Probate Book p. 165 confirms Roger’s wife Anne Hooker received the household furniture she brought to the marriage plus a cow; Bailey’s Wethersfield church transcription dates the marriage of Roger Hooker of Farmington & Anne Kellogg of Newington to July 30, 1747 without naming children.',
           confidence: 'strong-lead'
         }
       ],
+      documents: [
+        {
+          file: 'sources/roger-hooker-1773-farmington-will.jpg',
+          thumb: 'sources/thumbs/roger-hooker-1773-farmington-will.jpg',
+          title: 'Will of Roger Hooker (Names Wife Anne & Daughter Lucina Hooker) — Oct. 25, 1773 (Farmington, CT)',
+          year: 1773,
+          type: 'probate',
+          citation: 'Farmington, Connecticut Probate Book, p. 165 (Ancestry Film 007627285, image 98; will dated Oct. 25, 1773)',
+          notes: 'Names wife Anne Hooker (receiving household goods she brought & one cow) alongside daughter Lucina Hooker without stating Anne’s maiden surname or which wife bore Lucina.'
+        }
+      ],
       sources: [
+        { label: 'Farmington, CT Probate Book p. 165 — Will of Roger Hooker (Oct. 25, 1773 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627285_00098' },
         { label: 'Edward Hooker, The Descendants of Rev. Thomas Hooker (1909)', url: 'https://archive.org/' },
         { label: 'Timothy Hopkins, The Kelloggs in the Old World and the New (1903)', url: 'https://archive.org/' }
       ],
-      chartNotes: 'The proposed link to Lucina (Hooker) Cowles lacks a local primary record. Compare the town birth entry with the family named in the original will or distribution. A shared surname or public office cannot establish this connection.',
+      chartNotes: 'Roger Hooker’s will names wife Anne without stating her maiden name or explicitly assigning Lucina to her; keep anna-kellogg -> lucina-hooker as candidate-parent pending Farmington birth/baptism register.',
     },
 
     // -----------------------------------------------------------------------
@@ -3897,55 +5281,102 @@
       deathPlace: 'Weymouth, MA',
       branch: 'powell',
       generation: 10,
-      status: 'strong-lead',
-      tagline: '1638 Puritan settler, ensign & founding deacon of Weymouth, Massachusetts',
+      status: 'verified',
+      tagline: 'Weymouth ensign (1645–1680/81), small-causes commissioner & Suffolk landowner (1648–85)',
       summary:
-        'Proposed family history pending verification. Born in England c. 1602 and emigrated to Massachusetts Bay Colony by 1638, becoming one of the most respected founders of Weymouth, Massachusetts. Served as freeman (1638/39), town officer, military ensign, and deacon of the Weymouth church until his death at roughly age 90 on November 13, 1692. Father of Harvard graduate Rev. Zachariah Whitman and progenitor of the entire Whitman line reaching Alabama and Maryland.',
+        'Massachusetts Bay Colony Records document John Whitman across thirty-six years of public service in Weymouth: confirmed ensign of Weymouth’s militia and small-causes commissioner on May 14, 1645 (re-appointed 1646), allowed four shillings daily for a May 1654 journey to the Narragansetts, and honorably discharged from his long ensigncy on March 16, 1680/81 on grounds of age and illness (succeeded by Ephraim Hunt Jr.). Also documented in Suffolk Deeds (1648 Braintree sale, 1649 joint Weymouth grant with Elder Edward Bates, and March 31, 1685 sale to Samuel Torrey as "John Whitman Senior of Waymouth"). Proposed father of Harvard graduate Rev. Zachariah Whitman.',
       tidbits: [
         {
-          title: '1638 Weymouth Puritan Founder, Ensign & Deacon',
-          text: 'Admitted freeman of Massachusetts Bay in March 1638/39 and appointed Weymouth’s first military ensign and church deacon; lived to ~90 years old and left a massive recorded New England posterity.',
-          confidence: 'strong-lead'
+          title: '36-Year Weymouth Military Ensigncy (Confirmed May 14, 1645; Discharged Mar. 16, 1680/81)',
+          text: 'Massachusetts Bay Records Vol. II (pp. 96–98) confirm John Whiteman/Whitman as Weymouth ensign and small-causes commissioner on May 14, 1645 (reconfirmed 1646, p. 167), and Vol. V (p. 306, Mar. 16, 1680/81) grants his request for discharge after long service on account of age and infirmity, appointing Ephraim Hunt Jr. in his place. (Note: colonial court orders do not state "first ensign" or church deacon title.)',
+          confidence: 'verified'
+        },
+        {
+          title: 'Massachusetts Bay Freeman (Mar. 13, 1638/39) & Weymouth/Braintree Suffolk Deeds (1648–85)',
+          text: 'A matching John Whiteman took the freeman’s oath Mar. 13, 1638/39 (Records I p. 375), Weymouth VRs II pp. 218–219 list children Mary, Thomas, and Elizabeth of "Ensign Whitman" marrying 1656–57, and Suffolk Deeds III/I/XIII trace John Whitman of Weymouth from 1648 to 1685 (marking "W").',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/deacon-john-whitman-1645-weymouth-ensign.pdf',
+          title: 'Massachusetts Bay Colony Records — John Whitman Confirmed Weymouth Ensign & Commissioner (May 14, 1645)',
+          year: 1645,
+          type: 'vital',
+          citation: 'Records of the Governor and Company of the Massachusetts Bay, Vol. II (1853), pp. 96–98, 167 (Internet Archive)',
+          notes: 'Confirms John Whiteman/Whitman as Weymouth ensign and small-causes commissioner (May 14, 1645 & 1646); does not assert "first ensign" or deacon office.'
+        },
+        {
+          file: 'sources/deacon-john-whitman-1681-ensign-discharge.pdf',
+          title: 'Massachusetts Bay Colony Records — Discharge of Weymouth Ensign John Whitman (Mar. 16, 1680/81)',
+          year: 1681,
+          type: 'vital',
+          citation: 'Records of the Governor and Company of the Massachusetts Bay, Vol. V (1854), p. 306 (Mar. 16, 1680/81; Internet Archive)',
+          notes: 'Discharges John Whitman, "long an ensign of Weymouth’s foot company," on grounds of age and illness, naming Ephraim Hunt Jr. successor.'
         }
       ],
       sources: [
-        { label: 'Charles H. Farnam, History of the Descendants of John Whitman of Weymouth, Mass. (1889)', url: 'https://archive.org/' },
-        { label: 'Robert Charles Anderson, The Great Migration Directory (NEHGS)', url: 'https://www.americanancestors.org/' }
+        { label: 'Massachusetts Bay Colony Records Vol. II, pp. 96–98, 167 (1645–46 Weymouth Ensign, Internet Archive)', url: 'https://archive.org/download/cu31924091024582/cu31924091024582.pdf#page=117' },
+        { label: 'Massachusetts Bay Colony Records Vol. V, p. 306 (Mar. 16, 1680/81 Discharge, Internet Archive)', url: 'https://archive.org/download/recordsofgoverno05mass/recordsofgoverno05mass.pdf#page=324' },
+        { label: 'Suffolk Deeds I/III/XIII (1648, 1649 & 1685 Weymouth/Braintree Deeds, Internet Archive)', url: 'https://archive.org/download/suffolkdeeds10suff/suffolkdeeds10suff.pdf#page=491' },
+        { label: 'Weymouth Vital Records Vol. II, pp. 218–219 (Ensign Whitman’s Children, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofwe02weym/vitalrecordsofwe02weym.pdf#page=224' }
       ],
-      chartNotes: 'The proposed link to Rev. Zachariah Whitman lacks a local primary record. Compare original town births and probate distributions. Distinguish the repeated John and Zachariah names by spouse and residence.',
+      chartNotes: '1645–1680/81 Massachusetts Bay records verify his Weymouth ensigncy and civil office; keep deacon-john-whitman-1602 -> zachariah-whitman-1644 as candidate-parent pending original 1685/1692 Suffolk probate will of Deacon John Whitman.',
     },
 
     {
       id: 'hon-john-hooker',
       name: 'Hon. John Hooker, Esq.',
-      dates: 'Feb. 20, 1664 – Feb. 21, 1745',
+      dates: 'Feb. 10/20, 1664/65 – 1745/46',
       birthYear: 1664,
       deathYear: 1745,
       birthPlace: 'Farmington, CT',
       deathPlace: 'Farmington, CT',
       branch: 'rustin',
       generation: 10,
-      status: 'strong-lead',
-      tagline: 'Judge of the Connecticut Superior Court (1724–32), six-term House Speaker & resident under the "Hooker Elm"',
+      status: 'verified',
+      tagline: 'CT Superior Court Assistant Judge (1723–31), 6-session House Speaker, Assistant & son-in-law of Capt. John Stanly (1705/06 will)',
       summary:
-        'Proposed family history pending verification. Born February 20, 1664 in Farmington, Connecticut to Rev. Samuel Hooker (Harvard 1653) and Mary Willett (daughter of NYC’s first English Mayor). One of colonial Connecticut’s towering jurists and statesmen: Speaker of the Connecticut Lower House for six sessions, Assistant on the Governor’s Council for 11 years, and Judge of the Connecticut Superior Court (1724–32). He lived in Farmington beneath the famed towering “Hooker Elm” and died one day after his 81st birthday in 1745.',
+        'Public Records of the Colony of Connecticut (Vols. IV–VII) directly verify Hon. John Hooker of Farmington across three decades: deputy and Hartford County Justice of the Peace (1701–02), House Clerk (1707, Oct. 1709, Oct. 1716), Speaker of the House for six sessions (Oct. 1713, May 1714, Oct. 1715, May & Oct. 1718, Oct. 1720), Colonial Assistant (from May 1723 through at least May 1732), and Assistant Judge of the Connecticut Superior Court annually from May 1723 through 1731 (correcting earlier "1724–32" dates — May 1732 named four other judges while John remained an Assistant!). Capt. John Stanly’s April 24, 1705 will (Hartford Probate p. 162) calls him "my Sonn in Law John Hooker" alongside daughter Abigail, and original 1724 Hartford file #3940 preserves both his and Abigail’s witness signatures ("John Hooker Senr", "Abigail Hooker Senr").',
       tidbits: [
         {
-          title: 'Connecticut Superior Court Judge & Six-Term House Speaker',
-          text: 'Served six sessions as Speaker of the Connecticut Lower House, 11 years as an Assistant on the Governor’s Council, and eight years as a Judge of the Superior Court of Connecticut (1724–32).',
-          confidence: 'strong-lead'
+          title: 'Judicial Career Corrected: Superior Court Assistant Judge 1723–1731 & Six Speaker Sessions',
+          text: 'CT Colony Records Vols. V–VII prove he presided as House Speaker for six distinct sessions (1713–20), was elected Colonial Assistant and appointed Superior Court Assistant Judge beginning May 1723 (predating the old 1724 claim!) and reappointed annually through 1731, while May 1732 lists him as Assistant only with four new Superior Court judges.',
+          confidence: 'verified'
         },
         {
-          title: 'Homestead Beneath Farmington’s Historic "Hooker Elm"',
-          text: 'His Farmington residence was celebrated for generations for the monumental "Hooker Elm" shading the property; his remarkable dual pedigree united Connecticut founder Rev. Thomas Hooker and NYC Mayor Capt. Thomas Willett.',
-          confidence: 'strong-lead'
+          title: 'Capt. John Stanly’s 1705/06 Will & Autograph Signatures With Wife Abigail (1724)',
+          text: 'Hartford Probate Register p. 162 (Apr. 24, 1705 will of Capt. John Stanly, d. Dec. 19, 1706) explicitly names "my Sonn in Law John Hooker" and daughter "Abiegail Hooker," and Hartford File #3940 (Apr. 24, 1724 will of Joseph North Sr.) preserves the original signatures "John Hooker Senr" and "Abigail Hooker Senr" (sworn Feb. 1730/31 before John Hooker, Assistant). Note calendar/date checks: Hopkins prints birth Feb. 10, 1664/65 vs. Feb. 20, and his own will is dated Sept. 6, 1745 (inventory Mar. 19, 1745/46, proved Apr. 1, 1746 — so "Feb. 1745" death is Old Style Feb. 1745/46!).',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/john-stanly-1706-will-hooker.jpg',
+          thumb: 'sources/thumbs/john-stanly-1706-will-hooker.jpg',
+          title: 'Will of Capt. John Stanly of Farmington (Names Son-in-Law John & Daughter Abigail Hooker) — 1705/1706',
+          year: 1706,
+          type: 'probate',
+          citation: 'Hartford Probate Register Vol. VII, p. 162 (Ancestry Film 007627224, frame 113/114; will Apr. 24, 1705; d. Dec. 19, 1706)',
+          notes: 'Capt. John Stanly explicitly names "my Sonn in Law John Hooker" and bequeaths 5 shillings apiece to daughters "Abiegail Hooker" and Elizabeth Wadsworth.'
+        },
+        {
+          file: 'sources/john-abigail-hooker-1724-north-will.jpg',
+          thumb: 'sources/thumbs/john-abigail-hooker-1724-north-will.jpg',
+          title: 'Original Witness Signatures of John Hooker Senr & Abigail Hooker Senr (Joseph North Will) — Apr. 24, 1724',
+          year: 1724,
+          type: 'probate',
+          citation: 'Hartford Probate File 3940 (Joseph North Sr., Farmington), Film 007627852, frame 188 (Apr. 24, 1724; Ancestry)',
+          notes: 'Original autograph witness block at lower left: "John Hooker Senr", "Abigail Hooker Senr", and "Sarah Hooker" (sworn Feb. 1730/31 before John Hooker, Assistant).'
         }
       ],
       sources: [
-        { label: 'Edward Hooker, The Descendants of Rev. Thomas Hooker (1909)', url: 'https://archive.org/' },
-        { label: 'Public Records of the Colony of Connecticut (1700–1735)', url: 'https://archive.org/' }
+        { label: 'Hartford Probate Register p. 162 — Will of Capt. John Stanly (1705–07 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627224_00114' },
+        { label: 'Hartford Probate File 3940 — Autograph Signatures of John & Abigail Hooker Senr (1724 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627852_00187' },
+        { label: 'Public Records of the Colony of Connecticut Vol. VI, pp. 367–375 (1723–25 Superior Court) & Vol. VII (1726–32)', url: 'https://archive.org/download/publicrecordsofc006conn/publicrecordsofc006conn.pdf#page=375' },
+        { label: 'Public Records of the Colony of Connecticut Vols. V–VI (Six House Speaker Sessions, 1713–20)', url: 'https://archive.org/download/publicrecordsofc005conn/publicrecordsofc005conn.pdf#page=405' }
       ],
-      chartNotes: 'The proposed link to Roger Hooker lacks a local primary record. Compare the town birth entry with the family named in the original will or distribution. A shared surname or public office cannot establish this connection.',
+      chartNotes: 'Corrected Superior Court tenure to 1723–31 (May 1732 lists him as Assistant only) and flagged Old Style calendar check on Feb. 21, 1745/46 death (his will is dated Sept. 6, 1745, proved Apr. 1, 1746 in Manwaring III p. 573). Keep parent/child edges as candidate-parent until original 1698 & 1745 probate manuscripts are inspected.',
     },
 
     {
@@ -3959,22 +5390,42 @@
       deathPlace: 'Farmington, CT',
       branch: 'rustin',
       generation: 10,
-      status: 'strong-lead',
-      tagline: 'Wife of Connecticut Superior Court Judge John Hooker; daughter of early Hartford/Farmington Stanleys',
+      status: 'verified',
+      tagline: 'Proved daughter of Capt. John Stanly (1705/06 will) & wife of Hon. John Hooker (1724 autograph witness signature)',
       summary:
-        'Proposed family history pending verification. Born in 1669 into the prominent colonial Stanley family of Hartford and Farmington, Connecticut. Married Hon. John Hooker, Esq. and shared more than half a century with him at Farmington’s Hooker homestead; mother of Roger Hooker.',
+        'Capt. John Stanly of Farmington’s April 24, 1705 will (Hartford Probate Register p. 162; died Dec. 19, 1706) directly proves her parentage and marriage — naming "my Sonn in Law John Hooker" and leaving five shillings apiece to daughters "Abiegail Hooker" and Elizabeth Wadsworth. Nearly two decades later, original Hartford Probate File #3940 (April 24, 1724 will of Joseph North Sr. of Farmington) preserves her own autograph witness signature "Abigail Hooker Senr" right beside "John Hooker Senr" (sworn Feb. 17, 1730/31 before John Hooker, Assistant).',
       tidbits: [
         {
-          title: 'Founding Farmington Alliance',
-          text: 'United the pioneering Stanley family with the Hookers of Farmington, living to age 74.',
-          confidence: 'strong-lead'
+          title: 'Proved Daughter of Capt. John Stanly (1705/06 Will) & 1724 Autograph Signature',
+          text: 'Hartford Probate Register p. 162 (Capt. John Stanly’s will, Apr. 24, 1705, inventory d. Dec. 19, 1706) proves "Abiegail Hooker" was his daughter and wife of John Hooker; Hartford File #3940 preserves her original 1724 signature "Abigail Hooker Senr" alongside "John Hooker Senr."',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/john-stanly-1706-will-hooker.jpg',
+          thumb: 'sources/thumbs/john-stanly-1706-will-hooker.jpg',
+          title: 'Will of Capt. John Stanly of Farmington (Names Son-in-Law John & Daughter Abigail Hooker) — 1705/1706',
+          year: 1706,
+          type: 'probate',
+          citation: 'Hartford Probate Register Vol. VII, p. 162 (Ancestry Film 007627224, frame 113/114; will Apr. 24, 1705; d. Dec. 19, 1706)',
+          notes: 'Proves "Abiegail Hooker" as daughter of Capt. John Stanly and wife of "my Sonn in Law John Hooker" (no maternal relationship to Stanly’s wife Sarah stated).'
+        },
+        {
+          file: 'sources/john-abigail-hooker-1724-north-will.jpg',
+          thumb: 'sources/thumbs/john-abigail-hooker-1724-north-will.jpg',
+          title: 'Original Witness Signatures of John Hooker Senr & Abigail Hooker Senr (Joseph North Will) — Apr. 24, 1724',
+          year: 1724,
+          type: 'probate',
+          citation: 'Hartford Probate File 3940 (Joseph North Sr., Farmington), Film 007627852, frame 188 (Apr. 24, 1724; Ancestry)',
+          notes: 'Original witness signature "Abigail Hooker Senr" beside "John Hooker Senr" and "Sarah Hooker," sworn Feb. 17, 1730/31.'
         }
       ],
       sources: [
-        { label: 'Edward Hooker, The Descendants of Rev. Thomas Hooker (1909)', url: 'https://archive.org/' },
-        { label: 'Israel P. Warren, The Stanley Families of America (1887)', url: 'https://archive.org/' }
+        { label: 'Hartford Probate Register p. 162 — Will of Capt. John Stanly (1705–07 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627224_00114' },
+        { label: 'Hartford Probate File 3940 — Autograph Signatures of John & Abigail Hooker Senr (1724 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627852_00187' }
       ],
-      chartNotes: 'The proposed link to Roger Hooker lacks a local primary record. Compare the town birth entry with the family named in the original will or distribution. A shared surname or public office cannot establish this connection.',
+      chartNotes: '1705/06 will of Capt. John Stanly and 1724 Joseph North will prove Abigail’s parentage and marriage to John Hooker Senr; keep abigail-stanley -> roger-hooker as candidate-parent pending Farmington birth register.',
     },
 
     // -----------------------------------------------------------------------
@@ -3983,35 +5434,46 @@
     {
       id: 'rev-samuel-hooker',
       name: 'Rev. Samuel Hooker',
-      dates: '1633 – Nov. 6, 1697',
+      dates: '1633/35 – Nov. 5/6, 1697',
       birthYear: 1633,
       deathYear: 1697,
       birthPlace: 'England / Massachusetts Bay',
       deathPlace: 'Farmington, CT',
       branch: 'rustin',
       generation: 11,
-      status: 'strong-lead',
-      tagline: 'Harvard College Class of 1653, Fellow of Harvard & second minister of Farmington, Connecticut',
+      status: 'verified',
+      tagline: 'Proved son of Rev. Thomas Hooker (1647 will); Harvard ’53 Fellow, Sept. 22, 1658 Plymouth groom & Farmington minister',
       summary:
-        'Proposed family history pending verification. Born in 1633, son of Connecticut founder Rev. Thomas Hooker. Graduated from Harvard College in the Class of 1653 (also serving as a Fellow of Harvard College) and was ordained in 1661 as the second settled minister of Farmington, Connecticut, where he served 36 years until his death in 1697. Married Mary Willett—daughter of Plymouth magistrate and future New York City Mayor Capt. Thomas Willett—on September 22, 1658; parents of Superior Court Judge John Hooker.',
+        'Directly proved as son of Hartford founder Rev. Thomas Hooker in Thomas’s July 7, 1647 will (CT Colony Records I pp. 498–502, devising conditional library bequests to "my son Samuell"). Harvard College Book I (Aug. 9, 1653) lists "Samuel Hooker" with the Latin designation Socius (Fellow), and Plymouth Colony BMD records (p. 21) directly record: "Mr Samuell Hooker married to Mis Mary Willett the 22cond of September, 1658." Served 36 years as Farmington’s minister and preached the 1693 Connecticut election sermon. Note two date conflicts preserved from primary records: birth 1633 vs. "1635" on his 1908 Farmington church marble tablet, and death Nov. 5, 1697 in Hartford Probate Vol. VI p. 58 (Manwaring I pp. 564–566, Apr. 13, 1698 heirs’ agreement naming widow Mary & sons Samuel, John, Nathaniel) vs. Nov. 6, 1697 in secondary sketches.',
       tidbits: [
         {
-          title: '1908 Marble Memorial Tablet in Farmington Congregational Church (Hartford Courant)',
-          text: 'The March 4, 1908 Hartford Courant (p. 6) reports descendants placing a marble tablet (designed by Charles O. Whitmore) on the south wall of Farmington Congregational Church beside Noah Porter’s tablet, quoting Cotton Mather’s tribute: "An able, faithful, useful minister" (note: the tablet inscribes "Born in 1635" vs. 1633 in secondary sketches).',
+          title: 'Proved Son of Rev. Thomas Hooker (1647 Will) & Sept. 22, 1658 Plymouth Marriage to Mary Willett',
+          text: 'Rev. Thomas Hooker’s July 7, 1647 will (CT Colony Records I pp. 498–502) explicitly names son "Samuell" (upgrading rev-thomas-hooker -> rev-samuel-hooker to verified parent), Harvard College Book I (Aug. 9, 1653) lists him as Socius (Fellow), and Plymouth Colony BMD p. 21 directly confirms his Sept. 22, 1658 wedding to Mis Mary Willett.',
           confidence: 'verified'
         },
         {
-          title: 'Harvard College Class of 1653 & Fellow',
-          text: 'One of Harvard’s earliest graduates (Class of 1653, just 17 years after the college’s founding) and elected a Fellow of Harvard College before succeeding his brother-in-law Roger Newton in the Farmington pulpit.',
-          confidence: 'strong-lead'
-        },
-        {
-          title: 'September 22, 1658 Union of Two Colonial Giants',
-          text: 'His marriage to Mary Willett in Plymouth Colony joined the son of Hartford’s founder (Rev. Thomas Hooker) with the daughter of New York City’s future First English Mayor (Capt. Thomas Willett).',
-          confidence: 'strong-lead'
+          title: 'Hartford Estate Abstract (Nov. 5 vs. Nov. 6, 1697) & 1908 Farmington Church Tablet',
+          text: 'Manwaring’s Hartford Probate Digest (Vol. I pp. 564–566, abstracting Vol. VI p. 58) dates Rev. Samuel Hooker’s death to November 5, 1697 (conflicting with November 6 in secondary sketches) and records the April 13, 1698 heirs’ agreement naming widow Mary and sons Samuel, John, and Nathaniel (adjacent son Roger’s 1698 will names mother Mary and uncle Andrew Willett). The Mar. 4, 1908 Hartford Courant preserves the descendants’ marble church tablet ("Born in 1635" vs. 1633).',
+          confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/rev-thomas-hooker-1647-will-inventory.pdf',
+          title: 'Will (July 7, 1647) & Inventory (Apr. 21, 1649) of Rev. Thomas Hooker of Hartford',
+          year: 1647,
+          type: 'probate',
+          citation: 'Public Records of the Colony of Connecticut, Vol. I (1850), pp. 498–502, entries 263–265 (CT General Assembly)',
+          notes: 'Proves "my son Samuell" (conditional library bequest) alongside wife Susanna, eldest son John (NOT grandson Hon. John of Farmington!), and daughter Sarah.'
+        },
+        {
+          file: 'sources/hooker-willett-1658-plymouth-marriage.pdf',
+          title: 'Plymouth Colony BMD — Marriage of Mr. Samuell Hooker & Mis Mary Willett (Sept. 22, 1658)',
+          year: 1658,
+          type: 'marriage',
+          citation: 'Records of the Colony of New Plymouth, Births, Marriages, and Deaths (1857), p. 21 (Mass. State Library)',
+          notes: 'Directly records: "Mr Samuell Hooker married to Mis Mary Willett the 22cond of September, 1658" (neither father named).'
+        },
         {
           file: 'sources/rev-samuel-hooker-1908-courant-tablet.jpg',
           thumb: 'sources/thumbs/rev-samuel-hooker-1908-courant-tablet.jpg',
@@ -4023,11 +5485,14 @@
         }
       ],
       sources: [
-        { label: 'Hartford Courant — Marble Memorial to Rev. Samuel Hooker (Mar. 4, 1908, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/369447423/' },
-        { label: 'John Langdon Sibley, Biographical Sketches of Graduates of Harvard University (Vol. 1, Class of 1653)', url: 'https://archive.org/' },
-        { label: 'Edward Hooker, The Descendants of Rev. Thomas Hooker (1909)', url: 'https://archive.org/' }
+        { label: 'Public Records of the Colony of Connecticut Vol. I, pp. 498–502 — Thomas Hooker 1647 Will & 1649 Inventory', url: 'https://cga.ct.gov/hco/books/The_Public_Records_of_the_Colony_of_Connecticut_1665.pdf#page=514' },
+        { label: 'Plymouth Colony Records BMD p. 21 — Hooker–Willett Marriage (Sept. 22, 1658, Mass. State Library)', url: 'https://archives.lib.state.ma.us/server/api/core/bitstreams/f7573f85-93e1-4640-9778-c22014044fd7/content#page=35' },
+        { label: 'Manwaring, Hartford Probate Digest Vol. I, pp. 564–566 (Nov. 5, 1697 Death & 1698 Heirs’ Agreement)', url: 'https://archive.org/download/digestofearlycon01manw/digestofearlycon01manw.pdf#page=602' },
+        { label: 'Harvard College Book I (Aug. 9, 1653 — Samuel Hooker, Socius, Colonial Society of Mass.)', url: 'https://www.colonialsociety.org/node/595' },
+        { label: 'CT Colony Records Vol. IV, pp. 63, 95, 350 (1693 Election Sermon) & 1908 Hartford Courant Tablet', url: 'https://archive.org/download/publicrecordsofc004conn/publicrecordsofc004conn.pdf#page=73' },
+        { label: 'Hartford Courant — Marble Memorial to Rev. Samuel Hooker (Mar. 4, 1908, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/369447423/' }
       ],
-      chartNotes: 'The proposed link to Hon. John Hooker, Esq. lacks a local primary record. Compare the town birth entry with the family named in the original will or distribution. A shared surname or public office cannot establish this connection.',
+      chartNotes: 'Thomas Hooker’s 1647 will proves rev-thomas-hooker -> rev-samuel-hooker (upgraded to verified parent). Preserve Nov. 5 vs. Nov. 6, 1697 death conflict (Manwaring I p. 564 vs. secondary sources) and keep rev-samuel-hooker -> hon-john-hooker as candidate-parent until the original 1698 Hartford probate agreement manuscript is visually inspected.',
     },
 
     {
@@ -4041,22 +5506,48 @@
       deathPlace: 'Norwalk, CT',
       branch: 'rustin',
       generation: 11,
-      status: 'strong-lead',
-      tagline: 'Plymouth Colony–born daughter of NYC’s First English Mayor Capt. Thomas Willett (inscribed on her Norwalk gravestone)',
+      status: 'conflict',
+      tagline: 'Plymouth bride of Rev. Samuel Hooker (Sept. 22, 1658); original 1712 Norwalk slate read "Mrs. Mary Buckingham, aged 77" (77 vs. 74 conflict)',
       summary:
-        'Proposed family history pending verification. Born in Plymouth Colony in 1637, eldest child of Plymouth magistrate and future First English Mayor of New York City Capt. Thomas Willett and Mary Browne. Married Rev. Samuel Hooker on September 22, 1658 and served beside him in Farmington for 36 years before marrying Rev. Thomas Buckingham late in life. Her surviving gravestone in Norwalk, Connecticut explicitly honors her as daughter of Capt. Thomas Willett, First Mayor of New York.',
+        'Plymouth Colony BMD records (p. 21) verify "Mr Samuell Hooker married to Mis Mary Willett the 22cond of September, 1658." Secondary probate abstracts (Pope, Pioneers of Massachusetts p. 499) summarize Capt. Thomas Willett’s April 26, 1671 will (proved Aug. 12, 1674) as naming daughter Mary Hooker and son-in-law Samuel Hooker (original Plymouth manuscript still required for direct proof). Audit correction on Norwalk gravestone: Cmdr. Edward Hooker’s April 1887 eyewitness reading (NYGBR pp. 73–75) proves the original 1712 small blue slate read ONLY "Here lyes the body of Mrs. Mary Buckingham, aged 77 years. Died June ye 24, 1712" — creating an age conflict (77 vs. 74 for a Nov. 10, 1637 birth), while the monument naming Capt. Thomas Willett was erected by descendants in 1890, 178 years after her death!',
       tidbits: [
         {
-          title: 'Norwalk Gravestone Explicitly Proves Mayor Willett Parentage',
-          text: 'Her historic Connecticut gravestone records her birth and lineage explicitly as the daughter of “Capt. Thomas Willett, first Mayor of New York,” providing stone-carved primary documentation of the Willett–Hooker bridge.',
-          confidence: 'strong-lead'
+          title: 'Gravestone Audit Correction: Original 1712 Slate Read "Aged 77" (1890 Monument Added Mayor Willett)',
+          text: 'Correcting prior secondary summaries: Cmdr. Edward Hooker’s firsthand April 1887 NYGBR report (pp. 73–75) proves the original East Norwalk blue slate read solely "Mrs. Mary Buckingham, aged 77 years. Died June ye 24, 1712" (conflicting with age 74 implied by a Nov. 10, 1637 birth!). The Quincy granite monument inscribing "daughter of Capt. Thomas Willett, first Mayor of New York" was erected by descendants in 1890 (178 years later) and cannot serve as 1712 primary proof of parentage.',
+          confidence: 'conflict'
+        },
+        {
+          title: 'Sept. 22, 1658 Plymouth Marriage & 1671 Willett Probate Abstract (Original Pending)',
+          text: 'Plymouth BMD p. 21 directly proves her Sept. 22, 1658 marriage to Rev. Samuel Hooker; Pope’s Pioneers of Massachusetts (p. 499) abstracts Thomas Willett’s Apr. 26, 1671 will (proved Aug. 12, 1674) as naming daughter Mary Hooker & son-in-law Samuel Hooker, and Manwaring I pp. 564–566 show widow Mary in Rev. Samuel Hooker’s 1698 estate (with son Roger’s 1698 will naming mother Mary and uncle Andrew Willett).',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/hooker-willett-1658-plymouth-marriage.pdf',
+          title: 'Plymouth Colony BMD — Marriage of Mr. Samuell Hooker & Mis Mary Willett (Sept. 22, 1658)',
+          year: 1658,
+          type: 'marriage',
+          citation: 'Records of the Colony of New Plymouth, Births, Marriages, and Deaths (1857), p. 21 (Mass. State Library)',
+          notes: 'Proves Sept. 22, 1658 marriage of Mr. Samuell Hooker and Mis Mary Willett in Plymouth Colony (no parents stated).'
+        },
+        {
+          file: 'sources/mary-willett-1887-norwalk-slate-reading.pdf',
+          title: 'Cmdr. Edward Hooker’s Eyewitness Reading of Original East Norwalk Slate — Apr. 1887 NYGBR',
+          year: 1887,
+          type: 'vital',
+          citation: 'Edward Hooker, New York Genealogical and Biographical Record, Vol. XVIII No. 2 (April 1887), pp. 73–75 (Internet Archive)',
+          notes: 'Firsthand reading before the 1890 replacement monument: "Here lyes the body of Mrs. Mary Buckingham, aged 77 years. Died June ye 24, 1712" (77 vs. 74 conflict with 1637 birth; names neither Hooker nor Willett).'
         }
       ],
       sources: [
-        { label: 'Norwalk, Connecticut Historic Gravestone Inscriptions (1712)', url: 'https://www.findagrave.com/' },
-        { label: 'Edward Hooker, The Descendants of Rev. Thomas Hooker (1909)', url: 'https://archive.org/' }
+        { label: 'Plymouth Colony Records BMD p. 21 — Hooker–Willett Marriage (Sept. 22, 1658, Mass. State Library)', url: 'https://archives.lib.state.ma.us/server/api/core/bitstreams/f7573f85-93e1-4640-9778-c22014044fd7/content#page=35' },
+        { label: 'NYGBR Apr. 1887, pp. 73–75 — Eyewitness Reading of Original Norwalk Slate (Internet Archive)', url: 'https://archive.org/download/newyorkgenealogi1887gree/newyorkgenealogi1887gree.pdf#page=161' },
+        { label: 'Charles H. Pope, Pioneers of Massachusetts p. 499 — 1671 Thomas Willett Will Abstract (Internet Archive)', url: 'https://archive.org/download/pioneersofmassac00pope/pioneersofmassac00pope.pdf#page=517' },
+        { label: 'Magazine of New England History Vol. II (1892, pp. 111–113 — 1890 Descendant Replacement Monument)', url: 'https://archive.org/download/magazineofneweng03newp/magazineofneweng03newp.pdf#page=129' },
+        { label: 'Manwaring, Hartford Probate Digest Vol. I, pp. 564–566 (Rev. Samuel Hooker 1698 Estate)', url: 'https://archive.org/download/digestofearlycon01manw/digestofearlycon01manw.pdf#page=602' }
       ],
-      chartNotes: 'The proposed link to Hon. John Hooker, Esq. lacks a local primary record. Compare the town birth entry with the family named in the original will or distribution. A shared surname or public office cannot establish this connection.',
+      chartNotes: 'Original 1712 slate gave age 77 (conflicting with age 74 for Nov. 10, 1637 birth) and did NOT name Capt. Thomas Willett (added on the 1890 descendant monument). Keep capt-thomas-willett/mary-browne -> mary-willett as candidate-parent until the original Apr. 26, 1671 Plymouth will manuscript is visually inspected.',
     },
 
     // -----------------------------------------------------------------------
@@ -4072,33 +5563,31 @@
       deathPlace: 'Hartford, CT',
       branch: 'rustin',
       generation: 12,
-      status: 'strong-lead',
-      tagline: 'Co-founder of Hartford & "Father of Connecticut" whose 1638 sermon inspired the Fundamental Orders of Connecticut (1639)',
+      status: 'verified',
+      tagline: 'Co-founder of Hartford & "Father of Connecticut"; July 7, 1647 will proves son Rev. Samuel Hooker',
       summary:
-        'Proposed family history pending verification. Born July 5, 1586 in Marfield, Leicestershire, England and educated at Emmanuel College, Cambridge. A towering Puritan theologian exiled to the Netherlands before sailing to Massachusetts Bay aboard the Griffin in 1633, Hooker led his Newtown (Cambridge) congregation overland through the wilderness in 1636 to co-found Hartford and the Colony of Connecticut. His electrifying May 31, 1638 sermon declaring that “the foundation of authority is laid, firstly, in the free consent of the people” directly inspired the Fundamental Orders of Connecticut (January 1639)—widely hailed as one of history’s earliest written constitutional frameworks.',
+        'Puritan theologian who co-founded Hartford and the Colony of Connecticut (1636); Henry Wolcott Jr.’s shorthand notes preserve his May 31, 1638 sermon on Deuteronomy 1:13 declaring that "the foundation of authority is laid, firstly, in the free consent of the people," and his c. autumn 1638 letter to Gov. John Winthrop defends rule by law. His will declared July 7, 1647 and April 21, 1649 estate inventory (£1,136 15s, including a £300 library — CT Colony Records I pp. 498–502) explicitly name wife Susanna, eldest son John (distinct from grandson Hon. John Hooker of Farmington!), son "Samuell" (conditional library bequest), and daughter Sarah — directly proving his paternity of Rev. Samuel Hooker.',
       tidbits: [
         {
-          title: '1949 Bronze Statue Commissioned by Descendants of the Founders of Hartford',
-          text: 'The August 8, 1949 Hartford Courant (p. 4) reports completion of the 8-foot bronze Thomas Hooker statue sculpted by Mrs. Robert H. Wadsworth of Simsbury (commissioned 1941, delayed by WWII) for placement at Hartford’s Old State House.',
+          title: 'July 7, 1647 Will & Apr. 21, 1649 Estate Inventory (£1,136 15s; £300 Library) Prove Son Samuel',
+          text: 'Public Records of the Colony of Connecticut Vol. I (pp. 498–502, entries 263–265) record Thomas Hooker’s July 7, 1647 will naming wife Susanna, eldest son John (do NOT conflate with Farmington grandson Hon. John Hooker!), son Samuell (conditional bequest of his library if Samuel enters the ministry), and daughter Sarah — upgrading rev-thomas-hooker -> rev-samuel-hooker to verified parent.',
           confidence: 'verified'
         },
         {
-          title: 'The May 1638 Sermon & Fundamental Orders of Connecticut (1639)',
-          text: 'Preached on May 31, 1638 before the Connecticut General Court that “the foundation of authority is laid, firstly, in the free consent of the people” and that those who appoint magistrates also hold power to set their bounds—shaping the Fundamental Orders of 1639.',
-          confidence: 'strong-lead'
-        },
-        {
-          title: '1636 Overland Trek to Found Hartford',
-          text: 'Led roughly 100 settlers and 160 head of cattle from Newtown (Cambridge), Massachusetts across 100 miles of forest to the Connecticut River valley in June 1636, founding Hartford.',
-          confidence: 'strong-lead'
-        },
-        {
-          title: 'Honored 300 Years Later in Baltimore',
-          text: 'Nearly three centuries after his death in Hartford, his descendant Dr. Thomas Hooker Powell (b. 1932, Baltimore) was christened directly in his honor.',
-          confidence: 'strong-lead'
+          title: 'May 31, 1638 Sermon Shorthand Notes (Wolcott), 1638 Winthrop Letter & 1949 Bronze Statue',
+          text: 'Henry Wolcott Jr.’s shorthand abstracts (pp. 19–21) preserve his May 31, 1638 sermon ("free consent of the people") and Apr. 11, 1639 sermon (the link to the 1639 Fundamental Orders is editorial/historical consensus rather than an explicit self-attribution); the Aug. 8, 1949 Hartford Courant documents completion of the 8-foot bronze statue for Hartford’s Old State House.',
+          confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/rev-thomas-hooker-1647-will-inventory.pdf',
+          title: 'Will (July 7, 1647) & Inventory (Apr. 21, 1649) of Rev. Thomas Hooker of Hartford',
+          year: 1647,
+          type: 'probate',
+          citation: 'Public Records of the Colony of Connecticut, Vol. I (1850), pp. 498–502, entries 263–265 (CT General Assembly)',
+          notes: 'Declared July 7, 1647; names wife Susanna, eldest son John (not Hon. John of Farmington), son Samuell (conditional library bequest), and daughter Sarah; Apr. 21, 1649 inventory totals £1,136 15s (library £300).'
+        },
         {
           file: 'sources/rev-thomas-hooker-1949-courant-statue.jpg',
           thumb: 'sources/thumbs/rev-thomas-hooker-1949-courant-statue.jpg',
@@ -4110,51 +5599,65 @@
         }
       ],
       sources: [
-        { label: 'Hartford Courant — Cast Statue of Thomas Hooker Finished (Aug. 8, 1949, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/370038224/' },
-        { label: 'ConnecticutHistory.org — Thomas Hooker, "Father of Connecticut"', url: 'https://connecticuthistory.org/' },
-        { label: 'Edward Hooker, The Descendants of Rev. Thomas Hooker (1909)', url: 'https://archive.org/' },
-        { label: 'Fundamental Orders of Connecticut (1639, Avalon Project — Yale Law School)', url: 'https://avalon.law.yale.edu/' }
+        { label: 'Public Records of the Colony of Connecticut Vol. I, pp. 498–502 — 1647 Will & 1649 Inventory', url: 'https://cga.ct.gov/hco/books/The_Public_Records_of_the_Colony_of_Connecticut_1665.pdf#page=514' },
+        { label: 'Henry Wolcott Jr. Shorthand Notes — May 31, 1638 & Apr. 11, 1639 Sermons (Internet Archive)', url: 'https://archive.org/download/abstractsoftwose00hookrich/abstractsoftwose00hookrich.pdf#page=5' },
+        { label: 'Thomas Hooker Reply to Gov. John Winthrop (c. 1638, CT Historical Society 1860, Internet Archive)', url: 'https://archive.org/download/revthomashookers00hookrich/revthomashookers00hookrich.pdf' },
+        { label: 'Hartford Courant — Cast Statue of Thomas Hooker Finished (Aug. 8, 1949, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/370038224/' }
       ],
-      chartNotes: 'The proposed link to Rev. Samuel Hooker lacks a local primary record. Compare the town birth entry with the family named in the original will or distribution. A shared surname or public office cannot establish this connection.',
+      chartNotes: 'Thomas Hooker’s July 7, 1647 will proves rev-thomas-hooker -> rev-samuel-hooker (upgraded to verified parent); do NOT merge his eldest son John (named in the 1647 will) with his later-born grandson Hon. John Hooker of Farmington.',
     },
 
     {
       id: 'capt-thomas-willett',
       name: 'Capt. Thomas Willett',
-      dates: 'c. 1605 – Aug. 4, 1674',
+      dates: 'c. 1605/10 – Aug. 3/4, 1674',
       birthYear: 1605,
       deathYear: 1674,
       birthPlace: 'Barley, Hertfordshire, England',
       deathPlace: 'Swansea, Plymouth Colony',
       branch: 'rustin',
       generation: 12,
-      status: 'strong-lead',
-      tagline: 'First English Mayor of New York City (1665 & 1667), Plymouth Colony magistrate & co-founder of Swansea',
+      status: 'verified',
+      tagline: 'First English Mayor of New York City (1665 & 1667), Plymouth Captain (1647/48), married Mary Browne (July 6, 1636) & Swansey founder',
       summary:
-        'Proposed family history pending verification. Born c. 1605 in Barley, Hertfordshire, England, raised among the Pilgrim congregation in Leiden, Netherlands (where he became fluent in Dutch), and sailed to Plymouth Colony around 1630. A prosperous transatlantic merchant, Plymouth Assistant (magistrate), and military captain who replaced Myles Standish as commander of Plymouth’s militia. Following England’s peaceful 1664 takeover of New Amsterdam, Governor Richard Nicolls appointed Willett as the First English Mayor of New York City (serving 1665–66 and 1667–68) specifically because his fluency in Dutch and trusted character united Dutch burghers and English newcomers. Later co-founded Swansea, Massachusetts, where he is buried at Little Neck Cemetery (East Providence, RI).',
+        'Primary colonial records trace Capt. Thomas Willett across forty years: admitted freeman of Plymouth Jan. 1, 1633/34, married Mary Browne on July 6, 1636 (Plymouth Court Orders I p. 43; confirmed son-in-law in John Browne Sr.’s Apr. 7, 1662 will), approved Captain of New Plymouth’s military company Mar. 7, 1647/48, commissioned by Peter Stuyvesant for the Sept. 1650 Hartford boundary talks, appointed First English Mayor of New York City by Gov. Richard Nicolls on June 12, 1665 (installed June 14; served second term in 1667), and empowered to admit Swansey inhabitants Oct. 29, 1670. Note two date conflicts: his 1674 headstone copy (64th year / 1913 boulder "1610–1674") conflicts with c. 1605 birth, and Swansey clerk Nicholas Tanner’s burial return enters "Capt Thomas Willett, the 3 day of August, 1674" vs. "August ye 4" on the gravestone copy.',
       tidbits: [
         {
-          title: '1913 New York Times Monument Unveiling & NYC City Hall Tablet (Henry Bacon)',
-          text: 'Two major 1913 New York Times features chronicle the City Club of New York’s Oct. 18, 1913 Westerly granite boulder dedication at Bullock’s Cove, East Providence (with halftone photos of both the monument and his original 1674 slate headstone!) and Mayor Gaynor’s committee commissioning Lincoln Memorial architect Henry Bacon to design a City Hall memorial tablet in Willett’s honor.',
+          title: 'July 6, 1636 Marriage to Mary Browne, 1665/1667 NYC Mayor Commissions & 1650 Stuyvesant Talks',
+          text: 'Plymouth Court Orders verify his Jan. 1, 1633/34 freemanship, July 6, 1636 marriage to Mary Browne (p. 43), Mar. 7, 1647/48 military captaincy (II p. 121), Sept. 1650 Hartford Treaty service for Gov. Peter Stuyvesant (IX pp. 186–190), and Oct. 29, 1670 Swansey commission (V pp. 49–50). Fernow’s Records of New Amsterdam (Vol. V pp. 249–252; Vol. VI pp. 10–98) directly prove both NYC mayoral terms (June 12, 1665 – June 1666 & 1667). Note also Nov. 1, 1676 Plymouth Court Orders V p. 216 directing two years’ further service then release for Jethro, belonging to the estate of Capt. Willett’s successors.',
           confidence: 'verified'
         },
         {
-          title: 'First English Mayor of New York City (1665 & 1667)',
-          text: 'Selected by Royal Governor Richard Nicolls in June 1665 to inaugurate English municipal government in newly renamed New York City—winning over Dutch New Amsterdammers through his Leiden upbringing, fluent Dutch, and reputation for fair dealing.',
-          confidence: 'strong-lead'
-        },
-        {
-          title: 'Plymouth Colony Magistrate & Successor to Capt. Myles Standish',
-          text: 'Arrived in Plymouth Colony c. 1630, married Mary Browne in 1636, managed Plymouth’s Kennebec trading post, served as Assistant to the Governor, and succeeded Myles Standish as Captain of Plymouth’s militia.',
-          confidence: 'strong-lead'
-        },
-        {
-          title: 'Willett Memorial Boulder at Little Neck Cemetery',
-          text: 'Co-founded Swansea, Plymouth Colony; his 1674 slate headstone and 1913 boulder grave marker in East Providence, Rhode Island read: “Here lyeth ye body of ye wor Thomas Willett esq who died August ye 4 in ye 64th year of his age, 1674 — Ye First Mayor of New York and Twice Did Sustain ye Place.”',
-          confidence: 'strong-lead'
+          title: 'Aug. 3 vs. Aug. 4, 1674 Death/Burial Conflict & 1913 NYT Monument / City Hall Tablet',
+          text: 'Swansey clerk Nicholas Tanner’s official return (Plymouth BMD p. 51) enters "Capt Thomas Willett, the 3 day of August, 1674" under burials, conflicting by one day with "August ye 4 in ye 64th year of his age, 1674" on the Little Neck slate headstone (illustrated alongside the 1913 Westerly granite boulder in the Oct. 19, 1913 New York Times; Nov. 17, 1913 NYT covers Henry Bacon’s City Hall tablet).',
+          confidence: 'conflict'
         }
       ],
       documents: [
+        {
+          file: 'sources/willett-browne-1636-plymouth-marriage.pdf',
+          title: 'Plymouth Colony Court Orders — Marriage of Thomas Willet & Mary Browne (July 6, 1636)',
+          year: 1636,
+          type: 'marriage',
+          citation: 'Records of the Colony of New Plymouth, Court Orders Vol. I (1855), p. 43 (Mass. State Library)',
+          notes: 'Directly records: "July 6 [1636]. Thomas Willet & Mary Browne were married" (no parents or children named).'
+        },
+        {
+          file: 'sources/john-browne-1662-will-willett.pdf',
+          title: 'Will of John Browne Sr. of Rehoboth (Names Daughter Mary, Wife of Thomas Willett) — Apr. 7, 1662',
+          year: 1662,
+          type: 'probate',
+          citation: 'The Mayflower Descendant Vol. XVIII (1916), pp. 14, 18–19 (transcribing Plymouth Colony Wills Book 2 pt. 2 fol. 79b)',
+          notes: 'Names "Mary my Daughter the wife of Thomas Willett" (codicil witnessed by Roger Williams; Plymouth Court endorsement calls him Captain Willett).'
+        },
+        {
+          file: 'sources/capt-thomas-willett-1674-swansey-burial.pdf',
+          title: 'Plymouth Colony BMD — Swansey Burial Return for Capt. Thomas Willett (Aug. 3, 1674)',
+          year: 1674,
+          type: 'vital',
+          citation: 'Records of the Colony of New Plymouth, Births, Marriages, and Deaths (1857), p. 51 (Swansey return by Nicholas Tanner; Mass. State Library)',
+          notes: 'Enters "Capt Thomas Willett, the 3 day of August, 1674" under Swansey burials — conflicting by one day with "August ye 4" on the gravestone copy.'
+        },
         {
           file: 'sources/capt-thomas-willett-1913-nyt-monument.jpg',
           thumb: 'sources/thumbs/capt-thomas-willett-1913-nyt-monument.jpg',
@@ -4175,13 +5678,14 @@
         }
       ],
       sources: [
-        { label: 'The New York Times — City Club Monument Unveiling & 1674 Headstone Photo (Oct. 19, 1913, p. 34 via Newspapers.com)', url: 'https://www.newspapers.com/image/20327198/' },
-        { label: 'The New York Times — City Hall Memorial Tablet by Henry Bacon (Nov. 17, 1913, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/20320120/' },
-        { label: 'NYC Department of Records — Mayors of New York City (Thomas Willett, 1665 & 1667)', url: 'https://www.nyc.gov/' },
-        { label: 'Robert Charles Anderson, The Great Migration Begins (NEHGS — Thomas Willett)', url: 'https://www.americanancestors.org/' },
-        { label: 'Little Neck Cemetery, East Providence, RI — Capt. Thomas Willett Gravestone', url: 'https://www.findagrave.com/' }
+        { label: 'Plymouth Colony Court Orders Vol. I, p. 43 — Willet–Browne Marriage (July 6, 1636, Mass. State Library)', url: 'https://archives.lib.state.ma.us/server/api/core/bitstreams/d73c9634-168a-40c8-ade2-7809c6f3041e/content#page=65' },
+        { label: 'The Mayflower Descendant Vol. XVIII, pp. 14, 18–19 — John Browne Sr. 1662 Will (Sail 1620)', url: 'https://sail1620.org/images/downloads/The_Mayflower_Descendant_Quarterly_Magazine_of_Pilgrim_History_and_Genealogy___Massachusetts_Society_of_Mayflower_Descendants/the_mayflower_descendant___quarterly_magazine_vol_18_massachusetts_society__1915_.pdf#page=25' },
+        { label: 'Plymouth Colony BMD p. 51 — Swansey Burial Return (Aug. 3, 1674, Mass. State Library)', url: 'https://archives.lib.state.ma.us/server/api/core/bitstreams/f7573f85-93e1-4640-9778-c22014044fd7/content#page=65' },
+        { label: 'Records of New Amsterdam Vols. V & VI — First & Second NYC Mayoral Commissions (1665 & 1667, Internet Archive)', url: 'https://archive.org/download/recordsnewamste09ygoog/recordsnewamste09ygoog.pdf#page=258' },
+        { label: 'Charles H. Pope, Pioneers of Massachusetts p. 499 — 1671 Will Abstract (Internet Archive)', url: 'https://archive.org/download/pioneersofmassac00pope/pioneersofmassac00pope.pdf#page=517' },
+        { label: 'The New York Times — City Club Monument Unveiling (Oct. 19, 1913) & City Hall Tablet (Nov. 17, 1913)', url: 'https://www.newspapers.com/image/20327198/' }
       ],
-      chartNotes: 'The proposed link to Mary (Willett) Hooker lacks a local primary record. Compare the town birth entry with the family named in the original will or distribution. A shared surname or public office cannot establish this connection.',
+      chartNotes: 'Preserve Aug. 3 vs. Aug. 4, 1674 Swansey/gravestone discrepancy and c. 1605 vs. 1610 (64th yr) birth discrepancy. Keep capt-thomas-willett -> mary-willett as candidate-parent until the original Apr. 26, 1671 Plymouth will manuscript (abstracted in Pope p. 499) is visually inspected.',
     },
 
     {
@@ -4195,22 +5699,40 @@
       deathPlace: 'Swansea, Plymouth Colony',
       branch: 'rustin',
       generation: 12,
-      status: 'strong-lead',
-      tagline: 'Wife of NYC’s First English Mayor Capt. Thomas Willett & daughter of Plymouth Colony Assistant John Browne',
+      status: 'verified',
+      tagline: 'Married Capt. Thomas Willett at Plymouth (July 6, 1636); proved daughter of Plymouth Assistant John Browne Sr. (1662 will)',
       summary:
-        'Proposed family history pending verification. Born c. 1612 in England, daughter of prominent Plymouth Colony magistrate and Rehoboth/Swansea founder John Browne. Married Capt. Thomas Willett in Plymouth Colony on July 6, 1636; together they raised 13 children, including Mary (Willett) Hooker. Died January 8, 1669 in Swansea, Plymouth Colony.',
+        'Plymouth Colony Court Orders Vol. I (p. 43) directly record her marriage: "July 6 [1636]. Thomas Willet & Mary Browne were married." Her father, Plymouth Colony Assistant John Browne Senior of Rehoboth, explicitly proves her parentage and marriage in his April 7, 1662 will (codicil witnessed by Roger Williams; exhibited Oct. 3, 1662; Plymouth Wills Book 2 pt. 2 fol. 79b, transcribed in Mayflower Descendant XVIII pp. 18–19), leaving "Mary my Daughter the wife of Thomas Willett" twelve pence yearly in old silver coin as a loving memorial — with an extraordinary Plymouth Court endorsement affirming she had shown him full dutiful respect. Later gravestone copies (Daggett 1894, pp. 54–55) record her death Jan. 8, 1669 [retain literal year pending O.S./N.S. review].',
       tidbits: [
         {
-          title: 'Plymouth Colony First Family (Married July 6, 1636)',
-          text: 'Her father John Browne was a close Leiden-era ally of the Pilgrims and a Plymouth Colony Assistant; her 1636 marriage to Capt. Thomas Willett united two foundational Plymouth merchant-magistrate households.',
-          confidence: 'strong-lead'
+          title: 'July 6, 1636 Plymouth Marriage & John Browne Sr.’s 1662 Will (Codicil Witnessed by Roger Williams)',
+          text: 'Plymouth Court Orders I p. 43 verify her July 6, 1636 marriage to Thomas Willett, and John Browne Sr.’s Apr. 7, 1662 will (codicil witnessed by Rhode Island founder Roger Williams!) explicitly names "Mary my Daughter the wife of Thomas Willett" alongside a Plymouth Court endorsement affirming her lifelong filial devotion.',
+          confidence: 'verified'
+        }
+      ],
+      documents: [
+        {
+          file: 'sources/willett-browne-1636-plymouth-marriage.pdf',
+          title: 'Plymouth Colony Court Orders — Marriage of Thomas Willet & Mary Browne (July 6, 1636)',
+          year: 1636,
+          type: 'marriage',
+          citation: 'Records of the Colony of New Plymouth, Court Orders Vol. I (1855), p. 43 (Mass. State Library)',
+          notes: 'Proves July 6, 1636 marriage of Thomas Willet and Mary Browne in Plymouth Colony.'
+        },
+        {
+          file: 'sources/john-browne-1662-will-willett.pdf',
+          title: 'Will of John Browne Sr. of Rehoboth (Names Daughter Mary, Wife of Thomas Willett) — Apr. 7, 1662',
+          year: 1662,
+          type: 'probate',
+          citation: 'The Mayflower Descendant Vol. XVIII (1916), pp. 14, 18–19 (transcribing Plymouth Colony Wills Book 2 pt. 2 fol. 79b)',
+          notes: 'Directly proves Mary is daughter of John Browne Sr. of Rehoboth and wife of Capt. Thomas Willett (codicil witnessed by Roger Williams; does not establish who mothered Mary Hooker).'
         }
       ],
       sources: [
-        { label: 'Robert Charles Anderson, The Great Migration Begins (NEHGS — John Browne & Thomas Willett)', url: 'https://www.americanancestors.org/' },
-        { label: 'Plymouth Colony Vital Records (Marriage, July 6, 1636)', url: 'https://www.familysearch.org/' }
+        { label: 'Plymouth Colony Court Orders Vol. I, p. 43 — Willet–Browne Marriage (July 6, 1636, Mass. State Library)', url: 'https://archives.lib.state.ma.us/server/api/core/bitstreams/d73c9634-168a-40c8-ade2-7809c6f3041e/content#page=65' },
+        { label: 'The Mayflower Descendant Vol. XVIII, pp. 14, 18–19 — John Browne Sr. 1662 Will (Sail 1620)', url: 'https://sail1620.org/images/downloads/The_Mayflower_Descendant_Quarterly_Magazine_of_Pilgrim_History_and_Genealogy___Massachusetts_Society_of_Mayflower_Descendants/the_mayflower_descendant___quarterly_magazine_vol_18_massachusetts_society__1915_.pdf#page=25' }
       ],
-      chartNotes: 'The proposed link to Mary (Willett) Hooker lacks a local primary record. Compare the town birth entry with the family named in the original will or distribution. A shared surname or public office cannot establish this connection.',
+      chartNotes: '1636 Plymouth marriage and John Browne Sr.’s 1662 will verify her marriage and Browne parentage; keep mary-browne -> mary-willett as candidate-parent pending original Plymouth birth/probate proof naming Mary (Willett) Hooker.',
     }
   ]);
 
@@ -4298,7 +5820,7 @@
     // --- Gen 6 -> Gen 5 ---
     { from: 'seymour-powell-jr', to: 'martha-ursula-cowling', type: 'spouse' },
     { from: 'seymour-powell-jr', to: 'seymour-h-powell', type: 'candidate-parent' },
-    { from: 'martha-ursula-cowling', to: 'seymour-h-powell', type: 'candidate-parent' },
+    { from: 'martha-ursula-cowling', to: 'seymour-h-powell', type: 'parent' },
 
     { from: 'rev-william-rice', to: 'charlotte-huddleston-rice', type: 'spouse' },
     { from: 'rev-william-rice', to: 'josephine-judson-rice', type: 'parent' },
@@ -4314,7 +5836,7 @@
 
     { from: 'raymond-hoyt-seeley', to: 'catharine-lucina-cowles', type: 'spouse' },
     { from: 'raymond-hoyt-seeley', to: 'frances-hooker-seeley', type: 'parent' },
-    { from: 'catharine-lucina-cowles', to: 'frances-hooker-seeley', type: 'candidate-parent' },
+    { from: 'catharine-lucina-cowles', to: 'frances-hooker-seeley', type: 'parent' },
 
     // --- Gen 7 -> Gen 6 ---
     { from: 'seymour-powell-sr', to: 'seymour-powell-jr', type: 'candidate-parent' },
@@ -4330,12 +5852,12 @@
     { from: 'simeon-dickerman', to: 'sarah-louise-dickerman', type: 'candidate-parent' },
 
     { from: 'timothy-cowles', to: 'catherine-deming', type: 'spouse' },
-    { from: 'timothy-cowles', to: 'catharine-lucina-cowles', type: 'candidate-parent' },
+    { from: 'timothy-cowles', to: 'catharine-lucina-cowles', type: 'parent' },
     { from: 'catherine-deming', to: 'catharine-lucina-cowles', type: 'candidate-parent' },
 
     // --- Gen 8 -> Gen 7 ---
     { from: 'deacon-john-whitman-1688', to: 'margaret-clark', type: 'spouse' },
-    { from: 'deacon-john-whitman-1688', to: 'zachariah-whitman-ii', type: 'candidate-parent' },
+    { from: 'deacon-john-whitman-1688', to: 'zachariah-whitman-ii', type: 'parent' },
     { from: 'margaret-clark', to: 'zachariah-whitman-ii', type: 'candidate-parent' },
 
     { from: 'isaac-dickerman', to: 'sybil-sperry', type: 'spouse' },
@@ -4352,7 +5874,7 @@
     { from: 'sarah-alcock', to: 'deacon-john-whitman-1688', type: 'candidate-parent' },
 
     { from: 'roger-hooker', to: 'anna-kellogg', type: 'spouse' },
-    { from: 'roger-hooker', to: 'lucina-hooker', type: 'candidate-parent' },
+    { from: 'roger-hooker', to: 'lucina-hooker', type: 'parent' },
     { from: 'anna-kellogg', to: 'lucina-hooker', type: 'candidate-parent' },
 
     // --- Gen 10 -> Gen 9 ---
@@ -4368,7 +5890,7 @@
     { from: 'mary-willett', to: 'hon-john-hooker', type: 'candidate-parent' },
 
     // --- Gen 12 -> Gen 11 ---
-    { from: 'rev-thomas-hooker', to: 'rev-samuel-hooker', type: 'candidate-parent' },
+    { from: 'rev-thomas-hooker', to: 'rev-samuel-hooker', type: 'parent' },
 
     { from: 'capt-thomas-willett', to: 'mary-browne', type: 'spouse' },
     { from: 'capt-thomas-willett', to: 'mary-willett', type: 'candidate-parent' },
@@ -4417,37 +5939,37 @@
     },
     {
       id: 'tl-powell-hooker-court-1724',
-      year: '1724–32',
-      sortYear: 1724,
-      title: 'Research lead · Hon. John Hooker Serves on the Connecticut Superior Court',
-      text: 'The family connection and event need independent documentation. Six-term Speaker of the Connecticut Lower House and 11-year Governor’s Council Assistant Hon. John Hooker, Esq.—grandson of both Rev. Thomas Hooker and Capt. Thomas Willett—sits on the Connecticut Superior Court from his homestead beneath Farmington’s "Hooker Elm."',
+      year: '1723–31',
+      sortYear: 1723,
+      title: 'Hon. John Hooker Serves on the Connecticut Superior Court (1723–31)',
+      text: 'Connecticut Colony Records Vols. V–VII verify Hon. John Hooker of Farmington serving six sessions as House Speaker (1713–20), Colonial Assistant (1723–32), and Assistant Judge of the Connecticut Superior Court annually from May 1723 through 1731.',
       branch: 'rustin',
       personIds: ['hon-john-hooker', 'abigail-stanley']
     },
     {
       id: 'tl-powell-kast-1774',
-      year: '1774–81',
+      year: '1772–81',
       sortYear: 1774,
-      title: 'Research lead · Dr. Philip Godfrid Kast’s “Sign of the Lion and Mortar” in Salem',
-      text: 'The family connection and event need independent documentation. Salem colonial apothecary Dr. Philip Godfrid Kast issues his famous 1774 broadside (now at NYPL) with a trade card by Nathaniel Hurd, signs the Loyalist address to Gov. Gage, relocates to Londonderry, NH, and dies Sept. 6, 1781 from a horse fall while visiting a patient.',
+      title: 'Dr. Philip Godfrid Kast’s “Sign of the Lion and Mortar” in Salem & Londonderry Estate (1781)',
+      text: 'Salem colonial apothecary Dr. Philip Godfrid Kast issues his 1772 Essex Gazette notice (citing an unnamed brother in London) and 1774 Lion & Mortar trade card before relocating to Londonderry, NH, where widow Sally Kast and Dr. Thomas Kast administer his insolvent estate (#4740, Sept. 26, 1781 bond co-signed by Haverhill merchant James McHard).',
       branch: 'powell',
       personIds: ['philip-godfrid-kast', 'sarah-mchard', 'sarah-kast']
     },
     {
       id: 'tl-powell-revwar-1776',
-      year: '1776',
+      year: '1776–77',
       sortYear: 1776,
-      title: 'Research lead · Lt. Isaac Dickerman (New York Campaign) & Pvt. Zachariah Whitman II Serve in the Revolution',
-      text: 'The family connection and event need independent documentation. 2nd Lt. Isaac Dickerman marches with Gen. James Wadsworth’s Connecticut Brigade in the 1776 New York Campaign, while Pvt. Zachariah Whitman II (DAR Patriot #A124947) serves in the Massachusetts Militia.',
+      title: 'Isaac Cowles at Saratoga (1777), Zachariah Whitman Alarm List (1776) & Lt. Isaac Dickerman',
+      text: 'Revolutionary pension S.16089 documents Farmington’s Isaac Cowles fighting at Saratoga (Oct. 7, 1777) and witnessing Burgoyne’s surrender (Oct. 17); Capt. Benjamin Munroe’s Middlesex alarm list (ages 50–60, c. 1776) records Zachariah Whitman, while secondary CT rolls place 2nd Lt. Isaac Dickerman in Wadsworth’s Brigade (1776).',
       branch: 'rustin',
-      personIds: ['isaac-dickerman', 'zachariah-whitman-ii']
+      personIds: ['isaac-cowles', 'isaac-dickerman', 'zachariah-whitman-ii']
     },
     {
       id: 'tl-powell-lowndes-1830',
       year: '1830–31',
       sortYear: 1830,
-      title: 'Research lead · Seymour Powell Jr. Becomes First Circuit Court Clerk of Lowndes County, Alabama',
-      text: 'The family connection and event need independent documentation. Pioneer Seymour Powell Jr. serves as the inaugural Circuit Court Clerk of newly formed Lowndes County, recording the 1831 Hayneville town square deed.',
+      title: 'Seymour Powell Serves as Lowndes County Circuit Clerk (1830) & Hayneville Commissioner (1831)',
+      text: 'After marrying Martha U. Cowling in Columbia County, GA on Oct. 4, 1814, Seymour Powell serves as clerk on Lowndes County’s Aug. 17, 1830 circuit court venire, surety on a Nov. 15, 1830 guardianship bond (15 Ala. 690), and commissioner in the Dec. 15, 1831 Hayneville incorporation act (note: the Aug. 1831 town square deed extract does not name him).',
       branch: 'powell',
       personIds: ['seymour-powell-jr', 'martha-ursula-cowling', 'seymour-h-powell']
     },
@@ -4489,10 +6011,10 @@
     },
     {
       id: 'tl-powell-seeley-paris-1858',
-      year: '1858–60',
+      year: '1858–59',
       sortYear: 1858,
-      title: 'Research lead · Rev. Raymond Hoyt Seeley Leads the American Chapel in Paris',
-      text: 'The family connection and event need independent documentation. Yale-educated clergyman Rev. Raymond Hoyt Seeley, D.D. serves as pastor of the American Chapel in Paris, France during the Second Empire before returning to found North Congregational Church in Haverhill, MA.',
+      title: 'Rev. Raymond Hoyt Seeley Leads the American Chapel in Paris (1858–59)',
+      text: 'NYU (1839, D.D. 1864) and Union Theological Seminary (1842) alumnus Rev. Raymond Hoyt Seeley sails aboard the Fulton in Feb. 1858 to serve as chaplain of the American Chapel in Paris until returning to the U.S. in Nov. 1859, before his Aug. 8, 1860 installation at North Congregational Church in Haverhill, MA.',
       branch: 'rustin',
       personIds: ['raymond-hoyt-seeley', 'frances-hooker-seeley']
     },
@@ -4543,10 +6065,10 @@
     },
     {
       id: 'tl-powell-louisville-1910',
-      year: 'Nov. 15, 1910',
+      year: '1910–12',
       sortYear: 1910,
-      title: 'Louisville jury awards Grace Rustin $31,200',
-      text: 'The 1910 report describes five suits combined for trial. It reports a $31,200 verdict and anticipates a possible appeal. The earlier paper speculated about the widow’s motives.',
+      title: 'Louisville Jury Awards Grace Rustin $31,200 (Affirmed by KY Court of Appeals, 1912)',
+      text: 'Following a Nov. 15, 1910 Louisville jury verdict awarding widow Grace H. Rustin $31,200 across the consolidated accident-insurance suits, the Kentucky Court of Appeals affirmed her judgment on Dec. 10, 1912 (151 Ky. 103; rehearing denied 152 Ky. 42, 1913).',
       branch: 'rustin',
       personIds: ['grace-frances-how', 'frederick-rustin']
     },
@@ -4563,8 +6085,8 @@
       id: 'tl-powell-bishop-1937',
       year: '1937–63',
       sortYear: 1937,
-      title: 'Research lead · Bishop Noble Cilley Powell: Dean of Washington National Cathedral & 9th Bishop of Maryland',
-      text: 'After beloved years as UVA’s "Parson Powell" and Rector of Emmanuel Church Baltimore, Noble Cilley Powell serves as Dean of Washington National Cathedral (1937–41, 4500 Cathedral Ave NW) and 9th Episcopal Bishop of Maryland (1943–63, 3601 N. Charles St.).',
+      title: 'Bishop Noble Cilley Powell: Dean of Washington National Cathedral & 9th Bishop of Maryland',
+      text: 'Enumerated at 4500 Cathedral Ave. NW as Dean of Washington National Cathedral (1940 census), consecrated Bishop Coadjutor Oct. 17, 1941, and documented by the General Convention Registrar’s certificate (Nov. 5, 1943) and 1950 Baltimore census as 9th Episcopal Bishop of Maryland (1943–63).',
       branch: 'powell',
       personIds: ['noble-cilley-powell', 'mary-wilkins-rustin']
     },
@@ -4643,7 +6165,7 @@
   ]);
 
   // =========================================================================
-  // 4. STRUCTURED TYPED PRINT TRANSCRIPTS (92/92 POWELL, RUSTIN & MORRIS SCANS)
+  // 4. STRUCTURED TYPED PRINT TRANSCRIPTS (170/170 POWELL, RUSTIN & MORRIS SCANS)
   // =========================================================================
   const DOC_PRINTS = {
     'sources/powell-rice-1852-al-marriage.jpg': {
@@ -5647,6 +7169,843 @@
         '### THE NEW YORK TIMES • MONDAY, NOVEMBER 17, 1913, P. 3',
         'Headline: CITY HALL TABLET TO FIRST MAYOR / Thomas Willett, Appointed by English Governor in 1664, to be Honored Now. / MAYOR GAYNOR’S PROPOSAL / His Committee Sought in Vain for a Picture—The Tablet Designed by Henry Bacon.',
         'Summary: Chairman Alexander H. Spencer reports to Mayor Kline on the City Hall memorial tablet honoring New York’s first English Mayor Thomas Willett (funded largely through lineal descendant Andrew A. Bonton, designed by [Lincoln Memorial architect] Henry Bacon, with Art Commission members R. T. H. Halsey and John Quincy Adams). Recounts [Col. Richard] Nicolls’s 1664 peaceful takeover from Gov. Peter Stuyvesant and Willett’s command of English, Dutch, French, and "not improbably" some Indigenous dialects as peacemaker and diplomat.'
+      ].join('\n')
+    },
+
+    // --- OVERNIGHT PRIMARY AUDIT INGEST (78 SCANS: 55 JPEGs + 23 ARCHIVAL PDFs) ---
+    'sources/seymour-powell-martha-cowling-1814-ga-marriage.jpg': {
+      sourceUrl: 'https://vault.georgiaarchives.org/digital/collection/countyfilm/id/41562/',
+      transcript: [
+        '### COLUMBIA COUNTY, GEORGIA — MARRIAGE BOOK A (1806–1829), PAGE 80',
+        'Repository: Georgia Archives, Columbia County Ordinary Court, GRG 1-5666/5667',
+        'License Date: October 1, 1814 (A. Crawford, Clk.)',
+        'Marriage Date: October 4, 1814',
+        'Groom: Seymour Powell [no Jr. suffix stated]',
+        'Bride: Martha U. [possibly W.] Cowling [middle name not expanded]',
+        'Officiant: Drury Powell',
+        'Registration Date: October 11, 1814 (A. Crawford, Clk.)',
+        'Audit Note: Corrects the erroneous Oglethorpe County Oct. 1, 1814 assertion; recording county is Columbia County, GA, with no ceremony venue, parents, or children stated.'
+      ].join('\n')
+    },
+    'sources/slaughter-cowling-1837-will-p1.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/8799/images/005175961_00059',
+      transcript: [
+        '### LOWNDES COUNTY, ALABAMA — WILL BOOK, PAGES 63–64 (IMAGE 59)',
+        'Testator: Slaughter Cowling (signed by mark)',
+        'Will Date: July 23, 1837 [refutes Ancestry July 22 index]',
+        'Daughter & Executrix: "my beloved daughter Martha U Powell" [initial U. not expanded]',
+        'Seven Children Named: Seymour H. Powell, William F. Powell, James [H.?] Powell, Clementine M. Powell, Josiah W. Powell, Caroline M. Powell, and Rebecca E. Howard',
+        'Co-Executors: Daughter Martha U. Powell, "my grandson Seymour H Powell," and Joseph H. Howard',
+        'Estate Provisions: Estate kept together four years (or until Martha remarries), then divided into eight equal shares; third clause enumerates 35 named enslaved people',
+        'Evidentiary Scope: Register copy proving Seymour H. Powell’s mother (Martha U. Powell) and maternal grandfather without naming Seymour H.’s father or expanding U.'
+      ].join('\n')
+    },
+    'sources/slaughter-cowling-1838-will-proof.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/8799/images/005175961_00059',
+      transcript: [
+        '### LOWNDES COUNTY, ALABAMA — WILL BOOK, PAGES 64–65 (IMAGE 60)',
+        'Testator: Slaughter Cowling (codicil, proof, and recording)',
+        'Codicil Assets: References Camden County, Georgia grants on the Satilla River',
+        'Witness Proof: Subscribing witness C. T. Oliver proved execution February 5, 1838',
+        'Clerk Recording: Recorded March 14, 1838 by Clerk John Varner',
+        'Executors Named: Martha U. Powell, Seymour H. Powell, and Joseph H. Howard',
+        'Audit Note: Confirms July 23, 1837 will date, Feb. 5, 1838 proof, and Mar. 14, 1838 recording; does not establish Slaughter Cowling’s exact death day.'
+      ].join('\n')
+    },
+    'sources/martha-u-powell-1835-horse-receipt.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/8799/images/007736899_02547',
+      transcript: [
+        '### LOWNDESBORO, ALABAMA — RECEIPT IN SEYMOUR POWELL ESTATE JACKET (FRAME 2547)',
+        'Collection: Lowndes County, AL Estate Files, Film 007736899, frame 2547 (Seymour Powell jacket)',
+        'Date & Place: November 26, 1835 — Lowndesboro, Alabama',
+        'Payer: Martha U. Powell',
+        'Amount & Item: $160 received for two sorrel horses (three and four years old last spring)',
+        'Audit Note: Slip names NO deceased person, death date, or probate proceeding — refuting Ancestry’s "petition papers" / 1835 death inference while independently confirming initial U.'
+      ].join('\n')
+    },
+    'sources/caroline-powell-1847-whitman-voucher.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/8799/images/007736899_02879',
+      transcript: [
+        '### LOWNDES COUNTY, ALABAMA — SEYMOUR POWELL ESTATE JACKET VOUCHER (FRAME 2879)',
+        'Account Holder: Miss Caroline M. Powell (1846 merchandise account)',
+        'Merchant Firm: Whitman & Tatum (books, paper, shoes, calico — $15.39)',
+        'Payment & Guardian: Paid January 1847 via J. H. Howard, Guardian [compare executor Joseph H. Howard & Caroline M. Powell, child of Martha U. Powell, in Slaughter Cowling’s 1837 will]',
+        'Receipt Signature: Signed J. K. Whitman',
+        'Audit Note: Voucher names neither parent directly and does not expand J. K. Whitman’s initials; keep strictly separate from misfiled 1843 James Powell estate accounts (frames 3118–3121).'
+      ].join('\n')
+    },
+    'sources/seymour-powell-jr-1849-al-supreme-court.jpg': {
+      sourceUrl: 'https://digital.archives.alabama.gov/iiif/2/supreme_court:6659/full/full/0/default.jpg',
+      transcript: [
+        '### ALABAMA SUPREME COURT — TURNER & WIFE v. ESSELMAN (CASE 2674, PAGE 4)',
+        'Repository: Alabama Dept. of Archives & History, File SC00082, January Term 1849, manuscript p. 4',
+        'Printed Report: 15 Ala. 690 (January Term 1849)',
+        'Second Plea: Identifies "one Seymour Powell, since deceased" as surety on the November 15, 1830 Lowndes County guardianship bond ($800; Hugh P. Caffey guardian of Theodosia Ann Reddick)',
+        'Evidentiary Scope: Proves an adult Seymour Powell executed a 1830 Lowndes bond and died before Jan. 1849 — separating him from Seymour H. Powell (b. 1817) — without stating suffix, death date, or kinship.'
+      ].join('\n')
+    },
+    'sources/seymour-powell-sr-1816-oglethorpe-will.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/8635/images/007702317_01056',
+      transcript: [
+        '### OGLETHORPE COUNTY, GEORGIA — WILL OF SEYMOUR POWELL SR. (PAGE 4, CLAUSE 8)',
+        'Estate Packet: Georgia Film 007702317, image 1056 (pp. 2–9 inspected: will, codicil, probate, inventory)',
+        'Testator & Wife: Seymour Powell senior; wife Elizabeth (life/widowhood estate in 300-acre home tract)',
+        'Will & Probate Dates: Will dated May 24, 1816 (per p. 5 codicil); proved June 15, 1818 before Court of Ordinary (death by June 15, 1818); appraised June 30, 1818',
+        'Clause 8 Bequest: Devises to "my beloved son Seymour Powell" the 300-acre home tract after wife’s death or remarriage, enslaved people Jim, Sterling, Nan & children, Jinny, and Pharo, plus a 69-gallon still',
+        'Other Sons Named: Thomas, Edward W., Drury, and Hudson Powell',
+        'Audit Note: Proves father-son link to a son named Seymour Powell without naming the son’s wife or proving migration to Columbia County or Alabama.'
+      ].join('\n')
+    },
+    'sources/sarah-kast-whitman-1863-gravestone.jpg': {
+      sourceUrl: 'https://jparkes.github.io/smtc-website/AlabamaCemeteriesWeb/MadisonCounty/WhitmanCem/WhitmanCemListing.html',
+      transcript: [
+        '### WHITMAN CEMETERY — NEW MARKET, MADISON COUNTY, ALABAMA (IMAGE 9643)',
+        'Marker Subject: Sarah K. Whitman',
+        '### VERBATIM INSCRIPTION',
+        '> "Sarah K. Whitman / Born in Salem Mass April 3, 1772 and died at New market Ala. May 6, 1863."',
+        'Audit Note: Exact Salem birthplace and Apr. 3, 1772 birth date match Salem Vital Records p. 480 for Sarah, daughter of Philip Godfrid & Sally Kast; stone carves middle initial K. only and names no husband, parents, or children.'
+      ].join('\n')
+    },
+    'sources/deacon-john-whitman-1772-will.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/9069/images/007553818_00895',
+      transcript: [
+        '### MIDDLESEX COUNTY, MASSACHUSETTS — WILL OF JOHN WHITMAN OF STOW (FILE 24574)',
+        'Document: Original signed will (image 000896 / p. 3 of 5-page probate packet)',
+        'Dates & Bond: Will dated October 15, 1767; proved September 8, 1772 before S. Danforth (£400 bond by son/executor Dr. Charles Whitman & Henry Gardner)',
+        'Son Zechariah Named: Leaves "my Son Zechariah Whitman" half of his pine land east of Boons Pond, bed, looking glass, desk, large table, cow, half the sheep, and a pair of two-year-old steers',
+        'Other Heirs: Children of deceased son John, son Jacob, daughter Lucy Harris, and youngest son/sole executor Charles Whitman',
+        '### INTERLINED EMANCIPATION CLAUSE (VERBATIM)',
+        '> "I likewise herby direct & order that my Negro servant named Boston be supported by my sd Son Charles Whitman both in Sickness & Health Suitable, the sd Negro to be free and at liberty after my Death."',
+        'Signature & Witnesses: Signed John Whitman (with seal); witnessed by Henry Gardner, Silas Jewel, and Benjamin Munroe',
+        'Audit Caveat: Proves paternity of Zechariah Whitman; testamentary order directing Boston’s freedom does NOT by itself prove whether freedom was carried out after John’s death.'
+      ].join('\n')
+    },
+    'sources/philip-godfrid-kast-1781-probate-bond.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/8996/images/007129595_00430',
+      transcript: [
+        '### ROCKINGHAM COUNTY, NEW HAMPSHIRE — PROBATE FILE 4740 (ADMINISTRATION BOND)',
+        'Date & Penalty: September 26, 1781 — £2,000 administration bond (Film 007129595, frame 431)',
+        'Decedent: Philip Godfrid Kast, physician, late of Londonderry, deceased intestate',
+        'Administrators: Sally Kast (widow of Londonderry) and Thomas Kast (physician of Boston)',
+        'Co-Sureties: John Calfe and James McHard of Haverhill, Merchant',
+        'Companion Packet: March 1782 inventory (surgical instruments, medicine drawers, Conway lots, 1/4 Hopkinton sawmill) and November 1784 insolvent accounts',
+        'Audit Note: Presence of Haverhill merchant James McHard as co-surety strongly supports Sally Kast’s Haverhill McHard connection, though bond does not explicitly state her maiden surname or exact death date.'
+      ].join('\n')
+    },
+    'sources/philip-godfrid-kast-1774-trade-card.jpg': {
+      sourceUrl: 'https://www.readex.com/sites/default/files/Readex/newsletters/The%20Readex%20Report/April2011/images/kast.jpg',
+      transcript: [
+        '### SALEM, MASSACHUSETTS — PHILIP GODFRID KAST APOTHECARY TRADE CARD (c. 1774)',
+        'Shop Sign: At the Sign of the Lion and Mortar, Salem, Massachusetts',
+        'Proprietor: Philip Godfrid Kast, Apothecary',
+        'Goods Advertised: Drugs, medicines, and apothecary wares imported from London',
+        'Audit Note: Dated c. 1774 by Readex reproduction; documents Salem shop and imports without stating age, family, or prior Boston apprenticeship.'
+      ].join('\n')
+    },
+    'sources/philip-godfrid-kast-1772-essex-gazette.jpg': {
+      sourceUrl: 'https://adverts250project.org/wp-content/uploads/2022/06/Jun-9-1772-Essex-Gazette.jpg',
+      transcript: [
+        '### THE ESSEX GAZETTE (SALEM, MA) — JUNE 9, 1772 ADVERTISEMENT',
+        'Advertiser: P. G. Kast (Philip Godfrid Kast), Sign of the Lion & Mortar, Salem',
+        'Ipswich Agent: Medicines also sold by Joseph Gowen in Ipswich',
+        'Brother in London: N.B. signed P. G. Kast notes his unnamed brother resides in London and purchases the drugs for cash',
+        'Audit Note: Reproduced by The Adverts 250 Project; brother’s given name is unstated and no formal partnership is proved.'
+      ].join('\n')
+    },
+    'sources/roger-hooker-1773-farmington-will.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627285_00098',
+      transcript: [
+        '### FARMINGTON, CONNECTICUT — PROBATE BOOK PAGE 165 (WILL OF ROGER HOOKER)',
+        'Document: Recorded register copy (Ancestry Film 007627285, image 98; File 1513)',
+        'Testator & Will Date: Roger Hooker of Farmington — October 25, 1773',
+        'Wife Named: "my loving wife Anne Hooker" (household goods she brought and one cow)',
+        'Sons Named: Thomas H., Elnathan, and Roger Hooker Jr.',
+        'Daughters Named: Sarah Levett, Mercy, and Lucina Hooker [bottom line of p. 165; Cynthia continues on p. 166]',
+        'Audit Note: Clerk’s register clarifies "Lucina Hooker" (phonetic "[Sinah?]" in loose original), proving Roger Hooker’s paternity without stating Anne’s maiden name or Lucina’s mother.'
+      ].join('\n')
+    },
+    'sources/roger-hooker-1774-farmington-probate.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627285_00099',
+      transcript: [
+        '### FARMINGTON, CONNECTICUT — PROBATE BOOK PAGES 166–167 (WILL ORDER & INVENTORY)',
+        'Document: Continuation of Roger Hooker’s Oct. 25, 1773 will (Ancestry Film 007627285, image 99)',
+        'Daughters’ Bequests: Mercy, Lucina, and Cynthia each to receive £25 within one year after reaching age eighteen',
+        'Executors & Witnesses: Sons Elnathan and Roger appointed executors; witnessed by Solomon Whitman, Samuel Smith, and Seth Norton',
+        'Court Approval & Inventory: Unequivocally proved and inventoried December 15, 1774 (£158 10s 4d), resolving the ambiguous 1775 endorsement on the loose packet.'
+      ].join('\n')
+    },
+    'sources/john-stanly-1706-will-hooker.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627224_00114',
+      transcript: [
+        '### HARTFORD PROBATE REGISTER — WILL OF CAPT. JOHN STANLY (PAGE 162)',
+        'Document: Hartford Probate Register Vol. VII, pp. 161–163 (Film 007627224, frame 113/114)',
+        'Testator & Dates: Capt. John Stanly of Farmington; will dated April 24, 1705; inventory dates death December 19, 1706 (taken Jan. 13, 1706/07)',
+        'Wife Named: Sarah Stanly [no explicit statement that Sarah mothered Abigail]',
+        'Hooker Bequest: Names "my Sonn in Law John Hooker" and gives daughters "Abiegail Hooker" and Elizabeth Wadsworth five shillings apiece',
+        'Evidentiary Scope: Proves Abigail Hooker’s paternity (Capt. John Stanly) and marriage to John Hooker.'
+      ].join('\n')
+    },
+    'sources/john-abigail-hooker-1724-north-will.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627852_00187',
+      transcript: [
+        '### HARTFORD PROBATE FILE 3940 — JOSEPH NORTH SR. WILL (FARMINGTON, 1724)',
+        'Document: Original signed will of Joseph North Sr. (Film 007627852, frame 188)',
+        'Will Date: April 24, 1724',
+        'Autograph Witness Block: Signed at lower left "John Hooker Senr", "Abigail Hooker Senr", and "Sarah Hooker"',
+        'Witness Oaths (Frame 189): Mrs. Abigail Hooker sworn February 17, 1730/31 before John Hooker, Assistant; John Hooker Esq. sworn February 23, 1730/31 before Wm. Wadsworth',
+        'Audit Note: Preserves original signatures of both John and Abigail Hooker styled Senior; does not state kinship among the three witnesses.'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1968-md-death-cert.jpg': {
+      sourceUrl: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-ce-502-000388-523/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_ce502_000493/page/n126.jpg',
+      transcript: [
+        '### MARYLAND STATE DEPARTMENT OF HEALTH — BALTIMORE CITY DEATH CERTIFICATE EXTRACT',
+        'Source: Maryland State Archives, MSA CE502-493, image n126 (privacy-masked extract; zero SSN visible)',
+        'Decedent: Rev. Noble C. Powell (Male, White, Married; Spouse: Mary Rustin)',
+        'Date of Death: November 28, 1968 (Age 77)',
+        'Place of Death: Church Home and Hospital, Baltimore City, Maryland',
+        'Usual Residence: 5903 Charlesmead Road, Baltimore, Maryland',
+        'Date of Birth: October 27, 1891 — Birthplace: Alabama',
+        'Occupation: Retired Bishop, Episcopal Diocese of Maryland',
+        'Parents Named: Father Benjamin Powell; Mother Mary Whitman',
+        'Informant: Philip N. Powell (son)',
+        'Burial: Druid Ridge Cemetery, Pikesville, Maryland'
+      ].join('\n')
+    },
+    'sources/noble-powell-1940-dc-census.jpg': {
+      sourceUrl: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/dc/district-of-columbia-county/ed/1-254/m-t0627-00561-00635.jpg',
+      transcript: [
+        '### SIXTEENTH CENSUS OF THE UNITED STATES — WASHINGTON, D.C. (APRIL 5, 1940)',
+        'Location: 4500 Cathedral Avenue NW, ED 1-254, sheet 5A, lines 26–30',
+        'Head: Noble C. Powell, 48, Alabama, Dean at National Cathedral (resided Baltimore 1935)',
+        'Wife (Informant): Mary Powell, 39, Nebraska',
+        'Sons: Philip Powell [indexed Towell], 10, Virginia; Thomas Powell, 7, Maryland',
+        'Audit Note: First primary federal schedule documenting his Washington National Cathedral deanship and confirming Baltimore residence in 1935.'
+      ].join('\n')
+    },
+    'sources/philip-noble-powell-1948-andover-yearbook.jpg': {
+      sourceUrl: 'https://archive.org/download/potpourri00unse_55/potpourri00unse_55.pdf#page=84',
+      transcript: [
+        '### PHILLIPS ACADEMY, ANDOVER — THE 1948 POT POURRI (SENIOR BIOGRAPHIES, PAGE 80)',
+        'Subject: Philip Noble Powell ("Phil") — Baltimore, Maryland (with senior portrait)',
+        'Reported Birth: January 12, 1930 — Charlottesville, Va.',
+        'Activities: Glee Club, J.V. Football, J.V. Lacrosse',
+        'College Line: Prints "Princeton" (planned destination only — does not prove attendance or graduation; later earned Johns Hopkins B.S.E. June 14, 1960)'
+      ].join('\n')
+    },
+    'sources/owen-morris-1950-richmond-census.jpg': {
+      sourceUrl: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Virginia/43290879-Virginia-028019/43290879-Virginia-028019-0009.jpg',
+      transcript: [
+        '### SEVENTEENTH CENSUS OF THE UNITED STATES — RICHMOND, VIRGINIA (1950)',
+        'Location: 2118 Stuart Avenue, ED 119-253, sheet 8, household 101, lines 15–19',
+        'Head: Owen Morris Sr., 45, Tennessee — District Manager, Fiber glass Corp.',
+        'Wife: Priscilla S. Morris [index erroneously says Davis], 43, Virginia',
+        'Children: Margaret G. Morris (18, Virginia), Owen Morris Jr. (14, Virginia), and Katharine S. Morris (Georgia)',
+        'Audit Note: Original sheet clearly reads Morris and matches the 2118 Stuart Ave. address on Owen Sr.’s 1960 and Priscilla’s 1978 death certificates.'
+      ].join('\n')
+    },
+    'sources/basil-spalding-1930-richmond-census.jpg': {
+      sourceUrl: 'https://archive.org/download/15thcensus2477unit/page/n209.jpg',
+      transcript: [
+        '### FIFTEENTH CENSUS OF THE UNITED STATES — RICHMOND, VIRGINIA (APRIL 4, 1930)',
+        'Location: 1108 Grove Avenue, ED 116-33, sheet 5B, household 57, lines 84–88 ($22,500 home)',
+        'Head: Basil D. Spalding, 64, Maryland — Physician, Specialist',
+        'Wife: Margaret Spalding, 51, Virginia',
+        'Children: Priscilla M. Spalding (23, single, VA, attending school), Mary H. (19, VA), and Basil D. Jr. (13, VA)',
+        'Audit Note: Captured two months before Priscilla’s June 7, 1930 wedding reception at 1108 Grove Avenue.'
+      ].join('\n')
+    },
+    'sources/margaret-cannon-spalding-1940-richmond-census.jpg': {
+      sourceUrl: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/va/richmond-city-county/ed/118-151/m-t0627-04324-00541.jpg',
+      transcript: [
+        '### SIXTEENTH CENSUS OF THE UNITED STATES — RICHMOND, VIRGINIA (APRIL 22, 1940)',
+        'Location: 329 North Harrison Street, ED 118-151, sheet 9B, lines 74–79 ($75 rent)',
+        'Head: Margaret C. [indexed G.] Spaulding, 59, widowed, Virginia',
+        'Relatives Present: Daughter Margaret S. & son-in-law J. Harold Osterman, grandson, brother Thomas B. Cannon, and sister Elizabeth Christian',
+        'Audit Note: Age 59 differs by 2–3 years from c. 1878 birth implied by 1910–30 censuses and 1943 obituary (age 65).'
+      ].join('\n')
+    },
+    'sources/basil-d-spalding-1934-va-death-cert.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/9278/images/43004_172028008151_0103-00169',
+      transcript: [
+        '### COMMONWEALTH OF VIRGINIA — CERTIFICATE OF DEATH (#3103 / LOCAL 412)',
+        'Decedent: Basil Dennis Spalding (Physician; Husband of Margaret Cannon)',
+        'Date of Death: February 17, 1934 at 11:30 p.m. — 1108 Grove Avenue, Richmond, Va.',
+        'Date of Birth: August 23, 1863 — Charles County, Maryland (Age: 70 yrs 5 mos 24 days)',
+        'Parents Named: Basil D. Spalding and Sarah Ann P. Moore (both Charles County, Md.)',
+        'Cause of Death: Myocardial degeneration with bundle branch block',
+        'Informant: Dr. H. C. Spalding (son, Memorial Hospital)',
+        'Burial: February 19, 1934 — Hollywood Cemetery, Richmond, Va.',
+        'Audit Note: Birth year 1863 conflicts with 1864 printed in 1906–23 American Medical Directories.'
+      ].join('\n')
+    },
+    'sources/thomas-owen-morris-jr-1930-tn-death-cert.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2376/images/33113_257937-02486',
+      transcript: [
+        '### TENNESSEE STATE DEPARTMENT OF HEALTH — CERTIFICATE OF DEATH (#22464 / LOCAL 2284)',
+        'Decedent: Thomas Owen Morris Jr. (Widower of Mrs. Addie G. Morris; Merchandise Broker)',
+        'Date of Death: October 10, 1930 at 11:20 p.m. — 605 Demonbreun St., Nashville, Davidson Co., TN',
+        'Date of Birth: August 2, 1871 — Tennessee (Age: 59 yrs 2 mos 8 days)',
+        'Parents Named: Thomas O. Morris and Mary Snow (both born Tennessee)',
+        'Cause of Death: Angina pectoris',
+        'Informant: Glenn Morris (son, 605 Demonbreun St.)',
+        'Burial: October 13, 1930 — Mount Olivet Cemetery, Nashville, TN'
+      ].join('\n')
+    },
+    'sources/morris-glenn-1901-banner-wedding.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/603723896/',
+      transcript: [
+        '### NASHVILLE BANNER — THURSDAY, MAY 30, 1901, PAGE 5 (SOCIETY)',
+        'Heading: Morris–Glenn',
+        'Wedding Date: Wednesday evening, May 29, 1901 at 7:00 p.m.',
+        'Couple: Miss Addie Glenn and Thomas O. Morris Jr.',
+        'Venue & Officiant: Residence of Dr. Frank Glenn on West Broad Street, Nashville; officiated by Dr. W. M. Anderson',
+        'Plans: Departed for Cincinnati; planned to reside with the groom’s parents on Demonbreun Street'
+      ].join('\n')
+    },
+    'sources/mary-ann-morris-1930-nashville-census.jpg': {
+      sourceUrl: 'https://archive.org/download/15thcensus2239unit/page/n1040.jpg',
+      transcript: [
+        '### FIFTEENTH CENSUS OF THE UNITED STATES — NASHVILLE, TENNESSEE (APRIL 3, 1930)',
+        'Location: 605 Demonbreun Street, Ward 7, ED 19-22, sheet 2A, household 54, lines 47–50',
+        'Head: Mary Morris, 83, widowed, Tennessee',
+        'Son: Thomas Morris [Jr.], 58, widowed, Tennessee — Fruit Broker (own account)',
+        'Additional Household: Son [K. J. / E. L.], niece, and boarder on continuation',
+        'Audit Note: Captured six months before Thomas O. Morris Jr.’s October 10, 1930 death.'
+      ].join('\n')
+    },
+    'sources/thomas-owen-morris-sr-1924-tn-death-cert.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2376/images/33113_257858-00890',
+      transcript: [
+        '### TENNESSEE STATE DEPARTMENT OF HEALTH — CERTIFICATE OF DEATH (#2398)',
+        'Jurisdiction: Davidson County, Reg. Dist. 21901, File #2398',
+        'Decedent: Thomas Owen Morris (Married; Justice of the Peace; Age 79)',
+        'Date of Death: November 8, 1924 — 605 Demonbreun St., Nashville, TN',
+        'Date of Birth: August 2, 1845 [year overtyped/duplicated on form — cross-check against earlier record]',
+        'Parents Named: Henry Morris and Cornelie Wills (both born Tennessee)',
+        'Cause of Death: Angina pectoris (physician noted called over the telephone)',
+        'Informant: Miss Kittie Morris (daughter, 605 Demonbreun St.)',
+        'Burial: November 9, 1924 — Mount Olivet Cemetery, Nashville, TN'
+      ].join('\n')
+    },
+    'sources/mary-ann-morris-1934-tn-death-cert.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2376/images/33113_257983-02511',
+      transcript: [
+        '### TENNESSEE STATE DEPARTMENT OF HEALTH — CERTIFICATE OF DEATH (#5000 / LOCAL 757)',
+        'Decedent: Mary Snow Morris (Widow of T. O. Morris)',
+        'Date of Death: March 28, 1934 — 605 Demonbreun St., Nashville, Davidson Co., TN',
+        'Date of Birth: February 5, 1847 — Tennessee (Age: 87 yrs 1 mo 23 days)',
+        'Parents Named: Father Anthony Snow (birthplace blank); Mother Katherine Stratton (Tennessee)',
+        'Cause of Death: Cerebral hemorrhage (arteriosclerosis and hypertension)',
+        'Informant: E. L. Morris (son, Madison, TN)',
+        'Burial: March 30, 1934 — Mount Olivet Cemetery, Nashville, TN',
+        'Audit Note: Certificate records "Mary Snow Morris" without middle name "Ann."'
+      ].join('\n')
+    },
+    'sources/thomas-owen-morris-sr-1907-mayor-portrait.jpg': {
+      sourceUrl: 'https://archive.org/download/officialsouvenir00tenn/page/n96.jpg',
+      transcript: [
+        '### TENNESSEE STATE FAIR OFFICIAL SOUVENIR (1907) — PAGE 95',
+        'Section: "Nashville — Queen City of the South"',
+        'Portrait Caption: "Mayor T. O. Morris"',
+        'Audit Note: Contemporary photographic portrait of Thomas Owen Morris Sr. during his 1905–1907 term as Mayor of Nashville.'
+      ].join('\n')
+    },
+    'sources/seymour-h-powell-1880-lowndesboro-census-p6.jpg': {
+      sourceUrl: 'https://archive.org/download/10thcensus0020unit/page/n820.jpg',
+      transcript: [
+        '### TENTH CENSUS OF THE UNITED STATES — LOWNDESBORO, ALABAMA (JUNE 2, 1880, PAGE 6)',
+        'Location: Village of Lowndesboro, Lowndes County, AL, ED 111, p. 6, lines 46–50 (continues to p. 7)',
+        'Head: Seymour Powell, 63, farmer, born Georgia',
+        'Wife: Josephine Powell, 48, keeping house, born Alabama',
+        'Children on Page 6: William (26), Kate (24), and Sallie (22), all born Alabama',
+        'Continuation Note: Household spans reel boundary directly onto p. 7 line 1 ("Shelley", 20, son, farming).'
+      ].join('\n')
+    },
+    'sources/seymour-h-powell-1867-al-voter-reg.jpg': {
+      sourceUrl: 'https://digital.archives.alabama.gov/iiif/2/voter1867:3717/full/full/0/default.jpg',
+      transcript: [
+        '### ALABAMA 1867 VOTER REGISTRATION — LOWNDES COUNTY, VOLUME 1, PAGE 44',
+        'Repository: Alabama Dept. of Archives & History, Index 115515, image 3717',
+        'Entry: S. H. Powell — Precinct 2, White, registered June 27, 1867 (Oath Book B, p. 88)',
+        'Nearby Kin on Page: Wm. F. Powell and J. W. Powell appear on the same Lowndes County page',
+        'Audit Note: Register confirms Lowndes residence and initials S. H. Powell without supplying full given name, age, or kinship.'
+      ].join('\n')
+    },
+    'sources/benjamin-shelley-powell-1920-al-census.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/6061/images/4294325-00995',
+      transcript: [
+        '### FOURTEENTH CENSUS OF THE UNITED STATES — LOWNDESBORO, ALABAMA (1920)',
+        'Location: Lowndesboro, Lowndes County, AL, ED 117, sheet 7B, lines 82–86',
+        'Head: Shelly B. [Benjamin Shelley] Powell, 62, Alabama — General Farm Manager',
+        'Wife: Mamie Powell, 62, Alabama (reports father born Georgia vs. Virginia in 1880 & 1910)',
+        'Children: Daughters Louise (23) and Josephine (21), both born Alabama',
+        'Boarder: Cavis [Davis] Cilly, 66'
+      ].join('\n')
+    },
+    'sources/powell-whitman-1891-alabama-baptist-wedding.jpg': {
+      sourceUrl: 'https://library.samford.edu/digitallibrary/tab/1891/1891010801rc.pdf#page=2',
+      transcript: [
+        '### THE ALABAMA BAPTIST (MONTGOMERY, AL) — JANUARY 8, 1891, PAGE 2, COL. 6',
+        'Collection: Samford University Digital Library (Vol. 18, No. 2)',
+        '### VERBATIM NOTICE',
+        '> "POWELL—WHITMAN.—In the Baptist church, Lowndesboro, Ala., Dec. 18, 1890, by Rev. G. S. Anderson, Mr. B. S. Powell and Miss Mamie I. Whitman."',
+        'Audit Note: Supplies Mamie’s middle initial "I." and prints officiant as Rev. G. S. Anderson (vs. "G. L. Anderson" in Lowndes Marriage Book p. 393).'
+      ].join('\n')
+    },
+    'sources/mary-whitman-1880-lowndesboro-census.jpg': {
+      sourceUrl: 'https://archive.org/download/10thcensus0021unit/page/n4.jpg',
+      transcript: [
+        '### TENTH CENSUS OF THE UNITED STATES — LOWNDESBORO, ALABAMA (1880, PAGE 8)',
+        'Location: Village of Lowndesboro, Lowndes County, AL, ED 111, p. 8, lines 33–38',
+        'Head & Wife: Philip Cilley (physician) and wife Sarah [formerly Sarah K. Whitman]',
+        'Sister-in-Law: Mary Whitman, 22, single, born Alabama (father born Virginia, mother born South Carolina)',
+        'Audit Note: Directly bridges 1860 Whitman child M. B. (3) and 1910 Mamie W. Powell (matching Virginia/South Carolina parental birthplaces).'
+      ].join('\n')
+    },
+    'sources/mary-whitman-powell-1930-al-census.jpg': {
+      sourceUrl: 'https://archive.org/download/15thcensus36usce/page/n552.jpg',
+      transcript: [
+        '### FIFTEENTH CENSUS OF THE UNITED STATES — LOWNDESBORO, ALABAMA (1930)',
+        'Location: Lowndesboro, Lowndes County, AL, ED 43-19, sheet 13B, lines 87–89',
+        'Head: Mamie Powell, 72, widowed (first married age 32; owned home $3,000), born Alabama',
+        'Daughter: Josephine Powell, 31, single, born Alabama',
+        'Household Member: Davis Cilly, 75, entered as stepsister'
+      ].join('\n')
+    },
+    'sources/mary-whitman-powell-1940-al-census.jpg': {
+      sourceUrl: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/al/lowndes-county/ed/43-20/m-t0627-00054-00545.jpg',
+      transcript: [
+        '### SIXTEENTH CENSUS OF THE UNITED STATES — LOWNDESBORO, ALABAMA (1940)',
+        'Location: Lowndesboro, Lowndes County, AL, ED 43-20, sheet 2A, lines 8–9',
+        'Head (Informant): Mamie W. Powell, 82, widowed, born Alabama (owned home $2,500)',
+        'Niece: Louise C. Cilly, 70, widowed, born Alabama'
+      ].join('\n')
+    },
+    'sources/george-calvin-how-1880-haverhill-census.jpg': {
+      sourceUrl: 'https://archive.org/download/10thcensus0529unit/page/n479.jpg',
+      transcript: [
+        '### TENTH CENSUS OF THE UNITED STATES — HAVERHILL, MASSACHUSETTS (JUNE 15, 1880)',
+        'Location: Ward 1, Haverhill, Essex County, MA, ED 182, p. 53, family 315, 82 Main St., lines 2–5',
+        'Head: George Howe [How], 34, Massachusetts — Shoe Manufacturer',
+        'Wife: Frances Howe [How], 33, born Connecticut',
+        'Daughters: Grace F. (8, MA) and Jennett[e] (2, MA — distinct generation from granddaughter Jennette How Rustin)'
+      ].join('\n')
+    },
+    'sources/george-calvin-how-1880-haverhill-directory.jpg': {
+      sourceUrl: 'https://archive.org/download/greenoughsdirect1880unse/page/n564.jpg',
+      transcript: [
+        '### GREENOUGH’S HAVERHILL CITY DIRECTORY (1880) — PAGE 260',
+        'Business Heading: Shoe Manufacturers',
+        'Listing: How, George C. — Kimball Block, Washington Street, Haverhill, Mass.',
+        'Audit Note: Complements alphabetical p. 104 entry giving George C. How’s residence at 82 Main Street.'
+      ].join('\n')
+    },
+    'sources/how-seeley-1868-ma-marriage.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139170-00189',
+      transcript: [
+        '### MASSACHUSETTS MARRIAGE REGISTER — HAVERHILL (1868, PAGE 189, ENTRY 122)',
+        'Marriage Date: October 14, 1868 — Haverhill, Essex County, Massachusetts',
+        'Groom: George C. How, 22, shoe manufacturer, born Haverhill (parents: Moses & Harriet N. How)',
+        'Bride: Frances H. Seeley, 22, birthplace written "Farmington NH" [clerical error for CT] (parents: Raymond H. & Catharine L. Seeley)',
+        'Officiant: Rev. R. H. Seeley [bride’s father]',
+        'Evidentiary Scope: Proves George’s parents (Moses & Harriet N. How) and Frances’s mother (Catharine L. Seeley); age 22 favors 1846 birth over 1847.'
+      ].join('\n')
+    },
+    'sources/george-calvin-how-1912-ma-death-cert.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b132141-00357',
+      transcript: [
+        '### MASSACHUSETTS VITAL RECORDS — HAVERHILL DEATH CERTIFICATE #702 (1912, P. 357)',
+        'Decedent: George C. How (Married; Shoe Manufacturer; 82 Main St., Haverhill)',
+        'Date of Death: December 14, 1912',
+        'Date of Birth: July 13, 1846 [last digit partially obscured by rule; stated age 65y 11m 7d conflicts by ~1 yr with July 13, 1846 birth]',
+        'Parents Named: Moses How (Methuen, MA) and Harriet Gale (Haverhill, MA)',
+        'Cause of Death: Heart disease, chronic myocarditis, cardiac asthenia',
+        'Informant: Mrs. George C. How (wife)',
+        'Burial: December 17, 1912 — Linwood Cemetery, Haverhill, MA'
+      ].join('\n')
+    },
+    'sources/frances-hooker-seeley-1913-ma-death-cert.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b132251-00362',
+      transcript: [
+        '### MASSACHUSETTS VITAL RECORDS — HAVERHILL DEATH CERTIFICATE #3 (1913, P. 362)',
+        'Decedent: Frances Seeley How (Widow of George Calvin How; 82 Main St., Haverhill)',
+        'Date of Death: January 1, 1913 at 9:30 a.m.',
+        'Reported Birth (cert.): August 31, 1847, "Farrington, Conn." (age 65y 4m) [conflicts with Aug. 31, 1846 in 1850/1900 censuses & 1865 sketch]',
+        'Parents Entered: Raymond H. Seeley (Norwalk, CT) and "Catherine C. Coles" of "Farrington" [clerical for Catharine L. Cowles of Farmington]',
+        'Cause of Death: Arteriosclerosis with chronic myocarditis',
+        'Informant: Miss Caroline T. How',
+        'Burial: January 4, 1913 — Linwood Cemetery, Haverhill, MA'
+      ].join('\n')
+    },
+    'sources/raymond-hoyt-seeley-1850-springfield-census.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/8054/images/4199348_00098',
+      transcript: [
+        '### SEVENTH CENSUS OF THE UNITED STATES — SPRINGFIELD, MASSACHUSETTS (AUGUST 8, 1850)',
+        'Location: Springfield, Hampden County, MA, dwelling 666, family 762, lines 5–8',
+        'Head: Raymond H. Seeley, 38, Congregational Clergyman ($10,000 real estate), born Connecticut',
+        'Household: Catharine Seeley (33, CT), Jenett D. [female child, 6, CT], and Frances H. Seeley (4, CT)',
+        'Audit Note: Frances H. age 4 in Aug. 1850 supports August 1846 birth over 1847 on her 1913 death certificate.'
+      ].join('\n')
+    },
+    'sources/catharine-lucina-cowles-1854-ma-death-cert.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_B139047-00237',
+      transcript: [
+        '### MASSACHUSETTS VITAL RECORDS — SPRINGFIELD DEATH REGISTER #40 (1854, P. 237)',
+        'Decedent: Catharin L. Seeley [misindexed "Catharin L Suley, Southwick"]',
+        'Date & Place of Death: May 19, 1854 — Springfield, Hampden County, Massachusetts',
+        'Age & Birthplace: Age 37 — born Farmington, Ct.',
+        'Parent Named: Timothy Cowles [proves paternity of Maj. Timothy Cowles]',
+        'Cause of Death: Child Birth',
+        'Audit Note: Directly upgrades Timothy Cowles -> Catharine Lucina Cowles to verified parent and reveals childbirth cause of death.'
+      ].join('\n')
+    },
+    'sources/raymond-hoyt-seeley-1885-ma-death-cert.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b139326-00219',
+      transcript: [
+        '### MASSACHUSETTS VITAL RECORDS — HAVERHILL DEATH REGISTER #268 (1885, P. 219)',
+        'Decedent: Raymond Hoyt Seeley (Married; Minister; Recorded Sept. 9, 1885)',
+        'Date & Place of Death: September 7, 1885 — Haverhill, Essex County, Massachusetts',
+        'Age & Birthplace: 73 years, 6 months, 19 days — born Norwalk, Conn.',
+        'Cause of Death: Cerebral Anaemia',
+        'Parents Named: Rufus Seeley (born New York) and Nancy R. Seeley (born Norwalk)',
+        'Audit Note: Corrects "Mary" printed in the Sept. 8, 1885 Boston Evening Transcript; agrees with Seeley’s 1865 Essex North sketch naming Nancy (Raymond).'
+      ].join('\n')
+    },
+    'sources/charles-bradley-rustin-1900-omaha-census-1a.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/7602/images/4119887_00341',
+      transcript: [
+        '### TWELFTH CENSUS OF THE UNITED STATES — OMAHA WARD 9, NEBRASKA (JUNE 1, 1900, SHEET 1A)',
+        'Location: 205 South 37th Street, Omaha Ward 9, Douglas County, NE, ED 96, sheet 1A, line 50 (dwelling/family 9)',
+        'Head: Chas. B. Rustin — born March 1836, age 64, married 41 years, born Vermont',
+        'Occupation: Broker / Cap’t’list [Capitalist]',
+        'Continuation Note: Wife Mary W., sons Frederick & Henry, daughter-in-law Grace, and granddaughter Jennette follow on Sheet 1B (enumeration does not prove physical presence in Omaha on June 1 while en route to Nome).'
+      ].join('\n')
+    },
+    'sources/charles-bradley-rustin-1860-sioux-city-census.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/7667/images/4230555_00451',
+      transcript: [
+        '### EIGHTH CENSUS OF THE UNITED STATES — SIOUX CITY, IOWA (JUNE 6, 1860, PAGE 9)',
+        'Location: Sioux City, Woodbury County, Iowa, p. 9, dwelling 99, family 80, lines 27–28',
+        'Entries: C. B. Rustin (24, farmer, born Vermont) and Mary Rustin (24, born Ohio, $75 personal estate)',
+        'Marriage Column: Both marked married within the census year (1859–60)',
+        'Audit Note: Directly follows Gilbert and Sarah Rustin on p. 8; corroborates 41-year marriage count in 1900 and Feb. 1836 birth year for Mary.'
+      ].join('\n')
+    },
+    'sources/sarah-louise-dickerman-1860-sioux-city-census.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/7667/images/4230555_00450',
+      transcript: [
+        '### EIGHTH CENSUS OF THE UNITED STATES — SIOUX CITY, IOWA (JUNE 6, 1860, PAGE 8)',
+        'Location: Sioux City, Woodbury County, Iowa, p. 8, dwelling 89, family 71, lines 33–37',
+        'Head: Gilbert Rustin, 26, farmer, born Vermont (with Harriet, Charles, and Dwight)',
+        'Mother Entry: Sarah Rustin, entered age 52, born Vermont ($2,000 personal estate)',
+        'Audit Note: Entered age 52 conflicts by 6 years with age 58 expected from Dec. 3, 1801 birth; C. B. & Mary Rustin appear on the following page.'
+      ].join('\n')
+    },
+    'sources/charles-bradley-rustin-1850-mt-holly-census.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/8054/images/4206190_00731',
+      transcript: [
+        '### SEVENTH CENSUS OF THE UNITED STATES — MOUNT HOLLY, VERMONT (SEPTEMBER 7, 1850)',
+        'Location: Mount Holly, Rutland County, Vermont, dwelling 1087, family 1110, lines 40–42',
+        'Household Head: Orlando B. Dickerman (54, farmer, $2,500 real estate) and female age 54',
+        'Youth Enumerated: Charles Rustin, age 15, born Vermont, attended school',
+        'Audit Note: Strong surname/locality evidence bridging Charles Rustin to the Rutland County Dickerman family (age 15 is ~1 yr older than Mar. 1836; no relationship column in 1850).'
+      ].join('\n')
+    },
+    'sources/grace-rustin-1920-albemarle-census.jpg': {
+      sourceUrl: 'https://archive.org/download/14thcensusofpopu1878unit/page/n35.jpg',
+      transcript: [
+        '### FOURTEENTH CENSUS OF THE UNITED STATES — ALBEMARLE COUNTY, VIRGINIA (1920)',
+        'Location: Charlottesville Magisterial District, Albemarle County, VA, ED 2, sheet 3A, lines 7–9',
+        'Host Household: Cousin Russell Bradford (all three Rustin women enumerated as lodgers)',
+        'Lodgers: Grace H. Rustin (43, widowed, MA), Jeanette Rustin (22, single, entered born NE), and Mary Rustin [indexed Rastin] (20, single, NE)',
+        'Audit Note: Documents arrival in Charlottesville by 1920; Jeanette’s NE birthplace conflicts with CT in 1900/1930/1940/1985 and Mary’s age 20 is ~2 yrs high for Mar. 1901.'
+      ].join('\n')
+    },
+    'sources/grace-rustin-1930-albemarle-census.jpg': {
+      sourceUrl: 'https://archive.org/download/15thcensus2434unit/page/n24.jpg',
+      transcript: [
+        '### FIFTEENTH CENSUS OF THE UNITED STATES — ALBEMARLE COUNTY, VIRGINIA (APRIL 19, 1930)',
+        'Location: Charlottesville District (Meadowbrook Hills), Albemarle County, VA, ED 2-1, sheet 11B, family 240, lines 89–92',
+        'Head: Grace H. Rustin, 58, widow, Massachusetts (owns $25,000 home)',
+        'Daughter: Jennette Rustin, 30, single, born Connecticut',
+        'Additional Household: Widowed aunt Janet Hale (83) and cook'
+      ].join('\n')
+    },
+    'sources/grace-rustin-1940-charlottesville-census.jpg': {
+      sourceUrl: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/va/charlottesville-city-county/ed/104-8/m-t0627-04305-00667.jpg',
+      transcript: [
+        '### SIXTEENTH CENSUS OF THE UNITED STATES — CHARLOTTESVILLE, VIRGINIA (APRIL 30, 1940)',
+        'Location: Charlottesville, Virginia, ED 104-8, sheet 61A, lines 26–28',
+        'Head: Grace H. Rustin, 68, widowed, Massachusetts (owned home $10,000; same house in 1935)',
+        'Daughter (Informant): Jennette Rustin, 40, single, born Connecticut — office secretary (36 hrs/wk; same house in 1935)'
+      ].join('\n')
+    },
+    'sources/timothy-cowles-1830-farmington-census.jpg': {
+      sourceUrl: 'https://archive.org/download/populationsc18300007unit/page/n563.jpg',
+      transcript: [
+        '### FIFTH CENSUS OF THE UNITED STATES — FARMINGTON, CONNECTICUT (1830, SHEET 299)',
+        'Location: Farmington, Hartford County, CT, M19 roll 7, sheet 299, household 17 (between Gad Cowles and Selah Porter)',
+        'Head: Timothy Cowles',
+        'Household Tally: 7 total persons, including 1 male aged 40–49 and 1 female aged 40–49',
+        'Audit Note: Left sheet only; other six household members are unnamed.'
+      ].join('\n')
+    },
+    'sources/isaac-cowles-1832-rev-pension-saratoga.jpg': {
+      sourceUrl: 'https://www.fold3.com/file/12680964',
+      transcript: [
+        '### U.S. REVOLUTIONARY WAR PENSION FILE S.16089 — ISAAC COWLES (1832 DECLARATION, PAGE 4)',
+        'Applicant & Residence: Isaac Cowles of Farmington, Hartford County, Connecticut',
+        'Bible Birth Record: Interrogatories 1–2 cite family Bible giving birth July 31, 1756 [conflicts with secondary July 29, 1756]',
+        'Saratoga Service: Recounts march to Saratoga, fighting in the October 7, 1777 battle, and witnessing Gen. Burgoyne’s surrender on October 17, 1777',
+        'Pension Rating & Death: Rated private at $20.88/year (p. 2); Treasury notice (p. 28) confirms death June 5, 1837 and arrears paid to unnamed children.'
+      ].join('\n')
+    },
+    'sources/isaac-cowles-1835-cass-protest.jpg': {
+      sourceUrl: 'https://www.fold3.com/file/12680964',
+      transcript: [
+        '### U.S. REVOLUTIONARY WAR PENSION FILE S.16089 — PROTEST TO SEC. LEWIS CASS (PAGE 25)',
+        'Date & Addressee: August 6, 1835 — Autograph letter from Isaac Cowles (age 79) to Secretary of War Lewis Cass',
+        'Physical Detail: Notes letter was written by himself "free of glasses" at age 79',
+        'Commissions Itemized: 4th Sergeant (1776), Lieutenant (May 19, 1785), Captain (Jan. 13, 1789), Major (May 17, 1793), Lt. Col. Commandant 15th CT Regt. (May 27, 1796), and War of 1812 Capt./Lt. Col. (Jan./June 1813)',
+        'Audit Note: Proves his Lt. Col. rank was a postwar Connecticut militia commission (1796), NOT a Revolutionary War colonelcy.'
+      ].join('\n')
+    },
+    'sources/bob-loomis-1964-navy-register.jpg': {
+      sourceUrl: 'https://archive.org/details/registerofcommis1964wash/page/n271',
+      transcript: [
+        '### U.S. NAVY REGISTER OF COMMISSIONED & WARRANT OFFICERS (JANUARY 1, 1964, LEAF N271)',
+        'Officer: Robert Charles Loomis Jr.',
+        'Rank & Date of Rank: Lieutenant (Unrestricted Line), date of rank December 1, 1963',
+        'Designator: 1105 (Naval Reserve unrestricted line officer; later augmented to Regular Navy 1100 by Jan. 1966 register)',
+        'Privacy Note: Pre-cropped extract showing heading and officer name/rank line only (zero service number or SSN).'
+      ].join('\n')
+    },
+    'sources/salem-kast-1772-births.pdf': {
+      sourceUrl: 'https://archive.org/download/vitalrecordsofsa01sale/vitalrecordsofsa01sale.pdf#page=483',
+      transcript: [
+        '### VITAL RECORDS OF SALEM, MASSACHUSETTS — VOL. I, PAGES 479–480 (KAST BIRTHS)',
+        'Entry for Sarah: "Sarah, d. Philip Godfrid and Sally, Apr. 3, 1772."',
+        'Related 1770 Entries: Margaret McHard Kast (birth) and Elisabeth McHard Kast (baptism)',
+        'Audit Note: Matches Sarah K. Whitman’s New Market, AL gravestone birth date verbatim; mother’s maiden name is not stated directly in this register.'
+      ].join('\n')
+    },
+    'sources/kast-mchard-1770-haverhill-marriages.pdf': {
+      sourceUrl: 'https://archive.org/download/vitalrecordsofha02have/vitalrecordsofha02have.pdf#page=101',
+      transcript: [
+        '### VITAL RECORDS OF HAVERHILL, MASSACHUSETTS — VOL. II, PAGES 95–96, 186, 210',
+        '1764 Marriage: Sarah McHard married George Duncan of Boston, January 21, 1764',
+        '1770 Marriage License: January 22, 1770 license (P.R.71) for Philip Godfrid Kast (Salem physician, age 31) and Sarah Duncan (age 29)',
+        'Audit Note: License alone does not explicitly equate Sarah Duncan with the 1764 bride Sarah McHard (compare James McHard’s 1781 bond co-surety signature and 1770 Salem McHard middle names).'
+      ].join('\n')
+    },
+    'sources/stow-whitman-1765-births.pdf': {
+      sourceUrl: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=100',
+      transcript: [
+        '### VITAL RECORDS OF STOW, MASSACHUSETTS — PAGES 98–100 (WHITMAN BIRTHS)',
+        'Daniel Whitman: "Daniel, s. Zachariah and Elizabeth, Mar. 7, 1765." (p. 98)',
+        'John Whitman Esq.: "John Esq., —, 1688, in Hull. G.R.1." (p. 99)',
+        'Zacheriah (1722): "Zacheriah, s. John and Margret, Nov. 18, 1722." (p. 100)',
+        'Zechariah (1747): "Zechariah, s. Zechariah and Elizabeth, Aug. 22, 1747." (p. 100)',
+        'Audit Note: Separates father Zachariah (1722) from son Zechariah (1747); no maternal maiden surnames appear in these entries.'
+      ].join('\n')
+    },
+    'sources/whitman-gates-1747-stow-intention.pdf': {
+      sourceUrl: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=39',
+      transcript: [
+        '### VITAL RECORDS OF STOW, MASSACHUSETTS — PAGES 37 & 222 (GATES & WHITMAN)',
+        'Marriage Intention (p. 222): "Zechariah and Elizabeth Gates, int. Feb. 14, 1746–7."',
+        'Candidate Birth (p. 37): "Elizabeth, d. Daniel and Anna [Gates], May 30, 1724" (listed alongside other Stow Elizabeth Gates entries)',
+        'Audit Note: Entry p. 222 is a marriage intention ONLY (Feb. 14, 1746/47), NOT a wedding date.'
+      ].join('\n')
+    },
+    'sources/whitman-clark-1758-stow-cemetery.pdf': {
+      sourceUrl: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=269',
+      transcript: [
+        '### VITAL RECORDS OF STOW, MASSACHUSETTS — PAGE 267 (OLD CEMETERY, G.R.1)',
+        'Margaret Entry: "Margaret, w. John Esq., d. Rev. Thomas Clark, Oct. 16, 1758, in 66th y. G.R.1."',
+        'John Entry: "John Esq., Aug. 3, 1772. G.R.1."',
+        'Audit Conflict: Age "in 66th y." on Oct. 16, 1758 implies birth c. 1692–93, conflicting by ~5 years with the Oct. 28, 1687 Chelmsford birth of Margaret Clarke (who would have been 70).'
+      ].join('\n')
+    },
+    'sources/whitman-damon-1719-lexington-marriage.pdf': {
+      sourceUrl: 'https://archive.org/download/recordofbirthsma01lexi/recordofbirthsma01lexi.pdf#page=173',
+      transcript: [
+        '### LEXINGTON, MASSACHUSETTS — RECORD OF BIRTHS, MARRIAGES & DEATHS (PP. 20, 109, 159)',
+        'Source Book: Original Lexington Town Book I, p. 15',
+        'Marriage Date: March 5, 1719 [1718/19 O.S.]',
+        'Groom: Mr. John Whitman, of Stow',
+        'Bride: Mrs. Margeret Damon, of Lexington',
+        'Companion Birth (p. 20): Margret, daughter of John & Margret Damon of Charlestown, born Nov. 7, 1714 (bapt. Nov. 28)',
+        'Audit Note: Marriage entry does not state bride’s maiden name Clark, prior husband, or John’s marriage order.'
+      ].join('\n')
+    },
+    'sources/dickerman-sperry-1765-north-haven-marriage.pdf': {
+      sourceUrl: 'https://archive.org/download/cu31924092205867/cu31924092205867.pdf#page=22',
+      transcript: [
+        '### EARLY CONNECTICUT MARRIAGES (BAILEY, BOOK 6, PP. 15–16) — NORTH HAVEN CHURCH',
+        'Church: North Haven Congregational Church, Connecticut',
+        'Marriage Date: August 21, 1765',
+        'Couple: Isaac Dickerman & Cibel [Sybil] Sperry, M. C. [Mount Carmel]',
+        'Audit Note: Supplies Sybil’s maiden surname Sperry; names neither parents nor children.'
+      ].join('\n')
+    },
+    'sources/dickerman-1766-new-haven-births.pdf': {
+      sourceUrl: 'https://archive.org/download/vitalrecordsofne01orde/vitalrecordsofne01orde.pdf#page=395',
+      transcript: [
+        '### VITAL RECORDS OF NEW HAVEN, 1649–1850 — PART I, PAGES 377, 390, 433',
+        'Simeon Entry (p. 377): "Simeon ye Son of Isaac Dickerman was born July 20th A.D. 1766." [mother omitted]',
+        'Later Children (pp. 390, 433): Amasia (1771) and Sibel (1783) recorded to "Isaac & Sibel Dickerman"',
+        'Namesake Caution: Page 433 also lists a separate couple "Isaac & Hannah Dickerman"; Simeon’s entry alone does not name his mother.'
+      ].join('\n')
+    },
+    'sources/whitman-alcock-1670-marriage-contract.pdf': {
+      sourceUrl: 'https://archive.org/download/suffolkdeeds06suff/suffolkdeeds06suff.pdf#page=289',
+      transcript: [
+        '### SUFFOLK DEEDS, LIBER VI — FOLIOS 243–246 (MARRIAGE ARTICLES, OCT. 25, 1670)',
+        'Date: Executed October 25, 1670; acknowledged and entered October 26, 1670',
+        'Groom: Zachariah Whitman of Hull (cites bequest from late uncle Zachariah Whitman in Milford, CT)',
+        'Bride: Sarah Alcock, daughter of the late Dr. John Alcock of Roxbury, physician',
+        'Other Kin & Estate: Names Sarah’s uncle Samuel Alcock, sisters Anna and Mary, and a farm at Assibath',
+        'Audit Note: Prenuptial contract anticipating marriage (confirmed as married wife in Suffolk Deeds VIII fols. 244–245, Sept. 4, 1673); contingent provisions name no actual children.'
+      ].join('\n')
+    },
+    'sources/zachariah-whitman-1726-hull-vitals.pdf': {
+      sourceUrl: 'https://archive.org/download/vitalrecordsofhu00hull/vitalrecordsofhu00hull.pdf#page=42',
+      transcript: [
+        '### VITAL RECORDS OF HULL, MASSACHUSETTS — PAGES 38 & 75 (WHITMAN ENTRIES)',
+        'Birth (p. 38): "Eunice, d. Zacariah and Sarah, Apr. 10, 1696."',
+        'Deaths (p. 75): "Eunes, Oct. 5, 1703" and "Rev. Zacariah Whitman, Nov. 5, 1726."',
+        'Audit Note: Confirms Rev. Zachariah Whitman’s exact death date at Hull; does not name Sarah’s maiden family or prove Deacon John Whitman’s parentage.'
+      ].join('\n')
+    },
+    'sources/sarah-alcock-1650-roxbury-baptism.pdf': {
+      sourceUrl: 'https://archive.org/download/reportofrecordco06bost_0/reportofrecordco06bost_0.pdf#page=130',
+      transcript: [
+        '### ROXBURY CHURCH RECORDS (BOSTON RECORD COMMISSIONERS VOL. 6, PP. 118–119)',
+        'Year & Date: 1650 — Month 3, Day 26 [May 26, 1650 Old Style]',
+        'Baptism Entry: "Anna and Sarah, daughters of Mr. John Alcocke"',
+        'Audit Note: Records joint baptism date only (neither exact birth dates nor twin status is stated); matches sisters Anna & Sarah named in Suffolk Deeds VI fols. 243–246.'
+      ].join('\n')
+    },
+    'sources/deacon-john-whitman-1645-weymouth-ensign.pdf': {
+      sourceUrl: 'https://archive.org/download/cu31924091024582/cu31924091024582.pdf#page=117',
+      transcript: [
+        '### RECORDS OF THE GOVERNOR & COMPANY OF MASSACHUSETTS BAY — VOL. II, PP. 96–98, 167',
+        'May 14, 1645 Court: Chose "John Whiteman" and two others to end small causes in Waymoth and confirmed him Ensign of Weymouth’s militia',
+        '1646 Reappointment (p. 167): Lists John Whitman again for Weymouth',
+        'Audit Note: Confirms civil and military leadership at Weymouth without claiming he was "first ensign" or stating church deacon office.'
+      ].join('\n')
+    },
+    'sources/deacon-john-whitman-1681-ensign-discharge.pdf': {
+      sourceUrl: 'https://archive.org/download/recordsofgoverno05mass/recordsofgoverno05mass.pdf#page=324',
+      transcript: [
+        '### RECORDS OF THE GOVERNOR & COMPANY OF MASSACHUSETTS BAY — VOL. V, PAGE 306',
+        'Date: March 16, 1680/81',
+        'Order: Grants request of John Whitman, long an ensign of Weymouth’s foot company, for discharge on grounds of age and illness',
+        'Successor Appointed: Ephraim Hunt Junior',
+        'Audit Note: Brackets 36 years of Weymouth ensign service (1645–1681) without stating exact age or church office.'
+      ].join('\n')
+    },
+    'sources/hooker-willett-1658-plymouth-marriage.pdf': {
+      sourceUrl: 'https://archives.lib.state.ma.us/server/api/core/bitstreams/f7573f85-93e1-4640-9778-c22014044fd7/content#page=35',
+      transcript: [
+        '### PLYMOUTH COLONY RECORDS — BIRTHS, MARRIAGES & DEATHS (PAGE 21)',
+        'Marriage Date: September 22, 1658 — Plymouth Colony',
+        '### VERBATIM ENTRY',
+        '> "Mr Samuell Hooker married to Mis Mary Willett the 22cond of September, 1658."',
+        'Audit Note: Directly proves the 1658 union of Samuel Hooker and Mary Willett; neither father is named in this register entry.'
+      ].join('\n')
+    },
+    'sources/mary-willett-1887-norwalk-slate-reading.pdf': {
+      sourceUrl: 'https://archive.org/download/newyorkgenealogi1887gree/newyorkgenealogi1887gree.pdf#page=161',
+      transcript: [
+        '### NEW YORK GENEALOGICAL & BIOGRAPHICAL RECORD — APRIL 1887, PAGES 73–75',
+        'Author: Commander Edward Hooker (eyewitness inspection at East Norwalk, CT prior to 1890 monument)',
+        '### VERBATIM READING OF ORIGINAL SMALL BLUE SLATE (P. 74)',
+        '> "Here lyes the body of Mrs. Mary Buckingham, aged 77 years. Died June ye 24, 1712."',
+        'Audit Correction: Proves the original 1712 stone gave age 77 (conflicting with age 74 for Nov. 10, 1637 birth) and did NOT name Samuel Hooker or Capt. Thomas Willett (added on the 1890 descendant monument, 178 years later).'
+      ].join('\n')
+    },
+    'sources/rev-thomas-hooker-1647-will-inventory.pdf': {
+      sourceUrl: 'https://cga.ct.gov/hco/books/The_Public_Records_of_the_Colony_of_Connecticut_1665.pdf#page=514',
+      transcript: [
+        '### PUBLIC RECORDS OF THE COLONY OF CONNECTICUT — VOL. I, PAGES 498–502',
+        'Testator & Declaration Date: Rev. Thomas Hooker of Hartford — declared July 7, 1647',
+        'Wife & Children Named: Wife Susanna; eldest son John [distinct from later grandson Hon. John Hooker of Farmington!]; son Samuell (conditional bequest of his library); daughter Sarah',
+        'Estate Inventory: Taken April 21, 1649 — total £1,136 15s (including £300 library)',
+        'Evidentiary Scope: Directly proves Rev. Thomas Hooker -> Rev. Samuel Hooker.'
+      ].join('\n')
+    },
+    'sources/willett-browne-1636-plymouth-marriage.pdf': {
+      sourceUrl: 'https://archives.lib.state.ma.us/server/api/core/bitstreams/d73c9634-168a-40c8-ade2-7809c6f3041e/content#page=65',
+      transcript: [
+        '### PLYMOUTH COLONY RECORDS — COURT ORDERS VOL. I, PAGE 43',
+        'Marriage Date: July 6, 1636 — Plymouth Colony',
+        '### VERBATIM ENTRY',
+        '> "July 6 [1636]. Thomas Willet & Mary Browne were married."',
+        'Audit Note: Proves exact 1636 marriage date; names neither parents nor children.'
+      ].join('\n')
+    },
+    'sources/john-browne-1662-will-willett.pdf': {
+      sourceUrl: 'https://sail1620.org/images/downloads/The_Mayflower_Descendant_Quarterly_Magazine_of_Pilgrim_History_and_Genealogy___Massachusetts_Society_of_Mayflower_Descendants/the_mayflower_descendant___quarterly_magazine_vol_18_massachusetts_society__1915_.pdf#page=25',
+      transcript: [
+        '### THE MAYFLOWER DESCENDANT VOL. XVIII (1916) — PAGES 14, 18–19',
+        'Source: Plymouth Colony Wills & Inventories, Book 2, Part 2, fol. 79b',
+        'Testator & Dates: Mr. John Browne Sr. of Rehoboth; will dated April 7, 1662 (codicil witnessed by Roger Williams); exhibited October 3, 1662',
+        'Daughter Mary Clause: Leaves "Mary my Daughter the wife of Thomas Willett" twelve pence yearly in old silver coin as a loving memorial',
+        'Court Endorsement: Plymouth Court styles him Captain Thomas Willett and affirms Mary’s dutiful respect to her father (cautioning against adverse inference from the token bequest)',
+        'Audit Note: Proves Mary Browne’s father and marriage to Capt. Thomas Willett without identifying children of Thomas & Mary.'
+      ].join('\n')
+    },
+    'sources/capt-thomas-willett-1674-swansey-burial.pdf': {
+      sourceUrl: 'https://archives.lib.state.ma.us/server/api/core/bitstreams/f7573f85-93e1-4640-9778-c22014044fd7/content#page=65',
+      transcript: [
+        '### PLYMOUTH COLONY RECORDS — BIRTHS, MARRIAGES & DEATHS (PAGE 51, SWANSEY)',
+        'Town Return: Swansey clerk Nicholas Tanner’s return of burials (1674)',
+        '### VERBATIM ENTRY',
+        '> "Capt Thomas Willett, the 3 day of August, 1674."',
+        'Audit Conflict: Enters August 3, 1674 under burials (omitting a death verb), conflicting by one day with "August ye 4 ... 1674" on the gravestone copy.'
+      ].join('\n')
+    },
+    'sources/william-rice-1850-lowndes-census.pdf': {
+      sourceUrl: 'https://archive.org/download/7thcensus0007unit/7thcensus0007unit.pdf#page=453',
+      transcript: [
+        '### SEVENTH CENSUS OF THE UNITED STATES — LOWNDES DISTRICT, ALABAMA (SEPT. 17, 1850)',
+        'Location: Lowndes District, Lowndes County, AL, sheet 104, family 16 (PDF p. 453)',
+        'Head: William Rice, 63, "M P Clergyman" [Methodist Protestant — NOT Baptist!], born Virginia',
+        'Household: Charlotte Rice (57, born Georgia), Wesley P. (22, AL), Rebecca C. (19, AL), and Josephine J. (17, AL)',
+        'Audit Note: Directly corrects denomination to Methodist Protestant (matching 1841–43 Lowndes Chronicle) and confirms Josephine J. in William & Charlotte’s household.'
+      ].join('\n')
+    },
+    'sources/james-kast-whitman-1850-lowndes-census.pdf': {
+      sourceUrl: 'https://archive.org/download/7thcensus0007unit/7thcensus0007unit.pdf#page=492',
+      transcript: [
+        '### SEVENTH CENSUS OF THE UNITED STATES — LOWNDES DISTRICT, ALABAMA (OCT. 21, 1850)',
+        'Location: Lowndes District, Lowndes County, AL, sheet 123B, lines 34–40 (PDF p. 492)',
+        'Head & Spouse: James K. Whitmon [Whitman] (37, Merchant, Virginia) and Mary B. (31, South Carolina)',
+        'Children Listed: Sarah K. (9), Hugh B. (7), Cecil (5), Margaret (3), and James (1), all born Alabama',
+        'Audit Note: Predates 1857 birth of Mamie; matches Virginia/South Carolina parental birthplaces reported by Mary Whitman (1880) and Mamie W. Powell (1910).'
+      ].join('\n')
+    },
+    'sources/frederick-rustin-1912-ky-appeal.pdf': {
+      sourceUrl: 'https://static.case.law/ky/151/case-pdfs/0103-01.pdf',
+      transcript: [
+        '### COURT OF APPEALS OF KENTUCKY — AETNA LIFE INSURANCE CO. v. RUSTIN (151 KY. 103)',
+        'Decision Date: December 10, 1912 — Opinion by Chief Justice Hobson (pp. 103–109)',
+        'Parties: Four accident-insurance appellants vs. Appellee Grace H. Rustin, widow of Omaha physician Dr. Frederick Rustin (d. Sept. 2, 1908)',
+        'Holding (p. 109): Judgment affirmed for widow Grace H. Rustin on the consolidated Louisville accident-policy verdict (rehearing denied Feb. 4, 1913, 152 Ky. 42)',
+        'Audit Note: Appellate affirmance resolves the civil accident-insurance dispute without identifying the shooter.'
+      ].join('\n')
+    },
+    'sources/timothy-cowles-1850-farmington-census.pdf': {
+      sourceUrl: 'https://archive.org/download/7thcensus0034unit/7thcensus0034unit.pdf#page=240',
+      transcript: [
+        '### SEVENTH CENSUS OF THE UNITED STATES — FARMINGTON, CONNECTICUT (AUGUST 20, 1850)',
+        'Location: Farmington, Hartford County, CT, M432 roll 34, dwelling 380, family 415, lines 35–37 (PDF p. 240)',
+        'Head: Timothy Cowles, 66, Farmer ($35,000 real estate), born Connecticut',
+        'Household: Catharine Cowles (63, CT) and Cynthia Goodyear (36, CT)',
+        'Audit Note: Confirms ages and Farmington residence of Timothy & Catharine Cowles (no relationship column or maiden name in 1850).'
       ].join('\n')
     }
   };
