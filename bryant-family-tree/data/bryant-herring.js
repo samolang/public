@@ -441,12 +441,12 @@
       tidbits: [
         {
           title: 'Death-Row Ministry to Kirk Bloodsworth — First U.S. DNA Exoneree',
-          text: 'His April 20, 2019 Baltimore Sun obituary by Frederick N. Rasmussen details how Deacon Rose ministered on death row to Kirk N. Bloodsworth (exonerated by DNA in 1993), received him into the Catholic Church, accompanied him to his mother’s viewing in Cambridge, and remained a lifelong mentor.',
+          text: 'His April 20, 2019 Baltimore Sun obituary by Frederick N. Rasmussen details how Deacon Rose ministered on death row to Kirk N. Bloodsworth (exonerated by DNA in 1993), received him into the Catholic Church, accompanied him to his mother’s viewing in Cambridge, and remained a lifelong mentor. Paul McMullen’s April 23, 2019 Catholic Review tribute reports that Kirk Bloodsworth served among the eulogists at Deacon Rose’s funeral Mass (no eulogy text or recording published; 2007 interview remarks quoted in the article belong to the earlier interview rather than the eulogy).',
           confidence: 'verified'
         },
         {
-          title: 'Navy Veteran, Johns Hopkins ’56 (Phi Beta Kappa), Columbia Ph.D. & USNA/Frostburg Professor',
-          text: 'Served in the Navy (1950–54), graduated Phi Beta Kappa from Johns Hopkins (1956), earned his M.A. and Ph.D. from Columbia, served on the U.S. Naval Academy faculty (1958–68) while coaching fencing at St. John’s College in Annapolis, and taught at Frostburg State (1968–89; where the Al and Abbie Rose Memorial Scholarship honors them).',
+          title: 'Navy Veteran, Johns Hopkins ’56 (Phi Beta Kappa), Columbia Ph.D. (1965 Conrad Thesis) & USNA/Frostburg Professor',
+          text: 'Served in the Navy (1950–54), graduated Phi Beta Kappa from Johns Hopkins (1956), and completed his 1965 Columbia University Ph.D. thesis "Joseph Conrad and the eighteen-nineties" (187 leaves, bibliography ll. 179–187; Columbia CLIO 1939022 / OCLC 82869818, call nos. 378.7CXO R727, MICROFLM FC66- 6953, CXO R717; Library of Congress name authority no99085751 "Rose, Alan Manuel, 1930-" citing OCLC 17634234). Served on the U.S. Naval Academy faculty (1958–68) while coaching fencing at St. John’s College in Annapolis and taught at Frostburg State (1968–89; where the Al and Abbie Rose Memorial Scholarship honors them).',
           confidence: 'verified'
         },
         {
@@ -475,14 +475,16 @@
           notes: 'Contemporaneous official U.S. Naval Academy faculty listing entering Instructor Alan M. Rose, A.B., M.A., among Officers and Civilian Instructors.'
         }
       ],
-      chartNotes: 'Verified by Frederick N. Rasmussen’s Apr. 20, 2019 Baltimore Sun staff obituary (p. A8) and corroborated contemporaneously by the 1958–59 U.S. Naval Academy Annual Register (p. 8).',
+      chartNotes: 'Verified by Frederick N. Rasmussen’s Apr. 20, 2019 Baltimore Sun staff obituary (p. A8), Paul McMullen’s Apr. 23, 2019 Catholic Review report (naming Kirk Bloodsworth as a funeral eulogist), 1958–59 U.S. Naval Academy Annual Register (p. 8), Columbia CLIO 1939022 (OCLC 82869818), and LC name authority no99085751 ("Rose, Alan Manuel, 1930-", OCLC 17634234).',
       nextLookups: [
-        'Archive Kirk Bloodsworth’s 2019 funeral eulogy remarks.'
+        'Consult Columbia University Libraries (CLIO 1939022 / OCLC 82869818 & 17634234) for pages of his 1965 dissertation "Joseph Conrad and the eighteen-nineties" and archive any recording/text of Kirk Bloodsworth’s 2019 funeral eulogy.'
       ],
       sources: [
         { label: 'The Baltimore Sun — Alan M. Rose Obituary (Apr. 20, 2019, p. A8)', url: 'https://www.newspapers.com/image/555842658/' },
+        { label: 'Catholic Review — "Deacon Alan M. Rose, who ministered in hospice and prisons, dies at 88" by Paul McMullen (Apr. 23, 2019)', url: 'https://catholicreview.org/deacon-alan-m-rose-who-ministered-in-hospice-and-prisons-dies-at-88/' },
+        { label: 'Columbia University Libraries CLIO 1939022 — "Joseph Conrad and the eighteen-nineties" (1965 Ph.D. thesis, OCLC 82869818)', url: 'https://clio.columbia.edu/catalog/1939022' },
+        { label: 'Library of Congress Name Authority no99085751 — Rose, Alan Manuel, 1930- (OCLC 17634234)', url: 'https://id.loc.gov/authorities/names/no99085751' },
         { label: 'U.S. Naval Academy Annual Register, 1958–59 (p. 8 via Internet Archive)', url: 'https://archive.org/download/annualregiste19581959unse/page/n21.jpg' },
-        { label: 'Catholic Review Obituary — Deacon Alan M. Rose (Apr. 2019)', url: 'https://catholicreview.org/' },
         { label: 'Frostburg State University — Al and Abbie Rose Memorial Scholarship', url: 'https://www.frostburg.edu/' }
       ]
     },
@@ -991,8 +993,13 @@
           confidence: 'verified'
         },
         {
-          title: 'Wofford Class of 1937 (The Bohemian, p. 36) & Oct. 16, 1940 GMC Draft Card',
-          text: 'Wofford College’s 1937 Bohemian (p. 36) documents Ralph S. Bryant, A.B., of Marion, S.C. (Sigma Upsilon, Beta Pi Theta, Delta Chi Alpha, International Relations Club) separately from Marion classmate Evander Cullen Bryant, confirming Class of 1937 alongside the Feb. 23, 1946 Florence Morning News. His signed Oct. 16, 1940 Baldwin County, Ga. draft registration (Vinson Hall, Georgia Military College) locks his exact birth date and place (Aug. 14, 1915, Huntington, Ga.), mother Mrs. Lillie McMillan Bryant (Evans St., Marion, S.C.), and height 6 ft. 1 in. (155 lbs., hazel eyes, per reverse).',
+          title: 'Wofford Class of 1937 (The Bohemian, p. 36), Wofford College Journal (1934–37) & SMU M.A. (1938)',
+          text: 'Wofford College’s 1937 Bohemian (p. 36) documents Ralph S. Bryant, A.B., of Marion, S.C. (Sigma Upsilon, Beta Pi Theta, Delta Chi Alpha, International Relations Club) separately from Marion classmate Evander Cullen Bryant, confirming Class of 1937 alongside the Feb. 23, 1946 Florence Morning News. In The Wofford College Journal (Vols. 45–47), he served as Assistant Editor with R. M. Phillips (Vol. 45 issues 1, 3, 5; Vol. 46(5) May 1936) and Contributing Editor (Vol. 47(3–5) Feb.–May 1937, distinct from Circulation Manager Cullen Bryant), publishing poetry and fiction under verified issue dates: "Refrain" & "Autumn" (Feb. 1936, 46(3); "Refrain" won the February poetry prize announced in May 1936, 46(5)), "Christianity," "Opportunity" & "Creation’s Unity" (Apr. 1936, 46(4)), "Retribution?," "Upsets" (class novel chapter), "Egoist" & "Friend" (May 1936, 46(5)), "Summer Evening" (Dec. 1936, 47(2)), and "Paradise Garden" (Feb. 1937, 47(3)). Awarded a Southern Methodist University graduate trustee scholarship (Dallas Journal, May 19, 1937, p. 11), he earned his SMU M.A. in summer 1938 and became Head of the Spanish Department at Georgia Military College (Macon Telegraph, Sept. 4, 1938, p. 11) before signing his Oct. 16, 1940 GMC draft card (Aug. 14, 1915, Huntington, Ga.; mother Mrs. Lillie McMillan Bryant, Evans St., Marion; 6 ft. 1 in., 155 lbs.).',
+          confidence: 'verified'
+        },
+        {
+          title: '1944 Marion Memorial Service & Florence AAF Posthumous Medal Presentation',
+          text: 'Contemporary South Carolina press details the tributes following his April 29, 1944 loss: The State (May 20, 1944, p. 1 — paralleling the May 18 Florence Morning News and not an independent source) notes his Feb. 4, 1944 overseas departure, deputy squadron commanding officer and operations officer duties, prior Air Medal, and reported Aug. 17, 1943 marriage to Gleaves Fields; the Florence Morning News (June 1, 1944, p. 2) covers his May 28 Marion Methodist memorial service featuring the Marion County State Guard, flag presentation by E. B. Hamer, a tribute and original poem by C. A. Willcox Jr., and remarks by Shaw Field’s Maj. H. E. Keller; and the Sumter Item (Dec. 28, 1944, p. 6) reports Col. Arthur I. Ennis presenting the posthumous Silver Star and Air Medal to widow Gleaves Fields Bryant at a Florence Army Air Field retreat ceremony (note: the Dec. 1944 dispatch shifted both his undergraduate and SMU graduate degree years two years later than the contemporary 1937 Bohemian and Sept. 1938 Macon Telegraph records).',
           confidence: 'verified'
         }
       ],
@@ -1014,6 +1021,22 @@
           type: 'census',
           citation: '1920 U.S. Federal Census, Conway, Horry County, South Carolina (NARA)',
           notes: 'The schedule names Ralph without a middle name.'
+        },
+        {
+          file: 'sources/ralph-bryant-1936-wofford-journal-may.pdf',
+          title: 'Wofford College Journal, Vol. 46 No. 5 (May 1936) — Cover & Closing Masthead (Assistant R. S. Bryant)',
+          year: 1936,
+          type: 'vital',
+          citation: 'Wofford College, The Journal, Vol. 46, No. 5 (May 1936), cover & closing masthead, PDF pp. 127 & 157 (Internet Archive)',
+          notes: 'Establishes the correct May 1936 issue framing (enclosing Retribution?, Upsets, Egoist, Friend, and the prize list awarding the February poetry prize for Refrain) and lists R. S. Bryant as Assistant Editor.'
+        },
+        {
+          file: 'sources/ralph-bryant-1937-wofford-journal-feb.pdf',
+          title: 'Wofford College Journal, Vol. 47 No. 3 (Feb. 1937) — "Paradise Garden" Contents & Masthead (R. S. vs. Cullen Bryant)',
+          year: 1937,
+          type: 'vital',
+          citation: 'Wofford College, The Journal, Vol. 47, No. 3 (Feb. 1937), cover, contents & closing masthead, PDF pp. 65, 67 & 95 (Internet Archive)',
+          notes: 'Establishes Feb. 1937 issue for short story "Paradise Garden" (Ralph S. Bryant, p. 11) and distinguishes Contributing Editor R. S. Bryant from Business Staff Circulation Manager Cullen Bryant on the same masthead.'
         },
         {
           file: 'sources/ralph-bryant-1937-wofford-bohemian.jpg',
@@ -1124,15 +1147,24 @@
         }
       ],
       chartNotes:
-        '1937 Wofford Bohemian (p. 36) separates Ralph S. Bryant (A.B., Marion) from classmate Evander Cullen Bryant. Signed Oct. 16, 1940 draft card locks birth as Aug. 14, 1915, Huntington, Ga. (reverse notes Baldwin Co., Ga. registration, 6 ft. 1 in., 155 lbs.). Silver Star card cites G.O. #453, Hq. 8th Air Force, June 12, 1944. Florence Morning News reports him as a groomsman at brother James Edward Bryant’s May 17, 1939 Marion wedding (May 22, 1939, p. 8) and announces his April 29 loss on May 18, 1944 (p. 4, naming mother Mrs. Lillie McMillan Bryant, all six brothers’ wartime postings, and a May 28 Methodist memorial). Interment card names Mrs. Gleaves F. Bryant; marriage record still needed.',
+        '1937 Wofford Bohemian (p. 36) and Feb. 1937 Wofford College Journal masthead separate Ralph S. Bryant (A.B., Contributing Editor) from classmate Evander Cullen Bryant (Circulation Manager). Vols. 45–47 covers/contents establish exact 1934–37 Journal issue dates; keep Dec. 1935 (46(2), pp. 22–23) editorial "This and That" (six proposed campus rules signed "R. S. B.") strictly caveated as probable authorship (only matching masthead initials, no expanded byline). Signed Oct. 16, 1940 draft card locks birth as Aug. 14, 1915, Huntington, Ga.; May 1937 Dallas Journal & Sept. 1938 Macon Telegraph verify SMU trustee scholarship, summer 1938 M.A., and GMC Spanish chair (prefer over the Dec. 28, 1944 Sumter Item’s two-year degree-date offset). Silver Star card cites G.O. #453, Hq. 8th Air Force, June 12, 1944; May 20, 1944 State (paralleling May 18 Florence) reports Aug. 17, 1943 marriage to Gleaves Fields (official marriage return still needed).',
       nextLookups: [
-        'Retrieve the full text of General Orders #453 (Hq. 8th Air Force, June 12, 1944) and his marriage record with Gleaves F. Bryant.'
+        'Retrieve the full text of General Orders #453 (Hq. 8th Air Force, June 12, 1944), his official Aug. 1943 marriage return with Gleaves Fields, and SMU’s Aug. 1938 commencement program / thesis shelf list.'
       ],
       sources: [
+        { label: 'Wofford College — The Journal, Vol. 46 No. 5 (May 1936, PDF pp. 127 & 157, Internet Archive)', url: 'https://archive.org/download/woffordcollegejo4619woff/woffordcollegejo4619woff.pdf#page=127' },
+        { label: 'Wofford College — The Journal, Vol. 47 No. 3 (Feb. 1937, "Paradise Garden" & masthead, PDF p. 65, Internet Archive)', url: 'https://archive.org/download/woffordcollegejo4719woff/woffordcollegejo4719woff.pdf#page=65' },
+        { label: 'Wofford College — The Journal, Vol. 45 (1934–35 Assistant), Vol. 46(3–4) (Feb. & Apr. 1936 Poems) & Vol. 47(2,4–5) (Dec. 1936–May 1937)', url: 'https://archive.org/download/woffordcollegejo4619woff/woffordcollegejo4619woff.pdf#page=61' },
+        { label: 'Wofford College — The Journal, Vol. 46 No. 2 (Dec. 1935, "This and That" signed R. S. B. — probable-authorship lead)', url: 'https://archive.org/download/woffordcollegejo4619woff/woffordcollegejo4619woff.pdf#page=29' },
         { label: 'Wofford College — The Bohemian, 1937 Seniors, p. 36 (Internet Archive)', url: 'https://archive.org/details/bohemianyearbook2019woff/page/n39' },
+        { label: 'The Dallas Journal — SMU Graduate Trustee Scholarship Award (May 19, 1937, p. 11)', url: 'https://www.newspapers.com/image/1222547888/' },
+        { label: 'The Macon Telegraph — GMC Head of Spanish Department & Summer 1938 SMU M.A. (Sept. 4, 1938, p. 11)', url: 'https://www.newspapers.com/image/826250097/' },
         { label: 'Florence Morning News — James Edward Bryant Marion Wedding (May 22, 1939, p. 8, Ralph groomsman)', url: 'https://www.newspapers.com/image/983397477/' },
         { label: 'Fold3 — WWII Draft Registration Card, Ralph Sherwood Bryant (Oct. 16, 1940)', url: 'https://www.fold3.com/file/647160063' },
         { label: 'Florence Morning News — "Ralph S. Bryant Dies in Action" (May 18, 1944, p. 4)', url: 'https://www.newspapers.com/image/983266861/' },
+        { label: 'The State (Columbia, SC) — "Captain Bryant, Marion, Killed" (May 20, 1944, p. 1)', url: 'https://www.newspapers.com/image/748901722/' },
+        { label: 'Florence Morning News — "Memorial Services for Capt. Bryant" & Willcox Poem (June 1, 1944, p. 2)', url: 'https://www.newspapers.com/image/983270990/' },
+        { label: 'The Item (Sumter, SC) — Posthumous Silver Star & Air Medal Presentation to Widow (Dec. 28, 1944, p. 6)', url: 'https://www.newspapers.com/image/668954270/' },
         { label: 'USAAF Silver Star Decoration Card — Capt. Ralph S. Bryant, G.O. #453 (June 12, 1944)', url: 'https://www.armyaircorpsmuseum.org/nara-award-cards/pictures/4530002_169_0947.jpg' },
         { label: 'Fold3 / NARA Missing Air Crew Report (MACR 5473 — B-24H 41-28784, Apr. 29, 1944)', url: 'https://www.fold3.com/' },
         { label: 'American Battle Monuments Commission (Cambridge American Cemetery — Plot A, Row 5, Grave 32)', url: 'https://www.abmc.gov/' },
@@ -1163,14 +1195,14 @@
           confidence: 'verified'
         },
         {
-          title: 'Brother & Correspondent in Winthrop Accession 546 & Contemporary Family Press (1929–44)',
-          text: 'Family letters exchanged with elder brother Frederic Morse Bryant Jr. survive in Winthrop University’s Louise Pettus Archives (Accession 546). Contemporary South Carolina press also records mother Mrs. F. M. Bryant’s Marion reception for the new Mrs. Malcolm Bryant with a guest-written bride’s advice book (Morning News Review, Jan. 26, 1929, p. 8), Malcolm serving as groomsman at brother James Edward Bryant’s May 17, 1939 Marion wedding (Florence Morning News, May 22, 1939, p. 8), and his U.S. Army service in North Africa in brother Capt. Ralph Sherwood Bryant’s May 18, 1944 KIA notice (p. 4).',
+          title: 'Brother & Correspondent in Winthrop Accession 546 & Contemporary Family Press (1929–51)',
+          text: 'Family letters exchanged with elder brother Frederic Morse Bryant Jr. survive in Winthrop University’s Louise Pettus Archives (Accession 546). Contemporary South Carolina press records mother Mrs. F. M. Bryant’s Marion reception for the new Mrs. Malcolm Bryant with a guest-written bride’s advice book (Morning News Review, Jan. 26, 1929, p. 8), Malcolm serving as groomsman at brother James Edward Bryant’s May 17, 1939 Marion wedding (Florence Morning News, May 22, 1939, p. 8), his U.S. Army service in North Africa in brother Capt. Ralph Sherwood Bryant’s May 18, 1944 KIA notice (p. 4; echoed in The State, May 20, 1944, p. 1), and Capt. Malcolm McMillan Bryant of Fort Bragg serving as best man at his son’s Dec. 16, 1950 Camden wedding at Lyttleton Street Methodist Church, where antique candelabras he had brought from Germany adorned the choir rails (The State, Jan. 20, 1951, p. 2-B).',
           confidence: 'verified'
         }
       ],
-      chartNotes: 'Birthplace (Wilmington, NC), dates, military theaters, marriages, and Belin Cemetery inurnment verified by his Dec. 11, 2000 Myrtle Beach Sun News obituary (p. 9C); 1929, 1939, and 1944 Florence/Marion notices corroborate family ties and wartime North Africa deployment.',
+      chartNotes: 'Birthplace (Wilmington, NC), dates, military theaters, marriages, and Belin Cemetery inurnment verified by his Dec. 11, 2000 Myrtle Beach Sun News obituary (p. 9C); 1929, 1939, 1944, and Jan. 20, 1951 State notices corroborate family ties, wartime North Africa service, and Fort Bragg posting. Keep the Dec. 16, 1940 Wilmington Star-News (p. 4) report paraphrasing "Lieutenant Malcolm M. Bryant, officer in charge of Camp Pender" (CCC transfers at Maple Hill / Camp Patterson, N.C.) strictly caveated as an unconfirmed lead pending 1940 CCC camp returns or officer rosters.',
       nextLookups: [
-        'Review Winthrop Accession 546 letters for additional family correspondence.'
+        'Review Winthrop Accession 546 letters for additional family correspondence and check 1940 CCC Camp Pender officer rosters to test the Dec. 16, 1940 Wilmington Star-News lead.'
       ],
       documents: [
         {
@@ -1223,7 +1255,10 @@
         { label: 'The Sun News (Myrtle Beach) — Malcolm M. Bryant Obituary (Dec. 11, 2000, p. 9C)', url: 'https://www.newspapers.com/image/809165937/' },
         { label: 'The Morning News Review (Florence, SC) — Marion Reception for New Mrs. Malcolm Bryant (Jan. 26, 1929, p. 8)', url: 'https://www.newspapers.com/image/983283991/' },
         { label: 'Florence Morning News — James Edward Bryant Marion Wedding (May 22, 1939, p. 8, Malcolm groomsman)', url: 'https://www.newspapers.com/image/983397477/' },
+        { label: 'Star-News (Wilmington, NC) — Camp Pender CCC Transfer Remarks by Lt. Malcolm M. Bryant (Dec. 16, 1940, p. 4, unconfirmed lead)', url: 'https://www.newspapers.com/image/876374705/' },
         { label: 'Florence Morning News — Capt. Ralph S. Bryant KIA Notice (May 18, 1944, p. 4, Malcolm in Army North Africa)', url: 'https://www.newspapers.com/image/983266861/' },
+        { label: 'The State (Columbia, SC) — Capt. Bryant KIA Report (May 20, 1944, p. 1, parallels May 18 Florence)', url: 'https://www.newspapers.com/image/748901722/' },
+        { label: 'The State (Columbia, SC) — Bowers–Bryant Wedding (Jan. 20, 1951, p. 2-B: Capt. M. M. Bryant best man & German candelabras)', url: 'https://www.newspapers.com/image/749112127/' },
         { label: 'Winthrop University Louise Pettus Archives — Accession 546 (Bryant Papers)', url: 'https://www.winthrop.edu/dacus/archives/' },
         { label: 'Find a Grave — Belin Memorial Cemetery (Murrells Inlet, SC)', url: 'https://www.findagrave.com/' }
       ]
@@ -1512,12 +1547,12 @@
           confidence: 'verified'
         },
         {
-          title: 'Married Bryon Lenon Fisher',
-          text: 'Remained rooted in Roseboro, North Carolina at 313 E. Roseboro St. while brother Odie relocated north to Towson, Maryland.',
+          title: 'Married Bryon Lenon Fisher & 1950 Roseboro Census Occupation',
+          text: 'Remained rooted in Roseboro, North Carolina at 313 E. Roseboro St. while brother Odie relocated north to Towson, Maryland. On the April 5, 1950 Roseboro census (ED 82-22, sheet 72, line 30), Mrs. Janie Fisher (age 47, married, born N.C.) is enumerated as household head working 30 hours per week as a bookkeeper in retail auto sales (neither husband nor employer is named on the schedule).',
           confidence: 'verified'
         }
       ],
-      chartNotes: 'Death date, age 96, residence (313 E. Roseboro St.), surviving children, sister Isoline H. Griffin, and Roseboro Cemetery burial verified by her Apr. 14, 1999 Fayetteville Observer-Times obituary.',
+      chartNotes: 'Death date, age 96, residence (313 E. Roseboro St.), surviving children, sister Isoline H. Griffin, and Roseboro Cemetery burial verified by her Apr. 14, 1999 Fayetteville Observer-Times obituary; 1950 Roseboro census (ED 82-22, sheet 72, line 30) documents her age (47) and retail auto sales bookkeeping occupation.',
       nextLookups: [
         'Obtain Sampson County birth return for July 3, 1902 if desired.'
       ],
@@ -1530,6 +1565,15 @@
           type: 'newspaper',
           citation: 'The Fayetteville Observer-Times (NC), Wednesday, April 14, 1999, p. 4B / p. 18 (Newspapers.com)',
           notes: 'Verifies Apr. 13, 1999 death at age 96 in Clinton, Roseboro UMC, daughter Iris F. Goodwin, son Lenon H. Fisher, sister Isoline H. Griffin, and Roseboro Cemetery burial.'
+        },
+        {
+          file: 'sources/janie-herring-fisher-1950-census.jpg',
+          thumb: 'sources/thumbs/janie-herring-fisher-1950-census.jpg',
+          title: 'Mrs. Janie Fisher (Bookkeeper, Retail Auto Sales) — 1950 U.S. Census (Roseboro, NC)',
+          year: 1950,
+          type: 'census',
+          citation: '1950 U.S. Federal Census, Roseboro Town, Sampson County, NC, ED 82-22, Sheet 72, Line 30 (NARA)',
+          notes: 'Enumerated Apr. 5, 1950: Mrs. Janie Fisher, Head, 47, married, NC, 30 hrs/wk, bookkeeper in retail auto sales (P); neither husband nor employer named.'
         },
         {
           file: 'sources/rosa-myrtle-herring-1920-census.jpg',
@@ -1552,6 +1596,7 @@
       ],
       sources: [
         { label: 'The Fayetteville Observer-Times — Mrs. Janie H. Fisher Obituary (Apr. 14, 1999, p. 4B)', url: 'https://www.newspapers.com/image/1390462086/' },
+        { label: '1950 U.S. Census — Roseboro Town, Sampson Co., NC (ED 82-22, Sheet 72, Line 30, NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-North_Carolina/43290879-North_Carolina-035205/43290879-North_Carolina-035205-0039.jpg' },
         { label: '1920 U.S. Census — Little Coharie / Roseboro, NC (Myrtle R. Herring, Internet Archive)', url: 'https://archive.org/download/14thcensusofpopu1322unit/page/n313.jpg' },
         { label: 'Find a Grave / North Carolina Vital Records (Janie Carolyn Herring Fisher)', url: 'https://www.findagrave.com/' },
         { label: 'FamilySearch — Sampson County, NC Records', url: 'https://www.familysearch.org/' }
@@ -1574,8 +1619,8 @@
       summary: 'Youngest daughter of Adrian and Rosa Myrtle Herring of Roseboro, North Carolina, named in mother Myrtle’s 1966 obituary, brother Odie’s 1982 Baltimore Sun obituary, and sister Janie’s 1999 obituary. Died March 6, 2011 in Clinton, North Carolina at age 104; buried at Clinton Cemetery.',
       tidbits: [
         {
-          title: 'Centenarian Verified Across Four Family Obituaries (1966–2011)',
-          text: 'Named as surviving daughter/sister across Myrtle H. Herring’s 1966 obituary, Odie Boone Herring’s 1982 Baltimore Sun obituary, and Janie H. Fisher’s 1999 obituary; her own March 7, 2011 Fayetteville Observer obituary confirms her death at age 104 on March 6, 2011 (2550 Roseboro Highway, Clinton), surviving son Jack, four grandchildren, and four great-grandchildren.',
+          title: 'Centenarian Verified Across Four Family Obituaries (1966–2011) & 1950 Roseboro Sample Line',
+          text: 'Named as surviving daughter/sister across Myrtle H. Herring’s 1966 obituary, Odie Boone Herring’s 1982 Baltimore Sun obituary, and Janie H. Fisher’s 1999 obituary; her own March 7, 2011 Fayetteville Observer obituary confirms her death at age 104 on March 6, 2011 (2550 Roseboro Highway, Clinton), surviving son Jack, four grandchildren, and four great-grandchildren. On the April 13, 1950 Roseboro census (ED 82-22, sheet 79, lines 7–8, Pleasant St. #5), she appears as Isolene H. Griffin (age 43, born N.C., keeping house) with husband James B. Griffin (44, poultry processor / poultry farm, own business); her sample-line responses record the same house a year earlier, both parents U.S.-born, and grade S11 completed (no diploma named).',
           confidence: 'verified'
         }
       ],
@@ -1590,6 +1635,15 @@
           notes: 'East R. R. Street, dwelling 49, lines 10–13: widowed dry-goods saleslady Myrtle R. Herring (42) with school-age children Jannie C. (17), Odie Boon (15), and Adrian Isolena (13).'
         },
         {
+          file: 'sources/isoline-herring-griffin-1950-census.jpg',
+          thumb: 'sources/thumbs/isoline-herring-griffin-1950-census.jpg',
+          title: 'James B. & Isolene H. Griffin (Sample Line: Grade S11) — 1950 U.S. Census (Roseboro, NC)',
+          year: 1950,
+          type: 'census',
+          citation: '1950 U.S. Federal Census, Roseboro Town, Sampson County, NC, ED 82-22, Sheet 79, Lines 7–8 & Sample Line 8 (NARA)',
+          notes: 'Enumerated Apr. 13, 1950 on Pleasant St.: James B. Griffin (44, poultry processor / poultry farm, O) and wife Isolene H. (43, NC, keeping house); sample line records same house a year earlier, U.S.-born parents, and grade S11 finished (no diploma or maiden surname written out).'
+        },
+        {
           file: 'sources/isoline-herring-griffin-2011-fayetteville-obit.jpg',
           thumb: 'sources/thumbs/isoline-herring-griffin-2011-fayetteville-obit.jpg',
           title: 'Mrs. Adrian Isoline Herring Griffin (Age 104) Obituary — Mar. 7, 2011 Fayetteville Observer',
@@ -1599,12 +1653,13 @@
           notes: 'Verifies Mar. 6, 2011 death at age 104 in Clinton, NC (2550 Roseboro Highway), surviving son Jack, four grandchildren, four great-grandchildren, and Clinton Cemetery burial.'
         }
       ],
-      chartNotes: 'Verified by 1920 Roseboro census (Adrian Isolena, 13) and Mar. 7, 2011 Fayetteville Observer obituary (age 104), corroborated across 1966, 1982, and 1999 family obituaries.',
+      chartNotes: 'Verified by 1920 Roseboro census (Adrian Isolena, 13), 1950 Roseboro census (ED 82-22, sheet 79, lines 7–8 & sample line 8: Isolene H. Griffin, 43, wife of James B. Griffin, grade S11), and Mar. 7, 2011 Fayetteville Observer obituary (age 104), corroborated across 1966, 1982, and 1999 family obituaries.',
       nextLookups: [
         'Obtain Sampson County birth return for exact 1906 birthday.'
       ],
       sources: [
         { label: '1920 U.S. Census — Little Coharie / Roseboro, NC (Myrtle R. Herring, Internet Archive)', url: 'https://archive.org/download/14thcensusofpopu1322unit/page/n313.jpg' },
+        { label: '1950 U.S. Census — Roseboro Town, Sampson Co., NC (ED 82-22, Sheet 79, Lines 7–8, NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-North_Carolina/43290879-North_Carolina-035205/43290879-North_Carolina-035205-0046.jpg' },
         { label: 'The Fayetteville Observer — Adrian H. Griffin Obituary (Mar. 7, 2011, p. 5B)', url: 'https://www.newspapers.com/image/1393692826/' },
         { label: 'The Fayetteville Observer — Myrtle H. Herring Obituary (Dec. 12, 1966, p. 10B)', url: 'https://www.newspapers.com/image/1390829570/' },
         { label: 'Find a Grave — Sampson County, NC (Adrian Isoline Herring Griffin)', url: 'https://www.findagrave.com/' }
@@ -2314,6 +2369,11 @@
           title: '1880 Marion Household & Sellers’ 1902 History Citation',
           text: 'The June 7, 1880 Marion census (p. 13, lines 28–30) enumerates lawyer Ferd. D. Bryant (31), M. Glennie (19, born N.C., mother born Washington, D.C.), and infant Fred Morse (6/12). W. W. Sellers’ 1902 History of Marion County (p. 198) cites "F. D. Bryant, Esq., of the Marion bar" while qualifying his account of earlier generations.',
           confidence: 'verified'
+        },
+        {
+          title: 'South Carolina Supreme Court Practice (1893–1908), 1897 Congressional Bid & 1904 Pension Commissioner',
+          text: 'Fifteen primary South Carolina Reports (1893–1908) document Ferd. / Fred. D. Bryant’s Marion and Horry appellate practice — including sworn courtroom testimony quoted verbatim in Battle v. Cape Fear Lumber Co. (80 S.C. 273, 275, May 9, 1908, from the fall 1906 Horry trial; linked to 72 S.C. 322) on the pinhole uniting detached survey plats, and W. F. Stackhouse’s affidavit in Sellers v. Home Fertilizer Chemical Works (76 S.C. 343–344, 1907) recounting Marion attorney Ferd D. Bryant’s March 9, 1906 telephone call and office service. Additional primary Supreme Court appearances span 38 S.C. 263 (1893), 39 S.C. 14 (1893), 41 S.C. 74 (1894), 49 S.C. 41 & 54 S.C. 208 (Ex parte Worley, 1897/1899), 54 S.C. 98 (Privett v. R.R., 1899 — client Mary E. Privett is distinct from Mary Glenn), 54 S.C. 378 (Gregg v. McMillan, 1899, opposite executors S. E. & M. I. McMillan), 55 S.C. 303 (1899), 57 S.C. 193 & 64 S.C. 571 (Lewis v. Hinson, 1900/1902), 76 S.C. 207 (1907), and 76 S.C. 561 (Exchange Bank v. McMillan, 1907). In 1897 he ran for Congress in SC’s Sixth District (July 7, 1897 Manning Times printing his formal card and quoting the Marion Star; Aug. 20, 1897 Florence Daily Times placing him campaigning with D. W. McLaurin at Capt. Peter Laughlin’s), and on Dec. 29, 1904 The People listed his appointment as a Marion County Pension Commissioner (an administrative office, not a pension award).',
+          confidence: 'verified'
         }
       ],
       documents: [
@@ -2327,6 +2387,15 @@
           notes: 'Dwelling 1038, family 1043, lines 1–6: Stephen D. Bryant (32, farmer, Marion), Martha (29), Sarah (6), James (4), Firdinand (3), and Mary (2). Strong household match, though 1850 schedules lack relationship columns and middle names.'
         },
         {
+          file: 'sources/ferdinand-bryant-1897-manning-congress.jpg',
+          thumb: 'sources/thumbs/ferdinand-bryant-1897-manning-congress.jpg',
+          title: 'Ferd D. Bryant Congressional Card & Marion Star Tribute — July 7, 1897 Manning Times',
+          year: 1897,
+          type: 'newspaper',
+          citation: 'The Manning Times (Manning, SC), Wednesday, July 7, 1897, p. 1 / seq. 2 (South Carolina Historic Newspapers)',
+          notes: 'Prints Ferd D. Bryant’s Sixth District Democratic congressional candidate card (col. 5) and reprints a Marion Star assessment describing his speaking reputation and Confederate service (military claim requires independent service-record verification).'
+        },
+        {
           file: 'sources/marion-county-history-bryants-1902.jpg',
           thumb: 'sources/thumbs/marion-county-history-bryants-1902.jpg',
           title: 'W. W. Sellers — History of Marion County, SC (pp. 198–199, William, Stephen & F. D. Bryant)',
@@ -2334,6 +2403,22 @@
           type: 'vital',
           citation: 'W. W. Sellers, A History of Marion County, South Carolina (1902), pp. 198–199 (FamilySearch)',
           notes: 'Secondary account on p. 198. Sellers first gives alternatives for Stephen’s relationship to F. D., later calls him father and expressly qualifies the family account.'
+        },
+        {
+          file: 'sources/ferdinand-bryant-1907-sellers-76sc343.pdf',
+          title: 'Sellers v. Home Fertilizer Chemical Works, 76 S.C. 343 (1907) — Marion Attorney Ferd D. Bryant',
+          year: 1907,
+          type: 'vital',
+          citation: 'South Carolina Reports, Vol. 76, pp. 343–345, opinion Mar. 19, 1907 (Caselaw Access Project)',
+          notes: 'Lists Ferd D. Bryant contra (p. 343) and prints W. F. Stackhouse’s affidavit (p. 344) describing Marion attorney Ferd D. Bryant’s Mar. 9, 1906 telephone inquiry and office service (Stackhouse’s account, not Bryant’s own wording).'
+        },
+        {
+          file: 'sources/ferdinand-bryant-1908-battle-80sc273.pdf',
+          title: 'Battle v. Cape Fear Lumber Co., 80 S.C. 273 (1908) — Sworn Testimony of F. D. Bryant (p. 275)',
+          year: 1908,
+          type: 'vital',
+          citation: 'South Carolina Reports, Vol. 80, pp. 273–277, opinion May 9, 1908 (Caselaw Access Project)',
+          notes: 'Quotes plaintiff’s attorney Mr. F. D. Bryant’s sworn Horry Fall 1906 trial testimony verbatim (p. 275) explaining how the pinhole through the Secretary of State’s certificate and survey plats proved they had arrived pinned together (linked to Ferd. D. Bryant in 72 S.C. 322).'
         },
         {
           file: 'sources/ferdinand-bryant-1880-census.jpg',
@@ -2364,12 +2449,19 @@
         }
       ],
       chartNotes:
-        'July 18, 1911 State obituary links the 40-year Marion attorney directly to son Fred M. Bryant and daughter Mrs. G. B. Stackhouse; the 1850 Marion census (with "Firdinand," age 3, alongside James, 4, in Stephen D. & Martha Bryant’s household) strongly supports Stephen D. Bryant & Martha Price as his parents, while direct probate or vital proof naming Ferdinand’s parents independently of James’s 1916 death cert remains open.',
+        'July 18, 1911 State obituary links the 40-year Marion attorney directly to son Fred M. Bryant and daughter Mrs. G. B. Stackhouse; 15 primary SC Supreme Court reports (1893–1908, esp. 80 S.C. 273 quoting his testimony and 76 S.C. 343) plus 1897/1904 SC papers document his legal and civic career (note: 1886 Pope v. Montgomery 24 S.C. 594 and 1887 Godbold v. Kirkpatrick 26 S.C. 607 give initials "F. D. Bryant" only without locality and remain leads; joint appearances do not prove sole brief authorship). The 1850 Marion census ("Firdinand," 3) strongly supports Stephen D. Bryant & Martha Price as parents, while direct probate/vital proof independently of James’s 1916 death cert remains open.',
       nextLookups: [
-        'Inspect Ferdinand Davis Bryant’s 1911 Marion County estate packet and Stephen D. Bryant’s 1892 estate to directly prove Ferdinand’s parentage.'
+        'Inspect Ferdinand Davis Bryant’s 1911 Marion County estate packet, Stephen D. Bryant’s 1892 estate, and Horry Common Pleas trial minutes for Battle v. Cape Fear Lumber Co. (1906) plus Confederate service records to test the 1897 Marion Star military claim.'
       ],
       sources: [
         { label: '1850 U.S. Census — Marion District, SC (Stephen D., Martha, James & Firdinand Bryant, Internet Archive)', url: 'https://archive.org/download/populationschedu0856unix/page/n142.jpg' },
+        { label: 'The Manning Times — Ferd D. Bryant for Congress & Marion Star Quote (July 7, 1897, seq. 2)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063760/1897-07-07/ed-1/seq-2/' },
+        { label: 'The Florence Daily Times — Congressional Candidates Ferd D. Bryant & D. W. McLaurin (Aug. 20, 1897, seq. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063771/1897-08-20/ed-1/seq-1/' },
+        { label: 'The People — Marion County Pension Commissioner Appointment, Ferd. D. Bryant (Dec. 29, 1904, seq. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn92065554/1904-12-29/ed-1/seq-1/' },
+        { label: 'SC Supreme Court — Battle v. Cape Fear Lumber Co., 80 S.C. 273 (1908, p. 275 sworn testimony, CAP)', url: 'https://static.case.law/sc/80/case-pdfs/0273-01.pdf#page=3' },
+        { label: 'SC Supreme Court — Sellers v. Home Fertilizer Chemical Works, 76 S.C. 343 (1907, p. 344, CAP)', url: 'https://static.case.law/sc/76/case-pdfs/0343-01.pdf#page=2' },
+        { label: 'SC Supreme Court Primary Appearances (1893–1907: 38/39/41/49/54/55/57/64/72/76 S.C. via CAP, e.g. 72 S.C. 322)', url: 'https://static.case.law/sc/72/case-pdfs/0322-01.pdf#page=2' },
+        { label: 'SC Supreme Court Initials-Only Leads — Pope v. Montgomery 24 S.C. 594 (1886) & Godbold 26 S.C. 607 (1887)', url: 'https://static.case.law/sc/24/case-pdfs/0594-03.pdf#page=2' },
         { label: 'The State (Columbia, SC) — Fred D. Bryant Obituary (July 18, 1911, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/746952662/' },
         { label: 'W. W. Sellers, A History of Marion County, SC (1902, pp. 198–199 — FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-99DX-4ZY' },
         { label: '1880 U.S. Federal Census (Marion County, SC)', url: 'https://www.ancestry.com/' },
@@ -2450,13 +2542,15 @@
         }
       ],
       chartNotes:
-        'Feb. 6, 1948 State obituary proves Mary Glenn Foxworth was the mother of Fred M. Bryant and Eva B. Stackhouse; the 1870 Glendora Moss match and Morse–Zimmerman parentage remain provisional.',
+        'Feb. 6, 1948 State obituary proves Mary Glenn Foxworth was the mother of Fred M. Bryant and Eva B. Stackhouse; the 1870 Glendora Moss match and Morse–Zimmerman parentage remain provisional. Collateral Horry Privett leads — 1905 U.S. Official Register vol. 2, p. 286 listing postmaster W. H. Privetts at Privetts, Horry Co. ($13.22) and Privett v. Wilmington, Columbia & Augusta R.R., 54 S.C. 98 (1899, where F. D. Bryant represented plaintiff Mary E. Privett) — neither name Mary Glenn nor prove kinship (do NOT conflate Mary E. Privett with Mary Glenn).',
       nextLookups: [
-        'Trace parents Thomas Morse and Mary Zimmerman in 1850–1860 Franklin County, NC records.'
+        'Trace parents Thomas Morse and Mary Zimmerman in 1850–1860 Franklin County, NC records and check Horry County land/estate records for the Privett household.'
       ],
       sources: [
         { label: 'The State (Columbia, SC) — Mrs. W. S. Foxworth Obituary (Feb. 6, 1948, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/748888802/' },
         { label: 'South Carolina Certificate of Death — Mary Glenn Foxworth (Feb. 5, 1948)', url: 'https://www.ancestry.com/' },
+        { label: 'Official Register of the United States (1905, vol. 2, p. 286 — Privetts, Horry Co., collateral lead)', url: 'https://archive.org/download/sim_united-states-official-register-of-the-united-states_1905-07-01_2/page/n293_w2600.jpg' },
+        { label: 'SC Supreme Court — Privett v. R.R., 54 S.C. 98 (1899, F. D. Bryant for Mary E. Privett — collateral lead)', url: 'https://static.case.law/sc/54/case-pdfs/0098-01.pdf#page=2' },
         { label: '1870 (Horry Co.) & 1880 (Marion Co.) U.S. Federal Censuses', url: 'https://www.ancestry.com/' }
       ]
     },
@@ -2489,6 +2583,11 @@
         {
           title: 'Signed Aug. 3, 1865 Amnesty Petition to President Andrew Johnson & 1900 Scottish-Parentage Census',
           text: 'In his own crisp handwriting dated Marion, S.C., August 3, 1865, Sidney E. McMillan petitioned President Andrew Johnson for special pardon under the May 29, 1865 Amnesty Proclamation, explaining he had been Postmaster at Marion since May 1857 and continued under the Confederacy (the accompanying certified oath describes him at age 33 as six feet tall, light complexion, dark hair, and blue eyes). On the 1900 Rowell Township census (lines 85–91), he is enumerated with wife Adelaide and daughter Lilly, reporting his father’s birthplace as Scotland.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Antebellum Militia Major (1857), Magistrate/Coroner (1860), First Wife Conflict (1858/1902) & Postwar Publisher (1866–69)',
+          text: 'Ten contemporary Carolina press notices illuminate his public career and marriages: on Aug. 29, 1857 S. E. McMillan was elected Major of the Lower Battalion, 33rd Regiment SC Militia by a 280–240 majority over R. F. Graham (Charleston Mercury, Sept. 14, 1857, p. 2 — supplying a prewar origin for the title "Major" prior to his wartime service as Captain of Co. L, 10th SC Infantry); on July 3, 1858 his first wife "Mrs. Mary A. McMillan," in her 22nd year, passed away at Marion C.H. (Charleston Mercury, July 31, 1858, p. 2), and eldest son Dr. John C. McMillan’s Dec. 18, 1902 State obituary names his mother as first wife "Mary Palmer" (conflicting with Sidney’s Oct. 17, 1902 obituary naming "Cary Richardson"); on Dec. 6, 1859 he wed "Miss Adelaide [Adelaid], daughter of D. Sherwood, Esq." of Wilmington before Rev. M. B. Grier (Wilmington Daily Journal & Daily Herald, Dec. 9, 1859, p. 2); in April 1860 he served as acting coroner and magistrate empaneling the Walter Worley inquest jury (Charleston Daily Courier, Apr. 14, p. 1; Mercury, Apr. 19, p. 3); and after the war he published both The Marion Crescent (Newberry Weekly Herald, Oct. 31, 1866, p. 2; Charleston Daily Courier, Aug. 25, 1869, p. 2) and the revived Horry Sentinel ("redivivus," Charleston Mercury, Oct. 9, 1868, p. 1).',
           confidence: 'verified'
         }
       ],
@@ -2530,14 +2629,23 @@
           notes: 'The certificate gives Major Sidney McMillan and Adelaide Sherwood. No parental birthplaces appear.'
         }
       ],
-      chartNotes: 'Signed Aug. 3, 1865 amnesty petition (postmaster since May 1857; companion oath states age 33, 6 ft. tall), 1900 Rowell census (b. Feb. 1831, father born Scotland), and Oct. 17, 1902 State obituary lock his career and family; note minor birth-year spread (Feb. 1831 on 1900 census vs. age 33 in Aug. 1865).',
+      chartNotes: 'Signed Aug. 3, 1865 amnesty petition (postmaster since May 1857; companion oath states age 33, 6 ft. tall), 1900 Rowell census (b. Feb. 1831, father born Scotland), 1857–69 militia/magistrate/newspaper notices, and Oct. 17, 1902 State obituary lock his career and family; note birth-year spread (Feb. 1831 vs. age 33 in Aug. 1865) and first-wife name conflict (Mary A. [d. July 3, 1858] / Mary Palmer in Dr. John C. McMillan’s Dec. 18, 1902 State obit vs. "Cary Richardson" in Sidney’s Oct. 17, 1902 obit). Keep Wall v. McMillan (44 S.C. 402, 1895) and Gregg v. McMillan (54 S.C. 378, 1899) — naming initials-only Marion executors S. E. and M. I. McMillan of W. C. McMillan’s estate — strictly caveated as unresolved leads pending original probate signatures.',
       nextLookups: [
-        'Trace Sidney E. McMillan’s Scottish-born father in 1850 Marion District, SC census and estate records.'
+        'Trace Sidney E. McMillan’s Scottish-born father in 1850 Marion District, SC census and estate records, verify his 1857 SC militia commission & 1860 Worley coroner return, and check W. C. McMillan’s 1876 Marion probate packet to test the 44/54 S.C. executor lead.'
       ],
       sources: [
+        { label: 'The Charleston Mercury — Militia Election for Major, Lower Battalion 33rd Regt. SCM (Sept. 14, 1857, p. 2)', url: 'https://www.newspapers.com/image/605542556/' },
+        { label: 'The Charleston Mercury — Death of First Wife Mrs. Mary A. McMillan (July 31, 1858, p. 2)', url: 'https://www.newspapers.com/image/605426676/' },
+        { label: 'The Daily Journal (Wilmington, NC) — McMillan–Sherwood Marriage Notice (Dec. 9, 1859, p. 2)', url: 'https://www.newspapers.com/image/95095660/' },
+        { label: 'The Wilmington Daily Herald — McMillan–Sherwood Marriage Notice (Dec. 9, 1859, p. 2)', url: 'https://www.newspapers.com/image/56152434/' },
+        { label: 'The Charleston Daily Courier (Apr. 14, 1860, p. 1) & Mercury (Apr. 19, 1860, p. 3) — Acting Coroner & Magistrate on Worley Inquest', url: 'https://www.newspapers.com/image/604528022/' },
         { label: 'Fold3 / NARA — Presidential Pardon Petition of Sidney E. McMillan (Aug. 3, 1865)', url: 'https://www.fold3.com/file/22601960' },
+        { label: 'Newberry Weekly Herald (Oct. 31, 1866, p. 2) & Charleston Daily Courier (Aug. 25, 1869, p. 2) — Publisher/Proprietor of The Marion Crescent', url: 'https://www.newspapers.com/image/171844832/' },
+        { label: 'The Charleston Mercury — Publisher of Revived Horry Sentinel (Oct. 9, 1868, p. 1)', url: 'https://www.newspapers.com/image/605465986/' },
+        { label: 'SC Supreme Court — Wall v. McMillan, 44 S.C. 402 (1895, S. E. McMillan executor lead, CAP)', url: 'https://static.case.law/sc/44/case-pdfs/0402-01.pdf#page=1' },
         { label: '1900 U.S. Census — Rowell Twp., Marion Co., SC (Sidney E., Adelaide & Lilly McMillan, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7602/images/4120568_00704' },
         { label: 'The State (Columbia, SC) — Major Sidney E. McMillan Obituary (Oct. 17, 1902, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/746565297/' },
+        { label: 'The State (Columbia, SC) — Dr. John C. McMillan Obituary Naming First Wife Mary Palmer (Dec. 18, 1902, p. 2)', url: 'https://www.newspapers.com/image/746566758/' },
         { label: '1880 U.S. Census (Marion County, SC) & 1967 SC Death Certificate of Lillie Bryant', url: 'https://www.ancestry.com/' }
       ]
     },
@@ -2567,6 +2675,11 @@
         {
           title: 'Named on Lillie’s 1967 Certificate, 1904 Wilmington Visit Notice & 1930 Marion Census',
           text: 'The Wilmington Messenger (Mar. 24, 1904, p. 4) notes "Mrs. S. E. McMillan, of Marion, S. C., formerly a Miss Adelaide Sherwood, of this city" visiting daughter Mrs. F. M. Bryant on Red Cross Street — independently corroborating her Wilmington maiden origins. Daughter Lillie’s 1967 death certificate gives Adelaide Sherwood as her mother (matching the middle name of grandson Capt. Ralph Sherwood Bryant), and line 23 of Lillie’s 1930 Marion census page lists widowed mother-in-law Adelaide McMillan, age 90, in the Miles household (born N.C.; father born N.Y., mother born N.J.).',
+          confidence: 'verified'
+        },
+        {
+          title: '1859 Wilmington Wedding Notices (Father D. Sherwood, Esq.) & 1931 92nd Birthday Reports',
+          text: 'Two Dec. 9, 1859 Wilmington, N.C. marriage notices (The Daily Journal & The Wilmington Daily Herald, p. 2) verify her Wilmington wedding by Rev. M. B. Grier to Sidney E. McMillan of Marion, S.C., and identify her as daughter of "D. Sherwood, Esq." of Wilmington (The Journal aligns Tuesday with Dec. 6, 1859 while spelling her name "Adelaid"; The Herald prints "Adelaide" with an erroneous "Wednesday the 6th"; candidate Daniel Sherwood of Princess St. in the 1860 Wilmington census remains unconfirmed). Seven decades later, overlapping Nov. 1, 1931 notices in the Columbia Sunday Record (p. 5-B) and Florence Morning News (p. 4 — likely sharing one Marion correspondent) report Mrs. Adelaide McMillan’s 92nd birthday celebration on Saturday, Oct. 31, 1931 at the home of her youngest daughter, Mrs. S. Cecil Miles — corroborating her Oct. 31, 1839 birth date.',
           confidence: 'verified'
         }
       ],
@@ -2608,13 +2721,17 @@
           notes: 'The certificate gives Major Sidney McMillan and Adelaide Sherwood. No parental birthplaces appear.'
         }
       ],
-      chartNotes: '1900 Rowell census (10 children born / 8 living, parents both reported New York vs. NY/NJ in 1930; prints Oct. 1840 vs. Oct. 31, 1839 in 1933 State obit) and Aug. 19, 1933 State obituary lock her marriage and children.',
+      chartNotes: 'Dec. 9, 1859 Wilmington wedding notices (naming father D. Sherwood, Esq. & Rev. M. B. Grier), 1900 Rowell census (10 children born / 8 living, parents both reported New York vs. NY/NJ in 1930; prints Oct. 1840 vs. Oct. 31, 1839), Nov. 1, 1931 92nd birthday reports (likely single correspondent; at youngest daughter Mrs. S. Cecil Miles’s home), and Aug. 19, 1933 State obituary lock her marriage, birth date, and children.',
       nextLookups: [
-        'Trace Adelaide Sherwood’s NY/NJ-born parents in the 1850 Wilmington, New Hanover County, NC federal census.'
+        'Trace father "D. Sherwood, Esq." (candidate Daniel Sherwood on Princess St., 1860 Wilmington) and her NY/NJ-born parents in 1850–1860 Wilmington, New Hanover County, NC records.'
       ],
       sources: [
+        { label: 'The Daily Journal (Wilmington, NC) — McMillan–Sherwood Marriage Notice (Dec. 9, 1859, p. 2)', url: 'https://www.newspapers.com/image/95095660/' },
+        { label: 'The Wilmington Daily Herald — McMillan–Sherwood Marriage Notice (Dec. 9, 1859, p. 2)', url: 'https://www.newspapers.com/image/56152434/' },
         { label: '1900 U.S. Census — Rowell Twp., Marion Co., SC (Sidney E., Adelaide & Lilly McMillan, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7602/images/4120568_00704' },
         { label: 'The Wilmington Messenger — Mrs. S. E. McMillan ("formerly a Miss Adelaide Sherwood, of this city") Visits Daughter (Mar. 24, 1904, p. 4)', url: 'https://www.newspapers.com/image/54005767/' },
+        { label: 'The Sunday Record (Columbia, SC, p. 5-B) & Florence Morning News (p. 4) — 92nd Birthday at Marion (Nov. 1, 1931)', url: 'https://www.newspapers.com/image/744753914/' },
+        { label: 'Florence Morning News — 92nd Birthday at Home of Youngest Daughter Mrs. S. Cecil Miles (Nov. 1, 1931, p. 4)', url: 'https://www.newspapers.com/image/983354190/' },
         { label: 'The State (Columbia, SC) — Mrs. Adelaide Sherwood McMillan Obituary (Aug. 19, 1933, p. 7 via Newspapers.com)', url: 'https://www.newspapers.com/image/748646798/' },
         { label: '1880 & 1930 U.S. Censuses (Marion County, SC) & 1967 SC Death Certificate of Lillie Bryant', url: 'https://www.ancestry.com/' }
       ]
@@ -2740,12 +2857,15 @@
           notes: 'The schedule gives the father’s initials and the mother’s first name. It does not supply her maiden surname.'
         }
       ],
-      chartNotes: 'Oct. 5, 1865 Sampson County marriage certificate directly proves Sarah C. Boykin’s marriage to Owen L. Herring; Owen L. appears widowed in June 1900, bounding her death between 1880 and June 1900.',
+      chartNotes: 'Oct. 5, 1865 Sampson County marriage certificate directly proves Sarah C. Boykin’s marriage to Owen L. Herring (by Rev. H. McAlpin); Owen L. appears widowed in June 1900, bounding her death between 1880 and June 1900. Caveated 1860 Clinton District census leads (M653 roll 913, pp. 42, 45–46): two consecutive households list candidate brides — Family 288 (John Boykin 76, Rebecca 67, Sarah 23) and Family 289 (John C. Boykin 34, Mary 65, Caroline 21, $3,000 personal estate), immediately preceded by Family 284 clergyman Hugh McAlpin and Family 263 Lewis & Horace Boykin, and followed by Fleet & Mary Peterson (who recur two households from Owen & Carrie in 1870). Although age and "Carrie" favor Caroline (21), parentage remains unproved. A separate July 4, 1860 Clinton Schedule 2 entry (M653 roll 926, p. 28) lists a "Caroline Boykin" with five unnamed enslaved people and one house after John C., Mary, and Fleet R. Peterson, without age or family — do NOT infer either the 1865 bride’s identity or any enslaved individual’s identity from Schedule 2 or estate proximity.',
       nextLookups: [
-        'Trace Sarah Caroline Boykin’s parents in 1850–1860 Sampson County censuses (compare 1900 South Clinton neighbor Lewis Boykin, b. May 1832).'
+        'Inspect Sampson County Boykin estate files indexed by NCGS (John 1867, John C 1871, Sarah 1865, Mary 1894) and Sampson land deeds / married-woman examinations naming Sarah C. Herring to resolve which 1860 Clinton household (Caroline 21 vs. Sarah 23) was hers.'
       ],
       sources: [
         { label: 'Sampson County, NC Record of Marriages (Oct. 5, 1865 — Owen L. Herring & Sarah C. Boykin, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60548/images/42091_342856-00004' },
+        { label: '1860 U.S. Census Schedule 1 — Clinton District, Sampson Co., NC (M653 roll 913, pp. 42, 45–46: Caroline 21 vs. Sarah 23 & Rev. Hugh McAlpin, lead)', url: 'https://archive.org/download/populationschedu913unit/populationschedu913unit.pdf#page=277' },
+        { label: '1860 U.S. Census Schedule 2 — Clinton District, Sampson Co., NC (M653 roll 926, pp. 27–28: Caroline Boykin entry, unconfirmed identity lead)', url: 'https://archive.org/download/populationschedu926unit/populationschedu926unit.pdf#page=320' },
+        { label: 'NC Genealogical Society — Sampson County Estate Files Index (Boykin locators: John 1867, John C 1871, Sarah 1865)', url: 'https://www.ncgenealogy.org/north-carolina-estate-files-sampson-county-index/' },
         { label: '1880 U.S. Federal Census (Clinton, Sampson County, NC)', url: 'https://www.ancestry.com/' }
       ]
     },
@@ -2874,6 +2994,14 @@
           notes: 'Will dated June 17, 1896 exhibited by executor J. B. Herring and proved Dec. 12, 1896 by witnesses R. M. Crumpler and R. C. Turlington before Clerk W. K. Pigford.'
         },
         {
+          file: 'sources/joseph-boon-herring-1920-census.pdf',
+          title: 'Joseph B. & Emily J. Herring (Honeycutts Twp.) — 1920 U.S. Census (Sampson County, NC)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Honeycutts Township, Sampson County, NC, ED 85, Sheet 5B, lines 56–57 / 57–58 (NARA T625 roll 1322, PDF p. 159)',
+          notes: 'Dwelling 80, family 83 (owned free), enumerated Jan. 1920: Joseph B. Herring (76, married, literate, None) and wife Emily J. (final digit uncertain, 66/68, married, literate, None) living alone; age 76 fits a March 1843 birth without resolving 1842 vs. 1844.'
+        },
+        {
           file: 'sources/joseph-boon-herring-1922-nc-death-cert.jpg',
           thumb: 'sources/thumbs/joseph-boon-herring-1922-nc-death-cert.jpg',
           title: 'Pvt. Joseph "Boon" Herring — 1922 NC Certificate of Death',
@@ -2911,6 +3039,7 @@
         { label: 'Sampson County, NC Marriage Register — Joseph B. Herring & Emily Underwood (Feb. 25, 1869, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60548/images/42091_342856-00239' },
         { label: 'Sampson County Probate — Estate of Joseph Herring (Apr. 5, 1880, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007384325_00935' },
         { label: 'Sampson County Original Wills — Jacob Underwood (June 17 / Dec. 12, 1896, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640081_00781' },
+        { label: '1920 U.S. Census — Honeycutts Twp., Sampson Co., NC (ED 85, Sheet 5B: Joseph B. & Emily J. Herring, Internet Archive)', url: 'https://archive.org/download/14thcensusofpopu1322unit/14thcensusofpopu1322unit.pdf#page=159' },
         { label: 'Find a Grave — McGee UMC Cemetery, Sampson County, NC (Joseph Boon Herring)', url: 'https://www.findagrave.com/' }
       ]
     },
@@ -2971,6 +3100,14 @@
           notes: 'Filed under Myrtle H. Herring. The informant was Mrs. Janie Fisher. Her relationship is not specified here.'
         },
         {
+          file: 'sources/joseph-boon-herring-1920-census.pdf',
+          title: 'Joseph B. & Emily J. Herring (Honeycutts Twp.) — 1920 U.S. Census (Sampson County, NC)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Honeycutts Township, Sampson County, NC, ED 85, Sheet 5B, lines 56–57 / 57–58 (NARA T625 roll 1322, PDF p. 159)',
+          notes: 'Dwelling 80, family 83 (owned free), enumerated Jan. 1920: Joseph B. Herring (76, married, literate, None) and wife Emily J. (final digit uncertain, 66/68, married, literate, None) living alone; age 76 fits a March 1843 birth without resolving 1842 vs. 1844.'
+        },
+        {
           file: 'sources/joseph-boon-herring-1922-nc-death-cert.jpg',
           thumb: 'sources/thumbs/joseph-boon-herring-1922-nc-death-cert.jpg',
           title: 'Pvt. Joseph "Boon" Herring — 1922 NC Certificate of Death',
@@ -2990,11 +3127,12 @@
         }
       ],
       chartNotes:
-        'Feb. 25, 1869 marriage register, Jacob Underwood’s 1896 will, and 1925/1966 death certificates establish her parents, marriage, and daughter Myrtle; earlier Underwood and Thornton links are now also backed by 1854, 1821, and 1807 Sampson estates.',
+        'Feb. 25, 1869 marriage register, Jacob Underwood’s 1896 will, 1920 Honeycutts census (living alone with Joseph B., age 76, home owned free; final digit of Emily’s age uncertain, 66/68), and 1925/1966 death certificates establish her parents, marriage, and daughter Myrtle; earlier Underwood and Thornton links are now also backed by 1854, 1821, and 1807 Sampson estates.',
       nextLookups: ['Check 1860 Sampson County census (Jacob Underwood household, family 89) for Emily’s childhood enumeration.'],
       sources: [
         { label: 'Sampson County, NC Marriage Register — Joseph B. Herring & Emily Underwood (Feb. 25, 1869, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60548/images/42091_342856-00239' },
         { label: 'Sampson County Original Wills — Jacob Underwood (June 17 / Dec. 12, 1896, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640081_00781' },
+        { label: '1920 U.S. Census — Honeycutts Twp., Sampson Co., NC (ED 85, Sheet 5B: Joseph B. & Emily J. Herring, Internet Archive)', url: 'https://archive.org/download/14thcensusofpopu1322unit/14thcensusofpopu1322unit.pdf#page=159' },
         { label: 'Find a Grave — McGee UMC Cemetery, Sampson County, NC (Emily Jane Underwood Herring)', url: 'https://www.findagrave.com/' },
         { label: 'FamilySearch — North Carolina Deaths (1925) & Sampson County Censuses', url: 'https://www.familysearch.org/' }
       ]
@@ -5967,6 +6105,90 @@
         'Head: McMillan, Sidney E., W M, b. Feb. 1831, age 68, married 40 yrs, Farmer; born S.C., father born Scotland, mother S.C.',
         'Wife: Adelaide, W F, b. Oct. 1840, age 59 [or 60], 10 children born / 8 living; born N.C., father New York, mother New York',
         'Unmarried children: Ella T. 32 (teacher), Sarah W. 29 (teacher), Robert W. 28 (farmer), Lilly [Lillie] b. Dec. 1876 age 23, Blanche L. 18 (at school)'
+      ].join('\n')
+    },
+    'ralph-bryant-1936-wofford-journal-may.pdf': {
+      sourceUrl: 'https://archive.org/download/woffordcollegejo4619woff/woffordcollegejo4619woff.pdf#page=127',
+      transcript: [
+        '### WOFFORD COLLEGE • THE JOURNAL, VOL. 46 NO. 5 (MAY 1936)',
+        'Issue and date: Vol. 46, No. 5, Spartanburg, S.C., May 1936 (cover PDF p. 127; closing masthead PDF p. 157)',
+        'Masthead credit: Editor-in-Chief Thomas A. Willis; Assistants R. S. Bryant, R. M. Phillips',
+        'Issue contents & prize: Encloses contents n130, Retribution?, Upsets (class novel contribution), Egoist, Friend, and prize list n149 awarding the February poetry prize for Refrain',
+        'Archival note: Establishes correct May 1936 issue framing (closing mastheads printed at the back of issues from Dec. 1935 onward)'
+      ].join('\n')
+    },
+    'ralph-bryant-1937-wofford-journal-feb.pdf': {
+      sourceUrl: 'https://archive.org/download/woffordcollegejo4719woff/woffordcollegejo4719woff.pdf#page=65',
+      transcript: [
+        '### WOFFORD COLLEGE • THE JOURNAL, VOL. 47 NO. 3 (FEBRUARY 1937)',
+        'Issue and date: Vol. 47, No. 3, Spartanburg, S.C., February 1937 (cover PDF p. 65; contents p. 67; closing masthead p. 95)',
+        'Contents listing (p. 2): "PARADISE GARDEN (Short Story) ......... Ralph S. Bryant   11"',
+        'Editorial staff (p. 3): Editor-in-Chief Albert Lancaster; Contributing Editors Herbert Taylor, Peter Moody, F. I. Brownley, R. S. Bryant',
+        'Business staff (p. 3): Business Manager Aylette P. Evans; Circulation Manager Cullen Bryant',
+        'Disambiguation note: Cleanly separates Contributing Editor R. S. Bryant from Marion classmate and Business Staff Circulation Manager Cullen Bryant on the same masthead'
+      ].join('\n')
+    },
+    'ferdinand-bryant-1897-manning-congress.jpg': {
+      sourceUrl: 'https://historicnewspapers.sc.edu/lccn/sn86063760/1897-07-07/ed-1/seq-2/',
+      transcript: [
+        '### THE MANNING TIMES (MANNING, SC) • WEDNESDAY, JULY 7, 1897, PAGE 1 (SEQ. 2)',
+        'Publication and date: The Manning Times (Louis Appelt, Editor), July 7, 1897, cols. 2, 4 & 5',
+        'Candidate card (col. 5): "FOR CONGRESS. I hereby announce myself a candidate for Congress from the Sixth Congressional District, subject to the rules of the Democratic party. — FERD D. BRYANT."',
+        '### MARION STAR EXCERPT REPRINTED IN COL. 4',
+        '> "The formal announcement of F. D. Bryant for Congress was published in the \'Star\' to-day... As a speaker, he enjoys a reputation second to none in this section of the State. He was a Confederate soldier, was severely wounded, and has made for himself a record that has gone unchallenged in every particular. He has never before sought office, and if elected, will serve his constituents honorably and well."',
+        'Archival caveat: Character assessment and military claim belong to the Marion Star and require independent Confederate service confirmation'
+      ].join('\n')
+    },
+    'ferdinand-bryant-1907-sellers-76sc343.pdf': {
+      sourceUrl: 'https://static.case.law/sc/76/case-pdfs/0343-01.pdf#page=2',
+      transcript: [
+        '### SOUTH CAROLINA REPORTS • SELLERS v. HOME FERTILIZER CHEMICAL WORKS, 76 S.C. 343 (1907)',
+        'Case and citation: 76 S.C. 343–345 (Nov. Term 1906; Marion May 1906 before Gage, J.; affirmed Mar. 19, 1907 by Justice Jones)',
+        'Counsel appearance (p. 343): "Mr. Ferd D. Bryant, contra, cites: Code, 155; 61 S. C., 367."',
+        'Stackhouse affidavit (p. 344): Describes "Ferd D. Bryant, an attorney of the town of Marion" telephoning W. F. Stackhouse on March 9, 1906 regarding service of summons and leaving the summons at Stackhouse’s office (service sustained on appeal)',
+        'Archival caveat: The telephone call description is W. F. Stackhouse’s sworn account rather than Bryant’s own wording'
+      ].join('\n')
+    },
+    'ferdinand-bryant-1908-battle-80sc273.pdf': {
+      sourceUrl: 'https://static.case.law/sc/80/case-pdfs/0273-01.pdf#page=3',
+      transcript: [
+        '### SOUTH CAROLINA REPORTS • BATTLE v. CAPE FEAR LUMBER CO., 80 S.C. 273 (1908)',
+        'Case and citation: 80 S.C. 273–277 (April Term 1908; Horry Fall Term 1906 before Klugh, J.; opinion May 9, 1908 by Justice Gary)',
+        'Role in opinion (p. 275): "Mr. F. D. Bryant, one of the plaintiff’s attorneys, testified as follows:"',
+        '### VERBATIM REPORTED TESTIMONY (P. 275)',
+        '> "The certificate and papers I hold in my hand, to wit: the plats I have named, all came attached together and the pin hole, where they were attached together, is apparent through them all, where they were pinned together, but the pin has got out in handling them."',
+        'Corroboration: Ruling sustained on appeal; companion contempt appeal 72 S.C. 322, 323 (1905) names "Ferd. D. Bryant" alongside Robert B. Scarborough for the same plaintiff James Battle'
+      ].join('\n')
+    },
+    'joseph-boon-herring-1920-census.pdf': {
+      sourceUrl: 'https://archive.org/download/14thcensusofpopu1322unit/14thcensusofpopu1322unit.pdf#page=159',
+      transcript: [
+        '### 1920 U.S. CENSUS • HONEYCUTTS TOWNSHIP, SAMPSON COUNTY, NC',
+        'Location and date: ED 85, Sheet 5B (PDF p. 159), enumerated Jan. 4 [or 9], 1920 by Mrs. Mary F. Tew',
+        'Dwelling and family: Dwelling 80, family 83 (home owned free), lines 56–57 [57–58 printed]',
+        'Head (line 57): Herring, Joseph B., M W 76, married, reads/writes Yes/Yes, born N.C. (parents N.C./N.C.), occupation None',
+        'Wife (line 58): Herring, Emily J., F W 68 [final digit uncertain, 66/68], married, reads/writes Yes/Yes, born N.C. (parents N.C./N.C.), occupation None',
+        'Archival caveat: Age 76 in Jan. 1920 fits a March 1843 birth without settling 1842 vs. 1844; literacy marks supply no handwriting'
+      ].join('\n')
+    },
+    'janie-herring-fisher-1950-census.jpg': {
+      sourceUrl: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-North_Carolina/43290879-North_Carolina-035205/43290879-North_Carolina-035205-0039.jpg',
+      transcript: [
+        '### 1950 U.S. CENSUS • ROSEBORO TOWN, SAMPSON COUNTY, NC',
+        'Location and date: ED 82-22, Sheet 72, line 30 (frame 39), started April 5, 1950 by Essie Ray Moody',
+        'Household (line 30): House 5, serial 61 (not a farm); Fisher, Janie [C.?], Mrs., Head, W F, age 47, married, born North Carolina',
+        'Occupation: Working (Wk), 30 hours last week; Book keeper, Retail Auto Sales, Private employer (P)',
+        'Archival caveat: Name, age, marriage, and Roseboro match the known family; neither husband nor firm is named on the schedule'
+      ].join('\n')
+    },
+    'isoline-herring-griffin-1950-census.jpg': {
+      sourceUrl: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-North_Carolina/43290879-North_Carolina-035205/43290879-North_Carolina-035205-0046.jpg',
+      transcript: [
+        '### 1950 U.S. CENSUS • ROSEBORO TOWN, SAMPSON COUNTY, NC',
+        'Location and date: ED 82-22, Sheet 79, lines 7–8 & Sample Line 8 (frame 46), started April 13, 1950 by Essie Ray Moody',
+        'Household (lines 7–8): Pleasant [St.] #5, serial 286; Griffin, James B., Head, W M 44, married, N.C., Poultry Processor, Poultry Farm (Own business O); Isolene H., Wife, W F 43, married, N.C., keeping house (H)',
+        'Sample line 8: Same house a year ago (Yes); father & mother born U.S.; highest grade attended S11, finished Yes; attended school since Feb. 1 (No, 30 or over); 1949 income None',
+        'Archival caveat: Uncommon given name, middle initial H, age, married surname, and Roseboro agree; maiden surname Herring is not written out and no diploma is named'
       ].join('\n')
     }
   };
