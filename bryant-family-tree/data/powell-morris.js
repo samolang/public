@@ -862,7 +862,12 @@
         },
         {
           title: 'Surviving Public Voices: Virginia Councils (1921–30), U.S. Senate Prayers (1939–40) & Civic Statements (1945–63)',
-          text: 'Primary journals and the Congressional Record preserve his public voice across four decades: Virginia Diocesan Council resolutions and reports (1921–30, including the 1925 St. Paul’s UVA student-ministry request, 1926 ministry-shortage report with J. Y. Downman, 1929 Blue Ridge reorganization petition signed solely for the board, and 1930 joint placement proposal); two U.S. Senate opening prayers as National Cathedral dean (Oct. 12, 1939 & Sept. 18, 1940); a 1946 General Convention Clergy Placement report he chaired (pp. 385–387, chair/signatories on pp. 384 & 388) and the 1949 Seabury House joint report; his Oct. 4, 1951 protest to Sen. Herbert R. O’Conor against removing crosses from military graves in Hawaii; public stands against mandatory transport segregation (The Witness, Feb. 15, 1945, p. 4) and for peaceful school desegregation in Baltimore (The Witness, Oct. 21, 1954, p. 5; The Living Church, Oct. 31, 1954, pp. 9–10); and heading the Apr. 19, 1963 collective consecration instrument for Bishop Cedric Earl Mills of the Virgin Islands at St. James’ Church, Baltimore. (No handwriting specimen appears in these printed records; committee motions and consecration instruments reflect collective responsibility.)',
+          text: 'Primary journals and the Congressional Record preserve his public voice across four decades: Virginia Diocesan Council resolutions and reports (1921–30, including the 1925 St. Paul’s UVA student-ministry request, 1926 ministry-shortage report with J. Y. Downman, 1929 Blue Ridge reorganization petition signed solely for the board, and 1930 joint placement proposal); two U.S. Senate opening prayers as National Cathedral dean (Oct. 12, 1939 & Sept. 18, 1940); a 1946 General Convention Clergy Placement report he chaired (pp. 385–387, chair/signatories on pp. 384 & 388) and the 1949 Seabury House joint report; his Oct. 4, 1951 protest to Sen. Herbert R. O’Conor against removing crosses from military graves in Hawaii; public stands against mandatory transport segregation (The Witness, Feb. 15, 1945, p. 4) and for peaceful school desegregation in Baltimore — notably The Baltimore Sun (Oct. 3, 1954, pp. 38 & 36), which links both his "way of peace, and justice, and right" appeal (The Living Church, Oct. 31) and his "rightful heritage of true democracy" warning (The Witness, Oct. 21) in one continuous attribution; and heading the Apr. 19, 1963 collective consecration instrument for Bishop Cedric Earl Mills of the Virgin Islands at St. James’ Church, Baltimore. (No handwriting specimen appears in these printed records; committee motions and consecration instruments reflect collective responsibility.)',
+          confidence: 'verified'
+        },
+        {
+          title: 'Washington Cathedral Deanery, 1939 Hale Sermon, Harris & Ewing Photos (1937–42) & 1948 Lambeth Interview',
+          text: 'Library of Congress Harris & Ewing photographs (May–Sept. 1937) and The Cathedral Age (1937–42) richly document his tenure as Dean of Washington National Cathedral and Warden of the College of Preachers: May 6, 1937 installation (with Bishop Freeman; note Spring 1937 biographical sketch lead prints conflicting Lowndesboro vs. Bessemer birthplaces and unverified "Seymour Herb Powell"), Spring 1937 "From the Warden’s Study" alumni letter and Canon William Levering De Vries tribute (p. 35), his 25th Annual Hale Memorial Sermon "The Post-Ordination Training of the Clergy" (preached Jan. 26, 1939 at Seabury-Western Theological Seminary on II Timothy 1:6; published in Midsummer & Autumn 1939 issues and acknowledged Nov. 20, 1939 by seminary secretary Ruth Meier), his Autumn 1940 bylined College of Preachers article (1,700+ monthly circulating-library readers), 1937–40 speaking tours (Brookline, Wickcliffe, Georgia) & Oct. 19, 1939 St. Albans editorial on twice declining Louisiana, 1941–42 consecration/successor/Church Pension Fund/Camp Meade Christmas Eucharist milestones, and his 1948 Lambeth Conference coverage (July 19 London dispatch quoting his quip "Which palace?" and Aug. 20 Sun interview after arriving Aug. 19 in NY aboard the America, praising the conclave’s "complete equality").',
           confidence: 'verified'
         }
       ],
@@ -954,6 +959,50 @@
           notes: 'The infant’s age supports a birth early in 1930. No exact birthday appears.'
         },
         {
+          file: 'sources/noble-cilley-powell-1937-loc-handshake.jpg',
+          thumb: 'sources/thumbs/noble-cilley-powell-1937-loc-handshake.jpg',
+          title: 'Bishop Freeman Congratulating Dean Noble C. Powell (Harris & Ewing) — May 6, 1937',
+          year: 1937,
+          type: 'photo',
+          citation: 'Library of Congress, Prints & Photographs Division, Harris & Ewing Collection, hec.22666 (May 6, 1937)',
+          notes: 'Public-domain glass-negative photograph showing newly installed Dean Noble Cilley Powell (left) shaking hands with Bishop James E. Freeman at Washington National Cathedral.'
+        },
+        {
+          file: 'sources/noble-cilley-powell-1937-loc-portrait.jpg',
+          thumb: 'sources/thumbs/noble-cilley-powell-1937-loc-portrait.jpg',
+          title: 'Dean Noble C. Powell & Bishop James E. Freeman Closer Portrait (Harris & Ewing) — 1937',
+          year: 1937,
+          type: 'photo',
+          citation: 'Library of Congress, Prints & Photographs Division, Harris & Ewing Collection, hec.22929 (1937)',
+          notes: 'Public-domain portrait of Dean Powell (left) in conversation with Bishop Freeman at Washington National Cathedral (catalog supplies year 1937 without exact day).'
+        },
+        {
+          file: 'sources/noble-cilley-powell-1937-loc-choir.jpg',
+          thumb: 'sources/thumbs/noble-cilley-powell-1937-loc-choir.jpg',
+          title: 'Dean Noble C. Powell Presenting Cathedral Choir Awards (Harris & Ewing) — June 1937',
+          year: 1937,
+          type: 'photo',
+          citation: 'Library of Congress, Harris & Ewing Collection, hec.23051 (June 1937; compare Cathedral Age p. 99)',
+          notes: 'Dean Powell (left) with three choirboys; preserves date and awardee caption conflict between LOC (June 26, naming Burr Piggott) and The Cathedral Age p. 99 (June 27, naming Louis Hood Jr. & noting Piggott absent).'
+        },
+        {
+          file: 'sources/noble-cilley-powell-1937-loc-transept.jpg',
+          thumb: 'sources/thumbs/noble-cilley-powell-1937-loc-transept.jpg',
+          title: 'Dean Powell & Bishop Freeman Inspecting Cathedral North Transept (Harris & Ewing) — Sept. 14, 1937',
+          year: 1937,
+          type: 'photo',
+          citation: 'Library of Congress, Prints & Photographs Division, Harris & Ewing Collection, hec.23359 (Sept. 14, 1937)',
+          notes: 'Inspecting the newly completed crossing and north transept beneath the rose window before opening for public worship.'
+        },
+        {
+          file: 'sources/noble-cilley-powell-1937-wardens-study.pdf',
+          title: '"From the Warden’s Study" — Message to College of Preachers Alumni (Spring 1937 Cathedral Age)',
+          year: 1937,
+          type: 'vital',
+          citation: 'The Cathedral Age Vol. XII No. 1 (Spring 1937), pp. 50–51 (PDF pp. 52–53, Internet Archive)',
+          notes: 'Printed signed message ("Noble C. Powell, Warden Elect") below Bishop Rhinelander’s farewell, noting the July 1 changeover and his service since the first conference.'
+        },
+        {
           file: 'sources/noble-cilley-powell-1939-senate-prayer-p1.jpg',
           thumb: 'sources/thumbs/noble-cilley-powell-1939-senate-prayer-p1.jpg',
           title: 'Dean Noble Cilley Powell’s U.S. Senate Opening Prayer (Part 1, p. 308) — Oct. 12, 1939',
@@ -990,6 +1039,14 @@
           notes: 'Complete printed Senate invocation at lower right praying that senators discern righteous duty amid conflicting counsel (Speaker Bankhead memorial above is separate).'
         },
         {
+          file: 'sources/noble-cilley-powell-1940-college-preachers.pdf',
+          title: '"The College of Preachers" by Very Rev. Noble C. Powell, Warden — Autumn 1940 Cathedral Age',
+          year: 1940,
+          type: 'vital',
+          citation: 'The Cathedral Age Vol. XV No. 3 (Autumn 1940), pp. 31–32 (PDF pp. 33–34, Internet Archive)',
+          notes: 'Bylined article by Warden Noble C. Powell detailing post-ordination training, Rev. Theodore O. Wedel, the 1,700+ reader circulating library, and the Associates’ two rules of life.'
+        },
+        {
           file: 'sources/noble-powell-1941-consecration-family.jpg',
           thumb: 'sources/thumbs/noble-powell-1941-consecration-family.jpg',
           title: 'Dean Powell’s scheduled consecration (Family Photo) — Oct. 17, 1941 Baltimore Sun',
@@ -997,6 +1054,14 @@
           type: 'newspaper',
           citation: 'The Baltimore Sun, Oct. 17, 1941, p. 32',
           notes: 'Front-page/metro feature with portrait of Mary, Noble, Philip & Thomas Powell and report of 85-year-old mother Mrs. Benjamin S. Powell traveling from Lowndesboro, AL for Emmanuel Church consecration.'
+        },
+        {
+          file: 'sources/noble-cilley-powell-1941-cathedral-consecration.pdf',
+          title: '"Maryland’s New Bishop" — Oct. 17, 1941 Consecration Photo & Report (Cathedral Age XVI:4)',
+          year: 1941,
+          type: 'newspaper',
+          citation: 'The Cathedral Age Vol. XVI No. 4 (Winter 1941 masthead / cataloged Winter 1942), p. 28 (Internet Archive)',
+          notes: 'Captioned photograph (Dean Phillips, Bishop Powell, Bishop Freeman, Bishop Helfenstein) and consecration summary drawing on The Baltimore Sun (not a separate independent witness to Sun facts).'
         },
         {
           file: 'sources/noble-cilley-powell-1946-clergy-placement.pdf',
@@ -1086,14 +1151,29 @@
         { label: 'Diocese of Virginia 131st Annual Council Journal (May 20, 1926, pp. 66–67 — Increase of Ministry Report)', url: 'https://episcopalvirginia.org/wp-content/uploads/2024/04/1926-Diocese-Journal.pdf#page=34' },
         { label: 'Diocese of Virginia 134th Annual Council Journal (May 15, 1929, pp. 44–45 — Blue Ridge Board Petition)', url: 'https://episcopalvirginia.org/wp-content/uploads/2024/04/1929-Diocese-Journal.pdf#page=23' },
         { label: 'Diocese of Virginia 135th Annual Council Journal (May 21, 1930, pp. 32–35 — Joint Placement Proposal)', url: 'https://episcopalvirginia.org/wp-content/uploads/2024/04/1930-Diocese-Journal.pdf#page=17' },
+        { label: 'Library of Congress Harris & Ewing — Bishop Freeman Congratulating Dean Powell (May 6, 1937, hec.22666)', url: 'https://www.loc.gov/item/2016871642/' },
+        { label: 'Library of Congress Harris & Ewing — Powell & Freeman Closer Portrait (1937, hec.22929)', url: 'https://www.loc.gov/item/2016871905/' },
+        { label: 'Library of Congress Harris & Ewing — Dean Powell Presenting Choir Awards (June 1937, hec.23051)', url: 'https://www.loc.gov/item/2016872026/' },
+        { label: 'Library of Congress Harris & Ewing — Inspecting Cathedral North Transept (Sept. 14, 1937, hec.23359)', url: 'https://www.loc.gov/item/2016872333/' },
+        { label: 'The Cathedral Age (Spring 1937, pp. 50–51) — "From the Warden’s Study" Alumni Message (Internet Archive)', url: 'https://archive.org/download/sim_cathedral-age_spring-1937_12_1/sim_cathedral-age_spring-1937_12_1.pdf#page=52' },
+        { label: 'The Cathedral Age (Spring 1937, pp. 4–17, 33–36) — Dean Installation, Bio Sketch Lead & Canon De Vries Tribute', url: 'https://archive.org/download/sim_cathedral-age_spring-1937_12_1/sim_cathedral-age_spring-1937_12_1.pdf#page=6' },
+        { label: 'The Cathedral Age (Midsummer–Autumn 1937, p. 99) — Choir Awards Caption Conflict (June 27 vs. LOC June 26)', url: 'https://archive.org/download/sim_cathedral-age_midsummer-autumn-1937_12_2-3/sim_cathedral-age_midsummer-autumn-1937_12_2-3.pdf#page=101' },
+        { label: 'The Cathedral Age (Midsummer 1939, pp. 35–41) — 25th Annual Hale Memorial Sermon, Parts I–II (Internet Archive)', url: 'https://archive.org/download/sim_cathedral-age_midsummer-1939_14_2/sim_cathedral-age_midsummer-1939_14_2.pdf#page=37' },
+        { label: 'The Cathedral Age (Autumn 1939, pp. 35–40 & p. 58) — Hale Sermon Part III & St. Albans Editorial', url: 'https://archive.org/download/sim_cathedral-age_autumn-1939_14_3/sim_cathedral-age_autumn-1939_14_3.pdf#page=37' },
+        { label: 'The Cathedral Age (Winter 1939–40, p. 32) — Seabury-Western Seminary Acknowledgment of Hale Sermon', url: 'https://archive.org/download/sim_cathedral-age_winter-1939-1940_14_4/sim_cathedral-age_winter-1939-1940_14_4.pdf#page=34' },
         { label: 'Congressional Record Vol. 85 — U.S. Senate Opening Prayer (Oct. 12, 1939, p. 308, GovInfo)', url: 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1939-pt1-v85/pdf/GPO-CRECB-1939-pt1-v85-12-1.pdf#page=1' },
         { label: 'Congressional Record Vol. 85 — U.S. Senate Opening Prayer Continuation (Oct. 12, 1939, p. 309, GovInfo)', url: 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1939-pt1-v85/pdf/GPO-CRECB-1939-pt1-v85-12-1.pdf#page=2' },
         { label: 'Congressional Record Vol. 86 — U.S. Senate Opening Prayer (Sept. 18, 1940, p. 12234, GovInfo)', url: 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1940-pt11-v86/pdf/GPO-CRECB-1940-pt11-v86-8-2.pdf#page=4' },
+        { label: 'The Cathedral Age (Autumn 1940, pp. 31–32) — "The College of Preachers" by Warden Noble C. Powell', url: 'https://archive.org/download/sim_cathedral-age_autumn-1940_15_3/sim_cathedral-age_autumn-1940_15_3.pdf#page=33' },
+        { label: 'The Cathedral Age (Vol. XVI No. 4, p. 28) — "Maryland’s New Bishop" Oct. 17, 1941 Consecration Report', url: 'https://archive.org/download/sim_cathedral-age_winter-1942_16_4/sim_cathedral-age_winter-1942_16_4.pdf#page=30' },
+        { label: 'The Living Church (Dec. 31, 1941, p. 4) — Church Pension Fund Trustee & (Jan. 7, 1942, p. 5) Camp Meade Eucharist', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1941/12.31.1941.pdf#page=4' },
         { label: 'Episcopal General Convention Registrar — Oct. 17, 1941 Consecration Certificate CDXXVIII (1943 Journal, p. 503)', url: 'https://www.episcopalarchives.org/files/publications/1943_GC_Journal.pdf#page=554' },
         { label: 'The Witness — "Maryland Bishop Speaks Out" on Transport Segregation Repeal (Feb. 15, 1945, p. 4; DFMS archive)', url: 'https://digitalarchives.episcopalarchives.org/the_witness/pdf/1945_Watermarked/Witness_19450215.pdf#page=4' },
         { label: 'Episcopal General Convention Journal 1946 — Appendix 9, Clergy Placement Report (pp. 385–387)', url: 'https://www.episcopalarchives.org/files/publications/1946_GC_Journal.pdf#page=430' },
+        { label: 'The Baltimore Sun — London Lambeth Dispatch (July 19, 1948, p. 9) & Post-Lambeth Interview (Aug. 20, 1948, p. 7)', url: 'https://www.newspapers.com/image/373963951/' },
         { label: 'Episcopal General Convention Journal 1949 — Appendix 22, Joint Seabury House Report (pp. 446–449)', url: 'https://www.episcopalarchives.org/files/publications/1949_GC_Journal.pdf#page=490' },
         { label: 'Congressional Record Vol. 97 — Message to Sen. Herbert R. O’Conor on Military Grave Crosses (Oct. 4, 1951, p. 12575)', url: 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1951-pt10/pdf/GPO-CRECB-1951-pt10-2-1.pdf#page=4' },
+        { label: 'The Baltimore Sun — "19 Groups O.K. School Board Firmness On Desegregation" (Oct. 3, 1954, pp. 38 & 36)', url: 'https://www.newspapers.com/image/374864866/' },
         { label: 'The Witness — "Washington-Baltimore Clergy Act On Segregation" (Oct. 21, 1954, p. 5; DFMS archive)', url: 'https://digitalarchives.episcopalarchives.org/the_witness/pdf/1954_Watermarked/Witness_19541021.pdf#page=5' },
         { label: 'The Living Church — "Race Relations: Peace, Justice, Right" (Oct. 31, 1954, p. 9)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1954/10.31.1954.pdf#page=9' },
         { label: 'The Living Church — "Race Relations: Peace, Justice, Right" Continuation (Oct. 31, 1954, p. 10)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1954/10.31.1954.pdf#page=10' },
@@ -1107,7 +1187,8 @@
       ],
       nextLookups: [
         'Diocese of Maryland Archives: check Bishop Noble C. Powell’s 1945 transport-desegregation correspondence, Oct. 1951 outgoing messages, Oct. 1954 school desegregation statements, and annual diocesan addresses',
-        'Washington National Cathedral Archives: check Dean Powell’s 1939–40 files for copies of the two Senate prayers and autumn 1939 Louisiana bishopric declination correspondence'
+        'Washington National Cathedral Archives: check Dean Powell’s 1939–40 files for copies of the two Senate prayers, autumn 1939 Louisiana declination letters, and the June 1937 choir-awards ledger (June 26 vs. June 27 conflict)',
+        'Seabury-Western Theological Seminary historical files: locate the 1939 Hale Memorial Sermon program and any retained manuscript of "The Post-Ordination Training of the Clergy"'
       ]
     },
 
@@ -1128,18 +1209,23 @@
         'In the 1910 Omaha census Mary appears with her widowed mother Grace. The 1941 Baltimore Sun photograph identifies Mrs. Powell with Noble, Philip and Thomas. Philip’s 1954 marriage certificate names his parents as Noble C. Powell and Mary Rustin.',
       tidbits: [
         {
-          title: 'April 21, 1924 Charlottesville Wedding to "Parson Powell"',
-          text: 'A graduate of Miss Porter’s School in Farmington, Connecticut, she met Rev. Noble Cilley Powell as a Sunday School teacher at St. Paul’s Memorial Church, Charlottesville, marrying him on Easter Monday, April 21, 1924 (documented in both The Daily Progress and Omaha World-Herald), before serving beside him in Washington and Baltimore.',
+          title: '1920 Charlottesville Rugby Road Fire, Mar. 1924 Engagement & Easter Monday Wedding',
+          text: 'Before marrying Rev. Noble Cilley Powell on Easter Monday, April 21, 1924 (announced Mar. 18, 1924 in Charlottesville’s Daily Progress describing Mary Rustin as "of the University of Virginia" [place description only, not proof of enrollment], with Apr. 20–21 wedding reports in Omaha and Charlottesville), the Dec. 11, 1920 Daily Progress (p. 1) credited Miss Mary Rustin with throwing wet blankets and rugs on an oil-stove fire at Mrs. Frederick Rustin’s Rugby Road home alongside two UVA students. A graduate of Miss Porter’s School in Farmington, Connecticut, she served beside Noble in Charlottesville, Washington, and Baltimore.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Washington National Cathedral All Hallows Guild & 1941 Flower Mart (1938–41)',
+          text: 'The Cathedral Age documents Mary’s active civic leadership at Washington National Cathedral: serving on the All Hallows Guild Garden Committee (Spring 1938, pp. 54–55), hosting Central Committee meetings at the Deanery (May 16, 1938 & May 1, 1941), assisting at the Flower Mart potted-plants booth (Midsummer 1939, p. 15; provisional 1940 surname-only/"Mrs. Nobel Powell" leads), attending Bishop Freeman’s May 1, 1940 golden wedding dinner, and appearing second from left in the captioned May 7, 1941 Flower Mart photograph of the second-prize Fruits and Vegetables booth (Spring 1941, PDF p. 20).',
+          confidence: 'verified'
+        },
+        {
+          title: '1948 Lambeth Interview ("Britons Endure Hardships Gamely"), Letter Excerpts & Community Chest Chair',
+          text: 'Contemporary Baltimore press preserves Mary’s own voice upon returning from the 1948 Lambeth Conference: in The Evening Sun (Aug. 18, 1948, p. 38, with captioned portrait), she laughed that crossing aboard the America was "the first time in 24 years I’ve known exactly where to find my husband," praised British resilience under Blitz damage and rationing, and recalled Canterbury and St. Paul’s Cathedral on July 4. Note a travel-date caveat: the July 19 Sun dispatch mentions a shorter stay including Scotland, the Aug. 18 Evening Sun reports she returned ahead of Bishop Powell via New York (he arrived Aug. 19), whereas archivist Mary Klein’s Aug. 21, 2018 Episcopal Maryland feature (quoting unverified Maryland Churchman excerpts of Mary’s thank-you letter to Emmanuel Church — recalling Canterbury snapdragons in ruined stone and the Buckingham Palace garden party) cites an Aug. 13 departure; leave her exact homeward sailing open pending manifests. Weeks later, The Baltimore Sun (Sept. 26, Oct. 17 & Oct. 21, 1948) documents her appointment and presidency as Women’s Division chairman of Baltimore’s Community Chest leading 3,000 volunteers (preserving the printed division goal discrepancy of $147,880 vs. $151,800).',
           confidence: 'verified'
         },
         {
           title: 'Proposed New England ancestry',
           text: 'The proposed connection through How and Seeley to Cowles, Hooker and Willett depends on successive town and probate entries. The saved twentieth-century records do not establish that chain.',
-          confidence: 'strong-lead'
-        },
-        {
-          title: '1948 Lambeth Conference Letter Excerpts (2018 Diocesan Archival Feature)',
-          text: 'In an Aug. 21, 2018 Episcopal Maryland archival feature, diocesan archivist Mary Klein quotes reminiscences attributed to Mary Rustin Powell thanking the women of Emmanuel Church, Baltimore for funding her 1948 crossing aboard the U.S.S. America (June 23 – Aug. 13) with Bishop Powell — recalling six days at sea, postwar British rationing, snapdragons blooming in Canterbury’s ruined stonework, and seeing Princess Margaret and the Churchills at Buckingham Palace’s garden party. (Cited as a lead: the original Maryland Churchman issue, original manuscript letter, exact writing date, and handwriting remain unverified, and the feature’s accompanying photo is uncaptioned/contextual only.)',
           confidence: 'strong-lead'
         },
         {
@@ -1204,6 +1290,14 @@
           notes: 'Enumerates Mary Powell (39, b. Nebraska, marked informant) at 4500 Cathedral Ave. NW with Dean Noble C. Powell and sons Philip (10) & Thomas (7).'
         },
         {
+          file: 'sources/mary-rustin-powell-1941-flower-mart.pdf',
+          title: 'Mrs. Noble C. Powell at All Hallows Guild Flower Mart (2nd-Prize Booth Photo) — May 7, 1941',
+          year: 1941,
+          type: 'photo',
+          citation: 'The Cathedral Age Vol. XVI No. 2 (Spring 1941), unnumbered picture plate at p. 18 (PDF p. 20, Internet Archive)',
+          notes: 'Center photograph on the Pilgrim Steps of Washington Cathedral explicitly identifies Mrs. Noble C. Powell second from left with the second-prize Fruits and Vegetables booth team.'
+        },
+        {
           file: 'sources/noble-powell-1941-consecration-family.jpg',
           thumb: 'sources/thumbs/noble-powell-1941-consecration-family.jpg',
           title: 'Dean Powell’s scheduled consecration (Family Photo) — Oct. 17, 1941 Baltimore Sun',
@@ -1251,7 +1345,13 @@
       ],
       sources: [
         { label: '1920 U.S. Federal Census — Albemarle Co., VA ED 2, Sheet 3A (Internet Archive)', url: 'https://archive.org/download/14thcensusofpopu1878unit/page/n35.jpg' },
+        { label: 'The Daily Progress (Charlottesville) — Rugby Road Fire (Dec. 11, 1920, p. 1) & Engagement (Mar. 18, 1924, p. 6)', url: 'https://www.newspapers.com/image/1071433279/' },
+        { label: 'The Daily Progress (Charlottesville) — Powell–Rustin Engagement Announced (Mar. 18, 1924, p. 6)', url: 'https://www.newspapers.com/image/1070318052/' },
         { label: '1940 U.S. Federal Census — Washington, D.C. ED 1-254, Sheet 5A (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/dc/district-of-columbia-county/ed/1-254/m-t0627-00561-00635.jpg' },
+        { label: 'The Cathedral Age (Spring 1938, pp. 53–55; Midsummer 1939, p. 15) — All Hallows Guild & Committees', url: 'https://archive.org/download/sim_cathedral-age_spring-1938_13_1/sim_cathedral-age_spring-1938_13_1.pdf#page=56' },
+        { label: 'The Cathedral Age (Spring 1941, PDF p. 20) — All Hallows Guild Annual Flower Mart Photo (May 7, 1941)', url: 'https://archive.org/download/sim_cathedral-age_spring-1941_16_2/sim_cathedral-age_spring-1941_16_2.pdf#page=20' },
+        { label: 'The Evening Sun (Baltimore) — "Britons Endure Hardships Gamely, Mrs. Powell Says" (Aug. 18, 1948, p. 38)', url: 'https://www.newspapers.com/image/369833399/' },
+        { label: 'The Baltimore Sun — Community Chest Women’s Division Chair (Sept. 26 p. 32, Oct. 17 p. 30, Oct. 21 p. 36, 1948)', url: 'https://www.newspapers.com/image/373605487/' },
         { label: 'Episcopal Maryland — From the Archives: Lambeth Conference, 1948 (Mary Klein, Aug. 21, 2018)', url: 'https://episcopalmaryland.org/2018/08/21/from-the-archives-lambeth-conference-1948/' },
         { label: 'The Baltimore Sun Obituary (May 29, 1974, p. 15 via Newspapers.com)', url: 'https://www.newspapers.com/image/377008458/' },
         { label: 'Omaha World-Herald (Apr. 20, 1924) & Daily Progress (Apr. 21, 1924) Wedding Reports', url: 'https://www.newspapers.com/image/862754310/' },
@@ -1259,7 +1359,8 @@
         { label: 'David Hein, Noble Powell and the Episcopal Establishment (2001)', url: 'https://www.worldcat.org/' }
       ],
       nextLookups: [
-        'Diocese of Maryland Archives: locate the autumn 1948 issue of The Maryland Churchman and any surviving original manuscript of Mary Rustin Powell’s Lambeth Conference letter to the women of Emmanuel Church, Baltimore'
+        'Diocese of Maryland Archives: locate the Sept.–Dec. 1948 issues of The Maryland Churchman and Emmanuel Church women’s records for Mary Rustin Powell’s original Lambeth letter',
+        'Check July–Aug. 1948 New York inbound passenger manifests to establish Mary’s exact return sailing separately from Bishop Powell’s Aug. 19 arrival aboard the America, and Baltimore Community Chest 1948 women’s division files for the $147,880 vs. $151,800 target variance'
       ]
     },
 
@@ -8774,6 +8875,84 @@
         'Section & Subject: Vol. 80 No. 1, Class of 1978 notes, printed p. 49, col. 2 (scan 51), naming Missy Powell Adams in a Reunion ’08 paragraph',
         'Reported Remark: Notes Missy heard Reunion ’08 news from Mary Page Stewart and expressed interest in seeing classmates and the extensive campus renovations and additions she kept hearing and reading about',
         'Audit Caveat: Class-correspondent mix of summary and brief first-person quotation (original correspondence unseen); mention of Reunion ’08 does not establish her attendance.'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1937-loc-handshake.jpg': {
+      sourceUrl: 'https://www.loc.gov/item/2016871642/',
+      transcript: [
+        '### LIBRARY OF CONGRESS — HARRIS & EWING COLLECTION (HEC.22666, MAY 6, 1937)',
+        'Repository: Library of Congress, Prints & Photographs Division, Harris & Ewing Collection (no known restrictions on publication)',
+        'Date & Location: May 6, 1937, Washington National Cathedral (Mount Saint Alban, Washington, D.C.)',
+        'Subjects: Newly installed Dean Noble Cilley Powell (left, smiling in choir vestments) shaking hands with Bishop James E. Freeman of Washington (right)',
+        'Audit Note: Matches the May 6, 1937 installation ceremony documented in The Cathedral Age (Spring 1937, pp. 4–11).'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1937-loc-portrait.jpg': {
+      sourceUrl: 'https://www.loc.gov/item/2016871905/',
+      transcript: [
+        '### LIBRARY OF CONGRESS — HARRIS & EWING COLLECTION (HEC.22929, 1937)',
+        'Repository: Library of Congress, Prints & Photographs Division, Harris & Ewing Collection (no known restrictions on publication)',
+        'Subjects & Setting: Closer conversational portrait of Dean Noble Cilley Powell (left, holding rolled papers) and Bishop James E. Freeman (right) in Washington National Cathedral',
+        'Date Caveat: Library of Congress catalog attributes the year 1937 without assigning an exact day (background hymn board matches the May 6 installation series).'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1937-loc-choir.jpg': {
+      sourceUrl: 'https://www.loc.gov/item/2016872026/',
+      transcript: [
+        '### LIBRARY OF CONGRESS — HARRIS & EWING COLLECTION (HEC.23051, JUNE 1937)',
+        'Repository: Library of Congress, Prints & Photographs Division, Harris & Ewing Collection (no known restrictions on publication)',
+        'Scene: Dean Noble Cilley Powell (left) standing with three Washington National Cathedral boy choristers holding books and medals',
+        'Caption Conflict: Library of Congress description dates the event June 26, 1937 and names Burr Piggott among the boys, whereas The Cathedral Age (Midsummer–Autumn 1937, p. 99) dates it June 27, 1937, identifies Louis Hood Jr., and states Burr Piggott was absent',
+        'Audit Note: Keep both date and awardee readings unresolved pending the Washington National Cathedral choir register or photographer’s ledger.'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1937-loc-transept.jpg': {
+      sourceUrl: 'https://www.loc.gov/item/2016872333/',
+      transcript: [
+        '### LIBRARY OF CONGRESS — HARRIS & EWING COLLECTION (HEC.23359, SEPT. 14, 1937)',
+        'Repository: Library of Congress, Prints & Photographs Division, Harris & Ewing Collection (no known restrictions on publication)',
+        'Date & Scene: September 14, 1937 — Dean Noble Cilley Powell (left) and Bishop James E. Freeman (right) standing beneath the stained-glass rose window inspecting the newly completed crossing and north transept of Washington National Cathedral prior to its opening for public worship',
+        'Audit Note: Visually corroborated against hec.22666/22929 (note LOC catalog order of names is not itself a left-to-right position key).'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1937-wardens-study.pdf': {
+      sourceUrl: 'https://archive.org/download/sim_cathedral-age_spring-1937_12_1/sim_cathedral-age_spring-1937_12_1.pdf#page=52',
+      transcript: [
+        '### THE CATHEDRAL AGE VOL. XII NO. 1 (SPRING 1937, PP. 50–51) — CONCISE EXTRACT',
+        'Heading: "COLLEGE OF PREACHERS — FROM THE WARDEN’S STUDY: Two Messages to the ‘Alumni’" (Powell’s message starts at bottom right of p. 50 below Bishop Philip M. Rhinelander’s farewell and concludes on p. 51 above a separate article)',
+        'Signature & Transition: Printed close "Noble C. Powell, Warden Elect", stating his succession to retiring Warden Philip M. Rhinelander takes effect July 1',
+        'Summary of Message: Recalls attending the College’s very first conference and serving on the Warden’s Council of Advice, pays tribute to Rhinelander’s foundational leadership, and asks alumni for advice, suggestions, and cooperation',
+        'Audit Note: Printed editorial text (no manuscript signature).'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1940-college-preachers.pdf': {
+      sourceUrl: 'https://archive.org/download/sim_cathedral-age_autumn-1940_15_3/sim_cathedral-age_autumn-1940_15_3.pdf#page=33',
+      transcript: [
+        '### THE CATHEDRAL AGE VOL. XV NO. 3 (AUTUMN 1940, PP. 31–32) — CONCISE EXTRACT',
+        'Title & Byline: "The College of Preachers — By The Very Reverend Noble C. Powell, D.D., Warden" (pp. 31–32; stops above Mabel B. Turner’s Cathedral School for Girls article on p. 32)',
+        'Institutional History: Credits benefactor Alexander Smith Cochran, Bishop Henry Yates Satterlee’s original vision, Bishop James E. Freeman, and first Warden Philip M. Rhinelander',
+        'Program & Reach: Describes weekly clergy conferences, three-term intensive study fellowships guided by Director of Studies Rev. Theodore O. Wedel, Ph.D., a circulating library serving over 1,700 clergy nationwide each month, and the Associates of the College of Preachers (observing half-hour daily prayer/meditation and six hours weekly non-utilitarian reading)',
+        'Audit Note: Original bylined article (closing material overlaps his Jan. 1939 Hale Memorial Sermon).'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1941-cathedral-consecration.pdf': {
+      sourceUrl: 'https://archive.org/download/sim_cathedral-age_winter-1942_16_4/sim_cathedral-age_winter-1942_16_4.pdf#page=30',
+      transcript: [
+        '### THE CATHEDRAL AGE VOL. XVI NO. 4 (P. 28) — CONCISE EXTRACT',
+        'Issue Note: Printed masthead reads Winter 1941 (cataloged by Internet Archive as Winter 1942; Vol. XVI No. 4, p. 28)',
+        'Photo Caption: "Dean Phillips, Bishop Powell, Bishop Freeman, Bishop Helfenstein" (identifying Bishop Noble Cilley Powell second from left)',
+        'Report Summary: Records his Oct. 17, 1941 consecration at Emmanuel Church, Baltimore as Bishop Coadjutor of Maryland — Presiding Bishop Henry St. George Tucker, consecrators Bishops Helfenstein and Freeman, presenters Bishops Darst and Gravatt, and gifts of pectoral cross (Emmanuel Church), episcopal ring (Maryland clergy), and vestments (St. Albans, National Cathedral School, and Beauvoir)',
+        'Audit Caveat: Explicitly adapts The Baltimore Sun’s coverage and therefore does not constitute an independent second witness to Sun details.'
+      ].join('\n')
+    },
+    'sources/mary-rustin-powell-1941-flower-mart.pdf': {
+      sourceUrl: 'https://archive.org/download/sim_cathedral-age_spring-1941_16_2/sim_cathedral-age_spring-1941_16_2.pdf#page=20',
+      transcript: [
+        '### THE CATHEDRAL AGE VOL. XVI NO. 2 (SPRING 1941, PDF P. 20) — CONCISE EXTRACT',
+        'Plate Heading: "ALL HALLOWS GUILD ANNUAL FLOWER MART — Prize Winning Booths on the Pilgrim Steps of Washington Cathedral — May 7, 1941"',
+        'Center Photo Caption: "Second Prize — Fruits and Vegetables. Left to right: Mrs. ZeBarney T. Phillips, Mrs. Noble C. Powell, Mrs. Charles Warren, Chairman, Mrs. Albert Niblack, Mrs. Leslie Glenn."',
+        'Subject Identification: Explicitly locates Mary Wilkins (Rustin) Powell second from left in the center photograph; second prize belongs to the booth committee as a group',
+        'Audit Note: Contemporary captioned photograph (top and bottom photographs on the same plate show separate booths).'
       ].join('\n')
     }
   };

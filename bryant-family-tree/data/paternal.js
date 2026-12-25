@@ -2868,7 +2868,7 @@
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: '1888 marriage register CM206-9, 1891 birth return A30769, 1900/1910 censuses, and 1927 death cert E18626 lock his life dates and marriage to Mary/Jennie Kummer. However, E18626 names his father as Frederick Koenig (Germany), conflicting with candidate parent George Koenig in 1880; inspect 1865 Baltimore German Lutheran baptisms before confirming his parents.',
+      chartNotes: '1888 marriage register CM206-9, 1891 birth return A30769, 1900/1910 censuses, and 1927 death cert E18626 lock his life dates and marriage to Mary/Jennie Kummer. However, E18626 names his father as Frederick Koenig (Germany), conflicting with candidate parent George Koenig in 1880. Caveated directory/church leads (unverified): Woods’ 1884 directory (p. 621) lists tailors "Fred. W. Koenig" and "Fred. W. Koenig Jr." together at 22 S. Dallas (conflicting with uncritically equating them to the 497 Eastern Ave. boxmaker Wm. King on p. 610), and First German United Evangelical (SC 2887, M1549 p. 174) records a Feb. 7, 1864 marriage of Friedrich König and Margaretha [indexed Griesmer; surname corrected in manuscript]—keep both strictly provisional until early-1865 baptisms are checked.',
       documents: [
         {
           file: 'sources/jennie-koenig-1891-birth-cert.jpg',
@@ -2937,10 +2937,14 @@
       sources: [
         { label: 'Baltimore City Death Certificate E18626 — Frederick Koenig (Feb. 1, 1927, MSA CM1132-165)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-cm-1132-000150-248/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_cm1132_000165/page/n1073.jpg' },
         { label: 'Baltimore Marriage Register CM206-9, pp. 251–252 — Fredk. Wm. Koenig & Jennie M. Kummer (Feb. 14, 1888)', url: 'https://msa.maryland.gov/megafile/msa/coagserm/cm200/cm206/000000/000009/pdf/mdsa_cm206_9.pdf#page=130' },
+        { label: 'Woods’ Baltimore Directory (1884, p. 621) — Research Lead: Fred. W. Koenig & Jr., Tailors, 22 S. Dallas', url: 'https://archive.org/download/woodsbaltimoreci1884balt/page/n628.jpg' },
+        { label: 'MSA SC 2887 (First German United Evangelical, M1549 p. 174) — Unconfirmed Lead: Friedrich König & Margaretha (Feb. 7, 1864)', url: 'https://msa.maryland.gov/megafile/msa/speccol/sc2800/sc2887/000000/000003/001500/001549/pdf/mdsa_sc2887_scm1549.pdf' },
         { label: '1880, 1900 & 1910 Baltimore Federal Censuses — Koenig Households', url: 'https://www.ancestry.com/' },
         { label: 'FamilySearch — Genevieve I. Koenig Lang', url: 'https://www.familysearch.org/' }
       ],
-      nextLookups: ["Check 1865 Baltimore German Lutheran baptismal registers to resolve whether Frederick William Koenig’s father was Frederick Koenig (per 1927 death cert E18626) or George Koenig (per 1880 census)."],
+      nextLookups: [
+        'Inspect early-1865 baptisms in First German United Evangelical (SC 2887, M1549) and Zion Lutheran (SC 2600, M1546) to test whether William Frederick Koenig’s father was Frederick Koenig (per 1927 death cert E18626 & 1884 Dallas St. tailor lead) or George Koenig (per 1880 census)'
+      ],
     },
     {
       id: 'genevieve-koenig-sr',
@@ -3546,7 +3550,10 @@
           confidence: 'conflict'
         }
       ],
-      chartNotes: '1879 Woods Directory (p. 987) documents the King/Koenig cooper variant at 31 N. Caroline St., and Baltimore Death Permit 51001 records cooper Geo. Koenig dying Sept. 5, 1881 at 27 N. Caroline. However, Frederick Koenig’s 1927 death certificate (E18626) lists father "Frederick Koenig," so retain candidate-parent status pending baptismal verification.',
+      chartNotes: '1879 Woods Directory (p. 987) documents the King/Koenig cooper variant at 31 N. Caroline St., and Baltimore Death Permit 51001 records cooper Geo. Koenig dying Sept. 5, 1881 at 27 N. Caroline. Additional Baltimore directory leads (unproven continuity): Woods’ 1868 (p. 289) lists oak cooper George King at 31 N. Caroline (preceding the 1870 Koenig listing), and 1880 (p. 441) lists George King, oak cooper at 31 N. Caroline, box factory Caroline near Thames, dwelling 29 N. Caroline (vs. 25 N. Caroline on the 1880 census). Exclusion note: an 1867 Baltimore passenger entry for Prussian cooper Georg Koenig (age 35 on ship Carl, bound for Cincinnati) conflicts with Permit 51001’s age/40-year Baltimore stay. Retain candidate-parent status pending baptismal verification.',
+      nextLookups: [
+        'Compare Baltimore naturalization docket entries (MSA CM1329-1, docket 1 folios 76 & 95 for George Konig/King) and Zion Lutheran (M1546/M1547) ~1850 marriages & ~1865 baptisms before confirming parentage'
+      ],
       documents: [
         {
           file: 'sources/george-koenig-1879-coopers-dir.jpg',
@@ -3568,7 +3575,9 @@
         }
       ],
       sources: [
+        { label: 'Woods’ Baltimore Directory (1868, p. 289) — Lead: George King, Oak Cooper, 31 N. Caroline', url: 'https://archive.org/download/woodsbaltimoreci1868balt/page/n286.jpg' },
         { label: 'Woods’ Baltimore Business Directory (1879, p. 987) — King George & Koenig George, Coopers, 31 N. Caroline', url: 'https://archive.org/download/woodsbaltimoreci1879balt/page/n1000.jpg' },
+        { label: 'Woods’ Baltimore Directory (1880, p. 441) — Lead: George King, Cooper (31 N. Caroline) & Box Factory (Caroline nr. Thames, dw 29 N. Caroline)', url: 'https://archive.org/download/woodsbaltimoreci1880balt/page/n438.jpg' },
         { label: 'Baltimore City Death Certificate Permit 51001 — Geo. Koenig, Cooper (Sept. 5, 1881, MSA CM1132-16)', url: 'https://msa.maryland.gov/megafile/msa/coagserm/cm1100/cm1132/000000/000016/pdf/msa_cm1132_000016.pdf#page=2503' },
         { label: 'Woods’ Baltimore Directory (1882, p. 494) — Margaret King, widow of Geo., 25 N. Caroline', url: 'https://archive.org/download/woodsbaltimoreci1882balt/page/n495.jpg' },
         { label: '1880 U.S. Federal Census — Baltimore, MD (25 N. Caroline St.)', url: 'https://www.ancestry.com/' }
@@ -3593,7 +3602,10 @@
           confidence: 'strong-lead'
         }
       ],
-      chartNotes: 'Strong-lead Gen 5 mother of William Frederick Koenig via 1880 Baltimore Census; maiden surname awaits marriage/church record.',
+      chartNotes: 'Strong-lead Gen 5 mother of William Frederick Koenig via 1880 Baltimore Census; maiden surname awaits marriage/church record. Caveated 1883–1892 Baltimore directory leads (kinship and address continuity unproven): Woods’ 1883 (p. 562), 1884 (p. 609), and 1885 (p. 747) list "Margaret King, widow of George" at 497 Eastern Ave. (distinct from the widow of Fred. at 205 E. Lombard), sharing 497 Eastern Ave. in 1884 (p. 610) with boxmaker Wm. King; Polk’s 1892 directory (p. 689) lists "Mrs. Margaret" and sawyer "Valentine King" at 1500 Thames (echoing the 1882 25 N. Caroline pair without stating widowhood or family relationship).',
+      nextLookups: [
+        'Search Baltimore death indices (CE42-46/47) for Margaret King/Koenig after 1885/1892 and verify any link between 497 Eastern Ave. (1883–85) and 1500 Thames (1892)'
+      ],
       documents: [
         {
           file: 'sources/william-koenig-1880-census.jpg',
@@ -3606,6 +3618,8 @@
         }
       ],
       sources: [
+        { label: 'Woods’ Baltimore Directory (1883 p. 562, 1884 p. 609 & 1885 p. 747) — Leads: Margaret King (widow of Geo.) & Wm. King (boxmaker, 1884 p. 610), 497 Eastern Ave.', url: 'https://archive.org/download/woodsbaltimoreci1884balt/page/n616.jpg' },
+        { label: 'Polk’s Baltimore Directory (1892, p. 689) — Lead: Mrs. Margaret & Valentine King (sawyer), 1500 Thames', url: 'https://archive.org/download/rlpolkcosbaltimo1892rlpo/page/n738.jpg' },
         { label: '1880 U.S. Federal Census — Baltimore, MD (25 N. Caroline St.)', url: 'https://www.ancestry.com/' }
       ]
     },
@@ -3857,36 +3871,40 @@
     {
       id: 'j-carl-lang',
       name: 'Charles John Lang',
-      nicknames: ['J. Carl Lang', 'John C. Lang', 'Charles Lang'],
+      nicknames: ['J. Carl Lang', 'Johann Karl Lang', 'John C. Lang', 'Charles Lang'],
       dates: 'Feb. 12, 1830 – Dec. 11, 1880',
       birthYear: 1830,
       deathYear: 1880,
-      birthPlace: 'Hesse Darmstadt or Prussia (census conflict)',
+      birthPlace: 'Kingdom of Saxony (1880 obit & death cert) vs. Hesse-Darmstadt / Prussia (censuses)',
       deathPlace: 'Baltimore, Maryland',
       branch: 'lang',
       generation: 5,
       status: 'conflict',
-      tagline: 'Baltimore confectioner and baker (1870–1880 censuses)',
-      summary: 'The 1870 return lists Charles Lang, confectioner, with Caroline. The 1880 schedule lists John C. Lang, baker. The possible 1860 entry reads Chas Long.',
+      tagline: 'Light St. confectioner & baker (294 Light St., 1867–80); Dec. 14, 1880 German Correspondent obit reports Kingdom of Saxony origin & 1832 arrival',
+      summary: 'Baltimore confectioner and baker at 294 Light Street (Woods’ 1867–68 "Chas. J. Long", 1870 & 1872 "Chas. J. Lang", 1870 & 1880 censuses), husband of Caroline Muhly and father of C.C. Lang & Son founder Charles Conrad Lang. His Dec. 13–14, 1880 Der Deutsche Correspondent funeral reports ("J. Karl Lang" / "Johann Karl Lang") corroborate Baltimore Death Permit 44697—reporting he was a native of the Kingdom of Saxony ("Sprößling des Königreichs Sachsen") who immigrated 48 years earlier (~1832), operated a Light Street confectionery and bakery for 15 years, was a prominent member of Martini Lutheran Church, and left a widow and five adult children aged 16–27 (while leaving a three-way birthplace conflict against Hesse-Darmstadt in 1870 and Prussia in 1880).',
       tidbits: [
         {
-          title: 'South Baltimore Confectioner & Baker (1870–1880 Censuses)',
-          text: 'Enumerated in 1870 (Baltimore Ward 17, Dwelling 1228) as Charles Lang, 40, confectioner, born Hesse Darmstadt, with wife Caroline, six children, and 69-year-old Everhart Muhley (Hesse Darmstadt); and in 1880 (294 Light St.) as John C. Lang, 50, baker, born Prussia, with Caroline and sons Charles C. (27, baker) and Frederick (25).',
+          title: 'Dec. 13–14, 1880 Der Deutsche Correspondent: Kingdom of Saxony Origin, ~1832 Arrival & Martini Funeral',
+          text: 'Two contemporary German notices in Baltimore’s Der Deutsche Correspondent expand the English Sun brief: the Dec. 13 notice (p. 2, "J. Karl Lang", 50y 10m, 294 Light St., "Keine Blumen!") and Dec. 14 funeral report (p. 4, "Johann Karl Lang") state he was a native of the Kingdom of Saxony who immigrated 48 years earlier (~1832, likely as a child in a family party), ran a Light Street confectionery and bakery for the last 15 years (~1865–80), suffered six months from a rheumatic jaw/tooth and throat ailment (matching necrosis of the lower jaw on Permit 44697), and was eulogized in English and German by Pastors Dressel (Fayette St. English Lutheran) and Frinke (Martini) before burial in the Evangelical Lutheran Cemetery in Druid Hill Park, leaving a widow and five adult children aged 16–27.',
           confidence: 'verified'
         },
         {
-          title: 'Dec. 13, 1880 Baltimore Sun Death Notice (294 Light St. & Martini Lutheran Church)',
-          text: 'The Dec. 13, 1880 Baltimore Sun death notice locks his exact death date (Dec. 11, 1880), age ("50 years and 10 months," matching Feb. 12, 1830), 1880 census address ("No. 294 Light street"), and bilingual German/English funeral services at Martini German Lutheran Church, Sharp & Henrietta streets.',
+          title: '1867–1872 Woods’ Directories & 1870–1880 Censuses Lock 294 Light Street (and "Long" Variant)',
+          text: 'Woods’ Baltimore directories trace his confectionery at 294 Light Street continuously from 1867–68 (p. 314, printed "Long Chas. J., confectioner, 294 Light" in the same issue listing Eberhard Muhly at 294 Light) through 1870 (p. 350, "Lang Chas. J., confec’y, 294 Light") and 1872 (p. 354)—confirming "Long" as a real trade spelling variant without proving the earlier 1860 census candidate. Enumerated at the same household in 1870 (Charles Lang, 40, Hesse-Darmstadt, with 69-year-old Everhart Muhley) and 1880 (John C. Lang, 50, baker, Prussia, with sons Charles C., 27, and Frederick, 25).',
           confidence: 'verified'
         },
         {
-          title: 'Dec. 11, 1880 Baltimore Death Certificate (Permit 44697) — Three-Way German Origin Conflict',
-          text: 'Baltimore Board of Health Death Certificate Permit 44697 ("John C Lange," 294 S. Light St., confectioner & baker, age 50 years 10 months, d. Dec. 11, 1880 of necrosis of the lower jaw / prostration, buried German Lutheran Druid Hill Park) matches his Dec. 13, 1880 Sun death notice—but records birthplace as "Sachsen Germany" and 48 years in Baltimore, creating a three-way origin conflict with Hesse Darmstadt (1870 census) and Prussia (1880 census).',
+          title: 'Three-Way German Origin Conflict & 1908 Obituary Misprint ("Charles C. Lang" / 1874)',
+          text: 'Both the Dec. 14, 1880 German Correspondent ("Königreich Sachsen", 48 years in America) and Dec. 11, 1880 Death Certificate Permit 44697 ("Sachsen Germany", 48 years in Baltimore) point to Saxony—conflicting with Hesse-Darmstadt (1870 census) and Prussia (1880 census). Separately, Caroline’s Nov. 22, 1908 German Correspondent obituary misprinted her late husband’s name as "Charles C. Lang" with an erroneous 1874 year of death (while also naming Charles C. among her five children)—explaining how later Augsburg Home retellings confused him with his son C.C. Lang, though contemporaneous Dec. 1880 records override the 1908 errors.',
           confidence: 'conflict'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
-      chartNotes: 'Baltimore Death Certificate 44697 and Dec. 13, 1880 Sun notice lock Dec. 11, 1880 death, age 50y 10m, 294 Light St., and Martini German Lutheran funeral. Three-way birthplace conflict remains: 1870 census gives Hesse Darmstadt, 1880 census gives Prussia, and 1880 death cert gives Sachsen, Germany (with 48 years in Baltimore).',
+      chartNotes: 'Baltimore Death Certificate 44697, Dec. 13, 1880 Sun notice, and Dec. 13–14, 1880 Der Deutsche Correspondent reports lock Dec. 11, 1880 death, age 50y 10m, 294 Light St., and Martini German Lutheran funeral. Three-way birthplace conflict remains: Saxony (1880 death cert & German Correspondent, ~1832 arrival) vs. Hesse-Darmstadt (1870 census) vs. Prussia (1880 census). Caroline’s Nov. 22, 1908 Correspondent obituary misprinted his name as "Charles C. Lang" and an erroneous 1874 year while adding a testable ~1851–52 marriage lead (Pastor Keil/Keyl, Holliday St. Lutheran church).',
+      nextLookups: [
+        'Search Second German / St. Paul’s Lutheran (Saratoga & Holliday Sts., Pastor Keyl) marriages c. 1851–53 for the Lang–Muhly wedding cited in Caroline’s Nov. 22, 1908 Correspondent obituary',
+        'Search ~1832 Baltimore/East Coast family passenger arrivals from the Kingdom of Saxony to resolve Saxony vs. Hesse-Darmstadt/Prussia and locate a specific Saxon town'
+      ],
       documents: [
         {
           file: 'sources/charles-j-lang-1860-census.jpg',
@@ -3896,6 +3914,24 @@
           type: 'census',
           citation: '1860 U.S. Federal Census, Baltimore, Maryland',
           notes: 'The occupation and ages fit the later Lang household, but this identification remains tentative.'
+        },
+        {
+          file: 'sources/j-carl-lang-1867-woods-directory.jpg',
+          thumb: 'sources/thumbs/j-carl-lang-1867-woods-directory.jpg',
+          title: 'Chas. J. Long [Lang], Confectioner, 294 Light St. — 1867–68 Woods’ Baltimore Directory (p. 314)',
+          year: 1867,
+          type: 'vital',
+          citation: 'Woods’ Baltimore City Directory, 1867–68, p. 314 (Internet Archive n369)',
+          notes: 'Lists "Long Chas. J. confectioner, 294 Light" in the same directory issue that places Eberhard Muhly at 294 Light—establishing "Long" as a contemporary business spelling variant without proving the 1860 census candidate.'
+        },
+        {
+          file: 'sources/j-carl-lang-1870-woods-directory.jpg',
+          thumb: 'sources/thumbs/j-carl-lang-1870-woods-directory.jpg',
+          title: 'Chas. J. Lang, Confectionery, 294 Light St. — 1870 Woods’ Baltimore Directory (p. 350)',
+          year: 1870,
+          type: 'vital',
+          citation: 'Woods’ Baltimore City Directory, 1870, p. 350 (Internet Archive n383)',
+          notes: 'Lists "Lang Chas. J. confec’y, 294 Light" directly above an unrelated "Lang Chas. cooper, 220 Frederick av," matching the 1867–68 Long entry and 1872 directory (p. 354).'
         },
         {
           file: 'sources/charles-j-lang-1870-census.jpg',
@@ -3925,15 +3961,6 @@
           notes: 'Confirms Dec. 11, 1880 death at 294 S. Light St., age 50y 10m, confectioner & baker, buried German Lutheran Druid Hill Park; enters birthplace "Sachsen Germany" and 48 yrs in Baltimore (conflicting with 1870 Hesse Darmstadt & 1880 Prussia).'
         },
         {
-          file: 'sources/charles-c-lang-1926-death-cert.jpg',
-          thumb: 'sources/thumbs/charles-c-lang-1926-death-cert.jpg',
-          title: 'Charles Conrad Lang — Mar. 14, 1926 Baltimore Death Certificate (E08449)',
-          year: 1926,
-          type: 'death',
-          citation: 'Baltimore City Health Dept. Certificate of Death E08449, March 14, 1926 (MSA CM1132-162, n948)',
-          notes: 'Confirms Baltimore birth (July 29, 1853), pickle manufacturer/packer occupation, parents John Charles Lang and Caroline Muhly, late wife Elizabeth Lang, and March 14, 1926 death at 309 Potomac Ave.'
-        },
-        {
           file: 'sources/j-carl-lang-1880-sun-obit.jpg',
           thumb: 'sources/thumbs/j-carl-lang-1880-sun-obit.jpg',
           title: 'J. Chas. Lang (294 Light St., Martini Lutheran) — Dec. 13, 1880 Baltimore Sun Death Notice',
@@ -3941,11 +3968,53 @@
           type: 'newspaper',
           citation: 'The Baltimore Sun, Monday, December 13, 1880, p. 2 (Newspapers.com)',
           notes: 'Confirms Dec. 11, 1880 death, age 50 years 10 months (matching Feb. 1830 birth), 294 Light Street residence (matching 1880 census), and German/English services at Martini German Lutheran Church.'
+        },
+        {
+          file: 'sources/j-carl-lang-1880-correspondent-notice.jpg',
+          thumb: 'sources/thumbs/j-carl-lang-1880-correspondent-notice.jpg',
+          title: 'J. Karl Lang (294 Light St., Martini Lutheran) — Dec. 13, 1880 Der Deutsche Correspondent (p. 2)',
+          year: 1880,
+          type: 'newspaper',
+          citation: 'Der Deutsche Correspondent (Baltimore), Dec. 13, 1880, p. 2, col. 2 (Library of Congress Chronicling America, sn83045081)',
+          notes: 'Boxed German death notice ("Es starb"): J. Karl Lang died Dec. 11 aged 50 years 10 months; funeral 1:30 p.m. from 294 Light St. with bilingual service at Martini Lutheran Church; requests "Keine Blumen!" (No flowers!).'
+        },
+        {
+          file: 'sources/j-carl-lang-1880-correspondent-funeral.jpg',
+          thumb: 'sources/thumbs/j-carl-lang-1880-correspondent-funeral.jpg',
+          title: 'Johann Karl Lang (Kingdom of Saxony, Light St. Bakery) — Dec. 14, 1880 Der Deutsche Correspondent (p. 4)',
+          year: 1880,
+          type: 'newspaper',
+          citation: 'Der Deutsche Correspondent (Baltimore), Dec. 14, 1880, p. 4, col. 4 (Library of Congress Chronicling America, sn83045081)',
+          notes: 'Detailed German funeral report naming Johann Karl Lang (294 Light St.), native of the Kingdom of Saxony who immigrated 48 years earlier (~1832), ran a Light St. confectionery/bakery 15 years, eulogized by Pastors Dressel & Frinke, leaving widow & 5 children aged 16–27.'
+        },
+        {
+          file: 'sources/caroline-lang-1908-correspondent-obit.jpg',
+          thumb: 'sources/thumbs/caroline-lang-1908-correspondent-obit.jpg',
+          title: 'Frau Karoline Lang — Nov. 22, 1908 Der Deutsche Correspondent Biography & Augsburg Founding (p. 8)',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'Der Deutsche Correspondent (Baltimore), Sunday, Nov. 22, 1908, p. 8, col. 6 (Library of Congress Chronicling America, sn83045081)',
+          notes: 'Full German obituary reporting Caroline’s fatal staircase fall at 916 Light St., Augsburg Home founding meeting in her home, and Pastor Keil / Holliday St. marriage lead—while misprinting husband as "Charles C. Lang" with an erroneous 1874 year (overridden by Dec. 1880 records) and calling Elberfeld "Hessen-Darmstadt."'
+        },
+        {
+          file: 'sources/charles-c-lang-1926-death-cert.jpg',
+          thumb: 'sources/thumbs/charles-c-lang-1926-death-cert.jpg',
+          title: 'Charles Conrad Lang — Mar. 14, 1926 Baltimore Death Certificate (E08449)',
+          year: 1926,
+          type: 'death',
+          citation: 'Baltimore City Health Dept. Certificate of Death E08449, March 14, 1926 (MSA CM1132-162, n948)',
+          notes: 'Confirms Baltimore birth (July 29, 1853), pickle manufacturer/packer occupation, parents John Charles Lang and Caroline Muhly, late wife Elizabeth Lang, and March 14, 1926 death at 309 Potomac Ave.'
         }
       ],
       sources: [
+        { label: 'Woods’ Baltimore Directory (1867–68, p. 314) — Chas. J. Long, Confectioner, 294 Light St.', url: 'https://archive.org/download/woodsbaltimoreci1867balt/page/n369.jpg' },
+        { label: 'Woods’ Baltimore Directory (1870, p. 350) — Chas. J. Lang, Confectionery, 294 Light St.', url: 'https://archive.org/download/woodsbaltimoreci1870balt/page/n383.jpg' },
+        { label: 'Woods’ Baltimore Directory (1872, p. 354) — Chas. J. Lang, Confectionery, 294 Light St.', url: 'https://archive.org/download/woodsbaltimoreci1872balt/page/n371.jpg' },
         { label: 'Baltimore City Death Certificate Permit 44697 — John C. Lange (Dec. 11, 1880, MSA CM1132-15)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-1875-1921-msa-cm-1132-00001-30/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_1875-1921_-_msa_cm1132_-_00015/page/n2904.jpg' },
         { label: 'The Baltimore Sun — J. Chas. Lang Death Notice (Dec. 13, 1880, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/373025199/' },
+        { label: 'Der Deutsche Correspondent (Baltimore, Dec. 13, 1880, p. 2) — J. Karl Lang Death Notice (Library of Congress)', url: 'https://www.loc.gov/resource/sn83045081/1880-12-13/ed-1/?sp=2' },
+        { label: 'Der Deutsche Correspondent (Baltimore, Dec. 14, 1880, p. 4) — Johann Karl Lang Funeral & Saxony Origin (Library of Congress)', url: 'https://www.loc.gov/resource/sn83045081/1880-12-14/ed-1/?sp=4' },
+        { label: 'Der Deutsche Correspondent (Baltimore, Nov. 22, 1908, p. 8) — Frau Karoline Lang Obituary (Library of Congress)', url: 'https://www.loc.gov/resource/sn83045081/1908-11-22/ed-1/?sp=8' },
         { label: '1860, 1870 (Ward 17) & 1880 (294 Light St.) Baltimore Federal Censuses', url: 'https://www.ancestry.com/' },
         { label: 'Maryland State Archives — 1870 Baltimore Census Index (MSA S 453)', url: 'https://msa.maryland.gov/msa/speccol/sc5800/sc5881/000001/html/s453.html' },
         { label: 'FamilySearch — 1870 Baltimore Census (Charles Lang & Everhart Muhley)', url: 'https://www.familysearch.org/' }
@@ -3974,8 +4043,13 @@
           confidence: 'strong-lead'
         },
         {
-          title: 'Solved: "C. Lang\'s Wife" vs. "C.C. Lang\'s Wife"',
-          text: 'German Marylanders quotes earlier sources calling her "C Lang\'s wife, Caroline", which later retellings erroneously turned into "wife of C.C. Lang" (or even "Charles Gottlieb Lang"). Impossible in 1892: Charles Gottlieb was 2 years old and Charles Conrad was married to Elizabeth Kratz! "C. Lang" was her late husband Charles John Lang—making her C.C. Lang\'s MOTHER.',
+          title: 'Nov. 22 & 25, 1908 Der Deutsche Correspondent: Augsburg Home Founding, Fatal Fall & Missouri Synod Funeral',
+          text: 'Two major German obituary and funeral reports in Baltimore’s Der Deutsche Correspondent vividly document Caroline’s civic leadership and tragic death: the Nov. 22 biography (p. 8, "Frau Karoline Lang todt.") reports that she suffered a fainting spell on the stairs at 916 Light St. one week before her Nov. 21 death, breaking ribs against the bottom post and developing fatal pneumonia, and recalls that ~15 years earlier the founding organizing meeting of the Augsburg Orphanage and Old Folks’ Home (Lexington near Pine) took place in her home, electing her president until death. On Nov. 25 (p. 5, "Unter eindrucksvollen Ceremonien."), the paper reports Tuesday’s Druid Hill Cemetery burial after Pastor D. H. Steffens’s Martini Church service, attended in corpore by the Augsburg Home board, its Ladies’ Society (specifically calling her its founder), the Martini Women’s Society, and delegations from every Baltimore Missouri Synod church (preserving the Monday vs. Tuesday funeral-date variance between the Sunday forecast and Wednesday report).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Solved: "C. Lang\'s Wife" vs. "C.C. Lang\'s Wife" — And the 1908 Obituary’s Errors & Marriage Lead',
+          text: 'Her Nov. 22, 1908 German Correspondent obituary helps explain the long-standing "wife of C.C. Lang" confusion: it erroneously printed her late husband as "Charles C. Lang" with an erroneous 1874 death year (even while naming son Charles C. among her five children—Charles C., Frederick, Harry, Edward, and Amelia Telka, a different list from the five equal shares including granddaughter Carrie Cooper in her 1909 estate account) and mislocated Elberfeld in "Hessen-Darmstadt." Contemporaneous Dec. 1880 records prove her husband was Johann Karl / Charles John Lang (d. Dec. 11, 1880), making Caroline C.C. Lang’s MOTHER—while the obituary preserves a valuable ~1851–52 marriage lead (age 22, Pastor Keil/Keyl at Holliday St. Lutheran church).',
           confidence: 'verified'
         },
         {
@@ -3990,6 +4064,10 @@
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
+      chartNotes: '1830 Elberfeld birth #279, 1908 Baltimore death cert C17309, 1908 Sun & Der Deutsche Correspondent obituaries, and 1909 estate account lock her vital dates and parentage. Note the Nov. 22, 1908 Correspondent misprints her husband as "Charles C. Lang" (1874) and locates Elberfeld in "Hessen-Darmstadt," and projects a Monday funeral vs. Nov. 25 reporting Tuesday—contemporaneous 1830 and 1880 records govern.',
+      nextLookups: [
+        'Inspect Second German / St. Paul’s Lutheran Church (Saratoga & Holliday Sts., Pastor Keyl) marriages c. 1851–53 for the Lang–Muhly wedding, Martini Lutheran funeral register (Nov. 1908), and Augsburg Home Ladies’ Society minutes/annual reports (1892–1908)'
+      ],
       documents: [
         {
           file: 'sources/caroline-muhly-lang-portrait.jpg',
@@ -4007,6 +4085,24 @@
           type: 'newspaper',
           citation: 'The Baltimore Sun, Nov. 22, 1908, p. 4 (Newspapers.com)',
           notes: 'Reports her death Nov. 21, 1908 at 916 Light St., Baltimore, with funeral services at Martini German Lutheran Church (Sharp & Henrietta Sts.).'
+        },
+        {
+          file: 'sources/caroline-lang-1908-correspondent-obit.jpg',
+          thumb: 'sources/thumbs/caroline-lang-1908-correspondent-obit.jpg',
+          title: 'Frau Karoline Lang — Nov. 22, 1908 Der Deutsche Correspondent Biography & Augsburg Founding (p. 8)',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'Der Deutsche Correspondent (Baltimore), Sunday, Nov. 22, 1908, p. 8, col. 6 (Library of Congress Chronicling America, sn83045081)',
+          notes: 'Full German obituary reporting Caroline’s fatal staircase fall at 916 Light St., Augsburg Home founding meeting in her home, and Pastor Keil / Holliday St. marriage lead—while misprinting husband as "Charles C. Lang" with an erroneous 1874 year (overridden by Dec. 1880 records) and calling Elberfeld "Hessen-Darmstadt."'
+        },
+        {
+          file: 'sources/caroline-lang-1908-correspondent-funeral.jpg',
+          thumb: 'sources/thumbs/caroline-lang-1908-correspondent-funeral.jpg',
+          title: 'Frau Karoline Lang Funeral (Augsburg & Martini Societies) — Nov. 25, 1908 Der Deutsche Correspondent (p. 5)',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'Der Deutsche Correspondent (Baltimore), Wednesday, Nov. 25, 1908, p. 5, col. 7 (Library of Congress Chronicling America, sn83045081)',
+          notes: 'Reports Tuesday Nov. 24 funeral from 916 Light St. and Martini Church (Pastor D. H. Steffens) to Druid Hill Cemetery, attended in corpore by the Augsburg Home directors, its Ladies’ Society (naming her founder), the Martini Women’s Society, and all Baltimore Missouri Synod churches.'
         },
         {
           file: 'sources/charles-j-lang-1860-census.jpg',
@@ -4086,6 +4182,8 @@
         { label: 'Baltimore City Death Certificate C17309 — Caroline L. Lang (Nov. 21, 1908, MSA CM1132-100)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-1875-1921-msa-cm-1132-00091-100/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_1875-1921_-_msa_cm1132_-_00100/page/n1021.jpg' },
         { label: 'Baltimore Register of Wills — Caroline Lang First Account (BES 198, pp. 442–443, June 17, 1909)', url: 'https://guide.msa.maryland.gov/pages/item.aspx?ID=CM193-142#image=255' },
         { label: 'Baltimore Sun Death Notice — Caroline L. (Muhly) Lang (Nov. 22, 1908, p. 4)', url: 'https://www.newspapers.com/image/372970689/?article=a80a2759-5039-4569-8414-09b0fce415fc' },
+        { label: 'Der Deutsche Correspondent (Baltimore, Nov. 22, 1908, p. 8) — Frau Karoline Lang Obituary & Augsburg Founding (Library of Congress)', url: 'https://www.loc.gov/resource/sn83045081/1908-11-22/ed-1/?sp=8' },
+        { label: 'Der Deutsche Correspondent (Baltimore, Nov. 25, 1908, p. 5) — Frau Karoline Lang Funeral & Missouri Synod Delegations (Library of Congress)', url: 'https://www.loc.gov/resource/sn83045081/1908-11-25/ed-1/?sp=5' },
         { label: '1860, 1870 & 1880 Baltimore Federal Censuses + Archival Portrait', url: 'https://www.ancestry.com/' },
         { label: 'German Marylanders — Augsburg Home & C.C. Lang', url: 'https://www.germanmarylanders.org/' },
         { label: 'FamilySearch — Eberhard Muhly & Johanna Carolina Klotz', url: 'https://www.familysearch.org/' }
@@ -4357,6 +4455,7 @@
         { label: 'Landesarchiv NRW — Elberfeld Civil Birth #279, Carolina Lisetta Maria Muhly (Mar. 7, 1830)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~012/01256_Bd1/LAV_NRW_R_PA_2104_01256_Bd1_0301.jpg' },
         { label: 'Baltimore City Death Certificate Permit 86071 — Eberhart Muhly (Aug. 22, 1885, MSA CM1132-28)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-1875-1921-msa-cm-1132-00001-30/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_1875-1921_-_msa_cm1132_-_00028/page/n1783.jpg' },
         { label: 'Woods’ Baltimore City Directories (1864 p. 287, 1879 p. 547 & 1880 p. 568, Internet Archive)', url: 'https://archive.org/download/woodsbaltimoreci1879balt/page/n554.jpg' },
+        { label: 'Woods’ Baltimore City Directory (1872, p. 186) — Unconfirmed Lead: "Everhart Muhley, cabinetmaker, 294 Light" (Internet Archive)', url: 'https://archive.org/download/woodsbaltimoreci1872balt/page/n203.jpg' },
         { label: 'Baltimore Sun — Dr. Eberhard Muhly Career & Funeral Notice (Aug. 25, 1885, p. 4)', url: 'https://www.newspapers.com/image/371778415/' },
         { label: '1850 Baltimore Ward 17 Census ("Everhart Mailey") & 1880 Census', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4199327_00601' },
         { label: 'CompGen OFB Rabenau — Allendorf an der Lumda (113 Muhly Entries)', url: 'https://www.online-ofb.de/rabenau/' },
@@ -4365,7 +4464,7 @@
         { label: 'FamilySearch — Eberhard Muhly (1801–1885)', url: 'https://www.familysearch.org/' },
         { label: 'Wikipedia — Murder of Cathy Cesnik (Edmondson Village Muhly\'s Buns)', url: 'https://en.wikipedia.org/wiki/Murder_of_Cathy_Cesnik' }
       ],
-      chartNotes: 'Allendorf a.d. Lumda baptism #14 (June 8/10, 1801, Kleinmühle; acknowledged paternity + subsequent-marriage note) matches Elberfeld civil marriage #113 (1829) and birth #279 (1830), which link to Caroline Lang’s 1908 Baltimore death cert C17309 and Eberhard’s 1885 death cert 86071 (49 yrs in Baltimore = 1836 arrival). Allendorf 1812 baptism #8 rules out Christina Muhly (b. June 2, 1812 to farmer Anton Muhly & Catharina Nispelin) as Eberhard’s sister. Woods’ 1879–80 directories style him "Dr." without proving a medical degree.',
+      chartNotes: 'Allendorf a.d. Lumda baptism #14 (June 8/10, 1801, Kleinmühle; acknowledged paternity + subsequent-marriage note) matches Elberfeld civil marriage #113 (1829) and birth #279 (1830), which link to Caroline Lang’s 1908 Baltimore death cert C17309 and Eberhard’s 1885 death cert 86071 (49 yrs in Baltimore = 1836 arrival). Allendorf 1812 baptism #8 rules out Christina Muhly (b. June 2, 1812 to farmer Anton Muhly & Catharina Nispelin) as Eberhard’s sister. Woods’ 1879–80 directories style him "Dr." without proving a medical degree. Caveated lead: Woods’ 1872 directory (p. 186, indexed under E) lists "Everhart Muhley, cabinetmaker, 294 Light" (possible given/surname reversal matching Charles J. Lang’s address and Eberhard’s 1850 trade; compare separate 1872 p. 437 Eberhard Muhly listing at 652 Light before confirming).',
     },
     {
       id: 'johanna-carolina-klotz',
@@ -6803,6 +6902,64 @@
         'Verbatim notice (public domain): "The Corn Exchange Bank of this city has appointed Mathias J. Fischer, formerly the Accountant, an Assistant Cashier."',
         'Source archive: Federal Reserve Bank of St. Louis (FRASER), cfc_19250110.pdf, p. 43 / printed p. 159',
         'Evidentiary note: Contemporary unsigned banking-trade brief; confirms Corn Exchange Bank employer omitted in 1928 Orange directory (publication date only; does not resolve 1929 vs. 1935 Secretary & Treasurer appointment sequence)'
+      ].join('\n')
+    },
+    'j-carl-lang-1867-woods-directory.jpg': {
+      sourceUrl: 'https://archive.org/download/woodsbaltimoreci1867balt/page/n369.jpg',
+      transcript: [
+        '### WOODS’ BALTIMORE CITY DIRECTORY • 1867–68, PAGE 314 (LONG)',
+        'Publication: Woods’ Baltimore City Directory (1867–68), p. 314, lower right column (Internet Archive n369)',
+        'Verbatim entry: "Long Chas. J. confectioner, 294 Light"',
+        'Context: Same directory issue lists Eberhard Muhly at 294 Light (p. 367); establishes "Long" as a contemporary business variant alongside 1870 (p. 350) and 1872 (p. 354) "Lang" entries without proving the 1860 census candidate'
+      ].join('\n')
+    },
+    'j-carl-lang-1870-woods-directory.jpg': {
+      sourceUrl: 'https://archive.org/download/woodsbaltimoreci1870balt/page/n383.jpg',
+      transcript: [
+        '### WOODS’ BALTIMORE CITY DIRECTORY • 1870, PAGE 350 (LANG)',
+        'Publication: Woods’ Baltimore City Directory (1870), p. 350, upper left column (Internet Archive n383)',
+        'Verbatim entry: "Lang Chas. J. confec’y, 294 Light"',
+        'Disambiguation: Directly above an unrelated "Lang Chas. cooper, 220 Frederick av"; matches 1867–68 (p. 314) and 1872 (p. 354) Light Street entries and 1870–80 censuses'
+      ].join('\n')
+    },
+    'j-carl-lang-1880-correspondent-notice.jpg': {
+      sourceUrl: 'https://www.loc.gov/resource/sn83045081/1880-12-13/ed-1/?sp=2',
+      transcript: [
+        '### DER DEUTSCHE CORRESPONDENT (BALTIMORE) • DEC. 13, 1880, PAGE 2',
+        'Column & heading: Column 2, boxed "Es starb" notice below Todesfälle (Library of Congress sn83045081, frame 0761)',
+        'German text: "Es starb am 11. Dezember nach langem Leiden J. Karl Lang, 50 Jahre und 10 Monate alt. Die Beerdigung findet heute Nachmittag ½2 Uhr vom Trauerhause, Nr. 294, Lightstraße, aus statt. Trauergottesdienst in deutscher und englischer Sprache in der evangelisch-lutherischen Martini-Kirche, Ecke Sharp und Henrietta-straße. Keine Blumen! (298)"',
+        'English summary: J. Karl Lang died Dec. 11, 1880 after a long illness, aged 50 years and 10 months; funeral at 1:30 p.m. from 294 Light St. with bilingual German/English service at Evangelical Lutheran Martini Church (Sharp & Henrietta Sts.). No flowers! (Unsigned notice)'
+      ].join('\n')
+    },
+    'j-carl-lang-1880-correspondent-funeral.jpg': {
+      sourceUrl: 'https://www.loc.gov/resource/sn83045081/1880-12-14/ed-1/?sp=4',
+      transcript: [
+        '### DER DEUTSCHE CORRESPONDENT (BALTIMORE) • DEC. 14, 1880, PAGE 4',
+        'Column & heading: Column 4, "Beerdigungen." first report (Library of Congress sn83045081, frame 0767)',
+        'German excerpt: "Gestern Nachmittag ½2 Uhr fand die Beerdigung des Hrn. Johann Karl Lang von seiner Wohnung Nr. 294, Lightstraße, aus statt. Der Verstorbene war ein Sprößling des Königreichs Sachsen, wanderte vor 48 Jahren in diesem Lande ein und betrieb in den letzten 15 Jahren an der Lightstraße eine Conditorei und Bäckerei."',
+        'Origin & trade: Native of the Kingdom of Saxony (corroborating "Sachsen" on Death Permit 44697; conflicts with 1870 Hesse-Darmstadt & 1880 Prussia censuses); immigrated 48 years earlier (~1832); operated a confectionery and bakery on Light St. for 15 years',
+        'Church & clergy: Prominent member of Martini Lutheran Church; English and German eulogies by Pastors Dressel (Fayette St. English Lutheran) and Frinke (Martini); prominent congregation members served as pallbearers; undertaker Fried. R. Troll, 131 Hanover St.',
+        'Illness & survivors: Six-month rheumatic jaw/tooth and throat ailment ("rheumatischen Zahn- und Halsleiden"); survived by widow and five adult children aged 16 to 27; buried Evangelical Lutheran Cemetery in Druid Hill Park'
+      ].join('\n')
+    },
+    'caroline-lang-1908-correspondent-obit.jpg': {
+      sourceUrl: 'https://www.loc.gov/resource/sn83045081/1908-11-22/ed-1/?sp=8',
+      transcript: [
+        '### DER DEUTSCHE CORRESPONDENT (BALTIMORE) • NOV. 22, 1908, PAGE 8',
+        'Column & headline: Column 6 — "Frau Karoline Lang todt. Die Gründerin und langjährige Präsidentin des Augsburg-Waisenhauses, das Opfer eines tödtlichen Unfalles." (LOC sn83045081, frame 0754)',
+        'German excerpt: "Frau Karoline Lang, die eigentliche Gründerin und langjährige Präsidentin des Augsburger Waisenhauses an der Lexington-, nahe Pinestraße, starb gestern in ihrer Wohnung, Nr. 916, Lightstraße, an den Folgen von einem unglücklichen Sturz, den sie vor einer Woche that."',
+        'Cause & funeral notice: Suffered a fainting spell ("Ohnmachtsanfall") descending stairs from 2nd to 1st floor the prior Sunday afternoon, breaking ribs ("Rippenbruch") against the bottom post and developing fatal pneumonia ("Lungenentzündung"); funeral forecast tomorrow afternoon (Monday, vs. Nov. 25 report of Tuesday) at Martini Church, Pastor D. H. Steffens',
+        'Augsburg & Martini role: Reports the first organizing meeting of Lutheran congregations of the Augsburg Confession took place in her home ~15 years earlier, electing her president until death; also an early member of Martini Church and its Women’s Society',
+        'Marriage lead & conflicts: Age 78; names Elberfeld (erroneously placed in "Hessen-Darmstadt"), arrival at ~age 10, and marriage in her 22nd year by Pastor Keil of a Holliday St. Lutheran church (testable lead); misprints husband as "Charles C. Lang" with erroneous 1874 death year (overridden by Dec. 1880 records for Johann Karl Lang); lists five children (Charles C., Frederick, Harry, Edward Lang & Frau Amelia Telka) plus 2 sisters and 3 brothers'
+      ].join('\n')
+    },
+    'caroline-lang-1908-correspondent-funeral.jpg': {
+      sourceUrl: 'https://www.loc.gov/resource/sn83045081/1908-11-25/ed-1/?sp=5',
+      transcript: [
+        '### DER DEUTSCHE CORRESPONDENT (BALTIMORE) • NOV. 25, 1908, PAGE 5',
+        'Column & headline: Column 7 — "Unter eindrucksvollen Ceremonien. Die irdischen Ueberreste von Frau Karoline Lang auf dem \'Druid-Hill-Friedhofe\' zur ewigen Ruhe gebettet." (LOC sn83045081, frame 0775)',
+        'German excerpt: "Die Mitglieder des Direktoriums des Augsburg Waisen- und Altenheims, der Damenverein der genannten Anstalt, dessen Gründerin die Verblichene war, und der Frauen-Verein der Martini-Kirche wohnten dem Leichenbegängniß in Corpore bei."',
+        'Service & attendance: Funeral held yesterday afternoon (Tuesday Nov. 24; differs from Sunday’s Monday forecast) from 916 Light St., service at Martini Church (Pastor D. H. Steffens), burial Druid Hill Cemetery; attended in corpore by the Augsburg Home board, its Ladies’ Society (specifically identifying Caroline as its founder), Martini’s Women’s Society, and delegations from all Baltimore Missouri Synod churches'
       ].join('\n')
     }
   };

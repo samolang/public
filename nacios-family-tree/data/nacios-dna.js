@@ -7,7 +7,7 @@
   }
 
   // =========================================================================
-  // 0. TYPED-PRINT EXTRACTS (82 Nacios & Wormelle Audited Primary Records)
+  // 0. TYPED-PRINT EXTRACTS (88 Nacios & Wormelle Audited Primary Records)
   // =========================================================================
   const TR = {
     'william-nacios-sr-1960-scranton-obit.jpg': `### HEADLINE & PUBLICATION
@@ -1130,7 +1130,49 @@ Signature: Very truly yours, E. T. CLARK, Secretary.
 ### SPECIAL ORDERS NO. 1 & 1923 DEPARTMENT ROSTER (P. 136)
 Special Orders No. 1: Headquarters Department of Massachusetts, State House, Boston, Aug. 23, 1923 — reminds Post Commanders that Rules & Regulations Sec. 2 forbid charter surrender while 5 members demand continuance (requiring 4 weeks' notice after stated-meeting proposition) and Sec. 3 allow a surrendering Post to deposit its record books and papers with the nearest historical society, public library, or G.A.R. memorial building managers (receipt forwarded to Department Commander; newspaper publication alone does not dissolve a Post).
 Order Signature: By order of GEORGE W. PRATT, Department Commander · OFFICIAL: EBEN W. PIKE, Assistant Adjt. Genl. (also closes Rules & Regulations amendment on p. 132 admitting Sons of Veterans without vote).
-1923 Department Roster: George W. Pratt, Commander — Post 72, Stoughton (with Benjamin A. Ham, Senior Vice-Commander, Post 2, South Boston; William L. Gage, Junior Vice-Commander, Post 87, So. Braintree; Henry O. Marcy, Medical Director, Post 30, Cambridge; Rev. George W. Mead, Chaplain, Post 169, Norwood).`
+1923 Department Roster: George W. Pratt, Commander — Post 72, Stoughton (with Benjamin A. Ham, Senior Vice-Commander, Post 2, South Boston; William L. Gage, Junior Vice-Commander, Post 87, So. Braintree; Henry O. Marcy, Medical Director, Post 30, Cambridge; Rev. George W. Mead, Chaplain, Post 169, Norwood).`,
+
+    'frederick-wormelle-jr-1941-falmouth-marine-petition.pdf': `### FALMOUTH TOWN REPORT (1941) — ARTICLE 31
+Publication: Annual Report of the Town of Falmouth, Massachusetts (1941), p. 58 (Archive.org PDF p. 59)
+Section Heading: ARTICLES NOT ACTED UPON WERE
+Petitioners: F. W. Wormelle, Jr., and others
+Subject Property: Parcel owned by Falmouth Marine Railways, Inc. bounded westerly by Scranton Avenue (~400 ft.), northerly by land of Mae E. Bennett (~260 ft.), easterly by Falmouth Inner Harbor, and southerly by other land of Falmouth Marine Railway, Inc. (~210 ft.)
+Proposed Action: Change zoning from general residence district to light industrial district (no action taken in 1941; a revised petition, Art. 44, passed unanimously in 1942 naming F. C. Phillips as northerly abutter).`,
+
+    'frederick-wormelle-jr-1941-falmouth-harbor-search.pdf': `### FALMOUTH TOWN REPORT (1941) — FIRE DEPARTMENT NARRATIVE
+Publication: Annual Report of the Town of Falmouth, Massachusetts (1941), pp. 302–303 (Archive.org PDF pp. 303–304)
+Date of Incident: Sunday, June 8, 1941 (same afternoon as Falmouth firemen's memorial services)
+Reported Emergency: Noon call alleging a child had fallen from the jetties at Falmouth Harbor; Fire and Police Departments responded alongside civilian volunteers
+Commendation: Fire Department expressed special gratitude to Mr. F. W. Wormelle Jr. for searching all day and into the night with his boat and equipment
+Outcome & Caveat: Inquiries among parents and summer residents found no one missing; the Department concluded a hoax had been perpetrated (no casualty or rescue documented).`,
+
+    'wormelle-1942-falmouth-precinct-iii.pdf': `### FALMOUTH TOWN REPORT (1942) — PRECINCT III TOWN MEETING
+Publication: Annual Report of the Town of Falmouth, Massachusetts (1942), pp. 7 & 36 (Archive.org PDF pp. 8 & 37)
+Office & Term: Elected Town Meeting Members, Precinct III — Three-Year Terms expiring 1945
+Roster Listing (p. 7): Lists Beatrice H. Wormelle and Frederick W. Wormelle consecutively under Precinct III (Term Expires 1945)
+Election Returns (p. 36): Marks both *Beatrice H. Wormelle (222 votes) and *Fred'ick W. Wormelle Jr. (asterisked elected; vote tally digits faintly printed)
+Archival Caveat: Official roster and election returns establish membership only; no roll-call votes or individual speeches appear.`,
+
+    'frederick-wormelle-jr-1947-falmouth-finance-committee.pdf': `### FALMOUTH TOWN REPORT (1947) — FINANCE COMMITTEE
+Publication: Annual Report of the Town of Falmouth, Massachusetts (1947), pp. 340–342 (Archive.org PDF pp. 341–343)
+Report Date: January 20, 1948 (covering calendar year 1947; 23 meetings held)
+Fiscal Summary: Reports $7,500.00 Reserve Fund transfers (including $2,000.00 Elections & Registrations and $2,500.00 Public Welfare), $586.45 committee expenses, and warns that Falmouth's tax rate rose from $30.40 in 1946 to $34.50 in 1947
+Officer Election (p. 342): Following resignations of George R. Thayer and Chairman Harry L. Crooks, the December 11, 1947 joint session elected James M. Pafford Chairman and Fred W. Wormelle, Jr. Vice-Chairman
+Submitting Officers: James M. Pafford (Chm.), Fred W. Wormelle, Jr. (Vice-Chm.), Robert C. Neal (Secretary), and twelve committee members (collective report; no individual drafter named).`,
+
+    'frederick-wormelle-jr-1956-falmouth-fluoridation-statement.jpg': `### FALMOUTH TOWN REPORT (1956) — FLUORIDATION STUDY COMMITTEE (P. 142)
+Publication: Annual Report of the Town of Falmouth, Massachusetts (1956), pp. 133–142 (scan shows printed p. 142, Archive.org leaf n143)
+Committee Role: F. W. Wormelle, Jr., elected Chairman March 16, 1956 (also submitted Falmouth tap-water sample to Werby Laboratories, p. 136: 0.07 ppm fluoride)
+Committee Split: Three members favored fluoridation at 1 ppm (Bostwick H. Ketchum, Andrew G. Szent-Gyorgyi, E. P. Tripp, Jr., M.D.) and three opposed adoption (Francis Tobin, F. W. Wormelle, Jr., Malcolm E. Macdonald)
+Individual Statement Summary: In a signed first-person paragraph between Tobin and Macdonald, Wormelle argued fluoridation did not offer complete protection against decay, noted not all residents rely on medicine, and declined to recommend adoption unless the "right of choice of all residents" could be protected
+Closing & Caveat: Unanimously recommended placing the issue before Falmouth voters by ballot referendum; signed jointly by Chairman F. W. Wormelle, Jr., Secretary Francis Tobin, E. P. Tripp, Jr., Malcolm Macdonald, Bostwick Ketchum, and Andrew Szent-Gyorgyi (historical opinion only; preceding report is collective).`,
+
+    'frederick-wormelle-jr-1965-falmouth-mary-sears-letter.jpg': `### FALMOUTH TOWN REPORT (1965) — WATERWAYS COMMITTEE LETTER (P. 124)
+Publication: Annual Report of the Town of Falmouth, Massachusetts (1965; bound 1963–65 volume), p. 124 (Archive.org leaf n911)
+Issuing Body & Signatory: Falmouth Waterways Committee — signed in type by F. W. Wormelle, Jr., Secretary (sole named officer)
+Addressee: Dr. Mary Sears, Falmouth School Committee, Falmouth, Massachusetts
+Letter Summary: Citing a recent news report that the School Committee might release the existing Woods Hole school property once a new Woods Hole School is built, the Waterways Committee stated that Woods Hole long needed boating facilities and asked the School Committee to consider releasing the site for recreational boating development when ready
+Archival Caveat: Printed without month, day, or manuscript signature; establishes the committee's formal request only, without proving personal drafting or final property transfer.`
   };
 
   // =========================================================================
@@ -1317,9 +1359,10 @@ Order Signature: By order of GEORGE W. PRATT, Department Commander · OFFICIAL: 
     {
       id: 'frederick-wormelle-jr',
       nextLookups: [
-        "Obtain the 1916 Brockton birth return, 1939 Massachusetts marriage entry, and Fred C. Phillips’s Norfolk County probate file to confirm middle-name usage (William vs. Walter) and estate distribution."
+        "Obtain the 1916 Brockton birth return, 1939 Massachusetts marriage entry, and Fred C. Phillips’s Norfolk County probate file to confirm middle-name usage (William vs. Walter) and estate distribution.",
+        "Check JFK Library Senate files (1957–59 Menauhant & Eel River dredging), Falmouth School Committee 1965 incoming files (Woods Hole school site), and original Falmouth Town Meeting warrant petitions for manuscript signatures."
       ],
-      chartNotes: 'Verified by signed Oct. 16, 1940 Falmouth WWII draft card ("Frederick William Wormelle Jr.", Apr. 16, 1916 Brockton, Falmouth Marine Railways, wife Beatrice Hall Wormelle), U.S. Patent 3,133,363 (with Aug. 4, 1964 Certificate of Correction Warmelle → Wormelle), 1963 Boston Globe feature, and Dec. 22, 1999 Patriot Ledger obituary.',
+      chartNotes: 'Verified by signed Oct. 16, 1940 Falmouth WWII draft card ("Frederick William Wormelle Jr.", Apr. 16, 1916 Brockton, Falmouth Marine Railways, wife Beatrice Hall Wormelle), 39 Falmouth Town Report entries (1941–1968), U.S. Patent 3,133,363 (Aug. 4, 1964 Certificate of Correction Warmelle → Wormelle), 1963 Boston Globe feature, and Dec. 22, 1999 Patriot Ledger obituary.',
       name: 'Frederick Walter Wormelle Jr.',
       nicknames: ['Frederick William Wormelle Jr.'],
       dates: 'Apr. 16, 1916 – Dec. 20, 1999',
@@ -1335,7 +1378,17 @@ Order Signature: By order of GEORGE W. PRATT, Department Commander · OFFICIAL: 
       tidbits: [
         {
           title: 'Falmouth Marine Railway & Flying Bridge Restaurant (1939–1982)',
-          text: 'Profiled in the April 14, 1963 Boston Globe and his Dec. 22, 1999 Patriot Ledger obituary: bought Hoyt’s Boatyard in 1939, built The Flying Bridge Restaurant in 1958, and sold the two businesses in 1981 and 1982. Founding member of the Falmouth Yacht Club, served on Falmouth’s Waterways Committee (1957 & 1960 town reports), and past master of Marine Lodge AF&AM.',
+          text: 'Profiled in the April 14, 1963 Boston Globe and his Dec. 22, 1999 Patriot Ledger obituary: bought Hoyt’s Boatyard in 1939, built The Flying Bridge Restaurant in 1958, and sold the two businesses in 1981 and 1982. Founding member of the Falmouth Yacht Club and past master of Marine Lodge AF&AM.',
+          confidence: 'verified'
+        },
+        {
+          title: '27 Years of Falmouth Civic Service (1941–1968 Town Reports)',
+          text: 'Thirty-nine Falmouth Town Report entries (1941–1968) trace his civic career: rezoning petitions for Falmouth Marine Railways & Scranton Ave. waterfront parcels (1941 Art. 31 no action; 1942 Art. 44 & 1951 Arts. 97–98 unanimous; 1963 Art. 62 indefinitely postponed), Fire Dept. thanks for his all-day/night June 8, 1941 harbor boat search (later suspected a hoax), 1946 Art. 66 fire alarm extension, six Precinct III Town Meeting terms with wife Beatrice (1942–1963; distinct from son Fred Phillips Wormelle in 1966), Finance Committee Vice-Chairman (elected Dec. 11, 1947; 1947–49 reports), 1950 School Committee run (634 votes, unelected), Wharves & Harbor/Beach Committees (1951–54), and Waterways Committee (1955–67, reorganized under 1958 Art. 28; 1957–59 reports note Eel River/dredging requests via Sen. John F. Kennedy). In March 1968 Town Meeting extended a formal vote of thanks upon his retirement (committee reports are collective; exact secretary years vary across 1966–67 rosters).',
+          confidence: 'verified'
+        },
+        {
+          title: '1956 Fluoridation Statement & 1965 Letter to Oceanographer Dr. Mary Sears',
+          text: 'Appointed Chairman of Falmouth’s 1956 Fluoridation Study Committee alongside Woods Hole scientists Bostwick H. Ketchum and Andrew G. Szent-Gyorgyi (plus Dr. E. P. Tripp Jr., Francis Tobin, and Malcolm E. Macdonald), Wormelle submitted the town tap-water sample to Werby Laboratories (0.07 ppm fluoride). On a 3–3 split committee, his individually signed statement (1956 Town Report p. 142) opposed adoption until residents’ "right of choice" was protected while joining a unanimous call for a 1957 voter referendum (historical opinion only). In the 1965 report (p. 124), a printed Waterways Committee letter under his sole officer credit (Secretary) asked Woods Hole oceanographer Dr. Mary Sears (School Committee) to consider releasing the old Woods Hole school property for recreational boating (undated; no manuscript signature or recorded conveyance).',
           confidence: 'verified'
         },
         {
@@ -1360,6 +1413,68 @@ Order Signature: By order of GEORGE W. PRATT, Department Commander · OFFICIAL: 
           sourceUrl: 'https://www.fold3.com/file/688821345',
           notes: 'Signed registration recording Apr. 16, 1916 Brockton birth, Scranton Ave. Falmouth residence, Falmouth Marine Railways employment, and wife Mrs. Beatrice Hall Wormelle.',
           transcript: TR['frederick-wormelle-jr-1940-wwii-draft.jpg']
+        },
+        {
+          file: 'sources/frederick-wormelle-jr-1941-falmouth-marine-petition.pdf',
+          title: 'Falmouth Marine Railways Zoning Petition (Art. 31) — 1941 Falmouth Town Report (p. 58)',
+          year: 1941,
+          type: 'vital',
+          citation: 'Annual Report of the Town of Falmouth, MA (1941), p. 58, Article 31 (Archive.org)',
+          sourceUrl: 'https://archive.org/download/falmouth-town-report-1941/Falmouth%20Town%20Report%201941_text.pdf#page=59',
+          notes: 'Named joint petitioner ("F. W. Wormelle, Jr., and others") seeking light industrial zoning on Scranton Ave. & Falmouth Inner Harbor (no action in 1941; revised Art. 44 passed unanimously in 1942).',
+          transcript: TR['frederick-wormelle-jr-1941-falmouth-marine-petition.pdf']
+        },
+        {
+          file: 'sources/frederick-wormelle-jr-1941-falmouth-harbor-search.pdf',
+          title: 'Fire Dept. Thanks for June 8 Harbor Boat Search — 1941 Falmouth Town Report (pp. 302–303)',
+          year: 1941,
+          type: 'vital',
+          citation: 'Annual Report of the Town of Falmouth, MA (1941), pp. 302–303 (Archive.org)',
+          sourceUrl: 'https://archive.org/download/falmouth-town-report-1941/Falmouth%20Town%20Report%201941_text.pdf#page=303',
+          notes: 'Falmouth Fire Dept. expresses special gratitude to F. W. Wormelle Jr. for searching Falmouth Harbor with his boat and equipment all day and into the night (incident later suspected a hoax).',
+          transcript: TR['frederick-wormelle-jr-1941-falmouth-harbor-search.pdf']
+        },
+        {
+          file: 'sources/wormelle-1942-falmouth-precinct-iii.pdf',
+          title: 'Precinct III Town Meeting Roster & Returns (with Beatrice) — 1942 Falmouth Town Report (pp. 7, 36)',
+          year: 1942,
+          type: 'vital',
+          citation: 'Annual Report of the Town of Falmouth, MA (1942), pp. 7 & 36 (Archive.org)',
+          sourceUrl: 'https://archive.org/download/falmouth-town-report-1942/Falmouth%20Town%20Report%201942_text.pdf#page=8',
+          notes: 'Records election of both Beatrice H. Wormelle (222 votes) and Fred’ick W. Wormelle Jr. (marked elected; tally faint) to three-year Precinct III Town Meeting terms expiring 1945.',
+          transcript: TR['wormelle-1942-falmouth-precinct-iii.pdf']
+        },
+        {
+          file: 'sources/frederick-wormelle-jr-1947-falmouth-finance-committee.pdf',
+          title: 'Report of the Finance Committee (Elected Vice-Chairman) — 1947 Falmouth Town Report (pp. 340–342)',
+          year: 1947,
+          type: 'vital',
+          citation: 'Annual Report of the Town of Falmouth, MA (1947), pp. 340–342, dated Jan. 20, 1948 (Archive.org)',
+          sourceUrl: 'https://archive.org/download/falmouth-town-report-1947/Falmouth%20Town%20Report%201947_text.pdf#page=341',
+          notes: 'Records Dec. 11, 1947 election of Fred W. Wormelle Jr. as Finance Committee Vice-Chairman alongside Chairman James M. Pafford (collective report).',
+          transcript: TR['frederick-wormelle-jr-1947-falmouth-finance-committee.pdf']
+        },
+        {
+          file: 'sources/frederick-wormelle-jr-1956-falmouth-fluoridation-statement.jpg',
+          thumb: 'sources/thumbs/frederick-wormelle-jr-1956-falmouth-fluoridation-statement.jpg',
+          title: 'Individual Written Statement, Fluoridation Study Committee — 1956 Falmouth Town Report (p. 142)',
+          year: 1956,
+          type: 'vital',
+          citation: 'Annual Report of the Town of Falmouth, MA (1956), p. 142 / Archive.org leaf n143',
+          sourceUrl: 'https://archive.org/details/ars-1956-12-31/page/n143/mode/1up',
+          notes: 'Individually attributed first-person paragraph by Chairman F. W. Wormelle Jr. on a 3–3 split committee (with Bostwick Ketchum & Andrew Szent-Gyorgyi), urging a voter referendum.',
+          transcript: TR['frederick-wormelle-jr-1956-falmouth-fluoridation-statement.jpg']
+        },
+        {
+          file: 'sources/frederick-wormelle-jr-1965-falmouth-mary-sears-letter.jpg',
+          thumb: 'sources/thumbs/frederick-wormelle-jr-1965-falmouth-mary-sears-letter.jpg',
+          title: 'Waterways Committee Letter to Dr. Mary Sears (Woods Hole School Site) — 1965 Falmouth Town Report (p. 124)',
+          year: 1965,
+          type: 'vital',
+          citation: 'Annual Report of the Town of Falmouth, MA (1965; bound 1963–65), p. 124 / Archive.org leaf n911',
+          sourceUrl: 'https://archive.org/details/falmouthtownrepo1963town/page/n911/mode/1up',
+          notes: 'Printed Waterways Committee letter over the sole name of F. W. Wormelle Jr., Secretary, asking Woods Hole oceanographer Dr. Mary Sears (School Committee) to consider releasing the Woods Hole school site for boating facilities.',
+          transcript: TR['frederick-wormelle-jr-1965-falmouth-mary-sears-letter.jpg']
         },
         {
           file: 'sources/frederick-phillips-1964-patent-us3133363.pdf',
@@ -1396,6 +1511,16 @@ Order Signature: By order of GEORGE W. PRATT, Department Commander · OFFICIAL: 
       ],
       sources: [
         { label: '1940 WWII Draft Card — Frederick William Wormelle Jr. (Falmouth, Fold3)', url: 'https://www.fold3.com/file/688821345' },
+        { label: 'Falmouth Town Report 1941, p. 58 — Marine Railways Art. 31 Petition (Archive.org)', url: 'https://archive.org/download/falmouth-town-report-1941/Falmouth%20Town%20Report%201941_text.pdf#page=59' },
+        { label: 'Falmouth Town Report 1941, pp. 302–303 — Fire Dept. Harbor Search Thanks (Archive.org)', url: 'https://archive.org/download/falmouth-town-report-1941/Falmouth%20Town%20Report%201941_text.pdf#page=303' },
+        { label: 'Falmouth Town Report 1942, pp. 7 & 36 — Precinct III Town Meeting Roster (Archive.org)', url: 'https://archive.org/download/falmouth-town-report-1942/Falmouth%20Town%20Report%201942_text.pdf#page=8' },
+        { label: 'Falmouth Town Report 1942, pp. 22–23 — Marine Railways Art. 44 Rezoning (Archive.org)', url: 'https://archive.org/download/falmouth-town-report-1942/Falmouth%20Town%20Report%201942_text.pdf#page=23' },
+        { label: 'Falmouth Town Report 1947, pp. 340–342 — Finance Committee Vice-Chairman (Archive.org)', url: 'https://archive.org/download/falmouth-town-report-1947/Falmouth%20Town%20Report%201947_text.pdf#page=341' },
+        { label: 'Falmouth Town Report 1951, pp. 38–39 — Scranton Ave. Arts. 97–98 Petitions (Archive.org)', url: 'https://archive.org/details/ars-1951-12-31-1/page/n38/mode/1up' },
+        { label: 'Falmouth Town Report 1956, p. 142 — Fluoridation Study Individual Statement (Archive.org)', url: 'https://archive.org/details/ars-1956-12-31/page/n143/mode/1up' },
+        { label: 'Falmouth Town Report 1958, pp. 25–26 — Waterways Committee Art. 28 Reorganization (Archive.org)', url: 'https://archive.org/details/ars-1958-12-31-1/page/n26/mode/1up' },
+        { label: 'Falmouth Town Report 1965, p. 124 — Waterways Letter to Dr. Mary Sears (Archive.org)', url: 'https://archive.org/details/falmouthtownrepo1963town/page/n911/mode/1up' },
+        { label: 'Falmouth Town Report 1968, pp. 21 & 109–110 — Waterways Retirement Vote of Thanks (Archive.org)', url: 'https://archive.org/details/falmouthtownrepo1966town/page/n796/mode/1up' },
         { label: 'U.S. Patent 3,133,363 & Certificate of Correction (USPTO, May/Aug. 1964)', url: 'https://patentimages.storage.googleapis.com/4f/0b/b9/bcdd209a9b9843/US3133363.pdf' },
         { label: 'U.S. Patent 2,639,502 — Combined Can Opener and Handle (USPTO)', url: 'https://patentimages.storage.googleapis.com/42/f8/24/993fa95d76704f/US2639502.pdf' },
         { label: 'The Boston Globe — "Fiberglass Boom No Problem to Boat Yards" (Apr. 14, 1963, p. 69)', url: 'https://www.newspapers.com/image/428555205/' },
@@ -1430,6 +1555,11 @@ Order Signature: By order of GEORGE W. PRATT, Department Commander · OFFICIAL: 
           confidence: 'verified'
         },
         {
+          title: 'Elected Falmouth Precinct III Town Meeting Member (1942–1966)',
+          text: 'Falmouth Annual Town Reports record Beatrice H. Wormelle elected alongside husband Frederick across six three-year Precinct III Town Meeting terms: 1942 (222 votes), 1945 (150), 1948 (328), 1951 (326), 1954 (316), and 1963 (646 votes, outpolling Frederick’s 639; term expiring 1966). Official returns document election and roster service only (no roll-call votes or personal writings preserved).',
+          confidence: 'verified'
+        },
+        {
           title: 'Middle Name Preserves Hall Lineage',
           text: 'Beatrice’s middle name "Hall" (confirmed on husband Fred Jr.’s signed Oct. 16, 1940 Falmouth draft card) honors her paternal grandmother Viola L. (Hall) Phillips.',
           confidence: 'verified'
@@ -1446,6 +1576,16 @@ Order Signature: By order of GEORGE W. PRATT, Department Commander · OFFICIAL: 
           sourceUrl: 'https://www.fold3.com/file/688821345',
           notes: 'Names "Mrs. Beatrice Hall Wormelle (Wife)" residing at Scranton Ave., Falmouth, MA on Oct. 16, 1940.',
           transcript: TR['frederick-wormelle-jr-1940-wwii-draft.jpg']
+        },
+        {
+          file: 'sources/wormelle-1942-falmouth-precinct-iii.pdf',
+          title: 'Precinct III Town Meeting Roster & Returns (Beatrice H. Wormelle) — 1942 Falmouth Town Report',
+          year: 1942,
+          type: 'vital',
+          citation: 'Annual Report of the Town of Falmouth, MA (1942), pp. 7 & 36 (Archive.org)',
+          sourceUrl: 'https://archive.org/download/falmouth-town-report-1942/Falmouth%20Town%20Report%201942_text.pdf#page=8',
+          notes: 'Records election of Beatrice H. Wormelle (222 votes) alongside Frederick W. Wormelle Jr. to Falmouth Precinct III Town Meeting (term expiring 1945).',
+          transcript: TR['wormelle-1942-falmouth-precinct-iii.pdf']
         },
         {
           file: 'sources/frederick-wormelle-jr-1963-globe-boating.jpg',
@@ -1472,6 +1612,8 @@ Order Signature: By order of GEORGE W. PRATT, Department Commander · OFFICIAL: 
       ],
       sources: [
         { label: '1940 WWII Draft Card — Frederick William Wormelle Jr. (Falmouth, Fold3)', url: 'https://www.fold3.com/file/688821345' },
+        { label: 'Falmouth Town Report 1942, pp. 7 & 36 — Precinct III Town Meeting (Beatrice H. Wormelle, Archive.org)', url: 'https://archive.org/download/falmouth-town-report-1942/Falmouth%20Town%20Report%201942_text.pdf#page=8' },
+        { label: 'Falmouth Town Report 1963, pp. 11 & 98 — Precinct III Town Meeting (646 Votes, Archive.org)', url: 'https://archive.org/details/falmouthtownrepo1963town/page/n18/mode/1up' },
         { label: 'The Patriot Ledger — Beatrice H. Wormelle Obituary (June 16, 1998, p. 16)', url: 'https://www.newspapers.com/image/1344956600/' },
         { label: 'The Boston Globe — "Fiberglass Boom No Problem to Boat Yards" (Apr. 14, 1963, p. 69)', url: 'https://www.newspapers.com/image/428555205/' },
         { label: '1920 U.S. Census (Stoughton, MA, ED 269, Archive.org)', url: 'https://archive.org/download/14thcensusofpopu724unit/14thcensusofpopu724unit.pdf#page=722' },
@@ -1500,13 +1642,13 @@ Order Signature: By order of GEORGE W. PRATT, Department Commander · OFFICIAL: 
           confidence: 'verified'
         },
         {
-          title: 'Penn State 1933 La Vie Portrait, Golf Captain & First UPenn Golf Letterman',
-          text: 'Penn State’s 1933 La Vie yearbook (p. 126) preserves his studio portrait and lists Arts and Letters, Skull and Bones, International Relations Club, and Golf (1, 2, 3), Captain (4) — corroborated by his Dec. 27, 1993 Scranton Times obituary noting he was also "the first person to earn a letter in golf from the University of Pennsylvania."',
+          title: 'Penn State 1933 La Vie Portrait, Golf Captaincy Trail (1932–34) & Feb. 1934 B.A. Degree',
+          text: 'Penn State’s 1933 La Vie (p. 126) preserves his studio portrait (Arts and Letters, Skull and Bones, International Relations Club, Golf 1–3, Captain 4). Contemporary Pennsylvania press clarifies the timeline: elected spring 1933 golf captain on June 10, 1932 (Scranton Times-Tribune, p. 29), he withdrew during his second semester due to illness and returned in September 1933 without having served that spring (Harrisburg Telegraph, Sept. 18, 1933, p. 15; compare the May 7, 1934 Lancaster Intelligencer Journal, p. 8, retrospectively naming H. Lloyd Beyer Jr. to fill the post of "1933 leader" Bill Nacios). Scranton’s Tribune (Feb. 3, 1934, p. 5) records his midyear Penn State Bachelor of Arts degree (110 Bellman St., Throop; an M.S. entry below pertains to a different graduate). His Dec. 27, 1993 obituary also notes he was the first UPenn varsity golf letterman.',
           confidence: 'verified'
         },
         {
-          title: 'Dickinson School of Law (1940 Draft Card) & USF&G Manager (1960 & 1993 Obits)',
-          text: 'William reported July 11, 1912 and Dickinson School of Law on his 1940 draft card (while the 1940 census misstated his age as 29). Both his father’s 1960 obituary and his own 1993 obituary document his career with United States Fidelity & Guaranty (USF&G) in Dickson City and the PA State Welfare Office.',
+          title: 'Throop HS Class Photo (1929), Dickinson Law (1942), USF&G & 1958 Watson St. Quiet Title',
+          text: 'The June 12, 1929 Scranton Republican (p. 24, photo by Prestwood) lists both future spouses ("William Nacios" and "Jule Sakosky") in the prospective Throop High School graduating class. After reporting Dickinson School of Law on his 1940 draft card (while the 1940 census overstated his age as 29), Scranton’s Tribune (June 1, 1942, p. 9) listed him in Dickinson Law’s graduating class (prospective notice). On July 11, 1958 (Scranton Times-Tribune, p. 17), "William Nacios and Jule Nacios, his wife" published notice of Lackawanna Common Pleas Action to Quiet Title (No. 610, Sept. Term 1958, attorney William T. Malone) for north-side Watson Street Lot 28, Block 27 (Keystone Land Co. Lot 28, Block 14) in Scranton Ward 22 — matching the 1258 Watson St. residence in 1960/1993 obituaries. Both obituaries also document his career with USF&G in Dickson City and the PA State Welfare Office.',
           confidence: 'verified'
         }
       ],
@@ -1598,11 +1740,19 @@ Order Signature: By order of GEORGE W. PRATT, Department Commander · OFFICIAL: 
       ],
       chartNotes: 'Exact July 11, 1912 Throop birth, parents Wicenty Nacios & Mary Domalofski, and Penn State golf captaincy verified by PA Birth Cert 110847, 1933 La Vie yearbook, 1940 draft card, and 1993 obituary (1940 census overstated age as 29).',
       nextLookups: [
-        "Obtain Lackawanna County marriage return (c. June 1934) for William A. Nacios Jr. and Julia Sakosky."
+        "Obtain Lackawanna County marriage return (c. June 1934) for William A. Nacios Jr. and Julia Sakosky.",
+        "Inspect Lackawanna County Common Pleas Docket No. 610, Sept. Term 1958 (William & Jule Nacios Action to Quiet Title, Watson St.) for original signed complaint and disposition, plus Penn State / Dickinson commencement programs."
       ],
       sources: [
         { label: 'Pennsylvania Certificate of Birth 110847 — William Nacios (July 11, 1912, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04309' },
+        { label: 'The Scranton Republican — Throop High School Graduating Class Photo (June 12, 1929, p. 24)', url: 'https://www.newspapers.com/image/529192585/' },
+        { label: 'Scranton Times-Tribune — "Nacios Named Golf Captain of Penn State College Team" (June 10, 1932, p. 29)', url: 'https://www.newspapers.com/image/532238784/' },
         { label: 'Penn State La Vie 1933, p. 126 — William A. Nacios Portrait (PSU Digital Collections)', url: 'https://digital.libraries.psu.edu/iiif/2/lavie:51651/full/full/0/default.jpg' },
+        { label: 'Harrisburg Telegraph — "Penn State Golf Captain Returns" (Sept. 18, 1933, p. 15)', url: 'https://www.newspapers.com/image/41550986/' },
+        { label: 'The Tribune (Scranton) — Midyear Penn State B.A. Degree (Feb. 3, 1934, p. 5)', url: 'https://www.newspapers.com/image/49481004/' },
+        { label: 'Lancaster Intelligencer Journal — "Beyer Named Captain" (May 7, 1934, p. 8)', url: 'https://www.newspapers.com/image/557500498/' },
+        { label: 'The Tribune (Scranton) — Dickinson Law School Graduating Class (June 1, 1942, p. 9)', url: 'https://www.newspapers.com/image/530098515/' },
+        { label: 'Scranton Times-Tribune — Action to Quiet Title, Watson St. (July 11, 1958, p. 17)', url: 'https://www.newspapers.com/image/534191861/' },
         { label: 'The Scranton Times — William A. Nacios Obituary (Dec. 27, 1993, p. 8)', url: 'https://www.newspapers.com/image/531094903/' },
         { label: 'The Scrantonian Tribune — William Nacios Sr. Obituary (Feb. 21, 1960, p. 19)', url: 'https://www.newspapers.com/image/529356087/?article=411f247e-26fb-4a97-b8d7-a021d5c3cbf5' },
         { label: 'The Times-Tribune — Jule L. Nacios Obituary (Mar. 17, 2008, p. B8)', url: 'https://www.newspapers.com/image/521020905/' }
@@ -1632,6 +1782,11 @@ Order Signature: By order of GEORGE W. PRATT, Department Commander · OFFICIAL: 
         {
           title: 'Sister Link & 1920 Throop Household Independently Confirmed',
           text: 'The 1920 Throop census (158 Brick St., ED 204 sheet 9A) lists Julia (age 7) directly above sister Mary (age 5) in Mike and Theresa Sukoskey’s household — corroborated by Mary (Sakosky) Visotski’s April 8, 2007 Philadelphia Inquirer notice naming surviving sister "Jule Nacios."',
+          confidence: 'verified'
+        },
+        {
+          title: 'Throop HS Class (1929), St. Anthony’s Mothers Club (1956) & Watson St. Quiet Title (1958)',
+          text: 'The June 12, 1929 Scranton Republican (p. 24, photo by Prestwood) lists "Jule Sakosky" alongside future husband "William Nacios" in the prospective Throop High School graduating class. Later Scranton press records "Mrs. Jule Nacios" chairing the St. Anthony’s Church Mothers Club bake sale in Throop (Oct. 20, 1956, p. 3) and joining husband William as co-plaintiff ("William Nacios and Jule Nacios, his wife") in Lackawanna Common Pleas Action to Quiet Title No. 610, Sept. Term 1958 (July 11, 1958, p. 17) covering north-side Watson Street Lot 28, Block 27 in Scranton Ward 22.',
           confidence: 'verified'
         }
       ],
@@ -1692,11 +1847,15 @@ Order Signature: By order of GEORGE W. PRATT, Department Commander · OFFICIAL: 
       ],
       chartNotes: 'Exact June 30, 1912 birth and Sakosky/Pendel parentage verified by PA Birth Cert 110859 and 1920 Throop census (resolving chart June 23 typo and 1940 census age 29 discrepancy; 1912 birth gives parents’ birthplace as Russia vs. Austria-Hungary later).',
       nextLookups: [
-        "Obtain Lackawanna County marriage return (c. June 1934) for William A. Nacios Jr. and Julia Sakosky."
+        "Obtain Lackawanna County marriage return (c. June 1934) for William A. Nacios Jr. and Julia Sakosky.",
+        "Inspect Lackawanna County Common Pleas Docket No. 610, Sept. Term 1958 (William & Jule Nacios Action to Quiet Title, Watson St.) for original complaint signatures and disposition."
       ],
       sources: [
         { label: 'Pennsylvania Certificate of Birth 110859 — Julley Sukosky (June 30, 1912, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04329' },
         { label: '1920 U.S. Census — Mike & Theresa Sukoskey Household, Throop, PA (Archive.org)', url: 'https://archive.org/download/14thcensusofpopu1581unit/page/n813.jpg' },
+        { label: 'The Scranton Republican — Throop High School Graduating Class Photo (June 12, 1929, p. 24)', url: 'https://www.newspapers.com/image/529192585/' },
+        { label: 'Scranton Times-Tribune — St. Anthony’s Church Mothers Club Bake Sale (Oct. 20, 1956, p. 3)', url: 'https://www.newspapers.com/image/535586129/' },
+        { label: 'Scranton Times-Tribune — Action to Quiet Title, Watson St. (July 11, 1958, p. 17)', url: 'https://www.newspapers.com/image/534191861/' },
         { label: 'The Times-Tribune — Jule L. Nacios Obituary (Mar. 17, 2008, p. B8)', url: 'https://www.newspapers.com/image/521020905/' },
         { label: 'The Scranton Times — William A. Nacios Obituary (Dec. 27, 1993, p. 8)', url: 'https://www.newspapers.com/image/531094903/' },
         { label: 'The Philadelphia Inquirer — Mary Visotski Notice (Apr. 8, 2007, p. B13)', url: 'https://www.newspapers.com/image/201032670/' }
@@ -1996,6 +2155,11 @@ Order Signature: By order of GEORGE W. PRATT, Department Commander · OFFICIAL: 
           title: '"The Largest Manufacturer of Golf Spikes in America" & U.S. Patents (1911–2020)',
           text: 'Documented across nine USPTO athletic-cleat patents (US2194720A through US3133364A), 1946–59 Golfdom magazine ads for Phillips Cam Lock golf spikes, Stoughton Co-operative Bank director rosters (1944–63), and his May 9, 1963 Boston Globe obituary. Posthumous U.S. Patent 3,133,363 (May 19, 1964) names sons-in-law Frederick W. Wormelle Jr. (amended from "Warmelle" on Aug. 4, 1964), Robert B. Snow, and Robert C. Howard as executors.',
           confidence: 'verified'
+        },
+        {
+          title: 'Falmouth Scranton Avenue Parcels (1942, 1951 & 1963 Town Reports)',
+          text: 'Falmouth Annual Town Reports independently name Fred C. Phillips as owner of land along Scranton Avenue adjoining Falmouth Marine Railways: 1942 Art. 44 (northerly abutter), 1951 Art. 97 (unanimous rezoning on the east side of Scranton Ave. on petition of F. W. Wormelle Jr. and others), and 1963 Art. 62 (west-side business zoning proposal indefinitely postponed with no representative present; municipal warrants record property ownership without stating kinship).',
+          confidence: 'verified'
         }
       ],
       documents: [
@@ -2068,6 +2232,8 @@ Order Signature: By order of GEORGE W. PRATT, Department Commander · OFFICIAL: 
       sources: [
         { label: 'Massachusetts Birth Register — Frederick C. Phillips (Wilbraham, July 16, 1884, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139311-00495' },
         { label: 'Massachusetts Marriage Register — Fred C. Phillips & Ethel A. Pratt (Stoughton, Aug. 15, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132' },
+        { label: 'Falmouth Town Report 1951, pp. 38–39 — Scranton Ave. Art. 97 (Fred C. Phillips Land, Archive.org)', url: 'https://archive.org/details/ars-1951-12-31-1/page/n38/mode/1up' },
+        { label: 'Falmouth Town Report 1963, p. 56 — Scranton Ave. Art. 62 (Fred C. Phillips Property, Archive.org)', url: 'https://archive.org/details/falmouthtownrepo1963town/page/n63/mode/1up' },
         { label: 'U.S. Patent 3,133,363 & Certificate of Correction (USPTO, May/Aug. 1964)', url: 'https://patentimages.storage.googleapis.com/4f/0b/b9/bcdd209a9b9843/US3133363.pdf' },
         { label: '1920 U.S. Census (Stoughton, MA, ED 269, Archive.org)', url: 'https://archive.org/download/14thcensusofpopu724unit/14thcensusofpopu724unit.pdf#page=722' },
         { label: 'The Boston Globe — Fred C. Phillips Obituary (May 9, 1963, p. 20)', url: 'https://www.newspapers.com/image/433901511/' },
