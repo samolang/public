@@ -2170,6 +2170,132 @@
         'Adjacent Bies Entries: Joseph E (driver, h 264 W Erie); Michael J (clk B 205 Lasalle, h 74 Hill); Nicholas A (salesman, 159 South Water, h 74 Hill)',
         'Scope Caveat: Extends 733 Milwaukee av. residence through 1906; states no kinship to George M. and does not prove birthplace or parentage (both parent links to Ida remain provisional).'
       ].join('\n')
+    },
+    benjaminJonesCensus1852: {
+      file: 'sources/benjamin-jones-1852-hamilton-census.jpg',
+      thumb: 'sources/thumbs/benjamin-jones-1852-hamilton-census.jpg',
+      title: 'Benjamin & Phebe [Phoebe] Jones Livery Household — Jan. 1852 Hamilton Census (p. 313)',
+      year: 1852,
+      type: 'census',
+      citation: 'Library and Archives Canada, 1851 Census of Canada West (taken Jan. 11–12, 1852), Hamilton City (Dist. 45), St. Lawrence Ward (Subdist. 439), Reel C-11768, stamped p. 313 / manuscript p. 314 (e002380410).',
+      sourceUrl: 'https://data2.collectionscanada.gc.ca/e/e096/e002380410.jpg',
+      notes: 'Earliest located Hamilton household schedule for Welsh-born Baptist livery stable keeper Benjamin Jones (33) and wife Phebe (32), recording 11 horses, 1 cow, 7 carriages for hire, five children, and Irish ostler John Temple (20) — matching the 1861 Catharine St. household. Birthplace/religion appear on line 1 only; no maiden name or relationship column is printed. Rachel (age 2 next birthday in Jan. 1852) conflicts as written with daughter Rachel Isabella Moag’s Aug. 23, 1852 death-certificate birth date, and continuity to the England-born 1871 carpenter remains open.',
+      transcript: [
+        '### 1851 CENSUS OF CANADA WEST — HAMILTON, ST. LAWRENCE WARD (NIGHT OF JAN. 11, 1852)',
+        'Page / Reel: Stamped p. 313 (manuscript p. 314) · District 45, Subdistrict 439 · LAC Reel C-11768',
+        'House & Livery Stock: 1½-story frame house · 11 horses · 1 cow · 7 carriages for hire · ¼ [acre] attached land',
+        'Household Totals: 6 Male, 3 Female (9 total residents)',
+        '### ENUMERATED RESIDENTS (AGE NEXT BIRTHDAY)',
+        '- Jones, Benjamin: Age 33, Male, Married; Livery Stable Keeper; b. Wales; Baptist',
+        '- Jones, Phebe [Phoebe]: Age 32, Female, Married; birthplace & religion blank on line 2',
+        '- Jones, Frederick [W.?]: Age 9, Male (middle initial uncertain)',
+        '- Jones, William A.: Age 7, Male',
+        '- Jones, John M.: Age 5, Male',
+        '- Jones, Charles B.: Age 3, Male',
+        '- Jones, Rachel [E.?]: Age 2, Female (letters after Rachel unclear; age 2 in Jan. 1852 conflicts with Aug. 1852 birth date)',
+        '- Temple, John: Age 20, Male, Single; Ostler; b. Ireland; Methodist',
+        '- [Cinder? / Ander?], Elizabeth: Age 18, Female, Single; b. Canada; Methodist'
+      ].join('\n')
+    },
+    benjaminJonesDeclaration1852: {
+      file: 'sources/benjamin-jones-1852-hamilton-declaration.jpg',
+      thumb: 'sources/thumbs/benjamin-jones-1852-hamilton-declaration.jpg',
+      title: 'B. [Benjamin] Jones — Signed Jan. 11–12, 1852 Hamilton Census Declaration (Reverse of p. 313)',
+      year: 1852,
+      type: 'census',
+      citation: 'Library and Archives Canada, 1851 Census of Canada West, Hamilton City, St. Lawrence Ward, Reel C-11768, reverse of stamped p. 313 (e002380411).',
+      sourceUrl: 'https://data2.collectionscanada.gc.ca/e/e096/e002380411.jpg',
+      notes: 'Reverse of Benjamin Jones’s Jan. 1852 Hamilton livery-household return bearing a handwritten "B Jones" signature on the declaration beside the Board of Registration notice for the night of Sunday, Jan. 11, 1852 (collection Monday, Jan. 12). Printed Act 14 & 15 Victoria Cap. 49 instructions permitted another capable household member to complete and sign in the occupant’s absence; no forensic handwriting authentication or authorship of all front-page entries is claimed.',
+      transcript: [
+        '### 1851 CENSUS OF CANADA WEST — REVERSE OF STAMPED PAGE 313 (JAN. 11–12, 1852)',
+        'Declaration Text: "I declare the above to be full and true in all its particulars to the best of my knowledge and belief."',
+        'Signature Line: (Signature,) B Jones [handwritten cursive; Benjamin Jones, livery stable keeper on front]',
+        'Schedule Notice: "NOTICE.—This Schedule will be called for on Monday, the 12th of January." (night of Sunday, Jan. 11, 1852; W. C. Crofton, Secretary)',
+        'Attribution Caveat: Printed instructions allowed another capable family member to fill up and sign in the occupant’s absence; no forensic authentication claimed.'
+      ].join('\n')
+    },
+    benjaminJonesDirectory1856: {
+      file: 'sources/benjamin-jones-1856-hamilton-directory-ad.jpg',
+      thumb: 'sources/thumbs/benjamin-jones-1856-hamilton-directory-ad.jpg',
+      title: 'Benjamin Jones ("B. Jones’ Livery Stables", 16 Catharine St.) — 1856 Hamilton Directory (pp. 30 & 118)',
+      year: 1856,
+      type: 'vital',
+      citation: 'Shepard’s City of Hamilton Directory (1856), p. 30 (n33, display advertisement) paired with p. 118 (n121, alphabetical cross-reference), Archive.org.',
+      sourceUrl: 'https://archive.org/download/1856ShepardsHamiltonCityDirectory/page/n33.jpg',
+      notes: 'Composite extract pairing the p. 30 "B. Jones’ Livery Stables" display advertisement at No. 16 Catharine St. with the explicit p. 118 directory cross-reference ("JONES, BENJAMIN, livery stable, 16 Catharine.— See adv. p. 30."), tying "B. Jones" directly to Benjamin Jones (separate from cab driver M. Jones). Comparable to the 1858 full-name livery ad; does not establish whether Benjamin composed the advertising copy himself.',
+      transcript: [
+        '### SHEPARD’S CITY OF HAMILTON DIRECTORY (1856, PAGES 30 & 118)',
+        'Page 30 Heading: B. JONES’ LIVERY STABLES, No. 16, Catharine Street, FEW DOORS NORTH OF BUCHANAN, HARRIS & CO.',
+        'Page 30 Ad Copy: "Carriages furnished at the shortest notice, to convey parties to and from Trains, Steamers, &c., with Trusy [sic] Drivers."',
+        'Page 118 Cross-Reference: JONES, BENJAMIN, livery stable, 16 Catharine.— See adv. p. 30.',
+        'Scope Caveat: Pairs initial "B. Jones" to Benjamin Jones at 16 Catharine St. (distinct from cab driver M. Jones); no claim that Benjamin authored the printed copy.'
+      ].join('\n')
+    },
+    stuartMoagGrandLodge1860: {
+      file: 'sources/stuart-moag-1860-grand-lodge-return.pdf',
+      title: 'Stewart Moag, Secretary of St. Francis Lodge No. 24 — June 24, 1860 Grand Lodge Return (p. ii)',
+      year: 1860,
+      type: 'vital',
+      citation: 'Grand Lodge of Canada, Proceedings 1860, Appendix p. ii (PDF p. 122), Returns of Subordinate Lodges, rendered 24th June, 1860 (Archive.org).',
+      sourceUrl: 'https://archive.org/download/grandlodge1860onta/grandlodge1860onta.pdf#page=122',
+      notes: 'Earliest retrieved printed Grand Lodge of Canada annual return in this sequence showing Stewart Moag already serving as Secretary of St. Francis Lodge No. 24 at Smith’s Falls (under Worshipful Master Edwd. Chambers). Printed compilation only; no autograph.',
+      transcript: [
+        '### GRAND LODGE OF CANADA PROCEEDINGS (JUNE 24, 1860, APPENDIX PAGE II)',
+        'Table Heading: Returns of Subordinate Lodges, rendered 24th June, 1860',
+        'Lodge Row (No. 24): *St. Francis · Where Held: Smith’s Falls · Meeting: Friday on or before full moon of every month',
+        'Officers Listed: Worshipful Master W.Br. Edwd. Chambers · Secretary Br. Stewart Moag',
+        'Installation Note: Asterisk (*) denotes installation of officers on the Festival of St. John the Evangelist.'
+      ].join('\n')
+    },
+    stuartMoagGrandLodge1893: {
+      file: 'sources/stuart-moag-1893-grand-lodge-books.pdf',
+      title: 'Stewart Moag ("Models of Neatness", 35th Year as Secretary) — 1893 Grand Lodge Proceedings (pp. 227, 292)',
+      year: 1893,
+      type: 'vital',
+      citation: 'Grand Lodge of Canada, Annual Communication, Ottawa, 1893 [5893], p. 227 (District Visitation) & p. 292 (June 24 Return; PDF pp. 231, 296, Archive.org).',
+      sourceUrl: 'https://archive.org/download/grandlodge1893onta/grandlodge1893onta.pdf#page=231',
+      notes: 'Two-page archival extract pairing the District Deputy Grand Master’s inspection praise of both the Secretary’s and Treasurer’s books at St. Francis Lodge No. 24 (identifying veteran secretary S. Moag at 35 years) with the June 24, 1893 return listing Stewart Moag alongside W. Master A. G. Foster.',
+      transcript: [
+        '### GRAND LODGE OF CANADA — OTTAWA ANNUAL COMMUNICATION (1893, PAGES 227 & 292)',
+        'Visitation Dates (p. 227): Dec. 27, 1892 (installation & "At Home") and March 3, 1893 (30 members present)',
+        'Inspection Praise (p. 227): "The Secretary’s and Treasurer’s books are models of neatness and correctly kept. The veteran S. Moag still holds the office of Secretary, and has held it for thirty-five years."',
+        'June 24, 1893 Return (p. 292): Row 24a · St. Francis, Smith’s Falls · W. Master A. G. Foster · Secretary Stewart Moag',
+        'Scope Caveat: Praise covers both Secretary’s and Treasurer’s books; printed proceedings do not reproduce Stewart’s handwriting or independently audit continuous early years.'
+      ].join('\n')
+    },
+    stuartMoagByLawsRule12_1895: {
+      file: 'sources/stuart-moag-1895-st-francis-rule12.jpg',
+      thumb: 'sources/thumbs/stuart-moag-1895-st-francis-rule12.jpg',
+      title: 'St. Francis Lodge No. 24 By-Laws (Rule XII: The Secretary) — 1895 Office Duties of Stewart Moag (p. 4)',
+      year: 1895,
+      type: 'vital',
+      citation: 'By-Laws of St. Francis Lodge, No. 24, G. R. C., A. F. and A. M. (Smith’s Falls, adopted Nov. 9, 1894; approved Feb. 21, 1895), printed p. 4 (CIHM 03253, PDF p. 7, Archive.org).',
+      sourceUrl: 'https://archive.org/download/cihm_03253/cihm_03253.pdf#page=7',
+      notes: 'Printed Rule XII defining the exact archival duties of the Secretary of St. Francis Lodge No. 24 — accompanying the p. 11 printed joint attestation signed in type by S. Hislop and S. Moag (Stewart Moag; Rule VI provides for annual election by written ballot). Establishes what signed certificates, minutes, and returns Stewart was tasked to produce without proving he drafted the by-laws text.',
+      transcript: [
+        '### BY-LAWS OF ST. FRANCIS LODGE, NO. 24, G. R. C. (1895, PRINTED PAGE 4)',
+        'Context / Attestation: Rule XII defining Secretary duties under 1894/95 by-laws attested on p. 11 by W.M. S. Hislop & Sec. S. [Stewart] Moag',
+        'Rule XII Records: Keep a faithful record of Lodge proceedings, preserve all papers/documents, and maintain member register & accounts',
+        'Rule XII Signatures & Seal: Sign all authorized certificates and affix Lodge seal; issue meeting notices/summonses; countersign all orders & charges for Worshipful Master',
+        'Rule XII Returns & Moneys: Prepare all Grand Lodge returns, notify committee chairs, and transfer all moneys received without deduction to Treasurer at first opportunity',
+        'Attribution Caveat: Documents Stewart Moag’s official duties; printed joint attestation does not prove he authored the rules.'
+      ].join('\n')
+    },
+    stuartMoagGrandLodge1896: {
+      file: 'sources/stuart-moag-1896-grand-lodge-assistant.pdf',
+      title: 'Stewart Moag (37th Year, Assistant Sec. R. W. Bro. Houston) — 1896 Grand Lodge Proceedings (pp. 182, 222, 238)',
+      year: 1896,
+      type: 'vital',
+      citation: 'Grand Lodge of Canada, Proceedings 1896, pp. 182 (Feb. 28 Visitation), 222 (Old Officers Summary), & 238 (June 24 Return; PDF pp. 186, 226, 242, Archive.org).',
+      sourceUrl: 'https://archive.org/download/grandlodge1896onta/grandlodge1896onta.pdf#page=186',
+      notes: 'Three-page archival extract from Stewart Moag’s final full year before his April 1, 1897 death: the Feb. 28, 1896 visit notes his 37th year as Secretary with R. W. Bro. J. A. Houston explicitly serving as assistant Secretary (plus newly installed electric light in the lodge room), p. 222 honors him under "Old Officers," and p. 238 lists Secretary Stewart Moag alongside W. Master Wm. Hyndman. Because Houston assisted from 1894–96, distinguish their hands before attributing any late lodge minutes.',
+      transcript: [
+        '### GRAND LODGE OF CANADA PROCEEDINGS (1896, PAGES 182, 222 & 238)',
+        'Feb. 28, 1896 Visitation (p. 182): 35 present; "Bro. Moag is serving his thirty-seventh year as Secretary, and with R. W. Bro. Houston as assistant Secretary the books can not fail to be all that could be desired." (electric light & Past Masters’ portraits newly noted)',
+        'Old Officers Honor (p. 222): "Bro. Moag, of St. Francis, 24, Smith’s Falls, has acted as secretary of his lodge for 37 years."',
+        'June 24, 1896 Return (p. 238): Row 24a · St Francis, Smith’s Falls · W. Master Wm. Hyndman · Secretary Stewart Moag',
+        'Handwriting Caveat: J. A. Houston assisted in 1894 and served as assistant Secretary in 1896; distinguish Moag’s hand from Houston’s on any surviving 1894–96 lodge minutes.'
+      ].join('\n')
     }
   };
 
@@ -3594,6 +3720,11 @@
     // =========================================================================
     {
       id: 'stuart-moag-ireland',
+      nextLookups: [
+        "Request Archives of Ontario RG 2-114-1 (1820–1919 teacher superannuation service accounts, Guide 216 p. 11 sec. 2.3) and RG 2-110 (payments) for Stewart Moag of Smith’s Falls, using 1882 superannuation entry 684 as a search key only (not a box/file number).",
+        "Locate original signed 1894–96 returns, sealed certificates, or outgoing notices of St. Francis Lodge No. 24 (distinguishing Stewart’s hand from assistant secretary J. A. Houston’s), compare with the 1860–64 minute book, and seek an affiliation/clearance record naming Newry Lodge No. 77.",
+        "Inspect the Smiths Falls Rideau Record (April 1897) for Stewart’s obituary and 1871–81 Lanark / Leeds & Grenville burial registers for wife Margaret."
+      ],
       name: 'Stewart "Stuart" Moag',
       nicknames: ['Stuart Moag', 'Stewart Moag'],
       dates: 'c. 1823 – Apr. 1, 1897',
@@ -3606,7 +3737,7 @@
       status: 'verified',
       tagline: 'Irish-born Montague/Smiths Falls schoolmaster, insurance agent & 38-year secretary of St. Francis Lodge No. 24',
       summary:
-        'Father of Andrew Moag (named on Andrew’s Aug. 22, 1871 Hamilton marriage register and 1916 Detroit death certificate). Enumerated continuously across the 1861 Montague, 1871 Montague, and 1881 Smiths Falls (widowed) censuses as an Irish-born Anglican schoolteacher, he died April 1, 1897 in Smiths Falls at age 74 (insurance agent; informant son James Moag) after serving 38 years as secretary of St. Francis Lodge, No. 24, G.R.C. Identity with the May 10, 1852 Newry, Co. Down Freemason remains a separate unconfirmed lead.',
+        'Father of Andrew Moag (named on Andrew’s Aug. 22, 1871 Hamilton marriage register and 1916 Detroit death certificate). Enumerated continuously across the 1861 Montague, 1871 Montague, and 1881 Smiths Falls (widowed) censuses as an Irish-born Anglican schoolteacher, he served across four decades (documented in Grand Lodge of Canada printed returns from 1860 through 1896 and 1895 lodge by-laws) as Secretary of St. Francis Lodge, No. 24, G.R.C. in Smith’s Falls before dying April 1, 1897 at age 74 (insurance agent; informant son James Moag). Identity with the May 10, 1852 Newry, Co. Down Freemason remains a separate unconfirmed lead.',
       tidbits: [
         {
           title: 'Continuous 1861–1897 Ontario Documentation & 1851–53 Emigration Window',
@@ -3614,31 +3745,43 @@
           confidence: 'verified'
         },
         {
-          title: '38-Year Secretary of St. Francis Lodge, No. 24 (1897 Grand Lodge Memorial)',
-          text: 'The 1897 Grand Lodge of Canada proceedings (p. 231) explicitly memorialize "Bro. S. Moag of St. Francis Lodge, No. 24, G. R. C., Smith’s Falls, who had served his thirty-eight years as secretary" — correcting earlier secondary references to Lodge No. 14 / No. 23. Whether he was the same Stewart Moag registered May 10, 1852 in Newry Lodge No. 77, Co. Down still awaits a lodge transfer or Irish birth/migration record.',
+          title: '1860–1897 St. Francis Lodge No. 24 Secretary: "Models of Neatness", Rule XII Duties & Assistant J. A. Houston',
+          text: 'Grand Lodge of Canada annual proceedings document Stewart Moag as Secretary of St. Francis Lodge, No. 24, Smith’s Falls across 1860–61, 1863–64, 1875–80, and 1884–96 (including printed variant "Stewart Moug" in 1892, p. 194). In 1893 (p. 227) the district visitor praised both the Secretary’s and Treasurer’s books as "models of neatness and correctly kept" in Moag’s 35th year; the 1895 lodge by-laws (CIHM 03253, adopted Nov. 9, 1894, approved Feb. 21, 1895, Rule XII p. 4, accompanying the p. 11 printed attestation of S. Hislop & S. Moag) specify his duties over minutes, member register, sealed certificates, notices, orders, Grand Lodge returns, and moneys; and 1894–96 reports (pp. 199–200, 206, 182, 222) show J. A. Houston assisting and serving as assistant Secretary through his 37th year before the 1897 memorial (p. 231) honors his 38 years of service. Earlier 1868 warrant/minute-book and 1871 revival records caution against assuming all 38 years were uninterrupted, and Newry Lodge No. 77 remains unbridged.',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['dna-ulster', 'dna-scotland'],
       chartNotes:
-        'Fully verified in Ontario across 1861, 1871, 1881 censuses, 1871 son Andrew’s marriage, 1897 Smiths Falls death registration (#013957), and 1897 Grand Lodge of Canada memorial (St. Francis Lodge No. 24). Keep separate from the May 10, 1852 Newry Lodge #77 entry (stewart-moag-1823) until a lodge demit or Irish parish record proves one-man identity.',
+        'Fully verified in Ontario across 1861, 1871, 1881 censuses, 1871 son Andrew’s marriage, 1897 Smiths Falls death registration (#013957), 1895 St. Francis No. 24 by-laws (CIHM 03253, Rule VI election / Rule XII secretary duties accompanying p. 11 attestation by S. Hislop & S. Moag — no claim he authored the rules), and Grand Lodge of Canada proceedings across 1860–61, 1863–64, 1875–80, 1884–97 (1892 p. 194 visibly prints "Stewart Moug"; 1886 prints S. M. Percival; 1888 heading looks like "21th"; 1894–96 reports name J. A. Houston assisting/assistant secretary, so distinguish their hands on surviving 1894–96 lodge minutes). Earlier 1868/1871 revival records caution against assuming 38 uninterrupted years. Keep separate from the May 10, 1852 Newry Lodge #77 entry (stewart-moag-1823) until a lodge demit or Irish parish record proves one-man identity. Archives of Ontario Research Guide 216 (p. 11, sec. 2.3) identifies RG 2-114-1 (teacher superannuation service accounts, 1820–1919) & RG 2-110 (payments) — use 1882 entry 684 strictly as a search key; no application inspected yet.',
       documents: [
+        doc('stuartMoagGrandLodge1860'),
         doc('stuartMoagCensus1861'),
         doc('stewartMoagLanark1871'),
         doc('andrewMoagMarriage1871'),
         doc('stuartMoagCensus1881'),
+        doc('stuartMoagGrandLodge1893'),
+        doc('stuartMoagByLawsRule12_1895'),
+        doc('stuartMoagGrandLodge1896'),
         doc('stuartMoagDeath1897'),
         doc('stuartMoagGrandLodge1897'),
         doc('andrewMoagDeath1916')
       ],
       sources: [
+        { label: 'Grand Lodge of Canada Proceedings (June 24, 1860, p. ii — St. Francis No. 24, Sec. Stewart Moag, Archive.org)', url: 'https://archive.org/download/grandlodge1860onta/grandlodge1860onta.pdf#page=122' },
+        { label: 'Grand Lodge of Canada Proceedings (1861 p. xc, 1875–80, 1884–92 incl. 1892 "Stewart Moug" p. 194, Archive.org)', url: 'https://archive.org/download/grandlodge1892onta/grandlodge1892onta.pdf#page=202' },
         { label: '1861 Census of Canada West — Montague, Lanark Co., ON (LAC C-1042)', url: 'https://data2.collectionscanada.gc.ca/1861/jpg/4391940_00504.jpg' },
         { label: '1871 Census of Canada — Montague, Lanark South, ON, p. 7', url: 'https://www.ancestry.com/' },
         { label: 'Ontario Marriage Register — Son Andrew Moag & Rachel Isabella Jones (Aug. 22, 1871, Hamilton)', url: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_4-0512' },
         { label: '1881 Census of Canada — Smiths Falls, South Lanark, ON (Widowed Stewart Moag, LAC C-13233)', url: 'https://data2.collectionscanada.gc.ca/e/e327/e008172488.jpg' },
+        { label: 'Grand Lodge of Canada Proceedings (1893, pp. 227 & 292 — Books "Models of Neatness", 35 yrs, Archive.org)', url: 'https://archive.org/download/grandlodge1893onta/grandlodge1893onta.pdf#page=231' },
+        { label: 'Grand Lodge of Canada Proceedings (1894, pp. 199–200 & 262 — 36th Year, J. A. Houston Assisting, Archive.org)', url: 'https://archive.org/download/grandlodge1894onta/grandlodge1894onta.pdf#page=203' },
+        { label: 'By-Laws of St. Francis Lodge, No. 24, G. R. C. (1895, Rule XII p. 4 — CIHM 03253, Archive.org)', url: 'https://archive.org/download/cihm_03253/cihm_03253.pdf#page=7' },
+        { label: 'Grand Lodge of Canada Proceedings (1895, pp. 39, 206 & 266 — Feb. 21 By-Laws Approval, Archive.org)', url: 'https://archive.org/download/grandlodge1895onta/grandlodge1895onta.pdf#page=214' },
+        { label: 'Grand Lodge of Canada Proceedings (1896, pp. 182, 222 & 238 — 37th Year & Asst. Sec. Houston, Archive.org)', url: 'https://archive.org/download/grandlodge1896onta/grandlodge1896onta.pdf#page=186' },
         { label: 'Ontario Death Registration #013957 — Stewart Moag (Apr. 1, 1897, Smiths Falls)', url: 'https://www.ancestry.com/imageviewer/collections/8946/images/ONMS935_84-0091' },
         { label: 'Grand Lodge of Canada Proceedings (1897, p. 231 — St. Francis Lodge No. 24, Archive.org)', url: 'https://archive.org/download/grandlodge1897onta/page/n234.jpg' },
-        { label: 'Michigan Certificate of Death of Son Andrew Moag (Mar. 22, 1916, Detroit)', url: 'https://www.ancestry.com/' }
+        { label: 'Michigan Certificate of Death of Son Andrew Moag (Mar. 22, 1916, Detroit)', url: 'https://www.ancestry.com/' },
+        { label: 'Research Target: Archives of Ontario Research Guide 216 (p. 11, sec. 2.3 — RG 2-114-1 Teacher Superannuation, 1882 Entry 684 Lead)', url: 'https://www.archives.gov.on.ca/ao-content/media/uploads/2025/08/research_guide_216_student_and_teacher-1.pdf#page=11' }
       ]
     },
     {
@@ -3680,7 +3823,8 @@
     {
       id: 'benjamin-jones-wales',
       nextLookups: [
-        "Check the 1861 Hamilton Ontario household and original baptisms of Isobelle and John M. Jones to resolve England vs. Wales birthplace."
+        "Check Canadian Baptist Archives (James St. Baptist Church, Park St. minutes 1843–78, John St. division 1850–57) for adult membership, transfers, or letters naming Benjamin & Phebe Jones.",
+        "Search Gore District marriage registers (from 1842), Hamilton Public Library’s Spectator / Journal & Express (Gordon Allison) indexes, sons Frederick & Charles marriages, and Hamilton municipal assessment rolls to bridge the 1852–61 Catharine St. livery business to the 1871 St. Lawrence Ward carpenter and resolve Rachel’s Jan. 1852 age 2 vs. Aug. 1852 birth date."
       ],
       name: 'Benjamin Jones',
       dates: 'c. 1816 – post-1871',
@@ -3690,24 +3834,38 @@
       branch: 'moag',
       generation: 6,
       status: 'conflict',
-      tagline: 'Hamilton, Ontario carpenter; named with Phoebe Phillips in both 1871 & 1883 Ontario marriage records',
+      tagline: 'Hamilton, Ontario livery stable keeper (16 Catharine St., 1852–61) & 1871 carpenter lead; named with Phoebe Phillips in 1871 & 1883 marriages',
       summary:
-        'Named as father of Rachel Isabella Jones on her August 22, 1871 Hamilton marriage (witnessed by Louisa Jones — locking him to the 1871 St. Lawrence Ward, Hamilton household of widower carpenter Benjamin Jones, 55, with Isabella 18 and Louisa 17) and again with Phoebe Phillips on Hamilton-born Baptist John M. Jones’s February 10, 1883 Windsor marriage. The 1871 census enters England/English while Isobelle’s 1930 death certificate reports Wales.',
+        'Named with Phoebe Phillips as parents of Rachel Isabella Jones (Aug. 22, 1871 Hamilton marriage, witness Louisa Jones) and Hamilton-born Baptist John M. Jones (Feb. 10, 1883 Windsor marriage). The January 1852 Hamilton St. Lawrence Ward census (signed "B Jones" on the reverse declaration) and Shepard’s 1856 Hamilton Directory (pp. 30 & 118) document Welsh-born Baptist livery stable keeper Benjamin Jones at 16 Catharine Street (11 horses, 1 cow, 7 carriages for hire) with wife Phebe, five children including John M. (5) and Rachel (2), and Irish ostler John Temple — matching the 1861 livery household. Continuity to the England-born 1871 St. Lawrence Ward carpenter (55) and Rachel’s age discrepancy remain open.',
       tidbits: [
         {
-          title: 'Two Independent Ontario Marriages Confirm Benjamin Jones × Phoebe Phillips',
-          text: 'Both Rachel Isabella’s Aug. 22, 1871 Hamilton marriage (parents Benjamin & Phebe Jones, witness Louisa Jones) and Hamilton-born Baptist John M. Jones’s Feb. 10, 1883 Windsor marriage (#003015, parents Benjamin Jones & Phoebe Phillips) corroborate the 1930 Detroit death certificate while leaving Benjamin’s England vs. Wales birthplace unresolved.',
+          title: 'Jan. 1852 Hamilton Census Return, "B Jones" Declaration & 1856 Livery Ad (16 Catharine St.)',
+          text: 'The Jan. 11–12, 1852 Hamilton St. Lawrence Ward census (LAC Reel C-11768, stamped p. 313, signed "B Jones" on the reverse — though printed Act 14 & 15 Vict. Cap. 49 rules allowed completion by another in the occupant’s absence, with no forensic authentication claimed) enumerates Welsh-born Baptist livery stable keeper Benjamin Jones (33) and wife Phebe (32) with children Frederick (9), William A. (7), John M. (5), Charles B. (3), and Rachel (2), plus Irish ostler John Temple (20), operating 11 horses and 7 carriages for hire. Shepard’s 1856 Hamilton Directory pairs the p. 30 "B. Jones’ Livery Stables, No. 16, Catharine Street" ad ("with Trusy [sic] Drivers") with the explicit p. 118 cross-reference naming Benjamin Jones at 16 Catharine St. (distinct from cab driver M. Jones).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Two Independent Ontario Marriages & Unresolved 1852 vs. 1871 / Rachel Conflicts',
+          text: 'Both Rachel Isabella’s Aug. 22, 1871 Hamilton marriage (parents Benjamin & Phebe Jones, witness Louisa Jones) and Hamilton-born Baptist John M. Jones’s Feb. 10, 1883 Windsor marriage (#003015, parents Benjamin Jones & Phoebe Phillips) corroborate the 1930 Detroit death certificate. Two unresolved conflicts remain open: (1) the Jan. 1852 schedule already lists Rachel at age 2 next birthday (cannot reconcile as written with Isobelle’s Aug. 23, 1852 death-certificate birth date; marks after Rachel are unclear); and (2) the Welsh Baptist livery household’s ages advance irregularly between Jan. 1852 (33/32) and 1861 (46/45), while the 1871 St. Lawrence Ward widower with Isabella (18) and Louisa (17) is listed as an England-born carpenter (55).',
           confidence: 'conflict'
         }
       ],
+      chartNotes:
+        'Jan. 1852 Hamilton return (e002380410/e002380411), 1856 Shepard’s Directory (pp. 30 & 118), and 1861 return anchor Welsh Baptist livery stable keeper Benjamin Jones & Phebe on Catharine St. with ostler John Temple and son John M. Jones (matching 1883 Windsor marriage #003015). Keep two tensions explicitly open: (1) Rachel age 2 next birthday in Jan. 1852 cannot reconcile as written with Rachel Isabella’s Aug. 23, 1852 birth date on her 1930 death certificate (do not infer a second Rachel without a further record); and (2) continuity from the Welsh livery stable keeper (1852–61) to the England-born 1871 St. Lawrence Ward carpenter (55) awaits municipal assessment or Baptist church proof. Reverse "B Jones" declaration carries no forensic handwriting authentication.',
       dnaLinks: ['dna-wales'],
       documents: [
+        doc('benjaminJonesCensus1852'),
+        doc('benjaminJonesDeclaration1852'),
+        doc('benjaminJonesDirectory1856'),
         doc('benjaminJonesCensus1871'),
         doc('andrewMoagMarriage1871'),
         doc('benjaminJonesSonMarriage1883'),
         doc('isobelleMoagDeath1930')
       ],
       sources: [
+        { label: '1851 Census of Canada West (Jan. 1852) — Hamilton, St. Lawrence Ward, stamped p. 313 (LAC C-11768)', url: 'https://data2.collectionscanada.gc.ca/e/e096/e002380410.jpg' },
+        { label: '1851 Census of Canada West (Jan. 1852) — Reverse of p. 313, Signed "B Jones" Declaration (LAC C-11768)', url: 'https://data2.collectionscanada.gc.ca/e/e096/e002380411.jpg' },
+        { label: 'Shepard’s City of Hamilton Directory (1856, p. 30 — B. Jones’ Livery Stables Ad, 16 Catharine St., Archive.org)', url: 'https://archive.org/download/1856ShepardsHamiltonCityDirectory/page/n33.jpg' },
+        { label: 'Shepard’s City of Hamilton Directory (1856, p. 118 — Benjamin Jones Cross-Reference to Adv. p. 30, Archive.org)', url: 'https://archive.org/download/1856ShepardsHamiltonCityDirectory/page/n121.jpg' },
         { label: '1871 Census of Canada — St. Lawrence Ward, Hamilton, ON', url: 'https://www.ancestry.com/' },
         { label: 'Ontario Marriage Register — Daughter Rachel Isabella Jones & Andrew Moag (Aug. 22, 1871, Hamilton)', url: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_4-0512' },
         { label: 'Ontario Marriage Register #003015 — Son John M. Jones (Feb. 10, 1883, Windsor)', url: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_42-1209' },
@@ -3717,33 +3875,43 @@
     {
       id: 'phoebe-phillips-wales',
       nextLookups: [
-        "Search 1840s–1861 Hamilton/Ontario marriage, census, and burial records for Phoebe (Phillips) Jones to confirm her Welsh parish and death date before 1871."
+        "Search Canadian Baptist Archives (James St. / Park St. 1843–78 / John St. 1850–57 records), Gore District marriages from 1842, and Hamilton Spectator / Journal & Express indexes for Phebe (Phillips) Jones’s Welsh origin, marriage, and death before 1871."
       ],
       name: 'Phoebe (Phillips) Jones',
       maidenName: 'Phillips',
-      dates: 'd. bef. 1871',
+      nicknames: ['Phebe Jones', 'Phebe Phillips'],
+      dates: 'c. 1820 – bef. 1871',
       birthYear: 1820,
       birthPlace: 'Wales',
       branch: 'moag',
       generation: 6,
       status: 'verified',
-      tagline: 'Mother of Rachel Isabella (Jones) Moag & John M. Jones — confirmed in 1871, 1883 & 1930 civil records',
+      tagline: 'Mother of Rachel Isabella (Jones) Moag & John M. Jones — enumerated in Jan. 1852 Hamilton & named in 1871, 1883 & 1930 records',
       summary:
-        'Independently documented in three civil records: daughter Rachel Isabella’s August 22, 1871 Hamilton marriage ("Benjamin & Phebe Jones"), Hamilton-born son John M. Jones’s February 10, 1883 Windsor marriage ("Benjamin Jones & Phoebe Phillips"), and Isobelle’s 1930 Detroit death certificate (reporting birthplace Wales). Benjamin’s widowed status in the 1871 Hamilton census places her death before 1871.',
+        'Independently documented in four records: the January 1852 Hamilton St. Lawrence Ward census ("Phebe Jones," age 32 next birthday, married to Welsh Baptist livery stable keeper Benjamin Jones, with five children including John M. and Rachel), daughter Rachel Isabella’s August 22, 1871 Hamilton marriage ("Benjamin & Phebe Jones"), Hamilton-born son John M. Jones’s February 10, 1883 Windsor marriage ("Benjamin Jones & Phoebe Phillips"), and Isobelle’s 1930 Detroit death certificate (reporting birthplace Wales). Benjamin’s widowed status in the 1871 Hamilton census places her death before 1871.',
       tidbits: [
+        {
+          title: 'Jan. 1852 Hamilton Household Return ("Phebe Jones", Age 32)',
+          text: 'Enumerated on stamped p. 313 of the Jan. 1852 Hamilton St. Lawrence Ward census as married wife Phebe Jones (age 32 next birthday; birthplace/religion blank on line 2 below Benjamin’s "Wales / Baptist") in a 9-person livery-stable household with five children (Frederick 9, William A. 7, John M. 5, Charles B. 3, Rachel 2). As on Benjamin’s profile, Rachel’s age 2 in Jan. 1852 conflicts with Isobelle’s Aug. 1852 death-certificate birth date and remains unresolved.',
+          confidence: 'verified'
+        },
         {
           title: 'Maiden Surname "Phillips" Independently Verified in 1883 Windsor Marriage',
           text: 'Whereas Rachel Isabella’s 1871 Hamilton marriage entered only "Phebe Jones," Hamilton-born Baptist John M. Jones’s Feb. 10, 1883 Windsor marriage (#003015) explicitly names "Benjamin Jones & Phoebe Phillips" — confirming her maiden surname 47 years before Isobelle’s 1930 death certificate.',
           confidence: 'verified'
         }
       ],
+      chartNotes:
+        'Jan. 1852 Hamilton census (e002380410) leaves Phebe’s birthplace/religion blank on line 2 and gives no maiden surname or relationship column; her Welsh birthplace rests on 1861/1930 records and her maiden name Phillips on son John M.’s 1883 Windsor marriage & Isobelle’s 1930 death certificate. Preserve the unresolved Jan. 1852 Rachel (age 2) vs. Aug. 23, 1852 birth discrepancy and the open 1871 carpenter link.',
       dnaLinks: ['dna-wales'],
       documents: [
+        doc('benjaminJonesCensus1852'),
         doc('andrewMoagMarriage1871'),
         doc('benjaminJonesSonMarriage1883'),
         doc('isobelleMoagDeath1930')
       ],
       sources: [
+        { label: '1851 Census of Canada West (Jan. 1852) — Hamilton, St. Lawrence Ward, stamped p. 313 (LAC C-11768)', url: 'https://data2.collectionscanada.gc.ca/e/e096/e002380410.jpg' },
         { label: 'Ontario Marriage Register — Daughter Rachel Isabella Jones & Andrew Moag (Aug. 22, 1871, Hamilton)', url: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_4-0512' },
         { label: 'Ontario Marriage Register #003015 — Son John M. Jones Naming Phoebe Phillips (Feb. 10, 1883, Windsor)', url: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_42-1209' },
         { label: 'Michigan Certificate of Death of Daughter Isobelle Rachel Moag (Aug. 25, 1930, Detroit)', url: 'https://www.ancestry.com/' }
@@ -3802,10 +3970,15 @@
       branch: 'moag',
       generation: 6,
       status: 'verified',
-      tagline: 'Father of Ann, Jane & Hugh McFarlane — verified across 1867 & 1871 Maidstone parish registers',
+      tagline: 'Father of Bridget, Ann, Jane & Hugh McFarlane — verified across 1865, 1867 & 1871 Maidstone parish registers',
       summary:
-        'Father of Ann (McFarlane) Clancy (1843–1894), Jane McFarlane (b. c. 1846), and Hugh McFarlane (b. c. 1848), and husband of Mary McHugh. Documented across daughter Ann’s February 5, 1867 marriage and children Jane’s and Hugh’s 1871 marriages at Paroisse Ste-Marie, Maidstone, Essex County, Ontario.',
+        'Father of Bridget McPharlin (b. c. 1842), Ann (McFarlane) Clancy (1843–1894), Jane McFarlane (b. c. 1846), and Hugh McFarlane (b. c. 1848), and husband of Mary McHugh. Documented across daughter Bridget’s October 30, 1865 marriage, daughter Ann’s February 5, 1867 marriage, and children Jane’s and Hugh’s 1871 marriages at Paroisse Ste-Marie, Maidstone, Essex County, Ontario.',
       tidbits: [
+        {
+          title: 'Oct. 30, 1865 Maidstone Marriage of Daughter Bridget (Witnessed by John Clancy)',
+          text: 'Paroisse Ste-Marie’s 1858–1903 marriage register (Drouin 3218, probable locator d13p_32180432, second row directly above the 1866 heading — distinct from the June 19, 1866 John and Feb. 5, 1867 Ann rows on the same opening) records the Oct. 30, 1865 marriage of Bridget McPharlin (23, Maidstone, b. Canada), daughter of John McPharlin & Mary McHugh, to Patrick Cogley [tentative reading; does not resemble Dooly] (26, b. Ireland, res. resembles Kenockee, MI), witnessed by future son-in-law John Clancy of Detroit and Anne McPh[...]. Contains no parent autographs and does not state whether the parents attended.',
+          confidence: 'verified'
+        },
         {
           title: '1871 Maidstone Sibling Marriages & Unconfirmed 1874 Co. Cavan Death Lead',
           text: 'Ste-Marie’s 1871 register records two more children of John McFarlane and Mary McHugh: Jane (25, m. Jan. 17 to 1867 witness Bernard McHugh of Detroit) and Hugh (23, m. Feb. 14 to Mary Barrett). Separately, Ontario civil death #002762 records a Roman Catholic farmer John McPharlin, age 74, born County Cavan, Ireland, dying in Maidstone on July 12, 1874 (informant son John McPharlin); because neither the civil entry nor parish burial names Mary McHugh or Ann, treat the County Cavan origin and 1874 death as a strong lead pending land/probate corroboration.',
@@ -3813,9 +3986,10 @@
         }
       ],
       chartNotes:
-        'Unconfirmed Maidstone farm & estate leads (no relationships or maiden names stated): 1871 Census of Canada (LAC C-9890, Maidstone, Essex, Schedule 1 p. 17) lists four adjacent "McParlane/McParline" households (HH 62 Hugh & Margaret; HH 63 U.S.-born John ~38, Catherine & Thomas; HH 64 Ireland-born John late 60s, Mary 60 & Ontario-born Elizabeth; HH 65 Feb. newlyweds recorded as John 23 & Mary 20 — do not silently substitute Hugh despite Hugh McFarlane’s Feb. 14, 1871 marriage). Companion Schedules 3/4/5/7 link those four entries to Middle Road Lots 11 & 10 (HH 64 ref. 17/16: 75 acres owned total, 25 acres occupied/improved & 10 pasture on Lot 10, 1 house, 2 barns/stables, 1 carriage/sleigh, 2 carts/wagons, 30 cords firewood; Schedule 5 row "16/17" appears reversed so its livestock/butter are not assigned to 17/16). The 1882 Belden Essex & Kent Atlas (p. 17) locates Middle Road Lot 10 near Luttrell P.O. with Hugh McPharlin south of the road (John not shown). The derivative 1874 Essex County Surrogate Court estate index lists "MCPHARLIN JOHN .. 1874" without file number, will, or heirs. Note LAC reports the 1851 Maidstone census missing.',
+        'Unconfirmed Maidstone parish, census, farm & press leads (no relationships or maiden names stated): (1) Ste-Marie baptism register (Drouin 3218, probable locator d13p_32180080, bottom right): June 26, 1853 baptism of Catherine (parents John Shields? & Catherine Price?) names godparents John McPharlen & Mary McPharlen (no ages, marital status, or maiden surname — could be younger John or another Mary). (2) 1871 Census of Canada (LAC C-9890, Maidstone, Essex, Schedule 1 p. 17) lists four adjacent "McParlane/McParline" households (HH 62 Hugh & Margaret; HH 63 U.S.-born John ~38, Catherine & Thomas; HH 64 Ireland-born John late 60s, Mary 60 & Ontario-born Elizabeth; HH 65 Feb. newlyweds recorded as John 23 & Mary 20 — do not silently substitute Hugh despite Hugh McFarlane’s Feb. 14, 1871 marriage). Companion Schedules 3/4/5/7 link those four entries to Middle Road Lots 11 & 10 (HH 64 ref. 17/16: 75 acres owned total, 25 acres occupied/improved & 10 pasture on Lot 10, 1 house, 2 barns/stables, 1 carriage/sleigh, 2 carts/wagons, 30 cords firewood; Schedule 5 row "16/17" appears reversed so its livestock/butter are not assigned to 17/16). (3) The 1882 Belden Essex & Kent Atlas (p. 17) locates Middle Road Lot 10 near Luttrell P.O. with Hugh McPharlin south of the road (John not shown); the derivative 1874 Essex County Surrogate Court estate index lists "MCPHARLIN JOHN .. 1874" without file number, will, or heirs. (4) Uninspected Windsor INK2 OCR word-box hits for "John McPharlin" in the Essex Record (Mar. 7, 1873 p. 3; Jan. 2, 1874 p. 2) await visual verification to distinguish John Sr. vs. Jr. Note Ann’s Feb. 1867 row on d13p_32180432 appears to give Ireland as birthplace (conflicting with Canada in 1870 Detroit), and LAC reports the 1851 Maidstone census missing.',
       nextLookups: [
-        'Inspect the Archives of Ontario Essex County Surrogate Court estate file/register for John McPharlin (1874), Essex land registry books (onland.ca, Maidstone Middle Road Lot 10), and 1871–80 Maidstone tax rolls (FHL film 8481255) for Ann Clancy of Detroit and Lot 10 ownership.'
+        'Inspect the Archives of Ontario Essex County Surrogate Court estate file/register for John McPharlin (1874), Essex land registry books (onland.ca, Maidstone Middle Road Lot 10), and 1871–80 Maidstone tax rolls (FHL film 8481255) for signatures, Ann Clancy of Detroit, and Sr./Jr. distinction.',
+        'Visually verify uninspected Windsor INK2 OCR word-box hits in the Essex Record (Mar. 7, 1873 p. 3 & Jan. 2, 1874 p. 2) before attributing either notice to John Sr. or John Jr.'
       ],
       documents: [
         doc('clancyMcFarlaneMarriage1867'),
@@ -3823,8 +3997,10 @@
         doc('johnMcFarlaneChildren1871')
       ],
       sources: [
+        { label: 'Paroisse Ste-Marie (Maidstone, ON) — Daughter Bridget’s Marriage Naming John McPharlin & Mary McHugh (Oct. 30, 1865, Drouin 3218, probable d13p_32180432)', url: 'https://www.ancestry.com/imageviewer/collections/1109/images/d13p_32180432' },
         { label: 'Paroisse Ste-Marie (Maidstone, ON) — Daughter Ann’s Parish Marriage Entry (Feb. 5, 1867, Drouin Image 150)', url: 'https://www.ancestry.com/imageviewer/collections/1109/images/d13p_32180150' },
         { label: 'Paroisse Ste-Marie (Maidstone, ON) — 1871 Marriages of Children Jane & Hugh McFarlane (Drouin Image 433)', url: 'https://www.ancestry.com/imageviewer/collections/1109/images/d13p_32180433' },
+        { label: 'Unconfirmed Lead: Paroisse Ste-Marie (Maidstone) — June 26, 1853 Paired Sponsors John & Mary McPharlen (Drouin 3218, probable d13p_32180080)', url: 'https://www.ancestry.com/imageviewer/collections/1109/images/d13p_32180080' },
         { label: '1871 Census of Canada — Maidstone, Essex, Schedules 1, 3, 4, 5 & 7 (LAC C-9890, Unconfirmed Leads)', url: 'https://data2.collectionscanada.gc.ca/1871/jpg/4396284_00165.jpg' },
         { label: '1882 Belden Illustrated Historical Atlas of Essex & Kent — Maidstone p. 17, Middle Rd. Lot 10 / Luttrell P.O. (SWODA Lead)', url: 'https://swoda.uwindsor.ca/node/3403' },
         { label: 'Essex County Surrogate Court Estate Index — John McPharlin (1874, Derivative Finding Aid)', url: 'https://www.ontariogenealogy.com/uppercanadaontariopioneerwillsestatefiles/essexcountywillssurrogaterecords/essexcountywillestateindex.html' },
@@ -3840,14 +4016,20 @@
       branch: 'moag',
       generation: 6,
       status: 'verified',
-      tagline: 'Mother of Ann, Jane & Hugh McFarlane — verified across 1867 & 1871 Maidstone parish registers',
+      tagline: 'Mother of Bridget, Ann, Jane & Hugh McFarlane — verified across 1865, 1867 & 1871 Maidstone parish registers',
       summary:
-        'Wife of John McFarlane and mother of Ann (McFarlane) Clancy (1843–1894), Jane (m. Bernard McHugh, Jan. 1871), and Hugh (m. Mary Barrett, Feb. 1871). Documented in Paroisse Ste-Marie’s 1867 and 1871 marriage registers in Maidstone, Essex County, Ontario.',
-      tidbits: [],
+        'Wife of John McFarlane and mother of Bridget (m. Patrick Cogley [tentative], Oct. 30, 1865, witnessed by John Clancy), Ann (McFarlane) Clancy (1843–1894), Jane (m. Bernard McHugh, Jan. 1871), and Hugh (m. Mary Barrett, Feb. 1871). Documented in Paroisse Ste-Marie’s 1865, 1867, and 1871 marriage registers in Maidstone, Essex County, Ontario.',
+      tidbits: [
+        {
+          title: 'Oct. 30, 1865 Maidstone Marriage of Daughter Bridget Names Mary McHugh',
+          text: 'Paroisse Ste-Marie’s 1858–1903 marriage register (Drouin 3218, probable locator d13p_32180432, second row above 1866) names "John McPharlin and Mary McHugh" as parents of bride Bridget McPharlin (23, Maidstone, b. Canada) marrying Patrick Cogley [tentative; does not resemble Dooly] with John Clancy of Detroit and Anne McPh[...] as witnesses — distinct from the June 1866 and Feb. 1867 rows on the same spread.',
+          confidence: 'verified'
+        }
+      ],
       chartNotes:
-        'Unconfirmed 1871 census lead: 1871 Census of Canada for Maidstone, Essex (LAC C-9890, Schedule 1 p. 17, HH 64) lists an Ireland-born older John (late 60s) and Mary (60) with Ontario-born Elizabeth among four adjacent McParlane/McParline households on Middle Road Lots 10–11; because Schedule 1 gives no maiden names or kinship, check the 1874 Essex County Surrogate Court estate file for John McPharlin before identifying this household with Mary McHugh.',
+        'Unconfirmed Maidstone census & sponsor leads (no maiden names or kinship stated): (1) June 26, 1853 Ste-Marie baptism (Drouin 3218, probable d13p_32180080, bottom right) names godparents John & Mary McPharlen (could be younger John or another Mary; no marital link stated). (2) 1871 Maidstone Schedule 1 p. 17 (LAC C-9890, HH 64) lists Ireland-born older John (late 60s) & Mary (60) with Elizabeth among four adjacent Middle Road Lots 10–11 McParlane/McParline households. (3) 1881 Maidstone Division 2, pp. 82–83 (LAC C-13281, e008208810.jpg, p. 82 line 23, Family 379) lists widow "Mary McPharlin" (65, Ireland, Catholic, Irish, W) with U.S.-born Thomas Dooly (14) directly near Families 381–382 (U.S.-born John 45/Catherine 39/Thomas 14; Hugh 65/Margaret 49 — mirroring 1871 HH 62–64; distinct widowed Hugh 34 appears on e008208785 family 149). Caveats: Mary’s reported ages progress irregularly across 1861 (53), 1871 (60), 1881 (65), and the 1890 civil death candidate (84); Bridget’s 1865 groom looks like Cogley rather than Dooly; and no former spouse or maiden name appears on 1881 p. 82. Check the 1874 Essex estate file before merging.',
       nextLookups: [
-        'Inspect the 1874 Essex County Surrogate Court estate file for John McPharlin and Maidstone Middle Road Lot 10 land records to verify whether 1871 Maidstone HH 64 (John & Mary, 60) is John McFarlane & Mary McHugh.'
+        'Inspect the 1874 Essex County Surrogate Court estate file for John McPharlin and Maidstone Middle Road Lot 10 land records to verify whether 1871 HH 64 (Mary, 60) and 1881 Family 379 (widow Mary McPharlin, 65) belong to Mary McHugh.'
       ],
       documents: [
         doc('clancyMcFarlaneMarriage1867'),
@@ -3855,14 +4037,20 @@
         doc('johnMcFarlaneChildren1871')
       ],
       sources: [
+        { label: 'Paroisse Ste-Marie (Maidstone, ON) — Daughter Bridget’s Marriage Naming John McPharlin & Mary McHugh (Oct. 30, 1865, Drouin 3218, probable d13p_32180432)', url: 'https://www.ancestry.com/imageviewer/collections/1109/images/d13p_32180432' },
         { label: 'Paroisse Ste-Marie (Maidstone, ON) — Daughter Ann’s Parish Marriage Entry (Feb. 5, 1867, Drouin Image 150)', url: 'https://www.ancestry.com/imageviewer/collections/1109/images/d13p_32180150' },
         { label: 'Paroisse Ste-Marie (Maidstone, ON) — 1871 Marriages of Children Jane & Hugh McFarlane (Drouin Image 433)', url: 'https://www.ancestry.com/imageviewer/collections/1109/images/d13p_32180433' },
+        { label: 'Unconfirmed Lead: Paroisse Ste-Marie (Maidstone) — June 26, 1853 Paired Sponsors John & Mary McPharlen (Drouin 3218, probable d13p_32180080)', url: 'https://www.ancestry.com/imageviewer/collections/1109/images/d13p_32180080' },
         { label: '1871 Census of Canada — Maidstone, Essex, Schedule 1 p. 17, HH 62–65 (LAC C-9890, Unconfirmed Lead)', url: 'https://data2.collectionscanada.gc.ca/1871/jpg/4396284_00165.jpg' },
+        { label: 'Unconfirmed Lead: 1881 Census of Canada — Maidstone Div. 2, pp. 82–83, Widow Mary McPharlin 65 (LAC C-13281)', url: 'https://data2.collectionscanada.gc.ca/e/e329/e008208810.jpg' },
         { label: 'Ontario Catholic Marriage Register — Daughter Ann McFarlane (Feb. 5, 1867, Maidstone)', url: 'https://www.ancestry.com/' }
       ]
     },
     {
       id: 'jacob-simon-bierfeld',
+      nextLookups: [
+        "Verify the Aug. 3, 1844 date and bride’s mother’s surname (tentative Marx) in the Beuren civil marriage register, check 1817 Otzenhausen civil birth / Nonnweiler St. Hubertus Kb 6 for son Matthias Simon, and inspect Beuren/Hochwald St. Paulinus Kb 7 (Archion 392249) for Gertrud Simon (b. 1844 Beuren) to check parents and sponsors."
+      ],
       name: 'Johann Jacob Simon',
       nicknames: ['Jacob Simon', 'Jakob Simon'],
       dates: 'c. 1795 – post-1844',
@@ -3873,11 +4061,16 @@
       status: 'verified',
       tagline: 'Nagelschmied (nail smith) of Bierfeld, Saarland; wed Gertrude Reisdorf (Aug. 16, 1816)',
       summary:
-        'Saarland nail smith (Nagelschmied) born c. 1795 in Bierfeld (3 miles from Gusenburg) to Bierfeld farmer Johannes Simon (deceased by 1816) and Anna Maria. Married Gertrude Reisdorf at Standesamt Otzenhausen on August 16, 1816 (Act #19); fathered two surviving daughters named Anna Maria (Oct. 23, 1819, Act #113, who wed Peter Molter Feb. 15, 1844 with Jakob consenting; and Nov. 21, 1826, Act #130).',
+        'Saarland nail smith (Nagelschmied) born c. 1795 in Bierfeld (3 miles from Gusenburg) to Bierfeld farmer Johannes Simon (deceased by 1816) and Anna Maria. Married Gertrude Reisdorf at Standesamt Otzenhausen on August 16, 1816 (Act #19); verified children include son Matthias Simon (married Anna Maria Dewald at Beuren/Hochwald St. Paulinus on Aug. 3, 1844, Kb 9 p. 274) and two surviving daughters named Anna Maria (Oct. 23, 1819, Act #113, who wed Peter Molter Feb. 15, 1844 with Jakob consenting; and Nov. 21, 1826, Act #130).',
       tidbits: [
         {
           title: 'Aug. 16, 1816 Otzenhausen Marriage Extends Bierfeld Lineage to Generation 7',
           text: 'Standesamt Otzenhausen Marriage Act #19 (Aug. 16, 1816) records 21-year-old Bierfeld nail smith Johann Jacob Simon (signed "Jakob Simon," matching 1826 Act #130) as minor son of deceased Bierfeld farmer Johannes Simon and Anna Maria (surname uncertain). Both Jakob and Gertrude were still living in Bierfeld when consenting to elder daughter Anna Maria’s Feb. 15, 1844 marriage (Act #17).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Aug. 3, 1844 Beuren/Hochwald Marriage Names Son Matthias Simon (Distinct from 1823 Namesake)',
+          text: 'Bistumsarchiv Trier Beuren/Hochwald St. Paulinus Kb 9 (Archion 392251, frame 283, p. 274, first 1844 entry; sole signer parish priest Pet. Molz) records the marriage (Tertia Augusti, likely Aug. 3, 1844, after three banns) of "Matthiam Simon filium legitimum Jacobi Simon et Gertrudis Reisdorf, conjugum ex Bierfeld, parochiae Nonnweiler" to Anna Maria Dewald (parents appear Johann Dewald & Katharina Marx [surname tentative] of Beuren). The entry gives no ages, birth years, family signatures, or proof of parents’ attendance; keep strictly distinct from the older namesake Mathias Simon who married in 1823 (Otzenhausen Act #12).',
           confidence: 'verified'
         },
         {
@@ -3886,6 +4079,8 @@
           confidence: 'verified'
         }
       ],
+      chartNotes:
+        'Beuren/Hochwald St. Paulinus Kb 9 p. 274 (Archion 392251, frame 283) directly confirms son Matthias Simon marrying Anna Maria Dewald in 1844 (likely Aug. 3; bride’s mother’s surname Marx tentative; keep distinct from 1823 namesake in Otzenhausen Act #12). Secondary compiled leads from Heribert Scholer’s Verbandsgemeinde Hermeskeil alphabetical list (pp. 948, 204, 946) list Matthias Simon (*1817 Bierfeld), Anna Maria Dewald (*1820 Beuren), and an unlinked Gertrud Simon (*1844 Beuren), conflicting with Scholer’s own Beuren index (p. 28, which assigns the 1844 bride a 1824 Prosterath birth while leaving the 1820 Beuren namesake on p. 27 unmarried). Treat all Scholer index dates/birthplaces as secondary leads pending Beuren civil marriage, 1817 Otzenhausen birth / Nonnweiler Kb 6, and Beuren Kb 7 (Archion 392249).',
       dnaLinks: ['journey-saarland', 'dna-nw-germany', 'dna-belgium', 'dna-france'],
       documents: [
         doc('jacobSimonMarriage1816'),
@@ -3894,11 +4089,17 @@
       sources: [
         { label: 'Standesamt Otzenhausen Civil Marriage Register, Act #19 (Aug. 16, 1816, Bierfeld)', url: 'https://www.ancestry.com/imageviewer/collections/61110/images/43077_znr%5E%5E5908-00024' },
         { label: 'Standesamt Otzenhausen Civil Birth Act #113 (Oct. 23, 1819) & Marriage Act #17 (Feb. 15, 1844)', url: 'https://www.ancestry.com/imageviewer/collections/61110/images/43077_znr%5E%5E5937-00037' },
-        { label: 'Standesamt Otzenhausen Civil Birth Register, Act #130 (Nov. 21, 1826, Bierfeld)', url: 'https://www.ancestry.com/' }
+        { label: 'Standesamt Otzenhausen Civil Birth Register, Act #130 (Nov. 21, 1826, Bierfeld)', url: 'https://www.ancestry.com/' },
+        { label: 'Bistumsarchiv Trier, Beuren/Hochwald St. Paulinus Kb 9, p. 274 — Son Matthias Simon & Anna Maria Dewald Marriage (Aug. 3, 1844, Archion 392251)', url: 'https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-trier/beuren/hochwald-st-paulinus/392251' },
+        { label: 'Secondary Index Lead: Heribert Scholer, Verbandsgemeinde Hermeskeil (pp. 948, 204, 946 — Conflicting 1844 Bride Birthplaces, WGfF)', url: 'https://www.wgff.de/trier/download/ABC/Hermeskeil.pdf#page=948' }
       ]
     },
     {
       id: 'gertrudis-reisdorf',
+      nextLookups: [
+        "Check the 1820 Otzenhausen civil death register and Nonnweiler St. Hubertus Kb 10 (1820 death) & Kb 3 (1797 baptism of Gertrudis) to test Heribert Scholer’s secondary index lead for parents Johann Reisdorf (*1753 Bierfeld) & Gertrud Schömer (+1820 Bierfeld, ∞ 1781).",
+        "Check Beuren civil marriage (1844), 1817 Otzenhausen birth / Nonnweiler Kb 6 (Matthias Simon), and Beuren/Hochwald Kb 7 (Archion 392249, 1844 baptism of Gertrud Simon) to test bride Dewald origins and sponsors."
+      ],
       name: 'Gertrudis (Reisdorf) Simon',
       maidenName: 'Reisdorf',
       nicknames: ['Gertrude Reisdorf'],
@@ -3910,14 +4111,21 @@
       status: 'verified',
       tagline: 'Born c. 1797 in Bierfeld, Saarland; wed Johann Jacob Simon at Otzenhausen (Aug. 16, 1816)',
       summary:
-        'Born c. 1797 in Bierfeld to Bierfeld farmer Johannes Reisdorf and Gertrude [appears Schemer]. Married nail smith Johann Jacob Simon on August 16, 1816 at Standesamt Otzenhausen (Act #19, age 19, Taglöhnerin), mother of Anna Maria Simon (b. Nov. 21, 1826, Act #130) as well as elder namesake daughter Anna Maria (b. Oct. 23, 1819, m. Feb. 15, 1844 with Gertrude consenting).',
+        'Born c. 1797 in Bierfeld to Bierfeld farmer Johannes Reisdorf and Gertrude [appears Schemer]. Married nail smith Johann Jacob Simon on August 16, 1816 at Standesamt Otzenhausen (Act #19, age 19, Taglöhnerin); verified children include son Matthias Simon (married Anna Maria Dewald at Beuren/Hochwald St. Paulinus on Aug. 3, 1844, Kb 9 p. 274), elder namesake daughter Anna Maria (b. Oct. 23, 1819, m. Feb. 15, 1844 with Gertrude consenting), and younger daughter Anna Maria Simon (b. Nov. 21, 1826, Act #130).',
       tidbits: [
         {
           title: 'Gen 7 Parents Named in 1816 Otzenhausen Marriage Act (#19)',
           text: 'Marriage Act #19 (Aug. 16, 1816; indexed Neisdorf) names Gertrude Reisdorf’s parents as Bierfeld farmer Johannes Reisdorf and Gertrude [surname appears Schemer], both present and consenting, squarely inside Samuel Lang’s Gusenburg-to-Hemmersdorf Saarland DNA Journey.',
           confidence: 'verified'
+        },
+        {
+          title: 'Aug. 3, 1844 Beuren/Hochwald Marriage Names Son Matthias Simon',
+          text: 'Beuren/Hochwald St. Paulinus Kb 9 (Archion 392251, frame 283, p. 274; sole signer Pet. Molz, parochus) names Matthias Simon as the legitimate son of Jacob Simon and Gertrud Reisdorf of Bierfeld (parish of Nonnweiler) marrying Anna Maria Dewald (parents appear Johann Dewald & Katharina Marx [tentative] of Beuren) — distinct from the 1823 Otzenhausen namesake, with no ages or proof of parents’ attendance.',
+          confidence: 'verified'
         }
       ],
+      chartNotes:
+        'Secondary compiled leads from Heribert Scholer’s Verbandsgemeinde Hermeskeil alphabetical list (WGfF) remain unverified pending original registers: (1) pp. 899 & 784 list Gertrud Schömer (+1820 Bierfeld, ∞ 1781 Johann Reisdorf) and Johann Reisdorf (*1753 Bierfeld, ∞ 1781 Gertrud Schömer) — compare 1816 Act #19 mother "Gertrude Schemer" and Scholer’s Beuren index pp. 94/105 ("vor 1781"); no child or exact event date given (check 1820 Otzenhausen death, Nonnweiler Kb 10 & Kb 3). (2) pp. 948, 204 & 946 list son Matthias Simon (*1817 Bierfeld, ∞ 1844 Anna Maria Dewald, *1820 Beuren) and unlinked Gertrud Simon (*1844 Beuren), conflicting with Scholer’s Beuren index p. 28 (which gives the 1844 bride a 1824 Prosterath birth while leaving the 1820 Beuren namesake unmarried on p. 27); check Beuren Kb 7 (Archion 392249).',
       dnaLinks: ['journey-saarland', 'dna-nw-germany', 'dna-belgium', 'dna-france'],
       documents: [
         doc('jacobSimonMarriage1816'),
@@ -3926,7 +4134,10 @@
       sources: [
         { label: 'Standesamt Otzenhausen Civil Marriage Register, Act #19 (Aug. 16, 1816, Bierfeld)', url: 'https://www.ancestry.com/imageviewer/collections/61110/images/43077_znr%5E%5E5908-00024' },
         { label: 'Standesamt Otzenhausen Civil Birth Act #113 (Oct. 23, 1819) & Marriage Act #17 (Feb. 15, 1844)', url: 'https://www.ancestry.com/imageviewer/collections/61110/images/43077_znr%5E%5E5937-00037' },
-        { label: 'Standesamt Otzenhausen Civil Birth Register, Act #130 (Nov. 21, 1826, Bierfeld)', url: 'https://www.ancestry.com/' }
+        { label: 'Standesamt Otzenhausen Civil Birth Register, Act #130 (Nov. 21, 1826, Bierfeld)', url: 'https://www.ancestry.com/' },
+        { label: 'Bistumsarchiv Trier, Beuren/Hochwald St. Paulinus Kb 9, p. 274 — Son Matthias Simon & Anna Maria Dewald Marriage (Aug. 3, 1844, Archion 392251)', url: 'https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-trier/beuren/hochwald-st-paulinus/392251' },
+        { label: 'Secondary Index Lead: Heribert Scholer, Verbandsgemeinde Hermeskeil (pp. 899 & 784 — Gertrud Schömer +1820 / Johann Reisdorf *1753, WGfF)', url: 'https://www.wgff.de/trier/download/ABC/Hermeskeil.pdf#page=899' },
+        { label: 'Secondary Index Lead: Heribert Scholer, Verbandsgemeinde Hermeskeil (pp. 948, 204, 946 — Conflicting 1844 Bride Birthplaces, WGfF)', url: 'https://www.wgff.de/trier/download/ABC/Hermeskeil.pdf#page=948' }
       ]
     },
     {

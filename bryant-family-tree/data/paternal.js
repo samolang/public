@@ -4333,6 +4333,11 @@
           confidence: 'verified'
         },
         {
+          title: 'June 8, 1881 80th Birthday & Daughter’s Wedding + Oct. 9, 1885 Estate Inventory (Baltimore Sun)',
+          text: 'Two contemporary Baltimore Sun reports add vivid family milestones: on June 9, 1881 (p. 4, "An Octogenarian’s Festival"), The Sun reported friends gathering the previous evening (June 8—matching his June 8, 1801 Allendorf birth) at the home of his son John Muhly (391 S. Charles St.) for "Dr. Everhard Muhly’s" 80th birthday and the wedding of his youngest daughter Elizabeth Muhly (groom and mother unnamed; places his birth in Hesse-Darmstadt, while its "46 years" Baltimore residence estimate—implying arrival by June 1835—conflicts with the Elberfeld civil declaration of March 23, 1836 and the 1885 death certificate’s 49 years). On Oct. 9, 1885 (p. 4, Orphans’ Court under Judges Lindsay, Carroll, and Gans), The Sun reported the filing of Eberhard Muhly’s estate inventory (corresponding to Inventory Index RTB 129, folio 42, MSA CM200-63; no valuation or signatures printed).',
+          confidence: 'verified'
+        },
+        {
           title: 'Counterevidence Cleared: June 2, 1812 Christina Muhly Was NOT Eberhard’s Sister',
           text: 'Secondary OFB Baltimore entries linked a Christina Muhly (b. June 2, 1812, Allendorf) as Eberhard’s sister. Direct inspection of Allendorf Church Book 02 (p. 78, #8, ARCHION) disproves that link: Christina was the first child of citizen/farmer Anton Muhly and Catharina née Nispel[in] (sponsor: paternal aunt Christina Muhly), NOT Johann Christoph Muhly and Catharina Stroh.',
           confidence: 'verified'
@@ -4462,7 +4467,10 @@
         { label: 'Baltimore City Death Certificate Permit 86071 — Eberhart Muhly (Aug. 22, 1885, MSA CM1132-28)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-1875-1921-msa-cm-1132-00001-30/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_1875-1921_-_msa_cm1132_-_00028/page/n1783.jpg' },
         { label: 'Woods’ Baltimore City Directories (1864 p. 287, 1879 p. 547 & 1880 p. 568, Internet Archive)', url: 'https://archive.org/download/woodsbaltimoreci1879balt/page/n554.jpg' },
         { label: 'Woods’ Baltimore City Directory (1872, p. 186) — Unconfirmed Lead: "Everhart Muhley, cabinetmaker, 294 Light" (Internet Archive)', url: 'https://archive.org/download/woodsbaltimoreci1872balt/page/n203.jpg' },
+        { label: 'Baltimore Sun — "An Octogenarian’s Festival": Dr. Everhard Muhly’s 80th Birthday & Daughter Elizabeth’s Wedding (June 9, 1881, p. 4)', url: 'https://www.newspapers.com/image/372078574/' },
+        { label: 'Baltimore Sun — Unresolved Lead: Funeral of Herman Frederick Thiemeyer Naming Pallbearer Eberhard Muhly (Jan. 12, 1882, p. 4)', url: 'https://www.newspapers.com/image/370582549/' },
         { label: 'Baltimore Sun — Dr. Eberhard Muhly Career & Funeral Notice (Aug. 25, 1885, p. 4)', url: 'https://www.newspapers.com/image/371778415/' },
+        { label: 'Baltimore Sun — Orphans’ Court: Eberhard Muhly Estate Inventory Filed (Oct. 9, 1885, p. 4)', url: 'https://www.newspapers.com/image/372657383/' },
         { label: '1850 Baltimore Ward 17 Census ("Everhart Mailey") & 1880 Census', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4199327_00601' },
         { label: 'CompGen OFB Rabenau — Allendorf an der Lumda (113 Muhly Entries)', url: 'https://www.online-ofb.de/rabenau/' },
         { label: 'Martini Lutheran Church — Heritage & Eberhard Muhly', url: 'https://www.martinilutheran.org/' },
@@ -4470,7 +4478,10 @@
         { label: 'FamilySearch — Eberhard Muhly (1801–1885)', url: 'https://www.familysearch.org/' },
         { label: 'Wikipedia — Murder of Cathy Cesnik (Edmondson Village Muhly\'s Buns)', url: 'https://en.wikipedia.org/wiki/Murder_of_Cathy_Cesnik' }
       ],
-      chartNotes: 'Allendorf a.d. Lumda baptism #14 (June 8/10, 1801, Kleinmühle; acknowledged paternity + subsequent-marriage note) matches Elberfeld civil marriage #113 (1829) and birth #279 (1830), which link to Caroline Lang’s 1908 Baltimore death cert C17309 and Eberhard’s 1885 death cert 86071 (49 yrs in Baltimore = 1836 arrival). Allendorf 1812 baptism #8 rules out Christina Muhly (b. June 2, 1812 to farmer Anton Muhly & Catharina Nispelin) as Eberhard’s sister. Woods’ 1879–80 directories style him "Dr." without proving a medical degree. Caveated lead: Woods’ 1872 directory (p. 186, indexed under E) lists "Everhart Muhley, cabinetmaker, 294 Light" (possible given/surname reversal matching Charles J. Lang’s address and Eberhard’s 1850 trade; compare separate 1872 p. 437 Eberhard Muhly listing at 652 Light before confirming).',
+      chartNotes: 'Allendorf a.d. Lumda baptism #14 (June 8/10, 1801, Kleinmühle; acknowledged paternity + subsequent-marriage note) matches Elberfeld civil marriage #113 (1829) and birth #279 (1830), which link to Caroline Lang’s 1908 Baltimore death cert C17309 and Eberhard’s 1885 death cert 86071 (49 yrs in Baltimore = 1836 arrival). Note that the June 9, 1881 Sun 80th-birthday report estimates 46 years in Baltimore (implying by June 1835), conflicting with the March 23, 1836 Elberfeld declaration—preserve both without fixing an exact landing date. Allendorf 1812 baptism #8 rules out Christina Muhly (b. June 2, 1812 to farmer Anton Muhly & Catharina Nispelin) as Eberhard’s sister. Woods’ 1879–80 directories style him "Dr." without proving a medical degree. Caveated unresolved leads: (1) Woods’ 1872 directory (p. 186, indexed under E) lists "Everhart Muhley, cabinetmaker, 294 Light" (compare p. 437 Eberhard Muhly at 652 Light); (2) Jan. 12, 1882 Baltimore Sun (p. 4, Funeral of Herman Frederick Thiemeyer at St. Paul’s German Lutheran Church) lists "Eberhard Muhly" among active pallbearers, matching exact name and local context but omitting age, title, address, and relationship (age 80 warrants caution pending St. Paul’s records).',
+      nextLookups: [
+        'Inspect Baltimore City marriage register (c. June 8, 1881, under groom variants Mesz/Mess/Metz) for youngest daughter Elizabeth Muhly’s wedding, Eberhard’s recorded estate inventory (RTB 129, folio 42, MSA CM200-63), St. Paul’s German Lutheran records (Jan. 1882), and early Martini Lutheran council minutes'
+      ],
     },
     {
       id: 'johanna-carolina-klotz',
