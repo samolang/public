@@ -123,6 +123,11 @@
           title: 'St. Paul’s School for Girls, Sweet Briar & 1982 Baltimore Sun Engagement',
           text: 'Her May 30, 1982 Baltimore Sun engagement portrait confirms graduation from St. Paul’s School for Girls and Sweet Briar College, presentation at the Bachelors Cotillon, early work as catering sales manager at the Baltimore Convention Center, and her September 1982 wedding to William Ross Adams.',
           confidence: 'verified'
+        },
+        {
+          title: 'Sweet Briar Class of ’78 Notes (2007–09) & Walters Art Museum Rosters (2007 & 2013)',
+          text: 'Sweet Briar Alumnae Magazine Class of 1978 columns record brief attributed remarks from Missy Powell Adams on working full time (Winter 2007–08, p. 54; no employer named) and wanting to visit Sweet Briar to see extensive campus renovations after hearing Reunion ’08 news from Mary Page Stewart (Winter 2008–09, p. 49; reunion mention does not prove attendance). The Walters Art Museum Annual Reports also list Patrons William Ross and Missy Adams (2007, p. 35), Associate Member Missy Adams (2007, p. 41), and Women’s Committee Active Affiliate Missy Adams (2013, p. 64, chair Anne Apgar; chairmanship date unestablished from these rosters).',
+          confidence: 'verified'
         }
       ],
       documents: [
@@ -134,6 +139,24 @@
           type: 'newspaper',
           citation: 'The Baltimore Sun, Sunday, May 30, 1982, p. E10 / p. 90 (Newspapers.com)',
           notes: 'Engagement portrait and announcement naming Priscilla Spalding Powell (St. Paul’s School for Girls, Sweet Briar College, Bachelors Cotillon) and William Ross Adams of Roland Park.'
+        },
+        {
+          file: 'sources/missy-powell-adams-2007-sweetbriar-work.jpg',
+          thumb: 'sources/thumbs/missy-powell-adams-2007-sweetbriar-work.jpg',
+          title: 'Missy Powell Adams Class Note on Full-Time Work — Winter 2007–08 Sweet Briar Alumnae Magazine',
+          year: 2007,
+          type: 'newspaper',
+          citation: 'Sweet Briar Alumnae Magazine, Vol. 79 No. 1 (Winter 2007–08), p. 54, col. 1 (Internet Archive)',
+          notes: 'Two-line Class of 1978 note reporting Missy Powell Adams’s brief remark on working full time (no employer identified; family context omitted).'
+        },
+        {
+          file: 'sources/missy-powell-adams-2008-sweetbriar-campus.jpg',
+          thumb: 'sources/thumbs/missy-powell-adams-2008-sweetbriar-campus.jpg',
+          title: 'Missy Powell Adams on Campus Renovations — Winter 2008–09 Sweet Briar Alumnae Magazine',
+          year: 2008,
+          type: 'newspaper',
+          citation: 'Sweet Briar Alumnae Magazine, Vol. 80 No. 1 (Winter 2008–09), p. 49, col. 2 (Internet Archive)',
+          notes: 'Class of 1978 Reunion ’08 note summarizing Missy’s interest in seeing campus renovations (reunion mention does not establish her attendance; original correspondence unseen).'
         },
         {
           file: 'sources/philip-noble-powell-2018-sun-obit.jpg',
@@ -149,10 +172,17 @@
         { label: 'The Baltimore Sun — Adams–Powell Engagement Portrait (May 30, 1982, p. 90 via Newspapers.com)', url: 'https://www.newspapers.com/image/377730571/' },
         { label: 'Sweet Briar College — The Briar Patch (1978 Senior Portrait & 1979 Admission Office, Internet Archive)', url: 'https://archive.org/download/briarpatch1978swee/briarpatch1978swee.pdf#page=6' },
         { label: 'Sweet Briar College Alumnae Magazine — Alumnae Daughters & Admissions Staff (1976–79, Internet Archive)', url: 'https://archive.org/download/alumnaemagazine4548swee/alumnaemagazine4548swee.pdf#page=303' },
+        { label: 'Sweet Briar Alumnae Magazine — Vol. 79 No. 1 (Winter 2007–08, p. 54, Internet Archive)', url: 'https://archive.org/details/alumnaemagazine791swee/page/n57/mode/1up' },
+        { label: 'Sweet Briar Alumnae Magazine — Vol. 80 No. 1 (Winter 2008–09, p. 49, Internet Archive)', url: 'https://archive.org/details/alumnaemagazine801swee/page/n50/mode/1up' },
+        { label: 'The Walters Art Museum — 2007 Annual Report (p. 35 Patrons & p. 41 Associate Members)', url: 'https://media.thewalters.org/pdf/annual-report/2007-walters-art-museum-annual-report.pdf#page=35' },
+        { label: 'The Walters Art Museum — 2013 Annual Report (p. 64 Women’s Committee Active Affiliates)', url: 'https://media.thewalters.org/pdf/annual-report/2013-walters-art-museum-annual-report.pdf#page=64' },
         { label: 'Priscilla "Missy" Powell Adams Obituary (Apr. 2026)', url: 'https://www.legacy.com/' },
         { label: 'Themis Bar Review Leadership History', url: 'https://www.themisbar.com/' }
       ],
-      chartNotes: 'Her 1982 engagement notice and Sweet Briar College 1976–79 yearbooks and alumnae magazines verify her full maiden name, nickname "Missy," class of 1978, and Admission Counselor role; her 2026 death date and Themis Bar Review biography await an original death notice and professional records.',
+      chartNotes: 'Her 1982 engagement notice, Sweet Briar College 1976–79 and 2007–09 publications, and Walters Art Museum 2007/2013 annual reports verify her full maiden name, nickname "Missy," class of 1978, Admission Counselor role, and Baltimore museum ties; her 2026 death date, Walters chairmanship date, and Themis Bar Review founding details await original records.',
+      nextLookups: [
+        'Check earlier Walters Art Museum Women’s Committee officer rosters (pre-2009) for a dated chairmanship credit, and retrieve the June 27, 2001 Maryland Daily Record article on Baltimore BarBri outreach.'
+      ]
     },
 
     {
@@ -170,9 +200,9 @@
         'Only son of Philip Noble Powell and Margaret Glenn "Margie" Morris, carrying both his father’s and grandfather Bishop Noble Cilley Powell’s names. Graduated from Episcopal High School and attended Washington College; married Anne Elizabeth "Betsy" Berndt of Monkton on June 14, 1986 at Old St. Paul’s Episcopal Church (with his father as honor attendant). Serves as Managing Director and Practice Leader for Asset Management Insurance at Baltimore’s historic brokerage Maury, Donnelly & Parr, Inc. (est. 1875)—a remarkable Baltimore crossover, as Samuel Lang’s uncle Brendan Moag works at the very same firm.',
       tidbits: [
         {
-          title: 'Baltimore Crossover: Maury, Donnelly & Parr, Inc.',
-          text: 'Managing Director and Practice Leader (Asset Management Insurance) at Maury, Donnelly & Parr, Inc. in Baltimore—the exact same firm where Samuel Lang’s maternal uncle Brendan Moag works.',
-          confidence: 'strong-lead'
+          title: 'Baltimore Crossover & 30+ Years in Asset Management Insurance (Willis & Maury, Donnelly & Parr)',
+          text: 'Public trade and firm publications document over three decades specializing in investment-adviser and mutual-fund insurance: earlier Senior Vice President at Willis (Financial Advisor, Apr. 9, 2013, paraphrasing Noble "Noby" Powell on transaction-monitoring software for advisers — not credited as writer of the separate Willis report), and Managing Director & Practice Leader (P. Noble Powell, Jr., CIC, RA) of Asset Management Insurance at Baltimore’s Maury, Donnelly & Parr, Inc. — the exact same firm where Samuel Lang’s maternal uncle Brendan Moag works. Cited as an industry source in The Investment Lawyer (June 2021, Vol. 28 No. 6, reprint pp. 10–11 & n. 46) on fund directors’ cybersecurity liability exposure ("vicarious at best"), profiled in the firm’s 2024 AMI brochure (p. 2), and quoted in MDP’s Apr. 23/24, 2025 announcement welcoming Damian Clar to AMI.',
+          confidence: 'verified'
         },
         {
           title: 'June 14, 1986 Wedding at Old St. Paul’s & Maritime Heritage',
@@ -193,6 +223,10 @@
       ],
       sources: [
         { label: 'The Baltimore Sun — Powell–Berndt Wedding Notice (June 29, 1986, p. 123 via Newspapers.com)', url: 'https://www.newspapers.com/image/378233366/' },
+        { label: 'Financial Advisor — "Advisor Liability Insurance Rates Point Upward" (Apr. 9, 2013, Ted Knutson — Willis SVP)', url: 'https://www.fa-mag.com/news/advisor-liability-insurance-rates-point-upward-13917.html' },
+        { label: 'The Investment Lawyer Vol. 28 No. 6 — "Sleepless over Cybersecurity" (June 2021, reprint pp. 10–11 & n. 46)', url: 'https://www.gklaw.com/Godfrey-Kahn/Full-PDFs/InvestmentLawyerArticlereBestCybersecurityPracticesJune2021002.pdf#page=10' },
+        { label: 'Maury, Donnelly & Parr — 2024 AMI Marketing Brochure (p. 2: P. Noble Powell, Jr., CIC, RA)', url: 'https://www.mdpins.com/wp-content/uploads/2024/04/2-AMI-Marketing-Brochure-2024.pdf#page=2' },
+        { label: 'Maury, Donnelly & Parr — "Damian Clar joins AMI" (Apr. 23/24, 2025, Joslyn Bredholt)', url: 'https://www.mdpins.com/blog/damian-clar-joins-ami/' },
         { label: 'Maury, Donnelly & Parr — Meet Our Team Staff Directory', url: 'https://www.mdpins.com/about-our-agency/meet-our-team/' }
       ]
     },
@@ -1456,10 +1490,11 @@
           notes: 'Obituary confirming 2118 Stuart Ave., Vanderbilt University graduation, St. James’s Episcopal Church, Commonwealth Club, Sigma Chi, Hollywood Cemetery service, and surviving family.'
         }
       ],
-      chartNotes: 'The 1950 Richmond census (district manager, Fiber glass Corp.), 1941–47 Atlanta telephone directories (Norris & Whitehead Bldgs. alongside Owens-Corning Fiberglas Corp.), and May 23, 1941 internal company report corroborate his Owens-Corning career; Vanderbilt graduation awaits university rolls.',
+      chartNotes: 'The 1950 Richmond census (district manager, Fiber glass Corp.), 1941–47 Atlanta telephone directories (Norris & Whitehead Bldgs. alongside Owens-Corning Fiberglas Corp.), and May 23, 1941 internal company report corroborate his Owens-Corning career; Vanderbilt graduation awaits university rolls. Indirect Atlanta subscriber lead (July 1946 p. 272, June 1947 p. 303, Jan. 1948 pp. 300/317/320): E. S. Parks replaces Owen at 3754 Peachtree Rd. NE (CHerokee-8121) by July 1946, while Owens-Corning retains the Whitehead Bldg. office and CYpress-6491 in Jan. 1948 after Owen’s individual line drops out (indirect directory lead only — names neither spouse and cannot alone establish an exact move, transfer, or sale date).',
       sources: [
         { label: '1950 U.S. Federal Census — Richmond, VA ED 119-253, Sheet 8 (NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Virginia/43290879-Virginia-028019/43290879-Virginia-028019-0009.jpg' },
         { label: 'Atlanta Telephone Directories (1941–47, Owen Morris & Owens-Corning Fiberglas Corp., Library of Congress)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec06215:usteledirec06215_0366/full/4600,/0/default.jpg' },
+        { label: 'Southern Bell Atlanta Telephone Directories (July 1946 p. 272, June 1947 p. 303 & Jan. 1948 pp. 300/317/320 — Peachtree/Whitehead Lead, LOC)', url: 'https://www.loc.gov/resource/gdcmassbookdig.usteledirec06212/?sp=150' },
         { label: 'Owens-Corning Fiberglas Corp. Internal Report (May 23, 1941, Toxic Docs OC068)', url: 'https://www.toxicdocs.org/d/g2kyXLbv2yMgKqbgpB6dNV2gJ' },
         { label: 'Richmond Times-Dispatch Obituary (Jan. 28, 1960, p. 8 via Newspapers.com)', url: 'https://www.newspapers.com/image/828749469/' },
         { label: 'Richmond Times-Dispatch Wedding Report (June 8, 1930, p. 45 via Newspapers.com)', url: 'https://www.newspapers.com/image/827822510/' },
@@ -1467,7 +1502,10 @@
         { label: 'Owen Morris Jr. Obituary (Richmond Times-Dispatch, Nov. 27, 2011 via Newspapers.com)', url: 'https://www.newspapers.com/image/838148668/' },
         { label: 'Hollywood Cemetery, Richmond, VA Interment Records', url: 'https://www.hollywoodcemetery.org/' }
       ],
-      nextLookups: ["Check the Vanderbilt commencement rolls and the Owens-Corning personnel directory for Owen Morris, born May 19, 1904."],
+      nextLookups: [
+        'Check Vanderbilt University engineering commencement and Sigma Chi rolls (1922–28) for Owen Morris (b. May 19, 1904).',
+        'Check 1945–48 Fulton County deed indexes for 3754 Peachtree Rd. NE, Richmond city directories for 2118 Stuart Ave., and University of Toledo Canaday Center MSS-222 (Owens-Corning PR boxes 15–18) for his Richmond transfer date.'
+      ],
     },
 
     {
@@ -8718,6 +8756,24 @@
         'Work & Retirement: Reports Margie works part-time as Executive Director of the MD House and Garden Pilgrimage, and Philip works part-time for a pathology lab following his retirement as an engineer',
         'Home & Travel: Notes annual winter stays at the Island Inn on Sanibel Island, staying in their home for gardening, and caring for two rescued dogs',
         'Audit Caveat: Indirect speech summarized by the class correspondent ("Margie Morris Powell writes that..."); no original letter image, writing date, or pathology lab name appears.'
+      ].join('\n')
+    },
+    'sources/missy-powell-adams-2007-sweetbriar-work.jpg': {
+      sourceUrl: 'https://archive.org/details/alumnaemagazine791swee/page/n57/mode/1up',
+      transcript: [
+        '### SWEET BRIAR ALUMNAE MAGAZINE (WINTER 2007–08, P. 54) — CONCISE EXTRACT',
+        'Section & Subject: Vol. 79 No. 1, Class of 1978 notes, printed p. 54, col. 1 (scan 58), naming Missy Powell Adams',
+        'Reported Remark: Brief two-line note attributing a candid remark describing working full time as tiring ("total drag"); no employer is named and personal family context is omitted',
+        'Audit Caveat: Class-correspondent summary; original correspondence unseen.'
+      ].join('\n')
+    },
+    'sources/missy-powell-adams-2008-sweetbriar-campus.jpg': {
+      sourceUrl: 'https://archive.org/details/alumnaemagazine801swee/page/n50/mode/1up',
+      transcript: [
+        '### SWEET BRIAR ALUMNAE MAGAZINE (WINTER 2008–09, P. 49) — CONCISE EXTRACT',
+        'Section & Subject: Vol. 80 No. 1, Class of 1978 notes, printed p. 49, col. 2 (scan 51), naming Missy Powell Adams in a Reunion ’08 paragraph',
+        'Reported Remark: Notes Missy heard Reunion ’08 news from Mary Page Stewart and expressed interest in seeing classmates and the extensive campus renovations and additions she kept hearing and reading about',
+        'Audit Caveat: Class-correspondent mix of summary and brief first-person quotation (original correspondence unseen); mention of Reunion ’08 does not establish her attendance.'
       ].join('\n')
     }
   };

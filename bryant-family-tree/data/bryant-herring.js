@@ -622,6 +622,11 @@
           confidence: 'verified'
         },
         {
+          title: 'Wartime Omaha Press: B-26 Flight Operations (1943) & Postwar Airport Advocacy (1945)',
+          text: 'In the Aug. 27, 1943 Martin Marauder plant paper (p. 3, "Martin Pilots Get ’em Flying"), operations manager F. M. Bryant Jr. appears in the Martin-Nebraska B-26 test-crew photograph and is quoted contrasting lay assumptions of a "joy ride" with the intense functional checks and mental demands of flying untried aircraft. On Jan. 17, 1945, the Omaha World-Herald (p. 1, "Test Pilot Criticizes View Superairports Not Needed") reported his luncheon remarks to the Omaha Chamber of Commerce Aerial Transportation Committee warning that Omaha risked being bypassed by major carriers unless it planned early for another major airport (press-reported remarks; no verbatim transcript).',
+          confidence: 'verified'
+        },
+        {
           title: 'One Year at Clemson Confirmed by BOTH 1940 & 1950 Censuses + Self-Taught Biplane Pilot',
           text: 'While The State’s Oct. 21, 1990 obituary called him a "1923 graduate," four independent sources corroborate one year of college at Clemson: his 1940 Camden (C-1) and 1950 Towson (C 1) census returns plus his 1985 Sun-News and 1988 Florence Morning News interviews (recounting his ouster from Brooks Field for lacking two college years, self-taught WWI biplane flying in Camden, B-26 spin recovery dubbed "Bryant’s Spinner," and RCAF bomber instruction in Canada).',
           confidence: 'verified'
@@ -768,10 +773,13 @@
       chartNotes:
         'Signed 1942 WWII draft card gives April 7, 1904 (earlier family summaries cited April 4); 1988 feature prints age 82. Both 1940 (C-1) and 1950 (C 1) censuses corroborate 1 year at Clemson (matching the 1985/1988 features and 1990 Sun-News obit against The State’s "1923 graduate" claim).',
       nextLookups: [
-        'Archive a scanned copy of his book "Memoirs of a Test Pilot" alongside Glenn L. Martin Maryland Aviation Museum flight-test records (Middle River, MD).'
+        'Archive a scanned copy of his book "Memoirs of a Test Pilot" alongside Glenn L. Martin Maryland Aviation Museum flight-test records (Middle River, MD).',
+        'Check Jan. 16, 1945 Omaha Chamber of Commerce Aerial Transportation Committee minutes and earlier summer 1943 Martin Marauder issues (July 30, Aug. 13).'
       ],
       sources: [
         { label: 'The State (Columbia, SC) — Wooten–Bryant Wedding Report (Nov. 18, 1929, p. 3)', url: 'https://www.newspapers.com/image/748540172/' },
+        { label: 'The Martin Marauder (Omaha) — "Martin Pilots Get ’em Flying" (Aug. 27, 1943, p. 3)', url: 'https://www.newspapers.com/image/673299578/' },
+        { label: 'Omaha World-Herald — "Test Pilot Criticizes View Superairports Not Needed" (Jan. 17, 1945, p. 1)', url: 'https://www.newspapers.com/image/882432945/' },
         { label: 'Florence Morning News Feature — B-29 Test Pilot Profile (June 19, 1988, p. 1 & p. 3)', url: 'https://www.newspapers.com/image/985337243/' },
         { label: 'Myrtle Beach Sun-News — Enola Gay Flight Test Profile (May 16, 1988)', url: 'https://www.newspapers.com/image/807779242/' },
         { label: 'The State Obituary — "Frederick M. Bryant Jr., pilot, tested Enola Gay" (Oct. 21, 1990, p. 4-B)', url: 'https://www.newspapers.com/image/751987847/?article=de1910aa-1f04-4557-9745-db717759e38b' },
@@ -807,6 +815,11 @@
         {
           title: 'Clarkton NC Birth, Canadian Wartime Years & Complete 1998 Baltimore Sun Obituary',
           text: 'Her complete February 18, 1998 Baltimore Sun obituary (p. 24) records her 1906 birth in Clarkton, N.C., two years at USC and teaching prior to marriage, wartime years in Toronto and New Brunswick hosting younger couples, Stoneleigh home, Murrells Inlet retirement, DAR / Colonial Dames XVII Century / Magna Carta Dames / Waccamaw Garden Club memberships, and surviving son Frederic M. Bryant III (Ruxton), daughter Karen Prelip (Murrells Inlet, SC), sister Sara W. Knight (Raleigh, NC), brother ret. Lt. Col. John H. Wooten III (Port Republic, MD), 5 grandchildren, and 11 great-grandchildren.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Hemingway School Expression Contest (1922), USC Collegiate Club (1927) & Carolina Teaching (1928–29)',
+          text: 'Contemporary Carolina press documents Inez Wooten’s student and early teaching years: second place in the girls’ expression contest ("Dady-Long-Legs") at Hemingway School commencement (The County Record, May 25, 1922, p. 1 — probable match by locality and period); vice-president of the University of South Carolina Collegiate Club ("Miss Inez Wooten of Florence," Columbia Sunday Record "Carolina Co-Ed," Mar. 6, 1927, p. 13); visiting Myrtle Beach with aunt Miss Annie Burney from Clarkton, N.C. (Florence Morning News, Apr. 29, 1928, p. 7); and moving to Myrtle Beach for the summer after teaching school in North Carolina (Florence Morning News, Apr. 28, 1929, p. 7). Two Jan. 30, 1929 Florence Morning News items naming a "Miss Inez Wooten, who teaches school at Whiteville" remain an unconfirmed teaching-post lead pending Columbus County faculty lists.',
           confidence: 'verified'
         }
       ],
@@ -893,13 +906,19 @@
           notes: 'Lines 5–8. The house number is overwritten.'
         }
       ],
-      chartNotes: 'Complete Feb. 18, 1998 Baltimore Sun obituary, Nov. 18, 1929 State wedding report, and 1920 Florence census (with parents John H. & Amelia B. Wooten) now archived. Note minor date discrepancy between Nov. 9 marriage return and Nov. 18 State dispatch ("high noon Saturday" = Nov. 16).',
+      chartNotes: 'Complete Feb. 18, 1998 Baltimore Sun obituary, Nov. 18, 1929 State wedding report, and 1920 Florence census (with parents John H. & Amelia B. Wooten) now archived, alongside 1922–29 Hemingway, Columbia (USC Collegiate Club), and Florence/Myrtle Beach press notices. Note minor date discrepancy between Nov. 9 marriage return and Nov. 18 State dispatch ("high noon Saturday" = Nov. 16); treat the Jan. 30, 1929 Florence Morning News notice of a Whiteville, N.C. teacher "Miss Inez Wooten" strictly as a probable lead until corroborated by Columbus County faculty rolls.',
       nextLookups: [
-        'Trace parents John H. Wooten and Amelia B. (Burney) Wooten in 1900–1910 Bladen County, North Carolina censuses.'
+        'Trace parents John H. Wooten and Amelia B. (Burney) Wooten in 1900–1910 Bladen County, North Carolina censuses.',
+        'Check 1928–29 Whiteville / Columbus County, N.C. teacher lists or school board minutes to verify the Jan. 30, 1929 teaching lead, plus USC Collegiate Club minutes.'
       ],
       sources: [
         { label: 'The Baltimore Sun Obituary — Inez W. Bryant (Feb. 18, 1998, p. 24)', url: 'https://www.newspapers.com/image/172691248/' },
         { label: 'The State — Wooten–Bryant Wedding Report (Nov. 18, 1929, p. 3)', url: 'https://www.newspapers.com/image/748540172/' },
+        { label: 'The County Record (Kingstree, SC) — Hemingway School Commencement Expression Contest (May 25, 1922, p. 1)', url: 'https://www.newspapers.com/image/839036656/' },
+        { label: 'The Sunday Record (Columbia, SC) — "Carolina Co-Ed" USC Collegiate Club Vice-President (Mar. 6, 1927, p. 13)', url: 'https://www.newspapers.com/image/744585373/' },
+        { label: 'Florence Morning News — Myrtle Beach Visit With Aunt Annie Burney (Apr. 29, 1928, p. 7)', url: 'https://www.newspapers.com/image/983277285/' },
+        { label: 'Florence Morning News — Whiteville Teaching Lead (Jan. 30, 1929, p. 5, unconfirmed lead)', url: 'https://www.newspapers.com/image/983284179/' },
+        { label: 'Florence Morning News — North Carolina Teacher Moves to Myrtle Beach for Summer (Apr. 28, 1929, p. 7)', url: 'https://www.newspapers.com/image/983278089/' },
         { label: '1920 U.S. Federal Census — Florence City, SC (John H. & Amelia B. Wooten, Internet Archive)', url: 'https://archive.org/download/14thcensusofpopu1695unit/page/n912.jpg' },
         { label: 'Kershaw County, SC Marriage Record (Nov. 9, 1929)', url: 'https://www.ancestry.com/' },
         { label: '1930, 1940 & 1950 U.S. Federal Censuses (Camden, SC & Towson, MD)', url: 'https://www.ancestry.com/' }
@@ -1196,8 +1215,8 @@
           confidence: 'verified'
         },
         {
-          title: 'University of Maryland Dental School (1924–25) & 1959 Baltimore Willys-Jeep Directory',
-          text: 'Before returning briefly to UNC Chapel Hill, Odie enrolled in Baltimore as a freshman in the University of Maryland School of Dentistry (listed as "Herring, O. B." in the 1925 Terra Mariae freshman dental roll, p. 181). By June 1959, the Baltimore Yellow Pages (p. 40) featured his dealership, Herring’s Willys-Jeep Co., at 310 W. 27th St. and 2718 Remington Ave.',
+          title: 'UMD Dental School (1924–25), UNC Chapel Hill (1928–29), Remington Ave. Directories (1952–59) & Barium Memorial',
+          text: 'Before returning to UNC Chapel Hill, Odie enrolled in Baltimore as a freshman in the University of Maryland School of Dentistry ("Herring, O. B.," 1925 Terra Mariae, p. 181). UNC’s Yackety Yack subsequently lists Odie B. Herring in the 1928 Sophomore Class (p. 143) and 1929 Junior section (p. 112, "Odie B. Herring, Roseboro, N. C." — no portrait key or degree established; 1927 p. 221 carries candidate initials "Herring, O. B."). Library of Congress Baltimore white pages place O. B. Herring at 2718 Remington Ave. (BElmont 0758 / 5-0758) in June 1952 (p. 238) and Aug. 1954 (p. 240) before Nov. 1957 (p. 255) pairs O. B. Herring with Herring’s Willys-Jeep Co. there alongside 310 W. 27th St. (preceding the June 1959 Yellow Pages ad; earlier same-address/number entries for Herring & Sardello [Jan. 1947] and Used Truck & Auto Exchange [1951, 1955] remain unconfirmed leads). Following his July 1982 passing, the Oct. 1982 Barium Messenger (p. 4, "August Memorials") published a memorial acknowledgment for "Odie Boone Herring, Towson, Md." (donor Mrs. J. H. Harris).',
           confidence: 'verified'
         }
       ],
@@ -1229,6 +1248,24 @@
           notes: 'Three-page extract with class portrait, roll entry "Herring, O. B." (p. 181), and Class of ’28 freshman dental history noting Sept. 29, 1924 entry.'
         },
         {
+          file: 'sources/odie-boone-herring-1929-unc-yackety-yack.jpg',
+          thumb: 'sources/thumbs/odie-boone-herring-1929-unc-yackety-yack.jpg',
+          title: 'Odie B. Herring (Roseboro, N.C.), Junior Class Roll — UNC Yackety Yack, 1929, p. 112',
+          year: 1929,
+          type: 'vital',
+          citation: 'University of North Carolina, The Yackety Yack (1929), Junior Class section, p. 112 (Internet Archive, scan n115)',
+          notes: 'Seventh central-column entry explicitly lists "ODIE B. HERRING / ROSEBORO, N. C." between Joseph Broadus Henderson and William Logan Higdon, Jr. No portrait key links him to a specific likeness and the roll does not confirm a degree.'
+        },
+        {
+          file: 'sources/odie-boone-herring-1957-baltimore-willys.jpg',
+          thumb: 'sources/thumbs/odie-boone-herring-1957-baltimore-willys.jpg',
+          title: 'O. B. Herring & Herring’s Willys-Jeep Co. (2718 Remington Ave.) — Nov. 1957 Baltimore Directory',
+          year: 1957,
+          type: 'vital',
+          citation: 'Chesapeake & Potomac Telephone Co., Baltimore Telephone Directory (Nov. 1957), p. 255 (Library of Congress)',
+          notes: 'Column 1 pairs O. B. Herring and Herring’s Willys-Jeep Co. at 2718 Remington Ave. (BElmont 5-0758), alongside Herring Willys-Jeeps Co. at 310 W. 27th St. (BElmont 5-4219), predating the June 1959 Yellow Pages without dating the franchise opening.'
+        },
+        {
           file: 'sources/odie-herring-1959-baltimore-willys.jpg',
           thumb: 'sources/thumbs/odie-herring-1959-baltimore-willys.jpg',
           title: 'Herring’s Willys-Jeep Co. (310 W. 27th St. & 2718 Remington Ave.) — June 1959 Baltimore Yellow Pages',
@@ -1236,6 +1273,15 @@
           type: 'vital',
           citation: 'Chesapeake & Potomac Telephone Co., Baltimore Classified Telephone Directory (June 1959), p. 40 (Library of Congress)',
           notes: 'Contemporaneous directory listing for Herring’s Willys-Jeep Co. (Authorized Willys-Jeep Sales, Service, Parts) at 310 W. 27th St. and 2718 Remington Ave.'
+        },
+        {
+          file: 'sources/odie-boone-herring-1982-barium-messenger.jpg',
+          thumb: 'sources/thumbs/odie-boone-herring-1982-barium-messenger.jpg',
+          title: 'Odie Boone Herring, Towson, Md. — Oct. 1982 Barium Messenger ("August Memorials")',
+          year: 1982,
+          type: 'newspaper',
+          citation: 'The Barium Messenger (Presbyterian Home for Children, Barium Springs, NC), Oct. 1982, p. 4 (Internet Archive, scan n129)',
+          notes: 'Institutional memorial acknowledgment under August Memorials listing Odie Boone Herring, Towson, Md. (donor Mrs. J. H. Harris); August reflects the memorial list rather than his July 28, 1982 death date, and no kinship to the donor is inferred.'
         },
         {
           file: 'sources/odie-boone-herring-1982-sun-obit.jpg',
@@ -1283,14 +1329,22 @@
           notes: 'The heading identifies this page as a practice sheet.'
         }
       ],
-      chartNotes: 'The 1982 obituary prints South Carolina in conflict with the registration. Only the 1950 practice sheet gives Box 26. 1925 Terra Mariae confirms freshman enrollment at UMD Dental School; June 1959 Yellow Pages documents Herring’s Willys-Jeep Co.',
+      chartNotes: 'The 1982 obituary prints South Carolina in conflict with the registration. Only the 1950 practice sheet gives Box 26. 1925 Terra Mariae confirms UMD Dental School; 1928 (p. 143) and 1929 (p. 112, Roseboro, N.C.) UNC Yackety Yack confirm Chapel Hill attendance (1927 p. 221 initials-only freshman listing kept unresolved against Sept. 1926 sophomore-entry report). Three Feb.–Mar. 1929 Daily Tar Heel Carolina Dry Cleaners coupon contest items (Feb. 23 p. 2, Mar. 9 p. 4, Mar. 30 p. 4 — placing "O. B. Herring" 2nd/1st/2nd for an implied Ford prize) use initials only without hometown and remain strictly unconfirmed leads. 1952/1954/1957/1959 Baltimore directories document 2718 Remington Ave. and Herring’s Willys-Jeep Co. (1947 Herring & Sardello and 1951/1955 Used Truck & Auto Exchange ads remain leads).',
       nextLookups: [
-        'Check University of North Carolina 1927–28 Catalogue of Students for his Chapel Hill study following UMD dental school.'
+        'Check UNC registrar enrollment and withdrawal dates to reconcile 1927 freshman vs. 1926 sophomore-entry reports, and seek a Roseboro notice before attributing the 1929 Tar Heel dry-cleaners coupon contest lead.',
+        'Check 1947–1956 Baltimore trade filings (Herring & Sardello, Used Truck & Auto Exchange, Willys franchise notices) to date the dealership opening precisely.'
       ],
       sources: [
         { label: 'The Baltimore Sun Obituary — Odie Boone Herring (Aug. 1, 1982, p. 16)', url: 'https://www.newspapers.com/image/225729252/?article=cc9eedcb-c170-41ad-a739-fe6e35107ef4' },
+        { label: 'The Barium Messenger — Oct. 1982, p. 4 ("August Memorials": Odie Boone Herring, Towson, Md.)', url: 'https://archive.org/details/bariummessengers1980pres/page/n129/mode/1up' },
         { label: '1920 U.S. Census — Little Coharie / Roseboro, NC (Myrtle R. Herring, Internet Archive)', url: 'https://archive.org/download/14thcensusofpopu1322unit/page/n313.jpg' },
         { label: 'University of Maryland Terra Mariae (1925, p. 181 — Freshman Dental Roll via Internet Archive)', url: 'https://archive.org/download/terramariae1925univ/terramariae1925univ.pdf#page=189' },
+        { label: 'UNC Yackety Yack (1929, p. 112 — Junior Class Roll: Odie B. Herring, Roseboro, N.C.)', url: 'https://archive.org/download/yacketyyackseria1929univ/page/n115.jpg' },
+        { label: 'UNC Yackety Yack (1928, p. 143 — Sophomore Class Roll: Odie B. Herring)', url: 'https://archive.org/details/yacketyyackseria1928univ/page/n150/mode/1up' },
+        { label: 'UNC Yackety Yack (1927, p. 221 — Freshman Class Candidate Lead: Herring, O. B.)', url: 'https://archive.org/details/yacketyyackseria1927univ/page/n226/mode/1up' },
+        { label: 'The Tar Heel (Feb. 23, Mar. 9 & Mar. 30, 1929 — Carolina Dry Cleaners Contest Leads, initials only)', url: 'https://archive.org/details/dailytarheel_sep22_1928_jun9_1929/page/n275/mode/1up' },
+        { label: 'Baltimore Telephone Directory (Nov. 1957, p. 255 — O. B. Herring & Herring’s Willys-Jeep Co., Library of Congress)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec05107:usteledirec05107_0138/full/4200,/0/default.jpg' },
+        { label: 'Baltimore Telephone Directories (June 1952 p. 238 & Aug. 1954 p. 240 — O. B. Herring, 2718 Remington Ave., Library of Congress)', url: 'https://www.loc.gov/item/usteledirec05120/' },
         { label: 'Baltimore Yellow Pages (June 1959, p. 40 — Herring’s Willys-Jeep Co., Library of Congress)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec05112:usteledirec05112_0031/full/4600,/0/default.jpg' },
         { label: '1942 WWII Draft Card & 1930–1950 U.S. Censuses (Roseboro, NC & Towson, MD)', url: 'https://www.ancestry.com/' },
         { label: 'Berkeley Township, NJ Tax Roll ("HERRING, ODIE B ET AL C/O M. BRYANT")', url: 'https://www.njactb.org/' }
@@ -5657,6 +5711,28 @@
         'Class History (p. 182): Entered Sept. 29, 1924 (Class of ’28) under Dean Dr. J. Ben Robinson; Freshman Dance Dec. 11 at Hotel Belvedere'
       ].join('\n')
     },
+    'odie-boone-herring-1929-unc-yackety-yack.jpg': {
+      sourceUrl: 'https://archive.org/download/yacketyyackseria1929univ/page/n115.jpg',
+      transcript: [
+        '### UNC CHAPEL HILL • THE YACKETY YACK (1929), PAGE 112',
+        'Section and page: Junior Class section (begins p. 95, scan n98); p. 112 (scan n115)',
+        'Center column entry (7th of 10): ODIE B. HERRING — ROSEBORO, N. C.',
+        'Adjacent entries: Follows Joseph Broadus Henderson (Quebec, N. C.) and precedes William Logan Higdon, Jr. (Franklin, N. C.)',
+        'Archival caveat: No portrait key or activity line links the name to a specific likeness on the page and the roll does not confirm graduation',
+        'Companion UNC rolls: 1928 Yackety Yack p. 143 lists Odie B. Herring in Sophomore Class F–K (matching 1927–28 Premed. 2 catalogue); 1927 p. 221 lists candidate initials "Herring, O. B." in Freshman Class'
+      ].join('\n')
+    },
+    'odie-boone-herring-1957-baltimore-willys.jpg': {
+      sourceUrl: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec05107:usteledirec05107_0138/full/4200,/0/default.jpg',
+      transcript: [
+        '### BALTIMORE TELEPHONE DIRECTORY (WHITE PAGES) • NOVEMBER 1957, PAGE 255',
+        'Individual listing (col. 1): Herring O B, 2718 Remingtn Av — BElmnt 5-0758',
+        'Dealership listing 1 (col. 1): Herring Willys-Jeeps Co, 310 W 27th — BElmnt 5-4219',
+        'Dealership listing 2 (col. 1): HERRING’S WILLYS-JEEP CO, 2718 Remingtn Av — BElmnt 5-0758',
+        'Earlier Remington Ave. trail: White pages list O. B. Herring at 2718 Remington Ave. (BElmont 0758 / 5-0758) in June 1952 (p. 238) and Aug. 1954 (p. 240); unconfirmed leads at the same address/number include Herring & Sardello (Jan. 1947, p. 198) and Used Truck & Auto Exchange ads (June 1951 p. 41; Sept. 1955 p. 44)',
+        'Archival caveat: Predates the June 1959 Yellow Pages listing by two years without dating when the Willys-Jeep franchise opened'
+      ].join('\n')
+    },
     'odie-herring-1959-baltimore-willys.jpg': {
       sourceUrl: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec05112:usteledirec05112_0031/full/4600,/0/default.jpg',
       transcript: [
@@ -5664,6 +5740,16 @@
         'Category: Automobile Agencies & Dealers — New Cars (Cont’d)',
         'Listing 1: Herring Willys-Jeeps Co, 310 W 27th — BElmnt 5-4219',
         'Listing 2: HERRING’S WILLYS-JEEP CO — 310 W 27th (BElmont 5-6271); AUTHORIZED WILLYS-JEEP SALES · SERVICE · PARTS; 2718 Remington Av (BElmont 5-0758)'
+      ].join('\n')
+    },
+    'odie-boone-herring-1982-barium-messenger.jpg': {
+      sourceUrl: 'https://archive.org/details/bariummessengers1980pres/page/n129/mode/1up',
+      transcript: [
+        '### THE BARIUM MESSENGER • OCTOBER 1982, PAGE FOUR (SCAN N129)',
+        'Publication: The Barium Messenger (Presbyterian Home for Children, Barium Springs, N.C.), October 1982, p. 4',
+        'Section heading: August Memorials',
+        'Memorial entry: Odie Boone Herring, Towson, Md. — Donor listed: Mrs. J. H. Harris',
+        'Archival caveat: August denotes the institutional memorial gift list rather than his July 28, 1982 death date; no relationship to the donor is inferred from this notice'
       ].join('\n')
     },
     'harris-herring-1910-roseboro-census.jpg': {
