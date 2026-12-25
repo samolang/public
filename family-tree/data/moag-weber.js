@@ -2054,6 +2054,85 @@
         '### EVIDENTIARY CAVEAT',
         '- Secondary 1941 transcription; title leaf warns entries are not always in chronological order. Cannot identify John Moag with Ballymurphy, Ballycrune, or Carr leases.'
       ].join('\n')
+    },
+    josephMoagCornish1971: {
+      file: 'sources/joseph-moag-1971-cornish-vita.jpg',
+      thumb: 'sources/thumbs/joseph-moag-1971-cornish-vita.jpg',
+      title: 'Prof. J. S. Moag Listed in Northwestern Vita (Alan F. Cornish, Aug. 1971)',
+      year: 1971,
+      type: 'vital',
+      citation: 'Alan F. Cornish, Traffic Growth and Market Penetration (Northwestern University Transportation Center, Aug. 1971), p. ii, Vita — Fields of Study (Northwestern Arch).',
+      sourceUrl: 'https://arch.library.northwestern.edu/downloads/9s161651q?locale=en#page=4',
+      notes: 'Student academic vita naming Prof. J. S. Moag among Northwestern faculty in Organizational Theory and Communications alongside C. W. N. Thompson, R. J. Johnson, N. P. Roos, and R. B. Duncan (with Philip Kotler listed below under Marketing). No thesis supervision or coauthorship inferred.',
+      transcript: [
+        '### NORTHWESTERN UNIVERSITY TRANSPORTATION CENTER (AUGUST 1971)',
+        'Publication / Page: Alan F. Cornish, Traffic Growth and Market Penetration, p. ii (Fields of Study)',
+        'Major Field: Transportation Management',
+        'Relevant Faculty Entry: Organizational Theory and Communications — Professors C. W. N. Thompson, R. J. Johnson, N. P. Roos, R. B. Duncan, and J. S. Moag'
+      ].join('\n')
+    },
+    josephMoagSherbrooke1974: {
+      file: 'sources/joseph-moag-1974-sherbrooke-calendar.pdf',
+      title: 'Prof. Joe Moag (Northwestern) — Université de Sherbrooke Visiting Professor (1974–75)',
+      year: 1974,
+      type: 'vital',
+      citation: 'Université de Sherbrooke, Faculté d’administration, Annuaire 1974–1975, pp. 1, 19, 21 (Professeurs invités, M.B.A. et M.A.).',
+      sourceUrl: 'https://www.usherbrooke.ca/registraire/fileadmin/sites/registraire/Annuaires_en_PDF/1970-1980/1974-1975_administration.PDF#page=21',
+      notes: 'Official Quebec university faculty calendar listing Joe Moag of Northwestern University under Professeurs invités (visiting professors) for the MBA and MA programs alongside visiting faculty from Harvard, Columbia, NYU, UPenn, and McGill. Lists roster affiliation only without specific course dates.',
+      transcript: [
+        '### UNIVERSITÉ DE SHERBROOKE — FACULTÉ D’ADMINISTRATION (1974–1975)',
+        'Program Section: Maîtrise en administration (M.B.A.) et Maîtrise ès arts (M.A.), p. 19',
+        'Roster Heading: Professeurs invités (Visiting Professors), p. 21',
+        'Listed Entry: MOAG Joe, Northwestern University'
+      ].join('\n')
+    },
+    josephMoagSherbrooke1977: {
+      file: 'sources/joseph-moag-1977-sherbrooke-calendar.pdf',
+      title: 'Prof. Joe Moag (Northwestern) — Université de Sherbrooke MBA & M.Sc. Rosters (1977–78)',
+      year: 1977,
+      type: 'vital',
+      citation: 'Université de Sherbrooke, Faculté d’administration, Annuaire 1977–1978, pp. 1, 23, 26, 33, 35 (Professeurs invités).',
+      sourceUrl: 'https://www.usherbrooke.ca/registraire/fileadmin/sites/registraire/Annuaires_en_PDF/1970-1980/1977-1978_administration.PDF#page=23',
+      notes: 'Official faculty calendar listing Joe Moag (Northwestern University, Illinois) as a visiting professor on both the MBA roster (p. 26) and the Master of Science in Administration roster (p. 35), continuing his 1974–77 Sherbrooke visiting-faculty listings. Roster entries alone do not confirm specific lecture dates.',
+      transcript: [
+        '### UNIVERSITÉ DE SHERBROOKE — FACULTÉ D’ADMINISTRATION (1977–1978)',
+        'MBA Visiting Roster: Programme de Maîtrise en Administration des Affaires, p. 26 — MOAG Joe, Northwestern University, Illinois',
+        'M.Sc. Visiting Roster: Programme de Maîtrise ès Sciences en Administration, p. 35 — MOAG Joe, Northwestern University, Illinois',
+        'Scope Caveat: Annual faculty calendar roster; does not specify course titles or teaching dates.'
+      ].join('\n')
+    },
+    josephWeberPlumbers1942: {
+      file: 'sources/joseph-weber-1942-plumbers-directory.jpg',
+      thumb: 'sources/thumbs/joseph-weber-1942-plumbers-directory.jpg',
+      title: 'Jos. B. Weber (Plumber, 2911 N. Halsted) — Sept. 1942 Chicago Classified Directory',
+      year: 1942,
+      type: 'vital',
+      citation: 'Chicago Classified Telephone Directory ("Red Book"), Sept. 1942, p. 685, col. 5 under Plumbers (Library of Congress, usteledirec04798x, frame 0356).',
+      sourceUrl: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04798x:usteledirec04798x_0356/full/4200,/0/default.jpg',
+      notes: 'Published trade listing compiled three months before Joseph B. Weber’s Dec. 7, 1942 death, showing his plumbing shop at 2911 N. Halsted (LAK vw-9480) directly below unrelated Jacob G. Weber Co. (2841 N. Clark). Removed from the Sept. 1943 classified plumbers list (p. 608).',
+      transcript: [
+        '### CHICAGO CLASSIFIED TELEPHONE DIRECTORY (SEPTEMBER 1942, PAGE 685)',
+        'Section / Column: Plumbers—(Cont’d), Column 5',
+        'Listing: Weber Jos B · 2911 N Halsted · LAK vw-9480',
+        'Disambiguation: Directly below unrelated concern Jacob G. Weber Co. (2841 N Clark).'
+      ].join('\n')
+    },
+    josephWeberDirectory1943: {
+      file: 'sources/joseph-weber-1943-chicago-directory.jpg',
+      thumb: 'sources/thumbs/joseph-weber-1943-chicago-directory.jpg',
+      title: 'Jos. B. Weber (Shop & 2916 N. Burling Res.) — June 1943 Chicago White Pages (Posthumous)',
+      year: 1943,
+      type: 'vital',
+      citation: 'Chicago Alphabetical Telephone Directory (LAPEK–Z), June 1943, p. 1584, col. 4 (Library of Congress, usteledirec04807x, frame 0379).',
+      sourceUrl: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04807x:usteledirec04807x_0379/full/4200,/0/default.jpg',
+      notes: 'Subscriber listing still carried under Joseph B. Weber’s name six months after his Dec. 7, 1942 death (and one month before widow Ida’s July 4, 1943 death), retaining both the 2911 N. Halsted plumbing line and 2916 N. Burling residence from the Sept. 1942 White Pages (p. 1562). Does not establish whether the shop stayed open or who paid the account.',
+      transcript: [
+        '### CHICAGO ALPHABETICAL TELEPHONE DIRECTORY (JUNE 1943, PAGE 1584)',
+        'Column / Status: Column 4 · Posthumous subscriber listing (6 months after Dec. 7, 1942 death)',
+        'Shop Entry: Weber Jos B plmbg · 2911 N Halsted · LAK vw-9480',
+        'Residence Entry: res 2916 N Burling · LAK vw-1930',
+        'Caveat: Retaining the listing does not establish active shop operations or account holder; separate W. Addison Ida Weber entry is unrelated.'
+      ].join('\n')
     }
   };
 
@@ -2444,18 +2523,18 @@
         'Elder brother of John A. Moag Sr. (enumerated age 3 months in the April 1930 Detroit Census, age 20 railroad clerk in the 1950 Chicago Census, and confirmed in his Oct. 31, 2010 Chicago Tribune obituary naming brothers "John (Joan) and James (Linda) Moag"). Appointed to Northwestern’s School of Business faculty in Sept. 1960, he became Professor Emeritus at the Kellogg School of Management and co-authored the landmark "Interactional Justice" paper.',
       tidbits: [
         {
-          title: 'From Railroad Clerk & John Milton Scholar to Business School Legend',
-          text: 'At age 20 on the 1950 Chicago Census (7926 Ingleside Ave.), Joseph worked as a railroad clerk alongside brother John A. (19) before earning his M.A. and Ph.D. from Northwestern, joining Northwestern’s School of Business faculty in September 1960, and serving as Professor Emeritus at the Kellogg School of Management.',
+          title: 'From Railroad Clerk & Finance Scholar to Kellogg MORS Chair & Visiting Professor',
+          text: 'At age 20 on the 1950 Chicago Census (7926 Ingleside Ave.), Joseph worked as a railroad clerk alongside brother John A. (19) before earning his M.A. and Ph.D. from Northwestern, joining Northwestern’s School of Business faculty in September 1960, and becoming Professor Emeritus at the Kellogg School of Management. Early publications include two Journal of Finance papers with Eugene M. Lerner and Willard T. Carleton (1967, "Defining the Finance Function," Vol. 22, p. 543; 1969, "Capital Budgeting Decisions under Imperfect Market Conditions—A Systems Framework," Vol. 24, p. 613). Alan F. Cornish’s Aug. 1971 Northwestern vita lists J. S. Moag among faculty in Organizational Theory and Communications, and Université de Sherbrooke calendars (1974–78) list Joe Moag of Northwestern as a visiting professor across MBA and M.Sc. rosters. In Nov. 2010 Legacy.com tributes, Kellogg colleagues Paul Hirsch recalled him as a "longstanding Chair" of the MORS Department and Sid & Neela Deshmukh recalled teaching in Bangkok together (guestbook recollections only; exact dates and Bangkok institution unstated).',
           confidence: 'verified'
         },
         {
           title: 'Co-Creator of "Interactional Justice" (Bies & Moag, 1986)',
-          text: 'Co-authored the landmark 1986 chapter "Interactional Justice: Communication Criteria of Fairness" with Robert J. Bies (in Research on Negotiations in Organizations, Vol. 1, co-edited by Max Bazerman) — launching a cornerstone pillar of workplace fairness research with an estimated 7,000–9,000+ academic citations.',
-          confidence: 'strong-lead'
+          text: 'Coauthored the landmark 1986 chapter "Interactional Justice: Communication Criteria of Fairness" with Robert J. Bies (in Lewicki, Sheppard & Bazerman, Eds., Research on Negotiation in Organizations, Vol. 1, JAI Press, pp. 43–55) — launching a cornerstone pillar of workplace fairness research. In his later retrospective chapter ("Interactional (In)Justice: The Sacred and the Profane," Advances in Organizational Justice, pp. 89–93, 113), Bies traces the construct from his Stanford dissertation proposal and 1985 Duke conference paper to Bies & Moag (1986), quoting p. 44 on "the quality of interpersonal treatment they receive during the enactment of organizational procedures" (no family kinship with Robert J. Bies is stated or implied).',
+          confidence: 'verified'
         },
         {
-          title: 'Coauthored 1999 Negotiation Matching Study (OBHDP, Vol. 80, No. 3)',
-          text: 'Coauthored "The Negotiation Matching Process: Relationships and Partner Selection" with Ann E. Tenbrunsel, Kimberly A. Wade-Benzoni, and Max H. Bazerman in Organizational Behavior and Human Decision Processes 80(3) (Dec. 1999, pp. 252–283; DOI 10.1006/obhd.1999.2861; MEDLINE 10579965; credited on p. 252 as Joseph Moag, Northwestern Kellogg, without middle initial). Across three experimental and market-simulation studies, the four-author paper examines how social relationships affect partner selection, search activity, market surplus, and individual profitability under varying negotiator power. Because the article and published abstract are jointly written, individual sentences cannot be assigned to Moag.',
+          title: 'Coauthored 1998–99 Negotiation Papers (JEBO & OBHDP)',
+          text: 'Coauthored two widely cited Kellogg negotiation papers with Max H. Bazerman: "A matter of trust" with Kathleen L. Valley [McGinn] in Journal of Economic Behavior & Organization 34(2) (1998, pp. 211–238; DOI 10.1016/S0167-2681(97)00054-1, corroborated on McGinn’s 2024 HBS CV p. 5, comparing bargaining across communication media) and "The Negotiation Matching Process: Relationships and Partner Selection" with Ann E. Tenbrunsel and Kimberly A. Wade-Benzoni in Organizational Behavior and Human Decision Processes 80(3) (Dec. 1999, pp. 252–283; DOI 10.1006/obhd.1999.2861; MEDLINE 10579965; credited as Joseph Moag, Northwestern Kellogg, without middle initial), examining across three studies how social relationships affect partner selection, search activity, and market surplus. Because both papers are jointly written, individual sentences cannot be assigned to Moag.',
           confidence: 'verified'
         },
         {
@@ -2464,21 +2543,38 @@
           confidence: 'verified'
         }
       ],
+      chartNotes:
+        'Unassigned namesake lead: a 1992 Chicago Urban League report ("Maintaining Set-Aside Programs Under School Decentralization," ERIC ED404411, with Nikolas C. Theodore) names "Joseph S. Moag" without "Jr.", degree, or Kellogg affiliation — because son Joseph S. Moag Jr. shared the exact same name in Chicago, leave authorship unassigned unless a League staff list disambiguates father vs. son.',
+      nextLookups: [
+        'Check Chicago Urban League 1992–94 staff rosters to determine whether coauthor Joseph S. Moag (ERIC ED404411) was Prof. Joseph S. Moag or his son Joseph S. Moag Jr.'
+      ],
       documents: [
         doc('johnMoagCensus1930'),
         doc('marieMoagCensus1950'),
         doc('josephMoagNorthwestern1960'),
         doc('josephMoagWorkshop1966'),
+        doc('josephMoagCornish1971'),
+        doc('josephMoagSherbrooke1974'),
+        doc('josephMoagSherbrooke1977'),
         doc('josephMoagObit2010')
       ],
       sources: [
         { label: '1930 & 1950 U.S. Federal Censuses (Detroit, MI & Chicago, IL)', url: 'https://www.ancestry.com/' },
         { label: 'Chicago Tribune — Northwestern Business Faculty Appointment (Sept. 25, 1960, p. 23)', url: 'https://www.newspapers.com/image/374686992/' },
         { label: 'Alton Evening Telegraph — Dr. Joseph Moag Workshop (May 21, 1966, p. A-5)', url: 'https://www.newspapers.com/image/14793083/' },
-        { label: 'Chicago Tribune — Prof. Joseph S. Moag Obituary (Oct. 31, 2010, Sec. 1, p. 32)', url: 'https://www.newspapers.com/image/233325682/' },
+        { label: 'The Journal of Finance 22 (1967, p. 543) — Moag, Carleton & Lerner (DOI)', url: 'https://doi.org/10.1111/j.1540-6261.1967.tb00291.x' },
+        { label: 'The Journal of Finance 24 (1969, p. 613) — Moag & Lerner (DOI)', url: 'https://doi.org/10.1111/j.1540-6261.1969.tb00386.x' },
+        { label: 'Northwestern University Arch — Alan F. Cornish Vita Listing Prof. J. S. Moag (Aug. 1971, p. ii)', url: 'https://arch.library.northwestern.edu/downloads/9s161651q?locale=en#page=4' },
+        { label: 'Université de Sherbrooke — Faculté d’administration 1974–75 Calendar (Visiting Prof. Joe Moag, p. 21)', url: 'https://www.usherbrooke.ca/registraire/fileadmin/sites/registraire/Annuaires_en_PDF/1970-1980/1974-1975_administration.PDF#page=21' },
+        { label: 'Université de Sherbrooke — Faculté d’administration 1977–78 Calendar (MBA & M.Sc. Rosters, pp. 26 & 35)', url: 'https://www.usherbrooke.ca/registraire/fileadmin/sites/registraire/Annuaires_en_PDF/1970-1980/1977-1978_administration.PDF#page=23' },
+        { label: 'Robert J. Bies — "Interactional (In)Justice" Retrospective on Bies & Moag (1986) (MIT PDF)', url: 'https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Justice/Interactional%28In%29JusticeTheSacredAndTheProfane_Bies.pdf#page=2' },
+        { label: 'Valley, Moag & Bazerman (1998) — "A matter of trust," JEBO 34(2), pp. 211–238 (DOI)', url: 'https://doi.org/10.1016/S0167-2681(97)00054-1' },
+        { label: 'Kathleen L. McGinn (HBS CV, 2024, p. 5) — Valley, Moag & Bazerman (1998) Listing', url: 'https://www.hbs.edu/ris/Profile%20Files/AcademicVita_McGinn_202501_91f5aec9-c144-445c-9c17-05a5bcd13c88.pdf#page=5' },
         { label: 'Tenbrunsel, Wade-Benzoni, Moag & Bazerman (1999) — OBHDP 80(3), pp. 252–283 (DOI)', url: 'https://doi.org/10.1006/obhd.1999.2861' },
         { label: 'EuropePMC / MEDLINE 10579965 — The Negotiation Matching Process (1999 Abstract)', url: 'https://europepmc.org/article/MED/10579965' },
-        { label: 'Bies & Moag (1986) — Interactional Justice (MIT / ResearchGate)', url: 'https://www.researchgate.net/' },
+        { label: 'Chicago Tribune — Prof. Joseph S. Moag Obituary (Oct. 31, 2010, Sec. 1, p. 32)', url: 'https://www.newspapers.com/image/233325682/' },
+        { label: 'Chicago Tribune (Legacy.com) — Nov. 2010 Kellogg Colleagues’ Tributes (MORS Chair & Bangkok)', url: 'https://www.legacy.com/us/obituaries/chicagotribune/name/joseph-moag-obituary?id=2797312' },
+        { label: 'ERIC ED404411 — 1992 Chicago Urban League Report (Joseph S. Moag, Father vs. Son Unassigned Lead)', url: 'https://files.eric.ed.gov/fulltext/ED404411.pdf#page=3' },
         { label: 'Haben Funeral Home — Joseph S. "Joe" Moag Jr. Obituary (Dec. 2023)', url: 'https://www.habenfuneral.com/' }
       ]
     },
@@ -2492,13 +2588,13 @@
       branch: 'moag',
       generation: 2,
       status: 'verified',
-      tagline: 'Vice President at Leo Burnett Advertising who met his wife of 63 years at the agency',
+      tagline: 'Vice President (Systems Development) at Leo Burnett Advertising who met his wife of 63 years at the agency',
       summary:
-        'Younger brother of John A. Moag Sr. and Prof. Joseph Stewart Moag (enumerated as James R., age 16, on the 1950 Ingleside Ave. Census and named as "James (Linda) Moag" in Joseph’s 2010 Chicago Tribune obituary). Elected Vice President at Leo Burnett Co. in May 1982 (after a 25+ year career there) and settled in Northbrook, Illinois, with wife Linda (married 63 years, 1962–2025) and sons Andrew and Christopher.',
+        'Younger brother of John A. Moag Sr. and Prof. Joseph Stewart Moag (enumerated as James R., age 16, on the 1950 Ingleside Ave. Census and named as "James (Linda) Moag" in Joseph’s 2010 Chicago Tribune obituary). Elected Vice President (Manager of Systems Development) at Leo Burnett, U.S.A., Chicago in May 1982 (after a 25+ year career there) and settled in Northbrook, Illinois, with wife Linda (married 63 years, 1962–2025) and sons Andrew and Christopher.',
       tidbits: [
         {
-          title: 'Vice President & 63-Year Romance at Leo Burnett Advertising',
-          text: 'Elected Vice President at Chicago advertising powerhouse Leo Burnett Co. in May 1982 (Chicago Tribune, May 20, 1982). Per wife Linda Marie (née Volkers) Moag’s Nov. 9, 2025 Chicago Tribune obituary, they met while both worked at Leo Burnett and were married for 63 years.',
+          title: 'Vice President (Systems Development) & 63-Year Romance at Leo Burnett Advertising',
+          text: 'Elected Vice President at Chicago advertising powerhouse Leo Burnett, U.S.A. in May 1982 (Chicago Tribune, May 20, 1982); Broadcasting magazine’s May 31, 1982 "Fates & Fortunes" column (p. 83) specifies his role as Manager of Systems Development among three new VPs (alongside media computer systems director Robert Blumer and associate creative director Linda Reynolds). Per wife Linda Marie (née Volkers) Moag’s Nov. 9, 2025 Chicago Tribune obituary, they met while both worked at Leo Burnett and were married for 63 years.',
           confidence: 'verified'
         },
         {
@@ -2513,6 +2609,7 @@
       ],
       sources: [
         { label: 'Chicago Tribune — Elected VP, Leo Burnett Co. (May 20, 1982, Sec. 2, p. 5)', url: 'https://www.newspapers.com/image/387906447/' },
+        { label: 'Broadcasting Magazine — "Fates & Fortunes": James Moag, Manager of Systems Development, Leo Burnett U.S.A. (May 31, 1982, p. 83)', url: 'https://www.worldradiohistory.com/Archive-All-BC/Broadcasting-Magazine/BC-1982/BC-1982-05-31.pdf#page=83' },
         { label: 'Chicago Tribune — Linda M. Moag Obituary (Nov. 9, 2025, Sec. 1, p. 21)', url: 'https://www.newspapers.com/image/1270899336/' },
         { label: 'Chicago Tribune — Prof. Joseph S. Moag Obituary (Oct. 31, 2010, Sec. 1, p. 32)', url: 'https://www.newspapers.com/image/233325682/' }
       ]
@@ -2559,6 +2656,7 @@
       nextLookups: [
         '[FSC/Affiliate Lookup] View scanned Sept. 3, 1937 Alabama Certificate of Death (FHL Film 1908557, DGS 004198745, Image 2762, Cert #22354, ARK https://www.familysearch.org/ark:/61903/1:1:JDTM-3XS) for exact date, cause of death, hospital, informant, and Alice S. Moag details.',
         'Obtain the original VA Master Index card (NARA RG 15, NAID 76193916, Military Date Mar. 10, 1919) for unit and service dates.',
+        'Request the July 10, 1923 marriage entry from Archdiocese of Detroit closed-parish records for former St. Patrick / Cathedral of SS. Peter & Paul (John R. & Adelaide, where officiant Fr. John J. Hunt served in 1923; DPL BHC 1286 Reel 84 ends 1911 and Reel 88 covers the separate Jesuit SS. Peter & Paul parish only).',
         'Check 1924 Pi Psi / Book-Cadillac society notes and 1928 WAFD radio logs to test whether those Detroit "Jack Moag" leads refer to John Andrew Moag.'
       ],
       documents: [
@@ -2619,6 +2717,11 @@
           confidence: 'strong-lead'
         }
       ],
+      chartNotes:
+        '1923 Detroit wedding parish disambiguation: Official Catholic Directory (1923, pp. 335 & 337) places wedding officiant Rev. John J. Hunt at the Cathedral of SS. Peter & Paul / former St. Patrick parish (John R. & Adelaide), distinct from the Jesuit SS. Peter & Paul church (Jefferson & St. Antoine). Because DPL Burton Historical Collection BHC 1286 St. Patrick marriage Reel 84 ends in 1911 (while Reel 88 1914–30 covers only the Jesuit parish), a July 10, 1923 sacramental entry must be requested from Archdiocese of Detroit closed-parish archives (officiant’s assignment alone does not prove wedding venue).',
+      nextLookups: [
+        'Request the July 10, 1923 Moag–Flemming sacramental marriage entry via Archdiocese of Detroit closed-parish records for St. Patrick / Cathedral of SS. Peter & Paul (John R. & Adelaide; DPL BHC 1286 Reel 84 ends 1911).'
+      ],
       documents: [
         doc('beatriceFlemmingBirth1902'),
         doc('beatriceFlemmingCensus1920'),
@@ -2630,6 +2733,8 @@
         { label: 'Michigan Birth Return #1896 — Beatrice Fleming, father Albert (July 29, 1902, Detroit)', url: 'https://www.ancestry.com/imageviewer/collections/62374/images/i2283858-00078' },
         { label: '1920 U.S. Federal Census — Albert W. & Ida Flemming with Beatrice (421 Brooklyn Ave., Archive.org)', url: 'https://archive.org/download/14thcensusofpopu806unit/page/n264.jpg' },
         { label: 'Michigan Marriage Return #251023 — Jack A. Moog [Moag] & Beatrice A. Flemming (July 10, 1923)', url: 'https://www.ancestry.com/imageviewer/collections/9093/images/41326_342238-00201' },
+        { label: 'Official Catholic Directory (1923, pp. 335 & 337) — Rev. John J. Hunt & Two Detroit SS. Peter & Paul Churches', url: 'https://archive.org/download/officialcatholic1923unse/page/335.jpg' },
+        { label: 'Detroit Public Library BHC 1286 — Archdiocese of Detroit Register Reel Index (pp. 50 & 53)', url: 'https://d2qp1eesgvzzix.cloudfront.net/uploads/forms/Index-of-Roman-Catholic-Church-Records-from-Archdiocese-of-Detroit.pdf#page=50' },
         { label: 'The Detroit News — Beatrice (Flemming) Moag Death Notice (Apr. 22, 1927, p. 52)', url: 'https://www.newspapers.com/image/1378899210/' },
         { label: 'Michigan Certificate of Death, File #58281495 (Apr. 21, 1927, Detroit)', url: 'https://www.ancestry.com/' },
         { label: 'Rosie’s Genealogy World — Flemming / Deimel Family (Detroit)', url: 'https://www.rosiesgenealogyworld.com/' }
@@ -2796,7 +2901,10 @@
       ],
       dnaLinks: ['dna-ulster', 'dna-scotland', 'dna-wales'],
       chartNotes:
-        '1900–1920 censuses, 1906 birth/death certificates for Dorothy Marie and Edwin, and the 1926 death certificate document his family and career. His own birthplace is reported as Hamilton, Ontario (1906/1926) and Smiths Falls, Canada (Jan. 1906).',
+        '1900–1920 censuses, 1906 birth/death certificates for Dorothy Marie and Edwin, and the 1926 death certificate document his family and career. His own birthplace is reported as Hamilton, Ontario (1906/1926) and Smiths Falls, Canada (Jan. 1906). U.S. Official Register rosters confirm his Detroit postal carrier service in 1909 and 1911 (he is absent from the 1907 Detroit list, and 1911 was the last Postal Service volume); check DPL BHC 1286 Reel 78 (St. Vincent marriage index) for July 12, 1899 and Detroit naturalization holdings (Wayne Co. RG 85-36, BHC 1257, NARA Chicago RG 21) for his pre-1900 naturalization.',
+      nextLookups: [
+        'Check Detroit Public Library BHC 1286 Reel 78 (St. Vincent marriage index, 1867–1930) for the July 12, 1899 Stewart Moag & Mary Clancy marriage and Wayne Co. / NARA RG 21 naturalization petitions through June 1900.'
+      ],
       documents: [
         doc('andrewMoagOwenSound1881'),
         doc('moagClancyMarriage1899'),
@@ -2816,6 +2924,7 @@
       sources: [
         { label: '1881 Census of Canada — Owen Sound, Grey North, Ontario', url: 'https://www.ancestry.com/' },
         { label: 'Michigan Marriage Return — Stewart Moag & Mary Clancy (July 12, 1899, Detroit)', url: 'https://www.ancestry.com/' },
+        { label: 'Detroit Public Library BHC 1286 — St. Vincent Parish Reel Index (p. 56, Reel 78)', url: 'https://d2qp1eesgvzzix.cloudfront.net/uploads/forms/Index-of-Roman-Catholic-Church-Records-from-Archdiocese-of-Detroit.pdf#page=50' },
         { label: '1900 U.S. Federal Census — Stuart, Mary & Infant John Moag (Detroit, Archive.org)', url: 'https://archive.org/download/12thcensusofpopu751unit/page/n359.jpg' },
         { label: 'Michigan Certificate of Birth #291 — Dorothy Marie Moag (Jan. 14, 1906, Detroit)', url: 'https://www.ancestry.com/imageviewer/collections/62374/images/62374_302022005611_0356-00043' },
         { label: 'Michigan Certificate of Death #742 — Dorothy Marie Moag (Feb. 18, 1906, Detroit)', url: 'https://www.ancestry.com/imageviewer/collections/60872/images/44471_354668-00446' },
@@ -2863,7 +2972,10 @@
       ],
       dnaLinks: ['journey-munster', 'dna-munster'],
       chartNotes:
-        'Wayne Co. Birth Return #1649 (Mar. 10, 1872, Ward 9, father John Clancy wood dealer) is stronger primary evidence than the later-reported Mar. 12, 1874 date, but lacks Ann’s maiden name and conflicts on Ann’s birthplace; seek Mary’s Detroit Catholic baptismal entry to settle 1872 vs. 1874 definitively.',
+        'Wayne Co. Birth Return #1649 (Mar. 10, 1872, Ward 9, father John Clancy wood dealer) is stronger primary evidence than the later-reported Mar. 12, 1874 date, but lacks Ann’s maiden name and conflicts on Ann’s birthplace. Next parish target (guided by mother Ann’s 1894 funeral at St. Vincent’s): Detroit Public Library BHC 1286 Reel 20 (starts with St. Vincent baptisms 1866–77 under St. Boniface) for Mary’s 1872–74 baptism and Reel 78 marriage index for July 12, 1899.',
+      nextLookups: [
+        'Inspect Detroit Public Library BHC 1286 Reel 20 (St. Vincent baptisms 1866–77, filed at start of St. Boniface reel) for Mary Ann Clancy (1872–74) and Reel 78 marriage index for July 12, 1899.'
+      ],
       documents: [
         doc('maryClancyBirth1872'),
         doc('johnClancyCensus1880'),
@@ -2884,6 +2996,7 @@
       ],
       sources: [
         { label: 'Michigan Birth Return #1649 — Mary Clancy (Mar. 10, 1872, Ward 9 Detroit)', url: 'https://www.ancestry.com/imageviewer/collections/62374/images/i2283833-00572' },
+        { label: 'Detroit Public Library BHC 1286 — St. Vincent Baptism (Reel 20) & Marriage (Reel 78) Index', url: 'https://d2qp1eesgvzzix.cloudfront.net/uploads/forms/Index-of-Roman-Catholic-Church-Records-from-Archdiocese-of-Detroit.pdf#page=50' },
         { label: '1880 & 1910 U.S. Federal Censuses (Detroit, MI)', url: 'https://www.ancestry.com/' },
         { label: 'Michigan Marriage Return — Stewart Moag & Mary Clancy (July 12, 1899)', url: 'https://www.ancestry.com/' },
         { label: '1900 U.S. Federal Census — Stuart, Mary & Infant John Moag (Detroit, Archive.org)', url: 'https://archive.org/download/12thcensusofpopu751unit/page/n359.jpg' },
@@ -2914,8 +3027,8 @@
         'The Chicago marriage license names Joseph B. Weber and Ida Bies. Continuous 1910–1940 censuses document their owned 2916 Burling St. home and plumbing contracting business (including daughter Marie in 1910, 1920, and 1940). His December 9, 1942 Chicago Tribune editorial obituary and death notice identify him as a master plumber since 1905, a captain in the old Chicago Zouaves, and father of seven children.',
       tidbits: [
         {
-          title: 'Captain in the Old Chicago Zouaves & Master Plumber Since 1905',
-          text: 'His Dec. 9, 1942 Chicago Tribune editorial obituary and companion death notice record that the lifelong Chicago resident served as a captain in the old Chicago Zouaves, worked in plumbing throughout his adult life (master plumber since 1905; Plumbing Contractors Association member), and was survived by widow Ida and seven children (Dorothy Donovan, Edith Myers, Marie Moag, Joseph G., Isabel Christensen, Angela Schmidt, and Robert L.).',
+          title: 'Captain in the Old Chicago Zouaves & Master Plumber (2911 N. Halsted Shop)',
+          text: 'His Dec. 9, 1942 Chicago Tribune editorial obituary and companion death notice record that the lifelong Chicago resident served as a captain in the old Chicago Zouaves, worked in plumbing throughout his adult life (master plumber since 1905; Plumbing Contractors Association member), and was survived by widow Ida and seven children (Dorothy Donovan, Edith Myers, Marie Moag, Joseph G., Isabel Christensen, Angela Schmidt, and Robert L.). Library of Congress Chicago telephone directories (Sept. 1942 White Pages p. 1562 & Classified Plumbers p. 685) list his plumbing shop at 2911 N. Halsted (LAK vw-9480) alongside residence 2916 N. Burling (LAK vw-1930); the June 1943 White Pages (p. 1584) still carried both numbers six months after his death (just before Ida’s July 4, 1943 death), before Jos. B. Weber disappeared from the Sept. 1943 classified plumbers roster (p. 608).',
           confidence: 'verified'
         },
         {
@@ -2936,7 +3049,7 @@
       ],
       dnaLinks: ['journey-saarland', 'dna-nw-germany', 'dna-belgium'],
       chartNotes:
-        'The 1870 and 1880 schedules differ about the children’s birthplaces, and the 1930 Chicago census (2916 Burling St.) gives France for Joseph’s mother (vs. Germany elsewhere). Joseph is continuously documented 1870–1942.',
+        'The 1870 and 1880 schedules differ about the children’s birthplaces, and the 1930 Chicago census (2916 Burling St.) gives France for Joseph’s mother (vs. Germany elsewhere). Joseph is continuously documented 1870–1942 (with a posthumous June 1943 White Pages subscriber listing at 2911 N. Halsted / 2916 N. Burling; the separate W. Addison "Ida Weber" and N. Mozart / N. Linder "Jos B Weber" directory listings are unrelated).',
       documents: [
         doc('matthewWeberCensus1870'),
         doc('matthewWeberCensus1880'),
@@ -2944,10 +3057,15 @@
         doc('josephWeberCensus1910'),
         doc('josephWeberCensus1920'),
         doc('josephWeberCensus1940'),
+        doc('josephWeberPlumbers1942'),
         doc('josephWeberObit1942'),
-        doc('josephWeberNotice1942')
+        doc('josephWeberNotice1942'),
+        doc('josephWeberDirectory1943')
       ],
       sources: [
+        { label: 'Chicago Classified Telephone Directory (Sept. 1942, p. 685 — Jos. B. Weber, Plumbers, LoC)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04798x:usteledirec04798x_0356/full/4200,/0/default.jpg' },
+        { label: 'Chicago Alphabetical Telephone Directory (Sept. 1942, p. 1562 — 2911 N. Halsted & 2916 N. Burling, LoC)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04800x:usteledirec04800x_0371/full/4200,/0/default.jpg' },
+        { label: 'Chicago Alphabetical Telephone Directory (June 1943, p. 1584 — Posthumous Shop & Residence Listing, LoC)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04807x:usteledirec04807x_0379/full/4200,/0/default.jpg' },
         { label: 'Chicago Tribune — Joseph B. Weber Obituary & Death Notice (Dec. 9, 1942, p. 26)', url: 'https://www.newspapers.com/image/370748612/' },
         { label: 'Cook County Marriage Certificate — Joseph B. Weber & Ida Bies (Sept. 18, 1894)', url: 'https://www.ancestry.com/' },
         { label: '1910 U.S. Federal Census — Joseph B., Ida & Children (2916 Burling St.)', url: 'https://www.ancestry.com/imageviewer/collections/7884/images/31111_4328163-00985' },

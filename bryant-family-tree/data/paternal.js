@@ -3249,6 +3249,11 @@
           confidence: 'verified'
         },
         {
+          title: 'Corn Exchange Bank Career (1925–1935 Press), 1954 Jury Panel & 1965 Scranton Obituary',
+          text: 'Contemporary banking and regional press fill out his career and Buck Hill Falls years: on Jan. 10, 1925 The Commercial and Financial Chronicle (Vol. 120, No. 3107, p. 159) reported Corn Exchange Bank appointed Mathias J. Fischer, formerly its Accountant, as Assistant Cashier; the bank’s June 13, 1929 Staten Island Advance statement (as of June 1, 1929, William & Beaver Sts.) already listed him as Secretary & Treasurer, and the Jan. 16, 1935 Brooklyn Times Union (p. 11) again reported his appointment as Secretary and Treasurer (leaving the exact appointment sequence vs. 1928–42 directory "assistant cashier" entries unresolved pending board minutes). Later, The Morning Call (Jan. 5, 1954, p. 21) listed Mathias J. Fischer of Buck Hill Falls on the Feb. 1954 Monroe County petit jury panel (actual service unconfirmed), and his July 31, 1965 Scranton Tribune obituary (p. 1) notes his East Orange years, a Buck Hill Falls summer home from 1929 before ~20 years’ residence, parents Mathias J. Sr. and Louise Draeger Fischer, two sons, and widow "the former Laura Merwin" (supporting the 1921 NJ bride-index spelling Merwin over Mervin on his PA death certificate).',
+          confidence: 'verified'
+        },
+        {
           title: 'Died July 30, 1965 in Buck Hill Falls—101 Days After Muriel',
           text: 'Pennsylvania Certificate of Death #070409-65 records his passing at age 79 in Buck Hill Falls, Barrett Twp., Monroe County, PA (myocardial failure due to metastatic carcinoma; spouse Laura Mervin Fischer; parents Mathias J. Fischer Sr. and Louies Draeger; cremated July 31, 1965 at Rosedale Crematory, Orange, NJ)—just 101 days after daughter Muriel’s April 20, 1965 death.',
           confidence: 'verified'
@@ -3260,7 +3265,11 @@
         }
       ],
       dnaLinks: ['dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: 'Brooklyn marriage #2949 (1907), Brooklyn birth #14183 (1909), Manhattan marriage #3516 (1925), 1910–1940 censuses, PA death cert #070409-65, and his parents’ 1882 Manhattan marriage #13634 lock his NYC birth (Apr. 23, 1886) and parental origins (father Austria; mother Baltimore, Maryland).',
+      chartNotes: 'Brooklyn marriage #2949 (1907), Brooklyn birth #14183 (1909), Manhattan marriage #3516 (1925), 1910–1940 censuses, PA death cert #070409-65, and his parents’ 1882 Manhattan marriage #13634 lock his NYC birth (Apr. 23, 1886) and parental origins (father Austria; mother Baltimore, Maryland). Unconfirmed 1915 lead: The Brooklyn Citizen (Feb. 19, 1915, p. 3, corroborated by Brooklyn Eagle p. 11) lists "Matthias J. Fischer" speaking on "Deplorable Effect of War" at a Bedford/Central YMCA public-speaking dinner at the University Club—no speech text, occupation, or residence supplied; do not assign identity or personal views from the title alone.',
+      nextLookups: [
+        'Inspect Corn Exchange Bank Trust Co. board minutes / sworn banking reports to resolve the 1929 vs. Jan. 1935 Secretary & Treasurer appointment sequence alongside 1928–42 directory "assistant cashier" listings',
+        'Obtain New Jersey Marriage Return Vol. 12, p. 508 (June 7, 1921, Laura Merwin) and check Bedford/Central YMCA 1915 class registers before assigning the Feb. 18, 1915 "Deplorable Effect of War" speech lead'
+      ],
       documents: [
         {
           file: 'sources/fischer-haas-1907-nyc-marriage.jpg',
@@ -3335,6 +3344,15 @@
           notes: 'Both are listed as boarders. Compare Mathias’s parental birthplaces in 1910.'
         },
         {
+          file: 'sources/mathias-fischer-1925-chronicle-cashier.jpg',
+          thumb: 'sources/thumbs/mathias-fischer-1925-chronicle-cashier.jpg',
+          title: 'Corn Exchange Bank Appoints Mathias J. Fischer Assistant Cashier — Jan. 10, 1925 Chronicle (p. 159)',
+          year: 1925,
+          type: 'newspaper',
+          citation: 'The Commercial and Financial Chronicle, Vol. 120, No. 3107, January 10, 1925, p. 159 (FRASER / Federal Reserve Bank of St. Louis)',
+          notes: 'Unsigned banking-trade brief reporting Corn Exchange Bank appointed Mathias J. Fischer, formerly Accountant, as Assistant Cashier (supplies employer omitted by 1928 Orange directory; publication date only).'
+        },
+        {
           file: 'sources/mathias-fischer-1965-pa-death-cert.jpg',
           thumb: 'sources/thumbs/mathias-fischer-1965-pa-death-cert.jpg',
           title: 'Mathias J. Fischer — 1965 PA Certificate of Death',
@@ -3355,8 +3373,14 @@
       ],
       sources: [
         { label: 'NYC Historical Vital Records — Marriage Cert #2949, Matthias J. Fischer & Ella A. Haas (Apr. 2, 1907)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/8143410' },
+        { label: 'FRASER — The Commercial & Financial Chronicle (Jan. 10, 1925, p. 159): Corn Exchange Bank Appoints Mathias J. Fischer Assistant Cashier', url: 'https://fraser.stlouisfed.org/docs/publications/cfc/cfc_19250110.pdf#page=43' },
+        { label: 'Staten Island Advance — Corn Exchange Bank Trust Co. Officer Roster (June 13, 1929, p. 3)', url: 'https://www.newspapers.com/image/1349806779/' },
+        { label: 'Brooklyn Times Union — "M. J. Fischer Promoted" Secretary & Treasurer (Jan. 16, 1935, p. 11)', url: 'https://www.newspapers.com/image/577528917/' },
         { label: '1940 U.S. Federal Census — East Orange, Essex Co., NJ (481 Springdale Ave., ED 7-83, Sheet 9A, NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/nj/essex-county/ed/7-83/m-t0627-02331-00142.jpg' },
+        { label: 'The Morning Call (Allentown, PA) — Monroe County Petit Jurors Drawn: Buck Hill Falls (Jan. 5, 1954, p. 21)', url: 'https://www.newspapers.com/image/280361986/' },
+        { label: 'The Tribune (Scranton, PA) — "M. J. Fischer Dies After Illness" Naming Laura Merwin (July 31, 1965, p. 1)', url: 'https://www.newspapers.com/image/527389139/' },
         { label: 'The Times-Union (Albany, NY) — Mathias J. Fischer Obituary (Aug. 1, 1965, p. B-6)', url: 'https://www.newspapers.com/image/1400960709/' },
+        { label: 'The Brooklyn Citizen — Unconfirmed Lead: YMCA Dinner Speaker Matthias J. Fischer (Feb. 19, 1915, p. 3)', url: 'https://www.newspapers.com/image/542493938/' },
         { label: 'Pennsylvania Certificate of Death #070409-65 — Mathias J. Fischer (July 30, 1965)', url: 'https://www.ancestry.com/' },
         { label: '1910 Brooklyn, 1918 WWI Draft & 1920 Bloomfield Censuses', url: 'https://www.ancestry.com/' },
         { label: 'A History of Walpole, New Hampshire, Vol. II (1963)', url: 'https://archive.org/' }
@@ -3395,7 +3419,10 @@
         }
       ],
       dnaLinks: ['dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: 'The death index and obituary support the date and place. Neither supplies a medical cause.',
+      chartNotes: 'The death index and obituary support the date and place. Neither supplies a medical cause. Unconfirmed Brooklyn leads (not yet verified as Ella Amelia Haas): (1) Jan. 10, 1901 Brooklyn Citizen (p. 10) lists an "Ella Haas" in Trinity Church (East New York) Sunday School’s "Japanese Fan Drill" at Penn-Fulton Hall (plausible age ~12 & locality, but no age, parents, or address); (2) Dec. 2, 1905 Brooklyn Times Union (p. 7) lists an "Ella Haas" on the reception committee of Warren Council, Daughters of Liberty at Arion Hall alongside arrangements chair "Mrs. S. MacLouchlan" (closely resembling 1907 marriage witness Sophie MacLauchlan of 58 Doscher St.) and inside guard "Mrs. Haas"—identity remains provisional.',
+      nextLookups: [
+        'Check Trinity Church (East New York) Sunday School rolls (c. 1901) and Warren Council, Daughters of Liberty minutes (Dec. 1905) before assigning the 1901 and 1905 Brooklyn "Ella Haas" press leads'
+      ],
       documents: [
         {
           file: 'sources/ella-haas-1888-birth-cert.jpg',
@@ -3484,6 +3511,8 @@
         { label: 'NYC Historical Vital Records — Marriage Cert #2949, Matthias J. Fischer & Ella A. Haas (Apr. 2, 1907)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/8143410' },
         { label: 'NYC Historical Vital Records — Birth Cert #14183, Muriel Elenor Fischer (May 9, 1909)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/2121471' },
         { label: 'New York Times Death Notice — Ella A. (Haas) Fischer (Mar. 6, 1919, p. 11)', url: 'https://www.newspapers.com/image/20480242/?article=51b6df37-8523-4567-a10d-662414a6deb8' },
+        { label: 'The Brooklyn Citizen — Unconfirmed Lead: Trinity Church "Japanese Fete" Listing Ella Haas (Jan. 10, 1901, p. 10)', url: 'https://www.newspapers.com/image/541903556/' },
+        { label: 'Brooklyn Times Union — Unconfirmed Lead: Warren Council, Daughters of Liberty Listing Ella Haas & Mrs. S. MacLouchlan (Dec. 2, 1905, p. 7)', url: 'https://www.newspapers.com/image/542509206/' },
         { label: 'New Jersey Death Index — Ella A. Fischer (Mar. 1919, Orange, NJ)', url: 'https://www.ancestry.com/' },
         { label: '1910 Brooklyn Census & 1918 Orange, NJ WWI Draft Card', url: 'https://www.ancestry.com/' },
         { label: 'A History of Walpole, New Hampshire, Vol. II (1963)', url: 'https://archive.org/' }
@@ -6764,6 +6793,16 @@
         'Date of marriage: January 12, 1952 (certified Baltimore City, Court of Common Pleas license)',
         'Groom: ROBERT F. DONOVAN — residence Baltimore, Md. (code 24), age 23, white, born New Jersey ("N.J."), occupation Salesman, single',
         'Privacy & caveat: Other party omitted from scan for privacy; probable match to Robert Fischer Donovan (b. May 25, 1928, East Orange, NJ) pending license application (date differs by 1 week and bride’s surname differs from Walpole History Vol. II, p. 82)'
+      ].join('\n')
+    },
+    'mathias-fischer-1925-chronicle-cashier.jpg': {
+      sourceUrl: 'https://fraser.stlouisfed.org/docs/publications/cfc/cfc_19250110.pdf#page=43',
+      transcript: [
+        '### THE COMMERCIAL & FINANCIAL CHRONICLE • VOL. 120, NO. 3107 (JAN. 10, 1925), PAGE 159',
+        'Section & placement: "ITEMS ABOUT BANKS, TRUST COMPANIES, &C." — right column, below National City Bank and above Charles L. Doty',
+        'Verbatim notice (public domain): "The Corn Exchange Bank of this city has appointed Mathias J. Fischer, formerly the Accountant, an Assistant Cashier."',
+        'Source archive: Federal Reserve Bank of St. Louis (FRASER), cfc_19250110.pdf, p. 43 / printed p. 159',
+        'Evidentiary note: Contemporary unsigned banking-trade brief; confirms Corn Exchange Bank employer omitted in 1928 Orange directory (publication date only; does not resolve 1929 vs. 1935 Secretary & Treasurer appointment sequence)'
       ].join('\n')
     }
   };
