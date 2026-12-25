@@ -873,8 +873,8 @@
           confidence: 'strong-lead'
         },
         {
-          title: '68-Year Marriage & Eastern Shore Retirement (1970–2011)',
-          text: 'Owned and operated the family food-packing business before relocating to Maryland’s Eastern Shore in 1970 with wife Gertrude Garman "Trudy" Lang; survived by Trudy, four children, and brother Robert Lang of Sarasota, FL (Star-Democrat, Jan. 12, 2011).',
+          title: '68-Year Marriage, C.C. Lang & Son Presidency & Eastern Shore Retirement (1970–2011)',
+          text: 'Named "Charles E. Lang now president of the firm" in his father’s Aug. 30, 1956 Bel Air Aegis obituary; owned and operated the family food-packing business before relocating to Maryland’s Eastern Shore in 1970 with wife Gertrude Garman "Trudy" Lang; survived by Trudy, four children, and brother Robert Lang of Sarasota, FL (Star-Democrat, Jan. 12, 2011).',
           confidence: 'verified'
         }
       ],
@@ -959,6 +959,7 @@
         { label: 'WWII Draft Registration Card — Charles Edwin Lang (Oct. 16, 1940, Fold3)', url: 'https://www.fold3.com/file/539911494' },
         { label: '1950 U.S. Federal Census — Baltimore County, MD (Long Green Rd., ED 3-155, Sheet 2, NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Maryland/43290879-Maryland-216497/43290879-Maryland-216497-0003.jpg' },
         { label: 'The Baltimore Sun — Lang–Garman Betrothal (Apr. 5, 1942, p. 62)', url: 'https://www.newspapers.com/image/373596058/' },
+        { label: 'The Aegis (Bel Air, MD) — Charles G. Lang Obituary Naming President Charles E. Lang (Aug. 30, 1956, p. 7)', url: 'https://www.newspapers.com/image/868383076/' },
         { label: 'The Star-Democrat (Easton, MD) — Charles E. Lang Obituary (Jan. 12, 2011, p. 11)', url: 'https://www.newspapers.com/image/116049906/' },
         { label: 'U.S. Patent US2302701A — Pickle Pricker (Google Patents)', url: 'https://patents.google.com/patent/US2302701A/en' },
         { label: 'Gertrude "Trudy" Garman Lang Obituary (Legacy, 2019)', url: 'https://www.legacy.com/' },
@@ -986,6 +987,7 @@
         }
       ],
       dnaLinks: ['journey-hesse'],
+      chartNotes: 'The Aug. 30, 1956 Bel Air Aegis obituary for Charles G. Lang names her among surviving daughters as "Mrs. Harold Stewart" (omitting given name; corroborated by her Apr. 30, 1963 Sun death notice naming husband Harold W. Stewart of Lang Valley Farm).',
       documents: [
         {
           file: 'sources/charles-g-lang-1956-eveningsun-obit.jpg',
@@ -1054,6 +1056,7 @@
       sources: [
         { label: 'Baltimore City Birth Certificate B12015 — Elizabeth Lang (Apr. 2, 1915, MSA CM1135-106)', url: 'https://archive.org/download/reclaim-the-records-baltimore-maryland-birth-certificates-1875-1922-cm-1135-101/Reclaim_The_Records_-_Baltimore_Maryland_Birth_Certificates_-_1875-1922_-_CM1135-106/page/n360.jpg' },
         { label: 'Baltimore City Death Certificate 63-04999 — Elizabeth M. Stewart (Apr. 29, 1963, MSA CE502-342)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-ce-502-000095-387/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_ce502_000342/page/n996.jpg' },
+        { label: 'The Aegis (Bel Air, MD) — Charles G. Lang Obituary Naming Mrs. Harold Stewart (Aug. 30, 1956, p. 7)', url: 'https://www.newspapers.com/image/868383076/' },
         { label: 'The Baltimore Sun — Elizabeth M. (Lang) Stewart Death Notice (Apr. 30, 1963, p. 36)', url: 'https://www.newspapers.com/image/376385421/' },
         { label: 'FamilySearch — Charles Gottlieb Lang Family', url: 'https://www.familysearch.org/' },
         { label: 'German Marylanders — Charles Gottlieb Lang', url: 'https://www.germanmarylanders.org/' }
@@ -1081,8 +1084,8 @@
           confidence: 'verified'
         },
         {
-          title: '1941 Roland Park Country School Diploma (June 4, 1941 Baltimore Sun)',
-          text: 'The June 4, 1941 Baltimore Sun (p. 10, "15 Diplomas Presented At Roland Park School") lists full name Charlotte Emma Lang among the fifteen June 3 commencement graduates of Roland Park Country School.',
+          title: '1940–41 Roland Park Country School Lacrosse & June 1941 Diploma',
+          text: 'The Baltimore Evening Sun names Charlotte Lang as a projected Roland Park Country School goalkeeper against Bryn Mawr on May 23, 1940 (p. 41, "Goal, Charlotte Lang or Valerie Edwards"—advance preview without proof of a start) and second among nine returning members of Coach Amanda Norris’s RPCS lacrosse squad on May 16, 1941 (p. 43, "Captain Nancy Potter, Charlotte Lang"). Weeks later, the June 4, 1941 Baltimore Sun (p. 10, "15 Diplomas Presented At Roland Park School") lists full name Charlotte Emma Lang among the fifteen June 3 commencement graduates.',
           confidence: 'verified'
         },
         {
@@ -1092,6 +1095,7 @@
         }
       ],
       dnaLinks: ['journey-hesse'],
+      chartNotes: 'The Aug. 30, 1956 Bel Air Aegis obituary for Charles G. Lang names his surviving daughter as "Mrs. Frank Downey," whereas the 1955 directory lists "Wm F. Downey" (husband William Frank Downey Jr., d. Sept. 11, 1983)—preserve both printed forms without inferring a separate marriage.',
       documents: [
         {
           file: 'sources/charles-g-lang-1956-eveningsun-obit.jpg',
@@ -1158,7 +1162,10 @@
         }
       ],
       sources: [
+        { label: 'The Evening Sun (Baltimore) — RPCS Lacrosse Goalkeeper Preview: Charlotte Lang (May 23, 1940, p. 41)', url: 'https://www.newspapers.com/image/369742076/' },
+        { label: 'The Evening Sun (Baltimore) — RPCS Returning Lacrosse Squad: Charlotte Lang (May 16, 1941, p. 43)', url: 'https://www.newspapers.com/image/369762068/' },
         { label: 'The Baltimore Sun — Roland Park Country School Commencement (June 4, 1941, p. 10)', url: 'https://www.newspapers.com/image/374033199/' },
+        { label: 'The Aegis (Bel Air, MD) — Charles G. Lang Obituary Naming Mrs. Frank Downey (Aug. 30, 1956, p. 7)', url: 'https://www.newspapers.com/image/868383076/' },
         { label: 'The Baltimore Sun — William F. Downey Jr. Obituary (Sept. 20, 1983, p. B5)', url: 'https://www.newspapers.com/image/369808674/' },
         { label: 'Baltimore City Birth Certificate — Charlotte Emma Lang (1922)', url: 'https://www.ancestry.com/' },
         { label: 'FamilySearch — Charlotte E. Lang Downey', url: 'https://www.familysearch.org/' },
@@ -1191,13 +1198,22 @@
           confidence: 'verified'
         },
         {
+          title: 'Probable Jan. 12, 1952 Baltimore City Marriage Return (License #25627, Groom Crop)',
+          text: 'Maryland State Archives Marriage Return SM259-12 (Baltimore City License No. 25627, serial 00597, Jan. 12, 1952; bride omitted from crop for privacy) records single salesman Robert F. Donovan, age 23, born in New Jersey and residing in Baltimore, matching his May 25, 1928 East Orange, NJ birth and 1950 Baltimore residence. Identification is probable pending the original license application, as the Jan. 12 return differs by one week and in the bride’s surname from Walpole History Vol. II (p. 82).',
+          confidence: 'strong-lead'
+        },
+        {
           title: 'Limits of the executor’s deed',
           text: 'The saved fiduciary deed names Robert as executor. Obtain the full Walpole probate file for additional land transfers and heirs.',
           confidence: 'strong-lead'
         }
       ],
       dnaLinks: ['journey-munster', 'dna-bavaria-austria'],
-      chartNotes: 'The June 11, 2020 Bozeman Daily Chronicle death notice is a 2-line Dokken-Nelson announcement naming no relatives or origin; linking Bozeman 2020 to Baltimore 1975 rests on name, May 1928 age match, and the external Dokken-Nelson/Tribute Archive listing.',
+      chartNotes: 'The June 11, 2020 Bozeman Daily Chronicle death notice is a 2-line Dokken-Nelson announcement naming no relatives or origin; linking Bozeman 2020 to Baltimore 1975 rests on name, May 1928 age match, and the external Dokken-Nelson/Tribute Archive listing. Unconfirmed Parker Pen lead: the Aug. 1957 Parker Pen Shoptalker ("Portrait of a Winning Team," pp. 8–9) lists both "D. R. Dayhoff Jr." (2nd row, 7th—distinct from stepfather Don R. Dayhoff Sr.) and "R. F. Donovan" (3rd row, 3rd) at the Janesville sales meeting without full given names or kinship; do not assign Parker employment from the caption alone.',
+      nextLookups: [
+        'Inspect Baltimore City marriage license application #25627 (Jan. 1952) to confirm the groom and reconcile the 1-week/bride-surname variance with Walpole History Vol. II, p. 82',
+        'Check Parker Pen Co. 1956–58 sales territory lists (Baltimore/Lutherville) or personnel notices to verify whether "R. F. Donovan" in the Aug. 1957 Shoptalker group portrait is Robert Fischer Donovan'
+      ],
       documents: [
         {
           file: 'sources/robert-donovan-1946-draft.jpg',
@@ -1207,6 +1223,15 @@
           type: 'military',
           citation: 'U.S., World War II / Post-War Selective Service Registration Cards, Baltimore County Local Board No. 2 (May 27, 1946, Fold3)',
           notes: 'Signed Robert F. Donovan; locks May 25, 1928 birth in East Orange, New Jersey, RFD 7 Pikesville residence, and contact Mrs. M. E. Donovan (mother).'
+        },
+        {
+          file: 'sources/robert-donovan-1952-baltimore-marriage-license.jpg',
+          thumb: 'sources/thumbs/robert-donovan-1952-baltimore-marriage-license.jpg',
+          title: 'Robert F. Donovan — Probable Jan. 12, 1952 Baltimore Marriage Return (License #25627, Groom Only)',
+          year: 1952,
+          type: 'marriage',
+          citation: 'Maryland State Archives, SM259-12 (SR 90663, n599), Baltimore City Marriage License #25627 / Serial 00597 (Jan. 12, 1952; bride omitted)',
+          notes: 'Groom-only crop (other party omitted for privacy): single salesman Robert F. Donovan, 23, born NJ, Baltimore residence. Probable match to Robert Fischer Donovan pending license application (differs by 1 week and bride’s surname from Walpole History Vol. II, p. 82).'
         },
         {
           file: 'sources/robert-a-lang-1946-eveningsun-rifle.jpg',
@@ -1293,6 +1318,8 @@
       sources: [
         { label: 'Selective Service Registration Card — Robert Fischer Donovan (May 27, 1946, Fold3)', url: 'https://www.fold3.com/file/540729387' },
         { label: 'The Baltimore Sun — Muriel Donovan Wedding (May 6, 1951, p. 110)', url: 'https://www.newspapers.com/image/373967238/' },
+        { label: 'Maryland State Archives SM259-12 (n599) — Baltimore Marriage Return #25627 / 00597, Groom Robert F. Donovan (Jan. 12, 1952)', url: 'https://archive.org/download/reclaim-the-records-maryland-marriage-certificates-1951-1981-msa-sm-259/Reclaim_The_Records_-_Maryland_Marriage_Certificates_1951-1981_-_msa_sm259_-_00012/page/n599.jpg' },
+        { label: 'Parker Pen Shoptalker (Aug. 1957, pp. 8–9) — Unconfirmed Lead Naming D. R. Dayhoff Jr. & R. F. Donovan (Internet Archive)', url: 'https://archive.org/download/466SheafferCatalogOfDeskSets1970s39Pages_201410/787-parker-shoptalker-1957-august_text.pdf#page=5' },
         { label: 'Bozeman Daily Chronicle — Robert Donovan Death Notice (June 11, 2020, p. A7)', url: 'https://www.newspapers.com/image/956561550/' },
         { label: 'Cheshire County Registry of Deeds (NH) — Vol. 748 p. 98 & Fiduciary/Warranty Deeds', url: 'https://www.nhdeeds.org/' },
         { label: 'Dokken-Nelson Funeral Service / Tribute Archive — Robert F. Donovan (2020)', url: 'https://www.tributearchive.com/' },
@@ -1458,14 +1485,19 @@
           confidence: 'verified'
         },
         {
-          title: 'M. Knoedler & Co. Fine-Art Ledgers (1945–1950): Gilbert Stuart, Winslow Homer & Thomas Eakins',
-          text: 'Handwritten M. Knoedler & Co. sales and commission ledgers (Getty Research Institute, 2012.M.54, Boxes 74 & 96) document Charles G. Lang of "Lang Valley Farm, Glen Arm, Md." acquiring and consigning major American works: Gilbert Stuart’s "Gabriel Manigault" (CA 1858, Apr. 17, 1945, $8,500; consigned June 9, 1949, CA 3314), Edward Lamson Henry’s "Judge Duffy at Sag Harbor" (A 2700, Dec. 8, 1945, $600), Winslow Homer’s "Milking Time" (CA 2621, Mar. 6, 1946, $22,500 incl. $2,750 Knoedler commission), Thomas Eakins’s "Baby at Play" (A 2913, Apr. 10, 1946, $14,000, "Glenarme, Maryland" — now National Gallery of Art, acc. 1982.76.5), and two American School works attributed to Rembrandt Peale ("George Washington") and Henry Inman ("Niagara Falls") ($1,500 pair, Mar. 31, 1947 return canceled Apr. 1, 1947; CA 2838–39). On June 27, 1950 (Folio 137), Knoedler entered both Homer’s "Milking Time" (CA 3640, asking $27,500) and Eakins’s "Baby at Play" (CA 3641, asking $20,000) for Charles Lang of Glen Arm. These are dealer records without Lang’s personal signature or correspondence.',
+          title: 'M. Knoedler & Co. Fine-Art Ledgers & Cards (1945–1954): Stuart, Homer, Eakins → John Hay Whitney',
+          text: 'M. Knoedler & Co. sales books, stock/commission books, and numerical inventory/customer cards (Getty Research Institute, 2012.M.54, Boxes 9, 74, 77, 96, 97, 118, 164, 172, 173) tie six major American paintings on a single customer card ("Lang, Charles G., Lang Valley Farm, Glen Arm, Md.", Box 118 item 168): Gilbert Stuart’s "Gabriel Manigault" (CA 1858, Apr. 17, 1945, $8,500; consigned June 9, 1949 as CA 3314; returned to owner [RTO] Mar. 19, 1951), Edward Lamson Henry’s "Judge Duffy at Sag Harbor" (A 2700, Dec. 8, 1945, $600; undated card note mentions a theft, insurance settlement, recovery, and reimbursement with no date, place, or link to Lang personally), Winslow Homer’s "Milking Time" (CA 2621, Mar. 6, 1946, $22,500 incl. $2,750 comm.; consigned June 27, 1950 as CA 3640, sent to Dallas Museum Mar. 12–Nov. 12, 1951, then RTO), Thomas Eakins’s "Baby at Play" (A 2913, Apr. 10, 1946, $14,000, from Babcock Galleries; consigned June 27, 1950 as CA 3641; sent to Dwight Art Gallery Oct. 11–18, 1950 & Dallas Museum Mar. 12–Nov. 12, 1951; sold May 13, 1954 to John Hay Whitney in Sales Book 17 p. 68 alongside two credit works by Camille Pissarro & Jean-Louis Forain plus $14,000—do not treat the $14,000 balance as the standalone Eakins price or Lang’s proceeds—now National Gallery of Art, acc. 1982.76.5), and two American School pictures attributed to Rembrandt Peale ("George Washington") & Henry Inman ("Niagara Falls") ($1,500 pair; Mar. 31, 1947 return canceled Apr. 1, 1947; consigned CA 2838–39; RTO June 3, 1954). All are dealer records without Lang’s personal signature.',
           confidence: 'verified'
         },
         {
-          title: '1949 Fort Worth Loan Exhibition & NGA Provenance Link',
-          text: 'The National Gallery of Art provenance for Thomas Eakins’s "Baby at Play" (acc. 1982.76.5) aligns with the Knoedler April 1946 sale and June 1950 consignment and cites Fort Worth 1949 exhibition no. 21—strengthening the identification of the "Charles G. Lang" named in the March 12, 1949 Fort Worth Star-Telegram loan exhibition list, though the original exhibition catalogue and signed loan form have not yet been inspected.',
-          confidence: 'strong-lead'
+          title: '1948 Columbus & 1949 Fort Worth Museum Consignments Confirm Exhibition Loan',
+          text: 'The reverse faces of Knoedler cards A 2913 (Eakins) and CA 2621 (Homer) show both paintings shipped together to the Columbus Gallery of Fine Arts (Sept. 23 – Dec. 20, 1948) and the Fort Worth Art Association (Feb. 17 – Apr. 25, 1949 for Eakins; Feb. 17 – Apr. 27, 1949 for Homer), directly corroborating NGA acc. 1982.76.5 (Fort Worth 1949 no. 21) and the March 12, 1949 Fort Worth Star-Telegram loan list naming Charles G. Lang (signed loan forms not yet located).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Bel Air Aegis Obituary (Aug. 30, 1956): Horse-and-Wagon Start & Bel Air Fair Guernseys',
+          text: 'The Bel Air Aegis (Aug. 30, 1956, p. 7, "Charles G. Lang, Packer Dies At 66") notes he began making deliveries for his father by horse and wagon, kept his Guernsey herd at Lang Valley Farm in Glen Arm, exhibited cattle at the Bel Air Fair, and identifies survivors Jennie, "Mrs. Harold Stewart and Mrs. Frank Downey," VP Robert A. Lang, and "Charles E. Lang now president of the firm."',
+          confidence: 'verified'
         },
         {
           title: 'Apr. 27, 1914 Marriage & Aug. 27, 1956 Baltimore Death Certificate (7844)',
@@ -1481,7 +1513,7 @@
       dnaLinks: ['journey-hesse', 'dna-nw-germany', 'dna-bavaria-austria'],
       chartNotes: 'The 1945 Guernsey report prints "Langvalley Farms," Knoedler Sales Book 14 (1945–46) writes "Lang Valley Farm, Glen Arm" (and "Glenarme" on p. 272), and the 1956 obituaries use "Long Valley Farm." The 1945 newspaper gives no registered name for the bull. Knoedler ledgers (Getty 2012.M.54) are dealer entries without customer signatures.',
       nextLookups: [
-        'Inspect M. Knoedler & Co. Sales Book 17 (Box 77, Getty 2012.M.54) for the May 1954 sale of Thomas Eakins’s "Baby at Play" to John Hay Whitney, plus Knoedler Daybooks (Boxes 281 & 284) for invoices/letters around Mar. 6 & Apr. 10, 1946 and June 27, 1950, and the 1949 Fort Worth exhibition catalogue (no. 21)'
+        'Check non-digitized M. Knoedler & Co. correspondence and financial records at Getty Research Institute (2012.M.54: Daybooks Boxes 281 & 284; NY Correspondence Boxes 803 [1946] & 877 [1950]; Outgoing Copies 1596–97; Financial Invoices/Whitney sales tickets 4317–18, 4328, 4347–49) for Lang’s original letters, May 13, 1954 CA 3641 settlement terms, or signed loan agreements, plus the 1949 Fort Worth exhibition catalogue (no. 21)'
       ],
       documents: [
         {
@@ -1566,6 +1598,24 @@
           notes: 'Dealer sales entry for Charles G. Lang (initial D crossed through with G above) of "Lang Valley Farm, Glen Arm, Md." purchasing Gilbert Stuart’s portrait "Gabriel Manigault" (CA 1858, 25×30) for $8,500.'
         },
         {
+          file: 'sources/charles-g-lang-1945-knoedler-customer-card.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1945-knoedler-customer-card.jpg',
+          title: 'M. Knoedler & Co. Customer Card (Box 118, #168) — All Six Lang Valley Farm Paintings (1945–47)',
+          year: 1945,
+          type: 'vital',
+          citation: 'Getty Research Institute, M. Knoedler & Co. Records (2012.M.54), Series IV, Box 118, Customers, item 168 (1945–1947)',
+          notes: 'Single dealer customer summary card for "Lang, Charles G., Lang Valley Farm, Glen Arm, Md." listing all six 1945–47 paintings: Gilbert Stuart ($8,500), E. L. Henry ($600), Winslow Homer ($22,500 / $2,750 comm.), Thomas Eakins ($14,000), and the Peale/Inman-attributed pair ($1,500, Mar. 31, 1947 return canceled Apr. 1, 1947).'
+        },
+        {
+          file: 'sources/charles-g-lang-1945-knoedler-henry-card.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1945-knoedler-henry-card.jpg',
+          title: 'M. Knoedler & Co. Inventory Card A2700 — E. L. Henry "Judge Duffy at Sag Harbor" (Dec. 8, 1945)',
+          year: 1945,
+          type: 'vital',
+          citation: 'Getty Research Institute, M. Knoedler & Co. Records (2012.M.54), Series IV, Box 164, item 0668 recto (A2700, Dec. 8, 1945)',
+          notes: 'Records sale of E. L. Henry’s "Judge Duffy at Sag Harbor" (14¾×15⅜, from Robt. C. Vose, Boston) to Chas. G. Lang on Dec. 8, 1945 for $600 (folio 251). Undated pencil note records theft, insurance settlement, recovery, and reimbursement with no date, place, or link to Lang personally.'
+        },
+        {
           file: 'sources/charles-g-lang-1946-knoedler-homer.jpg',
           thumb: 'sources/thumbs/charles-g-lang-1946-knoedler-homer.jpg',
           title: 'M. Knoedler & Co. Sales Book 14 (p. 270) — Winslow Homer "Milking Time" ($22,500, Mar. 6, 1946)',
@@ -1584,6 +1634,15 @@
           notes: 'Dealer sales entry for Charles G. Lang of "Glenarme, Maryland" purchasing Thomas Eakins’s "Baby at Play" (A 2913, 48×32, signed/dated lower right "Eakins ’76") for $14,000—now in the National Gallery of Art (acc. 1982.76.5).'
         },
         {
+          file: 'sources/charles-g-lang-1949-knoedler-stuart-card.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1949-knoedler-stuart-card.jpg',
+          title: 'M. Knoedler & Co. Card CA3314 — Gilbert Stuart "Gabriel Manigault" Consigned & Returned (1949–51)',
+          year: 1949,
+          type: 'vital',
+          citation: 'Getty Research Institute, M. Knoedler & Co. Records (2012.M.54), Series IV, Box 172, item 0977 recto (CA3314, 1949–1951)',
+          notes: 'Records Charles Lang’s June 9, 1949 consignment of Gilbert Stuart’s "Port. of Gabriel Manigault" (ON CA1858, $9,000 net / $12,500 asking) and its March 19, 1951 return to owner ("RTO 3/19/51").'
+        },
+        {
           file: 'sources/charles-g-lang-1950-knoedler-consignment.jpg',
           thumb: 'sources/thumbs/charles-g-lang-1950-knoedler-consignment.jpg',
           title: 'M. Knoedler & Co. Commission Book 4 (Folio 137) — Homer & Eakins Consigned (June 27, 1950)',
@@ -1591,6 +1650,24 @@
           type: 'vital',
           citation: 'Getty Research Institute, M. Knoedler & Co. Records (2012.M.54), Series III, Box 96, Commission Book 4, Folio 137 (PDF p. 191, June 27, 1950)',
           notes: 'Dealer commission spread recording Charles Lang of Glen Arm, Md. consigning Winslow Homer’s "Milking Time" (CA 3640, price $22,500, asking $27,500) and Thomas Eakins’s "Baby at Play" (CA 3641, price $14,000, asking $20,000; no buyer listed on spread).'
+        },
+        {
+          file: 'sources/charles-g-lang-1954-knoedler-eakins-card.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1954-knoedler-eakins-card.jpg',
+          title: 'M. Knoedler & Co. Card CA3641 — Thomas Eakins "Baby at Play": Charles Lang → John Hay Whitney (May 13, 1954)',
+          year: 1954,
+          type: 'vital',
+          citation: 'Getty Research Institute, M. Knoedler & Co. Records (2012.M.54), Series IV, Box 173, item 0160 recto (CA3641, 1950–1954)',
+          notes: 'Directly links consignor Charles Lang (June 27, 1950, ON A2913) to buyer John Hay Whitney (May 13, 1954, Folio 68; sale price blank; reverse logs Dwight Art Gallery Oct. 1950 & Dallas Museum Mar.–Nov. 1951 consignments).'
+        },
+        {
+          file: 'sources/charles-g-lang-1954-knoedler-sales-book-17.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1954-knoedler-sales-book-17.jpg',
+          title: 'M. Knoedler & Co. Sales Book 17 (p. 68) — John Hay Whitney Acquires Eakins "Baby at Play" (May 13, 1954)',
+          year: 1954,
+          type: 'vital',
+          citation: 'Getty Research Institute, M. Knoedler & Co. Records (2012.M.54), Series II, Box 77, Sales Book 17, printed p. 68 (PDF p. 176, May 13, 1954)',
+          notes: 'Records May 13, 1954 transfer of CA 3641 (Eakins’s "Baby at Play") to John Hay Whitney (Manhasset, L.I.) alongside trade-in credits for Camille Pissarro’s "Bouquet de Fleurs" (A 5711) and Jean-Louis Forain’s "Champ du Course" (A 5712) plus $14,000—do not treat $14,000 as the standalone Eakins price or Lang’s proceeds.'
         },
         {
           file: 'sources/charles-g-lang-1949-art-loan.jpg',
@@ -1746,10 +1823,19 @@
         { label: 'Fort Worth Star-Telegram — $2.5M Loan Art Collection (Mar. 12, 1949, p. 3)', url: 'https://www.newspapers.com/image/637922621/' },
         { label: 'Baltimore Sun — 6-Alarm Pickle Plant Fire Photo & Report (Jan. 8, 1953, p. 34)', url: 'https://www.newspapers.com/image/373684529/' },
         { label: 'Muskegon Chronicle — Fremont, MI Plant Strike & NLRB (Nov. 5, 1953, p. 45)', url: 'https://www.newspapers.com/image/1078402080/' },
+        { label: 'Getty Research Institute — M. Knoedler & Co. Customer Card (Box 118, #168): All Six Lang Valley Farm Paintings (1945–47)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL3538231&dps_func=stream' },
         { label: 'Getty Research Institute — M. Knoedler & Co. Sales Book 14, p. 228: Gilbert Stuart "Gabriel Manigault" (Apr. 17, 1945)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL837800&dps_func=stream#page=342' },
+        { label: 'Getty Research Institute — M. Knoedler & Co. Card A2700: E. L. Henry "Judge Duffy at Sag Harbor" (Dec. 8, 1945)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL3622892&dps_func=stream' },
         { label: 'Getty Research Institute — M. Knoedler & Co. Sales Book 14, p. 270: Winslow Homer "Milking Time" (Mar. 6, 1946)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL837800&dps_func=stream#page=384' },
         { label: 'Getty Research Institute — M. Knoedler & Co. Sales Book 14, p. 272: Thomas Eakins "Baby at Play" (Apr. 10, 1946)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL837800&dps_func=stream#page=386' },
+        { label: 'Getty Research Institute — M. Knoedler & Co. Card A2913: Eakins Columbus & Fort Worth Consignments (1946–49)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL3624046&dps_func=stream' },
+        { label: 'Getty Research Institute — M. Knoedler & Co. Card CA2621: Homer Columbus & Fort Worth Consignments (1946–49)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL3658507&dps_func=stream' },
+        { label: 'Getty Research Institute — M. Knoedler & Co. Card CA3314: Gilbert Stuart Consignment & RTO (1949–51)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL3662236&dps_func=stream' },
         { label: 'Getty Research Institute — M. Knoedler & Co. Commission Book 4, Folio 137: Homer & Eakins Consignment (June 27, 1950)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL997235&dps_func=stream#page=191' },
+        { label: 'Getty Research Institute — M. Knoedler & Co. Card CA3641: Eakins Charles Lang → John Hay Whitney (1950–54)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL3658127&dps_func=stream' },
+        { label: 'Getty Research Institute — M. Knoedler & Co. Sales Book 17, p. 68: Whitney Eakins Sale & Credits (May 13, 1954)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL841860&dps_func=stream#page=176' },
+        { label: 'Getty Research Institute — M. Knoedler & Co. Commission Book 5a (Box 97): 1951–54 RTOs & Whitney Sale', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL1039795&dps_func=stream#page=28' },
+        { label: 'The Aegis (Bel Air, MD) — "Charles G. Lang, Packer Dies At 66" (Aug. 30, 1956, p. 7)', url: 'https://www.newspapers.com/image/868383076/' },
         { label: 'National Gallery of Art — Thomas Eakins, "Baby at Play" (Acc. 1982.76.5 Provenance)', url: 'https://www.nga.gov/artworks/61251-baby-play' },
         { label: 'NLRB v. C.C. Lang & Son, 212 F.2d 436 (Justia)', url: 'https://law.justia.com/' },
         { label: 'Baltimore Museum of Industry — C.C. Lang & Son', url: 'https://www.thebmi.org/' },
@@ -2494,9 +2580,10 @@
         { label: 'Brattleboro Reformer Obituary — Don R. Dayhoff (Mar. 26, 1958, p. 12)', url: 'https://www.newspapers.com/image/547980143/' },
         { label: 'Vermont Certificate of Death — State File #0798 (Mar. 25, 1958)', url: 'https://www.ancestry.com/' },
         { label: 'New Hampshire Marriage Record — Nashua, NH (July 26, 1951)', url: 'https://www.ancestry.com/' },
+        { label: 'Parker Pen Shoptalker (Aug. 1957, pp. 8–9) — Unconfirmed Lead Naming D. R. Dayhoff Jr. & R. F. Donovan (Internet Archive)', url: 'https://archive.org/download/466SheafferCatalogOfDeskSets1970s39Pages_201410/787-parker-shoptalker-1957-august_text.pdf#page=5' },
         { label: 'A History of Walpole, New Hampshire, Vol. II (1963)', url: 'https://archive.org/' }
       ],
-      chartNotes: 'Two conflicts remain documented: (1) his mother appears as Almira M. Bordeaux (Kansas) on the 1951 marriage and Almira Mossman (Indiana) on the 1958 death return (1900 Hutchinson census gives Almira, born Kansas); (2) the 1900 census (Jan. 1898, age 2) and 1942–1958 records favor 1898, whereas his 1917 WWI draft card states Jan. 3, 1895.',
+      chartNotes: 'Two conflicts remain documented: (1) his mother appears as Almira M. Bordeaux (Kansas) on the 1951 marriage and Almira Mossman (Indiana) on the 1958 death return (1900 Hutchinson census gives Almira, born Kansas); (2) the 1900 census (Jan. 1898, age 2) and 1942–1958 records favor 1898, whereas his 1917 WWI draft card states Jan. 3, 1895. Note: the Aug. 1957 Parker Pen Shoptalker group portrait ("Portrait of a Winning Team," pp. 8–9) names "D. R. Dayhoff Jr." (distinguished by the Jr. suffix from Don Richard Dayhoff Sr.) alongside an "R. F. Donovan" (unconfirmed lead).',
     },
 
     // =========================================================================
@@ -2526,10 +2613,19 @@
           title: 'Apr. 26, 1882 Marriage, 1909 Estate Account & Mar. 14, 1926 Death Certificate (E08449)',
           text: 'Baltimore Marriage Register CM206-7 records single fruit dealer Chas. C. Lang (28) marrying widow Elizabeth Eckhard (34) on April 26, 1882; Woods’ 1883–86 directories list him in Pickling and Preserving (614 Light St. & Cross Street Market). As executor of mother Caroline Lang’s June 17, 1909 estate account (BES 198, pp. 442–443), he settled her $5,000 estate. Baltimore City Death Certificate E08449 confirms his Baltimore birth (July 29, 1853), pickle-packer trade, parents John Charles Lang and Caroline Muhly, and March 14, 1926 death at 309 Potomac Ave., Brooklyn.',
           confidence: 'verified'
+        },
+        {
+          title: '1905–1925 Maryland Press: Williamson St. Packing House & 1925 Preston Apulia Creamery Sale',
+          text: 'Contemporary Maryland newspapers track C. C. Lang’s early plant expansion: on Apr. 25, 1905 The Baltimore Sun (p. 10) listed minor-privilege approval for "C. C. Lang—To erect addition to shed at 26 Williamson street" (alongside a separate unconfirmed line reading "C. C. Long" at 26 Williamson St.); on Feb. 7, 1908 The Sun (p. 8) reported a $1,400 contract with contractor A. Knell, Jr. for a 1½-story brick packing house (38×50 ft) at "10, 12 and 14 Williamson street for Mr. C. C. Lang" (matching the firm’s 1912 10–30 E. Williamson St. listing; completion unverified); and on Jan. 31, 1925 the Denton Journal (p. 5) reported that Provident State Bank of Preston sold the Apulia Creamery plant to "C. C. Lang, of Baltimore, who will convert the property into a pickle factory" (deed needed to confirm personal vs. firm ownership).',
+          confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
-      chartNotes: '1926 Baltimore death cert E08449 confirms Baltimore birth July 29, 1853 (matching headstone 1853 vs. 1900 census July 1854), pickle-packing business, and parents John Charles Lang & Caroline Muhly; check 1853–54 Baltimore baptisms to reconcile the 1-year census difference.',
+      chartNotes: '1926 Baltimore death cert E08449 confirms Baltimore birth July 29, 1853 (matching headstone 1853 vs. 1900 census July 1854), pickle-packing business, and parents John Charles Lang & Caroline Muhly; check 1853–54 Baltimore baptisms to reconcile the 1-year census difference. Contemporary 1926 Baltimore City Register of Wills indices locate a candidate estate for Charles C. Lang under file 2595 (Will ERD 155 f. 360; Orphans Court Proceedings ERD 146 f. 134; Inventory F-2595 ERD 250 f. 370; Sale Accounts ERD 127 ff. 177/179; Administration Account ERD 285 f. 579; original papers in MSA C3357-46; keep separate Administration Account entry 2895 / ERD 284 f. 454 unmerged).',
+      nextLookups: [
+        'Inspect 1926 Baltimore City Register of Wills original estate papers for Charles C. Lang, file 2595 (MSA C3357-46, loc. 02/42/08/015) and recorded volumes: Will ERD 155 f. 360 (CM219-181 / CR 195-1 / T597-144), Proceedings ERD 146 f. 134 (CM208-156 / CR 333-3), Inventory F-2595 ERD 250 f. 370 (CM200-184 / CR 10377-2), Sale Accounts ERD 127 ff. 177 & 179 (CM191-97 / CR 10624-1), and Administration Account ERD 285 f. 579 (CM193-229 / CR 10038-2; compare separately indexed file 2895 / ERD 284 f. 454 in CM193-228 / C3357-34)',
+        'Check Caroline County land deeds (Jan. 1925) for the Apulia Creamery / Preston pickle-factory purchase and 1853–54 Baltimore Lutheran baptisms to resolve the 1853 vs. 1854 birth-year discrepancy'
+      ],
       documents: [
         {
           file: 'sources/charles-j-lang-1870-census.jpg',
@@ -2636,6 +2732,15 @@
         { label: 'Baltimore Marriage Register CM206-7, folio 175 — Chas. C. Lang & Elizabeth Eckhard (Apr. 26, 1882)', url: 'https://msa.maryland.gov/megafile/msa/coagserm/cm200/cm206/000000/000007/pdf/mdsa_cm206_7.pdf#page=172' },
         { label: 'Baltimore Register of Wills — Caroline Lang First Account (BES 198, pp. 442–443, June 17, 1909)', url: 'https://guide.msa.maryland.gov/pages/item.aspx?ID=CM193-142#image=255' },
         { label: 'Woods’ Baltimore Business Directory — Chas. C. Lang, Pickling & Preserving (1883, p. 1230)', url: 'https://archive.org/download/woodsbaltimoreci1883balt/page/n1239.jpg' },
+        { label: 'The Baltimore Sun — Williamson St. Minor Privileges, C. C. Lang (Apr. 25, 1905, p. 10)', url: 'https://www.newspapers.com/image/371515719/' },
+        { label: 'The Baltimore Sun — 10–14 Williamson St. Brick Packing House Contract, C. C. Lang (Feb. 7, 1908, p. 8)', url: 'https://www.newspapers.com/image/373099973/' },
+        { label: 'Denton Journal — Apulia Creamery Sold to C. C. Lang of Baltimore for Pickle Factory (Jan. 31, 1925, p. 5)', url: 'https://www.newspapers.com/image/7422979/' },
+        { label: 'Baltimore Register of Wills — 1926 Wills Index CM220-6 p. 183: Charles C. Lang, ERD 155 f. 360', url: 'https://msa.maryland.gov/megafile/msa/coagserm/cm200/cm220/000000/000006/pdf/msa_cm220_000006.pdf#page=92' },
+        { label: 'Baltimore Register of Wills — 1926 Proceedings Index CM209-28 p. 185: ERD 146 f. 134', url: 'https://msa.maryland.gov/megafile/msa/coagserm/cm200/cm209/000000/000028/pdf/msa_cm209_000028.pdf#page=94' },
+        { label: 'Baltimore Register of Wills — 1926 Inventories Index CM201-9 p. 185: F-2595, ERD 250 f. 370', url: 'https://msa.maryland.gov/megafile/msa/coagserm/cm200/cm201/000000/000009/pdf/msa_cm201_000009.pdf#page=98' },
+        { label: 'Baltimore Register of Wills — 1926 Sale Accounts Index CM192-7 p. 185: File 2595, ERD 127 ff. 177/179', url: 'https://msa.maryland.gov/megafile/msa/coagserm/cm100/cm192/000000/000007/pdf/msa_cm192_000007.pdf#page=102' },
+        { label: 'Baltimore Register of Wills — 1926 Administration Accounts Index CM194-17 p. 185: File 2595, ERD 285 f. 579 (2895 unmerged)', url: 'https://msa.maryland.gov/megafile/msa/coagserm/cm100/cm194/000000/000017/pdf/msa_cm194_000017.pdf#page=102' },
+        { label: 'Maryland State Archives — Baltimore City Estate Papers Container MSA C3357-46 (1926, Files 2579–2615)', url: 'https://guide.msa.maryland.gov/pages/item.aspx?ID=C3357-46' },
         { label: 'Baltimore Sun Death Notice — Charles Conrad Lang (Mar. 16, 1926, p. 24)', url: 'https://www.newspapers.com/article/the-baltimore-sun-obituary-for-charles-c/212790974/' },
         { label: '1880, 1900 & 1910 Baltimore Federal Censuses + Headstone Photo', url: 'https://www.ancestry.com/' },
         { label: 'FamilySearch — Charles Conrad Lang & Elizabeth Kratz', url: 'https://www.familysearch.org/' },
@@ -6594,6 +6699,71 @@
         'Row CA 3640: Winslow Homer, "Milking Time" (38¼ × 24; ON CA 2621) — Price $22,500; Asking Price $27,500 (ref. 43241)',
         'Row CA 3641: Thomas Eakins, "Baby at Play" (48 × 32; S+DLR "Eakins ’76"; ON A 2913; owner "do") — Price $14,000; Asking Price $20,000 (ref. 43267)',
         'Status on spread: Asking prices listed separately from base price column; Sold To column blank on this spread (no personal statement by Lang)'
+      ].join('\n')
+    },
+    'charles-g-lang-1945-knoedler-customer-card.jpg': {
+      sourceUrl: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL3538231&dps_func=stream',
+      transcript: [
+        '### M. KNOEDLER & CO. • CUSTOMER CARD (BOX 118, ITEM 168 · 1945–1947)',
+        'Collection: Getty Research Institute, M. Knoedler & Co. Records (2012.M.54), Series IV, Box 118, Customers, item 168',
+        'Customer header: W.F.D. — "Lang, Charles G., Lang Valley Farm, Glen Arm, Md." (no client signature)',
+        '4/17/45: CA1858 Ptg by Gilbert Stuart, "Gabriel Manigault" (25 × 30) — $8,500',
+        '12/8/45: A2700 Ptg. by Edward Lamson Henry, "Judge Duffy at Sag Harbor" — $600',
+        '3/6/46: CA2621 Ptg by Winslow Homer, "Milking Time" — Sold for $22,500; Our commission $2,750',
+        '4/10/46: A2913 Ptg. by Thomas Eakins, "Baby at Play" — $14,000',
+        '3/31/47 & 4/1/47: RETURN (A3669 American School att. Rembrandt Peale "George Washington" & A3670 American School att. Henry Inman "Niagara Falls", the two $1,500), reversed next day ("CANCEL RETURN FOLIO 314")'
+      ].join('\n')
+    },
+    'charles-g-lang-1945-knoedler-henry-card.jpg': {
+      sourceUrl: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL3622892&dps_func=stream',
+      transcript: [
+        '### M. KNOEDLER & CO. • INVENTORY CARD A2700 (DECEMBER 8, 1945)',
+        'Collection: Getty Research Institute, M. Knoedler & Co. Records (2012.M.54), Series IV, Box 164, item 0668 recto',
+        'Artist & title: Henry, E. L. — "Judge Duffy at Sag Harbor" (14¾ × 15⅜), Stock No. A.2700',
+        'Cost & asking: Original cost $235 (Robt. C. Vose, 559 Boylston St., Boston, 11/15/43); Asking price $350',
+        'Sold to: CHAS. G. LANG — Date 12/8/45, S.P. $600, Folio 251',
+        'Undated pencil remark: "(PAINTING STOLEN: SETTLEMENT MADE BY INSURANCE CO., PTG. RECOVERED, INSURANCE CO. REIMBURSED)" — no date, place, or responsible person stated (do not link theft to Lang personally)'
+      ].join('\n')
+    },
+    'charles-g-lang-1949-knoedler-stuart-card.jpg': {
+      sourceUrl: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL3662236&dps_func=stream',
+      transcript: [
+        '### M. KNOEDLER & CO. • COMMISSION CARD CA3314 (1949–1951)',
+        'Collection: Getty Research Institute, M. Knoedler & Co. Records (2012.M.54), Series IV, Box 172, item 0977 recto',
+        'Artist & title: STUART, Gilbert — "Port. of Gabriel Manigault" (25 × 30), Stock No. CA3314 (ON CA1858)',
+        'Consignor & date: Remarks "6/9/49 Charles Lang / ON CA1858" (Cost $9,000 net; Asking price $12,500)',
+        'Disposition: "RTO 3/19/51" (Returned to Owner March 19, 1951 per Getty guide p. 21)'
+      ].join('\n')
+    },
+    'charles-g-lang-1954-knoedler-eakins-card.jpg': {
+      sourceUrl: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL3658127&dps_func=stream',
+      transcript: [
+        '### M. KNOEDLER & CO. • COMMISSION CARD CA3641 (1950–1954)',
+        'Collection: Getty Research Institute, M. Knoedler & Co. Records (2012.M.54), Series IV, Box 173, item 0160 recto',
+        'Artist & title: EAKINS, Thomas — "Baby at Play" (48 × 32; typed "S&DLR \'Eakins 70\'" [\'76 on Sales Book 14]; ON A2913)',
+        'Consignor & pricing: Remarks "Charles Lang 6:27:50" — Original cost $14,000; Asking price $20,000',
+        'Sold to: John Hay Whitney — Date 5/13/54, S.P. blank, Folio 68 (reverse logs Dwight Art Gallery Oct. 11–18, 1950 & Dallas Museum Mar. 12–Nov. 12, 1951)'
+      ].join('\n')
+    },
+    'charles-g-lang-1954-knoedler-sales-book-17.jpg': {
+      sourceUrl: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL841860&dps_func=stream#page=176',
+      transcript: [
+        '### M. KNOEDLER & CO. • SALES BOOK 17, PRINTED PAGE 68 (MAY 13, 1954)',
+        'Collection: Getty Research Institute, M. Knoedler & Co. Records (2012.M.54), Series II, Box 77, PDF p. 176',
+        'Date & buyer: May 13, 1954 — John Hay Whitney, Manhasset, L.I.',
+        'Artwork sold: CA 3641 (ref. 31) — Painting by Thomas Eakins, "Baby at Play" (48 × 32; linked to consignor Charles Lang via Card CA3641 and Commission Book 5a, Folio 31)',
+        'Trade-in credits: CREDIT A 5711 Painting by Camille Pissarro, "Bouquet de Fleurs" (28¾ × 23¾) and A 5712 Painting by Jean Louis Forain, "Champ du Course" (46 × 35½, ON A1075)',
+        'Cash balance: "Plus $14,000" — do not treat $14,000 as the standalone sale price of Baby at Play or Charles Lang’s proceeds'
+      ].join('\n')
+    },
+    'robert-donovan-1952-baltimore-marriage-license.jpg': {
+      sourceUrl: 'https://archive.org/download/reclaim-the-records-maryland-marriage-certificates-1951-1981-msa-sm-259/Reclaim_The_Records_-_Maryland_Marriage_Certificates_1951-1981_-_msa_sm259_-_00012/page/n599.jpg',
+      transcript: [
+        '### MARYLAND • BALTIMORE CITY MARRIAGE LICENSE #25627 (JAN. 12, 1952 · GROOM CROP)',
+        'Record source: Maryland State Archives SM259-12 (SR 90663, frame n599), Baltimore City License No. 25627, serial 00597',
+        'Date of marriage: January 12, 1952 (certified Baltimore City, Court of Common Pleas license)',
+        'Groom: ROBERT F. DONOVAN — residence Baltimore, Md. (code 24), age 23, white, born New Jersey ("N.J."), occupation Salesman, single',
+        'Privacy & caveat: Other party omitted from scan for privacy; probable match to Robert Fischer Donovan (b. May 25, 1928, East Orange, NJ) pending license application (date differs by 1 week and bride’s surname differs from Walpole History Vol. II, p. 82)'
       ].join('\n')
     }
   };
