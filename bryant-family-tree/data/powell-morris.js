@@ -440,7 +440,7 @@
         }
       ],
       chartNotes:
-        'Privacy guard: potentially living profile — only the pre-existing public Nov. 7, 1967 Baltimore Sun clip is attached directly (zero new scans, PDFs, vital/census files, or portraits); public academic and 1967–72 MSMJ service records are cited by canonical URL only, and he also appears in Bishop Noble C. Powell’s Oct. 17, 1941 Sun family photo and 1950 Baltimore census. Unconfirmed publication leads (not attributed): journal author indexes list "Powell TH" for an Orthopedics 7(1) Jan. 1984 p. 12 letter (DOI metadata also names Robert D. D’Ambrosia; no institution, full middle name, or text inspected) and three Orthopaedic Review entries (Feb. 1987, Dec. 1987, May 1988; PubMed 3453964, 2976149, 2971917 — initials only, no affiliations or abstracts).',
+        'Privacy guard: potentially living profile — only the pre-existing public Nov. 7, 1967 Baltimore Sun clip is attached directly (zero new scans, PDFs, vital/census files, or portraits); public academic and 1967–72 MSMJ service records are cited by canonical URL only, and he also appears in Bishop Noble C. Powell’s Oct. 17, 1941 Sun family photo and 1950 Baltimore census. Unconfirmed publication leads (not attributed): Orthopedics Vol. 7 No. 12 annual index (Dec. 1984, pp. 1868, 1872; Archive.org sim_orthopedics_1984_7_index/page/n3/mode/1up) indexes a Jan. 1984 p. 12 letter under "Powell TH" (DOI 10.3928/0147-7447-19840101-03 metadata also names Robert D. D’Ambrosia; no institution, full middle name, or text inspected — do not presume a joint letter or attribute authorship), and PubMed lists three initials-only "Powell TH" entries in Orthopaedic Review: Feb. 1987 16(2):127–128 Letter "Cervical radiculopathy." (PMID 3453964), Dec. 1987 16(12):963–964 Letter "Manipulative therapy." (PMID 2976149), and May 1988 17(5):441–442 Journal Article "Manipulative therapy." (PMID 2971917) — no affiliations, given names, or abstracts available.',
       nextLookups: [
         'Request or inspect the Princeton Mudd Manuscript Library 1954 History senior thesis (ark:/88435/dsp01gf06g3815) if examining thesis text or signature.',
         'Locate the original AMA publication "Volunteer Physicians for Viet Nam" (summarized in Dec. 1972 MSMJ p. 27) for exact tour dates and hospital assignments.',
@@ -659,8 +659,8 @@
         'Brother of Margaret Glenn "Margie" (Morris) Powell and Katharine "Kathy" (Morris) Loomis, and only son of Owen Morris Sr. and Priscilla Moore Spalding. Educated at Thomas Jefferson High School, Episcopal High School, the University of Virginia, and the University of Richmond (graduate), with service in the U.S. Army. Built an executive career with American Tobacco Co., Eskimo Pie, C.F. Sauer Co., and (after relocating to Philadelphia in 1977) as Director of Purchasing for Whitman’s Chocolates and Tasty Baking Co. Married Elsie Tucker Ellerson for 51 years; served on the vestry and as Sunday School Superintendent of St. James’s Episcopal Church in Richmond; died Nov. 20, 2011 at age 75.',
       tidbits: [
         {
-          title: 'Executive Behind Five Classic American Brands',
-          text: 'His Nov. 27, 2011 Richmond Times-Dispatch obituary confirms his career with American Tobacco Co., Eskimo Pie, Richmond’s C.F. Sauer Co., and (from 1977 in Philadelphia) as Director of Purchasing for Whitman’s Chocolates and Tasty Baking Co.',
+          title: 'Executive Behind Five Classic American Brands (1977–90 Business Press)',
+          text: 'Contemporary Richmond and Philadelphia business press corroborates his Nov. 27, 2011 obituary career arc across American Tobacco Co., Eskimo Pie, C.F. Sauer Co., Whitman’s Chocolates, and Tasty Baking Co.: the Mar. 25, 1977 Richmond Times-Dispatch (p. 16, Business Briefs) reports Owen Morris Jr., commodity buyer for The C. F. Sauer Co., leaving to become director of purchasing for the Whitman’s Chocolates division of Pet, Inc. (succeeded at Sauer by W. H. G. Stevenson III; effective date not specified); the May 1, 1981 Philadelphia Inquirer (p. 12-C, Ewart Rouse) reports chairman Philip J. Baur Jr.’s announcement promoting purchasing agent Owen Morris (no suffix printed) to succeed retiring director of purchasing Peter Kaiser at Tasty Baking Co.; and the Nov. 25, 1990 Philadelphia Inquirer (viewer p. 33, Julia C. Martinez) quotes director of purchasing Owen Morris Jr. estimating that unbudgeted fuel, delivery, and packaging cost increases could cost Tasty Baking several hundred thousand dollars (continuation on p. 9-C not inspected).',
           confidence: 'verified'
         },
         {
@@ -721,9 +721,13 @@
           notes: 'Enumerates Owen Morris Jr. (14, b. Virginia) at 2118 Stuart Ave. with parents Owen Sr. & Priscilla S. Morris.'
         }
       ],
+      chartNotes: '1977 Richmond and 1981/1990 Philadelphia Inquirer business notices confirm the Sauer → Whitman’s (Pet, Inc.) → Tasty Baking purchasing-director arc (note the Nov. 25, 1990 continuation on p. 9-C was not inspected, and neither the 1977 nor 2011 Richmond notices connect Owen Jr. to a separate Richmond IRS adviser named Owen Morris — leave that attribution open).',
       sources: [
         { label: '1950 U.S. Federal Census — Richmond, VA ED 119-253, Sheet 8 (NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Virginia/43290879-Virginia-028019/43290879-Virginia-028019-0009.jpg' },
         { label: 'Thomas Jefferson High School — The Monticello (1953 Junior Roster, p. 70, Internet Archive)', url: 'https://archive.org/download/classmates-yearbook-24968-1953-thomas-jefferson-high-school/24968.pdf#page=76' },
+        { label: 'Richmond Times-Dispatch — Business Briefs: C. F. Sauer to Whitman’s Chocolates (Mar. 25, 1977, p. 16 via Newspapers.com)', url: 'https://www.newspapers.com/image/829971201/' },
+        { label: 'The Philadelphia Inquirer — "Changes continue at Tasty Baking" (May 1, 1981, p. 12-C via Newspapers.com)', url: 'https://www.newspapers.com/image/172061612/' },
+        { label: 'The Philadelphia Inquirer — "How one firm is coping with fuel costs" (Nov. 25, 1990, viewer p. 33 via Newspapers.com)', url: 'https://www.newspapers.com/image/175607028/' },
         { label: 'Richmond Times-Dispatch Obituary — Owen Morris Jr. (Nov. 27, 2011, p. B11 via Newspapers.com)', url: 'https://www.newspapers.com/image/838148668/' },
         { label: '1940 U.S. Federal Census (Richmond, VA)', url: 'https://www.ancestry.com/' },
         { label: 'Hollywood Cemetery, Richmond, VA Interment Records', url: 'https://www.hollywoodcemetery.org/' }
@@ -1603,8 +1607,9 @@
           notes: 'Obituary confirming 2118 Stuart Ave., Vanderbilt University graduation, St. James’s Episcopal Church, Commonwealth Club, Sigma Chi, Hollywood Cemetery service, and surviving family.'
         }
       ],
-      chartNotes: 'The 1950 Richmond census (district manager, Fiber glass Corp.), 1941–47 Atlanta telephone directories (Norris & Whitehead Bldgs. alongside Owens-Corning Fiberglas Corp.), and May 23, 1941 internal company report corroborate his Owens-Corning career; Vanderbilt graduation awaits university rolls. Indirect Atlanta subscriber lead (July 1946 p. 272, June 1947 p. 303, Jan. 1948 pp. 300/317/320): E. S. Parks replaces Owen at 3754 Peachtree Rd. NE (CHerokee-8121) by July 1946, while Owens-Corning retains the Whitehead Bldg. office and CYpress-6491 in Jan. 1948 after Owen’s individual line drops out (indirect directory lead only — names neither spouse and cannot alone establish an exact move, transfer, or sale date).',
+      chartNotes: 'The 1950 Richmond census (district manager, Fiber glass Corp.), 1941–47 Atlanta telephone directories (Norris & Whitehead Bldgs. alongside Owens-Corning Fiberglas Corp.), and May 23, 1941 internal company report corroborate his Owens-Corning career; Vanderbilt graduation awaits university rolls. The Nov. 9, 1926 Nashville Banner obituary of uncle K. J. Morris (605 Demonbreun St.) explicitly distinguishes brother T. O. Morris Jr. from intended pallbearers T. O. Morris III, Glenn S. Morris, and Owen Morris (grouping five nephews and two cousins without stating each man’s parents — keep T. O. III and Owen distinct in searches). Indirect Atlanta subscriber lead (July 1946 p. 272, June 1947 p. 303, Jan. 1948 pp. 300/317/320): E. S. Parks replaces Owen at 3754 Peachtree Rd. NE (CHerokee-8121) by July 1946, while Owens-Corning retains the Whitehead Bldg. office and CYpress-6491 in Jan. 1948 after Owen’s individual line drops out (indirect directory lead only — names neither spouse and cannot alone establish an exact move, transfer, or sale date).',
       sources: [
+        { label: 'Nashville Banner — K. J. Morris Obituary (Nov. 9, 1926, p. 1 — Distinguishing T. O. Jr., T. O. III & Owen via Newspapers.com)', url: 'https://www.newspapers.com/image/604821769/' },
         { label: '1950 U.S. Federal Census — Richmond, VA ED 119-253, Sheet 8 (NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Virginia/43290879-Virginia-028019/43290879-Virginia-028019-0009.jpg' },
         { label: 'Atlanta Telephone Directories (1941–47, Owen Morris & Owens-Corning Fiberglas Corp., Library of Congress)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec06215:usteledirec06215_0366/full/4600,/0/default.jpg' },
         { label: 'Southern Bell Atlanta Telephone Directories (July 1946 p. 272, June 1947 p. 303 & Jan. 1948 pp. 300/317/320 — Peachtree/Whitehead Lead, LOC)', url: 'https://www.loc.gov/resource/gdcmassbookdig.usteledirec06212/?sp=150' },
@@ -1788,20 +1793,28 @@
       status: 'verified',
       tagline: 'University of Maryland M.D. (1891); Richmond & Harford County specialist physician',
       summary:
-        'Born August 23, 1863 in Charles County, Maryland (per 1934 Virginia death certificate; AMA medical directories list birth year 1864), son of Basil D. Spalding and Sarah Ann P. Moore of Charles County. Graduated from the University of Maryland School of Medicine in 1891 (licensed 1892) and practiced in Richmond (208 E. Franklin St., 113 E. Grace St., 1108 Grove Ave.) and Harford County, Maryland (Churchville/Aberdeen, 1920–23). Died at 11:30 p.m. on February 17, 1934 at 1108 Grove Avenue, Richmond (age 70 yrs 5 mos 24 days, myocardial degeneration); buried February 19 at Hollywood Cemetery.',
+        'Born August 23, 1863 in Charles County, Maryland (per 1934 Virginia death certificate; AMA medical directories list birth year 1864), son of Basil D. Spalding and Sarah Ann P. Moore of Charles County. Graduated from the University of Maryland School of Medicine in 1891 (licensed in Virginia 1892), opened early Richmond practice by 1892 (Franklin cor. 5th; later 208 E. Franklin, 113 E. Grace, 317 W. Franklin, and 1108 Grove Ave.) specializing in diseases of the eye, ear, nose, and throat, and resided in Aberdeen/Churchville, Harford County, Maryland by Oct. 1917 through 1923 before returning to Richmond. Died at 11:30 p.m. on February 17, 1934 at 1108 Grove Avenue, Richmond (age 70 yrs 5 mos 24 days, myocardial degeneration; March 1934 Virginia Medical Monthly obituary prints Feb. 18); buried February 19 at Hollywood Cemetery.',
       tidbits: [
         {
-          title: 'Feb. 17, 1934 Virginia Death Certificate Names Charles County Parents',
-          text: 'Virginia Certificate of Death #3103 (informant son Dr. H. C. Spalding, Memorial Hospital) identifies parents Basil D. Spalding and Sarah Ann P. Moore (Charles County, MD), wife Margaret Cannon, residence 1108 Grove Ave., myocardial degeneration with bundle branch block, Hollywood Cemetery burial, and birth date Aug. 23, 1863 (vs. 1864 in 1906–23 AMA medical directories).',
+          title: 'Feb. 17, 1934 Virginia Death Certificate & Mar. 1934 Virginia Medical Monthly Obituary',
+          text: 'Virginia Certificate of Death #3103 (informant son Dr. H. C. Spalding, Memorial Hospital) identifies parents Basil D. Spalding and Sarah Ann P. Moore (Charles County, MD), wife Margaret Cannon, residence 1108 Grove Ave., myocardial degeneration with bundle branch block, Hollywood Cemetery burial, birth Aug. 23, 1863 (vs. 1864 in 1906–23 AMA directories), and death at 11:30 p.m. on Feb. 17, 1934. The March 1934 Virginia Medical Monthly obituary (Vol. 60, p. 762) explicitly ties his full name Dr. Basil Dennis Spalding to the University of Maryland class of 1891 and eye, ear, nose, and throat specialty, noting health retirement roughly fifteen years earlier and split residence in Maryland and Richmond while printing Feb. 18 (preserve both dates; favor certificate for exact timing).',
           confidence: 'verified'
         },
         {
-          title: 'University of Maryland M.D. (1891): Richmond & Harford County Medical Practice',
-          text: 'American Medical Directories (1906, 1912, 1921, 1923) confirm graduation from University of Maryland School of Medicine (Md. 1, 1891; licensed 1892) and trace his practice from 208 E. Franklin St. & 113 E. Grace St., Richmond to Churchville/Aberdeen in Harford County, MD (1920 census) and back to 1108 Grove Ave., Richmond (1930 census, specialist).',
+          title: 'University of Maryland M.D. (1891), 1892 Richmond Directory & 1914–23 Virginia–Maryland Arc',
+          text: 'The 1892 Physicians’, Dentists’ and Druggists’ Directory (G. Gonsier & Co., p. 212) already places "Spalding, B. D. (R)" in Richmond at Franklin cor. 5th (hours 9–1, 4–5; Tel. 967 — the exact address, hours, and telephone printed three entries above for Medical College of Virginia EENT lecturer Dr. Chas. M. Shields), citing Uni. Md. 1891 and Virginia/Richmond Academy society memberships. Virginia Medical Semi-Monthly / Monthly notices trace his later moves between Richmond and Maryland — Oct. 23, 1914 (p. 364: 317 W. Franklin after a summer in MD), Feb. 23, 1917 (p. 570: of MD visiting friends), Oct. 12, 1917 (p. 333: formerly of Richmond, now of Aberdeen, Md. — six years before the 1923 AMA directory!), Feb. 1918 (p. 528), and Feb. 1919 (p. 300) — alongside 1906–23 AMA directories and 1910–30 censuses.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/basil-d-spalding-1892-physicians-directory.pdf',
+          title: 'B. D. Spalding, M.D. (Franklin cor. 5th, Richmond) — 1892 Physicians’, Dentists’ & Druggists’ Directory',
+          year: 1892,
+          type: 'vital',
+          citation: 'Physicians’, Dentists’ and Druggists’ Directory of Maryland, D.C. and Virginia (G. Gonsier & Co., 1892), title/key, p. 209 & p. 212 (Internet Archive)',
+          notes: 'Three-page archival extract (title/key, Richmond heading p. 209, entry p. 212) listing "Spalding, B. D. (R) Franklin cor. 5th. 9 to 1, 4 to 5. Tel. 967. Uni. Md. 1891. Mem. Va. and Rich. Acad. Socs." (sharing address, hours, and Tel. 967 with EENT lecturer Chas. M. Shields).'
+        },
         {
           file: 'sources/morris-spalding-1930-va-marriage.jpg',
           thumb: 'sources/thumbs/morris-spalding-1930-va-marriage.jpg',
@@ -1875,6 +1888,15 @@
           notes: 'Funeral report confirming Dr. Basil Dennis Spalding, age 70, 1108 Grove Ave., survived by widow, two sons, two daughters, two grandchildren, and a sister.'
         },
         {
+          file: 'sources/basil-d-spalding-1934-va-medical-monthly-obit.jpg',
+          thumb: 'sources/thumbs/basil-d-spalding-1934-va-medical-monthly-obit.jpg',
+          title: 'Dr. Basil Dennis Spalding — Mar. 1934 Virginia Medical Monthly Obituary (p. 762)',
+          year: 1934,
+          type: 'newspaper',
+          citation: 'Virginia Medical Monthly, Vol. 60 (March 1934), p. 762 / PDF p. 836 (Obituary Record, Internet Archive)',
+          notes: 'Links full name to University of Maryland class of 1891 and eye, ear, nose, and throat specialty, citing ~15-year health retirement and split Maryland/Richmond residence; prints Feb. 18 (preserve alongside Feb. 17 11:30 p.m. on VA death certificate #3103).'
+        },
+        {
           file: 'sources/priscilla-spalding-morris-1978-va-death-cert.jpg',
           thumb: 'sources/thumbs/priscilla-spalding-morris-1978-va-death-cert.jpg',
           title: 'Priscilla Spalding Morris — Dec. 14, 1978 Virginia Certificate of Death',
@@ -1884,8 +1906,19 @@
           notes: 'The return names Margaret Cannon. Compare the father’s name with the initials on the birth card.'
         }
       ],
-      chartNotes: 'Birth year conflict: his 1934 Virginia death certificate (informant son Dr. H. C. Spalding) gives Aug. 23, 1863 in Charles County, MD, whereas the 1906, 1912, 1921, and 1923 American Medical Directories print 1864; seek Charles County baptismal register to settle the year.',
+      chartNotes: 'Date & spelling notes: (1) Birth year — 1934 VA death certificate #3103 gives Aug. 23, 1863 in Charles Co., MD vs. 1864 in 1906–23 AMA directories; seek Charles Co. baptismal register. (2) Death date — VA death certificate #3103 and Feb. 18 Times-Dispatch give 11:30 p.m. Feb. 17, 1934, whereas March 1934 Virginia Medical Monthly (p. 762) prints Feb. 18; retain both and favor the certificate for timing. (3) Probable licensing & alumni leads (variant "Dennis Spaulding", omitting Basil): May 1892 Virginia Medical Monthly XIX(2) (PDF p. 171) lists "Dr. Dennis Spaulding, Hosp. of U. of Md., Balt., University of Maryland 1891" granted a Virginia license after Apr. 20–21, 1892 exams (seek original board application), and Cordell’s 1907 University of Maryland Vol. II (p. 52) repeats "Spaulding, Dennis, 1891." (4) Initials-only leads in Virginia Medical Semi-Monthly: Mar. 13, 1914 (p. 599, B. D. Spalding offices at 400 E. Franklin) and May 21, 1915 (p. 104, B. D. Spalding returning from Maryland) — verify 400 E. Franklin in city directory; neither the 1917–19 Aberdeen notices nor the 1919 specialty article prove wartime service or society meeting attendance.',
+      nextLookups: [
+        'Locate April 20–21, 1892 Virginia Medical Examining Board application (under Dennis Spaulding / Basil D. Spalding) and Richmond Academy of Medicine membership applications for a personal signature.',
+        'Check Charles County, MD baptismal registers for Aug. 23, 1863 vs. 1864 birth year, and Richmond city directories (1914–15) for 400 E. Franklin vs. 317 W. Franklin St.'
+      ],
       sources: [
+        { label: 'Physicians’, Dentists’ and Druggists’ Directory (1892, p. 212 — B. D. Spalding, Richmond, Internet Archive)', url: 'https://archive.org/download/physiciansdentis00unse/physiciansdentis00unse.pdf#page=128' },
+        { label: 'Virginia Medical Monthly XIX(2) (May 1892, PDF p. 171 — Apr. 20–21 VA License Lead: Dennis Spaulding, Internet Archive)', url: 'https://archive.org/download/virginiamedicalm1918unse/virginiamedicalm1918unse.pdf#page=171' },
+        { label: 'Eugene F. Cordell, University of Maryland 1807–1907 Vol. II (1907, p. 52 — Alumni Roll: Dennis Spaulding, Internet Archive)', url: 'https://archive.org/download/universityofmary02cord/universityofmary02cord.pdf#page=562' },
+        { label: 'Virginia Medical Semi-Monthly (Oct. 23, 1914, p. 364 — Basil D. Spalding, 317 W. Franklin St., Internet Archive)', url: 'https://archive.org/download/virginiamedicals1919unse/page/n377.jpg' },
+        { label: 'Virginia Medical Semi-Monthly (Feb. 23, 1917, p. 570 & Oct. 12, 1917, p. 333 — Aberdeen, MD, Internet Archive)', url: 'https://archive.org/download/virginiamedicals2219unse/page/n342.jpg' },
+        { label: 'Virginia Medical Monthly (Feb. 1918, p. 528 & Feb. 1919, p. 300 — Aberdeen, MD Visits, Internet Archive)', url: 'https://archive.org/download/virginiamedicalm4519medi/virginiamedicalm4519medi.pdf#page=310' },
+        { label: 'Virginia Medical Monthly Vol. 60 (Mar. 1934, p. 762 — Obituary Record: Dr. Basil Dennis Spalding, Internet Archive)', url: 'https://archive.org/download/virginiamedicalm60unse/virginiamedicalm60unse.pdf#page=836' },
         { label: 'Virginia Certificate of Death — Basil Dennis Spalding (#3103, Feb. 17, 1934 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9278/images/43004_172028008151_0103-00169' },
         { label: '1930 U.S. Federal Census — Richmond, VA ED 116-33, Sheet 5B (Internet Archive)', url: 'https://archive.org/download/15thcensus2477unit/page/n209.jpg' },
         { label: 'American Medical Directories (1906, 1912, 1921 Churchville & 1923 Aberdeen — Md. 1 ’91, Internet Archive)', url: 'https://archive.org/download/americanmedicald1921ameruoft/page/n716.jpg' },
@@ -1917,6 +1950,11 @@
         {
           title: 'Richmond (1910) & Harford County, Maryland (1920) Households',
           text: 'Enumerated with physician husband Basil D. Spalding at age 32 in Richmond (1910) and age 42 in Harford County, Maryland (1920 ED 92) raising children Henry C., Priscilla M., Mary, and Basil D.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Acknowledged Data Contributor in Blairs of Richmond, Virginia (1933)',
+          text: 'The William Byrd Press volume Blairs of Richmond, Virginia (1933, Acknowledgments p. ix / PDF p. 15) thanks "Mrs. Basil Dennis Spalding" among persons who furnished data for the genealogy, and p. 51 entry 362 names "Margaret Antoinette Cannon" as wife of Richmond/Maryland physician Basil Dennis Spalding, M.D. Strict caveat: this is an editorial acknowledgment credit only — content, medium, and date of her contribution are unspecified, with no claim that she authored entry 362 or that the compiled volume independently proves kinship.',
           confidence: 'verified'
         }
       ],
@@ -1967,6 +2005,15 @@
           notes: 'Enumerates Margaret Spalding (51, Virginia) at 1108 Grove Ave. with husband Dr. Basil D. Spalding and three children.'
         },
         {
+          file: 'sources/margaret-cannon-spalding-1933-blairs-ack.jpg',
+          thumb: 'sources/thumbs/margaret-cannon-spalding-1933-blairs-ack.jpg',
+          title: 'Blairs of Richmond, Virginia (1933) — Acknowledgments Credit & Entry 362',
+          year: 1933,
+          type: 'vital',
+          citation: 'Louisa Coleman Gordon Blair, ed., Blairs of Richmond, Virginia (William Byrd Press, 1933), title, Acknowledgments p. ix & p. 51 entry 362 (Internet Archive)',
+          notes: 'Editorial acknowledgment thanking Mrs. Basil Dennis Spalding for furnishing data, plus p. 51 entry 362 naming "Margaret Antoinette Cannon"; acknowledgment credit only (no authorship claim and compiled volume does not independently prove kinship).'
+        },
+        {
           file: 'sources/basil-d-spalding-1934-va-death-cert.jpg',
           thumb: 'sources/thumbs/basil-d-spalding-1934-va-death-cert.jpg',
           title: 'Dr. Basil Dennis Spalding — Feb. 17, 1934 Virginia Certificate of Death (#3103)',
@@ -2003,7 +2050,12 @@
           notes: 'Corroborates Margaret Cannon as mother of Priscilla Spalding Morris.'
         }
       ],
+      chartNotes: 'Blairs of Richmond, Virginia (1933, p. ix) credits Mrs. Basil Dennis Spalding as an acknowledged contributor of data (content, medium, and date unspecified — do NOT claim authorship of p. 51 entry 362) and supplies "Margaret Antoinette Cannon" as a search variant; her verified death date remains Oct. 9, 1943 (Oct. 10, 1943 Richmond Times-Dispatch).',
+      nextLookups: [
+        'Search Virginia archival repositories for Louisa Coleman Gordon Blair or Rolfe Eldridge Glover correspondence and contributor forms (winter 1930 – July 1933) behind Blairs of Richmond, Virginia (1933).'
+      ],
       sources: [
+        { label: 'Blairs of Richmond, Virginia (William Byrd Press, 1933, p. ix Acknowledgments & p. 51 entry 362, Internet Archive)', url: 'https://archive.org/download/blairsofrichmond00blai/blairsofrichmond00blai.pdf#page=15' },
         { label: '1930 U.S. Federal Census — Richmond, VA ED 116-33, Sheet 5B (Internet Archive)', url: 'https://archive.org/download/15thcensus2477unit/page/n209.jpg' },
         { label: 'Virginia Certificate of Death — Basil Dennis Spalding (#3103, Feb. 17, 1934 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9278/images/43004_172028008151_0103-00169' },
         { label: '1940 U.S. Federal Census — Richmond, VA ED 118-151, Sheet 9B (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/va/richmond-city-county/ed/118-151/m-t0627-04324-00541.jpg' },
@@ -2032,8 +2084,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Nashville Merchandise & Fruit Broker Across 1910, 1920 & 1930 Censuses',
-          text: 'Enumerated at 605 Demonbreun Street across 1910 (merchandise broker), 1920 (produce merchant, 48), and April 1930 (fruit broker, 58, living with 83-year-old widowed mother Mary Morris and son Glenn S.).',
+          title: 'Nashville Merchandise & Fruit Broker Across 1910, 1920 & 1930 Censuses + 1901–26 Press',
+          text: 'Enumerated at 605 Demonbreun Street across 1910 (merchandise broker), 1920 (produce merchant, 48), and April 1930 (fruit broker, 58, living with 83-year-old widowed mother Mary Morris and son Glenn S.). Contemporary Nashville notices corroborate the May 1901 license list (Nashville American May 30, p. 7 & Banner p. 9: "T. O. Morris, Jr., and Addie M. Glenn" next to Wade–Kain; reported list only, no register number), the couple’s June 3 return from Cincinnati to the Demonbreun Street home (American June 4, p. 8, printed "Demonbruen"), Addie’s Jan. 10, 1910 Banner obituary (home at Linden & 16th Aves.), and brother K. J. Morris’s Nov. 9, 1926 Banner obituary (605 Demonbreun St.) explicitly separating brother T. O. Morris Jr. from intended pallbearers T. O. Morris III, Glenn S. Morris, and Owen Morris.',
           confidence: 'verified'
         }
       ],
@@ -2120,9 +2172,14 @@
           notes: 'The return names Thomas Owen Morris and Addie Glenn. No generational suffix appears.'
         }
       ],
+      chartNotes: 'The Nov. 9, 1926 Nashville Banner obituary of youngest brother K. J. Morris explicitly distinguishes T. O. Morris Jr. from younger-generation pallbearers T. O. Morris III, Glenn S. Morris, and Owen Morris (without stating whether Jr. resided at 605 Demonbreun in 1926); seek Davidson County’s original late-May 1901 marriage license return adjacent to Wade–Kain.',
       sources: [
         { label: 'Tennessee Certificate of Death — Thomas Owen Morris Jr. (#22464, Oct. 10, 1930 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2376/images/33113_257937-02486' },
         { label: 'Nashville Banner — Morris–Glenn Wedding (May 30, 1901, p. 5 via Newspapers.com)', url: 'https://www.newspapers.com/image/603723896/' },
+        { label: 'The Nashville American — Marriage Licenses & Cincinnati Return (May 30 p. 7 & June 4, 1901 p. 8 via Newspapers.com)', url: 'https://www.newspapers.com/image/604241165/' },
+        { label: 'The Nashville American — Woman and Society: Return to Demonbreun St. (June 4, 1901, p. 8 via Newspapers.com)', url: 'https://www.newspapers.com/image/604242068/' },
+        { label: 'Nashville Banner — Mrs. T. O. Morris Jr. Obituary (Jan. 10, 1910, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/604415023/' },
+        { label: 'Nashville Banner — K. J. Morris Obituary (Nov. 9, 1926, p. 1 — T. O. Jr., T. O. III & Owen via Newspapers.com)', url: 'https://www.newspapers.com/image/604821769/' },
         { label: '1930 U.S. Federal Census — Nashville, TN ED 19-22, Sheet 2A (Internet Archive)', url: 'https://archive.org/download/15thcensus2239unit/page/n1040.jpg' },
         { label: '1880 & 1900 Nashville Censuses (Demonbreun St., Internet Archive)', url: 'https://archive.org/download/12thcensusofpopu1564unit/12thcensusofpopu1564unit.pdf#page=198' },
         { label: 'Nashville Banner Front-Page Obituary (Oct. 13, 1930, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/604851837/' }
@@ -2150,8 +2207,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Nashville Glenn Family Ties Revealed',
-          text: 'Her Jan. 10, 1910 obituary names her late parents Mr. and Mrs. John L. Glenn, two brothers (Dr. W. F. Glenn and C. B. Glenn), and sister Mrs. Joseph Olwill—explaining the "Glenn" middle name passed to both son Glenn S. Morris and granddaughter Margaret Glenn Morris.',
+          title: 'Nashville Glenn Family Ties, First Presbyterian Membership & Jan. 10, 1910 Banner Witness',
+          text: 'Her Jan. 10, 1910 Tennessean obituary names late parents Mr. and Mrs. John L. Glenn, brothers Dr. W. F. Glenn and C. B. Glenn, and sister Mrs. Joseph Olwill; a separate Jan. 10, 1910 Nashville Banner notice (p. 2) adds that she had long been a consistent member of the First Presbyterian Church, places her home at Linden and Sixteenth avenues, identifies Dr. Frank Glenn (host of her 1901 wedding) and Dr. James Glenn of Jackson, TN among her brothers (flagging an inconsistent honorific before Charles Glenn for check), and announces Dr. W. M. Anderson officiating with planned Mt. Olivet burial. The May 30 (p. 7, license list) and June 4, 1901 (p. 8, return from Cincinnati to Demonbreun St.) Nashville American notices corroborate her wedding week.',
           confidence: 'verified'
         }
       ],
@@ -2204,10 +2261,16 @@
       ],
       sources: [
         { label: 'Nashville Banner — Morris–Glenn Wedding (May 30, 1901, p. 5 via Newspapers.com)', url: 'https://www.newspapers.com/image/603723896/' },
+        { label: 'The Nashville American — Marriage Licenses: T. O. Morris Jr. & Addie M. Glenn (May 30, 1901, p. 7 via Newspapers.com)', url: 'https://www.newspapers.com/image/604241165/' },
+        { label: 'The Nashville American — Woman and Society: Return from Cincinnati (June 4, 1901, p. 8 via Newspapers.com)', url: 'https://www.newspapers.com/image/604242068/' },
+        { label: 'Nashville Banner — "Mrs. T. O. Morris, Jr., Dies of Pneumonia" (Jan. 10, 1910, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/604415023/' },
         { label: 'The Nashville Tennessean Obituary & Death Notice (Jan. 10, 1910, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/604192669/' },
         { label: 'Tennessee Certificate of Death — Thomas Owen Morris Jr. (#22464, Oct. 10, 1930 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2376/images/33113_257937-02486' }
       ],
-      chartNotes: 'Previously flagged as a given-name conflict ("Annie" in 1930 vs. "Addie" in 1960); resolved by her Jan. 10, 1910 Tennessean obituary naming Mrs. Addie Martin Glenn Morris, daughter of Mr. & Mrs. John L. Glenn.',
+      nextLookups: [
+        'Locate Davidson County’s original late-May 1901 marriage license application and return (adjacent to Wade–Kain, listed alongside Morris–Glenn in the May 30 American p. 7 and Banner p. 9), and check Nashville First Presbyterian Church session rolls and women’s society minutes.'
+      ],
+      chartNotes: 'Previously flagged as a given-name conflict ("Annie" in 1930 vs. "Addie" in 1960); resolved by her Jan. 10, 1910 Tennessean and Banner obituaries naming Mrs. Addie Martin Glenn Morris (Linden & 16th Aves., First Presbyterian Church, daughter of Mr. & Mrs. John L. Glenn and sister of wedding host Dr. Frank Glenn).',
     },
 
     {
@@ -2310,7 +2373,7 @@
           notes: 'Names Benjamin Powell and Mary Whitman as parents of Bishop Noble C. Powell.'
         }
       ],
-      chartNotes: 'Parentage to Seymour H. Powell and Josephine Judson Rice is triangulated across the 1860, 1870, 1880 (pp. 6–7), 1890, 1910, and 1920 Lowndesboro records and corroborated by his 1928 Montgomery Advertiser obituary (naming siblings Gaston, Frank C., and Kate Powell). Inspect the original Oct. 3, 1928 Alabama death certificate (#25130) at an FSC/affiliate for cause of death and informant.',
+      chartNotes: 'Parentage to Seymour H. Powell and Josephine Judson Rice is triangulated across the 1860, 1870, 1880 (pp. 6–7), 1890, 1910, and 1920 Lowndesboro records and corroborated by his 1928 Montgomery Advertiser obituary (naming siblings Gaston, Frank C., and Kate Powell). Published July 1976 Oakview Cemetery survey (Lowndes Co. Historical Society IX:3, p. 10) transcribes "Benjamin Shell Powell, B. 1 November, 1859, D. _ October, 1928" with the death day left blank — transcription only (does not supply the death day or settle Shelley vs. Shelly). Sampling 1900 Alabama Soundex roll T1030 r.125 (P400) excluded a Dale Co. March 1879 namesake and located no B. S./Mary household (do not infer absence — check Cilley or P4xx index variants). Inspect the original Oct. 3, 1928 Alabama death certificate (#25130) at an FSC/affiliate for cause of death and informant.',
       nextLookups: [
         '[FSC/Affiliate Lookup] View scanned Oct. 3, 1928 Alabama Certificate of Death (FHL Film 1908458, DGS 004025729, Image 2780, Cert #25130, ARK https://www.familysearch.org/ark:/61903/1:1:JDNM-9R9) for medical cause of death and informant.'
       ],
@@ -2319,6 +2382,7 @@
         { label: '1920 U.S. Federal Census — Lowndesboro, AL ED 117, Sheet 7B (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/6061/images/4294325-00995' },
         { label: 'Baltimore City Death Certificate — Rev. Noble C. Powell (MSA CE502-493, n126, Internet Archive)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-ce-502-000388-523/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_ce502_000493/page/n126.jpg' },
         { label: 'The Montgomery Advertiser Obituary (Oct. 4, 1928, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/413598459/' },
+        { label: 'Lowndes County Historical Society IX:3 — Oakview Cemetery Survey (July 1976, p. 10, ADAH)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38904' },
         { label: 'Alabama Deaths Index (Oct. 3, 1928, Cert #25130, FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/1:1:JDNM-9R9' }
       ]
     },
@@ -2453,14 +2517,21 @@
       ],
       sources: [
         { label: '1880 U.S. Federal Census — Lowndesboro, AL ED 111, p. 8 (Mary Whitman in Cilley Home, Internet Archive)', url: 'https://archive.org/download/10thcensus0021unit/page/n4.jpg' },
+        { label: 'Charles H. Farnam, History of the Descendants of John Whitman (1889, p. 941 entry 14124: Mary Irvin, Internet Archive)', url: 'https://archive.org/download/historyofdescenda00farn/historyofdescenda00farn.pdf#page=958' },
         { label: 'The Alabama Baptist — Powell–Whitman Wedding (Jan. 8, 1891, p. 2 via Samford University)', url: 'https://library.samford.edu/digitallibrary/tab/1891/1891010801rc.pdf#page=2' },
         { label: '1920 U.S. Federal Census — Lowndesboro, AL ED 117, Sheet 7B (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/6061/images/4294325-00995' },
         { label: '1930 U.S. Federal Census — Lowndesboro, AL ED 43-19, Sheet 13B (Internet Archive)', url: 'https://archive.org/download/15thcensus36usce/page/n552.jpg' },
         { label: '1940 U.S. Federal Census — Lowndesboro, AL ED 43-20, Sheet 2A (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/al/lowndes-county/ed/43-20/m-t0627-00054-00545.jpg' },
         { label: 'Baltimore City Death Certificate — Rev. Noble C. Powell (MSA CE502-493, n126, Internet Archive)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-ce-502-000388-523/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_ce502_000493/page/n126.jpg' },
-        { label: 'The Baltimore Sun — "Bishop N. C. Powell At Mother’s Rites" (Apr. 22, 1942, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/373842602/' }
+        { label: 'The Baltimore Sun — "Bishop N. C. Powell At Mother’s Rites" (Apr. 22, 1942, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/373842602/' },
+        { label: 'Lowndes County Historical Society IX:3 — Oakview Cemetery Survey (July 1976, pp. 10 & 12, ADAH)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38904' },
+        { label: 'ADAH Watts Files — Cecil D. Whitman Letter (Feb. 11, 1864, Probable Collateral Lead, ADAH 45843)', url: 'https://digital.archives.alabama.gov/digital/collection/cwrg/id/45843' }
       ],
-      chartNotes: 'The 1880 Lowndesboro household of physician Philip Cilley & wife Sarah (matching Virginia/South Carolina parental birthplaces) strongly bridges 1860 child M. B. Whitman (3) to Mamie I. Whitman (m. 1890) and 1910–40 Mamie W. Powell; original 1942 Alabama death certificate or Whitman estate distribution is still needed to lock parentage conclusively.',
+      nextLookups: [
+        'Obtain original Apr. 19, 1942 Alabama death certificate or James K. Whitman estate distribution to confirm parentage and settle middle-name variant Irvin (Farnam) vs. Irving.',
+        'Search 1900 Alabama census schedules under Cilley or P4xx Soundex misreadings for Benjamin and Mary Powell (no household located in P400 Soundex roll 125; do not infer absence).'
+      ],
+      chartNotes: 'The 1880 Lowndesboro household of physician Philip Cilley & wife Sarah (matching Virginia/South Carolina parental birthplaces) strongly bridges 1860 child M. B. Whitman (3) to Mamie I. Whitman (m. 1890) and 1910–40 Mamie W. Powell. Middle-name variant: Charles H. Farnam (1889, p. 941 entry 14124, secondary) clearly prints "Mary Irvin, b. Dec. 23, 1857" — preserve Irvin alongside profile’s Irving and the 1891 wedding notice’s "Mamie I." The July 1976 Oakview Cemetery survey (p. 10, transcription only) prints "Mary Whitman Powell, Dec. 23, 1857 – Apr. 19, 1942" near James K. & Mary B. Whitman and Mrs. S. K. Cilley (noting p. 10 prints "Dr. P. M. Cilley" vs. "Dr. Philip Noble Cilley" on p. 12, where Caroline Sarah’s stated age 26 conflicts with 1830–57 arithmetic); cemetery proximity alone does not prove parentage. ADAH 45843 (Feb. 11, 1864 letter of probable brother Cecil D. Whitman to Gov. Watts) does not name Mamie.',
     },
 
     {
@@ -2498,8 +2569,13 @@
           confidence: 'verified'
         },
         {
-          title: 'NYU M.D. (1897), Presbyterian Hospital NY & Creighton Medical College Surgery Chair',
-          text: 'Institutional rosters confirm Yale Sheffield Ph.B. (1895), NYU University Medical College M.D. (1897), Presbyterian Hospital surgical house surgeon (1898–1900), and Professor of Surgical & Regional Anatomy and Clinical Surgery at John A. Creighton Medical College, Omaha (1900–04), where he and Dr. J. P. Lord installed St. Joseph’s Hospital’s new X-ray machine in 1900.',
+          title: 'Phillips Academy Editor, Delegate & Captain (1890–91) + Yale ’95 S. Baseball Captain (1893–95)',
+          text: 'Contemporary Phillips Academy Andover issues of The Phillipian trace his school leadership: elected to The Phillipian editorial board at noon June 2, 1890 (Vol. XII No. 61 p. 2, with L. W. Smith, J. O. Moré, and S. W. Tylor; on the ’91 masthead by June 7 through Feb. 11, 1891, with no individual byline), elected delegate to the Yale Andover Club supper on Feb. 11, 1891 (No. 37) and listed responding to the "P. A." toast at the first joint Andover–Exeter banquet in New Haven on Feb. 25 (Feb. 28, No. 42 p. 1; exact remarks unreported), elected spring-term president of P. S. ’91 as "Fred Rustin" on Mar. 25 (No. 49, separate from P. A. ’91), praised editorially on June 17 (No. 69) for his cool, confident pregame address as baseball captain (no quotation), and honored by a unanimous school vote of thanks on June 23, 1891 (No. 70 p. 1; batting line prints 22 G, 36 R, 31 SB, 84 AB, 37 BH, .429 BA — preserve printed .429 alongside 37/84 = .440). At Yale Sheffield (’95 S.), Spalding’s Official Base Ball Guides identify him as plate #4 ("F. Rustin") on the 1894 team (1895 Guide plate & p. 165 key) and shortstop on Yale’s undefeated 4–0 (1.000) 1895 Big Three champions (1896 Guide plate & pp. 110–113, 122–123: .353 in 4 championship games, .245 in 27 games; caption places Rustin between Carter and Speer without assigning faces solely by horizontal order), while Welch & Camp (1899, p. 575) confirm him on the 1893–95 Yale varsity rosters and as 1895 captain.',
+          confidence: 'verified'
+        },
+        {
+          title: 'NYU M.D. (1897), Presbyterian Hospital NY, Creighton Surgery Chair & Drs. Lord & Rustin (1904)',
+          text: 'Institutional rosters confirm Yale Sheffield Ph.B. (1895), NYU University Medical College M.D. (1897), Presbyterian Hospital surgical house surgeon (1898–1900), and Professor of Surgical & Regional Anatomy and Clinical Surgery at John A. Creighton Medical College, Omaha (1900–04), where he and Dr. J. P. Lord installed St. Joseph’s Hospital’s new X-ray machine in 1900. The Jan. 15, 1904 Western Medical Review (Vol. IX No. 1, adv. p. x) carries the professional card of "Drs. Lord and Rustin" (Dr. John Prentiss Lord & Dr. Frederick Rustin, practice limited to general surgery, Paxton Block, 16th & Farnam Sts., Omaha), and Lord’s Mar. 15, 1904 paper "Extra-Uterine Pregnancy" (pp. 71–73, read Feb. 16 to the Platte County Medical Society) credits Dr. Le Roy Crummer and Dr. Rustin with administering intravenous infusion during his abdominal operation.',
           confidence: 'verified'
         }
       ],
@@ -2512,6 +2588,51 @@
           type: 'census',
           citation: '1880 U.S. Federal Census, Omaha, Douglas County, Nebraska',
           notes: 'The mother is entered as Sarah, 79. Confirm her maiden name independently.'
+        },
+        {
+          file: 'sources/frederick-rustin-1890-phillipian-editor.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1890-phillipian-editor.jpg',
+          title: 'F. Rustin Elected Editor of The Phillipian — June 2, 1890 (Phillips Academy Andover)',
+          year: 1890,
+          type: 'newspaper',
+          citation: 'The Phillipian (Phillips Academy, Andover, MA), Vol. XII No. 61, June 2, 1890, pp. 1–2',
+          notes: 'Announces election of L. W. Smith, F. Rustin, J. O. Moré, and S. W. Tylor to the editorial board at noon; no individual article byline assigned.'
+        },
+        {
+          file: 'sources/frederick-rustin-1891-phillipian-yale-banquet.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1891-phillipian-yale-banquet.jpg',
+          title: 'Andover–Exeter Banquet at Yale ("P. A., Rustin, ’91" Toast) — Feb. 28, 1891 The Phillipian',
+          year: 1891,
+          type: 'newspaper',
+          citation: 'The Phillipian (Phillips Academy, Andover, MA), Vol. XIII No. 42, February 28, 1891, p. 1',
+          notes: 'Reports the first united Andover–Exeter Club banquet at Yale (Feb. 25, New Haven) listing "P. A., Rustin, ’91" on the toast list following his Feb. 11 school-delegate election; precise wording unreported.'
+        },
+        {
+          file: 'sources/frederick-rustin-1891-phillipian-captain-vote.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1891-phillipian-captain-vote.jpg',
+          title: 'Unanimous Vote of Thanks to Capt. Rustin & Batting Line — June 23, 1891 The Phillipian',
+          year: 1891,
+          type: 'newspaper',
+          citation: 'The Phillipian (Phillips Academy, Andover, MA), Vol. XIII No. 70, June 23, 1891, p. 1',
+          notes: 'Prints Capt. Rustin’s season batting line (22 G, 36 R, 3 SH, 31 SB, 84 AB, 37 BH, 43 TB, .429 BA, .512 TBA — preserving printed .429 vs. 37/84 = .440) and unanimous school vote of thanks.'
+        },
+        {
+          file: 'sources/frederick-rustin-1894-yale-baseball-team.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1894-yale-baseball-team.jpg',
+          title: 'Yale Baseball Team of 1894 (Printed Key #4: F. Rustin) — Spalding’s 1895 Base Ball Guide',
+          year: 1894,
+          type: 'photo',
+          citation: 'Henry Chadwick, ed., Base Ball Guide and Official League Book for 1895 (New York, 1895), plate "Yale Team, ’94." (PDF p. 149) & key p. 165 (PDF p. 193, Internet Archive)',
+          notes: 'Numbered team photograph accompanied by printed p. 165 key identifying plate #4 as F. Rustin (playing season 1894, not degree year; plate key number, not uniform number).'
+        },
+        {
+          file: 'sources/frederick-rustin-1895-yale-baseball-team.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1895-yale-baseball-team.jpg',
+          title: 'Yale Base Ball Team of 1895 (Undefeated Big Three Champions, Shortstop & Captain) — Spalding’s 1896 Guide',
+          year: 1895,
+          type: 'photo',
+          citation: 'Henry Chadwick, ed., Spalding’s Base Ball Guide and Official League Book for 1896 (New York, 1896), plate "Yale Base Ball Team—1895" (PDF p. 338) & pp. 110–113, 122–123 (Internet Archive)',
+          notes: 'Captioned team photograph (listing Rustin between Carter and Speer — do not assign face solely by horizontal alignment); pp. 110–113 & 123 document shortstop play on Yale’s 4–0 (1.000) Big Three champions (.353 championship BA) and Welch & Camp p. 575 confirms 1895 captaincy.'
         },
         {
           file: 'sources/rustin-how-1898-ma-marriage.jpg',
@@ -2530,6 +2651,15 @@
           type: 'census',
           citation: '1900 U.S. Federal Census, Omaha, Douglas County, Nebraska',
           notes: 'Page begins mid-household. Frederick and Henry’s listed occupations conflict with other records.'
+        },
+        {
+          file: 'sources/frederick-rustin-1904-western-medical-practice.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1904-western-medical-practice.jpg',
+          title: 'Drs. John Prentiss Lord & Frederick Rustin (General Surgery, Paxton Block) — Jan. 15, 1904 Western Medical Review',
+          year: 1904,
+          type: 'newspaper',
+          citation: 'Western Medical Review (Lincoln, NE), Vol. IX No. 1, January 15, 1904, adv. p. x / PDF pp. 12, 15 (Internet Archive)',
+          notes: 'Professional surgical card for Dr. John Prentiss Lord and Dr. Frederick Rustin, practice limited to general surgery, Paxton Block, Sixteenth and Farnam Streets, Omaha, Neb. (repeated near March issue, PDF p. 94).'
         },
         {
           file: 'sources/frederick-rustin-1908-omaha-bee.jpg',
@@ -2613,13 +2743,27 @@
         }
       ],
       sources: [
+        { label: 'The Phillipian — Editorial Board Election (June 2, 1890, p. 2, Phillips Academy Archives)', url: 'https://pdf.phillipian.net/1890/06021890.pdf#page=2' },
+        { label: 'The Phillipian — Yale Delegate Election & Masthead (Feb. 11, 1891, p. 1, Phillips Academy Archives)', url: 'https://pdf.phillipian.net/1891/02111891.pdf#page=1' },
+        { label: 'The Phillipian — Andover–Exeter Banquet at Yale (Feb. 28, 1891, p. 1, Phillips Academy Archives)', url: 'https://pdf.phillipian.net/1891/02281891.pdf#page=1' },
+        { label: 'The Phillipian — P. S. ’91 Spring President Fred Rustin (Mar. 25, 1891, p. 1, Phillips Academy Archives)', url: 'https://pdf.phillipian.net/1891/03251891.pdf#page=1' },
+        { label: 'The Phillipian — Capt. Rustin Pregame Talk & Unanimous Vote (June 17 & June 23, 1891, p. 1, Phillips Academy Archives)', url: 'https://pdf.phillipian.net/1891/06231891.pdf#page=1' },
+        { label: 'Spalding’s Official Base Ball Guide for 1895 — Yale Team ’94 Plate & Key p. 165 (Internet Archive)', url: 'https://archive.org/download/spaldingquotsba1895/spaldingquotsba1895.pdf#page=149' },
+        { label: 'Spalding’s Official Base Ball Guide for 1896 — Yale Team 1895 Plate & Scores pp. 110–123 (Internet Archive)', url: 'https://archive.org/download/spaldingquotsba1895/spaldingquotsba1895.pdf#page=338' },
+        { label: 'Welch & Camp, Yale, Her Campus, Class-Rooms, and Athletics (1899, p. 575 — 1893–95 Rosters & 1895 Capt., Internet Archive)', url: 'https://archive.org/download/yalehercampuscla00welc/yalehercampuscla00welc.pdf#page=765' },
+        { label: 'Western Medical Review Vol. IX No. 1 — Drs. Lord & Rustin Practice Card (Jan. 15, 1904, PDF p. 12, Internet Archive)', url: 'https://archive.org/download/westernmedicalre9141unse/westernmedicalre9141unse.pdf#page=12' },
+        { label: 'Western Medical Review — Dr. John Prentiss Lord, "Extra-Uterine Pregnancy" (Mar. 15, 1904, pp. 71–73, Internet Archive)', url: 'https://archive.org/download/westernmedicalre9141unse/westernmedicalre9141unse.pdf#page=113' },
         { label: 'Aetna Life Insurance Co. v. Rustin — 151 Ky. 103 (Dec. 10, 1912, Caselaw Access Project PDF)', url: 'https://static.case.law/ky/151/case-pdfs/0103-01.pdf' },
         { label: 'Aetna Life v. Rustin Rehearing (152 Ky. 42, 1913) & Rustin v. Aetna Life (98 Neb. 426, 1915)', url: 'https://static.case.law/neb/98/case-pdfs/0426-01.pdf' },
         { label: 'NYU Medical Alumni Catalogue (Class of 1897) & Creighton Medical College Bulletins (1900–04)', url: 'https://archive.org/download/alumnicat00generalnewyrich/alumnicat00generalnewyrich.pdf#page=542' },
         { label: 'Yale Sheffield Class of 1895 Quindecennial Record (1912, Portrait & Bio, Internet Archive)', url: 'https://archive.org/download/quindecennialrec00yalerich/quindecennialrec00yalerich.pdf#page=148' },
         { label: 'The Omaha Evening Bee Front-Page Report (Sept. 2, 1908 via Newspapers.com)', url: 'https://www.newspapers.com/image/743890110/?match=1&terms=%22Frederick%20Rustin%22' }
       ],
-      chartNotes: 'The newspaper accounts include conflicting testimony and the inquest did not identify a shooter. Kentucky Court of Appeals decision 151 Ky. 103 (Dec. 10, 1912; reh’g denied 152 Ky. 42, Feb. 4, 1913) confirms Grace H. Rustin’s accident-insurance judgment was affirmed; Nebraska Supreme Court decision 98 Neb. 426 (1915) resolved the separate life-policy loan dispute.',
+      nextLookups: [
+        'Check New Haven coverage (Feb. 26–28, 1891) and Yale Andover Club minutes for the text of Rustin’s Feb. 25, 1891 banquet toast; inspect Andover class annuals/musical programs to determine whether the surname-only "Rustin" selected for the Sept. 27, 1890 Banjo Club was Frederick or a brother.',
+        'Search Yale 1894–95 baseball captain/manager papers for signed correspondence, and seek Nebraska State Medical Association discussion transcripts separate from his 1906 paper.'
+      ],
+      chartNotes: 'The newspaper accounts include conflicting testimony and the inquest did not identify a shooter. Kentucky Court of Appeals decision 151 Ky. 103 (Dec. 10, 1912; reh’g denied 152 Ky. 42, Feb. 4, 1913) confirms Grace H. Rustin’s accident-insurance judgment was affirmed; Nebraska Supreme Court decision 98 Neb. 426 (1915) resolved the separate life-policy loan dispute. Andover/Yale caveats: The Phillipian (Sept. 27, 1890, Vol. XIII No. 4 p. 2; pdf.phillipian.net/1890/09271890.pdf#page=2) lists a surname-only "Rustin" on banjo near F. Rustin’s masthead credit — keep strictly as an unconfirmed lead because a brother also attended school and played sports (note June 10, 1891 Phillipian p. 3 mentions a brother on Yale’s freshman nine, so do not assign 1891 Yale play to Frederick); no individual Phillipian editorial or speech verbatim text has been attributed to him.',
     },
 
     {
@@ -3306,13 +3450,15 @@
           notes: 'Confirms Mar. 16, 1902 death at Lowndesboro, 1817 Oglethorpe Co. GA birth, 1819 arrival in Alabama, widow, five sons & two daughters (incl. Gaston Powell & Mrs. Arthur Tyson of Montgomery), and Methodist funeral.'
         }
       ],
-      chartNotes: 'Slaughter Cowling’s July 23, 1837 will (Lowndes Will Book pp. 63–65) proves maternal parentage to Martha U. Powell (upgraded to verified parent), while paternal parentage to Seymour Powell Jr. remains candidate-parent pending Lowndes estate distribution naming Seymour H. as son of Seymour Powell dec’d. Note 1850 Lowndes census sheet 167A lists Seymour H. at age 31 (vs. 33 for Jan. 1817) in brother Wm. F. Powell’s household with "Martha A." (50), whereas 1860 p. 503 lists S. H. Powell (43, GA) near a separate 65-yr-old Georgia-born "M. U. Powell."',
+      chartNotes: 'Slaughter Cowling’s July 23, 1837 will (Lowndes Will Book pp. 63–65) proves maternal parentage to Martha U. Powell (upgraded to verified parent), while paternal parentage to Seymour Powell Jr. remains candidate-parent pending Lowndes estate distribution naming Seymour H. as son of Seymour Powell dec’d. Note 1850 Lowndes census sheet 167A lists Seymour H. at age 31 (vs. 33 for Jan. 1817) in brother Wm. F. Powell’s household with "Martha A." (50), whereas 1860 p. 503 lists S. H. Powell (43, GA) near a separate 65-yr-old Georgia-born "M. U. Powell." NARA 1900 Alabama Soundex (T1030 r.125 P400, image 3869, ED 90 sheet 15 line 26) indexes S. H. (Jan. 1817, GA) with Josephine, William, and Kate (reference index only, not an independent birth record). Published July 1976 Oakview Cemetery survey (p. 4, transcription only) records Oglethorpe Co., GA Jan. 20, 1817 – Mar. 16, 1902 and Aug. 24, 1852 Hayneville marriage to Josephine J. Rice (noting nearby "Mrs. Martha U. Powell, d. Dec. 10, 1865, age 21" is a younger woman — do NOT conflate with elder Martha Ursula Cowling).',
       sources: [
         { label: 'Lowndes County, AL Will Book pp. 63–65 — Will of Slaughter Cowling (July 23, 1837 / Mar. 14, 1838 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/005175961_00059' },
         { label: 'Alabama 1867 Voter Registration — Lowndes Co. Vol. 1, p. 44 (S. H. Powell, ADAH)', url: 'https://digital.archives.alabama.gov/iiif/2/voter1867:3717/full/full/0/default.jpg' },
         { label: '1880 U.S. Federal Census — Lowndesboro, AL ED 111, p. 6 (Internet Archive)', url: 'https://archive.org/download/10thcensus0020unit/page/n820.jpg' },
+        { label: '1900 Alabama Soundex Card — S. H. Powell (NARA T1030 r.125 P400, image 3869, Internet Archive)', url: 'https://archive.org/download/soundex1900al125/soundex1900al125.pdf#page=3869' },
         { label: '1850 & 1860 Lowndes County, AL Censuses (Sheet 167A, Sheet 503 & 1860 Schedule 2, Internet Archive)', url: 'https://archive.org/download/7thcensus0007unit/7thcensus0007unit.pdf#page=579' },
         { label: 'The Montgomery Advertiser — Seymour Powell Obituary (Mar. 18, 1902, p. 5 via Newspapers.com)', url: 'https://www.newspapers.com/image/412297890/' },
+        { label: 'Lowndes County Historical Society IX:3 — Oakview Cemetery Survey (July 1976, p. 4, ADAH)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38898' },
         { label: '1852 Lowndes Co. Marriage & 1870, 1900 Lowndes Co. Censuses', url: 'https://www.ancestry.com/' }
       ]
     },
@@ -3412,11 +3558,16 @@
           notes: 'The handwritten abstract reports a birth near Prattville in June 1833 with the day left blank.'
         }
       ],
-      chartNotes: 'The 1850 Lowndes census (sheet 104, family 16) independently places 17-year-old Josephine J. in Rev. William & Charlotte Rice’s home (showing M.P. Clergyman, not Baptist); the day of birth remains blank in the 1909 abstract.',
+      chartNotes: 'The 1850 Lowndes census (sheet 104, family 16) independently places 17-year-old Josephine J. in Rev. William & Charlotte Rice’s home (showing M.P. Clergyman, not Baptist); the day of birth remains blank in the 1909 Advocate abstract. Published July 1976 Oakview Cemetery survey (p. 4, transcription only) prints "B. 12th June, 1833 / D. 3rd January, 1909" — seek stone photographs, original cemetery register, or family Bible before elevating June 12 as verified. NARA 1900 Alabama Soundex (T1030 r.125 P400, image 3869) indexes Josephine (June 1833, AL) in S. H. Powell’s household.',
+      nextLookups: [
+        'Inspect Oakview Cemetery headstone photographs or original register to verify the June 12, 1833 birth day reported in the July 1976 Lowndes County Historical Society survey (p. 4).'
+      ],
       sources: [
         { label: '1850 U.S. Federal Census — Lowndes District, AL Sheet 104 (William Rice Household, Internet Archive)', url: 'https://archive.org/download/7thcensus0007unit/7thcensus0007unit.pdf#page=453' },
         { label: '1880 U.S. Federal Census — Lowndesboro, AL ED 111, p. 6 (Internet Archive)', url: 'https://archive.org/download/10thcensus0020unit/page/n820.jpg' },
+        { label: '1900 Alabama Soundex Card — S. H. & Josephine Powell (NARA T1030 r.125, image 3869, Internet Archive)', url: 'https://archive.org/download/soundex1900al125/soundex1900al125.pdf#page=3869' },
         { label: 'Alabama Christian Advocate Abstract (Feb. 18, 1909, FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SH-W367-6' },
+        { label: 'Lowndes County Historical Society IX:3 — Oakview Cemetery Survey (July 1976, p. 4, ADAH)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38898' },
         { label: '1852 Lowndes Co. Marriage & 1860, 1870, 1900 Lowndes Co. Censuses', url: 'https://www.ancestry.com/' }
       ]
     },
@@ -3439,6 +3590,11 @@
         {
           title: '1850 Lowndes District Census & 1843–47 Local Merchant Records (With Namesake Warning)',
           text: 'The Oct. 21, 1850 Lowndes census (sheet 123B, lines 34–40) lists "James K Whitmon" (37, merchant, VA), "Mary B" (31, SC), and children Sarah K. (9), Hugh B. (7), Cecil (5), Margaret (3), and James (1) — matching the Virginia/South Carolina parental birthplaces of Mary Whitman (1880, sister-in-law of Dr. Philip Cilley & Sarah) and Mamie W. Powell (1910). Note also 1850/1860 Schedule 2 entries (36 unnamed enslaved people in 1850) and two Lowndes probate vouchers signed "J. K. Whitman" (1846–47 Caroline M. Powell account via Whitman & Tatum; plus two 1843 accounts misfiled under Seymour Powell’s tab that actually belong to an unrelated decedent James Powell!).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Two Original Autographs: 1864 Circuit Clerk Surety Bond & 1865 Beat 2 Justice of the Peace Oath',
+          text: 'Two Alabama Department of Archives and History governor-file manuscripts carry matching cursive "J K Whitman" autographs attributable to the elder James K. Whitman (son James K. Jr., b. Sept. 1847 per Farnam 14119, would have been ~16–17): (1) Aug. 8, 1864 $10,000 penal bond of Lowndes Circuit Clerk John J. McCane (ADAH 44489; approved Aug. 12 by Probate Judge James W. Graham, recorded Bond Book p. 604 Aug. 15, filed Aug. 20 by Sec. of State P. H. Brittan), naming James K. Whitman in the body and signed "J K Whitman" third in the surety column below Thomas Polly and above S. P. McCall, H. P. Reid, and Ben Harrison (bond shows no payment); and (2) Aug. 4, 1865 printed Oath of Office as Justice of the Peace for Beat No. 2, Lowndes County (ADAH 50583; "boro" struck through after "Lowndes"), containing prescribed U.S. allegiance and emancipation clauses and subscribed "J K Whitman" before Judge Graham (compare Jan. 1847 receipt signature whose earlier "J" has a broader loop; neither document names a relative).',
           confidence: 'verified'
         },
         {
@@ -3466,6 +3622,24 @@
           notes: 'The child’s identification as Mamie needs another record.'
         },
         {
+          file: 'sources/james-kast-whitman-sr-1864-lowndes-clerk-bond.jpg',
+          thumb: 'sources/thumbs/james-kast-whitman-sr-1864-lowndes-clerk-bond.jpg',
+          title: 'Lowndes Circuit Clerk Bond ($10,000, "J K Whitman" Surety Autograph) — Aug. 8, 1864 (ADAH)',
+          year: 1864,
+          type: 'probate',
+          citation: 'Alabama Dept. of Archives & History, Gov. Watts Administrative Files, RSG00256 f. 3, Q142977–78 (Aug. 8, 1864; approved Aug. 12; recorded Bond Book p. 604 Aug. 15)',
+          notes: 'Joint $10,000 official bond for Circuit Clerk John J. McCane naming James K. Whitman in the body and carrying his cursive autograph "J K Whitman" third among sureties (above S. P. McCall); names no relatives and shows no payment.'
+        },
+        {
+          file: 'sources/james-kast-whitman-sr-1865-lowndes-jp-oath.jpg',
+          thumb: 'sources/thumbs/james-kast-whitman-sr-1865-lowndes-jp-oath.jpg',
+          title: 'Justice of the Peace Oath of Office (Beat No. 2, "J K Whitman" Autograph) — Aug. 4, 1865 (ADAH)',
+          year: 1865,
+          type: 'vital',
+          citation: 'Alabama Dept. of Archives & History, Gov. Parsons Administrative Files, RSG00670 f. 11, Q155867–68 (Aug. 4, 1865)',
+          notes: 'Printed Reconstruction oath of U.S. allegiance and emancipation clauses for Justice of the Peace, Beat No. 2, Lowndes County ("boro" struck through), subscribed "J K Whitman" before Probate Judge James W. Graham; prescribed form text, no age or family stated.'
+        },
+        {
           file: 'sources/james-kast-whitman-1880-greenville-obit.jpg',
           thumb: 'sources/thumbs/james-kast-whitman-1880-greenville-obit.jpg',
           title: 'James K. Whitman Death Notice (Lowndesboro) — Apr. 1, 1880 Greenville Advocate',
@@ -3477,12 +3651,21 @@
       ],
       sources: [
         { label: '1850 U.S. Federal Census — Lowndes District, AL Sheet 123B (Whitman Household, Internet Archive)', url: 'https://archive.org/download/7thcensus0007unit/7thcensus0007unit.pdf#page=492' },
+        { label: 'ADAH Watts Files — Lowndes Circuit Clerk Bond, J. K. Whitman Surety Autograph (Aug. 8, 1864, ADAH 44489)', url: 'https://digital.archives.alabama.gov/digital/collection/cwrg/id/44489' },
+        { label: 'ADAH Parsons Files — Oath of Office, James K. Whitman JP Beat 2 (Aug. 4, 1865, ADAH 50583)', url: 'https://digital.archives.alabama.gov/digital/collection/cwrg/id/50583' },
+        { label: 'ADAH 1867 Voter Register — Lowndes Co. Vol. 1, p. 50 (Precinct 2 Clerk Lead: [J./F.] K. & Cecil D. Whitman, ADAH 3723)', url: 'https://digital.archives.alabama.gov/digital/collection/voter1867/id/3723' },
+        { label: 'ADAH Watts Files — Cecil D. Whitman Letter to Gov. Watts (Feb. 11, 1864, Collateral Lead, ADAH 45843)', url: 'https://digital.archives.alabama.gov/digital/collection/cwrg/id/45843' },
+        { label: 'Charles H. Farnam, History of the Descendants of John Whitman (1889, pp. 940–941 entries 14104–14125, Internet Archive)', url: 'https://archive.org/download/historyofdescenda00farn/historyofdescenda00farn.pdf#page=958' },
+        { label: 'Lowndes County Historical Society IX:3 — Oakview Cemetery Survey (July 1976, p. 10, ADAH)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38904' },
         { label: 'Lowndes County, AL Probate Vouchers — Caroline M. Powell / Whitman & Tatum (1846–47, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/007736899_02879' },
         { label: 'Namesake Warning — 1843 Estate of James Powell (Misfiled under Seymour Powell Tab, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/007736899_03118' },
         { label: 'Lowndes Court House (1843 J. K. Whitman, Esq., p. 89) & 1840–60 Lowndes Censuses (Internet Archive)', url: 'https://archive.org/download/lowndescourthouse/lowndescourthouse.pdf#page=105' },
         { label: 'The Greenville Advocate — Lowndes County News Death Brief (Apr. 1, 1880, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/244614479/' }
       ],
-      chartNotes: 'The 1850 Lowndes census (sheet 123B) confirms James K. (37, VA), Mary B. (31, SC), and daughter Sarah K. (matching Sarah Cilley in 1880 with sister-in-law Mary Whitman, 22). Namesake caution: 1843 Lowndes probate accounts naming merchant James K. Whitman (frames 3118–3121) belong to decedent James Powell, NOT Seymour Powell. Probate distribution is still needed to lock parentage to Daniel/Sarah and to Mamie.',
+      nextLookups: [
+        'Seek Lowndes County 1867 Voter Oath Book B pp. 180 & 187 (nos. 1360 & 1373) if extant to check signatures for [J./F.] K. and Cecil D. Whitman, and locate James K. Whitman’s Lowndes probate distribution and original Oakview headstone photographs.'
+      ],
+      chartNotes: 'The 1850 Lowndes census (sheet 123B) confirms James K. (37, VA), Mary B. (31, SC), and daughter Sarah K. (matching Sarah Cilley in 1880 with sister-in-law Mary Whitman, 22). Two ADAH manuscripts (Aug. 8, 1864 bond & Aug. 4, 1865 Beat 2 JP oath) supply matching "J K Whitman" autographs without naming relatives (compare broader-looped "J" on the Jan. 1847 receipt). Leads not copied as scans: (1) 1867 Lowndes Precinct 2 voter register Vol. 1 p. 50 (ADAH 3723) lists June 27 clerk entry no. 1360 "Whitman, [J. or F.] K." (Oath Book B p. 180; index 107218 reads F. K.) near no. 1373 Cecil D. Whitman (B p. 187; clerk entries, not signatures or kinship proof); (2) Feb. 11, 1864 Lowndesboro letter by probable son Cecil D. Whitman to Gov. Watts (ADAH 45843; docket reads Feby 11/64, answered 12th — correcting UA’s "July" reading; asks about recruiting 16–18 yr youths for Confederate provost duty; names neither parent nor Mamie); (3) Farnam 1889 pp. 940–941 (secondary; prints Sallie’s Cilley marriage 1859 despite OCR 1869, and daughter #14124 as "Mary Irvin"); (4) July 1976 Oakview Cemetery survey p. 10 (transcription only; lists James K. Dec. 13, 1813 – Mar. 23, 1880 and Mary B., consort, with Willie R. explicitly named their son). Namesake caution: 1843 Lowndes probate accounts (frames 3118–3121) belong to decedent James Powell, NOT Seymour Powell.',
     },
 
     {
@@ -3528,10 +3711,12 @@
       ],
       sources: [
         { label: '1850 U.S. Federal Census — Lowndes District, AL Sheet 123B (Whitman Household, Internet Archive)', url: 'https://archive.org/download/7thcensus0007unit/7thcensus0007unit.pdf#page=492' },
-        { label: '1860 Lowndes County, AL Census & Mamie Powell 1942 AL Death Record', url: 'https://www.ancestry.com/' },
-        { label: 'Charles H. Farnam, History of the Descendants of John Whitman (1889)', url: 'https://archive.org/' }
+        { label: 'Charles H. Farnam, History of the Descendants of John Whitman (1889, pp. 940–941 entry 14104, Internet Archive)', url: 'https://archive.org/download/historyofdescenda00farn/historyofdescenda00farn.pdf#page=958' },
+        { label: 'Lowndes County Historical Society IX:3 — Oakview Cemetery Survey (July 1976, p. 10, ADAH)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38904' },
+        { label: 'ADAH Watts Files — Cecil D. Whitman Letter (Feb. 11, 1864, Probable Collateral Lead, ADAH 45843)', url: 'https://digital.archives.alabama.gov/digital/collection/cwrg/id/45843' },
+        { label: '1860 Lowndes County, AL Census & Mamie Powell 1942 AL Death Record', url: 'https://www.ancestry.com/' }
       ],
-      chartNotes: 'The 1850 and 1860 schedules confirm South Carolina-born Mary B. alongside James K. Whitman without stating maiden surname McCall or explicit relationships; verify via marriage record and probate distribution.',
+      chartNotes: 'The 1850 and 1860 schedules confirm South Carolina-born Mary B. alongside James K. Whitman without stating maiden surname McCall or explicit relationships; Farnam (1889, p. 940 entry 14104, secondary) names Mary Brown McCall (b. Camden, SC Jan. 15, 1818; d. Mar. 15, 1874) and the July 1976 Oakview Cemetery survey (p. 10, transcription only) reads "Mary B., consort of James K. Whitman, B. in Camden, S. C. 15th January, 1818 / D. 15th March, 1874" (explicitly linking only adjacent Willie R. to J. K. & M. B. Whitman; Cecil D. Whitman’s Feb. 11, 1864 letter ADAH 45843 does not name her). Verify via marriage record, headstone photographs, and probate distribution.',
     },
 
     {
@@ -4139,7 +4324,7 @@
           notes: 'Names "one Seymour Powell, since deceased" as surety on Hugh P. Caffey’s Nov. 15, 1830 Lowndes County guardianship bond ($800), separating this adult Seymour from Seymour H. Powell (b. 1817).'
         }
       ],
-      chartNotes: 'Keep BOTH edges (seymour-powell-sr -> seymour-powell-jr and seymour-powell-jr -> seymour-h-powell) as candidate-parent: Oglethorpe 1816 will does not follow son Seymour to Columbia Co./Alabama, and Slaughter Cowling’s 1837/38 will proves Martha U. -> Seymour H. without naming Seymour H.’s father. Resolve 1834 vs. 1844 death year and Martha U. vs. Martha A. in full Lowndes probate packet (excluding misfiled frames 3118–3121 of James Powell).',
+      chartNotes: 'Keep BOTH edges (seymour-powell-sr -> seymour-powell-jr and seymour-powell-jr -> seymour-h-powell) as candidate-parent: Oglethorpe 1816 will does not follow son Seymour to Columbia Co./Alabama, and Slaughter Cowling’s 1837/38 will proves Martha U. -> Seymour H. without naming Seymour H.’s father. Published July 1976 Oakview Cemetery survey (p. 8, ADAH 38902, transcription only) transcribes Josiah Whittaker Powell (1832–91) as "son of Seymour Powell and Martha Ursula Cowling" (no "Jr." suffix on Seymour) — a late cemetery transcription cannot by itself prove the parents of Seymour H. Resolve 1834 vs. 1844 death year and Martha U. vs. Martha A. in full Lowndes probate packet (excluding misfiled frames 3118–3121 of James Powell).',
       sources: [
         { label: 'Georgia Archives — Columbia County Marriage Book A, p. 80 (Oct. 1/4, 1814)', url: 'https://vault.georgiaarchives.org/digital/collection/countyfilm/id/41562/' },
         { label: 'Oglethorpe County, GA Estate Packet — Will of Seymour Powell Sr. (1816–18 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8635/images/007702317_01056' },
@@ -4149,6 +4334,7 @@
         { label: 'Lowndes Circuit Court Venire (Aug. 17, 1830, Russell p. 20) & Hayneville Incorporation Act (Dec. 15, 1831)', url: 'https://archive.org/download/lowndescourthouse/lowndescourthouse.pdf#page=36' },
         { label: 'Powell v. Powell Administratrix — 7 Ala. 582 (1845) & 10 Ala. 900 (1846) (Martha A. / 1834 vs. 1844, Caselaw)', url: 'https://static.case.law/ala/10/case-pdfs/0900-01.pdf' },
         { label: 'Namesake Warning — 1843 Estate of James Powell Misfiled Under Seymour Powell Tab (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/007736899_03118' },
+        { label: 'Lowndes County Historical Society IX:3 — Oakview Cemetery Survey (July 1976, p. 8 Josiah W. Powell, ADAH)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38902' },
         { label: 'Alabama Secretary of State — Patent Cert. 2637 (Howell Tatum, Assignee of Seymour Powell; cite-only)', url: 'https://arc-sos.state.al.us/ucp/B03043AA.C02.PDF' }
       ]
     },
@@ -4225,12 +4411,13 @@
           notes: 'Lowndes voucher for daughter Caroline M. Powell paid via guardian J. H. Howard (executor Joseph H. Howard of Slaughter Cowling’s will) and signed J. K. Whitman.'
         }
       ],
-      chartNotes: 'Slaughter Cowling’s July 23, 1837 will proves martha-ursula-cowling -> seymour-h-powell (upgraded to verified parent), though no primary document yet expands "U." to "Ursula" or reconciles "Martha U." with "Martha A. / M. A. Powell" in 7 Ala. 582, 10 Ala. 900, and the 1850 census.',
+      chartNotes: 'Slaughter Cowling’s July 23, 1837 will proves martha-ursula-cowling -> seymour-h-powell (upgraded to verified parent), though no primary contemporary record yet expands "U." to "Ursula" or reconciles "Martha U." with "Martha A. / M. A. Powell" in 7 Ala. 582, 10 Ala. 900, and the 1850 census. The July 1976 Oakview Cemetery survey (p. 8, ADAH 38902, transcription only) prints "son of Seymour Powell and Martha Ursula Cowling" on Josiah Whittaker Powell’s (1832–91) stone — useful secondary support for "Ursula" pending stone photo, while p. 4 lists a separate younger "Mrs. Martha U. Powell, d. Dec. 10, 1865, age 21" (do NOT conflate with the elder Martha).',
       sources: [
         { label: 'Georgia Archives — Columbia County Marriage Book A, p. 80 (Oct. 1/4, 1814)', url: 'https://vault.georgiaarchives.org/digital/collection/countyfilm/id/41562/' },
         { label: 'Lowndes County Estate Jacket — Martha U. Powell Horse Receipt (Nov. 26, 1835 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/007736899_02547' },
         { label: 'Lowndes County, AL Will Book pp. 63–65 — Will of Slaughter Cowling (July 23, 1837 / Mar. 14, 1838 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/005175961_00059' },
         { label: 'Lowndes County Estate Jacket — Caroline M. Powell / J. K. Whitman Voucher (Jan. 1847 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/007736899_02879' },
+        { label: 'Lowndes County Historical Society IX:3 — Oakview Cemetery Survey (July 1976, p. 8 Josiah W. Powell, ADAH)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38902' },
         { label: 'Powell v. Powell Administratrix — 7 Ala. 582 (1845) & 10 Ala. 900 (1846) (Martha A. Discrepancy, Caselaw)', url: 'https://static.case.law/ala/7/case-pdfs/0582-01.pdf' }
       ]
     },
@@ -8965,6 +9152,120 @@
         'Center Photo Caption: "Second Prize — Fruits and Vegetables. Left to right: Mrs. ZeBarney T. Phillips, Mrs. Noble C. Powell, Mrs. Charles Warren, Chairman, Mrs. Albert Niblack, Mrs. Leslie Glenn."',
         'Subject Identification: Explicitly locates Mary Wilkins (Rustin) Powell second from left in the center photograph; second prize belongs to the booth committee as a group',
         'Audit Note: Contemporary captioned photograph (top and bottom photographs on the same plate show separate booths).'
+      ].join('\n')
+    },
+    'sources/james-kast-whitman-sr-1864-lowndes-clerk-bond.jpg': {
+      sourceUrl: 'https://digital.archives.alabama.gov/digital/collection/cwrg/id/44489',
+      transcript: [
+        '### LOWNDES COUNTY CIRCUIT CLERK BOND — AUGUST 8, 1864 (ADAH 44489)',
+        'Jurisdiction: The State of Alabama, Lowndes County',
+        'Principal & Sureties: John J. McCane [principal], Thomas Polley, James K. Whitman, Solomon P. McCall, Henry P. Reid, and Benj. Harrison',
+        'Penal Sum & Date: Ten Thousand Dollars ($10,000), jointly and severally bound; dated 8th day of August A.D. 1864',
+        'Condition: Faithful discharge of the duties of John J. McCane, elected Clerk of the Circuit Court in and for Lowndes County',
+        'Signatures: John J. McCane [L.S.], Thomas Polly [L.S.], J K Whitman [L.S., third in column], S P McCall [L.S.], H P Reid [L.S.], Ben Harrison [L.S.]',
+        'Approval & Recording: Approved August 12th, 1864 by James W. Graham, Judge of Probate L.C.; verso notes recorded in Bond Book p. 604 August 15th, 1864 and filed in Office of Secretary of State August 20, 1864 (P. H. Brittan)',
+        'Audit Caveat: Conditional official bond showing no payment and naming no family members; full name and locality favor elder James K. Whitman (son James K. Jr. would have been ~16).'
+      ].join('\n')
+    },
+    'sources/james-kast-whitman-sr-1865-lowndes-jp-oath.jpg': {
+      sourceUrl: 'https://digital.archives.alabama.gov/digital/collection/cwrg/id/50583',
+      transcript: [
+        '### OATH OF OFFICE — JAMES K. WHITMAN, JUSTICE OF THE PEACE — AUGUST 4, 1865 (ADAH 50583)',
+        'Heading: OATH OF OFFICE — State of Alabama, Lowndes County',
+        'Affiant: "I, James K Whitman"',
+        'Prescribed Clauses: Solemnly swears to faithfully support, protect, and defend the Constitution and Union of the United States, and to abide by and support all laws and proclamations made during the existing rebellion with reference to the emancipation of slaves',
+        'Office Entered: "Justice of the Peace for Beat" / left margin "No 2" / "for Lowndes[boro struck through] County aforesaid"',
+        'Attestation & Signature: Sworn to and subscribed 4th day of August 1865 before James W. Graham, Judge of Probate; signed at lower right "J K Whitman"',
+        'Verso Docket: Lowndes Co., Oath of Office, J. K. Whitman, Justice Peace (ADAH Parsons files, RSG00670 f. 11)',
+        'Audit Caveat: Printed clauses are prescribed Reconstruction language; supplies an apparent autograph matching the 1864 bond without stating age or family.'
+      ].join('\n')
+    },
+    'sources/frederick-rustin-1890-phillipian-editor.jpg': {
+      sourceUrl: 'https://pdf.phillipian.net/1890/06021890.pdf#page=2',
+      transcript: [
+        '### THE PHILLIPIAN VOL. XII NO. 61 — JUNE 2, 1890 (PHILLIPS ACADEMY, ANDOVER, MASS.)',
+        'Publication: The Phillipian, Vol. XII No. 61, Phillips Academy, Andover, Mass., June 2, 1890 (p. 1 masthead & p. 2 col. 1 notice)',
+        'Board Election: "The PHILLIPIAN takes pleasure in announcing the following men who were elected as editors at a meeting of its board held at noon to-day: L. W. Smith, F. Rustin, J. O. Moré, and S. W. Tylor."',
+        'Audit Note: F. Rustin appears on the masthead by June 7, 1890 through at least Feb. 11, 1891; no individual unsigned editorial is assigned to him.'
+      ].join('\n')
+    },
+    'sources/frederick-rustin-1891-phillipian-yale-banquet.jpg': {
+      sourceUrl: 'https://pdf.phillipian.net/1891/02281891.pdf#page=1',
+      transcript: [
+        '### THE PHILLIPIAN VOL. XIII NO. 42 — FEBRUARY 28, 1891, P. 1 (ANDOVER–EXETER BANQUET)',
+        'Event: First united banquet of the Andover–Exeter Club at Yale, held Wednesday night (Feb. 25, 1891) in New Haven; over 100 students present (65 old Andover men)',
+        'Menu & Music: Catered by Redcliffe (violets for Andover men, red rose for Exeter); dinner 8 p.m., speaking 9:30 p.m.; Yale Glee Club delegation & Mr. Kenyon solos',
+        'Toastmasters: Thompson (Yale ’91, P. A. ’87) for Andover club; Lee (Yale ’91, P. E. A. ’87) for Exeter club',
+        'Toast List: Yale (Childs ’91); One Greek (Tweedy ’91); The other Greek (Huntington ’91); St. Pauls (Parker ’91); The Pig skin (Rhodes ’91); Kings (Isham); P. E. A. (Jones P. E. A. ’91); P. A. (Rustin ’91); Andover and Exeter as such (Skerrill ’91); Hell Entry (Bayne ’92); at school (St. John ’91); school reminiscences (Carter ’91)',
+        'Audit Note: Follows Feb. 11 school meeting electing Rustin delegate to Yale; exact wording of his toast is unreported.'
+      ].join('\n')
+    },
+    'sources/frederick-rustin-1891-phillipian-captain-vote.jpg': {
+      sourceUrl: 'https://pdf.phillipian.net/1891/06231891.pdf#page=1',
+      transcript: [
+        '### THE PHILLIPIAN VOL. XIII NO. 70 — JUNE 23, 1891, P. 1 (BATTING LINE & SCHOOL MEETING)',
+        'Batting Average Line: Rustin — 22 Games, 36 R, 3 SH, 31 SB, 84 AB, 37 BH, 43 TB, .429 BA, .512 TBA',
+        'Arithmetic Note: Printed BA is .429, preserved verbatim even though 37 base hits in 84 at-bats equals .440',
+        'School Meeting: About $70 collected Friday morning for Base-Ball management; Atha moved a vote of thanks to Capt. Rustin, the players who trained under him, the base-ball management, and the cheering staff — unanimously carried.'
+      ].join('\n')
+    },
+    'sources/frederick-rustin-1894-yale-baseball-team.jpg': {
+      sourceUrl: 'https://archive.org/download/spaldingquotsba1895/spaldingquotsba1895.pdf#page=149',
+      transcript: [
+        '### SPALDING’S BASE BALL GUIDE FOR 1895 — PLATE "YALE TEAM, ’94." & KEY P. 165',
+        'Source: Henry Chadwick, ed., Base Ball Guide and Official League Book for 1895 (American Sports Publishing Co., NY), plate PDF p. 149 & printed key p. 165 (PDF p. 193)',
+        'Printed Key (p. 165): 1, J. B. Speer; 2, C. H. George; 3, F. Murphy; 4, F. Rustin; 5, H. M. Keator; 6, A. A. Bigelow; 7, G. B. Case; 8, M. J. Warner; 9, W. F. Carter; 10, J. R. Quinby; 11, T. S. Arbuthnot; 12, F. B. Stephenson; 13, G. O. Redington; 14, E. R. Trudeau; 15, J. C. Greenway',
+        'Audit Note: #4 is a printed plate-identification number (not a uniform number) for the 1894 playing season (Sheffield degree year was 1895 S.).'
+      ].join('\n')
+    },
+    'sources/frederick-rustin-1895-yale-baseball-team.jpg': {
+      sourceUrl: 'https://archive.org/download/spaldingquotsba1895/spaldingquotsba1895.pdf#page=338',
+      transcript: [
+        '### SPALDING’S BASE BALL GUIDE FOR 1896 — PLATE "YALE BASE BALL TEAM—1895."',
+        'Source: Henry Chadwick, ed., Spalding’s Base Ball Guide and Official League Book for 1896 (NY), plate PDF p. 338 & campaign scores pp. 110–113, 122–123',
+        'Printed Caption: Row 1 — Stephenson, J. R. Quinby, Wilcox, Fincke, Carter, Rustin, Speer, Trudeau, Harris, Redington; Row 2 — Keator, Greenway, S. L. Quinby',
+        'Championship Record: Shortstop on Yale’s undefeated 4–0 (1.000) Big Three champions (def. Princeton 1–0 & 9–8, Harvard 7–4 & 5–0); batted .353 in 4 championship games (.245 across 27 total games, cf./ss .878 FA); Welch & Camp (1899, p. 575) identify F. Rustin (’95 S.) as 1895 captain',
+        'Audit Caveat: Caption places Rustin between Carter and Speer in the list — do not assign a specific face solely by horizontal alignment.'
+      ].join('\n')
+    },
+    'sources/frederick-rustin-1904-western-medical-practice.jpg': {
+      sourceUrl: 'https://archive.org/download/westernmedicalre9141unse/westernmedicalre9141unse.pdf#page=12',
+      transcript: [
+        '### WESTERN MEDICAL REVIEW VOL. IX NO. 1 — JANUARY 15, 1904 (ADV. P. X)',
+        'Publication: Western Medical Review, Vol. IX No. 1, Lincoln, Nebraska, January 15, 1904 (H. Winnett Orr, M.D., Editor; official organ of the Nebraska State Medical Association)',
+        'Partners Named: DR. JOHN PRENTISS LORD / DR. FREDERICK RUSTIN',
+        'Practice Card: "DRS. LORD AND RUSTIN — Practice limited to General Surgery. Paxton Block, Sixteenth and Farnam Streets, Omaha, Neb. Office hours, afternoons and by appointment."',
+        'Audit Note: Advertising copy (no claim of personal authorship); repeated near the March 1904 issue (PDF p. 94).'
+      ].join('\n')
+    },
+    'sources/basil-d-spalding-1892-physicians-directory.pdf': {
+      sourceUrl: 'https://archive.org/download/physiciansdentis00unse/physiciansdentis00unse.pdf#page=128',
+      transcript: [
+        '### PHYSICIANS’, DENTISTS’ AND DRUGGISTS’ DIRECTORY (1892) — RICHMOND, VA, P. 212',
+        'Volume & Key: G. Gonsier & Co., 1892 (title PDF p. 11: (R) Regular, (H) Homoeopathic, (E) Eclectic; Richmond heading p. 209 / PDF p. 125)',
+        'Entry (p. 212): "Spalding, B. D. (R) Franklin cor. 5th. 9 to 1, 4 to 5. Tel. 967. Uni. Md. 1891. Mem. Va. and Rich. Acad. Socs."',
+        'Adjacent Context: Three entries above, Dr. Chas. M. Shields (Med. Col. Va. 1879, Lecturer in Diseases of Eye, Ear and Throat) lists the exact same Franklin cor. 5th address, hours (9–1, 4–5), and Tel. 967',
+        'Audit Note: Confirms early Richmond practice under initials, Regular school, and University of Maryland 1891 graduation without stating admission dates or specialty.'
+      ].join('\n')
+    },
+    'sources/basil-d-spalding-1934-va-medical-monthly-obit.jpg': {
+      sourceUrl: 'https://archive.org/download/virginiamedicalm60unse/virginiamedicalm60unse.pdf#page=836',
+      transcript: [
+        '### VIRGINIA MEDICAL MONTHLY VOL. 60 — MARCH 1934, P. 762 — CONCISE EXTRACT',
+        'Subject: Dr. Basil Dennis Spalding (Obituary Record, p. 762 / PDF p. 836)',
+        'Death & Age: Reports death at his Richmond, Va. home on February 18th at age 70 (date variance: Virginia death certificate #3103 records 11:30 p.m. February 17, 1934 — retain both and favor certificate for exact timing)',
+        'Medical Career: Graduated University of Maryland class of 1891; specialized in diseases of the eye, ear, nose, and throat; retired approximately fifteen years earlier due to health',
+        'Residence & Survivors: Lived part of the time in Maryland and in Richmond after retirement; survived by his wife and four children.'
+      ].join('\n')
+    },
+    'sources/margaret-cannon-spalding-1933-blairs-ack.jpg': {
+      sourceUrl: 'https://archive.org/download/blairsofrichmond00blai/blairsofrichmond00blai.pdf#page=15',
+      transcript: [
+        '### BLAIRS OF RICHMOND, VIRGINIA (1933) — ACKNOWLEDGMENTS & ENTRY 362 — CONCISE EXTRACT',
+        'Publication: Blairs of Richmond, Virginia, published by The William Byrd Press, Inc., Richmond, Virginia, 1933 (ed. Louisa Coleman Gordon Blair; title PDF p. 9)',
+        'Acknowledgments (p. ix / PDF p. 15): Editorial thanks to contributors who furnished data for the volume, explicitly naming "Mrs. Basil Dennis Spalding"',
+        'Compiled Entry (p. 51 / PDF p. 79): Entry 362 names "Margaret Antoinette Cannon" as married to "Basil Dennis Spalding, M. D., of Maryland and Richmond, Virginia"',
+        'Audit Caveat: Evidence of an editorial acknowledgment credit only — content, medium, and date of her contribution are unspecified; no claim that she authored entry 362 or that this compiled book independently proves kinship.'
       ].join('\n')
     }
   };

@@ -517,6 +517,11 @@
           title: '56-Year Marriage & White Hall Connection',
           text: 'Married Ann Belz for 56 years and resided in White Hall, Maryland — the same northern Baltimore County countryside where nephew Ric Bryant established 3 Blessings Christmas Tree Farm; memorials directed to St. James’ Episcopal Church, Parkton, MD.',
           confidence: 'verified'
+        },
+        {
+          title: 'East Carolina College (1956–59 Buccaneer): Social Studies, Student Legislature & Kappa Alpha',
+          text: 'East Carolina College’s Buccaneer yearbooks trace Adrian Deams Herring of Towson, Md. across all four years: 1956 class roster (p. 219 / PDF 223), 1957 class portrait (p. 113 / PDF 117), 1958 Junior portrait (p. 141 / PDF 145) and Student Legislature delegate representing Sigma Rho Phi (PDF 228), and 1959 Senior portrait (p. 78 / PDF 82: B.S., Social Studies and Welfare; EC Playhouse 1, 2; Cheerleader 2; Sigma Rho Phi 2, 3; Kappa Alpha 4; SGA 3; does not by itself verify degree conferral) plus Gamma Rho Chapter of Kappa Alpha Order (p. 296 / PDF 300, chartered Sept. 25, 1958). Two 1957 Buccaneer nickname entries under "Bud Herring" — stage manager for EC Playhouse’s State of the Union starring guest actor Jeffrey Lynn (p. 181 / PDF 185) and the Cheerleaders caption (p. 301 / PDF 305) — align closely with his Year 2 Playhouse and Cheerleader activities but remain circumstantial leads pending a program or roster expanding "Bud."',
+          confidence: 'verified'
         }
       ],
       documents: [
@@ -537,15 +542,47 @@
           type: 'vital',
           citation: 'Towson High School Yearbook, Class of 1955 (Towson HS ’55 Alumni Archive)',
           notes: 'Senior caption recording nickname "Eggy," J.V. Lacrosse (2, 3), Varsity Lacrosse (4), Auto Club (2), Spanish Club (3), and "happy go lucky... car tinkerer."'
+        },
+        {
+          file: 'sources/bud-herring-1958-ecu-legislature.jpg',
+          thumb: 'sources/thumbs/bud-herring-1958-ecu-legislature.jpg',
+          title: 'Adrian Herring (Sigma Rho Phi), Student Legislature — East Carolina Buccaneer, 1958, PDF p. 228',
+          year: 1958,
+          type: 'vital',
+          citation: 'East Carolina College, The Buccaneer (1958), Student Legislature roster, PDF p. 228 (Internet Archive)',
+          notes: 'Student Legislature portrait and caption pairing "ADRIAN HERRING, Sigma Rho Phi," matching his 1959 senior activity listing (Sigma Rho Phi 2, 3; SGA 3); does not establish minutes authorship.'
+        },
+        {
+          file: 'sources/bud-herring-1959-ecu-senior.jpg',
+          thumb: 'sources/thumbs/bud-herring-1959-ecu-senior.jpg',
+          title: 'Adrian Deams Herring, B.S. (Towson, Md.) — East Carolina Buccaneer Senior Portrait, 1959, p. 78',
+          year: 1959,
+          type: 'vital',
+          citation: 'East Carolina College, The Buccaneer (1959), Seniors, printed p. 78 / PDF p. 82 (Internet Archive)',
+          notes: 'Senior portrait and entry: B.S., Social Studies and Welfare; EC Playhouse 1, 2; Cheerleader 2; Sigma Rho Phi 2, 3; Kappa Alpha 4; SGA 3 (does not independently confirm degree conferral).'
+        },
+        {
+          file: 'sources/bud-herring-1959-ecu-kappa-alpha.jpg',
+          thumb: 'sources/thumbs/bud-herring-1959-ecu-kappa-alpha.jpg',
+          title: 'Adrian D. Herring, Kappa Alpha Order (Gamma Rho) — East Carolina Buccaneer, 1959, p. 296',
+          year: 1959,
+          type: 'vital',
+          citation: 'East Carolina College, The Buccaneer (1959), Kappa Alpha Order, printed p. 296 / PDF p. 300 (Internet Archive)',
+          notes: 'Gamma Rho Chapter portrait ("ADRIAN D. HERRING") paired with chapter note dating East Carolina College’s charter to Sept. 25, 1958 (does not date individual initiation).'
         }
       ],
-      chartNotes: 'Death date, White Hall residence, wife Ann Belz, five children, and all three sisters verified by his Dec. 18, 2015 Baltimore Sun notice (p. A16); Towson HS 1955 yearbook caption confirms lacrosse and auto club.',
+      chartNotes: 'Death date, White Hall residence, wife Ann Belz, five children, and all three sisters verified by his Dec. 18, 2015 Baltimore Sun notice (p. A16); Towson HS 1955 yearbook confirms lacrosse and auto club; 1956–59 East Carolina Buccaneer yearbooks confirm four years at East Carolina College (Social Studies and Welfare, Student Legislature / Sigma Rho Phi, Kappa Alpha Gamma Rho). Keep 1957 Buccaneer "Bud Herring" credits (p. 181 Playhouse stage manager; p. 301 Cheerleaders) caveated as circumstantial nickname leads and leave the separate p. 238 Phi Kappa Alpha "Buddy" entry unassigned.',
       nextLookups: [
-        'Check East Carolina College yearbooks (c. 1955–59) for additional collegiate details.'
+        'Check 1957–58 East Carolina Student Legislature minutes and Oct.–Nov. 1956 East Carolinian issues for attributed motions or the State of the Union program confirming "Bud Herring."'
       ],
       sources: [
         { label: 'The Baltimore Sun — Adrian "Bud" Deams Herring Notice (Dec. 18, 2015, p. A16)', url: 'https://www.newspapers.com/image/263024783/' },
         { label: 'Towson High School Class of 1955 Yearbook Archive (Adrian Deams Herring)', url: 'https://www.towsonhigh55.com/pics/338.jpg' },
+        { label: 'East Carolina College, The Buccaneer (1959, p. 78 / PDF p. 82 — Senior Portrait & Activities)', url: 'https://archive.org/download/buccaneer1959east/buccaneer1959east.pdf#page=82' },
+        { label: 'East Carolina College, The Buccaneer (1959, p. 296 / PDF p. 300 — Kappa Alpha Order, Gamma Rho)', url: 'https://archive.org/download/buccaneer1959east/buccaneer1959east.pdf#page=300' },
+        { label: 'East Carolina College, The Buccaneer (1958, PDF p. 228 — Student Legislature, Sigma Rho Phi)', url: 'https://archive.org/download/buccaneer1958east/buccaneer1958east.pdf#page=228' },
+        { label: 'East Carolina College, The Buccaneer (1956 p. 219, 1957 p. 113 & 1958 p. 141 — Class Listings)', url: 'https://archive.org/download/buccaneer1958east/buccaneer1958east.pdf#page=145' },
+        { label: 'East Carolina College, The Buccaneer (1957, p. 181 & p. 301 — "Bud Herring" Playhouse & Cheerleader Leads)', url: 'https://archive.org/download/buccaneer1957east/buccaneer1957east.pdf#page=185' },
         { label: '1940 & 1950 U.S. Censuses (Towson, MD — Odie B. & Mary P. Herring Household)', url: 'https://www.ancestry.com/' }
       ]
     },
@@ -771,14 +808,16 @@
         }
       ],
       chartNotes:
-        'Signed 1942 WWII draft card gives April 7, 1904 (earlier family summaries cited April 4); 1988 feature prints age 82. Both 1940 (C-1) and 1950 (C 1) censuses corroborate 1 year at Clemson (matching the 1985/1988 features and 1990 Sun-News obit against The State’s "1923 graduate" claim).',
+        'Signed 1942 WWII draft card gives April 7, 1904 (earlier family summaries cited April 4); 1988 feature prints age 82. Both 1940 (C-1) and 1950 (C 1) censuses corroborate 1 year at Clemson (matching the 1985/1988 features and 1990 Sun-News obit against The State’s "1923 graduate" claim). Contemporary South Carolina press also places him singing "O Sole Mio" with brother Richard at brother James Edward Bryant’s May 17, 1939 Marion wedding (Florence Morning News, May 22, 1939, p. 8) and stationed in Omaha in brother Capt. Ralph Sherwood Bryant’s May 18, 1944 KIA notice (p. 4).',
       nextLookups: [
         'Archive a scanned copy of his book "Memoirs of a Test Pilot" alongside Glenn L. Martin Maryland Aviation Museum flight-test records (Middle River, MD).',
         'Check Jan. 16, 1945 Omaha Chamber of Commerce Aerial Transportation Committee minutes and earlier summer 1943 Martin Marauder issues (July 30, Aug. 13).'
       ],
       sources: [
         { label: 'The State (Columbia, SC) — Wooten–Bryant Wedding Report (Nov. 18, 1929, p. 3)', url: 'https://www.newspapers.com/image/748540172/' },
+        { label: 'Florence Morning News — James Edward Bryant Marion Wedding ("O Sole Mio" duet, May 22, 1939, p. 8)', url: 'https://www.newspapers.com/image/983397477/' },
         { label: 'The Martin Marauder (Omaha) — "Martin Pilots Get ’em Flying" (Aug. 27, 1943, p. 3)', url: 'https://www.newspapers.com/image/673299578/' },
+        { label: 'Florence Morning News — Capt. Ralph S. Bryant KIA Notice (May 18, 1944, p. 4, places Frederick in Omaha)', url: 'https://www.newspapers.com/image/983266861/' },
         { label: 'Omaha World-Herald — "Test Pilot Criticizes View Superairports Not Needed" (Jan. 17, 1945, p. 1)', url: 'https://www.newspapers.com/image/882432945/' },
         { label: 'Florence Morning News Feature — B-29 Test Pilot Profile (June 19, 1988, p. 1 & p. 3)', url: 'https://www.newspapers.com/image/985337243/' },
         { label: 'Myrtle Beach Sun-News — Enola Gay Flight Test Profile (May 16, 1988)', url: 'https://www.newspapers.com/image/807779242/' },
@@ -1085,13 +1124,15 @@
         }
       ],
       chartNotes:
-        '1937 Wofford Bohemian (p. 36) separates Ralph S. Bryant (A.B., Marion) from classmate Evander Cullen Bryant. Signed Oct. 16, 1940 draft card locks birth as Aug. 14, 1915, Huntington, Ga. (reverse notes Baldwin Co., Ga. registration, 6 ft. 1 in., 155 lbs.). Silver Star card cites G.O. #453, Hq. 8th Air Force, June 12, 1944. Interment card names Mrs. Gleaves F. Bryant; marriage record still needed.',
+        '1937 Wofford Bohemian (p. 36) separates Ralph S. Bryant (A.B., Marion) from classmate Evander Cullen Bryant. Signed Oct. 16, 1940 draft card locks birth as Aug. 14, 1915, Huntington, Ga. (reverse notes Baldwin Co., Ga. registration, 6 ft. 1 in., 155 lbs.). Silver Star card cites G.O. #453, Hq. 8th Air Force, June 12, 1944. Florence Morning News reports him as a groomsman at brother James Edward Bryant’s May 17, 1939 Marion wedding (May 22, 1939, p. 8) and announces his April 29 loss on May 18, 1944 (p. 4, naming mother Mrs. Lillie McMillan Bryant, all six brothers’ wartime postings, and a May 28 Methodist memorial). Interment card names Mrs. Gleaves F. Bryant; marriage record still needed.',
       nextLookups: [
         'Retrieve the full text of General Orders #453 (Hq. 8th Air Force, June 12, 1944) and his marriage record with Gleaves F. Bryant.'
       ],
       sources: [
         { label: 'Wofford College — The Bohemian, 1937 Seniors, p. 36 (Internet Archive)', url: 'https://archive.org/details/bohemianyearbook2019woff/page/n39' },
+        { label: 'Florence Morning News — James Edward Bryant Marion Wedding (May 22, 1939, p. 8, Ralph groomsman)', url: 'https://www.newspapers.com/image/983397477/' },
         { label: 'Fold3 — WWII Draft Registration Card, Ralph Sherwood Bryant (Oct. 16, 1940)', url: 'https://www.fold3.com/file/647160063' },
+        { label: 'Florence Morning News — "Ralph S. Bryant Dies in Action" (May 18, 1944, p. 4)', url: 'https://www.newspapers.com/image/983266861/' },
         { label: 'USAAF Silver Star Decoration Card — Capt. Ralph S. Bryant, G.O. #453 (June 12, 1944)', url: 'https://www.armyaircorpsmuseum.org/nara-award-cards/pictures/4530002_169_0947.jpg' },
         { label: 'Fold3 / NARA Missing Air Crew Report (MACR 5473 — B-24H 41-28784, Apr. 29, 1944)', url: 'https://www.fold3.com/' },
         { label: 'American Battle Monuments Commission (Cambridge American Cemetery — Plot A, Row 5, Grave 32)', url: 'https://www.abmc.gov/' },
@@ -1122,12 +1163,12 @@
           confidence: 'verified'
         },
         {
-          title: 'Brother & Correspondent in Winthrop Accession 546',
-          text: 'Family letters exchanged with elder brother Frederic Morse Bryant Jr. survive in Winthrop University’s Louise Pettus Archives (Accession 546), anchoring the brotherhood of the seven Bryant sons.',
+          title: 'Brother & Correspondent in Winthrop Accession 546 & Contemporary Family Press (1929–44)',
+          text: 'Family letters exchanged with elder brother Frederic Morse Bryant Jr. survive in Winthrop University’s Louise Pettus Archives (Accession 546). Contemporary South Carolina press also records mother Mrs. F. M. Bryant’s Marion reception for the new Mrs. Malcolm Bryant with a guest-written bride’s advice book (Morning News Review, Jan. 26, 1929, p. 8), Malcolm serving as groomsman at brother James Edward Bryant’s May 17, 1939 Marion wedding (Florence Morning News, May 22, 1939, p. 8), and his U.S. Army service in North Africa in brother Capt. Ralph Sherwood Bryant’s May 18, 1944 KIA notice (p. 4).',
           confidence: 'verified'
         }
       ],
-      chartNotes: 'Birthplace (Wilmington, NC), dates, military theaters, marriages, and Belin Cemetery inurnment verified by his Dec. 11, 2000 Myrtle Beach Sun News obituary (p. 9C).',
+      chartNotes: 'Birthplace (Wilmington, NC), dates, military theaters, marriages, and Belin Cemetery inurnment verified by his Dec. 11, 2000 Myrtle Beach Sun News obituary (p. 9C); 1929, 1939, and 1944 Florence/Marion notices corroborate family ties and wartime North Africa deployment.',
       nextLookups: [
         'Review Winthrop Accession 546 letters for additional family correspondence.'
       ],
@@ -1180,6 +1221,9 @@
       ],
       sources: [
         { label: 'The Sun News (Myrtle Beach) — Malcolm M. Bryant Obituary (Dec. 11, 2000, p. 9C)', url: 'https://www.newspapers.com/image/809165937/' },
+        { label: 'The Morning News Review (Florence, SC) — Marion Reception for New Mrs. Malcolm Bryant (Jan. 26, 1929, p. 8)', url: 'https://www.newspapers.com/image/983283991/' },
+        { label: 'Florence Morning News — James Edward Bryant Marion Wedding (May 22, 1939, p. 8, Malcolm groomsman)', url: 'https://www.newspapers.com/image/983397477/' },
+        { label: 'Florence Morning News — Capt. Ralph S. Bryant KIA Notice (May 18, 1944, p. 4, Malcolm in Army North Africa)', url: 'https://www.newspapers.com/image/983266861/' },
         { label: 'Winthrop University Louise Pettus Archives — Accession 546 (Bryant Papers)', url: 'https://www.winthrop.edu/dacus/archives/' },
         { label: 'Find a Grave — Belin Memorial Cemetery (Murrells Inlet, SC)', url: 'https://www.findagrave.com/' }
       ]
@@ -1708,6 +1752,11 @@
           confidence: 'verified'
         },
         {
+          title: 'Wilmington, NC Ice-Cream Parlor "Bryant’s" (1906–07, Probable Shop Identification)',
+          text: 'Four Wilmington, N.C. newspaper reports trace F. M. Bryant’s confectionery and ice-cream business in the YMCA building at 305 North Front Street: partnering with J. E. Hall as Bryant & Hall to open "Bryant’s" ice-cream parlor (Wilmington Morning Star, Apr. 11, 1906, p. 1), drawing crowds on opening day without selling cigars (Wilmington Messenger, Apr. 12, 1906, p. 8), being discharged in municipal court over a trash-timing ordinance (Morning Star, May 24, 1906, p. 4), and selling his ice-cream plant to A. O. McEachern of Shadeland Dairy by Aug. 11, 1907 (Messenger, p. 6; parlor ownership left unresolved). Because none of the notices names family ties, attribution to Frederick Morse Bryant (I) remains a probable shop identification supported circumstantially by the 1905/1907 Wilmington directories, wife Lillie’s Mar. 24, 1904 Wilmington visit notice, and son Malcolm’s 1905 Wilmington birthplace.',
+          confidence: 'strong-lead'
+        },
+        {
           title: 'Later Georgia Chapter & 1965 Obituaries (Conflicting 1880 Birth Year)',
           text: 'The March 29, 1965 Atlanta Constitution notice and April 1, 1965 Newnan Times-Herald obituary document his retirement as a school teacher in Luthersville, Ga., burial in Luthersville Cemetery, wife Virginia Haynes Bryant, son Glenn Bryant, and Mrs. Eva Stackhouse of Mullins, S.C. — while printing November 17, 1880 (age 84), which conflicts physically with his June 1880 census enumeration.',
           confidence: 'verified'
@@ -1796,11 +1845,18 @@
           notes: 'The schedule names Ralph without a middle name.'
         }
       ],
-      chartNotes: 'The obituary gives November 17, 1880 and age 84. A child already enumerated in June 1880 could not have been born that November. Check a South Carolina church register.',
+      chartNotes: 'The obituary gives November 17, 1880 and age 84. A child already enumerated in June 1880 could not have been born that November. Check a South Carolina church register. Four 1906–07 Wilmington reports on Bryant & Hall / Bryant’s ice-cream parlor (305 N. Front St. YMCA building) are a probable shop identification matching the 1907 Wilmington directory; two Wilmington Star notices of an F. M. Bryant performing YMCA New Year tumbling with F. DuPre (Dec. 10, 1903, p. 1; Jan. 2, 1904, p. 1) supply no address or occupation and remain strictly unconfirmed leads.',
       nextLookups: [
-        'Verify 1930s Meriwether County / Luthersville Telephone Co. corporate listings to corroborate his local business role alongside his teaching career.'
+        'Verify 1930s Meriwether County / Luthersville Telephone Co. corporate listings to corroborate his local business role alongside his teaching career.',
+        'Search Wilmington business dissolution notices (Bryant & Hall, 305 N. Front St., Shadeland Dairy) and YMCA membership rolls to test the 1903–04 tumbling and 1906–07 parlor links.'
       ],
       sources: [
+        { label: 'Wilmington Star — YMCA New Year Tumbling Program & Report (Dec. 10, 1903 p. 1 & Jan. 2, 1904 p. 1, unconfirmed leads)', url: 'https://www.newspapers.com/image/55233093/' },
+        { label: 'Wilmington Star — YMCA New Year Gymnastics Report (Jan. 2, 1904, p. 1, unconfirmed lead)', url: 'https://www.newspapers.com/image/54040110/' },
+        { label: 'Wilmington Morning Star — "New and Pretty Place" Bryant & Hall YMCA Parlor (Apr. 11, 1906, p. 1, probable ID)', url: 'https://www.newspapers.com/image/55230485/' },
+        { label: 'The Wilmington Messenger — "Is Already Popular" Bryant’s Ice Cream Parlor (Apr. 12, 1906, p. 8, probable ID)', url: 'https://www.newspapers.com/image/53803193/' },
+        { label: 'Wilmington Morning Star — Municipal Court Discharge of F. M. Bryant (May 24, 1906, p. 4, probable ID)', url: 'https://www.newspapers.com/image/55230804/' },
+        { label: 'The Wilmington Messenger — Shadeland Dairy Purchase of F. M. Bryant Ice Cream Plant (Aug. 11, 1907, p. 6, probable ID)', url: 'https://www.newspapers.com/image/54270059/' },
         { label: 'The Atlanta Constitution (Mar. 29, 1965, p. 23) & Newnan Times-Herald (Apr. 1, 1965, p. 8)', url: 'https://www.newspapers.com/' },
         { label: '1900, 1910 & 1920 U.S. Censuses & 1918 WWI Draft Card (Marion & Horry Cos., SC)', url: 'https://www.ancestry.com/' },
         { label: 'Winthrop University Louise Pettus Archives — Accession 546 (Bryant Coal & Hauling Co.)', url: 'https://www.winthrop.edu/dacus/archives/' },
@@ -1836,6 +1892,11 @@
         {
           title: '1930 Marion Census Lists Mother Adelaide McMillan (Age 90) Nearby',
           text: 'On the same 1930 Marion census page (line 23) as Lillie’s household (lines 25–29), her widowed mother Adelaide McMillan appears at age 90 in the Miles household (born N.C., parents born N.Y. and N.J.).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Wilmington Residence (1904), Marion Bride’s-Advice-Book Reception (1929) & Family Press (1939, 1944)',
+          text: 'Four contemporary Carolina reports frame Lillie’s role across four decades: The Wilmington Messenger (Mar. 24, 1904, p. 4) notes mother Mrs. S. E. McMillan of Marion (formerly Miss Adelaide Sherwood of Wilmington) visiting daughter Mrs. F. M. Bryant on Red Cross Street two weeks before son Frederic Jr.’s April birth; the Florence Morning News Review (Jan. 26, 1929, p. 8) describes Mrs. F. M. Bryant hosting a Marion reception for new daughter-in-law Mrs. Malcolm Bryant with a guest-written bride’s advice book read aloud by Mrs. S. C. Miles (survival and hostess entry unverified); the Florence Morning News (May 22, 1939, p. 8) details son James Edward Bryant’s May 17 Marion wedding where sons Frederick and Richard sang "O Sole Mio" and Ralph, John S., Malcolm, and Franklin D. served in the wedding party; and the May 18, 1944 Florence Morning News (p. 4) KIA report for Capt. Ralph Sherwood Bryant names Mrs. Lillie McMillan Bryant and all six surviving sons in their wartime posts.',
           confidence: 'verified'
         }
       ],
@@ -1942,11 +2003,16 @@
       ],
       chartNotes: 'The 1900 Rowell Township census directly enumerates Lilly (b. Dec. 1876, age 23) with parents Sidney E. and Adelaide McMillan, corroborating her 1967 death certificate and son Ralph’s 1940 draft card. The 1880 continuation has L Stokes with no surname.',
       nextLookups: [
-        'Archive the preceding sheet of the 1880 Rowell Township census to link L. Stokes directly to Sidney E. McMillan.'
+        'Archive the preceding sheet of the 1880 Rowell Township census to link L. Stokes directly to Sidney E. McMillan.',
+        'Check digitized McMillan, Stackhouse, or Malcolm Bryant family papers for the January 1929 Marion reception bride’s advice book.'
       ],
       sources: [
         { label: '1900 U.S. Census — Rowell Twp., Marion Co., SC (Sidney E., Adelaide & Lilly McMillan, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7602/images/4120568_00704' },
+        { label: 'The Wilmington Messenger — Mrs. S. E. McMillan Visits Daughter Mrs. F. M. Bryant on Red Cross St. (Mar. 24, 1904, p. 4)', url: 'https://www.newspapers.com/image/54005767/' },
+        { label: 'The Morning News Review (Florence, SC) — Mrs. F. M. Bryant Bride’s-Book Reception (Jan. 26, 1929, p. 8)', url: 'https://www.newspapers.com/image/983283991/' },
+        { label: 'Florence Morning News — James Edward Bryant Marion Wedding (May 22, 1939, p. 8)', url: 'https://www.newspapers.com/image/983397477/' },
         { label: 'Fold3 — WWII Draft Registration Card, Ralph Sherwood Bryant (names mother Lillie McMillan Bryant)', url: 'https://www.fold3.com/file/647160063' },
+        { label: 'Florence Morning News — Capt. Ralph S. Bryant KIA Notice (May 18, 1944, p. 4)', url: 'https://www.newspapers.com/image/983266861/' },
         { label: 'Florence Morning News Obituary — Lillie Stokes (McMillan) Bryant (June 28, 1967, p. 2)', url: 'https://www.newspapers.com/' },
         { label: 'South Carolina Certificate of Death — Lillie Stokes Bryant (June 27, 1967)', url: 'https://www.ancestry.com/' },
         { label: '1880, 1910, 1920 & 1930 U.S. Censuses (Marion & Horry Cos., SC)', url: 'https://www.ancestry.com/' },
@@ -2111,13 +2177,15 @@
           notes: 'Filed under Myrtle H. Herring. The informant was Mrs. Janie Fisher. Her relationship is not specified here.'
         }
       ],
-      chartNotes: 'The 1910 Honeycutts census lists her as Rosa Myrtle Herring (with Janie, Odie Boone, and Isolena) and the 1920 Roseboro census lists Myrtle R. Herring (dry-goods saleslady) with all three children; the 1900 marriage and 1966 death certificate use Myrtle.',
+      chartNotes: 'The 1910 Honeycutts census lists her as Rosa Myrtle Herring (with Janie, Odie Boone, and Isolena) and the 1920 Roseboro census lists Myrtle R. Herring (dry-goods saleslady) with all three children; the 1900 marriage and 1966 death certificate use Myrtle. The North Carolina Genealogical Society Sampson County estate index lists an unexamined file "Herring, Myrtle H (1966)" — locator lead only (index years need not equal death dates and no case papers have been viewed).',
       nextLookups: [
-        'Archive any surviving 1966 Sampson Independent obituary listing Towson, MD son Odie Boone Herring.'
+        'Archive any surviving 1966 Sampson Independent obituary listing Towson, MD son Odie Boone Herring.',
+        'Inspect the Sampson County estate file indexed as "Herring, Myrtle H (1966)" (FamilySearch collection 1911121 / NC Archives) for an original will, signed receipts, or heir schedule.'
       ],
       sources: [
         { label: '1920 U.S. Census — Little Coharie / Roseboro, NC (Myrtle R. Herring, Internet Archive)', url: 'https://archive.org/download/14thcensusofpopu1322unit/page/n313.jpg' },
         { label: 'The Fayetteville Observer — Mrs. Myrtle H. Herring Obituary (Dec. 12, 1966, p. 10B)', url: 'https://www.newspapers.com/image/1390829570/' },
+        { label: 'NC Genealogical Society — Sampson County Estate Files Index ("Herring, Myrtle H (1966)", locator lead)', url: 'https://www.ncgenealogy.org/north-carolina-estate-files-sampson-county-index/' },
         { label: 'North Carolina Certificate of Death — Rosa Myrtle Herring (Dec. 11, 1966)', url: 'https://www.ancestry.com/' },
         { label: 'Sampson County, NC Marriage Register (Sept. 19, 1900)', url: 'https://www.ancestry.com/' },
         { label: 'Find a Grave — Sampson County, NC (Rosa Myrtle Herring, 1876–1966)', url: 'https://www.findagrave.com/' }
@@ -2497,8 +2565,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Named on Lillie’s 1967 Certificate & Enumerated at Age 90 in 1930 Marion Census',
-          text: 'Daughter Lillie’s 1967 death certificate gives Adelaide Sherwood as her mother (matching the middle name of grandson Capt. Ralph Sherwood Bryant). Line 23 of Lillie’s 1930 Marion census page lists widowed mother-in-law Adelaide McMillan, age 90, in the Miles household (born N.C.; father born N.Y., mother born N.J.).',
+          title: 'Named on Lillie’s 1967 Certificate, 1904 Wilmington Visit Notice & 1930 Marion Census',
+          text: 'The Wilmington Messenger (Mar. 24, 1904, p. 4) notes "Mrs. S. E. McMillan, of Marion, S. C., formerly a Miss Adelaide Sherwood, of this city" visiting daughter Mrs. F. M. Bryant on Red Cross Street — independently corroborating her Wilmington maiden origins. Daughter Lillie’s 1967 death certificate gives Adelaide Sherwood as her mother (matching the middle name of grandson Capt. Ralph Sherwood Bryant), and line 23 of Lillie’s 1930 Marion census page lists widowed mother-in-law Adelaide McMillan, age 90, in the Miles household (born N.C.; father born N.Y., mother born N.J.).',
           confidence: 'verified'
         }
       ],
@@ -2546,6 +2614,7 @@
       ],
       sources: [
         { label: '1900 U.S. Census — Rowell Twp., Marion Co., SC (Sidney E., Adelaide & Lilly McMillan, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7602/images/4120568_00704' },
+        { label: 'The Wilmington Messenger — Mrs. S. E. McMillan ("formerly a Miss Adelaide Sherwood, of this city") Visits Daughter (Mar. 24, 1904, p. 4)', url: 'https://www.newspapers.com/image/54005767/' },
         { label: 'The State (Columbia, SC) — Mrs. Adelaide Sherwood McMillan Obituary (Aug. 19, 1933, p. 7 via Newspapers.com)', url: 'https://www.newspapers.com/image/748646798/' },
         { label: '1880 & 1930 U.S. Censuses (Marion County, SC) & 1967 SC Death Certificate of Lillie Bryant', url: 'https://www.ancestry.com/' }
       ]
@@ -2612,14 +2681,22 @@
           notes: 'Dwelling 190/183, lines 9–13: widowed farmer Owen L. Herring (b. Mar. 1839, age 61) with daughter Julia (26) and son Adrian (b. June 1876, age 23, single, farm laborer), enumerated three months before Adrian’s Sept. 1900 marriage; Lewis Boykin lives next door.'
         }
       ],
-      chartNotes: 'Oct. 5, 1865 Sampson marriage return proves Owen L. Herring & Sarah C. Boykin; July 5, 1870 Sampson Superior Court land sale proves Owen L. as an heir of Owen Herring dec’d; 1900 South Clinton census locks birth month Mar. 1839 and widowhood. Middle name "Lafayette" remains an expansion of initial "L." pending full-name record.',
+      chartNotes: 'Oct. 5, 1865 Sampson marriage return proves Owen L. Herring & Sarah C. Boykin; July 5, 1870 Sampson Superior Court land sale proves Owen L. as an heir of Owen Herring dec’d; 1900 South Clinton census locks birth month Mar. 1839 and widowhood. Middle name "Lafayette" remains an expansion of initial "L." pending full-name record. Caveated collateral leads: six Eastern Baptist Association minutes (1897 Kenansville, 1899 Mount Holly, 1903 Rose Hill, 1904 New Hope, 1906 Lisbon, 1908 Warsaw) enroll an initials-only delegate "O. L. Herring" for Boykin’s Chapel (no expanded name or residence; do not confuse with A. R. Herring or infer church-letter authorship), and the NCGS Sampson County estate index lists an unexamined file "Herring, O L (1913)" (locator lead only; may follow a July 1912 death lead, but proves neither identity nor kinship without the case papers).',
       nextLookups: [
-        'Locate Owen L. Herring’s death date (after 1910 South Clinton census) and trace father Owen Herring (d. by 1870) back to colonial Herring branches.'
+        'Inspect the Sampson County estate file indexed as "Herring, O L (1913)" (FamilySearch collection 1911121 / NC Archives) alongside 1912–1916 Sampson court records to verify his death date and heirs, and trace father Owen Herring (d. by 1870) back to colonial Herring branches.',
+        'Check surviving Boykin’s Chapel congregation minutes and letters behind the 1897–1908 Eastern Baptist Association delegate rolls to confirm whether delegate "O. L. Herring" was Owen L. Herring.'
       ],
       sources: [
         { label: 'Sampson County, NC Record of Marriages (Oct. 5, 1865 — Owen L. Herring & Sarah C. Boykin, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60548/images/42091_342856-00004' },
         { label: 'Sampson County Estate Case 40 — Owen Herring Land Sale (July 5, 1870, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007384325_01309' },
         { label: '1900 U.S. Census — South Clinton Twp., Sampson Co., NC (Owen L. & Adrian Herring, Internet Archive)', url: 'https://archive.org/download/12thcensusofpopu1217unit/page/n459.jpg' },
+        { label: 'NC Genealogical Society — Sampson County Estate Files Index ("Herring, O L (1913)", locator lead)', url: 'https://www.ncgenealogy.org/north-carolina-estate-files-sampson-county-index/' },
+        { label: 'Eastern Baptist Association Minutes (Oct. 5, 1897, Kenansville, PDF p. 5 — Boykin’s Chapel delegate "O. L. Herring", lead)', url: 'https://archive.org/download/eastern-baptist-association-1897/Eastern_Baptist_Association_1897.pdf#page=5' },
+        { label: 'Eastern Baptist Association Minutes (Oct. 3, 1899, Mount Holly, PDF p. 5 — Boykin’s Chapel delegate "O. L. Herring", lead)', url: 'https://archive.org/download/eastern-baptist-association-1899/Eastern_Baptist_Association_1899.pdf#page=5' },
+        { label: 'Eastern Baptist Association Minutes (Oct. 6, 1903, Rose Hill, PDF p. 5 — Boykin’s Chapel delegate "O. L. Herring", lead)', url: 'https://archive.org/download/eastern-baptist-association-1903/Eastern_Baptist_Association_1903.pdf#page=5' },
+        { label: 'Eastern Baptist Association Minutes (Oct. 4, 1904, New Hope, PDF p. 3 — Boykin’s Chapel delegate "O. L. Herring", lead)', url: 'https://archive.org/download/eastern-baptist-association-1904/Eastern_Baptist_Association_1904.pdf#page=3' },
+        { label: 'Eastern Baptist Association Minutes (Oct. 9, 1906, Lisbon, PDF p. 4 — Boykin’s Chapel delegate "O. L. Herring", lead)', url: 'https://archive.org/download/eastern-baptist-association-1906/Eastern_Baptist_Association_1906.pdf#page=4' },
+        { label: 'Eastern Baptist Association Minutes (Oct. 6, 1908, Warsaw, PDF p. 4 — Boykin’s Chapel delegate "O. L. Herring", lead)', url: 'https://archive.org/download/eastern-baptist-association-1908/Eastern_Baptist_Association_1908.pdf#page=4' },
         { label: '1880 U.S. Federal Census (Clinton, Sampson County, NC)', url: 'https://www.ancestry.com/' }
       ]
     },
@@ -5823,6 +5900,34 @@
         'Name and nickname: ADRIAN DEAMS HERRING ("Eggy")',
         'Activities: J.V. Lacrosse 2, 3; Lacrosse 4; Auto Club 2; Spanish Club 3',
         'Caption: General....happy go lucky....car tinkerer.'
+      ].join('\n')
+    },
+    'bud-herring-1958-ecu-legislature.jpg': {
+      sourceUrl: 'https://archive.org/download/buccaneer1958east/buccaneer1958east.pdf#page=228',
+      transcript: [
+        '### EAST CAROLINA COLLEGE • THE BUCCANEER (1958), PDF PAGE 228',
+        'Section heading: STUDENT LEGISLATURE',
+        'Roster entry (row 7, col. 3): ADRIAN HERRING, Sigma Rho Phi',
+        'Corroboration: Matches his 1959 senior activity listing (Sigma Rho Phi 2, 3; SGA 3); does not establish minutes authorship'
+      ].join('\n')
+    },
+    'bud-herring-1959-ecu-senior.jpg': {
+      sourceUrl: 'https://archive.org/download/buccaneer1959east/buccaneer1959east.pdf#page=82',
+      transcript: [
+        '### EAST CAROLINA COLLEGE • THE BUCCANEER (1959), PAGE 78 (PDF PAGE 82)',
+        'Name and degree line: ADRIAN DEAMS HERRING, B.S. — Towson, Md.',
+        'Curriculum: Social Studies and Welfare',
+        'Activities listed: EC Playhouse 1, 2; Cheerleader 2; Sigma Rho Phi 2, 3; Kappa Alpha 4; SGA 3',
+        'Archival caveat: Senior yearbook entry links earlier campus activities (1956–58) without independently verifying degree conferral'
+      ].join('\n')
+    },
+    'bud-herring-1959-ecu-kappa-alpha.jpg': {
+      sourceUrl: 'https://archive.org/download/buccaneer1959east/buccaneer1959east.pdf#page=300',
+      transcript: [
+        '### EAST CAROLINA COLLEGE • THE BUCCANEER (1959), PAGE 296 (PDF PAGE 300)',
+        'Organization: Gamma Rho Chapter of Kappa Alpha Order, East Carolina College',
+        'Member portrait caption: ADRIAN D. HERRING (row 3, position 4; no officer title listed)',
+        'Chapter note: Charter received September 25, 1958 (dates chapter charter rather than individual initiation)'
       ].join('\n')
     },
     'alan-rose-1958-usna-register.jpg': {
