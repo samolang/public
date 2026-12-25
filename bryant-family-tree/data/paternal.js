@@ -2868,7 +2868,7 @@
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: '1888 marriage register CM206-9, 1891 birth return A30769, 1900/1910 censuses, and 1927 death cert E18626 lock his life dates and marriage to Mary/Jennie Kummer. However, E18626 names his father as Frederick Koenig (Germany), conflicting with candidate parent George Koenig in 1880. Caveated directory/church leads (unverified): Woods’ 1884 directory (p. 621) lists tailors "Fred. W. Koenig" and "Fred. W. Koenig Jr." together at 22 S. Dallas (conflicting with uncritically equating them to the 497 Eastern Ave. boxmaker Wm. King on p. 610), and First German United Evangelical (SC 2887, M1549 p. 174) records a Feb. 7, 1864 marriage of Friedrich König and Margaretha [indexed Griesmer; surname corrected in manuscript]—keep both strictly provisional until early-1865 baptisms are checked.',
+      chartNotes: '1888 marriage register CM206-9, 1891 birth return A30769, 1900/1910 censuses, and 1927 death cert E18626 lock his life dates and marriage to Mary/Jennie Kummer. However, E18626 names his father as Frederick Koenig (Germany), conflicting with candidate parent George Koenig in 1880. Caveated competing-family leads (unverified): Woods’ 1884 directory (p. 621) lists tailors "Fred. W. Koenig" and "Fred. W. Koenig Jr." at 22 S. Dallas (distinct from boxmaker Wm. King at 497 Eastern Ave., p. 610). First German United Evangelical (MSA SC 2887, M1549-2 p. 174) records the Feb. 7, 1864 marriage of Friedrich König and Margaretha (surname overwritten above original; indexed Griesmer; no address/occupation), and M1549-3 p. 9 #32 records their daughter ("Töchterlein") Catharina Koenig baptized Mar. 7, 1865 (born Feb. 1[5 or 7], 1865, Baltimore; mother Marg. née Griesmer [reading]; sponsor Cath. Griesmer [reading])—same birth month as William Frederick Koenig, but a girl (do NOT equate with him, infer twins, or confirm the couple as his parents). First-pass scans of M1549 (1864–66) and Zion Lutheran M1546 (1865–early 1866) found no secure Feb. 1865 Frederick Koenig baptism.',
       documents: [
         {
           file: 'sources/jennie-koenig-1891-birth-cert.jpg',
@@ -2938,12 +2938,13 @@
         { label: 'Baltimore City Death Certificate E18626 — Frederick Koenig (Feb. 1, 1927, MSA CM1132-165)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-cm-1132-000150-248/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_cm1132_000165/page/n1073.jpg' },
         { label: 'Baltimore Marriage Register CM206-9, pp. 251–252 — Fredk. Wm. Koenig & Jennie M. Kummer (Feb. 14, 1888)', url: 'https://msa.maryland.gov/megafile/msa/coagserm/cm200/cm206/000000/000009/pdf/mdsa_cm206_9.pdf#page=130' },
         { label: 'Woods’ Baltimore Directory (1884, p. 621) — Research Lead: Fred. W. Koenig & Jr., Tailors, 22 S. Dallas', url: 'https://archive.org/download/woodsbaltimoreci1884balt/page/n628.jpg' },
-        { label: 'MSA SC 2887 (First German United Evangelical, M1549 p. 174) — Unconfirmed Lead: Friedrich König & Margaretha (Feb. 7, 1864)', url: 'https://msa.maryland.gov/megafile/msa/speccol/sc2800/sc2887/000000/000003/001500/001549/pdf/mdsa_sc2887_scm1549.pdf' },
+        { label: 'MSA SC 2887 (First German United Evangelical, M1549-2 p. 174) — Competing-Family Lead: Friedrich König & Margaretha (Feb. 7, 1864)', url: 'https://msa.maryland.gov/megafile/msa/speccol/sc2800/sc2887/000000/000003/001500/001549/pdf/mdsa_sc2887_scm1549.pdf#page=106' },
+        { label: 'MSA SC 2887 (First German United Evangelical, M1549-3 p. 9 #32) — Competing-Family Lead: Catharina Koenig Baptism (Mar. 7, 1865, dau. of Friedrich & Marg. Griesmer [reading])', url: 'https://msa.maryland.gov/megafile/msa/speccol/sc2800/sc2887/000000/000003/001500/001549/pdf/mdsa_sc2887_scm1549.pdf#page=132' },
         { label: '1880, 1900 & 1910 Baltimore Federal Censuses — Koenig Households', url: 'https://www.ancestry.com/' },
         { label: 'FamilySearch — Genevieve I. Koenig Lang', url: 'https://www.familysearch.org/' }
       ],
       nextLookups: [
-        'Inspect early-1865 baptisms in First German United Evangelical (SC 2887, M1549) and Zion Lutheran (SC 2600, M1546) to test whether William Frederick Koenig’s father was Frederick Koenig (per 1927 death cert E18626 & 1884 Dallas St. tailor lead) or George Koenig (per 1880 census)'
+        'Trace Friedrich & Margaretha Koenig (with ~5-year-old Catharina/Kate) in the 1870 Baltimore census to test against 22 S. Dallas tailors, search 1878–81 Baltimore Lutheran confirmation registers (M1549 & Zion M1546 first-pass 1865 baptism checks found no Frederick), and check King/Koenig × Kummer marriage filings'
       ],
     },
     {
@@ -3675,10 +3676,15 @@
       ],
       sources: [
         { label: 'Green-Wood Cemetery Burial Register Vol. 37, p. 51 — Robert O’Donnell (#271612, Jan. 20, 1893)', url: 'https://www.green-wood.com/scans/Volume%2037/Volume%2037_051.jpg' },
+        { label: 'Trow’s New York City Directory (1886–87, p. 1482) — Research Lead: Robert O’Donnell, Electrician, 960 First Ave. (NYPL)', url: 'https://spacetime-nypl-org.s3.amazonaws.com/city-directories/pdfs/1886-1887.pdf#page=1517' },
+        { label: 'Sanborn-Perris NY Insurance Map (1892, Vol. 6, Plate 108L) — 400 E. 53rd St. (= 966 First Ave.) vs. 960 First Ave. (Library of Congress)', url: 'https://www.loc.gov/resource/g3804nm.g3804nm_g06116189206/?sp=16' },
         { label: 'NYC Historical Vital Records — Marriage Cert #1491, Donovan & O’Donnell (Jan. 10, 1905)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/8353531' },
         { label: 'NYC Historical Vital Records — Death Cert #1850, Lottie J. Donovan (Feb. 20, 1940)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/6836749' }
       ],
-      chartNotes: 'Green-Wood Cemetery Vol. 37 p. 51 (lot 27263 grave 2156, shared with Sarah J. O’Donnell) verifies Jan. 18, 1893 death at age 53y 3m 19d (~1839), but enters birthplace "New York" versus "Ireland" on 1910 census and Lottie’s 1940 death cert. Inspect Manhattan Jan. 1893 civil death return to reconcile birthplace and parents.',
+      chartNotes: 'Green-Wood Cemetery Vol. 37 p. 51 (lot 27263 grave 2156, shared with Sarah J. O’Donnell) verifies Jan. 18, 1893 death at 400 E. 53rd St., age 53y 3m 19d (~1839), but enters birthplace "New York" versus "Ireland" on 1910 census and Lottie’s 1940 death cert. First Avenue address leads (unconfirmed identity): Trow’s 1886–87 NY directory (p. 1482, right) lists "O’Donnell Robert, electrician, h 960 First av." (alongside 1887 police & 1890 operator listings at 960 First Ave., with no wife or daughter named). The 1892 Sanborn map (Vol. 6, plate 108L, LOC scan 16) proves 400 E. 53rd St. shares the corner building numbered 966 First Ave., whereas 960 First Ave. sits across 53rd St. two doors south of 964—nearby but separate buildings, ruling out dual frontage while leaving a short move or distinct namesake open (1891–92 watchman listings at 400 E. 53rd remain the stronger match).',
+      nextLookups: [
+        'Inspect original Manhattan civil death return #2378 (Jan. 1893) to reconcile birthplace (NY vs. Ireland) and parents, check the 1890 NYC Police Census (NYC Municipal Archives) for 400 E. 53rd / 966 First & 960 First Ave. (seeking Sarah and Lottie), check 1886–90 police/telegraph payrolls, and seek Calvary Chapel’s Sept. 5, 1866 marriage register'
+      ],
     },
     {
       id: 'sarah-mayfield',

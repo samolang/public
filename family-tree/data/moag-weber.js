@@ -2761,6 +2761,11 @@
           confidence: 'verified'
         },
         {
+          title: 'Jan. 7, 1933 Detroit Abduction & Robbery Report (Detroit News)',
+          text: 'The Detroit News reported on Jan. 8 (p. 2) and Jan. 9, 1933 (p. 8) that two armed men forced Detroit attorney Edwin S. Moag into a car at Fort and St. Antoine on Saturday night (Jan. 7) and robbed him near Woodbridge and Beaubien. The two consecutive-day reports disagree on details — Jan. 8 gives his address as 1927 Longfellow Ave. and loss as $4.25, while Jan. 9 gives 1927 Burlingame Ave. and loss as $4 and a watch (no direct quote attributed to Edwin; check police report or directory to reconcile). The Detroit News (May 10, 1935, p. 41) also separately printed his marriage license as "Ed. Moag 28, Catherine Walsh 26."',
+          confidence: 'verified'
+        },
+        {
           title: '1906 Birth Certificate Resolves Family Birth Order; 1935 Christ the King Marriage',
           text: 'Edwin’s Dec. 2, 1906 birth certificate (#7355) documents him as child #3 with 2 living — accounting for infant sister Dorothy Marie Moag (Jan. 14 – Feb. 18, 1906). Wayne County Marriage Certificate #455826 confirms his May 9, 1935 wedding to Catherine Walsh (noting Illinois birthplace vs. Iowa on 1940/1950 censuses) officiated by Rev. F. J. Delaney. Daughter Maureen "Mo" Moag (d. July 11, 2016) taught in Livonia Public Schools for 40 years.',
           confidence: 'verified'
@@ -2785,8 +2790,11 @@
         { label: '1920 U.S. Federal Census — Stewart & Mary Moag Household with Edwin (Detroit, Archive.org)', url: 'https://archive.org/download/14thcensusofpopu805unit/page/n69.jpg' },
         { label: 'Detroit Free Press — Father Stewart Moag Death Notice (Sept. 13, 1926, p. 20)', url: 'https://www.newspapers.com/image/97459759/?article=92964648-280d-4e33-96bd-27e95f512d3e' },
         { label: 'University of Detroit — The Tower (1929 Yearbook, p. 61: Edwin Stewart Moag, LL.B.)', url: 'https://libraries.udmercy.edu/digital_collections/tower_tyb/1929_tyb/tyb_1929_0071.JPG' },
+        { label: 'The Detroit News — "2 Bandits Kidnap and Rob 2 Victims" (Jan. 8, 1933, p. 2)', url: 'https://www.newspapers.com/image/1379344189/' },
+        { label: 'The Detroit News — Follow-Up on Edwin S. Moag Robbery (Jan. 9, 1933, p. 8)', url: 'https://www.newspapers.com/image/1379344974/' },
         { label: 'Michigan Marriage Certificate #455826 — Edwin S. Moag & Catherine Walsh (May 9, 1935)', url: 'https://www.ancestry.com/imageviewer/collections/9093/images/41326_341707-02380' },
         { label: 'Detroit Free Press — Marriage License: Edwin S. Moag & Catherine Walsh (May 10, 1935, p. 26)', url: 'https://www.newspapers.com/image/97829214/' },
+        { label: 'The Detroit News — Marriage Licenses: Ed. Moag & Catherine Walsh (May 10, 1935, p. 41)', url: 'https://www.newspapers.com/image/1379307000/' },
         { label: '1940 U.S. Federal Census — Edwin & Catherine Moag, 12265 Washburn (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/mi/wayne-county/ed/84-1000/m-t0627-01870-00013.jpg' },
         { label: '1950 U.S. Federal Census — Edwin S. & Catherine B. Moag, 16840 Littlefield (NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Michigan/43290879-Michigan-182437/43290879-Michigan-182437-0019.jpg' },
         { label: 'U.S. WWII Draft Registration Card — Edwin Stewart Moag (1940, Detroit)', url: 'https://www.ancestry.com/' },
@@ -3141,10 +3149,15 @@
           confidence: 'verified'
         },
         {
-          title: '1861–1871 Montague Childhood, Owen Sound & Detroit Years',
-          text: 'The 1861 Montague census shows Irish-born children Mary (14), James (12), and Andrew (10) followed by younger brothers Stuart Jr. (8) and John (6) born in Upper Canada — bracketing the Moag family’s Ireland-to-Ontario migration to c. 1851–53.',
+          title: '1861–1871 Montague Childhood, 1905 Detroit Society Notice & 1916 Death Listings',
+          text: 'The 1861 Montague census shows Irish-born children Mary (14), James (12), and Andrew (10) followed by younger brothers Stuart Jr. (8) and John (6) born in Upper Canada — bracketing the Moag family’s Ireland-to-Ontario migration to c. 1851–53. In Detroit, the June 25, 1905 Detroit Free Press (p. 28) recorded "Mr. and Mrs. Andrew Moag" announcing daughter Miss Mary Louise’s engagement to William H. Leavens (matching Mrs. W. H. Leavens in Isobelle’s 1930 notices); the March 28, 1916 Detroit Evening Times (p. 11) independently confirmed Andrew’s death at 188 Owen (age 65, lobar pneumonia).',
           confidence: 'verified'
         }
+      ],
+      chartNotes:
+        'Unresolved 1904 lead: The Detroit News (Aug. 10, 1904, p. 8) printed an announcement by "Mr. and Mrs. Andrew Moag" of daughter Isabell P.’s July 21, 1904 marriage to Robert E. Edwards, but no Edwards surname appears among Isobelle’s seven children in her Aug. 27, 1930 Detroit Free Press and Detroit News notices; check the July 21, 1904 civil marriage return before assigning parentage or a later remarriage.',
+      nextLookups: [
+        'Inspect the July 21, 1904 civil marriage return for Isabell P. Moag and Robert E. Edwards (Detroit News, Aug. 10, 1904, p. 8) to verify parental names and test any link to the seven children named in 1930.'
       ],
       dnaLinks: ['dna-ulster', 'dna-scotland'],
       documents: [
@@ -3164,9 +3177,13 @@
         { label: '1871 Census of Canada — Montague, Lanark South, ON (Stewart & Andrew Moag)', url: 'https://www.ancestry.com/' },
         { label: 'Ontario Marriage Register — Andrew Moag & Rachel Isabella Jones (Aug. 22, 1871, Hamilton)', url: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_4-0512' },
         { label: '1881 Census of Canada — Owen Sound, Grey North, ON (Andrew & Isabella Moag)', url: 'https://www.ancestry.com/' },
+        { label: 'The Detroit News — Moag & Edwards Marriage Notice (Aug. 10, 1904, p. 8, Unresolved Lead)', url: 'https://www.newspapers.com/image/1377941353/' },
+        { label: 'Detroit Free Press — Daughter Mary Louise Moag & William H. Leavens Engagement (June 25, 1905, p. 28)', url: 'https://www.newspapers.com/image/1048668242/' },
         { label: 'Michigan Certificate of Death — Andrew Moag (Mar. 22, 1916, Detroit)', url: 'https://www.ancestry.com/' },
         { label: 'The Detroit News — Death Notice (Mar. 23, 1916, p. 27)', url: 'https://www.newspapers.com/image/1378321874/' },
-        { label: 'The Detroit News Tribune — The Death List (Mar. 26, 1916, p. 17)', url: 'https://www.newspapers.com/image/1378322456/' }
+        { label: 'The Detroit News Tribune — The Death List (Mar. 26, 1916, p. 17)', url: 'https://www.newspapers.com/image/1378322456/' },
+        { label: 'Detroit Evening Times — Deaths: Andrew Moag, 188 Owen (Mar. 28, 1916, p. 11)', url: 'https://www.newspapers.com/image/835252073/' },
+        { label: 'The Detroit News — Widow Isobelle Moag Death Notice (Aug. 27, 1930, p. 34)', url: 'https://www.newspapers.com/image/1379017239/' }
       ]
     },
     {
@@ -3194,11 +3211,13 @@
           confidence: 'conflict'
         },
         {
-          title: 'Five Children in Owen Sound (1881) & Seven Children Named in 1930 Obituary',
-          text: 'Five younger Moags follow Andrew and Isabella in the 1881 Owen Sound schedule, and her Aug. 27, 1930 Detroit Free Press death notice (13398 Terry Ave.) names all seven children: Doctor J. A., Benjamin F., Miss Margaret, Mrs. W. H. Leavens, Mrs. W. D. C. Moebs, the late Stewart, and Mrs. R. S. Hutton.',
+          title: '1905 Leavens Engagement & Seven Children Named in 1930 Detroit Obituaries',
+          text: 'Five younger Moags follow Andrew and Isabella in the 1881 Owen Sound schedule. On June 25, 1905, the Detroit Free Press (p. 28) recorded "Mr. and Mrs. Andrew Moag" announcing daughter Miss Mary Louise’s engagement to William H. Leavens, and both Aug. 27, 1930 death notices (Detroit Free Press p. 22 & The Detroit News p. 34, 13398 Terry Ave.) name her surviving and deceased children: Doctor J. A., Benjamin F., Miss Margaret, Mrs. W. H. Leavens, Mrs. W. D. C. Moebs, the late Stewart, and Mrs. R. S. Hutton.',
           confidence: 'verified'
         }
       ],
+      chartNotes:
+        'Unresolved 1904 lead: The Detroit News (Aug. 10, 1904, p. 8) printed a notice by "Mr. and Mrs. Andrew Moag" announcing daughter Isabell P.’s July 21, 1904 marriage to Robert E. Edwards, but no Edwards appears in Isobelle’s Aug. 27, 1930 notices; verify parents on the 1904 civil marriage return before linking.',
       dnaLinks: ['dna-wales'],
       documents: [
         doc('benjaminJonesCensus1871'),
@@ -3213,15 +3232,19 @@
         { label: 'Ontario Marriage Register — Andrew Moag & Rachel Isabella Jones (Aug. 22, 1871, Hamilton)', url: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_4-0512' },
         { label: '1871 Census of Canada — St. Lawrence Ward, Hamilton, ON (Benjamin & Isabella Jones)', url: 'https://www.ancestry.com/' },
         { label: '1881 Census of Canada — Owen Sound, Grey North, ON (Andrew & Isabella Moag)', url: 'https://www.ancestry.com/' },
+        { label: 'The Detroit News — Moag & Edwards Marriage Notice (Aug. 10, 1904, p. 8, Unresolved Lead)', url: 'https://www.newspapers.com/image/1377941353/' },
+        { label: 'Detroit Free Press — Daughter Mary Louise Moag & William H. Leavens Engagement (June 25, 1905, p. 28)', url: 'https://www.newspapers.com/image/1048668242/' },
         { label: 'Michigan Certificate of Death — Isobelle Rachel Moag (Aug. 25, 1930, Detroit)', url: 'https://www.ancestry.com/' },
         { label: 'Detroit Free Press — Isobelle Moag Death Notice (Aug. 27, 1930, p. 22)', url: 'https://www.newspapers.com/image/97549739/' },
+        { label: 'The Detroit News — Isobelle Moag Death Notice (Aug. 27, 1930, p. 34)', url: 'https://www.newspapers.com/image/1379017239/' },
         { label: 'The Detroit News — Vital Statistics: Isobelle Rachel Moag (Aug. 30, 1930, p. 11)', url: 'https://www.newspapers.com/image/1379017669/' }
       ]
     },
     {
       id: 'john-clancy',
       nextLookups: [
-        "Locate John T. Clancy’s October 1906 Wayne County death certificate to compare his parents’ names and reported age across the 1867–1900 span."
+        "Locate John T. Clancy’s October 1906 Wayne County death certificate to compare his parents’ names and reported age across the 1867–1900 span.",
+        "Inspect original 1870–74 Detroit city directories to confirm the proprietors of Clancy & Co.’s dock (511–513 W. Woodbridge) and test whether the Oct. 12, 1873 Third Street coal merchant ('John Clancy') was the same man."
       ],
       name: 'John T. Clancy',
       nicknames: ['John Clancy'],
@@ -3235,11 +3258,11 @@
       status: 'conflict',
       tagline: 'Irish-born Detroit wood dealer, carpenter & C.M.B.A. Branch 5 member; wed Ann McFarlane (1867)',
       summary:
-        'Both the original Ste-Marie Maidstone parish entry (Rev. Jas. Scanlan) and tabular register record John Clancy’s February 5, 1867 marriage to Ann McFarlane, naming parents Thomas Clancy and Ann Dolan. In 1870 Detroit’s 9th Ward he appears as a 28-year-old Irish-born wood dealer ($3,000 real / $5,000 personal estate — matching his wood-dealer listing on daughter Mary’s 1872 birth return) before working as a carpenter by 1880. His October 18, 1906 Detroit News notices reveal middle initial T., Branch 5 C.M.B.A. membership, and surviving daughter Mrs. S. Moag (burial Mt. Elliott).',
+        'Both the original Ste-Marie Maidstone parish entry (Rev. Jas. Scanlan) and tabular register record John Clancy’s February 5, 1867 marriage to Ann McFarlane, naming parents Thomas Clancy and Ann Dolan. In 1870 Detroit’s 9th Ward he appears as a 28-year-old Irish-born wood dealer ($3,000 real / $5,000 personal estate — matching his wood-dealer listing on daughter Mary’s 1872 birth return and a March 27, 1872 Free Press ad for Clancy & Co.’s wood dock at 511–513 W. Woodbridge) before working as a carpenter by 1880. His October 18, 1906 Detroit News notices reveal middle initial T., Branch 5 C.M.B.A. membership, and surviving daughter Mrs. S. Moag (burial Mt. Elliott).',
       tidbits: [
         {
-          title: '1870 Ward 9 Wood Dealer & 1872 Daughter Mary’s Birth Return',
-          text: 'The 1870 Detroit 9th Ward census (p. 112, indexed Claney) places John Clancy (28, Ireland, Wood Dealer, $3,000 real / $5,000 personal) with Ann (27, Lower Canada), Thomas (3), and Kate (2) — directly matching the "John Clancy, Wood Dealer" recorded on daughter Mary’s March 10, 1872 Ward 9 birth return (#1649).',
+          title: '1870 Ward 9 Wood Dealer, 1872 "Clancy & Co.’s Dock" Ad & Mary’s Birth Return',
+          text: 'The 1870 Detroit 9th Ward census (p. 112, indexed Claney) places John Clancy (28, Ireland, Wood Dealer, $3,000 real / $5,000 personal) with Ann (27, Lower Canada), Thomas (3), and Kate (2) — directly matching the "John Clancy, Wood Dealer" recorded on daughter Mary’s March 10, 1872 Ward 9 birth return (#1649). Seventeen days later, the March 27, 1872 Detroit Free Press (p. 1) advertised "WOOD, WOOD—First cargo per steamer Petronelle, this season, just arrived at CLANCY & CO’S dock, 511, 513 Woodbridge st. west" near the M.C.R.R. crossing (matching the 1871 directory lead; verify original 1871–73 directories for company partners and ship spelling).',
           confidence: 'verified'
         },
         {
@@ -3253,6 +3276,8 @@
           confidence: 'conflict'
         }
       ],
+      chartNotes:
+        'Unresolved 1873 lead: an Oct. 12, 1873 Detroit Free Press notice (p. 3) offering the steam barge Jacques Cartier for sale directs inquiries to "JOHN CLANCY, Coal Merchant, FOOT OF THIRD STREET" — kept strictly open because the Third Street coal-merchant address differs from 511–513 W. Woodbridge / 397 Howard and mentions neither wood nor stone (also keep separate from the Seventeenth St. potash maker).',
       dnaLinks: ['journey-munster', 'dna-munster'],
       documents: [
         doc('clancyMcFarlaneMarriage1867'),
@@ -3269,6 +3294,8 @@
         { label: 'Paroisse Ste-Marie (Maidstone, ON) — Original Parish Marriage Entry (Feb. 5, 1867, Drouin Image 150)', url: 'https://www.ancestry.com/imageviewer/collections/1109/images/d13p_32180150' },
         { label: '1870 U.S. Federal Census — John & Ann Clancy, Ward 9 Detroit (Wood Dealer)', url: 'https://www.ancestry.com/imageviewer/collections/7163/images/4273772_00116' },
         { label: 'Michigan Birth Return #1649 — Daughter Mary Clancy (Mar. 10, 1872, Ward 9 Detroit)', url: 'https://www.ancestry.com/imageviewer/collections/62374/images/i2283833-00572' },
+        { label: 'Detroit Free Press — Clancy & Co.’s Dock First Wood Cargo (Mar. 27, 1872, p. 1)', url: 'https://www.newspapers.com/image/1049353129/' },
+        { label: 'Detroit Free Press — Steam Barge Jacques Cartier / Third St. Coal Merchant (Oct. 12, 1873, p. 3, Unresolved Lead)', url: 'https://www.newspapers.com/image/1048489581/' },
         { label: 'The Detroit News — "John Clancy Dead" Obituary (Oct. 18, 1906, p. 5)', url: 'https://www.newspapers.com/image/1377987111/' },
         { label: 'The Detroit News — John T. Clancy Paid Notice & C.M.B.A. Meeting (Oct. 18, 1906, p. 14)', url: 'https://www.newspapers.com/image/1377987182/' },
         { label: 'Ontario Catholic Marriage Register (Tabular) & 1880/1900 U.S. Censuses', url: 'https://www.ancestry.com/' }
@@ -3718,6 +3745,11 @@
           confidence: 'strong-lead'
         }
       ],
+      chartNotes:
+        'Unconfirmed Maidstone farm & estate leads (no relationships or maiden names stated): 1871 Census of Canada (LAC C-9890, Maidstone, Essex, Schedule 1 p. 17) lists four adjacent "McParlane/McParline" households (HH 62 Hugh & Margaret; HH 63 U.S.-born John ~38, Catherine & Thomas; HH 64 Ireland-born John late 60s, Mary 60 & Ontario-born Elizabeth; HH 65 Feb. newlyweds recorded as John 23 & Mary 20 — do not silently substitute Hugh despite Hugh McFarlane’s Feb. 14, 1871 marriage). Companion Schedules 3/4/5/7 link those four entries to Middle Road Lots 11 & 10 (HH 64 ref. 17/16: 75 acres owned total, 25 acres occupied/improved & 10 pasture on Lot 10, 1 house, 2 barns/stables, 1 carriage/sleigh, 2 carts/wagons, 30 cords firewood; Schedule 5 row "16/17" appears reversed so its livestock/butter are not assigned to 17/16). The 1882 Belden Essex & Kent Atlas (p. 17) locates Middle Road Lot 10 near Luttrell P.O. with Hugh McPharlin south of the road (John not shown). The derivative 1874 Essex County Surrogate Court estate index lists "MCPHARLIN JOHN .. 1874" without file number, will, or heirs. Note LAC reports the 1851 Maidstone census missing.',
+      nextLookups: [
+        'Inspect the Archives of Ontario Essex County Surrogate Court estate file/register for John McPharlin (1874), Essex land registry books (onland.ca, Maidstone Middle Road Lot 10), and 1871–80 Maidstone tax rolls (FHL film 8481255) for Ann Clancy of Detroit and Lot 10 ownership.'
+      ],
       documents: [
         doc('clancyMcFarlaneMarriage1867'),
         doc('clancyMcFarlaneParish1867'),
@@ -3726,6 +3758,9 @@
       sources: [
         { label: 'Paroisse Ste-Marie (Maidstone, ON) — Daughter Ann’s Parish Marriage Entry (Feb. 5, 1867, Drouin Image 150)', url: 'https://www.ancestry.com/imageviewer/collections/1109/images/d13p_32180150' },
         { label: 'Paroisse Ste-Marie (Maidstone, ON) — 1871 Marriages of Children Jane & Hugh McFarlane (Drouin Image 433)', url: 'https://www.ancestry.com/imageviewer/collections/1109/images/d13p_32180433' },
+        { label: '1871 Census of Canada — Maidstone, Essex, Schedules 1, 3, 4, 5 & 7 (LAC C-9890, Unconfirmed Leads)', url: 'https://data2.collectionscanada.gc.ca/1871/jpg/4396284_00165.jpg' },
+        { label: '1882 Belden Illustrated Historical Atlas of Essex & Kent — Maidstone p. 17, Middle Rd. Lot 10 / Luttrell P.O. (SWODA Lead)', url: 'https://swoda.uwindsor.ca/node/3403' },
+        { label: 'Essex County Surrogate Court Estate Index — John McPharlin (1874, Derivative Finding Aid)', url: 'https://www.ontariogenealogy.com/uppercanadaontariopioneerwillsestatefiles/essexcountywillssurrogaterecords/essexcountywillestateindex.html' },
         { label: 'Ontario Catholic Marriage Register — Daughter Ann McFarlane (Feb. 5, 1867, Maidstone)', url: 'https://www.ancestry.com/' }
       ]
     },
@@ -3742,6 +3777,11 @@
       summary:
         'Wife of John McFarlane and mother of Ann (McFarlane) Clancy (1843–1894), Jane (m. Bernard McHugh, Jan. 1871), and Hugh (m. Mary Barrett, Feb. 1871). Documented in Paroisse Ste-Marie’s 1867 and 1871 marriage registers in Maidstone, Essex County, Ontario.',
       tidbits: [],
+      chartNotes:
+        'Unconfirmed 1871 census lead: 1871 Census of Canada for Maidstone, Essex (LAC C-9890, Schedule 1 p. 17, HH 64) lists an Ireland-born older John (late 60s) and Mary (60) with Ontario-born Elizabeth among four adjacent McParlane/McParline households on Middle Road Lots 10–11; because Schedule 1 gives no maiden names or kinship, check the 1874 Essex County Surrogate Court estate file for John McPharlin before identifying this household with Mary McHugh.',
+      nextLookups: [
+        'Inspect the 1874 Essex County Surrogate Court estate file for John McPharlin and Maidstone Middle Road Lot 10 land records to verify whether 1871 Maidstone HH 64 (John & Mary, 60) is John McFarlane & Mary McHugh.'
+      ],
       documents: [
         doc('clancyMcFarlaneMarriage1867'),
         doc('clancyMcFarlaneParish1867'),
@@ -3750,6 +3790,7 @@
       sources: [
         { label: 'Paroisse Ste-Marie (Maidstone, ON) — Daughter Ann’s Parish Marriage Entry (Feb. 5, 1867, Drouin Image 150)', url: 'https://www.ancestry.com/imageviewer/collections/1109/images/d13p_32180150' },
         { label: 'Paroisse Ste-Marie (Maidstone, ON) — 1871 Marriages of Children Jane & Hugh McFarlane (Drouin Image 433)', url: 'https://www.ancestry.com/imageviewer/collections/1109/images/d13p_32180433' },
+        { label: '1871 Census of Canada — Maidstone, Essex, Schedule 1 p. 17, HH 62–65 (LAC C-9890, Unconfirmed Lead)', url: 'https://data2.collectionscanada.gc.ca/1871/jpg/4396284_00165.jpg' },
         { label: 'Ontario Catholic Marriage Register — Daughter Ann McFarlane (Feb. 5, 1867, Maidstone)', url: 'https://www.ancestry.com/' }
       ]
     },
