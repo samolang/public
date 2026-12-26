@@ -695,7 +695,7 @@
       generation: 2,
       status: 'verified',
       tagline: 'Friends School \'50 lifelong Class Secretary, First & Franklin Presbyterian mainstay, and Homewood "Treasure Corner" leader',
-      summary: 'Born September 23, 1932, in New Jersey to Frank Robert Donovan and Muriel Ethel Fischer. Grew up in South Orange, NJ (240 Thorndon St., 1940 Census) before moving to Roland Park, Baltimore (4 Upland Rd., Apt. 57, Park Lynn Apartments, June 1, 1950 Census, steps from Friends School) with her divorced mother Muriel and brother Robert F. Graduated from Friends School of Baltimore (Class of 1950), married Robert Allen Lang prior to April 28, 1951 (divorced 1965 per her 1980 marriage certificate), and raised Michael Allen Lang and his siblings. On February 9, 1980, in Columbia, Maryland, she married Louis Albert "Lou" Dudrow (Howard County Certificate 80-04027), sharing 43 years together before passing away July 31, 2023, at age 90 in Frederick, Maryland—less than six months after Lou.',
+      summary: 'Born September 23, 1932, in New Jersey to Frank Robert Donovan and Muriel Ethel Fischer. Grew up in South Orange, NJ (240 Thorndon St., 1940 Census) before moving to Roland Park, Baltimore (4 Upland Rd., Apt. 51 [corrected from tentative 57 via ED 4-1538 Sheet 7], June 1, 1950 Census, steps from Friends School) with her divorced mother Muriel and brother Robert F. Graduated from Friends School of Baltimore (Class of 1950), married Robert Allen Lang prior to April 28, 1951 (divorced 1965 per her 1980 marriage certificate), and raised Michael Allen Lang and his siblings. On February 9, 1980, in Columbia, Maryland, she married Louis Albert "Lou" Dudrow (Howard County Certificate 80-04027), sharing 43 years together before passing away July 31, 2023, at age 90 in Frederick, Maryland—less than six months after Lou.',
       tidbits: [
         {
           title: 'From South Orange to Baltimore',
@@ -763,13 +763,22 @@
           notes: 'Five people in the household. The position and wage bracket are on line 48.'
         },
         {
-          file: 'sources/muriel-donovan-1950-census.jpg',
-          thumb: 'sources/thumbs/muriel-donovan-1950-census.jpg',
-          title: 'Muriel E. Donovan & Mara (17) — 1950 U.S. Census (4 Upland Rd., Apt. 57, Baltimore)',
+          file: 'sources/muriel-fischer-1950-census-ed4-1538-s7.jpg',
+          thumb: 'sources/thumbs/muriel-fischer-1950-census-ed4-1538-s7.jpg',
+          title: '4 Upland Rd., Apt. 51 (Serial 70 Cross-Reference to Sheet 75) — 1950 U.S. Census (Baltimore ED 4-1538, Sheet 7)',
           year: 1950,
           type: 'census',
-          citation: '1950 U.S. Federal Census, Baltimore, Maryland (4 Upland Rd., Apt. 57, Roland Park, June 1, 1950)',
-          notes: 'Lines 15–17 start a new street at 4 Upland Rd., Apt. 57 (Park Lynn Apartments), enumerated June 1, 1950.'
+          citation: '1950 U.S. Federal Census, Baltimore, Maryland, ED 4-1538, Sheet 7, Line 2 (Apr. 26, 1950, NARA Roll 6049, Frame 8)',
+          notes: 'Original April 26 enumerator entry at 4 Upland Road, Apartment 51, Serial 70 ("NO ONE AT HOME — SEE SHEET 75 LINES 15-17"), correcting the tentative 57 reading on Sheet 75 for Muriel E. Donovan, Robert F. Donovan, and Mara Donovan (no names appear on Sheet 7 itself).'
+        },
+        {
+          file: 'sources/muriel-donovan-1950-census.jpg',
+          thumb: 'sources/thumbs/muriel-donovan-1950-census.jpg',
+          title: 'Muriel E. Donovan & Mara (17) — 1950 U.S. Census (4 Upland Rd., Apt. 51, Baltimore)',
+          year: 1950,
+          type: 'census',
+          citation: '1950 U.S. Federal Census, Baltimore, Maryland (4 Upland Rd., Apt. 51, Roland Park, June 1, 1950)',
+          notes: 'Lines 15–17 start a new street at 4 Upland Rd., Apt. 51 (formerly read tentatively as 57; confirmed as 51 by ED 4-1538 Sheet 7 line 2, Serial 70), enumerated June 1, 1950.'
         },
         {
           file: 'sources/mara-donovan-1950-sun-friends-grad.jpg',
@@ -845,6 +854,7 @@
         { label: 'The Evening Sun — "24 To Represent State At D.C. Conference" Naming Mara Lang (May 20, 1977, p. 10)', url: 'https://www.newspapers.com/image/372072873/' },
         { label: 'The Baltimore Sun — Caveated Lead: Cross Keys Inn Recruitment Notice Naming "Mara Dudrow" (Jan. 19, 1986, p. 153)', url: 'https://www.newspapers.com/image/378029044/' },
         { label: 'Mara Dudrow Obituary — Frederick News-Post / Legacy (2023)', url: 'https://www.legacy.com/us/obituaries/fredericknewspost/name/mara-dudrow-obituary-1263764' },
+        { label: 'NARA 1950 U.S. Federal Census — Baltimore ED 4-1538, Sheet 7, Line 2 (4 Upland Rd., Apt. 51, Serial 70 Cross-Reference to Sheet 75)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Maryland/43290879-Maryland-217533/43290879-Maryland-217533-0008.jpg' },
         { label: '1940 South Orange, NJ & 1950 Baltimore, MD Federal Censuses', url: 'https://www.ancestry.com/' },
         { label: 'Cheshire County Registry of Deeds (NH) — Muriel E. Dayhoff Estate Deeds', url: 'https://www.nhdeeds.org/' },
         { label: 'A History of Walpole, New Hampshire, Vol. II (1963)', url: 'https://archive.org/' },
@@ -975,12 +985,13 @@
         { label: 'The Baltimore Sun — Letter as VP & Treasurer, Union Trust Co. (May 31, 1973, p. A18)', url: 'https://www.newspapers.com/image/377047412/' },
         { label: 'First & Franklin Presbyterian Church — May 2021 Newsletter (p. 5: Lou Dudrow May 11 Calendar Listing)', url: 'https://www.firstfranklin.org/wp-content/uploads/May-Newsletter-2021-Final-Edition.pdf#page=5' },
         { label: 'First & Franklin Presbyterian Church — March 2023 Newsletter (p. 2: Lou Dudrow Memorial Notice)', url: 'https://www.firstfranklin.org/wp-content/uploads/March-2023-Newsletter.pdf#page=2' },
+        { label: 'Homewood at Frederick Neighborhood News (Nov. 2014, doczz text mirror) — Lead: Veterans List Naming Louis Dudrow, Navy (original issue pending)', url: 'https://doczz.net/doc/638078/neighborhood-news---november-2014' },
         { label: 'Denison Magazine Alumni Notes (Issuu)', url: 'https://issuu.com/' },
         { label: 'Homewood Living Ministries — The Fireside', url: 'https://www.homewoodlivingministries.com/' }
       ],
-      chartNotes: '1940 Granville census and signed 1942 WWII draft card lock his May 11, 1924 birth in New Windsor, Maryland (correcting earlier Granville birthplace assumptions); 1980 Howard County Certificate 80-04027 verifies his Feb. 9, 1980 marriage to Mara Lang (note First & Franklin’s March 2023 memorial rounds their marriage to "43 years," seven days short of the anniversary). Ohio Memory’s digitized Granville Times ends in 1937 (two apparent 1944 index hits are actually 1994), and the April 7, 1944 Denisonian PDF returned HTTP 403. Keep the Oct. 28, 1937 "Lewis Dudrow" Camp Falling Rock hike as a probable spelling-variant lead, and do not treat the unattributed Granville High Class of 1941 AlumniClass military blurb (1943–53) as verified without official naval staff rosters.',
+      chartNotes: '1940 Granville census and signed 1942 WWII draft card lock his May 11, 1924 birth in New Windsor, Maryland (correcting earlier Granville birthplace assumptions); 1980 Howard County Certificate 80-04027 verifies his Feb. 9, 1980 marriage to Mara Lang (note First & Franklin’s March 2023 memorial rounds their marriage to "43 years," seven days short of the anniversary). Ohio Memory’s digitized Granville Times ends in 1937 (two apparent 1944 index hits are actually 1994), and the April 7, 1944 Denisonian PDF returned HTTP 403. Keep the Oct. 28, 1937 "Lewis Dudrow" Camp Falling Rock hike as a probable spelling-variant lead, and do not treat the unattributed Granville High Class of 1941 AlumniClass military blurb (1943–53) as verified without official naval staff rosters. Unverified text-mirror lead: a doczz mirror of Homewood at Frederick’s Nov. 2014 Neighborhood News lists "Louis Dudrow" and "Navy" under 2014 U.S. Military Veterans (check the original resident issue before relying on the date; establishes no new writing or ship assignment).',
       nextLookups: [
-        'Inspect Granville High School’s Blue & White News (1938–41), Troop 18 records, the April 7, 1944 Denisonian (Denison Digital Commons), the March 11, 2023 Homewood memorial order of service, and 1952–53 Middle East Force / commander’s staff lists (including Garrett’s 1954 USS Valcour AVP-55, Of Jazirats and Men, USS Midway Museum catalog p. 401—unconfirmed lead) for direct naval assignments or writings'
+        'Inspect Granville High School’s Blue & White News (1938–41), Troop 18 records, the April 7, 1944 Denisonian (Denison Digital Commons), the original November 2014 Homewood at Frederick Neighborhood News / Veterans Day programs, the March 11, 2023 Homewood memorial order of service, and 1952–53 Middle East Force / commander’s staff lists (including Garrett’s 1954 USS Valcour AVP-55, Of Jazirats and Men, USS Midway Museum catalog p. 401—unconfirmed lead) for direct naval assignments or writings'
       ],
     },
     {
@@ -1316,7 +1327,7 @@
       generation: 2,
       status: 'verified',
       tagline: 'Eldest brother of Mara Donovan; Baltimore-based executor of mother Muriel E. Dayhoff\'s 1965–66 NH estate who later settled in Big Sky / Bozeman, MT',
-      summary: 'Born May 25, 1928, in East Orange, New Jersey (verified on his signed May 27, 1946 Selective Service registration card as Robert Fischer Donovan), eldest child of Frank Robert Donovan and Muriel Ethel Fischer; died June 9, 2020, at age 92 in Bozeman, Montana (Dokken-Nelson Funeral Service). Raised in Maplewood (1930) and South Orange, NJ (1940) before moving to Baltimore County (RFD 7, Pikesville in May 1946; McDonogh rifle squad alongside Robert Lang) and Roland Park (4 Upland Rd., Apt. 57, Park Lynn Apartments, June 1, 1950 Census, age 22) with mother Muriel and sister Mara. Served as informant on his mother\'s April 20, 1965 NH death certificate and as Baltimore-based executor of her Walpole estate in 1965–66 before relocating to Big Sky, Gallatin County, Montana.',
+      summary: 'Born May 25, 1928, in East Orange, New Jersey (verified on his signed May 27, 1946 Selective Service registration card as Robert Fischer Donovan), eldest child of Frank Robert Donovan and Muriel Ethel Fischer; died June 9, 2020, at age 92 in Bozeman, Montana (Dokken-Nelson Funeral Service). Raised in Maplewood (1930) and South Orange, NJ (1940) before moving to Baltimore County (RFD 7, Pikesville in May 1946; McDonogh rifle squad alongside Robert Lang) and Roland Park (4 Upland Rd., Apt. 51 [corrected from tentative 57 via ED 4-1538 Sheet 7], June 1, 1950 Census, age 22) with mother Muriel and sister Mara. Served as informant on his mother\'s April 20, 1965 NH death certificate and as Baltimore-based executor of her Walpole estate in 1965–66 before relocating to Big Sky, Gallatin County, Montana.',
       tidbits: [
         {
           title: 'May 27, 1946 Draft Card Confirms Full Name & East Orange, NJ Birthplace',
@@ -1410,13 +1421,22 @@
           notes: 'Five people in the household. The position and wage bracket are on line 48.'
         },
         {
-          file: 'sources/muriel-donovan-1950-census.jpg',
-          thumb: 'sources/thumbs/muriel-donovan-1950-census.jpg',
-          title: 'Muriel E. Donovan & Mara (17) — 1950 U.S. Census (4 Upland Rd., Apt. 57, Baltimore)',
+          file: 'sources/muriel-fischer-1950-census-ed4-1538-s7.jpg',
+          thumb: 'sources/thumbs/muriel-fischer-1950-census-ed4-1538-s7.jpg',
+          title: '4 Upland Rd., Apt. 51 (Serial 70 Cross-Reference to Sheet 75) — 1950 U.S. Census (Baltimore ED 4-1538, Sheet 7)',
           year: 1950,
           type: 'census',
-          citation: '1950 U.S. Federal Census, Baltimore, Maryland (4 Upland Rd., Apt. 57, Roland Park, June 1, 1950)',
-          notes: 'Lines 15–17 start a new street at 4 Upland Rd., Apt. 57 (Park Lynn Apartments), enumerated June 1, 1950.'
+          citation: '1950 U.S. Federal Census, Baltimore, Maryland, ED 4-1538, Sheet 7, Line 2 (Apr. 26, 1950, NARA Roll 6049, Frame 8)',
+          notes: 'Original April 26 enumerator entry at 4 Upland Road, Apartment 51, Serial 70 ("NO ONE AT HOME — SEE SHEET 75 LINES 15-17"), correcting the tentative 57 reading on Sheet 75 for Muriel E. Donovan, Robert F. Donovan, and Mara Donovan (no names appear on Sheet 7 itself).'
+        },
+        {
+          file: 'sources/muriel-donovan-1950-census.jpg',
+          thumb: 'sources/thumbs/muriel-donovan-1950-census.jpg',
+          title: 'Muriel E. Donovan & Mara (17) — 1950 U.S. Census (4 Upland Rd., Apt. 51, Baltimore)',
+          year: 1950,
+          type: 'census',
+          citation: '1950 U.S. Federal Census, Baltimore, Maryland (4 Upland Rd., Apt. 51, Roland Park, June 1, 1950)',
+          notes: 'Lines 15–17 start a new street at 4 Upland Rd., Apt. 51 (formerly read tentatively as 57; confirmed as 51 by ED 4-1538 Sheet 7 line 2, Serial 70), enumerated June 1, 1950.'
         },
         {
           file: 'sources/muriel-dayhoff-1966-estate-deed.jpg',
@@ -1448,6 +1468,7 @@
       ],
       sources: [
         { label: 'Selective Service Registration Card — Robert Fischer Donovan (May 27, 1946, Fold3)', url: 'https://www.fold3.com/file/540729387' },
+        { label: 'NARA 1950 U.S. Federal Census — Baltimore ED 4-1538, Sheet 7, Line 2 (4 Upland Rd., Apt. 51, Serial 70 Cross-Reference to Sheet 75)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Maryland/43290879-Maryland-217533/43290879-Maryland-217533-0008.jpg' },
         { label: 'The Baltimore Sun — Muriel Donovan Wedding (May 6, 1951, p. 110)', url: 'https://www.newspapers.com/image/373967238/' },
         { label: 'Maryland State Archives SM259-12 (n599) — Baltimore Marriage Return #25627 / 00597, Groom Robert F. Donovan (Jan. 12, 1952)', url: 'https://archive.org/download/reclaim-the-records-maryland-marriage-certificates-1951-1981-msa-sm-259/Reclaim_The_Records_-_Maryland_Marriage_Certificates_1951-1981_-_msa_sm259_-_00012/page/n599.jpg' },
         { label: 'Parker Pen Shoptalker (Aug. 1957, pp. 8–9) — Unconfirmed Lead Naming D. R. Dayhoff Jr. & R. F. Donovan (Internet Archive)', url: 'https://archive.org/download/466SheafferCatalogOfDeskSets1970s39Pages_201410/787-parker-shoptalker-1957-august_text.pdf#page=5' },
@@ -1471,9 +1492,9 @@
       deathPlace: 'New Milford, Connecticut',
       branch: 'donovan',
       generation: 2,
-      chartNotes: 'Exact vital dates (b. July 2, 1929 in Orange, NJ; d. Feb. 25, 1998 at New Milford Hospital, age 68) and Apr. 28, 1951 Baltimore wedding to Bayard Nicholas are verified across her 1951 Baltimore Sun wedding report and Feb. 27, 1998 Danbury News-Times obituary. Unresolved Baltimore address lead: the June 1952 Baltimore telephone directory (LOC usteledirec05111, frame 207, p. 388) lists "Bayard Nicholas" at 3016 N Calvrt—matching the groom’s uncommon name and city, but naming only Bayard with no proof Muriel lived or wrote there.',
+      chartNotes: 'Exact vital dates (b. July 2, 1929 in Orange, NJ; d. Feb. 25, 1998 at New Milford Hospital, age 68) and Apr. 28, 1951 Baltimore wedding to Bayard Nicholas are verified across her 1951 Baltimore Sun wedding report and Feb. 27, 1998 Danbury News-Times obituary. Unresolved Baltimore directory leads: (1) the June 1950 Baltimore Yellow Pages (pp. 24–25, LOC usteledirec05085x frame 24) lists both "General Lee The" and "Park Lynn The" under Apartments at 4 Upland Road with the same telephone number—matching her separate 1950 unassigned-persons entry (ED 4-1537, Sheet 77, line 10: 4 Upland, apt 51, Muriel F. Donovan; keep strictly separate from her mother’s three-person ED 4-1538 Sheet 75 callback household, as the entry gives no family relationship), though the Yellow Pages name no tenants, units, leases, or renaming date; (2) the June 1952 Baltimore telephone directory (LOC usteledirec05111, frame 207, p. 388) lists "Bayard Nicholas" at 3016 N Calvrt—matching the groom’s uncommon name and city, but naming only Bayard with no proof Muriel lived or wrote there.',
       nextLookups: [
-        'Inspect Maryland State Archives marriage return in Baltimore City May 1951 N box (MSA S1772-828-1-14, loc. OR/15/31/086; fallback Baltimore County S1772-817-4-14, searchroom only) for Muriel Fischer Donovan & Bayard Nicholas, and test the June 1952 3016 N. Calvert St. directory lead in contemporary notices'
+        'Inspect Maryland State Archives marriage return in Baltimore City May 1951 N box (MSA S1772-828-1-14, loc. OR/15/31/086; fallback Baltimore County S1772-817-4-14, searchroom only) for Muriel Fischer Donovan & Bayard Nicholas, search both "General Lee" and "Park Lynn" building records plus Maryland BMS21-3 telephone reels (BCA 65–70, Jan. 1947–June 1951), and test the June 1952 3016 N. Calvert St. directory lead in contemporary notices'
       ],
       status: 'verified',
       tagline: 'Sister of Mara Donovan; Ridgefield resident (1962–96) & proprietor of Washington, CT’s Sugar and Spice ice cream store',
@@ -1512,6 +1533,7 @@
         }
       ],
       sources: [
+        { label: 'Library of Congress — Lead: June 1950 Baltimore Yellow Pages, pp. 24–25 (4 Upland Rd. Listed as Both "General Lee" & "Park Lynn"; No Tenants Named)', url: 'https://www.loc.gov/resource/gdcmassbookdig.usteledirec05085x/?sp=24' },
         { label: 'The Baltimore Sun — "Miss Donovan Married" (May 6, 1951, p. 110)', url: 'https://www.newspapers.com/image/373967238/' },
         { label: 'Library of Congress — Unresolved Lead: June 1952 Baltimore Phone Dir. p. 388 (Bayard Nicholas, 3016 N Calvrt; bride unnamed)', url: 'https://www.loc.gov/resource/gdcmassbookdig.usteledirec05111/?sp=207' },
         { label: 'Maryland State Archives Catalogue — Baltimore City Marriage Returns, May 1951 N (MSA S1772-828-1-14)', url: 'https://guide.msa.maryland.gov/pages/item.aspx?ID=S1772-828-1-14' },
@@ -1636,6 +1658,11 @@
           confidence: 'verified'
         },
         {
+          title: '1920–1922 Baltimore Directories & Brooklyn Street Survey: 309 Potomac → Pontiac Ave. & Garrison Namesake Separated',
+          text: 'Three consecutive Polk Baltimore directories and a city survey clarify both his Brooklyn residence and a contemporaneous namesake: in 1920 (p. 1275, right col.; street guide p. 82 distinguishes Brooklyn’s POTOMAC AV near 1st and Patapsco), C. C. Lang & Son lists Chas. C. (1215 Hanover) and Chas. G. (pickles, City Mkts), while a misplaced firm line attaches the business to a 4107 Garrison Ave. Chas. G. and lists the 309 Potomac Ave. Chas. G. simply as a packer (neither wife named; retain this 1920 discrepancy). Both 1921 (p. 1278, naming partners Chas. G. Lang and Henry Wittich, picklers, City Mkts) and 1922 (p. 1148, naming Chas. C., Chas. G. Lang, and Henry Wittich) reverse the 1920 slip—placing "Chas G (C C Lang & Son) h 309 Potomac av Bklyn" directly above lunchroom proprietor "Chas G (Maud) lunch room h 4107 Garrison boul" (matching 1923’s Jennie vs. Maude; do not place Charles G. or Jennie at Garrison, nor infer legal title from directories). Maryland State Archives survey T4612-36-1 (Book 12, p. 73 / PDF p. 70, City Surveyor Edward J. Hecker, survey established Dec. 19, 1922) is captioned "PONTIAC ST. WAS POTOMAC ST. (BROOKLYN), Hanover-Annapolis Boulevard to Sixth St."—resolving why 1917–26 family records read Potomac Ave. while the 1930 census reads 309 Pontiac Ave. (preserving St. vs. av.; exact legal renaming date undetermined).',
+          confidence: 'verified'
+        },
+        {
           title: 'Jan. 7, 1953 Six-Alarm Fire at Monument & Haven Sts. ("Fire and Snow")',
           text: 'Around 8:30 p.m. on Jan. 7, 1953 during a winter storm, a dramatic 6-alarm fire drew 36 Baltimore fire companies for 90 minutes, gutting one wing of the Monument & Haven Sts. pickle plant and slightly injuring three firemen—immortalized on page 34 of the Jan. 8, 1953 Baltimore Sun ("FIRE AND SNOW" / "PICKLE PLANT IS GUTTED BY 6-ALARM FIRE").',
           confidence: 'verified'
@@ -1684,7 +1711,8 @@
       dnaLinks: ['journey-hesse', 'dna-nw-germany', 'dna-bavaria-austria'],
       chartNotes: 'The 1945 Guernsey report prints "Langvalley Farms," Knoedler Sales Book 14 (1945–46) writes "Lang Valley Farm, Glen Arm" (and "Glenarme" on p. 272), and the 1956 obituaries use "Long Valley Farm." The 1945 newspaper gives no registered name for the bull. Knoedler ledgers and Box 128 buyer-index cards (Getty 2012.M.54) are dealer entries without customer signatures and contain clerk initial slips ("Charles D." on CA1858 and "Charles W." on CA2621 vs. corrected "G" on Sales Book 14 f. 228 and Box 118 customer card—do not adopt D or W as middle names, nor treat Commission Book 3 f. 130’s 1942 Stuart entry as a Lang purchase).',
       nextLookups: [
-        'Check non-digitized M. Knoedler & Co. correspondence and financial records at Getty Research Institute (2012.M.54: Daybooks Boxes 281 & 284; NY Correspondence Boxes 803 [1946], 825 [1947], & 877 [1950]; Outgoing Copies 1596–97; Approval Bills 4366 [Apr. 1945 Stuart]; La–Ley Ledger 4398; Payable Book 4411; Client Statement Books 4416–4418 [check 4416 for Mar. 31–Apr. 1, 1947 filed statement note referenced on Stock Book 9 f. 148]; Shipping Sheets I–N 4423; Financial Invoices/Whitney tickets 4317–18, 4328, 4347–49) for Lang’s original letters or signed loan agreements, plus the 1949 Fort Worth exhibition catalogue (no. 21)'
+        'Check non-digitized M. Knoedler & Co. correspondence and financial records at Getty Research Institute (2012.M.54: Daybooks Boxes 281 & 284; NY Correspondence Boxes 803 [1946], 825 [1947], & 877 [1950]; Outgoing Copies 1596–97; Approval Bills 4366 [Apr. 1945 Stuart]; La–Ley Ledger 4398; Payable Book 4411; Client Statement Books 4416–4418 [check 4416 for Mar. 31–Apr. 1, 1947 filed statement note referenced on Stock Book 9 f. 148]; Shipping Sheets I–N 4423; Financial Invoices/Whitney tickets 4317–18, 4328, 4347–49) for Lang’s original letters or signed loan agreements, plus the 1949 Fort Worth exhibition catalogue (no. 21)',
+        'Check 1926–30 Baltimore city ordinances, street indexes, and MSA T4612-36 file 4 PDF p. 7 (locator only; page rendering failed) for the legal renaming date of Potomac → Pontiac Ave. in Brooklyn, plus 1920 Census T625 Ward 25 Brooklyn schedules between Third and Fourth Sts.'
       ],
       documents: [
         {
@@ -1731,6 +1759,15 @@
           type: 'newspaper',
           citation: 'The Evening Sun (Baltimore), August 28, 1956, p. 4 (Newspapers.com)',
           notes: 'The newspaper uses Long Valley Farm. The auction report uses Langvalley Farms.'
+        },
+        {
+          file: 'sources/charles-g-lang-1922-baltimore-dir-p1148.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1922-baltimore-dir-p1148.jpg',
+          title: 'Polk’s Baltimore City Directory (1922, p. 1148) — C. C. Lang & Son (309 Potomac Ave. Bklyn) vs. Garrison Namesake',
+          year: 1922,
+          type: 'vital',
+          citation: 'R. L. Polk & Co., Baltimore City Directory, 1922, printed p. 1148, right column (Internet Archive polksbaltimoreci1922rlpo n1163)',
+          notes: 'Lists C. C. Lang & Son (Chas. C. & Chas. G. Lang, Henry Wittich, pickles, City Mkts), Chas. C. at 1215 Hanover, and Chas. G. (C. C. Lang & Son) at 309 Potomac Ave., Brooklyn—explicitly separating him from adjacent lunchroom proprietor Chas. G. (Maud) at 4107 Garrison Blvd.'
         },
         {
           file: 'sources/cc-lang-1930-gelfand-plant-purchase.jpg',
@@ -2025,6 +2062,11 @@
         { label: 'Maryland Marriage Report — Chas. G. Lang & Jennie Koenig (Apr. 27, 1914, MSA S1738-001-012 & CM206-34)', url: 'https://archive.org/download/reclaim-the-records-baltimore-maryland-marriage-certificates-1914-1940-s-1738-001-030/Reclaim_The_Records_-_Baltimore_Maryland_Marriage_Certificates_-_1914-1940_-_S1738-001-012/page/n6.jpg' },
         { label: 'The Baltimore Sun — Marriage Licenses Issued Apr. 27, 1914: Charles G. Lang & Jennie Koenig (Apr. 28, 1914, p. 4)', url: 'https://www.newspapers.com/image/365387703/' },
         { label: 'Library of Congress — 1914 Baltimore Sanborn Map, Vol. 4 Sheet 369 (445): "C. C. Lang & Son, Kraut Packers" (E. Williamson St.)', url: 'https://tile.loc.gov/image-services/iiif/service:gmd:gmd384m:g3844m:g3844bm:g3844bm_g03573191404:03573_04_1914-0369/full/3000,/0/default.jpg' },
+        { label: 'R. L. Polk Baltimore Directory (1920, p. 82) — Street Guide Lead: POTOMAC AV in Brooklyn (1st & Patapsco)', url: 'https://archive.org/download/baltimorecitydir1920rlpo/page/n83.jpg' },
+        { label: 'R. L. Polk Baltimore Directory (1920, p. 1275) — C. C. Lang & Son (Chas. C. & Chas. G.) & Conflicting Garrison/Potomac Entries', url: 'https://archive.org/download/baltimorecitydir1920rlpo/page/n1260.jpg' },
+        { label: 'R. L. Polk Baltimore Directory (1921, p. 1278) — Chas. G. (C. C. Lang & Son, 309 Potomac Ave.) & Wittich Partnership vs. Garrison Lunchroom', url: 'https://archive.org/download/baltimorecitydir1921rlpo/page/n1281.jpg' },
+        { label: 'R. L. Polk Baltimore Directory (1922, p. 1148) — Chas. G. (C. C. Lang & Son, 309 Potomac Ave. Bklyn) vs. Chas. G. (Maud) at 4107 Garrison', url: 'https://archive.org/download/polksbaltimoreci1922rlpo/page/n1163.jpg' },
+        { label: 'Maryland State Archives Municipal Survey Lead (MSA T4612-36-1, Book 12 p. 73 / PDF p. 70) — "PONTIAC ST. WAS POTOMAC ST. (BROOKLYN)"', url: 'https://msa.maryland.gov/megafile/msa/transer/t4600/t4612/000000/000036/000000/000001/pdf/msa_t4612_000036_000001.pdf#page=70' },
         { label: 'Library of Congress — May 1929 Baltimore Sanborn Vol. 4 New Index: "Lang, C. C. & Son, Kraut Packers, 369" & E. Williamson → E. Wheeling Cross-Reference', url: 'https://tile.loc.gov/image-services/iiif/service:gmd:gmd384m:g3844m:g3844bm:g3844bm_g03573195104:03573_04_1951-ind1/full/pct:25/0/default.jpg' },
         { label: 'Library of Congress — Corrected Baltimore Sanborn Vol. 4 Sheet 369 (through Feb. 1951): Former E. Wheeling Kraut Works Shown as Furniture Warehouse (Lead)', url: 'https://tile.loc.gov/image-services/iiif/service:gmd:gmd384m:g3844m:g3844bm:g3844bm_g03573195104:03573_04_1951-0369/full/4000,/0/default.jpg' },
         { label: 'Baltimore City Death Certificate 56-7844 — Charles G. Lang Sr. (Aug. 27, 1956, MSA CE502-168)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-ce-502-000095-387/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_ce502_000168.pdf#page=687' },
@@ -2102,9 +2144,9 @@
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
-      chartNotes: 'Exact vital dates (May 1, 1891 – Apr. 25, 1983), parents (Willie/William Frederick Koenig & Marie/Mary Jenny Kummer), and Apr. 27, 1914 marriage to Charles G. Lang are verified across Birth Return A30769, Marriage Report S1738, Apr. 28, 1914 Sun license column (1728 Hanover St. is applicant J. W. Jenkins’s address, not Jennie’s), 1900–1950 censuses, headstone, and April 27, 1983 Sun obituary. Note 1915 birth cert B12015 records her given name as "Johannah Koenig." Caveated unverified lead: The Baltimore Sun (Jan. 11, 1914, p. 27) twice names an unidentified "Miss Jennie Koenig" accompanying Chester Daughton (with Edna Henneberger) at a France family musical gathering (instrument unspecified, no address or kinship bridging to the April 1914 bride—could be a namesake; do not assign without a music-student roster or address).',
+      chartNotes: 'Exact vital dates (May 1, 1891 – Apr. 25, 1983), parents (Willie/William Frederick Koenig & Marie/Mary Jenny Kummer), and Apr. 27, 1914 marriage to Charles G. Lang are verified across Birth Return A30769, Marriage Report S1738, Apr. 28, 1914 Sun license column (1728 Hanover St. is applicant J. W. Jenkins’s address, not Jennie’s), 1900–1950 censuses, headstone, and April 27, 1983 Sun obituary. Note 1915 birth cert B12015 records her given name as "Johannah Koenig." Address & namesake clarifications: Baltimore’s 1920 street guide (p. 82) marks POTOMAC AV in Brooklyn (1st & Patapsco) and Maryland State Archives survey T4612-36-1 (Book 12 p. 73 / PDF p. 70, established Dec. 19, 1922) reads "PONTIAC ST. WAS POTOMAC ST. (BROOKLYN)"—resolving 309 Potomac Ave. (1917/1922) vs. 309 Pontiac Ave. (1930) without establishing the exact renaming date; do NOT infer Jennie lived at 4107 Garrison (proven by 1921–23 directories to be lunchroom keeper Chas. G. & Maud Lang), keep 1914 directory "Jeannette Mrs" at 1718 N. Port strictly separate, and note an indexed MDHSA retrospective mention of C. E. / Buddy Lang & Post Meridian does not establish Jennie’s horse-show role (keep June guild and August fire-company shows distinct). Caveated unverified lead: The Baltimore Sun (Jan. 11, 1914, p. 27) twice names an unidentified "Miss Jennie Koenig" accompanying Chester Daughton (with Edna Henneberger) at a France family musical gathering (instrument unspecified, no address or kinship bridging to the April 1914 bride—could be a namesake; do not assign without a music-student roster or address).',
       nextLookups: [
-        'Check Long Green Volunteer Fire Company horse-show programs, donor correspondence, and committee minutes (1937–40) and Baltimore music-student rosters/society notes with home addresses to test the Jan. 11, 1914 Sun "Miss Jennie Koenig" accompanist lead'
+        'Check Long Green Volunteer Fire Company August horse-show programs (1937–40, distinct from June guild shows), donor correspondence, and committee minutes, look for a France musical party invitation or dated studio program to test the Jan. 11, 1914 Sun "Miss Jennie Koenig" accompanist lead, and check 1926–30 Baltimore ordinances / MSA T4612-36-4 PDF p. 7 (locator only) for the legal Potomac → Pontiac renaming date'
       ],
       documents: [
         {
@@ -2275,6 +2317,8 @@
         { label: 'Maryland Marriage Report — Chas. G. Lang & Jennie Koenig (Apr. 27, 1914, MSA S1738-001-012)', url: 'https://archive.org/download/reclaim-the-records-baltimore-maryland-marriage-certificates-1914-1940-s-1738-001-030/Reclaim_The_Records_-_Baltimore_Maryland_Marriage_Certificates_-_1914-1940_-_S1738-001-012/page/n6.jpg' },
         { label: 'The Baltimore Sun — Unverified Lead: "Miss Jennie Koenig" Accompanist at France Gathering (Jan. 11, 1914, p. 27)', url: 'https://www.newspapers.com/image/365360980/' },
         { label: 'The Baltimore Sun — Marriage Licenses Issued Apr. 27, 1914: Charles G. Lang & Jennie Koenig (Apr. 28, 1914, p. 4)', url: 'https://www.newspapers.com/image/365387703/' },
+        { label: 'R. L. Polk Baltimore Directory (1920, p. 82) — Street Guide Lead: POTOMAC AV in Brooklyn (1st & Patapsco)', url: 'https://archive.org/download/baltimorecitydir1920rlpo/page/n83.jpg' },
+        { label: 'Maryland State Archives Municipal Survey Lead (MSA T4612-36-1, Book 12 p. 73 / PDF p. 70) — "PONTIAC ST. WAS POTOMAC ST. (BROOKLYN)"', url: 'https://msa.maryland.gov/megafile/msa/transer/t4600/t4612/000000/000036/000000/000001/pdf/msa_t4612_000036_000001.pdf#page=70' },
         { label: 'The Baltimore Sun — 6th Annual Long Green Horse Show Trophy Donors: Mr. & Mrs. Charles G. Lang (Aug. 22, 1937, p. 56)', url: 'https://www.newspapers.com/image/373905336/' },
         { label: 'The Baltimore Sun — 9th Annual Long Green Valley Horse Show Committee: Mr. & Mrs. Charles G. Lang (Aug. 18, 1940, p. 62)', url: 'https://www.newspapers.com/image/374111307/' },
         { label: 'Baltimore Sun Obituary — Jennie (Koenig) Lang (Apr. 27, 1983, p. 47)', url: 'https://www.newspapers.com/image/377525163/?article=8432d5bd-2cb6-44e8-b7b0-cc91c8fbefa3' },
@@ -2314,6 +2358,11 @@
           confidence: 'verified'
         },
         {
+          title: '1931–1933 The Magazine of Wall Street Tenure & 1948/1956 Television Trade Listings',
+          text: 'Contemporary mastheads and Managing Editor E. Kenneth Burger’s sworn postal Statements of Ownership in The Magazine of Wall Street (Ticker Publishing Co., Inc., NYC; linked via the 1963 International Television Almanac p. 72 and matching initial/title—no article bylines or Donovan signatures) pinpoint his tenure far more closely than the later directory’s "1931–35" summary: absent from the Oct. 3, 1931 masthead (p. 752; omission cannot date hiring), he is listed as acting business manager at 42 Broadway as of Oct. 1, 1931 (p. 879 declaration) and on the Oct. 17 (p. 818) through Dec. 26, 1931 (p. 246) mastheads; consecutive issues drop "Acting" to "Business Manager" on Jan. 9, 1932 (p. 310; confirmed directly from scans on Mar. 5, 1932 p. 570 and Jan. 7, 1933 p. 308 where OCR/text failed); Ticker Publishing’s masthead office shifts from 42 Broadway (Apr. 2, 1932 p. 700 & Apr. 1 statement printed Apr. 30 p. 64) to 90 Broad St. (Apr. 16, 1932 p. 766, Oct. 29 p. 2 masthead & p. 72 Oct. 1 sworn statement—business address only, no household move inferred); and his final masthead credit appears Aug. 5, 1933 (p. 354), followed by omission on Aug. 19 (p. 406), "no business managers" on Oct. 1, 1933 (Oct. 28 p. 52), and successors Edgar P. Hildreth (Oct. 1, 1934, p. 52) and Howard S. Heitkamp, Jr. (Oct. 1, 1935, p. 56)—directly conflicting with continuous business-manager tenure through 1935 (exact separation date and other roles remain open). Later television trade records list "Frank Donovan, Owner" of Frank Donovan Associates (1775 Broadway) on The Televiser’s Jan. 1948 National Television Film Conference advance registration (p. 6, separate from Sound Masters, Inc., 165 W. 46 St.; advance registration proves neither attendance nor a speech—Feb. 15 p. 16 names Sound Masters speaker J. LeRoy Gibson) and list Frank Donovan as a Sound Masters VP beside Francis Carter Wood, Jr. in the 1956 International Television Almanac (p. 505; directory lag possible; adjacent portrait is Herb Sheldon).',
+          confidence: 'verified'
+        },
+        {
           title: '1939–1941 RKO Pathé Credits: "Five Times Five" (Radio City Music Hall), Oscar-Nominated "Siege" & "Information Please"',
           text: 'Nine primary Film Daily and surviving RKO Pathé screen records flesh out his peak Pathé News production years (none prints his middle initial; all link cleanly via firm, production-manager role, and Frederic Ullman Jr. partnership): Film Daily (Feb. 1, 1939, p. 9) credits Frank Donovan as supervisor under producer Ullman for both "Bowstring" and "Pilot Boat," and Feb. 17 & 20, 1939 (p. 2) Coming and Going notices track Pathé News production manager Frank Donovan’s Montreal trip to supervise a hockey Sportscope (release title unconfirmed). For the Dionne Quintuplets’ fifth-birthday featurette "Five Times Five" (narrated by Alexander Woollcott), a full-page RKO trade ad in Film Daily (July 24–25, 1939) bills "Directed by Frank Donovan" for its Radio City Music Hall opening, Phil M. Daly (July 26, p. 3) reports Donovan hosting a Pathé home-office screening for Dr. Dafoe, and the July 27 (p. 6) review credits Donovan as director and Harry Smith as photographer (20 min vs. U.S. Copyright MP9550, July 21, 1939, giving 19 min and editor Jay Bonafield). On Julien Bryan’s Warsaw documentary "Siege," both the Feb. 9, 1940 Film Daily review (p. 7) and the on-screen RKO Pathé title card at 00:25 of the Periscope Film transfer (PF# 34444, re-release of 1939 film) read "Produced and Edited by Frederic Ullman Jr. and Frank Donovan" (joint production/editing only; no script or sole-editing claim). Finally, Film Daily (Mar. 17, 1941, p. 5) notes an early shoot for "Information Please" to free producer Frank Donovan and colleagues for Fifth Avenue’s St. Patrick’s Day parade (no evidence he marched).',
           confidence: 'verified'
@@ -2335,8 +2384,9 @@
         }
       ],
       dnaLinks: ['journey-munster', 'dna-munster', 'dna-england'],
-      chartNotes: 'Manhattan birth cert #27333 (June 6, 1906) and original Manhattan marriage cert #3516 (Dec. 30, 1925, filed Feb. 1926; clerical "Frank P." signed "F. R. Donovan" on reverse) lock both parents and his wedding to Muriel E. Fischer (overstating ages as 22 and 18 vs. true ages 19 and 16). The Danbury clipping credits Academy Awards to two RKO films without naming specific titles; check Stamford marriage records for Joan Douglas / Orner. Unresolved 1945 film-editing lead: Business Screen 6, no. 3 (1945, n119, inferred p. 22) credits "Frank Donovan" (no middle initial or production company; gutter crops line ends) as editor of the CIAA film "Gracias Amigo[s]" narrated by Lowell Thomas—identity unresolved, not attached as a confirmed record. Authorship disambiguation warning: do NOT treat Wheels for a Nation (Thomas Y. Crowell, 1965; LCCN 65-23776; Copyright A805589, Oct. 5, 1965, registered simply as "Frank Donovan") as a confirmed family book—Library of Congress, Columbia, and Harvard MARC records (authority n50026722) attribute it to Frank Robert Donovan (1906–1975), possibly via shared cataloging, whereas the Minnesota Historical Society finding aid attributes it to Frank Pierce Donovan Jr. (1909–1970); keep unresolved pending Copyright application A805589 or Crowell author files.',
+      chartNotes: 'Manhattan birth cert #27333 (June 6, 1906) and original Manhattan marriage cert #3516 (Dec. 30, 1925, filed Feb. 1926; clerical "Frank P." signed "F. R. Donovan" on reverse) lock both parents and his wedding to Muriel E. Fischer (overstating ages as 22 and 18 vs. true ages 19 and 16). Contemporary 1931–35 Magazine of Wall Street mastheads and Oct. 1 postal statements refute continuous business-manager tenure through 1935 (last listed Aug. 5, 1933; vacant Oct. 1, 1933; Hildreth 1934; Heitkamp 1935—do not infer separation date or assign reader queries signed "F. R. D." from other cities). The Danbury clipping credits Academy Awards to two RKO films without naming specific titles; check Stamford marriage records for Joan Douglas / Orner. Unresolved 1945 film-editing lead: Business Screen 6, no. 3 (1945, n119, inferred p. 22) credits "Frank Donovan" (no middle initial or production company; gutter crops line ends) as editor of the CIAA film "Gracias Amigo[s]" narrated by Lowell Thomas—identity unresolved, not attached as a confirmed record. Authorship disambiguation warning: do NOT treat Wheels for a Nation (Thomas Y. Crowell, 1965; LCCN 65-23776; Copyright A805589, Oct. 5, 1965, registered simply as "Frank Donovan") as a confirmed family book—Library of Congress, Columbia, and Harvard MARC records (authority n50026722) attribute it to Frank Robert Donovan (1906–1975), possibly via shared cataloging, whereas the Minnesota Historical Society finding aid attributes it to Frank Pierce Donovan Jr. (1909–1970); keep unresolved pending Copyright application A805589 or Crowell author files (likewise, catalog records alone for Ironclads or restricted Archive volumes do not settle authorship).',
       nextLookups: [
+        'Seek Ticker Publishing Co. payroll, correspondence, or an Aug.–Oct. 1933 publishing trade-press notice to date Donovan’s departure from The Magazine of Wall Street and earliest Pathé personnel item, plus a complete copy of The Televiser (Feb. 15, 1948, printed pp. 36–39, missing from the 24-page online PDF) for the full National Television Film Conference registrant list (keeping the 1939 Pathé departure conflict and MP1549 deposit open)',
         'Disputed authorship of Wheels for a Nation (Crowell, 1965; LCCN 65-23776; Copyright A805589, Oct. 5, 1965): request the original U.S. Copyright Office registration application A805589, Thomas Y. Crowell author contract/correspondence file, or Minnesota Historical Society Papers of Frank Pierce Donovan Jr. (01465: Box 14 154.L.7.9B mimeographed bibliography/Booklist, Box 9 154.L.7.4F C correspondence through 1969, Box 5 154.I.15.14F Publishing & editing 1965—note finding aid does not confirm this title or a Crowell letter is inside) to resolve LC MARC authority n50026722 vs. MNHS',
         'Identify the release title of the Feb. 1939 Montreal hockey Sportscope via RKO Sportscope release lists, and check original distribution prints and Pathé editing records for Siege (1939/1940)'
       ],
@@ -2423,6 +2473,33 @@
           notes: 'The card gives his wife and employer. The vice presidency appears in the census.'
         },
         {
+          file: 'sources/frank-robert-donovan-1931-wall-street-masthead.jpg',
+          thumb: 'sources/thumbs/frank-robert-donovan-1931-wall-street-masthead.jpg',
+          title: 'The Magazine of Wall Street (Oct. 17, 1931, p. 818) — Frank R. Donovan, Acting Business Manager',
+          year: 1931,
+          type: 'newspaper',
+          citation: 'The Magazine of Wall Street, Vol. 48, No. 13, October 17, 1931, p. 818 (Internet Archive n3)',
+          notes: 'Masthead beneath contents for Ticker Publishing Co., Inc., 42 Broadway, NYC, naming Frank R. Donovan as Acting Business Manager (corroborated by E. Kenneth Burger’s Oct. 1, 1931 ownership statement on p. 879; no article credit).'
+        },
+        {
+          file: 'sources/frank-robert-donovan-1932-wall-street-statement.jpg',
+          thumb: 'sources/thumbs/frank-robert-donovan-1932-wall-street-statement.jpg',
+          title: 'The Magazine of Wall Street (Oct. 29, 1932, p. 72) — Sworn Postal Statement Naming F. R. Donovan, Business Manager',
+          year: 1932,
+          type: 'vital',
+          citation: 'The Magazine of Wall Street, Vol. 51, No. 1, October 29, 1932, p. 72 (Internet Archive n73)',
+          notes: 'Act of Aug. 24, 1912 postal Statement of Ownership for Oct. 1, 1932 (sworn Sept. 27 by Managing Editor E. Kenneth Burger), listing F. R. Donovan as Business Manager at 90 Broad St., NYC (full name Frank R. Donovan appears on p. 2 masthead; no Donovan signature).'
+        },
+        {
+          file: 'sources/frank-robert-donovan-1933-wall-street-masthead.jpg',
+          thumb: 'sources/thumbs/frank-robert-donovan-1933-wall-street-masthead.jpg',
+          title: 'The Magazine of Wall Street (Aug. 5, 1933, p. 354) — Final Masthead Credit as Business Manager',
+          year: 1933,
+          type: 'newspaper',
+          citation: 'The Magazine of Wall Street, Vol. 52, No. 8, August 5, 1933, p. 354 (Internet Archive n3)',
+          notes: 'Final masthead listing Frank R. Donovan as Business Manager at 90 Broad St., NYC; the next issue (Aug. 19, p. 406) omits the role and Burger’s Oct. 1, 1933 statement reports no business managers (dates a printed listing only; exact separation date unestablished).'
+        },
+        {
           file: 'sources/frank-robert-donovan-1938-eagle-pathe.jpg',
           thumb: 'sources/thumbs/frank-robert-donovan-1938-eagle-pathe.jpg',
           title: 'Frank R. Donovan (RKO Pathé News Production Manager) — Apr. 8, 1938 Brooklyn Eagle',
@@ -2477,6 +2554,14 @@
           notes: 'Reports Trans World Airline cooperating with Frank Donovan Associates on a Kodachrome Southwest travel film, with material jointly prepared by Frank Donovan and TWA’s Frank Hargrove after a Southwestern tour (no film title or separate script credit stated).'
         },
         {
+          file: 'sources/frank-robert-donovan-1948-televiser-p6.pdf',
+          title: 'The Televiser (Jan. 1948, Cover & p. 6) — Advance Registration: Frank Donovan, Owner, Frank Donovan Associates',
+          year: 1948,
+          type: 'newspaper',
+          citation: 'The Televiser (Monthly Journal of Television), January 1948, cover & p. 6 (World Radio History, PDF pp. 1 & 8)',
+          notes: 'Advance registration for the Jan. 26, 1948 National Television Film Conference at Hotel Commodore listing "Frank Donovan Associates, 1775 Broadway, New York, N. Y. / Frank Donovan, Owner" (left col.), distinct from Sound Masters, Inc. at 165 W. 46 St. (right col.); advance listing does not prove attendance or a speech.'
+        },
+        {
           file: 'sources/frank-robert-donovan-1948-busscreen-color.jpg',
           thumb: 'sources/thumbs/frank-robert-donovan-1948-busscreen-color.jpg',
           title: 'Frank Donovan Checks Color in Field Research Project — 1948 Business Screen (Vol. 9, No. 1)',
@@ -2519,6 +2604,23 @@
         { label: 'The Brooklyn Daily Times — "Woman Gets Health Show Prize for Perfect Foot" (Nov. 21, 1921, p. 4: 80 Edgecombe Ave., 15-yr-old son)', url: 'https://www.newspapers.com/image/558214360/' },
         { label: 'NYC Historical Vital Records — Marriage Cert #3516, Frank Donovan & Muriel E. Fischer (Dec. 30, 1925)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/9228215' },
         { label: 'NYC Marriage License Index — Paired Entries #35921 (Dec. 30, 1925, Reclaim The Records)', url: 'https://archive.org/download/NYC_Marriage_Index_Manhattan_1925/Reclaim_The_Records_-_NYC_Marriage_Index_-_Microfilm_Roll_18_-_Manhattan_-_1925.pdf#page=494' },
+        { label: 'The Magazine of Wall Street (Oct. 3, 1931, p. 752) — Preceding Masthead Lead: No Business Manager Listed (Internet Archive)', url: 'https://archive.org/download/sim_magazine-of-wall-street_1931-10-03_48_12/page/n3.jpg' },
+        { label: 'The Magazine of Wall Street (Oct. 17, 1931, p. 818) — Masthead: Frank R. Donovan, Acting Business Manager, 42 Broadway (Internet Archive)', url: 'https://archive.org/download/sim_magazine-of-wall-street_1931-10-17_48_13/page/n3.jpg' },
+        { label: 'The Magazine of Wall Street (Oct. 17, 1931, p. 879) — Oct. 1 Postal Statement by E. Kenneth Burger Naming F. R. Donovan, Acting Business Manager (Internet Archive)', url: 'https://archive.org/download/sim_magazine-of-wall-street_1931-10-17_48_13/page/n64.jpg' },
+        { label: 'The Magazine of Wall Street (Dec. 26, 1931, p. 246) — Final "Acting Business Manager" Masthead (Internet Archive)', url: 'https://archive.org/download/sim_magazine-of-wall-street_1931-12-26_49_5/page/n3.jpg' },
+        { label: 'The Magazine of Wall Street (Jan. 9, 1932, p. 310) — First Full "Business Manager" Masthead (Internet Archive)', url: 'https://archive.org/download/sim_magazine-of-wall-street_1932-01-09_49_6/page/n3.jpg' },
+        { label: 'The Magazine of Wall Street (Mar. 5, 1932, p. 570) — Masthead Recovered Visually Where OCR Missed Name (Internet Archive)', url: 'https://archive.org/download/sim_magazine-of-wall-street_1932-03-05_49_10/page/n3.jpg' },
+        { label: 'The Magazine of Wall Street (Apr. 2, 1932, p. 700) — Masthead: Frank R. Donovan, Business Manager, 42 Broadway (Internet Archive)', url: 'https://archive.org/download/sim_magazine-of-wall-street_1932-04-02_49_12/page/n3.jpg' },
+        { label: 'The Magazine of Wall Street (Apr. 16, 1932, p. 766) — Masthead Office Shift to 90 Broad St., Frank R. Donovan Retained (Internet Archive)', url: 'https://archive.org/download/sim_magazine-of-wall-street_1932-04-16_49_13/page/n3.jpg' },
+        { label: 'The Magazine of Wall Street (Apr. 30, 1932, p. 64) — Apr. 1 Postal Statement Naming F. R. Donovan at 42 Broadway (Internet Archive)', url: 'https://archive.org/download/sim_magazine-of-wall-street_1932-04-30_50_1/page/n65.jpg' },
+        { label: 'The Magazine of Wall Street (Oct. 29, 1932, p. 2) — Masthead: Frank R. Donovan, Business Manager, 90 Broad St. (Internet Archive)', url: 'https://archive.org/download/sim_magazine-of-wall-street_1932-10-29_51_1/page/n3.jpg' },
+        { label: 'The Magazine of Wall Street (Oct. 29, 1932, p. 72) — Oct. 1 Sworn Postal Statement Naming F. R. Donovan, Business Manager, 90 Broad St. (Internet Archive)', url: 'https://archive.org/download/sim_magazine-of-wall-street_1932-10-29_51_1/page/n73.jpg' },
+        { label: 'The Magazine of Wall Street (Jan. 7, 1933, p. 308) — Masthead Read Directly From Image Where OCR Returned 404 (Internet Archive)', url: 'https://archive.org/download/sim_magazine-of-wall-street_1933-01-07_51_6/page/n3.jpg' },
+        { label: 'The Magazine of Wall Street (Aug. 5, 1933, p. 354) — Final Masthead Listing Frank R. Donovan, Business Manager (Internet Archive)', url: 'https://archive.org/download/sim_magazine-of-wall-street_1933-08-05_52_8/page/n3.jpg' },
+        { label: 'The Magazine of Wall Street (Aug. 19, 1933, p. 406) — Adjacent Issue Lead: Business Manager Omitted From Masthead (Internet Archive)', url: 'https://archive.org/download/sim_magazine-of-wall-street_1933-08-19_52_9/page/n3.jpg' },
+        { label: 'The Magazine of Wall Street (Oct. 28, 1933, p. 52) — Oct. 1 Postal Statement Counterevidence: No Business Managers (Internet Archive)', url: 'https://archive.org/download/sim_magazine-of-wall-street_1933-10-28_53_1/page/n53.jpg' },
+        { label: 'The Magazine of Wall Street (Oct. 27, 1934, p. 52) — Oct. 1 Postal Statement Comparison: Edgar P. Hildreth Named Business Manager (Internet Archive)', url: 'https://archive.org/download/sim_magazine-of-wall-street_1934-10-27_55_1/page/n51.jpg' },
+        { label: 'The Magazine of Wall Street (Oct. 26, 1935, p. 56) — Oct. 1 Postal Statement Comparison: Howard S. Heitkamp, Jr. Named Business Manager (Internet Archive)', url: 'https://archive.org/download/sim_magazine-of-wall-street_1935-10-26_57_1/page/n57.jpg' },
         { label: 'Brooklyn Eagle — RKO Pathé News Production Manager (Apr. 8, 1938, p. 19)', url: 'https://www.newspapers.com/image/686098919/' },
         { label: 'The Film Daily (Feb. 1, 1939, p. 9) — Reviews: "Bowstring" & "Pilot Boat" Supervised by Frank Donovan (Internet Archive)', url: 'https://archive.org/download/filmdaily75wids/page/n252.jpg' },
         { label: 'The Film Daily (Feb. 17, 1939, p. 2) — Frank Donovan Leaving for Montreal Hockey Sportscope (Internet Archive)', url: 'https://archive.org/download/filmdaily75wids/page/n369.jpg' },
@@ -2537,11 +2639,13 @@
         { label: 'Prelinger Archives — "Made in the U.S.A." (Sound Masters, directed by Frank Donovan; date unverified)', url: 'https://archive.org/details/MadeInTheUsa' },
         { label: 'U.S. Catalog of Copyright Entries (Jan.–June 1947, pp. 36 & 40) — MP1549 "Village Storekeeper" Directed by Frank R. Donovan (Internet Archive)', url: 'https://archive.org/download/catalogofcopyrig31121libr/catalogofcopyrig31121libr.pdf#page=46' },
         { label: 'Business Screen (Vol. 8, No. 4, 1947, p. 34) — Frank Donovan Associates & TWA Southwest Film (Internet Archive)', url: 'https://archive.org/download/businesss1947creenma8and91948rich/page/n213.jpg' },
+        { label: 'The Televiser (Jan. 1948, Cover & p. 6) — National Television Film Conference Advance Registration: Frank Donovan, Owner, Frank Donovan Associates (World Radio History)', url: 'https://www.worldradiohistory.com/Archive-Televiser/Televiser-1948-01.pdf#page=8' },
         { label: 'Business Screen (Vol. 9, No. 1, 1948, n535) — Frank Donovan Checks Color in Field Research Project (Internet Archive)', url: 'https://archive.org/download/businesss1947creenma8and91948rich/page/n535.jpg' },
         { label: 'Business Screen (Vol. 9, No. 5, 1948, p. 26) — Case History: TWA "Flight To The Sun" (Internet Archive)', url: 'https://archive.org/download/businesss1947creenma8and91948rich/page/n753.jpg' },
         { label: '1950 U.S. Federal Census — Hempstead, NY (ED 30-277, Sheet 74, Lines 15–16: Frank & Joan Donovan, Sample Line 15, Ancestry / NARA)', url: 'https://www.ancestry.com/search/collections/62308/records/289223826' },
         { label: 'U.S. Census Bureau — 1950 Census Enumerator Instructions (pp. 1-475–480: §§178–189, 217, 227–228, 236–239)', url: 'https://www.census.gov/content/dam/Census/programs-surveys/decennial/technical-documentation/questionnaires/1950instructions.pdf#page=13' },
         { label: 'Business Screen (Vol. 13, No. 7, 1952, p. 61) — "Donovan Returns to Sound Masters" + Portrait (Internet Archive)', url: 'https://archive.org/download/business19511952screenmav121v3rich/page/n1000.jpg' },
+        { label: 'International Television Almanac (1956, p. 505) — Index Listing: Sound Masters, Inc. VP Frank Donovan (World Radio History; portrait is Herb Sheldon)', url: 'https://www.worldradiohistory.com/Archive-International-Television-Almanac/1956/International-Television-Almanac-1956-1.pdf#page=193' },
         { label: 'The Atlanta Journal-Constitution — Joan Donovan Obituary Feature Naming Husband Frank Donovan (May 29, 2003, p. B6)', url: 'https://www.newspapers.com/image/424703750/' },
         { label: 'Bridgeport Sunday Post — "5 Area Authors to Speak At YW Book Luncheon" (Oct. 28, 1962, p. C-7)', url: 'https://www.newspapers.com/image/1249996370/' },
         { label: 'Baltimore Sun Feature — Frank Donovan Filming Dionne Quints at −20°F (Jan. 30, 1938, p. 40)', url: 'https://www.newspapers.com/image/374038827/' },
@@ -2635,7 +2739,7 @@
       generation: 3,
       status: 'verified',
       tagline: 'Mara Donovan’s mother, Roland Park resident (1950) & Walpole landowner; died Apr. 20, 1965 in Keene, NH',
-      summary: 'Born May 9, 1909 in New York to Mathias J. Fischer and Ella Haas. Enumerated in Brooklyn (1910), Bloomfield, NJ with her widowed father (1920), Maplewood and South Orange, NJ with Frank Donovan (1930–1940), and divorced on June 1, 1950 at 4 Upland Rd., Apt. 57 (Park Lynn Apartments, Roland Park, Baltimore) with Robert F. (22) and Mara (17). She married Don Richard Dayhoff on July 26, 1951 in Nashua, NH. Don died March 25, 1958 in Vermont. New Hampshire certificate 65-2421 records her death in Keene on April 20, 1965 at age 55—manner suicide, cause “Ingestion Monoxide Gas” [carbon monoxide].',
+      summary: 'Born May 9, 1909 in New York to Mathias J. Fischer and Ella Haas. Enumerated in Brooklyn (1910), Bloomfield, NJ with her widowed father (1920), Maplewood and South Orange, NJ with Frank Donovan (1930–1940), and divorced on June 1, 1950 at 4 Upland Rd., Apt. 51 (corrected from tentative 57 via ED 4-1538 Sheet 7, Roland Park, Baltimore) with Robert F. (22) and Mara (17). She married Don Richard Dayhoff on July 26, 1951 in Nashua, NH. Don died March 25, 1958 in Vermont. New Hampshire certificate 65-2421 records her death in Keene on April 20, 1965 at age 55—manner suicide, cause “Ingestion Monoxide Gas” [carbon monoxide].',
       tidbits: [
         {
           title: 'April 20, 1965 NH Certificate of Death (State File 65-2421)',
@@ -2644,7 +2748,7 @@
         },
         {
           title: 'Brooklyn (1910), Bloomfield NJ (1920), South Orange (1940) & Roland Park (1950)',
-          text: 'Appears at 11 months in Brooklyn (1910) with Mathias and Ella, at age 10 as a boarder with widowed father Mathias in Bloomfield, NJ (1920), at 240 Thorndon St., South Orange, NJ with Frank Donovan and children Robert, Muriel, and Mara (1940), and divorced at 4 Upland Rd., Apt. 57 (Park Lynn Apartments, Roland Park, Baltimore) on June 1, 1950 with Robert F. (22) and Mara (17).',
+          text: 'Appears at 11 months in Brooklyn (1910) with Mathias and Ella, at age 10 as a boarder with widowed father Mathias in Bloomfield, NJ (1920), at 240 Thorndon St., South Orange, NJ with Frank Donovan and children Robert, Muriel, and Mara (1940), and divorced at 4 Upland Rd., Apt. 51 (Roland Park, Baltimore) on June 1, 1950 with Robert F. (22) and Mara (17)—where the April 26 enumerator cross-reference on ED 4-1538 Sheet 7 line 2 ("4 UPLAND ROAD," unit 51, Serial 70, "NO ONE AT HOME — SEE SHEET 75 LINES 15-17") definitively corrects the earlier tentative "57" reading.',
           confidence: 'verified'
         },
         {
@@ -2659,9 +2763,9 @@
         }
       ],
       dnaLinks: ['dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: 'Identity locked across 16 scans including Brooklyn birth cert #14183 ("Muriel Elenor Fischer," May 9, 1909) and Manhattan marriage cert #3516 (Dec. 30, 1925, age stated as 18 vs. actual age 16). Clerical variants noted: NH 65-2421 spells her name Murial and enters Brookline, New Hampshire (conflicting with Brooklyn, New York); middle name appears as Elenor (1909 birth), Elinor (1951 marriage), and Eleanor (1940 draft). Note that A History of Walpole, New Hampshire, Vol. II (1963, pp. 77, 82) prints Dec. 25 rather than Dec. 30 for her 1925 marriage; printed p. viii explains the compilers solicited family data by direct mail to all residents and newspaper notices (without naming individual respondents), while digitized Oranges directories (1928 p. 316, 1929 p. 298) show no matching Donovan couple and available Maplewood directories skip 1942–48.',
+      chartNotes: 'Identity locked across 17 scans including Brooklyn birth cert #14183 ("Muriel Elenor Fischer," May 9, 1909), Manhattan marriage cert #3516 (Dec. 30, 1925, age stated as 18 vs. actual age 16), and 1950 Baltimore ED 4-1538 Sheet 7 line 2 (confirming 4 Upland Road, Apartment 51, Serial 70 → Sheet 75 lines 15–17, correcting the tentative 57 reading; keep daughter Muriel F. Donovan’s separate ED 4-1537 Sheet 77 line 10 "4 Upland, apt 51" entry distinct from the three-person callback return). Clerical variants noted: NH 65-2421 spells her name Murial and enters Brookline, New Hampshire (conflicting with Brooklyn, New York); middle name appears as Elenor (1909 birth), Elinor (1951 marriage), and Eleanor (1940 draft). Note that A History of Walpole, New Hampshire, Vol. II (1963, pp. 77, 82) prints Dec. 25 rather than Dec. 30 for her 1925 marriage; printed p. viii explains the compilers solicited family data by direct mail to all residents and newspaper notices (without naming individual respondents), while digitized Oranges directories (1928 p. 316, 1929 p. 298) show no matching Donovan couple, available Maplewood directories skip 1942–48, and the partial 1924 East Orange High School Syllabus shows no verified Muriel Fischer student record. Baltimore building lead: the June 1950 Baltimore Yellow Pages (pp. 24–25, LOC usteledirec05085x frame 24) lists both "General Lee The" and "Park Lynn The" under Apartments at 4 Upland Road with the same telephone number (no tenants, unit numbers, leases, or renaming date shown; search both building names).',
       nextLookups: [
-        'Seek retained Walpole History Vol. II direct-mail family replies to Martha Frizzell or Anita Aldrich under Dayhoff and Donovan (per printed p. viii preface) to test the Dec. 25 vs. Dec. 30 marriage discrepancy, plus Rockingham, VT town clerk Sept. 1953 grantee index, land book, and 1954 District 10 BCA appeal papers (distinguishing Saxtons River acreage from Walpole) and Cheshire County probate papers leading to the March 1966 executor deed'
+        'Seek retained Walpole History Vol. II direct-mail family replies to Martha Frizzell or Anita Aldrich under Dayhoff and Donovan (per printed p. viii preface) to test the Dec. 25 vs. Dec. 30 marriage discrepancy, search both "General Lee" and "Park Lynn" building records plus Maryland BMS21-3 telephone reels (BCA 65–70, Jan. 1947–June 1951) for 4 Upland Rd. tenants, and inspect Rockingham, VT town clerk Sept. 1953 Parker-to-Dayhoff deed (online Rockingham index starts Jan. 1980; check FamilySearch collection 1409123 or clerk) and 1954 District 10 BCA appeal papers alongside Cheshire County probate papers leading to the March 1966 executor deed'
       ],
       documents: [
         {
@@ -2737,13 +2841,22 @@
           notes: 'Obituary of husband Don R. Dayhoff (retired Parker Pen sales manager), naming widow Muriel and stepchildren Robert Donovan, Mrs. Robert Lang (Mara), and Mrs. Bayard Nicholas.'
         },
         {
-          file: 'sources/muriel-donovan-1950-census.jpg',
-          thumb: 'sources/thumbs/muriel-donovan-1950-census.jpg',
-          title: 'Muriel E. Donovan & Mara (17) — 1950 U.S. Census (4 Upland Rd., Apt. 57, Baltimore)',
+          file: 'sources/muriel-fischer-1950-census-ed4-1538-s7.jpg',
+          thumb: 'sources/thumbs/muriel-fischer-1950-census-ed4-1538-s7.jpg',
+          title: '4 Upland Rd., Apt. 51 (Serial 70 Cross-Reference to Sheet 75) — 1950 U.S. Census (Baltimore ED 4-1538, Sheet 7)',
           year: 1950,
           type: 'census',
-          citation: '1950 U.S. Federal Census, Baltimore, Maryland (4 Upland Rd., Apt. 57, Roland Park, June 1, 1950)',
-          notes: 'Lines 15–17 start a new street at 4 Upland Rd., Apt. 57 (Park Lynn Apartments), enumerated June 1, 1950.'
+          citation: '1950 U.S. Federal Census, Baltimore, Maryland, ED 4-1538, Sheet 7, Line 2 (Apr. 26, 1950, NARA Roll 6049, Frame 8)',
+          notes: 'Original April 26 enumerator entry at 4 Upland Road, Apartment 51, Serial 70 ("NO ONE AT HOME — SEE SHEET 75 LINES 15-17"), correcting the tentative 57 reading on Sheet 75 for Muriel E. Donovan, Robert F. Donovan, and Mara Donovan (no names appear on Sheet 7 itself).'
+        },
+        {
+          file: 'sources/muriel-donovan-1950-census.jpg',
+          thumb: 'sources/thumbs/muriel-donovan-1950-census.jpg',
+          title: 'Muriel E. Donovan & Mara (17) — 1950 U.S. Census (4 Upland Rd., Apt. 51, Baltimore)',
+          year: 1950,
+          type: 'census',
+          citation: '1950 U.S. Federal Census, Baltimore, Maryland (4 Upland Rd., Apt. 51, Roland Park, June 1, 1950)',
+          notes: 'Lines 15–17 start a new street at 4 Upland Rd., Apt. 51 (formerly read tentatively as 57; confirmed as 51 by ED 4-1538 Sheet 7 line 2, Serial 70), enumerated June 1, 1950.'
         },
         {
           file: 'sources/muriel-dayhoff-1961-walpole-deed.jpg',
@@ -2815,6 +2928,9 @@
         { label: 'NYC Historical Vital Records — Birth Cert #14183, Muriel Elenor Fischer (May 9, 1909, Brooklyn)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/2121471' },
         { label: 'NYC Historical Vital Records — Marriage Cert #3516, Frank Donovan & Muriel E. Fischer (Dec. 30, 1925)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/9228215' },
         { label: 'Green-Wood Cemetery Burial Register Vol. 56 p. 118 — Stillborn Son of Muriel Donovan (Sept. 1926)', url: 'https://www.green-wood.com/scans/Volume%2056/Volume%2056_118.jpg' },
+        { label: 'NARA 1950 U.S. Federal Census — Baltimore ED 4-1538, Sheet 7, Line 2 (4 Upland Rd., Apt. 51, Serial 70 Cross-Reference to Sheet 75)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Maryland/43290879-Maryland-217533/43290879-Maryland-217533-0008.jpg' },
+        { label: 'NARA 1950 U.S. Federal Census — Baltimore ED 4-1538, Sheet 75, Lines 15–17 (June 1, 1950 Callback Return: Muriel E., Robert & Mara Donovan)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Maryland/43290879-Maryland-217533/43290879-Maryland-217533-0015.jpg' },
+        { label: 'Library of Congress — Lead: June 1950 Baltimore Yellow Pages, pp. 24–25 (4 Upland Rd. Listed as Both "General Lee" & "Park Lynn"; No Tenants Named)', url: 'https://www.loc.gov/resource/gdcmassbookdig.usteledirec05085x/?sp=24' },
         { label: 'Cheshire County Registry of Deeds (NH) — Vols. 686 p. 34, 719 p. 226, 748 p. 98 & Estate Deeds', url: 'https://www.nhdeeds.org/' },
         { label: 'Bellows Falls Times (Oct. 8, 1953, p. 11) — Sept. 1953 Rockingham Transfer: Parker to Don R. & Muriel E. Dayhoff (Saxtons River)', url: 'https://www.newspapers.com/image/661087667/' },
         { label: 'Brattleboro Reformer (Sept. 11, 1954, p. 8) — District 10 Assessment Increase: Don R. & Muriel E. Dayhoff (166 Acres & 35-Acre Pasture)', url: 'https://www.newspapers.com/image/547855193/' },
@@ -2994,7 +3110,7 @@
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
-      chartNotes: '1926 Baltimore death cert E08449 confirms Baltimore birth July 29, 1853 (matching headstone 1853 vs. 1900 census July 1854), pickle-packing business, and parents John Charles Lang & Caroline Muhly; check 1853–54 Baltimore baptisms to reconcile the 1-year census difference. Contemporary 1926 Baltimore City Register of Wills indices locate a candidate estate for Charles C. Lang under file 2595 (Will ERD 155 f. 360; Orphans Court Proceedings ERD 146 f. 134; Inventory F-2595 ERD 250 f. 370; Sale Accounts ERD 127 ff. 177/179; Administration Account ERD 285 f. 579; original papers in MSA C3357-46; keep separate Administration Account entry 2895 / ERD 284 f. 454 unmerged).',
+      chartNotes: '1926 Baltimore death cert E08449 confirms Baltimore birth July 29, 1853 (matching headstone 1853 vs. 1900 census July 1854), pickle-packing business, and parents John Charles Lang & Caroline Muhly; check 1853–54 Baltimore baptisms to reconcile the 1-year census difference. Polk’s 1920 (p. 1275), 1921 (p. 1278), and 1922 (p. 1148) Baltimore directories place Chas. C. (C. C. Lang & Son) at 1215 Hanover St. while separating son Chas. G. at 309 Potomac Ave., Brooklyn from lunchroom namesake Chas. G. (Maud) at 4107 Garrison Blvd. (retaining the 1920 misplaced firm line on Garrison); Maryland State Archives survey T4612-36-1 (Book 12 p. 73 / PDF p. 70, "PONTIAC ST. WAS POTOMAC ST. (BROOKLYN)") explains why E08449 gives 309 Potomac Ave. while Charles G.’s 1930 census gives 309 Pontiac Ave. (exact renaming date undetermined). Contemporary 1926 Baltimore City Register of Wills indices locate a candidate estate for Charles C. Lang under file 2595 (Will ERD 155 f. 360; Orphans Court Proceedings ERD 146 f. 134; Inventory F-2595 ERD 250 f. 370; Sale Accounts ERD 127 ff. 177/179; Administration Account ERD 285 f. 579; original papers in MSA C3357-46; keep separate Administration Account entry 2895 / ERD 284 f. 454 unmerged).',
       nextLookups: [
         'Inspect Baltimore City Archives minor-privilege index cards on MSA reel BCA 921 (BRG48-56-8, Stockholm–Woodward, 1900–1917) for 26 E. Williamson under Lang and Long BEFORE searching application reel BCA 936 (BRG48-57-5, Oct. 11, 1904 – May 1, 1905, nos. 6032–7560) for the two April 25, 1905 shed/alteration grants (and check BCA 943 / BRG48-57-12, Feb. 4 – Aug. 1, 1908, nos. 17270–19107 for 10–14 E. Williamson only if a street card indicates a minor privilege; catalogue intervals only—neither applicant nor signature verified)',
         'Inspect 1926 Baltimore City Register of Wills original estate papers for Charles C. Lang, file 2595 (MSA C3357-46, loc. 02/42/08/015) and recorded volumes: Will ERD 155 f. 360 (CM219-181 / CR 195-1 / T597-144), Proceedings ERD 146 f. 134 (CM208-156 / CR 333-3), Inventory F-2595 ERD 250 f. 370 (CM200-184 / CR 10377-2), Sale Accounts ERD 127 ff. 177 & 179 (CM191-97 / CR 10624-1), and Administration Account ERD 285 f. 579 (CM193-229 / CR 10038-2; compare separately indexed file 2895 / ERD 284 f. 454 in CM193-228 / C3357-34)',
@@ -3101,6 +3217,15 @@
           notes: 'Maps "C. C. Lang & Son, Kraut Packers" on north side of E. Williamson St. between S. Charles and Harnden Ct., with kraut tanks on both sides of the court (stove heat, gas lights, no watchman) and 916 Light St. at the corner; no individual owner, construction date, or privilege grant shown.'
         },
         {
+          file: 'sources/charles-g-lang-1922-baltimore-dir-p1148.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1922-baltimore-dir-p1148.jpg',
+          title: 'Polk’s Baltimore City Directory (1922, p. 1148) — C. C. Lang & Son (Chas. C. at 1215 Hanover, Chas. G. at 309 Potomac)',
+          year: 1922,
+          type: 'vital',
+          citation: 'R. L. Polk & Co., Baltimore City Directory, 1922, printed p. 1148, right column (Internet Archive polksbaltimoreci1922rlpo n1163)',
+          notes: 'Lists C. C. Lang & Son (Chas. C. & Chas. G. Lang, Henry Wittich, pickles, City Mkts), Chas. C. at 1215 Hanover, and Chas. G. at 309 Potomac Ave., Brooklyn—separating them from lunchroom namesake Chas. G. (Maud) at 4107 Garrison Blvd.'
+        },
+        {
           file: 'sources/charles-j-lang-1880-census.jpg',
           thumb: 'sources/thumbs/charles-j-lang-1880-census.jpg',
           title: 'John C. and Caroline Lang — 1880 Baltimore census',
@@ -3123,6 +3248,10 @@
         { label: 'Maryland State Archives Catalogue Lead — Baltimore Minor Privilege Applications, BCA 936 (BRG48-57-5, Oct. 1904 – May 1905, nos. 6032–7560)', url: 'https://guide.msa.maryland.gov/pages/item.aspx?ID=BRG48-57-5' },
         { label: 'Maryland State Archives Catalogue Lead — Baltimore Minor Privilege Applications, BCA 943 (BRG48-57-12, Feb. – Aug. 1908, nos. 17270–19107)', url: 'https://guide.msa.maryland.gov/pages/item.aspx?ID=BRG48-57-12' },
         { label: 'The Baltimore Sun — 10–14 Williamson St. Brick Packing House Contract, C. C. Lang (Feb. 7, 1908, p. 8)', url: 'https://www.newspapers.com/image/373099973/' },
+        { label: 'R. L. Polk Baltimore Directory (1920, p. 1275) — C. C. Lang & Son (Chas. C. at 1215 Hanover) & Conflicting Garrison/Potomac Entries', url: 'https://archive.org/download/baltimorecitydir1920rlpo/page/n1260.jpg' },
+        { label: 'R. L. Polk Baltimore Directory (1921, p. 1278) — Chas. C. (1215 Hanover) & Chas. G. (309 Potomac Ave.) vs. Garrison Namesake', url: 'https://archive.org/download/baltimorecitydir1921rlpo/page/n1281.jpg' },
+        { label: 'R. L. Polk Baltimore Directory (1922, p. 1148) — C. C. Lang & Son (Chas. C. at 1215 Hanover, Chas. G. at 309 Potomac Ave. Bklyn)', url: 'https://archive.org/download/polksbaltimoreci1922rlpo/page/n1163.jpg' },
+        { label: 'Maryland State Archives Municipal Survey Lead (MSA T4612-36-1, Book 12 p. 73 / PDF p. 70) — "PONTIAC ST. WAS POTOMAC ST. (BROOKLYN)"', url: 'https://msa.maryland.gov/megafile/msa/transer/t4600/t4612/000000/000036/000000/000001/pdf/msa_t4612_000036_000001.pdf#page=70' },
         { label: 'Denton Journal — Apulia Creamery Sold to C. C. Lang of Baltimore for Pickle Factory (Jan. 31, 1925, p. 5)', url: 'https://www.newspapers.com/image/7422979/' },
         { label: 'Baltimore Register of Wills — 1926 Wills Index CM220-6 p. 183: Charles C. Lang, ERD 155 f. 360', url: 'https://msa.maryland.gov/megafile/msa/coagserm/cm200/cm220/000000/000006/pdf/msa_cm220_000006.pdf#page=92' },
         { label: 'Baltimore Register of Wills — 1926 Proceedings Index CM209-28 p. 185: ERD 146 f. 134', url: 'https://msa.maryland.gov/megafile/msa/coagserm/cm200/cm209/000000/000028/pdf/msa_cm209_000028.pdf#page=94' },
@@ -3291,7 +3420,7 @@
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: '1888 marriage register CM206-9, 1891 birth return A30769, 1900/1910 censuses, and 1927 death cert E18626 lock his life dates and marriage to Mary/Jennie Kummer. However, E18626 names his father as Frederick Koenig (Germany), conflicting with candidate parent George Koenig in 1880. Caveated competing-family leads (unverified): Woods’ 1884 directory (p. 621) lists tailors "Fred. W. Koenig" and "Fred. W. Koenig Jr." at 22 S. Dallas (distinct from boxmaker Wm. King at 497 Eastern Ave., p. 610). First German United Evangelical (MSA SC 2887, M1549-2 p. 174) records the Feb. 7, 1864 marriage of Friedrich König and Margaretha (surname overwritten above original; indexed Griesmer; no address/occupation), and M1549-3 p. 9 #32 records their daughter ("Töchterlein") Catharina Koenig baptized Mar. 7, 1865 (born Feb. 1[5 or 7], 1865, Baltimore; mother Marg. née Griesmer [reading]; sponsor Cath. Griesmer [reading])—same birth month as William Frederick Koenig, but a girl (do NOT equate with him, infer twins, or confirm the couple as his parents). First-pass scans of M1549 (1864–66) and Zion Lutheran M1546 (1865–early 1866) found no secure Feb. 1865 Frederick Koenig baptism, Zion M1547 K-confirmations (pp. 29–30) gave no clear 1878–81 match, and Feb. 1889 birth index CM1134-5 (pp. 232–234) yielded no secure parents for son Charles. EXCLUSION: Zion Lutheran Church (MSA SC 2600, M1546, fr. 571, ms p. 252, #14, July 18, 1888) records the marriage of "Wm. G. König" and "Jennie M. Hildebrand"—despite the striking name overlap, EXCLUDE this July 1888 entry as corroboration for the Feb. 14, 1888 Koenig–Kummer wedding (Zion fr. 571–572 & First German United M1549-2/M1550-5 have no Feb. 1888 Koenig–Kummer entry). Officiant parish lead (does NOT establish congregation membership or ceremony site): R. L. Polk directories identify 1888 officiant "Ed. Huber" as Rev. Edwd Huber of 1412 E. Fayette (1888 p. 557), pastor of German St. Matthew Evangelical Lutheran on Fayette near Central Ave. (1888 p. 1466 as "Heuber"; 1890 p. 1479 as "Huber"), pointing to MSA SC 5495 (SCM 12953 confirmations through 1882, SCM 12955 Vol. II & SCM 12956 Vol. V).',
+      chartNotes: '1888 marriage register CM206-9, 1891 birth return A30769, 1900/1910 censuses, and 1927 death cert E18626 lock his life dates and marriage to Mary/Jennie Kummer. However, E18626 names his father as Frederick Koenig (Germany), conflicting with candidate parent George Koenig in 1880. Caveated 1913–14 directory leads: Polk’s Baltimore directories for 1913 (p. 1216) and 1914 (p. 1160) list "Fredk W Koenig, presser, h 29 Loudon av" (matching the 1912 p. 1205 tailor at 29 Loudon; no spouse or daughter named, and link to the earlier Payson household still needs confirmation), directly below a separate "Fredk W" (mngr / druggist at 1201 Light) and distinct from 1914 "Jeannette Mrs" / Henry (driver) at 1718 N. Port (do not equate with Jennie or the Jan. 1914 accompanist). Caveated competing-family leads (unverified): Woods’ 1884 directory (p. 621) lists tailors "Fred. W. Koenig" and "Fred. W. Koenig Jr." at 22 S. Dallas (distinct from boxmaker Wm. King at 497 Eastern Ave., p. 610). First German United Evangelical (MSA SC 2887, M1549-2 p. 174) records the Feb. 7, 1864 marriage of Friedrich König and Margaretha (surname overwritten above original; indexed Griesmer; no address/occupation), and M1549-3 p. 9 #32 records their daughter ("Töchterlein") Catharina Koenig baptized Mar. 7, 1865 (born Feb. 1[5 or 7], 1865, Baltimore; mother Marg. née Griesmer [reading]; sponsor Cath. Griesmer [reading])—same birth month as William Frederick Koenig, but a girl (do NOT equate with him, infer twins, or confirm the couple as his parents). First-pass scans of M1549 (1864–66) and Zion Lutheran M1546 (1865–early 1866) found no secure Feb. 1865 Frederick Koenig baptism, Zion M1547 K-confirmations (pp. 29–30) gave no clear 1878–81 match, and Feb. 1889 birth index CM1134-5 (pp. 232–234) yielded no secure parents for son Charles. EXCLUSION: Zion Lutheran Church (MSA SC 2600, M1546, fr. 571, ms p. 252, #14, July 18, 1888) records the marriage of "Wm. G. König" and "Jennie M. Hildebrand"—despite the striking name overlap, EXCLUDE this July 1888 entry as corroboration for the Feb. 14, 1888 Koenig–Kummer wedding (Zion fr. 571–572 & First German United M1549-2/M1550-5 have no Feb. 1888 Koenig–Kummer entry). Officiant parish lead (does NOT establish congregation membership or ceremony site): R. L. Polk directories identify 1888 officiant "Ed. Huber" as Rev. Edwd Huber of 1412 E. Fayette (1888 p. 557), pastor of German St. Matthew Evangelical Lutheran on Fayette near Central Ave. (1888 p. 1466 as "Heuber"; 1890 p. 1479 as "Huber"), pointing to MSA SC 5495 (SCM 12953 confirmations through 1882, SCM 12955 Vol. II & SCM 12956 Vol. V).',
       documents: [
         {
           file: 'sources/jennie-koenig-1891-birth-cert.jpg',
@@ -3367,6 +3496,8 @@
         { label: 'Woods’ Baltimore Directory (1884, p. 621) — Research Lead: Fred. W. Koenig & Jr., Tailors, 22 S. Dallas', url: 'https://archive.org/download/woodsbaltimoreci1884balt/page/n628.jpg' },
         { label: 'MSA SC 2887 (First German United Evangelical, M1549-2 p. 174) — Competing-Family Lead: Friedrich König & Margaretha (Feb. 7, 1864)', url: 'https://msa.maryland.gov/megafile/msa/speccol/sc2800/sc2887/000000/000003/001500/001549/pdf/mdsa_sc2887_scm1549.pdf#page=106' },
         { label: 'MSA SC 2887 (First German United Evangelical, M1549-3 p. 9 #32) — Competing-Family Lead: Catharina Koenig Baptism (Mar. 7, 1865, dau. of Friedrich & Marg. Griesmer [reading])', url: 'https://msa.maryland.gov/megafile/msa/speccol/sc2800/sc2887/000000/000003/001500/001549/pdf/mdsa_sc2887_scm1549.pdf#page=132' },
+        { label: 'R. L. Polk Baltimore Directory (1913, p. 1216) — Lead: Fredk W Koenig, Presser, 29 Loudon Ave. (Separate Mngr at 1201 Light)', url: 'https://archive.org/download/baltimorecitydir1913rlpo/page/n1081.jpg' },
+        { label: 'R. L. Polk Baltimore Directory (1914, p. 1160) — Lead: Fredk W Koenig, Presser, 29 Loudon Ave. (Separate 1201 Light & 1718 N. Port Households)', url: 'https://archive.org/download/baltimorecitydir1914rlpo/page/n1025.jpg' },
         { label: '1880, 1900 & 1910 Baltimore Federal Censuses — Koenig Households', url: 'https://www.ancestry.com/' },
         { label: 'FamilySearch — Genevieve I. Koenig Lang', url: 'https://www.familysearch.org/' }
       ],
@@ -5873,11 +6004,11 @@
         '### BALTIMORE • 1950',
         'Sheet: 75, lines 15–17 (Serial 70)',
         'Enumeration date: June 1, 1950',
-        'Address: 4 Upland Rd., Apt. 57 [Park Lynn Apartments, Roland Park]',
+        'Address: 4 Upland Rd., Apt. 51 [formerly misread 57; confirmed 51 by ED 4-1538 Sheet 7, line 2]',
         'Head: Muriel E. Donovan, 41, divorced, New York',
         'Son: Robert F., 22, New Jersey',
         'Daughter: Mara, 17, New Jersey',
-        '[Club Rd. ends at line 14; line 15 begins 4 Upland Rd. (unit 57, Serial 70; line 1 records unit 37 on Upland for Dorothy V. Ryan, Serial 63; line 18 records 4 Upland Rd., unit 32, Vacant, Serial 82).]'
+        '[Club Rd. ends at line 14; line 15 begins 4 Upland Rd. (unit 51, Serial 70; line 1 records unit 37 on Upland for Dorothy V. Ryan, Serial 63; line 18 records 4 Upland Rd., unit 32, Vacant, Serial 82).]'
       ].join('\n')
     },
     'mathias-fischer-1910-census.jpg': {
@@ -8059,6 +8190,72 @@
         'Continuity (1874–1877): Matching Christian (391 S. Charles) and Eberhard (Light & Williamson al) listings recur in 1875 p. 418 (scan corrects OCR "Mulily"), 1876 p. 454, and 1877 p. 486 (scan corrects OCR "Munly")',
         'Evidentiary caveat: Directory entries establish addresses and trades without proving kinship, property ownership, continuous occupancy, or which baker supplied the Jan. 1877 "C. Muhly, 150 loaves" relief donation'
       ].join('\n')
+    },
+    'frank-robert-donovan-1931-wall-street-masthead.jpg': {
+      sourceUrl: 'https://archive.org/download/sim_magazine-of-wall-street_1931-10-17_48_13/page/n3.jpg',
+      transcript: [
+        '### THE MAGAZINE OF WALL STREET • OCT. 17, 1931, PAGE 818',
+        'Publication: The Magazine of Wall Street, Vol. 48, No. 13, October 17, 1931, p. 818 (scan n3, masthead beneath contents)',
+        'Publisher and address: The Ticker Publishing Co., Inc., 42 Broadway, New York, N. Y.',
+        'Officers listed: C. G. Wyckoff (President & Treasurer), E. Kenneth Burger (Vice President & Managing Editor), Frank R. Donovan (Acting Business Manager), Thomas F. Blissert (Financial Advertising Manager), George K. Myers (Director of General Advertising)',
+        'Corroboration: Same issue p. 879 prints Burger’s Oct. 1, 1931 postal Statement of Ownership naming F. R. Donovan as acting business manager at 42 Broadway; preceding Oct. 3 masthead (p. 752) lists no business manager',
+        'Evidentiary caveat: Masthead staff credit only; supplies no birth date, family data, start date, or article authorship'
+      ].join('\n')
+    },
+    'frank-robert-donovan-1932-wall-street-statement.jpg': {
+      sourceUrl: 'https://archive.org/download/sim_magazine-of-wall-street_1932-10-29_51_1/page/n73.jpg',
+      transcript: [
+        '### THE MAGAZINE OF WALL STREET • OCT. 29, 1932, PAGE 72',
+        'Publication: The Magazine of Wall Street, Vol. 51, No. 1, October 29, 1932, p. 72 (scan n73, right column)',
+        'Record type: Sworn Postal Statement of Ownership, Management, Circulation, etc. (Act of Aug. 24, 1912) for October 1, 1932',
+        'Affiant and notarization: E. Kenneth Burger, Managing Editor; sworn Sept. 27, 1932 before Notary Public Ralph J. Schoonmaker',
+        'Officers reported: Publisher C. G. Wyckoff; Managing Editor E. Kenneth Burger; Business Manager F. R. Donovan, 90 Broad St., New York, N. Y. (full name Frank R. Donovan appears on p. 2 masthead)',
+        'Evidentiary caveat: Sworn under Burger’s authority; contains no Donovan signature and reflects business address only'
+      ].join('\n')
+    },
+    'frank-robert-donovan-1933-wall-street-masthead.jpg': {
+      sourceUrl: 'https://archive.org/download/sim_magazine-of-wall-street_1933-08-05_52_8/page/n3.jpg',
+      transcript: [
+        '### THE MAGAZINE OF WALL STREET • AUG. 5, 1933, PAGE 354',
+        'Publication: The Magazine of Wall Street, Vol. 52, No. 8, August 5, 1933, p. 354 (scan n3, masthead beneath contents)',
+        'Publisher and address: The Ticker Publishing Co., Inc., 90 Broad St., New York, N. Y.',
+        'Officers listed: C. G. Wyckoff (President & Treasurer), E. Kenneth Burger (Vice-President & Managing Editor), Edgar P. Hildreth (Secretary), Frank R. Donovan (Business Manager)',
+        'Tenure boundary: Final masthead naming Frank R. Donovan; the adjacent Aug. 19, 1933 issue (p. 406) omits the business manager line and Burger’s Oct. 1, 1933 statement (Oct. 28, p. 52) reports no business managers',
+        'Evidentiary caveat: Dates a printed masthead listing only; directly challenges continuous 1931–35 directory claims without fixing exact departure date'
+      ].join('\n')
+    },
+    'frank-robert-donovan-1948-televiser-p6.pdf': {
+      sourceUrl: 'https://www.worldradiohistory.com/Archive-Televiser/Televiser-1948-01.pdf#page=8',
+      transcript: [
+        '### THE TELEVISER • JANUARY 1948, COVER & PAGE 6',
+        'Publication: The Televiser (Monthly Journal of Television), January 1948, cover & printed p. 6 (PDF pp. 1 & 8, World Radio History)',
+        'Event: National Television Film Conference, January 26, 1948, Hotel Commodore, New York City (Advance Registration list)',
+        'Left-column listing: Frank Donovan Associates, 1775 Broadway, New York, N. Y. — Frank Donovan, Owner',
+        'Separate firm listing: Sound Masters, Inc., 165 W. 46 St., New York 19, N. Y. (Harold E. Wondsel, Gerard W. Kelly, James B. Faichney, J. LeRoy Gibson)',
+        'Evidentiary caveat: Advance registration roster only; does not establish conference attendance or a speaking appearance'
+      ].join('\n')
+    },
+    'charles-g-lang-1922-baltimore-dir-p1148.jpg': {
+      sourceUrl: 'https://archive.org/download/polksbaltimoreci1922rlpo/page/n1163.jpg',
+      transcript: [
+        '### POLK’S BALTIMORE CITY DIRECTORY • 1922, PAGE 1148',
+        'Publication: R. L. Polk & Co., Baltimore City Directory, 1922, printed p. 1148, right column (Internet Archive polksbaltimoreci1922rlpo n1163)',
+        'Firm entry: Lang C C & Son (Chas C and Chas G Lang Henry Wittich) pickles City Mkts',
+        'Family residential entries: Lang Chas C (C C Lang & Son) h 1215 Hanover; Lang Chas G (C C Lang & Son) h 309 Potomac av Bklyn (plus probable duplicate line Chas, C C Lang & Son, 309 Potomac av Bklyn)',
+        'Competing namesake separated: Directly beneath reads Lang Chas G (Maud) lunch room h 4107 Garrison boul — clarifying the 1920 directory’s misplaced Garrison firm line',
+        'Evidentiary caveat: Directory entries establish contemporary business and address distinctions without proving legal title or conveyance'
+      ].join('\n')
+    },
+    'muriel-fischer-1950-census-ed4-1538-s7.jpg': {
+      sourceUrl: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Maryland/43290879-Maryland-217533/43290879-Maryland-217533-0008.jpg',
+      transcript: [
+        '### BALTIMORE 1950 CENSUS • ED 4-1538, SHEET 7, LINE 2',
+        'Source: 1950 U.S. Federal Census, Baltimore City, Maryland, ED 4-1538, Roll 6049, NARA Frame 8, Sheet 7 (dated 4/26, enumerator Samuel A. Lazzaro)',
+        'Street and unit: Vertical street label 4 UPLAND ROAD; Line 2 records Apartment 51 (in sequence 51, 53, 52, 50, 48), Dwelling Serial 70',
+        'Enumerator entry: NO ONE AT HOME — SEE SHEET 75 LINES 15-17',
+        'Linked callback household: Serial 70 on Sheet 75, lines 15–17 (June 1, 1950, sources/muriel-donovan-1950-census.jpg) enumerates Muriel E. Donovan, son Robert F. Donovan, and daughter Mara Donovan, correcting the earlier tentative "57" reading to Apartment 51',
+        'Evidentiary caveat: No resident names or autographs appear on Sheet 7 itself; younger Muriel F. Donovan’s separate ED 4-1537 Sheet 77 line 10 ("4 Upland, apt 51") entry remains distinct from this three-person return'
+      ].join('\n')
     }
   };
 
@@ -8337,8 +8534,8 @@
       id: 'tl-pat-1950-upland-rd-dayhoff',
       year: '1950–51',
       sortYear: 1950,
-      title: '4 Upland Rd., Apt. 57 and Muriel’s marriage to Don Dayhoff',
-      text: 'The June 1, 1950 schedule lists Muriel E. Donovan at 4 Upland Rd., Apt. 57 (Park Lynn Apartments, Roland Park) with Robert F. and Mara. On July 26, 1951 she married Don Richard Dayhoff in Nashua.',
+      title: '4 Upland Rd., Apt. 51 and Muriel’s marriage to Don Dayhoff',
+      text: 'The June 1, 1950 schedule lists Muriel E. Donovan at 4 Upland Rd., Apt. 51 (confirmed by ED 4-1538 Sheet 7 line 2, Roland Park) with Robert F. and Mara. On July 26, 1951 she married Don Richard Dayhoff in Nashua.',
       branch: 'fischer',
       personIds: ['muriel-fischer', 'mara-donovan', 'robert-donovan-1928', 'don-richard-dayhoff']
     },

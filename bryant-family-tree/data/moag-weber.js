@@ -440,20 +440,21 @@
       title: 'Joseph B. & Ida Weber with Widowed Marie — 1940 U.S. Census (Chicago)',
       year: 1940,
       type: 'census',
-      citation: '1940 U.S. Federal Census, City of Chicago, Ward 44, Cook County, IL, ED 103-2774, Sheet 62A (Enumerated Apr. 15, 1940 by Helen Shoaf; Lines 1–7).',
-      notes: 'Household 205 includes widowed daughter Marie. Her occupation is bookkeeper. The industry appears to read “Food – Ret Company” [retail]. The schedule does not establish an employer name.',
+      citation: '1940 U.S. Federal Census, City of Chicago, Ward 44, Cook County, IL, NARA T627 Roll 1009, Frame 201, ED 103-2774, Sheet 62A (Enumerated Apr. 15, 1940 by Helen Shoaf; Household 208, Lines 1–7).',
+      sourceUrl: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/il/cook-county/ed/103-2774/m-t0627-01009-00201.jpg',
+      notes: 'Ida Louise bears the circled-X informant mark (§446; Helen Shoaf signed; no family signature). Household 208 includes widowed daughter Marie (surname carried by dash = Weber under §444; age corrected 39 to 40; H-4; bookkeeper, 40 hrs, 52 wks, $1,981 in 1939; industry appears "Food–Ret Company" [uncertain abbreviation, no employer name]). "Same House" for 1935 repeats even for four-year-old grandson James E. contrary to §§481–482 — do NOT date Marie’s return to Chicago from this column.',
       transcript: [
         '### 1940 U.S. CENSUS — CHICAGO WARD 44, ILLINOIS',
-        'Address: 2916 Burling Street (Household 205; Owned, Value $2,950)',
-        'Enumeration: ED 103-2774, Sheet 62A, April 15, 1940',
+        'Address: 2916 Burling Street (Household 208; Owned, Value $2,950)',
+        'Enumeration: ED 103-2774, Sheet 62A, April 15, 1940 (NARA T627 Roll 1009, Frame 201; Enumerator Helen Shoaf)',
         '### HOUSEHOLD MEMBERS (LINES 1–7)',
-        '- Weber, Joseph B. (Head): Male, age 73, Married; b. Illinois; Plumber, Plumbing & Sewerage (Own Account; lived in same house 1935)',
-        '- Weber, Ida Louise (Wife): Female, age 69, Married; b. Illinois (Informant)',
-        '- Weber [Moag], Marie (Daughter): Female, age 40, Widowed; High School 4 yrs; Bookkeeper, [apparently food retail, employer unnamed] (52 wks, $1,981 in 1939)',
+        '- Weber, Joseph B. (Head): Male, age 73, Married; b. Illinois; Plumber, Plumbing & Sewerage (Own Account)',
+        '- Weber, Ida Louise (Wife): Female, age 69, Married; b. Illinois (Circled-X Informant per §446)',
+        '- Weber [dash surname per §444], Marie (Daughter): Female, age 40 [corrected from 39], Widowed; H-4; Bookkeeper, Food–Ret Company [uncertain, employer unnamed] (40 hrs, 52 wks, $1,981 in 1939; no Moag sons on lines 1–7)',
         '- Weber, Angela (Daughter): Female, age 33, Single; Dictaphone Operator, Advertising ($965)',
         '- Weber, Robert (Son): Male, age 29, Single; Ad Solicitor, Newspaper ($1,031)',
         '- Christensen, Isabel (Daughter): Female, age 35, Married; Bookkeeper, Plumbing & Sewerage ($624)',
-        '- Christensen, James C. (Grandson): Male, age 4; b. Illinois'
+        '- Christensen, James E. (Grandson): Male, age 4; b. Illinois ("Same House" improperly repeated in 1935 col. 17 contrary to §§481–482 — do not date Marie’s Chicago move from this column)'
       ].join('\n')
     },
     matthewWeberCensus1870: {
@@ -3275,10 +3276,10 @@
       ],
       dnaLinks: ['journey-munster', 'dna-ulster', 'dna-scotland', 'dna-wales', 'dna-munster'],
       chartNotes:
-        'Birth and Detroit family records (1900–1930 censuses, 1923 return #251023, 1919 VA Master Index) are on file. Death details and the competing spouse entry ("Alice S. Moag") are provisional pending inspection of Alabama certificate 22354. Unconfirmed Detroit Free Press namesake leads lacking middle initial or address: Dec. 7, 1924 (p. 80 — "Jack Moag" first of four on the dance committee for Epsilon Alpha Chapter of Pi Psi’s ball at the Book-Cadillac Hotel) and Sept. 14, 1928 (p. 17 — 7:50 p.m. slot for "Jack Moag" on Detroit radio station WAFD 1300 Kc.).',
+        'Birth and Detroit family records (1900–1930 censuses, 1923 return #251023, 1919 VA Master Index) are on file. Death details and the competing spouse entry ("Alice S. Moag") are provisional pending inspection of Alabama certificate 22354. Birmingham negative & scope checks (none proves non-residence or marital status): five consecutive Library of Congress Birmingham telephone directories (Mar. 1936 p. 83, Dec. 1936 p. 87, June 1937 p. 90, Dec. 1937 p. 92, June 1938 p. 92; LoC usteledirec00047 & usteledirec00115) show NO Moag listing (John, Jack, J. A., or Alice) between Mizerany/Moates and Mobbs (listed subscribers only); Birmingham Public Library’s digitized probate inventory spans 1852–1936 (Boxes 1–637; scope check only, does not exclude a 1937 estate) and its city-directory guide notes a 1936 gap (check 1935, 1937 & 1938 directories). Exclude Archive.org’s mislabeled "directorycityofdetroit1937" (actually 1837 on PDF p. 2). Unconfirmed Detroit Free Press namesake leads lacking middle initial or address: Dec. 7, 1924 (p. 80 — "Jack Moag" first of four on the dance committee for Epsilon Alpha Chapter of Pi Psi’s ball at the Book-Cadillac Hotel) and Sept. 14, 1928 (p. 17 — 7:50 p.m. slot for "Jack Moag" on Detroit radio station WAFD 1300 Kc.).',
       nextLookups: [
-        '[FSC/Affiliate Lookup] View scanned Sept. 3, 1937 Alabama Certificate of Death (FHL Film 1908557, DGS 004198745, Image 2762, Cert #22354, ARK https://www.familysearch.org/ark:/61903/1:1:JDTM-3XS) for exact date, cause of death, hospital, informant, and Alice S. Moag details.',
-        'Obtain the original VA Master Index card (NARA RG 15, NAID 76193916, Military Date Mar. 10, 1919) for unit and service dates.',
+        '[FSC/Affiliate Lookup] View scanned Sept. 3, 1937 Alabama Certificate of Death (FHL Film 1908557, DGS 004198745, Image 2762, Cert #22354, ARK https://www.familysearch.org/ark:/61903/1:1:JDTM-3XS) for exact date, cause of death, hospital, informant, and Alice S. Moag details, and check 1935, 1937 & 1938 Birmingham city directories (1936 has a known gap) plus Jefferson County Probate M-index (1868–1937) & administrators record (1870–1948) for late 1937/1938.',
+        'Obtain the original VA Master Index card (NARA RG 15, NAID 76193916, Military Date Mar. 10, 1919) for unit and service dates, and check both the 1923 Michigan veterans questionnaires (FamilySearch 3007553) and Michigan WWI state bonus service card reverse under John Andrew & Jack Andrew Moag (no assumption either was filed).',
         'Request the July 10, 1923 marriage entry from Archdiocese of Detroit closed-parish records for former St. Patrick / Cathedral of SS. Peter & Paul (John R. & Adelaide, where officiant Fr. John J. Hunt served in 1923; DPL BHC 1286 Reel 84 ends 1911 and Reel 88 covers the separate Jesuit SS. Peter & Paul parish only).',
         'Check 1924 Pi Psi / Book-Cadillac society notes and 1928 WAFD radio logs to test whether those Detroit "Jack Moag" leads refer to John Andrew Moag.'
       ],
@@ -3304,6 +3305,7 @@
         { label: 'U.S. Veterans Administration Master Index — John Andrew / Jack Andrew Moag (Mar. 10, 1919, NARA RG 15)', url: 'https://www.familysearch.org/' },
         { label: 'Detroit Free Press — Father Stewart Moag Death Notice (Sept. 13, 1926, p. 20)', url: 'https://www.newspapers.com/image/97459759/?article=92964648-280d-4e33-96bd-27e95f512d3e' },
         { label: 'The Detroit News — Dearborn K. of C. Portrait Photo of Jack Moag (Feb. 8, 1931, p. 48)', url: 'https://www.newspapers.com/image/1379047640/' },
+        { label: 'Negative Telephone Check: Birmingham Telephone Directories (Mar. 1936–June 1938 — No Moag Listed, LoC usteledirec00047 & 00115)', url: 'https://www.loc.gov/resource/gdcmassbookdig.usteledirec00047/?sp=326' },
         { label: 'Detroit Free Press — Mother Mary Ann Moag Obituary (Sept. 13, 1954, p. 32)', url: 'https://www.newspapers.com/image/98298987/?article=d8fc0b83-ad33-4dad-bad6-b31b6f39aa3c' },
         { label: 'Alabama Deaths, 1908–1974 — John A. Moag, Cert #22354 (FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/1:1:JDTM-3XS' }
       ]
@@ -3459,8 +3461,8 @@
       summary: 'Marie appears as an infant in the 1900 Weber household, age 10 at 2916 Burling St. in 1910, and with John A. Moag and their son Joseph in 1930. The 1950 Chicago schedule lists her as widowed with sons Joseph, John and James. She worked as a bookkeeper in the wholesale liquor business.',
       tidbits: [
         {
-          title: 'From Marshall Field & Co. (1920) to 1940 Burling St. Grit',
-          text: 'The 1920 census records office work at Marshall Field & Co. In 1940 Marie is listed as a widowed daughter and bookkeeper in her parents’ household. The industry entry appears to describe food retail.',
+          title: 'From Marshall Field & Co. (1920) to 1940 Burling St. Grit (1935-Residence Caveat)',
+          text: 'The 1920 census records office work at Marshall Field & Co. On the Apr. 15, 1940 Chicago schedule (NARA T627 r1009 fr. 201, ED 103-2774 Sheet 62A, 2916 Burling, HH 208; informant mother Ida Louise per circled X, §446), Marie is entered as a widowed daughter (dash surname = Weber per §444, age corrected 39 to 40, H-4, bookkeeper, 40 hrs, 52 wks, $1,981 in 1939; industry reads "Food–Ret Company" [uncertain abbreviation; no employer name or employment at her father’s business established]; no Moag sons on lines 1–7). Crucially, do NOT date Marie’s return to Chicago from the 1935 "Same House" column: that answer was carried down even onto four-year-old grandson James E. contrary to 1940 Census Instructions §§481–482, reducing confidence in column 17.',
           confidence: 'verified'
         },
         {
@@ -3486,9 +3488,10 @@
       ],
       dnaLinks: ['journey-saarland', 'dna-nw-germany', 'dna-belgium', 'dna-france'],
       chartNotes:
-        'All dates and residences verified across 1900–1950 U.S. Censuses (in 1950, NARA ED descriptions p. 295 place both Marie’s 7926 Ingleside 3rd-floor household on Sheet 3 and the Swansons’ 7946 Ingleside 1st-floor household on Sheet 5 inside single-block ED 103-948, Ward 8, Tract 650, Block 5; same enumerator, no proof of how or when the families met), 1942/1973/1983 Chicago Tribune family notices (distinguishing sister Marie Moag from sister-in-law Marie [Murtaugh] Weber and retaining Myers/Meyers & Isabel/Isabelle variants as printed), 1962 Harvey Tribune, June 5 & June 15, 1968 Rockford probate petition reports (one filing by June 5), and Sept. 29, 1994 Evanston death / All Saints Cemetery burial records.',
+        'All dates and residences verified across 1900–1950 U.S. Censuses (in 1940, ED 103-2774 Sheet 62A HH 208 [NARA T627 r1009 fr. 201; informant Ida Louise §446] carries "Weber" by dash under §444 and repeats "Same House" for 1935 even onto four-year-old grandson James E. contrary to §§481–482 — do NOT assign Marie a Chicago return date from col. 17; in 1950, NARA ED descriptions p. 295 place both Marie’s 7926 Ingleside 3rd-floor household on Sheet 3 and the Swansons’ 7946 Ingleside 1st-floor household on Sheet 5 inside single-block ED 103-948, Ward 8, Tract 650, Block 5; same enumerator, no proof of how or when the families met), 1942/1973/1983 Chicago Tribune family notices (distinguishing sister Marie Moag from sister-in-law Marie [Murtaugh] Weber and retaining Myers/Meyers & Isabel/Isabelle variants as printed), 1962 Harvey Tribune, June 5 & June 15, 1968 Rockford probate petition reports (one filing by June 5), and Sept. 29, 1994 Evanston death / All Saints Cemetery burial records.',
       nextLookups: [
-        "Inspect the Winnebago County Probate Court file for Amalia M. Olsen (filed by June 5, 1968) for will text, waivers, or distribution receipts bearing Marie Moag’s signature."
+        "Inspect the Winnebago County Circuit Clerk probate file for Amalia M. Olsen (filed by June 5, 1968; note Winnebago Recorder does not prove probate coverage) for will text, waivers, or distribution receipts bearing Marie Moag’s signature.",
+        "Locate an independent 1935 address for Marie and separate 1940 census returns for her sons (absent from 2916 Burling lines 1–7) rather than relying on the flawed 1940 'Same House' column."
       ],
       documents: [
         doc('josephWeberCensus1900'),
@@ -3501,6 +3504,8 @@
       ],
       sources: [
         { label: '1910 U.S. Federal Census — Joseph B., Ida & Marie J. Weber (2916 Burling St.)', url: 'https://www.ancestry.com/imageviewer/collections/7884/images/31111_4328163-00985' },
+        { label: '1940 U.S. Federal Census — Chicago ED 103-2774 Sheet 62A, 2916 Burling St. (NARA T627 Roll 1009, Frame 201)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/il/cook-county/ed/103-2774/m-t0627-01009-00201.jpg' },
+        { label: '1940 U.S. Census Instructions (pp. 41 & 48, §§444, 481–482 — Dash Surnames & 1935 Residence Rules, Census.gov)', url: 'https://www.census.gov/content/dam/Census/programs-surveys/decennial/technical-documentation/questionnaires/1940instructions.pdf#page=50' },
         { label: 'Chicago Daily Tribune — Joseph B. Weber Earlier Death Notice Naming Marie Moag (Dec. 8, 1942, p. 22)', url: 'https://www.newspapers.com/image/370746557/' },
         { label: '1950 U.S. Federal Census — Chicago ED 103-948 Sheet 3, 7926 Ingleside Ave. (NARA File 211952 Img 4)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Illinois/43290879-Illinois-211952/43290879-Illinois-211952-0004.jpg' },
         { label: '1950 U.S. Federal Census — Chicago ED 103-948 Sheet 5, Same-Block Swanson Household at 7946 Ingleside (NARA File 211952 Img 6)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Illinois/43290879-Illinois-211952/43290879-Illinois-211952-0006.jpg' },
@@ -3510,7 +3515,7 @@
         { label: 'Chicago Tribune — Sister Angela W. Schmidt Death Notice Naming Marie Moag (Aug. 23, 1973, p. 71)', url: 'https://www.newspapers.com/image/383973445/' },
         { label: 'Chicago Tribune — Brother Robert L. Weber Notice Separating Wife Marie from Sister Marie Moag (Jan. 26, 1983, p. 17)', url: 'https://www.newspapers.com/image/387825197/' },
         { label: 'Chicago Tribune — Marie W. Moag Death Notice (Oct. 2, 1994, Sec. 2, p. 7)', url: 'https://www.newspapers.com/image/167146695/' },
-        { label: '1900, 1920, 1930 & 1940 U.S. Federal Censuses (Chicago & Detroit)', url: 'https://www.ancestry.com/' },
+        { label: '1900, 1920 & 1930 U.S. Federal Censuses (Chicago & Detroit)', url: 'https://www.ancestry.com/' },
         { label: 'All Saints Catholic Cemetery Burial Record (Des Plaines, IL, Sept. 29, 1994)', url: 'https://www.ancestry.com/' },
         { label: 'Harvey Tribune (March 15, 1962, p. 17) — Mrs. Marie Moag of Chicago', url: 'https://newspaperarchive.com/' }
       ]
@@ -3727,7 +3732,7 @@
       ],
       dnaLinks: ['journey-saarland', 'dna-nw-germany', 'dna-belgium'],
       chartNotes:
-        'The 1870 and 1880 schedules differ about the children’s birthplaces, and the 1930 Chicago census (2916 Burling St.) gives France for Joseph’s mother (vs. Germany elsewhere). Joseph is continuously documented 1870–1942 (with an earlier Dec. 8, 1942 Chicago Daily Tribune p. 22 insertion of his death notice preceding the Dec. 9 p. 26 notice & obituary — count Dec. 8 & 9 as one death — plus a posthumous June 1943 White Pages subscriber listing at 2911 N. Halsted / 2916 N. Burling; the separate W. Addison "Ida Weber" and N. Mozart / N. Linder "Jos B Weber" directory listings are unrelated). Unconfirmed 1913 trade-press lead: The Plumbers’ Trade Journal (Aug. 15, 1913, p. 273) ran a report and unkeyed four-person photograph of "Jos. B. Weber" (caption "J. B. Weber") of Chicago sliding a Buick roadster into a ditch at printed "Knightstown, Ohio" (verify state — likely Indiana) during a 950-mile trip to Cincinnati; no Chicago street address is given, so keep unconfirmed pending ownership or address corroboration.',
+        'The 1870 and 1880 schedules differ about the children’s birthplaces, and the 1930 Chicago census (2916 Burling St.) gives France for Joseph’s mother (vs. Germany elsewhere). On the Apr. 15, 1940 schedule (NARA T627 r1009 fr. 201, ED 103-2774 Sheet 62A, HH 208; informant Ida Louise per circled X, §446), widowed daughter Marie carries "Weber" by dash (§444) and "Same House" for 1935 improperly repeats even onto 4-year-old grandson James E. contrary to §§481–482 (do not date Marie’s Chicago move from col. 17). Joseph is continuously documented 1870–1942 (with an earlier Dec. 8, 1942 Chicago Daily Tribune p. 22 insertion of his death notice preceding the Dec. 9 p. 26 notice & obituary — count Dec. 8 & 9 as one death — plus a posthumous June 1943 White Pages subscriber listing at 2911 N. Halsted / 2916 N. Burling; the separate W. Addison "Ida Weber" and N. Mozart / N. Linder "Jos B Weber" directory listings are unrelated). Unconfirmed 1913 trade-press lead: The Plumbers’ Trade Journal (Aug. 15, 1913, p. 273) ran a report and unkeyed four-person photograph of "Jos. B. Weber" (caption "J. B. Weber") of Chicago sliding a Buick roadster into a ditch at printed "Knightstown, Ohio" (verify state — likely Indiana) during a 950-mile trip to Cincinnati; no Chicago street address is given, so keep unconfirmed pending ownership or address corroboration.',
       nextLookups: [
         'Inspect Illinois Secretary of State corporation filings (c. 1903–1906) for Weber-Hofmann Co. (1410 N. Clark) to document Joseph B. Weber’s departure by 1911.',
         'Test whether the Aug. 15, 1913 Plumbers’ Trade Journal Buick roadster item (p. 273, "Jos. B. Weber, Chicago," printed "Knightstown, Ohio") belongs to Joseph B. Weber via Chicago auto registrations or trade notes.',
@@ -3764,7 +3769,9 @@
         { label: 'Cook County Marriage Certificate — Joseph B. Weber & Ida Bies (Sept. 18, 1894)', url: 'https://www.ancestry.com/' },
         { label: '1910 U.S. Federal Census — Joseph B., Ida & Children (2916 Burling St.)', url: 'https://www.ancestry.com/imageviewer/collections/7884/images/31111_4328163-00985' },
         { label: '1930 U.S. Federal Census — Joseph B. & Eda [Ida] Weber (2916 Burling St., Archive.org)', url: 'https://archive.org/download/illinoiscensus00reel485/page/n464.jpg' },
-        { label: '1870, 1880, 1900, 1920 & 1940 U.S. Federal Censuses (Chicago, IL)', url: 'https://www.ancestry.com/' },
+        { label: '1940 U.S. Federal Census — Chicago ED 103-2774 Sheet 62A, 2916 Burling St. (NARA T627 Roll 1009, Frame 201)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/il/cook-county/ed/103-2774/m-t0627-01009-00201.jpg' },
+        { label: '1940 U.S. Census Instructions (pp. 41 & 48, §§444, 481–482 — Dash Surnames & 1935 Residence Rules, Census.gov)', url: 'https://www.census.gov/content/dam/Census/programs-surveys/decennial/technical-documentation/questionnaires/1940instructions.pdf#page=50' },
+        { label: '1870, 1880, 1900 & 1920 U.S. Federal Censuses (Chicago, IL)', url: 'https://www.ancestry.com/' },
         { label: 'St. Boniface Catholic Cemetery Burial Record (Chicago, Dec. 7, 1942)', url: 'https://www.ancestry.com/' }
       ]
     },
@@ -3792,7 +3799,7 @@
       ],
       dnaLinks: ['journey-saarland', 'dna-nw-germany', 'dna-belgium', 'dna-france'],
       chartNotes:
-        'The 1894 marriage, 1910–1940 censuses, 1929 maternal obituary, Dec. 8, 1942 earlier Tribune notice of husband Joseph B. Weber (naming wife Ida Louise, née Bies — same death as Dec. 9), and 1943 death notice are documented. Treat the Saarland/Alsace-Lorraine village origin for Peter and Mary Bies as leads.',
+        'The 1894 marriage, 1910–1940 censuses (on Apr. 15, 1940, NARA T627 r1009 fr. 201, ED 103-2774 Sheet 62A HH 208, Ida Louise bears the circled-X informant mark per §446 [enumerator Helen Shoaf signed; no family signature], reporting widowed daughter Marie by dash surname [§444] — note "Same House" for 1935 improperly repeats onto 4-year-old grandson James E. contrary to §§481–482, so do not date Marie’s Chicago return from col. 17), 1929 maternal obituary, Dec. 8, 1942 earlier Tribune notice of husband Joseph B. Weber (naming wife Ida Louise, née Bies — same death as Dec. 9), and 1943 death notice are documented. Treat the Saarland/Alsace-Lorraine village origin for Peter and Mary Bies as leads.',
       documents: [
         doc('weberBiesMarriage1894'),
         doc('josephWeberCensus1910'),
@@ -3803,9 +3810,11 @@
       sources: [
         { label: '1910 U.S. Federal Census — Joseph B. & Ida Weber (2916 Burling St.)', url: 'https://www.ancestry.com/imageviewer/collections/7884/images/31111_4328163-00985' },
         { label: '1930 U.S. Federal Census — Joseph B. & Eda [Ida] Weber (2916 Burling St., Archive.org)', url: 'https://archive.org/download/illinoiscensus00reel485/page/n464.jpg' },
+        { label: '1940 U.S. Federal Census — Chicago ED 103-2774 Sheet 62A, 2916 Burling St., Informant Ida Louise (NARA T627 Roll 1009, Frame 201)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/il/cook-county/ed/103-2774/m-t0627-01009-00201.jpg' },
+        { label: '1940 U.S. Census Instructions (pp. 41 & 48, §§444, 481–482 — Dash Surnames & 1935 Residence Rules, Census.gov)', url: 'https://www.census.gov/content/dam/Census/programs-surveys/decennial/technical-documentation/questionnaires/1940instructions.pdf#page=50' },
         { label: 'Chicago Daily Tribune — Husband Joseph B. Weber Earlier Death Notice Naming Ida Louise, née Bies (Dec. 8, 1942, p. 22)', url: 'https://www.newspapers.com/image/370746557/' },
         { label: 'Chicago Tribune — Ida (Bies) Weber Death Notice (July 6, 1943, p. 24)', url: 'https://www.newspapers.com/image/372158298/' },
-        { label: 'Cook County Marriage Certificate (Sept. 18, 1894) & 1900/1920/1940 Censuses', url: 'https://www.ancestry.com/' },
+        { label: 'Cook County Marriage Certificate (Sept. 18, 1894) & 1900/1920 Censuses', url: 'https://www.ancestry.com/' },
         { label: 'Illinois Death Record & St. Boniface Cemetery Burial (July 4, 1943, Chicago)', url: 'https://www.ancestry.com/' },
         { label: 'Vereinigung für die Heimatkunde im Landkreis Saarlouis (Nalbacher Tal / Roden)', url: 'https://www.vfh-saarlouis.de/' },
         { label: 'Internet Archive — Chicago City Directories (Peter/Michael/Stephen Bies)', url: 'https://archive.org/' }
