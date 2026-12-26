@@ -27,8 +27,13 @@
         'Baltimore-area interior designer known professionally and to family as "Carter." Eldest child of Ric and Margaret (Powell) Bryant, she redesigned the kitchen and helped redesign some other rooms of the farmhouse at her parents’ 100-acre 3 Blessings Christmas Tree Farm in White Hall, Maryland — work highlighted in American Farmhouse Style — and married Samuel Lang on September 12, 2015, uniting the Lang–Moag and Bryant–Herring–Powell lineages.',
       tidbits: [
         {
-          title: 'Featured in American Farmhouse Style (Oct. 20, 2026)',
-          text: 'Redesigned the kitchen — including a separate baking wall and bar shelving tailored for easy guest entertaining — and helped redesign some other rooms of her parents’ White Hall farmhouse on the 100-acre 3 Blessings Christmas Tree Farm, work highlighted in Emma Dorsey’s October 20, 2026 American Farmhouse Style feature "A Maryland Tree Farm Rooted in Tradition and Design" (photography by East & Lane / Keyanna Bowen).',
+          title: 'Featured in American Farmhouse Style (June/July 2025 Cover & Oct. 20, 2026 Feature)',
+          text: 'Redesigned the kitchen — including a separate baking wall and bar shelving tailored for easy guest entertaining — and helped redesign some other rooms of her parents’ White Hall farmhouse on the 100-acre 3 Blessings Christmas Tree Farm (NOT whole-house architecture). Her firm, Carter Bryant Interiors & Gardens, is credited for the kitchen redesign collaboration (with ADR Builders and Hensel Road Woodworks) in its White Hall portfolio and in stylist Limonata Creative’s online gallery caption for the June/July 2025 American Farmhouse Style (Vol. 10, No. 3) cover (photography by East & Lane / Keyanna Bowen, styling by Limonata Creative, decor by Prop Up Shop; no writing or photography credit for Bryant), alongside Emma Dorsey’s October 20, 2026 web feature "A Maryland Tree Farm Rooted in Tradition and Design."',
+          confidence: 'verified'
+        },
+        {
+          title: 'Carter Bryant Interiors & Gardens (Public Studio Profile)',
+          text: 'The firm’s public Houzz profile for Carter Bryant Interiors & Gardens describes its studio work in a collective voice bridging interiors and outdoor living and lists a Rhode Island School of Design BFA in its Awards field without a graduation year, discipline, or individual degree verification.',
           confidence: 'verified'
         },
         {
@@ -43,13 +48,18 @@
         }
       ],
       chartNotes:
-        'Core anchor node on the Bryant–Herring–Powell side; linked to spouse Samuel Lang (defined in paternal.js) and father Ric Bryant here, while maternal edges to Margaret Powell Bryant are defined in powell-morris.js.',
+        'Core anchor node on the Bryant–Herring–Powell side; linked to spouse Samuel Lang (defined in paternal.js) and father Ric Bryant here, while maternal edges to Margaret Powell Bryant are defined in powell-morris.js. At Three Blessings Tree Farm she redesigned the kitchen and helped redesign some other rooms (she did NOT design the house); June/July 2025 American Farmhouse Style (Vol. 10 No. 3) cover credits appear in the stylist’s online caption and firm portfolio (no writing/photography credit for Bryant; print vs. Oct. 20, 2026 web feature wording not yet compared). Identity-open lead: RISD Digital Commons (Collection 2011, Event 3, May 21, 2011) lists a "Carter Bryant" among Apparel Design Senior Thesis Collections presenters — kept strictly unattributed (no garments or degree assigned without an independent link, as the firm’s Houzz profile states neither graduation year nor discipline).',
       nextLookups: [
-        'Archive full print/PDF tearsheet of the October 20, 2026 American Farmhouse Style kitchen and room redesign feature for family records.'
+        'Compare full print/PDF pages of the June/July 2025 American Farmhouse Style (Vol. 10, No. 3) issue against the October 20, 2026 web feature for the White Hall kitchen and room redesign.',
+        'Check the RISD 2011 apparel design graduate catalog before attributing the May 21, 2011 Senior Thesis Collections presenter listing to Caroline "Carter" Bryant.'
       ],
       sources: [
         { label: 'University of Maryland Athletics — Rustin Bryant 2014 Lacrosse Roster Bio (names parents & siblings)', url: 'https://umterps.com/sports/mens-lacrosse/roster/rustin-bryant/3104' },
         { label: 'American Farmhouse Style — "A Maryland Tree Farm Rooted in Tradition and Design" by Emma Dorsey, photos by East & Lane / Keyanna Bowen (Oct. 20, 2026)', url: 'https://americanfarmhousestyle.com/a-maryland-tree-farm-rooted-in-tradition-and-design/' },
+        { label: 'Limonata Creative Published Gallery — American Farmhouse Style June/July 2025 (Vol. 10, No. 3) Cover & Design Credits (Carter Bryant Interiors & Gardens; No Writing/Photo Credit)', url: 'https://www.limonatacreative.com/work/published-gallery?itemId=3eaogt1obyupgmhljbf6anbtsad145-2t9mx-syshz' },
+        { label: 'Carter Bryant Interiors & Gardens — Three Blessings Tree Farm Kitchen Redesign Collaboration (White Hall, MD)', url: 'https://carterbryantinteriorsandgardens.com/three-blessings-tree-farm-1' },
+        { label: 'Houzz — Carter Bryant Interiors & Gardens Public Portfolio Profile (Collective Studio Statement)', url: 'https://www.houzz.com/professionals/interior-designers-and-decorators/carter-bryant-interiors-and-gardens-pfvwus-pf~25965771' },
+        { label: 'RISD Digital Commons — Collection 2011 Senior Thesis Runway Event 3 (May 21, 2011 — Identity-Open Lead Only)', url: 'https://digitalcommons.risd.edu/collectionrunway/2011/Show/3/' },
         { label: '3 Blessings Christmas Tree Farm (White Hall, MD)', url: 'https://www.3blessingstreefarm.com/' }
       ]
     },

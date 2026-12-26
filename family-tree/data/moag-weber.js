@@ -2453,7 +2453,7 @@
         }
       ],
       chartNotes:
-        'Public official records include MSA Annual Reports (1995–99) and U.S. Senate Judiciary hearings (Nov. 29, 1995; June 15, 1999). Lead: the Nov. 15, 1995 Maryland Board of Public Works transcript (pp. 13–14) notes Comptroller Louis Goldstein citing an Oct. 27 Attorney General opinion written in response to a letter from MSA Chair John A. Moag Jr. (absent in Washington that morning); Moag’s underlying request letter has not been inspected.',
+        'Public official records include MSA Annual Reports (1995–99), U.S. Senate Judiciary hearings (Nov. 29, 1995; June 15, 1999), and a Nov. 10, 2015 CBS Baltimore retrospective interview (recalling roughly a year of negotiations and announcement day with Art Modell & Al Lerner; no suffix or complete transcript). Official Maryland Board of Public Works records: (1) Nov. 15, 1995 transcript (pp. 13–14) notes Comptroller Louis Goldstein citing an Oct. 27 AG opinion requested by MSA Chair John A. Moag Jr. (absent in Washington; underlying letter unseen), while the companion Nov. 15 minutes (p. 4, Secretary’s Agenda item 1, approved with discussion) approve the Browns Memorandum of Agreement naming "BSC, LLP" (conflicting with "BSC, LLC" in the AG opinion & Apr. 1996 minutes; no signatories named; compare Jan. 1996 Baltimore Magazine p. 102 reconstruction calling the Oct. 27 BWI signing a lease — execution copy unseen); (2) Apr. 10, 1996 transcript (pp. 8–9) & minutes (p. 4, item 1 part 3) record MSA General Counsel Alison L. Asti delivering a $24 million construction-contribution lease amendment under HB 1267 ("BSC, LLC") reported as signed by Art Modell and John Moag (signature date & execution pages unseen). Unresolved-identity public byline leads (NOT attributed to living John A. Moag Jr.): The Evening Sun (Baltimore) printed an Apr. 12, 1972 letter to the editor (p. 24, signed in type "JOHN MOAG, JR., Baltimore") and an Apr. 19, 1972 third-party reply by Richard F. Oles (p. 28) — neither provides a middle initial, school, or employer; logged strictly as unresolved identity.',
       documents: [
         doc('johnMoagJrTeamQuest1995'),
         doc('johnMoagJrBrownsProfile1995'),
@@ -2463,8 +2463,11 @@
       sources: [
         { label: 'The Baltimore Sun — "Heating Up Team Quest" (Apr. 25, 1995, p. 1C)', url: 'https://www.newspapers.com/image/373622135/' },
         { label: 'The Baltimore Sun — "Mover Moag comes out of hiding, with a team" (Nov. 7, 1995, p. 6A)', url: 'https://www.newspapers.com/image/172286558/' },
-        { label: 'Congressional Record Daily Digest — Senate Judiciary Relocation Hearing Witness (Nov. 29, 1995, pp. D1395–D1396)', url: 'https://www.govinfo.gov/content/pkg/CREC-1995-11-29/pdf/CREC-1995-11-29-dailydigest.pdf#page=2' },
+        { label: 'Maryland Board of Public Works Minutes — Browns Memorandum Approval (Nov. 15, 1995, p. 4, Lead)', url: 'https://bpw.maryland.gov/MeetingDocsArchives/11-1995%20November%2015%20Minutes.pdf#page=4' },
         { label: 'Maryland Board of Public Works Transcript — AG Opinion Reference (Nov. 15, 1995, pp. 13–14, Lead)', url: 'https://bpw.maryland.gov/MeetingDocsArchives/11-1995%20November%2015%20Transcript.pdf#page=13' },
+        { label: 'Congressional Record Daily Digest — Senate Judiciary Relocation Hearing Witness (Nov. 29, 1995, pp. D1395–D1396)', url: 'https://www.govinfo.gov/content/pkg/CREC-1995-11-29/pdf/CREC-1995-11-29-dailydigest.pdf#page=2' },
+        { label: 'Maryland Board of Public Works Transcript — Alison Asti Delivers $24M Amendment (Apr. 10, 1996, pp. 8–9, Lead)', url: 'https://bpw.maryland.gov/MeetingDocsArchives/04-1996%20April%2010%20Transcript.pdf#page=8' },
+        { label: 'Maryland Board of Public Works Minutes — $24M HB 1267 Amendment Approval (Apr. 10, 1996, p. 4, Lead)', url: 'https://bpw.maryland.gov/MeetingDocsArchives/04-1996%20April%2010%20Minutes.pdf#page=4' },
         { label: 'Maryland Stadium Authority — 1995 Annual Report (Transmittal Letter, p. 3)', url: 'https://mdstad.com/sites/default/files/2023-09/1995%20MSA%20Annual%20Report.pdf#page=2' },
         { label: 'Maryland Stadium Authority — 1996 Annual Report (Letter & Honors, pp. 2–4)', url: 'https://mdstad.com/sites/default/files/2023-09/1996%20MSA%20Annual%20Report.pdf#page=2' },
         { label: 'Maryland Stadium Authority — 1997 Annual Report (Transmittal Letter, p. 4)', url: 'https://mdstad.com/sites/default/files/2023-09/1997%20MSA%20Annual%20Report.pdf#page=4' },
@@ -2474,7 +2477,10 @@
         { label: 'U.S. Senate Judiciary Committee — S. Hrg. 106-484, Testimony of John Moag Jr. (June 15, 1999, pp. 25–30)', url: 'https://www.govinfo.gov/content/pkg/CHRG-106shrg63000/pdf/CHRG-106shrg63000.pdf#page=5' },
         { label: 'The Baltimore Sun — "Glendening reappointing Moag" (Feb. 20, 1998, p. 12D)', url: 'https://www.newspapers.com/image/172768645/' },
         { label: 'The Baltimore Sun — "Moag joining Legg Mason" (May 29, 1998, p. 1C)', url: 'https://www.newspapers.com/image/173569874/' },
-        { label: 'Baltimore Magazine — "How The Deal Went Down" (Jan. 1996)', url: 'https://www.baltimoremagazine.com/' },
+        { label: 'Baltimore Magazine — "How The Deal Went Down" (Jan. 1996, p. 102 Reconstruction Lead)', url: 'https://www.baltimoremagazine.com/section/historypolitics/how-the-cleveland-browns-became-the-baltimore-ravens/' },
+        { label: 'CBS Baltimore — John Moag Retrospective Interview on Bringing the Ravens to Baltimore (Nov. 10, 2015)', url: 'https://www.cbsnews.com/baltimore/news/john-moag-on-his-role-in-bringing-the-ravens-to-baltimore/' },
+        { label: 'Unresolved-Identity Lead: The Evening Sun — Letter Signed "John Moag, Jr., Baltimore" (Apr. 12, 1972, p. 24)', url: 'https://www.newspapers.com/image/371838855/' },
+        { label: 'Unresolved-Identity Lead: The Evening Sun — Richard F. Oles Reply Referencing Apr. 12 Letter (Apr. 19, 1972, p. 28)', url: 'https://www.newspapers.com/image/371816241/' },
         { label: 'Moag & Company — Firm & Transaction History', url: 'https://www.moagandcompany.com/' },
         { label: 'Maryland Manual On-Line — Maryland State Archives', url: 'https://msa.maryland.gov/' },
         { label: 'James Breiner — Book of Lists & Steve Bisciotti', url: 'https://www.jamesbreiner.com/' },
@@ -2536,19 +2542,25 @@
         },
         {
           title: 'Deep Baltimore Civic, Higher-Ed & Maryvale Leadership',
-          text: 'Married Elizabeth Kilty "Liz" Macsherry Moag ’79 in November 1985 (first family to graduate three generations from Maryvale; lived in CT, VT, and Cleveland raising four children before returning to Baltimore in 2008). Served as Chair of the Maryvale Board of Trustees, Treasurer & Board of Governors of The Center Club, Board Member of Baltimore Homecoming, former Board Member of St. Ignatius Loyola Academy, Loyola’s Sellinger Leadership Council, and Leadership Maryland Class of 2010. On Oct. 5, 2026, participated as Whiting-Turner COO on Goucher College’s NACCED conference panel "The Connected Campus."',
+          text: 'Married Elizabeth Kilty "Liz" Macsherry Moag ’79 in November 1985 (first family to graduate three generations from Maryvale; lived in CT, VT, and Cleveland raising four children before returning to Baltimore in 2008). Served as Chair of the Maryvale Board of Trustees, Treasurer & Board of Governors of The Center Club, Board Member of Baltimore Homecoming, former Board Member of St. Ignatius Loyola Academy, Loyola’s Sellinger Leadership Council, and Leadership Maryland Class of 2010. Public filings also include a June 18, 2019 Whiting-Turner COO letter to Loyola Sellinger Dean Kathleen A. Getz supporting downtown PMBA courses at The Center Club (MHEC filing p. 73; no independent proof of drafting), an Apr. 30, 2024 Whiting-Turner board written consent listing Anthony G. Moag second on officer and signing-authority rosters (Flagler Beach Pier filing; published copy), and Oct. 5, 2026 participation on Goucher College’s NACCED panel "The Connected Campus."',
           confidence: 'verified'
         }
       ],
+      chartNotes:
+        'University of Pennsylvania Men’s Lacrosse All-Time Letter Winners (p. 6) confirms four varsity letters for "Moag, Anthony G." (1979–82); Penn’s All-Time Results (p. 18) dates the Mar. 28, 1981 home win (Penn 13, Yale 5) without naming players or independently verifying the hat trick reported in the Mar. 29, 1981 Baltimore Sun. Public corporate filings (June 18, 2019 MHEC letter & Apr. 30, 2024 Flagler Beach Pier board consent) are published reproductions; no physical originals or independent drafting/authentication claims made.',
       documents: [
         doc('tonyMoagPennLax1981'),
         doc('tonyMoagEngagement1985'),
         doc('tonyMoagIbm1986')
       ],
       sources: [
+        { label: 'University of Pennsylvania Men’s Lacrosse — All-Time Letter Winners (Anthony G. Moag, 1979–82, p. 6)', url: 'https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/penn.sidearmsports.com/documents/2025/7/11/MLAX_history_-_letter_winners.pdf#page=6' },
+        { label: 'University of Pennsylvania Men’s Lacrosse — All-Time Results by Year (Mar. 28, 1981 Penn 13–5 Yale, p. 18, Lead)', url: 'https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/penn.sidearmsports.com/documents/2025/6/20/MLAX_history_-_results_by_year.pdf#page=18' },
         { label: 'The Baltimore Sun — UPenn Lacrosse Hat Trick vs. Yale (Mar. 29, 1981, p. 22)', url: 'https://www.newspapers.com/image/377506087/' },
         { label: 'The Baltimore Sun — Moag–Macsherry Engagement (Sept. 8, 1985, p. 10H)', url: 'https://www.newspapers.com/image/377607553/' },
         { label: 'The Journal News (NY) — Whiting-Turner IBM Palisades Project (Aug. 9, 1986, p. A3)', url: 'https://www.newspapers.com/image/163288659/' },
+        { label: 'Maryland Higher Education Commission — COO Anthony Moag Letter to Loyola Dean Kathleen Getz (June 18, 2019, p. 73)', url: 'https://mhec.maryland.gov/institutions_training/Documents/Loyola%20University%20Maryland%20Response%20-%20off-campus%20MBA.pdf#page=73' },
+        { label: 'City of Flagler Beach Public Filing — Whiting-Turner Board Written Consent (Apr. 30, 2024, p. 9)', url: 'https://mccmeetingspublic.blob.core.usgovcloudapi.net/flglrbchfl-meet-e88c1c6292594951a454f9086372c88d/ITEM-Attachment-001-66b7928fba7b4215a8d9a9b0ddc7120d.pdf#page=9' },
         { label: 'Goucher College — "The Connected Campus" NACCED Conference Panel (Oct. 5, 2026)', url: 'https://www.goucher.edu/news/nacced-conference-goucher-connected-campus' },
         { label: 'The Whiting-Turner Contracting Company — Leadership', url: 'https://www.whiting-turner.com/' },
         { label: 'GovCon Wire & ExecutiveBiz — Anthony G. Moag Executive Profile', url: 'https://www.govconwire.com/' },
@@ -2580,10 +2592,12 @@
         },
         {
           title: 'Commercial Risk Executive',
-          text: 'Serves as Vice President at Baltimore-area brokerage HMS Insurance Associates, Inc.; married Kelly Fahey Moag.',
+          text: 'Promoted to Vice President at Baltimore-area brokerage HMS Insurance Associates, Inc. (reported in Insurance Journal, Nov. 3, 2009, summarizing a company announcement; no Towson reference or effective date stated on the page); married Kelly Fahey Moag.',
           confidence: 'verified'
         }
       ],
+      chartNotes:
+        'Nov. 3, 2009 Insurance Journal promotion notice matches name and employer HMS Insurance Associates Inc. without supplying an independent link to the Towson athlete or a quoted statement.',
       documents: [
         doc('gavinMoagAllMetro1980'),
         doc('gavinMoagTowson1984'),
@@ -2593,9 +2607,10 @@
         { label: 'The Baltimore Sun — 1980 All-Metro First Team Lacrosse (June 1, 1980, p. C20)', url: 'https://www.newspapers.com/image/377546230/' },
         { label: 'The Evening Sun — "Moag beats painful wait for Towson" (Apr. 20, 1984, p. C4)', url: 'https://www.newspapers.com/image/371728656/' },
         { label: 'The Baltimore Sun — Baltimore Thunder Home Debut (Jan. 25, 1987, p. 21C)', url: 'https://www.newspapers.com/image/377773829/' },
+        { label: 'Insurance Journal — HMS Insurance Associates Inc. Promotions (Nov. 3, 2009)', url: 'https://www.insurancejournal.com/news/east/2009/11/03/105046.htm' },
         { label: 'StatsCrew — Gavin Moag 1987 Baltimore Thunder EPBL Stats', url: 'https://www.statscrew.com/' },
         { label: 'Towson University Men’s Lacrosse Media Guide (Issuu)', url: 'https://issuu.com/' },
-        { label: 'The Org / Insurance Journal — HMS Insurance Associates', url: 'https://theorg.com/' }
+        { label: 'The Org — HMS Insurance Associates Leadership Directory', url: 'https://theorg.com/' }
       ]
     },
     {
@@ -2618,10 +2633,12 @@
         },
         {
           title: 'Under Armour to Maury, Donnelly & Parr / National Trust Insurance Services',
-          text: 'Served as a strategic account/sales representative at Baltimore-based Under Armour before becoming a Client Executive at Maury, Donnelly & Parr, Inc. (National Trust Insurance Services); married Christie Test Moag. Listed as a featured speaker for Missouri Main Street Connection’s June 4, 2025 program "Disaster Preparedness and Insurance for Main Street" (announced speaker listing; recording not in file).',
+          text: 'Served as a strategic account/sales representative at Baltimore-based Under Armour before becoming Client Executive and New Client Procurement for Civic Associations & Main Street Organizations at Maury, Donnelly & Parr, Inc. (National Trust Insurance Services); married Christie Test Moag. Announced as featured speaker for Missouri Main Street Connection’s June 4, 2025 program "Disaster Preparedness and Insurance for Main Street" and listed as Speaker 1 on the advance agenda for Main Street Now (Tulsa, Apr. 15, 2026, 10:30–11 a.m., Boston room, "Risk Management 101" — advance schedule only; actual delivery and summary authorship unproved).',
           confidence: 'verified'
         }
       ],
+      chartNotes:
+        'Maury, Donnelly & Parr’s Main Street program page confirms his specific Civic Associations & Main Street Organizations assignment (no byline/writing credit). Both the June 4, 2025 Missouri workshop and the Apr. 15, 2026 Main Street Now Tulsa session (advance agenda row 73; organizer program brochure p. 20 confirms slot & Boston room without naming speaker) are advance program listings rather than proof of delivery.',
       documents: [
         doc('brendanMoagMount1995'),
         doc('brendanMoagPreview1996'),
@@ -2632,7 +2649,9 @@
         { label: 'The Baltimore Sun — Division I Lacrosse Preview (Feb. 23, 1996, p. 4D)', url: 'https://www.newspapers.com/image/171322938/' },
         { label: 'The Baltimore Sun — 4-Goal Game vs. Radford (Mar. 16, 1997, p. 12C)', url: 'https://www.newspapers.com/image/172828997/' },
         { label: 'Missouri Main Street Connection — Disaster Preparedness & Insurance Workshop Speaker (June 4, 2025)', url: 'https://momainstreet.org/events/disaster-preparedness-and-insurance-for-main-street/' },
-        { label: 'Maury, Donnelly & Parr — National Trust Insurance Services', url: 'https://www.mdpins.com/' },
+        { label: 'Maury, Donnelly & Parr — Civic Associations & Main Street Organizations Program Listing', url: 'https://www.mdpins.com/civic-associations-and-main-street-organizations/' },
+        { label: 'Main Street Now 2026 (Tulsa) — Advance Conference Agenda Listing Brendan Moag, "Risk Management 101" (Apr. 15, 2026)', url: 'https://public.destinyhosted.com/edmondocs/2026/CC/20260323_31017/22757_Conference_Agenda.pdf#page=11' },
+        { label: 'Main Street Now 2026 — Official Wednesday Program Brochure (p. 20, Boston Room Confirmation, Lead)', url: 'https://cdn.mainstreet.org/media/Resources/Main-Street-Now-Conference/MSN-2026/NMSC102_MSNOW26_BROCH_F_WEB.pdf?v=1777412911#page=22' },
         { label: 'Mount St. Mary’s University & Loyola Blakefield Publications', url: 'https://www.msmary.edu/' }
       ]
     },
@@ -2662,8 +2681,8 @@
           confidence: 'verified'
         },
         {
-          title: 'First Male Graduate of the College of Notre Dame of Maryland',
-          text: 'Per his June 20, 2011 Baltimore Sun obituary, after rising from the Illinois Central mailroom (1954) to CSX Transportation Auto-Trans marketing executive (retiring 1986), he enrolled at the College of Notre Dame of Maryland at age 50, became its first male graduate, and later consulted for its adult education program.',
+          title: 'Auto-Trans Executive (1969) & College of Notre Dame Weekend College (1975)',
+          text: 'Per his June 20, 2011 Baltimore Sun obituary, after rising from the Illinois Central mailroom (1954) to B&O/C&O and Chessie System / CSX Transportation Auto-Trans marketing executive (retiring 1986), he became the first male graduate of the College of Notre Dame of Maryland and later consulted for its adult education program. Contemporary press corroborates both chapters: a Sept. 30, 1969 Associated Press wire story ("Man Planes, Car Trains," Hagerstown Herald-Mail, p. 7) quoted Auto-Trans marketing executive John Moag on the experimental St. Louis/Southern Pacific car-train venture, and a May 4, 1975 Sunday Sun Weekend College feature (p. 35, by Gerri Kobren) noted his two eldest children were in college and quoted Chessie employee John Moag (no suffix) on studying even after being established in his career (neither establishes his graduation date nor attributes any specific class paper).',
           confidence: 'verified'
         },
         {
@@ -2689,7 +2708,10 @@
         'dna-france'
       ],
       chartNotes:
-        'The 1950 Chicago schedule, Apr. 1949 St. Norbert HS baseball report, Sept. 9, 1953 Cook County marriage index (license #2286697), Sept. 1969 Baltimore Sun Auto-Trans article, June 16, 2011 Sun death notice (Legacy.com), and June 20, 2011 feature obituary confirm Detroit birth, Chicago youth, CSX career, and June 14, 2011 passing at age 80. Lead: St. Norbert High School’s 1947 yearbook prints surname-only "Moag" in two group captions (p. 56 Knights of the Altar; p. 59 N Club) — identity unconfirmed without a given name. Request the signed 1953 Cook County marriage return for ceremony details.',
+        'The 1950 Chicago schedule, Apr. 1949 St. Norbert HS baseball report, Sept. 9, 1953 Cook County marriage index (license #2286697), Sept. 30, 1969 Sun & AP Auto-Trans stories, May 4, 1975 Sunday Sun Weekend College feature, June 16, 2011 Sun death notice (Legacy.com), and June 20, 2011 feature obituary confirm Detroit birth, Chicago youth, CSX career, and June 14, 2011 passing at age 80. Provisional leads: (1) St. Norbert High School’s 1947 yearbook prints surname-only "Moag" in two group captions (p. 56 Knights of the Altar; p. 59 N Club) — unconfirmed without a given name; (2) The Baltimore Sun (Mar. 2, 1969, p. 146) lists a property transfer at "218 Midhurst road" (Gideon N. Stieff, Jr. to "Mr. and Mrs. John A. Moag" — matching the 1970 Baltimore phone directory address, though lacking a suffix and Joan’s given name; Nov. 16 preview repeats the same item).',
+      nextLookups: [
+        "Request the signed Sept. 9, 1953 Cook County marriage return (#2286697), check Baltimore County land records for the 218 Midhurst Rd. deed naming Joan, and check Notre Dame of Maryland archives (Columns NDMU-007-004, Damozel NDMU-007-003, NDMU-004-002, NDMU-007-021) for 1975 Weekend College records."
+      ],
       documents: [
         doc('johnMoagSrBaseball1949'),
         doc('marieMoagCensus1950'),
@@ -2702,12 +2724,14 @@
         { label: 'Green Bay Press-Gazette — St. Norbert High Baseball Prospects (Apr. 16, 1949, p. 14)', url: 'https://www.newspapers.com/image/186306940/' },
         { label: '1950 U.S. Federal Census — 7926 Ingleside Ave., Chicago, IL', url: 'https://www.ancestry.com/' },
         { label: 'Cook County Marriage Index — John A. Moag & Joan C. Swanson, License #2286697 (Sept. 9, 1953)', url: 'https://www.ancestry.com/' },
+        { label: 'Provisional Lead: The Baltimore Sun — 218 Midhurst Road Property Listing (Mar. 2, 1969, p. 146)', url: 'https://www.newspapers.com/image/377616461/' },
         { label: 'The Baltimore Sun — John A. Moag on C&O/B&O Auto-Trans Plan (Sept. 30, 1969, p. C9)', url: 'https://www.newspapers.com/image/377196418/' },
+        { label: 'Associated Press / The Herald-Mail (Hagerstown) — "Man Planes, Car Trains" Auto-Trans Launch (Sept. 30, 1969, p. 7)', url: 'https://www.newspapers.com/image/1358990057/' },
+        { label: 'The Sunday Sun (Baltimore) — College of Notre Dame Weekend College Feature (May 4, 1975, p. 35)', url: 'https://www.newspapers.com/image/377441892/' },
         { label: 'The Evening Sun — Capital Holding Corp. Appointment (Apr. 10, 1989, p. C2)', url: 'https://www.newspapers.com/image/372717487/' },
         { label: 'The Baltimore Sun (Legacy.com) — John A. Moag Sr. Death Notice & Guestbook (June 16, 2011)', url: 'https://www.legacy.com/us/obituaries/baltimoresun/name/john-moag-obituary?id=22455848' },
         { label: 'The Baltimore Sun — John A. Moag Sr. Feature Obituary (June 20, 2011, p. A12)', url: 'https://www.newspapers.com/image/252776537/' },
-        { label: 'Homewood-Flossmoor Star (Sept. 22, 1959, p. 2) — Boy Scout Troop 302', url: 'https://newspaperarchive.com/' },
-        { label: 'South Holland Tribune (July 12, 1960) & Harvey Tribune (Mar. 15, 1962)', url: 'https://newspaperarchive.com/' }
+        { label: 'Homewood-Flossmoor Star (Sept. 22, 1959, p. 2), South Holland Tribune (1960) & Harvey Tribune (1962)', url: 'https://newspaperarchive.com/' }
       ]
     },
     {
@@ -3040,8 +3064,8 @@
           confidence: 'strong-lead'
         },
         {
-          title: '1968 Rockford Probate Petition for Amalia M. Olsen',
-          text: 'The Rockford Register-Republic (June 15, 1968, p. 2, Probate Division) reported a petition to probate the will of Amalia M. Olsen (1114 Benton St., Rockford, IL; $500 personal / $9,000 real estate), listing "Marie Moag, Isabelle Christensen, Joseph G. Weber and Elizabeth Weber" among the beneficiaries alongside Dorothy Donovan, Edith Myers, Angela Schmidt, and Robert L. Weber — matching the Weber sibling group (compare aunt Amelia Olson named in grandmother Mary Sturzel Bies’s 1929 obituary; newspaper petition notice only, without will text, stated kinship, or distributions).',
+          title: '1942–1983 Family Death Notices & 1968 Rockford Probate Petition for Amalia M. Olsen',
+          text: 'Chicago Tribune family notices track Marie Moag continuously alongside her six Weber siblings: father Joseph B. Weber’s earlier Dec. 8, 1942 notice (p. 22; count Dec. 8 & 9 as one death), sister Angela W. Schmidt’s Aug. 23, 1973 notice (p. 71 — naming sister Marie Moag and distinguishing brother Robert L.’s wife Marie; omits Dorothy without dating Dorothy’s death), and brother Robert L. Weber’s Jan. 26, 1983 notice (p. 17 — clearly separating wife Marie, née Murtaugh, from surviving sister Marie Moag; uses "Meyers" vs. earlier "Myers" and notes late Dorothy Donovan [unrelated to Frank Robert Donovan]). Earlier, both the Rockford Morning Star (June 5, 1968, p. 12) and Rockford Register-Republic (June 15, 1968, p. 2) reported the same Winnebago County petition to probate the will of Amalia M. Olsen (1114 Benton St., Rockford; $500 personal / $9,000 real estate), naming Marie Moag and her siblings (repeated coverage of one petition; no will text, stated kinship, or distributions printed).',
           confidence: 'verified'
         },
         {
@@ -3052,7 +3076,10 @@
       ],
       dnaLinks: ['journey-saarland', 'dna-nw-germany', 'dna-belgium', 'dna-france'],
       chartNotes:
-        'All dates and residences verified across 1900, 1910, 1920, 1930, 1940, and 1950 U.S. Censuses, 1962 Harvey Tribune, June 15, 1968 Rockford probate petition notice, and Sept. 29, 1994 Evanston death / All Saints Cemetery burial records.',
+        'All dates and residences verified across 1900–1950 U.S. Censuses, 1942/1973/1983 Chicago Tribune family notices (distinguishing sister Marie Moag from sister-in-law Marie [Murtaugh] Weber and retaining Myers/Meyers & Isabel/Isabelle variants as printed), 1962 Harvey Tribune, June 5 & June 15, 1968 Rockford probate petition reports (one filing by June 5), and Sept. 29, 1994 Evanston death / All Saints Cemetery burial records.',
+      nextLookups: [
+        "Inspect the Winnebago County Probate Court file for Amalia M. Olsen (filed by June 5, 1968) for will text, waivers, or distribution receipts bearing Marie Moag’s signature."
+      ],
       documents: [
         doc('josephWeberCensus1900'),
         doc('josephWeberCensus1910'),
@@ -3064,7 +3091,11 @@
       ],
       sources: [
         { label: '1910 U.S. Federal Census — Joseph B., Ida & Marie J. Weber (2916 Burling St.)', url: 'https://www.ancestry.com/imageviewer/collections/7884/images/31111_4328163-00985' },
+        { label: 'Chicago Daily Tribune — Joseph B. Weber Earlier Death Notice Naming Marie Moag (Dec. 8, 1942, p. 22)', url: 'https://www.newspapers.com/image/370746557/' },
+        { label: 'Rockford Morning Star — Amalia M. Olsen Probate Petition, Earlier Report (June 5, 1968, p. 12)', url: 'https://www.newspapers.com/image/1289771721/' },
         { label: 'Rockford Register-Republic — Amalia M. Olsen Probate Petition (June 15, 1968, p. 2)', url: 'https://www.newspapers.com/image/1286560395/' },
+        { label: 'Chicago Tribune — Sister Angela W. Schmidt Death Notice Naming Marie Moag (Aug. 23, 1973, p. 71)', url: 'https://www.newspapers.com/image/383973445/' },
+        { label: 'Chicago Tribune — Brother Robert L. Weber Notice Separating Wife Marie from Sister Marie Moag (Jan. 26, 1983, p. 17)', url: 'https://www.newspapers.com/image/387825197/' },
         { label: 'Chicago Tribune — Marie W. Moag Death Notice (Oct. 2, 1994, Sec. 2, p. 7)', url: 'https://www.newspapers.com/image/167146695/' },
         { label: '1900, 1920, 1930, 1940 & 1950 U.S. Federal Censuses (Chicago & Detroit)', url: 'https://www.ancestry.com/' },
         { label: 'All Saints Catholic Cemetery Burial Record (Des Plaines, IL, Sept. 29, 1994)', url: 'https://www.ancestry.com/' },
@@ -3261,7 +3292,7 @@
       ],
       dnaLinks: ['journey-saarland', 'dna-nw-germany', 'dna-belgium'],
       chartNotes:
-        'The 1870 and 1880 schedules differ about the children’s birthplaces, and the 1930 Chicago census (2916 Burling St.) gives France for Joseph’s mother (vs. Germany elsewhere). Joseph is continuously documented 1870–1942 (with a posthumous June 1943 White Pages subscriber listing at 2911 N. Halsted / 2916 N. Burling; the separate W. Addison "Ida Weber" and N. Mozart / N. Linder "Jos B Weber" directory listings are unrelated).',
+        'The 1870 and 1880 schedules differ about the children’s birthplaces, and the 1930 Chicago census (2916 Burling St.) gives France for Joseph’s mother (vs. Germany elsewhere). Joseph is continuously documented 1870–1942 (with an earlier Dec. 8, 1942 Chicago Daily Tribune p. 22 insertion of his death notice preceding the Dec. 9 p. 26 notice & obituary — count Dec. 8 & 9 as one death — plus a posthumous June 1943 White Pages subscriber listing at 2911 N. Halsted / 2916 N. Burling; the separate W. Addison "Ida Weber" and N. Mozart / N. Linder "Jos B Weber" directory listings are unrelated).',
       documents: [
         doc('matthewWeberCensus1870'),
         doc('matthewWeberCensus1880'),
@@ -3278,6 +3309,7 @@
         { label: 'Chicago Classified Telephone Directory (Sept. 1942, p. 685 — Jos. B. Weber, Plumbers, LoC)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04798x:usteledirec04798x_0356/full/4200,/0/default.jpg' },
         { label: 'Chicago Alphabetical Telephone Directory (Sept. 1942, p. 1562 — 2911 N. Halsted & 2916 N. Burling, LoC)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04800x:usteledirec04800x_0371/full/4200,/0/default.jpg' },
         { label: 'Chicago Alphabetical Telephone Directory (June 1943, p. 1584 — Posthumous Shop & Residence Listing, LoC)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04807x:usteledirec04807x_0379/full/4200,/0/default.jpg' },
+        { label: 'Chicago Daily Tribune — Joseph B. Weber Earlier Death Notice (Dec. 8, 1942, p. 22)', url: 'https://www.newspapers.com/image/370746557/' },
         { label: 'Chicago Tribune — Joseph B. Weber Obituary & Death Notice (Dec. 9, 1942, p. 26)', url: 'https://www.newspapers.com/image/370748612/' },
         { label: 'Cook County Marriage Certificate — Joseph B. Weber & Ida Bies (Sept. 18, 1894)', url: 'https://www.ancestry.com/' },
         { label: '1910 U.S. Federal Census — Joseph B., Ida & Children (2916 Burling St.)', url: 'https://www.ancestry.com/imageviewer/collections/7884/images/31111_4328163-00985' },
@@ -3310,7 +3342,7 @@
       ],
       dnaLinks: ['journey-saarland', 'dna-nw-germany', 'dna-belgium', 'dna-france'],
       chartNotes:
-        'The 1894 marriage, 1910–1940 censuses, 1929 maternal obituary, and 1943 death notice are documented. Treat the Saarland/Alsace-Lorraine village origin for Peter and Mary Bies as leads.',
+        'The 1894 marriage, 1910–1940 censuses, 1929 maternal obituary, Dec. 8, 1942 earlier Tribune notice of husband Joseph B. Weber (naming wife Ida Louise, née Bies — same death as Dec. 9), and 1943 death notice are documented. Treat the Saarland/Alsace-Lorraine village origin for Peter and Mary Bies as leads.',
       documents: [
         doc('weberBiesMarriage1894'),
         doc('josephWeberCensus1910'),
@@ -3321,6 +3353,7 @@
       sources: [
         { label: '1910 U.S. Federal Census — Joseph B. & Ida Weber (2916 Burling St.)', url: 'https://www.ancestry.com/imageviewer/collections/7884/images/31111_4328163-00985' },
         { label: '1930 U.S. Federal Census — Joseph B. & Eda [Ida] Weber (2916 Burling St., Archive.org)', url: 'https://archive.org/download/illinoiscensus00reel485/page/n464.jpg' },
+        { label: 'Chicago Daily Tribune — Husband Joseph B. Weber Earlier Death Notice Naming Ida Louise, née Bies (Dec. 8, 1942, p. 22)', url: 'https://www.newspapers.com/image/370746557/' },
         { label: 'Chicago Tribune — Ida (Bies) Weber Death Notice (July 6, 1943, p. 24)', url: 'https://www.newspapers.com/image/372158298/' },
         { label: 'Cook County Marriage Certificate (Sept. 18, 1894) & 1900/1920/1940 Censuses', url: 'https://www.ancestry.com/' },
         { label: 'Illinois Death Record & St. Boniface Cemetery Burial (July 4, 1943, Chicago)', url: 'https://www.ancestry.com/' },

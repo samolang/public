@@ -108,7 +108,7 @@
       status: 'conflict',
       tagline: 'Express company accountant in San Francisco and railway express clerk in Chicago',
       summary:
-        'Vernon’s signed 1918 and 1942 draft cards both give December 13, 1898 in Chicago, whereas the 1900 census gives January 1899. Newly recovered primary scans confirm him heading his sister Clara’s 1920 Argyle Street household, working for Railway Express Agency in San Francisco (1930–33), living at 7921 S. Drexel Avenue in 1940, and settling at 7946 S. Ingleside Avenue by February 1942 through at least 1959.',
+        'Vernon’s signed 1918 and 1942 draft cards both give December 13, 1898 in Chicago, whereas the 1900 census gives January 1899. Newly recovered primary scans confirm him heading his sister Clara’s 1920 Argyle Street household, working for Railway Express Agency in San Francisco (1930–33), listed on Chicago’s South Drexel Avenue from December 1935 through the April 1940 census, and settling at 7946 S. Ingleside Avenue by February 1942 through at least 1959.',
       tidbits: [
         {
           title: 'Two dates for Vernon (Dec. 13, 1898 vs. Jan. 1899)',
@@ -126,8 +126,8 @@
           confidence: 'verified'
         },
         {
-          title: '1940 Drexel Ave., 1942 WWII Draft Card & 1943–1959 Ingleside Ave.',
-          text: 'The April 1940 census (ED 103-545, Sheet 7A, indexed "John Sevanson") and June 1940 White Pages place Vernon, Josephine, and 7-year-old Joan at 7921 S. Drexel Ave. (both parents H-4 high school graduates; Vernon express clerk earning $1,900/52 wks). By his Feb. 16, 1942 WWII draft card (Local Board 14; 5 ft 10 in, 120 lb, blue eyes, blond hair, mole on left leg above knee; Railway Express Agency at 817 S. Wells St.), the family had moved to 7946 S. Ingleside Ave., remaining on the same line across Chicago White Pages from 1943 through June 1959.',
+          title: '1935–1940 Drexel Ave., 1942 WWII Draft Card & 1943–1959 Ingleside Ave.',
+          text: 'Library of Congress Chicago White Pages document continuity on South Drexel Ave. (TRIangle-4267) from December 1935 (p. 1170, earliest verified Chicago listing: "Vernon r 7921 S Drexl ... TRI angl-4267," final digit soft vs. earlier OCR "7923," no spouse or move date), Sept. 1936 (p. 1207, soft print), June 1937 (p. 1241, distinct from next Vernon with middle initial), Dec. 1938 (p. 1261, faint comparison lead only), and Sept. 1939 (p. 1281, above Vernon E, TRI 4267) into the April 1940 census (ED 103-545, Sheet 7A, indexed "John Sevanson": Vernon, Josephine, and 7-year-old Joan at 7921 S. Drexel Ave.; both parents H-4; Vernon express clerk earning $1,900/52 wks) and June 1940 White Pages. By his Feb. 16, 1942 WWII draft card (Local Board 14; 5 ft 10 in, 120 lb, blue eyes, blond hair, mole on left leg above knee; Railway Express Agency at 817 S. Wells St.), the family had moved with telephone line Triangle 4267 to 7946 S. Ingleside Ave., remaining there across Chicago White Pages from 1943 through June 1959.',
           confidence: 'verified'
         },
         {
@@ -193,6 +193,15 @@
           notes: 'Names Vernon’s San Francisco employer explicitly as Railway Express Agency (accountant), home 3149 California Street.'
         },
         {
+          file: 'sources/vernon-swanson-1935-chicago-phone-p1170.jpg',
+          thumb: 'sources/thumbs/vernon-swanson-1935-chicago-phone-p1170.jpg',
+          title: 'Vernon Swanson (7921 S. Drexel, TRI 4267) — Dec. 1935 Chicago White Pages',
+          year: 1935,
+          type: 'vital',
+          citation: 'Chicago White Pages, December 1935, p. 1170 (Library of Congress usteledirec04780x, PDF p. 232)',
+          notes: 'Earliest verified Chicago white pages listing on South Drexel ("Vernon r 7921 S Drexl ... TRI angl-4267"; final house digit soft vs. earlier OCR "7923"; names no spouse or move date).'
+        },
+        {
           file: 'sources/vernon-swanson-1940-chicago-census.jpg',
           thumb: 'sources/thumbs/vernon-swanson-1940-chicago-census.jpg',
           title: 'Vernon, Josephine & Joan Swanson (7921 S. Drexel Ave.) — 1940 Chicago Census',
@@ -234,6 +243,11 @@
       sources: [
         { label: '1920 U.S. Federal Census — Chicago Ward 25, ED 1447, Sheet 8A (Vernon Swanson, Head)', url: 'https://archive.org/download/14thcensusofpopu342unit/page/n207.jpg' },
         { label: 'Polk’s San Francisco City Directory (1931 p. 1231; also 1932 p. 1186 & 1933 p. 1138)', url: 'https://archive.org/download/polkscrockerlang1931dire/page/n1228.jpg' },
+        { label: 'Chicago White Pages — Vernon Swanson, Dec. 1935, p. 1170 (7921 S. Drexel, TRI 4267, LoC usteledirec04780x)', url: 'https://tile.loc.gov/storage-services/public/gdcmassbookdig/usteledirec04780x/usteledirec04780x.pdf#page=232' },
+        { label: 'Chicago White Pages — Vernon Swanson, Sept. 1936, p. 1207 (7921 S. Drexel, soft print, LoC usteledirec04782x)', url: 'https://tile.loc.gov/storage-services/public/gdcmassbookdig/usteledirec04782x/usteledirec04782x.pdf#page=273' },
+        { label: 'Chicago White Pages — Vernon Swanson, June 1937, p. 1241 (7921 S. Drexel, TRI 4267, LoC usteledirec04787x)', url: 'https://tile.loc.gov/storage-services/public/gdcmassbookdig/usteledirec04787x/usteledirec04787x.pdf#page=185' },
+        { label: 'Chicago White Pages — Dec. 1938, p. 1261 (Faint comparison lead only, LoC usteledirec04785x)', url: 'https://tile.loc.gov/storage-services/public/gdcmassbookdig/usteledirec04785x/usteledirec04785x.pdf#page=185' },
+        { label: 'Chicago White Pages — Vernon Swanson, Sept. 1939, p. 1281 (Above Vernon E, TRI 4267, LoC usteledirec04792x)', url: 'https://tile.loc.gov/storage-services/public/gdcmassbookdig/usteledirec04792x/usteledirec04792x.pdf#page=248' },
         { label: '1940 U.S. Federal Census — Chicago Ward 8, ED 103-545, Sheet 7A (7921 S. Drexel Ave.)', url: 'https://www.ancestry.com/imageviewer/collections/2442/images/M-T0627-00938-00238' },
         { label: '1942 WWII Draft Registration Card — Chicago Local Board 14 (Front & Reverse, Feb. 16, 1942)', url: 'https://www.ancestry.com/imageviewer/collections/2238/images/44008_05_00277-01358' },
         { label: 'Chicago White Pages — Vernon Swanson (June 1940 p. 1338 at 7921 S. Drexel; 1943–1959 at 7946 S. Ingleside, LoC)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04807x:usteledirec04807x_0324/full/4600,/0/default.jpg' },
@@ -1751,7 +1765,7 @@
   ]);
 
   // =========================================================================
-  // TYPED PRINT EXTRACTS (52/52 SWANSON & PLATTNER SCANS)
+  // TYPED PRINT EXTRACTS (53/53 SWANSON & PLATTNER SCANS)
   // =========================================================================
   const DOC_PRINTS = {
     'sources/carrie-svenson-1900-census.jpg': {
@@ -2481,6 +2495,16 @@
         'Entry (Line 2): Plattner, Henry J. — Rank: Pvt. — Home Address: 5338 S. Maplewood Ave., Chicago.',
         '### ARCHIVAL NOTE',
         '- Matches Henry John’s June 5, 1918 WWI draft address (5338 S. Maplewood Ave.) while preserving the disagreement with father Henry Plattner’s address (5234 S. Maplewood Ave.) on the Co. D, 4th Pioneer Infantry embarkation roster and burial card. Unit history context on pp. 130–131 and 178 does not establish place of death or authorship by Henry.'
+      ].join('\n')
+    },
+    'sources/vernon-swanson-1935-chicago-phone-p1170.jpg': {
+      sourceUrl: 'https://tile.loc.gov/storage-services/public/gdcmassbookdig/usteledirec04780x/usteledirec04780x.pdf#page=232',
+      transcript: [
+        '### CHICAGO WHITE PAGES • DECEMBER 1935, P. 1170',
+        'Source: Library of Congress Microfilm (o) 90/5013 MicRR (usteledirec04780x, PDF p. 232; reel ID on PDF p. 5)',
+        'Column Position: Left page, col. 1 near top, under SWANSON—continued (between Velma and Victor at 1215 Melrose)',
+        'Subscriber Entry: Vernon r 7921 S Drexl — Telephone TRI angl-4267 [final house digit soft; earlier OCR suggested 7923]',
+        'Continuity & Limits: Earliest verified Chicago white pages listing on South Drexel Ave. (repeated Sept. 1936, June 1937, faint Dec. 1938 comparison lead, Sept. 1939 & June 1940 before telephone line TRIangle-4267 carried to 7946 S. Ingleside on Feb. 16, 1942 draft card); names no spouse and establishes no move date.'
       ].join('\n')
     }
   };
