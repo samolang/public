@@ -4511,30 +4511,30 @@
       branch: 'herring',
       generation: 8,
       status: 'conflict',
-      tagline: 'Sampson testator naming Phereba McPhail (will Sept. 4, 1846, proved Aug. Term 1847 vs. 1848 obit)',
+      tagline: 'Sampson testator naming wife Nancy, son Isaiah Jr. & heir Pheroba McPhail (1846 will / Aug. 1847 probate; 1848 obit & service unproved)',
       summary:
-        'Signed his original Sampson County will as "Isaiah Warren Senr" on September 4, 1846 — proven in open court at August Term 1847 before Clerk Thomas I. Faison by witnesses Willie B. Jackson and Isaac Strickland — naming wife Nancy, executor-son Isaiah Warren Jr. (Little Coharie land), and nine residual heir units including "Pheroba McPhail" (fourth clause, interlined direction to sell enslaved Tom after Nancy’s decease; no "daughter" label for Pheroba in that clause). Estate accounts (1847–1851, film 007392906) independently confirm nine residual shares ($30.69 each in Aug. 1849; $430.00 aggregate balance in May 1851). This August 1847 court probate directly conflicts by one year with the September 5, 1848 Fayetteville Weekly Observer obituary reporting that Revolutionary soldier Mr. Isaiah Warren died in Sampson County "on Friday the 11th ult." (Aug. 11, 1848) in his 99th year.',
+        'Executed his original Sampson County will on September 4, 1846 (signed "Isaiah Warren Senr" beside seal in an irregular hand distinct from the body), proved in open court at August Term 1847 before Clerk Thomas [I or J] Faison by witnesses Willie B. Jackson and Isaac Strickland (estate-sale conditions dated July 15, 1847 already describe him as deceased). Clauses 1–3 name loving wife Nancy (mare [Blase?], livestock, life/widowhood loan of one-third of home plantation and enslaved boy Tom — directed not to be removed from Sampson County) and "My Beloved Son" Isaiah Warren Junr (Little Cohary land and executor); Clause 4 lists nine residual heir units including "Pheroba McPhail" (interlined sale clause for Tom; no "daughter" label for Pheroba). Estate accounts (1847–1851, film 007392906) independently confirm nine residual shares ($30.69 each Aug. 1849; $430.00 aggregate May 1851). Neither the Sept. 5, 1848 Fayetteville Weekly Observer obituary (printing death Aug. 11, 1848) nor Revolutionary War military service / four marriages can safely be assigned to this 1846/1847 testator without original newspaper and pay-voucher verification.',
       tidbits: [
         {
-          title: 'Original 1846 Will (Nine Residual Shares & Interlined Clause) & 1847–1851 Estate Accounts',
-          text: 'Sampson County’s original probate packet preserves Isaiah Warren Sr.’s Sept. 4, 1846 will (4th clause: $10 each to deceased son Needham’s heirs, interlined direction "{Tom [to?] be Sold after the Widows Decease and}", then equal division among nine apparent units — Richard Warren, Blake Warren, Needham Warrens Heirs, Right Warren, Pheroba McPhail, Nancy Jackson, Mary [Hillyard? / Williaford?], Handy Warren, and executor Isaiah Warren Junr — with no daughter designation or signature by Pheroba; heavier signature "Isaiah Warren Senr" beside seal warrants handwriting comparison with body) and Clerk Thomas I. Faison’s Aug. Term 1847 proof. Estate accounts (film 007392906, frames 1562–1575) confirm sales starting July 15, 1847 (Book F pp. 125–130, incl. buyer "[Pharebo?] McPhail" at #104), an Aug. 1849 settlement (Book G p. 22: $296.25 less $20 to Needham’s heirs = $276.25 ÷ 9 = $30.69 per share), the Jan. 1, 1850 $397 sale of Tom to Richard Warren Jr. (Book G p. 30, recorded twice — count once; does not date Nancy’s death), and a May 1851 aggregate balance of $430.00 (Book G pp. 208–209).',
+          title: 'Original Sept. 4, 1846 Will (Clauses 1–4) & 1847–1851 Estate Accounts',
+          text: 'Sampson County’s original probate packet (film 007640081, frames 1012–1013) preserves Isaiah Warren Sr.’s Sept. 4, 1846 will: Clauses 1–3 direct debts paid, provide for loving wife Nancy (mare [Blase?], bed/[Sted?], cow/calf, sow/pigs, two ewes/lambs, one-third of home plantation, and life/widowhood loan of enslaved boy Tom, explicitly "not to be removed out of Sampson County" — age, surname, and later fate unstated), and devise all Little Cohary / home land to "My Beloved Son" Isaiah Warren Junr (explicit son kinship independent of Senr/Junr suffixes). Clause 4 leaves $10 each to deceased son Needham’s heirs, inserts "{Tom [to?] be Sold after the Widows Decease and}", and divides the residue among nine apparent units — Richard Warren, Blake Warren, Needham Warrens Heirs, Right Warren, Pheroba McPhail, Nancy Jackson, Mary [Hillyard? / Williaford?], Handy Warren, and executor Isaiah Warren Junr (no daughter label or signature by Pheroba; irregular signature beside seal differs from body hand). Proved Aug. Term 1847 (Willie B. Jackson & Isaac Strickland; Clerk Thomas [I or J] Faison), with estate-sale conditions already dating him deceased by July 15, 1847 (film 007392906, fr. 1562–75: Book F pp. 125–130, buyer "[Pharebo?] McPhail" at #104; Aug. 1849 nine-share settlement $30.69 each, Book G p. 22; Jan. 1, 1850 $397 sale of Tom to Richard Warren Jr., Book G p. 30; May 1851 $430.00 aggregate balance, Book G pp. 208–209).',
           confidence: 'verified'
         },
         {
-          title: 'Sept. 5, 1848 Fayetteville Weekly Observer Obituary (99th Year & Pension Refusal)',
-          text: 'The Sept. 5, 1848 Fayetteville Weekly Observer (p. 3) reports Mr. Isaiah Warren died in Sampson County "on Friday the 11th ult." (Aug. 11, 1848) in his 99th year — a Revolutionary soldier who refused on patriotic principle ever to draw a pension, staunch Whig, survived by his fourth wife. Both the 1847 court proof/July 1847 estate sales and 1848 newspaper dispatch are preserved here pending explanation of the one-year gap.',
-          confidence: 'verified'
+          title: 'Unreconciled 1848 Obituary, 1965 DAR Grave List & Revolutionary Service Caveat',
+          text: 'The Sept. 5, 1848 Fayetteville Weekly Observer (p. 3) reports a Revolutionary soldier Mr. Isaiah Warren died in Sampson County "on Friday the 11th ult." (Aug. 11, 1848) in his 99th year (refusing a pension, fourth wife, Whig) — a date that cannot describe the 1846/1847 testator if accurate; neither the 1848 death report nor Revolutionary War service can safely be assigned to this testator without inspecting original 1847–48 newspaper reels and contemporary NC pay vouchers. Likewise, the retrospective 67th DAR Report (1963–64, Senate Doc. 36 [1965], Part III p. 87: Warren Family Cemetery, 1 mi. S of Warren, "Served with North Carolina troops") prints his exact will execution date — Sept. 4, 1846 — as his death date without contemporary burial or service proof (while Cemetery Census #647 item 119 prints 1749–1848 without a verified stone photo).',
+          confidence: 'strong-lead'
         }
       ],
       documents: [
         {
           file: 'sources/isaiah-warren-1846-nc-will.jpg',
           thumb: 'sources/thumbs/isaiah-warren-1846-nc-will.jpg',
-          title: 'Isaiah Warren Sr. Original Will (Names Heir Pheroba McPhail) — Sept. 4, 1846 Sampson County',
+          title: 'Isaiah Warren Sr. Original Will (Names Wife Nancy, Son Isaiah Jr. & Heir Pheroba McPhail) — Sept. 4, 1846',
           year: 1846,
           type: 'probate',
           citation: 'Sampson County, NC Original Wills — Isaiah Warren Sr., Sept. 4, 1846 (proved Aug. Term 1847, Ancestry)',
-          notes: 'Fourth clause lists nine apparent units (Needham’s heirs collectively + $10 each, Richard, Blake, Right, Pheroba McPhail, Nancy Jackson, Mary [Hillyard? / Williaford?], Handy, executor Isaiah Jr.) with interlined sale clause for Tom after Nancy’s decease; no "daughter" designation or signature by Pheroba here.'
+          notes: 'Clauses 1–3 name loving wife Nancy (life/widowhood loan of 1/3 plantation & enslaved boy Tom, restricted to Sampson Co.) and "My Beloved Son" Isaiah Warren Junr (Little Cohary land, executor); Clause 4 lists nine apparent residual units incl. Pheroba McPhail (no "daughter" label) with interlined sale clause for Tom; irregular signature beside seal differs from body hand.'
         },
         {
           file: 'sources/isaiah-warren-1847-nc-probate.jpg',
@@ -4542,8 +4542,8 @@
           title: 'Isaiah Warren Sr. Will Probate Proof (Aug. Term 1847 — Conflicts With 1848 Obit) — Sampson County',
           year: 1847,
           type: 'probate',
-          citation: 'Sampson County, NC Original Wills — Isaiah Warren Sr. Probate Proof, Aug. Term 1847, Clerk Thomas I. Faison (Ancestry)',
-          notes: 'Proved in Sampson County Court of Pleas & Quarter Sessions at August Term 1847 by witnesses Willie B. Jackson and Isaac Strickland (Isaiah Warren Jr. qualified executor), directly conflicting with the Aug. 11, 1848 obituary date.'
+          citation: 'Sampson County, NC Original Wills — Isaiah Warren Sr. Probate Proof, Aug. Term 1847, Clerk Thomas [I or J] Faison (Ancestry)',
+          notes: 'Proved in Sampson County Court of Pleas & Quarter Sessions at August Term 1847 by witnesses Willie B. Jackson and Isaac Strickland (Isaiah Warren Jr. qualified executor; estate conditions already call Sr. deceased July 15, 1847), directly conflicting with the Aug. 11, 1848 obituary date.'
         },
         {
           file: 'sources/isaiah-warren-i-1848-fayetteville-obit.jpg',
@@ -4552,16 +4552,18 @@
           year: 1848,
           type: 'newspaper',
           citation: 'Fayetteville Weekly Observer (Fayetteville, NC), Tuesday, September 5, 1848, p. 3 (Newspapers.com)',
-          notes: 'Prints death "on Friday the 11th ult." (Aug. 11, 1848) in his 99th year, Revolutionary service, pension refusal, fourth wife, and Whig principles — conflicting by one year with his Aug. Term 1847 Sampson probate.'
+          notes: 'Prints death "on Friday the 11th ult." (Aug. 11, 1848) in his 99th year, Revolutionary service, pension refusal, fourth wife, and Whig principles — cannot safely be assigned to the 1846/1847 testator without reconciling the one-year gap against original 1847–48 issues.'
         }
       ],
-      chartNotes: 'Direct primary conflict preserved: Sampson County Court proved Isaiah Warren Sr.’s Sept. 4, 1846 will at August Term 1847 and estate sales began July 15, 1847 (film 007392906: Book F pp. 125–130; Aug. 1849 nine-share settlement of $30.69 each in Book G p. 22; Jan. 1, 1850 Tom sale in Book G p. 30; May 1851 $430.00 aggregate balance in Book G pp. 208–209), whereas the Sept. 5, 1848 Fayetteville Weekly Observer printed death as Friday, Aug. 11, 1848. Note: clause 4 names Pheroba McPhail among the nine residual units without a "daughter" label, and no signed receipt by Pheroba appears in the 1847–51 estate packet.',
+      chartNotes: 'Direct primary conflict & service caveats preserved: Sampson County Court proved Isaiah Warren Sr.’s Sept. 4, 1846 will at August Term 1847 (Clauses 1–3 prove wife Nancy and "My Beloved Son" Isaiah Warren Junr; Clause 4 lists nine residual units incl. Pheroba McPhail without a "daughter" label; July 15, 1847 sale conditions already name Sr. deceased; film 007392906 confirms Book F pp. 125–130, Aug. 1849 $30.69/share in Book G p. 22, Jan. 1850 Tom sale in Book G p. 30, and May 1851 $430.00 aggregate in Book G pp. 208–209; NCGS estate index keeps 1847 Isaiah Sr. separate from an 1865 Isaiah). Neither the Sept. 5, 1848 Fayetteville Weekly Observer death report (Aug. 11, 1848) nor Revolutionary War service / four marriages can safely be assigned to this testator without reconciling original records. Caveated leads (cited only, not archived as scans): (1) 67th DAR Report (1963–64, Senate Doc. 36 [1965], Part III p. 87) is a retrospective grave list printing the exact will date ("Sept. 4, 1846") as death date — no contemporary burial or service proof (contrast Cemetery Census #647 item 119 printing 1749–1848 without a verified stone photo); (2) 1820 Sampson census (NARA M33 r85, PDF pp. 226–227, stamped 304 & 306) yields tentative pale-ink readings "Wright Warren" (above William Williams) and "Richard Warren" (between Solomon Godwin & Hillary Taylor) comparable to will legatees Right & Richard — NO kinship stated and NO testator household confirmed on these pages (note also 1810 M252 r42 pp. 301/308 fit Josiah Winey & Josiah Mainor better than Isaiah Warren).',
       nextLookups: [
-        'Inspect Sampson recorded estate books Book F pp. 125–130 and Book G pp. 22, 30, 208–209 (plus Aug. 1847 Court Minutes) for separate heir receipts, surname variants, and why the Fayetteville Weekly Observer printed the obituary in Sept. 1848.'
+        'Inspect NC State Archives weekly Fayetteville Observer microfilm (FyOw, 1847–1848) to resolve the 1847 vs. 1848 obituary conflict, search contemporary NC Revolutionary pay vouchers and DAR marker cards for verified service, check Little Cohary deeds for Pheroba’s explicit parentage, and inspect Sampson Book F pp. 125–130 and Book G pp. 22, 30, 208–209.'
       ],
       sources: [
         { label: 'Sampson County Original Wills — Isaiah Warren Sr. (Sept. 4, 1846 / Aug. Term 1847, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640081_01012' },
         { label: 'Sampson County Estate Papers — Isaiah Warren Sr. 1847–51 Sale & Settlement Accounts (fr. 1564, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007392906_01564' },
+        { label: '1820 U.S. Census — Sampson County, NC, pp. 304 & 306 (Tentative Wright & Richard Warren Associate Leads Only, Internet Archive)', url: 'https://archive.org/download/populationsc18200085unit/populationsc18200085unit.pdf#page=226' },
+        { label: '67th DAR Report (1963–64, Senate Doc. 36 [1965], Part III p. 87 — Retrospective Grave List Lead Printing Will Date as Death Date)', url: 'https://www.dar.org/sites/default/files/smithsonian-report/67%20Sixty-Seventh%20DAR%20Report%201963-1964.pdf#page=103' },
         { label: 'Fayetteville Weekly Observer — Isaiah Warren Obituary (Sept. 5, 1848, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/63248302/' },
         { label: 'DAR Patriot Index — Isaiah Warren (NC Revolutionary Soldier)', url: 'https://services.dar.org/' },
         { label: 'Find a Grave — Sampson County, NC (Isaiah Warren I)', url: 'https://www.findagrave.com/' }
@@ -4615,11 +4617,12 @@
         }
       ],
       chartNotes:
-        'Feb. Term 1821 Sampson estate settlement proves Josiah Underwood as Thomas’s heir and links his executors directly to brothers Nathaniel & Thomas Thornton; Virginia origin and Revolutionary service remain unproved.',
+        'Feb. Term 1821 Sampson estate settlement proves Josiah Underwood as Thomas’s heir (and calls Sarah Jackson a daughter) while linking his executors directly to brothers Nathaniel & Thomas Thornton; Johnston County Marriage Bonds typescript p. 219 (Ancestry 60548/42091_334873-00228) abstracts a March 10, 1783 bond for "Underwood, Thomas | Sarah Thornton | 10 Mar. 1783 | J(ohn) Whitley" (supplies bond date and bondsman only — no original signatures, solemnization date, residence, or parents; seek original loose bond and bridge independently to the Sampson estate). Virginia origin and Revolutionary service remain unproved.',
       nextLookups: [
-        'Inspect the 1783 Johnston County marriage bond image and Revolutionary War voucher claims for Thomas Underwood.'
+        'Locate the original loose March 10, 1783 Johnston County marriage bond (Thomas Underwood & Sarah Thornton, bondsman John Whitley) for signatures and endorsements, plus Revolutionary War voucher claims for Thomas Underwood.'
       ],
       sources: [
+        { label: 'Johnston County, NC Marriage Bonds Typescript p. 219 — Thomas Underwood & Sarah Thornton (Mar. 10, 1783, Bondsman J(ohn) Whitley, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60548/images/42091_334873-00228' },
         { label: 'Sampson County Estate Papers — Thomas Underwood Settlement (Feb. Term 1821, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007392906_00598' },
         { label: 'FamilySearch — Underwood Cemetery 1937 NC Historical Records Survey (ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3QHV-13RK-Y35H' },
         { label: 'Oscar M. Bizzell, Revolutionary War Records of Duplin–Sampson Counties, NC', url: 'https://www.ncgenweb.us/sampson/' }
@@ -4639,14 +4642,19 @@
       branch: 'herring',
       generation: 8,
       status: 'verified',
-      tagline: 'Heir "Sarah Underwood" in Thomas Thornton’s 1807 Sampson estate distribution & wife of Thomas Underwood',
+      tagline: 'Named "my beloved Daughter Sally Underwood" in Thomas Thornton Sr.’s 1801 will & "Sarah Underwood" in 1807 division',
       summary:
-        'Directly proved as a daughter/heir of Thomas Thornton deceased by the May 4, 1807 Sampson County committee distribution of Thomas Thornton’s estate, which awards "Sarah Underwood" an equal one-fourth distributive share (£38.5.0, "Agreeable to his Father’s will") alongside brothers Nathaniel Thornton and Thomas Thornton (the very executors who settled husband Thomas Underwood’s estate!) and sister Zilpah (wife of William Lee). Recorded dying May 1849 in the 1937 Underwood Cemetery survey.',
+        'Directly named "my beloved Daughter Sally Underwood" (receiving a fifth of stock cattle alongside sister Zilphah Lee and brothers Benjamin, Nathaniel, and Thomas) in Thomas Thornton Senior’s signed 1801 Sampson County will (probable Nov. 19, 1801, film 007640081 fr. 596–598 — no husband named), and awarded an equal one-fourth share (£38.5.0) as "Sarah Underwood" in the May 4, 1807 Sampson County committee distribution of Thomas Thornton’s estate alongside brothers Nathaniel and Thomas Thornton (executors of Thomas Underwood’s estate). A March 10, 1783 Johnston County marriage bond abstract pairs Thomas Underwood and Sarah Thornton (bondsman J(ohn) Whitley; no original signatures or ceremony date). Recorded dying May 1849 in the 1937 Underwood Cemetery survey.',
       tidbits: [
         {
-          title: 'May 4, 1807 Thomas Thornton Estate Distribution Proves Maiden Family',
-          text: 'Certified May 4, 1807 by Joab Blackman, Alexr. Fleming, and Josiah Blackman, the Sampson County settlement of Thomas Thornton deceased divides £153.0.0 equally four ways (£38.5.0 each) among Nathl. Thornton, Thos. Thornton, Sarah Underwood, and Wm. Lee & wife Zilpah (after heir Benjn. Thornton relinquished his claim) — directly proving Sarah Underwood’s Thornton parentage and linking seamlessly to Nathaniel & Thomas Thornton as executors of Thomas Underwood’s estate.',
+          title: 'Thomas Thornton Sr.’s 1801 Signed Will ("Daughter Sally Underwood") & May 4, 1807 Distribution',
+          text: 'Thomas Thornton Senior’s original Sampson County will (dated 1801, probable Nov. 19; film 007640081 fr. 596–598, signed "Thos Thornton" beside seal) explicitly bequeaths a fifth of his stock cattle "to my beloved Daughter Sally Underwood," alongside sons Benjamin, Nathaniel, and Thomas, daughter Zilphah Lee, and apparent daughter Joanna Royal (no husband or children named for Sally). Certified May 4, 1807 by Joab Blackman, Alexr. Fleming, and Josiah Blackman, the Sampson County distribution divides £153.0.0 equally four ways (£38.5.0 each) among Nathl. Thornton, Thos. Thornton, Sarah Underwood, and Wm. Lee & wife Zilpah (after Benjamin relinquished his claim) — confirming Sally = Sarah and tying seamlessly to Nathaniel & Thomas Thornton as executors of Thomas Underwood’s estate.',
           confidence: 'verified'
+        },
+        {
+          title: '1783 Johnston Marriage Bond Abstract & Provisional 1847/1849 Sarah Underwood Will Lead',
+          text: 'Johnston County Marriage Bonds typescript p. 219 (Ancestry 60548/42091_334873-00228) lists "Underwood, Thomas | Sarah Thornton | 10 Mar. 1783 | J(ohn) Whitley" (abstract only — no original signatures, ceremony date, residence, or parents). Separately, a Sampson County will by mark of Sarah Underwood (dated July 30, 1847, proved May Term 1849 — died since last term; film 007640081 fr. 805–808, 810, witness Jacob Underwood) names "my trustworthy & beloved Son David Underwood" as executor and trustee (with wife [Patsy?]) for David’s five daughters (Sarah Ann, Margaret Ann, Eliza Ann, Mary Ann, Sabry Susan [?]), enslaving [Betsey?] & child Easter and giving residue beyond prior gifts — NO maiden name, husband, or age stated and Josiah omitted; keep connection to Sally Thornton strictly provisional!',
+          confidence: 'strong-lead'
         }
       ],
       documents: [
@@ -4670,12 +4678,15 @@
         }
       ],
       chartNotes:
-        'May 4, 1807 Sampson County distribution proves Sarah Underwood as an heir of Thomas Thornton deceased, bridging directly to executors Nathaniel & Thomas Thornton in Thomas Underwood’s 1821 settlement; Sarah’s maternity of Josiah remains candidate-parent. Unresolved identity / age-conflict lead (NARA M804 roll 2106, W.6108 William Ryall/Royal pension file, NAID 196558421 p. 48 — cited only, not archived as a scan): on ~Apr. 24, 1845 before David Underwood JP (authenticated Apr. 26 by Clerk Thomas J. Faison, p. 49), Sampson resident "Sarah Underwood, aged about ninety years" (signing by mark) and Rezin Royal (64) jointly testified they knew William & Talitha Royal as husband and wife ~55 years earlier / before 1794. Caveats: age "about ninety" (~1755 birth) conflicts sharply with this profile’s proposed c. 1767 birth (~78 in 1845); the joint affidavit states neither Sarah’s husband nor any relationship to David Underwood or the Royals, and surrounding handwriting is not Sarah’s — retain both the age conflict and the possibility of another Sampson Sarah Underwood.',
+        'Thomas Thornton Senior’s signed 1801 Sampson County will (film 007640081 fr. 596–598: "my beloved Daughter Sally Underwood," no husband named) and the May 4, 1807 distribution ("Sarah Underwood") directly prove her Thornton parentage, bridging to executors Nathaniel & Thomas Thornton in Thomas Underwood’s 1821 settlement; Johnston County Marriage Bonds typescript p. 219 (Mar. 10, 1783, bondsman J(ohn) Whitley) supplies a bond-abstract date without original signatures or ceremony date. Sarah’s maternity of Josiah remains candidate-parent. Two unresolved local Sampson Sarah Underwood leads (cited only, not archived as scans): (1) Sarah Underwood’s will by mark dated July 30, 1847, proved May Term 1849 (film 007640081 fr. 805–808, 810, witness Jacob Underwood) names son & executor David Underwood and David’s five daughters (mentioning prior gifts in residue; Josiah absent), with NO maiden name, husband, or age stated — keep connection to Sally Thornton strictly provisional; (2) NARA M804 roll 2106, W.6108 William Ryall/Royal pension file (NAID 196558421 p. 48): ~Apr. 24, 1845 joint affidavit by mark before David Underwood JP of Sampson resident "Sarah Underwood, aged about ninety years" (~1755 birth — conflicts sharply with proposed c. 1767 birth / ~78 in 1845!) and Rezin Royal (64) — states neither Sarah’s husband nor any relationship to David Underwood or the Royals; retain both the age conflict and the possibility of another Sarah Underwood.',
       nextLookups: [
-        'Retrieve the original 1783 Johnston County marriage bond for Thomas Underwood & Sarah Thornton, compare her reported 1849 death age against earlier Sampson court records and another example of her mark before assigning the April 1845 W.6108 affidavit, and verify the 484-acre 1817 deed against Sarah’s 1815 tax acreage.'
+        'Locate the original loose March 10, 1783 Johnston County marriage bond (Thomas Underwood & Sarah Thornton, bondsman John Whitley), compare David Underwood’s family (1850 census/deeds) and prior gifts in Sarah’s 1847 will against DB 18 p. 11 & DB 23 p. 357 and the 1845 JP David Underwood, and check earlier Sampson court records to reconcile the 1845 "about ninety" age estimate.'
       ],
       sources: [
+        { label: 'Johnston County, NC Marriage Bonds Typescript p. 219 — Thomas Underwood & Sarah Thornton (Mar. 10, 1783, Bondsman J(ohn) Whitley, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60548/images/42091_334873-00228' },
+        { label: 'Sampson County Original Wills — Thomas Thornton Senior (1801 Will Naming "Daughter Sally Underwood", film 007640081 fr. 597, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640081_00597' },
         { label: 'Sampson County Estate Papers — Thomas Thornton Distribution (May 4, 1807, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007392905_01667' },
+        { label: 'Sampson County Original Wills — Sarah Underwood Will by Mark (July 30, 1847 / May 1849 — Provisional Identity Lead Only, fr. 808, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640081_00808' },
         { label: 'NARA M804 Roll 2106, W.6108 — William Ryall/Royal Pension File (Apr. 1845 Sarah Underwood "About Ninety" & Rezin Royal Affidavit — Unresolved Identity Lead, NAID 196558421 p. 48)', url: 'https://catalog.archives.gov/id/196558421?objectPage=48' },
         { label: 'FamilySearch — Underwood Cemetery 1937 NC Historical Records Survey (ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3QHV-13RK-Y35H' },
         { label: 'FamilySearch — Sampson County Court Minutes (Thomas Thornton Probate, Aug. 1806 ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-TS1X-F' }
@@ -4801,18 +4812,18 @@
       branch: 'herring',
       generation: 9,
       status: 'verified',
-      tagline: 'Sampson testator (proved Aug. 1806) whose May 4, 1807 distribution awards equal share to Sarah Underwood',
+      tagline: 'Sampson testator (signed 1801 will naming "Daughter Sally Underwood"; proved Aug. 1806 & divided May 1807)',
       summary:
-        'Probate minutes (August Term 1806) record Benjamin Thornton presenting the will of Thomas Thornton deceased, and the May 4, 1807 Sampson County committee settlement ("Executors of the last will and Testament of Thomas Thornton late of Samson county Decd") divides £153.0.0 equally among four heirs agreeable to his will — Nathaniel Thornton, Thomas Thornton, Sarah Underwood, and William Lee & wife Zilpah (after heir Benjamin Thornton relinquished his claim) — directly proving Sarah Underwood’s parentage.',
+        'Executed his signed Sampson County will as "Thomas Thornton Senr" in 1801 (probable Nov. 19, 1801, film 007640081 fr. 596–598, signed "Thos Thornton" beside seal), naming sons Benjamin (still & worm, shared use by brothers Nathaniel & Thomas), Nathaniel (co-executor with apparent Josiah Blackman), and Thomas, daughters "my beloved Daughter Sally Underwood" (fifth of stock cattle — no husband named) and Zilphah Lee, and apparent daughter Joanna Royal (10s). Probate minutes (August Term 1806) record Benjamin Thornton presenting his will, and the May 4, 1807 Sampson County committee settlement divides £153.0.0 equally among Nathaniel Thornton, Thomas Thornton, Sarah Underwood, and William Lee & wife Zilpah (Benjamin relinquishing his claim) — confirming Sally = Sarah.',
       tidbits: [
         {
-          title: 'May 4, 1807 Estate Distribution Proves Five Children Including Sarah Underwood',
-          text: 'Certified May 4, 1807 by Joab Blackman, Alexr. Fleming, and Josiah Blackman, the Sampson County distribution awards £38.5.0 each to Nathl. Thornton, Thos. Thornton, Sarah Underwood, and Wm. Lee & wife Zilpah, notes heir Benjn. Thornton relinquished his claim, and pays John Rosser 10 shillings — tying directly to Nathaniel & Thomas Thornton as executors of son-in-law Thomas Underwood’s estate.',
+          title: 'Signed 1801 Original Will ("Daughter Sally Underwood") & May 4, 1807 Estate Distribution',
+          text: 'Sampson County loose wills (film 007640081, fr. 596–598) preserve Thomas Thornton Senior’s signed 1801 will (probable Nov. 19; distinct signature "Thos Thornton" beside seal, witnesses apparent John Mackenzie, Nancy Lee & marked Thornton name; body draftsman unknown), leaving enslaved woman [Dinah?] and "one still and worm" to son Benjamin (with brothers Nathaniel & Thomas allowed to distil their own liquor), fifth shares of stock cattle to "my beloved Daughter Sally Underwood" and Zilphah Lee, and 10s to apparent daughter Joanna Royal (no husband named for Sally). Certified May 4, 1807 by Joab Blackman, Alexr. Fleming, and Josiah Blackman, the distribution awards £38.5.0 each to Nathl. Thornton, Thos. Thornton, Sarah Underwood, and Wm. Lee & wife Zilpah (Benjamin relinquishing his claim; John Rosser paid 10s) — tightly matching the 1801 family grouping and tying to Nathaniel & Thomas Thornton as executors of Thomas Underwood’s estate.',
           confidence: 'verified'
         },
         {
           title: '1798 Blackman Deed ("Junior") & August 1806 Probate Minute',
-          text: 'Sampson County records also preserve Joseph Blackman’s January 16, 1798 conveyance of 166 acres to "Thomas Thornton Junior" and the August Term 1806 court minute showing Benjamin Thornton presenting the will of "Thomas Thornton Dec’d" (distinguishing the elder testator from his son Thomas Thornton remains important when attributing the 1784 county-commissioner role).',
+          text: 'Sampson County records also preserve Joseph Blackman’s January 16, 1798 conveyance of 166 acres to "Thomas Thornton Junior" and the August Term 1806 court minute showing Benjamin Thornton presenting the will of "Thomas Thornton Dec’d" (because Thomas Thornton Senior names a son Thomas in his 1801 will, distinguishing father vs. son remains necessary on the 1784 county commission, 1798 deed, and later 1833 Tart testimony).',
           confidence: 'strong-lead'
         }
       ],
@@ -4846,9 +4857,12 @@
         }
       ],
       chartNotes:
-        'May 4, 1807 Sampson distribution proves Sarah Underwood as an heir of Thomas Thornton deceased (alongside Nathaniel, Thomas, Zilpah Lee, and Benjamin); distinguishing father vs. son Thomas Thornton on the 1784 Sampson County commission and 1798 deed remains open.',
-      nextLookups: ['Compare the two Thomas Thornton tax assessments (1784) and 1790/1800 households to separate senior and junior lines cleanly.'],
+        'Thomas Thornton Senior’s signed 1801 Sampson County will (film 007640081 fr. 596–598: explicitly naming "my beloved Daughter Sally Underwood" without stating her husband, alongside Benjamin, Nathaniel, Thomas, Zilphah Lee, and apparent Joanna Royal) and the May 4, 1807 distribution ("Sarah Underwood") directly prove Sarah’s parentage without relying on ditto marks alone; because Senior names a son Thomas, separating father vs. son on the 1784 Sampson County commission, 1798 deed, and 1833 Tart testimony remains open.',
+      nextLookups: [
+        'Locate the registered will-book copy of Thomas Thornton Senior’s 1801 testament (checking executor Blackman’s forename, witness names, and exact probate date against the Aug. 1806 minute) and trace the 1798 Thomas Jr. deed title before assigning between generations.'
+      ],
       sources: [
+        { label: 'Sampson County Original Wills — Thomas Thornton Senior (1801 Will Naming "Daughter Sally Underwood", film 007640081 fr. 597, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640081_00597' },
         { label: 'Sampson County Estate Papers — Thomas Thornton Distribution (May 4, 1807, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007392905_01667' },
         { label: 'FamilySearch — Sampson County Court Minutes (Thomas Thornton Probate, Aug. 1806 ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-TS1X-F' },
         { label: 'FamilySearch — Joseph Blackman to Thomas Thornton Jr. Deed (Jan. 16, 1798 ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-L98P-FS4T' },
@@ -5959,21 +5973,22 @@
       sourceUrl: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640081_01012',
       transcript: [
         '### ORIGINAL WILL OF ISAIAH WARREN SR. • SAMPSON COUNTY, NC (FRAMES 1012–1013)',
-        'Date and testator: September 4, 1846 [6 over 5]; heavier signature Isaiah Warren Senr beside seal (body/signature handwriting needs independent comparison)',
-        'Wife & land provisions: Loving wife Nancy (third of home plantation and life/widowhood loan of enslaved Tom, who is to remain in Sampson County); son Isaiah Warren Junr (Little Coharie land and executor)',
-        'Fourth clause (nine units): $10 each to heirs of deceased son Needham Warren; interlined direction "{Tom [to?] be Sold after the Widows Decease and}" rest sold and equally divided among nine apparent units — Richard Warren, Blake Warren, Needham Warrens Heirs, Right Warren, Pheroba McPhail, Nancy Jackson, Mary [Hillyard? / Williaford?], Handy Warren, and Isaiah Warren Junr',
-        'Companion 1847–51 accounts: Film 007392906 (fr. 1562–75) records July 15, 1847 sale (Book F pp. 125–130, buyer "[Pharebo?] McPhail" at #104 for Rachel & [Clue?], $[3?].10 — no permanent transfer inferred), Aug. 1849 nine-share settlement ($276.25 ÷ 9 = $30.69/share, Book G p. 22), Jan. 1, 1850 $397 sale of Tom (Book G p. 30), and May 1851 $430.00 aggregate balance (Book G pp. 208–209)',
-        'Archival caveat: Fourth clause gives Pheroba McPhail no "daughter" label and names no husband; no signed receipt by Pheroba appears in the 1846 will or 1847–51 estate packet'
+        'Date and testator: September 4, 1846 (final numeral darkened); irregular signature "Isaiah Warren Senr" beside seal in a distinct hand from the body (no verified holograph)',
+        'Clauses 1 & 2 (Nancy & Tom): Just debts/funeral paid; loving wife Nancy receives mare [Blase?], bed & [Sted?], cow & calf, sow & pigs, 2 ewes & lambs, life/widowhood loan of 1/3 of home plantation, and life/widowhood loan of enslaved boy Tom ("not to be removed out of Sampson County" — age, surname, and later fate unstated)',
+        'Clause 3 (Isaiah Jr.): "My Beloved Son" Isaiah Warren Junr receives all Little Cohary / home land (subject to Nancy’s third) and full possession after her death/widowhood (explicit son kinship independent of Senr/Junr suffixes)',
+        'Clause 4 (nine residual units): $10 each to heirs of deceased son Needham Warren; interlined direction "{Tom [to?] be Sold after the Widows Decease and}" rest sold and equally divided among nine apparent units — Richard Warren, Blake Warren, Needham Warrens Heirs, Right Warren, Pheroba McPhail, Nancy Jackson, Mary [Hillyard? / Williaford?], Handy Warren, and executor Isaiah Warren Junr',
+        'Companion 1847–51 accounts: Film 007392906 (fr. 1562–75; July 15, 1847 conditions already name Sr. deceased) records Book F pp. 125–130 (buyer "[Pharebo?] McPhail" at #104 for Rachel & [Clue?], $[3?].10), Aug. 1849 nine-share settlement ($276.25 ÷ 9 = $30.69/share, Book G p. 22), Jan. 1, 1850 $397 sale of Tom (Book G p. 30), and May 1851 $430.00 aggregate balance (Book G pp. 208–209)',
+        'Archival caveat: Clause 4 gives Pheroba McPhail no "daughter" label and no signed receipt appears; neither the Sept. 5, 1848 death report nor Revolutionary War service can safely be assigned to this 1846/1847 testator'
       ].join('\n')
     },
     'isaiah-warren-1847-nc-probate.jpg': {
       sourceUrl: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640081_01012',
       transcript: [
-        '### SAMPSON COUNTY COURT OF PLEAS & QUARTER SESSIONS • AUGUST TERM 1847',
-        'Subscribing witnesses: Willie B. Jackson and Isaac Strickland (frame 1013)',
-        'Probate proof: Will of Isaiah Warren Sr. dec’d offered by named executor Isaiah Warren Jr., duly proven according to law by both witnesses, and Isaiah Warren Jr. qualified as executor',
-        'Clerk and folder: Thomas I. Faison, Clerk (folder tab WARREN, Isaiah 1847)',
-        'Archival caveat: Directly conflicts by one year with the Sept. 5, 1848 Fayetteville Weekly Observer obituary printing Aug. 11, 1848 (estate sales already opened July 15, 1847)'
+        '### SAMPSON COUNTY COURT OF PLEAS & QUARTER SESSIONS • AUGUST TERM 1847 (FRAME 1013)',
+        'Subscribing witnesses: Willie B. Jackson and Isaac Strickland (court entry separate from testator’s words)',
+        'Probate proof: Paper writing purporting to be Last Will & Testament of Isaiah Warren Senr dec’d offered by named executor Isaiah Warren Jun[r], duly proven according to law by both witnesses, and Isaiah Warren qualified as executor',
+        'Clerk and folder: Thomas [I or J] Faison, Clerk (folder tab WARREN, Isaiah 1847)',
+        'Archival caveat: Proves death before August Term 1847 (sale conditions already name Sr. deceased July 15, 1847) — neither the Aug. 11, 1848 newspaper death report nor Revolutionary War service can safely be assigned to this testator without reconciliation'
       ].join('\n')
     },
     'josiah-underwood-1850-census.pdf': {

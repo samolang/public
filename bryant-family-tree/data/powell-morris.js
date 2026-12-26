@@ -6191,9 +6191,19 @@
           confidence: 'verified'
         },
         {
-          title: 'Lexington Marriage (Mar. 5, 1718/19), Stow Cemetery Epitaphs & Parkman’s 1749 Diary',
-          text: 'Lexington VRs (pp. 109, 159) record "Mr. John Whitman, of Stow" marrying "Mrs. Margeret Damon, of Lex." on Mar. 5, 1718/19; Stow VRs p. 100 list son Zacheriah born Nov. 18, 1722 to John & Margret; Stow G.R.1 (p. 267) records Margaret’s death Oct. 16, 1758 and John Esq.’s death Aug. 3, 1772; Rev. Ebenezer Parkman recorded visiting "Justice Whitman’s" in Stow on July 19, 1749.',
+          title: 'Lexington Marriage (Mar. 5, 1718/19), 1720 Guardianship Bond & 1767 Execution Readings',
+          text: 'Lexington VRs (pp. 109, 159) record "Mr. John Whitman, of Stow" marrying "Mrs. Margeret Damon, of Lex." on Mar. 5, 1718/19; Stow VRs p. 100 list son Zacheriah born Nov. 18, 1722 to John & Margret; Stow G.R.1 (p. 267) records Margaret’s death Oct. 16, 1758 and John Esq.’s death Aug. 3, 1772; Rev. Ebenezer Parkman visited "Justice Whitman’s" on July 19, 1749. Close reading of Middlesex guardianship bond #24573 (Apr. 29, 1720; film 007553818 imgs 893–894) shows John Whitman of Stow taking guardianship of son John, a minor in his second year (matching the Sept. 21, 1718 Stow birth to [John] & Dorcas — giving no basis to make Margaret that boy’s mother), executed "Jnᵒ Whitman" beside Benj[amin] Green; the 1767 will (#24574 img 897) bears unabbreviated "John Whitman" beside a seal and compresses the instruction to son Charles for the support and post-mortem freedom of enslaved man Boston between the residuary gift and executorship. Neither a common signing hand across 1720/1767, legal-text authorship, nor actual delivery of support or freedom for Boston is proved.',
           confidence: 'verified'
+        },
+        {
+          title: 'Massachusetts House Representative (1721–22), 1729 Stow Annexation & 1736/1774 Township No. 6 (Henniker)',
+          text: 'Massachusetts House Journals Vol. III (pp. 3, 85–86, 169) return "Mr. John Whitman" for Stow in May and August 1721 and record the March 8, 1721/22 (Old Style) House vote directing Mr. Clark, Major Fullum, and Mr. Whitman to inquire whether John Penhallow and others testifying against Monsieur Casteen had been ordered to Boston (House instruction only; no oath signature or answer). On Dec. 12, 1729, John Whitman Esq. and Ebenezer Graves petitioned as Stow’s committee to annex Stephen Day’s 1647 farm against Marlborough’s competing claim (House Journals IX pp. 165–166 / Resolves 1729–30 p. 455 Ch. 124–125, Council XIV 342 — referral only, no award or signature). Under Resolves Ch. 104 (Dec. 17, 1736, pp. 306–307, Council XVI 393), the General Court empowered "John Whitman of Stow" to convene proprietors of Township No. 6 (Henniker, NH); keep the earlier Jan. 15, 1735/36 Ch. 230 entry ("John Whitcomb" / fn. 2 "Whitman" in State Library Council XVI 276) unmerged, and note convening authority proves no meeting, military service, or settlement. A posthumous Feb. 24, 1774 replacement resolve (Resolves 1773–74 p. 770 Ch. 121; Mass. Archives CXVIII 757–758 & Maps Misc. XV 6) recalls "John Whitman Esq." as earlier grantee (no claim heirs qualified or received land).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Caveated Secondary & Surname-Conflict Leads (Contoocook 1732, Henniker 1880 & Waterford 1879)',
+          text: 'Do NOT merge Dec. 22, 1732 Contoocook House Journals XI pp. 153–154 (naming "John Whitney" renewing a May 1730 petition) into Whitman without the original. Cogswell’s History of Henniker (1880, pp. 21–22) traces a 1732–37 petition trail (Dec. 2, 1732; Dec. 13, 1735; Dec. 4, 1736; Sept. 1737 Concord meeting) but erroneously claims Whitman died shortly after the grant (refuted by 1772 probate). History of Waterford, ME (1879, pp. 13–16) prints a May 1774 survey naming Whitman and a Gardner/Maynard/Rice petition dated Feb. 26 after the Feb. 24 resolve (sequence conflict; no signature, inheritance, or 1690 military service for a man born 1688). Wyman (Charlestown I pp. 273–274) and Hudson (Lexington II p. 161) connect joiner John Damon’s widow to John Whitman while leaving her maiden surname blank.',
+          confidence: 'lead'
         }
       ],
       documents: [
@@ -6204,6 +6214,24 @@
           type: 'marriage',
           citation: 'Lexington, Mass. Record of Births, Marriages, and Deaths to January 1, 1898 (1898), pp. 20, 109, 159 (Town Book I p. 15; Internet Archive)',
           notes: 'Records March 5, 1718/19 marriage of Mr. John Whitman of Stow and Mrs. Margeret Damon of Lexington (no maiden name Clark or marriage order stated).'
+        },
+        {
+          file: 'sources/deacon-john-whitman-1722-mass-house-p169.jpg',
+          thumb: 'sources/thumbs/deacon-john-whitman-1722-mass-house-p169.jpg',
+          title: 'Massachusetts House Vote Assigning Mr. Whitman to Casteen Inquiry (Mar. 8, 1721/22 O.S.) — House Journals III (p. 169)',
+          year: 1722,
+          type: 'vital',
+          citation: 'Journals of the House of Representatives of Massachusetts, Vol. III (MHS, 1922), p. 169 (with May 31 & Aug. 23, 1721 Stow returns pp. 3, 85–86; Internet Archive)',
+          notes: 'Directs Mr. Clark, Major Fullum, and Mr. Whitman to ask the Governor and Council whether John Penhallow & others testifying against Monsieur Casteen were ordered to Boston; House instruction only, no oath signature or answer.'
+        },
+        {
+          file: 'sources/deacon-john-whitman-1736-township-no6-resolve.jpg',
+          thumb: 'sources/thumbs/deacon-john-whitman-1736-township-no6-resolve.jpg',
+          title: 'Province Laws Resolve Empowering John Whitman of Stow to Convene Township No. 6 (Dec. 17, 1736) — Ch. 104 (p. 306)',
+          year: 1736,
+          type: 'vital',
+          citation: 'Acts and Resolves of the Province of the Massachusetts Bay, Resolves 1736, Ch. 104, pp. 306–307 (Council XVI, 393; Internet Archive)',
+          notes: 'Empowers "John Whitman of Stow" to convene proprietors of Township No. 6 (Henniker, NH); keep Jan. 15, 1735/36 Ch. 230 ("John Whitcomb" / fn. 2 "Whitman") separate; authority does not prove meeting, military service, or settlement.'
         },
         {
           file: 'sources/stow-whitman-1765-births.pdf',
@@ -6228,18 +6256,28 @@
           year: 1772,
           type: 'probate',
           citation: 'Middlesex County, MA Probate File 24574, image 000896 / p. 3 (will dated Oct. 15, 1767; proved Sept. 8, 1772; Ancestry)',
-          notes: 'Proves son Zechariah Whitman and orders executor Dr. Charles Whitman to support and free enslaved man Boston after John’s death (caveat: order alone does not verify execution of freedom).'
+          notes: 'Proves son Zechariah Whitman and orders executor Dr. Charles Whitman to support and free enslaved man Boston after John’s death (caveat: order alone does not verify execution of freedom, signing hand vs. 1720 bond, or legal-text authorship).'
         }
       ],
       sources: [
         { label: 'Middlesex County Probate File 24574 — Will of John Whitman of Stow (1767/1772, Frames 896–897 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9069/images/007553818_00895' },
+        { label: 'Middlesex County Probate File 24573 — Apr. 29, 1720 Guardianship Bond for Minor Son John (Frames 893–894 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9069/images/007553818_00894' },
+        { label: 'Middlesex County Probate File 24574 — Oct. 15, 1767 Will Execution & Boston Directive (Frame 897 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9069/images/007553818_00897' },
         { label: 'Lexington, MA Vital Records — Whitman–Damon Marriage (Mar. 5, 1718/19, pp. 109, 159, Internet Archive)', url: 'https://archive.org/download/recordofbirthsma01lexi/recordofbirthsma01lexi.pdf#page=173' },
+        { label: 'Massachusetts House Journals Vol. III (1721–22, pp. 3, 85–86, 169 — Stow Returns & Casteen Inquiry, Internet Archive)', url: 'https://archive.org/download/journalsofhouseo03massuoft/journalsofhouseo03massuoft.pdf#page=21' },
+        { label: 'Massachusetts House Journals Vol. IX (Dec. 12, 1729, pp. 165–166 — Stow Petition w/ Ebenezer Graves, Internet Archive)', url: 'https://archive.org/download/journalsofhouseo09massuoft/journalsofhouseo09massuoft.pdf#page=186' },
+        { label: 'Massachusetts Province Laws, Resolves 1729–30 (p. 455, Ch. 124–125 — Stow Annexation Referral, Internet Archive)', url: 'https://archive.org/download/actsresolvespass2633mass/actsresolvespass2633mass.pdf#page=461' },
+        { label: 'Massachusetts Province Laws, Resolves 1735–36 (pp. 225–227, 306–307, Ch. 230 & Ch. 104 — Township No. 6, Internet Archive)', url: 'https://archive.org/download/actsresolvespass3440mass/actsresolvespass3440mass.pdf#page=312' },
+        { label: 'Massachusetts Province Laws, Resolves 1773–74 (p. 770, Ch. 121 — Feb. 24, 1774 Replacement Grant Recalling John Whitman Esq., Internet Archive)', url: 'https://archive.org/download/actsresolvespass6574mass/actsresolvespass6574mass.pdf#page=776' },
+        { label: 'Lead — Massachusetts House Journals Vol. XI (Dec. 22, 1732, pp. 153–154 — Conflicting "John Whitney" Contoocook Entry, Internet Archive)', url: 'https://archive.org/download/journalsofhouseo11massuoft/journalsofhouseo11massuoft.pdf#page=176' },
+        { label: 'Lead — Cogswell, History of Henniker (1880, pp. 21–22 — Petition Trail & Erroneous Early-Death Claim, Internet Archive)', url: 'https://archive.org/download/historyoftownofh00cogs/historyoftownofh00cogs.pdf#page=29' },
+        { label: 'Lead — History of Waterford, ME (1879, pp. 13–16 — 1774 Replacement Petition & Map Inscription, Internet Archive)', url: 'https://archive.org/download/historyofwaterfo00wate/historyofwaterfo00wate.pdf#page=20' },
         { label: 'Vital Records of Stow, MA — Whitman Births (pp. 98–100, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=100' },
         { label: 'Vital Records of Stow, MA — Old Cemetery G.R.1 (p. 267, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=269' },
         { label: 'Ebenezer Parkman’s Diary (July 19, 1749 — Justice Whitman in Stow, AAS Proceedings p. 80)', url: 'https://www.americanantiquarian.org/proceedings/44517709.pdf#page=44' },
         { label: 'Lead — Ezekiel Whitman (1832, pp. 25, 35) & Farnam (1889, pp. 45–46 — Misdates 1767 Will to 1757, Internet Archive)', url: 'https://archive.org/download/historyofdescend01farn/historyofdescend01farn.pdf#page=113' }
       ],
-      chartNotes: 'Middlesex file 24574 proves deacon-john-whitman-1688 -> zachariah-whitman-ii (upgraded to verified parent; note Farnam p. 46 erroneously moves the Oct. 15, 1767 will back to 1757, and Ezekiel Whitman 1832 p. 25 carries an unverified handwritten death note beside John). Keep zachariah-whitman-1644/sarah-alcock -> deacon-john-whitman-1688 as candidate-parent pending Hull probate/will of Rev. Zachariah Whitman (1725) naming son John.',
+      chartNotes: 'Middlesex file 24574 proves deacon-john-whitman-1688 -> zachariah-whitman-ii (verified parent; note Farnam p. 46 erroneously moves the Oct. 15, 1767 will back to 1757, Cogswell 1880 falsely claims he died shortly after the 1736 grant, and 1732 Contoocook House Journals XI pp. 153–154 names "John Whitney"). Next lookups: (1) signed 1729 Stow memorial (Council XIV 342 / House Journal 158) & 1721 legislative oath books to compare against 1720/1767 execution; (2) Mass. Archives CXV 711, Council XVI 276/393, CXVIII 757–758 & Maps Misc. XV 6 (search Whitman/Whitcomb/Whitney); (3) executor accounts & Stow poor-relief/settlement records to test whether Boston’s support/freedom was carried out; (4) Hull probate/will of Rev. Zachariah Whitman (1725) to test zachariah-whitman-1644/sarah-alcock -> deacon-john-whitman-1688 (keep candidate-parent).',
     },
 
     {
@@ -6267,6 +6305,11 @@
           title: 'Audit Correction on Rev. Thomas Clark’s 1704–08 Chelmsford Estate (Middlesex File #4569)',
           text: 'High-resolution inspection of all nine pages of Middlesex #4569 (Dec. 10, 1704 inventory £218 10s + library £32 7s; sworn Mar. 31, 1705 by Edward Emerson) corrects prior misreadings: the estate was INSOLVENT (debts £255 0s 9d vs. £195 10s 0d available after unnamed widow’s £53 6s 8d thirds and lying-in expenses). Payment to "Mr Samuel Clarke" (£3 16s 7 4/5d on a £5 debt) proves a creditor, NOT a son/brother; Margaret is NEVER named in the packet; and Chelmsford VRs (pp. 378–379) show wife Mary died Dec. 2, 1700 (four years before Rev. Thomas died Dec. 7, 1704), so the unnamed 1706–08 widow was NOT Mary.',
           confidence: 'verified'
+        },
+        {
+          title: 'Charlestown & Lexington Damon Leads (Wyman & Hudson — Blank Maiden Surname)',
+          text: 'T. B. Wyman (Genealogies and Estates of Charlestown I pp. 273–274, Damon 2) links joiner John Damon’s widow (June 19, 1714 oral will / Aug. 26 admin. matching Middlesex #5796) to John Whitman, leaves her maiden surname blank, and reports a 1714 conveyance of 100 acres in Framingham to Edward & Mary Clapp (sold 1715 to E. Bromfield) — flag caution on a listed 1718 baptism after John Damon’s 1714 death and verify Elizabeth Hopkins’s reported 1739 legacy to the younger Margaret separately. Hudson (History of Lexington II p. 161) likewise links Margaret of Charlestown (daughter Margaret b. Nov. 17, 1714 at Lexington) to the Mar. 5, 1718/19 Whitman marriage while leaving her maiden name blank (no independent proof of Margaret Clark; note also John Whitman’s Apr. 29, 1720 guardianship bond #24573 for son John in his second year fits the Sept. 21, 1718 birth to [John] & Dorcas, giving no basis to make Margaret that boy’s mother).',
+          confidence: 'lead'
         }
       ],
       documents: [
@@ -6301,9 +6344,11 @@
         { label: 'Vital Records of Stow, MA — Old Cemetery G.R.1 (p. 267, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=269' },
         { label: 'Middlesex Probate File 4569 — Rev. Thomas Clarke Insolvent Estate (1704–08, Ancestry — Margaret NOT named)', url: 'https://www.ancestry.com/imageviewer/collections/9069/images/007553415_00179' },
         { label: 'Vital Records of Chelmsford, MA — Birth of Margaret Clarke (Oct. 28, 1687, p. 46) & Deaths (1700/1704, pp. 378–379)', url: 'https://archive.org/download/vitalrecordsofch00chel/vitalrecordsofch00chel.pdf#page=54' },
+        { label: 'Lead — Wyman, Genealogies and Estates of Charlestown I pp. 273–274 (1714 Framingham 100a Deed Lead, Blank Maiden Name, Internet Archive)', url: 'https://archive.org/download/genealogiesestat01wyma/genealogiesestat01wyma.pdf#page=297' },
+        { label: 'Lead — Hudson, History of Lexington II p. 161 (Damon–Whitman Synthesis, Blank Maiden Name, Internet Archive)', url: 'https://archive.org/download/historyoftownofl02huds/historyoftownofl02huds.pdf#page=179' },
         { label: 'Lead — Farnam (1889, pp. 45–46 — Stow Household Compilation, Internet Archive)', url: 'https://archive.org/download/historyofdescend01farn/historyofdescend01farn.pdf#page=113' }
       ],
-      chartNotes: 'Do NOT claim Rev. Thomas Clark’s insolvent 1704–08 estate proves Margaret or Samuel’s kinship (Samuel was a creditor; Margaret is absent); note also Farnam pp. 45–46 is secondary compilation only (and misdates John Whitman’s 1767 will to 1757). Keep margaret-clark -> zachariah-whitman-ii as candidate-parent pending probate/guardianship or deed bridging Margaret Damon (1719) -> Margaret wife of John Whitman (1722, 1758) -> Rev. Thomas Clark.',
+      chartNotes: 'Do NOT claim Rev. Thomas Clark’s insolvent 1704–08 estate proves Margaret or Samuel’s kinship (Samuel was a creditor; Margaret is absent); Wyman I pp. 273–274 and Hudson II p. 161 both leave Margaret Damon’s maiden surname blank (and Farnam pp. 45–46 is secondary). Next lookups: Middlesex South deed indexes (Damon/Dammon/Clapp 1714 Framingham 100a sale & Clapp/Bromfield 1715) for how Margaret acquired the tract, any mark, residence, or Clark kinship; verify Elizabeth Hopkins’s 1739 will for younger Margaret separately; keep margaret-clark -> zachariah-whitman-ii as candidate-parent.',
     },
 
     {
@@ -6322,17 +6367,31 @@
         'North Haven Congregational Church records (Bailey Book 6 pp. 15–16) record "Isaac Dickerman & Cibel Sperry, M. C. [Mt. Carmel], Aug. 21, 1765," and New Haven Vital Records (p. 377) enter "Simeon ye Son of Isaac Dickerman" born July 20, 1766 (without naming his mother; later 1771 & 1783 births name Isaac & Sibel alongside a distinct Isaac & Hannah). Public Records of Connecticut and Hamden town votes document Isaac Dickerman dividing town property with New Haven upon Hamden’s incorporation (June 1786), serving on poor-relief committees (1795), and petitioning the General Assembly as Hamden selectman (May 1799); enumerated in Hamden in 1790 and 1800. Secondary military rolls credit him as 2nd Lieutenant in Wadsworth’s Brigade during the 1776 New York Campaign.',
       tidbits: [
         {
-          title: 'Aug. 21, 1765 North Haven Marriage to Cibel Sperry & July 20, 1766 Birth of Simeon',
-          text: 'Bailey’s Early Connecticut Marriages (Book 6, pp. 15–16) verifies Isaac Dickerman and Cibel Sperry of Mount Carmel marrying Aug. 21, 1765; eleven months later New Haven VRs (p. 377) record Simeon born July 20, 1766 to Isaac Dickerman (mother omitted in Simeon’s line, while Amasia 1771 and Sibel 1783 name Isaac & Sibel).',
+          title: '1740 Birth (Son of Samuel), 1765 Marriage & Expanded New Haven Register Children (1766–83)',
+          text: 'New Haven VRs Part I p. 271 [613] record "Isaac the son of Samuel Dickerman Was Born the 16th day of september anno Domini 1740" (mother omitted; p. 280 [630] enters Samuel Dickerman & Mary Alling married Dec. 6, 1739 by older namesake Isaac Dickerman Esq., JP — neither entry alone proves the 1765 groom/officer). Bailey’s Book 6 (pp. 15–16) verifies Isaac Dickerman and Cibel Sperry of Mount Carmel marrying Aug. 21, 1765. New Haven VRs add: Simeon (July 20, 1766, p. 377 — father Isaac only), Isaac (Sept. 20, 1769, p. 385 [107] — father Isaac only; fits reported Dec. 1774 death if Hale’s age 6 means 6th year, but alone cannot resolve a reported second son Isaac), Amasia (1771, p. 390 — Isaac & Sibel), Lyman (May 12, 1774, p. 420 [189] — Isaac & Sibel), Alling (Jan. 14, 1781, p. 430 [209] — Isaac & Sibel; retain printed "Alling" vs. later "Allen"), and Sibel (1783, p. 433 — Isaac & Sibel).',
           confidence: 'verified'
         },
         {
           title: 'Founding Hamden Town Officer & Selectman (1786–99) + 1776 Wadsworth’s Brigade Lead',
-          text: 'Named at Hamden’s inaugural June 1786 town meeting to divide property with New Haven, in Sept. 1795 poor-relief votes, in the May 1799 CT General Assembly selectmen’s petition (Public Records IX p. 361), and in the 1790 & 1800 Hamden censuses. Secondary Connecticut Revolutionary rolls identify Lt. Isaac Dickerman as 2nd Lt. in Capt. Samuel Peck’s Co., Col. William Douglas’s Regt., Gen. Wadsworth’s Brigade (1776).',
+          text: 'Named at Hamden’s inaugural June 1786 town meeting to divide property with New Haven, in Sept. 1795 poor-relief votes, in the May 1799 CT General Assembly selectmen’s petition (Public Records IX p. 361; seek original Atwater memorial in CT Archives Finance & Currency 2nd ser. VIII, 209–210), and in the 1790 & 1800 Hamden censuses. Secondary Connecticut Revolutionary rolls identify Lt. Isaac Dickerman as 2nd Lt. in Capt. Samuel Peck’s Co., Col. William Douglas’s Regt., Gen. Wadsworth’s Brigade (1776).',
           confidence: 'verified'
+        },
+        {
+          title: 'Namesake Exclusions (Stephen’s Son Isaac / Hannah Ball / 1779 Huggins) & Mount Carmel Land Leads',
+          text: 'Keep contemporary namesake Isaac, son of Stephen & Eunice Dickerman (b. Apr. 15, 1760, New Haven VRs p. 366 [66]) and the Isaac Dickerman who married Hannah Ball (Feb. 8, 1781, p. 418 [183]; separate Isaac & Hannah on p. 433) strictly apart from the 1765 groom. E. D. & G. S. Dickerman (1897, pp. 347, 469, 474) place Mary Huggins and Hannah Ball’s Isaac in Stephen’s family, report two sons Isaac for Isaac & Sibyl (1769–74 and Apr. 22, 1776 m. Sarah Button), and print death Apr. 3, 1801 vs. Hale’s Apr. 5. Chauncey Goodrich’s 1779 New Haven invasion narrative (1877, pp. 57–59: Huggins brother at Edgewood Farm) points to Stephen’s family — do NOT use as the lieutenant’s reminiscence or assign the 1792 Firelands loss schedule without proof. John H. Dickerman (Mount Carmel, 1904, p. 84) places Isaac 2nd’s farm near Mill River/Ridge Hill (6-ac Blue Hills 9th Div. allotment, succeeded by younger Sybil & Obed Blakeslee, house torn down ~1850; adjacent Allen Dickerman house photo cannot safely be called Isaac’s).',
+          confidence: 'lead'
         }
       ],
       documents: [
+        {
+          file: 'sources/isaac-dickerman-1740-newhaven-vr-p271.jpg',
+          thumb: 'sources/thumbs/isaac-dickerman-1740-newhaven-vr-p271.jpg',
+          title: 'New Haven Vital Records — Isaac, Son of Samuel Dickerman (Sept. 16, 1740, p. 271 [613])',
+          year: 1740,
+          type: 'vital',
+          citation: 'Vital Records of New Haven, 1649–1850, Part I (CT Historical Society, 1917), p. 271 [613] (scan n288; with p. 280 [630] Dec. 6, 1739 marriage of Samuel Dickerman & Mary Alling; Internet Archive)',
+          notes: 'Records "Isaac the son of Samuel Dickerman Was Born the 16th day of september anno Domini 1740" (mother omitted; p. 280 marriage officiated by older namesake Isaac Dickerman Esq., JP; neither entry alone proves the 1765 groom/officer).'
+        },
         {
           file: 'sources/dickerman-sperry-1765-north-haven-marriage.pdf',
           title: 'North Haven Congregational Church — Isaac Dickerman & Cibel Sperry Marriage (Aug. 21, 1765)',
@@ -6348,15 +6407,34 @@
           type: 'vital',
           citation: 'Vital Records of New Haven, 1649–1850, Part I (CT Historical Society, 1917), pp. 377, 390, 433 (Internet Archive)',
           notes: 'Records Simeon born July 20, 1766 to Isaac Dickerman (no mother listed), Amasia (1771) & Sibel (1783) to Isaac & Sibel, and a separate Isaac & Hannah on p. 433.'
+        },
+        {
+          file: 'sources/isaac-dickerman-1781-newhaven-vr-p430.jpg',
+          thumb: 'sources/thumbs/isaac-dickerman-1781-newhaven-vr-p430.jpg',
+          title: 'New Haven Vital Records — Alling, Son of Isaac & Sibel Dickerman (Jan. 14, 1781, p. 430 [209])',
+          year: 1781,
+          type: 'vital',
+          citation: 'Vital Records of New Haven, 1649–1850, Part I (CT Historical Society, 1917), p. 430 [209] (scan n447; with p. 420 [189] Lyman b. May 12, 1774; Internet Archive)',
+          notes: 'Records "Alling ye Son of Isaac Dickerman and Sibel Dickerman was born January 14th 1781" (retain "Alling" vs. later "Allen"; supplements 1774 Lyman & 1771/1783 births without giving maiden name or Simeon’s 1766 mother).'
         }
       ],
       sources: [
+        { label: 'Vital Records of New Haven Part I — Isaac, Son of Samuel Dickerman (Sept. 16, 1740, p. 271 [613] / p. 280 [630], Internet Archive)', url: 'https://archive.org/details/vitalrecordsofne01orde/page/n288/mode/1up' },
         { label: 'Bailey, Early Connecticut Marriages Book 6 — North Haven (Aug. 21, 1765, pp. 15–16, Internet Archive)', url: 'https://archive.org/download/cu31924092205867/cu31924092205867.pdf#page=22' },
         { label: 'Vital Records of New Haven Part I — Dickerman Births (pp. 377, 390, 433, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofne01orde/vitalrecordsofne01orde.pdf#page=395' },
+        { label: 'Vital Records of New Haven Part I — Isaac, Son of Isaac Dickerman (Sept. 20, 1769, p. 385 [107], Internet Archive)', url: 'https://archive.org/details/vitalrecordsofne01orde/page/n402/mode/1up' },
+        { label: 'Vital Records of New Haven Part I — Lyman, Son of Isaac & Sibel Dickerman (May 12, 1774, p. 420 [189], Internet Archive)', url: 'https://archive.org/details/vitalrecordsofne01orde/page/n437/mode/1up' },
+        { label: 'Vital Records of New Haven Part I — Alling, Son of Isaac & Sibel Dickerman (Jan. 14, 1781, p. 430 [209], Internet Archive)', url: 'https://archive.org/details/vitalrecordsofne01orde/page/n447/mode/1up' },
+        { label: 'Lead — Vital Records of New Haven Part I (pp. 366, 418 — Separate Isaac Son of Stephen & Hannah Ball Marriage, Internet Archive)', url: 'https://archive.org/details/vitalrecordsofne01orde/page/n383/mode/1up' },
         { label: 'Public Records of the State of Connecticut Vol. IX, p. 361 (May 1799 Hamden Selectman, Internet Archive)', url: 'https://archive.org/download/publicrecordsofs09hoad/publicrecordsofs09hoad.pdf#page=387' },
-        { label: 'History of Hamden (1786/1795 Town Votes) & 1790/1800 Hamden Censuses (Internet Archive)', url: 'https://archive.org/download/populationsc17900001unix/populationsc17900001unix.pdf#page=179' }
+        { label: 'History of Hamden (1786/1795 Town Votes) & 1790/1800 Hamden Censuses (Internet Archive)', url: 'https://archive.org/download/populationsc17900001unix/populationsc17900001unix.pdf#page=179' },
+        { label: 'Lead — E. D. & G. S. Dickerman, Families of Dickerman Ancestry (1897, pp. 347, 469, 474 — Two Isaacs & Apr. 3 vs. 5 Conflict, Internet Archive)', url: 'https://archive.org/details/familiesofdicker00dick/page/n360/mode/1up' },
+        { label: 'Lead — John H. Dickerman, Colonial History of Mount Carmel (1904, p. 84 — Mill River/Blue Hills Farm & Blakeslee Succession, Internet Archive)', url: 'https://archive.org/details/colonialhistoryo00dick/page/n87/mode/1up' },
+        { label: 'Lead — Chauncey Goodrich, 1779 Invasion of New Haven (1877, pp. 57–59 — Huggins Brother Points to Stephen’s Family, Internet Archive)', url: 'https://archive.org/details/papersofnewhaven02newh/page/n88/mode/1up' },
+        { label: 'Lookup — Whitney Library MSS 115 Box 1 Folders G–H (Mount Carmel Church Membership 1764–1829 & Certificates 1788–1819)', url: 'https://www.newhavenmuseum.org/wp-content/uploads/2013/06/MSS-115-1.pdf#page=7' },
+        { label: 'Lookup — Whitney Library MSS B35 (Sperry Family Collection: Box III D/D2, Box I C–E Microfilm 36, Box V A–B, Box XXIII B)', url: 'https://www.newhavenmuseum.org/wp-content/uploads/2013/06/MSS-B35.pdf#page=4' }
       ],
-      chartNotes: '1765 North Haven marriage and 1766 New Haven birth prove Isaac Dickerman married Cibel Sperry and had son Simeon in 1766, while a separate Isaac & Hannah appear on p. 433; verify New Haven/Hamden probate distribution before upgrading isaac-dickerman -> simeon-dickerman from candidate-parent to parent.',
+      chartNotes: '1740 birth (son of Samuel, mother omitted), 1765 North Haven marriage to Cibel Sperry, and 1766–83 New Haven births (Simeon 1766 & Isaac 1769 father-only; Amasia 1771, Lyman 1774, Alling 1781, Sibel 1783 naming Isaac & Sibel) outline his household while keeping Stephen’s son Isaac (b. 1760 / m. Hannah Ball 1781 / 1779 Huggins evacuation) and the unassigned 1792 Firelands claim separate. Next lookups: (1) CT Archives Finance & Currency 2nd ser. VIII, 209–210 (1799 Atwater memorial execution); (2) Whitney Library MSS 115 Box 1 G–H & MSS B35 Box III D/D2, Box I C–E (microfilm 36), Box V A–B, Box XXIII B; (3) New Haven/Hamden 1801 probate distribution & 9th Div. Blue Hills deed chain (verify Apr. 3 vs. Apr. 5, 1801 & upgrade isaac-dickerman -> simeon-dickerman from candidate-parent).',
     },
 
     {
@@ -6376,9 +6454,14 @@
         'North Haven Congregational Church marriage records (Bailey Book 6 pp. 15–16) directly establish her maiden surname and marriage: "Isaac Dickerman & Cibel Sperry, M. C. [Mt. Carmel], Aug. 21, 1765." New Haven Vital Records list children Amasia (1771, p. 390) and Sibel (1783, p. 433) born to Isaac and Sibel Dickerman — though Simeon’s July 20, 1766 birth entry (p. 377) names only father Isaac Dickerman.',
       tidbits: [
         {
-          title: 'Aug. 21, 1765 North Haven Marriage ("Cibel Sperry, M. C.") & New Haven Children',
-          text: 'Bailey’s Early Connecticut Marriages Book 6 (pp. 15–16) verifies her Aug. 21, 1765 marriage as Cibel Sperry of Mount Carmel to Isaac Dickerman; New Haven VRs pp. 390 & 433 name Isaac and Sibel on later births, while Simeon’s July 20, 1766 entry omits the mother’s name.',
+          title: 'Aug. 21, 1765 North Haven Marriage ("Cibel Sperry, M. C.") & Four Joint New Haven Birth Entries',
+          text: 'Bailey’s Early Connecticut Marriages Book 6 (pp. 15–16) verifies her Aug. 21, 1765 marriage as Cibel Sperry of Mount Carmel to Isaac Dickerman. Four New Haven VRs Part I entries explicitly name both "Isaac & Sibel Dickerman": Amasia (1771, p. 390), Lyman (May 12, 1774, p. 420 [189]), Alling (Jan. 14, 1781, p. 430 [209] — retain printed "Alling" vs. later "Allen"), and Sibel (1783, p. 433) — though neither these nor Simeon’s July 20, 1766 entry (p. 377, father Isaac only) state her maiden name or directly prove Simeon’s mother.',
           confidence: 'verified'
+        },
+        {
+          title: 'Genealogy Leads & Whitney Library Archive Lookups (MSS 115 & MSS B35)',
+          text: 'E. D. & G. S. Dickerman (1897, pp. 347, 469, 474) credit Isaac & Sibyl Sperry with two sons named Isaac (1769–74 and Apr. 22, 1776) and separate Hannah Ball’s husband into Stephen’s family; a published Sperry compilation suggests Daniel Sperry Jr. & Abigail Ives as parents (search clue only — unverified and misdates Simeon to 1768 vs. 1766). Check Whitney Library MSS 115 Box 1 Folders G–H (Mount Carmel membership 1764–1829 & certificates 1788–1819) and MSS B35 (Sperry Family Collection: Box III D/D2 Dickerman-marriage files, Box I C–E microfilm 36, Box V A–B, Box XXIII B).',
+          confidence: 'lead'
         }
       ],
       documents: [
@@ -6401,9 +6484,13 @@
       ],
       sources: [
         { label: 'Bailey, Early Connecticut Marriages Book 6 — North Haven (Aug. 21, 1765, pp. 15–16, Internet Archive)', url: 'https://archive.org/download/cu31924092205867/cu31924092205867.pdf#page=22' },
-        { label: 'Vital Records of New Haven Part I — Dickerman Births (pp. 377, 390, 433, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofne01orde/vitalrecordsofne01orde.pdf#page=395' }
+        { label: 'Vital Records of New Haven Part I — Dickerman Births (pp. 377, 390, 433, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofne01orde/vitalrecordsofne01orde.pdf#page=395' },
+        { label: 'Vital Records of New Haven Part I — Lyman (1774, p. 420) & Alling (1781, p. 430) of Isaac & Sibel Dickerman (Internet Archive)', url: 'https://archive.org/details/vitalrecordsofne01orde/page/n437/mode/1up' },
+        { label: 'Lead — E. D. & G. S. Dickerman, Families of Dickerman Ancestry (1897, pp. 347, 469, 474, Internet Archive)', url: 'https://archive.org/details/familiesofdicker00dick/page/n360/mode/1up' },
+        { label: 'Lookup — Whitney Library MSS 115 Box 1 Folders G–H (Mount Carmel Membership 1764–1829 & Certificates 1788–1819)', url: 'https://www.newhavenmuseum.org/wp-content/uploads/2013/06/MSS-115-1.pdf#page=7' },
+        { label: 'Lookup — Whitney Library MSS B35 (Sperry Family Collection: Box III D/D2, Box I C–E Microfilm 36, Box V A–B, Box XXIII B)', url: 'https://www.newhavenmuseum.org/wp-content/uploads/2013/06/MSS-B35.pdf#page=4' }
       ],
-      chartNotes: 'Simeon’s July 20, 1766 New Haven birth entry names only father Isaac Dickerman (though dated 11 months after the Aug. 21, 1765 marriage to Cibel Sperry); keep sybil-sperry -> simeon-dickerman as candidate-parent pending probate distribution.',
+      chartNotes: 'Simeon’s July 20, 1766 New Haven birth entry names only father Isaac Dickerman (though dated 11 months after the Aug. 21, 1765 marriage to Cibel Sperry, and 1771/1774/1781/1783 births all name Isaac & Sibel — see Alling 1781 scan on isaac-dickerman). Keep sybil-sperry -> simeon-dickerman as candidate-parent; check Whitney Library MSS 115 Box 1 G–H, MSS B35 Box III D/D2 & Box XXIII B, 1766 baptism, and 1801 probate distribution.',
     },
 
     {
@@ -10527,6 +10614,46 @@
         'Quoted Minutes Opening (pp. 847–848): "Agreed to have their church meetings the second Saturday of every month." Followed by Oct. 10, 1804 vote at Capt. Kinney’s house to pay $30 to Levi Clark for Bro. Cyrus Andrus, and Nov. 1805–June 1812 votes (incl. two distinct printed Nov. 12, 1805 "2d" votes needing comparison with the original minute book)',
         'Companion Tenure Entries (pp. 849, 851): Page 849 states Simeon Dickerman was first clerk officiating till 1828 (succeeded by Daniel Packer); p. 851 lists him as Mount Holly town clerk in 1794, 1795, and 1796 (keep Merritt H., Isaac, Lyman, and Hiram Dickerman separate)',
         'Audit Caveat: Only the quoted corporate minutes are primary in transmission; clerkship dates are Crowley’s historical account and supply no autograph or proof that Simeon penned every entry.'
+      ].join('\n')
+    },
+    'sources/isaac-dickerman-1740-newhaven-vr-p271.jpg': {
+      sourceUrl: 'https://archive.org/details/vitalrecordsofne01orde/page/n288/mode/1up',
+      transcript: [
+        '### VITAL RECORDS OF NEW HAVEN, PART I (1917, P. 271 [613] — SEPT. 16, 1740 BIRTH)',
+        'Publication: Vital Records of New Haven, 1649–1850, Part I (Connecticut Historical Society, 1917), p. 271 [613], scan n288 (companion p. 280 [630] scan n297)',
+        'Birth Entry (p. 271): "Isaac the son of Samuel Dickerman Was Born the 16th day of september anno Domini 1740" (following John, son of Lawrence Clinton; distinct Timothy, son of Joseph Dickerman, born July 15, 1740 appears below)',
+        'Companion Marriage (p. 280 [630]): "Samuel Dickerman And Mary Alling both of New Haven Were Joyned in Marriage to Each other the 6th day of Decemr Annoqe Domini 1739 pr Isaac Dickerman Esqr Justice of peace" (older namesake JP)',
+        'Audit Caveat: The 1740 birth omits the mother’s name, and neither 1739/1740 entry by itself proves that this infant was the 1765 North Haven groom or Revolutionary officer.'
+      ].join('\n')
+    },
+    'sources/isaac-dickerman-1781-newhaven-vr-p430.jpg': {
+      sourceUrl: 'https://archive.org/details/vitalrecordsofne01orde/page/n447/mode/1up',
+      transcript: [
+        '### VITAL RECORDS OF NEW HAVEN, PART I (1917, P. 430 [209] — JAN. 14, 1781 BIRTH)',
+        'Publication: Vital Records of New Haven, 1649–1850, Part I (Connecticut Historical Society, 1917), p. 430 [209], scan n447 (companion Lyman birth on p. 420 [189], scan n437)',
+        'Birth Entry (p. 430): "Alling ye Son of Isaac Dickerman and Sibel Dickerman was born January 14th 1781" (between William Ventres and Merel Gaylord; retain printed spelling "Alling" vs. later parish history "Allen")',
+        'Companion Birth (p. 420): "Lyman ye Son of Isaac & Sibel Dickerman was born may 12 1774" (supplementing Amasia 1771 p. 390 and Sibel 1783 p. 433)',
+        'Audit Caveat: Both entries name Isaac and Sibel together without stating Sibel’s maiden surname or directly proving the mother of Simeon (born July 20, 1766, p. 377).'
+      ].join('\n')
+    },
+    'sources/deacon-john-whitman-1722-mass-house-p169.jpg': {
+      sourceUrl: 'https://archive.org/download/journalsofhouseo03massuoft/journalsofhouseo03massuoft.pdf#page=21',
+      transcript: [
+        '### JOURNALS OF THE HOUSE OF REPRESENTATIVES OF MASSACHUSETTS VOL. III (P. 169)',
+        'Publication: Journals of the House of Representatives of Massachusetts, Vol. III (Massachusetts Historical Society, 1922), p. 169 ("VOTES Of the House of Representatives. Jovis 8 Die Martii, 1721" = Thursday, March 8, 1721/22 Old Style)',
+        'House Instruction: "Voted, That Mr. Clark, Major Fullum and Mr. Whitman, Go up to his Excellency and the Board, to Inquire, Whether John Penhallow Esqr. &c. that can give Evidence against Mnosieur [sic] Casteen, on behalf of our Sovereign Lord the King, have been Ordered to come to Boston, according to the Vote of this House on the 17th of November past."',
+        'Companion Stow Returns (pp. 3, 85–86): Both the May 31, 1721 and August 23, 1721 town rolls return "Stow, Mr. John Whitman"',
+        'Audit Caveat: Records the House’s committee instruction in the clerk’s words; provides neither a personal oath signature nor a recorded answer by Whitman.'
+      ].join('\n')
+    },
+    'sources/deacon-john-whitman-1736-township-no6-resolve.jpg': {
+      sourceUrl: 'https://archive.org/download/actsresolvespass3440mass/actsresolvespass3440mass.pdf#page=312',
+      transcript: [
+        '### MASSACHUSETTS PROVINCE LAWS, RESOLVES 1736 — CHAPTER 104 (PP. 306–307)',
+        'Publication: Acts and Resolves of the Province of the Massachusetts Bay, Resolves, 1736, Ch. 104 ("Vote for Proprietrs Meeting in Several New Townships"), pp. 306–307 (Passed December 17, 1736; Council XVI, 393)',
+        'Target Provision (p. 306): Empowers "...John Whitman of Stow in like manner to Assemble & Convene the Grantees or proprietors of the Township Number Six; lying in the line of Towns between the Rivers of Connecticutt & Merrimack" (editorial fn. 1 on p. 307 identifies No. 6 as Henniker, New Hampshire)',
+        'Surname Variant Caveat (Ch. 230, p. 226): Earlier Jan. 15, 1735/36 resolve prints "John Whitcomb Esqr &c" with fn. 2 noting "Whitman" in State Library copy of Council XVI, 276 (do not silently merge without original)',
+        'Audit Caveat: Legislative convening authority proves neither that Whitman held a meeting, nor personal military service, nor settlement in Township No. 6 (compare posthumous Feb. 24, 1774 Ch. 121 replacement resolve p. 770).'
       ].join('\n')
     }
   };
