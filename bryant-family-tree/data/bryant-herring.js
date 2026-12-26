@@ -2250,7 +2250,7 @@
     {
       id: 'troy-isaiah-herring',
       name: 'Troy Isaiah Herring',
-      dates: 'c. 1883 – Oct. 22, 1935',
+      dates: 'Feb. 2, 1883 – Oct. 22, 1935',
       birthYear: 1883,
       deathYear: 1935,
       birthPlace: 'Sampson County, NC',
@@ -2258,13 +2258,18 @@
       branch: 'herring',
       generation: 4,
       status: 'verified',
-      tagline: 'Roseboro lumberman & mill owner whose mother’s 1912 memorial & estate prove father Rufus King Herring I',
+      tagline: 'Roseboro lumberman & banker (signed 1918 WWI card, 1912 Geddie marriage & 1919 will); father Rufus K. Herring',
       summary:
-        'Son of Rufus King Herring I and Paulina A. (Westbrook) Herring (proved by his mother’s Feb. 1, 1912 News Dispatch memorial and his Feb. 7, 1912 Sampson County Superior Court administration naming all nine siblings). Educated at Newton Grove Academy and State College (NC State), he built a prominent Roseboro lumber, banking, cotton-ginning, and mill business (commissioning the 1912 NRHP-listed Troy Herring House) before his death from coronary thrombosis on October 22, 1935 at Memorial Hospital in Reidsville, age 52 — resolving the typed "R-T. Herring" error on his 1935 death certificate.',
+        'Son of Rufus King Herring I and Paulina A. (Westbrook) Herring (proved by his mother’s Feb. 1, 1912 News Dispatch memorial, Feb. 7, 1912 Sampson Superior Court administration, and his Sept. 18, 1912 Cumberland County marriage license naming deceased parents "R. K. Herring and Paulina Herring"). Signed his Sept. 12, 1918 WWI draft registration card with his full name "Troy Isaiah Herring" (b. Feb. 2, 1883; "Lumberman / Banking / Farming," Roseboro; wife Susan G. Herring — refuting the 1985 NRHP survey’s "Isaac"/"Isaacs" error). Educated at Newton Grove Academy and State College (NC State), he built a Roseboro lumber, banking, cotton-ginning, and mill business, executed a signed Sampson County will on June 17, 1919 (signature proved Oct. 30, 1935), and died October 22, 1935 in Reidsville, age 52.',
       tidbits: [
         {
-          title: '1912 Paulina Herring Memorial & Estate Solve the "R-T. Herring" Parentage Mystery',
-          text: 'The February 1, 1912 News Dispatch (Clinton, N.C., p. 2) memorial for Mrs. Pauline Herring of Dunn identifies her as the widow of Mr. Rufus K. Herring of Bemans Cross Roads and lists her nine surviving children led by Troy I. Herring and Rufus Herring (in the lumber business at Roseboro), Joseph, Katie, Pauline, Lucy, Eugenia, Vara, and Mary Bell — echoed verbatim six days later when Troy I. Herring qualified as administrator of Paulina A. Herring’s $5,500 estate in Sampson County Superior Court (Feb. 7, 1912, Admin. Book p. 118), proving "R-T. Herring" on Troy’s 1935 death cert was a misreading of R. K. Herring.',
+          title: '1912 Marriage License, Paulina Herring Memorial & Estate Solve the "R-T. Herring" Mystery',
+          text: 'The Feb. 1, 1912 News Dispatch memorial for Mrs. Pauline Herring of Dunn identifies her as widow of Mr. Rufus K. Herring and lists her nine children led by Troy I. Herring; six days later Troy qualified as administrator of Paulina A. Herring’s $5,500 estate (Feb. 7, 1912, Admin. Book p. 118). His Cumberland County marriage license (issued Sept. 17, married Sept. 18, 1912 in Cedar Creek Twp. by Methodist minister J. D. Pegram to Susan M. Geddie of Stedman, dau. of James D. & Catharine Geddie; file #9187, misindexed as "Gray F Herring") independently names him age 29, "the son of R. K. Herring and Paulina Herring" (both dead; initials only — does not expand K. to King), confirming "R-T. Herring" on his 1935 death cert was a clerical error. On March 12, 1917 he also signed as witness ("Troy I Herring" of Roseboro) at B. P. Sandlin & Neta Geddie’s Cedar Creek wedding (file #17570; register p. 47).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Signed 1918 WWI Registration ("Troy Isaiah Herring"), Signed 1919 Will & 1935 Signature Proof',
+          text: 'On Sept. 12, 1918 (Sampson Co. Local Board, Clinton, Form 1 Red, film 005152208 fr. 2591), he signed in full as "Troy Isaiah Herring" (age 35, b. Feb. 2, 1883, "Lumberman / Banking / Farming," Roseboro, nearest relative wife Susan G. Herring — proving "Isaiah" over the 1985 NRHP survey’s "Isaac"; registration alone does not establish military service). On June 17, 1919 he signed a Sampson County Form 11 will ("Troy I Herring," film 007640055 fr. 1058–1060, Will Book 9 p. 218) naming wife Susan G. Herring executrix, devising her the residence tract "deeded to me by A. M. Butler & wife" plus half his personalty, and devising the remainder to interlined son Troy Marvin Herring (predating Rufus Geddie Herring’s 1921 birth). On Oct. 30, 1935 (fr. 1061–1062, Clerk C. L. Fisher), subscribing witness Jesse E. Wilson (noting co-witness L. H. Lee deceased) and W. H. Herring (relationship unspecified) swore to execution and the genuineness of Troy’s signature (proof addresses signature only, not body hand). Cumberland County’s 1935 probate copy (film 007639857 fr. 452–456) carries typed signatures, Susan G. Herring’s application naming Susan & Troy Marvin Herring, and misrenders witness Jesse E. Wilson as "Jesse E. Warren" on fr. 456.',
           confidence: 'verified'
         },
         {
@@ -2330,11 +2335,20 @@
         }
       ],
       chartNotes:
-        'Parentage to Rufus King Herring I and Paulina A. Westbrook is now proved by the Feb. 1, 1912 News Dispatch memorial, Feb. 7, 1912 Sampson Superior Court administration (p. 118), Jan. 26, 1914 final settlement, and brother R. K. Herring’s 1931 obituary — resolving Field 13 "R-T. Herring" on Troy’s 1935 death cert. Note: the 1985 NRHP nomination for the 1912 Troy Herring House in Roseboro misprints his middle name as "Isaac."',
-      nextLookups: ['Archive Sampson County marriage record for Troy Isaiah Herring and Susan Geddie.'],
+        'Parentage to Rufus King Herring I and Paulina A. Westbrook is proved by the Feb. 1, 1912 News Dispatch memorial, Feb. 7, 1912 Sampson Superior Court administration (p. 118), Sept. 17/18, 1912 Cumberland marriage license (file #9187, misindexed "Gray F Herring," naming deceased parents "R. K. Herring and Paulina Herring" — initials only, no expansion of K.), Jan. 26, 1914 settlement, and brother R. K. Herring’s 1931 obit (resolving "R-T. Herring" on Troy’s 1935 death cert). Full signature "Troy Isaiah Herring" on his Sept. 12, 1918 WWI draft card (b. Feb. 2, 1883; registration alone does not prove military service) refutes the 1985 NRHP survey’s "Isaac"/"Isaacs." June 17, 1919 signed Sampson Form 11 will (Book 9 p. 218; predating Rufus Geddie’s 1921 birth) and Oct. 30, 1935 proof (Jesse E. Wilson & W. H. Herring, relationship unspecified) authenticate Troy’s signature only (body hand & interlineation timing open); Cumberland’s 1935 typed copy (film 007639857 fr. 452–456) carries typed signatures and misprints Wilson as "Jesse E. Warren" on fr. 456. Also signed as witness on Mar. 12, 1917 Sandlin–Geddie marriage return (file #17570; register p. 47).',
+      nextLookups: [
+        'Inspect the separate 1935 Sampson estate account file (Ancestry 9061/1611946) for post-1921 settlement provisions for son Rufus Geddie Herring, check Sampson Will Book 9 p. 218 for witness spelling/interlineation, locate the pre-June 1919 A. M. Butler & wife deed for the Roseboro home tract, and search Roseboro/Fayetteville press for signed lumber notices or Coharie Bank reports.'
+      ],
       sources: [
         { label: 'The News Dispatch (Clinton, NC) — Mrs. Pauline Herring Memorial (Feb. 1, 1912, p. 2 via DigitalNC)', url: 'https://newspapers.digitalnc.org/lccn/sn91068085/1912-02-01/ed-1/seq-2.pdf' },
         { label: 'Sampson County Superior Court — Administration of Paulina A. Herring Estate (Feb. 7, 1912, p. 118 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/004779648_00173' },
+        { label: 'Cumberland County Marriage License & Return — Troy I. Herring & Susan M. Geddie (Sept. 17–18, 1912, file #9187, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60548/images/42091_329784-00516' },
+        { label: 'Cumberland County Brides’ Marriage Register p. 47 — Geddie Files #9187 (1912) & #17570 (1917) (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60548/images/42091_329801-00176' },
+        { label: 'Cumberland County Marriage Return — B. P. Sandlin & Neta Geddie (Witness Troy I. Herring, Mar. 12, 1917, file #17570, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60548/images/42091_329785-01043' },
+        { label: 'WWI Draft Registration Card — Troy Isaiah Herring (Signed Sept. 12, 1918, Sampson Co., NC, film 005152208 fr. 2591, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/6482/images/005152208_02591' },
+        { label: 'Sampson County Original Wills — Troy I. Herring Signed Will (June 17, 1919, Book 9 p. 218, film 007640055 fr. 1059, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640055_01059' },
+        { label: 'Sampson County Superior Court — Witness Testimony & Signature Proof for Troy I. Herring (Oct. 30, 1935, fr. 1062, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640055_01062' },
+        { label: 'Cumberland County Probate — Susan G. Herring Application & Typed Copy of Sampson Probate (Oct. 30, 1935, fr. 455, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007639857_00455' },
         { label: 'The Fayetteville Observer — Troy I. Herring Obituary (Oct. 23, 1935, p. 1)', url: 'https://www.newspapers.com/image/1387887424/' },
         { label: 'The News & Observer — Troy I. Herring Obituary (Oct. 24, 1935, p. 2)', url: 'https://www.newspapers.com/image/651300710/' },
         { label: 'The Fayetteville Observer — Brother R. K. Herring Obituary (Mar. 28, 1931, p. 2)', url: 'https://www.newspapers.com/image/1389252312/' },
@@ -3233,7 +3247,7 @@
         }
       ],
       chartNotes:
-        '1860 Honeycutts census (line 22: Rufus R[?], 12, attended school; apparent R after Rufus, no relationship column, no occupation carried down), April 5, 1880 Joseph Herring estate application (initial after Rufus inconclusive at enlargement), and Feb. 1, 1912 News Dispatch memorial for widow Pauline Herring establish his paternity under Joseph Herring and fatherhood of Troy I. Herring. Oct. 1, 1898 Sampson County year’s-support report ("Herring, R. K. 1898," film 007384325 frames 1320–1322: unnamed widow + 6 family members, $149 deficiency, endorsed "Paid") is a probable match by initials, county, and year without naming Paulina or excluding anyone from the 1912/1914 nine-heir estate. NCGS Sampson index neighbors (Richard L 1939, R Ira 1967, R K 1898, R Liv 1956, R N 1884) differ in order from film 007384325 (Owen 1309–1319, R. K. 1320–1322, R. N. 1323). Note: death c. 1897 ("about fifteen years ago" in Feb. 1912) vs. Oct. 1898 probate report.',
+        '1860 Honeycutts census (line 22: Rufus R[?], 12, attended school; apparent R after Rufus, no relationship column, no occupation carried down), April 5, 1880 Joseph Herring estate application (initial after Rufus inconclusive at enlargement), Feb. 1, 1912 News Dispatch memorial for widow Pauline Herring, and son Troy I. Herring’s Sept. 17/18, 1912 Cumberland marriage license (file #9187, misindexed "Gray F Herring," explicitly naming deceased parents "R. K. Herring and Paulina Herring" — initials only, does not expand K. to King) establish his paternity under Joseph Herring and fatherhood of Troy I. Herring. Oct. 1, 1898 Sampson County year’s-support report ("Herring, R. K. 1898," film 007384325 frames 1320–1322: unnamed widow + 6 family members, $149 deficiency, endorsed "Paid") is a probable match by initials, county, and year without naming Paulina or excluding anyone from the 1912/1914 nine-heir estate. NCGS Sampson index neighbors (Richard L 1939, R Ira 1967, R K 1898, R Liv 1956, R N 1884) differ in order from film 007384325 (Owen 1309–1319, R. K. 1320–1322, R. N. 1323). Note: death c. 1897 ("about fifteen years ago" in Feb. 1912) vs. Oct. 1898 probate report.',
       nextLookups: [
         'Inspect Sampson County’s October 1898 recorded Year’s Support book and administrator/inventory dockets for a complete copy of R. K. Herring’s estate naming widow Paulina and exact death date, plus Hall and Piney Grove townships on the 1880 Sampson census (preceding NARA T9 roll 982).'
       ],
@@ -3242,6 +3256,7 @@
         { label: 'Sampson County Probate — Estate of Joseph Herring (Apr. 5, 1880, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007384325_00935' },
         { label: 'Sampson County Estate Papers — R. K. Herring Widow’s Year’s-Support Report (Oct. 1, 1898, film 007384325 fr. 1321, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007384325_01321' },
         { label: 'NCGS — North Carolina Estate Files, Sampson County Index (R K Herring 1898 & Flanking Entries)', url: 'https://www.ncgenealogy.org/north-carolina-estate-files-sampson-county-index/' },
+        { label: 'Cumberland County Marriage License & Return — Troy I. Herring & Susan M. Geddie (Names Parents R. K. & Paulina Herring, Sept. 18, 1912, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60548/images/42091_329784-00516' },
         { label: 'The News Dispatch (Clinton, NC) — Mrs. Pauline Herring Memorial (Feb. 1, 1912, p. 2 via DigitalNC)', url: 'https://newspapers.digitalnc.org/lccn/sn91068085/1912-02-01/ed-1/seq-2.pdf' },
         { label: 'Find a Grave — Sampson County, NC (Rufus King Herring)', url: 'https://www.findagrave.com/' }
       ]
@@ -3814,10 +3829,10 @@
         }
       ],
       chartNotes:
-        'Jesse Bryant’s 1818 will (oath Oct. 28, 1822) proves son William Bryant, and 1850/1860 Marion censuses document William (76/81) & Rebecca (63/73); William’s middle initial "H.", exact death date, and link to Stephen D. Bryant remain unproved by primary probate. Additional investigative leads (cited only, not archived as scans): (1) W. W. Sellers’ 1902 History of Marion County (Emory copy: pp. 197, 394, 475–476, 488–489 — same single-author retrospective compilation as pp. 198–199, NOT independent proof) places William above Ebenezer Church, estimates death 25–30 years earlier at age 89 (conflicting with a precise 1860 death), names Rebecca Miller and "oldest" son John M. Bryant, notes two Lane marriages in successive Bryant generations (p. 394), repeats the Widow Miller / Norton account alongside a separate William Bryant of Horry + Sarah Ann Norton / Evans Bryant + Mary Norton alliance (pp. 475–476), and leaves uncertain whether Nat or Elias Miller married an Atkinson daughter (pp. 488–489); (2) 1850 Marion p. 132 (M432/856 n135, dwellings 984–985: William & Sarah 34 + William 11, then Evan 40 & Mary 35 — no maiden names shown; keep strictly distinct from William & Rebecca on p. 168 and do not assign either William to an 1840 row by name alone); (3) 1850 Marion p. 141 (n144: John 45 & Jane 42, then separate dwelling/family at line 3 starting with Solomon 21, Mary, Pinkney, Telatha [?], Cherry, David, Hugh) bracketed by neighborhood locators on p. 140 (n143, Martha Dorman 50) & p. 142 (n145, Mary Johnson 55 & Elijah Rogers 45 — paralleling the 1840 sheet 9 sequence for land-boundary testing only, neither William nor Rebecca appears here), plus 1860 Catfish p. 176 (M653/1223 n178, dwelling 1388/1375: John M. 55 & Jane 50 with Solomon, Cherry, David, H. G. — no proof of descent from William & Rebecca); (4) 1920 Dillon Co. SC death index #20242 (Vol. 35, Mary S. Bryant, d. Sept. 30, 1920, age code 534 = 34 yrs) conflicts sharply with the Bryant-Lane cemetery transcription (Mary Bryant, same death day, b. June 1835 = age 85) — do NOT merge identities or link either to 1850 p. 141 Mary without inspecting cert #20242 and the marker.',
+        'Jesse Bryant’s 1818 will (oath Oct. 28, 1822) proves son William Bryant, and 1850/1860 Marion censuses document William (76/81) & Rebecca (63/73); William’s middle initial "H.", exact death date, and link to Stephen D. Bryant remain unproved by primary probate. Additional investigative leads (cited only, not archived as scans): (1) W. W. Sellers’ 1902 History of Marion County (Emory copy: pp. 197, 394, 475–476, 488–489 — same single-author retrospective compilation as pp. 198–199, NOT independent proof) places William above Ebenezer Church, estimates death 25–30 years earlier at age 89 (conflicting with a precise 1860 death), names Rebecca Miller and "oldest" son John M. Bryant, notes two Lane marriages in successive Bryant generations (p. 394), repeats the Widow Miller / Norton account alongside a separate William Bryant of Horry + Sarah Ann Norton / Evans Bryant + Mary Norton alliance (pp. 475–476), and leaves uncertain whether Nat or Elias Miller married an Atkinson daughter (pp. 488–489); (2) 1850 Marion p. 132 (M432/856 n135, dwellings 984–985: William & Sarah 34 + William 11, then Evan 40 & Mary 35 — no maiden names shown; keep strictly distinct from William & Rebecca on p. 168 and do not assign either William to an 1840 row by name alone); (3) 1850 Marion p. 141 (n144: John 45 & Jane 42, then separate dwelling/family at line 3 starting with Solomon 21, Mary, Pinkney, Telatha [?], Cherry, David, Hugh) bracketed by neighborhood locators on p. 140 (n143, Martha Dorman 50) & p. 142 (n145, Mary Johnson 55 & Elijah Rogers 45 — paralleling the 1840 sheet 9 sequence for land-boundary testing only, neither William nor Rebecca appears here), plus 1860 Catfish p. 176 (M653/1223 n178, dwelling 1388/1375: John M. 55 & Jane 50 with Solomon, Cherry, David, H. G. — no proof of descent from William & Rebecca); (4) 1920 Dillon Co. SC death index #20242 (Vol. 35, Mary S. Bryant, d. Sept. 30, 1920, age code 534 = 34 yrs) conflicts sharply with the Bryant-Lane cemetery transcription (Mary Bryant, same death day, b. June 1835 = age 85) — do NOT merge identities or link either to 1850 p. 141 Mary without inspecting cert #20242 and the marker; (5) undated Antioch Baptist Church (Marion, org. 1829) membership transcription (William Snipes, 1999) lists a William Bryant (d. 1868) and Rebecca Bryant (d. 1869) on separate alphabetical male/female lists — NO ages, spousal link, or parentage stated; do NOT attribute 1868/1869 without inspecting the original 1851–1878 Furman microfilm register.',
       nextLookups: [
         'Search SCDAH Marion District records: L 34015 (Magistrates Court civil dockets 1841–47 for constable executions/returns), L 34005 (judgment index 1800–70), L 34012 (marriage license transcript 1800–59), L 34008 (estate papers incl. Jesse Bryant roll 33/116 for a signed receipt by Wm and William’s post-July 1860 estate), L 34017/L 34007 (equity), and L 34001/L 34004 (conveyances & plats to test boundaries near John Bryant, Dorman, Watson, Johnson, and Rogers).',
-        'Inspect original Dillon Co. SC death certificate #20242 (Sept. 30, 1920, Mary S. Bryant) and Bryant-Lane cemetery marker photographs to resolve the age 34 vs. 85 conflict.'
+        'Inspect original Marion Antioch Baptist Church records (1851–1878, Furman Univ. SC Baptist microfilm) for any 1868–69 conference minutes/memorials distinguishing William & Rebecca from namesakes, plus Dillon Co. SC death cert #20242 (Sept. 30, 1920, Mary S. Bryant) and Bryant-Lane cemetery marker photographs.'
       ],
       sources: [
         { label: 'Marion District, SC Will Book 1, p. 204 — Jesse Bryant Will (1818/1822, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9080/images/007649025_00128' },
@@ -3829,7 +3844,9 @@
         { label: '1850 U.S. Census — Marion District, SC, p. 141 (John & Jane Bryant / Separate Solomon Entry Lead, Internet Archive)', url: 'https://archive.org/download/populationschedu0856unix/page/n144.jpg' },
         { label: '1850 U.S. Census — Marion District, SC, p. 142 (Mary Johnson & Elijah Rogers Neighborhood Locator Only, Internet Archive)', url: 'https://archive.org/download/populationschedu0856unix/page/n145.jpg' },
         { label: '1860 U.S. Census — Marion District (Catfish), SC, p. 176 (John M. & Jane Bryant Household Lead Only, Internet Archive)', url: 'https://archive.org/download/populationschedu1223unix/page/n178.jpg' },
-        { label: 'SC Board of Health Death Index 1915–1924 (Part 3, p. 86 — Dillon #20242 Mary S. Bryant Age-34 vs. Age-85 Conflict Lead, SC DPH)', url: 'https://dph.sc.gov/sites/scdph/files/docs/VitalRecords/Docs/SCDeathIndexes/SCDeathIndexes-B-1915-1924_2.pdf#page=86' }
+        { label: 'SC Board of Health Death Index 1915–1924 (Part 3, p. 86 — Dillon #20242 Mary S. Bryant Age-34 vs. Age-85 Conflict Lead, SC DPH)', url: 'https://dph.sc.gov/sites/scdph/files/docs/VitalRecords/Docs/SCDeathIndexes/SCDeathIndexes-B-1915-1924_2.pdf#page=86' },
+        { label: 'SCIWAY3 / Marion Antioch Baptist Roll Transcription (Unverified 1868/1869 Separate-List Lead Only)', url: 'https://www.sciway3.net/proctor/marion/church/Antioch_Baptist.html' },
+        { label: 'Furman University — SC Baptist Collection Microfilm Guide (Marion Antioch 1851–1878 Locator)', url: 'https://libguides.furman.edu/special-collections/sc-baptist-collection/microfilm' }
       ]
     },
 
@@ -3867,10 +3884,10 @@
         }
       ],
       chartNotes:
-        '1850 and 1860 Marion censuses confirm Rebecca with William Bryant (born c. 1786–87, Marion, S.C.); maiden surname Miller, 1802 marriage, and link to Stephen D. Bryant remain provisional. Additional investigative leads (cited only, not archived as scans): (1) W. W. Sellers’ 1902 History of Marion County (Emory copy: pp. 197, 394, 475–476, 488–489 — single-author retrospective compilation, NOT independent proof) names Rebecca Miller as wife of William Bryant (above Ebenezer Church, d. at age 89, oldest son John M. Bryant), notes two Bryant–Lane marriages (p. 394), states William Norton married a "Widow Miller, maiden name not known" with four Miller children (Nathaniel, Elias, Rebecca m. old William Bryant, Martha m. old Moses Wise) alongside a separate alliance of Sarah Ann Norton with William Bryant of Horry (pp. 475–476), and leaves uncertain whether Nat or Elias Miller married an Atkinson daughter (pp. 488–489 — does NOT prove an Atkinson mother for Rebecca); (2) 1850 Marion p. 132 (n135: separate William & Sarah / Evan & Mary Bryant — keep distinct from William & Rebecca on p. 168), 1850 p. 141 (n144: John 45 & Jane 42 + separate Solomon 21 entry, bracketed by neighborhood locators Martha Dorman on p. 140 [n143] & Mary Johnson / Elijah Rogers on p. 142 [n145]), and 1860 Catfish p. 176 (n178: John M. 55 & Jane 50 with Solomon, Cherry, David, H. G. — neighboring Miller household on lines 18–28 offers no direct link to Rebecca, and no descent from William & Rebecca is proved); (3) 1920 Dillon Co. SC death index #20242 (Mary S. Bryant, Sept. 30, 1920, age code 534 = 34 yrs) conflicts with the Bryant-Lane cemetery transcription (Mary Bryant, same death day, b. June 1835 = age 85) — do NOT merge identities or link to William & Rebecca without inspecting cert #20242 and the marker.',
+        '1850 and 1860 Marion censuses confirm Rebecca with William Bryant (born c. 1786–87, Marion, S.C.); maiden surname Miller, 1802 marriage, and link to Stephen D. Bryant remain provisional. Additional investigative leads (cited only, not archived as scans): (1) W. W. Sellers’ 1902 History of Marion County (Emory copy: pp. 197, 394, 475–476, 488–489 — single-author retrospective compilation, NOT independent proof) names Rebecca Miller as wife of William Bryant (above Ebenezer Church, d. at age 89, oldest son John M. Bryant), notes two Bryant–Lane marriages (p. 394), states William Norton married a "Widow Miller, maiden name not known" with four Miller children (Nathaniel, Elias, Rebecca m. old William Bryant, Martha m. old Moses Wise) alongside a separate alliance of Sarah Ann Norton with William Bryant of Horry (pp. 475–476), and leaves uncertain whether Nat or Elias Miller married an Atkinson daughter (pp. 488–489 — does NOT prove an Atkinson mother for Rebecca); (2) 1850 Marion p. 132 (n135: separate William & Sarah / Evan & Mary Bryant — keep distinct from William & Rebecca on p. 168), 1850 p. 141 (n144: John 45 & Jane 42 + separate Solomon 21 entry, bracketed by neighborhood locators Martha Dorman on p. 140 [n143] & Mary Johnson / Elijah Rogers on p. 142 [n145]), and 1860 Catfish p. 176 (n178: John M. 55 & Jane 50 with Solomon, Cherry, David, H. G. — neighboring Miller household on lines 18–28 offers no direct link to Rebecca, and no descent from William & Rebecca is proved); (3) 1920 Dillon Co. SC death index #20242 (Mary S. Bryant, Sept. 30, 1920, age code 534 = 34 yrs) conflicts with the Bryant-Lane cemetery transcription (Mary Bryant, same death day, b. June 1835 = age 85) — do NOT merge identities or link to William & Rebecca without inspecting cert #20242 and the marker; (4) undated Marion Antioch Baptist roll transcription (William Snipes, 1999) lists Rebecca Bryant (d. 1869) and William Bryant (d. 1868) on separate alphabetical lists with NO ages, spousal link, or maiden name — do NOT attribute 1869 without checking the original 1851–1878 Furman microfilm register.',
       nextLookups: [
         'Investigate SCDAH Horry County L 26062/L 26065/L 26068 estate papers, bonds, and inventories from 1803 (for the reported 1805 William Norton will, box 6 bundle 3), Marion L 34008/L 34012/L 34001 records, and old Millers / Macedonia (Mullins) church & Simeon Campbell papers for the Bishop Asbury deed and Rebecca’s Miller parentage.',
-        'Inspect Dillon Co. SC death cert #20242 (Sept. 30, 1920, Mary S. Bryant) and Bryant-Lane cemetery marker photographs to resolve the age 34 vs. 85 discrepancy.'
+        'Inspect original Marion Antioch Baptist Church records (1851–1878, Furman Univ. SC Baptist microfilm) for any 1868–69 conference notices, plus Dillon Co. SC death cert #20242 (Sept. 30, 1920, Mary S. Bryant) and Bryant-Lane cemetery marker photographs.'
       ],
       sources: [
         { label: '1850 U.S. Census — Marion District, SC (William & Rebecca Bryant, Internet Archive)', url: 'https://archive.org/download/populationschedu0856unix/page/n171.jpg' },
@@ -3881,6 +3898,8 @@
         { label: '1850 U.S. Census — Marion District, SC, p. 142 (Mary Johnson & Elijah Rogers Neighborhood Locator Only, Internet Archive)', url: 'https://archive.org/download/populationschedu0856unix/page/n145.jpg' },
         { label: '1860 U.S. Census — Marion District (Catfish), SC, p. 176 (John M. & Jane Bryant Household Lead Only, Internet Archive)', url: 'https://archive.org/download/populationschedu1223unix/page/n178.jpg' },
         { label: 'SC Board of Health Death Index 1915–1924 (Part 3, p. 86 — Dillon #20242 Mary S. Bryant Age-34 vs. Age-85 Conflict Lead, SC DPH)', url: 'https://dph.sc.gov/sites/scdph/files/docs/VitalRecords/Docs/SCDeathIndexes/SCDeathIndexes-B-1915-1924_2.pdf#page=86' },
+        { label: 'SCIWAY3 / Marion Antioch Baptist Roll Transcription (Unverified 1868/1869 Separate-List Lead Only)', url: 'https://www.sciway3.net/proctor/marion/church/Antioch_Baptist.html' },
+        { label: 'Furman University — SC Baptist Collection Microfilm Guide (Marion Antioch 1851–1878 Locator)', url: 'https://libguides.furman.edu/special-collections/sc-baptist-collection/microfilm' },
         { label: 'FamilySearch — Marion District, SC Records & 1860 Census', url: 'https://www.familysearch.org/' }
       ]
     },
@@ -4295,12 +4314,16 @@
           notes: 'Leaves Catfish Creek plantation to daughter Smithy, remainder for life to wife Mourning Briant, then equal division among ten children including Wm [William] Briant.'
         }
       ],
-      chartNotes: 'Marion Will Book 1, p. 204 proves wife Mourning Briant, son Wm Briant, Catfish Creek plantation, and death before Oct. 28, 1822 (correcting Nov. 7, 1822; recorded June 15, 1829).',
+      chartNotes: 'Marion Will Book 1, p. 204 proves wife Mourning Briant, son Wm Briant, Catfish Creek plantation, and death before Oct. 28, 1822 (correcting Nov. 7, 1822; recorded June 15, 1829). Additional investigative leads (cited only, not archived as scans): (1) 1786 Prince George tax return transcription (Capt. Stephen Godbold’s 2nd co., Victoria Proctor 1997) lists taxpayer #4 "Jesse Brian" with 50 land / 0 enslaved (beware flattened web text fusing 50+0 into 500; do not equate 50a with John Smith’s 100a bequest), alongside #11 Willis Finlea, two separate John Smiths (175a & Sr. 1,450a), and Saml Smith — no original return, kinship, or military proof; (2) SCDAH General Assembly petition 1788-41-01 (P 36, series S165015, Little Pee Dee navigation) carries competing transcription readings "Jesse Bryan? Broyer?" between William & Benjamin Morris near Thomas Harllee & Thomas Ammons (Feb. 26, 1788 Act No. 1395 Sec. L, Statutes IX pp. 307, 318–319 names Ammons & Jesse Bathea as commissioners without naming a Jesse Bryan or linking to petition 41 — signature leaf inaccessible; neither autograph nor identity established!); (3) 1790 SC Heads of Families p. 54 (Prince Georges Parish) lists James Crawford, Willis Finkley, and Stephen Godbolt (companion to Jesse Bryan p. 53; comparison only — does not prove 1818 will witness identities).',
       nextLookups: [
-        'Check South Carolina Revolutionary Audited Accounts (Stub Indents) for any Patriot service by Jesse Bryant of Marion / Liberty Precinct.'
+        'Inspect SCDAH petition S165015 (1788 no. 41) signature page to resolve "Bryan" vs. "Broyer", check SCDAH Marion L 34014 rough journals (1810–25, around Oct. 28 / Nov. 7, 1822), L 34011 sale/inventory books, L 34008 rolls 33 & 116 separately, and check SC Revolutionary Audited Accounts (Stub Indents) for Patriot service.'
       ],
       sources: [
         { label: 'Marion District, SC Will Book 1, p. 204 — Jesse Bryant Will (1818/1822, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9080/images/007649025_00128' },
+        { label: 'SCIWAY3 — 1786 Prince George Tax Return Transcription (Capt. Stephen Godbold’s Co.: Jesse Brian, Willis Finlea & Smiths — Lead Only)', url: 'https://www.sciway3.net/proctor/marion/census/Marion1786Tax.html' },
+        { label: 'SCIWAY3 — 1788 Little Pee Dee Navigation Petition 1788-41-01 Transcription (Disputed "Jesse Bryan? Broyer?" Lead Only)', url: 'https://www.sciway3.net/proctor/marion/census/Marion1788Petition.html' },
+        { label: 'Statutes at Large of South Carolina, Vol. IX — Act No. 1395 Sec. L (Feb. 26, 1788 Little Peedee Commissioners Context Only, Internet Archive)', url: 'https://archive.org/details/statutesatlargeo09edit/page/318/mode/2up' },
+        { label: '1790 U.S. Census — Heads of Families, South Carolina, p. 54 (Willis Finkley, James Crawford & Stephen Godbolt Comparison Lead, Census.gov)', url: 'https://www2.census.gov/library/publications/decennial/1790/heads-of-families-south-carolina.pdf#page=54' },
         { label: 'South Carolina Department of Archives and History — Marion District Wills (1818/1822)', url: 'https://scdah.sc.gov/' },
         { label: 'W. W. Sellers, A History of Marion County, South Carolina (1902)', url: 'https://archive.org/' }
       ]
@@ -4354,13 +4377,14 @@
           notes: 'Leaves Catfish Creek plantation to daughter Smithy, remainder for life to wife Mourning Briant, then equal division among ten children including Wm [William] Briant.'
         }
       ],
-      chartNotes: 'John Smith’s 1797 will (Will Book 1 p. 19) and Jesse Bryant’s 1818 will (p. 204) directly prove her Smith parentage and marriage to Jesse Bryant. Neither will uses "Nancy," and her maternity of son William remains candidate-parent.',
+      chartNotes: 'John Smith’s 1797 will (Will Book 1 p. 19) and Jesse Bryant’s 1818 will (p. 204) directly prove her Smith parentage and marriage to Jesse Bryant. Neither will uses "Nancy," and her maternity of son William remains candidate-parent. Tax-comparison lead (cited only): Victoria Proctor’s 1997 transcription of Capt. Stephen Godbold’s 1786 Prince George tax company lists taxpayer #4 "Jesse Brian" (50 land, 0 enslaved — do not equate with John Smith’s 100a bequest), #11 Willis Finlea, two distinct John Smith entries (#43, 175 land; #44 "John Smith Sr.", 1,450 land — preserve distinction when tracing the Evan Evans plantation), and Saml Smith; Mourning herself is not listed and no original return or kinship is established here.',
       nextLookups: [
-        'Verify John Smith’s South Carolina Revolutionary Audited Account (Stub Indent) to corroborate DAR Patriot service.'
+        'Verify John Smith’s South Carolina Revolutionary Audited Account (Stub Indent), search Marion conveyances & SCDAH L 34008/L 34011/Ordinary’s real estate book p. 103 (May 1830) for Mourning’s signed acknowledgment or dower release, and verify which 1786 John Smith held the Evan Evans tract.'
       ],
       sources: [
         { label: 'Marion District, SC Will Book 1, pp. 18–20 — John Smith Will (June 10, 1797 / Jan. 20, 1802, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9080/images/007649025_00034' },
         { label: 'Marion District, SC Will Book 1, p. 204 — Jesse Bryant Will (1818/1822, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9080/images/007649025_00128' },
+        { label: 'SCIWAY3 — 1786 Prince George Tax Return Transcription (Capt. Stephen Godbold’s Co.: Jesse Brian & Two John Smiths — Lead Only)', url: 'https://www.sciway3.net/proctor/marion/census/Marion1786Tax.html' },
         { label: 'Daughters of the American Revolution (DAR Ancestor Search — John Smith)', url: 'https://services.dar.org/' }
       ]
     },
@@ -4376,13 +4400,18 @@
       branch: 'herring',
       generation: 8,
       status: 'strong-lead',
-      tagline: 'Son Richard named in John Herring’s will',
+      tagline: 'Son Richard in John Herring’s 1773 will; co-petitioner with John Devane in 1788 NC Assembly journals',
       summary:
-        'The typed will gives Richard a feather bed and names an enslaved woman, Sally, in the same bequest. A different son, John, is executor.',
+        'Named son Richard Herring in John Herring’s Oct. 23, 1773 New Hanover County will (proved Apr. 1774, bequeathing a feather bed and enslaved woman Sally; brother John sole executor). Printed 1788 North Carolina General Assembly records (State Records of NC XXI, pp. 108, 168–169, 177, 436) name John Devane and Richard Herring as co-petitioners regarding the Revolutionary Black River gun works (linking their report to Tim. Bloodworth) — though neither surviving printed journal supplies an autograph, and linking the 1773 will legatee conclusively to the 1776 gun-works petitioner and 1785/1802 Lisbon commissioner still requires original deed and probate proof.',
       tidbits: [
         {
           title: 'Named Son in John Herring’s 1773/1774 New Hanover County Will',
-          text: 'John Herring’s will (dated October 23, 1773; proved April Court 1774) explicitly names son Richard Herring alongside executor-son John and daughters Sarah Treadwell and Martha Hawes; linking this Richard conclusively to the 1776 gun factory (NC Marker I-44) and 1784 Sampson County commission requires corroborating land and estate records.',
+          text: 'John Herring’s will (dated October 23, 1773; proved April Court 1774) explicitly names son Richard Herring alongside executor-son John and daughters Sarah Treadwell and Martha Hawes; linking this Richard conclusively to the 1776 gun factory (NC Marker I-44) and 1784/1785 Sampson County commissions requires corroborating land and estate records.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Nov.–Dec. 1788 NC Assembly Journals & Legislative Memorandum (John Devane & Richard Herring Petition)',
+          text: 'Printed State Records of North Carolina Vol. XXI record the House of Commons on Nov. 26, 1788 receiving from the Senate "the Petition of John Devane & Richard Herring" and referring it to Propositions and Grievances (p. 108), listing their report among those returned with Senate concurrence on Dec. 5, 1788 (p. 177; following the Dec. 5 committee report on pp. 168–169 reciting £1,000 drawn, deliveries, lost vouchers, and destruction of the gun factory under Chairman Thomas Person), and noting in an undated Memorandum of Legislative Papers (p. 436): "Rept. J. Devane & R. Herring, Tim. Bloodworth." Seven matching NC State Archives clerk’s journal pages are indexed via TranscribeNC (House GA.HRJ.66.27.005 fr. 348, 531–532, 555, 599; Senate GA.SJ.66.28.006 fr. 260, 426). Caveats: printed/clerk’s minutes supply no actual signed petition, autograph, or custody statement; meanwhile Oct. 31, 1832 New Hanover Superior Court testimony by James Devane & James Lee (SRNC XV pp. 784–789, cited by NC Marker I-44) recalls the June 1776 Black River public gun works without naming Richard Herring.',
           confidence: 'verified'
         }
       ],
@@ -4395,15 +4424,39 @@
           type: 'probate',
           citation: 'North Carolina, Wills and Probate Records — New Hanover County (Oct. 23, 1773 / Apr. 1774, FamilySearch)',
           notes: 'Typed copy naming a son Richard. The testator’s son John is the sole executor.'
+        },
+        {
+          file: 'sources/richard-herring-1788-nc-house-petition-p108.jpg',
+          thumb: 'sources/thumbs/richard-herring-1788-nc-house-petition-p108.jpg',
+          title: 'NC House of Commons Referral of John Devane & Richard Herring Petition — Nov. 26, 1788 (State Records XXI, p. 108)',
+          year: 1788,
+          type: 'vital',
+          citation: 'The State Records of North Carolina, Vol. XXI (1788–90), p. 108 (Nov. 26, 1788; cf. Dec. 5 concurrence p. 177, Cornell / Internet Archive)',
+          notes: 'Printed House minutes receiving from the Senate the Petition of John Devane & Richard Herring and referring it to Propositions and Grievances (returned with Senate concurrence Dec. 5 on p. 177); no original petition or autograph.'
+        },
+        {
+          file: 'sources/richard-herring-nc-legislative-memo-p436.jpg',
+          thumb: 'sources/thumbs/richard-herring-nc-legislative-memo-p436.jpg',
+          title: 'Memorandum of Legislative Papers ("Rept. J. Devane & R. Herring, Tim. Bloodworth") — State Records XXI, p. 436',
+          year: 1788,
+          type: 'vital',
+          citation: 'The State Records of North Carolina, Vol. XXI (1788–90), p. 436 (Memorandum of Legislative Papers, heading p. 434, Cornell / Internet Archive)',
+          notes: 'Undated legislative memorandum pairing "Rept. J. Devane & R. Herring" with Tim. Bloodworth (manuscript GA.HRJ.66.27.005 fr. 599 reads "Ditto J. Devan & R Herring / Tim: Bloodworth"); specifies neither authorship nor custody.'
         }
       ],
       chartNotes:
-        'The 1773/1774 will does not identify Richard’s mother, wife, or son. His identity as the arms maker and commissioner needs an independent link. Collateral Sampson leads (cited only, not archived as scans): 1820 Sampson pp. 282–283 (M33/85 #page=214) list Stephen, Enoch, and Gabriel Herring in succession followed by Treadwell, Charity Vann, and Solomon Johnson (district comparison only, no relationships stated); two uninspected NC DAR Bible citations for Gabriel Herring (1767–1845) & Jannet Andres (DAR NC:S1:V268 p. 28, Memory Aldridge Lester; NC:S1:V178 p. 37, Stamp Defiance Chapter) plus Pender County’s W. Dallas Herring Collection (John, John Senior, Gabriel, Enoch, Stephen, Meredith & Owen Richard microfiche) require direct inspection before treating as independent proof.',
+        'The 1773/1774 will does not identify Richard’s mother, wife, or son. The 1788 NC Assembly minutes (SRNC XXI pp. 108, 168–169, 177, 436; manuscript clerk’s journals GA.HRJ.66.27.005 fr. 348, 531–532, 555, 599 & GA.SJ.66.28.006 fr. 260, 426) document co-petitioner Richard Herring with John Devane (no autograph or separate petition yet located), while Oct. 31, 1832 New Hanover Superior Court testimony by James Devane & James Lee (SRNC XV pp. 784–789, NC Marker I-44 context) recalls the June 1776 Black River public gun works WITHOUT naming Richard Herring. Deed-abstract index leads (abstracts only — no verified signatures or wife’s name): Sampson DB 12 p. 4 (Jan. 25, 1802, Richard as Lisbon commissioner to Enoch Herring, lot 48, 30s; cf. Dec. 29, 1785 Lisburn Act ch. LXI, SRNC XXIV p. 776), DB 14 p. 283 & DB 12 p. 307 (July 22, 1803, David Dodd indexed as "only surviving town commissioner" — verify original, cannot fix death date!), and Jan. 22, 1802 Black River father-to-son gifts (DB 11 p. 524 to Enoch 120a, DB 11 p. 546 to Gabriel 598a, DB 12 p. 5 to Stephen 137a; cf. DB 12 p. 21 for John same date & patents NH 1596/1597/2080, Sampson 251). Collateral leads: 1820 Sampson pp. 282–283 (M33/85 #page=214: Stephen, Enoch, Gabriel Herring + Treadwell, no relationships stated); two uninspected NC DAR Bible citations for Gabriel Herring & Jannet Andres (V268 p. 28, V178 p. 37) and Pender County’s W. Dallas Herring Collection.',
       nextLookups: [
-        'Photograph NC Highway Historical Marker I-44 ("Gun Factory"), archive Richard Herring’s 1802/1803 Sampson probate records, and inspect the NC DAR Gabriel Herring Bible copies (V268 p. 28; V178 p. 37) and Pender Library’s W. Dallas Herring Collection.'
+        'Search NC State Archives loose 1788 General Assembly petitions/committee papers (Nov. 26 & Dec. 5, 1788 under Herring, Devane, Tim. Bloodworth & Thomas Person) and inspect manuscript images for the 7 clerk’s journal pages (GA.HRJ.66.27.005 fr. 348, 531–532, 555, 599; GA.SJ.66.28.006 fr. 260, 426).',
+        'Pull original Sampson deeds DB 11 pp. 524, 546, DB 12 pp. 4, 5, 21, 307, DB 14 p. 283 (executed Lisbon lot 48 certificate/plat, wife dower release, Dodd "surviving commissioner" wording), original 1765/1774 Thomas Devane will, NC Marker I-44 photo, Richard’s 1802/1803 probate records, NC DAR Gabriel Herring Bible copies (V268 p. 28; V178 p. 37), and Pender Library’s W. Dallas Herring Collection.'
       ],
       sources: [
         { label: 'FamilySearch — John Herring Last Will & Testament (Oct. 23, 1773 / Apr. 1774, New Hanover Co., NC)', url: 'https://www.familysearch.org/ark:/61903/3:1:3QHJ-1QMB-X99M' },
+        { label: 'State Records of North Carolina, Vol. XXI — NC House Referral & Concurrence on Devane & Herring Petition (Nov. 26 & Dec. 5, 1788, pp. 106–108, 177, Internet Archive)', url: 'https://archive.org/details/cu31924032284113/page/n119/mode/1up' },
+        { label: 'State Records of North Carolina, Vol. XXI — Memorandum of Legislative Papers ("Rept. J. Devane & R. Herring, Tim. Bloodworth", pp. 434–436, Internet Archive)', url: 'https://archive.org/details/cu31924032284113/page/n447/mode/1up' },
+        { label: 'State Records of North Carolina, Vol. XV — Oct. 31, 1832 Testimony of James Devane & James Lee on Black River Gun Works (Context Lead Only — Herring Unnamed, pp. 784–789, Internet Archive)', url: 'https://archive.org/details/cu31924032284055/page/n808/mode/1up' },
+        { label: 'NC State Archives / TranscribeNC — 1788 General Assembly Clerk’s Journals (Seven-Page Locator: GA.HRJ.66.27.005 & GA.SJ.66.28.006)', url: 'https://fromthepage.com/ncdcr-ncarchives/america-250/sr-66-27-gasr-journals-vol5/display/35449799' },
+        { label: 'GenealogyFacts — Sampson County Herring Deed Abstracts (1802–03 Lisbon Lots 48/32 & Black River Gifts Index Lead Only)', url: 'https://www.genealogyfacts.org/GFData/NC/NCSampson/NCSampson_County_Deeds_Herring.htm' },
         { label: '1820 U.S. Census — Sampson County, NC, pp. 282–283 (Stephen, Enoch & Gabriel Herring / Treadwell Comparison Lead, Internet Archive)', url: 'https://archive.org/download/populationsc18200085unit/populationsc18200085unit.pdf#page=214' },
         { label: 'Yancey Family Genealogy — NC DAR Herring Bible Finding List (Gabriel Herring & Jannet Andres Collateral Locator)', url: 'https://yanceyfamilygenealogy.org/Family_Bibles_starting_with_letter/H/HERRING.htm' },
         { label: 'Pender County Public Library — W. Dallas Herring Collection Inventory', url: 'https://penderpubliclibrary.org/CarolinaHeritageResearch/w-dallas-herring-collection' },
@@ -6384,6 +6437,30 @@
         '> "The undersigned Trustees of the M.E. Church of Clinton beg leave to report as follows: Our church is nearly complete and will probably be finished the present month. Value of building and lot $2500. We have nearly sufficient funds raised and pledged to pay all of our debt and complete the building. Shall probably fall short between one and two hundred dollars. All of which is respectfully submitted. Clinton, October 7th, 1859, L.C. Hubbard, Jacob Underwood."',
         'Son Junius link (p. 7): Under 1862 — "This year Junius Underwood, son of Trustee Jacob Underwood, joined the church" (corroborating the May 27, 1915 News Dispatch memorial placing Junius’s Methodist entry at age ~14 / ~1862)',
         'Archival caveat: Later 2015 printed transcription (no autograph, no drafter attribution for collective wording); quarterly conference ordinal varies between editions (Third here vs. Second in NCCUMC edition) pending check of original 1852–1881 Sampson Circuit minutes'
+      ].join('\n')
+    },
+    'richard-herring-1788-nc-house-petition-p108.jpg': {
+      sourceUrl: 'https://archive.org/details/cu31924032284113/page/n119/mode/1up',
+      transcript: [
+        '### THE STATE RECORDS OF NORTH CAROLINA • VOL. XXI, PAGE 108 (NOV. 26, 1788)',
+        'Proceedings: North Carolina House of Commons, Wednesday, November 26, 1788 (day heading on p. 106; Cornell scan n119)',
+        '### VERBATIM HOUSE MINUTE (P. 108)',
+        '> "Received from the Senate the Petition of John Devane & Richard Herring. Endorsed, read and referred to the Committee of Propositions and Grievances. The Petition being read was referred as by the Senate and returned."',
+        'Dec. 5, 1788 concurrence (p. 177): House lists "On the Petition of John Devane and Richard Herring;" among reports returned with Senate concurrence (following Dec. 5 committee report pp. 168–169)',
+        'Manuscript journal locators: NC State Archives GA.HRJ.66.27.005 frames 348, 531–532, 555; Senate GA.SJ.66.28.006 frames 260, 426',
+        'Archival caveat: Printed House minutes — preserves no original petition text, signature, or autograph of Richard Herring'
+      ].join('\n')
+    },
+    'richard-herring-nc-legislative-memo-p436.jpg': {
+      sourceUrl: 'https://archive.org/details/cu31924032284113/page/n447/mode/1up',
+      transcript: [
+        '### THE STATE RECORDS OF NORTH CAROLINA • VOL. XXI, PAGE 436',
+        'Section heading (p. 434): MEMORANDUM OF LEGISLATIVE PAPERS (Cornell scans n445–447)',
+        'Placement (p. 436): Listed between "Rept. J. Humphries, himself." and "Rept. Robert Alexander, Colo. Dixon."',
+        '### VERBATIM ENTRY (P. 436)',
+        '> "Rept. J. Devane & R. Herring, Tim. Bloodworth."',
+        'Manuscript journal variant: NC State Archives GA.HRJ.66.27.005 frame 599 transcribed as "Ditto J. Devan & R Herring / Tim: Bloodworth"',
+        'Archival caveat: Undated legislative memorandum linking abbreviated petitioner names to Tim. Bloodworth without specifying authorship, receipt, or present custody'
       ].join('\n')
     }
   };

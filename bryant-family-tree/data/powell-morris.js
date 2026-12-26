@@ -5905,6 +5905,16 @@
           title: '1841 Akron & Rutland Notices: Died of Typhus in Norton, Ohio (Sept. 27, 1841)',
           text: 'The Sept. 29, 1841 Summit County Beacon (Akron, OH, p. 2) reports Simeon Dickerman died of typhus fever in Norton, Summit Co. on Sept. 27, 1841 in his 77th year ("a resident of Mt. Holly Vt."); the Nov. 2, 1841 Rutland Weekly Herald confirms his consort Mrs. Lydia Dickerman died in Norton 17 days later (Oct. 14, 1841, 57th year) of chill fever.',
           confidence: 'verified'
+        },
+        {
+          title: 'Mount Holly First Baptist Church Clerk (1804–1828) & Town Clerk (1794–1796)',
+          text: 'Dr. John Crowley’s Mount Holly history in Hemenway’s Vermont Historical Gazetteer Vol. 3 (Claremont, NH, 1877 imprint superseding IA 1867 metadata; pp. 845–849, 851) names Bro. Simeon Dickerman first clerk of the Mount Holly Baptist Church upon its Sept. 6, 1804 organization (with Edmund Bryant moderator, ~30 members incl. 12 males), officiating until 1828 (succeeded by Daniel Packer), and records him as Mount Holly town clerk for 1794–96 (between Stephen Clark and David Bent). Only the quoted 1804–12 corporate minutes (pp. 847–848 — incl. two distinct printed Nov. 12, 1805 "2d" votes needing comparison against the original minute book) are primary in transmission; neither autograph nor proof that Simeon wrote every entry follows. Keep later clerk Merritt H. Dickerman, deacon/rep. Isaac Dickerman, adviser Lyman Dickerman, and town clerk Hiram Dickerman separate.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Secondary 1792 Town-Office Lead (Lyon) & Unresolved 1791 Wallingford "Simeon Dickerson" Candidate',
+          text: 'Clarke Seth Lyon’s secondary town history (The Building of a Vermont Town, VHS Parts 1–3, pp. 9–10, 37–38, 89, 91) names Simeon treasurer and lister at Mount Holly’s first town meeting (Nov. 19, 1792; Stephen Clark clerk), gives a conflicting church founding date of Dec. 6, 1804 (23 members), cites the Gazetteer on p. 89 (so agreement is not independent confirmation), and notes town meeting vols. 1–3 in the town clerk’s office (Union Church subscription text names no signers). Separately, the 1791 Wallingford, VT first federal census return (NARA M637 roll 12 p. 260 PDF 188 & 1907 printed p. 45, counted once as one enumeration) lists "Simeon Dickerson" (2 free white males 16+, dash, 2 free white females, between Dunmore and Douglass); retain as an unresolved surname candidate pending pre-1792 Wallingford lists.',
+          confidence: 'lead'
         }
       ],
       documents: [
@@ -5915,6 +5925,15 @@
           type: 'vital',
           citation: 'Vital Records of New Haven, 1649–1850, Part I (CT Historical Society, 1917), pp. 377, 390, 433 (Internet Archive)',
           notes: 'Records Simeon born July 20, 1766 as son of Isaac Dickerman (mother omitted in this entry; pp. 390 & 433 name Isaac & Sibel on later children and a distinct Isaac & Hannah).'
+        },
+        {
+          file: 'sources/simeon-dickerman-1804-mount-holly-baptist-clerk.jpg',
+          thumb: 'sources/thumbs/simeon-dickerman-1804-mount-holly-baptist-clerk.jpg',
+          title: 'Mount Holly Baptist Church Organization & First Clerk Simeon Dickerman (Sept. 6, 1804) — Hemenway Gazetteer Vol. 3 (p. 847)',
+          year: 1804,
+          type: 'vital',
+          citation: 'Abby Maria Hemenway, ed., The Vermont Historical Gazetteer, Vol. III (Claremont, NH, 1877 imprint; IA metadata 1867), Dr. John Crowley, "Mt. Holly," p. 847 (with pp. 845–849, 851; Internet Archive)',
+          notes: 'Records Sept. 6, 1804 dismissal from Wallingford and organization of the Mount Holly Baptist Church choosing Bro. Edmund Bryant moderator and Bro. Simeon Dickerman church clerk, opening quoted 1804–12 minutes (p. 849 reports clerkship to 1828; p. 851 reports town clerk 1794–96). Only quoted minutes are primary in transmission; no autograph.'
         },
         {
           file: 'sources/simeon-dickerman-1841-beacon-obit.jpg',
@@ -5937,11 +5956,17 @@
       ],
       sources: [
         { label: 'Vital Records of New Haven Part I — Dickerman Births (pp. 377, 390, 433, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofne01orde/vitalrecordsofne01orde.pdf#page=395' },
+        { label: 'Hemenway, Vermont Historical Gazetteer Vol. III (1877 imprint, Dr. John Crowley, Mt. Holly pp. 845–849, 851 — Baptist Clerk & Town Clerk, Internet Archive)', url: 'https://archive.org/download/vermonthistorica03heme/vermonthistorica03heme.pdf#page=863' },
+        { label: 'Clarke Seth Lyon, The Building of a Vermont Town — Part 1 pp. 9–10 (1792 Town Meeting Lead, Vermont Historical Society)', url: 'https://vermonthistory.org/documents/digital/MountHolly1.pdf#page=16' },
+        { label: 'Clarke Seth Lyon, The Building of a Vermont Town — Part 2 pp. 37–38 (Dec. 6, 1804 Church Date Lead, VHS)', url: 'https://vermonthistory.org/documents/digital/MountHolly2.pdf#page=12' },
+        { label: 'Clarke Seth Lyon, The Building of a Vermont Town — Part 3 pp. 89–91 (Town Meeting Vols. 1–3 & Gazetteer Citation, VHS)', url: 'https://vermonthistory.org/documents/digital/MountHolly3.pdf#page=29' },
+        { label: '1791 U.S. Census Manuscript (NARA M637 roll 12, Wallingford VT p. 260 — Unresolved Candidate "Simeon Dickerson", Internet Archive)', url: 'https://archive.org/download/populationsc17900012unit/populationsc17900012unit.pdf#page=188' },
+        { label: 'Heads of Families 1790 Vermont (1907 Census Bureau Print p. 45 — Same Wallingford "Simeon Dickerson" Candidate, Internet Archive)', url: 'https://archive.org/download/headsoffamiliesavt00unit/headsoffamiliesavt00unit.pdf#page=97' },
         { label: '1810–1840 U.S. Federal Censuses — Mount Holly, Rutland Co., VT (Simeon Dickerman, Internet Archive)', url: 'https://archive.org/download/populationsch1840545unit/populationsch1840545unit.pdf#page=201' },
         { label: 'The Summit County Beacon — Simeon Dickerman Death Notice (Sept. 29, 1841, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/228843403/' },
         { label: 'Rutland Weekly Herald — Mrs. Lydia Dickerman Notice (Nov. 2, 1841, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/534063917/' }
       ],
-      chartNotes: 'New Haven VRs p. 377 lock Simeon b. July 20, 1766 to Isaac Dickerman (without naming mother Sybil, and distinct Isaac & Hannah also appear on p. 433); 1810–40 Mt. Holly censuses and 1841 press lock his VT–OH life. Keep parent/child links as candidate-parent pending probate distribution linking New Haven Simeon -> Mt. Holly Simeon -> Sarah Louise (Dickerman) Rustin.',
+      chartNotes: 'New Haven VRs p. 377 lock Simeon b. July 20, 1766 to Isaac Dickerman (without naming mother Sybil; distinct Isaac & Hannah also appear on p. 433); Hemenway Vol. 3 (1877 imprint, pp. 847–849, 851), 1810–40 Mt. Holly censuses, and 1841 notices lock his VT–OH career. Next lookups: (1) original Mount Holly Baptist Church minute book (1804–28) & Wallingford church dismissal records (resolve Sept. 6 vs. Dec. 6, 1804 & two Nov. 12, 1805 "2d" votes); (2) Mount Holly town meeting vols. 1–3 in town clerk’s office (test Lyon’s 1792 offices & signed 1794–96 clerk entries); (3) test variants Dickerson/Dickenson alongside Dickerman in pre-1792 Wallingford lists before merging the 1791 "Simeon Dickerson" (2-0-2) line; (4) probate distribution linking New Haven Simeon -> Mt. Holly Simeon -> Sarah Louise (Dickerman) Rustin (keep parent/child links candidate-parent).',
     },
 
     {
@@ -5965,12 +5990,31 @@
           confidence: 'verified'
         },
         {
-          title: 'Connecticut Militia Major (1811–18), 1815 Cowles House (Chauncey Jerome) & 1841 Amistad Refuge',
-          text: 'Green’s Connecticut Registers document Timothy Cowles rising from Grenadier Lt. (1811–12) and Capt. (1813–15) to 2nd Major / Major of the 15th & 14th Regiments (1816–18); Chauncey Jerome (1860, p. 29) recounts working for Capt. Selah Porter building Major Timothy Cowles’s house at the close of the War of 1812 (87 Main St., today part of Miss Porter’s School, celebrated on the Connecticut Freedom Trail for sheltering freed Amistad child Kagne in 1841).',
+          title: 'Connecticut Militia Major (May 1815 Assembly Appt.), 1815 Cowles House & 1841 Amistad Refuge',
+          text: 'The Public Records of the State of Connecticut XVII (pp. 308–309) record the May 1815 General Assembly appointment of "Timothy Cowles Esquire Major of the 15th Regiment of Militia in this State" — bridging his Captain (1813–15) and Major (1816–18) Connecticut Register listings (note May 15 Foot Guards dates below do not date this appointment; no signed commission, exact day, or field service claim; keep George Cowles, Lt. Col. 17th Regt. p. 308 distinct). Chauncey Jerome (1860, p. 29) recounts working for Capt. Selah Porter building Major Timothy Cowles’s house at the close of the War of 1812 (87 Main St., today part of Miss Porter’s School, celebrated on the Connecticut Freedom Trail for sheltering freed Amistad child Kagne in 1841).',
           confidence: 'verified'
+        },
+        {
+          title: 'CT Legislature (1834–44), 3rd District Senator & Yale Corporation (1836) and Savings Bank President (1851–53)',
+          text: 'Connecticut Registers list Timothy Cowles as Farmington House representative in 1834 (with Sidney Wadsworth), 1839 (with Edward Hooker), 1843 (with Simeon Hart), and 1844 (with Harmanus M. Welch; assistant clerk Thomas Cowles is distinct — publication years may lag election years). Elected 3rd District State Senator in 1835 (1850 Register p. 22 selective vote table: Cowles of Farmington 1,331 vs. Mitchell 1,310, margin 21; CT Elections Database contest 26164 / doc 455 p. 196), he appears in the 1836 Register both on the Senate roll (scan n26) and ex officio as "Hon. Timothy Cowles" on the Yale College Corporation roster (pp. 91–92, scans n94–95; printed lists do not prove attendance or authorship). The 1852 (p. 175: inc. 1851, 63 depositors, $1,698 deposits) and 1853 (pp. 170–171: 194 depositors, $10,422 deposits) Registers list Timothy Cowles as president and Simeon Hart as treasurer of the Farmington Savings Bank (printed institutional returns, no signature).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Town Committee, Bank Directorship & 1881 Yale Obituary Leads (Caveated)',
+          text: 'Keep 1834 (p. 75) and 1840 (scan n832) Hartford Bank director listings without residence strictly as leads given a separate Middletown Timothy Cowles. Mabel S. Hurlburt (Farmington Town Clerks and Their Times, 1943) places Timothy last of nine members on the Nov. 18 & 29, 1833 town committee setting conditions (75×50 ft cap, occupancy limit) for a proposed Methodist meetinghouse on the public green (pp. 161–162 — later quotation/paraphrase without drafter, vote, or signature; seek original town minutes), dates the Cowles–Hart House choice relative to 1841 (p. 175), and retrospectively dates his savings bank presidency 1851–53 with John Treadwell Norton succeeding (p. 210). The June 28, 1881 Yale Obituary Record (no. 40, Class of 1834, p. 23) names "Timothy and Catharine (Deming) Cowles" as parents of son Chauncey Deming Cowles (b. June 27, 1812 Farmington, d. Jan. 12, 1881 Farmington; retrospective, proving neither Catharine’s ancestry nor wedding date).',
+          confidence: 'lead'
         }
       ],
       documents: [
+        {
+          file: 'sources/timothy-cowles-1815-major-15th-regt.jpg',
+          thumb: 'sources/thumbs/timothy-cowles-1815-major-15th-regt.jpg',
+          title: 'May 1815 Appointment as Major, 15th Regiment of Militia — CT Public Records XVII (p. 309)',
+          year: 1815,
+          type: 'military',
+          citation: 'The Public Records of the State of Connecticut, Vol. XVII (Douglas M. Arnold, ed., 2000), May 1815 session, pp. 308–309 (Internet Archive)',
+          notes: 'Appointing formula begins on p. 308; line 6 of p. 309 appoints "Timothy Cowles Esquire Major of the 15th Regiment of Militia in this State." Bridges 1811–15 Captain and 1816–19 Major directories; Foot Guards dates below (May 15, 1815) do not date this entry, and no signed commission, exact day, or field service is shown.'
+        },
         {
           file: 'sources/timothy-cowles-1830-farmington-census.jpg',
           thumb: 'sources/thumbs/timothy-cowles-1830-farmington-census.jpg',
@@ -5979,6 +6023,15 @@
           type: 'census',
           citation: '1830 U.S. Federal Census, Farmington, Hartford County, CT, M19 roll 7, sheet 299, household 17 (Internet Archive)',
           notes: 'Lists Timothy Cowles below Gad Cowles and above Selah Porter with 7 household members (incl. male 40–49 and female 40–49).'
+        },
+        {
+          file: 'sources/timothy-cowles-1836-yale-corporation-register.jpg',
+          thumb: 'sources/thumbs/timothy-cowles-1836-yale-corporation-register.jpg',
+          title: 'Hon. Timothy Cowles, Yale College Corporation Roster (3rd Dist. Senator) — 1836 CT Register (p. 92)',
+          year: 1836,
+          type: 'vital',
+          citation: 'Green’s Connecticut Annual Register for 1836, Yale College Corporation pp. 91–92 (scan n95; with 3rd Dist. Senate roll scan n26; Internet Archive)',
+          notes: 'Lists "Hon. Timothy Cowles." between Hon. Theron Rockwell and Hon. Joel Hinman on the continuing Yale Corporation roster (ex officio as 3rd District State Senator, linked to Farmington by the 1835 vote table in the 1850 Register p. 22). Does not establish attendance or authorship; check Yale RU 307 minutes.'
         },
         {
           file: 'sources/cowles-family-1836-farmington-ats.pdf',
@@ -5995,6 +6048,15 @@
           type: 'census',
           citation: '1850 U.S. Federal Census, Farmington, Hartford County, CT, M432 roll 34, dwelling 380, family 415, lines 35–37 (Internet Archive)',
           notes: 'Enumerates Timothy Cowles (66, Farmer, $35,000 real estate, CT), Catharine (63, CT), and Cynthia Goodyear (36, CT).'
+        },
+        {
+          file: 'sources/timothy-cowles-1852-farmington-savings-bank.jpg',
+          thumb: 'sources/thumbs/timothy-cowles-1852-farmington-savings-bank.jpg',
+          title: 'Farmington Savings Bank — President Timothy Cowles & Treasurer Simeon Hart (1852 CT Register, p. 175)',
+          year: 1852,
+          type: 'vital',
+          citation: 'The Connecticut Register for 1852 (Hartford: Brown & Parsons, 1852), "Savings Banks and Societies," p. 175, row 6 (Internet Archive)',
+          notes: 'Lists Farmington Savings Bank (inc. 1851) with President Timothy Cowles and Treasurer Simeon Hart, 63 depositors, and $1,698 in deposits (repeated in 1853 Register pp. 170–171 with 194 depositors and $10,422). Printed institutional return without signature.'
         },
         {
           file: 'sources/catharine-lucina-cowles-1854-ma-death-cert.jpg',
@@ -6016,16 +6078,28 @@
         }
       ],
       sources: [
+        { label: 'Public Records of the State of Connecticut Vol. XVII (May 1815, pp. 308–309 — Appointed Major, 15th Regt., Internet Archive)', url: 'https://archive.org/details/publicre1817unse/page/n352/mode/1up' },
         { label: '1830 U.S. Federal Census — Farmington, CT Sheet 299 (Timothy Cowles, Internet Archive)', url: 'https://archive.org/download/populationsc18300007unit/page/n563.jpg' },
+        { label: 'Green’s Connecticut Annual Register (1834, pp. 26, 75 — Farmington House Roll & Unresolved Hartford Bank Lead, Internet Archive)', url: 'https://archive.org/details/greensconnectic183135gree/page/n527/mode/1up' },
+        { label: 'Green’s Connecticut Annual Register (1836, scan n26 — 3rd District State Senator Roll, Internet Archive)', url: 'https://archive.org/details/greensconnectic183640gree/page/n26/mode/1up' },
+        { label: 'Green’s Connecticut Annual Register (1836, pp. 91–92 / scan n95 — Yale College Corporation Roster, Hon. Timothy Cowles, Internet Archive)', url: 'https://archive.org/details/greensconnectic183640gree/page/n95/mode/1up' },
         { label: 'American Tract Society 11th Annual Report (May 1836, p. 142 — Farmington Cowles Life Members, Google Books)', url: 'https://books.google.com/books?id=TZdVAAAAYAAJ&pg=RA10-PA142' },
         { label: 'American Tract Society 13th Annual Report (May 1838, p. 183 — Continuing Farmington Roll, Google Books)', url: 'https://books.google.com/books?id=gm0yAAAAYAAJ&pg=RA1-PA183' },
+        { label: 'Green’s Connecticut Annual Register (1839 p. 24 & 1840 scan n832 — Farmington House Roll & Unresolved Hartford Bank Lead, Internet Archive)', url: 'https://archive.org/details/greensconnectic183640gree/page/n555/mode/1up' },
+        { label: 'Green’s Connecticut Annual Register (1843 p. 24 & 1844 p. 18 — Farmington House Rolls w/ Hart & Welch, Internet Archive)', url: 'https://archive.org/details/greensconnectic184144gree/page/n403/mode/1up' },
+        { label: 'The Connecticut Register for 1850 (p. 22 — 1835 3rd District Vote Table, Cowles of Farmington 1,331 vs. Mitchell 1,310, Internet Archive)', url: 'https://archive.org/details/connecticutregis00unse/page/n25/mode/1up' },
         { label: '1850 U.S. Federal Census — Farmington, CT Dwelling 380 (Timothy & Catharine Cowles, Internet Archive)', url: 'https://archive.org/download/7thcensus0034unit/7thcensus0034unit.pdf#page=240' },
+        { label: 'The Connecticut Register for 1852 (p. 175 — Farmington Savings Bank President Timothy Cowles & Treasurer Simeon Hart, Internet Archive)', url: 'https://archive.org/details/connecticutregis00unse/page/n792/mode/1up' },
+        { label: 'The Connecticut Register for 1853 (pp. 170–171 — Farmington Savings Bank Officers & 194 Depositors / $10,422, Internet Archive)', url: 'https://archive.org/details/connecticutregis00unse_0/page/n374/mode/1up' },
+        { label: 'Mabel S. Hurlburt, Farmington Town Clerks and Their Times (1943, pp. 161–162 — Nov. 1833 Methodist Green Committee Lead, Internet Archive)', url: 'https://archive.org/details/farmingtontowncl00hulb/page/n208/mode/1up' },
+        { label: 'Mabel S. Hurlburt, Farmington Town Clerks and Their Times (1943, pp. 175, 210 — House & 1851–53 Bank Presidency Lead, Internet Archive)', url: 'https://archive.org/details/farmingtontowncl00hulb/page/n265/mode/1up' },
         { label: 'Massachusetts Vital Records — Springfield Death Register #40 (Catharine L. Seeley, May 19, 1854 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_B139047-00237' },
         { label: 'Connecticut Registers (1811–1819 — Lt., Capt. & Maj. Timothy Cowles, Internet Archive)', url: 'https://archive.org/download/greensconnectic181620gree/greensconnectic181620gree.pdf#page=5' },
         { label: 'Chauncey Jerome, History of the American Clock Business (1860, p. 29 — Building Maj. Timothy Cowles’s House)', url: 'https://archive.org/download/historyofamerica00jero/historyofamerica00jero.pdf#page=33' },
-        { label: 'Hartford Courant — Timothy Cowles Death Notice (Apr. 29, 1858, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/369034190/' }
+        { label: 'Hartford Courant — Timothy Cowles Death Notice (Apr. 29, 1858, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/369034190/' },
+        { label: 'Yale College Obituary Record No. 40 (June 28, 1881, p. 23 — Son Chauncey Deming Cowles Naming Timothy & Catharine Deming Cowles)', url: 'https://www.mindmapchannel.com/Obit/Yale%20Obit%201880-81.pdf#page=23' }
       ],
-      chartNotes: '1854 Springfield death register proves timothy-cowles -> catharine-lucina-cowles (upgraded to verified parent); 1811–18 CT Registers and Chauncey Jerome (1860) corroborate his Major rank and c. 1815 house. Keep isaac-cowles/lucina-hooker -> timothy-cowles as candidate-parent pending Farmington birth/probate distribution.',
+      chartNotes: '1854 Springfield death register proves timothy-cowles -> catharine-lucina-cowles (verified parent); May 1815 CT Assembly appt., 1834–44 House & 1835/36 Senate + Yale Corporation rolls, 1852–53 Farmington Savings Bank returns, and Chauncey Jerome (1860) document his public career. Next lookups: (1) Yale RU 307, Series I, FILM HM 49, box 7, reel 5 (indexed Corporation minutes July 1829–July 1857) for 1835–36 attendance/committees; (2) Farmington town meeting minutes for Nov. 18 & 29, 1833 (Methodist green report) & Farmington Savings Bank 1851–53 board/loan minutes for signatures; (3) Farmington birth/probate distribution to test isaac-cowles/lucina-hooker -> timothy-cowles (keep candidate-parent); keep Middletown Timothy Cowles & Hartford Bank director entries separate.',
     },
 
     {
@@ -6050,8 +6124,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Maiden Surname Deming & Daughter Catharine L. Seeley in 1865 Essex North Sketch',
-          text: 'Rev. Raymond Hoyt Seeley’s 1865 Essex North Association sketch (pp. 215–216) and the 1886 Congregational Year-Book identify his first wife Catharine L. as daughter of Timothy and Catharine (Deming) Cowles; obtain Farmington vital/probate records to verify directly.',
+          title: 'Maiden Surname Deming in 1865 Essex North Sketch & 1881 Yale Obituary of Son Chauncey',
+          text: 'Rev. Raymond Hoyt Seeley’s 1865 Essex North Association sketch (pp. 215–216) and the 1886 Congregational Year-Book identify his first wife Catharine L. as daughter of Timothy and Catharine (Deming) Cowles; independently, the June 28, 1881 Yale Obituary Record (no. 40, Class of 1834, p. 23) names "Timothy and Catharine (Deming) Cowles" as parents of son Chauncey Deming Cowles (b. June 27, 1812 Farmington, d. Jan. 12, 1881 Farmington; Plainville pastorate, Buffalo manufacturing, return 1853). Both are retrospective notices and establish neither Catherine’s Deming ancestry nor her marriage date; check Farmington town film 1315116 and First Congregational films 4241–4242.',
           confidence: 'strong-lead'
         }
       ],
@@ -6087,9 +6161,10 @@
         { label: 'American Tract Society 13th Annual Report (May 1838, p. 183 — Continuing Farmington Roll, Google Books)', url: 'https://books.google.com/books?id=gm0yAAAAYAAJ&pg=RA1-PA183' },
         { label: '1850 U.S. Federal Census — Farmington, CT Dwelling 380 (Timothy & Catharine Cowles, Internet Archive)', url: 'https://archive.org/download/7thcensus0034unit/7thcensus0034unit.pdf#page=240' },
         { label: 'Essex North Association Sketch (1865, pp. 215–216 — Timothy & Catharine Deming Cowles, Internet Archive)', url: 'https://archive.org/download/contributionstoe00esse/contributionstoe00esse.pdf#page=231' },
+        { label: 'Yale College Obituary Record No. 40 (June 28, 1881, p. 23 — Son Chauncey Deming Cowles Naming Timothy & Catharine Deming Cowles)', url: 'https://www.mindmapchannel.com/Obit/Yale%20Obit%201880-81.pdf#page=23' },
         { label: 'Hartford Courant — Catharine Cowles Death Notice (Nov. 1, 1859, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/367416329/' }
       ],
-      chartNotes: '1850 Farmington census and Nov. 1, 1859 Hartford Courant confirm Catharine (b. c. 1787, d. Oct. 30, 1859 Æ 73) as wife/widow of Timothy Cowles; keep catherine-deming -> catharine-lucina-cowles as candidate-parent pending Farmington birth or probate distribution.',
+      chartNotes: '1850 Farmington census and Nov. 1, 1859 Hartford Courant confirm Catharine (b. c. 1787, d. Oct. 30, 1859 Æ 73) as wife/widow of Timothy Cowles; June 28, 1881 Yale Obituary Record (p. 23) adds a second retrospective notice naming "Timothy and Catharine (Deming) Cowles" for son Chauncey (b. June 27, 1812) without proving ancestry or wedding date. Keep catherine-deming -> catharine-lucina-cowles as candidate-parent; check Farmington town film 1315116 & First Congregational films 4241–4242 (test proposed Nov. 5, 1809 marriage & births, keeping Rachel, Charlotte, Catharine L., and Catharine Williams distinct).',
     },
 
     // -----------------------------------------------------------------------
@@ -10409,6 +10484,49 @@
         'Seymour Powell Row (No. 57): Oglethorpe County, 522 acres 2nd-quality land on Long Creek (L.C.), 14 enslaved people, granted to Thos. Rutledge, adjoining Geo. Young, tax $5.99¼ (also named adjoining Alexander Brown on line 49)',
         'Companion Returns (Nos. 58–59): Immediately followed by No. 58 "for Thomas Powell" (1 enslaved, tax $0.62½) and No. 59 "for Edward W. Powell" (1 single poll, tax $0.31¼)',
         'Audit Caveat: Official county digest with no personal signature or "Sr." suffix; compare separate deceased Edward Powell entry on p. 38 and separate John Powell 300-ac entry on 1801 p. 38.'
+      ].join('\n')
+    },
+    'sources/timothy-cowles-1815-major-15th-regt.jpg': {
+      sourceUrl: 'https://archive.org/details/publicre1817unse/page/n352/mode/1up',
+      transcript: [
+        '### PUBLIC RECORDS OF THE STATE OF CONNECTICUT VOL. XVII (MAY 1815, P. 309)',
+        'Publication: The Public Records of the State of Connecticut, Vol. XVII, Douglas M. Arnold, ed. (2000), May 1815 session, pp. 308–309 (scan n352)',
+        'Appointing Formula (p. 308): "This Assembly do appoint..." (opening the general militia officer slate; Jesse Smith appointed Lt. Col. Commandant of the 15th Regt. and distinct George Cowles Lt. Col. Commandant of the 17th Regt.)',
+        'Target Entry (p. 309, line 6): "Timothy Cowles Esquire Major of the 15th Regiment of Militia in this State." (between Amos Hunt, 14th Regt., and Ezra Adams, 18th Regt.)',
+        'Chronological Value: Identifies the exact legislative session bridging Timothy Cowles’s Captain (1811–15) and Major (1816–19) Connecticut Register listings',
+        'Audit Caveat: Separate Governors Foot Guards and Horse Guards rank dates (May 15 and April 15, 1815) printed below do not date Cowles’s appointment; supplies no signed commission, exact day, place, or field service.'
+      ].join('\n')
+    },
+    'sources/timothy-cowles-1836-yale-corporation-register.jpg': {
+      sourceUrl: 'https://archive.org/details/greensconnectic183640gree/page/n95/mode/1up',
+      transcript: [
+        '### GREEN’S CONNECTICUT ANNUAL REGISTER (1836, P. 92 — YALE CORPORATION ROSTER)',
+        'Publication: Green’s Connecticut Annual Register for 1836, "Colleges and Academies — Yale College, New Haven (Founded in 1700), Corporation," pp. 91–92 (scans n94–n95; Senate roll on scan n26)',
+        'Continuing Corporation List (p. 92): Hon. Charles Hawley, Hon. John Stewart, Hon. Nathan Daboll, Rev. Loren P. Hickok, Hon. Theron Rockwell, "Hon. Timothy Cowles.", Hon. Joel Hinman (followed by Treasurer Wyllys Warner, Esq., Steward Caleb Mix, Esq., and President Rev. Jeremiah Day’s faculty)',
+        'Companion Senate Roll (scan n26): Lists "Dist. No. 3, TIMOTHY COWLES." third among 21 State Senators (matched to Farmington via the 1850 Register p. 22 vote table for the 1835 contest: Cowles 1,331 vs. Mitchell 1,310)',
+        'Audit Caveat: Printed annual roster establishes ex officio listing only, not meeting attendance or authorship; inspect Yale RU 307 (Series I, FILM HM 49, box 7, reel 5, July 1829–July 1857) for original Corporation minutes.'
+      ].join('\n')
+    },
+    'sources/timothy-cowles-1852-farmington-savings-bank.jpg': {
+      sourceUrl: 'https://archive.org/details/connecticutregis00unse/page/n792/mode/1up',
+      transcript: [
+        '### THE CONNECTICUT REGISTER FOR 1852 (P. 175 — SAVINGS BANKS AND SOCIETIES)',
+        'Publication: The Connecticut Register: Being a State Calendar of Public Officers and Institutions in Connecticut, for 1852 (Hartford: Brown and Parsons, 1852), "Savings Banks and Societies — Annual Meetings in June," p. 175 (scan n792)',
+        'Officers Table (Row 6): Farmington | Inc. 1851 | President: Timothy Cowles | Treasurer: Simeon Hart',
+        'Deposits Table (Row 6): 63 Depositors | $1,698 Deposits | $1,698 Deposited During the Year (Withdrawn, Expenses, and Dividends blank in inaugural year)',
+        'Companion 1853 Return: The 1853 Register (pp. 170–171) again lists President Timothy Cowles and Treasurer Simeon Hart with 194 depositors and $10,422 in deposits',
+        'Audit Caveat: Printed institutional return without personal signature or authorship of figures; check original bank charter and 1851–53 board minutes against Hurlburt’s retrospective 1851–53 term (p. 210).'
+      ].join('\n')
+    },
+    'sources/simeon-dickerman-1804-mount-holly-baptist-clerk.jpg': {
+      sourceUrl: 'https://archive.org/download/vermonthistorica03heme/vermonthistorica03heme.pdf#page=863',
+      transcript: [
+        '### VERMONT HISTORICAL GAZETTEER VOL. III (1877 IMPRINT, P. 847 — MOUNT HOLLY BAPTIST CHURCH)',
+        'Publication: Abby Maria Hemenway, ed., The Vermont Historical Gazetteer, Vol. III (Claremont, NH, 1877 imprint superseding IA 1867 metadata), Dr. John Crowley, "Mt. Holly," p. 847 (PDF p. 863; with pp. 845–849, 851)',
+        'Church Organization (Sept. 6, 1804): Dismissed by council (Elder William Harrington moderator, Elder Sylvester Haynes clerk) from Wallingford; "The Mt. Holly church on the same day organized by choosing Bro. Edmund Bryant, moderator, and Bro. Simeon Dickerman, church clerk. It numbered at the start about 30 members, 12 of whom were males."',
+        'Quoted Minutes Opening (pp. 847–848): "Agreed to have their church meetings the second Saturday of every month." Followed by Oct. 10, 1804 vote at Capt. Kinney’s house to pay $30 to Levi Clark for Bro. Cyrus Andrus, and Nov. 1805–June 1812 votes (incl. two distinct printed Nov. 12, 1805 "2d" votes needing comparison with the original minute book)',
+        'Companion Tenure Entries (pp. 849, 851): Page 849 states Simeon Dickerman was first clerk officiating till 1828 (succeeded by Daniel Packer); p. 851 lists him as Mount Holly town clerk in 1794, 1795, and 1796 (keep Merritt H., Isaac, Lyman, and Hiram Dickerman separate)',
+        'Audit Caveat: Only the quoted corporate minutes are primary in transmission; clerkship dates are Crowley’s historical account and supply no autograph or proof that Simeon penned every entry.'
       ].join('\n')
     }
   };

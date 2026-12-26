@@ -4591,7 +4591,7 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
         "Check ages and trades in the historic GRO death index across all four 1861–65 Leicester William Dalton deaths (Q2 1861 7a 125, Q1 1863 7a 146, Q4 1863 7a 156, Q4 1865 7a 155) — testing the ageless Dec. 1865 entry against competing Q3 1864 infant birth William Dalton (Leicester 7a 197).",
         "Compare Jane Dalton’s signature on her Apr. 29, 1850 Nottingham marriage (#434 to Thomas Daws; father Stephen Dalton, millwright) with witness Jane Dalton on William’s 1845 Newark marriage, and inspect the Dec. 1872 Leicester marriage (7a 400, kept separate from Coventry Q1 1872 6d 542) plus 1874/75/80 GRO Whetstone births to verify daughter Mary Ann Dalton’s marriage to David Whetstone."
       ],
-      chartNotes: 'MAJOR CORRECTION: Primary June 16, 1845 Newark marriage (#22) names father "Stephen Dalton, Mill-wright," matching the April 12, 1822 Newark St. Mary Magdalene baptism (#2354: Stephen & Ann Dalton, millwright) and 1841 Newark census (Stephen 50 & William 19, millwrights). The Dec. 19, 1819 St. Mary Nottingham baptism under Edward & Amy Dalton (whip maker) is an excluded namesake! Caveated collateral/index leads (cited only): (1) probable sister marriages naming father Stephen Dalton, millwright — Ann Dalton & George Miller (Newark, Dec. 27, 1849 #305, witness Stephen Dalton of unspecified generation) and Jane Dalton & Thomas Daws (Nottingham St. Mary, Apr. 29, 1850 #434, witness George Smith, candidate for William’s 1845 witness); (2) Q3 1864 Leicester infant birth William Dalton (7a 197) competes as an identity for the ageless Dec. 1865 death lead (7a 155); (3) daughter Mary Ann Dalton / David Whetstone leads — keep Leicester Q4 1872 marriage (7a 400) separate from Coventry Q1 1872 (6d 542), test GRO mother’s maiden name on Leicester births David Ernest (Q1 1874 7a 173), Elizabeth Mabel (Q4 1875 7a 172), & Gertrude Mary Whetstone (Q1 1880 7a 193), and check deaths David Whetstone (74, Q4 1920 7a 245) & Mary A. Whetstone (80, Q3 1928 7a 202).',
+      chartNotes: 'MAJOR CORRECTION: Three original Nottinghamshire bachelor marriages cleanly separate three contemporary William Daltons by father and trade — (a) June 16, 1845 Newark #22: millwright William Dalton (father Stephen Dalton, Mill-wright) m. Mary Ann Noble (matching Apr. 12, 1822 Newark St. Mary Magdalene baptism #2354, 1841 Newark census, and likely siblings Elizabeth [Jan. 29, 1818 #1251] & Stephen [Mar. 24, 1820 #1812, both parents Stephen & Ann, millwright; two generations named Stephen complicate attributing the witness signature on Ann’s 1849 marriage]); (b) Nov. 28, 1846 Nottingham St. Paul #67: excluded namesake twist-hand William Dalton (father William Dalton, F.W.K.) m. Sarah Tompson (matching Dec. 1818 Mansfield Woodhouse baptism #298 under William & Hannah, plus Mansfield St. Edmund leads July 19, 1818 marriage William Dalton & Hannah Crampton #69 and Apr. 10, 1821 baptism Joseph Dalton #423, F.W.K. — note Mansfield St. Edmund pp. 43–44 have NO Dalton among the five Dec. 1819 baptisms); (c) Mar. 20, 1848 Nottingham St. Mary #237: excluded namesake whip-maker William Dalton (father Edward Dalton, whip maker) m. Mary Ann Taylor (matching Dec. 19, 1819 St. Mary Nottingham baptism #989 under Edward & Amy). Caveated collateral/index leads (cited only): (1) probable sister marriages naming father Stephen Dalton, millwright — Ann Dalton & George Miller (Newark, Dec. 27, 1849 #305, witness Stephen Dalton of unspecified generation) and Jane Dalton & Thomas Daws (Nottingham St. Mary, Apr. 29, 1850 #434, witness George Smith, candidate for William’s 1845 witness); (2) Q3 1864 Leicester infant birth William Dalton (7a 197) competes as an identity for the ageless Dec. 1865 death lead (7a 155); (3) daughter Mary Ann Dalton / David Whetstone leads — keep Leicester Q4 1872 marriage (7a 400) separate from Coventry Q1 1872 (6d 542), test GRO mother’s maiden name on Leicester births David Ernest (Q1 1874 7a 173), Elizabeth Mabel (Q4 1875 7a 172), & Gertrude Mary Whetstone (Q1 1880 7a 193), and check deaths David Whetstone (74, Q4 1920 7a 245) & Mary A. Whetstone (80, Q3 1928 7a 202).',
       name: 'William Dalton',
       dates: 'chr. Apr. 12, 1822 – bef. 1871',
       birthYear: 1822,
@@ -4603,8 +4603,8 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
       summary: 'Baptized April 12, 1822 at St. Mary Magdalene, Newark, Nottinghamshire (p. 295, #2354), son of Newark millwright Stephen Dalton and his wife Ann — correcting the secondary 2004 DGS conflation with an unrelated Dec. 19, 1819 St. Mary Nottingham baptism under whip maker Edward Dalton & Amy. Enumerated as a 19-year-old millwright with Stephen & Ann in Newark (1841), married Mary Ann Noble in Newark on June 16, 1845 (naming father Stephen Dalton, millwright), enumerated in Newark (1851) and Leicester (1861, age 38, millwright born Newark, with wife Mary Ann and son Walter age 6), and died before the 1871 census.',
       tidbits: [
         {
-          title: '1822 Newark Baptism & 1845 Marriage Disprove the 1819 Edward & Amy Dalton Branch',
-          text: 'William’s June 16, 1845 Newark marriage (#22) explicitly records his father as "Stephen Dalton, Mill-wright" — matching Newark St. Mary Magdalene baptism #2354 (Apr. 12, 1822: William son of Stephen & Ann Dalton, Newark, Millwright) and the 1841 Newark census (HO 107/868/5, f. 36, p. 26: Stephen 50 & William 19, both millwrights). By contrast, St. Mary Nottingham baptism #989 (Dec. 19, 1819) belongs to whip maker Edward & Amy Dalton of Pomfret Street — a separate family whose son remained a Nottingham whip maker in 1861.',
+          title: '1822 Newark Baptism & Three Distinct Nottinghamshire Marriages (1845, 1846, 1848)',
+          text: 'Three original bachelor marriage registers definitively separate three contemporary Nottinghamshire William Daltons by father and trade: (1) our Newark millwright William Dalton married Mary Ann Noble at Newark on June 16, 1845 (#22, father "Stephen Dalton, Mill-wright"), matching Newark St. Mary Magdalene baptisms for likely siblings Elizabeth (Jan. 29, 1818 #1251), Stephen (Mar. 24, 1820 #1812 — two generations named Stephen complicate attributing the 1849 witness signature), and William (Apr. 12, 1822 #2354, all parents Stephen & Ann Dalton, Newark, Millwright; no maiden name for Ann) plus the 1841 Newark census; (2) twist hand William Dalton married Sarah Tompson at Nottingham St. Paul on Nov. 28, 1846 (#67, father "William Dalton, F.W.K." [framework knitter]), matching the separate Mansfield Woodhouse household of William & Hannah (July 19, 1818 Crampton marriage #69, Dec. 1818 William #298, Apr. 10, 1821 Joseph #423; Mansfield St. Edmund pp. 43–44 contain no Dalton in Dec. 1819); and (3) whip maker William Dalton married Mary Ann Taylor at Nottingham St. Mary on Mar. 20, 1848 (#237, father "Edward Dalton, whip maker"), matching the excluded Dec. 19, 1819 Pomfret St. baptism #989.',
           confidence: 'verified'
         }
       ],
@@ -4644,6 +4644,8 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
         }
       ],
       sources: [
+        { label: 'Likely Sibling Lead — Newark Baptism #1251: Elizabeth Dalton, Parents Stephen & Ann, Millwright (Jan. 29, 1818, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61839/images/i1653474-00170' },
+        { label: 'Likely Sibling Lead — Newark Baptism #1812: Stephen Dalton, Parents Stephen & Ann, Millwright (Mar. 24, 1820, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61839/images/i1653474-00240' },
         { label: 'Newark St. Mary Magdalene Baptism #2354 — William Dalton (Apr. 12, 1822, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61839/images/i1653474-00308' },
         { label: 'Newark Parish Marriage #22 — William Dalton & Mary Ann Noble (June 16, 1845, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61840/images/i1653483-00018' },
         { label: '1841 England Census — Stephen & William Dalton, Millwrights, Newark (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8978/images/NTTHO107_867_869-0281' },
@@ -4651,6 +4653,10 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
         { label: 'Collateral Lead — Newark Marriage #305: Ann Dalton (Father Stephen, Millwright) & George Miller (Dec. 27, 1849, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61840/images/i1653483-00160' },
         { label: 'Collateral Lead — Nottingham St. Mary Marriage #434: Jane Dalton (Father Stephen, Millwright) & Thomas Daws (Apr. 29, 1850, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61840/images/i2264887-00224' },
         { label: 'FreeBMD England & Wales Civil Registration Index — Competing 1864 William Dalton Birth & 1872–1928 Whetstone Index Leads', url: 'https://images.freebmd.org.uk/cgi/choose.pl' },
+        { label: 'Excluded Namesake Marriage — Nottingham St. Paul #67: William Dalton (Father William, F.W.K.) & Sarah Tompson (Nov. 28, 1846, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61840/images/i2264902-00041' },
+        { label: 'Mansfield Woodhouse Exclusion Lead — St. Edmund Marriage #69: William Dalton & Hannah Crampton (July 19, 1818, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61840/images/61838_b1010284-00028' },
+        { label: 'Mansfield Woodhouse Negative Check — St. Edmund pp. 43–44: No Dalton in Dec. 1819 Baptisms (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61839/images/61838_b1010276-00052' },
+        { label: 'Mansfield Woodhouse Exclusion Lead — St. Edmund Baptism #423: Joseph Dalton, Parents William & Hannah, F.W.K. (Apr. 10, 1821, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61839/images/61838_b1010276-00062' },
         { label: 'Excluded Namesake Baptism — St. Mary Nottingham #989 (Dec. 19, 1819, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61839/images/i2265669-00319' }
       ]
     },
@@ -5097,9 +5103,10 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
     {
       id: 'michael-kelly',
       nextLookups: [
-        "Search post-1811 St. George’s Sydney registers and Cape Breton probate distributions for daughter Isabella (c. 1815–16) and test the April 14, 1867 North Sydney death lead for Michael Kelly."
+        "Search St. George’s Sydney Reel 2 (1814–19 baptisms, 1832–45 marriages; NS Archives films 11909–11910) and Cape Breton probate distributions for daughter Isabella (c. 1815–16) and test the April 14, 1867 North Sydney death lead for Michael Kelly.",
+        "Check NS Archives Land Grant Registration Books H–Z Index (reel 12927) and Letter Book P pp. 1–118 (reel 13023) to test the George River map notation 'B P, p 22 B' for Michael Kelly alongside Wm Leslie (A), John Musgrave (C), and John Moffatt (D) on p. 22 before accepting book P or grantee identity (plus Cape Breton deeds & RG 20 U)."
       ],
-      chartNotes: 'St. George’s, Sydney Anglican register (LAC reel C-3026) proves Michael Kelly married "the Widow Elisabeth Green" on May 4 [or 5], 1800 (image 628), stood as sponsor with Elisabeth Kelly for Bartholomew & Ann Musgrove’s daughter Isabel in 1801 (image 618), and baptized children Mary (1802, Musgrove sponsors), Michael (1806), Jane (1810), and Hannah (1811); also signed the July 22, 1802 Northwest Arm gristmill petition. Link to Isabella (Kelly) Lawley (c. 1815) still needs baptism or probate proof.',
+      chartNotes: 'St. George’s, Sydney Anglican register (LAC reel C-3026) proves Michael Kelly married "the Widow Elisabeth Green" on May 4 [or 5], 1800 (image 628), stood as sponsor with Elisabeth Kelly for Bartholomew & Ann Musgrove’s daughter Isabel in 1801 (image 618), and baptized children Mary (1802, Musgrove sponsors), Michael (1806), Jane (1810), and Hannah (1811); also appears as "Michal Kelley" on the July 22, 1802 Northwest Arm gristmill petition (land sought for Stewart, not Kelley; lack of mark does not prove autograph; petition states no kinship). Land-grant lookup lead (cited only): NS Archives Land Grant Registration Books guide (Dec. 4, 2015) locates H–Z Index on reel 12927 and Letter Book P (pp. 1–118) on reel 13023 — test the George River map reading "B P, p 22 B" against Wm Leslie (A), John Musgrave (C), and John Moffatt (D) on p. 22 before accepting book P or grantee identity. Link to Isabella (Kelly) Lawley (c. 1815) still needs baptism or probate proof.',
       name: 'Michael Kelly',
       nicknames: ['Michal Kelley'],
       dates: 'b. c. 1780',
@@ -5144,15 +5151,17 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
         { label: 'St. George’s, Sydney Anglican Register — Kelly–Green Marriage (May 4, 1800, LAC C-3026/628)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/628' },
         { label: 'St. George’s, Sydney Anglican Register — Isabel Musgrove Baptism & Kelly Sponsors (1801, LAC C-3026/618)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/618' },
         { label: 'St. George’s, Sydney Anglican Register — Mary Kelly Baptism (July 4, 1802, LAC C-3026/614)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/614' },
-        { label: 'Cape Breton Land Petition #25 — Northwest Arm Gristmill (July 22, 1802, NS Archives)', url: 'https://archives.novascotia.ca/cape-breton-land/archives/?ID=43&Doc=document&Page=202514133' }
+        { label: 'Cape Breton Land Petition #25 — Northwest Arm Gristmill (July 22, 1802, NS Archives)', url: 'https://archives.novascotia.ca/cape-breton-land/archives/?ID=43&Doc=document&Page=202514133' },
+        { label: 'NS Archives Land Grant Registration Books Guide (Dec. 4, 2015, p. 6) — H–Z Index Reel 12927 & Letter Book P Reel 13023', url: 'https://archives.novascotia.ca/lists/land-grant-registration-books.pdf#page=6' }
       ]
     },
     {
       id: 'elizabeth-musgrave',
       nextLookups: [
-        "Locate Cape Breton probate or deed records explicitly confirming that Widow Elizabeth Green (m. Michael Kelly May 4, 1800) was Elizabeth Musgrave and identifying Isabella (Kelly) Lawley among her heirs."
+        "Locate Cape Breton probate or deed records explicitly confirming that Widow Elizabeth Green (m. Michael Kelly May 4, 1800) was Elizabeth Musgrave and identifying Isabella (Kelly) Lawley among her heirs.",
+        "Check St. George’s Sydney Reel 2 (1814–19 baptisms, 1832–45 marriages, possible 1865 burial; NS Archives films 11909–11910) while keeping collateral Musgrove women (Ann spinster m. 1800, Eliz. wife of Peter, Jane Isabel b. c. 1809) strictly separate."
       ],
-      chartNotes: 'Primary St. George’s, Sydney Anglican registers (LAC reel C-3026) document Elisabeth Musgrove sponsoring with George Green & Philip Sparling in c. 1795 (image 562), candidate Feb. 1796 marriage of George Green to Elizabeth M[...], Aug. 18, 1798 George Green burial, May 4, 1800 marriage of Widow Elisabeth Green to Michael Kelly (image 628), and 1801 sponsorship of Bartholomew & Ann Musgrove’s child Isabel (image 618). Link from Widow Elizabeth Green to Elizabeth Musgrave is strongly corroborated yet formally provisional; Trinity Church NY index (Mar. 11, 1781) also notes candidate "Elizabeth Mulgrove."',
+      chartNotes: 'Primary St. George’s, Sydney Anglican registers (LAC reel C-3026) document Elisabeth Musgrove sponsoring with George Green & Philip Sparling in c. 1795 (image 562), candidate Feb. 1796 marriage of George Green to Elizabeth M[...], Aug. 18, 1798 George Green burial, May 4, 1800 marriage of Widow Elisabeth Green to Michael Kelly (image 628), and 1801 sponsorship of Bartholomew & Ann Musgrove’s child Isabel (image 618). Link from Widow Elizabeth Green to Elizabeth Musgrave is strongly corroborated yet formally provisional; Trinity Church NY index (Mar. 11, 1781) also notes candidate "Elizabeth Mulgrove." Collateral C-3026 comparison entries (cited only — keep distinct!): (1) image 624 (Dec. 22, 1800): Thomas Logman [uncertain] & Ann Musgrove, spinster — distinguish from widow Elizabeth Green (628), Bartholomew’s wife Ann, and 1801 sponsor Ann (618); (2) image 611 (Sept. 12, 1802): Richard son of Thomas & Ann Logman, sponsored by George Sparling, Peter Musgrove & Mary Allen (second local Sparling–Musgrove link, supplies no Kelly kinship); (3) image 640 (May 3, year unclear): Charles of Peter & Eliz. Musgrove — comparison household only (do NOT assume maiden name Musgrove, equate with 1795 Elizabeth Musgrove [562], or link to Michael Kelly / Peter in death-4620); (4) image 647 (Jan. 13, 1813): Jane Isabel[l...], age ~4, parents Peter & Ann Musgrove — distinguish from Isabella Kelly, 1801 Isabel (618), and 1866 Isabella Moffatt death (book 1803 p. 6 no. 72).',
       name: 'Elizabeth Musgrave',
       maidenName: 'Musgrave',
       nicknames: ['Elisabeth Musgrove', 'Widow Elizabeth Green', 'Elizabeth Kelly'],
@@ -5210,29 +5219,34 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
       sources: [
         { label: 'St. George’s, Sydney Anglican Register — Musgrove/Green/Sparling Sponsors (c. 1795, LAC C-3026/562)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/562' },
         { label: 'St. George’s, Sydney Anglican Register — Kelly–Green Marriage (May 4, 1800, LAC C-3026/628)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/628' },
+        { label: 'St. George’s, Sydney Anglican Register (Collateral Lead) — Thomas Logman [?] & Ann Musgrove, Spinster (Dec. 22, 1800, LAC C-3026/624)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/624' },
         { label: 'St. George’s, Sydney Anglican Register — Isabel Musgrove Baptism & Kelly Sponsors (1801, LAC C-3026/618)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/618' },
         { label: 'St. George’s, Sydney Anglican Register — Mary Kelly Baptism (July 4, 1802, LAC C-3026/614)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/614' },
+        { label: 'St. George’s, Sydney Anglican Register (Collateral Lead) — Richard Logman Baptism; Sponsors George Sparling & Peter Musgrove (Sept. 12, 1802, LAC C-3026/611)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/611' },
+        { label: 'St. George’s, Sydney Anglican Register (Comparison Lead) — Charles of Peter & Eliz. Musgrove (May 3, year unclear, LAC C-3026/640)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/640' },
+        { label: 'St. George’s, Sydney Anglican Register (Comparison Lead) — Jane Isabel of Peter & Ann Musgrove (Jan. 13, 1813, LAC C-3026/647)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/647' },
         { label: 'Trinity Church, New York Baptism Index #909 — Elizabeth Mulgrove (Mar. 11, 1781)', url: 'https://registers.trinitywallstreet.org/registers/display_detail.php?id=909&sacr=baptism' }
       ]
     },
     {
       id: 'edward-dalton',
       nextLookups: [
-        "DISPROVED ANCESTOR OF WILLIAM DALTON: Newark millwright William Dalton’s proven parents are Stephen & Ann Dalton of Newark (1822 baptism #2354 & 1845 marriage #22). Do not reconnect Edward & Amy to this branch."
+        "DISPROVED ANCESTOR OF WILLIAM DALTON: Newark millwright William Dalton’s proven parents are Stephen & Ann Dalton of Newark (1822 baptism #2354 & 1845 marriage #22). Do not reconnect Edward & Amy to this branch.",
+        "If tracing Edward’s separate Nottingham whip-maker line for completeness, check Nottingham marriages for Edward Dalton after the candidate 1828 Amy burial, compare 1848 witness Maryann Dalton against 1841 Nottingham households, and check a Taylor–Richards remarriage."
       ],
-      chartNotes: 'CONFLICT / DISPROVED LINK: St. Mary Nottingham baptism #989 (Dec. 19, 1819, both copies checked) confirms Edward & Amy (Amey) Dalton of Pomfret Street, whip maker, baptized a different William Dalton. Newark millwright William Dalton’s June 16, 1845 marriage explicitly names father Stephen Dalton, millwright (matching Apr. 12, 1822 Newark baptism).',
+      chartNotes: 'CONFLICT / DISPROVED LINK: St. Mary Nottingham baptism #989 (Dec. 19, 1819, both copies checked) AND Nottingham St. Mary marriage #237 (Mar. 20, 1848, p. 119: whip maker William Dalton of Pipe St., father "Edward Dalton, whip maker," marrying Mary Ann Taylor; groom’s signature distinct from Newark 1845; mother unnamed, Edward not a signer) prove Edward & Amy (Amey) Dalton’s son William remained a Nottingham whip maker — completely separate from Newark millwright William Dalton (1845 marriage #22 naming father Stephen Dalton, millwright). Also note Mansfield Woodhouse St. Edmund pp. 43–44 contain NO Dalton among the five Dec. 1819 baptisms (birthplace remains open).',
       name: 'Edward Dalton',
       dates: 'fl. 1819',
       birthPlace: 'Nottingham, Nottinghamshire, England',
       branch: 'wormelle',
       generation: 6,
       status: 'conflict',
-      tagline: 'Nottingham whip maker (Pomfret St., 1819) — EXCLUDED from our Newark millwright Dalton line',
-      summary: 'Recorded with wife Amy (duplicate copy "Amey") at St. Mary’s, Nottingham (p. 314, entry #989, Dec. 19, 1819) as a whip maker of Pomfret Street baptizing a son William. Secondary 2004 Dalton Genealogical Society notes conflated that Nottingham child with our Newark millwright William Dalton — but primary June 16, 1845 Newark marriage #22 and April 12, 1822 Newark baptism #2354 prove our William Dalton’s parents were Stephen and Ann Dalton, millwrights of Newark. Retained here strictly as a flagged conflict/excluded candidate.',
+      tagline: 'Nottingham whip maker (Pomfret St., 1819; named on son’s 1848 marriage) — EXCLUDED from Newark Dalton line',
+      summary: 'Recorded with wife Amy (duplicate copy "Amey") at St. Mary’s, Nottingham (p. 314, entry #989, Dec. 19, 1819) as a whip maker of Pomfret Street baptizing a son William, and again named as "Edward Dalton, whip maker" on that son’s March 20, 1848 St. Mary, Nottingham marriage (#237, Pipe Street) to Mary Ann Taylor. Secondary 2004 Dalton Genealogical Society notes conflated that Nottingham child with our Newark millwright William Dalton — but primary June 16, 1845 Newark marriage #22 and April 12, 1822 Newark baptism #2354 prove our William Dalton’s parents were Stephen and Ann Dalton, millwrights of Newark. Retained here strictly as a flagged conflict/excluded candidate.',
       tidbits: [
         {
-          title: 'Primary Parish Registers Exclude Edward Dalton (Whip Maker) From Our Branch',
-          text: 'Both copies of St. Mary Nottingham baptism #989 (Dec. 19, 1819) identify Edward Dalton as a Nottingham whip maker on Pomfret Street (whose son William appears as a Nottingham whip maker in 1861), whereas our ancestor William Dalton’s 1845 Newark marriage names father Stephen Dalton, millwright.',
+          title: '1819 Baptism & March 20, 1848 St. Mary Marriage Exclude Edward Dalton From Our Branch',
+          text: 'Both copies of St. Mary Nottingham baptism #989 (Dec. 19, 1819) identify Edward Dalton as a Nottingham whip maker on Pomfret Street, and Nottingham St. Mary marriage #237 (Mar. 20, 1848, p. 119; header retains 1847) independently confirms his son William Dalton ("Whip Maker", Pipe Street, father "Edward Dalton, whip maker") married Mary Ann Taylor (groom signing William Dalton; witnesses James Taylor & Maryann Dalton by mark; groom’s mother unnamed; no signature by Edward). Meanwhile Mansfield Woodhouse St. Edmund pp. 43–44 have no Dalton among the five Dec. 1819 baptisms (leaving the 2004 query’s claimed birthplace open). Our Newark millwright William Dalton married Mary Ann Noble in Newark in 1845 naming father Stephen Dalton, millwright.',
           confidence: 'conflict'
         }
       ],
@@ -5251,15 +5265,17 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
       ],
       sources: [
         { label: 'St. Mary, Nottingham Baptism #989 — William, Son of Edward & Amy Dalton (Dec. 19, 1819, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61839/images/i2265669-00319' },
+        { label: 'St. Mary, Nottingham Marriage #237 — William Dalton (Father Edward, Whip Maker) & Mary Ann Taylor (Mar. 20, 1848, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61840/images/i2264886-00126' },
+        { label: 'Mansfield Woodhouse Negative Check — St. Edmund pp. 43–44: No Dalton in Dec. 1819 Baptisms (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61839/images/61838_b1010276-00052' },
         { label: 'Newark Parish Marriage #22 — Proving Stephen Dalton, Millwright (June 16, 1845, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61840/images/i1653483-00018' }
       ]
     },
     {
       id: 'amy-taupin',
       nextLookups: [
-        "DISPROVED ANCESTOR OF WILLIAM DALTON: Newark millwright William Dalton’s proven mother is Ann (wife of Stephen Dalton, millwright of Newark). Also note the maiden surname 'Taupin' does not appear on the 1819 St. Mary Nottingham baptism."
+        "DISPROVED ANCESTOR OF WILLIAM DALTON: Newark millwright William Dalton’s proven mother is Ann (wife of Stephen Dalton, millwright of Newark). Also note the maiden surname 'Taupin' does not appear on the 1819 St. Mary Nottingham baptism, the 1828 candidate burial, or son William’s 1848 St. Mary marriage — seek a marriage or settlement examination for the Pomfret Street household before assigning Taupin."
       ],
-      chartNotes: 'CONFLICT / DISPROVED LINK: St. Mary Nottingham baptism #989 (Dec. 19, 1819) names "Edward & Amy" (2nd copy "Amey") Dalton of Pomfret St., whip maker — with NO maiden surname "Taupin" — and belongs to a different Nottingham family, excluded from Newark millwright William Dalton (son of Stephen & Ann Dalton).',
+      chartNotes: 'CONFLICT / DISPROVED LINK: St. Mary Nottingham baptism #989 (Dec. 19, 1819) names "Edward & Amy" (2nd copy "Amey") Dalton of Pomfret St., whip maker — with NO maiden surname "Taupin" — and son William’s March 20, 1848 St. Mary marriage #237 (naming father Edward Dalton, whip maker) omits the mother altogether, confirming this Nottingham whip-maker family is excluded from Newark millwright William Dalton (son of Stephen & Ann Dalton). Mansfield Woodhouse St. Edmund pp. 43–44 also contain NO Dalton among the five Dec. 1819 baptisms (birthplace remains open).',
       name: 'Amy Taupin',
       maidenName: 'Taupin',
       nicknames: ['Amy Dalton', 'Amey Dalton'],
@@ -5292,7 +5308,9 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
       ],
       sources: [
         { label: 'St. Mary, Nottingham Baptism #989 — William, Son of Edward & Amy Dalton (Dec. 19, 1819, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61839/images/i2265669-00319' },
-        { label: 'Candidate Burial Lead — Amy Dalton, Age 31, St. Mary Nottingham (June 15, 1828, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61841/images/i2265725-00241' }
+        { label: 'Mansfield Woodhouse Negative Check — St. Edmund pp. 43–44: No Dalton in Dec. 1819 Baptisms (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61839/images/61838_b1010276-00052' },
+        { label: 'Candidate Burial Lead — Amy Dalton, Age 31, St. Mary Nottingham (June 15, 1828, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61841/images/i2265725-00241' },
+        { label: 'St. Mary, Nottingham Marriage #237 — William Dalton (Father Edward, Whip Maker; Mother Unnamed) (Mar. 20, 1848, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61840/images/i2264886-00126' }
       ]
     },
 

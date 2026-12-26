@@ -4185,8 +4185,9 @@
     {
       id: 'john-moag-ballycrune',
       nextLookups: [
-        "Compare original 1st Boardmills / Annahilt parish entries with Downshire estate rentals for Ballycrune and Ballymurphy to test kinship.",
-        "Locate the original Mar. 6, 1931 Pavilion, NY letter (and envelope/recipient) and seek the County Down will spelled 'Moak' mentioned in James Moag’s recollection without substituting the 1901 Ballylintagh will on surname alone."
+        "Compare Ballycrune and Ballymurphy across PRONI Kilwarlin ledgers D671/A/1/54 (1813–23) & D671/A/1/61 (1824–35), lease books D671/A/4/3 (1794) & D671/A/4/9A–9B (1802), and Ballycrune lease bundle D671/L/8/5 (1750–1849; boundary controls D671/M/8/17B/24, D3822/1/1A–3) for rent receipts or renewals under both Maag/Moag spellings.",
+        "Request PRONI D671/C/170 (15 items, 1810–39 — correspondence of Rev. John Dubourdieu of Anahilt/Ballygroney, plausible match to the 1813/1824 Ballycrune lease life; keep Capt. Francis Dubourdieu D671/C/62 separate; neither John Moag is established as a correspondent) and D671/C/136 (Anahilt schools, 1812–29).",
+        "Locate the original Mar. 6, 1931 Pavilion, NY letter (and envelope/recipient) and seek the County Down will spelled 'Moak' mentioned in James Moag’s recollection without substituting the 1891 William Moag administration or 1901 Ballylintagh will on surname alone."
       ],
       name: 'John Moag of Ballycrune',
       dates: 'b. pre-1782 – d. after 1829',
@@ -4212,7 +4213,7 @@
         }
       ],
       chartNotes:
-        'Primary PRONI freeholder scans confirm Ballycrune tenancy in 1813 and 1824 separate from Ballymurphy. Remains a candidate relative only until a parish or estate record establishes kinship. Family-recollection lead: an unsigned March 6, 1931 typed transcription attributed to James Moag (age 66) of Pavilion, NY (published by Donna M. Moughty) names father William S. Moag and grandfather John Moag ("spelled his name Moak in his Will"), tentatively recalls the earlier ancestor buried at Board Mills near Saintfield as "William am not shure" (disagreeing with the John Moak gravestone), mentions father’s cousins John and Alex in Ireland, and recalls a namesake "James Moag" teaching in Smith Falls, Ontario (conflicting with contemporary records showing Stewart Moag as schoolmaster and son James as cabinet maker). Contains no visible signature, lease number, or Mary Petticrew reference; treat strictly as unverified recollection.',
+        'Primary PRONI freeholder scans confirm Ballycrune tenancy in 1813 and 1824 separate from Ballymurphy (both listing Rev. John Dubourdieu / John Duberdieu as the lease life, with no kinship implied). Remains a candidate relative only until a parish or estate record establishes kinship. Family-recollection lead: an unsigned March 6, 1931 typed transcription attributed to James Moag (age 66) of Pavilion, NY (published by Donna M. Moughty) names father William S. Moag and grandfather John Moag ("spelled his name Moak in his Will"), tentatively recalls the earlier ancestor buried at Board Mills near Saintfield as "William am not shure" (disagreeing with the John Moak gravestone), mentions father’s cousins John and Alex in Ireland, and recalls a namesake "James Moag" teaching in Smith Falls, Ontario (conflicting with contemporary records showing Stewart Moag as schoolmaster and son James as cabinet maker). Contains no visible signature, lease number, or Mary Petticrew reference; treat strictly as unverified recollection. Later Ballycrune probate lead: PRONI Belfast Will Calendar abstract (no image; reproduced by Donna Moughty) records Letters of Administration granted Jan. 28, 1891 for farmer William Moag of Ballycrune (d. Sept. 20, 1879, effects £610 6s.) to widow Mary Moag — compare the 1852 Loughaghery marriage of William Moge & Mary Rush; gives no parents and must NOT be applied to the grandfather’s reported will spelled Moak. PRONI finding aid D671/C/170 (15 items, 1810–39) identifies Rev. John Dubourdieu of Anahilt as the lease-life candidate (neither John is established as a correspondent; keep plain name on undated Ballycrune p. 3 distinct from proof of life in a specific year).',
       documents: [
         doc('johnMoagFreeholders1813'),
         doc('johnMoagBallycruneFreeholders1824')
@@ -4221,6 +4222,8 @@
         { label: 'PRONI County Down Freeholders — D/654/A3/1H, p. 12, Nos. 27 & 37 (Jan. 15, 1813)', url: 'https://apps.proni.gov.uk/Freeholders/DetailedSearchResults.aspx?VolumeNo=85&PageNo=12&LineNum=50&Result=2' },
         { label: 'PRONI County Down Freeholders — D/654/A3/1T, p. 94, No. 388 (July 22, 1824)', url: 'https://apps.proni.gov.uk/Freeholders/DetailedSearchResults.aspx?VolumeNo=95&PageNo=18&LineNum=7&Result=1' },
         { label: 'Family-Recollection Lead: Mar. 6, 1931 Pavilion, NY Typed Transcription (Attributed to James Moag — Irish Family Roots)', url: 'https://www.irishfamilyroots.com/post/re-read-everything' },
+        { label: 'Probate Index Lead: PRONI Belfast Administration — Farmer William Moag of Ballycrune (d. Sept. 20, 1879; Grant Jan. 28, 1891 to Widow Mary, £610 6s.)', url: 'https://www.irishfamilyroots.com/post/wills-and-administrations-after-1858' },
+        { label: 'PRONI eCatalogue Locators: D671/C/170 (Rev. John Dubourdieu 1810–39), Kilwarlin Ledgers D671/A/1/54 & /61, Ballycrune Leases D671/L/8/5', url: 'https://apps.proni.gov.uk/eCatNI_IE/SearchPage.aspx' },
         { label: 'Ros Davies’ Co. Down Surname Index — Moag (Annahilt / Ballycrune)', url: 'https://freepages.rootsweb.com/~rosdavies/' },
         { label: 'Irish Family Roots / Moughty.com — Separating the John Moags', url: 'https://www.irishfamilyroots.com/' }
       ]
@@ -4272,7 +4275,7 @@
       id: 'john-moag-1747',
       nextLookups: [
         "Compare PRONI MIC637/2 (open microfilm for closed D1759/1/D/2 [Boardmills 1782–1889 copies & burial notes] and D1759/1/C/1 [selected 1789–1923 inscriptions & Killaney-area Down diocesan wills 1734–1856]; reject D1693/2 [Fitzsimmons/Edgar]) against original 1st Boardmills register MIC1P/72/2 (checking July 4, 1783, Apr. 1, 1786, and any Nov. 1827 burial notes).",
-        "Verify the exact PRONI call number of Ballymurphy Lease Register p. 34 (Entry 28) against 1816 Kilwarlin lease book D671/A/4/18 and Ballymurphy lease bundle D671/L/8/13."
+        "Verify Ballymurphy Lease Register p. 34 (Entry 28) across PRONI Kilwarlin ledgers D671/A/1/40A (1792–1805), /51 (1806–16), /54 (1813–23), /61 (1824–35), lease book D671/A/4/18 (1816), and Ballymurphy bundle D671/L/8/13; note D671/C/170 (Rev. John Dubourdieu of Anahilt, 1810–39) concerns the Ballycrune freehold life rather than Ballymurphy (neither John established as correspondent)."
       ],
       name: 'John Moag (Moak) of Ballymurphy',
       nicknames: ['John Moak of Ballymurphy'],
@@ -4304,7 +4307,7 @@
         }
       ],
       chartNotes:
-        'Keep John Moak of Carr (d. 1790), John Moak of Ballymurphy (age 58 in Nov. 1805, living 1816), John Maag/Moag of Ballycrune (1813/1824), and the John Moag of the 1941 Boardmills copy distinct until a record explicitly proves identity. Family-recollection lead: an unsigned March 6, 1931 typed transcription attributed to James Moag (age 66) of Pavilion, NY (published by Donna M. Moughty) gives William S. as father and John as grandfather ("spelled his name Moak in his Will"), tentatively recalling the earlier ancestor buried at Board Mills as "William am not shure" — conflicting with the weathered stone ("John Moak of Ballymurphy"), lacking a signature, and unable to identify the gravestone man or bridge the Canadian line (its Smith Falls "James Moag" teacher recollection also conflicts with Stewart’s schoolmaster occupation). PRONI eCatalogue confirms MIC637/2 as the open microfilm substitute for closed Boardmills copies D1759/1/D/2 & D1759/1/C/1 (do not use D1693/2, which covers Fitzsimmons/Edgar).',
+        'Keep John Moak of Carr (d. 1790), John Moak of Ballymurphy (age 58 in Nov. 1805, living 1816), John Maag/Moag of Ballycrune (1813/1824), and the John Moag of the 1941 Boardmills copy distinct until a record explicitly proves identity. On the Jan. 15, 1813 freeholder page (D/654/A3/1H p. 12), Ballymurphy lists John Moak with life John Moak (No. 27) whereas Ballycrune lists John Maag with life John Dubourdieu (No. 37; PRONI D671/C/170 identifies Rev. John Dubourdieu of Anahilt, 1810–39, with neither John Moag established as a correspondent). Family-recollection lead: an unsigned March 6, 1931 typed transcription attributed to James Moag (age 66) of Pavilion, NY (published by Donna M. Moughty) gives William S. as father and John as grandfather ("spelled his name Moak in his Will"), tentatively recalling the earlier ancestor buried at Board Mills as "William am not shure" — conflicting with the weathered stone ("John Moak of Ballymurphy"), lacking a signature, and unable to identify the gravestone man or bridge the Canadian line (its Smith Falls "James Moag" teacher recollection also conflicts with Stewart’s schoolmaster occupation). PRONI eCatalogue confirms MIC637/2 as the open microfilm substitute for closed Boardmills copies D1759/1/D/2 & D1759/1/C/1 (do not use D1693/2, which covers Fitzsimmons/Edgar).',
       documents: [
         doc('boardmillsBirths1783'),
         doc('johnMoagLease1805'),
@@ -4318,7 +4321,7 @@
         { label: 'PRONI County Down Freeholders — D/654/A3/1H, p. 14, No. 206 (Stewart Moak, life John Moak, Sept. 1, 1818)', url: 'https://apps.proni.gov.uk/Freeholders/DetailedSearchResults.aspx?VolumeNo=85&PageNo=14&LineNum=2&Result=3' },
         { label: '1st Boardmills Churchyard Gravestone ("John Moak of Ballymurphy" — Irish Family Roots)', url: 'https://www.irishfamilyroots.com/post/sometimes-you-need-to-re-evaluate' },
         { label: 'Family-Recollection Lead: Mar. 6, 1931 Pavilion, NY Typed Transcription (Attributed to James Moag — Irish Family Roots)', url: 'https://www.irishfamilyroots.com/post/re-read-everything' },
-        { label: 'PRONI eCatalogue Locator: MIC637/2 (Open Boardmills Copy Replacing Closed D1759/1/D/2 & D1759/1/C/1)', url: 'https://apps.proni.gov.uk/eCatNI_IE/SearchPage.aspx' },
+        { label: 'PRONI eCatalogue Locators: MIC637/2 (Boardmills), Kilwarlin D671/A/1/54 & /61, and D671/C/170 (Rev. John Dubourdieu, Ballycrune Life Candidate)', url: 'https://apps.proni.gov.uk/eCatNI_IE/SearchPage.aspx' },
         { label: 'Moughty.com — John Moag County Down Pedigree', url: 'https://www.moughty.com/' }
       ]
     },
@@ -4393,9 +4396,10 @@
         }
       ],
       chartNotes:
-        'Primary PRONI D671/A4/A8 images confirm Row 17’s lease date is blank (1759 belongs to Row 16 Shannon) and Jn° Moak died in 1790. No kinship to Ballymurphy is stated.',
+        'Primary PRONI D671/A4/A8 images confirm Row 17’s lease date is blank (1759 belongs to Row 16 Shannon) and Jn° Moak died in 1790 (named-life note supplies no exact day in 1790, no signature, no birth pre-1738, and no Ballymurphy kinship). Collateral Carr freeholder controls confirm adjacent lease rows operated independently (do NOT assign to John Moak or date Row 17): (1) PRONI D/654/A3/1N p. 19 nos. 142 & 144 (1815, George & David Shannon under Hill Willson, lives Hill Willson / John Shannon / George Shannon) and D/654/A3/1S p. 43 no. 330 (Aug. 2, 1824, David Shannon, same three lives in variant order; distinct from Sloans nos. 328–329 and Samuel Shannon no. 339) repeat Row 16; (2) D/654/A3/1S p. 24 no. 232 [printed 232; working abstract typed 292] (Aug. 2, 1824, Thomas Graham of Carr under Hill Willson, lives William, Thomas & Robert Graham) repeats 1781 Row 19. Screening all 36 Carr freeholder index rows under Wilson (11) & Willson (25) across 21 scans recovered no Moak/Shanks combination.',
       nextLookups: [
-        'Inspect original PRONI Marquis of Downshire Estate rentals/maps (D671) for Carr (Drumbo) & Ballymurphy (Annahilt) pre-1800 and Dublin Registry of Deeds memorials for County Down Moak/Moag transfers.'
+        'Inspect PRONI Downshire Castlereagh Ledger 18B D671/A/1/37 (1778–95 — spans the 1790 Moak death annotation; compare D671/A/1/36 Ledger T 1778–87 [indexed "Castlereaghm"] & D671/A/1/26B Ledger 14 1758–61) and first lease-detail rental D671/R/4/1 (Sept. 1801–Sept. 1804) to trace the post-1790 Carr succession.',
+        'Compare Castlereagh lease books D671/A/4/1 (1794), D671/A/4/8A–8B (1802), & D671/A/4/17 (1816), later ledgers/rentals (D671/A/1/41A, /55, /59; D671/R/4/6, /6A, /23, /23A), and Carr maps (D671/M/4/20, /21, /33) using Shannon (Row 16) and Graham (Row 19) as controls.'
       ],
       documents: [
         doc('johnMoakCarrLeaseBook'),
@@ -4404,6 +4408,11 @@
       sources: [
         { label: 'PRONI D671/A4/A8 — Castlereagh Estate Lease Book & 1790 Notes (Row 17, via Irish Family Roots)', url: 'https://www.irishfamilyroots.com/post/oh-no-another-john-moag' },
         { label: 'PRONI County Down Freeholders — D/654/A3/1B, Folio 30, Line 18 (John Moak of Carr, 1786)', url: 'https://apps.proni.gov.uk/Freeholders/DetailedSearchResults.aspx?VolumeNo=79&PageNo=30&LineNum=18&Result=1' },
+        { label: 'Collateral Control: PRONI D/654/A3/1N p. 19, Nos. 142 & 144 — Carr, George & David Shannon under Hill Willson (1815, Row 16 Control)', url: 'https://apps.proni.gov.uk/Freeholders/DetailedSearchResults.aspx?VolumeNo=90&PageNo=19&LineNum=122&Result=1' },
+        { label: 'Collateral Control: PRONI D/654/A3/1S p. 43, No. 330 — Carr, David Shannon under Hill Willson (Aug. 2, 1824, Row 16 Control)', url: 'https://apps.proni.gov.uk/Freeholders/DetailedSearchResults.aspx?VolumeNo=94&PageNo=31&LineNum=39&Result=1' },
+        { label: 'Collateral Control: PRONI D/654/A3/1S p. 24, No. 232 — Carr, Thomas Graham under Hill Willson (Aug. 2, 1824, Row 19 Control)', url: 'https://apps.proni.gov.uk/Freeholders/DetailedSearchResults.aspx?VolumeNo=94&PageNo=12&LineNum=1&Result=1' },
+        { label: 'Collateral Index: PRONI Freeholders Search — 36 Carr Entries under Wilson/Willson Screened (No Moak/Shanks Match)', url: 'https://apps.proni.gov.uk/Freeholders/' },
+        { label: 'PRONI eCatalogue Locators: Castlereagh D671/A/1/37 (1778–95 Ledger 18B) & D671/R/4/1 (1801–04 First Lease-Detail Rental)', url: 'https://apps.proni.gov.uk/eCatNI_IE/SearchPage.aspx' },
         { label: 'PRONI — Marquis of Downshire Papers (D671/A4/A8)', url: 'https://www.nidirect.gov.uk/proni' }
       ]
     }
