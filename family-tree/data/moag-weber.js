@@ -125,13 +125,14 @@
       title: 'Marie Moag & Sons (7926 Ingleside Ave.) — 1950 U.S. Census (Chicago)',
       year: 1950,
       type: 'census',
-      citation: '1950 U.S. Federal Census, Chicago, Cook County, Illinois, ED 103-948, Sheet 3 (Started Apr. 1, 1950 by Evelyn Baumbach; Lines 5–8).',
-      notes: 'Marie and her sons appear at 7926 Ingleside. Compare the Swanson household at 7946 on a separate sheet.',
+      citation: '1950 U.S. Federal Census, Chicago, Cook County, Illinois, ED 103-948 (Ward 8, Tract 650, Block 5), Sheet 3 (Started Apr. 1, 1950 by Evelyn Baumbach; Lines 5–8; NARA file 211952 img 4).',
+      sourceUrl: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Illinois/43290879-Illinois-211952/43290879-Illinois-211952-0004.jpg',
+      notes: 'Marie and her sons appear at 7926 Ingleside (3rd floor, serial 32) on ED 103-948 Sheet 3; the Swanson household appears on the same block at 7946 Ingleside (1st floor, serial 64) on ED 103-948 Sheet 5 (started Apr. 4 by the same enumerator — not ED 103-1952). Does not establish how or when the families met.',
       transcript: [
         '### 1950 U.S. CENSUS — CHICAGO, COOK COUNTY, ILLINOIS',
         'Address: 7926 Ingleside Ave., 3rd Floor (Serial No. 32)',
-        'Enumeration: ED 103-948, Sheet 3, April 1, 1950',
-        'Comparison: The Swansons appear at 7946 Ingleside on a separate sheet in this district.',
+        'Enumeration: ED 103-948 (Ward 8, Tract 650, Block 5), Sheet 3, April 1, 1950',
+        'Comparison: The Swansons appear at 7946 Ingleside (1st floor, Serial No. 64) on Sheet 5 of the same district (ED 103-948).',
         '### HOUSEHOLD MEMBERS (LINES 5–8)',
         '- Moag, Marie (Head): White, Female, age 50, Widowed (WD); b. Illinois; Working 40 hrs/wk — Bookkeeper, Wholesale Liquor (Private employer)',
         '- Moag, Joseph S. (Son): White, Male, age 20, Never married; b. Michigan; Working 40 hrs/wk — Railroad Clerk, Railroad (Private employer)',
@@ -3034,8 +3035,8 @@
         'Born in Detroit and raised in Chicago (enumerated at age 19 as a railroad clerk on Ingleside Avenue in 1950). After U.S. Army service in Heidelberg, rose from the Illinois Central mailroom (1954) through B&O/C&O and Chessie System to CSX Transportation assistant VP, enrolled at the College of Notre Dame of Maryland at age 50 to become its first male graduate, and died June 14, 2011 in Towson at age 80 — 57 days after wife Joan.',
       tidbits: [
         {
-          title: 'Two families on the same block',
-          text: 'John, 19, appears at 7926 Ingleside, while Joan, 17, appears at 7946. These records do not give the circumstances of their meeting.',
+          title: 'Two families on the same block (ED 103-948)',
+          text: 'NARA’s 1950 Chicago ED descriptions (p. 295) confirm that both households sat inside single-block ED 103-948 (Ward 8, Tract 650, Block 5, bounded by E. 79th, S. Ingleside, E. 80th & S. Drexel; file 211952): John, 19 (railroad clerk, 40 hrs), appears at 7926 Ingleside (3rd floor, Sheet 3, Apr. 1) while Joan, 17, appears at 7946 Ingleside (1st floor, Sheet 5, Apr. 4, same enumerator). Per 1950 Census Instructions (§§136–137), work/activity refers to the preceding week and "OT" alone does not prove school attendance; these sheets do not establish how or when John and Joan met.',
           confidence: 'verified'
         },
         {
@@ -3066,9 +3067,9 @@
         'dna-france'
       ],
       chartNotes:
-        'The 1950 Chicago schedule, Apr. 1949 St. Norbert HS baseball report, Sept. 9, 1953 Cook County marriage index (license #2286697), Sept. 30, 1969 Sun & AP Auto-Trans stories, May 4, 1975 Sunday Sun Weekend College feature, June 16, 2011 Sun death notice (Legacy.com), and June 20, 2011 feature obituary confirm Detroit birth, Chicago youth, CSX career, and June 14, 2011 passing at age 80. Provisional leads: (1) St. Norbert High School’s 1947 yearbook prints surname-only "Moag" in two group captions (p. 56 Knights of the Altar; p. 59 N Club) — unconfirmed without a given name; (2) The Baltimore Sun (Mar. 2, 1969, p. 146) lists a property transfer at "218 Midhurst road" (Gideon N. Stieff, Jr. to "Mr. and Mrs. John A. Moag" — matching the 1970 Baltimore phone directory address, though lacking a suffix and Joan’s given name; Nov. 16 preview repeats the same item).',
+        'The 1950 Chicago schedule (ED 103-948, Ward 8, Tract 650, Block 5 — Sheet 3 for 7926 Ingleside & Sheet 5 for Swansons at 7946 Ingleside, same enumerator; distinguish file 211952 from ED number; 1950 Census Instructions §§128, 136–137, 204, 247–248), Apr. 1949 St. Norbert HS baseball report, Sept. 9, 1953 Cook County marriage index (license #2286697), Sept. 30, 1969 Sun & AP Auto-Trans stories, May 4, 1975 Sunday Sun Weekend College feature, June 16, 2011 Sun death notice (Legacy.com), and June 20, 2011 feature obituary confirm Detroit birth, Chicago youth, CSX career, and June 14, 2011 passing at age 80. Provisional & archival leads (none attributes student work or names Moag in archive descriptions): (1) St. Norbert High School’s 1947 yearbook prints surname-only "Moag" in two group captions (p. 56 Knights of the Altar; p. 59 N Club) — unconfirmed without a given name; (2) The Baltimore Sun (Mar. 2, 1969, p. 146) lists a property transfer at "218 Midhurst road" (Gideon N. Stieff, Jr. to "Mr. and Mrs. John A. Moag" — matching the 1970 Baltimore phone directory address, though lacking a suffix and Joan’s given name; Nov. 16 preview repeats the same item); (3) Loyola Notre Dame Library item-level Weekend College locators prompted by the May 4, 1975 Sun article: Columns 1970–82 (NDMU-007-004 Box 2, obj. 13648), Damozel 1975–78 (NDMU-007-003 Box 5 Folders 6 & 8–10), Today 1973–79 (NDMU-004-002 Box 2 Folders 13–14), catalogs In Focus 1974–76 / A World of Possibilities 1976–78 (Box 11 Folders 4–5) & Student handbook 1975–76 (Box 3 Folder 17), and Audiovisual NDMU-002-004 (The Weekend College undated U-matic Box 13 Obj. 310 [15680]; 25th Anniv. VHS Box 2 Obj. 128; Continuing Ed. Box 2 Obj. 174; note 1976 Today’s Woman TV interview Box 3 Obj. 195 features Sister Mary Oliver Hudon with students Violet Bater & Holly Curlett — NOT Moag).',
       nextLookups: [
-        "Request the signed Sept. 9, 1953 Cook County marriage return (#2286697), check Baltimore County land records for the 218 Midhurst Rd. deed naming Joan, and check Notre Dame of Maryland archives (Columns NDMU-007-004, Damozel NDMU-007-003, NDMU-004-002, NDMU-007-021) for 1975 Weekend College records."
+        "Request the signed Sept. 9, 1953 Cook County marriage return (#2286697), check Baltimore County land records for the 218 Midhurst Rd. deed naming Joan, check B&O Railroad Museum periodicals for Chessie News, and inspect Loyola Notre Dame Library Weekend College holdings (Columns Box 2, Today Box 2 Folder 13, Damozel Box 5 Folder 6, and undated U-matic NDMU-002-004 Box 13 Obj. 310; none currently indexes Moag)."
       ],
       documents: [
         doc('johnMoagSrBaseball1949'),
@@ -3080,12 +3081,16 @@
       sources: [
         { label: 'Saint Norbert High School 1947 Yearbook — Knights of the Altar (p. 56) & N Club (p. 59, surname-only lead)', url: 'https://www.ancestry.com/imageviewer/collections/1265/images/sid_24424_1947_0060' },
         { label: 'Green Bay Press-Gazette — St. Norbert High Baseball Prospects (Apr. 16, 1949, p. 14)', url: 'https://www.newspapers.com/image/186306940/' },
-        { label: '1950 U.S. Federal Census — 7926 Ingleside Ave., Chicago, IL', url: 'https://www.ancestry.com/' },
+        { label: '1950 U.S. Federal Census — Chicago ED 103-948 Sheet 3, 7926 Ingleside Ave. (NARA File 211952 Img 4)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Illinois/43290879-Illinois-211952/43290879-Illinois-211952-0004.jpg' },
+        { label: '1950 U.S. Federal Census — Chicago ED 103-948 Sheet 5, Swanson Household at 7946 Ingleside Ave. (NARA File 211952 Img 6)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Illinois/43290879-Illinois-211952/43290879-Illinois-211952-0006.jpg' },
+        { label: '1950 Chicago ED Descriptions (p. 295 — ED 103-948 Ward 8, Tract 650, Block 5, NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census-descriptions/Illinois/Illinois-0103/Illinois-0103_0321.jpg' },
+        { label: '1950 U.S. Census Enumerator Instructions (pp. 1-470–1-482, §§128, 136–137, 204, 247–248, Census.gov)', url: 'https://www.census.gov/content/dam/Census/programs-surveys/decennial/technical-documentation/questionnaires/1950instructions.pdf#page=15' },
         { label: 'Cook County Marriage Index — John A. Moag & Joan C. Swanson, License #2286697 (Sept. 9, 1953)', url: 'https://www.ancestry.com/' },
         { label: 'Provisional Lead: The Baltimore Sun — 218 Midhurst Road Property Listing (Mar. 2, 1969, p. 146)', url: 'https://www.newspapers.com/image/377616461/' },
         { label: 'The Baltimore Sun — John A. Moag on C&O/B&O Auto-Trans Plan (Sept. 30, 1969, p. C9)', url: 'https://www.newspapers.com/image/377196418/' },
         { label: 'Associated Press / The Herald-Mail (Hagerstown) — "Man Planes, Car Trains" Auto-Trans Launch (Sept. 30, 1969, p. 7)', url: 'https://www.newspapers.com/image/1358990057/' },
         { label: 'The Sunday Sun (Baltimore) — College of Notre Dame Weekend College Feature (May 4, 1975, p. 35)', url: 'https://www.newspapers.com/image/377441892/' },
+        { label: 'Archival Locator: Loyola Notre Dame Library — Columns (Box 2), Damozel (Box 5 F6), Today (Box 2 F13) & Weekend College U-matic (Box 13 Obj. 310)', url: 'https://lndlarchives.libraryhost.com/repositories/4/archival_objects/13648' },
         { label: 'The Evening Sun — Capital Holding Corp. Appointment (Apr. 10, 1989, p. C2)', url: 'https://www.newspapers.com/image/372717487/' },
         { label: 'The Baltimore Sun (Legacy.com) — John A. Moag Sr. Death Notice & Guestbook (June 16, 2011)', url: 'https://www.legacy.com/us/obituaries/baltimoresun/name/john-moag-obituary?id=22455848' },
         { label: 'The Baltimore Sun — John A. Moag Sr. Feature Obituary (June 20, 2011, p. A12)', url: 'https://www.newspapers.com/image/252776537/' },
@@ -3135,12 +3140,12 @@
         }
       ],
       chartNotes:
-        'Caveated leads awaiting primary corroboration: (1) Probable Naval Reserve lead — The Daily Calumet (Chicago, Apr. 15, 1954, p. 4) places Navy Ensign Joseph S. Moag of 7922 Ingleside (cf. 1950 census 7926 Ingleside) in Operation Flag Hoist training on Iwo Jima (a training exercise distinct from the 1945 battle; absent from 1954–55 regular Navy Registers, pending Naval Reserve / muster-roll check). (2) Unresolved Chicago namesake — Effingham Daily News (July 8, 1949, p. 3) names a Chicago Joseph Moag receiving the First Order Franciscan habit at Teutopolis as "Frater Malcolm" (no middle name or family named; receiving the habit does not prove vows or ordination; check Sacred Heart Province records before attributing). (3) Unassigned 1992–93 Chicago Urban League leads — alongside 1992 ERIC ED404411 ("Joseph S. Moag"), two further League reports thank "Joe Moag" without generational suffix (The Job Seekers, Feb. 1992, ED403343 p. 3; Dispelling Myths, May 1993, ED404413 p. 5) and a July 12, 1993 U.S. House Government Operations hearing (printed 1994, pp. 38–39, 41–42, 44; Suzanne A. Daniel transmittal) cites four League reports by Joseph S. Moag & colleagues plus an omitted Sept. 1992 attachment; because son Joseph S. Moag Jr. shared the same name and Kellogg affiliation (1993 MBA), leave all four League/House citations unassigned unless a staff list disambiguates father vs. son. (4) Uninspected archival/program leads — Northwestern Univ. Archives series 12/7/1 (Kellogg Banking Research Center Working Papers, 1970–91, Box 7) indexes Folder 5 (sole-name target: Joseph S. Moag, "Strategic planning in banking: A behavioral science perspective") and Folder 1 (Jacobs, Lerner & Moag on electronic payments); Jack M. Christ’s Leadership Education ’87 report (ERIC ED286398, pp. 63–64) describes Ripon’s Leadership Studies tape archive starting in 1979 (postdating the 1978 conference; no Moag recording established); and ASQ 44 (1999, p. 762) cites a 1994 DRRC manuscript "The costs of friendship" (do not equate with the 1999 OBHDP text without comparison).',
+        'Caveated leads awaiting primary corroboration: (1) Probable Naval Reserve lead — The Daily Calumet (Chicago, Apr. 15, 1954, p. 4) places Navy Ensign Joseph S. Moag of 7922 Ingleside (cf. 1950 census ED 103-948 Sheet 3 showing Marie & sons at 7926 Ingleside while Sheet 2 lines 19–23 & callback sheets 71/75 show other families at 7922 Ingleside in April 1950 — no inference about 1954 occupancy) in Operation Flag Hoist training on Iwo Jima (a training exercise distinct from the 1945 battle; absent from 1954–55 regular Navy Registers, pending 1953–55 reverse directories & Naval Reserve / muster-roll check). (2) Unresolved Chicago namesake — Effingham Daily News (July 8, 1949, p. 3) names a Chicago Joseph Moag receiving the First Order Franciscan habit at Teutopolis as "Frater Malcolm" (no middle name or family named; receiving the habit does not prove vows or ordination; check Sacred Heart Province records before attributing). (3) Unassigned 1992–93 Chicago Urban League leads — alongside 1992 ERIC ED404411 ("Joseph S. Moag"), two further League reports thank "Joe Moag" without generational suffix (The Job Seekers, Feb. 1992, ED403343 p. 3; Dispelling Myths, May 1993, ED404413 p. 5) and a July 12, 1993 U.S. House Government Operations hearing (printed 1994, pp. 38–39, 41–42, 44; Suzanne A. Daniel transmittal) cites four League reports by Joseph S. Moag & colleagues plus an omitted Sept. 1992 attachment; because son Joseph S. Moag Jr. shared the same name and Kellogg affiliation (1993 MBA), leave all four League/House citations unassigned unless a staff list disambiguates father vs. son. (4) Uninspected archival/program leads — Northwestern Univ. Archives series 12/7/1 (Kellogg Banking Research Center Working Papers, 1970–91, Box 7) indexes Folder 5 (sole-name target: Joseph S. Moag, "Strategic planning in banking: A behavioral science perspective") and Folder 1 (Jacobs, Lerner & Moag on electronic payments); Jack M. Christ’s Leadership Education ’87 report (ERIC ED286398, pp. 63–64) describes Ripon’s Leadership Studies tape archive starting in 1979 (postdating the 1978 conference; no Moag recording established); and ASQ 44 (1999, p. 762) cites a 1994 DRRC manuscript "The costs of friendship" (do not equate with the 1999 OBHDP text without comparison).',
       nextLookups: [
         'Request Northwestern University Archives series 12/7/1 (Kellogg Banking Research Center Working Papers, Box 7, Folder 5 — sole-name paper "Strategic planning in banking: A behavioral science perspective" — and Folder 1 joint payments report) to check dates, signatures, and covering letters.',
         'Check Chicago Urban League 1992–94 staff rosters to disambiguate Prof. Joseph S. Moag vs. son Joseph S. Moag Jr. across ERIC ED404411, ED403343, ED404413, and the July 12, 1993 U.S. House Government Operations hearing.',
         'Query Ripon College Archives (Dean Northrop 2:11/4 folder 3 Riplov & 2:11/3 folder 14 Northrop/Adams correspondence, President Adams 1:3/6 folder 9 UCC, 3:2/4 folder 1 Guest Speakers, 3:2/3 folder 6 Guest Professors 1977–78, College Days 1977–78 shelf 9, and 6:8/2–3 campus publications; collection guide does not name Moag) for confirmation or coverage of the March 30, 1978 keynote.',
-        'Check U.S. Naval Reserve / NARA muster rolls and 1950–54 Chicago directories to test 7922 vs. 7926 Ingleside for Ensign Joseph S. Moag (Apr. 15, 1954), and Sacred Heart Province Franciscan entrance records to verify or rule out the July 1949 Teutopolis namesake (Frater Malcolm).'
+        'Check U.S. Naval Reserve / NARA muster rolls and 1953–55 Chicago reverse directories to test 7922 vs. 7926 Ingleside for Ensign Joseph S. Moag (Apr. 15, 1954; 1950 ED 103-948 sheets 2/71/75 show other families at 7922), and Sacred Heart Province Franciscan entrance records to verify or rule out the July 1949 Teutopolis namesake (Frater Malcolm).'
       ],
       documents: [
         doc('johnMoagCensus1930'),
@@ -3155,7 +3160,9 @@
         doc('josephMoagObit2010')
       ],
       sources: [
-        { label: '1930 & 1950 U.S. Federal Censuses (Detroit, MI & Chicago, IL)', url: 'https://www.ancestry.com/' },
+        { label: '1930 U.S. Federal Census (Detroit, MI)', url: 'https://www.ancestry.com/' },
+        { label: '1950 U.S. Federal Census — Chicago ED 103-948 Sheet 3, 7926 Ingleside Ave. (NARA File 211952 Img 4)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Illinois/43290879-Illinois-211952/43290879-Illinois-211952-0004.jpg' },
+        { label: '1950 U.S. Federal Census — Chicago ED 103-948 Sheet 5, Same-Block Swanson Comparison at 7946 Ingleside (NARA File 211952 Img 6)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Illinois/43290879-Illinois-211952/43290879-Illinois-211952-0006.jpg' },
         { label: 'Effingham Daily News — Chicago Namesake Joseph Moag ("Frater Malcolm," July 8, 1949, p. 3, Unresolved Lead)', url: 'https://www.newspapers.com/image/898304708/' },
         { label: 'The Daily Calumet — Ensign Joseph S. Moag at 7922 Ingleside, Operation Flag Hoist (Apr. 15, 1954, p. 4, Probable Lead)', url: 'https://www.newspapers.com/image/755833074/' },
         { label: 'Chicago Tribune — Northwestern Business Faculty Appointment (Sept. 25, 1960, p. 23)', url: 'https://www.newspapers.com/image/374686992/' },
@@ -3479,7 +3486,7 @@
       ],
       dnaLinks: ['journey-saarland', 'dna-nw-germany', 'dna-belgium', 'dna-france'],
       chartNotes:
-        'All dates and residences verified across 1900–1950 U.S. Censuses, 1942/1973/1983 Chicago Tribune family notices (distinguishing sister Marie Moag from sister-in-law Marie [Murtaugh] Weber and retaining Myers/Meyers & Isabel/Isabelle variants as printed), 1962 Harvey Tribune, June 5 & June 15, 1968 Rockford probate petition reports (one filing by June 5), and Sept. 29, 1994 Evanston death / All Saints Cemetery burial records.',
+        'All dates and residences verified across 1900–1950 U.S. Censuses (in 1950, NARA ED descriptions p. 295 place both Marie’s 7926 Ingleside 3rd-floor household on Sheet 3 and the Swansons’ 7946 Ingleside 1st-floor household on Sheet 5 inside single-block ED 103-948, Ward 8, Tract 650, Block 5; same enumerator, no proof of how or when the families met), 1942/1973/1983 Chicago Tribune family notices (distinguishing sister Marie Moag from sister-in-law Marie [Murtaugh] Weber and retaining Myers/Meyers & Isabel/Isabelle variants as printed), 1962 Harvey Tribune, June 5 & June 15, 1968 Rockford probate petition reports (one filing by June 5), and Sept. 29, 1994 Evanston death / All Saints Cemetery burial records.',
       nextLookups: [
         "Inspect the Winnebago County Probate Court file for Amalia M. Olsen (filed by June 5, 1968) for will text, waivers, or distribution receipts bearing Marie Moag’s signature."
       ],
@@ -3495,12 +3502,15 @@
       sources: [
         { label: '1910 U.S. Federal Census — Joseph B., Ida & Marie J. Weber (2916 Burling St.)', url: 'https://www.ancestry.com/imageviewer/collections/7884/images/31111_4328163-00985' },
         { label: 'Chicago Daily Tribune — Joseph B. Weber Earlier Death Notice Naming Marie Moag (Dec. 8, 1942, p. 22)', url: 'https://www.newspapers.com/image/370746557/' },
+        { label: '1950 U.S. Federal Census — Chicago ED 103-948 Sheet 3, 7926 Ingleside Ave. (NARA File 211952 Img 4)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Illinois/43290879-Illinois-211952/43290879-Illinois-211952-0004.jpg' },
+        { label: '1950 U.S. Federal Census — Chicago ED 103-948 Sheet 5, Same-Block Swanson Household at 7946 Ingleside (NARA File 211952 Img 6)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Illinois/43290879-Illinois-211952/43290879-Illinois-211952-0006.jpg' },
+        { label: '1950 Chicago ED Descriptions (p. 295 — ED 103-948 Ward 8, Tract 650, Block 5, NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census-descriptions/Illinois/Illinois-0103/Illinois-0103_0321.jpg' },
         { label: 'Rockford Morning Star — Amalia M. Olsen Probate Petition, Earlier Report (June 5, 1968, p. 12)', url: 'https://www.newspapers.com/image/1289771721/' },
         { label: 'Rockford Register-Republic — Amalia M. Olsen Probate Petition (June 15, 1968, p. 2)', url: 'https://www.newspapers.com/image/1286560395/' },
         { label: 'Chicago Tribune — Sister Angela W. Schmidt Death Notice Naming Marie Moag (Aug. 23, 1973, p. 71)', url: 'https://www.newspapers.com/image/383973445/' },
         { label: 'Chicago Tribune — Brother Robert L. Weber Notice Separating Wife Marie from Sister Marie Moag (Jan. 26, 1983, p. 17)', url: 'https://www.newspapers.com/image/387825197/' },
         { label: 'Chicago Tribune — Marie W. Moag Death Notice (Oct. 2, 1994, Sec. 2, p. 7)', url: 'https://www.newspapers.com/image/167146695/' },
-        { label: '1900, 1920, 1930, 1940 & 1950 U.S. Federal Censuses (Chicago & Detroit)', url: 'https://www.ancestry.com/' },
+        { label: '1900, 1920, 1930 & 1940 U.S. Federal Censuses (Chicago & Detroit)', url: 'https://www.ancestry.com/' },
         { label: 'All Saints Catholic Cemetery Burial Record (Des Plaines, IL, Sept. 29, 1994)', url: 'https://www.ancestry.com/' },
         { label: 'Harvey Tribune (March 15, 1962, p. 17) — Mrs. Marie Moag of Chicago', url: 'https://newspaperarchive.com/' }
       ]
