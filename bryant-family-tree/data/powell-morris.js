@@ -4782,14 +4782,16 @@
           notes: 'Names "one Seymour Powell, since deceased" as surety on Hugh P. Caffey’s Nov. 15, 1830 Lowndes County guardianship bond ($800), separating this adult Seymour from Seymour H. Powell (b. 1817).'
         }
       ],
-      chartNotes: 'Keep BOTH edges (seymour-powell-sr -> seymour-powell-jr and seymour-powell-jr -> seymour-h-powell) as candidate-parent: Oglethorpe 1816 will does not follow son Seymour to Columbia Co./Alabama, Slaughter Cowling’s 1837/38 will proves Martha U. -> Seymour H. without naming Seymour H.’s father, and the 1831–34 Methodist Protestant minutes prove his adult Lowndes leadership alongside Rev. William Rice without using "Jr." or stating family ties. Exclude July 21, 1838 Cahawba postal list entry "Seymore B. Powell" (different initial/date). Published July 1976 Oakview Cemetery survey (p. 8, ADAH 38902, transcription only) transcribes Josiah Whittaker Powell (1832–91) as "son of Seymour Powell and Martha Ursula Cowling" (no "Jr." suffix on Seymour) — a late cemetery transcription cannot by itself prove the parents of Seymour H. Resolve 1834 vs. 1844 death year and Martha U. vs. Martha A. in full Lowndes probate packet (excluding misfiled frames 3118–3121 of James Powell).',
+      chartNotes: 'Keep BOTH edges (seymour-powell-sr -> seymour-powell-jr and seymour-powell-jr -> seymour-h-powell) as candidate-parent: Oglethorpe 1816 will does not follow son Seymour to Columbia Co./Alabama, Slaughter Cowling’s 1837/38 will proves Martha U. -> Seymour H. without naming Seymour H.’s father, and the 1831–34 Methodist Protestant minutes prove his adult Lowndes leadership alongside Rev. William Rice without using "Jr." or stating family ties. In Seymour Powell Sr.’s 1818 Oglethorpe probate packet (film 007702317, frame 1063), a separate executors’ statement valuing $2,105.17 of estate property in the Alabama Territory (incl. an $81.17 Drury Powell note dated/due Nov. 16, 1817) carries the bracketed names "Thos Powell" & "Sey. Powell" (no "Jr.", no stated Alabama county or residence, and unverified handwriting). Also check Georgia Archives RG 209-2-6 court files (1811 Robert Allison v. Seymour Powell — defendant identity unverified; 1812 Stephen Upson v. Hudson & Seymour Powell, Sr.). Exclude July 21, 1838 Cahawba postal list entry "Seymore B. Powell" (different initial/date). Published July 1976 Oakview Cemetery survey (p. 8, ADAH 38902, transcription only) transcribes Josiah Whittaker Powell (1832–91) as "son of Seymour Powell and Martha Ursula Cowling" (no "Jr." suffix on Seymour) — a late cemetery transcription cannot by itself prove the parents of Seymour H. Resolve 1834 vs. 1844 death year and Martha U. vs. Martha A. in full Lowndes probate packet (excluding misfiled frames 3118–3121 of James Powell).',
       nextLookups: [
         'Inspect Maryland State Archives Methodist Protestant microfilm SC 3879 reel SCM 8672-1 (winter 1834–35, Dec. 1834 Montgomery conference minutes) for a replacement secretary or memorial for Seymour Powell, and seek original 1831–33 conference manuscripts sent to publisher John J. Harrod.',
-        'Locate Lowndes probate estate distribution naming the heirs of Seymour Powell dec’d and resolve 1834 vs. 1844 death year and patent 2636 assignment.'
+        'Inspect Oglethorpe County executor bonds, receipted vouchers, Drury Powell’s Nov. 16, 1817 note, and Georgia Archives RG 209-2-6 court files (Allison v. Seymour Powell 1811; Upson v. Hudson & Seymour Powell Sr. 1812) alongside Lowndes probate heir distributions and patent 2636.'
       ],
       sources: [
         { label: 'Georgia Archives — Columbia County Marriage Book A, p. 80 (Oct. 1/4, 1814)', url: 'https://vault.georgiaarchives.org/digital/collection/countyfilm/id/41562/' },
         { label: 'Oglethorpe County, GA Estate Packet — Will of Seymour Powell Sr. (1816–18 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8635/images/007702317_01056' },
+        { label: 'Oglethorpe County, GA Estate Packet — 1818 Alabama Territory Executors’ Return ("Thos Powell" & "Sey. Powell", Frame 1063 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8635/images/007702317_01063' },
+        { label: 'Georgia Archives RG 209-2-6 — Oglethorpe Unbound Court Inventory (1811–15 Powell Debts & Cases)', url: 'https://georgiaarchives.org/what_do_we_have/online_indexes/pdi/RG209/209-02-006.htm' },
         { label: 'Mutual Rights & Methodist Protestant — Leads: Letters/Remittances (Sept. 16 p. 296, Sept. 23 p. 304, 1831 & Feb. 15, 1833 p. 56, Internet Archive)', url: 'https://archive.org/download/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protesta_1831-09-23_1_38/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protesta_1831-09-23_1_38.pdf#page=8' },
         { label: 'Mutual Rights & Methodist Protestant — Alabama Conference Minutes (Dec. 16, 1831, pp. 397–398, Internet Archive)', url: 'https://archive.org/download/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protesta_1831-12-16_1_50/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protesta_1831-12-16_1_50.pdf#page=5' },
         { label: 'Mutual Rights & Methodist Protestant — Lowndes Co. Jan. 15, 1833 Dispatch (Feb. 22, 1833, front page, Internet Archive)', url: 'https://archive.org/download/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protestan_1833-02-22_3_8/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protestan_1833-02-22_3_8.pdf#page=1' },
@@ -4993,6 +4995,9 @@
         { label: 'Lead — William Fenno Whitman Gravestone, New Market, AL (IMG 9653, 1809–1888)', url: 'https://smtc-website.s3.us-east-2.amazonaws.com/AlabamaCemeteriesImages/MadisonCounty/WhitmanCem/IMG_9653.JPG' },
         { label: 'Lead — Whitman-Cobb House NRHP 82002057 Section 8 (William F. Whitman 1849 Purchase, NPS)', url: 'https://npgallery.nps.gov/NRHP/GetAsset/NRHP/82002057_text#page=3' },
         { label: 'Conflict Lead — L. W. Cogswell, History of Henniker, NH (1880, pp. 778–779 — Boston 1750 Daniel, Internet Archive)', url: 'https://archive.org/download/historyoftownofh00cogs/historyoftownofh00cogs.pdf#page=829' },
+        { label: 'Lead — Ezekiel Whitman, Memoir of John Whitman (1832, pp. 25, 35 — Places Sons Daniel & John at Henniker, Internet Archive)', url: 'https://archive.org/download/memoirjohnwhitm00whitgoog/memoirjohnwhitm00whitgoog.pdf#page=8' },
+        { label: 'Lead — Farnam (1889, pp. 67–70 Entry 528 Impossible Feb. 29, 1829 Death vs. Entry 13904 Sept. 13, 1834, Internet Archive)', url: 'https://archive.org/download/historyofdescend01farn/historyofdescend01farn.pdf#page=157' },
+        { label: 'Lead — Farnam (1889, pp. 654–655 Entry 8839 Separate Annapolis Co. Daniel b. 1750, Internet Archive)', url: 'https://archive.org/download/historyofdescend02farn/historyofdescend02farn.pdf#page=69' },
         { label: '1790 U.S. Federal Census — Henniker, Hillsborough Co., NH (Daniel Whitman, Internet Archive)', url: 'https://archive.org/download/populationsc17900005unit/populationsc17900005unit.pdf#page=171' }
       ],
       nextLookups: [
@@ -5000,7 +5005,7 @@
         'Check Halifax Co., VA marriage register (William P. Carr), tavern licenses, personal property lists, and deed books (DB 36 p. 653 witness Daniel W. Whitman; DB 42 p. 12, DB 49 p. 510, DB 50 p. 45 Edward & Susannah).',
         'Check 1834 Bedford County, TN estate papers, Madison Co., AL 1850 folios 342B & 359A, and Farnam papers for Carr’s original Apr. 26–27, 1886 manuscripts.'
       ],
-      chartNotes: 'Identity conflict flagged: Stow VRs prove Daniel b. Mar. 7, 1765 to Zachariah & Elizabeth, 1820 Halifax & 1830 Madison censuses fit the southward migration and 1765/1772 ages (male 60–69 vs. 79 for 1750 candidate), and 1834 press confirms Capt. Daniel Whitman d. Bedford Co., TN—yet Cogswell’s 1880 Henniker history gives Sally Kast’s 1792 husband as a Boston-born 1750 Daniel Whitman, and Farnam contains internal discrepancies (Elizabeth’s marriage printed "Meadsville, Pa." vs. Philip’s death "Meadsville, Va."; Elizabeth 1795 vs. Betsey 1794; Philip’s marriage ~1815 vs. before Virginia; "William Fenn" vs. "Fenno"; "McCard" vs. "McHard"). Also preserve tension between 1830 Madison right-page enslaved tallies (n164: 4 enslaved, 1 free person of color, total 22) and Carr’s p. 927 statement that Daniel refused to own slaves, plus collateral leads (New Market gravestone IMG 9653 of William Fenno Whitman 1809–88; NRHP Whitman-Cobb House 82002057; Farnam pp. 930–937). Keep parent and child links as candidate-parent until NH marriage/land and TN/AL probate records resolve both identities.',
+      chartNotes: 'Identity conflict flagged: Stow VRs prove Daniel b. Mar. 7, 1765 to Zachariah & Elizabeth, 1820 Halifax & 1830 Madison censuses fit the southward migration and 1765/1772 ages (male 60–69 vs. 79 for 1750 candidate), and 1834 press confirms Capt. Daniel Whitman d. Bedford Co., TN—yet Cogswell’s 1880 Henniker history gives Sally Kast’s 1792 husband as a Boston-born 1750 Daniel Whitman. Additional secondary leads/conflicts (0 copied): Ezekiel Whitman (1832, pp. 25, 35) places Zechariah’s sons Daniel & John at Henniker without wife or birth dates; Farnam entry 528 (p. 70) prints an impossible death date "February 29, 1829" contradicting his own entry 13904 (Sept. 13, 1834); and Farnam entry 8839 (pp. 654–655) places the separate Stow-born Daniel of 1750 (son of John & Marcy, also named in Deacon John’s 1767 will) at Rosette, Annapolis County with Sarah Kendall (do NOT conflate with Henniker Daniel by year alone). Farnam also contains internal discrepancies (Elizabeth’s marriage printed "Meadsville, Pa." vs. Philip’s death "Meadsville, Va."; Elizabeth 1795 vs. Betsey 1794; Philip’s marriage ~1815 vs. before Virginia; "William Fenn" vs. "Fenno"; "McCard" vs. "McHard"). Preserve tension between 1830 Madison right-page enslaved tallies (n164: 4 enslaved, 1 free person of color, total 22) and Carr’s p. 927 claim, plus collateral leads (IMG 9653; NRHP 82002057; Farnam pp. 930–937). Keep parent and child links as candidate-parent until NH marriage/land and TN/AL probate records resolve both identities.',
     },
 
     {
@@ -5523,12 +5528,35 @@
         'Oglethorpe County, Georgia planter ("Seymour Powell senior" in his estate packet) whose will dated May 24, 1816 and codicil were proved before the Court of Ordinary on June 15, 1818 (establishing death by June 15, 1818; estate appraised June 30, 1818). Names wife Elizabeth and sons Thomas, Edward W., Drury, Hudson, and in the eighth clause "my beloved son Seymour Powell" (devising the 300-acre home tract after Elizabeth’s death or remarriage, enslaved people Jim, Sterling, Nan & children, Jinny, and Pharo, and a 69-gallon still). Because the packet does not name son Seymour’s wife or Alabama move, the bridge to Lowndes County remains a candidate-parent link.',
       tidbits: [
         {
-          title: 'May 24, 1816 Oglethorpe County Will (Proved June 15, 1818) — Clause 8 Names Son Seymour',
-          text: 'Visually audited Oglethorpe estate packet (Film 007702317, pp. 2–9) identifies testator "Seymour Powell senior," wife Elizabeth, sons Thomas, Edward W., Drury, Hudson, and in Clause 8 "my beloved son Seymour Powell" receiving the 300-acre home tract after his mother’s death/remarriage, named enslaved people, and a 69-gallon still. Court testimony June 15, 1818 locks his death by that date.',
+          title: 'Oglethorpe County Tax Digests (1799–1802, Long Creek) & 1805 Land Lottery Drawer Lead',
+          text: 'Four consecutive Georgia Archives tax digests in Capt. Isaac Collier’s District (Long Creek, Oglethorpe Co.) trace Seymour Powell before his will (no "Sr." suffix or personal signature): 1799 (p. 31 no. 36, immediately after Thomas: 522 ac L.C., 16 enslaved people, grantee Thomas Rutledge, adjoining George Young), 1800 (p. 32 "for Seymour Powell": 422 ac, 15 enslaved, grantee Geo. Lumpkin, adjoining Geo. Young — preserve acreage/grantee difference), 1801 (p. 37 no. 37: 522 ac, 14 enslaved, Thos. Rutledge / Charles Smith; next page p. 38 keeps separate John Powell’s 300-ac tract distinct), and 1802 (p. 39 nos. 57–59: 522 ac, 14 enslaved, Thos. Rutledge / Geo. Young, followed immediately by "for Thomas Powell" and "for Edward W. Powell"). On the 1805 Oglethorpe Land Lottery eligible-drawers list (p. 10, nos. 40–43, lead only — neither winning draw nor deed), "Semore" Powell (2 draws) precedes Thomas, Edward W., and Drury Powell (1 draw each).',
+          confidence: 'verified'
+        },
+        {
+          title: 'May 24, 1816 Will, Codicil, Scrivener Oath (Thomas W. Cobb) & 1818 Alabama Territory Return',
+          text: 'Detailed readings of Oglethorpe Film 007702317 (pp. 2–9) clarify authorship and estate scope: testator "Seymour Powell senior" devised land/bequests across wife Elizabeth (life/widowhood estate in 300-acre home tract) and sons Thomas (Buffalo Fork of Long Creek), Edward W. (Long Creek — do not silently expand "W." to Whitaker), Drury ($600), Hudson (Long Creek & $300), and Seymour (Clause 8: 300-acre home tract after Elizabeth, enslaved people incl. Jane & children, 69-gallon still; Clause 10 four-part division). A codicil altered the bequests of two enslaved boys (Lemon/London and Major) between Thomas and Drury; on June 15, 1818 witness Thos. W. Cobb swore he wrote the will and codicil at the testator’s request and saw him subscribe (so the retained pages show Cobb’s hand, not a verified signature sample of Seymour Sr.). On frame 1063 (separate from the June 30 appraisers’ certification on frame 1067), a joint return of $2,105.17 of estate property in the Alabama Territory (incl. three enslaved boys, tools, livestock & an $81.17 Drury Powell note dated/due Nov. 16, 1817) carries the bracketed names "Thos Powell" & "Sey. Powell" as Executors (no Alabama county, stated residence, or confirmed autographs).',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/seymour-powell-sr-1799-oglethorpe-tax.jpg',
+          thumb: 'sources/thumbs/seymour-powell-sr-1799-oglethorpe-tax.jpg',
+          title: 'Seymour Powell (522 Acres Long Creek, 16 Enslaved) — 1799 Oglethorpe Co., GA Tax Digest (p. 31)',
+          year: 1799,
+          type: 'vital',
+          citation: 'Georgia Archives, Oglethorpe County Tax Digests (1795–1799), Capt. Isaac Collier’s District, p. 31, no. 36, image 12991',
+          notes: 'Lists Seym[o/u]r Powell immediately after Thomas Powell (522 acres 2nd-quality oak & hickory on Long Creek, 16 enslaved people, grantee Thomas Rutledge, adjoining George Young, tax $6.55¼); official register with no "Sr." suffix or personal signature.'
+        },
+        {
+          file: 'sources/seymour-powell-sr-1802-oglethorpe-tax.jpg',
+          thumb: 'sources/thumbs/seymour-powell-sr-1802-oglethorpe-tax.jpg',
+          title: 'Seymour Powell (522 Acres L.C.) With Returns for Thomas & Edward W. Powell — 1802 Oglethorpe Tax Digest (p. 39)',
+          year: 1802,
+          type: 'vital',
+          citation: 'Georgia Archives, Oglethorpe County Tax Digests (1800–1805), Capt. Collier’s District, p. 39, nos. 57–59, image 13304',
+          notes: 'Lists Seymour Powell (522 acres Long Creek, 14 enslaved people, grantee Thos. Rutledge, adjoining Geo. Young, tax $5.99¼) followed immediately by "for Thomas Powell" and "for Edward W. Powell" (no personal signature or suffix).'
+        },
         {
           file: 'sources/seymour-powell-sr-1816-oglethorpe-will.jpg',
           thumb: 'sources/thumbs/seymour-powell-sr-1816-oglethorpe-will.jpg',
@@ -5536,12 +5564,23 @@
           year: 1816,
           type: 'probate',
           citation: 'Oglethorpe County, Georgia Estate Packet, Film 007702317, p. 4 / image 1056 (dated May 24, 1816; proved June 15, 1818)',
-          notes: 'Clause 8 devises the 300-acre home tract (after wife Elizabeth’s death/remarriage), named enslaved people, and 69-gallon still to "my beloved son Seymour Powell"; does not name son’s wife or Alabama migration.'
+          notes: 'Clause 8 devises the 300-acre home tract (after wife Elizabeth’s death/remarriage), named enslaved people, and 69-gallon still to "my beloved son Seymour Powell" (body written by scrivener Thos. W. Cobb per June 15, 1818 oath on frame 1062); does not name son’s wife or Alabama migration.'
         }
       ],
-      chartNotes: 'The Oglethorpe will proves Seymour Powell Sr. had a son Seymour Powell and died by June 15, 1818, but does not name the son’s wife or trace him to Columbia County or Lowndes County, AL — keep seymour-powell-sr -> seymour-powell-jr as candidate-parent pending Oglethorpe estate receipts/deeds.',
+      chartNotes: '1799–1802 Collier’s District tax digests anchor Seymour Powell on 522 acres on Long Creek alongside Thomas & Edward W. Powell (keep separate 1801 p. 38 John Powell’s 300-acre tract distinct from Seymour’s 1816 300-acre home tract; keep 1800 422-ac/Geo. Lumpkin entry noted without silently altering to 522). Note witness Thomas W. Cobb wrote the 1816 will & codicil (do NOT attach the 1818 executors’ names on frame 1063 as handwriting of Seymour Sr.), and keep Georgia Archives RG 209-2-6 court inventory entries (1812 Upson v. Hudson & Seymour Powell, Sr.; 1811 Allison v. Seymour Powell [identity unverified]) as lookup leads. Keep seymour-powell-sr -> seymour-powell-jr as candidate-parent pending Oglethorpe estate receipts/deeds.',
+      nextLookups: [
+        'Check 1798 and 1803–05 Oglethorpe tax digests for the 522-acre Thomas Rutledge Long Creek tract and trace its original grant/chain of title alongside the Buffalo Fork parcel.',
+        'Request Georgia Archives RG 209-2-6 unbound Oglethorpe court files (1811 Allison v. Seymour Powell; 1812 Upson v. Hudson & Seymour Powell Sr.; 1811 Freeman v. Hudson & Whitaker Powell; 1815 Hudson Powell v. Nowel) and full 1818 executor bonds/vouchers.'
+      ],
       sources: [
-        { label: 'Oglethorpe County, GA Estate Packet — Will of Seymour Powell Sr. (1816–18 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8635/images/007702317_01056' }
+        { label: 'Georgia Archives — 1799 Oglethorpe Tax Digest, Collier’s District p. 31 (Seymour Powell, 522 ac, Image 12991)', url: 'https://vault.georgiaarchives.org/digital/collection/tax/id/12991' },
+        { label: 'Georgia Archives — 1800 Oglethorpe Tax Digest, Collier’s District p. 32 ("for Seymour Powell", 422 ac, Image 13201)', url: 'https://vault.georgiaarchives.org/digital/collection/tax/id/13201' },
+        { label: 'Georgia Archives — 1801 Oglethorpe Tax Digest, Collier’s District p. 37 (Seymour Powell, 522 ac, Image 13254; cf. p. 38 John Powell 13255)', url: 'https://vault.georgiaarchives.org/digital/collection/tax/id/13254' },
+        { label: 'Georgia Archives — 1802 Oglethorpe Tax Digest, Collier’s District p. 39 (Seymour, Thomas & Edward W. Powell, Image 13304)', url: 'https://vault.georgiaarchives.org/digital/collection/tax/id/13304' },
+        { label: 'Lead — Georgia Archives 1805 Oglethorpe Land Lottery Eligible Drawers p. 10 (Semore, Thomas, Edward W., Drury Powell, Image 42550)', url: 'https://vault.georgiaarchives.org/digital/collection/tax/id/42550' },
+        { label: 'Oglethorpe County, GA Estate Packet — Will, Codicil & Thomas W. Cobb Oath (1816–18, Frames 1056–1062 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8635/images/007702317_01056' },
+        { label: 'Oglethorpe County, GA Estate Packet — 1818 Alabama Territory Executors’ Return (Frame 1063 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8635/images/007702317_01063' },
+        { label: 'Georgia Archives RG 209-2-6 — Oglethorpe Unbound Court Inventory (1811–15 Powell Debts & Cases)', url: 'https://georgiaarchives.org/what_do_we_have/online_indexes/pdi/RG209/209-02-006.htm' }
       ]
     },
 
@@ -5561,8 +5600,8 @@
         'Born November 18, 1722 in Stow, Massachusetts ("Zacheriah, s. John and Margret," Stow VRs p. 100) and directly proved as son of Deacon John Whitman in John’s Oct. 15, 1767 will (Middlesex file 24574, proved Sept. 8, 1772, leaving "my Son Zechariah Whitman" half his pine land east of Boons Pond plus livestock and furnishings). Published marriage intention (NOT wedding date!) with Elizabeth Gates in Stow on February 14, 1746/47; Stow VRs p. 98 record son Daniel born March 7, 1765 to Zachariah and Elizabeth (distinguish from his son Zechariah b. Aug. 22, 1747 and Westminster namesakes). Listed on Capt. Benjamin Munroe’s Middlesex alarm list (ages 50–60, probably 1776 — no rank "Private" printed; separate from the Bristol alarm sergeant).',
       tidbits: [
         {
-          title: 'Proved Son of Deacon John Whitman in 1767/72 Middlesex Will (#24574)',
-          text: 'Middlesex Probate File 24574 (will Oct. 15, 1767, proved Sept. 8, 1772) explicitly bequeaths to "my Son Zechariah Whitman" half the pine land east of Boons Pond, bed, looking glass, desk, large table, cow, half the sheep, and a pair of two-year-old steers — upgrading deacon-john-whitman-1688 -> zachariah-whitman-ii to verified parent.',
+          title: 'Proved Son of Deacon John Whitman in 1767/72 Middlesex Will (#24574) & 1771 Stow Tax Index',
+          text: 'Close reading of Middlesex Probate File 24574 (film 007553818, frames 896–897; will dated Oct. 15, 1767, proved Sept. 8, 1772) details John’s exact legacy to "my Son Zechariah Whitman": half of his pine land easterly of Boons Pond, the bed & proper furniture on which John usually slept in the westerly front room, the looking glass, desk, and large table in that room, one [line-back?] cow, half the sheep, and a pair of two-year-old steers (upgrading deacon-john-whitman-1688 -> zachariah-whitman-ii to verified parent; note the preceding clause names a DIFFERENT Daniel, child of deceased son John, and witness Benjamin Munroe is not yet proved the 1776 captain; no signature of Zechariah or mention of Elizabeth). Independently, the 1771 Stow tax valuation name index (New Horizons, W block) lists Charles, Zechariah, and Zechariah Jr. simultaneously before Zechariah Jr.’s Dec. 23, 1773 marriage intention to Abigail Wood (name index only; no values, ages, or stated kinship).',
           confidence: 'verified'
         },
         {
@@ -5599,13 +5638,21 @@
         }
       ],
       sources: [
-        { label: 'Middlesex County Probate File 24574 — Will of John Whitman of Stow (1767/1772 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9069/images/007553818_00895' },
+        { label: 'Middlesex County Probate File 24574 — Will of John Whitman of Stow (1767/1772, Frames 896–897 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9069/images/007553818_00895' },
+        { label: 'Index — 1771 Massachusetts Tax Valuation List, Stow (Charles, Zechariah & Zechariah Jr., New Horizons)', url: 'https://mail.newhorizonsgenealogicalservices.com/ma-tax-list/ma-tax-list-1771-stow-middlesex.htm' },
         { label: 'Vital Records of Stow, MA — Whitman Births (pp. 98–100, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=100' },
         { label: 'Vital Records of Stow, MA — Gates Birth & Whitman Intention (pp. 37, 222, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=39' },
         { label: 'Massachusetts Soldiers & Sailors of the Revolutionary War Vol. XVII, p. 193 (1776 Alarm List, Internet Archive)', url: 'https://archive.org/download/massachusettssol17mass/massachusettssol17mass.pdf#page=203' },
-        { label: '1790 U.S. Federal Census — Stow (p. 561) vs. Westminster (p. 663) Zachariah Whitmans (Internet Archive)', url: 'https://archive.org/download/populationsc17900004unit/populationsc17900004unit.pdf#page=606' }
+        { label: '1790 U.S. Federal Census — Stow (p. 561) vs. Westminster (p. 663) Zachariah Whitmans (Internet Archive)', url: 'https://archive.org/download/populationsc17900004unit/populationsc17900004unit.pdf#page=606' },
+        { label: 'Lead — Ezekiel Whitman, Memoir of John Whitman (1832, pp. 25, 35, Internet Archive)', url: 'https://archive.org/download/memoirjohnwhitm00whitgoog/memoirjohnwhitm00whitgoog.pdf#page=8' },
+        { label: 'Lead — Farnam (1889, pp. 45–46, 67–70 & 840–841 — Stow vs. Westminster Conflicts, Internet Archive)', url: 'https://archive.org/download/historyofdescend01farn/historyofdescend01farn.pdf#page=113' },
+        { label: 'Lead — W. S. Heywood, History of Westminster (1893, Pt. 2 p. 915 Lot 88 Deed Lead & Pt. 1 p. 210 1798 Tax, Internet Archive)', url: 'https://archive.org/download/historyofwestmin2172heyw/historyofwestmin2172heyw.pdf#page=911' }
       ],
-      chartNotes: 'Middlesex file 24574 proves deacon-john-whitman-1688 -> zachariah-whitman-ii (upgraded to verified parent). Keep zachariah-whitman-ii -> daniel-whitman as candidate-parent until the Henniker 1750 vs. Stow 1765 Daniel Whitman identity conflict is resolved.',
+      nextLookups: [
+        'Inspect Worcester Registry of Deeds for the reported Feb. 18, 1773 father-to-son sale of Westminster Lot 88, 2nd Division (cited in Heywood Pt. 2 p. 915), checking acknowledgment/recording dates and any dower release signed/marked by Elizabeth.',
+        'Inspect Middlesex deeds after 1772/1793 for John’s Stow pine land east of Boons Pond, original Stow 1771 tax sheets (Mass. Archives vols. 132–134), and original signed Capt. Benjamin Munroe alarm roll.'
+      ],
+      chartNotes: 'Middlesex file 24574 proves deacon-john-whitman-1688 -> zachariah-whitman-ii (upgraded to verified parent). Secondary leads & conflicts (0 copied): (1) Ezekiel Whitman (1832, pp. 25, 35) places sons Daniel & John at Henniker, Thomas at Stow, and Zechariah at Westminster without naming a wife; (2) Farnam (1889, pp. 45–46, 67–70, 840–841) misdates John’s 1767 will to 1757, cross-references 515 to Thomas (#303) instead of Zechariah (#304), prints Elizabeth Gates b. 1727 (vs. 1724 candidate), gives an impossible Feb. 29, 1829 death for Daniel (#528 vs. Sept. 13, 1834 in #13904), and splits younger Zechariah’s birth between Aug. 22 (#516, matching Stow VRs) and Aug. 12 (#12732 & Heywood p. 915); (3) Heywood Pt. 1 pp. 207–211 ($3,040 Westminster valuation on p. 210, exceeded by at least three names on p. 207) documents the YOUNGER Westminster Zachariah in 1798—NOT proof of the elder Stow man surviving to 1798! Keep zachariah-whitman-ii -> daniel-whitman as candidate-parent until the Henniker 1750 vs. Stow 1765 conflict is resolved.',
     },
 
     {
@@ -5651,9 +5698,14 @@
       sources: [
         { label: 'Vital Records of Stow, MA — Gates Birth & Whitman Intention (pp. 37, 222, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=39' },
         { label: 'Vital Records of Stow, MA — Whitman Births (pp. 98–100, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=100' },
-        { label: 'Vital Records of Stow, MA — Gates Family Birth Group (pp. 41–42, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=43' }
+        { label: 'Vital Records of Stow, MA — Gates Family Birth Group (pp. 41–42, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=43' },
+        { label: 'Lead — Farnam (1889, p. 68 Entry 515: Elizabeth Gates b. 1727 Conflict, Internet Archive)', url: 'https://archive.org/download/historyofdescend01farn/historyofdescend01farn.pdf#page=157' },
+        { label: 'Lead — W. S. Heywood, History of Westminster (1893, Pt. 2 p. 915 — Feb. 18, 1773 Lot 88 Deed Lookup, Internet Archive)', url: 'https://archive.org/download/historyofwestmin2172heyw/historyofwestmin2172heyw.pdf#page=911' }
       ],
-      chartNotes: 'Feb. 14, 1746/47 is a marriage intention only. Keep elizabeth-gates -> daniel-whitman as candidate-parent pending resolution of the Henniker 1750 vs. Stow 1765 Daniel Whitman conflict; verify which Stow Elizabeth Gates married Zechariah via Middlesex deeds/heir releases.',
+      nextLookups: [
+        'Check Worcester Registry of Deeds for the reported Feb. 18, 1773 Westminster Lot 88 deed by Zachariah Whitman for any dower release signed or marked by Elizabeth, plus Middlesex heir releases distinguishing Daniel & Anna Gates (1741 deed) from later Daniel Gates (1778).'
+      ],
+      chartNotes: 'Feb. 14, 1746/47 is a marriage intention only (without parents, age, or wedding day). Secondary date conflict: Farnam entry 515 (p. 68) gives Elizabeth Gates born 1727, conflicting with the May 30, 1724 Stow candidate (daughter of Daniel & Anna Gates, p. 37), and Heywood (1893, Pt. 2 p. 915) expressly lacks her maiden surname while pointing to a testable Feb. 18, 1773 Westminster Lot 88 deed. Keep elizabeth-gates -> daniel-whitman as candidate-parent pending resolution of the Henniker 1750 vs. Stow 1765 Daniel Whitman conflict.',
     },
 
     {
@@ -5667,22 +5719,40 @@
       branch: 'powell',
       generation: 7,
       status: 'verified',
-      tagline: 'Salem apothecary ("At the Sign of the Lion & Mortar", 1766–75) & Londonderry, NH physician (1781 insolvent estate #4740)',
+      tagline: 'Salem apothecary ("At the Sign of the Lion & Mortar", 1761–75) & Londonderry, NH physician (1781 insolvent estate #4740)',
       summary:
-        'Colonial apothecary and physician at "the Sign of the Lion and Mortar" on King Street, Salem (documented in 1766–73 Boston/Salem press ads, his 1772 Essex Gazette note citing an unnamed brother in London purchasing drugs, and his c. 1774 trade card; by April 25, 1775 Jonathan Waldo advertised the shop "lately improved by Dr. Kast"). Haverhill records show a Jan. 22, 1770 marriage license for Philip Godfrid Kast, Salem physician (age 31), and Sarah Duncan (age 29), and Salem VRs p. 480 record daughter Sarah born Apr. 3, 1772 to Philip Godfrid & Sally Kast. Relocated to Londonderry, New Hampshire, where Rockingham Probate #4740 (bond Sept. 26, 1781, £2,000, insolvent) names widow Sally Kast and Boston physician Thomas Kast as administrators with James McHard of Haverhill as co-surety.',
+        'Colonial apothecary and physician in Salem, Massachusetts—documented five years earlier than previously known in Essex Institute transcriptions of his June 8, 1761 opening notice (below the Friends’ Meeting House, opposite the Snow Tavern) and Jan. 23, 1764 Lyon and Mortar mail-order advertisement, followed by 1766–73 press ads, his 1772 Essex Gazette note citing an unnamed brother in London, and his c. 1774 trade card (by April 25, 1775 Jonathan Waldo advertised the shop "lately improved by Dr. Kast"). Haverhill records show a Jan. 22, 1770 marriage license for Philip Godfrid Kast, Salem physician (age 31), and Sarah Duncan (age 29), and Salem VRs p. 480 record daughter Sarah born Apr. 3, 1772 to Philip Godfrid & Sally Kast. Relocated to Londonderry, New Hampshire, where Rockingham Probate #4740 (bond Sept. 26, 1781, £2,000, insolvent) names widow Sally Kast and Boston physician Thomas Kast as administrators with Haverhill merchant James McHard as co-surety.',
       tidbits: [
         {
-          title: '“At the Sign of the Lion and Mortar” (1766–75) & Brother in London (June 9, 1772 Essex Gazette)',
-          text: 'Contemporary Boston Post-Boy (1766) and Essex Gazette (1770–73) advertisements plus his surviving 1774 Lion & Mortar trade card document his Salem import apothecary; the June 9, 1772 Essex Gazette N.B. ("P. G. Kast") adds that his unnamed brother resided in London buying drugs for cash. Jonathan Waldo’s Apr. 25, 1775 ad confirms Kast had left the King St. shop by spring 1775.',
+          title: 'Salem Apothecary From June 1761 & “At the Sign of the Lyon and Mortar” (1764–75)',
+          text: 'Essex Institute Historical Collections transcriptions extend his Salem shop back to 1761: (1) Vol. 48 (1912, p. 92, citing Boston Evening Gazette, June 8, 1761) announces Philip Godfrid Kast’s newly opened apothecary shop below the Friends’ Meeting House, opposite the Snow Tavern in Salem, promising Boston prices on medicines and spices (predating his 1766 Post-Boy ad; no age/family); and (2) Vol. 49 (1913, p. 143, citing Boston Gazette, Jan. 23, 1764) advertises London-imported medicines, teeth-drawers, lancets, marble mortars, and silver-tipped instrument pouches at the "Sign of the Lyon and Mortar" in Salem, inviting country practitioners to order by letter ("used as well by Letters, as if present themselves"). Later 1766–73 ads (incl. June 9, 1772 naming an unnamed brother in London) and his c. 1774 trade card continue the shop until Jonathan Waldo’s Apr. 25, 1775 notice.',
           confidence: 'verified'
         },
         {
-          title: 'Sept. 26, 1781 Londonderry Probate Bond (#4740) — Co-Surety James McHard of Haverhill',
-          text: 'Rockingham County Estate #4740 (Sept. 26, 1781 £2,000 bond; Mar. 1782 inventory of surgical instruments, medicine drawers, Conway lots & 1/4 Hopkinton sawmill; Nov. 1784 insolvent accounts) confirms he died physician late of Londonderry before Sept. 26, 1781, administered by widow Sally Kast & Boston physician Thomas Kast — with Haverhill merchant James McHard signing co-surety! (Note: the published photograph of his Forest Hill Cemetery Derry stone is too faint to verify Sept. 6, 1781 or the traditional horse-fall story; keep Boston King’s Chapel 1757/67 Philip Godfrid & Anna Kast separate pending study.)',
+          title: 'Sept. 26, 1781 Londonderry Probate (#4740) & Separate Boston Physician Namesake Warning',
+          text: 'Comparative reading of Rockingham Estate #4740 (film 007129595, frames 421, 429, 431, 442, 446) sharpens both family links and namesake boundaries: the Sept. 26, 1781 £2,000 bond names widow Sally Kast & Boston physician Thomas Kast as administrators with fourth signer "James McHard of Haverhill, Merchant" as co-surety (McHard also holds a £65 10s creditor claim — share £8 0s 11¾d — on the Jan. 1784/distribution lists), while a SEPARATE creditor listed as "Dr. Philip Godfrid Kast" holds a £477 10s 6d claim (share £58 12s 8¾d)! Likewise, Clark v. Kast (Mass. Superior Court of Judicature, 1760–62, Ames Foundation pp. 309–310, 549–551) preserves two Mar. 17, 1761 acknowledgments by a Boston physician Phil./Ph. Godfrid Kast (witness Arodi Thayer; 1759 assault suit) — do NOT attribute those Boston court receipts or Boston King’s Chapel 1757/67 entries to the Salem man.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/philip-godfrid-kast-1761-salem-shop-essex.jpg',
+          thumb: 'sources/thumbs/philip-godfrid-kast-1761-salem-shop-essex.jpg',
+          title: 'Philip Godfrid Kast Opens Salem Apothecary Shop (June 8, 1761 Notice) — Essex Inst. Hist. Coll. 48 (p. 92)',
+          year: 1761,
+          type: 'newspaper',
+          citation: 'Essex Institute Historical Collections Vol. 48 (1912), p. 92 (transcribing Boston Evening Gazette, June 8, 1761; Internet Archive)',
+          notes: 'Earliest verified Salem shop notice ("a little below the Friend’s Meeting House, opposite to the Snow Tavern in SALEM"), predating his 1766 ad by nearly five years; later 1912 transcription with no autograph, age, or family named.'
+        },
+        {
+          file: 'sources/philip-godfrid-kast-1764-lyon-mortar-essex.jpg',
+          thumb: 'sources/thumbs/philip-godfrid-kast-1764-lyon-mortar-essex.jpg',
+          title: 'Philip Godfrid Kast Mail-Order Notice ("Sign of the Lyon and Mortar", Jan. 23, 1764) — Essex Inst. Vol. 49 (p. 143)',
+          year: 1764,
+          type: 'newspaper',
+          citation: 'Essex Institute Historical Collections Vol. 49 (1913), p. 143 (transcribing Boston Gazette, Jan. 23, 1764; Internet Archive)',
+          notes: 'Advertises London-imported medicines, teeth-drawers, lancets, and silver-tipped pocket instrument pouches at the Lyon and Mortar in Salem, offering practitioners equal service by letter; later 1913 transcription, provisional bridge to Londonderry estate.'
+        },
         {
           file: 'sources/kast-mchard-1770-haverhill-marriages.pdf',
           title: 'Haverhill Vital Records — Sarah McHard/Duncan (1764) & Dr. Philip G. Kast License (Jan. 22, 1770)',
@@ -5724,16 +5794,22 @@
           year: 1781,
           type: 'probate',
           citation: 'Rockingham County, New Hampshire Probate File 4740, Film 007129595, frame 431 (Sept. 26, 1781; Ancestry)',
-          notes: '£2,000 bond naming widow Sally Kast (Londonderry) & physician Thomas Kast (Boston) administrators of physician Philip Godfrid Kast late of Londonderry, with co-sureties John Calfe & Haverhill merchant James McHard.'
+          notes: '£2,000 bond naming widow Sally Kast (Londonderry) & physician Thomas Kast (Boston) administrators of physician Philip Godfrid Kast late of Londonderry, with co-sureties John Calfe & fourth signer James McHard (Haverhill merchant, separate £65 10s creditor alongside separate £477 10s 6d creditor "Dr Philip Godfrid Kast").'
         }
       ],
-      chartNotes: 'Salem VRs (Apr. 3, 1772) match Sarah K. Whitman’s Alabama headstone verbatim, though no explicit probate legacy yet links the 1772 Salem child to the 1863 Alabama widow — keep philip-godfrid-kast -> sarah-kast as candidate-parent pending estate/deed confirmation. Note: 1757/67 Boston King’s Chapel entries (Philip Godfrid & Anna Kast) remain an unmerged identity lead.',
+      chartNotes: 'Salem VRs (Apr. 3, 1772) match Sarah K. Whitman’s Alabama headstone verbatim, though no explicit probate legacy yet links the 1772 Salem child to the 1863 Alabama widow — keep philip-godfrid-kast -> sarah-kast as candidate-parent pending estate/deed confirmation (and keep the 1761–75 Salem apothecary’s link to the 1781 Londonderry decedent provisional). Namesake warning: do NOT attribute to this Salem man either the Boston physician receipts in Clark v. Kast (Mar. 17, 1761, Mass. SCJ Ames Foundation pp. 309–310, 549–551, witness Arodi Thayer), the 1757/67 Boston King’s Chapel entries, the separate £477 10s 6d creditor "Dr Philip Godfrid Kast" in Estate #4740 (frames 442/446), or the 1791 Essex probate file 15263.',
+      nextLookups: [
+        'Inspect 1791 Essex County probate file 15263 (separate Dr. Kast estate) for any Londonderry estate claims, check original June 8, 1761 & Jan. 23, 1764 Boston Gazette issues against the 1912–13 Essex Institute transcriptions, and keep Boston SCJ reel 7942988 (images 123 & 220) separate.'
+      ],
       sources: [
+        { label: 'Essex Institute Historical Collections Vol. 48 (1912, p. 92 — June 8, 1761 Salem Shop Opening Notice, Internet Archive)', url: 'https://archive.org/details/essexinstitutehi48esseuoft/page/n111/mode/1up' },
+        { label: 'Essex Institute Historical Collections Vol. 49 (1913, p. 143 — Jan. 23, 1764 Lyon & Mortar Notice, Internet Archive)', url: 'https://archive.org/details/historicalcollec49esse/page/n158/mode/1up' },
+        { label: 'Namesake Warning — Clark v. Kast (1760–62 Mass. SCJ, Ames Foundation pp. 309–310 & 549–551, Boston Physician Receipts)', url: 'https://amesfoundation.law.harvard.edu/MassSCJ/1760-1762.pdf#page=313' },
         { label: 'Vital Records of Haverhill, MA Vol. II — Duncan/McHard/Kast Marriages (pp. 95–96, 186, 210, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofha02have/vitalrecordsofha02have.pdf#page=101' },
         { label: 'Vital Records of Salem, MA Vol. I — Kast Births (pp. 479–480, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofsa01sale/vitalrecordsofsa01sale.pdf#page=483' },
         { label: 'The Essex Gazette — P. G. Kast Advertisement (June 9, 1772, Adverts 250 Project)', url: 'https://adverts250project.org/wp-content/uploads/2022/06/Jun-9-1772-Essex-Gazette.jpg' },
         { label: 'Philip Godfrid Kast Salem Trade Card (c. 1774, Readex)', url: 'https://www.readex.com/sites/default/files/Readex/newsletters/The%20Readex%20Report/April2011/images/kast.jpg' },
-        { label: 'Rockingham County, NH Probate File 4740 — Administration Bond & Estate (1781–84 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8996/images/007129595_00430' },
+        { label: 'Rockingham County, NH Probate File 4740 — Administration Bond & Estate (1781–84, Frames 421–446 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8996/images/007129595_00430' },
         { label: 'Old Hopkinton Cemetery Survey (Section D, Row 5 Pos. 20 — Widow Sarah Kast d. May 17, 1835)', url: 'https://www.hopkinton-nh.gov/sites/g/files/vyhlif716/f/uploads/06-section_d.pdf#page=26' }
       ]
     },
@@ -5755,8 +5831,8 @@
         'Haverhill Vital Records record Sarah McHard marrying George Duncan of Boston on Jan. 21, 1764 and a Jan. 22, 1770 license for Dr. Philip Godfrid Kast (31) and Sarah Duncan (29); Salem VRs p. 480 list Margaret & Elisabeth McHard Kast (1770) and Sarah (Apr. 3, 1772, parents Philip Godfrid & Sally Kast). On Sept. 26, 1781 in Rockingham County, NH (File 4740), widow "Sally Kast" of Londonderry administered her late husband’s insolvent estate alongside Dr. Thomas Kast of Boston — with Haverhill merchant James McHard signing her £2,000 bond as co-surety! Town of Hopkinton’s Old Hopkinton Cemetery survey (Section D, row 5 pos. 20) records Mrs. Sarah Kast, widow of Dr. Philip G. Kast, dying May 17, 1835 in her 98th year (implying c. 1737–38; distinct from adjacent pos. 21 Sarah, wife of Thomas Kast, d. Apr. 10, 1836).',
       tidbits: [
         {
-          title: 'Visual Discovery on 1781 Probate Bond: Haverhill Merchant James McHard Signs Co-Surety for Sally Kast',
-          text: 'Rockingham Probate File 4740 (Sept. 26, 1781 bond) shows "Sally Kast, widow of Londonderry" and "Thomas Kast, physician of Boston" bonded for £2,000 alongside co-sureties John Calfe and "James McHard of Haverhill, Merchant" — directly linking Sally Kast to the Haverhill McHard family (reinforcing the 1764 Sarah McHard -> Duncan and 1770 Sarah Duncan -> Kast marriage entries and 1770 Salem McHard middle names).',
+          title: 'Rockingham Probate #4740 Comparative Readings: Three "Sally Kast" Signatures & Haverhill Merchant James McHard',
+          text: 'Close comparative reading of Rockingham File 4740 (film 007129595, frames 421, 429, 431, 442, 446) documents three signatures by widow Sally Kast across the Sept. 26, 1781 bond (signed Sally Kast, Tho: Kast, John Calfe, James McHard of Haverhill, Merchant), the Haverhill household articles list (crimson curtains, bed quilt, mahogany dining table, marble slab, pewter still/dishes — signed Tho: Kast then Sally Kast), and her Nov. 17, 1784 sworn account (£215 8s 7d incl. £30 widow’s allowance & maintenance for two unnamed children under age 7 [note Sarah b. Apr. 1772 was already over 9 in Sept. 1781], plus an N.B. noting two lots sold for taxes and mill charges exceeding twice its value). James McHard also appears as a £65 10s creditor (distinct from separate creditor Dr. Philip Godfrid Kast’s £477 10s 6d claim); the bond and accounts prove neither Sally’s maiden surname, her exact kinship to McHard, nor authorship of the body/note text.',
           confidence: 'verified'
         },
         {
@@ -5794,11 +5870,15 @@
       ],
       sources: [
         { label: 'Vital Records of Haverhill, MA Vol. II — McHard/Duncan/Kast Entries (Internet Archive)', url: 'https://archive.org/download/vitalrecordsofha02have/vitalrecordsofha02have.pdf#page=101' },
+        { label: 'Collateral Lead — Vital Records of Haverhill Vol. II pp. 439–440 (Three James McHard Deaths 1736–1823, Internet Archive)', url: 'https://archive.org/details/vitalrecordsofha02have/page/n444/mode/2up' },
         { label: 'Vital Records of Salem, MA Vol. I — Kast Births (pp. 479–480, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofsa01sale/vitalrecordsofsa01sale.pdf#page=483' },
-        { label: 'Rockingham County, NH Probate File 4740 — Administration Bond (Sept. 26, 1781 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8996/images/007129595_00430' },
+        { label: 'Rockingham County, NH Probate File 4740 — Administration Bond & Accounts (1781–84, Frames 421–446 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8996/images/007129595_00430' },
         { label: 'Town of Hopkinton, NH — Old Hopkinton Cemetery Survey Section D, Row 5 Pos. 20 (May 17, 1835)', url: 'https://www.hopkinton-nh.gov/sites/g/files/vyhlif716/f/uploads/06-section_d.pdf#page=26' }
       ],
-      chartNotes: '1764/1770 Haverhill entries, 1770 Salem McHard middle names, and James McHard’s 1781 co-surety signature strongly triangulate Sarah McHard -> Sarah Duncan -> Sally Kast; note age 29 in Jan. 1770 (~1740) vs. 98th year in May 1835 (~1737–38). Keep sarah-mchard -> sarah-kast as candidate-parent pending estate record naming daughter Sarah Whitman.',
+      nextLookups: [
+        'Test the Nov. 27, 1746 Haverhill-born James McHard (d. Apr. 1823 Hopkinton, state unspecified) against 1772 Essex probate for his father James McHard and 1823 Hopkinton (NH/MA) probate for a matching signature and named sisters/heirs linking him to Sally Kast.'
+      ],
+      chartNotes: '1764/1770 Haverhill entries, 1770 Salem McHard middle names, and James McHard’s 1781 bond signature/£65 10s claim strongly triangulate Sarah McHard -> Sarah Duncan -> Sally Kast—though Rockingham #4740 proves neither her maiden name, her exact kinship to McHard, nor body-text authorship, and her Jan. 1770 age 29 (~1740) sits uneasily against both the Jan. 24, 1738/9 Haverhill birth and her 98th year in May 1835 (~1737–38). Collateral lead (Haverhill VRs II pp. 439–440): rules out older James McHard (husband of Margret Whitely, d. June 1772) and infant son James (d. July 31, 1736) from signing the 1781 bond, pointing to son James born Nov. 27, 1746 who died Apr. 1823 at Hopkinton (state unspecified; identification still unproved). Keep sarah-mchard -> sarah-kast as candidate-parent pending estate record naming daughter Sarah Whitman.',
     },
 
     {
@@ -6031,8 +6111,8 @@
         'Born in Hull, Massachusetts in 1688 ("John Esq., —, 1688, in Hull. G.R.1." in Stow VRs p. 99; died Aug. 3, 1772 in Stow, p. 267; proposed son of Rev. Zachariah Whitman & Sarah Alcock). Married "Mrs. Margeret Damon, of Lex." in Lexington on March 5, 1718/19 (Town Book I p. 15; Stow G.R.1 names wife Margaret, daughter of Rev. Thomas Clark, d. Oct. 16, 1758). Served as Stow magistrate ("Justice Whitman" in Rev. Ebenezer Parkman’s July 19, 1749 diary). His Oct. 15, 1767 will (Middlesex Probate File 24574, proved Sept. 8, 1772; £400 bond by son/executor Dr. Charles Whitman) explicitly names "my Son Zechariah Whitman" — proving paternity — AND contains an interlined clause directing Charles to support "my Negro servant named Boston" in sickness and health and ordering Boston "to be free and at liberty after my Death" (noting separate proof is required to verify that freedom was carried out).',
       tidbits: [
         {
-          title: 'Oct. 15, 1767 Will (Middlesex #24574): Proves Son Zechariah & Orders Servant Boston’s Freedom',
-          text: 'Visually audited Middlesex File 24574 (pp. 1–5; will Oct. 15, 1767, proved Sept. 8, 1772 before S. Danforth) names children of deceased son John, son Jacob, daughter Lucy Harris, "my Son Zechariah Whitman" (half pine land east of Boons Pond, bed, looking glass, desk, large table, cow, half sheep, steers — upgrading deacon-john-whitman-1688 -> zachariah-whitman-ii to verified parent), and youngest son/executor Dr. Charles Whitman. An interlined clause orders Charles to support "my Negro servant named Boston both in Sickness & Health Suitable, the sd Negro to be free and at liberty after my Death" — a crucial primary emancipation directive whose actual execution requires separate archival proof.',
+          title: 'Oct. 15, 1767 Will (Middlesex #24574): Proves Son Zechariah, Front-Room Goods & Emancipation Directive',
+          text: 'Close reading of Middlesex File 24574 (film 007553818, frames 896–897; will Oct. 15, 1767, proved Sept. 8, 1772 before S. Danforth; witnessed by Henry Gardner, Silas Jewel[l?], and Benjamin Munroe [not yet proved the 1776 captain]) names ten children of deceased son John (including a separate Daniel, distinct from Zechariah’s 1765 son!), son Jacob, daughter Lucy Harris, "my Son Zechariah Whitman" (half pine land easterly of Boons Pond, bed & furniture in the westerly front room, looking glass, desk, large table in that room, [line-back?] cow, half sheep, and pair of two-year-old steers — upgrading deacon-john-whitman-1688 -> zachariah-whitman-ii to verified parent), and youngest son/executor Dr. Charles Whitman. An interlined clause orders Charles to support his enslaved servant Boston in sickness and health and directs Boston to be free after John’s death (execution of freedom requires separate archival proof).',
           confidence: 'verified'
         },
         {
@@ -6077,13 +6157,14 @@
         }
       ],
       sources: [
-        { label: 'Middlesex County Probate File 24574 — Will of John Whitman of Stow (1767/1772 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9069/images/007553818_00895' },
+        { label: 'Middlesex County Probate File 24574 — Will of John Whitman of Stow (1767/1772, Frames 896–897 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9069/images/007553818_00895' },
         { label: 'Lexington, MA Vital Records — Whitman–Damon Marriage (Mar. 5, 1718/19, pp. 109, 159, Internet Archive)', url: 'https://archive.org/download/recordofbirthsma01lexi/recordofbirthsma01lexi.pdf#page=173' },
         { label: 'Vital Records of Stow, MA — Whitman Births (pp. 98–100, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=100' },
         { label: 'Vital Records of Stow, MA — Old Cemetery G.R.1 (p. 267, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=269' },
-        { label: 'Ebenezer Parkman’s Diary (July 19, 1749 — Justice Whitman in Stow, AAS Proceedings p. 80)', url: 'https://www.americanantiquarian.org/proceedings/44517709.pdf#page=44' }
+        { label: 'Ebenezer Parkman’s Diary (July 19, 1749 — Justice Whitman in Stow, AAS Proceedings p. 80)', url: 'https://www.americanantiquarian.org/proceedings/44517709.pdf#page=44' },
+        { label: 'Lead — Ezekiel Whitman (1832, pp. 25, 35) & Farnam (1889, pp. 45–46 — Misdates 1767 Will to 1757, Internet Archive)', url: 'https://archive.org/download/historyofdescend01farn/historyofdescend01farn.pdf#page=113' }
       ],
-      chartNotes: 'Middlesex file 24574 proves deacon-john-whitman-1688 -> zachariah-whitman-ii (upgraded to verified parent). Keep zachariah-whitman-1644/sarah-alcock -> deacon-john-whitman-1688 as candidate-parent pending Hull probate/will of Rev. Zachariah Whitman (1725) naming son John.',
+      chartNotes: 'Middlesex file 24574 proves deacon-john-whitman-1688 -> zachariah-whitman-ii (upgraded to verified parent; note Farnam p. 46 erroneously moves the Oct. 15, 1767 will back to 1757, and Ezekiel Whitman 1832 p. 25 carries an unverified handwritten death note beside John). Keep zachariah-whitman-1644/sarah-alcock -> deacon-john-whitman-1688 as candidate-parent pending Hull probate/will of Rev. Zachariah Whitman (1725) naming son John.',
     },
 
     {
@@ -6144,9 +6225,10 @@
         { label: 'Vital Records of Stow, MA — Whitman Births (pp. 98–100, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=100' },
         { label: 'Vital Records of Stow, MA — Old Cemetery G.R.1 (p. 267, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=269' },
         { label: 'Middlesex Probate File 4569 — Rev. Thomas Clarke Insolvent Estate (1704–08, Ancestry — Margaret NOT named)', url: 'https://www.ancestry.com/imageviewer/collections/9069/images/007553415_00179' },
-        { label: 'Vital Records of Chelmsford, MA — Birth of Margaret Clarke (Oct. 28, 1687, p. 46) & Deaths (1700/1704, pp. 378–379)', url: 'https://archive.org/download/vitalrecordsofch00chel/vitalrecordsofch00chel.pdf#page=54' }
+        { label: 'Vital Records of Chelmsford, MA — Birth of Margaret Clarke (Oct. 28, 1687, p. 46) & Deaths (1700/1704, pp. 378–379)', url: 'https://archive.org/download/vitalrecordsofch00chel/vitalrecordsofch00chel.pdf#page=54' },
+        { label: 'Lead — Farnam (1889, pp. 45–46 — Stow Household Compilation, Internet Archive)', url: 'https://archive.org/download/historyofdescend01farn/historyofdescend01farn.pdf#page=113' }
       ],
-      chartNotes: 'Do NOT claim Rev. Thomas Clark’s insolvent 1704–08 estate proves Margaret or Samuel’s kinship (Samuel was a creditor; Margaret is absent). Keep margaret-clark -> zachariah-whitman-ii as candidate-parent pending probate/guardianship or deed bridging Margaret Damon (1719) -> Margaret wife of John Whitman (1722, 1758) -> Rev. Thomas Clark.',
+      chartNotes: 'Do NOT claim Rev. Thomas Clark’s insolvent 1704–08 estate proves Margaret or Samuel’s kinship (Samuel was a creditor; Margaret is absent); note also Farnam pp. 45–46 is secondary compilation only (and misdates John Whitman’s 1767 will to 1757). Keep margaret-clark -> zachariah-whitman-ii as candidate-parent pending probate/guardianship or deed bridging Margaret Damon (1719) -> Margaret wife of John Whitman (1722, 1758) -> Rev. Thomas Clark.',
     },
 
     {
@@ -8643,10 +8725,10 @@
         '### OGLETHORPE COUNTY, GEORGIA — WILL OF SEYMOUR POWELL SR. (PAGE 4, CLAUSE 8)',
         'Estate Packet: Georgia Film 007702317, image 1056 (pp. 2–9 inspected: will, codicil, probate, inventory)',
         'Testator & Wife: Seymour Powell senior; wife Elizabeth (life/widowhood estate in 300-acre home tract)',
-        'Will & Probate Dates: Will dated May 24, 1816 (per p. 5 codicil); proved June 15, 1818 before Court of Ordinary (death by June 15, 1818); appraised June 30, 1818',
-        'Clause 8 Bequest: Devises to "my beloved son Seymour Powell" the 300-acre home tract after wife’s death or remarriage, enslaved people Jim, Sterling, Nan & children, Jinny, and Pharo, plus a 69-gallon still',
-        'Other Sons Named: Thomas, Edward W., Drury, and Hudson Powell',
-        'Audit Note: Proves father-son link to a son named Seymour Powell without naming the son’s wife or proving migration to Columbia County or Alabama.'
+        'Will & Probate Dates: Will dated May 24, 1816 (per p. 5 codicil altering bequest of two enslaved boys between Thomas & Drury); proved June 15, 1818 by scrivener Thos. W. Cobb (who swore he wrote the will & codicil at testator’s request); appraised June 30, 1818',
+        'Clause 8 Bequest: Devises to "my beloved son Seymour Powell" (or heirs) the 300-acre home tract after wife’s death or remarriage, named enslaved people (incl. Jane & children), and a 69-gallon still; Clause 10 divides remainder into four parts',
+        'Other Sons & Alabama Return: Names Thomas, Edward W. (do not expand W.), Drury, and Hudson Powell; separate frame 1063 return values $2,105.17 of Alabama Territory property (incl. Nov. 16, 1817 Drury Powell note) under bracketed names "Thos Powell" & "Sey. Powell"',
+        'Audit Note: Body is in scrivener Thos. W. Cobb’s hand (not a verified autograph of Seymour Sr.); frame 1063 establishes neither executors’ residence nor autographs and does not trace son Seymour to Columbia Co. or Lowndes Co.'
       ].join('\n')
     },
     'sources/sarah-kast-whitman-1863-gravestone.jpg': {
@@ -8665,12 +8747,12 @@
         '### MIDDLESEX COUNTY, MASSACHUSETTS — WILL OF JOHN WHITMAN OF STOW (FILE 24574)',
         'Document: Original signed will (image 000896 / p. 3 of 5-page probate packet)',
         'Dates & Bond: Will dated October 15, 1767; proved September 8, 1772 before S. Danforth (£400 bond by son/executor Dr. Charles Whitman & Henry Gardner)',
-        'Son Zechariah Named: Leaves "my Son Zechariah Whitman" half of his pine land east of Boons Pond, bed, looking glass, desk, large table, cow, half the sheep, and a pair of two-year-old steers',
-        'Other Heirs: Children of deceased son John, son Jacob, daughter Lucy Harris, and youngest son/sole executor Charles Whitman',
+        'Son Zechariah Named: Leaves "my Son Zechariah Whitman" half of his pine land easterly of Boons Pond, the bed & proper furniture in the westerly front room, the looking glass, desk, and large table in that room, one [line-back?] cow, half the sheep, and a pair of two-year-old steers',
+        'Other Heirs: Ten children of deceased son John (incl. a separate Daniel, distinct from Zechariah’s 1765 son!), son Jacob, daughter Lucy Harris, and youngest son/sole executor Charles Whitman',
         '### INTERLINED EMANCIPATION CLAUSE (VERBATIM)',
         '> "I likewise herby direct & order that my Negro servant named Boston be supported by my sd Son Charles Whitman both in Sickness & Health Suitable, the sd Negro to be free and at liberty after my Death."',
-        'Signature & Witnesses: Signed John Whitman (with seal); witnessed by Henry Gardner, Silas Jewel, and Benjamin Munroe',
-        'Audit Caveat: Proves paternity of Zechariah Whitman; testamentary order directing Boston’s freedom does NOT by itself prove whether freedom was carried out after John’s death.'
+        'Signature & Witnesses: Signed John Whitman (beside dark seal); witnessed by Henry Gardner, Silas Jewel[l?], and Benjamin Munroe (not yet proved identical to the 1776 captain)',
+        'Audit Caveat: Proves paternity of Zechariah Whitman (no signature of Zechariah or mention of Elizabeth); testamentary order directing Boston’s freedom does NOT by itself prove whether freedom was carried out after John’s death.'
       ].join('\n')
     },
     'sources/philip-godfrid-kast-1781-probate-bond.jpg': {
@@ -8680,9 +8762,9 @@
         'Date & Penalty: September 26, 1781 — £2,000 administration bond (Film 007129595, frame 431)',
         'Decedent: Philip Godfrid Kast, physician, late of Londonderry, deceased intestate',
         'Administrators: Sally Kast (widow of Londonderry) and Thomas Kast (physician of Boston)',
-        'Co-Sureties: John Calfe and James McHard of Haverhill, Merchant',
-        'Companion Packet: March 1782 inventory (surgical instruments, medicine drawers, Conway lots, 1/4 Hopkinton sawmill) and November 1784 insolvent accounts',
-        'Audit Note: Presence of Haverhill merchant James McHard as co-surety strongly supports Sally Kast’s Haverhill McHard connection, though bond does not explicitly state her maiden surname or exact death date.'
+        'Co-Sureties: John Calfe of Hampstead and fourth signer James McHard of Haverhill, Merchant (bond assigns administration solely to Sally & Thomas)',
+        'Companion Packet: Frame 429 Haverhill furnishings list (signed Tho: Kast then Sally Kast); Nov. 17, 1784 sworn account (£215 8s 7d incl. £30 widow allowance, two unnamed children under 7, N.B. noting two lots sold for taxes & mill charges); Jan. 1784 / frame 446 claims listing James McHard (£65 10s, share £8 0s 11¾d) separately from creditor Dr. Philip Godfrid Kast (£477 10s 6d, share £58 12s 8¾d)',
+        'Audit Note: Three signatures by Sally Kast plus Haverhill merchant James McHard’s bond & creditor entries strongly link her to Haverhill, while proving neither her maiden surname, exact kinship to McHard, nor authorship of the body/note text.'
       ].join('\n')
     },
     'sources/philip-godfrid-kast-1774-trade-card.jpg': {
@@ -10286,6 +10368,47 @@
         'Farmington Sponsor Line: Right column under "Farmington" lists "Miss Lucy Benham, by Mrs. Timothy Cowles and daughters" followed by "by do." entries for Mrs. Rachel Cowles, Miss Charlotte L. Cowles, and Miss Jane E. Cowles',
         'Target Cowles Entries: "Mrs. Catharine Cowles.", "Catharine L. Cowles.", "Chauncey D. Cowles.", and "Timothy Cowles, Esq." (repeated in 13th Report, May 9, 1838, p. 183)',
         'Audit Caveat: Continuing membership roll places these Farmington individuals together without stating parentage, admission date, or individual payment; keep separate Mrs. Rachel Cowles and Charlotte L. Cowles distinct.'
+      ].join('\n')
+    },
+    'sources/philip-godfrid-kast-1761-salem-shop-essex.jpg': {
+      sourceUrl: 'https://archive.org/details/essexinstitutehi48esseuoft/page/n111/mode/1up',
+      transcript: [
+        '### ESSEX INSTITUTE HISTORICAL COLLECTIONS VOL. 48 (1912, P. 92 — JUNE 8, 1761 NOTICE)',
+        'Publication: Essex Institute Historical Collections, Vol. 48 (1912), p. 92, bottom item (scan n111), transcribing Boston Evening Gazette, June 8, 1761',
+        'Notice Summary: Announces that an apothecary’s shop is lately opened by Philip Godfrid Kast a little below the Friend’s Meeting House, opposite to the Snow Tavern in Salem, offering medicines, spices, alum, logwood, redwood, copperas, and indigo at Boston prices',
+        'Chronological Value: Predates his previously archived March 24, 1766 Boston Post-Boy advertisement by nearly five years',
+        'Audit Caveat: Later 1912 printed transcription (not the original 1761 newspaper page); supplies no age, family, autograph, or Lyon & Mortar sign (which appears in the 1764 notice).'
+      ].join('\n')
+    },
+    'sources/philip-godfrid-kast-1764-lyon-mortar-essex.jpg': {
+      sourceUrl: 'https://archive.org/details/historicalcollec49esse/page/n158/mode/1up',
+      transcript: [
+        '### ESSEX INSTITUTE HISTORICAL COLLECTIONS VOL. 49 (1913, P. 143 — JAN. 23, 1764 NOTICE)',
+        'Publication: Essex Institute Historical Collections, Vol. 49 (1913), p. 143 (scan n158), transcribing Boston Gazette, Jan. 23, 1764 (note Jan. 2 Boston Post line above belongs to the preceding item)',
+        'Shop Heading: Philip Godfrid Kast announces London-imported apothecary wares sold wholesale or retail at his shop "at the Sign of the Lyon and Mortar, in Salem"',
+        'Selected Goods: Medicinal elixirs, smelling bottles, marble mortars, glass-stoppered double-flint bottles, best and common lancets, teeth-drawers, complete sets of pocket instruments in silver-tipped pouches, spices, and dyestuffs',
+        'Mail-Order Invitation: "Gentlemen Practitioners and others will be used as well by Letters, as if present themselves."',
+        'Audit Caveat: Later 1913 printed transcription with no surviving letter attached or proof of authorship; connection between the Salem apothecary and the 1781 Londonderry estate remains provisional.'
+      ].join('\n')
+    },
+    'sources/seymour-powell-sr-1799-oglethorpe-tax.jpg': {
+      sourceUrl: 'https://vault.georgiaarchives.org/digital/collection/tax/id/12991',
+      transcript: [
+        '### OGLETHORPE COUNTY, GEORGIA TAX DIGEST — 1799 (CAPT. ISAAC COLLIER’S DISTRICT, P. 31)',
+        'Source: Georgia Archives, Oglethorpe County Tax Digests (1795–1799), Capt. Isaac Collier’s District, p. 31, entry no. 36, image 12991',
+        'Adjacent Entries: No. 34 Edward Powell (300 & 175 ac L.C., 12 enslaved); No. 35 Thomas Powell (1 white poll, $0.31¼); No. 36 Seym[o/u]r Powell',
+        'Seymour Powell Row (No. 36): Oglethorpe County, 522 acres 2nd-quality oak & hickory on Long Creek (L.C.), 16 enslaved people, land value $354.96, granted to Thomas Rutledge, adjoining George Young, tax $6.55¼',
+        'Audit Caveat: Official tax register with no "Sr." suffix or personal signature; compare continuity across 1800 (422 ac, Geo. Lumpkin), 1801 (522 ac), and 1802 (522 ac).'
+      ].join('\n')
+    },
+    'sources/seymour-powell-sr-1802-oglethorpe-tax.jpg': {
+      sourceUrl: 'https://vault.georgiaarchives.org/digital/collection/tax/id/13304',
+      transcript: [
+        '### OGLETHORPE COUNTY, GEORGIA TAX DIGEST — 1802 (CAPT. COLLIER’S DISTRICT, P. 39)',
+        'Source: Georgia Archives, Oglethorpe County Tax Digests (1800–1805), Capt. Collier’s District Continued, p. 39, entries nos. 57–59, image 13304',
+        'Seymour Powell Row (No. 57): Oglethorpe County, 522 acres 2nd-quality land on Long Creek (L.C.), 14 enslaved people, granted to Thos. Rutledge, adjoining Geo. Young, tax $5.99¼ (also named adjoining Alexander Brown on line 49)',
+        'Companion Returns (Nos. 58–59): Immediately followed by No. 58 "for Thomas Powell" (1 enslaved, tax $0.62½) and No. 59 "for Edward W. Powell" (1 single poll, tax $0.31¼)',
+        'Audit Caveat: Official county digest with no personal signature or "Sr." suffix; compare separate deceased Edward Powell entry on p. 38 and separate John Powell 300-ac entry on 1801 p. 38.'
       ].join('\n')
     }
   };
