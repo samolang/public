@@ -2192,6 +2192,11 @@
           confidence: 'strong-lead'
         },
         {
+          title: 'Huntington, Georgia Teaching & Sumter County Teachers’ Minutes (Jan. 18, 1916 — Probable Match)',
+          text: 'The Americus Daily Times-Recorder (Jan. 18, 1916, p. 6, cols. 2–3) prints minutes of the January 15, 1916 Sumter County teachers’ meeting signed in type "F. M. BRYANT, Secty.", recording the unanimous election of F. M. Bryant of Huntington as spring-term secretary and his appointment with E. T. Moore and Miss Emma Wiggins to the program committee — calling for February 19 written reports on English grammar, reading, abolishing the public drinking cup, toothbrushes, playground games, discipline ("keeping in"), and patron visits (closing with "There is no standing still..." and the quoted maxim "Our character is our will, for what we will, we are."). Initials, teaching occupation, and Huntington location align closely with son Ralph Sherwood Bryant’s August 14, 1915 Huntington, Georgia birth on his 1940 WWII draft card and Frederick’s 1920 candidacy profile — though the page carries initials only, with no full name, autograph, or proof of sole unedited composition.',
+          confidence: 'strong-lead'
+        },
+        {
           title: 'Luthersville Telephone / Home Telephone Co. General Manager (1930–1936 Georgia PSC Reports)',
           text: 'Georgia Public Service Commission annual reports trace F. M. Bryant’s telephone-company management in Luthersville, Georgia: following earlier manager J. D. Pitman (1928–29 reports, pp. 280 & 8 — changeover date unfixed), the 1930–32 rosters and the 61st Report for calendar 1933 (p. 18, transmitted Dec. 1934 / printed 1935; pp. 6 & 10 cover statewide rate/tariff orders without his signature) name "F. M. Bryant, Gen. Mgr., Luthersville, Georgia" under Luthersville Telephone Company, and the 64th Report for calendar 1936 (p. 24, transmitted Jan. 7, 1937) lists the same initials, title, and town under "Home Telephone Company" (between Ludowici and Madison — distinct from C. S. Bryant at Gray; no corporate name-change filing, ownership proof, uninterrupted tenure proof, or autograph).',
           confidence: 'verified'
@@ -2267,6 +2272,15 @@
           notes: 'The return records marriage duration and four sons.'
         },
         {
+          file: 'sources/frederick-morse-bryant-i-1916-sumter-teachers.jpg',
+          thumb: 'sources/thumbs/frederick-morse-bryant-i-1916-sumter-teachers.jpg',
+          title: 'Sumter County Teachers’ Meeting Minutes ("F. M. BRYANT, Secty.", Huntington) — Jan. 18, 1916 Americus Daily Times-Recorder',
+          year: 1916,
+          type: 'newspaper',
+          citation: 'The Americus Daily Times-Recorder (Americus, GA), Tuesday, January 18, 1916, p. 6, cols. 2–3 (Georgia Historic Newspapers / UGA)',
+          notes: 'Minutes of Jan. 15, 1916 Sumter County teachers’ meeting electing F. M. Bryant of Huntington spring secretary & program committee member; signed in print "F. M. BRYANT, Secty." Strong match from initials, occupation & Huntington location bracketing Ralph’s Aug. 14, 1915 birth (no full name, autograph, or claim of sole composition).'
+        },
+        {
           file: 'sources/fred-bryant-i-1918-wwi-draft.jpg',
           thumb: 'sources/thumbs/fred-bryant-i-1918-wwi-draft.jpg',
           title: 'Fred M. Bryant — 1918 draft registration, Adrian, SC',
@@ -2294,12 +2308,16 @@
           notes: 'Right column below Ludowici lists "Home Telephone Company, F. M. Bryant, Gen. Mgr., Luthersville, Georgia" (compare 1930–33 Luthersville Telephone Co.; distinct from C. S. Bryant at Gray; no ownership/name-change instrument or autograph).'
         }
       ],
-      chartNotes: 'The obituary gives November 17, 1880 and age 84. A child already enumerated in June 1880 could not have been born that November. Check a South Carolina church register. Georgia PSC reports document F. M. Bryant, Gen. Mgr., at Luthersville (1933 Luthersville Telephone Co. p. 18; 1936 Home Telephone Co. p. 24; preceding 1928–29 manager J. D. Pitman). Four 1906–07 Wilmington reports on Bryant & Hall / Bryant’s ice-cream parlor (305 N. Front St. YMCA building) are a probable shop identification matching the 1907 Wilmington directory. UNCONFIRMED LEADS (keep provisional until original records/signatures confirm identity): (1) 1903–04 Wilmington Star YMCA tumbling notices; (2) June 16, 1910 Barnwell People School Dist. No. 12 treasurer warrants to Fred M / F M Bryant (no job title/family); (3) 1919–20 Horry Herald Woodmen of the World notices signed in type "F. M. Bryant, Deputy" (Dec. 25, 1919 Murrell’s Inlet outing; May 20, 1920 Woodman Hall speech; Sept. 23, 1920 Pauley Camp No. 979 speaker — no family identifier); (4) Oct. 19, 1922 Horry Herald chattel mortgage notice (Feb. 27, 1922 by F. M. Bryant & Kelley Jones to Truluck & Spann), Mar. 22, 1923 lost-mail notice ("F. M. Bryant, Marion, S. C."), and June 21, 1923 civil calendar item 45 Truluck & Spann vs. F. M. Bryant et al. (do NOT infer kinship from counsel Sherwood & McMillan).',
+      chartNotes: 'The obituary gives November 17, 1880 and age 84. A child already enumerated in June 1880 could not have been born that November. Check a South Carolina church register. Georgia PSC reports document F. M. Bryant, Gen. Mgr., at Luthersville (1933 Luthersville Telephone Co. p. 18; 1936 Home Telephone Co. p. 24; preceding 1928–29 manager J. D. Pitman). Four 1906–07 Wilmington reports on Bryant & Hall / Bryant’s ice-cream parlor (305 N. Front St. YMCA building) are a probable shop identification matching the 1907 Wilmington directory; similarly, the Jan. 18, 1916 Americus Daily Times-Recorder p. 6 Sumter County teachers’ minutes signed in print "F. M. BRYANT, Secty." of Huntington is a strong indirect match bracketing Ralph’s Aug. 14, 1915 Huntington birth (count only the daily issue, not the Jan. 20 weekly reprint; no full name or autograph on page). UNCONFIRMED LEADS (keep provisional until original records/signatures confirm identity): (1) 1903–04 Wilmington Star YMCA tumbling notices; (2) June 16, 1910 Barnwell People School Dist. No. 12 treasurer warrants to Fred M / F M Bryant (no job title/family); (3) 1914–16 Sumter/Schley GA leads — June 4, 1914 Americus Weekly scan 7 prints conflicting first initial "Prof. T. M. Bryant" leaving Ellaville for Americus summer school (preserve "T" without silent correction!), Nov. 19, 1914 p. 12 Howell column names only surname "Professor Bryant" moving his family nearer the Huntington school (no initials/prior town; year from issue record), and Sept. 6, 1916 p. 5 Leslie item names "District Deputy F. M. Bryant, Huntington" at an M. W. of A. initiation (do NOT merge M. W. of A. with W. O. W. in 1919–20 Horry notices or infer a common appointment; EXCLUDE Nov. 1917 Americus court reports expressly corrected Nov. 23, and inspect Oct. 26, 1914 secretary report by image before citing); (4) 1919–20 Horry Herald Woodmen of the World notices signed in type "F. M. Bryant, Deputy" (Dec. 25, 1919 Murrell’s Inlet outing; May 20, 1920 Woodman Hall speech; Sept. 23, 1920 Pauley Camp No. 979 speaker — no family identifier); (5) Oct. 19, 1922 Horry Herald chattel mortgage notice (Feb. 27, 1922 by F. M. Bryant & Kelley Jones to Truluck & Spann), Mar. 22, 1923 lost-mail notice ("F. M. Bryant, Marion, S. C."), and June 21, 1923 civil calendar item 45 Truluck & Spann vs. F. M. Bryant et al. (do NOT infer kinship from counsel Sherwood & McMillan).',
       nextLookups: [
-        'Check Georgia Archives RG 017-03-031 (telephone annual reports) & 017-03-004 (utility company files) for 1933 tariffs and 1936 Home/Luthersville Telephone Co. officer/stockholder signatures.',
+        'Check 1913–14 Schley County / Crisp Institute teacher contracts, 1914–16 Sumter County school board registers, Feb. 19, 1916 Americus Times-Recorder teachers’ meeting follow-up (plus image verification of Oct. 26, 1914 secretary report), and Georgia Archives RG 017-03-031 (telephone annual reports) & 017-03-004 (utility company files) for 1933 tariffs and 1936 Home/Luthersville Telephone Co. officer/stockholder signatures.',
         'Check Horry County Register of Deeds (1922 Truluck & Spann mortgage), Barnwell School Dist. No. 12 minutes, W.O.W. deputy rolls, and Wilmington business dissolution notices (Bryant & Hall).'
       ],
       sources: [
+        { label: 'The Americus Daily Times-Recorder — Sumter County Teachers’ Meeting Minutes ("F. M. BRYANT, Secty.", Huntington, Jan. 18, 1916, p. 6 — Probable Match, UGA IIIF)', url: 'https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_corvus_ver01%2Fdata%2Fsn89053204%2F00393344398%2F1916011801%2F0106.jp2/full/2693,/0/default.jpg' },
+        { label: 'The Americus Weekly Times-Recorder — Ellaville Letter Printing "Prof. T. M. Bryant" Leaving for Americus Summer School (June 4, 1914, scan 7 — Conflicting-Initial Lead Only, UGA IIIF)', url: 'https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_awr1914_ver01%2Fdata%2Fawr1914_1914-06-04_1%2F0007.jp2/full/full/0/default.jpg' },
+        { label: 'The Americus Weekly Times-Recorder — Howell Column: Huntington Principal "Professor Bryant" Moves Family Nearer School (Nov. 19, 1914, p. 12 — Surname-Only Lead, UGA IIIF)', url: 'https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_awr1914_ver01%2Fdata%2Fawr1914_1914-11-19_1%2F0012.jp2/full/full/0/default.jpg' },
+        { label: 'The Americus Times-Recorder — Leslie Item: District Deputy F. M. Bryant (Huntington) at M. W. of A. Initiation (Sept. 6, 1916, p. 5 — Distinct From W. O. W., Lead Only, LOC IIIF)', url: 'https://tile.loc.gov/image-services/iiif/service:ndnp:gu:batch_gu_corvus_ver01:data:sn89053204:00393344404:1916090601:0359/full/2700,/0/default.jpg' },
         { label: 'Georgia Public Service Commission — 64th Report (Calendar 1936, p. 24: Home Telephone Co., F. M. Bryant, Gen. Mgr., Luthersville, DLG)', url: 'https://dlg.galileo.usg.edu/data/dlg/ggpd/pdfs/dlg_ggpd_y-ga-bp800-b-pa1-b1935-h36.pdf#page=66' },
         { label: 'Georgia Public Service Commission — 61st Report (Calendar 1933, p. 18: Luthersville Telephone Co., F. M. Bryant, Gen. Mgr., DLG)', url: 'https://dlg.galileo.usg.edu/data/dlg/ggpd/pdfs/dlg_ggpd_y-ga-bp800-b-pa1-b1933-h34.pdf#page=26' },
         { label: 'Georgia Public Service Commission — 1928–29 Tables (pp. 280 & 8: Earlier Luthersville Manager J. D. Pitman — Context Lead, DLG)', url: 'https://dlg.galileo.usg.edu/data/dlg/ggpd/pdfs/dlg_ggpd_y-ga-bp800-b-pa1-b1928-h29.pdf#page=368' },
@@ -2316,6 +2334,7 @@
         { label: 'The Wilmington Messenger — "Is Already Popular" Bryant’s Ice Cream Parlor (Apr. 12, 1906, p. 8, probable ID)', url: 'https://www.newspapers.com/image/53803193/' },
         { label: 'Wilmington Morning Star — Municipal Court Discharge of F. M. Bryant (May 24, 1906, p. 4, probable ID)', url: 'https://www.newspapers.com/image/55230804/' },
         { label: 'The Wilmington Messenger — Shadeland Dairy Purchase of F. M. Bryant Ice Cream Plant (Aug. 11, 1907, p. 6, probable ID)', url: 'https://www.newspapers.com/image/54270059/' },
+        { label: 'The State — Frederic M. Bryant Jr. Obituary (Oct. 21, 1990, p. 4-B)', url: 'https://www.newspapers.com/image/751987847/?article=de1910aa-1f04-4557-9745-db717759e38b' },
         { label: 'The Atlanta Constitution (Mar. 29, 1965, p. 23) & Newnan Times-Herald (Apr. 1, 1965, p. 8)', url: 'https://www.newspapers.com/' },
         { label: '1900, 1910 & 1920 U.S. Censuses & 1918 WWI Draft Card (Marion & Horry Cos., SC)', url: 'https://www.ancestry.com/' },
         { label: 'Winthrop University Louise Pettus Archives — Accession 546 (Bryant Coal & Hauling Co.)', url: 'https://www.winthrop.edu/dacus/archives/' },
@@ -2460,14 +2479,15 @@
           notes: 'Adelaide appears in a separate household on the same page.'
         }
       ],
-      chartNotes: 'The 1900 Rowell Township census directly enumerates Lilly (b. Dec. 1876, age 23) with parents Sidney E. and Adelaide McMillan, corroborating her 1967 death certificate and son Ralph’s 1940 draft card. The 1880 continuation has L Stokes with no surname.',
+      chartNotes: 'The 1900 Rowell Township census directly enumerates Lilly (b. Dec. 1876, age 23) with parents Sidney E. and Adelaide McMillan, corroborating her 1967 death certificate and son Ralph’s 1940 draft card. The 1880 continuation has L Stokes with no surname. UNCONFIRMED GEORGIA LEAD (cite-only): The Americus Weekly Times-Recorder (Mar. 26, 1914, p. 2, bottom of col. 3) carries a first-person classified ad from "Mrs. F. M. Bryant", Ellaville, GA offering pansy plants at 25¢/doz. or in exchange for ferns — attribution to Lillie remains open (Ralph’s 1940 draft card places the family at Huntington in Aug. 1915, not Ellaville; no maiden name, manuscript, or proof of verbatim wording; compare the June 4, 1914 Ellaville notice printing conflicting initial "Prof. T. M. Bryant").',
       nextLookups: [
-        'Archive the preceding sheet of the 1880 Rowell Township census to link L. Stokes directly to Sidney E. McMillan.',
+        'Archive the preceding sheet of the 1880 Rowell Township census to link L. Stokes directly to Sidney E. McMillan, and check 1913–14 Schley County / Ellaville school contracts before attributing the March 26, 1914 pansy classified.',
         'Check digitized McMillan, Stackhouse, or Malcolm Bryant family papers for the January 1929 Marion reception bride’s advice book.'
       ],
       sources: [
         { label: '1900 U.S. Census — Rowell Twp., Marion Co., SC (Sidney E., Adelaide & Lilly McMillan, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7602/images/4120568_00704' },
         { label: 'The Wilmington Messenger — Mrs. S. E. McMillan Visits Daughter Mrs. F. M. Bryant on Red Cross St. (Mar. 24, 1904, p. 4)', url: 'https://www.newspapers.com/image/54005767/' },
+        { label: 'The Americus Weekly Times-Recorder — Classified Notice: "Mrs. F. M. Bryant", Ellaville, GA Offers Pansy Plants (Mar. 26, 1914, p. 2 — Unconfirmed Lead Only, UGA IIIF)', url: 'https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gua_awr1914_ver01%2Fdata%2Fawr1914_1914-03-26_1%2F0002.jp2/full/full/0/default.jpg' },
         { label: 'The Morning News Review (Florence, SC) — Mrs. F. M. Bryant Bride’s-Book Reception (Jan. 26, 1929, p. 8)', url: 'https://www.newspapers.com/image/983283991/' },
         { label: 'Florence Morning News — James Edward Bryant Marion Wedding (May 22, 1939, p. 8)', url: 'https://www.newspapers.com/image/983397477/' },
         { label: 'Fold3 — WWII Draft Registration Card, Ralph Sherwood Bryant (names mother Lillie McMillan Bryant)', url: 'https://www.fold3.com/file/647160063' },
@@ -8021,6 +8041,16 @@
         'Candidacy notice: First-person Democratic primary announcement for Magistrate in DeKalb Township at Camden, signed in print "F. M. BRYANT, JR."',
         'Field context: Appears between fellow candidates C. B. Blyther and incumbent B. M. Smith (paired with p. 1 publisher list)',
         'Archival caveat: Typeset announcement only (no autograph); distinct 1930 campaign from which Bryant later withdrew (reported Aug. 22, 1930 in The Camden Chronicle)'
+      ].join('\n')
+    },
+    'frederick-morse-bryant-i-1916-sumter-teachers.jpg': {
+      sourceUrl: 'https://iiif-ha.galib.uga.edu/iiif/2/newspapers/batch_gu_corvus_ver01%2Fdata%2Fsn89053204%2F00393344398%2F1916011801%2F0106.jp2/full/2693,/0/default.jpg',
+      transcript: [
+        '### THE AMERICUS DAILY TIMES-RECORDER • JAN. 18, 1916, P. 6 (AMERICUS, GA)',
+        'Publication: The Americus Daily Times-Recorder (Americus, GA), Tuesday, Jan. 18, 1916, p. 6, cols. 2–3, below cartoon (Georgia Historic Newspapers / UGA)',
+        'Officers and committee: Minutes of Jan. 15, 1916 Sumter County teachers’ meeting called by Supt. W. S. Moore electing E. T. Moore chairman and F. M. Bryant of Huntington spring secretary, and naming F. M. Bryant, E. T. Moore & Miss Emma Wiggins to the program committee',
+        'Program and appeal: Sets Feb. 19 discussion on English grammar plus written reports on reading, abolishing the public drinking cup, toothbrushes, playground games, discipline ("keeping in"), and patron visits; closes "There is no standing still..." and quoted maxim "Our character is our will, for what we will, we are."',
+        'Printed signature: Signed in type "F. M. BRYANT, Secty." (strong indirect match from initials, teaching role & Huntington place bracketing son Ralph’s Aug. 14, 1915 birth; no full name, autograph, or claim of sole composition)'
       ].join('\n')
     }
   };

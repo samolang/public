@@ -3859,11 +3859,17 @@
           title: 'Nov. 1921 Grand Central Palace "Perfect Foot" Prize — Direct Quote in The Evening World',
           text: 'The Evening World (NY, Nov. 21, 1921, p. 10, "Perfect Foot Prize Won by Woman of 39") reports that Lottie Jean Donovan [printed Donavan in the headline and opening paragraphs, Donovan in the closing quote] of 80 Edgecombe Ave., Manhattan—married 16 years to Frank with a 15-year-old son—beat six younger entrants to win first prize (a cut glass vase) in the Grand Central Palace Health Exhibit podiatry contest, quoting her directly: "I had no idea I would win the contest. I only entered it because my husband and son begged me so hard to do so." Corroborated by the Nov. 20 Brooklyn Eagle (p. 5, variant "Lottie Jeane Donovan" / "80 Edgemere Ave."), Nov. 21 Brooklyn Daily Times (p. 4, indirect speech), and Nov. 25 Buffalo Courier (p. 9, seated newspaper portrait of "Mrs. Lottie Donovan"). Converges tightly with 1905 marriage #1491 and 1906 birth #27333 while printing age 39 (conflicting with her March 5, 1880 vitals; son unnamed and no personal autograph).',
           confidence: 'verified'
+        },
+        {
+          title: 'June 13, 1900 Manhattan Census (100 W. 97th St.): Age 24, Born March — Explains the 1876 Birth-Year Conflict',
+          text: 'A strong household match on the June 13, 1900 Manhattan census (ED 531, Sheet 14A, stamped 57, lines 37–39, 100 West 97th St.) enumerates single daughter "[overmarked Lottie]" (b. Mar., year blank, age 24, NY) with widowed dressmaker mother "[overmarked Sarah]" O’Donnell (b. Nov., year blank, age 49) and boarder Grace Murray (overmarked given names clarified by 1900 NY Soundex T1062 r524 n328 and r483 n104; note n328’s faint sheet reference can look like 4A, a different W. 96th household). Age 24 in June 1900 implies birth c. March 1876—conflicting with March 5, 1880 across her 1905–40 NYC vitals (#1491, #27333, #1850) and helping explain the persistent 1876 secondary trail—while listing her unnamed father as born in New York (matching 1893 Green-Wood & 1920 census vs. Ireland on #1850). Neither anticipated address (48 W. 98th / 257 W. 112th) nor any maiden surname appears.',
+          confidence: 'conflict'
         }
       ],
       dnaLinks: ['journey-munster', 'dna-munster', 'dna-england'],
-      chartNotes: 'Original NYC vital certificates (#1491, #27333, #3516, #1850) lock Lottie Jean O’Donnell, parents Robert O’Donnell & Sarah Jane McCartney, Jan. 10, 1905 marriage, Feb. 20, 1940 death, and Green-Wood burial. The newly located Jan. 6, 1920 Manhattan census (ED 1497, Sheet 4B, lines 57–59; 715 W. 172nd St. per Sheet 4A, correcting Soundex "122nd") records Lottie age 39 (aligning with her March 5, 1880 birth before her 40th birthday!) but enters both parents as born in New York—conflicting with father Robert O’Donnell’s Ireland birthplace on her 1940 death certificate. Retained conflict status because March 5, 1880 contradicts an earlier secondary Sept. 1876 / Margaret Charlotte claim and the age 39 printed in Nov. 1921 health-show articles.',
+      chartNotes: 'Original NYC vital certificates (#1491, #27333, #3516, #1850) lock Lottie Jean O’Donnell, parents Robert O’Donnell & Sarah Jane McCartney, Jan. 10, 1905 marriage, Feb. 20, 1940 death, and Green-Wood burial. The June 13, 1900 Manhattan census (ED 531, Sheet 14A, lines 37–39, 100 W. 97th St., clarified by Soundex T1062 r524 n328 & r483 n104) strongly matches mother-daughter names, widowhood, dressmaker trade, birth months (Nov./Mar.), and West Side locality, yet leaves both birth-year cells blank and gives Lottie’s age as 24 (~Mar. 1876, contradicting Mar. 5, 1880) with an unnamed father born in New York. The Jan. 6, 1920 Manhattan census (ED 1497, Sheet 4B, lines 57–59; 715 W. 172nd St. per Sheet 4A, correcting Soundex "122nd") records Lottie age 39 (aligning with her March 5, 1880 birth before her 40th birthday) and likewise enters both parents as New York—conflicting with father Robert O’Donnell’s Ireland birthplace on her 1940 death certificate. 1880 NY Soundex T765 r128 O-354 (n400–403) found no Robert/Sarah/Lottie household (note 1880 Soundex covers only households with children 10 or under). Retained conflict status because March 5, 1880 contradicts the 1900 age 24 (~Mar. 1876), the earlier secondary Sept. 1876 / Margaret Charlotte claim, and the age 39 printed in Nov. 1921 health-show articles.',
       nextLookups: [
+        'Inspect Manhattan civil birth returns and Calvary Chapel baptisms around March 1876 and March 1880 for parents Robert O’Donnell and Sarah McCartney to resolve the 1876 vs. 1880 birth-year conflict',
         'Inspect the 1925 New York State census at 80 Edgecombe Ave. and seek an original press print for the Nov. 25, 1921 Buffalo Courier portrait under both Donovan and Donavan'
       ],
       documents: [
@@ -3913,6 +3919,15 @@
           notes: 'Informant husband Francis T. Donovan (2540 Cambrelling Ave.); confirms March 5, 1880 NY birth, Feb. 20, 1940 death at Home for Incurables, parents Robert O’Donnell (Ireland) & Sarah Jane McCartney (NY), and Green-Wood burial.'
         },
         {
+          file: 'sources/sarah-mayfield-1900-manhattan-census.jpg',
+          thumb: 'sources/thumbs/sarah-mayfield-1900-manhattan-census.jpg',
+          title: 'Sarah & Lottie O’Donnell (100 W. 97th St.) — 1900 U.S. Census (Manhattan, NY)',
+          year: 1900,
+          type: 'census',
+          citation: '1900 U.S. Federal Census, Manhattan, New York, ED 531, Sheet 14A (stamped 57), Lines 37–39 (June 13, 1900, T623 Roll 1105, Internet Archive n771)',
+          notes: 'Enumerates widowed dressmaker [overmarked Sarah] O’Donnell (b. Nov., yr blank, 49, 1/1 child, NY/NY/England), single daughter [overmarked Lottie] (b. Mar., yr blank, 24, NY/NY/NY — implying ~Mar. 1876 vs. Mar. 5, 1880 vitals), and boarder Grace Murray (27) at 100 W. 97th St.; overmarked given names clarified by Soundex T1062 r524 n328 & r483 n104.'
+        },
+        {
           file: 'sources/frank-donovan-1910-census.jpg',
           thumb: 'sources/thumbs/frank-donovan-1910-census.jpg',
           title: 'Frank & Lottie J. Donovan — 1910 U.S. Census (Manhattan, NY)',
@@ -3959,6 +3974,8 @@
         }
       ],
       sources: [
+        { label: '1900 U.S. Federal Census — Manhattan ED 531, Sheet 14A, Lines 37–39: Sarah & Lottie O’Donnell, 100 W. 97th St. (T623 r1105, Internet Archive n771)', url: 'https://archive.org/download/12thcensusofpopu1105unit/page/n771.jpg' },
+        { label: '1900 New York Soundex Index (T1062 r524, O-354, n328) — Sarah & Lottie O’Donnell & Boarder Grace Murray (Clarifies Overmarked Names; Sheet 14A)', url: 'https://archive.org/download/soundex1900ny524/page/n328.jpg' },
         { label: 'NYC Historical Vital Records — Death Cert #1850, Lottie J. Donovan (Feb. 20, 1940, Bronx)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/6836749' },
         { label: 'NYC Historical Vital Records — Marriage Cert #1491, Frank Timothy Donovan & Lottie Jean O’Donnell (Jan. 10, 1905)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/8353531' },
         { label: '1920 U.S. Federal Census — Manhattan ED 1497, Sheet 4B, Lines 57–59: Frank, Lottie & Frank Jr. Donovan (T625 r1226, Internet Archive)', url: 'https://archive.org/download/14thcensusofpopu1226unit/page/n1106.jpg' },
@@ -4493,12 +4510,13 @@
         { label: 'Green-Wood Cemetery Burial Register Vol. 37, p. 51 — Robert O’Donnell (#271612, Jan. 20, 1893)', url: 'https://www.green-wood.com/scans/Volume%2037/Volume%2037_051.jpg' },
         { label: 'Trow’s New York City Directory (1886–87, p. 1482) — Research Lead: Robert O’Donnell, Electrician, 960 First Ave. (NYPL)', url: 'https://spacetime-nypl-org.s3.amazonaws.com/city-directories/pdfs/1886-1887.pdf#page=1517' },
         { label: 'Sanborn-Perris NY Insurance Map (1892, Vol. 6, Plate 108L) — 400 E. 53rd St. (= 966 First Ave.) vs. 960 First Ave. (Library of Congress)', url: 'https://www.loc.gov/resource/g3804nm.g3804nm_g06116189206/?sp=16' },
+        { label: '1900 U.S. Federal Census — Manhattan ED 531, Sheet 14A, Lines 37–39: Widow Sarah & Daughter Lottie O’Donnell (Unnamed Father Entered NY; Internet Archive n771)', url: 'https://archive.org/download/12thcensusofpopu1105unit/page/n771.jpg' },
         { label: 'NYC Historical Vital Records — Marriage Cert #1491, Donovan & O’Donnell (Jan. 10, 1905)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/8353531' },
         { label: 'NYC Historical Vital Records — Death Cert #1850, Lottie J. Donovan (Feb. 20, 1940)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/6836749' }
       ],
-      chartNotes: 'Green-Wood Cemetery Vol. 37 p. 51 (lot 27263 grave 2156, shared with Sarah J. O’Donnell) verifies Jan. 18, 1893 death at 400 E. 53rd St., age 53y 3m 19d (~1839), but enters birthplace "New York" versus "Ireland" on 1910 census and Lottie’s 1940 death cert. Caveated 1865–68 West 13th St. & Calvary Chapel leads (no kinship, membership, or link to 1893 watchman proved): Trow’s NYC directories list possible father "Hugh O’Donnell" at 43 W. 13th St. (1865 p. 739 coachman; 1866 p. 768 driver—matching groom Robert’s 1866 marriage address & father’s name) and at 37 W. 13th St. (1868 p. 825 coachman) alongside "Robert O’Donnell, porter, 37 W. 13th" (1868 p. 826; note W. 13th renumbering between 1866 and 1868 cautions against assuming a move, and 1870 M593-1033 2nd enum. found no secure O’Donnell at 37/43 W. 13th). A Church Directory for NYC (1867, pp. 43 & 56) connects 1866 officiant Rev. W. D. Walker (82 E. 23rd) to Calvary Chapel (133 E. 23rd, 18th Ward; membership unproved). First Avenue address leads (unconfirmed identity): Trow’s 1886–87 NY directory (p. 1482, right) lists "O’Donnell Robert, electrician, h 960 First av." (alongside 1887 police & 1890 operator listings at 960 First Ave., with no wife or daughter named). The 1892 Sanborn map (Vol. 6, plate 108L, LOC scan 16) proves 400 E. 53rd St. shares the corner building numbered 966 First Ave., whereas 960 First Ave. sits across 53rd St. two doors south of 964—nearby but separate buildings, ruling out dual frontage while leaving a short move or distinct namesake open (1891–92 watchman listings at 400 E. 53rd remain the stronger match).',
+      chartNotes: 'Green-Wood Cemetery Vol. 37 p. 51 (lot 27263 grave 2156, shared with Sarah J. O’Donnell) verifies Jan. 18, 1893 death at 400 E. 53rd St., age 53y 3m 19d (~1839), but enters birthplace "New York" versus "Ireland" on 1866 marriage #2351, the 1910 census, and Lottie’s 1940 death cert. On the June 13, 1900 Manhattan census (ED 531, Sheet 14A, line 38, 100 W. 97th St.), daughter Lottie’s schedule likewise enters her unnamed father as born in New York (matching 1893 Green-Wood and the 1920 Manhattan census, though neither census names Robert). Negative 1880 Soundex & naturalization screens: 1880 NY Soundex (T765 r128 O-354, n400–403) found only other Robert O’Donnells (w/ Mary at 156 W. 52nd; w/ Bridget at 167 W. 24th & 296 Henry—do not assign the 1885 296 Henry directory listing to this Robert; 1880 Soundex covers only households with children 10 or under); German Genealogy Group SDNY/EDNY naturalization indexes (1850–93, O’Donnell/McCartney) returned zero matches, and unrelated Robert Donnelly (SDNY Oct. 13, 1884, Vol. 24 rec. 686–687, ID 2607520—different surname, no address or age) is excluded. Caveated 1865–68 West 13th St. & Calvary Chapel leads (no kinship, membership, or link to 1893 watchman proved): Trow’s NYC directories list possible father "Hugh O’Donnell" at 43 W. 13th St. (1865 p. 739 coachman; 1866 p. 768 driver—matching groom Robert’s 1866 marriage address & father’s name) and at 37 W. 13th St. (1868 p. 825 coachman) alongside "Robert O’Donnell, porter, 37 W. 13th" (1868 p. 826; note W. 13th renumbering between 1866 and 1868 cautions against assuming a move, and 1870 M593-1033 2nd enum. found no secure O’Donnell at 37/43 W. 13th). A Church Directory for NYC (1867, pp. 43 & 56) connects 1866 officiant Rev. W. D. Walker (82 E. 23rd) to Calvary Chapel (133 E. 23rd, 18th Ward; membership unproved). First Avenue address leads (unconfirmed identity): Trow’s 1886–87 NY directory (p. 1482, right) lists "O’Donnell Robert, electrician, h 960 First av." (alongside 1887 police & 1890 operator listings at 960 First Ave., with no wife or daughter named). The 1892 Sanborn map (Vol. 6, plate 108L, LOC scan 16) proves 400 E. 53rd St. shares the corner building numbered 966 First Ave., whereas 960 First Ave. sits across 53rd St. two doors south of 964—nearby but separate buildings, ruling out dual frontage while leaving a short move or distinct namesake open (1891–92 watchman listings at 400 E. 53rd remain the stronger match).',
       nextLookups: [
-        'Inspect original Manhattan civil death return #2378 (Jan. 1893) to reconcile birthplace (NY vs. Ireland) and parents, request Calvary Chapel (133 E. 23rd St., Rev. W. D. Walker) Sept. 5, 1866 marriage & 1867–80 baptismal registers, check NY naturalization petitions under O’Donnell/ODonnell/Donnell (and witness John Wallace), and inspect the 1890 NYC Police Census for 400 E. 53rd / 966 & 960 First Ave.'
+        'Inspect original Manhattan civil death return #2378 (Jan. 1893) to reconcile birthplace (NY vs. Ireland) and parents, request Calvary Chapel (133 E. 23rd St., Rev. W. D. Walker) Sept. 5, 1866 marriage & 1867–80 baptismal registers (plus Manhattan births c. Mar. 1876 & Mar. 1880 for Lottie), check NARA M1674 roll 202 (O-354, Hugh & Robert O’Donnell) and roll 62 (D-540, Robert without O’ prefix) for 43/37 W. 13th St. and witness John Wallace, and inspect the 1890 NYC Police Census for 400 E. 53rd / 966 & 960 First Ave.'
       ],
     },
     {
@@ -4523,15 +4541,20 @@
           confidence: 'conflict'
         },
         {
+          title: 'June 13, 1900 Manhattan Census (100 W. 97th St.): Widowed Dressmaker Sarah & Daughter Lottie',
+          text: 'Enumerated June 13, 1900 at 100 West 97th St. (Manhattan ED 531, Sheet 14A, stamped 57, lines 37–39, dwelling 52, family 326/327) as widowed dressmaker "O’Donnell, [overmarked Sarah]" (b. Nov., year blank, age 49, 1 child born / 1 living — matching the 1896 Trow dressmaker candidate p. 1095) with single daughter "[overmarked Lottie]" (b. Mar., year blank, age 24) and boarder Grace Murray (27, NY/NY/NJ; no kinship proved). Two derivative 1900 NY Soundex cards clarify the overmarked given names (T1062 r524 O-354 n328 and r483 M-600 n104 for Grace Murray naming "O’Donnell, Sarah" as head; n328’s faint sheet ref can mimic 4A, a different W. 96th family). Preserves key conflicts: blank birth-year cells (49/Nov. -> ~Nov. 1850 vs. Nov. 5, 1849 on #3481; Lottie 24/Mar. -> ~Mar. 1876 vs. Mar. 5, 1880), Sarah’s parents entered New York & England (vs. Ireland & Ireland on #3481), and neither maiden surname nor anticipated addresses (48 W. 98th / 257 W. 112th) appear.',
+          confidence: 'conflict'
+        },
+        {
           title: 'Three-Generation West 146th St. Household (1910 Census) & Green-Wood Shared Grave',
           text: 'Enumerated as widowed mother-in-law "Odonnell, Sarah J." (59) in the 1910 West 146th St. Manhattan household of Frank and Lottie J. Donovan; buried May 1915 in Green-Wood Cemetery lot 27263, grave 2156—the exact same grave as Robert O’Donnell (1893).',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['dna-england'],
-      chartNotes: 'Profile ID sarah-mayfield retained for stable links, while three original NYC vital certificates (#1491, #3481, #1850) verify her maiden surname as Sarah Jane McCartney (parents George McCartney & Elizabeth Hobson, Ireland) and exact vital dates Nov. 5, 1849 – May 25, 1915 (note Sept. 5, 1866 marriage return #2351 states age 18 vs. Nov. 1849 birth). Caveated 1865–67 NYC directory leads (neither Elizabeth nor Sarah Jane listed; residence/membership unproved): Trow’s NYC directories list possible father "George McCartney" at 141 E. 22nd St. (1865 p. 604 bootmaker; 1866 p. 627 shoemaker; cf. 1868 p. 674 at 241 E. 22nd), one block from Calvary Chapel (133 E. 23rd St., 18th Ward, mission of 1866 officiant Rev. W. D. Walker at 82 E. 23rd per 1867 NYC Church Directory pp. 43 & 56).',
+      chartNotes: 'Profile ID sarah-mayfield retained for stable links, while three original NYC vital certificates (#1491, #3481, #1850) verify her maiden surname as Sarah Jane McCartney (parents George McCartney & Elizabeth Hobson, Ireland) and exact vital dates Nov. 5, 1849 – May 25, 1915 (note Sept. 5, 1866 marriage return #2351 states age 18 vs. Nov. 1849 birth). The June 13, 1900 Manhattan census (ED 531, Sheet 14A, lines 37–39, 100 W. 97th St.; overmarked given names clarified by Soundex T1062 r524 n328 & r483 n104) strongly matches Sarah (widowed dressmaker—corroborating 1896 Trow p. 1095—b. Nov., year blank, age 49, 1/1 child) and daughter Lottie (b. Mar., year blank, age 24), while introducing birthplace conflicts (Sarah’s parents entered NY & England vs. Ireland & Ireland on #3481; Lottie’s age 24 -> ~Mar. 1876 vs. Mar. 5, 1880) and listing no maiden name or informant. 1880 NY Soundex T765 r128 O-354 (n400–403) returned no Sarah/Lottie household. Caveated 1865–67 NYC directory leads (neither Elizabeth nor Sarah Jane listed; residence/membership unproved): Trow’s NYC directories list possible father "George McCartney" at 141 E. 22nd St. (1865 p. 604 bootmaker; 1866 p. 627 shoemaker; cf. 1868 p. 674 at 241 E. 22nd), one block from Calvary Chapel (133 E. 23rd St., 18th Ward, mission of 1866 officiant Rev. W. D. Walker at 82 E. 23rd per 1867 NYC Church Directory pp. 43 & 56).',
       nextLookups: [
-        'Check Calvary Chapel (133 E. 23rd St., Rev. W. D. Walker) Sept. 5, 1866 marriage register & 1867–80 baptisms, and inspect 1870 NYC 18th Ward censuses near 141 & 241 E. 22nd St. for shoemaker George McCartney and wife Elizabeth Hobson'
+        'Check Calvary Chapel (133 E. 23rd St., Rev. W. D. Walker) Sept. 5, 1866 marriage register & 1867–80 baptisms (plus Manhattan birth records c. March 1876 and March 1880 for daughter Lottie), and inspect 1870 NYC 18th Ward censuses near 141 & 241 E. 22nd St. for shoemaker George McCartney and wife Elizabeth Hobson'
       ],
       documents: [
         {
@@ -4562,6 +4585,15 @@
           notes: 'Informant husband Francis T. Donovan (2540 Cambrelling Ave.); confirms March 5, 1880 NY birth, Feb. 20, 1940 death at Home for Incurables, parents Robert O’Donnell (Ireland) & Sarah Jane McCartney (NY), and Green-Wood burial.'
         },
         {
+          file: 'sources/sarah-mayfield-1900-manhattan-census.jpg',
+          thumb: 'sources/thumbs/sarah-mayfield-1900-manhattan-census.jpg',
+          title: 'Sarah & Lottie O’Donnell (100 W. 97th St.) — 1900 U.S. Census (Manhattan, NY)',
+          year: 1900,
+          type: 'census',
+          citation: '1900 U.S. Federal Census, Manhattan, New York, ED 531, Sheet 14A (stamped 57), Lines 37–39 (June 13, 1900, T623 Roll 1105, Internet Archive n771)',
+          notes: 'Enumerates widowed dressmaker [overmarked Sarah] O’Donnell (b. Nov., yr blank, 49, 1/1 child, NY/NY/England — parents conflict with Ireland/Ireland on 1915 death #3481), single daughter [overmarked Lottie] (b. Mar., yr blank, 24, NY/NY/NY), and boarder Grace Murray (27) at 100 W. 97th St.; overmarked given names clarified by Soundex T1062 r524 n328 & r483 n104.'
+        },
+        {
           file: 'sources/frank-donovan-1910-census.jpg',
           thumb: 'sources/thumbs/frank-donovan-1910-census.jpg',
           title: 'Frank & Lottie J. Donovan — 1910 U.S. Census (Manhattan, NY)',
@@ -4576,6 +4608,9 @@
         { label: 'Trow’s NYC Directory (1866–67, p. 627) — Lead: George McCartney, Shoemaker, 141 E. 22nd St.', url: 'https://archive.org/download/1866-new-york-city-city-directory/page/n630.jpg' },
         { label: 'A Church Directory for NYC (1867, p. 43) — Officiant Lead: Rev. W. D. Walker, 82 E. 23rd & Mission 133 E. 23rd', url: 'https://archive.org/download/ldpd_5684799_000/page/n46.jpg' },
         { label: 'A Church Directory for NYC (1867, p. 56) — Parish Lead: Calvary Chapel, 133 E. 23rd St. (18th Ward)', url: 'https://archive.org/download/ldpd_5684799_000/page/n59.jpg' },
+        { label: '1900 U.S. Federal Census — Manhattan ED 531, Sheet 14A, Lines 37–39: Sarah & Lottie O’Donnell, 100 W. 97th St. (T623 r1105, Internet Archive n771)', url: 'https://archive.org/download/12thcensusofpopu1105unit/page/n771.jpg' },
+        { label: '1900 New York Soundex Index (T1062 r524, O-354, n328) — Sarah & Lottie O’Donnell & Boarder Grace Murray (Clarifies Overmarked Names; Sheet 14A)', url: 'https://archive.org/download/soundex1900ny524/page/n328.jpg' },
+        { label: '1900 New York Soundex Index (T1062 r483, M-600, n104) — Boarder Grace Murray Separately Naming "O’Donnell, Sarah" as Head (ED 531 Sheet 14)', url: 'https://archive.org/download/soundex1900ny483/page/n104.jpg' },
         { label: 'NYC Historical Vital Records — Death Cert #3481, Sarah J. O’Donnell (May 25, 1915, Bronx)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/4957813' },
         { label: 'Green-Wood Cemetery Burial Register Vol. 51, p. 120 — Sarah J. O’Donnell (#370156, May 1915)', url: 'https://www.green-wood.com/scans/Volume%2051/Volume%2051_120.jpg' },
         { label: '1910 U.S. Federal Census — Manhattan, NY (West 146th St.)', url: 'https://www.ancestry.com/' }
@@ -4702,12 +4737,16 @@
         { label: 'Trow’s NYC Directory (1883–84, pp. 523 & 1024) — Officiant/Witness Lead: Alderman Fred. Finck (170 Eldridge) & Emil B. Luger (NYPL)', url: 'https://spacetime-nypl-org.s3.amazonaws.com/city-directories/pdfs/1883-1884.pdf#page=546' },
         { label: 'Trow’s NYC Directory (1883–84, pp. 531, 1781–82) — Address Lead: Thomas B. Fisher, Isaac Westerfeld & Westheimer Meat Dealers at 267/303 Seventh (NYPL)', url: 'https://spacetime-nypl-org.s3.amazonaws.com/city-directories/pdfs/1883-1884.pdf#page=554' },
         { label: 'Trow’s NYC Directory (1884–85, pp. 547, 694, 1866) — Address Lead: Thomas B. Fisher, Ellen Haddock & Abraham/Amelia Westheimer at 267 Seventh (NYPL)', url: 'https://spacetime-nypl-org.s3.amazonaws.com/city-directories/pdfs/1884-1885.pdf#page=580' },
+        { label: 'Lain & Healy’s Brooklyn Directory (yr ending May 1, 1899, p. 354) — Set-Aside Lead: Carl Drager, Mason, 819 Park Ave. (Internet Archive)', url: 'https://archive.org/download/1899xBPL/page/354.jpg' },
+        { label: '1900 New York Soundex Index (T1062 r189, D626, n1197) — Set-Aside Lead: Karl Drager, 819 Park Ave., Brooklyn (b. Mar. 1838, Germany)', url: 'https://archive.org/download/soundex1900ny189/page/n1197.jpg' },
+        { label: '1900 U.S. Federal Census — Brooklyn Ward 21 ED 340, Sheet 3A (T623 r1058, n546): Set-Aside Lead Karl Drager (b. Mar. 1838 Germany, Imm. 1871 — Post-Dates Louise’s c. 1861 Baltimore Birth)', url: 'https://archive.org/download/12thcensusofpopu1058unit/page/n546.jpg' },
+        { label: 'Upington’s General Directory of Brooklyn (1902, p. 239) — Set-Aside Lead: Carl Drager, Plasterer, 819 Park Ave. (Internet Archive)', url: 'https://archive.org/download/1902BPL/page/239.jpg' },
         { label: 'NYC Historical Vital Records — Marriage Cert #2949, Matthias J. Fischer & Ella A. Haas (Apr. 2, 1907)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/8143410' },
         { label: 'Pennsylvania Certificate of Death #070409-65 — Mathias J. Fischer (1965)', url: 'https://www.ancestry.com/' }
       ],
-      chartNotes: '1882 Manhattan marriage #13634 confirms Baltimore, Maryland birthplace (age next birthday 22 -> b. c. 1860–61) and parents Charles Drager & Caroline Peterson. Caveated 267 Seventh Ave. address & marriage-official leads (neither spouse listed; no kinship, employer, or continued residence proved): 1880 NYC census (T9-880, ED 284, p. 28) separates NY-born Thomas B. Fisher & Ellen A./Ellen Haddock at 267 Seventh Ave. from Mathias Fischer, and 1883–85 Trow directories trace officiant Alderman Fred. Finck (170 Eldridge), witness candidate Emil B. Luger (distinct from Emil Luger), and neighboring meat dealers Isaac Westerfeld & the Westheimers at 267/303 Seventh Ave.',
+      chartNotes: '1882 Manhattan marriage #13634 confirms Baltimore, Maryland birthplace (age next birthday 22 -> b. c. 1860–61) and parents Charles Drager & Caroline Peterson (preserve both "Louise" on 1882 #13634 and "Louisa Drager" on son Mathias’s 1907 Brooklyn marriage #2949). Brooklyn 819 Park Ave. Carl/Karl Drager candidate set aside as father Charles Drager: Lain & Healy’s 1898–99 Brooklyn directory (p. 354, "Carl Drager, mason, h 819 Park av") and Upington’s 1902 Brooklyn directory (p. 239, "Carl [Drager], plasterer, h 819 Park av", distinct from "Bettie, wid H’y G." and preceding Draeger block; pub. year alone cannot prove survival past Feb. 1902) match widowed laborer Karl Drager on the 1900 NY Soundex (T1062 r189 D626 n1197) and June 4, 1900 Brooklyn Ward 21 census (ED 340, Sheet 3A, lines 2–3, 819 Park Ave., T623 r1058 n546), born March 1838 in Germany (age 62, fitting Kings Co. death #3322, Feb. 17, 1902, age 63). Crucially, the 1900 schedule reports Karl immigrated in 1871 (29 yrs in U.S., Na)—a decade after Louise’s c. 1860–61 Baltimore birth—and names neither Louise nor Caroline Peterson; set aside 819 Park Ave. Carl/Karl Drager absent independent proof of earlier U.S. residence or census error. Also excluded: 1880 NY Soundex D626 752 Park Ave. Charles Duckrel (Saxony), 1900 n879 Drasser (ED 441 boarder b. Jan. 1829), and negative 1860–1906 GGG naturalization screens. Caveated 267 Seventh Ave. address & marriage-official leads (neither spouse listed; no kinship, employer, or continued residence proved): 1880 NYC census (T9-880, ED 284, p. 28) separates NY-born Thomas B. Fisher & Ellen A./Ellen Haddock at 267 Seventh Ave. from Mathias Fischer, and 1883–85 Trow directories trace officiant Alderman Fred. Finck (170 Eldridge), witness candidate Emil B. Luger (distinct from Emil Luger), and neighboring meat dealers Isaac Westerfeld & the Westheimers at 267/303 Seventh Ave.',
       nextLookups: [
-        'Compare NYC/Baltimore death candidates and 1860–80 censuses against parents Charles Drager and Caroline Peterson, and inspect Manhattan birth #456521 (Apr. 23, 1886)'
+        'Prioritize locating a Baltimore baptism or 1860–80 census showing Louise/Louisa together with both Charles Drager and Caroline Peterson (testing Louisa/Dräger/Petersen variants), compare NYC/Baltimore death candidates against those parents, and inspect Manhattan birth #456521 (Apr. 23, 1886, despite female index entry)'
       ],
     },
     {
@@ -8542,6 +8581,19 @@
         'Head: Caroline Lang, W F, b. March 1830, age 70, widowed, 11 children born / 5 living, Germany (parents Germany), immigration appears 1835 (65 yrs in U.S.), occupation includes confectionery with marks through lettering',
         'Household (lines 94–100 & 4A line 1): Sons Frederick (43, Aug. 1856, baker) & John E. (37, Aug. 1862, baker); daughter-in-law Mary (34, Feb. 1865); granddaughters Lizetta (11) & Carrie (28); niece Katie Muhly (43, May 1857, Maryland); servant Lizzie May (35); boarder Samuel LeCroy (20, Tennessee, baker)',
         'Evidentiary caveat: Enumerator schedule gives no exact birthday, maiden surname for Caroline, husband’s name, or Katie Muhly’s parents; do not treat 1835 as a confirmed landing'
+      ].join('\n')
+    },
+    'sarah-mayfield-1900-manhattan-census.jpg': {
+      sourceUrl: 'https://archive.org/download/12thcensusofpopu1105unit/page/n771.jpg',
+      transcript: [
+        '### MANHATTAN • 1900 CENSUS (ED 531, SHEET 14A)',
+        'Source: 1900 U.S. Federal Census, New York County (Manhattan), NY, ED 531, Sheet 14A (stamped 57), Lines 37–39, June 13, 1900 (T623 Roll 1105, Internet Archive n771)',
+        'Address and household: 100 West 97th Street, Dwelling 52, Family 326/327 (overwritten)',
+        'Head (line 37): O’Donnell, [overmarked Sarah], W F, b. Nov. [year blank], age 49, widowed, 1 child born / 1 living, b. New York (father New York, mother England), Dressmaker',
+        'Daughter (line 38): [overmarked Lottie], W F, b. Mar. [year blank], age 24, single, b. New York (father New York, mother New York)',
+        'Boarder (line 39): Murray, Grace, W F, b. Oct. [year blank], age 27, single, b. New York (father New York, mother New Jersey), Capitalist [?]; no kinship established',
+        'Soundex clarification: T1062 r524 O-354 (n328) and r483 M-600 (n104, Grace Murray) clarify the overmarked given names Sarah and Lottie (n328 faint sheet ref can mimic 4A, a different W. 96th household; Sheet 14A is the match)',
+        'Evidentiary caveat: Birth-year cells are blank; ages imply ~Nov. 1850 and ~Mar. 1876 (conflicting with Nov. 5, 1849 on Sarah’s 1915 death cert #3481 and Mar. 5, 1880 on Lottie’s 1905–40 NYC vitals); Sarah’s parents NY/England conflict with Ireland/Ireland (#3481); Lottie’s unnamed father NY matches 1893 Green-Wood & 1920 census vs. Ireland (#1850); no maiden name or informant recorded'
       ].join('\n')
     }
   };
