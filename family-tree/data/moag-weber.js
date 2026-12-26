@@ -2384,7 +2384,10 @@
         'dna-france'
       ],
       chartNotes:
-        'Family chart gives Chicago, IL, 12/16/1955 — aligns cleanly with Maryvale Prep Class of 1973 (age 17½ at June 1973 graduation) and the family’s Chicago/Hazel Crest residency prior to the 1963 move to Baltimore. Contemporary Baltimore Sun records list her as "Beth Lang" (Apr. 1979 SR 475; Sept. 1988 Swanson notice), "Mrs. Michael Lang" (Sept. 1979), and "M. Elizabeth Lang" (Feb. 1980 realty transfers). Disambiguation: two Nov. 1976 issues of The Drew Acorn (Drew University, Madison, NJ; Nov. 1 and Nov. 19, 1976) print the name "Beth Moag" in a joint letter, committee list, and staff box — identity with Baltimore’s Elizabeth "Beth" Moag is unestablished, and no campus writing or views are attributed to her.',
+        'Family chart gives Chicago, IL, 12/16/1955 — aligns cleanly with Maryvale Prep Class of 1973 (age 17½ at June 1973 graduation) and the family’s Chicago/Hazel Crest residency prior to the 1963 move to Baltimore. Contemporary Baltimore Sun records list her as "Beth Lang" (Apr. 1979 SR 475; Sept. 1988 Swanson notice), "Mrs. Michael Lang" (Sept. 1979), and "M. Elizabeth Lang" (Feb. 1980 realty transfers). Disambiguation (identity unresolved): seven 1974–1977 issues of The Drew Acorn (Drew University, Madison, NJ) print the name "Beth Moag" without hometown, middle name, or high school — Nov. 1, 1974 (p. 3) & Apr. 4, 1975 (p. 3) Inquiring Reporter features by Bob Zwengler (no photo attributed), May 6, 1975 (p. 2) staff box, Sept. 24, 1976 (p. 1) Election Results by Gery Monaco (George Alexakis 35 / Beth Moag 13, both reported winners from Hoyt-Brown; Sept. 27 receipt stamp), Nov. 1 & Nov. 19, 1976 (joint letter, committee list, staff box), and Feb. 4, 1977 (p. 2) collective list. No independent link to the Maryvale Prep ’73 alumna is established, and no campus writings, photos, or opinions are attributed to her.',
+      nextLookups: [
+        "Compare Drew University’s 1977 commencement program or Oak Leaves yearbook against an independently published high school (Maryvale Prep ’73) or middle name before attributing any 1974–1977 Drew Acorn entries to Baltimore’s Elizabeth 'Beth' Moag."
+      ],
       documents: [
         doc('bethMoagSenateRes1979'),
         doc('bethMoagWeddingParty1979'),
@@ -2396,7 +2399,12 @@
         { label: 'The Baltimore Sun — Baltimore Realty Transfers (Feb. 17, 1980, p. F6)', url: 'https://www.newspapers.com/image/377517989/' },
         { label: 'The Baltimore Sun — Josephine A. Swanson Death Notice (Sept. 23, 1988, p. C13)', url: 'https://www.newspapers.com/image/378183895/' },
         { label: 'Maryvale Preparatory School Alumnae Directory (Beth Moag ’73, Nurse)', url: 'https://www.maryvale.com/' },
-        { label: 'The Baltimore Sun — Joan C. Moag & John A. Moag Sr. Obituaries (2011)', url: 'https://www.newspapers.com/image/252776537/' }
+        { label: 'The Baltimore Sun — Joan C. Moag & John A. Moag Sr. Obituaries (2011)', url: 'https://www.newspapers.com/image/252776537/' },
+        { label: 'Unresolved-Identity Lead: The Drew Acorn (Nov. 1, 1974, p. 3 — Inquiring Reporter, Archive.org)', url: 'https://archive.org/download/drew-acorn-1974-11-01/Users/haileylewis/Desktop/AcornArchive/1974/19741101-reduce.pdf#page=2' },
+        { label: 'Unresolved-Identity Lead: The Drew Acorn (Apr. 4, 1975, p. 3 — Inquiring Reporter, Archive.org)', url: 'https://archive.org/download/drew-acorn-1975-04-04/Users/haileylewis/Desktop/AcornArchive/1975/19750404-reduce.pdf#page=2' },
+        { label: 'Unresolved-Identity Lead: The Drew Acorn (May 6, 1975, p. 2 — Staff List, Archive.org)', url: 'https://archive.org/download/drew-acorn-1975-05-06/Users/haileylewis/Desktop/AcornArchive/1975/19750506-reduce.pdf#page=2' },
+        { label: 'Unresolved-Identity Lead: The Drew Acorn (Sept. 24, 1976, p. 1 — Election Results, Archive.org)', url: 'https://archive.org/download/drew-acorn-1976-09-24/Users/haileylewis/Desktop/AcornArchive/1976/19760924-reduce.pdf#page=1' },
+        { label: 'Unresolved-Identity Lead: The Drew Acorn (Feb. 4, 1977, p. 2 — Collective List, Archive.org)', url: 'https://archive.org/download/drew-acorn-1977-02-04/Users/haileylewis/Desktop/AcornArchive/1977/19770204-reduce.pdf#page=2' }
       ]
     },
     {

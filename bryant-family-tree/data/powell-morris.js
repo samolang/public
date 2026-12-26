@@ -7007,6 +7007,11 @@
           title: 'Sept. 6, 1745 Signed Will, Mar. 1746 Proof & Apr. 1, 1746 Inventory (Hartford Packet #2827)',
           text: 'Hartford Probate District Packet 2827 (film 007627713 fr. 979–985) preserves Hon. John Hooker’s signed Sept. 6, 1745 will (fr. 984; opening dates will to 1745 despite combined index date; signed "John Hooker Senr" beside dark seal, body hand unattributed), devising Great Meadow, Nortons Swamp, Dead Swamp rights, and husbandry tools "unto my Son Roger Hooker with whom I Now Dwell. who hath for some time been ye Staff of my age," appointing Roger sole executor, and naming sons Hezekiah, John, Joseph and daughters Abigail Hart, Mary Hart, Sarah Strong, and Ruth Strong (Abigail here is a daughter — Roger’s mother unnamed). On the reverse (fr. 985, styling him John Hooker Esq.), witnesses William Judd, Timothy Hart, and David Porter swore to execution in March 1746 before Justice Asahel Strong (filed Apr. 1, 1746). The Mar. 19, 1745/6 inventory (fr. 980–982, exhibited on oath by Roger Hooker Apr. 1, 1746) lists a large Bible, concordance, "mr Thomas hooker book" (12s — leaves open author vs. association; no title, edition, or manuscript claim), and £16 1s 8d other books (subtotal £20 18s 8d). Compare Edward Hooker (1909 p. 21) quoting an unlocated appearance note on Judge John under Roger’s name.',
           confidence: 'verified'
+        },
+        {
+          title: 'Farmington Church Admissions, Children’s Baptisms (1688–95) & Stanley House Leads',
+          text: 'Goodwin’s Farmington church transcription (NEHGR XI Oct. 1857 p. 327; XII Jan. 1858 pp. 34–37, 149–150) enters John Hooker’s birth as Feb. 20, 1664 under Samuel Hooker’s children (compare Barbour dual date 1664/5), his church admission Oct. 13, 1688, "the wife of John Hooker" joining May 30, 1697 alongside John Wadsworth & Elizabeth (Abigail inferred from 1687 marriage), and baptisms naming father John only for Hezekiah (Oct. 20, 1688), Abigail (May 31, 1691), and two Johns (Nov. 19, 1693 & Mar. 10, 1694/5 — flagging conflict with Warren p. 43 Mar. 16, 1695 birth later than printed baptism). Caveated leads: Warren (The Stanley Families, 1887, pp. 31, 37, 42–44) contrasts Sarah Fletcher vs. Deacon John Stanley’s "Sarah Stodder" manuscript held by L. M. Norton, and Hurlburt (Farmington Town Clerks pp. 33, 61) ties the Stanley house at Mountain Rd. & Back Ln. to Abigail & John then Joseph in 1735 (check deeds rather than assuming transfer from Capt. John Stanly’s 1705/06 will).',
+          confidence: 'verified'
         }
       ],
       documents: [
@@ -7035,10 +7040,15 @@
         { label: 'Hartford Probate Packet 2827 — Signed Will of John Hooker Senr Naming Son Roger (Sept. 6, 1745, fr. 984 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627713_00984' },
         { label: 'Hartford Probate Packet 2827 — March 1746 Sworn Witness Proof on Will Verso (fr. 985 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627713_00985' },
         { label: 'Hartford Probate Packet 2827 — Mar. 19, 1745/6 Inventory ("mr Thomas hooker book" & Roger’s Apr. 1, 1746 Oath, fr. 980–982 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627713_00981' },
+        { label: 'NEHGR Vol. XI (Oct. 1857, pp. 327–328 — Farmington Church Birth of John Hooker Feb. 20, 1664, Internet Archive)', url: 'https://archive.org/download/newenglandhistor011wate/newenglandhistor011wate.pdf#page=343' },
+        { label: 'NEHGR Vol. XII (Jan. 1858, pp. 34–37 — Farmington Church Admissions 1688 & 1697, Internet Archive)', url: 'https://archive.org/download/newenglandhistor012wate/newenglandhistor012wate.pdf#page=49' },
+        { label: 'NEHGR Vol. XII (1858, pp. 149–150 — Baptisms of John Hooker’s Children 1688–95, Internet Archive)', url: 'https://archive.org/download/newenglandhistor012wate/newenglandhistor012wate.pdf#page=163' },
         { label: 'Barbour Collection, Farmington p. 249 (LR1 pp. 2 & 5, LR3 p. 553, LR7 p. 36 — Birth, 1687 Marriage & 1745/6 Death Index via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1062/images/VBMDUSACT1634_0012-0259' },
         { label: 'Barbour Collection, Farmington p. 250 (LR1 p. 5 — Son Roger Hooker Sept. 7, 1710 Index via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1062/images/VBMDUSACT1634_0012-0260' },
         { label: 'Public Records of the Colony of Connecticut Vol. VI, pp. 367–375 (1723–25 Superior Court) & Vol. VII (1726–32)', url: 'https://archive.org/download/publicrecordsofc006conn/publicrecordsofc006conn.pdf#page=375' },
         { label: 'Public Records of the Colony of Connecticut Vols. V–VI (Six House Speaker Sessions, 1713–20)', url: 'https://archive.org/download/publicrecordsofc005conn/publicrecordsofc005conn.pdf#page=405' },
+        { label: 'Lead — Israel P. Warren, The Stanley Families (1887, pp. 31, 37, 42–44 — Sarah Fletcher vs. Stodder Manuscript Conflict, Internet Archive)', url: 'https://archive.org/download/stanleyfamilieso00warr/stanleyfamilieso00warr.pdf#page=67' },
+        { label: 'Lead — Mabel S. Hurlburt, Farmington Town Clerks (pp. 33, 61 — Mountain Rd./Back Ln. Stanley House Lead, Internet Archive)', url: 'https://archive.org/download/farmingtontowncl00hulb/farmingtontowncl00hulb.pdf#page=99' },
         { label: 'Lead — Edward Hooker (1909, p. 21 — Quoted Appearance Note on Judge John Attributed to Roger, Unlocated Original, Internet Archive)', url: 'https://archive.org/download/descendantsofrev00hook/descendantsofrev00hook.pdf#page=21' }
       ],
       chartNotes: 'Corrected Superior Court tenure to 1723–31 (May 1732 lists him as Assistant only) and preserved Old Style dual dates (Feb. 20, 1664/5 birth vs. Kellogg Feb. 10; Feb. 21, 1745/6 death age 82 on Barbour p. 249 / LR7 p. 36). Hartford Packet 2827 (Sept. 6, 1745 signed will calling Roger "my Son ... ye Staff of my age", Mar. 1746 witness proof, Apr. 1, 1746 executor oath) directly documents his paternity of Roger in primary text — archive/visually inspect fr. 980–985 & original 1698 probate + LR1/LR3 before upgrading parent/child edges from candidate-parent.',
@@ -7061,8 +7071,8 @@
         'Capt. John Stanly of Farmington’s April 24, 1705 will (Hartford Probate Register p. 162; died Dec. 19, 1706) directly proves her parentage and marriage — naming "my Sonn in Law John Hooker" and leaving five shillings apiece to daughters "Abiegail Hooker" and Elizabeth Wadsworth. Nearly two decades later, original Hartford Probate File #3940 (April 24, 1724 will of Joseph North Sr. of Farmington) preserves her own autograph witness signature "Abigail Hooker Senr" right beside "John Hooker Senr" (sworn Feb. 17, 1730/31 before John Hooker, Assistant).',
       tidbits: [
         {
-          title: 'Proved Daughter of Capt. John Stanly (1705/06 Will) & 1724 Autograph Signature',
-          text: 'Hartford Probate Register p. 162 (Capt. John Stanly’s will, Apr. 24, 1705, inventory d. Dec. 19, 1706) proves "Abiegail Hooker" was his daughter and wife of John Hooker; Hartford File #3940 preserves her original 1724 signature "Abigail Hooker Senr" alongside "John Hooker Senr."',
+          title: 'Proved Daughter of Capt. John Stanly (1705/06 Will), 1669 Baptism & Maternal Surname Conflict',
+          text: 'Hartford Probate Register p. 162 (Capt. John Stanly’s will, Apr. 24, 1705, d. Dec. 19, 1706) proves "Abiegail Hooker" was his daughter and wife of John Hooker; Hartford File #3940 preserves her original 1724 signature "Abigail Hooker Senr." Goodwin’s Farmington church copy (NEHGR XI Oct. 1857 p. 328) lists Sarah Standley (daughter of John Fletcher) joining Apr. 20, 1669 followed by "Abigail Standley, baptized August 1, 1669" (no explicit mother named on Abigail’s line), and NEHGR XII pp. 34–37 enter "the wife of John Hooker" joining May 30, 1697 (Abigail inferred from 1687 marriage). Caveat: Israel P. Warren (The Stanley Families, 1887, pp. 31, 37, 42–44) flags a conflict between Fletcher and a "Sarah Stodder" reading in Deacon John Stanley’s manuscripts (held by L. M. Norton — check for a possible earlier surname), while Hurlburt (pp. 33, 61) reports a Stanley house at Mountain Rd. & Back Ln. passing to Abigail & John then Joseph (check land deeds rather than assuming transfer from the 1705/06 will).',
           confidence: 'verified'
         }
       ],
@@ -7089,9 +7099,13 @@
       sources: [
         { label: 'Hartford Probate Register p. 162 — Will of Capt. John Stanly (1705–07 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627224_00114' },
         { label: 'Hartford Probate File 3940 — Autograph Signatures of John & Abigail Hooker Senr (1724 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627852_00187' },
-        { label: 'Barbour Collection, Farmington p. 249 (LR1 p. 5 — John Hooker m. Abigall Stanley, Nov. 24, 1687 Index via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1062/images/VBMDUSACT1634_0012-0259' }
+        { label: 'NEHGR Vol. XI (Oct. 1857, p. 328 — Aug. 1, 1669 Baptism of Abigail Standley, Internet Archive)', url: 'https://archive.org/download/newenglandhistor011wate/newenglandhistor011wate.pdf#page=343' },
+        { label: 'NEHGR Vol. XII (Jan. 1858, pp. 34–37 — May 30, 1697 Admission of Wife of John Hooker, Internet Archive)', url: 'https://archive.org/download/newenglandhistor012wate/newenglandhistor012wate.pdf#page=49' },
+        { label: 'Barbour Collection, Farmington p. 249 (LR1 p. 5 — John Hooker m. Abigall Stanley, Nov. 24, 1687 Index via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1062/images/VBMDUSACT1634_0012-0259' },
+        { label: 'Lead — Israel P. Warren, The Stanley Families (1887, pp. 31, 37, 42–44 — Sarah Fletcher vs. Stodder Manuscript Conflict, Internet Archive)', url: 'https://archive.org/download/stanleyfamilieso00warr/stanleyfamilieso00warr.pdf#page=67' },
+        { label: 'Lead — Mabel S. Hurlburt, Farmington Town Clerks (pp. 33, 61 — Mountain Rd./Back Ln. Stanley House Lead, Internet Archive)', url: 'https://archive.org/download/farmingtontowncl00hulb/farmingtontowncl00hulb.pdf#page=99' }
       ],
-      chartNotes: '1705/06 will of Capt. John Stanly and 1724 Joseph North will prove Abigail’s parentage and marriage to John Hooker Senr; Farmington Barbour p. 249 cites "John, m. Abigall STANLEY, Nov. 24, 1687" on LR1 p. 5 (same original book page cited for Roger, s. John, Sept. 7, 1710). Inspect original LR1 p. 5 before upgrading abigail-stanley -> roger-hooker from candidate-parent.',
+      chartNotes: '1705/06 will of Capt. John Stanly, 1669 Farmington baptism (NEHGR XI p. 328; mother unnamed on Abigail’s line; flag Fletcher vs. Stodder conflict in Warren p. 31), and 1724 Joseph North will prove Abigail’s parentage and marriage to John Hooker Senr; Barbour p. 249 cites Nov. 24, 1687 marriage on LR1 p. 5 (same book page as Roger, s. John, Sept. 7, 1710). Inspect original LR1 p. 5 & Mountain Rd./Back Ln. deeds before upgrading abigail-stanley -> roger-hooker.',
     },
 
     // -----------------------------------------------------------------------
@@ -7118,8 +7132,13 @@
           confidence: 'verified'
         },
         {
-          title: 'Hartford Estate Abstract (Nov. 5 vs. Nov. 6, 1697) & 1908 Farmington Church Tablet',
-          text: 'Manwaring’s Hartford Probate Digest (Vol. I pp. 564–566, abstracting Vol. VI p. 58) dates Rev. Samuel Hooker’s death to November 5, 1697 (conflicting with November 6 in secondary sketches) and records the April 13, 1698 heirs’ agreement naming widow Mary and sons Samuel, John, and Nathaniel (adjacent son Roger’s 1698 will names mother Mary and uncle Andrew Willett). The Mar. 4, 1908 Hartford Courant preserves the descendants’ marble church tablet ("Born in 1635" vs. 1633).',
+          title: 'Hartford Estate Abstract (Nov. 5 vs. Nov. 6, 1697), Edward Taylor’s Elegy IX & 1908 Tablet',
+          text: 'Manwaring’s Hartford Probate Digest (Vol. I pp. 564–566, abstracting Vol. VI p. 58) dates Rev. Samuel Hooker’s death to November 5, 1697 (matching the uncertain bracketed date in Goodwin’s NEHGR XI p. 327 copy) and records the April 13, 1698 heirs’ agreement naming widow Mary and sons Samuel, John, and Nathaniel. By contrast, Edward Taylor’s Elegy IX (CSM 34 pp. 538–546 — literary mediation, not a stenographic record) dates his death to about 1 a.m. Nov. 6, 1697, paraphrases his final sermon on Jeremiah 6:26, and addresses his unnamed widow (Mary Willett identified in editorial note 763). Cotton Mather’s 1702 Magnalia (Book III p. 68) independently identifies Farmington minister Samuel as Thomas Hooker’s son. The Mar. 4, 1908 Hartford Courant preserves the descendants’ marble tablet ("Born in 1635" vs. 1633).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Surviving Letters (1676–82), 1655 Harvard Disputation, 1661/62 Wethersfield Determination & Farmington Church Records',
+          text: 'The Mather Papers (MHS 4th ser. VIII, 1868, pp. 337–340) print four letters attributed to Samuel Hooker: Oct. 12, 1676 ("S. H." to Increase Mather on war & illness), June 5, 1677 ("S. Hooker" asking help for an unnamed son’s education), May 28, 1679 (tentative "S. H." on Foster), and June 14, 1682 ("S. Hooker" to Rev. James Fitch recalling being "little more then Infantulus" when his father died). Earlier primary records include his 1655 Harvard M.A. disputation Question V (Sibley I pp. 322–323, affirmative on whether every perfect being can be perfectly defined — no argument text), his subscription "Sam. Hocker" with Sam. Wilis, Sam. Stone, and John Allen to the Mar. 20, 1661/62 Wethersfield determination (CSM 79 ch. 1 — collective text; John Davenport praised him Mar. 23, 1663), his first-person Farmington church record ("came with myself into this Church about July, 1661", NEHGR XI pp. 327–328; June 1673 James Bird exchange NEHGR XII p. 328), and the Mar. 1, 1679/80 communion roster entry 18 with unnamed wife (NEHGR XII pp. 34–37 — do NOT assume the 1690 "wife of Samuel" is the elder minister’s wife). Keep Sibley’s suggested attribution of the 1686 Whiting election-sermon preface ("S. H.", The Way of Israels Welfare) strictly unauthenticated (Sibley I pp. 347–352).',
           confidence: 'verified'
         }
       ],
@@ -7141,6 +7160,24 @@
           notes: 'Directly records: "Mr Samuell Hooker married to Mis Mary Willett the 22cond of September, 1658" (neither father named).'
         },
         {
+          file: 'sources/rev-samuel-hooker-1661-farmington-church-nehgr.jpg',
+          thumb: 'sources/thumbs/rev-samuel-hooker-1661-farmington-church-nehgr.jpg',
+          title: 'Farmington Church Records — Samuel Hooker’s First-Person Joining (~July 1661) & Son John’s Birth (p. 327)',
+          year: 1661,
+          type: 'vital',
+          citation: 'NEHGR Vol. XI (Oct. 1857), pp. 323, 327–328 (Nathaniel Goodwin transcription of Farmington Church Records; Internet Archive)',
+          notes: 'Prints first-person statement ("came with myself into this Church about July, 1661") under Samuel Hooker’s children with John’s Feb. 20, 1664 birth (p. 328 continues younger children & Abigail Standley’s Aug. 1, 1669 baptism; bracketed Nov. 5, 1697 death uncertain per p. 323).'
+        },
+        {
+          file: 'sources/rev-samuel-hooker-1682-letter-fitch-p340.jpg',
+          thumb: 'sources/thumbs/rev-samuel-hooker-1682-letter-fitch-p340.jpg',
+          title: 'Letter of Rev. Samuel Hooker to Rev. James Fitch (Recalling Father’s Death) — June 14, 1682 (p. 340)',
+          year: 1682,
+          type: 'vital',
+          citation: 'The Mather Papers, Collections of the Massachusetts Historical Society, 4th Series Vol. VIII (1868), p. 340 (with pp. 337–339; Internet Archive)',
+          notes: 'Printed transcription signed "S. Hooker" dated June 14, 1682, recalling he was "little more then Infantulus" when his father Thomas Hooker died; companion pp. 337–339 print 1676–79 letters (1679 S. H. tentative).'
+        },
+        {
           file: 'sources/rev-samuel-hooker-1908-courant-tablet.jpg',
           thumb: 'sources/thumbs/rev-samuel-hooker-1908-courant-tablet.jpg',
           title: '"Marble Memorial to Rev. Samuel Hooker" (Farmington Church Tablet) — Mar. 4, 1908 Hartford Courant',
@@ -7153,13 +7190,23 @@
       sources: [
         { label: 'Public Records of the Colony of Connecticut Vol. I, pp. 498–502 — Thomas Hooker 1647 Will & 1649 Inventory', url: 'https://cga.ct.gov/hco/books/The_Public_Records_of_the_Colony_of_Connecticut_1665.pdf#page=514' },
         { label: 'Plymouth Colony Records BMD p. 21 — Hooker–Willett Marriage (Sept. 22, 1658, Mass. State Library)', url: 'https://archives.lib.state.ma.us/server/api/core/bitstreams/f7573f85-93e1-4640-9778-c22014044fd7/content#page=35' },
+        { label: 'NEHGR Vol. XI (Oct. 1857, pp. 323, 327–328 — Farmington Church Joining & Children, Internet Archive)', url: 'https://archive.org/download/newenglandhistor011wate/newenglandhistor011wate.pdf#page=343' },
+        { label: 'NEHGR Vol. XII (Jan. 1858, pp. 34–37 — 1679/80 Communion Roster, Internet Archive)', url: 'https://archive.org/download/newenglandhistor012wate/newenglandhistor012wate.pdf#page=49' },
+        { label: 'NEHGR Vol. XII (1858, pp. 149–150, 327–328 — June 1673 Pastor/James Bird Exchange, Internet Archive)', url: 'https://archive.org/download/newenglandhistor012wate/newenglandhistor012wate.pdf#page=163' },
+        { label: 'The Mather Papers, MHS 4th Ser. VIII (1868, pp. 337–340 — Four Letters 1676–82, Internet Archive)', url: 'https://archive.org/download/matherpapers48prin/matherpapers48prin.pdf#page=359' },
+        { label: 'Colonial Society of Massachusetts Vol. 79 — Mar. 20, 1661/62 Wethersfield Joint Determination ("Sam. Hocker")', url: 'https://www.colonialsociety.org/node/1862#ah0101' },
+        { label: 'Colonial Society of Massachusetts Vol. 34, pp. 538–546 — Edward Taylor Elegy IX (1 a.m. Nov. 6, 1697, Last Sermon & Widow)', url: 'https://www.colonialsociety.org/node/643#bh2509' },
+        { label: 'Sibley’s Harvard Graduates Vol. I, pp. 322–323 (1655 Master’s Disputation Question V, Internet Archive)', url: 'https://archive.org/download/biographicalsket01sibluoft/biographicalsket01sibluoft.pdf#page=348' },
+        { label: 'Lead — Sibley’s Harvard Graduates Vol. I, pp. 347–352 (Sermon Anecdotes & Unauthenticated 1686 Preface Attribution, Internet Archive)', url: 'https://archive.org/download/biographicalsket01sibluoft/biographicalsket01sibluoft.pdf#page=373' },
+        { label: 'Lead — John Whiting, The Way of Israels Welfare (Boston, 1686 — Unauthenticated "S. H." Preface, Internet Archive)', url: 'https://archive.org/download/bim_early-english-books-1641-1700_the-way-of-israels-welfa_whiting-john-1635-1689_1686/bim_early-english-books-1641-1700_the-way-of-israels-welfa_whiting-john-1635-1689_1686.pdf#page=3' },
+        { label: 'Cotton Mather, Magnalia Christi Americana (London, 1702, Book III p. 68 — Independently Naming Samuel as Thomas’s Son, Internet Archive)', url: 'https://archive.org/download/magnaliachristia00math/magnaliachristia00math.pdf#page=218' },
         { label: 'Manwaring, Hartford Probate Digest Vol. I, pp. 564–566 (Nov. 5, 1697 Death & 1698 Heirs’ Agreement)', url: 'https://archive.org/download/digestofearlycon01manw/digestofearlycon01manw.pdf#page=602' },
         { label: 'Harvard College Book I (Aug. 9, 1653 — Samuel Hooker, Socius, Colonial Society of Mass.)', url: 'https://www.colonialsociety.org/node/595' },
         { label: 'CT Colony Records Vol. IV, pp. 63, 95, 350 (1693 Election Sermon) & 1908 Hartford Courant Tablet', url: 'https://archive.org/download/publicrecordsofc004conn/publicrecordsofc004conn.pdf#page=73' },
         { label: 'Hartford Courant — Marble Memorial to Rev. Samuel Hooker (Mar. 4, 1908, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/369447423/' },
         { label: 'Barbour Collection, Farmington p. 249 (LR1 p. 2 & LR3 p. 553 — Son John Hooker b. Feb. 20, 1664/5 Index via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1062/images/VBMDUSACT1634_0012-0259' }
       ],
-      chartNotes: 'Thomas Hooker’s 1647 will proves rev-thomas-hooker -> rev-samuel-hooker (verified parent). Farmington Barbour p. 249 indexes son John’s Feb. 20, 1664/5 birth under LR1 p. 2 ("s. Samuell") and LR3 p. 553 ("[s. Rev. Samuel & Mary (d. Capt. Thomas WILLETT)]" — expanded parentage in brackets; inspect original LR1 p. 2 & LR3 p. 553 before treating as independent). Preserve Nov. 5 vs. Nov. 6, 1697 death conflict and keep rev-samuel-hooker -> hon-john-hooker as candidate-parent until original 1698 probate & LR1/LR3 manuscripts are inspected.',
+      chartNotes: 'Thomas Hooker’s 1647 will (and Mather’s 1702 Magnalia p. 68) prove rev-thomas-hooker -> rev-samuel-hooker (verified parent); 1661 Farmington church record (NEHGR XI p. 327), 1676–82 letters (Mather Papers pp. 337–340), and 1661/62 Wethersfield determination document his voice. Preserve Nov. 5 (probate/NEHGR bracket) vs. 1 a.m. Nov. 6, 1697 (Taylor Elegy IX) death conflict, keep 1686 "S. H." preface unauthenticated, do not assume 1690 "wife of Samuel" is the elder minister’s wife, and inspect original 1698 probate & LR1/LR3 before upgrading rev-samuel-hooker -> hon-john-hooker.',
     },
 
     {
@@ -7184,8 +7231,8 @@
           confidence: 'conflict'
         },
         {
-          title: 'Sept. 22, 1658 Plymouth Marriage & 1671 Willett Probate Abstract (Original Pending)',
-          text: 'Plymouth BMD p. 21 directly proves her Sept. 22, 1658 marriage to Rev. Samuel Hooker; Pope’s Pioneers of Massachusetts (p. 499) abstracts Thomas Willett’s Apr. 26, 1671 will (proved Aug. 12, 1674) as naming daughter Mary Hooker & son-in-law Samuel Hooker, and Manwaring I pp. 564–566 show widow Mary in Rev. Samuel Hooker’s 1698 estate (with son Roger’s 1698 will naming mother Mary and uncle Andrew Willett).',
+          title: 'Sept. 22, 1658 Plymouth Marriage, 1679/80 Communion Roster & 1697 Elegy Address to Widow',
+          text: 'Plymouth BMD p. 21 directly proves her Sept. 22, 1658 marriage to Rev. Samuel Hooker; Pope’s Pioneers of Massachusetts (p. 499) abstracts Thomas Willett’s Apr. 26, 1671 will (proved Aug. 12, 1674) as naming daughter Mary Hooker & son-in-law Samuel Hooker, and Manwaring I pp. 564–566 show widow Mary in Rev. Samuel Hooker’s 1698 estate (with son Roger’s 1698 will naming mother Mary and uncle Andrew Willett). Farmington’s Mar. 1, 1679/80 communion roster (NEHGR XII pp. 34–37, entry 18) lists Samuel Hooker & unnamed wife (Mary inferred; do NOT assume the 1690 "wife of Samuel" is the elder minister’s wife). Edward Taylor’s Elegy IX (CSM 34 pp. 538–546, part 5) offers a literary address to the unnamed widow (editorial note 763 identifies Mary Willett & remarriage; Sibley I pp. 347–352 report Aug. 10, 1703 remarriage to Rev. Thomas Buckingham).',
           confidence: 'verified'
         }
       ],
@@ -7209,6 +7256,9 @@
       ],
       sources: [
         { label: 'Plymouth Colony Records BMD p. 21 — Hooker–Willett Marriage (Sept. 22, 1658, Mass. State Library)', url: 'https://archives.lib.state.ma.us/server/api/core/bitstreams/f7573f85-93e1-4640-9778-c22014044fd7/content#page=35' },
+        { label: 'NEHGR Vol. XII (Jan. 1858, pp. 34–37 — 1679/80 Farmington Communion Roster, Internet Archive)', url: 'https://archive.org/download/newenglandhistor012wate/newenglandhistor012wate.pdf#page=49' },
+        { label: 'Colonial Society of Massachusetts Vol. 34, pp. 538–546 — Edward Taylor Elegy IX Part 5 Address to Widow', url: 'https://www.colonialsociety.org/node/643#bh2509' },
+        { label: 'Lead — Sibley’s Harvard Graduates Vol. I, pp. 347–352 (Aug. 10, 1703 Remarriage Report, Internet Archive)', url: 'https://archive.org/download/biographicalsket01sibluoft/biographicalsket01sibluoft.pdf#page=373' },
         { label: 'NYGBR Apr. 1887, pp. 73–75 — Eyewitness Reading of Original Norwalk Slate (Internet Archive)', url: 'https://archive.org/download/newyorkgenealogi1887gree/newyorkgenealogi1887gree.pdf#page=161' },
         { label: 'Charles H. Pope, Pioneers of Massachusetts p. 499 — 1671 Thomas Willett Will Abstract (Internet Archive)', url: 'https://archive.org/download/pioneersofmassac00pope/pioneersofmassac00pope.pdf#page=517' },
         { label: 'Magazine of New England History Vol. II (1892, pp. 111–113 — 1890 Descendant Replacement Monument)', url: 'https://archive.org/download/magazineofneweng03newp/magazineofneweng03newp.pdf#page=129' },
@@ -7249,6 +7299,16 @@
         {
           title: 'Surviving Winthrop Correspondence (1636–43) & London Printed Works (1638–48)',
           text: 'Massachusetts Historical Society’s Winthrop Papers Vols. III–IV preserve six printed letters between Hooker and the Winthrops: c. July 1636 to John Winthrop Jr. urging mutual plantation action on trade (autograph held at Yale Beinecke GEN MSS 274, Box 1 Folder 32); c. May 1637 urging retaliation in the Pequot War (explicitly noting casualty hearsay); July 1637 joint Hartford church letter to Gov. Winthrop (body identified by MHS editors as Hooker’s hand, W. 1. 156; co-signed Th: Hooker, Sam: Stone, Will. Goodwin); c. Oct. 1637 on Cambridge Synod scribe Mr. Higginson and weighing evidence; the c. Dec. 1638 constitutional exchange with Gov. Winthrop (missing its close; note archival citation variance between Mass. Archives Colonial II, 196–203 in 1944 vs. Colonial I in 1860); and his July 15, 1643 [printed 1642, endorsed rec’d 1643] Sea-Brooke letter praising the New England Confederation ("to leave both [peace and truth], as a Legacy to those that come after"). Four London volumes also survive via Internet Archive: The Soules Exaltation (1638), The Christians Two Chiefe Lessons (1640, dedication signed Z. S. / Zachariah Symmes), and The Soules Implantation (1640) — all printed "By T. H." and attributed to Hooker by the Short-Title Catalogue (handwritten title-page expansions are NOT autographs) — plus his posthumous A Survey of the Summe of Church-Discipline (1648, printed with John Cotton; Hooker’s preface declares "Truth is the Daughter of Time", while editor T. Goodwin’s separate epistle notes an earlier manuscript copy was lost at sea).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Rotterdam Letter to John Cotton (Mather 1702) & Matthew Grant’s 1638/1647 Sermon Notes',
+          text: 'Cotton Mather’s Magnalia Christi Americana (London, 1702, Book III Appendix pp. 57–68) quotes in §13 (p. 62) an undated Rotterdam letter from Thomas Hooker to John Cotton held in Mather’s hand — lamenting Dutch formalism, his lingering ague, "Pursuits and Banishment," and God’s mercies to him and his family (no date/signature shown; §15 questions farewell sermon notes; pp. 65–66 warn against misleading shorthand editions & note John Higginson’s copies; p. 68 independently identifies Farmington minister Samuel as Thomas’s son). George Leon Walker (History of the First Church in Hartford, 1884) preserves two distinct Matthew Grant sermon notebooks (separate from Wolcott’s May 1638 notes): the Oct. 4, 1638 Thanksgiving sermon on 1 Sam. 7:12 (pp. 94–97 via Trumbull’s 1860 press piece — ship, Native provisions, hard winter, compass needle) and the June 1647 Windsor sermon on Rom. 1:18 substituting for Mr. Warham (pp. 429–434 — 18 days before burial; check Grant’s notebook on June 20 vs. 29; distinct from printed A03614/A86532).',
+          confidence: 'verified'
+        },
+        {
+          title: '21 Primary Printed Works (1632–1743, EEBO-TCP / Evans-TCP) & 3 Explicitly Unattributed Titles',
+          text: 'Supplementing J. H. Trumbull’s bibliography (Walker Appendix V pp. 435–442), 21 primary EEBO-TCP/Evans-TCP printings span 1632–1743: A03611 (Soules Preparation, 1632), A72375 (Poore Doubting Christian, 3rd ed. 1636 — predating Stationers’ entry; cf. N04231 1743 Boston reprint w/ Thomas Prince’s preface), A03605 (Soules Humiliation, 1637), A03610 (Soules Ingrafting, 1637), A03600 (Foure Learned and Godly Treatises, 1638 — licenser Tho. Wykes is not author), A03614 (Three Sermons, 1638; reordered as A86532 Saints Guide, 1645), A03615 (Soules Vocation, 1638/37), A03617 (Vnbeleevers Preparing, 1638), A72376 (Soules Possession & Spirituall Munition, 1638), A03603 (Paterne of Perfection, 1640), A86525 (Danger of Desertion, 1641 — caveat: its appended Rule of the New Creature pp. 21+ belongs to E. Reyner, NOT Hooker!), A86526 (Faithful Covenanter, 1644), A44348 (Exposition of the Principles of Religion, 1645), A44351 (Heavens Treasury Opened, 1645 — combining Lords Prayer A86523 & Principles A44348), A86523 (Lords Prayer, 1645), A86532 (Saints Guide, 1645), A86524 (Covenant of Grace Opened, 1649), A86531 (Saints Dignitie and Dutie, 1651, T. S. preface), A44342 (Application of Redemption I–X, 1656–57, Goodwin & Nye), A44344 (Comment upon Christ’s Last Prayer, 1656), and N04231 (1743). Explicitly WITHHOLD authorship on 3 uncertain/disputed lead imprints: A46060 (Immortality of Mans Soule, 1645 anonymous), A86528 (Immortality of the Soule, 1645 "T. H." only), and A86527 (Heautonaparnumenos / Self-Denyall, 1646 anonymous, doubted by Trumbull p. 440).',
           confidence: 'verified'
         }
       ],
@@ -7325,6 +7385,15 @@
           notes: 'Declared July 7, 1647; names wife Susanna, eldest son John (not Hon. John of Farmington), son Samuell (conditional library bequest), and daughter Sarah; Apr. 21, 1649 inventory totals £1,136 15s (library £300).'
         },
         {
+          file: 'sources/rev-thomas-hooker-1702-mather-rotterdam-letter.jpg',
+          thumb: 'sources/thumbs/rev-thomas-hooker-1702-mather-rotterdam-letter.jpg',
+          title: 'Cotton Mather’s Magnalia (1702, p. 62) — Thomas Hooker’s Rotterdam Letter to John Cotton & Farewell Notes Caveat',
+          year: 1702,
+          type: 'vital',
+          citation: 'Cotton Mather, Magnalia Christi Americana (London, 1702), Book III Appendix §13–15, p. 62 (with pp. 57–68; Internet Archive)',
+          notes: 'Quotes Thomas Hooker’s undated Rotterdam letter to John Cotton (Dutch churches, ague & exile; no date/signature), questions farewell notes (§15), warns against shorthand editions (pp. 65–66), and identifies son Samuel (p. 68).'
+        },
+        {
           file: 'sources/rev-thomas-hooker-1949-courant-statue.jpg',
           thumb: 'sources/thumbs/rev-thomas-hooker-1949-courant-statue.jpg',
           title: '"Cast Statue Of Hooker Is Finished" (Old State House Memorial) — Aug. 8, 1949 Hartford Courant',
@@ -7335,6 +7404,15 @@
         }
       ],
       sources: [
+        { label: 'Cotton Mather, Magnalia Christi Americana (London, 1702, Book III pp. 57–68, p. 62 — Rotterdam Letter to John Cotton, Internet Archive)', url: 'https://archive.org/download/magnaliachristia00math/magnaliachristia00math.pdf#page=218' },
+        { label: 'Walker, First Church in Hartford (1884, pp. 94–97 — Matthew Grant Notes of Oct. 4, 1638 Thanksgiving Sermon, Internet Archive)', url: 'https://archive.org/download/historyoffirstch00walk_0/historyoffirstch00walk_0.pdf#page=121' },
+        { label: 'Walker, First Church in Hartford (1884, pp. 429–434 — Matthew Grant Notes of June 1647 Windsor Sermon on Rom. 1:18, Internet Archive)', url: 'https://archive.org/download/historyoffirstch00walk_0/historyoffirstch00walk_0.pdf#page=461' },
+        { label: 'Walker, First Church in Hartford (1884, Appendix V pp. 435–442 — J. H. Trumbull Annotated Hooker Bibliography, Internet Archive)', url: 'https://archive.org/download/historyoffirstch00walk_0/historyoffirstch00walk_0.pdf#page=467' },
+        { label: 'EEBO-TCP A03611 (1632 Soules Preparation) & Text Creation Partnership 21-Edition Corpus Index (1632–1743)', url: 'https://github.com/textcreationpartnership/A03611' },
+        { label: 'EEBO-TCP A72375 (1636 Poore Doubting Christian 3rd Ed.) & Evans-TCP N04231 (1743 Boston Reprint w/ Prince Preface)', url: 'https://github.com/textcreationpartnership/A72375' },
+        { label: 'EEBO-TCP A86525 (1641 Danger of Desertion — Caveat: Rule of the New Creature Appendix Belongs to E. Reyner)', url: 'https://github.com/textcreationpartnership/A86525' },
+        { label: 'EEBO-TCP A44342 (1656–57 Application of Redemption I–X) & A44344 (1656 Comment upon Christ’s Last Prayer)', url: 'https://github.com/textcreationpartnership/A44342' },
+        { label: 'Evans-TCP N04231 (1743 Boston Reprint — The Poor Doubting Christian Drawn to Christ w/ Thomas Prince Preface)', url: 'https://github.com/textcreationpartnership/N04231' },
         { label: 'Winthrop Papers Vol. III, pp. 280–281 — Hooker to John Winthrop Jr. (c. July 1636, Internet Archive)', url: 'https://archive.org/download/winthroppapersv3wint/page/n650.jpg' },
         { label: 'Yale Beinecke Library — Winthrop Family Papers GEN MSS 274, Box 1 Folder 32 (1636 Autograph Locator, p. 6)', url: 'https://ead-pdfs.library.yale.edu/651.pdf#page=6' },
         { label: 'Winthrop Papers Vol. III, pp. 407–408 — Hooker to Gov. John Winthrop (c. May 1637, Internet Archive)', url: 'https://archive.org/download/winthroppapersv3wint/page/n902.jpg' },
@@ -7352,7 +7430,7 @@
         { label: 'Thomas Hooker Reply to Gov. John Winthrop (c. 1638, CT Historical Society 1860, Internet Archive)', url: 'https://archive.org/download/revthomashookers00hookrich/revthomashookers00hookrich.pdf' },
         { label: 'Hartford Courant — Cast Statue of Thomas Hooker Finished (Aug. 8, 1949, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/370038224/' }
       ],
-      chartNotes: 'Thomas Hooker’s July 7, 1647 will proves rev-thomas-hooker -> rev-samuel-hooker (upgraded to verified parent); do NOT merge his eldest son John (named in the 1647 will) with his later-born grandson Hon. John Hooker of Farmington. Preserve printed-transcription and editorial-dating caveats on the 1636–43 Winthrop Papers letters and STC initial ("T. H.") attribution on the 1638–40 London editions.',
+      chartNotes: 'Thomas Hooker’s July 7, 1647 will (and Cotton Mather’s 1702 Magnalia p. 68) prove rev-thomas-hooker -> rev-samuel-hooker (verified parent); do NOT merge his eldest son John (1647 will) with grandson Hon. John Hooker of Farmington. Preserve printed-transcription & shorthand caveats across Winthrop Papers (1636–43), Grant’s 1638/1647 sermon notes, Mather’s Rotterdam letter (§13/§15), and the 21 EEBO/Evans-TCP printings (1632–1743; A86525 Rule of the New Creature belongs to E. Reyner; withhold authorship on A46060, A86528 & A86527).',
       nextLookups: [
         'Yale Beinecke Library, GEN MSS 274 (Winthrop Family Papers), Series I, Box 1, Folder 32: inspect original autograph letter signed by Rev. Thomas Hooker to John Winthrop Jr. [1636]',
         'Massachusetts Archives, Colonial II, 196–203 (FamilySearch catalog 1055547): inspect original manuscript of Hooker’s c. Dec. 1638 letter to Gov. Winthrop (1860 introduction cited Colonial I)'
@@ -7383,6 +7461,11 @@
           title: 'Aug. 3 vs. Aug. 4, 1674 Death/Burial Conflict & 1913 NYT Monument / City Hall Tablet',
           text: 'Swansey clerk Nicholas Tanner’s official return (Plymouth BMD p. 51) enters "Capt Thomas Willett, the 3 day of August, 1674" under burials, conflicting by one day with "August ye 4 in ye 64th year of his age, 1674" on the Little Neck slate headstone (illustrated alongside the 1913 Westerly granite boulder in the Oct. 19, 1913 New York Times; Nov. 17, 1913 NYT covers Henry Bacon’s City Hall tablet).',
           confidence: 'conflict'
+        },
+        {
+          title: 'New York State Archives Dutch Council Minutes (1655–64): Signature, Fleet Warning, Trade & Enslaved-Labor Orders',
+          text: 'Surviving fire-charred New Netherland council minutes (NYSA A1809-78 & Fernow XIV) document Willett extensively: Oct. 20, 1655 Fortuyn 5,500-guilder freight petition (V06_0115a, no damages award inferred); July 19, 1656 Gravesend boundary report w/ van Tienhoven (Fernow XIV p. 361); Aug. 25, 1656 Richard Lord £200 arbitration award (V07_pt2_0157, copy not autograph); Sept. 1656 Middelburgh road/water report (Fernow XIV pp. 366–368 — La Montagne signed translated report, council Sept. 22 credited both); May 1, 1657 (V08_0544b–546) & May 15, 1658 (V08_0863–865) customs petitions where Director Stuyvesant praises Willett as a respected New England magistrate; June 25, 1661 deposition against John Peyn bearing apparent autograph signature "Tho Willet[t]" in a distinct English hand (V09_0685; paired with Nicasius de Sille’s June 30 assault complaint V09_0683 — pleading not verdict; 1865 Calendar p. 226 prints "Stephen Champion [sic]"); Sept. 24, 1661 Stuyvesant letter noting Willett’s incoming London/Boston letters on English designs (Fernow XIV p. 506, not Leiden correspondence); and July 8, 1664 intelligence warning Stuyvesant of the approaching English fleet & intended governor (V10_pt3_0251). Primary colonial records also document his participation in human chattel trade: a Sept. 30, 1660 council order (V09_0427) allowing Capt. Tomas Willet 3 or 4 enslaved people in payment for provisions supplied the prior year, and a May 31, 1664 beef/pork contract payable in enslaved people (V10_pt3_0232b — neither names nor completed transfers established in either entry). Later NYSA V23 indexes record an Oct. 27, 1673 mitigation of seized beaver pelts (V23_0139) and an Oct. 1, 1674 peltry receipt naming "John Safflin" as curator of Thomas Willet’s estate (V23_0405 / Nationaal Archief 1.11.06.14 p. 126; compare Plymouth 1676 administrator John Saffin — catalog entries only).',
+          confidence: 'verified'
         }
       ],
       documents: [
@@ -7395,12 +7478,39 @@
           notes: 'Directly records: "July 6 [1636]. Thomas Willet & Mary Browne were married" (no parents or children named).'
         },
         {
+          file: 'sources/capt-thomas-willett-1660-nysa-provisions-order.jpg',
+          thumb: 'sources/thumbs/capt-thomas-willett-1660-nysa-provisions-order.jpg',
+          title: 'New Netherland Council Order Allowing Capt. Tomas Willet 3 or 4 Enslaved People for Provisions — Sept. 30, 1660 (NYSA V09_0427)',
+          year: 1660,
+          type: 'vital',
+          citation: 'New York State Archives, Dutch Colonial Council Minutes, NYSA_A1809-78_V09_0427 (Sept. 30, 1660; Albany Calendar 1865 p. 218)',
+          notes: 'Primary colonial council order permitting removal of 3 or 4 enslaved people in payment for provisions supplied the preceding year (neither names nor completed transfer established here).'
+        },
+        {
+          file: 'sources/capt-thomas-willett-1661-deposition-signature.jpg',
+          thumb: 'sources/thumbs/capt-thomas-willett-1661-deposition-signature.jpg',
+          title: 'Thomas Willett Deposition Against John Peyn With Apparent Signature "Tho Willet[t]" — June 25, 1661 (NYSA V09_0685)',
+          year: 1661,
+          type: 'vital',
+          citation: 'New York State Archives, Dutch Colonial Council Minutes, NYSA_A1809-78_V09_0685 (June 25, 1661; Albany Calendar 1865 p. 226)',
+          notes: 'Dutch clerk’s body with apparent English autograph "Tho Willet[t]" at lower right (charred edge clips final letters); strong signature evidence subject to comparison with another authenticated signature.'
+        },
+        {
           file: 'sources/john-browne-1662-will-willett.pdf',
           title: 'Will of John Browne Sr. of Rehoboth (Names Daughter Mary, Wife of Thomas Willett) — Apr. 7, 1662',
           year: 1662,
           type: 'probate',
           citation: 'The Mayflower Descendant Vol. XVIII (1916), pp. 14, 18–19 (transcribing Plymouth Colony Wills Book 2 pt. 2 fol. 79b)',
           notes: 'Names "Mary my Daughter the wife of Thomas Willett" (codicil witnessed by Roger Williams; Plymouth Court endorsement calls him Captain Willett).'
+        },
+        {
+          file: 'sources/capt-thomas-willett-1664-english-fleet-warning.jpg',
+          thumb: 'sources/thumbs/capt-thomas-willett-1664-english-fleet-warning.jpg',
+          title: 'New Netherland Council Minute of Thomas Willett’s Warning About the English Fleet — July 8, 1664 (NYSA V10_pt3_0251)',
+          year: 1664,
+          type: 'vital',
+          citation: 'New York State Archives, Dutch Colonial Council Minutes, NYSA_A1809-78_V10_pt3_0251 (July 8, 1664; Albany Calendar 1865 p. 266)',
+          notes: 'Fire-damaged Dutch council minute recording Willett’s Boston intelligence warning Director Stuyvesant of the approaching English frigates and intended governor.'
         },
         {
           file: 'sources/capt-thomas-willett-1674-swansey-burial.pdf',
@@ -7431,13 +7541,28 @@
       ],
       sources: [
         { label: 'Plymouth Colony Court Orders Vol. I, p. 43 — Willet–Browne Marriage (July 6, 1636, Mass. State Library)', url: 'https://archives.lib.state.ma.us/server/api/core/bitstreams/d73c9634-168a-40c8-ade2-7809c6f3041e/content#page=65' },
+        { label: 'NYSA V06_0115a — Oct. 20, 1655 Fortuyn 5,500-Guilder Loss Petition (New Amsterdam History Center)', url: 'https://encyclopedia.nahc-mapping.org/document/petition-thomas-willett-be-indemnified-his-loss-defending-suit-holland' },
+        { label: 'Fernow, Colonial History of New York Vol. XIV p. 361 — July 19, 1656 Gravesend Boundary Report (Internet Archive)', url: 'https://archive.org/download/documentsrelativ14brod_0/documentsrelativ14brod_0.pdf#page=405' },
+        { label: 'NYSA V07_pt2_0157 — Aug. 25, 1656 Richard Lord £200 Arbitration Award (NAHC)', url: 'https://encyclopedia.nahc-mapping.org/document/award-p-l-van-der-grist-and-thomas-willett-arbitrators-claim-richard-lord-vs-director' },
+        { label: 'Fernow, Colonial History of New York Vol. XIV pp. 366–368 — Sept. 1656 Middelburgh Report (Internet Archive)', url: 'https://archive.org/download/documentsrelativ14brod_0/documentsrelativ14brod_0.pdf#page=410' },
+        { label: 'NYSA V08_0544b–546 — May 1, 1657 Customs Negotiation Petition (NAHC)', url: 'https://encyclopedia.nahc-mapping.org/document/petition-thomas-willett-leave-pay-gross-amount-duty-cargo-provisions-he-has-imported-new' },
+        { label: 'NYSA V08_0863–865 — May 15, 1658 Customs Commutation Petition & Council Decision (NAHC)', url: 'https://encyclopedia.nahc-mapping.org/document/petition-thomas-willett-be-allowed-commute-duties-payable-him' },
+        { label: 'NYSA V09_0427 — Sept. 30, 1660 Council Order Allowing Capt. Tomas Willet 3–4 Enslaved People for Provisions (NAHC)', url: 'https://encyclopedia.nahc-mapping.org/document/order-allow-thomas-willet-3-or-4-slaves-permission-remove-them-wherever-he-likes' },
+        { label: 'NYSA V09_0685 — June 25, 1661 Deposition Against John Peyn w/ Apparent Signature "Tho Willet[t]" (NAHC)', url: 'https://encyclopedia.nahc-mapping.org/document/deposition-thomas-willett-against-john-peyn' },
+        { label: 'NYSA V09_0683 — June 30, 1661 Nicasius de Sille Assault Complaint (NAHC)', url: 'https://encyclopedia.nahc-mapping.org/document/complaint-against-john-pien-englishman-assault-intent-kill-thomas-willett' },
+        { label: 'Fernow, Colonial History of New York Vol. XIV p. 506 — Sept. 24, 1661 Stuyvesant on Willett’s London/Boston Letters (Internet Archive)', url: 'https://archive.org/download/documentsrelativ14brod_0/documentsrelativ14brod_0.pdf#page=550' },
         { label: 'The Mayflower Descendant Vol. XVIII, pp. 14, 18–19 — John Browne Sr. 1662 Will (Sail 1620)', url: 'https://sail1620.org/images/downloads/The_Mayflower_Descendant_Quarterly_Magazine_of_Pilgrim_History_and_Genealogy___Massachusetts_Society_of_Mayflower_Descendants/the_mayflower_descendant___quarterly_magazine_vol_18_massachusetts_society__1915_.pdf#page=25' },
+        { label: 'NYSA V10_pt3_0232b — May 31, 1664 Beef & Pork Provisions Contract Payable in Enslaved People (NAHC)', url: 'https://encyclopedia.nahc-mapping.org/document/contract-thomas-willett-quantity-beef-and-pork-payable-slaves' },
+        { label: 'NYSA V10_pt3_0251 — July 8, 1664 Council Minute of Willett’s Warning About the English Fleet (NAHC)', url: 'https://encyclopedia.nahc-mapping.org/document/minute-information-furnished-director-stuyvesant-thomas-willett' },
+        { label: 'Calendar of Historical Manuscripts in Albany, Dutch Manuscripts (1865, pp. 218, 226, 266 — Index Cross-Check, Internet Archive)', url: 'https://archive.org/download/calendarofhistor01newy_0/calendarofhistor01newy_0.pdf#page=455' },
+        { label: 'NYSA V23_0405 — Oct. 1, 1674 Index to John Safflin Peltry Receipt as Curator of Thomas Willet’s Estate (NAHC)', url: 'https://encyclopedia.nahc-mapping.org/document/receipt-john-safflin-curator-estate-thomas-willet-lot-peltries-seized-government-and-now' },
         { label: 'Plymouth Colony BMD p. 51 — Swansey Burial Return (Aug. 3, 1674, Mass. State Library)', url: 'https://archives.lib.state.ma.us/server/api/core/bitstreams/f7573f85-93e1-4640-9778-c22014044fd7/content#page=65' },
         { label: 'Records of New Amsterdam Vols. V & VI — First & Second NYC Mayoral Commissions (1665 & 1667, Internet Archive)', url: 'https://archive.org/download/recordsnewamste09ygoog/recordsnewamste09ygoog.pdf#page=258' },
         { label: 'Charles H. Pope, Pioneers of Massachusetts p. 499 — 1671 Will Abstract (Internet Archive)', url: 'https://archive.org/download/pioneersofmassac00pope/pioneersofmassac00pope.pdf#page=517' },
-        { label: 'The New York Times — City Club Monument Unveiling (Oct. 19, 1913) & City Hall Tablet (Nov. 17, 1913)', url: 'https://www.newspapers.com/image/20327198/' }
+        { label: 'The New York Times — City Club Monument Unveiling (Oct. 19, 1913, p. 34 via Newspapers.com)', url: 'https://www.newspapers.com/image/20327198/' },
+        { label: 'The New York Times — City Hall Tablet to First Mayor (Nov. 17, 1913, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/20320120/' }
       ],
-      chartNotes: 'Preserve Aug. 3 vs. Aug. 4, 1674 Swansey/gravestone discrepancy and c. 1605 vs. 1610 (64th yr) birth discrepancy. Keep capt-thomas-willett -> mary-willett as candidate-parent until the original Apr. 26, 1671 Plymouth will manuscript (abstracted in Pope p. 499) is visually inspected.',
+      chartNotes: 'NYSA Dutch council minutes (1655–64) document Willett’s apparent autograph signature "Tho Willet[t]" (June 25, 1661, V09_0685 — compare against another authenticated signature), his July 8, 1664 English-fleet warning to Stuyvesant (V10_pt3_0251), his trade/arbitration career, and his 1660/1664 provisions orders involving enslaved people (V09_0427 & V10_pt3_0232b, transfers unproved). Preserve Aug. 3 vs. Aug. 4, 1674 Swansey/gravestone discrepancy and c. 1605 vs. 1610 (64th yr) birth discrepancy. Keep capt-thomas-willett -> mary-willett as candidate-parent until the original Apr. 26, 1671 Plymouth will manuscript is visually inspected.',
     },
 
     {
@@ -10791,6 +10916,68 @@
         'Assabath River Farm Clause: "only as my wife desired so I doe bequeath my farme at Assabath Riuer of 1000 acres wth the stok & Vttensills now vpon it to my three daughters Anna, Sarah & Mary as their portions"',
         'Books, Mother & Execution (pp. 57–58): Directs books & manuscripts for two scholar sons left with "Mr Mihills" (Apr. 1862 p. 300 correction reads "Mr. Mitchell," though original reads Mihill), gives £5/yr + 3 pieces of plate to "my deare mother Pagraue"; dated May 10, 1666, witnessed by William Parke & Elisha Cooke (deposed May 4, 1667; Danforth & Dennison disclaimers May 2 & 22, 1667)',
         'Audit Caveat: Printed 1862 abstract with first-person clauses and no original signature; inspect Suffolk Case #444 original before adopting the 1862 "Mitchell" gloss.'
+      ].join('\n')
+    },
+    'sources/capt-thomas-willett-1660-nysa-provisions-order.jpg': {
+      sourceUrl: 'https://encyclopedia.nahc-mapping.org/document/order-allow-thomas-willet-3-or-4-slaves-permission-remove-them-wherever-he-likes',
+      transcript: [
+        '### NEW NETHERLAND COUNCIL MINUTES — SEPT. 30, 1660 (NYSA V09_0427)',
+        'Archive Locator: New York State Archives, Dutch Colonial Council Minutes, NYSA_A1809-78_V09_0427 (second entry; Albany Calendar 1865 p. 218)',
+        'Council Action: Director-General Stuyvesant and Council consider Capt. Tomas Willet’s request for payment for provisions supplied the preceding year (~8,000 guilders due) and authorize allowing him 3 or 4 enslaved people with permission to transport them where he chooses, directing Secretary van Ruyven to arrange terms',
+        'Audit Caveat: Primary colonial record documenting Willett’s involvement in enslaved-labor payments (distinct from May 31, 1664 contract V10_pt3_0232b); supplies neither the enslaved individuals’ names nor proof of completed transfer.'
+      ].join('\n')
+    },
+    'sources/capt-thomas-willett-1661-deposition-signature.jpg': {
+      sourceUrl: 'https://encyclopedia.nahc-mapping.org/document/deposition-thomas-willett-against-john-peyn',
+      transcript: [
+        '### NEW NETHERLAND COUNCIL MINUTES — JUNE 25, 1661 DEPOSITION (NYSA V09_0685)',
+        'Archive Locator: New York State Archives, Dutch Colonial Council Minutes, NYSA_A1809-78_V09_0685 (Albany Calendar 1865 p. 226; paired with June 30 de Sille complaint V09_0683)',
+        'Subject: Dutch-language deposition sworn at New Amsterdam on June 25, 1661 concerning verbal abuse and an alleged knife assault by Englishman John Peyn/Pien',
+        'Signature Block: Beneath the Dutch clerk’s closing date ("25 junij A° 1661"), "Tho Willet[t]" appears at lower right in a distinct English cursive hand (scorched edge clips final letters)',
+        'Audit Caveat: Strong apparent signature evidence (body is in a clerk’s hand), subject to comparison with another authenticated Willett signature; June 30 complaint V09_0683 is a separate pleading, not a verdict.'
+      ].join('\n')
+    },
+    'sources/capt-thomas-willett-1664-english-fleet-warning.jpg': {
+      sourceUrl: 'https://encyclopedia.nahc-mapping.org/document/minute-information-furnished-director-stuyvesant-thomas-willett',
+      transcript: [
+        '### NEW NETHERLAND COUNCIL MINUTES — JULY 8, 1664 FLEET WARNING (NYSA V10_pt3_0251)',
+        'Archive Locator: New York State Archives, Dutch Colonial Council Minutes, NYSA_A1809-78_V10_pt3_0251 (Albany Calendar 1865 p. 266)',
+        'Intelligence Recorded: Fire-damaged Dutch council minute at Fort Amsterdam recording intelligence brought via Boston by Capt. Thomas Willett warning Director Stuyvesant that English frigates (40–50 guns, 300 soldiers, 150 sailors per frigate) and an intended governor for the Duke of York had sailed from Portsmouth and were expected shortly',
+        'Historical Context: Precedes the English takeover of New Amsterdam and Gov. Richard Nicolls’s June 12, 1665 commission appointing Willett First English Mayor of New York City',
+        'Audit Caveat: Clerk’s Dutch council minute with top margin lost to the 1911 Capitol fire (identification corroborated by 1865 Albany Calendar p. 266); not in Willett’s autograph.'
+      ].join('\n')
+    },
+    'sources/rev-samuel-hooker-1661-farmington-church-nehgr.jpg': {
+      sourceUrl: 'https://archive.org/download/newenglandhistor011wate/newenglandhistor011wate.pdf#page=343',
+      transcript: [
+        '### NEHGR VOL. XI (OCT. 1857, P. 327) — FARMINGTON CHURCH RECORDS',
+        'Publication: Nathaniel Goodwin transcription, "Records of Farmington in Connecticut," NEHGR Vol. XI (Oct. 1857), pp. 323, 327–328 (PDF p. 343)',
+        'Samuel Hooker’s Children (p. 327): Thomas (b. June 10, 1659), Samuel (b. May 29, 1661), William (b. May 11, 1663), and John Hooker (b. Feb. 20, 1664; compare Barbour dual date Feb. 20, 1664/5)',
+        'First-Person Statement: "Thomas Hooker baptized at Hartford, and came with myself into this Church about July, 1661. The rest were baptized at Farmington a few days after their respective births."',
+        'Companion Page 328: Continues younger Hooker children (James 1666 through Sarah 1681) and records Capt. John Standley’s family, including Abigail Standley baptized Aug. 1, 1669 (no explicit mother on Abigail’s line)',
+        'Audit Caveat: Printed 1857 copy of church records; bracketed "[Died Nov. 5, 1697.]" is uncertain per p. 323 (compare Taylor Elegy IX 1 a.m. Nov. 6).'
+      ].join('\n')
+    },
+    'sources/rev-samuel-hooker-1682-letter-fitch-p340.jpg': {
+      sourceUrl: 'https://archive.org/download/matherpapers48prin/matherpapers48prin.pdf#page=359',
+      transcript: [
+        '### THE MATHER PAPERS (MHS 4TH SER. VOL. VIII, 1868, P. 340 — JUNE 14, 1682 LETTER)',
+        'Publication: Collections of the Massachusetts Historical Society, 4th Series Vol. VIII (1868), p. 340 ("Samuel Hooker to James Fitch"; with 1676–79 letters on pp. 337–339)',
+        'Addressee & Date: "To the Reverend Mr James ffitch, sen: Pastor to the Church of Xt in Norwich" · Dated "June: 14: 82:" · Signed "Your unworthy servant: S. HOOKER:"',
+        'Key Passage: Discussing Mr. Higginson’s biographical project on his father Rev. Thomas Hooker, Samuel writes he can contribute little, "being (as you know) little more then Infantulus when it pleased God to take him from my heade," mentioning Mr. Taylor, Mr. Clarke (his father’s pupil), Mr. Hubbard, and Mr. Eliot',
+        'Companion Letters (pp. 337–339): Oct. 12, 1676 ("S. H." to Increase Mather), June 5, 1677 ("S. Hooker" on an unnamed son’s education), and May 28, 1679 (tentative "S. H." on Foster)',
+        'Audit Caveat: Printed 1868 transcription, not a manuscript facsimile.'
+      ].join('\n')
+    },
+    'sources/rev-thomas-hooker-1702-mather-rotterdam-letter.jpg': {
+      sourceUrl: 'https://archive.org/download/magnaliachristia00math/magnaliachristia00math.pdf#page=218',
+      transcript: [
+        '### COTTON MATHER, MAGNALIA CHRISTI AMERICANA (LONDON, 1702, BOOK III P. 62)',
+        'Publication: Cotton Mather, Magnalia Christi Americana (London, 1702), Book III Appendix (Life of Thomas Hooker, pp. 57–68), §13–15, p. 62 (PDF p. 218)',
+        'Rotterdam Letter to John Cotton (Sec. 13): Mather states he holds the letter in hand and quotes Hooker describing Dutch church formalism ("Power of Godliness... they know not"), his persistent ague, "Pursuits and Banishment, which have waited upon me, as one Wave follows another," and providential "Mercies to me and mine"',
+        'Escape & Farewell Caveat (Secs. 14–15): Recounts Mr. Stone’s tobacco-pipe diversion and the 1633 voyage to New England with Cotton & Stone; §15 questions "imperfect and shattered, and I believe, Injurious Notes" of Hooker’s farewell sermon on Jer. 14:9',
+        'Companion Pages (pp. 65–66, 68): Pages 65–66 warn against misleading shorthand editions (noting John Higginson’s copies); p. 68 independently identifies Farmington minister Samuel Hooker as Thomas’s son',
+        'Audit Caveat: Undated, unsigned letter excerpt mediated through Mather’s 1702 printed biography; p. 68 identification of Samuel is Mather’s testimony rather than a line of the letter.'
       ].join('\n')
     }
   };

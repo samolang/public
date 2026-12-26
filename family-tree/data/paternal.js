@@ -60,6 +60,7 @@
         'dna-england',
         'dna-munster'
       ],
+      chartNotes: 'Unresolved metadata lead: the archived single-slide PDF from Michael Lang Jr.’s Nov. 20, 2008 Ontolog Forum Knoodl.com lightning talk (L3-Lang, created Nov. 18, 2008 via Acrobat PDFMaker 6.0) carries "Sam Lang" in embedded PDF Info Author and XMP dc:creator metadata, while the Ontolog agenda credits the presentation to Michael Lang Jr. Because PDFMaker properties can inherit a workstation, template, or account name, this does not establish Samuel Lang’s identity or contribution.',
       sources: [
         { label: 'Maryland Mathematics League — March 2005 Perfect Score (Sam Lang, Hereford HS)', url: 'https://old.mathleague.com/reports/2004_05/MD5.HTM' },
         { label: 'Maryland Mathematics League — April 2005 Perfect Score (Sam Lang, Hereford HS)', url: 'https://old.mathleague.com/reports/2004_05/MD6.HTM' },
@@ -68,6 +69,7 @@
         { label: 'Maryland Mathematics League — April 2006 Perfect Score & Cumulative 32 (Sam Lang, Hereford HS)', url: 'https://old.mathleague.com/reports/2005_06/MD6.HTM' },
         { label: 'U.S. Dept. of Education — Candidates for the Presidential Scholars Program (Jan. 2007, p. 27, Internet Archive)', url: 'https://web.archive.org/web/20170125205654/https://www2.ed.gov/programs/psp/2007/candidates.pdf#page=27' },
         { label: 'The Baltimore Sun — "PRESIDENTIAL AWARD / 8 are candidates for scholarships" (Feb. 9, 2007, p. B4)', url: 'https://www.newspapers.com/image/248445524/' },
+        { label: 'Ontolog Forum / Wayback Machine — Unresolved Metadata Lead: 2008 Knoodl Slide PDF ("Sam Lang" embedded property)', url: 'https://web.archive.org/web/20220129004527/http://ontolog.cim3.net/file/work/SemanticWiki/SWiki-02_Technology-1_20081120/knoodl--MichaelLang_20081120.pdf' },
         { label: 'Michael Allen Lang Obituary (Evans Funeral Chapel, 2021)', url: 'https://www.evansfuneralchapel.com/' },
         { label: 'Tribute Archive — Michael Allen Lang', url: 'https://www.tributearchive.com/' }
       ]
@@ -210,13 +212,23 @@
           title: 'Father–Son Semantic Web Collaboration (2010 W3C & PwC Disambiguation)',
           text: 'Public 2010 records explicitly separate father and son at Revelytix: a Feb. 22, 2010 W3C semantic-web@w3.org post signed "Michael Lang(Jr.), Ontology Architect, Revelytix, Inc." copies "Mike Lang Sr." (mlang@revelytix.com), and PricewaterhouseCoopers Technology Forecast (2010, Issue 1, p. 55) separately credits "Michael Lang, Jr., semantic solutions specialist, Revelytix" alongside "Michael Lang, Sr., co-founder and chairman, Revelytix."',
           confidence: 'verified'
+        },
+        {
+          title: 'Public Revelytix Talks: 2008 Ontolog Forum, 2009 NYC Semantic Web Meetup & 2012 Molecular Med Tri-Con',
+          text: 'Three public conference records trace his ontology-engineering career at Revelytix: the Nov. 20, 2008 Ontolog Forum SemanticWiki Session 2 agenda credits "Michael Lang, Jr. (Revelytix)" with lightning talk L3-Lang on Knoodl.com (archived one-slide PDF bears no visible speaker line and does not prove sole authorship or delivery); the May 7, 2009 NYC Semantic Web Meetup program (Lotico, Hotel Pennsylvania, corroborated by a projected title-slide photo without facial ID) lists "Michael Lang.jr" as Lead Ontologist and Product Manager presenting Knoodl.com and notes he is the son of Revelytix founder Mike Lang Sr. (unsigned organizer bio); and the Molecular Med Tri-Conference 2012 brochure (San Francisco, Feb. 21, 2012, pp. 35 & 38) schedules "Mike Lang Jr." (VP, Director of Ontology Engineering Services, Revelytix) with Todd Jones of Spry for luncheon talk "Integrating R&D Data in a Highly Distributed Data Environment" (repeated across two tracks; program does not prove sole abstract authorship or delivery).',
+          confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-hesse', 'journey-munster'],
       sources: [
+        { label: 'Ontolog Forum — SemanticWiki Session 2 Program (Nov. 20, 2008: Michael Lang, Jr., L3-Lang Knoodl.com)', url: 'https://ontologforum.org/index.php/ConferenceCall_2008_11_20' },
+        { label: 'Ontolog Forum / Wayback Machine — Knoodl.com Lightning Talk Slide L3-Lang (Nov. 20, 2008 PDF)', url: 'https://web.archive.org/web/20220129004527/http://ontolog.cim3.net/file/work/SemanticWiki/SWiki-02_Technology-1_20081120/knoodl--MichaelLang_20081120.pdf' },
         { label: 'W3C Public Mailing List (public-lod, msg 0084) — Michael Lang(Jr.) proposing Knoodl Dataset_Registry with VoID (Mar. 6, 2009)', url: 'https://lists.w3.org/Archives/Public/public-lod/2009Mar/0084.html' },
+        { label: 'Lotico — NYC Semantic Web Meetup Program & Bio (May 7, 2009: Knoodl.com, Mike Lang Jr., son of Mike Lang Sr.)', url: 'https://www.lotico.com/index.php/Semantic_Web_Meetup_with_the_NYPL%2C_NYU%2C_Library_of_Congress_%26_Knoodl' },
+        { label: 'Lotico Gallery — Projected Knoodl.com Title Slide Naming Mike Lang Jr. (May 7, 2009, image 20)', url: 'https://www.lotico.com/images/20090507/20.jpg' },
         { label: 'W3C Public Mailing List (semantic-web@w3.org) — Michael Lang(Jr.) copying Mike Lang Sr. (Feb. 22, 2010)', url: 'https://lists.w3.org/Archives/Public/semantic-web/2010Feb/0185.html' },
         { label: 'PwC Technology Forecast (2010, Issue 1, p. 55) — Separate Credits for Michael Lang, Jr. & Michael Lang, Sr.', url: 'https://www.pwc.co.uk/assets/pdf/technology-forecast-jan2010.pdf#page=57' },
+        { label: 'Molecular Med Tri-Conference 2012 Brochure (Feb. 21, 2012, pp. 35 & 38) — Mike Lang Jr., VP Ontology Engineering Services, Revelytix', url: 'https://www.triconference.com/uploadedFiles/MMTC/12/2012-MMTC-Brochure.pdf#page=35' },
         { label: 'W3C PROV Working Group Credits', url: 'https://www.w3.org/TR/prov-dm/' },
         { label: 'Michael Allen Lang Obituary (Tribute Archive, 2021)', url: 'https://www.tributearchive.com/' }
       ]
@@ -262,6 +274,11 @@
         {
           title: '2010 PwC Technology Forecast Interview: NSA, MetaMatrix, Knoodl & DoD OWL Adoption',
           text: 'In PricewaterhouseCoopers Technology Forecast (2010, Issue 1, pp. 48–55, "Overcoming transformation obstacles with semantic wikis"), co-founder and chairman Michael Lang Sr. recounted how the NSA became MetaMatrix’s unexpected first customer and pointed the team toward W3C’s Web Ontology Language (OWL), leading to Revelytix’s founding, Knoodl.com, and a DoD Business Transformation Agency contract; p. 55 and a Feb. 22, 2010 W3C semantic-web mailing-list thread explicitly distinguish Michael Lang Sr. from son Michael Lang Jr. at Revelytix.',
+          confidence: 'verified'
+        },
+        {
+          title: '2012 Revelytix CEO Deck ("The Next Forty Years") & Feb. 2013 Strata Conference Releases',
+          text: 'A third-party SlideServe copy of a 44-slide March 2012 deck titled "The Next Forty Years" credits "Michael Lang, CEO, Revelytix," outlining distributed information management, financial ontologies, and PROV-O data provenance (no conference venue, delivery, or sole composition verified). On February 26, 2013 at the Strata Conference in Santa Clara, two separate PR Newswire releases carried company-issued remarks attributed to CEO Mike Lang: one announcing Loom dataset management, tracking, and auditing for Hadoop, and a second reporting findings from a major U.S. healthcare provider Hadoop proof-of-concept (no personal byline or signature). Earlier, Lotico’s May 7, 2009 NYC Semantic Web Meetup speaker bio also identified presenter Mike Lang Jr. as the son of Revelytix founder Mike Lang Sr.',
           confidence: 'verified'
         },
         {
@@ -390,6 +407,10 @@
         { label: 'InformationWeek — Teradata Acquires Hadapt, Revelytix (2014)', url: 'https://www.informationweek.com/big-data/teradata-acquires-hadapt-revelytix-for-big-data-boost' },
         { label: 'PCWorld — Teradata Acquires Assets of Hadapt, Revelytix (2014)', url: 'https://www.pcworld.com/article/433095/teradata-acquires-assets-of-hadapt-revelytix-for-big-data.html' },
         { label: 'PwC Technology Forecast (2010, Issue 1, pp. 48–55) — Interview with Michael Lang, Sr. (Revelytix)', url: 'https://www.pwc.co.uk/assets/pdf/technology-forecast-jan2010.pdf#page=50' },
+        { label: 'Lotico — NYC Semantic Web Meetup Bio Identifying Founder Mike Lang Sr. (May 7, 2009)', url: 'https://www.lotico.com/index.php/Semantic_Web_Meetup_with_the_NYPL%2C_NYU%2C_Library_of_Congress_%26_Knoodl' },
+        { label: 'SlideServe — "The Next Forty Years" (March 2012, Michael Lang, CEO, Revelytix — third-party slide copy)', url: 'https://www.slideserve.com/donnel/the-next-forty-years-march-2012-michael-lang-ceo-revelytix' },
+        { label: 'PR Newswire — Loom Dataset Management for Hadoop Announcement (Feb. 26, 2013, Strata Conference, CEO Mike Lang)', url: 'https://www.prnewswire.com/news-releases/loom-dataset-management-for-hadoop-from-revelytix-brings-enterprises-and-their-data-scientists-easier-faster-access-to-more-data-together-with-dataset-tracking-and-auditing-193363671.html' },
+        { label: 'PR Newswire — Revelytix Healthcare Provider Hadoop Proof-of-Concept Release (Feb. 26, 2013, Strata Conference, CEO Mike Lang)', url: 'https://www.prnewswire.com/news-releases/revelytix-successful-hadoop-proof-of-concept-for-major-us-healthcare-provider-193364781.html' },
         { label: 'W3C Public Mailing List (semantic-web@w3.org) — Feb. 22, 2010 (Mike Lang Sr. & Jr.)', url: 'https://lists.w3.org/Archives/Public/semantic-web/2010Feb/0185.html' },
         { label: 'W3C PROV-DM Specification Credits', url: 'https://www.w3.org/TR/prov-dm/' },
         { label: 'Evans Funeral Chapel — Michael Allen Lang (2021)', url: 'https://www.evansfuneralchapel.com/' },
@@ -439,7 +460,12 @@
       tidbits: [
         {
           title: 'M.S.A. 165-lb Champion (1947), Hopkins Mason-Dixon Champ & 1948 South Atlantic AAU Meet',
-          text: 'At McDonogh School, Bob Lang won the 1947 Maryland Scholastic Association 165-lb wrestling championship by pinning all three opponents—including Evans of Gilman in 1:26 in the final—sharing Co-Most Valuable Grappler honors with Jack Shanahan (145 lb, St. Joe) as McDonogh repeated its team title; he also shot on McDonogh’s 1946 rifle team alongside future brother-in-law Robert Donovan. At Johns Hopkins in February 1948, he won the Mason-Dixon Conference 155-lb title (defeating Towson’s Baummler in the preliminaries and Loyola’s F. Bower by decision in the final) and entered the March 19–20, 1948 South Atlantic AAU Championships (listed as Robert A. Lang, Hopkins) alongside the 26-man U.S. Navy Olympic wrestling squad.',
+          text: 'At McDonogh School, Allen Barrett’s Feb. 28, 1947 Evening Sun preview (p. 36, "McDonogh Mat Choice") noted unbeaten Bob Lang had won the 155-lb championship in 1946 before moving up to 165 lbs for the Homewood tournament; two days later he won the 1947 Maryland Scholastic Association 165-lb championship by pinning all three opponents—including Evans of Gilman in 1:26 in the final—sharing Co-Most Valuable Grappler honors with Jack Shanahan (145 lb, St. Joe) as McDonogh repeated its team title; he also shot on McDonogh’s 1946 rifle team alongside future brother-in-law Robert Donovan. At Johns Hopkins in February 1948, he returned to 155 lbs to win the Mason-Dixon Conference title (defeating Towson’s Baummler in the preliminaries and Loyola’s F. Bower by decision in the final) and entered the March 19–20, 1948 South Atlantic AAU Championships (listed as Robert A. Lang, Hopkins) alongside the 26-man U.S. Navy Olympic wrestling squad.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Aug. 1955 Harford County Guernsey Field Day (Bel Air Aegis)',
+          text: 'The Bel Air Aegis (Aug. 18, 1955, p. 8, "Guernsey Field Day One Of Fastest") records "2. Robert A. Lang" in Senior Heifer Calves during the rain-soaked Aug. 12, 1955 Harford County Fair Grounds show (48 exhibitors, 168 Guernseys judged by Mike Seath ahead of Hurricane Connie), while Chas. G. Lang swept adjoining classes (1st in Junior and Senior Yearling Heifers and Junior Champion Female). The 1955 placing list alone gives no family relationships or animal names, but aligns with the Aug. 30, 1956 Aegis obituary linking Charles G. Lang’s Lang Valley Farm Guernseys and son Robert A. Lang.',
           confidence: 'verified'
         },
         {
@@ -469,7 +495,10 @@
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: 'The signed registration records September 30, 1928. The form does not show the registration month. Namesake disambiguation warning (JHU Men’s Soccer): online Johns Hopkins men’s soccer rosters list a "Bob Lang" of Medford, Massachusetts as Fr./So. in 1947–48 and again as Fr./So./Jr. in 1951–53 (with 1947–48 links redirecting to the 1953 junior profile); the 1954 Hullabaloo (p. 55, lower center) explicitly credits "Robert W. Lang" of Medford 55, MA (Industrial Engineering) with soccer—do NOT assign Medford, MA or JHU soccer rosters to Robert Allen Lang (the earlier 1947–48 soccer entry remains unidentified).',
+      chartNotes: 'The signed registration records September 30, 1928. The form does not show the registration month. Namesake disambiguation warning (JHU Men’s Soccer): online Johns Hopkins men’s soccer rosters list a "Bob Lang" of Medford, Massachusetts as Fr./So. in 1947–48 and again as Fr./So./Jr. in 1951–53 (with 1947–48 links redirecting to the 1953 junior profile); the 1954 Hullabaloo (p. 55, lower center) explicitly credits "Robert W. Lang" of Medford 55, MA (Industrial Engineering) with soccer—and the Oct. 20, 1948 Baltimore Evening Sun (p. 50, "Jay Booters Visit Bucknell") separately refers to "Capt. Bobby Lang, senior left half" (no middle initial, hometown, or wrestling link), conflicting with both the McDonogh timeline (still at McDonogh in early 1947) and retrospective sophomore soccer rosters. Do NOT assign Medford, MA or 1947–48 JHU soccer captaincy to Robert Allen Lang without 1948–49 student roster verification.',
+      nextLookups: [
+        'Compare fall 1948–49 Johns Hopkins student and soccer captain rosters to disambiguate "Capt. Bobby Lang, senior left half" (Oct. 20, 1948 Evening Sun) from Robert Allen Lang and later Medford player Robert W. Lang, and seek the Aug. 12, 1955 Maryland Guernsey Field Day catalogue/entry sheets'
+      ],
       documents: [
         {
           file: 'sources/charles-g-lang-1956-eveningsun-obit.jpg',
@@ -581,9 +610,12 @@
       ],
       sources: [
         { label: 'The Evening Sun — McDonogh Rifle Team: Robert Lang & Robert Donovan (Apr. 12, 1946, p. 39)', url: 'https://www.newspapers.com/image/369691233/' },
+        { label: 'The Evening Sun — "McDonogh Mat Choice": Bob Lang Moves From 155 to 165 lb (Feb. 28, 1947, p. 36)', url: 'https://www.newspapers.com/image/370078361/' },
         { label: 'The Baltimore Sun — M.S.A. 165-lb Champion & Co-Outstanding Wrestler (Mar. 2, 1947, p. 31)', url: 'https://www.newspapers.com/image/374270247/' },
         { label: 'The Baltimore Sun — Hopkins Mason-Dixon 155-lb Champion (Feb. 29, 1948, p. 30)', url: 'https://www.newspapers.com/image/373608745/' },
         { label: 'The Evening Sun — South Atlantic AAU Meet vs. U.S. Navy Olympic Squad (Mar. 19, 1948, p. 47)', url: 'https://www.newspapers.com/image/369973342/' },
+        { label: 'The Evening Sun — Namesake Lead: "Jay Booters Visit Bucknell" Calling "Capt. Bobby Lang" a Senior (Oct. 20, 1948, p. 50)', url: 'https://www.newspapers.com/image/369652057/' },
+        { label: 'The Aegis (Bel Air, MD) — Guernsey Field Day: Robert A. Lang 2nd in Senior Heifer Calves (Aug. 18, 1955, p. 8)', url: 'https://www.newspapers.com/image/868374890/' },
         { label: 'Johns Hopkins University — Hullabaloo 1948 Yearbook, p. 98 ("Rasslers")', url: 'https://jscholarship.library.jhu.edu/server/api/core/bitstreams/ebc582c0-2b92-499a-a772-eb0026c4e178/content#page=99' },
         { label: 'Johns Hopkins University Athletics — Wrestling Record Book (Jan. 2026, p. 22: Bob Lang, 1948 Mason-Dixon 155 lb)', url: 'https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/hopkinssports.com/documents/2026/1/19/Wrestling_Records__01-18-26_.pdf#page=22' },
         { label: 'Johns Hopkins University — Hullabaloo 1954 Yearbook, p. 55 (Disambiguation: Robert W. Lang of Medford, MA — Soccer namesake)', url: 'https://jscholarship.library.jhu.edu/server/api/core/bitstreams/544a0650-4638-4cf2-8ee7-707de3dc7e69/content#page=55' },
@@ -617,7 +649,7 @@
         },
         {
           title: '1977 Evening Sun Feature & Official White House Conference Delegate Roster',
-          text: 'Featured on the front page of The Evening Sun’s Accent section on May 17, 1977 ("If Mara Lang Dies, What Of Wayne?"), chronicling her care in Roland Park for her blind, severely disabled foster son Wayne and her work as a parent liaison at the Maryland School for the Blind. The official U.S. Government Printing Office Final Report of the White House Conference on Handicapped Individuals (Vol. II, Part C, p. 308, May 23–27, 1977) confirms "Mara Lang" seventh among Maryland’s 11 voting Delegates (alongside 11 Alternates and State Director William T. Snyder).',
+          text: 'Featured on the front page of The Evening Sun’s Accent section on May 17, 1977 ("If Mara Lang Dies, What Of Wayne?"), chronicling her care in Roland Park for her blind, severely disabled foster son Wayne and her work as a parent liaison at the Maryland School for the Blind. Three days later, The Evening Sun (May 20, 1977, p. 10, "24 To Represent State At D.C. Conference") listed "Mara Lang" fifth in the Baltimore group among Maryland’s 24 representatives for Washington (prospective notice without byline or individual session attendance), and the official U.S. Government Printing Office Final Report of the White House Conference on Handicapped Individuals (Vol. II, Part C, p. 308, May 23–27, 1977) confirms "Mara Lang" seventh among Maryland’s 11 voting Delegates (alongside 11 Alternates and State Director William T. Snyder).',
           confidence: 'verified'
         },
         {
@@ -652,7 +684,10 @@
         }
       ],
       dnaLinks: ['journey-munster', 'dna-munster', 'dna-netherlands', 'dna-england', 'dna-bavaria-austria', 'dna-central-east'],
-      chartNotes: 'The census ages support a birth around 1932. Verify the exact date with a birth record.',
+      chartNotes: 'The census ages support a birth around 1932. Verify the exact date with a birth record. Caveated post-1980 employment lead: The Baltimore Sun (Jan. 19, 1986, p. 153) ran a Cross Keys Inn "EXECUTIVE HOUSEKEEPER" recruitment notice directing applicants to make an appointment with "Mara Dudrow"—matching her Baltimore name after her Feb. 1980 marriage, but the ad supplies no job title, authorship, or independent family link (do not assign the advertised position or employer without staff-directory or personnel verification).',
+      nextLookups: [
+        'Check mid-1980s Cross Keys Inn staff directories or personnel notices to verify whether "Mara Dudrow" (Jan. 19, 1986 Sun ad) held a hotel management/HR role, and inspect Maryland White House Conference delegation correspondence in Lee Lawrence MSS-174, box 6'
+      ],
       documents: [
         {
           file: 'sources/frank-donovan-1975-ridgefield-obit.jpg',
@@ -742,6 +777,8 @@
         { label: 'The Baltimore Sun — Friends School Graduation List (June 12, 1950, p. 7)', url: 'https://www.newspapers.com/image/373205719/' },
         { label: 'The Baltimore Sun — Muriel Donovan Wedding (May 6, 1951, p. 110)', url: 'https://www.newspapers.com/image/373967238/' },
         { label: 'The Evening Sun — "If Mara Lang Dies, What Of Wayne?" (May 17, 1977, pp. B1–B2)', url: 'https://www.newspapers.com/image/372059734/' },
+        { label: 'The Evening Sun — "24 To Represent State At D.C. Conference" Naming Mara Lang (May 20, 1977, p. 10)', url: 'https://www.newspapers.com/image/372072873/' },
+        { label: 'The Baltimore Sun — Caveated Lead: Cross Keys Inn Recruitment Notice Naming "Mara Dudrow" (Jan. 19, 1986, p. 153)', url: 'https://www.newspapers.com/image/378029044/' },
         { label: 'Mara Dudrow Obituary — Frederick News-Post / Legacy (2023)', url: 'https://www.legacy.com/us/obituaries/fredericknewspost/name/mara-dudrow-obituary-1263764' },
         { label: '1940 South Orange, NJ & 1950 Baltimore, MD Federal Censuses', url: 'https://www.ancestry.com/' },
         { label: 'Cheshire County Registry of Deeds (NH) — Muriel E. Dayhoff Estate Deeds', url: 'https://www.nhdeeds.org/' },
@@ -1507,7 +1544,7 @@
         },
         {
           title: 'M. Knoedler & Co. Fine-Art Ledgers & Cards (1945–1954): Stuart, Homer, Eakins → John Hay Whitney',
-          text: 'M. Knoedler & Co. sales books, stock/commission books, and numerical inventory/customer cards (Getty Research Institute, 2012.M.54, Boxes 9, 74, 77, 96, 97, 118, 164, 172, 173) tie six major American paintings on a single customer card ("Lang, Charles G., Lang Valley Farm, Glen Arm, Md.", Box 118 item 168): Gilbert Stuart’s "Gabriel Manigault" (CA 1858, Apr. 17, 1945, $8,500; consigned June 9, 1949 as CA 3314; returned to owner [RTO] Mar. 19, 1951), Edward Lamson Henry’s "Judge Duffy at Sag Harbor" (A 2700, Dec. 8, 1945, $600; undated card note mentions a theft, insurance settlement, recovery, and reimbursement with no date, place, or link to Lang personally), Winslow Homer’s "Milking Time" (CA 2621, Mar. 6, 1946, $22,500 incl. $2,750 comm.; consigned June 27, 1950 as CA 3640, sent to Dallas Museum Mar. 12–Nov. 12, 1951, then RTO), Thomas Eakins’s "Baby at Play" (A 2913, Apr. 10, 1946, $14,000, from Babcock Galleries; consigned June 27, 1950 as CA 3641; sent to Dwight Art Gallery Oct. 11–18, 1950 & Dallas Museum Mar. 12–Nov. 12, 1951; sold May 13, 1954 to John Hay Whitney in Sales Book 17 p. 68 alongside two credit works by Camille Pissarro & Jean-Louis Forain plus $14,000—do not treat the $14,000 balance as the standalone Eakins price or Lang’s proceeds—now National Gallery of Art, acc. 1982.76.5), and two American School pictures attributed to Rembrandt Peale ("George Washington") & Henry Inman ("Niagara Falls") ($1,500 pair; Mar. 31, 1947 return canceled Apr. 1, 1947; consigned CA 2838–39; RTO June 3, 1954). All are dealer records without Lang’s personal signature.',
+          text: 'M. Knoedler & Co. sales books, stock/commission books, buyer-index cards, and numerical inventory/customer cards (Getty Research Institute, 2012.M.54, Boxes 9, 74, 77, 96, 97, 118, 128, 164, 165, 171–173) tie six major American paintings on a single customer card ("Lang, Charles G., Lang Valley Farm, Glen Arm, Md.", Box 118 item 168): Gilbert Stuart’s "Gabriel Manigault" (CA 1858, Estate of Isabel S. Rockefeller, $12,000 asking; verso lists Chas. Lang Apr. 13, 1945 after a Baltimore return; sold Apr. 17, 1945 for $8,500 on card CA1858, Commission Book 4 f. 16 & Sales Book 14 f. 228—note Commission Book 3 f. 130’s 1942 entry is NOT a Lang purchase; consigned June 9, 1949 as CA 3314; RTO Mar. 19, 1951), Edward Lamson Henry’s "Judge Duffy at Sag Harbor" (A 2700, Dec. 8, 1945, $600; undated theft/recovery note has no date or link to Lang), Winslow Homer’s "Milking Time" (CA 2621, Mar. 6, 1946, $22,500 sale price / $2,750 commission; consigned June 27, 1950 as CA 3640, Dallas Museum 1951, RTO), Thomas Eakins’s "Baby at Play" (A 2913, Apr. 10, 1946, $14,000 from Babcock Galleries; consigned CA 3641; Dwight Art Gallery 1950 & Dallas Museum 1951; sold May 13, 1954 to John Hay Whitney in Sales Book 17 p. 68 alongside Pissarro & Forain credits plus $14,000—do not treat $14,000 as the standalone price or Lang’s proceeds—now NGA acc. 1982.76.5), and two American School pictures tentatively attributed to Rembrandt Peale ("George Washington") & Henry Inman ("Niagara Falls") (Stock Book 9 f. 148 & cards A3669/A3670: Mar. 31, 1947 $1,500 return—month corrected from April—canceled Apr. 1 in favor of consignments CA 2838–39, with a penciled reference to a note attached to a filed statement; RTO June 3, 1954). Box 128 buyer-index cards (items 032–036) confirm clerk middle-initial errors across one buyer ("Charles D." on CA1858, "Charles G." on A2913 and two variant cards for the single $1,500 A3669/A3670 set, and "Charles W." on CA2621)—do NOT adopt D or W as middle names; all are dealer entries without Lang’s signature.',
           confidence: 'verified'
         },
         {
@@ -1516,8 +1553,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Bel Air Aegis Obituary (Aug. 30, 1956): Horse-and-Wagon Start & Bel Air Fair Guernseys',
-          text: 'The Bel Air Aegis (Aug. 30, 1956, p. 7, "Charles G. Lang, Packer Dies At 66") notes he began making deliveries for his father by horse and wagon, kept his Guernsey herd at Lang Valley Farm in Glen Arm, exhibited cattle at the Bel Air Fair, and identifies survivors Jennie, "Mrs. Harold Stewart and Mrs. Frank Downey," VP Robert A. Lang, and "Charles E. Lang now president of the firm."',
+          title: 'Aug. 1955 Guernsey Field Day Sweep & Aug. 1956 Bel Air Aegis Obituary',
+          text: 'The Bel Air Aegis (Aug. 18, 1955, p. 8, "Guernsey Field Day One Of Fastest") reports that in heavy rain ahead of Hurricane Connie on Aug. 12, 1955 at the Harford County Fair Grounds (48 exhibitors, 168 Guernseys judged by Mike Seath), Chas. G. Lang won 1st in Junior Yearling Heifers, 1st in Senior Yearling Heifers, and Junior Champion Female (while son Robert A. Lang took 2nd in Senior Heifer Calves in a separate class; no kinship stated in the 1955 placing list). A year later, The Aegis obituary (Aug. 30, 1956, p. 7, "Charles G. Lang, Packer Dies At 66") noted he began making deliveries for his father by horse and wagon, kept his Guernsey herd at Lang Valley Farm in Glen Arm, exhibited at the Bel Air Fair, and named survivors Jennie, "Mrs. Harold Stewart and Mrs. Frank Downey," VP Robert A. Lang, and "Charles E. Lang now president of the firm."',
           confidence: 'verified'
         },
         {
@@ -1532,9 +1569,9 @@
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: 'The 1945 Guernsey report prints "Langvalley Farms," Knoedler Sales Book 14 (1945–46) writes "Lang Valley Farm, Glen Arm" (and "Glenarme" on p. 272), and the 1956 obituaries use "Long Valley Farm." The 1945 newspaper gives no registered name for the bull. Knoedler ledgers (Getty 2012.M.54) are dealer entries without customer signatures.',
+      chartNotes: 'The 1945 Guernsey report prints "Langvalley Farms," Knoedler Sales Book 14 (1945–46) writes "Lang Valley Farm, Glen Arm" (and "Glenarme" on p. 272), and the 1956 obituaries use "Long Valley Farm." The 1945 newspaper gives no registered name for the bull. Knoedler ledgers and Box 128 buyer-index cards (Getty 2012.M.54) are dealer entries without customer signatures and contain clerk initial slips ("Charles D." on CA1858 and "Charles W." on CA2621 vs. corrected "G" on Sales Book 14 f. 228 and Box 118 customer card—do not adopt D or W as middle names, nor treat Commission Book 3 f. 130’s 1942 Stuart entry as a Lang purchase).',
       nextLookups: [
-        'Check non-digitized M. Knoedler & Co. correspondence and financial records at Getty Research Institute (2012.M.54: Daybooks Boxes 281 & 284; NY Correspondence Boxes 803 [1946] & 877 [1950]; Outgoing Copies 1596–97; Financial Invoices/Whitney sales tickets 4317–18, 4328, 4347–49) for Lang’s original letters, May 13, 1954 CA 3641 settlement terms, or signed loan agreements, plus the 1949 Fort Worth exhibition catalogue (no. 21)'
+        'Check non-digitized M. Knoedler & Co. correspondence and financial records at Getty Research Institute (2012.M.54: Daybooks Boxes 281 & 284; NY Correspondence Boxes 803 [1946], 825 [1947], & 877 [1950]; Outgoing Copies 1596–97; Approval Bills 4366 [Apr. 1945 Stuart]; La–Ley Ledger 4398; Payable Book 4411; Client Statement Books 4416–4418 [check 4416 for Mar. 31–Apr. 1, 1947 filed statement note referenced on Stock Book 9 f. 148]; Shipping Sheets I–N 4423; Financial Invoices/Whitney tickets 4317–18, 4328, 4347–49) for Lang’s original letters or signed loan agreements, plus the 1949 Fort Worth exhibition catalogue (no. 21)'
       ],
       documents: [
         {
@@ -1619,6 +1656,15 @@
           notes: 'Dealer sales entry for Charles G. Lang (initial D crossed through with G above) of "Lang Valley Farm, Glen Arm, Md." purchasing Gilbert Stuart’s portrait "Gabriel Manigault" (CA 1858, 25×30) for $8,500.'
         },
         {
+          file: 'sources/charles-g-lang-1945-knoedler-stuart-ca1858.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1945-knoedler-stuart-ca1858.jpg',
+          title: 'M. Knoedler & Co. Card CA1858 — Gilbert Stuart "Gabriel Manigault" ($8,500 Sale, Apr. 17, 1945)',
+          year: 1945,
+          type: 'vital',
+          citation: 'Getty Research Institute, M. Knoedler & Co. Records (2012.M.54), Series IV, Box 171, item 0708 recto (CA1858, Apr. 17, 1945)',
+          notes: 'Numerical stock card for Gilbert Stuart’s "Gabriel Manigault" (Estate of Isabel S. Rockefeller, $12,000 asking, sold Apr. 17, 1945 for $8,500, folio 228; verso lists Chas. Lang Apr. 13 after a Baltimore return). Clerk’s "Charles D. Lang" conflicts with folio 228’s correction to G; gallery handwriting is not Lang’s signature.'
+        },
+        {
           file: 'sources/charles-g-lang-1945-knoedler-customer-card.jpg',
           thumb: 'sources/thumbs/charles-g-lang-1945-knoedler-customer-card.jpg',
           title: 'M. Knoedler & Co. Customer Card (Box 118, #168) — All Six Lang Valley Farm Paintings (1945–47)',
@@ -1653,6 +1699,15 @@
           type: 'vital',
           citation: 'Getty Research Institute, M. Knoedler & Co. Records (2012.M.54), Series II, Box 74, Sales Book 14, printed p. 272 (PDF p. 386, Apr. 10, 1946)',
           notes: 'Dealer sales entry for Charles G. Lang of "Glenarme, Maryland" purchasing Thomas Eakins’s "Baby at Play" (A 2913, 48×32, signed/dated lower right "Eakins ’76") for $14,000—now in the National Gallery of Art (acc. 1982.76.5).'
+        },
+        {
+          file: 'sources/charles-g-lang-1947-knoedler-stock9-f148.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1947-knoedler-stock9-f148.jpg',
+          title: 'M. Knoedler & Co. Stock Book 9 (Folio 148) — Washington & Niagara Falls Canceled Return (Mar.–Apr. 1947)',
+          year: 1947,
+          type: 'vital',
+          citation: 'Getty Research Institute, M. Knoedler & Co. Records (2012.M.54), Series I, Box 9, Painting Stock Book 9, scan 184, folio 148 (Mar. 31–Apr. 1, 1947)',
+          notes: 'Rows A3669 ("George Washington", tentatively attr. Rembrandt Peale) and A3670 ("Niagara Falls", tentatively attr. Henry Inman): Charles Lang’s Mar. 31, 1947 $1,500 return canceled Apr. 1 in favor of consignments CA2838/CA2839, with a penciled reference to a note attached to a filed statement (initials uncertain).'
         },
         {
           file: 'sources/charles-g-lang-1949-knoedler-stuart-card.jpg',
@@ -1846,9 +1901,14 @@
         { label: 'Muskegon Chronicle — Fremont, MI Plant Strike & NLRB (Nov. 5, 1953, p. 45)', url: 'https://www.newspapers.com/image/1078402080/' },
         { label: 'Getty Research Institute — M. Knoedler & Co. Customer Card (Box 118, #168): All Six Lang Valley Farm Paintings (1945–47)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL3538231&dps_func=stream' },
         { label: 'Getty Research Institute — M. Knoedler & Co. Sales Book 14, p. 228: Gilbert Stuart "Gabriel Manigault" (Apr. 17, 1945)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL837800&dps_func=stream#page=342' },
+        { label: 'Getty Research Institute — M. Knoedler & Co. Card CA1858 (Box 171, #0708): Gilbert Stuart "Gabriel Manigault" (Apr. 17, 1945)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL3653415&dps_func=stream' },
+        { label: 'Getty Research Institute — M. Knoedler & Co. Commission Book 4, Folio 16 (Box 96): Gilbert Stuart CA1858 Sale (Apr. 1945)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL997235&dps_func=stream#page=67' },
+        { label: 'Getty Research Institute — M. Knoedler & Co. Buyer Index Cards (Box 128, #032–036): Reconciling Clerk Initials D, G & W (1945–47)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL3556173&dps_func=stream' },
         { label: 'Getty Research Institute — M. Knoedler & Co. Card A2700: E. L. Henry "Judge Duffy at Sag Harbor" (Dec. 8, 1945)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL3622892&dps_func=stream' },
         { label: 'Getty Research Institute — M. Knoedler & Co. Sales Book 14, p. 270: Winslow Homer "Milking Time" (Mar. 6, 1946)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL837800&dps_func=stream#page=384' },
         { label: 'Getty Research Institute — M. Knoedler & Co. Sales Book 14, p. 272: Thomas Eakins "Baby at Play" (Apr. 10, 1946)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL837800&dps_func=stream#page=386' },
+        { label: 'Getty Research Institute — M. Knoedler & Co. Stock Book 9, Folio 148 (Box 9): Washington & Niagara Falls Canceled Return (Mar.–Apr. 1947)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL538768&dps_func=stream#page=184' },
+        { label: 'Getty Research Institute — M. Knoedler & Co. Stock Cards A3669/A3670 (Box 165, #0515–0516): Canceled Return → CA2838/CA2839 (1947)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL3629569&dps_func=stream' },
         { label: 'Getty Research Institute — M. Knoedler & Co. Card A2913: Eakins Columbus & Fort Worth Consignments (1946–49)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL3624046&dps_func=stream' },
         { label: 'Getty Research Institute — M. Knoedler & Co. Card CA2621: Homer Columbus & Fort Worth Consignments (1946–49)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL3658507&dps_func=stream' },
         { label: 'Getty Research Institute — M. Knoedler & Co. Card CA3314: Gilbert Stuart Consignment & RTO (1949–51)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL3662236&dps_func=stream' },
@@ -1856,6 +1916,7 @@
         { label: 'Getty Research Institute — M. Knoedler & Co. Card CA3641: Eakins Charles Lang → John Hay Whitney (1950–54)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL3658127&dps_func=stream' },
         { label: 'Getty Research Institute — M. Knoedler & Co. Sales Book 17, p. 68: Whitney Eakins Sale & Credits (May 13, 1954)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL841860&dps_func=stream#page=176' },
         { label: 'Getty Research Institute — M. Knoedler & Co. Commission Book 5a (Box 97): 1951–54 RTOs & Whitney Sale', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL1039795&dps_func=stream#page=28' },
+        { label: 'The Aegis (Bel Air, MD) — Guernsey Field Day: Chas. G. Lang Heifer & Junior Champion Female Wins (Aug. 18, 1955, p. 8)', url: 'https://www.newspapers.com/image/868374890/' },
         { label: 'The Aegis (Bel Air, MD) — "Charles G. Lang, Packer Dies At 66" (Aug. 30, 1956, p. 7)', url: 'https://www.newspapers.com/image/868383076/' },
         { label: 'National Gallery of Art — Thomas Eakins, "Baby at Play" (Acc. 1982.76.5 Provenance)', url: 'https://www.nga.gov/artworks/61251-baby-play' },
         { label: 'NLRB v. C.C. Lang & Son, 212 F.2d 436 (Justia)', url: 'https://law.justia.com/' },
@@ -2094,6 +2155,11 @@
           confidence: 'verified'
         },
         {
+          title: '1939–1944 Prelinger Films & Trade Press: RCA Television, Sound Masters VP, GM Wartime Films & Made in the U.S.A.',
+          text: 'Surviving Prelinger Archive films and 1942–44 trade-press reports bridge his Pathé News, Sound Masters, and General Motors production work: RKO’s "Television, an RCA Presentation" (1939, 09:03, Prelinger) credits Frederic Ullman Jr. as producer and Frank Donovan as supervisor (matching their Frank R. Donovan / Ullman pairing on 1938–39 shorts such as Big Leaguers and Bird Dogs; no middle initial on screen, and supervision is distinct from authorship); Motion Picture Herald (Aug. 8, 1942, p. 41) reports former Pathé News executive and Sound Masters production manager Frank R. Donovan producing "This Precious Freedom" for General Motors under director/author Arch Oboler (starring Claude Rains; do not automatically transfer this credit to the later 1945 commercial release Strange Holiday); Motion Picture Herald (Feb. 13, 1943, p. 38) reports Sound Masters president Harold E. Wondsel appointing Frank R. Donovan VP in charge of production, explicitly linking middle initial R. with Pathé News and GM; The Film Daily (Jan. 13, 1944, p. 3) notes Frank Donovan opening a production office in the General Motors Building for shorts, documentaries, and industrial films (no middle initial; office location does not establish GM employment); and Prelinger’s "Made in the U.S.A." (10:20, Sound Masters, NYU Film Library / Carnegie Endowment; date unverified) credits Frank Donovan as director alongside Don Malkames (photography) and James Pozzi (editing; no middle initial or script credit).',
+          confidence: 'verified'
+        },
+        {
           title: '1947–1952 Business Screen Trade Press: TWA "Flight To The Sun" & Sound Masters Portrait',
           text: 'Four contemporary Business Screen reports document Frank Donovan’s post-Pathé industrial-film career: preparing material with TWA’s Frank Hargrove for a Kodachrome Southwest travel film (1947, 8:4 p. 34); reporting field color-projection findings on printing brighter release prints for ordinary screening rooms as producer of "Flight To The Sun" (1948, 9:1; unsigned indirect speech); a four-reel case history crediting Frank Donovan Associates with "Flight To The Sun" for TWA (1948, 9:5 p. 26; no scriptwriter named); and a 1952 captioned portrait announcing his return to Sound Masters while explicitly identifying him as a former Pathé News VP who had independently produced for DuPont, GM, Ford, Nash Kelvinator, and TWA (1952, 13:7 p. 61).',
           confidence: 'verified'
@@ -2201,6 +2267,24 @@
           notes: 'Screen News item quoting RKO Pathé News production manager Frank R. Donovan on filming the first motion pictures inside a French munitions factory.'
         },
         {
+          file: 'sources/frank-robert-donovan-1942-herald-precious-freedom.jpg',
+          thumb: 'sources/thumbs/frank-robert-donovan-1942-herald-precious-freedom.jpg',
+          title: 'Frank R. Donovan Producing "This Precious Freedom" for GM — Aug. 8, 1942 Motion Picture Herald (p. 41)',
+          year: 1942,
+          type: 'newspaper',
+          citation: 'Motion Picture Herald, Vol. 148, August 8, 1942, p. 41 (Internet Archive n480)',
+          notes: 'Names former Pathé News executive and Sound Masters production manager Frank R. Donovan as producer of General Motors’ wartime feature "This Precious Freedom" (directed/written by Arch Oboler; do not automatically transfer credit to later commercial release Strange Holiday).'
+        },
+        {
+          file: 'sources/frank-robert-donovan-1943-herald-sound-masters-vp.jpg',
+          thumb: 'sources/thumbs/frank-robert-donovan-1943-herald-sound-masters-vp.jpg',
+          title: 'Sound Masters Appoints Frank R. Donovan VP of Production — Feb. 13, 1943 Motion Picture Herald (p. 38)',
+          year: 1943,
+          type: 'newspaper',
+          citation: 'Motion Picture Herald, Vol. 150, February 13, 1943, p. 38 (Internet Archive n467)',
+          notes: 'Reports Sound Masters president Harold E. Wondsel appointing Frank R. Donovan vice-president in charge of production, explicitly linking middle initial R. to Pathé News and General Motors productions.'
+        },
+        {
           file: 'sources/frank-robert-donovan-1947-busscreen-twa.jpg',
           thumb: 'sources/thumbs/frank-robert-donovan-1947-busscreen-twa.jpg',
           title: 'Frank Donovan Associates & TWA Southwest Kodachrome Film — 1947 Business Screen (p. 34)',
@@ -2251,6 +2335,11 @@
         { label: 'NYC Historical Vital Records — Marriage Cert #3516, Frank Donovan & Muriel E. Fischer (Dec. 30, 1925)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/9228215' },
         { label: 'NYC Marriage License Index — Paired Entries #35921 (Dec. 30, 1925, Reclaim The Records)', url: 'https://archive.org/download/NYC_Marriage_Index_Manhattan_1925/Reclaim_The_Records_-_NYC_Marriage_Index_-_Microfilm_Roll_18_-_Manhattan_-_1925.pdf#page=494' },
         { label: 'Brooklyn Eagle — RKO Pathé News Production Manager (Apr. 8, 1938, p. 19)', url: 'https://www.newspapers.com/image/686098919/' },
+        { label: 'Prelinger Archives — "Television, an RCA Presentation" (1939, RKO: Frederic Ullman Jr. producer, Frank Donovan supervisor)', url: 'https://archive.org/details/RCAPrese1939' },
+        { label: 'Motion Picture Herald (Aug. 8, 1942, p. 41) — Frank R. Donovan Producing "This Precious Freedom" for GM (Internet Archive)', url: 'https://archive.org/download/motionpictureher148unse/page/n480.jpg' },
+        { label: 'Motion Picture Herald (Feb. 13, 1943, p. 38) — Sound Masters Appoints Frank R. Donovan VP of Production (Internet Archive)', url: 'https://archive.org/download/motionpictureher150unse/page/n467.jpg' },
+        { label: 'The Film Daily (Jan. 13, 1944, p. 3) — Frank Donovan Production Office in General Motors Bldg. (Internet Archive)', url: 'https://archive.org/download/filmdaily85wids/page/n98.jpg' },
+        { label: 'Prelinger Archives — "Made in the U.S.A." (Sound Masters, directed by Frank Donovan; date unverified)', url: 'https://archive.org/details/MadeInTheUsa' },
         { label: 'Business Screen (Vol. 8, No. 4, 1947, p. 34) — Frank Donovan Associates & TWA Southwest Film (Internet Archive)', url: 'https://archive.org/download/businesss1947creenma8and91948rich/page/n213.jpg' },
         { label: 'Business Screen (Vol. 9, No. 1, 1948, n535) — Frank Donovan Checks Color in Field Research Project (Internet Archive)', url: 'https://archive.org/download/businesss1947creenma8and91948rich/page/n535.jpg' },
         { label: 'Business Screen (Vol. 9, No. 5, 1948, p. 26) — Case History: TWA "Flight To The Sun" (Internet Archive)', url: 'https://archive.org/download/businesss1947creenma8and91948rich/page/n753.jpg' },
@@ -7145,6 +7234,54 @@
         'Subject placement: Ed Muhly — first from left in the second row of the posed championship team photograph',
         'Team results (1952): 7-2 overall — wins over Williams (24-3), Princeton (10-7), Johns Hopkins (13-12), Washington & Lee (16-4), Navy (9-8), Baltimore (18-11), and Washington College (16-6); losses to Maryland (11-12) and Mt. Washington LC (8-16)',
         'Evidentiary caveat: 2018 university reprint with later caption; omits middle initial, suffix, and position — do not infer individual game appearances from team results'
+      ].join('\n')
+    },
+    'frank-robert-donovan-1942-herald-precious-freedom.jpg': {
+      sourceUrl: 'https://archive.org/download/motionpictureher148unse/page/n480.jpg',
+      transcript: [
+        '### MOTION PICTURE HERALD • AUG. 8, 1942, PAGE 41',
+        'Publication: Motion Picture Herald, Vol. 148, Aug. 8, 1942, p. 41 (Internet Archive n480)',
+        'Headline and placement: "WAR INDUSTRIES INCREASING USE OF MOTION PICTURES" — middle column below Disney box',
+        'Reported role: Frank R. Donovan, former Pathé News executive and Sound Masters, Inc. production manager, producing "This Precious Freedom" for General Motors',
+        'Production details: Announced by GM motion picture director L. M. Corcoran; directed by Arch Oboler (author of the 1941 radio play); starring Claude Rains, Gloria Holden, Martin Kosleck, and Helen Mack at General Service Studios, Hollywood',
+        'Distribution plan: Free wartime screenings planned for ~250,000 GM war workers across 90 plants in 40 cities',
+        'Evidentiary caveat: Trade report on GM film in production; do not automatically transfer this credit to later 1945 theatrical release "Strange Holiday"'
+      ].join('\n')
+    },
+    'frank-robert-donovan-1943-herald-sound-masters-vp.jpg': {
+      sourceUrl: 'https://archive.org/download/motionpictureher150unse/page/n467.jpg',
+      transcript: [
+        '### MOTION PICTURE HERALD • FEB. 13, 1943, PAGE 38',
+        'Publication: Motion Picture Herald, Vol. 150, Feb. 13, 1943, p. 38 (Internet Archive n467)',
+        'Headline and placement: "Sound Masters Appoints Donovan Vice-President" — lower right column',
+        'Announcement: Sound Masters president Harold E. Wondsel appoints Frank R. Donovan vice-president in charge of production',
+        'Career bridge: Explicitly ties Frank R. Donovan to prior Pathé News service in a similar role and recent General Motors productions',
+        'Evidentiary note: Contemporary unsigned trade appointment brief; links middle initial R. across Pathé News, General Motors, and Sound Masters (cf. 1952 Business Screen return)'
+      ].join('\n')
+    },
+    'charles-g-lang-1945-knoedler-stuart-ca1858.jpg': {
+      sourceUrl: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL3653415&dps_func=stream',
+      transcript: [
+        '### M. KNOEDLER & CO. • NUMERICAL CARD CA1858 (APR. 17, 1945)',
+        'Archive reference: Getty Research Institute, M. Knoedler & Co. Records (2012.M.54), Series IV, Box 171, item 0708 recto (FL3653415)',
+        'Artist and subject: Gilbert Stuart — "Gabriel Manigault" (typed Marrigault corrected in ink to n), 25 x 30',
+        'Provenance note: Estate of Isabel S. Rockefeller, 3/20/42; original cost "less 20%"; asking price $12,000',
+        'Sale entry: Red ink "Charles D. Lang", Date 4/17/45, S.P. $8,500, Folio 228',
+        'Card reverse (FL3653418): Consignment log lists "Chas. Lang" on 4/13/45 immediately following a Baltimore return (4/4/45–4/13/45)',
+        'Evidentiary caveat: Clerk initial D conflicts with correction to G on Sales Book 14 folio 228; gallery handwriting is not Lang’s signature'
+      ].join('\n')
+    },
+    'charles-g-lang-1947-knoedler-stock9-f148.jpg': {
+      sourceUrl: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL538768&dps_func=stream#page=184',
+      transcript: [
+        '### M. KNOEDLER & CO. • PAINTING STOCK BOOK 9, FOLIO 148 (MAR.–APR. 1947)',
+        'Archive reference: Getty Research Institute, M. Knoedler & Co. Records (2012.M.54), Series I, Box 9, Stock Book 9, scan 184, folio 148 (FL538768)',
+        'Entry header: "Charles Lang", 3/31/47 Return (rows A3669 and A3670)',
+        'Row 3669 (new CA2838): American School (tentatively attr. to Rembrandt Peale), 25 x 30, "George Washington"',
+        'Row 3670 (new CA2839): American School (tentatively attr. to Henry Inman), 26 x 20, "Niagara Falls" — pair valued at $1,500',
+        'Cancellation note: Red ink "Return Canceled 4/1/47 — Taken on Sale CA 2838 / CA 2839" (folio 316)',
+        'Pencil direction: Penciled cross-reference between red entries points to a note attached to a statement in the file (initials uncertain; no author inferred)',
+        'Evidentiary caveat: Dealer ledger only without Lang’s signature; Peale and Inman attributions are tentative'
       ].join('\n')
     }
   };
