@@ -696,6 +696,11 @@
           confidence: 'verified'
         },
         {
+          title: 'Camden Business, Politics, Music & Community Theatre (1929–1938 Camden Chronicle)',
+          text: 'Contemporary Camden Chronicle coverage fills in his decade between Kershaw marriage and wartime aviation: musical appearances with brother Edward at Camden Rotary (May 31, 1929, p. 1) and singing "I Will Always Be in Love With You" at a cabaret (Dec. 6, 1929, p. 5); co-hosting St. Mary’s Valentine Dance with Inez and the Frank Curetons (Feb. 16, 1934, p. 5) and attending John Wooten’s Porter Military Academy graduation in Charleston (June 4, 1937, p. 5); S.C. House of Representatives bids — July 6, 1934 printed first-person candidacy notice (p. 5, signed in type "Frederic M. Bryant, Jr."; p. 1 profile noting the wood, ice, and coal dealer arrived from Marion County ~6 years prior, though its "new to politics" remark requires qualification against his Aug. 1930 withdrawal), Aug. 17, 1934 Kershaw rally report (p. 8) distinguishing Conway High graduation from Clemson attendance, 879 primary votes (Aug. 31, 1934, p. 1) & printed Card of Thanks (Sept. 7, 1934, p. 8), Jan. 1935 special-election bid (36 votes for J. R. Belk’s seat, Jan. 18 p. 4 & Jan. 25 p. 1), and July 22, 1938 Chamber candidate inquiry (p. 1, preceding his Aug. 5 reply); April 22, 1938 announcement of plans for a new Bryant Fuel Co. DeKalb St. office & appliance/HVAC showroom (p. 1, plans only); and community stage roles as fictional radio-station proprietor Jimmie Waddell in the Kershaw Guards’ "The World’s All Right" (Mar. 22, 1935, p. 1 — stage role only!) and as defense attorney in Playmakers’ Guild stagings of "The Night of January 16th" (June 24 & July 8, 1938, p. 1; reviewer Frank H. Heath’s criminal-trial comparison reflects Heath’s experience, not Bryant’s profession).',
+          confidence: 'verified'
+        },
+        {
           title: 'Winthrop University Archives (Accession 546) & Rose Hill Cemetery Burial',
           text: 'Family correspondence and Bryant Coal and Hauling Co. records reside at Winthrop University’s Louise Pettus Archives (Accession 546). Following his October 20, 1990 death in Murrells Inlet, S.C., he was buried at Rose Hill Cemetery in Marion.',
           confidence: 'verified'
@@ -737,6 +742,24 @@
           type: 'newspaper',
           citation: 'Florence Morning News (Florence, SC), June 19, 1988, p. 1 (cont. p. 3, Newspapers.com)',
           notes: 'The printed age differs from the draft card. The continuation is outside the saved image.'
+        },
+        {
+          file: 'sources/fred-bryant-jr-1934-camden-house-candidacy.jpg',
+          thumb: 'sources/thumbs/fred-bryant-jr-1934-camden-house-candidacy.jpg',
+          title: 'For House of Representatives (Frederic M. Bryant, Jr.) — July 6, 1934 Camden Chronicle',
+          year: 1934,
+          type: 'newspaper',
+          citation: 'The Camden Chronicle (Camden, SC), Friday, July 6, 1934, p. 5 (Historic Newspapers of South Carolina)',
+          notes: 'First-person Democratic primary candidacy announcement to Kershaw County voters signed in type "Frederic M. Bryant, Jr." (paired with p. 1 fuel-dealer profile; distinct from 1936 notice; printed type only, no autograph).'
+        },
+        {
+          file: 'sources/fred-bryant-jr-1938-camden-showroom.jpg',
+          thumb: 'sources/thumbs/fred-bryant-jr-1938-camden-showroom.jpg',
+          title: 'To Build New Office (Bryant Fuel Co., DeKalb St.) — Apr. 22, 1938 Camden Chronicle',
+          year: 1938,
+          type: 'newspaper',
+          citation: 'The Camden Chronicle (Camden, SC), Friday, April 22, 1938, p. 1 (Historic Newspapers of South Carolina)',
+          notes: 'Announcement attributed to Fred M. Bryant of Bryant Fuel Co. outlining plans for a 30×20 ft DeKalb Street office and showroom for refrigerators, heating, and air-conditioning equipment (report of plans only; no design or writing credit).'
         },
         {
           file: 'sources/fred-bryant-jr-1944-omaha-crash.jpg',
@@ -830,13 +853,31 @@
         }
       ],
       chartNotes:
-        'Signed 1942 WWII draft card gives April 7, 1904 (earlier family summaries cited April 4); 1988 feature prints age 82. Both 1940 (C-1) and 1950 (C 1) censuses corroborate 1 year at Clemson (matching the 1985/1988 features and 1990 Sun-News obit against The State’s "1923 graduate" claim). Contemporary South Carolina press also places him singing "O Sole Mio" with brother Richard at brother James Edward Bryant’s May 17, 1939 Marion wedding (Florence Morning News, May 22, 1939, p. 8) and stationed in Omaha in brother Capt. Ralph Sherwood Bryant’s May 18, 1944 KIA notice (p. 4).',
+        'Signed 1942 WWII draft card gives April 7, 1904 (earlier family summaries cited April 4); 1988 feature prints age 82. Both 1940 (C-1) and 1950 (C 1) censuses and the Aug. 17, 1934 Camden Chronicle rally report (p. 8, distinguishing Conway High graduation from Clemson attendance) corroborate Clemson attendance without a degree against The State’s "1923 graduate" obituary claim. Camden Chronicle coverage (1929–38) documents music, 1934/1935/1938 House runs (879 votes Aug. 1934; 36 votes Jan. 1935 special election; July 6, 1934 "new to politics" remark must be qualified by his Aug. 1930 withdrawal), 1938 DeKalb St. showroom plans, fictional 1935 radio-play & 1938 Playmakers’ Guild courtroom roles, and Augusta visitor Mrs. T. B. McDowe (June 5, 1936 p. 5; maiden name unstated). Keep Dec. 31, 1937 Camden Chronicle p. 3 softball column ("The Skipper") strictly as an unconfirmed namesake lead (no initial, suffix, trade, or family). Contemporary press also places him singing "O Sole Mio" with brother Richard at brother James Edward Bryant’s May 17, 1939 Marion wedding (Florence Morning News, May 22, 1939, p. 8) and stationed in Omaha in brother Capt. Ralph Sherwood Bryant’s May 18, 1944 KIA notice (p. 4).',
       nextLookups: [
         'Archive a scanned copy of his book "Memoirs of a Test Pilot" alongside Glenn L. Martin Maryland Aviation Museum flight-test records (Middle River, MD).',
-        'Check Jan. 16, 1945 Omaha Chamber of Commerce Aerial Transportation Committee minutes and earlier summer 1943 Martin Marauder issues (July 30, Aug. 13).'
+        'Check Jan. 16, 1945 Omaha Chamber of Commerce Aerial Transportation Committee minutes, summer 1943 Martin Marauder issues, Camden/Kershaw Chamber correspondence (July 22–Aug. 5, 1938), and 1938 Playmakers’ Guild programs.'
       ],
       sources: [
+        { label: 'The Camden Chronicle — Camden Rotary Musical Program (Fred & Edward Bryant, May 31, 1929, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1929-05-31/ed-1/seq-1.pdf' },
         { label: 'The State (Columbia, SC) — Wooten–Bryant Wedding Report (Nov. 18, 1929, p. 3)', url: 'https://www.newspapers.com/image/748540172/' },
+        { label: 'The Camden Chronicle — Cabaret Soloist ("I Will Always Be in Love With You", Dec. 6, 1929, p. 5)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1929-12-06/ed-1/seq-5.pdf' },
+        { label: 'The Camden Chronicle — Valentine Dance at St. Mary’s Co-Hosts (Feb. 16, 1934, p. 5)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1934-02-16/ed-1/seq-5.pdf' },
+        { label: 'The Camden Chronicle — "Fred M. Bryant Has Announced" (Fuel Dealer Profile, July 6, 1934, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1934-07-06/ed-1/seq-1.pdf' },
+        { label: 'The Camden Chronicle — "For House of Representatives" Candidacy Notice (Frederic M. Bryant, Jr., July 6, 1934, p. 5)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1934-07-06/ed-1/seq-5.pdf' },
+        { label: 'The Camden Chronicle — Kershaw Campaign Meeting (Conway High Grad vs. Clemson Attendance, Aug. 17, 1934, p. 8)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1934-08-17/ed-1/seq-8.pdf' },
+        { label: 'The Camden Chronicle — Kershaw County Primary Totals (879 Votes for S.C. House, Aug. 31, 1934, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1934-08-31/ed-1/seq-1.pdf' },
+        { label: 'The Camden Chronicle — Card of Thanks (Fred M. Bryant, Jr., Sept. 7, 1934, p. 8)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1934-09-07/ed-1/seq-8.pdf' },
+        { label: 'The Camden Chronicle — Announces for House Special Election (J. R. Belk Vacancy, Jan. 18, 1935, p. 4)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1935-01-18/ed-1/seq-4.pdf' },
+        { label: 'The Camden Chronicle — M. M. Johnson Elected to House (36 Votes for Fred M. Bryant, Jan. 25, 1935, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1935-01-25/ed-1/seq-1.pdf' },
+        { label: 'The Camden Chronicle — Kershaw Guards Play "The World’s All Right" (Stage Role Only, Mar. 22, 1935, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1935-03-22/ed-1/seq-1.pdf' },
+        { label: 'The Camden Chronicle — Mrs. T. B. McDowe Visits Mr. & Mrs. Fred M. Bryant, Jr. (June 5, 1936, p. 5)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1936-06-05/ed-1/seq-5.pdf' },
+        { label: 'The Camden Chronicle — Porter Military Academy Commencement (John Wooten Graduation, June 4, 1937, p. 5)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1937-06-04/ed-1/seq-5.pdf' },
+        { label: 'The Camden Chronicle — "Outlook For Soft Ball Next Summer" (Dec. 31, 1937, p. 3 — Unconfirmed Namesake Lead Only)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1937-12-31/ed-1/seq-3.pdf' },
+        { label: 'The Camden Chronicle — "To Build New Office" (Bryant Fuel Co. DeKalb St. Showroom Plans, Apr. 22, 1938, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1938-04-22/ed-1/seq-1.pdf' },
+        { label: 'The Camden Chronicle — Playmakers’ Guild "The Night of January 16th" Review (June 24, 1938, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1938-06-24/ed-1/seq-1.pdf' },
+        { label: 'The Camden Chronicle — Guilty Verdict in Second Mock Trial (Frank H. Heath Review, July 8, 1938, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1938-07-08/ed-1/seq-1.pdf' },
+        { label: 'The Camden Chronicle — Chamber Requests Views of Candidates (July 22, 1938, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1938-07-22/ed-1/seq-1.pdf' },
         { label: 'Florence Morning News — James Edward Bryant Marion Wedding ("O Sole Mio" duet, May 22, 1939, p. 8)', url: 'https://www.newspapers.com/image/983397477/' },
         { label: 'The Martin Marauder (Omaha) — "Martin Pilots Get ’em Flying" (Aug. 27, 1943, p. 3)', url: 'https://www.newspapers.com/image/673299578/' },
         { label: 'Florence Morning News — Capt. Ralph S. Bryant KIA Notice (May 18, 1944, p. 4, places Frederick in Omaha)', url: 'https://www.newspapers.com/image/983266861/' },
@@ -879,12 +920,21 @@
           confidence: 'verified'
         },
         {
-          title: 'Hemingway School Expression Contest (1922), USC Collegiate Club (1927) & Carolina Teaching (1928–29)',
-          text: 'Contemporary Carolina press documents Inez Wooten’s student and early teaching years: second place in the girls’ expression contest ("Dady-Long-Legs") at Hemingway School commencement (The County Record, May 25, 1922, p. 1 — probable match by locality and period); vice-president of the University of South Carolina Collegiate Club ("Miss Inez Wooten of Florence," Columbia Sunday Record "Carolina Co-Ed," Mar. 6, 1927, p. 13); visiting Myrtle Beach with aunt Miss Annie Burney from Clarkton, N.C. (Florence Morning News, Apr. 29, 1928, p. 7); and moving to Myrtle Beach for the summer after teaching school in North Carolina (Florence Morning News, Apr. 28, 1929, p. 7). Two Jan. 30, 1929 Florence Morning News items naming a "Miss Inez Wooten, who teaches school at Whiteville" remain an unconfirmed teaching-post lead pending Columbus County faculty lists.',
+          title: 'Hemingway School (1922), USC Gamecock / Collegiate Club (1925–27), Teaching (1928–29) & Camden Social Circle (1931–37)',
+          text: 'Contemporary Carolina press documents Inez Wooten’s student, teaching, and early Camden years: second place in the girls’ expression contest ("Dady-Long-Legs") at Hemingway School commencement (The County Record, May 25, 1922, p. 1 — probable match); University of South Carolina student activities in The Gamecock (Nov. 13, 1925, p. 2, appearing in the modern group "glorifying Ziegfeld" at the annual Y.W.C.A. chapel benefit fashion show; Nov. 20, 1925, p. 2, serving at the Legion Auxiliary American Education Week program) and as USC Collegiate Club vice-president ("Miss Inez Wooten of Florence," Columbia Sunday Record "Carolina Co-Ed," Mar. 6, 1927, p. 13); visiting Myrtle Beach with aunt Miss Annie Burney from Clarkton, N.C. (Florence Morning News, Apr. 29, 1928, p. 7) and moving to Myrtle Beach after teaching in North Carolina (Apr. 28, 1929, p. 7; Jan. 30, 1929 Whiteville teaching item remains an unconfirmed lead pending Columbus County faculty lists). In Camden, The Camden Chronicle notes sister Sarah Wooten’s visit (July 17, 1931, p. 5), hosting Miss Sterne & Augusta house guest Mrs. Thomas McDow / Mrs. T. B. McDowe (Nov. 18, 1932 & June 5, 1936, p. 5 — maiden name unstated), co-hosting St. Mary’s Valentine Dance with Fred and the Curetons (Feb. 16, 1934, p. 5), and attending Porter Military Academy commencement in Charleston listing graduate John Wooten (June 4, 1937, p. 5).',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/martha-wooten-bryant-1925-gamecock-ywca.jpg',
+          thumb: 'sources/thumbs/martha-wooten-bryant-1925-gamecock-ywca.jpg',
+          title: 'Annual Y.W.C.A. Benefit Fashion Show (Inez Wooten) — Nov. 13, 1925 The Gamecock (USC)',
+          year: 1925,
+          type: 'newspaper',
+          citation: 'The Gamecock (University of South Carolina, Columbia, SC), Nov. 13, 1925, p. 2 (Historic Newspapers of South Carolina)',
+          notes: 'Col. 1 report of the Y.W.C.A. chapel benefit fashion show placing Inez Wooten in the modern group ("glorifying Ziegfeld"); campus performance credit only, no script or authorship.'
+        },
         {
           file: 'sources/martha-wooten-bryant-1929-state-wedding.jpg',
           thumb: 'sources/thumbs/martha-wooten-bryant-1929-state-wedding.jpg',
@@ -967,14 +1017,21 @@
           notes: 'Lines 5–8. The house number is overwritten.'
         }
       ],
-      chartNotes: 'Complete Feb. 18, 1998 Baltimore Sun obituary, Nov. 18, 1929 State wedding report, and 1920 Florence census (with parents John H. & Amelia B. Wooten) now archived, alongside 1922–29 Hemingway, Columbia (USC Collegiate Club), and Florence/Myrtle Beach press notices. Note minor date discrepancy between Nov. 9 marriage return and Nov. 18 State dispatch ("high noon Saturday" = Nov. 16); treat the Jan. 30, 1929 Florence Morning News notice of a Whiteville, N.C. teacher "Miss Inez Wooten" strictly as a probable lead until corroborated by Columbus County faculty rolls.',
+      chartNotes: 'Complete Feb. 18, 1998 Baltimore Sun obituary, Nov. 18, 1929 State wedding report, Nov. 1925 USC Gamecock notices (Y.W.C.A. chapel fashion show & Legion Auxiliary), and 1920 Florence census (with parents John H. & Amelia B. Wooten) now archived, alongside 1922–37 Hemingway, Columbia (USC Collegiate Club), Florence/Myrtle Beach, and Camden Chronicle notices (sister Sarah Wooten 1931; Augusta visits by Mrs. Thomas McDow / Mrs. T. B. McDowe 1932/1936 [maiden name unstated]; 1934 St. Mary’s Valentine Dance; 1937 Porter Military Academy commencement for John Wooten). Note minor date discrepancy between Nov. 9 marriage return and Nov. 18 State dispatch ("high noon Saturday" = Nov. 16); treat the Jan. 30, 1929 Florence Morning News Whiteville teaching notice strictly as a probable lead until corroborated by Columbus County / G. O. Rogers 1928–29 faculty rolls.',
       nextLookups: [
         'Trace parents John H. Wooten and Amelia B. (Burney) Wooten in 1900–1910 Bladen County, North Carolina censuses.',
-        'Check 1928–29 Whiteville / Columbus County, N.C. teacher lists or school board minutes to verify the Jan. 30, 1929 teaching lead, plus USC Collegiate Club minutes.'
+        'Check G. O. Rogers’s 1928–29 Whiteville High School / Columbus County principal’s annual report to verify the Jan. 30, 1929 teaching lead, plus USC 1925 YWCA program and Collegiate Club papers.'
       ],
       sources: [
         { label: 'The Baltimore Sun Obituary — Inez W. Bryant (Feb. 18, 1998, p. 24)', url: 'https://www.newspapers.com/image/172691248/' },
+        { label: 'The Gamecock (USC) — Annual Y.W.C.A. Benefit Fashion Show (Inez Wooten, Nov. 13, 1925, p. 2)', url: 'https://historicnewspapers.sc.edu/lccn/2012218660/1925-11-13/ed-1/seq-2.pdf' },
+        { label: 'The Gamecock (USC) — Miss Wofford Speaks to Legion Auxiliary (Inez Wooten Volunteer, Nov. 20, 1925, p. 2)', url: 'https://historicnewspapers.sc.edu/lccn/2012218660/1925-11-20/ed-1/seq-2.pdf' },
         { label: 'The State — Wooten–Bryant Wedding Report (Nov. 18, 1929, p. 3)', url: 'https://www.newspapers.com/image/748540172/' },
+        { label: 'The Camden Chronicle — Sarah Wooten Visits Sister Mrs. Fred Bryant (July 17, 1931, p. 5)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1931-07-17/ed-1/seq-5.pdf' },
+        { label: 'The Camden Chronicle — Mrs. Fred Bryant Entertains Miss Sterne & Mrs. Thomas McDow (Nov. 18, 1932, p. 5)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1932-11-18/ed-1/seq-5.pdf' },
+        { label: 'The Camden Chronicle — Valentine Dance at St. Mary’s Co-Hosts (Feb. 16, 1934, p. 5)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1934-02-16/ed-1/seq-5.pdf' },
+        { label: 'The Camden Chronicle — Mrs. T. B. McDowe Visits Mr. & Mrs. Fred M. Bryant, Jr. (June 5, 1936, p. 5)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1936-06-05/ed-1/seq-5.pdf' },
+        { label: 'The Camden Chronicle — Porter Military Academy Commencement (John Wooten Graduation, June 4, 1937, p. 5)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1937-06-04/ed-1/seq-5.pdf' },
         { label: 'The County Record (Kingstree, SC) — Hemingway School Commencement Expression Contest (May 25, 1922, p. 1)', url: 'https://www.newspapers.com/image/839036656/' },
         { label: 'The Sunday Record (Columbia, SC) — "Carolina Co-Ed" USC Collegiate Club Vice-President (Mar. 6, 1927, p. 13)', url: 'https://www.newspapers.com/image/744585373/' },
         { label: 'Florence Morning News — Myrtle Beach Visit With Aunt Annie Burney (Apr. 29, 1928, p. 7)', url: 'https://www.newspapers.com/image/983277285/' },
@@ -1314,6 +1371,11 @@
           confidence: 'verified'
         },
         {
+          title: 'Associated Used-Car Dealers VP (1948) & Used Truck & Auto Exchange Ads (1949)',
+          text: 'The Evening Sun (Jan. 17, 1948, p. 12, "Used-Car Firms Here Organize") reports twenty-nine Baltimore-area dealers organizing the Associated Used-Car Dealers of Maryland (temporary headquarters 350 Fallsway, affiliating with the National Used-Car Dealers Association) and electing Odie Herring vice president alongside president Joseph Phillips and secretary-treasurer Jerry Caplan (no speech attributed to Herring). Display ads in The Baltimore Sun (Oct. 15, 1949, p. 20: "Odie B. Herring, Used Truck & Auto Exchange" at 2718 Remington Ave., BE. 0758-6271, with a second vehicle group at 5623 York Rd., HO. 1583 — does not prove ownership of either property) and The Evening Sun (Nov. 11, 1949, p. 52, open evenings) tie his name and middle initial directly to 2718 Remington Ave. earlier than the 1951–59 directories.',
+          confidence: 'verified'
+        },
+        {
           title: 'UMD Dental School (1924–25), UNC Chapel Hill (1928–29), Remington Ave. Directories (1952–59) & Barium Memorial',
           text: 'Before returning to UNC Chapel Hill, Odie enrolled in Baltimore as a freshman in the University of Maryland School of Dentistry ("Herring, O. B.," 1925 Terra Mariae, p. 181). UNC’s Yackety Yack subsequently lists Odie B. Herring in the 1928 Sophomore Class (p. 143) and 1929 Junior section (p. 112, "Odie B. Herring, Roseboro, N. C." — no portrait key or degree established; 1927 p. 221 carries candidate initials "Herring, O. B."). Library of Congress Baltimore white pages place O. B. Herring at 2718 Remington Ave. (BElmont 0758 / 5-0758) in June 1952 (p. 238) and Aug. 1954 (p. 240) before Nov. 1957 (p. 255) pairs O. B. Herring with Herring’s Willys-Jeep Co. there alongside 310 W. 27th St. (preceding the June 1959 Yellow Pages ad; earlier same-address/number entries for Herring & Sardello [Jan. 1947] and Used Truck & Auto Exchange [1951, 1955] remain unconfirmed leads). Following his July 1982 passing, the Oct. 1982 Barium Messenger (p. 4, "August Memorials") published a memorial acknowledgment for "Odie Boone Herring, Towson, Md." (donor Mrs. J. H. Harris).',
           confidence: 'verified'
@@ -1354,6 +1416,15 @@
           type: 'vital',
           citation: 'University of North Carolina, The Yackety Yack (1929), Junior Class section, p. 112 (Internet Archive, scan n115)',
           notes: 'Seventh central-column entry explicitly lists "ODIE B. HERRING / ROSEBORO, N. C." between Joseph Broadus Henderson and William Logan Higdon, Jr. No portrait key links him to a specific likeness and the roll does not confirm a degree.'
+        },
+        {
+          file: 'sources/odie-boone-herring-1948-eveningsun-dealers-vp.jpg',
+          thumb: 'sources/thumbs/odie-boone-herring-1948-eveningsun-dealers-vp.jpg',
+          title: 'Used-Car Firms Here Organize (Odie Herring, Vice President) — Jan. 17, 1948 Evening Sun',
+          year: 1948,
+          type: 'newspaper',
+          citation: 'The Evening Sun (Baltimore, MD), Jan. 17, 1948, p. 12 (Newspapers.com)',
+          notes: 'Reports 29 Baltimore-area dealers forming the Associated Used-Car Dealers of Maryland (350 Fallsway) and electing Odie Herring vice president (no speech attributed to Herring).'
         },
         {
           file: 'sources/odie-boone-herring-1957-baltimore-willys.jpg',
@@ -1428,13 +1499,17 @@
           notes: 'The heading identifies this page as a practice sheet.'
         }
       ],
-      chartNotes: 'The 1982 obituary prints South Carolina in conflict with the registration. Only the 1950 practice sheet gives Box 26. 1925 Terra Mariae confirms UMD Dental School; 1928 (p. 143) and 1929 (p. 112, Roseboro, N.C.) UNC Yackety Yack confirm Chapel Hill attendance (1927 p. 221 initials-only freshman listing kept unresolved against Sept. 1926 sophomore-entry report). Three Feb.–Mar. 1929 Daily Tar Heel Carolina Dry Cleaners coupon contest items (Feb. 23 p. 2, Mar. 9 p. 4, Mar. 30 p. 4 — placing "O. B. Herring" 2nd/1st/2nd for an implied Ford prize) use initials only without hometown and remain strictly unconfirmed leads. 1952/1954/1957/1959 Baltimore directories document 2718 Remington Ave. and Herring’s Willys-Jeep Co. (1947 Herring & Sardello and 1951/1955 Used Truck & Auto Exchange ads remain leads).',
+      chartNotes: 'The 1982 obituary prints South Carolina in conflict with the registration. Only the 1950 practice sheet gives Box 26. Dec. 22, 1929 News & Observer (p. 13, Roseboro Dec. 20 dateline) names "Mrs. O. B. Herring" as former Miss Mary Pride Harris (initials only; no ceremony date/location or groom’s full name). 1925 Terra Mariae confirms UMD Dental School; 1928 (p. 143) and 1929 (p. 112, Roseboro, N.C.) UNC Yackety Yack confirm Chapel Hill attendance (1927 p. 221 initials-only freshman listing kept unresolved against Sept. 1926 sophomore-entry report). Three Feb.–Mar. 1929 Daily Tar Heel Carolina Dry Cleaners coupon contest items (initials only, no hometown) remain unconfirmed leads. Jan. 17, 1948 Evening Sun (p. 12) documents Odie Herring as vice president of the new Associated Used-Car Dealers of Maryland (no speech attributed); Oct. 15 & Nov. 11, 1949 Sun/Evening Sun display ads link Odie B. Herring directly to Used Truck & Auto Exchange at 2718 Remington Ave. (and 5623 York Rd. lot — property ownership & legal structure unproven), preceding 1952/1954/1957/1959 Baltimore directories for 2718 Remington Ave. and Herring’s Willys-Jeep Co. (1947 Herring & Sardello remains a lead).',
       nextLookups: [
-        'Check UNC registrar enrollment and withdrawal dates to reconcile 1927 freshman vs. 1926 sophomore-entry reports, and seek a Roseboro notice before attributing the 1929 Tar Heel dry-cleaners coupon contest lead.',
-        'Check 1947–1956 Baltimore trade filings (Herring & Sardello, Used Truck & Auto Exchange, Willys franchise notices) to date the dealership opening precisely.'
+        'Check UNC registrar enrollment and withdrawal dates to reconcile 1927 freshman vs. 1926 sophomore-entry reports, and seek a Roseboro marriage license/return before assigning an exact 1929 wedding date.',
+        'Check 1948 Associated Used-Car Dealers of Maryland organizational records (Jan. 29 follow-up / trade journals) and 1947–1956 Baltimore trade filings (Herring & Sardello, Used Truck & Auto Exchange, Willys franchise notices) to date the dealership opening precisely.'
       ],
       sources: [
         { label: 'The Baltimore Sun Obituary — Odie Boone Herring (Aug. 1, 1982, p. 16)', url: 'https://www.newspapers.com/image/225729252/?article=cc9eedcb-c170-41ad-a739-fe6e35107ef4' },
+        { label: 'The Evening Sun (Baltimore) — "Used-Car Firms Here Organize" (Odie Herring, Vice President, Jan. 17, 1948, p. 12)', url: 'https://www.newspapers.com/image/369930910/' },
+        { label: 'The Baltimore Sun — "Odie B. Herring, Used Truck & Auto Exchange" Ad (2718 Remington Ave. & 5623 York Rd., Oct. 15, 1949, p. 20)', url: 'https://www.newspapers.com/image/374104977/' },
+        { label: 'The Evening Sun (Baltimore) — "Odie Herring, Used Truck & Auto Exchange" Ad (2718 Remington Ave., Nov. 11, 1949, p. 52)', url: 'https://www.newspapers.com/image/373439688/' },
+        { label: 'The News and Observer (Raleigh) — Roseboro Bridal Shower Honoring Mrs. O. B. Herring (Dec. 22, 1929, p. 13; Initials Only)', url: 'https://www.newspapers.com/image/651039194/' },
         { label: 'The Barium Messenger — Oct. 1982, p. 4 ("August Memorials": Odie Boone Herring, Towson, Md.)', url: 'https://archive.org/details/bariummessengers1980pres/page/n129/mode/1up' },
         { label: '1920 U.S. Census — Little Coharie / Roseboro, NC (Myrtle R. Herring, Internet Archive)', url: 'https://archive.org/download/14thcensusofpopu1322unit/page/n313.jpg' },
         { label: 'University of Maryland Terra Mariae (1925, p. 181 — Freshman Dental Roll via Internet Archive)', url: 'https://archive.org/download/terramariae1925univ/terramariae1925univ.pdf#page=189' },
@@ -1462,21 +1537,44 @@
       branch: 'herring',
       generation: 3,
       status: 'verified',
-      tagline: 'Mary Pride Harris in the Sampson County delayed birth index',
-      summary: 'The Sampson County delayed index lists Mary Pride Harris, October 6, 1907, with Avner Rose Harris. In 1930 she lived with Odie in Roseboro.',
+      tagline: 'Southern Conservatory of Music pianist & violinist (Durham, 1926–27) from Roseboro, NC',
+      summary: 'The Sampson County delayed index lists Mary Pride Harris, October 6, 1907, with Avner Rose Harris. Durham, Raleigh, and Asheville newspapers (1926–27) document her piano and violin recitals and piano testimonial at the Southern Conservatory of Music in Durham; a Dec. 22, 1929 News & Observer Roseboro shower notice identifies "Mrs. O. B. Herring" as the former Miss Mary Pride Harris before the 1930 Roseboro census and decades in Towson.',
       tidbits: [
+        {
+          title: 'Southern Conservatory of Music Recitals & Piano Testimonial (Durham, 1926–1927)',
+          text: 'Contemporary North Carolina newspapers record Mary Pride Harris of Roseboro performing on both piano and violin at Durham’s Southern Conservatory of Music: the April 17, 1926 Herald-Sun (p. 3) lists her opening the annual sophomore recital in a two-piano "Comedy Overture" (Bohm) and playing solo piano "Second Valse Caprice" (Jackson); May 13, 1926 (p. 7) schedules her in the five-piano secondo group ("Rosy Fingers," advance program); May 16 Asheville Citizen-Times (p. 18) and May 17 News & Observer (p. 10) list Mary Pride Harris of Roseboro among "Testimonials in piano" presented by Dr. W. I. Cranford (separate from teacher’s certificates or diplomas — no diploma or teaching certificate inferred); Sept. 24, 1927 Herald-Sun (p. 5) lists her among upper-class piano performers; and Dec. 20, 1927 Herald-Sun (p. 6) places her twice in the Christmas recital as a violin soloist and third violin in ensemble.',
+          confidence: 'verified'
+        },
         {
           title: 'Sampson County Delayed Birth Index & Roseboro-to-Towson Censuses',
           text: 'Book 13, page 178 of the Sampson County Delayed Birth Index confirms her October 6, 1907 birth and parent Avner Rose Harris (on the same sheet as husband Odie Boone Herring, p. 182). The 1930 Roseboro census and 1940–1950 Towson Providence Road schedules trace her household with Odie and children Abbie, Mary, Adrian, and Barbara.',
           confidence: 'verified'
         },
         {
-          title: '1929 Marriage & 1971 Passing Noted in Husband’s Obituary',
-          text: 'Odie Boone Herring’s August 1, 1982 Baltimore Sun obituary remembers Mary Pride Harris as his childhood sweetheart whom he married in 1929 and notes her passing in 1971.',
+          title: 'Dec. 1929 Roseboro Bridal Shower ("Mrs. O. B. Herring") & 1971 Passing',
+          text: 'The News & Observer (Dec. 22, 1929, p. 13, Roseboro Dec. 20 dateline) reports Mrs. O. R. Harris, Jr. hosting a Tuesday-evening shower honoring "Mrs. O. B. Herring, who before her marriage was Miss Mary Pride Harris" — tying her maiden and married names by Dec. 20, 1929 without supplying the exact wedding date, location, or groom’s full name (corroborating Odie’s 1982 obituary remembering their 1929 marriage and her 1971 passing).',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/mary-pride-harris-herring-1926-durham-piano-recital.jpg',
+          thumb: 'sources/thumbs/mary-pride-harris-herring-1926-durham-piano-recital.jpg',
+          title: 'Sophomore Class Heard in Recital (Southern Conservatory of Music) — Apr. 17, 1926 Durham Herald-Sun',
+          year: 1926,
+          type: 'newspaper',
+          citation: 'The Herald-Sun (Durham, NC), Apr. 17, 1926, p. 3 (Newspapers.com)',
+          notes: 'Annual sophomore recital program listing Mary Pride Harris first in the two-piano "Comedy Overture" (No. 1) and individually on piano for "Second Valse Caprice" by Jackson (No. 9); no composition credit or entry year implied.'
+        },
+        {
+          file: 'sources/mary-pride-harris-herring-1927-durham-violin-recital.jpg',
+          thumb: 'sources/thumbs/mary-pride-harris-herring-1927-durham-violin-recital.jpg',
+          title: 'Conservatory Pupils Present Last Recital (Violin Solo & Ensemble) — Dec. 20, 1927 Durham Herald-Sun',
+          year: 1927,
+          type: 'newspaper',
+          citation: 'The Herald-Sun (Durham, NC), Dec. 20, 1927, p. 6 (Newspapers.com)',
+          notes: 'Pre-Christmas Southern Conservatory recital naming Mary Pride Harris both among violin soloists and as third violin in ensemble presentations (separate from the piano list).'
+        },
         {
           file: 'sources/mary-pride-herring-1971-sun-obit.jpg',
           thumb: 'sources/thumbs/mary-pride-herring-1971-sun-obit.jpg',
@@ -1532,11 +1630,19 @@
           notes: 'The heading identifies this page as a practice sheet.'
         }
       ],
-      chartNotes: 'The 1910 Roseboro census locks parents Avner R. Harris (hardware merchant) and Ida M. (married 17 years, 8 children born / 7 living) with two-year-old Mary P.; the delayed birth index township field is blank.',
+      chartNotes: 'The 1910 Roseboro census locks parents Avner R. Harris (hardware merchant) and Ida M. (married 17 years, 8 children born / 7 living) with two-year-old Mary P.; the delayed birth index township field is blank. 1926–27 Durham, Asheville, and Raleigh newspapers confirm piano and violin study at Southern Conservatory of Music (May 16–17, 1926 "Testimonials in piano" does NOT confer a diploma or teaching certificate; keep April 1926 sophomore recital and Sept. 1926 second-year report distinct). The Dec. 22, 1929 News & Observer Roseboro shower notice connects Mrs. O. B. Herring to former Miss Mary Pride Harris by Dec. 20, 1929 without supplying an exact wedding date or location.',
       nextLookups: [
+        'Locate the Sampson County 1929 marriage license/return (searching Boon/Boone/Oddie) before assigning an exact wedding date, plus 1926–28 Southern Conservatory commencement programs and 1928 Durham/Roseboro recital notices.',
         'Trace parents Avner Rose Harris and Ida M. Harris in 1900 Sampson County records for Ida’s maiden name.'
       ],
       sources: [
+        { label: 'The Herald-Sun (Durham, NC) — Sophomore Class Heard in Recital (Southern Conservatory of Music, Apr. 17, 1926, p. 3)', url: 'https://www.newspapers.com/image/789638322/' },
+        { label: 'The Herald-Sun (Durham, NC) — Commencement Advance Program & No. 12 Five-Piano Secondo Group (May 13, 1926, p. 7)', url: 'https://www.newspapers.com/image/790455406/' },
+        { label: 'Asheville Citizen-Times — Southern Conservatory Awards, Piano Testimonials (Mary Pride Harris of Roseboro, May 16, 1926, p. 18)', url: 'https://www.newspapers.com/image/200618879/' },
+        { label: 'The News and Observer (Raleigh) — Final Exercises at Music School, Piano Testimonials (May 17, 1926, p. 10; No Diploma/Teaching Cert)', url: 'https://www.newspapers.com/image/651029166/' },
+        { label: 'The Herald-Sun (Durham, NC) — Student Piano Concert (Sept. 24, 1927, p. 5)', url: 'https://www.newspapers.com/image/788432041/' },
+        { label: 'The Herald-Sun (Durham, NC) — Conservatory Pupils Present Last Recital (Violin Solo & 3rd Violin Ensemble, Dec. 20, 1927, p. 6)', url: 'https://www.newspapers.com/image/788426404/' },
+        { label: 'The News and Observer (Raleigh) — "Honored at Shower" (Mrs. O. B. Herring, former Miss Mary Pride Harris, Dec. 22, 1929, p. 13)', url: 'https://www.newspapers.com/image/651039194/' },
         { label: 'The Baltimore Sun — Mary P. Herring Death Notice (Mar. 30, 1971, p. C10)', url: 'https://www.newspapers.com/image/377249561/' },
         { label: '1910 U.S. Census — Roseboro, Sampson Co., NC (Avner R. & Ida M. Harris, Internet Archive)', url: 'https://archive.org/download/13thcensus1910po1132unit/page/n892.jpg' },
         { label: 'North Carolina Birth Indexes — Sampson County (Oct. 6, 1907, Avner Rose Harris)', url: 'https://www.ancestry.com/' },
@@ -6618,6 +6724,68 @@
         'Election summary: Pi Kappa Phi elected Geddy Herring of Roseboro, N.C., as president (succeeding Paul Bumbarger and Louis Hite)',
         'Follow-up confirmation: May 14, 1942 p. 1 reports Jack Wayman succeeding outgoing Pi Kappa Phi president Geddie Herring (page reads Pi Kappa Phi despite OCR "Phi Delta Theta")',
         'Archival caveat: Next sentence names John Crichton (Minden, La., Sigma Alpha Epsilon) as Davidsonian business manager — do not transfer that office to Herring'
+      ].join('\n')
+    },
+    'martha-wooten-bryant-1925-gamecock-ywca.jpg': {
+      sourceUrl: 'https://historicnewspapers.sc.edu/lccn/2012218660/1925-11-13/ed-1/seq-2.pdf',
+      transcript: [
+        '### THE GAMECOCK (UNIVERSITY OF SOUTH CAROLINA) • NOV. 13, 1925, PAGE 2',
+        'Column and heading: Page 2, col. 1 above "Wedding Goes Big" — "Acts Score Big at Annual Y.W. Benefit Affair / Styles Vie With Wedding"',
+        'Event summary: Annual Y.W.C.A. chapel benefit fashion review contrasting "days gone by" with modern styles, followed by a mock wedding',
+        'Subject entry: Modern-group lineup lists "Inez Wooten, glorifying Ziegfeld" (with Margaret Cook, Ethel Ann McClure, Leora Johnsen, and Eleanor McGregor)',
+        'Archival caveat: Contemporary campus performance report only; no script or authorship attributed (USC Florence identity matches Dec. 4, 1925 Gamecock)'
+      ].join('\n')
+    },
+    'fred-bryant-jr-1934-camden-house-candidacy.jpg': {
+      sourceUrl: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1934-07-06/ed-1/seq-5.pdf',
+      transcript: [
+        '### THE CAMDEN CHRONICLE (CAMDEN, SC) • FRIDAY, JULY 6, 1934, PAGE 5',
+        'Column and heading: Col. 3 lower section (above DeKalb Pharmacy ad) — "For House of Representatives"',
+        'Candidate announcement: First-person Democratic primary announcement addressed to Kershaw County voters seeking support for the S.C. House of Representatives',
+        'Typeset signature: Frederic M. Bryant, Jr. (printed type only; no handwritten autograph)',
+        'Context and caveat: Companion p. 1 profile links him to the Camden wood, ice, and coal trade (~6 yrs from Marion County; "new to politics" requires qualification against Aug. 1930 withdrawal; distinct from May 1936 notice)'
+      ].join('\n')
+    },
+    'fred-bryant-jr-1938-camden-showroom.jpg': {
+      sourceUrl: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1938-04-22/ed-1/seq-1.pdf',
+      transcript: [
+        '### THE CAMDEN CHRONICLE (CAMDEN, SC) • FRIDAY, APRIL 22, 1938, PAGE 1',
+        'Column and heading: Front page, col. 5 lower section — "To Build New Office"',
+        'Subject and business: Announcement attributed to Fred M. Bryant, head of the Bryant Fuel Company, DeKalb Street just west of the railroad',
+        'Planned construction: Move existing office back and erect a 30 × 20 ft brick-front building (wood-paneled interior, enclosed painted scales) with small business office and large showroom for refrigerators, heating, and air-conditioning equipment',
+        'Archival caveat: Newspaper report of announced plans only; no design, architectural, or writing credit'
+      ].join('\n')
+    },
+    'mary-pride-harris-herring-1926-durham-piano-recital.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/789638322/',
+      transcript: [
+        '### THE HERALD-SUN (DURHAM, NC) • APRIL 17, 1926, PAGE 3',
+        'Headline: "Sophomore Class Heard in Recital / Piano and Vocal Selections on Program at Conservatory of Music"',
+        'Venue and date: Annual sophomore recital at the Southern Conservatory of Music ("last evening," April 16 inferred)',
+        'Program No. 1: Two-piano duet "Comedy Overture" (Bohm) — Mary Pride Harris listed first with Nettie Hudnell, Bettie C. Smith, Lucy Mae Sheffield, and Lois Cox',
+        'Program No. 9: Piano solo "Second Valse Caprice" (Jackson) — Mary Pride Harris',
+        'Archival caveat: Printed recital program only; no composition credit or conservatory entry year implied'
+      ].join('\n')
+    },
+    'mary-pride-harris-herring-1927-durham-violin-recital.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/788426404/',
+      transcript: [
+        '### THE HERALD-SUN (DURHAM, NC) • DECEMBER 20, 1927, PAGE 6',
+        'Headline: "Conservatory Pupils Present Last Recital"',
+        'Venue and date: Final pre-Christmas recital of all departments at the Southern Conservatory of Music auditorium ("last night," December 19 inferred)',
+        'Violin soloists: Listed alongside Annie Lou Thomasson, Henry Miller, Barron Morris, Elaine Childs, and Grace Paschall',
+        'Ensemble presentation: Third violin (Grace Paschall 1st, Elaine Childs 2nd, Mary Pride Harris 3rd, Annie Lou Thompson 4th); piano department listed separately',
+        'Archival caveat: Reported performance only; no composition credit or diploma implied'
+      ].join('\n')
+    },
+    'odie-boone-herring-1948-eveningsun-dealers-vp.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/369930910/',
+      transcript: [
+        '### THE EVENING SUN (BALTIMORE, MD) • JANUARY 17, 1948, PAGE 12',
+        'Headline: "Used-Car Firms Here Organize"',
+        'Association formed: Twenty-nine Baltimore-area used-car dealers organized the Associated Used-Car Dealers of Maryland (temporary headquarters 350 Fallsway), affiliating with the National Used-Car Dealers Association',
+        'Officers elected: Joseph Phillips (president), Odie Herring (vice president), and Jerry Caplan (secretary-treasurer); addressed by national executive director William L. Schuman (committeeman Tim Bright)',
+        'Archival caveat: Contemporary news report of elected office only; no speech attributed to Herring (matched via name, Baltimore, trade, and 1949 ads)'
       ].join('\n')
     }
   };

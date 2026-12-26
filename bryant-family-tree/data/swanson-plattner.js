@@ -729,12 +729,12 @@
       tidbits: [
         {
           title: 'Sept. 1892 Marriage Permit, Oct. 1892 Naturalization & 1893–1911 Chicago Directories',
-          text: 'The Sept. 17, 1892 Chicago Tribune reports a marriage permit issued Sept. 16 for "Henry Plattner, Josephine Doriget, 23–25" (matching the derivative Illinois Marriage Index entry for Sept. 17, 1892 as "Dorigell," though a permit does not prove the ceremony and both ages differ from 22/28 implied by later dates). Three weeks later he naturalized (Oct. 6, 1892, 4805 Justine St., witness Rudolph Plattner at 4736 Frazer St.). The 1893 Lakeside Directory (p. 1313 — title page confirms 1893 despite a misleading 1882 collection label) matches both Henry (tinsmith, 4805 Justine) and Rudolph (tinsmith, 4736 Frazier) alongside unverified leads Barney, Martin (tinner), and Philip (mason) at 4846 Frazier. Later directories track him from 4815 Loomis (1894) and 1425 W. 49th Pl. [Bronson St.] (1900) to deputy clerk, 412 County Bldg., living at 5234 S. Maplewood Ave. (1910–14, 1923 Polk, 1932 White Pages); p. 8 of the same 1911 Lakeside Directory confirms Room 412 of the Cook County Building housed the Clerk of the Circuit Court (Clerk Joseph E. Bidwill Jr., Chief Clerk Louis Hutt — a contextual office match without naming Plattner directly).',
+          text: 'The Sept. 17, 1892 Chicago Tribune reports a marriage permit issued Sept. 16 for "Henry Plattner, Josephine Doriget, 23–25" (matching the derivative Illinois Marriage Index entry for Sept. 17, 1892 as "Dorigell," though a permit does not prove the ceremony and both ages differ from 22/28 implied by later dates). Three weeks later he naturalized (Oct. 6, 1892, 4805 Justine St., witness Rudolph Plattner at 4736 Frazer St.). The 1893 Lakeside Directory (p. 1313 — title page confirms 1893 despite a misleading 1882 collection label) matches both Henry (tinsmith, 4805 Justine) and Rudolph (tinsmith, 4736 Frazier) alongside unverified leads Barney, Martin (tinner), and Philip (mason) at 4846 Frazier. Later directories track him from 4815 Loomis (1894) and 1425 W. 49th Pl. [Bronson St.] (1900) to deputy clerk, 412 County Bldg., living at 5234 S. Maplewood Ave. (1910–14, 1923 Polk, 1932 & Dec. 1935 White Pages); p. 8 of the same 1911 Lakeside Directory confirms Room 412 of the Cook County Building housed the Clerk of the Circuit Court (Clerk Joseph E. Bidwill Jr., Chief Clerk Louis Hutt — a contextual office match without naming Plattner directly).',
           confidence: 'verified'
         },
         {
-          title: '1930 Chicago & 1940 Jasper County, Indiana Censuses → 1947 DeMotte Death Certificate',
-          text: 'The April 10, 1930 census shows Henry (59, immig. 1884, owned home valued at $6,600 with radio), wife Freda (42), and stepson Arthur E. (21, telephone cable splicer) at 5234 S. Maplewood Ave. By April 30, 1940 they had moved to a farm in Wheatfield Township, Jasper County, Indiana (ED 37-19, Sheet 8A; Henry 70, farm operator; 1935 residence mis-entered "Chicago, Cook, Indiana"), bridging directly to his August 2, 1947 DeMotte death certificate (informant son Martin R. Plattner; St. Mary’s Cemetery, Evergreen Park).',
+          title: '1930 Chicago, Dec. 1935 White Pages & 1940 Jasper County, IN Census → 1947 DeMotte Death',
+          text: 'The April 10, 1930 census shows Henry (59, immig. 1884, owned home valued at $6,600 with radio), wife Freda (42), and stepson Arthur E. (21, telephone cable splicer) at 5234 S. Maplewood Ave. The December 1935 Chicago White Pages (p. 943, col. 5) still list both Henry and Arthur E. Plattner at 5234 S. Maplewood on matching line REPublic-1834 (distinct from separate subscriber Henry J W at 5748 S. Spaulding), supporting Chicago, Illinois residence in 1935 despite the 1940 census clerical error "Chicago, Cook, Indiana" (though a December listing does not establish April 1 residence, exact move date, or kinship). By April 30, 1940 they had moved to a farm in Wheatfield Township, Jasper County, Indiana (ED 37-19, Sheet 8A; Henry 70, farm operator), bridging directly to his August 2, 1947 DeMotte death certificate (informant son Martin R. Plattner; St. Mary’s Cemetery, Evergreen Park).',
           confidence: 'verified'
         },
         {
@@ -877,6 +877,15 @@
           notes: 'Lists Henry (59, Germany, immig. 1884, owned $6,600 home with radio), Freda (42), and Arthur E. (21, telephone cable splicer) at 5234 S. Maplewood Ave.'
         },
         {
+          file: 'sources/henry-plattner-1935-chicago-phone-p943.jpg',
+          thumb: 'sources/thumbs/henry-plattner-1935-chicago-phone-p943.jpg',
+          title: 'Henry & Arthur E. Plattner (5234 S. Maplewood) — Dec. 1935 Chicago White Pages',
+          year: 1935,
+          type: 'vital',
+          citation: 'Chicago White Pages, December 1935, p. 943, col. 5 (LOC usteledirec04780x, PDF p. 116)',
+          notes: 'Lists Henry and Arthur E. Plattner at 5234 S. Maplewood on matching line REPublic-1834, distinct from Henry J W (5748 S. Spaulding). Supports Chicago, IL residence in 1935 despite the 1940 census "Chicago, Cook, Indiana" clerical error; a December listing does not establish April 1 residence, exact move date, or kinship.'
+        },
+        {
           file: 'sources/henry-plattner-1940-indiana-census.jpg',
           thumb: 'sources/thumbs/henry-plattner-1940-indiana-census.jpg',
           title: 'Henry, Freda & Arthur Plattner (Wheatfield Twp., Jasper Co.) — 1940 Indiana Census',
@@ -905,7 +914,7 @@
         }
       ],
       chartNotes:
-        '1911 Lakeside Directory p. 8 (col. 4) confirms Room 412 of the Cook County Building housed the Clerk of the Circuit Court (contextual match to Henry’s 1910–11 "dep clk 412 county bldg" listings; check Circuit Court deputy appointments/staff lists for direct confirmation). Seek Henry’s May 1870 German baptism, his Sept. 1892 Cook County marriage return / St. Augustine Catholic parish entry (5037 S. Laflin, FHL 1711274), and the marriage of his parents. Zornheim, Nieder-Olm, and Elder Martin’s 1930 Hessen report remain unverified leads only.',
+        '1911 Lakeside Directory p. 8 (col. 4) confirms Room 412 of the Cook County Building housed the Clerk of the Circuit Court (contextual match to Henry’s 1910–11 "dep clk 412 county bldg" listings; check Circuit Court deputy appointments/staff lists for direct confirmation). Dec. 1935 Chicago White Pages (p. 943) confirm Henry & Arthur E. remained listed at 5234 S. Maplewood (REPublic-1834, distinct from Henry J W), supporting Chicago, IL for 1935 against the 1940 census "Chicago, Cook, Indiana" error without fixing April 1 residence, exact move date, or kinship; check 1936–39 Chicago White Pages to narrow the Indiana move. Seek Henry’s May 1870 German baptism, his Sept. 1892 Cook County marriage return / St. Augustine Catholic parish entry (5037 S. Laflin, FHL 1711274), and the marriage of his parents. Zornheim, Nieder-Olm, and Elder Martin’s 1930 Hessen report remain unverified leads only.',
       sources: [
         { label: 'The Chicago Tribune — Plattner–Doriget Marriage License (Sept. 17, 1892, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/349492842/' },
         { label: 'Illinois Marriage Index — Henry Plattner & Josephine Dorigell (Sept. 17, 1892, Ancestry 60984)', url: 'https://www.ancestry.com/search/collections/60984/records/593127' },
@@ -914,6 +923,7 @@
         { label: 'Lakeside Chicago Directory (1911, p. 8 — Cook County Circuit Court Clerk Room 412 context, Internet Archive)', url: 'https://archive.org/details/lakesideannualdi1911unse/page/n11/mode/1up' },
         { label: 'U.S. Army Transport Embarkation Roster — Pvt. Henry J. Plattner Naming Father Henry (Newport News, Ancestry 61174)', url: 'https://www.ancestry.com/imageviewer/collections/61174/images/44509_3421606189_0219-01137' },
         { label: '1930 U.S. Federal Census — Chicago Ward 15, ED 16-555, Sheet 18B (5234 S. Maplewood Ave.)', url: 'https://archive.org/download/illinoiscensus00reel439/page/n348.jpg' },
+        { label: 'Chicago White Pages (Dec. 1935, p. 943 — Henry & Arthur E. Plattner at 5234 S. Maplewood, LOC PDF p. 116)', url: 'https://tile.loc.gov/storage-services/public/gdcmassbookdig/usteledirec04780x/usteledirec04780x.pdf#page=116' },
         { label: '1940 U.S. Federal Census — Wheatfield Twp., Jasper Co., IN, ED 37-19, Sheet 8A', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/in/jasper-county/ed/37-19/m-t0627-01057-00433.jpg' },
         { label: 'Chicago Tribune — Henry Plattner Death Notice (Aug. 4, 1947, p. 24)', url: 'https://www.newspapers.com/image/370459533/' },
         { label: '1900 Chicago Census (ED 912 Sheet 1A — Unverified Witness Lead Rudolph & Hulda Plattner at 1438 Bronson)', url: 'https://archive.org/download/12thcensusofpopu282unit/page/n3.jpg' },
@@ -1769,7 +1779,7 @@
   ]);
 
   // =========================================================================
-  // TYPED PRINT EXTRACTS (53/53 SWANSON & PLATTNER SCANS)
+  // TYPED PRINT EXTRACTS (54/54 SWANSON & PLATTNER SCANS)
   // =========================================================================
   const DOC_PRINTS = {
     'sources/carrie-svenson-1900-census.jpg': {
@@ -2509,6 +2519,17 @@
         'Column Position: Left page, col. 1 near top, under SWANSON—continued (between Velma and Victor at 1215 Melrose)',
         'Subscriber Entry: Vernon r 7921 S Drexl — Telephone TRI angl-4267 [final house digit soft; earlier OCR suggested 7923]',
         'Continuity & Limits: Earliest verified Chicago white pages listing on South Drexel Ave. (repeated Sept. 1936, June 1937, faint Dec. 1938 comparison lead, Sept. 1939 & June 1940 before telephone line TRIangle-4267 carried to 7946 S. Ingleside on Feb. 16, 1942 draft card); names no spouse and establishes no move date.'
+      ].join('\n')
+    },
+    'sources/henry-plattner-1935-chicago-phone-p943.jpg': {
+      sourceUrl: 'https://tile.loc.gov/storage-services/public/gdcmassbookdig/usteledirec04780x/usteledirec04780x.pdf#page=116',
+      transcript: [
+        '### CHICAGO WHITE PAGES • DECEMBER 1935, P. 943',
+        'Source: Library of Congress Microfilm (o) 90/5013 MicRR (usteledirec04780x, PDF p. 116; reel ID on PDF p. 5)',
+        'Column Position: Right page (p. 943), rightmost column (col. 5), under PLATTNER (also see Platner)',
+        'Matching Maplewood Entries: Henry r 5234 S MaplewdAv and Arthur E r 5234 SMaplewd — shared line REP ublc-1834',
+        'Distinct Namesake: Henry J W listed separately at 5748 S Spaldng (distinct from Henry at 5234 S. Maplewood)',
+        'Corroboration & Limits: Supports Chicago, Illinois residence for the family in 1935 despite the 1940 census clerical error "Chicago, Cook, Indiana" (compare 1932 Chicago White Pages & 1940 Wheatfield Twp., IN census); a December directory listing does not establish April 1, 1935 residence, an exact moving date, or kinship.'
       ].join('\n')
     }
   };
