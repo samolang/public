@@ -6211,6 +6211,11 @@
           title: 'Caveated Secondary & Surname-Conflict Leads (Contoocook 1732, Henniker 1880 & Waterford 1879)',
           text: 'Do NOT merge Dec. 22, 1732 Contoocook House Journals XI pp. 153–154 (naming "John Whitney" renewing a May 1730 petition) into Whitman without the original. Cogswell’s History of Henniker (1880, pp. 21–22) traces a 1732–37 petition trail (Dec. 2, 1732; Dec. 13, 1735; Dec. 4, 1736; Sept. 1737 Concord meeting) but erroneously claims Whitman died shortly after the grant (refuted by 1772 probate). History of Waterford, ME (1879, pp. 13–16) prints a May 1774 survey naming Whitman and a Gardner/Maynard/Rice petition dated Feb. 26 after the Feb. 24 resolve (sequence conflict; no signature, inheritance, or 1690 military service for a man born 1688). Wyman (Charlestown I pp. 273–274) and Hudson (Lexington II p. 161) connect joiner John Damon’s widow to John Whitman while leaving her maiden surname blank.',
           confidence: 'lead'
+        },
+        {
+          title: 'Rev. Zechariah Whitman’s June 12, 1725 Hull Will Recalls Stow/Assabath Farm Gift (Suffolk #5355)',
+          text: 'Suffolk County Probate Case 5355 (film 007703079, fr. 385, p. 177; proved Dec. 16, 1726 fr. 386) records Rev. Zechariah Whitman of Hull directing: "Also it is my Will That my Son John Whitman pay to my daughter Hunt, Forty & Five pounds in Current money or bills of Credit as he has by Bond Obliged himself to do, on my Giving a Deed of Gift to him of part of my Farm at [Asabath?] or Stow." This links son John, sister Johanna Hunt of Boston, and the Stow/Assabath farm (inherited through Sarah Alcock’s 1666 portion) in a single clause and points to an earlier deed of gift (clerk copy; proves neither payment nor John’s mother; compare Farnam 1889 pp. 17–19 entries 56 & 61 separating two sons named John).',
+          confidence: 'verified'
         }
       ],
       documents: [
@@ -6282,9 +6287,11 @@
         { label: 'Vital Records of Stow, MA — Whitman Births (pp. 98–100, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=100' },
         { label: 'Vital Records of Stow, MA — Old Cemetery G.R.1 (p. 267, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=269' },
         { label: 'Ebenezer Parkman’s Diary (July 19, 1749 — Justice Whitman in Stow, AAS Proceedings p. 80)', url: 'https://www.americanantiquarian.org/proceedings/44517709.pdf#page=44' },
+        { label: 'Suffolk County Probate Case 5355 — Rev. Zechariah Whitman of Hull Will Naming Son John & Stow/Assabath Farm (June 12, 1725, p. 177 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9069/images/007703079_00385' },
+        { label: 'Lead — Farnam (1889, pp. 17–19 — Hull Family, Two Sons Named John & Conflicts, Internet Archive)', url: 'https://archive.org/download/historyofdescend01farn/historyofdescend01farn.pdf#page=59' },
         { label: 'Lead — Ezekiel Whitman (1832, pp. 25, 35) & Farnam (1889, pp. 45–46 — Misdates 1767 Will to 1757, Internet Archive)', url: 'https://archive.org/download/historyofdescend01farn/historyofdescend01farn.pdf#page=113' }
       ],
-      chartNotes: 'Middlesex file 24574 proves deacon-john-whitman-1688 -> zachariah-whitman-ii (verified parent; note Farnam p. 46 erroneously moves the Oct. 15, 1767 will back to 1757, Cogswell 1880 falsely claims he died shortly after the 1736 grant, and 1732 Contoocook House Journals XI pp. 153–154 names "John Whitney"). Next lookups: (1) signed 1729 Stow memorial (Council XIV 342 / House Journal 158) & 1721 legislative oath books to compare against 1720/1767 execution; (2) Mass. Archives CXV 711, Council XVI 276/393, CXVIII 757–758 & Maps Misc. XV 6 (search Whitman/Whitcomb/Whitney); (3) executor accounts & Stow poor-relief/settlement records to test whether Boston’s support/freedom was carried out; (4) Hull probate/will of Rev. Zachariah Whitman (1725) to test zachariah-whitman-1644/sarah-alcock -> deacon-john-whitman-1688 (keep candidate-parent).',
+      chartNotes: 'Middlesex file 24574 proves deacon-john-whitman-1688 -> zachariah-whitman-ii (verified parent; note Farnam p. 46 misdates 1767 will to 1757, Cogswell 1880 falsely claims early death, and 1732 Contoocook House Journals XI pp. 153–154 names "John Whitney"). Suffolk Case 5355 (June 12, 1725 will of Rev. Zechariah Whitman of Hull, p. 177) directly links son John Whitman, daughter Johanna Hunt, and the deed of gift for part of his Stow/Assabath farm (archive/visually inspect fr. 385–386 & trace the deed of gift before upgrading zachariah-whitman-1644 -> deacon-john-whitman-1688 from candidate-parent; will names no mother). Next lookups: signed 1729 Stow memorial (Council XIV 342 / House Journal 158) & 1721 oath books; Mass. Archives CXV 711, Council XVI 276/393, CXVIII 757–758 & Maps Misc. XV 6; executor accounts & Stow poor-relief records on Boston’s support/freedom.',
     },
 
     {
@@ -6596,7 +6603,7 @@
       tidbits: [
         {
           title: 'Proved Daughter of Roger Hooker in Oct. 25, 1773 Farmington Will (Proved Dec. 15, 1774)',
-          text: 'Farmington Probate Register pp. 165–167 (File 1513) explicitly bequeaths £25 to unmarried daughter "Lucina Hooker" within one year of turning eighteen — upgrading roger-hooker -> lucina-hooker to verified parent (while keeping mother Anna Kellogg as candidate-parent because Roger’s will names wife Anne without stating which wife bore Lucina).',
+          text: 'Comparison of Roger Hooker’s loose signed Oct. 25, 1773 will (Farmington File 1513, film 007628052 fr. 1419–1420) with the court register copy (pp. 165–167) confirms the clerk rendered loose "[Sinah] Hooker" as "Lucina Hooker" and "Synthia" as "Cynthia," bequeathing £25 each within one year after age 18 — proving roger-hooker -> lucina-hooker (while keeping mother Anna Kellogg as candidate-parent because neither the loose original nor register states Anne’s maiden surname, which children Anne bore, or daughters’ birth dates, nor proves Roger penned the body text).',
           confidence: 'verified'
         },
         {
@@ -6626,11 +6633,12 @@
         }
       ],
       sources: [
+        { label: 'Farmington, CT Probate File 1513 — Loose Signed Will of Roger Hooker (Oct. 25, 1773, fr. 1419–1420 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007628052_01419' },
         { label: 'Farmington, CT Probate Book pp. 165–167 — Will & Probate of Roger Hooker (1773–74 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627285_00098' },
         { label: 'Farmington Probate Book p. 166–167 — Probate Order (Dec. 15, 1774 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627285_00099' },
         { label: 'Timothy Hopkins, The Kelloggs Vol. I, Entry 847 (Mar. 14 vs. Mar. 11, 1758 Conflict)', url: 'https://archive.org/' }
       ],
-      chartNotes: 'Roger Hooker’s 1773/74 will proves roger-hooker -> lucina-hooker (upgraded to verified parent); keep anna-kellogg -> lucina-hooker and lucina-hooker -> timothy-cowles as candidate-parent pending Farmington birth/marriage/probate proofs.',
+      chartNotes: 'Roger Hooker’s loose 1773 will ("[Sinah]") & court book ("Lucina Hooker", proved Dec. 15, 1774) prove roger-hooker -> lucina-hooker (verified parent) without naming which wife bore Lucina; Isaac Cowles’s 1832/38 will & declination also name no mother. Keep anna-kellogg -> lucina-hooker and lucina-hooker -> timothy-cowles as candidate-parent pending Farmington films 1315116 & 4241–4242.',
     },
 
     // -----------------------------------------------------------------------
@@ -6657,12 +6665,31 @@
           confidence: 'verified'
         },
         {
-          title: 'Harvard Class of 1668 & Hull Vital Records Death (Nov. 5, 1726)',
-          text: 'Listed in Harvard College Book I (1668) between Johannes Cullick and Abrahamus Peirson, and recorded in Hull Vital Records (p. 75) as dying "Rev. Zacariah Whitman, Nov. 5, 1726" (note: Sibley’s Harvard Graduates II pp. 251–252 points to an uninspected 1725 will naming sons John and Samuel).',
+          title: 'Harvard Class of 1668, Sept. 13, 1670 O.S. Hull Ordination & Nov. 5, 1726 Dorchester Memorial',
+          text: 'Listed in Harvard College Book I (1668). First Church at Dorchester minutes (p. 63 [87], Sept. 11 & 18, 1670 O.S.) record Hull’s letter requesting messengers for the Sept. 13 O.S. church gathering and ordination of "the Revd mr Whitman," followed by the returning delegates’ Sept. 18 report that a church was gathered, teaching officer and ruling elder ordained, and 11 entered covenant (weighing against an October date; no signature or letter author). On Mar. 23, 1681/2 Suffolk Deeds XII fols. 169–170 bound a Prince-to-Loring lot north of Sagamore Hill west by Mr. Zachariah Whitman (neither buyer nor signer). Dorchester records Ezra Carpenter’s ordination as second Hull pastor Nov. 24, 1725 (pp. 143, 236) and notes at p. 238: "The Revd mr Zech. Whitman of Hull Aged 82 yr deceased Nov. 5. 1726 Vir Pius, Humilis orthodoxus, Utilissimus" (pious, humble, orthodox, most useful — matching Hull VRs p. 75 and ~1644 birth; no family stated).',
           confidence: 'verified'
+        },
+        {
+          title: 'Named Son in 1685/92 Weymouth Will (#2012) & His Own June 12, 1725 Hull Will (#5355)',
+          text: 'In Suffolk Case 2012 (film 007703074 fr. 83–84, pp. 141–143), John Whitman of Weymouth’s Mar. 9, 1685 will names "my Son Zechariah Whitman" (giving him any cash above £20 remaining in his hand; town unspecified, clerk register copy) and the Dec. 26, 1692 inventory values "wearing apparel and Cash in the Custody of Mr Zechariah Whitman" at £22 14s combined. Zachariah’s own June 12, 1725 Hull will (Suffolk Case 5355, film 007703079 fr. 385–386, pp. 176–178; proved Dec. 16, 1726 by son/executor Samuel Whitman and witnesses John Goold & Samuel Loring, Nehemiah Hobart absent; clerk copies) links son John Whitman, daughter Johanna Hunt of Boston (£45 bond, plus £100 from son Zechariah & £25), and "part of my Farm at [Asabath?] or Stow," dividing the remainder among Johanna Hunt, Samuel Whitman, Sarah Goold, and Mercy Jacobs (names no mother).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Caveated Secondary, Sewall & Witness-Lookup Leads',
+          text: 'Farnam (1889, pp. 17–19, entry 54) notes two sons named John (#56 & #61), a possible 1722 homestead deed to daughter Sarah, disputed town-vote/Eunice dates, and an unverified father inscription/Sarah fragment. Samuel Sewall’s Mar. 8, 1711/12 diary (II p. 339, Heaven the best Country) does not mention Whitman, and his Sept. 17, 1697 Dedham note naming an unidentified "Mr. Whitman" (I p. 459) MUST NOT be assigned to the Hull minister. Check Abraham Jones’s 1718 Suffolk will #3968 (George II p. 182; distinct from guardianship #16936) for any witness clause before attributing prayer or signature.',
+          confidence: 'lead'
         }
       ],
       documents: [
+        {
+          file: 'sources/zachariah-whitman-1670-dorchester-ordination-p63.jpg',
+          thumb: 'sources/thumbs/zachariah-whitman-1670-dorchester-ordination-p63.jpg',
+          title: 'Dorchester First Church Minutes — Hull Letter & Ordination of Rev. Mr. Whitman (Sept. 11–18, 1670 O.S., p. 63 [87])',
+          year: 1670,
+          type: 'vital',
+          citation: 'Records of the First Church at Dorchester, in New England, 1636–1734 (Boston: George H. Ellis, 1891; transcr. Charles H. Pope), p. 63 [87] (Internet Archive)',
+          notes: 'Records Sept. 11 O.S. 1670 Hull letter seeking messengers for Sept. 13 O.S. ordination of "the Revd mr Whitman" and Sept. 18 delegates’ report that church gathered, teaching officer & ruling elder ordained, and 11 covenanted (no signature or full letter).'
+        },
         {
           file: 'sources/whitman-alcock-1670-marriage-contract.pdf',
           title: 'Marriage Contract of Zachariah Whitman of Hull & Sarah Alcock (Suffolk Deeds VI) — Oct. 25, 1670',
@@ -6681,13 +6708,25 @@
         }
       ],
       sources: [
+        { label: 'Records of the First Church at Dorchester (1891, p. 63 [87] — Sept. 11–18, 1670 O.S. Hull Ordination of Mr. Whitman, Internet Archive)', url: 'https://archive.org/download/recordsoffirstch00first/recordsoffirstch00first.pdf#page=95' },
+        { label: 'Records of the First Church at Dorchester (1891, pp. 143, 236, 238 — 1725 Carpenter Ordination & Nov. 5, 1726 Latin Death Memorial, Internet Archive)', url: 'https://archive.org/download/recordsoffirstch00first/recordsoffirstch00first.pdf#page=270' },
         { label: 'Suffolk Deeds Liber VI, fols. 243–246 — Whitman–Alcock Marriage Contract (Oct. 25, 1670, Internet Archive)', url: 'https://archive.org/download/suffolkdeeds06suff/suffolkdeeds06suff.pdf#page=289' },
+        { label: 'Suffolk Deeds Liber XII, fols. 169–170 — Prince to Loring Bounded West by Mr. Zachariah Whitman (Mar. 23, 1681/2, Internet Archive)', url: 'https://archive.org/download/suffolkdeeds11suff/suffolkdeeds11suff.pdf#page=346' },
+        { label: 'Suffolk County Probate Case 2012 — Weymouth Will of John Whitman Naming Son Zechariah (Mar. 9, 1685, pp. 141–142 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9069/images/007703074_00083' },
+        { label: 'Suffolk County Probate Case 2012 — Dec. 26, 1692 Inventory Listing Custody of Mr. Zechariah Whitman (pp. 142–143 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9069/images/007703074_00084' },
+        { label: 'Suffolk County Probate Case 5355 — Will of Zechariah Whitman of Hull Naming Son John & Stow/Assabath Farm (June 12, 1725, p. 177 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9069/images/007703079_00385' },
+        { label: 'Suffolk County Probate Case 5355 — Dec. 16, 1726 Proof by Samuel Whitman, Goold & Loring (pp. 176, 178 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9069/images/007703079_00386' },
+        { label: 'Index to Probate Records of Suffolk County Vol. III p. 338 (1726 Zachariah #5355 & 1693 John #2012, Internet Archive)', url: 'https://archive.org/download/indextoprobatere03geor/indextoprobatere03geor.pdf#page=683' },
+        { label: 'Index to Probate Records of Suffolk County Vol. II p. 182 (1718 Abraham Jones #3968 Witness Lookup, Internet Archive)', url: 'https://archive.org/details/indextoprobatere02geor/page/n370/mode/1up' },
         { label: 'Vital Records of Hull, MA — Whitman Birth & Deaths (pp. 38, 75, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofhu00hull/vitalrecordsofhu00hull.pdf#page=42' },
         { label: 'Harvard College Book I (1668 Register — Zecharias Whitman, Colonial Society of Mass.)', url: 'https://www.colonialsociety.org/node/595' },
         { label: 'Massachusetts Bay Records IV pt. II p. 587 (May 7, 1673 Freeman) & Suffolk Deeds VIII/XIV (Internet Archive)', url: 'https://archive.org/download/recordsofgoverno42mass/recordsofgoverno42mass.pdf#page=602' },
-        { label: 'Diary of Samuel Sewall Vol. II, pp. 185–186 (Apr. 23, 1707 Weymouth Funeral, Internet Archive)', url: 'https://archive.org/download/samuel06sewa/samuel06sewa.pdf#page=333' }
+        { label: 'Diary of Samuel Sewall Vol. II, pp. 185–186 (Apr. 23, 1707 Weymouth Funeral, Internet Archive)', url: 'https://archive.org/download/samuel06sewa/samuel06sewa.pdf#page=333' },
+        { label: 'Lead — Diary of Samuel Sewall Vol. II p. 339 (Mar. 8, 1711/12 Heaven the best Country — No Mention of Whitman, Internet Archive)', url: 'https://archive.org/download/samuel06sewa/samuel06sewa.pdf#page=487' },
+        { label: 'Lead — Diary of Samuel Sewall Vol. I p. 459 (Sept. 17, 1697 Dedham Unnamed Mr. Whitman — Do Not Assign to Hull, Internet Archive)', url: 'https://archive.org/download/diasam05sewa/diasam05sewa.pdf#page=509' },
+        { label: 'Lead — Farnam (1889, pp. 17–19 — Hull Family Conflicts & 1722 Homestead Deed Lead, Internet Archive)', url: 'https://archive.org/download/historyofdescend01farn/historyofdescend01farn.pdf#page=59' }
       ],
-      chartNotes: '1670 marriage contract, 1673 freeman admission, 1668 Harvard register, and 1726 Hull VRs verify his career and marriage to Sarah Alcock; keep deacon-john-whitman-1602 -> zachariah-whitman-1644 and zachariah-whitman-1644 -> deacon-john-whitman-1688 as candidate-parent until original Milford/Suffolk probate files are examined.',
+      chartNotes: '1668 Harvard register, Sept. 1670 O.S. Dorchester ordination record, Oct. 1670 marriage contract, 1673 freeman admission, 1682 Sagamore Hill boundary, and Nov. 5, 1726 Hull/Dorchester death records lock his life. Suffolk Probate register readings (#2012 Weymouth 1685/92 naming son Zechariah; #5355 Hull 1725/26 naming son John & Stow/Assabath farm) directly bridge both generations in primary text — archive/visually inspect register scans & Stow deed of gift before upgrading deacon-john-whitman-1602 -> zachariah-whitman-1644 and zachariah-whitman-1644 -> deacon-john-whitman-1688 from candidate-parent (check Abraham Jones #3968 witness clause; do not assign 1697 Dedham Mr. Whitman).',
     },
 
     {
@@ -6708,7 +6747,12 @@
       tidbits: [
         {
           title: 'Roxbury Baptism (May 26, 1650 O.S.) & 1670/1673 Suffolk Deeds Proving Dr. John Alcock’s Daughter',
-          text: 'Roxbury Church Records (p. 119) record the May 26, 1650 O.S. baptism of Anna and Sarah, daughters of Mr. John Alcocke; Suffolk Deeds VI (Oct. 25, 1670) and VIII (Sept. 4, 1673) directly confirm Sarah Alcock, daughter of late Roxbury physician Dr. John Alcock, as married wife of Zachariah Whitman of Hull (and Sibley II p. 251 notes a gravestone fragment giving April 3, 1715, age 65, pending original inspection).',
+          text: 'Roxbury Church Records (p. 119) record the May 26, 1650 O.S. baptism of Anna and Sarah, daughters of Mr. John Alcocke; Suffolk Deeds VI (Oct. 25, 1670) and VIII (Sept. 4, 1673) directly confirm Sarah Alcock, daughter of late Roxbury physician Dr. John Alcock, as married wife of Zachariah Whitman of Hull (and Sibley II p. 251 notes a gravestone fragment giving April 3, 1715, age 65, pending original inspection — compare Farnam 1889 pp. 17–19).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Father Dr. John Alcocke’s May 10, 1666 Will: 1,000-Acre Assabath River Farm (Suffolk #444 / NEHGR XVI)',
+          text: 'William B. Trask’s abstract of Dr. John Alcocke of Roxbury’s May 10, 1666 will (NEHGR XVI Jan. 1862 pp. 57–58; Suffolk Book I fol. 526, Case #444, court acts May 1667 — separate from 1690 John Alcock administration in George I p. 10) names 8 children (George, John, Palgrave, Anna, Sarah, Mary, Elisabeth & Joanna) and explicitly devises "my farme at Assabath Riuer of 1000 acres wth the stok & Vttensills now vpon it to my three daughters Anna, Sarah & Mary as their portions" — explaining the Assabath/Stow farm later passed by Rev. Zachariah Whitman to son John. Note the April 1862 NEHGR p. 300 correction reading manuscripts custodian "Mr Mihills" as "Mr. Mitchell" (check original will before adopting gloss). Sister Anna Alcock & John Williams’s Jan. 22, 1669/70 marriage articles (Suffolk Deeds VI fols. 165–167) mention Anna as eldest daughter with four sisters collectively without naming Sarah or proving birth order/twin status.',
           confidence: 'verified'
         }
       ],
@@ -6720,6 +6764,15 @@
           type: 'birth',
           citation: 'Boston Record Commissioners Report Vol. 6, Roxbury Land and Church Records (1881), pp. 118–119 (Internet Archive)',
           notes: 'Records Month 3, Day 26 [May 26, 1650 O.S.] baptism of Anna and Sarah, daughters of Mr. John Alcocke (no birth date or twin claim stated).'
+        },
+        {
+          file: 'sources/sarah-alcock-1666-alcocke-will-nehgr.jpg',
+          thumb: 'sources/thumbs/sarah-alcock-1666-alcocke-will-nehgr.jpg',
+          title: 'Will of Dr. John Alcocke of Roxbury (Names Daughter Sarah & 1,000-Acre Assabath River Farm, May 10, 1666) — NEHGR XVI (p. 57)',
+          year: 1666,
+          type: 'vital',
+          citation: 'New England Historical and Genealogical Register, Vol. XVI (Jan. 1862), pp. 57–58 & Apr. 1862 p. 300 correction (abstracting Suffolk Probate Book I fol. 526, Case #444; Internet Archive)',
+          notes: 'Devises 1,000-acre Assabath River farm with stock & utensils to daughters Anna, Sarah & Mary (proved May 1667; p. 300 notes "Mr Mihills" was "Mr. Mitchell" — check original will; no original signature in printed abstract).'
         },
         {
           file: 'sources/whitman-alcock-1670-marriage-contract.pdf',
@@ -6740,10 +6793,14 @@
       ],
       sources: [
         { label: 'Boston Record Commissioners — Roxbury Church Records (pp. 118–119, May 26, 1650 O.S., Internet Archive)', url: 'https://archive.org/download/reportofrecordco06bost_0/reportofrecordco06bost_0.pdf#page=130' },
+        { label: 'NEHGR Vol. XVI (Jan. 1862 pp. 57–58 & Apr. 1862 p. 300 — Dr. John Alcocke May 10, 1666 Will Naming Daughter Sarah & Assabath Farm, Internet Archive)', url: 'https://archive.org/download/newenglandhistor016wate/newenglandhistor016wate.pdf#page=69' },
+        { label: 'Index to Probate Records of Suffolk County Vol. I p. 10 (1667 John Alcock #444 vs. 1690 Admin., Internet Archive)', url: 'https://archive.org/download/indextoprobatere01geor/indextoprobatere01geor.pdf#page=29' },
+        { label: 'Suffolk Deeds Liber VI, fols. 165–167 — Collateral Anna Alcock & John Williams Marriage Articles (Jan. 22, 1669/70, Sarah Unnamed, Internet Archive)', url: 'https://archive.org/download/suffolkdeeds06suff/suffolkdeeds06suff.pdf#page=186' },
         { label: 'Suffolk Deeds Liber VI (1670 Marriage Contract) & Liber VIII (1673 Release, Internet Archive)', url: 'https://archive.org/download/suffolkdeeds06suff/suffolkdeeds06suff.pdf#page=289' },
-        { label: 'Vital Records of Hull, MA — Whitman Birth & Deaths (pp. 38, 75, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofhu00hull/vitalrecordsofhu00hull.pdf#page=42' }
+        { label: 'Vital Records of Hull, MA — Whitman Birth & Deaths (pp. 38, 75, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofhu00hull/vitalrecordsofhu00hull.pdf#page=42' },
+        { label: 'Lead — Farnam (1889, pp. 17–19 — Hull Family & Sarah Gravestone Fragment Caveat, Internet Archive)', url: 'https://archive.org/download/historyofdescend01farn/historyofdescend01farn.pdf#page=59' }
       ],
-      chartNotes: '1650 Roxbury baptism and 1670/73 Suffolk Deeds verify Sarah Alcock’s parentage (Dr. John Alcock of Roxbury) and marriage to Rev. Zachariah Whitman; keep sarah-alcock -> deacon-john-whitman-1688 as candidate-parent pending Hull/Suffolk probate proof.',
+      chartNotes: '1650 Roxbury baptism, Dr. John Alcocke’s 1666 will (Suffolk #444 / NEHGR XVI pp. 57–58 devising the 1,000-acre Assabath River farm to Anna, Sarah & Mary), and 1670/73 Suffolk Deeds verify Sarah Alcock’s parentage and marriage to Rev. Zachariah Whitman (collateral 1669/70 Anna Alcock articles do not establish birth order or twin status). Keep sarah-alcock -> deacon-john-whitman-1688 as candidate-parent pending Hull/Stow deed or birth record explicitly naming Sarah as John’s mother.',
     },
 
     {
@@ -6762,13 +6819,18 @@
         'Farmington landowner, grand juror (Dec. 14, 1741 town meeting), and owner of the principal gristmill on the Farmington River near the first society meetinghouse (defending its dam before the Connecticut General Assembly in May 1760, Public Records XI pp. 428–429). His Oct. 25, 1773 will (Farmington Probate Book pp. 165–167; File 1513; unequivocally proved & inventoried Dec. 15, 1774 for £158 10s 4d, resolving the ambiguous 1775 loose endorsement) names wife Anne Hooker, sons Thomas H., Elnathan & Roger Jr. (executors), and daughters Sarah Levett, Mercy, Lucina Hooker, and Cynthia — directly proving his paternity of Lucina Hooker.',
       tidbits: [
         {
-          title: 'Oct. 25, 1773 Farmington Will & Dec. 15, 1774 Probate Prove Daughter Lucina Hooker',
-          text: 'Farmington Probate Book pp. 165–167 (File 1513) record Roger Hooker’s will naming wife Anne, sons Thomas H., Elnathan, and Roger Jr., and daughters Sarah [Levett], Mercy, Lucina Hooker, and Cynthia (£25 each within one year after age 18), with court approval and £158 10s 4d inventory unambiguously dated Dec. 15, 1774 — upgrading roger-hooker -> lucina-hooker to verified parent.',
+          title: 'Oct. 25, 1773 Loose Will (Flushing Patent, Tools & Daughter Lucina) & Dec. 15, 1774 Book Inventory',
+          text: 'Comparing Roger Hooker’s signed loose Oct. 25, 1773 will (Farmington File 1513, film 007628052 fr. 1419–1420) with court book pp. 165–167 recovers key details omitted by the clerk: wife Anne receives household goods she brought plus one cow; son Thomas H. Hooker and daughter "Sarah Levit wife of the Reverend Mr. Jonathan Levit" (clerk omitted husband; Dexter Yale II p. 544 gives Dec. 10, 1761 marriage without mother) share all right in "the town of Flushing in Col. Henry [Lidias] Patten" (compare Hill 1930 Lydius Otter Creek plan Township No. 32 — map neither names Roger nor establishes valid title); Elnathan receives husbandry tools separately before the residue with Roger Jr.; and Mercy, "[Sinah]" (book: Lucina), and "Synthia" (Cynthia) receive £25 each (no proof Roger penned body or Anne bore Lucina). Appraisers Noah Porter, Noah Hooker, and Isaac Gleason’s Dec. 15, 1774 inventory (fr. 1424) lists one Book of Accounts (4s), one Great Bible (11s), two smaller Bibles (1s 3d & 1s), and devotional works without naming any writer, edition, inscription, or later owner.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Named "Staff of My Age" in Judge John Hooker’s 1745 Will (Hartford #2827) & Secondary Leads',
+          text: 'In Hartford Probate Packet 2827 (film 007627713 fr. 980–985), Hon. John Hooker’s signed Sept. 6, 1745 will devises Great Meadow, Nortons Swamp, Dead Swamp rights, and husbandry tools "unto my Son Roger Hooker with whom I Now Dwell. who hath for some time been ye Staff of my age" and appoints him sole executor; on Apr. 1, 1746 Roger exhibited the Mar. 19, 1745/6 inventory (listing a "mr Thomas hooker book" at 12s) on oath (clerk record, no signature by Roger). Caveated secondary leads: Edward Hooker (1909, pp. xiii, 19–22, 39, 68–69) attributes an unlocated family Bible record & p. 21 appearance note on Judge John to Roger (Sarah’s mother disputed between pp. 39 & 68; English kinship unverified), and Hopkins (Kelloggs I #69 pp. 55, 58) styles Anna’s husband "Rev. Roger Hooker" without any ordination proof.',
           confidence: 'verified'
         },
         {
           title: 'Farmington Grand Juror (1741), Gristmill Petition (1760) & Barbour Namesake Separation (p. 250)',
-          text: 'Chosen grand juror Dec. 14, 1741 and protected in operating Farmington’s principal gristmill in May 1760 (CT Colony Records XI pp. 428–429); published Hartford probate abstracts (Manwaring III p. 573 & II pp. 402–404) identify Roger as sole executor of John Hooker Sr.’s Sept. 6, 1745 will. Farmington Barbour p. 250 distinguishes "Roger, s. John" born Sept. 7, 1710 (LR1 p. 5) from later namesakes: Roger, son of William (b. May 20, 1723 LR2 p. 87; d. Oct. 15, 1750 LR7 p. 540, predating the elder Roger’s 1773 will) and Roger, son of Roger (b. June 9, 1751 LR8 p. 5 — candidate for Roger Jr. in the 1773 will without proving link or mother); it also abstracts Roger & Mercy Hart’s Jan. 29, 1739/40 marriage (LR6 p. 27, father unnamed) and Mercy’s Aug. 27, 1745 death (age 26 wanting 2 days, LR7 p. 36). Neither p. 250 nor the 1773 will identifies Lucina’s mother.',
+          text: 'Chosen grand juror Dec. 14, 1741 and protected in operating Farmington’s principal gristmill in May 1760 (CT Colony Records XI pp. 428–429). Farmington Barbour p. 250 distinguishes "Roger, s. John" born Sept. 7, 1710 (LR1 p. 5) from later namesakes: Roger, son of William (b. May 20, 1723 LR2 p. 87; d. Oct. 15, 1750 LR7 p. 540, predating the elder Roger’s 1773 will) and Roger, son of Roger (b. June 9, 1751 LR8 p. 5 — candidate for Roger Jr. in the 1773 will without proving link or mother); it also abstracts Roger & Mercy Hart’s Jan. 29, 1739/40 marriage (LR6 p. 27, father unnamed) and Mercy’s Aug. 27, 1745 death (age 26 wanting 2 days, LR7 p. 36). Neither p. 250 nor the 1773 will identifies Lucina’s mother.',
           confidence: 'verified'
         }
       ],
@@ -6793,13 +6855,21 @@
         }
       ],
       sources: [
+        { label: 'Hartford Probate Packet 2827 — Signed Will of Hon. John Hooker Naming Son Roger "Staff of My Age" (Sept. 6, 1745, fr. 984 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627713_00984' },
+        { label: 'Hartford Probate Packet 2827 — Apr. 1, 1746 Inventory Return by Executor Roger Hooker (fr. 980–982 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627713_00981' },
+        { label: 'Farmington Probate File 1513 — Loose Signed Will of Roger Hooker (Oct. 25, 1773, Flushing Clause, fr. 1419–1420 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007628052_01419' },
+        { label: 'Farmington Probate File 1513 — Dec. 15, 1774 Inventory of Three Bibles & Account Book (fr. 1424 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007628052_01424' },
         { label: 'Farmington, CT Probate Book p. 165 — Will of Roger Hooker (Oct. 25, 1773 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627285_00098' },
         { label: 'Farmington, CT Probate Book pp. 166–167 — Probate Order (Dec. 15, 1774 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627285_00099' },
         { label: 'Barbour Collection, Farmington p. 250 (LR1 p. 5 Sept. 7, 1710 Birth & Namesake Rogers Index via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1062/images/VBMDUSACT1634_0012-0260' },
         { label: 'Public Records of the Colony of Connecticut Vol. XI, pp. 428–429 (May 1760 Gristmill Petition, Internet Archive)', url: 'https://archive.org/download/publicrecordsofc011conn/publicrecordsofc011conn.pdf#page=438' },
-        { label: 'Farmington Town Clerks (1741 Grand Juror, p. 57) & Manwaring Probate Digest Vol. III p. 573', url: 'https://archive.org/download/farmingtontowncl00hulb/farmingtontowncl00hulb.pdf#page=95' }
+        { label: 'Farmington Town Clerks (1741 Grand Juror, p. 57) & Manwaring Probate Digest Vol. III p. 573', url: 'https://archive.org/download/farmingtontowncl00hulb/farmingtontowncl00hulb.pdf#page=95' },
+        { label: 'Lead — W. H. Hill, Lydius Otter Creek Land Plan (VHS Dec. 1930, pp. 177–181 — Flushing Township No. 32 Context)', url: 'https://vermonthistory.org/journal/misc/LandMapOfJohnHenryLydius.pdf#page=3' },
+        { label: 'Lead — F. B. Dexter, Yale Graduates II pp. 543–545 (1896 — Daughter Sarah & Rev. Jonathan Leavitt, Internet Archive)', url: 'https://archive.org/download/biographicalsket22dext/biographicalsket22dext.pdf#page=283' },
+        { label: 'Lead — Edward Hooker (1909, pp. xiii, 19–22, 39, 68–69 — Unlocated Bible Attribution & Judge John Note, Internet Archive)', url: 'https://archive.org/download/descendantsofrev00hook/descendantsofrev00hook.pdf#page=21' },
+        { label: 'Lead — Timothy Hopkins, The Kelloggs I #69 pp. 55, 58 (Disputed "Rev." Title for Roger, Internet Archive)', url: 'https://archive.org/download/kelloggsinoldwor01hopk/kelloggsinoldwor01hopk.pdf#page=89' }
       ],
-      chartNotes: 'Farmington Probate Book pp. 165–167 prove roger-hooker -> lucina-hooker (verified parent); Barbour p. 250 separates Roger s. John (Sept. 7, 1710, LR1 p. 5) from William’s son (1723–50) and Roger’s son (1751) without identifying Lucina’s mother. Inspect original LR1 p. 5, LR6 p. 27, LR7 p. 36, LR8 p. 5 & the Sept. 6, 1745 Hartford will manuscript before upgrading hon-john-hooker -> roger-hooker from candidate-parent.',
+      chartNotes: 'Farmington Probate File 1513 (loose signed 1773 will + court book pp. 165–167) proves roger-hooker -> lucina-hooker (verified parent); Hartford Packet 2827 (Sept. 6, 1745 signed will calling Roger "my Son ... ye Staff of my age" + Apr. 1, 1746 executor oath) directly links him to Hon. John Hooker in primary text (archive/visually inspect fr. 980–985 & original LR1 p. 5 before upgrading hon-john-hooker -> roger-hooker from candidate-parent). Do not adopt unverified "Rev." title or unlocated 1909 Bible claims; check Elnathan & Roger Jr. estates for the 1774 Bibles/account book.',
     },
 
     {
@@ -6819,8 +6889,8 @@
         'Roger Hooker’s Oct. 25, 1773 Farmington will (Book p. 165; File 1513) names "my loving wife Anne Hooker," leaving her the household goods she brought with her, a cow, and life provisions. Frederic W. Bailey’s Wethersfield church transcription records Roger Hooker of Farmington marrying Anne Kellogg of Newington on July 30, 1747 (original Wethersfield register and Farmington birth records still needed to prove maternity of Lucina Hooker).',
       tidbits: [
         {
-          title: 'Named Wife "Anne Hooker" in Roger Hooker’s 1773 Will & 1747 Wethersfield Marriage Transcription',
-          text: 'Farmington Probate Book p. 165 confirms Roger’s wife Anne Hooker received the household furniture she brought to the marriage plus a cow; Bailey’s Wethersfield church transcription dates the marriage of Roger Hooker of Farmington & Anne Kellogg of Newington to July 30, 1747 without naming children.',
+          title: 'Named Wife "Anne Hooker" in Roger Hooker’s 1773 Will & Kellogg Probate Lookup Leads',
+          text: 'Both Roger Hooker’s loose signed Oct. 25, 1773 will (File 1513, fr. 1419) and court register p. 165 confirm wife Anne Hooker received the household goods she brought to the marriage plus one cow without stating her maiden name or which children she bore. Bailey’s Wethersfield church transcription dates the marriage of Roger Hooker of Farmington & Anne Kellogg of Newington to July 30, 1747. Hopkins (The Kelloggs I #69 pp. 55, 58) points to Capt. Martin Kellogg’s reported Oct. 7, 1753 will (mentioning all children & leaving a silver-hilted sword to Martin, listing Anna #279 and styling Roger "Rev." without ordination proof — check elder Martin’s Hartford probate & signed receipts; note Edward Hooker 1909 pp. 39 & 68–69 disagree on daughter Sarah’s mother).',
           confidence: 'strong-lead'
         }
       ],
@@ -6836,11 +6906,12 @@
         }
       ],
       sources: [
+        { label: 'Farmington Probate File 1513 — Loose Signed Will of Roger Hooker (Oct. 25, 1773, fr. 1419 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007628052_01419' },
         { label: 'Farmington, CT Probate Book p. 165 — Will of Roger Hooker (Oct. 25, 1773 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627285_00098' },
-        { label: 'Edward Hooker, The Descendants of Rev. Thomas Hooker (1909)', url: 'https://archive.org/' },
-        { label: 'Timothy Hopkins, The Kelloggs in the Old World and the New (1903)', url: 'https://archive.org/' }
+        { label: 'Lead — Edward Hooker, The Descendants of Rev. Thomas Hooker (1909, pp. 39, 68–69 — Sarah’s Mother Disputed, Internet Archive)', url: 'https://archive.org/download/descendantsofrev00hook/descendantsofrev00hook.pdf#page=21' },
+        { label: 'Lead — Timothy Hopkins, The Kelloggs I #69 pp. 55, 58 (Capt. Martin Kellogg Oct. 7, 1753 Will Lead & Child #279, Internet Archive)', url: 'https://archive.org/download/kelloggsinoldwor01hopk/kelloggsinoldwor01hopk.pdf#page=89' }
       ],
-      chartNotes: 'Roger Hooker’s will names wife Anne without stating her maiden name or explicitly assigning Lucina to her; keep anna-kellogg -> lucina-hooker as candidate-parent pending Farmington birth/baptism register.',
+      chartNotes: 'Roger Hooker’s loose 1773 will and court register name wife Anne without stating her maiden name or explicitly assigning Lucina to her; check Capt. Martin Kellogg’s Oct. 7, 1753 Hartford probate (for receipts naming Anna Hooker) & Farmington birth/baptism registers before upgrading anna-kellogg -> lucina-hooker from candidate-parent.',
     },
 
     // -----------------------------------------------------------------------
@@ -6870,6 +6941,11 @@
           title: 'Massachusetts Bay Freeman (Mar. 13, 1638/39) & Weymouth/Braintree Suffolk Deeds (1648–85)',
           text: 'A matching John Whiteman took the freeman’s oath Mar. 13, 1638/39 (Records I p. 375), Weymouth VRs II pp. 218–219 list children Mary, Thomas, and Elizabeth of "Ensign Whitman" marrying 1656–57, and Suffolk Deeds III/I/XIII trace John Whitman of Weymouth from 1648 to 1685 (marking "W").',
           confidence: 'verified'
+        },
+        {
+          title: 'Mar. 9, 1685 Will, Dec. 26, 1692 Inventory & Mar. 1692/3 Probate Grant (Suffolk Case #2012)',
+          text: 'Suffolk Probate Case 2012 (film 007703074 fr. 83–84, pp. 140–143; indexed George III p. 338) records "John Whitman of Weymouth" executing his will Mar. 9, 1685 (no double year; register copy "John Whitman and a Seale," not autograph; witnesses William Chard, Joseph Dyar, Thomas Bicknell): confirming gifts to eldest son Thomas & Pond Lot halves to Thomas & John, giving dwelling/barn/orchards to Abijah, thanking Elizabeth Green for "her great and good Service and attendance upon me in the time of my long Sickness" (flock bed, 2 kettles, 2 cows + gifts to grandchildren Joseph & Elizabeth Green), noting unnamed wife’s bed willed to Sarah, and directing money in "my Son Zechariah Whitmans hand" divided among daughters Sarah, Mary Pratt, Hannah French’s children, and daughter King — with residue over £20 and remaining movables to Zechariah (town unspecified). The Dec. 26, 1692 inventory of "Deacon John Whitman of Weymouth" (£495 8s 6d; appraised by John Holbrook, James Lovel Sen., William Chard) opens with "wearing apparel and Cash in the Custody of Mr Zechariah Whitman" (£22 14s combined — no separate cash figure) and includes "In bookes of Divinity" (9s, no titles). Proved Mar. 16, 1692/3 before William Stoughton (Abijah sworn to inventory); commission dated Mar. 17, 1692/3 to son Abijah reserving power for brother John (no proof John later qualified).',
+          confidence: 'verified'
         }
       ],
       documents: [
@@ -6894,9 +6970,12 @@
         { label: 'Massachusetts Bay Colony Records Vol. II, pp. 96–98, 167 (1645–46 Weymouth Ensign, Internet Archive)', url: 'https://archive.org/download/cu31924091024582/cu31924091024582.pdf#page=117' },
         { label: 'Massachusetts Bay Colony Records Vol. V, p. 306 (Mar. 16, 1680/81 Discharge, Internet Archive)', url: 'https://archive.org/download/recordsofgoverno05mass/recordsofgoverno05mass.pdf#page=324' },
         { label: 'Suffolk Deeds I/III/XIII (1648, 1649 & 1685 Weymouth/Braintree Deeds, Internet Archive)', url: 'https://archive.org/download/suffolkdeeds10suff/suffolkdeeds10suff.pdf#page=491' },
-        { label: 'Weymouth Vital Records Vol. II, pp. 218–219 (Ensign Whitman’s Children, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofwe02weym/vitalrecordsofwe02weym.pdf#page=224' }
+        { label: 'Weymouth Vital Records Vol. II, pp. 218–219 (Ensign Whitman’s Children, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofwe02weym/vitalrecordsofwe02weym.pdf#page=224' },
+        { label: 'Suffolk County Probate Case 2012 — Mar. 9, 1685 Will & Mar. 17, 1692/3 Grant Naming Son Zechariah (pp. 140–142 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9069/images/007703074_00083' },
+        { label: 'Suffolk County Probate Case 2012 — Dec. 26, 1692 Inventory of Deacon John Whitman of Weymouth (pp. 142–143 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9069/images/007703074_00084' },
+        { label: 'Index to Probate Records of Suffolk County Vol. III p. 338 (1693 John #2012 & 1726 Zachariah #5355, Internet Archive)', url: 'https://archive.org/download/indextoprobatere03geor/indextoprobatere03geor.pdf#page=683' }
       ],
-      chartNotes: '1645–1680/81 Massachusetts Bay records verify his Weymouth ensigncy and civil office; keep deacon-john-whitman-1602 -> zachariah-whitman-1644 as candidate-parent pending original 1685/1692 Suffolk probate will of Deacon John Whitman.',
+      chartNotes: '1645–1680/81 Massachusetts Bay records verify his Weymouth ensigncy and civil office; Suffolk Probate Case 2012 (Mar. 9, 1685 will, Dec. 26, 1692 inventory styling him "Deacon John Whitman of Weymouth" with apparel & cash in "Mr Zechariah Whitman"’s custody, and Mar. 16/17, 1692/3 probate) directly confirms both his deacon title and son Zechariah in primary text (register copy, town unspecified — archive/visually inspect fr. 83–84 before upgrading deacon-john-whitman-1602 -> zachariah-whitman-1644 from candidate-parent).',
     },
 
     {
@@ -6923,6 +7002,11 @@
           title: 'Capt. John Stanly’s 1705/06 Will, 1724 Signatures & Farmington Barbour Index References (pp. 249–250)',
           text: 'Hartford Probate Register p. 162 (Apr. 24, 1705 will of Capt. John Stanly, d. Dec. 19, 1706) explicitly names "my Sonn in Law John Hooker" and daughter "Abiegail Hooker," and Hartford File #3940 (Apr. 24, 1724 will of Joseph North Sr.) preserves the original signatures "John Hooker Senr" and "Abigail Hooker Senr" (sworn Feb. 1730/31 before John Hooker, Assistant). Farmington Barbour p. 249 cites two Feb. 20, 1664/5 birth references favoring Feb. 20 over Hopkins’s Feb. 10 ("John, s. Samuell," LR1 p. 2; "John, [s. Rev. Samuel & Mary (d. Capt. Thomas WILLETT)]," LR3 p. 553 — compare original books before treating the two refs as independent or bracketed parentage as original), marriage to "Abigall STANLEY" Nov. 24, 1687 (LR1 p. 5, also citing son Roger b. Sept. 7, 1710 on p. 250 alongside two distinct younger Johns, sons of John), and death Feb. 21, 1745/6 aged 82 (LR7 p. 36; matching his Sept. 6, 1745 will proved Apr. 1, 1746).',
           confidence: 'verified'
+        },
+        {
+          title: 'Sept. 6, 1745 Signed Will, Mar. 1746 Proof & Apr. 1, 1746 Inventory (Hartford Packet #2827)',
+          text: 'Hartford Probate District Packet 2827 (film 007627713 fr. 979–985) preserves Hon. John Hooker’s signed Sept. 6, 1745 will (fr. 984; opening dates will to 1745 despite combined index date; signed "John Hooker Senr" beside dark seal, body hand unattributed), devising Great Meadow, Nortons Swamp, Dead Swamp rights, and husbandry tools "unto my Son Roger Hooker with whom I Now Dwell. who hath for some time been ye Staff of my age," appointing Roger sole executor, and naming sons Hezekiah, John, Joseph and daughters Abigail Hart, Mary Hart, Sarah Strong, and Ruth Strong (Abigail here is a daughter — Roger’s mother unnamed). On the reverse (fr. 985, styling him John Hooker Esq.), witnesses William Judd, Timothy Hart, and David Porter swore to execution in March 1746 before Justice Asahel Strong (filed Apr. 1, 1746). The Mar. 19, 1745/6 inventory (fr. 980–982, exhibited on oath by Roger Hooker Apr. 1, 1746) lists a large Bible, concordance, "mr Thomas hooker book" (12s — leaves open author vs. association; no title, edition, or manuscript claim), and £16 1s 8d other books (subtotal £20 18s 8d). Compare Edward Hooker (1909 p. 21) quoting an unlocated appearance note on Judge John under Roger’s name.',
+          confidence: 'verified'
         }
       ],
       documents: [
@@ -6948,12 +7032,16 @@
       sources: [
         { label: 'Hartford Probate Register p. 162 — Will of Capt. John Stanly (1705–07 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627224_00114' },
         { label: 'Hartford Probate File 3940 — Autograph Signatures of John & Abigail Hooker Senr (1724 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627852_00187' },
+        { label: 'Hartford Probate Packet 2827 — Signed Will of John Hooker Senr Naming Son Roger (Sept. 6, 1745, fr. 984 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627713_00984' },
+        { label: 'Hartford Probate Packet 2827 — March 1746 Sworn Witness Proof on Will Verso (fr. 985 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627713_00985' },
+        { label: 'Hartford Probate Packet 2827 — Mar. 19, 1745/6 Inventory ("mr Thomas hooker book" & Roger’s Apr. 1, 1746 Oath, fr. 980–982 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627713_00981' },
         { label: 'Barbour Collection, Farmington p. 249 (LR1 pp. 2 & 5, LR3 p. 553, LR7 p. 36 — Birth, 1687 Marriage & 1745/6 Death Index via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1062/images/VBMDUSACT1634_0012-0259' },
         { label: 'Barbour Collection, Farmington p. 250 (LR1 p. 5 — Son Roger Hooker Sept. 7, 1710 Index via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1062/images/VBMDUSACT1634_0012-0260' },
         { label: 'Public Records of the Colony of Connecticut Vol. VI, pp. 367–375 (1723–25 Superior Court) & Vol. VII (1726–32)', url: 'https://archive.org/download/publicrecordsofc006conn/publicrecordsofc006conn.pdf#page=375' },
-        { label: 'Public Records of the Colony of Connecticut Vols. V–VI (Six House Speaker Sessions, 1713–20)', url: 'https://archive.org/download/publicrecordsofc005conn/publicrecordsofc005conn.pdf#page=405' }
+        { label: 'Public Records of the Colony of Connecticut Vols. V–VI (Six House Speaker Sessions, 1713–20)', url: 'https://archive.org/download/publicrecordsofc005conn/publicrecordsofc005conn.pdf#page=405' },
+        { label: 'Lead — Edward Hooker (1909, p. 21 — Quoted Appearance Note on Judge John Attributed to Roger, Unlocated Original, Internet Archive)', url: 'https://archive.org/download/descendantsofrev00hook/descendantsofrev00hook.pdf#page=21' }
       ],
-      chartNotes: 'Corrected Superior Court tenure to 1723–31 (May 1732 lists him as Assistant only) and preserved Old Style dual dates (Feb. 20, 1664/5 birth vs. Kellogg Feb. 10; Feb. 21, 1745/6 death age 82 on Barbour p. 249 / LR7 p. 36 matching Sept. 6, 1745 will proved Apr. 1, 1746). Inspect original LR1 pp. 2 & 5, LR3 p. 553, LR7 p. 36, and the 1698 & 1745 probate manuscripts before upgrading parent/child edges from candidate-parent (check bracketed parentage in Barbour LR3 p. 553).',
+      chartNotes: 'Corrected Superior Court tenure to 1723–31 (May 1732 lists him as Assistant only) and preserved Old Style dual dates (Feb. 20, 1664/5 birth vs. Kellogg Feb. 10; Feb. 21, 1745/6 death age 82 on Barbour p. 249 / LR7 p. 36). Hartford Packet 2827 (Sept. 6, 1745 signed will calling Roger "my Son ... ye Staff of my age", Mar. 1746 witness proof, Apr. 1, 1746 executor oath) directly documents his paternity of Roger in primary text — archive/visually inspect fr. 980–985 & original 1698 probate + LR1/LR3 before upgrading parent/child edges from candidate-parent.',
     },
 
     {
@@ -10681,6 +10769,28 @@
         'Target Provision (p. 306): Empowers "...John Whitman of Stow in like manner to Assemble & Convene the Grantees or proprietors of the Township Number Six; lying in the line of Towns between the Rivers of Connecticutt & Merrimack" (editorial fn. 1 on p. 307 identifies No. 6 as Henniker, New Hampshire)',
         'Surname Variant Caveat (Ch. 230, p. 226): Earlier Jan. 15, 1735/36 resolve prints "John Whitcomb Esqr &c" with fn. 2 noting "Whitman" in State Library copy of Council XVI, 276 (do not silently merge without original)',
         'Audit Caveat: Legislative convening authority proves neither that Whitman held a meeting, nor personal military service, nor settlement in Township No. 6 (compare posthumous Feb. 24, 1774 Ch. 121 replacement resolve p. 770).'
+      ].join('\n')
+    },
+    'sources/zachariah-whitman-1670-dorchester-ordination-p63.jpg': {
+      sourceUrl: 'https://archive.org/download/recordsoffirstch00first/recordsoffirstch00first.pdf#page=95',
+      transcript: [
+        '### RECORDS OF THE FIRST CHURCH AT DORCHESTER (1891, P. 63 [87] — SEPT. 1670 O.S.)',
+        'Publication: Records of the First Church at Dorchester, in New England, 1636–1734 (Boston: George H. Ellis, 1891; transcr. Rev. Charles H. Pope), p. 63 [87], PDF p. 95',
+        'Sept. 11, 1670 O.S. Entry: "The 11 (7) 70 ther was a letter read to ye Church wch Came from Hull expressing ther intent to enter into Church state & ordaining (the Revd mr Whitman &) some officer or officers besides as also ther desier that or Church would send some messengers to assist & hold out ye right hand of ffellowship unto them ye day appointed is ye 13th this Instant : ye Church desiered Mr Stoughton to be one and Elder Humphry for ye other."',
+        'Sept. 18, 1670 O.S. Report: "The 18 7 70 after ye Evening exersiz ye Elder declared to ye Church ye return of ther messadg to Hull Viz that ther was a Church gathered & a teaching officer & a rulling elder ordained & eleven p’sons in all entered into Covenant at that time"',
+        'Companion Death Notice (p. 238 [244]): "The Revd mr Zech. Whitman of Hull Aged 82 yr deceased Nov. 5. 1726 Vir Pius, Humilis orthodoxus, Utilissimus."',
+        'Audit Caveat: Month 7 under March-based Old Style reckoning is September (confirmed on p. 62), weighing against an October date; minutes supply neither a signature nor the Hull letter’s author.'
+      ].join('\n')
+    },
+    'sources/sarah-alcock-1666-alcocke-will-nehgr.jpg': {
+      sourceUrl: 'https://archive.org/download/newenglandhistor016wate/newenglandhistor016wate.pdf#page=69',
+      transcript: [
+        '### NEW ENGLAND HISTORICAL AND GENEALOGICAL REGISTER VOL. XVI (JAN. 1862, P. 57)',
+        'Publication: William B. Trask, "Abstracts of Early Wills," NEHGR Vol. XVI (Jan. 1862), pp. 57–58 & Apr. 1862 p. 300 correction (abstracting Suffolk Probate Book I fol. 526, Case #444)',
+        'Testator & Eight Children: "I, John Alcocke, of Roxbury... bequeath all my Estate... to my 8 children, George, John, Pagraue [Palgrave], Anna, Sarah, Mary, Elisabeth & Joanna, my eldest to haue a double portion & the Rest part & part alike"',
+        'Assabath River Farm Clause: "only as my wife desired so I doe bequeath my farme at Assabath Riuer of 1000 acres wth the stok & Vttensills now vpon it to my three daughters Anna, Sarah & Mary as their portions"',
+        'Books, Mother & Execution (pp. 57–58): Directs books & manuscripts for two scholar sons left with "Mr Mihills" (Apr. 1862 p. 300 correction reads "Mr. Mitchell," though original reads Mihill), gives £5/yr + 3 pieces of plate to "my deare mother Pagraue"; dated May 10, 1666, witnessed by William Parke & Elisha Cooke (deposed May 4, 1667; Danforth & Dennison disclaimers May 2 & 22, 1667)',
+        'Audit Caveat: Printed 1862 abstract with first-person clauses and no original signature; inspect Suffolk Case #444 original before adopting the 1862 "Mitchell" gloss.'
       ].join('\n')
     }
   };

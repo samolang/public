@@ -4450,11 +4450,11 @@
       status: 'strong-lead',
       tagline: 'Son Richard in John Herring’s 1773 will; co-petitioner with John Devane in 1788 NC Assembly journals',
       summary:
-        'Named son Richard Herring in John Herring’s Oct. 23, 1773 New Hanover County will (proved Apr. 1774, bequeathing a feather bed and enslaved woman Sally; brother John sole executor). Printed 1788 North Carolina General Assembly records (State Records of NC XXI, pp. 108, 168–169, 177, 436) name John Devane and Richard Herring as co-petitioners regarding the Revolutionary Black River gun works (linking their report to Tim. Bloodworth) — though neither surviving printed journal supplies an autograph, and linking the 1773 will legatee conclusively to the 1776 gun-works petitioner and 1785/1802 Lisbon commissioner still requires original deed and probate proof.',
+        'Named son Richard Herring in John Herring’s loose signed Oct. 23, 1773 New Hanover County original will (Ancestry film 007640033 fr. 884–885; proved Apr. 1774 fr. 886, bequeathing enslaved woman Sally and a feather bed; brother John sole executor; testator signed "John Herring" with no Junior suffix, without naming Richard’s mother). Printed 1788 North Carolina General Assembly records (State Records of NC XXI, pp. 108, 168–169, 177, 436) name John Devane and Richard Herring as co-petitioners regarding the Revolutionary Black River gun works (linking their report to Tim. Bloodworth) — though neither surviving printed journal supplies an autograph, and linking the 1773 will legatee conclusively to the 1776 gun-works petitioner and 1785/1802 Lisbon commissioner still requires original deed and probate proof.',
       tidbits: [
         {
-          title: 'Named Son in John Herring’s 1773/1774 New Hanover County Will',
-          text: 'John Herring’s will (dated October 23, 1773; proved April Court 1774) explicitly names son Richard Herring alongside executor-son John and daughters Sarah Treadwell and Martha Hawes; linking this Richard conclusively to the 1776 gun factory (NC Marker I-44) and 1784/1785 Sampson County commissions requires corroborating land and estate records.',
+          title: 'Named Son in John Herring’s Loose Signed Oct. 23, 1773 / Apr. 1774 New Hanover Will',
+          text: 'Direct inspection of the loose signed original will behind the FamilySearch typescript (New Hanover loose wills, film 007640033 fr. 884–885, proved Apr. Court 1774 fr. 886) confirms testator "John Herring" (separate hand beside circular seal; no Junior suffix) bequeathed enslaved woman Sally and a feather bed to son Richard Herring alongside sole executor-son John and daughters Sarah Treadwell and Martha Hawes. The manuscript does not identify Richard’s mother (or Rebecca’s parents), and linking this legatee conclusively to the 1776 gun factory (NC Marker I-44) and 1784/1785 Sampson County commissions still requires corroborating land and estate records.',
           confidence: 'verified'
         },
         {
@@ -4471,7 +4471,7 @@
           year: 1774,
           type: 'probate',
           citation: 'North Carolina, Wills and Probate Records — New Hanover County (Oct. 23, 1773 / Apr. 1774, FamilySearch)',
-          notes: 'Typed copy naming a son Richard. The testator’s son John is the sole executor.'
+          notes: 'Typed copy of the loose signed Oct. 23, 1773 original will (Ancestry film 007640033 fr. 884–885, proved Apr. 1774 fr. 886) naming son Richard (enslaved woman Sally & feather bed) with brother John as sole executor; neither names Richard’s mother.'
         },
         {
           file: 'sources/richard-herring-1788-nc-house-petition-p108.jpg',
@@ -4493,12 +4493,13 @@
         }
       ],
       chartNotes:
-        'The 1773/1774 will does not identify Richard’s mother, wife, or son. The 1788 NC Assembly minutes (SRNC XXI pp. 108, 168–169, 177, 436; manuscript clerk’s journals GA.HRJ.66.27.005 fr. 348, 531–532, 555, 599 & GA.SJ.66.28.006 fr. 260, 426) document co-petitioner Richard Herring with John Devane (no autograph or separate petition yet located), while Oct. 31, 1832 New Hanover Superior Court testimony by James Devane & James Lee (SRNC XV pp. 784–789, NC Marker I-44 context) recalls the June 1776 Black River public gun works WITHOUT naming Richard Herring. Deed-abstract index leads (abstracts only — no verified signatures or wife’s name): Sampson DB 12 p. 4 (Jan. 25, 1802, Richard as Lisbon commissioner to Enoch Herring, lot 48, 30s; cf. Dec. 29, 1785 Lisburn Act ch. LXI, SRNC XXIV p. 776), DB 14 p. 283 & DB 12 p. 307 (July 22, 1803, David Dodd indexed as "only surviving town commissioner" — verify original, cannot fix death date!), and Jan. 22, 1802 Black River father-to-son gifts (DB 11 p. 524 to Enoch 120a, DB 11 p. 546 to Gabriel 598a, DB 12 p. 5 to Stephen 137a; cf. DB 12 p. 21 for John same date & patents NH 1596/1597/2080, Sampson 251). Collateral leads: 1820 Sampson pp. 282–283 (M33/85 #page=214: Stephen, Enoch, Gabriel Herring + Treadwell, no relationships stated); two uninspected NC DAR Bible citations for Gabriel Herring & Jannet Andres (V268 p. 28, V178 p. 37) and Pender County’s W. Dallas Herring Collection.',
+        'Neither the FamilySearch typescript nor the loose signed Oct. 23, 1773 original New Hanover will (film 007640033 fr. 884–885; no Junior suffix on testator’s signature) identifies Richard’s mother, wife, or son. The 1788 NC Assembly minutes (SRNC XXI pp. 108, 168–169, 177, 436; manuscript clerk’s journals GA.HRJ.66.27.005 fr. 348, 531–532, 555, 599 & GA.SJ.66.28.006 fr. 260, 426) document co-petitioner Richard Herring with John Devane (no autograph or separate petition yet located), while Oct. 31, 1832 New Hanover Superior Court testimony by James Devane & James Lee (SRNC XV pp. 784–789, NC Marker I-44 context) recalls the June 1776 Black River public gun works WITHOUT naming Richard Herring. Deed-abstract index leads (abstracts only — no verified signatures or wife’s name): Sampson DB 12 p. 4 (Jan. 25, 1802, Richard as Lisbon commissioner to Enoch Herring, lot 48, 30s; cf. Dec. 29, 1785 Lisburn Act ch. LXI, SRNC XXIV p. 776), DB 14 p. 283 & DB 12 p. 307 (July 22, 1803, David Dodd indexed as "only surviving town commissioner" — verify original, cannot fix death date!), and Jan. 22, 1802 Black River father-to-son gifts (DB 11 p. 524 to Enoch 120a, DB 11 p. 546 to Gabriel 598a, DB 12 p. 5 to Stephen 137a; cf. DB 12 p. 21 for John same date & patents NH 1596/1597/2080, Sampson 251). Collateral leads: 1820 Sampson pp. 282–283 (M33/85 #page=214: Stephen, Enoch, Gabriel Herring + Treadwell, no relationships stated); two uninspected NC DAR Bible citations for Gabriel Herring & Jannet Andres (V268 p. 28, V178 p. 37) and Pender County’s W. Dallas Herring Collection.',
       nextLookups: [
         'Search NC State Archives loose 1788 General Assembly petitions/committee papers (Nov. 26 & Dec. 5, 1788 under Herring, Devane, Tim. Bloodworth & Thomas Person) and inspect manuscript images for the 7 clerk’s journal pages (GA.HRJ.66.27.005 fr. 348, 531–532, 555, 599; GA.SJ.66.28.006 fr. 260, 426).',
         'Pull original Sampson deeds DB 11 pp. 524, 546, DB 12 pp. 4, 5, 21, 307, DB 14 p. 283 (executed Lisbon lot 48 certificate/plat, wife dower release, Dodd "surviving commissioner" wording), original 1765/1774 Thomas Devane will, NC Marker I-44 photo, Richard’s 1802/1803 probate records, NC DAR Gabriel Herring Bible copies (V268 p. 28; V178 p. 37), and Pender Library’s W. Dallas Herring Collection.'
       ],
       sources: [
+        { label: 'New Hanover County Original Loose Will — John Herring (Oct. 23, 1773, film 007640033 fr. 884–885, Ancestry 9061 rec. 998163)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640033_00885' },
         { label: 'FamilySearch — John Herring Last Will & Testament (Oct. 23, 1773 / Apr. 1774, New Hanover Co., NC)', url: 'https://www.familysearch.org/ark:/61903/3:1:3QHJ-1QMB-X99M' },
         { label: 'State Records of North Carolina, Vol. XXI — NC House Referral & Concurrence on Devane & Herring Petition (Nov. 26 & Dec. 5, 1788, pp. 106–108, 177, Internet Archive)', url: 'https://archive.org/details/cu31924032284113/page/n119/mode/1up' },
         { label: 'State Records of North Carolina, Vol. XXI — Memorandum of Legislative Papers ("Rept. J. Devane & R. Herring, Tim. Bloodworth", pp. 434–436, Internet Archive)', url: 'https://archive.org/details/cu31924032284113/page/n447/mode/1up' },
@@ -4755,13 +4756,23 @@
       branch: 'herring',
       generation: 9,
       status: 'strong-lead',
-      tagline: 'New Hanover testator (1773/74) & Craven County husband of Cornelius Lofton’s daughter Rebeckah (1743 deed)',
+      tagline: 'New Hanover testator (loose signed 1773 will, Apr. 1774 proof, July & Oct. 1774 inventories) & 1743 Craven deed husband of Rebeckah Lofton',
       summary:
-        'A December 19, 1743 Craven County deed of gift (Book 2, p. 392, proved Dec. 22, 1743) names planter "John Herring" of Craven County as husband of Cornelius Lofton’s dearly beloved daughter "Rebeckah Herring." Thirty years later, planter John Herring of New Hanover County signed his will October 23, 1773 (proved April Court 1774), naming wife Rebecca, sons Richard and sole executor John, and daughters Sarah Treadwell and Martha Hawes. Neither document adds a "Jr." suffix or states explicitly that the 1743 Craven couple and 1773 New Hanover testator were identical.',
+        'A December 19, 1743 Craven County deed of gift (Book 2, p. 392, proved Dec. 22, 1743) names planter "John Herring" of Craven County as husband of Cornelius Lofton’s dearly beloved daughter "Rebeckah Herring." Thirty years later, planter John Herring of New Hanover County executed his loose signed original will on October 23, 1773 (film 007640033 fr. 884–885; proved on witness Petti[c]rew Moore’s oath at April Court 1774 fr. 886), naming wife Rebecca (lifetime maintenance & estate-division deferral), sons Richard and sole executor John, and daughters Sarah Treadwell and Martha Hawes. Executor John returned inventories at July Court 1774 (film 007686769 fr. 1831–1832) and October Court 1774 (fr. 1833–1835, heading styling deceased "John Herring Senr Decd" — a local father/son distinction that cannot settle who appeared as "Junior" in earlier Bertie/Craven records or bridge the 1743 Craven and 1773 New Hanover couples).',
       tidbits: [
         {
-          title: 'Dec. 19, 1743 Craven County Deed & Oct. 23, 1773 New Hanover Will',
-          text: 'Craven County Deed Book 2, p. 392 (Dec. 19, 1743, proved Dec. 22, 1743) records Cornelius Lofton’s gift of an enslaved girl named Dido to his dearly beloved daughter Rebeckah Herring, wife of planter John Herring. New Hanover County’s Oct. 23, 1773 will (proved Apr. 1774) names wife Rebecca, sons Richard and executor John, and daughters Sarah Treadwell and Martha Hawes; bridging the 1743 Craven couple conclusively to the 1773 New Hanover testator still merits land-transfer tracking.',
+          title: 'Loose Signed Oct. 23, 1773 Original Will & Apr. 1774 Proof (New Hanover film 007640033 fr. 884–886)',
+          text: 'The loose original will behind the FamilySearch typescript (1774 jacket fr. 884, signed will fr. 885, Ancestry rec. 998163) carries a separate signature "John Herring" with flourish beside a circular seal (NO Junior suffix; body penman unattributed despite "Simple Plain meaning of the words By me Spoken") and three distinct witness subscriptions: approximate "Petticrew Moore", "Thomas Tuff" [or Luff], and "Niclas Richards". Bequests go to son Richard (enslaved woman Sally & feather bed), Sarah Treadwell (feather bed), Martha Hawes (enslaved man looking like Jack Paddy [2nd word uncertain] & feather bed), wife Rebecca Herring (lifetime maintenance, restricting division "Dureing the Naturall Lifetime of my wife Rebecca Herring if it Pleaseth God that She Should live Longer than I, and at her Death and not till then" — contingency only, giving no death date), and sole executor-son John (four enslaved people — woman crossed by fold + descendants, Isaac, Ben [uncertain], Jack — plus lands without metes/bounds, livestock, tools, bonds, deeds; neither Dick nor Dido clearly shown). Verso (fr. 886, Clerk apparent Wm London) records New Hanover April Court 1774 proof on oath of subscribing witness "Petti[c]rew Moore" and executor John Herring’s qualification, plus an inverted recording note directing to Book C p. 143 by order of court at probable Sept. Term 1845.',
+          confidence: 'verified'
+        },
+        {
+          title: 'July & October 1774 New Hanover Executor Inventories (film 007686769 fr. 1831–1835)',
+          text: 'Two 1774 New Hanover estate returns signed and sworn by executor John Herring (Ancestry rec. 2456520; NO signature attributed to the deceased) detail the estate: (1) July Court 1774 first inventory (fr. 1831–1832 — note Ancestry’s search index misdates this as "July 1776" and opens on fr. 1830, the end of an 1852 James Herring file) lists 6 unnamed enslaved people (matching the will’s count of six), 50 cattle, 30+ hogs, 2 mares & 1 horse, 6 feather beds, pewter, desk, 2 chests, 11 sheep, cart, canoe, flat, tools, guns, and hand mill; (2) October 6, 1774 schedule returned at October Court 1774 (fr. 1833–1835, overlapping fold comprising one table) styles deceased "John Herring Senr Decd" and lists 6 unnamed enslaved people, 6 beds/furniture, ~60 cattle, ~70 hogs, 5 bedsteads, 2 chests, desk, 2 tables, 9 chairs, boat, flat, cart, tools, 11 sheep, linen wheel, looking glass, and traps (do NOT add the July and October counts together; neither names Rebecca or proves distribution, and fr. 1836 begins an unrelated 1789 Elizabeth Herring bond). Calling him "Senr" locally beside executor-son John cannot establish which man appeared as Junior in earlier Bertie/Craven records or equate him with the 1763 St. James parish John Herring.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Dec. 19, 1743 Craven County Deed of Gift (Cornelius Lofton to Daughter Rebeckah Herring)',
+          text: 'Craven County Deed Book 2, p. 392 (Dec. 19, 1743, proved Dec. 22, 1743) records Cornelius Lofton’s gift of enslaved girl Dido to his dearly beloved daughter Rebeckah Herring, wife of planter John Herring. Neither the 1743 Craven deed nor the 1773 New Hanover will bridges the two couples directly, and the conflicting 1768 Loftin estate account payment still requires reconciliation.',
           confidence: 'verified'
         }
       ],
@@ -4782,14 +4793,21 @@
           year: 1774,
           type: 'probate',
           citation: 'North Carolina, Wills and Probate Records — New Hanover County (Oct. 23, 1773 / Apr. 1774, FamilySearch)',
-          notes: 'Typed copy naming a son Richard. The testator’s son John is the sole executor.'
+          notes: 'Typed copy of the loose signed Oct. 23, 1773 original will (Ancestry film 007640033 fr. 884–885, proved Apr. 1774 on Petti[c]rew Moore’s oath fr. 886); signature bears no Junior suffix, and son John qualified as sole executor.'
         }
       ],
       chartNotes:
-        'Neither the 1743 Craven deed nor the 1773 New Hanover will gives a "Jr." suffix or states explicitly that the Craven and New Hanover couples are identical; Virginia origin remains provisional. Probate bounds death by Apr. 1774.',
-      nextLookups: ['Trace Craven-to-New Hanover land conveyances (1743–1773) to bridge the 1743 Craven planter directly to the 1773 New Hanover testator.'],
+        'Neither the 1743 Craven deed nor the loose signed Oct. 23, 1773 New Hanover will (film 007640033 fr. 884–886) carries a "Jr." suffix or proves the 1743 Craven and 1773 New Hanover couples are identical (reconcile the 1768 Loftin estate account payment first). Executor John’s Oct. 6, 1774 inventory (film 007686769 fr. 1833–1835) locally calls deceased "John Herring Senr Decd", compatible with father/executor-son in New Hanover but unable to identify which man appeared as Junior in earlier Bertie/Craven counties or the 1763 St. James record. Ancestry rec. 2456520 misdates the July 1774 inventory (fr. 1831–1832) as July 1776 and opens on 1852 James Herring (fr. 1830); exclude the unrelated 1789 Elizabeth Herring bond (fr. 1836) and 1794 administration. Virginia origin remains provisional; probate bounds death between Oct. 23, 1773 and Apr. 1774.',
+      nextLookups: [
+        'Compare New Hanover Will Book C p. 143 (inverted Sept. 1845 recording note on fr. 886) against Ancestry index records 2348248 (004755397_00575) and John Hering 2438930 (004755399_00169) to resolve the folded enslaved woman’s name, Petticrew/Pettigrew Moore’s forename, and witness Thomas Tuff/Luff.',
+        'Check April, July, and October 1774 New Hanover minutes, deeds with Moore/Richards/John Jr., and Duplin/Craven conveyances (Duplin DB 2 p. 192; DB 3 pp. 3, 88, 94, 110, 193) plus the 1768 Loftin account before equating the 1743 Craven and 1773 New Hanover couples or assigning a 1778 estate division.'
+      ],
       sources: [
         { label: 'UNCG Digital Library on American Slavery — Craven Deed Book 2, p. 392 (Dec. 19, 1743)', url: 'https://dlas.uncg.edu/deeds/deed/NC.CRA.2.392.1/' },
+        { label: 'New Hanover County Original Loose Will — John Herring (Oct. 23, 1773, film 007640033 fr. 884–885, Ancestry 9061 rec. 998163)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640033_00885' },
+        { label: 'New Hanover County Will Proof & Executor Qualification — Petti[c]rew Moore Oath & Book C p. 143 Note (Apr. Court 1774, film 007640033 fr. 886, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640033_00886' },
+        { label: 'New Hanover County Estate Papers — John Herring First Inventory by Executor John Herring (July Court 1774 [indexed July 1776], film 007686769 fr. 1831–1832, Ancestry 9061 rec. 2456520)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007686769_01831' },
+        { label: 'New Hanover County Estate Papers — "John Herring Senr Decd" Second Inventory by Executor John Herring (Oct. 6 / Oct. Court 1774, film 007686769 fr. 1833–1835, Ancestry 9061 rec. 2456520)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007686769_01833' },
         { label: 'FamilySearch — John Herring Last Will & Testament (Oct. 23, 1773 / Apr. 1774, ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3QHJ-1QMB-X99M' },
         { label: 'North Carolina State Archives — New Hanover County Wills (1773/1774)', url: 'https://archives.ncdcr.gov/' }
       ]
@@ -4809,11 +4827,16 @@
       status: 'strong-lead',
       tagline: 'Daughter "Rebeckah Herring, wife of John Herring" in Cornelius Lofton’s 1743 Craven deed & wife in 1773 will',
       summary:
-        'Explicitly identified in Craven County Deed Book 2, p. 392 (December 19, 1743, proved Dec. 22, 1743) as "my dearly beloved daughter Rebeckah Herring wife of John Herring," receiving an enslaved girl named Dido from planter Cornelius Lofton. Named "Rebecca Herring" with lifetime maintenance in John Herring’s October 23, 1773 New Hanover County will — though linking the 1743 Craven couple conclusively to the 1773 New Hanover household and proving her maternity of son Richard still await bridging deeds.',
+        'Explicitly identified in Craven County Deed Book 2, p. 392 (December 19, 1743, proved Dec. 22, 1743) as "my dearly beloved daughter Rebeckah Herring wife of John Herring," receiving an enslaved girl named Dido from planter Cornelius Lofton. Named "my Dearly Beloved Wife Rebecca Herring" in John Herring’s loose signed October 23, 1773 New Hanover County will (film 007640033 fr. 884–885), granting her lifetime maintenance and barring estate division during her natural life if she survives him — though the loose original carries no signature of Rebecca, names neither her parents nor her as mother of his children, supplies NO actual death date for her, and leaves both the 1743 Craven bridge and the conflicting 1768 Loftin estate payment unresolved.',
       tidbits: [
         {
           title: 'Dec. 19, 1743 Craven County Deed Directly Proves Lofton Parentage for Rebeckah Herring',
           text: 'Recorded in Craven County Deed Book 2, p. 392 (witnessed by John Vernam and Wm. Nunn; proved Dec. 22, 1743 before Clerk N. Routledge), Cornelius Lofton’s deed of gift names "my dearly beloved daughter Rebeckah Herring wife of John Herring" — proving maiden surname Lofton/Loftin for the Craven couple while leaving her explicit link to the 1773 New Hanover will and maternity of Richard provisional.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Loose Signed Oct. 23, 1773 New Hanover Will — Lifetime Restriction & No Proven Death Date',
+          text: 'The loose original manuscript of John Herring’s will (film 007640033 fr. 884–885, proved Apr. Court 1774 fr. 886) bequeaths to "my Dearly Beloved Wife Rebecca Herring her Living and Maintainance off my Estate During her Lifetime" and directs that "no part or Percel of my Estate Shall Be Broke in upon or devided" during her natural lifetime "if it Pleaseth God that She Should live Longer than I, and at her Death and not till then." This wording states a survivorship contingency only — it supplies NO actual death date for Rebecca (so "c. 1778" awaits proof of post-death division), carries no signature of Rebecca, does not name Rebecca’s parents or identify her as mother of Richard or the other children, and does not clearly establish Dido’s presence or absence (a fold crosses one enslaved woman’s name). Neither the July nor October 1774 New Hanover estate inventories mention Rebecca.',
           confidence: 'verified'
         }
       ],
@@ -4834,16 +4857,17 @@
           year: 1774,
           type: 'probate',
           citation: 'North Carolina, Wills and Probate Records — New Hanover County (Oct. 23, 1773 / Apr. 1774, FamilySearch)',
-          notes: 'Typed copy naming a son Richard. The testator’s son John is the sole executor.'
+          notes: 'Typed copy of the loose signed Oct. 23, 1773 original will (Ancestry film 007640033 fr. 884–885); grants wife Rebecca lifetime maintenance and defers division if she survives, without naming her parents, proving maternity of the children, or giving a death date.'
         }
       ],
       chartNotes:
-        'The Dec. 19, 1743 Craven deed directly proves Rebeckah Herring (wife of John Herring) was daughter of Cornelius Lofton; bridging the 1743 Craven couple to the 1773 New Hanover will and confirming her maternity of Richard remain open.',
+        'The Dec. 19, 1743 Craven deed directly proves Rebeckah Herring (wife of John Herring) was daughter of Cornelius Lofton. The loose signed Oct. 23, 1773 New Hanover original will (film 007640033 fr. 884–885) names wife Rebecca with a conditional estate-division restriction only (giving NO death date for her, no signature of Rebecca, no parental names, and no proof she bore Richard; neither 1774 inventory mentions her). Reconciling the conflicting 1768 Loftin estate account payment against the 1743 Craven deed and locating post-death division records (before assigning 1778) remain open.',
       nextLookups: [
-        'Inspect Craven County probate records for Cornelius Lofton and New Hanover deeds (1743–1773) bridging John & Rebecca Herring across counties.'
+        'Reconcile the 1768 Loftin estate account payment with the Dec. 19, 1743 Craven deed, compare any Craven/Duplin dower signatures (Duplin DB 2 p. 192; DB 3 pp. 3, 88, 94, 110, 193), and seek actual New Hanover estate-division records after Rebecca’s death before adopting the traditional c. 1778 date.'
       ],
       sources: [
         { label: 'UNCG Digital Library on American Slavery — Craven Deed Book 2, p. 392 (Dec. 19, 1743)', url: 'https://dlas.uncg.edu/deeds/deed/NC.CRA.2.392.1/' },
+        { label: 'New Hanover County Original Loose Will — John Herring (Oct. 23, 1773, film 007640033 fr. 884–885, Ancestry 9061 rec. 998163)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640033_00885' },
         { label: 'FamilySearch — John Herring Last Will & Testament (Oct. 23, 1773 / Apr. 1774, ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3QHJ-1QMB-X99M' },
         { label: 'FamilySearch — Colonial Craven & New Hanover County, NC Records', url: 'https://www.familysearch.org/' }
       ]
@@ -4862,12 +4886,22 @@
       status: 'verified',
       tagline: 'Sampson testator (signed 1801 will naming "Daughter Sally Underwood"; proved Aug. 1806 & divided May 1807)',
       summary:
-        'Executed his signed Sampson County will as "Thomas Thornton Senr" in 1801 (probable Nov. 19, 1801, film 007640081 fr. 596–598, signed "Thos Thornton" beside seal), naming sons Benjamin (still & worm, shared use by brothers Nathaniel & Thomas), Nathaniel (co-executor with apparent Josiah Blackman), and Thomas, daughters "my beloved Daughter Sally Underwood" (fifth of stock cattle — no husband named) and Zilphah Lee, and apparent daughter Joanna Royal (10s). Probate minutes (August Term 1806) record Benjamin Thornton presenting his will, and the May 4, 1807 Sampson County committee settlement divides £153.0.0 equally among Nathaniel Thornton, Thomas Thornton, Sarah Underwood, and William Lee & wife Zilpah (Benjamin relinquishing his claim) — confirming Sally = Sarah.',
+        'Executed his signed Sampson County will as "Thomas Thornton Senr" in 1801 (probable Nov. 19, 1801, film 007640081 fr. 596–598, signed "Thos Thornton" beside seal), naming sons Benjamin (still & worm, shared use by brothers Nathaniel & Thomas), Nathaniel (co-executor with apparent Josiah Blackman), and Thomas, daughters "my beloved Daughter Sally Underwood" (fifth of stock cattle — no husband named) and Zilphah Lee, and apparent daughter Joanna Royal (10s). Probate minutes (August Term 1806) record Benjamin Thornton presenting his will; a February Term 1807 court order (film 007392905 fr. 1674) separately appointed Alexander Fleming Esqr, Joab Blackman, and Josiah Blackman as settlement committee (distinct from acting executor Nathaniel on the Aug. 22, 1806 sale & Nov. 12, 1806 inventory), and their May 4, 1807 settlement divides £153.0.0 equally among Nathaniel Thornton, Thomas Thornton, Sarah Underwood, and William Lee & wife Zilpah (Benjamin relinquishing his claim) — confirming Sally = Sarah. Later "Senior" appearances (including an Aug. 22, 1806 estate-sale buyer, 1809 grants, and the 1810 Sampson census p. 478) postdate his death and MUST NOT be conflated with him.',
       tidbits: [
         {
           title: 'Signed 1801 Original Will ("Daughter Sally Underwood") & May 4, 1807 Estate Distribution',
           text: 'Sampson County loose wills (film 007640081, fr. 596–598) preserve Thomas Thornton Senior’s signed 1801 will (probable Nov. 19; distinct signature "Thos Thornton" beside seal, witnesses apparent John Mackenzie, Nancy Lee & marked Thornton name; body draftsman unknown), leaving enslaved woman [Dinah?] and "one still and worm" to son Benjamin (with brothers Nathaniel & Thomas allowed to distil their own liquor), fifth shares of stock cattle to "my beloved Daughter Sally Underwood" and Zilphah Lee, and 10s to apparent daughter Joanna Royal (no husband named for Sally). Certified May 4, 1807 by Joab Blackman, Alexr. Fleming, and Josiah Blackman, the distribution awards £38.5.0 each to Nathl. Thornton, Thos. Thornton, Sarah Underwood, and Wm. Lee & wife Zilpah (Benjamin relinquishing his claim; John Rosser paid 10s) — tightly matching the 1801 family grouping and tying to Nathaniel & Thomas Thornton as executors of Thomas Underwood’s estate.',
           confidence: 'verified'
+        },
+        {
+          title: 'Feb. 1807 Sampson Committee Order & Executor Papers (Suffix Shift Warning, film 007392905 fr. 1668–1676)',
+          text: 'High-resolution review of the Sampson estate packet (film 007392905, fr. 1674, 1668, 1670, 1675–1676; no writing by the decedent) clarifies roles and suffixes: the February Term 1807 court order (fr. 1674, Clerk A. Holmes) separately appoints Alexander Fleming Esqr, Joab Blackman, and Josiah Blackman as committee to settle and divide the estate — clarifying the three bracketed signatures beneath the May 4, 1807 settlement (fr. 1668) and distinguishing both Blackmans from acting executor Nathaniel (who signs the Aug. 22, 1806 sale account as "Nathl Thornton senr Extr", fr. 1670, and endorses the Nov. 12, 1806 inventory of "Thomas Senr Deceased" / wrapper "Thos Thornton Senr", fr. 1675–1676, noting an unnamed enslaved woman willed to Benjamin). Crucially, the Aug. 22, 1806 sale’s first buyer line (two 3-year-old steers) appears to read "Thomas Thornton Senr" (distinct from the deceased testator!), whereas the Nov. 12 inventory’s notes receivable still show "Thomas Thornton Junr" / "Thos Thornton Junr" (possibly pre-sale notes, a younger Thomas shifting to Senior, or distinct men — suffixes alone prove neither continuity nor generation).',
+          confidence: 'verified'
+        },
+        {
+          title: '1803 NC Session Laws, Johnston Co. Mill Creek / Harrell Leads & 1810 / Grant-Index Exclusions',
+          text: 'Additional public leads sharpen the separation of same-name Thorntons and Blackmans: (1) 1803 NC Session Laws Ch. LXXIII p. 43 appoints Nathaniel Thornton and Josiah Blackman on a 6-man Sampson–Johnston boundary commission (no Thomas named; survey completion unproved), while Ch. XCVIII pp. 51–52 (Sec. III) appoints "Thomas Thornton junior" to a 5-man Sampson battalion muster commission (no father/rank stated; distinct from Lisbon election in Secs. I–II & 1784 county building commission); (2) Johnston County abstracts note Mill Creek deeds (DB V-1 p. 137, May 22, 1779 / Nov. Ct. 1795, pairing witnesses Nathaniel & Thos. Thornton; DB T-1 p. 155, July 1, 1793, adjoining Thomas Thornton — neither gives a suffix) and Entry 61 of Elizabeth Ross’s Estate Vol. I p. 26 (combined Mar. 7 & 31, 1801 Edward Harrell sales listing Thomas Thornton Jr., Josiah Blackman, William Lee & Herod Thornton — no kinship/individual sale dates); (3) EXCLUSIONS: 1810 Sampson Census (M252 r42, stamped pp. 480 & 478) shows Joab & Josiah Blackman on p. 480 and probable "Thos Thornton Senr" & "Nathl Thornton Senr" near the foot of p. 478 — because the testator died by Aug. 1806, that 1810 Senior (like the 1815 tax list & 1833 Tart testimony) MUST NOT be assigned to him! Likewise, NC Land Grant index totals (Thornton, Thomas, Sr. 690a 1768–1809; Jr. 440a 1789–1794; plain 1762–1845; Blackman aggregates) run through 1809 and cannot all belong to the 1806 decedent without checking original warrants, surveys, and issue dates.',
+          confidence: 'strong-lead'
         },
         {
           title: '1798 Blackman Deed ("Junior") & August 1806 Probate Minute',
@@ -4883,7 +4917,7 @@
           year: 1807,
           type: 'probate',
           citation: 'Sampson County, NC Estate Papers — Thomas Thornton, Committee Distribution, May 4, 1807 (Ancestry)',
-          notes: 'Awards equal £38.5.0 shares agreeable to Thomas Thornton’s will to Nathl. Thornton, Thos. Thornton, Sarah Underwood, and Wm. Lee & wife Zilpah (Benjamin Thornton relinquishing his claim).'
+          notes: 'Awards equal £38.5.0 shares agreeable to Thomas Thornton’s will to Nathl. Thornton, Thos. Thornton, Sarah Underwood, and Wm. Lee & wife Zilpah (Benjamin Thornton relinquishing his claim); Feb. Term 1807 order (fr. 1674) separately names Alexander Fleming Esqr, Joab Blackman & Josiah Blackman as committee vs. acting executor Nathaniel.'
         },
         {
           file: 'sources/thomas-thornton-1806-probate-minute.jpg',
@@ -4905,15 +4939,23 @@
         }
       ],
       chartNotes:
-        'Thomas Thornton Senior’s signed 1801 Sampson County will (film 007640081 fr. 596–598: explicitly naming "my beloved Daughter Sally Underwood" without stating her husband, alongside Benjamin, Nathaniel, Thomas, Zilphah Lee, and apparent Joanna Royal) and the May 4, 1807 distribution ("Sarah Underwood") directly prove Sarah’s parentage without relying on ditto marks alone; because Senior names a son Thomas, separating father vs. son on the 1784 Sampson County commission, 1798 deed, and 1833 Tart testimony remains open.',
+        'Thomas Thornton Senior’s signed 1801 Sampson County will (film 007640081 fr. 596–598: explicitly naming "my beloved Daughter Sally Underwood" without stating her husband, alongside Benjamin, Nathaniel, Thomas, Zilphah Lee, and apparent Joanna Royal) and the May 4, 1807 distribution ("Sarah Underwood"; ordered Feb. Term 1807 fr. 1674 appointing committee Alexr. Fleming, Joab Blackman & Josiah Blackman separately from acting executor Nathaniel, fr. 1668/1670/1675–1676) directly prove Sarah’s parentage without relying on ditto marks alone. SUFFIX & EXCLUSION WARNINGS: On the Aug. 22, 1806 estate sale (fr. 1670), a steer buyer already appears as "Thomas Thornton Senr" while the Nov. 12, 1806 inventory notes still read "Thomas Thornton Junr" (fr. 1675); in the 1810 Sampson census (M252 r42 p. 478), "Thos Thornton Senr" and "Nathl Thornton Senr" appear four years AFTER the testator’s death (MUST NOT be assigned to him, nor may 1815 tax / 1833 Tart records or post-1806 entries in the 1768–1809 NC Land Grant "Thomas, Sr." index without checking originals). Context leads only (identities open): 1803 NC Acts ch. LXXIII p. 43 (Nathaniel Thornton & Josiah Blackman boundary commission; no Thomas named) & ch. XCVIII pp. 51–52 (Thomas Thornton junior muster commission), Johnston Mill Creek deeds (1779 V-1 p. 137; 1793 T-1 p. 155; no suffix), and 1801 Harrell estate sale (Ross Vol. I p. 26: Thomas Jr., Josiah Blackman, Wm. Lee, Herod Thornton).',
       nextLookups: [
-        'Locate the registered will-book copy of Thomas Thornton Senior’s 1801 testament (checking executor Blackman’s forename, witness names, and exact probate date against the Aug. 1806 minute) and trace the 1798 Thomas Jr. deed title before assigning between generations.'
+        'Inspect the registered will-book copy of Thomas Thornton Senior’s 1801 testament, exact Aug. 1806 probate qualification/renunciation of the nominated Blackman co-executor, and full 1798 Joseph Blackman deed bounds/grant recitals to trace subsequent grantor conveyances.',
+        'Check earlier Duplin leads (1777 Thomas Thornton estate inventory DGS 005274771 img. 47; 1755/1772 deeds; 1768 Joseph Blackman will A p. 49 / CR.035.801.1 — unverified locators only), 1804 Sampson–Johnston boundary returns, original NC land grant warrants/surveys (1768–1809), and Johnston register images for T-1 p. 155 & V-1 p. 137.'
       ],
       sources: [
         { label: 'Sampson County Original Wills — Thomas Thornton Senior (1801 Will Naming "Daughter Sally Underwood", film 007640081 fr. 597, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640081_00597' },
         { label: 'Sampson County Estate Papers — Thomas Thornton Distribution (May 4, 1807, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007392905_01667' },
+        { label: 'Sampson County Estate Papers — Feb. Term 1807 Committee Order (Joab & Josiah Blackman, Alexr. Fleming) & Executor Papers (film 007392905 fr. 1674, 1668, 1670, 1675–1676, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007392905_01674' },
         { label: 'FamilySearch — Sampson County Court Minutes (Thomas Thornton Probate, Aug. 1806 ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-TS1X-F' },
         { label: 'FamilySearch — Joseph Blackman to Thomas Thornton Jr. Deed (Jan. 16, 1798 ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3QS7-L98P-FS4T' },
+        { label: 'Laws of North Carolina (1803), Ch. LXXIII, p. 43 — Sampson–Johnston Boundary Commission (Nathaniel Thornton & Josiah Blackman; No Thomas Named — Lead)', url: 'https://ncleg.gov/Files/Library/sessionlaws/1801-1810/pubs_generalassembly_serial_sessionlaws1803.pdf#page=43' },
+        { label: 'Laws of North Carolina (1803), Ch. XCVIII, pp. 51–52 — Sampson Battalion Muster Commission (Thomas Thornton junior — Lead)', url: 'https://ncleg.gov/Files/Library/sessionlaws/1801-1810/pubs_generalassembly_serial_sessionlaws1803.pdf#page=51' },
+        { label: 'Bryan/Bryant Johnston County Deed Abstracts (1759–1825) — Mill Creek Deeds (1793 T-1 p. 155 & 1779 V-1 p. 137; No Suffix — Lead)', url: 'https://www.bmgen.com/document/pdf/Deeds_Abs_NC_Johnston_Bryan_Bryant_1759-1825.pdf#page=15' },
+        { label: 'Elizabeth E. Ross, Record of Estates, Johnston County, Vol. I (1988), p. 26 — 1801 Edward Harrell Sale Buyers (Thomas Thornton Jr., Josiah Blackman, William Lee, Herod Thornton — Lead)', url: 'https://bmgen.com/document/pdf/Estates_NC_Johnston_1781_1807_Vol_I.pdf#page=26' },
+        { label: '1810 U.S. Census — Sampson County, NC (NARA M252 r42, stamped pp. 480 & 478: Joab/Josiah Blackman & Later "Thos Thornton Senr" — Exclusion Lead Only, Postdates 1806 Death)', url: 'https://archive.org/download/populationschedu0042unix/populationschedu0042unix.pdf' },
+        { label: 'North Carolina Land Grant Images & Data — Master Name Index (Thornton & Blackman County/Suffix Aggregates, 1762–1845 — Index Caveat: Sr. Group Runs to 1809)', url: 'https://nclandgrants.com/ixall/?next1=1&topname=thornton%2C%20thom&botname=thornton%2C%20thom' },
         { label: 'Documenting the American South — State Records of NC (1784 Act Establishing Sampson County)', url: 'https://docsouth.unc.edu/csr/' }
       ]
     }
@@ -6151,7 +6193,9 @@
         'Net balance: £156.9.0 notes/sales less £2.19.0 commissions and 10s. to John Rosser = £153.0.0',
         'Equal distributive shares: £38.5.0 each to Nathl. Thornton, Thos. Thornton, Sarah Underwood, and Wm. Lee & wife Zilpah ("Agreeable to his Father’s will")',
         'Relinquishment: Benjn. Thornton, one of the heirs, relinquished his claim and gave a receipt in full',
-        'Committee certification: Certified May 4, 1807 by Joab Blackman, Alexr. Fleming, and Josiah Blackman'
+        'Committee certification: Certified May 4, 1807 by Joab Blackman, Alexr. Fleming, and Josiah Blackman',
+        'Committee order (Feb. 1807, fr. 1674): Ordered Alexander Fleming Esqr, Joab Blackman & Josiah Blackman to settle and divide estate (A. Holmes Clk), separating committee from acting executor Nathaniel',
+        'Executor returns (fr. 1670, 1675–1676): Aug. 22, 1806 sale signed "Nathl Thornton senr Extr" lists steer buyer appearing as "Thomas Thornton Senr" (distinct from decedent), while Nov. 12, 1806 inventory of "Thos Thornton Senr" lists notes of "Thomas Thornton Junr"; no writing by decedent'
       ].join('\n')
     },
     'cornelius-loftin-1743-nc-deed.jpg': {
