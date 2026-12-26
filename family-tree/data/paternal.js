@@ -1440,11 +1440,11 @@
       generation: 2,
       status: 'verified',
       tagline: 'President of Muhly’s Gem Bakery, 1952 UVA USILA champion lacrosse squad member & WHG Bancshares board figure',
-      summary: 'Born circa 1930 in Baltimore and died November 17, 2012, at age 82 in Arnold, Maryland (verified in his Nov. 20, 2012 Baltimore Sun obituary). Captioned as "Ed Muhly" in the 1952 University of Virginia USILA National Champions men’s lacrosse team photograph (2018 UVA Fact Book, p. 63), served as President of Muhly’s Bakery on South Charles Street—profiled in The Evening Sun’s 1977 125th-anniversary feature alongside son Edwin Christian Muhly III (who was later quoted in Rafael Alvarez’s 1987 Baltimore Sun story on closing the North Charles St. eatery)—and appeared as "Edwin C. Muhly, Jr." among board/executive beneficial owners in WHG Bancshares Corporation’s May 13, 2002 SEC merger proxy (DEFM14A), while his wife of 40 years, Kathleen (d. Jan. 2021), and family carried Muhly’s Lexington Market stall forward into 2020–21.',
+      summary: 'Born circa 1930 in Baltimore and died November 17, 2012, at age 82 in Arnold, Maryland (verified in his Nov. 20, 2012 Baltimore Sun obituary). Captioned as "Ed Muhly" in the 1952 University of Virginia USILA National Champions men’s lacrosse team photograph (2018 UVA Fact Book, p. 63), retired in 1992 as President and CEO of Muhly’s Bakery on South Charles Street—profiled in The Evening Sun’s 1977 125th-anniversary feature alongside son Edwin Christian Muhly III (later quoted in Rafael Alvarez’s 1987 Baltimore Sun story on closing the North Charles St. eatery)—and served on the boards of Heritage Savings Bank (from 1976) and WHG Bancshares Corporation (verified across 1996–2002 SEC 10-KSB, DEF 14A, S-8, and DEFM14A filings as "Edwin C. Muhly, Jr."), while his wife of 40 years, Kathleen (d. Jan. 2021), and family carried Muhly’s Lexington Market stall forward into 2020–21.',
       tidbits: [
         {
-          title: '1952 UVA USILA Champion Lacrosse Squad & WHG Bancshares Board Service (SEC DEFM14A, May 2002)',
-          text: 'The 2018 University of Virginia Men’s Lacrosse Fact Book (p. 63 / PDF p. 64) reprints the 1952 USILA National Champions team photograph (7–2 record, Coach Robert Fuller, Capt. Gordon Jones) with a later caption naming "Ed Muhly" first from left in the second row (no middle initial, suffix, or position given; do not infer individual game appearances from team results). Half a century later, WHG Bancshares Corporation’s May 13, 2002 SEC merger proxy (DEFM14A, CIK 1005018, accession 0000946275-02-000270, pp. 27–29, certified by corporate secretary Diana L. Rohrback) lists "Edwin C. Muhly, Jr." in its Beneficial Ownership of WHG Common Stock table between Philip W. Chase, Jr. and Urban P. Francis, Jr. (with footnote 1 repeating the surname with Jr.; financial amounts and residential addresses omitted, the combined ownership table alone does not fix his particular office, and p. 27 describes the voting agreement collectively without supplying his individual signature).',
+          title: '1952 UVA USILA Champion Lacrosse Squad & WHG Bancshares Board Service (SEC Filings, 1996–2002)',
+          text: 'The 2018 University of Virginia Men’s Lacrosse Fact Book (p. 63 / PDF p. 64) reprints the 1952 USILA National Champions team photograph (7–2 record, Coach Robert Fuller, Capt. Gordon Jones) with a later caption naming "Ed Muhly" first from left in the second row (no middle initial, suffix, or position given; do not infer individual game appearances from team results). Half a century later, continuous public SEC filings for WHG Bancshares Corporation (CIK 1005018; dollar/share amounts and residential addresses omitted) verify his banking-and-bakery identity under "Edwin C. Muhly, Jr.": the Dec. 18, 2000 annual proxy (DEF 14A, 0000946275-00-000559, for the Jan. 16, 2001 meeting) identifies him as a Heritage Savings Bank director since 1976 who "retired in 1992 as President and Chief Executive Officer of Muhly’s Bakery," serving on the Compensation & Benefits Committee, Audit Committee, and five-director ESOP trustee group (no individual meeting attendance, votes, or authorship recorded); Form S-8 (0000946275-01-000048, filed Feb. 5, 2001, Exhibit 24 power of attorney to Peggy J. Stewart) pairs his typed signature "/s/Edwin C. Muhly, Jr." directly with left-column date "01/16/01"; six consecutive Form 10-KSB / 10-KSB40 annual reports (dated Dec. 26, 1996; Dec. 19, 1997; Dec. 22, 1998; Dec. 21, 1999; Dec. 18, 2000; Dec. 21, 2001, read via ALEA EDGAR public text) carry his typed director signature (note that the Dec. 18, 2000 10-KSB types "/s/Edwin C. Murphy, Jr." above printed "Edwin C. Muhly, Jr.", and the Dec. 21, 2001 10-KSB Item 9 dates WHG holding-company board service from March 29, 1996 incorporation vs. the 2000 DEF 14A’s December 1996 statement); and the May 13, 2002 merger proxy (DEFM14A, 0000946275-02-000270, pp. 27–29) lists him among board/executive beneficial owners (collective voting-agreement summary without individual signature).',
           confidence: 'verified'
         },
         {
@@ -1495,15 +1495,21 @@
           notes: 'Verifies death on Nov. 17, 2012 at age 82 in Arnold, MD, naming wife Kathleen (40 years), sons Chris and Chuck, daughters Sonya and Dale Hall, and late sister Carol Allen.'
         }
       ],
-      chartNotes: 'Proposed lineal descent from Christian Muhly remains provisional. Caveated SEC search-excerpt leads pending uninterrupted full-filing verification (financial amounts and residential addresses intentionally omitted): (1) WHG Bancshares 2000 annual proxy (DEF 14A, accession 0000946275-00-000559) excerpts a continuing-director biography for Edwin C. Muhly, Jr. (between Philip W. Chase, Jr. and Peggy J. Stewart) reporting bank service since 1976 (cannot date holding-company service) and 1992 retirement as president and CEO of Muhly’s Bakery—a candidate identity bridge between his banking and bakery careers; (2) WHG Bancshares Form S-8 (accession 0000946275-01-000048) shows discontinuous typed signature lines "/s/Edwin C. Muhly, Jr." and left-column date "01/16/01" beside D. Edward Lauterbach, Jr. and Hugh P. McCormick ahead of the 2001 Stock Option Plan exhibits (typed collective filing notation, not handwritten ink or sole authorship). Disambiguation: a 1972 Syracuse lacrosse entry for an Edwin is a different year/school, and Federal Hill newsletter mentions of "Sonny" refer to a jewelry store.',
+      chartNotes: 'Proposed lineal descent from Christian Muhly remains provisional. Continuous public SEC filings (WHG Bancshares CIK 1005018; dollar/share figures and residential addresses omitted) confirm Edwin C. Muhly, Jr.’s identity bridge to Muhly’s Bakery (2000 DEF 14A & 2001 10-KSB Item 9), Heritage Savings Bank service since 1976, 2001 S-8 typed signature dated 01/16/01 (power of attorney to Peggy J. Stewart), and six 1996–2001 10-KSB typed director signatures (all electronic "/s/" notations—no handwritten signatures or individual drafting credit). Preserve two primary filing discrepancies: (1) the Dec. 18, 2000 10-KSB (0000946275-00-000560) types "/s/Edwin C. Murphy, Jr." above printed "Edwin C. Muhly, Jr." opposite Hugh P. McCormick; (2) the Dec. 21, 2001 10-KSB (Item 9) dates WHG holding-company board service from incorporation on March 29, 1996, conflicting with the 2000 DEF 14A’s December 1996 statement (both separate from Heritage bank service since 1976). Disambiguation: a 1972 Syracuse lacrosse entry for an Edwin is a different year/school, and Federal Hill newsletter mentions of "Sonny" refer to a jewelry store.',
       nextLookups: [
-        'Inspect uninterrupted copies of WHG Bancshares 2000 DEF 14A (p. 4 director biography), 2001 Form S-8 signature block, 1996–2001 Form 10-KSB signature pages, and the separate May 2002 voting agreement, plus UVA’s 1952 Corks and Curls yearbook and Cavalier Daily for roster/position details'
+        'Inspect WHG Bancshares 1997 Form S-8 (0000946275-97-000471, Aug. 29, 1997), the Jan. 25, 2002 ESOP Schedule 13G/A (0000946275-02-000011, sc13ga_12502-0162esop.txt), the original submission of the Dec. 18, 2000 10-KSB (to check the typed "Murphy"/"Muhly" typo), the separate May 2002 merger voting agreement, and UVA’s 1952 Corks and Curls yearbook and Cavalier Daily for roster/position details'
       ],
       sources: [
         { label: 'University of Virginia Men’s Lacrosse 2018 Fact Book (p. 63 / PDF p. 64) — 1952 USILA National Champions Photo ("Ed Muhly")', url: 'https://storage.googleapis.com/virginiasports-com-prod/2020/05/4fe4de11-va_m_lacros_2017_18_misc_non_event__2018mlaxfactbook-1_compressed-1.pdf#page=64' },
+        { label: 'SEC EDGAR — WHG Bancshares Corp. 1996 Form 10-KSB40 (Dec. 26, 1996, Signatures: Edwin C. Muhly, Jr., via ALEA EDGAR)', url: 'https://www.sec.gov/Archives/edgar/data/1005018/0000946275-96-000423.txt' },
+        { label: 'SEC EDGAR — WHG Bancshares Corp. 1997 Form 10-KSB (Dec. 19, 1997, Signatures: Edwin C. Muhly, Jr., via ALEA EDGAR)', url: 'https://www.sec.gov/Archives/edgar/data/1005018/0000946275-97-000660.txt' },
+        { label: 'SEC EDGAR — WHG Bancshares Corp. 1998 Form 10-KSB40 (Dec. 22, 1998, Signatures: Edwin C. Muhly, Jr., via ALEA EDGAR)', url: 'https://www.sec.gov/Archives/edgar/data/1005018/0000946275-98-000769.txt' },
+        { label: 'SEC EDGAR — WHG Bancshares Corp. 1999 Form 10-KSB40 (Dec. 21, 1999, Signatures: Edwin C. Muhly, Jr., via ALEA EDGAR)', url: 'https://www.sec.gov/Archives/edgar/data/1005018/0000946275-99-000680.txt' },
+        { label: 'SEC EDGAR — WHG Bancshares Corp. 2000 DEF 14A (Dec. 18, 2000: Muhly’s Bakery CEO Bio, Compensation/Audit Committees & ESOP Trustee)', url: 'https://www.sec.gov/Archives/edgar/data/1005018/000094627500000559/0001.txt' },
+        { label: 'SEC EDGAR — WHG Bancshares Corp. 2000 Form 10-KSB (Dec. 18, 2000, Signatures: typed "Murphy" above printed "Muhly", via ALEA EDGAR)', url: 'https://www.sec.gov/Archives/edgar/data/1005018/000094627500000560/0001.txt' },
+        { label: 'SEC EDGAR — WHG Bancshares Corp. 2001 Form S-8 (Signed 01/16/01, filed Feb. 5, 2001: Typed Director Signature & Power of Attorney)', url: 'https://www.sec.gov/Archives/edgar/data/1005018/000094627501000048/0001.txt' },
+        { label: 'SEC EDGAR — WHG Bancshares Corp. 2001 Form 10-KSB (Dec. 21, 2001, Item 9 Mar. 29, 1996 Start & Signatures, via ALEA EDGAR)', url: 'https://www.sec.gov/Archives/edgar/data/1005018/000094627501500349/f10ksb_093001-0162.txt' },
         { label: 'SEC EDGAR — WHG Bancshares Corp. DEFM14A Merger Proxy (May 13, 2002, pp. 27–29: Edwin C. Muhly, Jr.)', url: 'https://www.sec.gov/Archives/edgar/data/1005018/000094627502000270/defm14a_051002-0162.txt' },
-        { label: 'SEC EDGAR — Caveated Lead: WHG Bancshares 2000 DEF 14A (Director & Muhly’s Bakery Biography Excerpt)', url: 'https://www.sec.gov/Archives/edgar/data/1005018/000094627500000559/0001.txt' },
-        { label: 'SEC EDGAR — Caveated Lead: WHG Bancshares 2001 Form S-8 (Typed Director Signature Excerpt)', url: 'https://www.sec.gov/Archives/edgar/data/1005018/000094627501000048/0001.txt' },
         { label: 'The Evening Sun — "125 Years For Muhly’s" (Aug. 18, 1977, p. C10)', url: 'https://www.newspapers.com/image/371944784/' },
         { label: 'The Baltimore Sun — Muhly’s Closing Charles St. Eatery (Jan. 9, 1987, p. C1)', url: 'https://www.newspapers.com/image/378137054/' },
         { label: 'The Baltimore Sun — Edwin C. "Sonny" Muhly Jr. Obituary (Nov. 20, 2012, p. A15)', url: 'https://www.newspapers.com/image/263590302/' },
@@ -2164,6 +2170,11 @@
           confidence: 'verified'
         },
         {
+          title: '1939–1941 RKO Pathé Credits: "Five Times Five" (Radio City Music Hall), Oscar-Nominated "Siege" & "Information Please"',
+          text: 'Nine primary Film Daily and surviving RKO Pathé screen records flesh out his peak Pathé News production years (none prints his middle initial; all link cleanly via firm, production-manager role, and Frederic Ullman Jr. partnership): Film Daily (Feb. 1, 1939, p. 9) credits Frank Donovan as supervisor under producer Ullman for both "Bowstring" and "Pilot Boat," and Feb. 17 & 20, 1939 (p. 2) Coming and Going notices track Pathé News production manager Frank Donovan’s Montreal trip to supervise a hockey Sportscope (release title unconfirmed). For the Dionne Quintuplets’ fifth-birthday featurette "Five Times Five" (narrated by Alexander Woollcott), a full-page RKO trade ad in Film Daily (July 24–25, 1939) bills "Directed by Frank Donovan" for its Radio City Music Hall opening, Phil M. Daly (July 26, p. 3) reports Donovan hosting a Pathé home-office screening for Dr. Dafoe, and the July 27 (p. 6) review credits Donovan as director and Harry Smith as photographer (20 min vs. U.S. Copyright MP9550, July 21, 1939, giving 19 min and editor Jay Bonafield). On Julien Bryan’s Warsaw documentary "Siege," both the Feb. 9, 1940 Film Daily review (p. 7) and the on-screen RKO Pathé title card at 00:25 of the Periscope Film transfer (PF# 34444, re-release of 1939 film) read "Produced and Edited by Frederic Ullman Jr. and Frank Donovan" (joint production/editing only; no script or sole-editing claim). Finally, Film Daily (Mar. 17, 1941, p. 5) notes an early shoot for "Information Please" to free producer Frank Donovan and colleagues for Fifth Avenue’s St. Patrick’s Day parade (no evidence he marched).',
+          confidence: 'verified'
+        },
+        {
           title: '1939–1944 Prelinger Films & Trade Press: RCA Television, Sound Masters VP, GM Wartime Films & Made in the U.S.A.',
           text: 'Surviving Prelinger Archive films and 1942–44 trade-press reports bridge his Pathé News, Sound Masters, and General Motors production work: RKO’s "Television, an RCA Presentation" (1939, 09:03, Prelinger) credits Frederic Ullman Jr. as producer and Frank Donovan as supervisor (matching their Frank R. Donovan / Ullman pairing on 1938–39 shorts such as Big Leaguers and Bird Dogs; no middle initial on screen, and supervision is distinct from authorship); Motion Picture Herald (Aug. 8, 1942, p. 41) reports former Pathé News executive and Sound Masters production manager Frank R. Donovan producing "This Precious Freedom" for General Motors under director/author Arch Oboler (starring Claude Rains; do not automatically transfer this credit to the later 1945 commercial release Strange Holiday); Motion Picture Herald (Feb. 13, 1943, p. 38) reports Sound Masters president Harold E. Wondsel appointing Frank R. Donovan VP in charge of production, explicitly linking middle initial R. with Pathé News and GM; The Film Daily (Jan. 13, 1944, p. 3) notes Frank Donovan opening a production office in the General Motors Building for shorts, documentaries, and industrial films (no middle initial; office location does not establish GM employment); and Prelinger’s "Made in the U.S.A." (10:20, Sound Masters, NYU Film Library / Carnegie Endowment; date unverified) credits Frank Donovan as director alongside Don Malkames (photography) and James Pozzi (editing; no middle initial or script credit).',
           confidence: 'verified'
@@ -2182,7 +2193,8 @@
       dnaLinks: ['journey-munster', 'dna-munster', 'dna-england'],
       chartNotes: 'Manhattan birth cert #27333 (June 6, 1906) and original Manhattan marriage cert #3516 (Dec. 30, 1925, filed Feb. 1926; clerical "Frank P." signed "F. R. Donovan" on reverse) lock both parents and his wedding to Muriel E. Fischer (overstating ages as 22 and 18 vs. true ages 19 and 16). The Danbury clipping credits Academy Awards to two RKO films without naming specific titles; check Stamford marriage records for Joan Douglas / Orner. Unresolved 1945 film-editing lead: Business Screen 6, no. 3 (1945, n119, inferred p. 22) credits "Frank Donovan" (no middle initial or production company; gutter crops line ends) as editor of the CIAA film "Gracias Amigo[s]" narrated by Lowell Thomas—identity unresolved, not attached as a confirmed record. Authorship disambiguation warning: do NOT treat Wheels for a Nation (Thomas Y. Crowell, 1965; LCCN 65-23776; Copyright A805589, Oct. 5, 1965, registered simply as "Frank Donovan") as a confirmed family book—Library of Congress, Columbia, and Harvard MARC records (authority n50026722) attribute it to Frank Robert Donovan (1906–1975), possibly via shared cataloging, whereas the Minnesota Historical Society finding aid attributes it to Frank Pierce Donovan Jr. (1909–1970); keep unresolved pending Copyright application A805589 or Crowell author files.',
       nextLookups: [
-        'Disputed authorship of Wheels for a Nation (Crowell, 1965; LCCN 65-23776; Copyright A805589, Oct. 5, 1965): request the original U.S. Copyright Office registration application A805589 or Thomas Y. Crowell author contract/correspondence file to resolve the conflict between LC MARC authority n50026722 (Frank Robert Donovan, 1906–1975) and the Minnesota Historical Society finding aid (Frank Pierce Donovan Jr., 1909–1970)'
+        'Disputed authorship of Wheels for a Nation (Crowell, 1965; LCCN 65-23776; Copyright A805589, Oct. 5, 1965): request the original U.S. Copyright Office registration application A805589, Thomas Y. Crowell author contract/correspondence file, or Minnesota Historical Society Papers of Frank Pierce Donovan Jr. (01465: Box 14 154.L.7.9B mimeographed bibliography/Booklist, Box 9 154.L.7.4F C correspondence through 1969, Box 5 154.I.15.14F Publishing & editing 1965—note finding aid does not confirm this title or a Crowell letter is inside) to resolve LC MARC authority n50026722 vs. MNHS',
+        'Identify the release title of the Feb. 1939 Montreal hockey Sportscope via RKO Sportscope release lists, and check original distribution prints and Pathé editing records for Siege (1939/1940)'
       ],
       documents: [
         {
@@ -2276,6 +2288,24 @@
           notes: 'Screen News item quoting RKO Pathé News production manager Frank R. Donovan on filming the first motion pictures inside a French munitions factory.'
         },
         {
+          file: 'sources/frank-robert-donovan-1939-five-times-five-ad.jpg',
+          thumb: 'sources/thumbs/frank-robert-donovan-1939-five-times-five-ad.jpg',
+          title: '"Five Times Five" (Dionne Quintuplets, Radio City Music Hall) — July 1939 Film Daily RKO Ad',
+          year: 1939,
+          type: 'newspaper',
+          citation: 'The Film Daily, Vol. 76, unnumbered full-page RKO ad between July 24, 1939 p. 7 and July 25 p. 1 (Internet Archive n157)',
+          notes: 'Full-page distributor ad billing "Directed by Frank Donovan" and "Produced by Frederic Ullman, Jr." for RKO Pathé’s fifth-birthday featurette "Five Times Five" with Alexander Woollcott (no middle initial; distinct from 1938 Quintupland).'
+        },
+        {
+          file: 'sources/frank-robert-donovan-1940-siege-title-frame.jpg',
+          thumb: 'sources/thumbs/frank-robert-donovan-1940-siege-title-frame.jpg',
+          title: 'RKO Pathé "Siege" (Warsaw 1939/1940) — On-Screen Joint Producer & Editor Title Card (00:25)',
+          year: 1940,
+          type: 'photo',
+          citation: 'RKO Pathé "Siege" (Periscope Film transfer PF# 34444, Internet Archive 34444SiegePoland), unaltered frame at 00:00:25.021',
+          notes: 'On-screen title card reading "Produced and Edited by Frederic Ullman Jr. and Frank Donovan" (corroborated by Feb. 9, 1940 Film Daily p. 7 review; joint credit only, no writing or sole-editing claim, no middle initial on screen).'
+        },
+        {
           file: 'sources/frank-robert-donovan-1942-herald-precious-freedom.jpg',
           thumb: 'sources/thumbs/frank-robert-donovan-1942-herald-precious-freedom.jpg',
           title: 'Frank R. Donovan Producing "This Precious Freedom" for GM — Aug. 8, 1942 Motion Picture Herald (p. 41)',
@@ -2346,7 +2376,17 @@
         { label: 'NYC Historical Vital Records — Marriage Cert #3516, Frank Donovan & Muriel E. Fischer (Dec. 30, 1925)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/9228215' },
         { label: 'NYC Marriage License Index — Paired Entries #35921 (Dec. 30, 1925, Reclaim The Records)', url: 'https://archive.org/download/NYC_Marriage_Index_Manhattan_1925/Reclaim_The_Records_-_NYC_Marriage_Index_-_Microfilm_Roll_18_-_Manhattan_-_1925.pdf#page=494' },
         { label: 'Brooklyn Eagle — RKO Pathé News Production Manager (Apr. 8, 1938, p. 19)', url: 'https://www.newspapers.com/image/686098919/' },
+        { label: 'The Film Daily (Feb. 1, 1939, p. 9) — Reviews: "Bowstring" & "Pilot Boat" Supervised by Frank Donovan (Internet Archive)', url: 'https://archive.org/download/filmdaily75wids/page/n252.jpg' },
+        { label: 'The Film Daily (Feb. 17, 1939, p. 2) — Frank Donovan Leaving for Montreal Hockey Sportscope (Internet Archive)', url: 'https://archive.org/download/filmdaily75wids/page/n369.jpg' },
+        { label: 'The Film Daily (Feb. 20, 1939, p. 2) — Frank Donovan Returns From Supervising Montreal Hockey Short (Internet Archive)', url: 'https://archive.org/download/filmdaily75wids/page/n377.jpg' },
+        { label: 'The Film Daily (July 24–25, 1939, n157) — Full-Page RKO Ad: "Five Times Five" Directed by Frank Donovan (Internet Archive)', url: 'https://archive.org/download/filmdaily76wids/page/n157.jpg' },
+        { label: 'The Film Daily (July 26, 1939, p. 3) — Phil M. Daly: Frank Donovan Hosts Pathé Screening for Dr. Dafoe (Internet Archive)', url: 'https://archive.org/download/filmdaily76wids/page/n170.jpg' },
+        { label: 'The Film Daily (July 27, 1939, p. 6) — Review: "Five Times Five" Directed by Frank Donovan (Internet Archive)', url: 'https://archive.org/download/filmdaily76wids/page/n181.jpg' },
+        { label: 'U.S. Copyright Office Motion Pictures 1912–1939 (p. 260) — MP9550 "Five Times Five" (July 21, 1939, 19 min, Jay Bonafield editor)', url: 'https://www.gutenberg.org/files/51836/51836-h/51836-h.htm#Page_260' },
         { label: 'Prelinger Archives — "Television, an RCA Presentation" (1939, RKO: Frederic Ullman Jr. producer, Frank Donovan supervisor)', url: 'https://archive.org/details/RCAPrese1939' },
+        { label: 'The Film Daily (Feb. 9, 1940, p. 7) — Review: "Siege" Produced & Edited by Frederic Ullman Jr. & Frank Donovan (Internet Archive)', url: 'https://archive.org/download/filmdaily77wids/page/n320.jpg' },
+        { label: 'Internet Archive / Periscope Film PF# 34444 — "Siege" On-Screen Joint Credit at 00:25 ("Produced and Edited by Frederic Ullman Jr. and Frank Donovan")', url: 'https://archive.org/details/34444SiegePoland#t=25' },
+        { label: 'The Film Daily (Mar. 17, 1941, p. 5) — "Information Please" Schedule Rescheduled for St. Patrick’s Day Parade (Internet Archive)', url: 'https://archive.org/download/filmdaily79wids/page/n562.jpg' },
         { label: 'Motion Picture Herald (Aug. 8, 1942, p. 41) — Frank R. Donovan Producing "This Precious Freedom" for GM (Internet Archive)', url: 'https://archive.org/download/motionpictureher148unse/page/n480.jpg' },
         { label: 'Motion Picture Herald (Feb. 13, 1943, p. 38) — Sound Masters Appoints Frank R. Donovan VP of Production (Internet Archive)', url: 'https://archive.org/download/motionpictureher150unse/page/n467.jpg' },
         { label: 'The Film Daily (Jan. 13, 1944, p. 3) — Frank Donovan Production Office in General Motors Bldg. (Internet Archive)', url: 'https://archive.org/download/filmdaily85wids/page/n98.jpg' },
@@ -2453,7 +2493,10 @@
         }
       ],
       dnaLinks: ['dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: 'Identity locked across 16 scans including Brooklyn birth cert #14183 ("Muriel Elenor Fischer," May 9, 1909) and Manhattan marriage cert #3516 (Dec. 30, 1925, age stated as 18 vs. actual age 16). Clerical variants noted: NH 65-2421 spells her name Murial and enters Brookline, New Hampshire (conflicting with Brooklyn, New York); middle name appears as Elenor (1909 birth), Elinor (1951 marriage), and Eleanor (1940 draft).',
+      chartNotes: 'Identity locked across 16 scans including Brooklyn birth cert #14183 ("Muriel Elenor Fischer," May 9, 1909) and Manhattan marriage cert #3516 (Dec. 30, 1925, age stated as 18 vs. actual age 16). Clerical variants noted: NH 65-2421 spells her name Murial and enters Brookline, New Hampshire (conflicting with Brooklyn, New York); middle name appears as Elenor (1909 birth), Elinor (1951 marriage), and Eleanor (1940 draft). Note that A History of Walpole, New Hampshire, Vol. II (1963, pp. 77, 82) prints Dec. 25 rather than Dec. 30 for her 1925 marriage; printed p. viii explains the compilers solicited family data by direct mail to all residents and newspaper notices (without naming individual respondents), while digitized Oranges directories (1928 p. 316, 1929 p. 298) show no matching Donovan couple and available Maplewood directories skip 1942–48.',
+      nextLookups: [
+        'Seek retained Walpole History Vol. II direct-mail family replies to Martha Frizzell or Anita Aldrich under Dayhoff and Donovan (per printed p. viii preface) to test the Dec. 25 vs. Dec. 30 marriage discrepancy, plus Cheshire County probate papers leading to the March 1966 executor deed'
+      ],
       documents: [
         {
           file: 'sources/muriel-fischer-1909-birth-cert.jpg',
@@ -2608,6 +2651,7 @@
         { label: 'Green-Wood Cemetery Burial Register Vol. 56 p. 118 — Stillborn Son of Muriel Donovan (Sept. 1926)', url: 'https://www.green-wood.com/scans/Volume%2056/Volume%2056_118.jpg' },
         { label: 'Cheshire County Registry of Deeds (NH) — Vols. 686 p. 34, 719 p. 226, 748 p. 98 & Estate Deeds', url: 'https://www.nhdeeds.org/' },
         { label: 'UNH Scholars\' Repository — 1965 Walpole Annual Town Report (p. 110)', url: 'https://scholars.unh.edu/walpole_nh_reports/' },
+        { label: 'A History of Walpole, New Hampshire, Vol. II (1963, printed p. viii) — Direct-Mail Resident Solicitation Preface (Internet Archive)', url: 'https://archive.org/download/historyofwalpole02friz/page/n13.jpg' },
         { label: 'A History of Walpole, New Hampshire, Vols. I–II (1963)', url: 'https://archive.org/' }
       ]
     },
@@ -3461,6 +3505,15 @@
           type: 'newspaper',
           citation: 'The Evening World (New York), November 21, 1921, p. 10 (Newspapers.com / Chronicling America)',
           notes: 'Prints direct quotation from Lottie Jean Donovan [Donavan] at 80 Edgecombe Ave. (husband Frank, married 16 yrs, 15-yr-old son) winning Grand Central Palace Health Exhibit podiatry contest; printed age 39 conflicts with 1880 vitals.'
+        },
+        {
+          file: 'sources/lotti-odonnell-1921-buffalo-courier-photo.jpg',
+          thumb: 'sources/thumbs/lotti-odonnell-1921-buffalo-courier-photo.jpg',
+          title: 'Mrs. Lottie Donovan ("Prettiest Feet in New York") — Nov. 25, 1921 Buffalo Courier Portrait',
+          year: 1921,
+          type: 'photo',
+          citation: 'Buffalo Courier (Buffalo, NY), November 25, 1921, p. 9 (Newspapers.com)',
+          notes: 'First known photographic portrait of Lottie Jean (O’Donnell) Donovan, seated after winning New York’s Grand Central Palace Health Show podiatry contest; caption prints age 39 (conflicting with her March 5, 1880 NYC vital records).'
         },
         {
           file: 'sources/lotti-odonnell-1940-eagle-obit.jpg',
@@ -4382,7 +4435,7 @@
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
-      chartNotes: '1830 Elberfeld birth #279, 1908 Baltimore death cert C17309, 1908 Sun & Der Deutsche Correspondent obituaries, and 1909 estate account lock her vital dates and parentage. Note the Nov. 22, 1908 Correspondent misprints her husband as "Charles C. Lang" (1874) and locates Elberfeld in "Hessen-Darmstadt," and projects a Monday funeral vs. Nov. 25 reporting Tuesday—contemporaneous 1830 and 1880 records govern.',
+      chartNotes: '1830 Elberfeld birth #279 (bearing Eberhard Muhly’s declarant signature, compared across 1829–36 PA 2104 acts; note Elberfeld 1831 birth #1143 Helena Auguste belongs to unrelated Adolph Mühels & Johanna Rosetta Dinger, leaving the 1830–34 sibling gap open), 1908 Baltimore death cert C17309, 1908 Sun & Der Deutsche Correspondent obituaries, and 1909 estate account lock her vital dates and parentage. Note the Nov. 22, 1908 Correspondent misprints her husband as "Charles C. Lang" (1874) and locates Elberfeld in "Hessen-Darmstadt," and projects a Monday funeral vs. Nov. 25 reporting Tuesday—contemporaneous 1830 and 1880 records govern.',
       nextLookups: [
         'Inspect Second German / St. Paul’s Lutheran Church (Saratoga & Holliday Sts., Pastor Keyl) marriages c. 1851–53 for the Lang–Muhly wedding, Martini Lutheran funeral register (Nov. 1908), and Augsburg Home Ladies’ Society minutes/annual reports (1892–1908)'
       ],
@@ -4522,9 +4575,14 @@
       summary: 'Baltimore-born son in Eberhard and Louisa Muhly’s 1850 Ward 17 household (indexed "Mailey," age 9), South Charles Street bakery proprietor (391 / 1115 S. Charles St., 1879–1887), and active neighborhood figure who presided over an April 1877 Baltimore German bakers’ pricing meeting, served on the 17th Ward Democratic Association’s 1879 ball reception committee and 1883 primary judges’ slate, and filed an April 1881 shed application at 393 S. Charles St. He stood surety on father Eberhard’s $5,500 executor bond in August 1885 (CE305-12, f. 138), died November 27, 1887 at 1115 S. Charles St. (Permit A4612, buried Immanuel Cemetery Nov. 30), and left a $7,505.75 estate probated under widow Sarah Muhly (CE305-13, f. 151)—while two primary-source conflicts remain open: age 46y 9m 13d (certificate) vs. 46y 9m 18d (Sun notice), and an 1880 City Jail baker contradiction between Woods’ Directory ("Christian W.") and the official municipal roster ("Charles W. Muhly").',
       tidbits: [
         {
-          title: 'Nov. 27, 1887 Death Cert (A4612) vs. Sun Obit: 5-Day Age Difference',
-          text: 'Baltimore Death Certificate Permit A4612 records married baker Christian Muhly dying Nov. 27, 1887 at 1115 S. Charles St. aged 46 years, 9 months, 13 days (buried Immanuel Cemetery Nov. 30), whereas the Nov. 29, 1887 Baltimore Sun notice reports 46 years, 9 months, 18 days—leaving a 5-day gap between Feb. 9 and Feb. 14, 1841.',
+          title: 'Nov. 27, 1887 Death Cert (A4612) & German Correspondent (46y 9m 13d) vs. Sun Obit (18d): 5-Day Age Gap',
+          text: 'Baltimore Death Certificate Permit A4612, widow Sarah Muhly’s Nov. 29, 1887 German family notice in Der Deutsche Correspondent (p. 2 col. 2, "Es entschlief"), and the Dec. 1 Correspondent funeral account (p. 5 col. 5) all agree on age 46 years, 9 months, 13 days at Christian’s Nov. 27, 1887 death (implying Feb. 14, 1841), whereas the Nov. 29 Baltimore Sun prints 46 years, 9 months, 18 days (implying Feb. 9, 1841)—neither is a birth record, keeping the 5-day gap open pending a baptismal entry. Permit A4612’s five-month illness and sepsis also stand in tension with the short horse-injury story in the Martini anniversary history (PDF p. 32).',
           confidence: 'conflict'
+        },
+        {
+          title: 'Nov. 29 & Dec. 1, 1887 Der Deutsche Correspondent: Widow Sarah’s Notice, Bakery Sketch & Martini Funeral',
+          text: 'Three contemporary German reports in Baltimore’s Der Deutsche Correspondent illuminate his death and standing: (1) on Nov. 29, 1887 (p. 2 col. 2, "Es entschlief," (285-6)), his widow’s family notice ("Die trauernde Wittwe Sarah Muhly nebst 6 unmündigen Kindern") records his death Nov. 27 at 7:50 p.m. after long suffering, age 46y 9m 13d, funeral Wednesday at 1 p.m. from 1115 S. Charles St. and Martini Church, and an eight-line stanza adapting Paul Gerhardt’s Befiehl du deine Wege stanza 11 (1872 hymnal #448—do not attribute poetry or drafting authorship to Sarah or Christian; no autograph); (2) on Nov. 29 (p. 4 col. 6, "Ableben"), an unsigned local news brief (no parents named) notes his Baltimore birth to German parents, baker training, and long-established well-patronized bakery at 1115 S. Charles St. (dying Sunday just before 8 p.m., leaving widow and six children); and (3) on Dec. 1 (p. 5 col. 5, "Leichenbegängnisse"), the funeral report describes the Nov. 30 procession from 1115 S. Charles St. to Martini Church, congregational singing, and Pastor C. Frinke’s sermon and prayer (rounding death hour to 8 p.m., repeating 46y 9m 13d and Sarah Muhly with six minor children).',
+          confidence: 'verified'
         },
         {
           title: '1880 City Jail Baker Contradiction: Woods’ Directory ("Christian W.") vs. Municipal Roster ("Charles W.")',
@@ -4606,6 +4664,15 @@
           notes: 'Confirms Nov. 27, 1887 death at 7:50 p.m., exact age 46y 9m 18d (Feb. 9, 1841), wife Sarah Muhly, residence 1115 S. Charles St., and funeral at Martini Evangelical Lutheran Church.'
         },
         {
+          file: 'sources/christian-muhly-1887-correspondent-sarah-notice.jpg',
+          thumb: 'sources/thumbs/christian-muhly-1887-correspondent-sarah-notice.jpg',
+          title: 'Sarah Muhly Announces Christian’s Death — Nov. 29, 1887 Der Deutsche Correspondent (p. 2)',
+          year: 1887,
+          type: 'newspaper',
+          citation: 'Der Deutsche Correspondent (Baltimore), Tuesday, November 29, 1887, p. 2, col. 2, "Es entschlief" (Library of Congress sn83045081, frame 0308)',
+          notes: 'Widow Sarah Muhly’s German family notice ("nebst 6 unmündigen Kindern"): Nov. 27 at 7:50 p.m., age 46y 9m 13d (matching Death Cert A4612 vs. Sun 18d), 1115 S. Charles St. & Martini Church, with an adapted stanza of Paul Gerhardt’s Befiehl du deine Wege (no authorship credit; no autograph).'
+        },
+        {
           file: 'sources/christian-muhly-1887-admin-docket.pdf',
           title: 'Christian Muhly — Dec. 21, 1887 Baltimore Administration Docket (Sarah Muhly Executrix; $7,505.75 Inventory)',
           year: 1887,
@@ -4637,14 +4704,18 @@
         { label: 'The Baltimore Sun — Inspector of Buildings Application: Christian Muhly, 393 S. Charles St. Open Shed (Apr. 4, 1881, p. 2)', url: 'https://www.newspapers.com/image/372060518/' },
         { label: 'The Baltimore Sun — 17th Ward, 8th Precinct Democratic Primary Judges List (Sept. 14, 1883, p. 2)', url: 'https://www.newspapers.com/image/373245111/' },
         { label: 'The Baltimore Sun — Christian Muhly Death Notice (Nov. 29, 1887, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/371101420/' },
+        { label: 'Der Deutsche Correspondent (Nov. 29, 1887, p. 2) — Widow Sarah Muhly’s Family Death Notice ("Es entschlief", Library of Congress)', url: 'https://www.loc.gov/resource/sn83045081/1887-11-29/ed-1/?sp=2' },
+        { label: 'Der Deutsche Correspondent (Nov. 29, 1887, p. 4) — "Ableben": Christian Muhly’s Baker Training & 1115 S. Charles Bakery (Library of Congress)', url: 'https://www.loc.gov/resource/sn83045081/1887-11-29/ed-1/?sp=4' },
+        { label: 'Der Deutsche Correspondent (Dec. 1, 1887, p. 5) — "Leichenbegängnisse": Christian Muhly’s Martini Funeral & Pastor C. Frinke (Library of Congress)', url: 'https://www.loc.gov/resource/sn83045081/1887-12-01/ed-1/?sp=5' },
+        { label: 'Hymnary — Paul Gerhardt, "Befiehl du deine Wege" Stanza 11 (1872 Hymnal No. 448; Adapted in Sarah Muhly’s Notice)', url: 'https://hymnary.org/hymn/ELG1872/448' },
         { label: 'The Baltimore Sun — Orphans’ Court Estate Inventory (Feb. 2, 1888, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/371729839/' },
         { label: 'FamilySearch — Christian Muhly (1841–1887)', url: 'https://www.familysearch.org/' },
         { label: 'WikiTree — Muhly Family of Baltimore', url: 'https://www.wikitree.com/' },
         { label: 'German Marylanders — Eberhard Muhly', url: 'https://www.germanmarylanders.org/' }
       ],
-      chartNotes: 'Two conflicts flagged: (1) Death Cert A4612 gives age 46y 9m 13d vs. Sun notice 46y 9m 18d (do not fix day within Feb. 1841 without a baptismal entry—targeted Zion Lutheran SCM 1546 check found no secure 1841 baptism, and do not infer his biological mother from the 1840 marriage year alone); (2) 1880 Woods Dir p. 568 assigns "jail" to Christian W., whereas the official 1880 municipal roster names Charles W. Muhly as Baltimore City Jail baker. Caveated press leads (not yet independently verified to this Christian Muhly): (a) Aug. 5, 1875 Sun (p. 4, "Transfers of Real Estate") notes "Robert Frederick to Christian Muhly" for a south-side Brown St. lot (11 × 65 ft, $1,750, $25 ground rent) without occupation or residence—keep separate from the South Charles St. bakehouse pending deed inspection; (b) Jan. 5, 1877 Sun (p. 4, "Station Relief," Southern subsection, 115 families relieved) credits "C. Muhly, 150 loaves of bread"—initial, neighborhood, and goods fit, but no full given name or street appears.',
+      chartNotes: 'Two conflicts flagged: (1) Death Cert A4612 and Der Deutsche Correspondent (Nov. 29 p. 2 & Dec. 1 p. 5) agree on age 46y 9m 13d (implying Feb. 14, 1841) vs. Sun notice 46y 9m 18d (implying Feb. 9, 1841; do not fix day within Feb. 1841 without a baptismal entry—targeted Zion Lutheran SCM 1546 check found no secure 1841 baptism, do not infer biological mother from the 1840 marriage year alone, and note A4612’s 5-month sepsis stands in tension with the Martini history’s short horse-injury story); (2) 1880 Woods Dir p. 568 assigns "jail" to Christian W., whereas the official 1880 municipal roster names Charles W. Muhly as Baltimore City Jail baker. Selective checks of Baltimore marriage indexes MSA CM206-2 (pp. 89–103), CM206-3 (pp. 119–130), and CM206-4 (pp. 92–101) around search date Feb. 4, 1869 found no secure Christian Muhly / Sarah Bauer entry. Caveated press leads (not yet independently verified to this Christian Muhly): (a) Aug. 5, 1875 Sun (p. 4, "Transfers of Real Estate") notes "Robert Frederick to Christian Muhly" for a south-side Brown St. lot (11 × 65 ft, $1,750, $25 ground rent) without occupation or residence—keep separate from the South Charles St. bakehouse pending deed inspection; (b) Jan. 5, 1877 Sun (p. 4, "Station Relief," Southern subsection, 115 families relieved) credits "C. Muhly, 150 loaves of bread"—initial, neighborhood, and goods fit, but no full given name or street appears.',
       nextLookups: [
-        'Inspect Christian Muhly’s original will (MSA C2551-36, 02/33/14/012/S00), Sarah Muhly’s Dec. 1887 executor bond (MSA C3353-20/21), and Christian’s Aug. 1885 surety signature on Eberhard’s bond (MSA C3353-18/19), plus Baltimore grantee/grantor indexes (Aug. 1875 Brown St. transfer), April 9, 1881 Inspector of Buildings hearing file (393 S. Charles St.), and German bakers’ minutes under D. H. Rice (Apr. 28, 1877)'
+        'Inspect Carl Frincke’s Martini Lutheran marriage register (Feb. 1869 for Christian & Sarah) and Second German / St. Paul’s Lutheran register via Gary B. Ruppert’s 1835–1867 index (F189.B1 R87, checking Feb. 1841 baptism), plus Christian’s original will (MSA C2551-36, 02/33/14/012/S00), Sarah’s Dec. 1887 executor bond (MSA C3353-20/21), Christian’s Aug. 1885 surety signature on Eberhard’s bond (MSA C3353-18/19), Baltimore grantee/grantor indexes (Aug. 1875 Brown St. transfer; A.M. 324/232), April 9, 1881 Inspector of Buildings file (393 S. Charles St.), and German bakers’ minutes under D. H. Rice (Apr. 28, 1877)'
       ],
     },
 
@@ -4684,6 +4755,11 @@
         {
           title: '1850 Cabinetmaker → 1879–80 "Dr. Eberhard Muhly" → 1885 Death Cert (Permit 86071)',
           text: 'Enumerated as a 49-year-old cabinetmaker in Baltimore Ward 17 in Aug. 1850 (indexed "Mailey" with Louisa, Caroline, and Christian) and as Everhart Muhley (69, Hesse Darmstadt) in Charles and Caroline Lang’s 1870 Ward 17 home (p. 254, dwelling 1228, family 1950). Woods’ 1879–80 Baltimore directories style him "Dr. Eberhard Muhly" on Light St. (without establishing a formal M.D. degree), and Baltimore Death Permit 86071 confirms his Aug. 22, 1885 death at 296 Light St. (49 yrs in Baltimore, "Practise Medicine," buried Druid Hill Park Cemetery).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Aug. 25, 1885 Der Deutsche Correspondent Funeral Report: Both Wives’ Death Dates & Synod Telegram',
+          text: 'Baltimore’s Der Deutsche Correspondent (Aug. 25, 1885, p. 4 col. 5, "Zur Erde bestattet") delivers the richest contemporary account of Eberhard’s funeral and family: because Martini Lutheran Church was under repair, his Aug. 24 service took place at St. Paul’s Evangelical Lutheran Church (Fremont & Saratoga Sts.), with Martini Pastor Karl Frinke telegraphed back from the New York Synod to preach on Rev. 14:13 while Organist C. M. Müller led Psalm 409 ("Ich bin ein Gast auf Erden") ahead of six pallbearers and burial at old St. Paul’s Cemetery in Druid Hill Park. Confirming his June 8, 1801 Allendorf a.d. Lumda birth, 1836 emigration, cabinetmaking, and ~30 years as a homeopathic physician, the obituary reports he married twice—giving retrospective death dates for both unnamed wives ("die erste Frau starb am 15. Sept. 1839, die zweite am 2. Juli 1861")—with six children from the first marriage (three living: two sons, one daughter), eight from the second (five living: three sons, two daughters), 63 grandchildren (42 living), and three great-grandchildren (retrospective for wives and births; compare the Oct. 1862 Schneider license card, with no third ceremony established, and do not assign Druid Hill Park burial to either wife without a register or lot entry).',
           confidence: 'verified'
         },
         {
@@ -4804,6 +4880,15 @@
           notes: 'Major career notice for "Dr. Eberhard Muhly" (296 Light St.): born June 1801 in Germany, came to Baltimore in 1836, practiced as a South Baltimore homeopathic physician from 1855 until his death Aug. 22, 1885 (in his 84th year); funeral at St. Paul\'s German Lutheran Church, interment German Lutheran Cemetery (Druid Hill Park).'
         },
         {
+          file: 'sources/eberhard-muhly-1885-correspondent-funeral.jpg',
+          thumb: 'sources/thumbs/eberhard-muhly-1885-correspondent-funeral.jpg',
+          title: 'Eberhard Muhly Funeral & Both Wives’ Death Dates — Aug. 25, 1885 Der Deutsche Correspondent (p. 4)',
+          year: 1885,
+          type: 'newspaper',
+          citation: 'Der Deutsche Correspondent (Baltimore), Tuesday, August 25, 1885, p. 4, col. 5, "Zur Erde bestattet." (Library of Congress sn83045081, frame 0548)',
+          notes: 'Contemporary German funeral account: St. Paul’s service (Martini under repair; Pastor Karl Frinke telegraphed from NY Synod), June 8, 1801 Allendorf birth, 1836 arrival, and retrospective death dates for both unnamed wives (Sept. 15, 1839 & July 2, 1861; 6/3 & 8/5 children, 63/42 grandchildren, 3 great-grandchildren; compare Oct. 1862 Schneider license card, no 3rd ceremony proved).'
+        },
+        {
           file: 'sources/eberhard-muhly-1885-admin-docket.pdf',
           title: 'Eberhardt Muhly — Aug. 31, 1885 Baltimore Administration Docket (Henry A. Muhly Executor; Christian Muhly Surety)',
           year: 1885,
@@ -4833,7 +4918,8 @@
       sources: [
         { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 01 (Image 121, p. 228, #14: Eberhard Muhly Baptism, June 8/10, 1801)', url: 'https://www.archion.de/de/viewer/churchRegister/344222?cHash=fa0c3ab43fbba122a2ff559eb30539c7' },
         { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 02 (Image 37, p. 78, #8: Counterevidence Christina Muhly Nispel, June 2, 1812)', url: 'https://www.archion.de/de/viewer/churchRegister/344223?cHash=8e613710a6b972346fcc29c679719f71' },
-        { label: 'Landesarchiv NRW — Elberfeld Civil Marriage #113, Eberhard Muhly & Johanna Carolina Klotz (May 17–18, 1829)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~013/01384/LAV_NRW_R_PA_2104_01384_0233.jpg' },
+        { label: 'Landesarchiv NRW — Elberfeld Civil Marriage #113, Eberhard Muhly & Johanna Carolina Klotz (May 17–18, 1829, Scan 233)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~013/01384/LAV_NRW_R_PA_2104_01384_0233.jpg' },
+        { label: 'Landesarchiv NRW — Elberfeld Civil Marriage #113 Continuation & Signatures (May 17–18, 1829, Scan 234)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~013/01384/LAV_NRW_R_PA_2104_01384_0234.jpg' },
         { label: 'Landesarchiv NRW — Elberfeld Civil Birth #279, Carolina Lisetta Maria Muhly (Mar. 7, 1830)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~012/01256_Bd1/LAV_NRW_R_PA_2104_01256_Bd1_0301.jpg' },
         { label: 'Zion Lutheran Church (Baltimore) — Marriage Register 1840 #2, Eberhard Muhlie & Louisa Eitel (MSA SCM 1546, p. 281)', url: 'https://msa.maryland.gov/megafile/msa/speccolm/m1000/m1500/m1546/pdf/m1546.pdf#page=149' },
         { label: 'Baltimore City Register of Wills — Eberhardt Muhly Administration Docket (CE305-12, f. 138, Aug. 31, 1885, MSA)', url: 'https://msa.maryland.gov/megafile/msa/coagsere/ce300/ce305/000000/000012/pdf/mdsa_ce305_12.pdf#page=91' },
@@ -4843,6 +4929,7 @@
         { label: 'Baltimore Sun — "An Octogenarian’s Festival": Dr. Everhard Muhly’s 80th Birthday & Daughter Elizabeth’s Wedding (June 9, 1881, p. 4)', url: 'https://www.newspapers.com/image/372078574/' },
         { label: 'Baltimore Sun — Unresolved Lead: Funeral of Herman Frederick Thiemeyer Naming Pallbearer Eberhard Muhly (Jan. 12, 1882, p. 4)', url: 'https://www.newspapers.com/image/370582549/' },
         { label: 'Baltimore Sun — Dr. Eberhard Muhly Career & Funeral Notice (Aug. 25, 1885, p. 4)', url: 'https://www.newspapers.com/image/371778415/' },
+        { label: 'Der Deutsche Correspondent (Aug. 25, 1885, p. 4) — "Zur Erde bestattet": Eberhard Muhly Funeral & Both Wives’ Death Dates (Library of Congress)', url: 'https://www.loc.gov/resource/sn83045081/1885-08-25/ed-1/?sp=4' },
         { label: 'Baltimore Sun — Orphans’ Court: Eberhard Muhly Estate Inventory Filed (Oct. 9, 1885, p. 4)', url: 'https://www.newspapers.com/image/372657383/' },
         { label: '1850 Baltimore Ward 17 Census ("Everhart Mailey") & 1880 Census', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4199327_00601' },
         { label: 'CompGen OFB Rabenau — Allendorf an der Lumda (113 Muhly Entries)', url: 'https://www.online-ofb.de/rabenau/' },
@@ -4851,9 +4938,9 @@
         { label: 'FamilySearch — Eberhard Muhly (1801–1885)', url: 'https://www.familysearch.org/' },
         { label: 'Wikipedia — Murder of Cathy Cesnik (Edmondson Village Muhly\'s Buns)', url: 'https://en.wikipedia.org/wiki/Murder_of_Cathy_Cesnik' }
       ],
-      chartNotes: 'Allendorf a.d. Lumda baptism #14 (June 8/10, 1801, Kleinmühle; acknowledged paternity + subsequent-marriage note) matches Elberfeld civil marriage #113 (1829) and birth #279 (1830), which link to Caroline Lang’s 1908 Baltimore death cert C17309 and Eberhard’s 1885 death cert 86071 (49 yrs in Baltimore = 1836 arrival). Zion Lutheran Church Record (MSA SCM 1546, p. 281, 1840 #2) verifies his union with Louisa Eitel ("pub. 29 Mar[z]"—preserve banns vs. ceremony-date distinction; targeted Zion SCM 1546 checks found no 1839 burial for Klotz or 1861 burial for Eitel). Note that the June 9, 1881 Sun 80th-birthday report estimates 46 years in Baltimore (implying by June 1835), conflicting with the March 23, 1836 Elberfeld declaration—preserve both without fixing an exact landing date. Allendorf 1812 baptism #8 rules out Christina Muhly (b. June 2, 1812 to farmer Anton Muhly & Catharina Nispelin) as Eberhard’s sister. Woods’ 1879–80 directories style him "Dr." without proving a medical degree. Caveated unresolved leads: (1) Woods’ 1872 directory (p. 186, indexed under E) lists "Everhart Muhley, cabinetmaker, 294 Light" (compare p. 437 Eberhard Muhly at 652 Light); (2) Jan. 12, 1882 Baltimore Sun (p. 4, Funeral of Herman Frederick Thiemeyer at St. Paul’s German Lutheran Church) lists "Eberhard Muhly" among active pallbearers, matching exact name and local context but omitting age, title, address, and relationship (age 80 warrants caution pending St. Paul’s records).',
+      chartNotes: 'Allendorf a.d. Lumda baptism #14 (June 8/10, 1801, Kleinmühle; acknowledged paternity + subsequent-marriage note) matches Elberfeld civil marriage #113 (1829; scan 234 shows Eberhard and Johanna signed in distinct hands—participation, not authorship of the civil text; 1831 birth #1143 Helena Auguste excluded as unrelated Adolph Mühels & Johanna Rosetta Dinger; note the 1836 infant death omits Eberhard’s signature vs. March 1836 declarant death #238) and birth #279 (1830), linking to Caroline Lang’s 1908 Baltimore death cert C17309 and Eberhard’s 1885 death cert 86071 (49 yrs in Baltimore = 1836 arrival). Zion Lutheran Church Record (MSA SCM 1546, p. 281, 1840 #2) verifies his union with Louisa Eitel ("pub. 29 Mar[z]"—preserve banns vs. ceremony-date distinction), while the Aug. 25, 1885 Der Deutsche Correspondent gives retrospective death dates for both unnamed wives (Sept. 15, 1839 & July 2, 1861; compare the Oct. 1862 Schneider license card—no third ceremony proved; do not apply Druid Hill Park burial to either wife without a register/lot entry). Note that the June 9, 1881 Sun 80th-birthday report estimates 46 years in Baltimore (implying by June 1835), conflicting with the March 23, 1836 Elberfeld declaration—preserve both without fixing an exact landing date. Allendorf 1812 baptism #8 rules out Christina Muhly (b. June 2, 1812 to farmer Anton Muhly & Catharina Nispelin) as Eberhard’s sister. Woods’ 1879–80 directories style him "Dr." without proving a medical degree. Caveated unresolved leads: (1) Woods’ 1872 directory (p. 186, indexed under E) lists "Everhart Muhley, cabinetmaker, 294 Light" (compare p. 437 Eberhard Muhly at 652 Light); (2) Jan. 12, 1882 Baltimore Sun (p. 4, Funeral of Herman Frederick Thiemeyer at St. Paul’s German Lutheran Church) lists "Eberhard Muhly" among active pallbearers, matching exact name and local context but omitting age, title, address, and relationship (age 80 warrants caution pending St. Paul’s records).',
       nextLookups: [
-        'Inspect Eberhard’s original will (MSA C2551-31, 02/33/14/007/S00), Henry A. Muhly’s Aug. 1885 executor/security bond (MSA C3353-18/19), and recorded inventory (RTB 129, f. 42, MSA CM200-63), plus Baltimore marriage register (c. June 8, 1881, groom variants Mesz/Mess/Metz) for daughter Elizabeth’s wedding, St. Paul’s Lutheran records (Jan. 1882), and early Martini Lutheran council minutes'
+        'Inspect Second German / St. Paul’s Lutheran Church registers via Gary B. Ruppert’s 1835–1867 index (F189.B1 R87) for Sept. 15–19, 1839 (Johanna Carolina Klotz) and July 2–6, 1861 (Louisa Eitel) burials, plus July 3–5, 1861 Baltimore Sun issues, Eberhard’s original will (MSA C2551-31, 02/33/14/007/S00), Henry A. Muhly’s Aug. 1885 executor/security bond (MSA C3353-18/19), recorded inventory (RTB 129, f. 42, MSA CM200-63), Baltimore marriage register (c. June 8, 1881, groom variants Mesz/Mess/Metz) for daughter Elizabeth’s wedding, St. Paul’s Lutheran records (Jan. 1882), and early Martini Lutheran council minutes'
       ],
     },
     {
@@ -4865,17 +4952,22 @@
       birthYear: 1804,
       deathYear: 1839,
       birthPlace: 'Solingen, Rhineland, Prussia',
-      deathPlace: 'Elberfeld (Wuppertal), Rhineland, Prussia',
+      deathPlace: 'Unverified (husband’s 1885 Baltimore obituary reports Sept. 15, 1839)',
       branch: 'muhly',
       generation: 6,
       status: 'verified',
-      tagline: 'Born Jan. 9, 1804 in Solingen (Elberfeld Marriage #113); first wife of Eberhard Muhly & biological mother of Caroline Muhly Lang',
-      summary: 'Born January 9, 1804, in Solingen, Rhineland, Prussia, daughter of Johann Klotz and Johanna Maria (verified in Elberfeld Marriage Registration #113, Landesarchiv NRW). Married joiner (Schreiner) Eberhard Muhly in a Lutheran ceremony on Sunday, May 17, 1829 (civil registration May 18, 1829; signed "Johana Karoline Muhly geborne Klotz" on scan 234), and bore daughter Carolina Lisetta Maria Muhly on March 7, 1830 (Elberfeld Birth #279)—explicitly matching mother "Caroline Klutz" on Caroline Lang’s 1908 Baltimore death certificate C17309.',
+      tagline: 'Born Jan. 9, 1804 in Solingen (Elberfeld Marriage #113, Dienstmagd); first wife of Eberhard Muhly & biological mother of Caroline Muhly Lang',
+      summary: 'Born January 9, 1804, in Solingen, Rhineland, Prussia, daughter of Johann Klotz and Johanna Maria Wa…ck (verified in Elberfeld Marriage Registration #113, Landesarchiv NRW, which describes her as a Dienstmagd [female domestic servant] from Solingen; treat "Walbeck" strictly as a search variant). Married joiner (Schreiner) Eberhard Muhly in a Lutheran ceremony on Sunday, May 17, 1829 (civil registration May 18, 1829; scan 234 shows Eberhard and Johanna signed in distinct hands—"Johanna Carolina ... geborne Klotz"—evidencing participation rather than authorship of the civil text), and bore daughter Carolina Lisetta Maria Muhly on March 7, 1830 (Elberfeld Birth #279)—explicitly matching mother "Caroline Klutz" on Caroline Lang’s 1908 Baltimore death certificate C17309. Eberhard’s Aug. 25, 1885 Der Deutsche Correspondent obituary retrospectively dates his unnamed first wife’s death to September 15, 1839 (six children, three surviving; unverified by a contemporary burial register).',
       tidbits: [
         {
-          title: 'Elberfeld Civil Registers Lock Solingen Birth (Jan. 9, 1804) & Biological Link to Baltimore',
-          text: 'Landesarchiv NRW Marriage #113 (May 17–18, 1829) confirms her Solingen birth (Jan. 9, 1804) and father Johann Klotz; Birth #279 (Mar. 7, 1830) records daughter Carolina Lisetta Maria Muhly (later sons Carl Eberhard 1834 and Eberhard Carl 1835 died in infancy in Elberfeld); and Baltimore Death Certificate C17309 (1908) names "Caroline Klutz" as Caroline Lang’s mother—closing the transatlantic biological link.',
+          title: 'Elberfeld Civil Registers Lock Solingen Birth (Jan. 9, 1804), Dienstmagd Role & Biological Link to Baltimore',
+          text: 'Landesarchiv NRW Marriage #113 (May 17–18, 1829, scans 233–234) records bride Johanna Carolina Klotz as a Dienstmagd (female domestic servant) from Solingen, daughter of Johann Klotz and Johanna Maria Wa…ck (search variant Walbeck only; maternal surname and birth month need Solingen corroboration), signing in a distinct hand ending "geborne Klotz." Birth #279 (Mar. 7, 1830) records daughter Carolina Lisetta Maria Muhly (later sons Carl Eberhard 1834 and Eberhard Carl 1835 died in infancy in Elberfeld; 1831 birth #1143 Helena Auguste belongs to unrelated Adolph Mühels & Johanna Rosetta Dinger), and Baltimore Death Certificate C17309 (1908) names "Caroline Klutz" as Caroline Lang’s mother—closing the transatlantic biological link.',
           confidence: 'verified'
+        },
+        {
+          title: 'Retrospective Sept. 15, 1839 Death Date in Eberhard’s 1885 German Obituary',
+          text: 'Eberhard Muhly’s Aug. 25, 1885 Der Deutsche Correspondent funeral report (p. 4 col. 5) states that his unnamed first wife died September 15, 1839, having borne six children (two sons and one daughter still living in 1885). Treat this date as a retrospective obituary lead—and do not apply Eberhard’s Druid Hill Park cemetery to her—until verified in a contemporary Baltimore church/burial register (targeted Zion SCM 1546 checks found no 1839 burial).',
+          confidence: 'strong-lead'
         },
         {
           title: 'NW Germany DNA Anchor (Solingen / Elberfeld)',
@@ -4914,11 +5006,16 @@
         }
       ],
       sources: [
-        { label: 'Landesarchiv NRW — Elberfeld Civil Marriage #113 (May 17–18, 1829, Scans 233–234)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~013/01384/LAV_NRW_R_PA_2104_01384_0233.jpg' },
+        { label: 'Landesarchiv NRW — Elberfeld Civil Marriage #113 (May 17–18, 1829, Scan 233)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~013/01384/LAV_NRW_R_PA_2104_01384_0233.jpg' },
+        { label: 'Landesarchiv NRW — Elberfeld Civil Marriage #113 Continuation & Signatures (May 17–18, 1829, Scan 234)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~013/01384/LAV_NRW_R_PA_2104_01384_0234.jpg' },
         { label: 'Landesarchiv NRW — Elberfeld Civil Birth #279, Carolina Lisetta Maria Muhly (Mar. 7, 1830)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~012/01256_Bd1/LAV_NRW_R_PA_2104_01256_Bd1_0301.jpg' },
+        { label: 'Der Deutsche Correspondent (Aug. 25, 1885, p. 4) — Eberhard Muhly Funeral Report (Retrospective Sept. 15, 1839 Date for Unnamed 1st Wife, LoC)', url: 'https://www.loc.gov/resource/sn83045081/1885-08-25/ed-1/?sp=4' },
         { label: 'Baltimore City Death Certificate C17309 — Caroline L. Lang (Nov. 21, 1908, MSA CM1132-100)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-1875-1921-msa-cm-1132-00091-100/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_1875-1921_-_msa_cm1132_-_00100/page/n1021.jpg' }
       ],
-      chartNotes: 'Elberfeld civil marriage #113 (May 17–18, 1829) and birth #279 (Mar. 7, 1830) lock her Jan. 9, 1804 Solingen birth, father Johann Klotz, and maternity of Caroline Muhly Lang (confirmed on C17309). Verify her exact death date (~1836–39) and maternal maiden name in Solingen/Elberfeld registers.',
+      chartNotes: 'Elberfeld civil marriage #113 (May 17–18, 1829, scans 233–234: Dienstmagd from Solingen, parents Johann Klotz & Johanna Maria Wa…ck [Walbeck search variant only]; distinct signatures proving participation, not authorship) and birth #279 (Mar. 7, 1830) lock her Solingen origin and maternity of Caroline Muhly Lang (C17309). Elberfeld 1831 birth #1143 Helena Auguste excluded (Adolph Mühels & Johanna Rosetta Dinger; 1830–34 sibling gap still open), and Archion 270927 (Elberfeld 1824–35 marriages) has no digital images. Eberhard’s Aug. 25, 1885 Der Deutsche Correspondent obituary retrospectively dates his unnamed first wife’s death to Sept. 15, 1839 (do not apply Eberhard’s Druid Hill Park cemetery without a register/lot entry).',
+      nextLookups: [
+        'Inspect Stadtarchiv Solingen PA 1101 (municipality 504) and PA 1105 (parish 27) for 1804 birth/surname register (Klotz/Klots, maternal surname Wa…ck, and possible locksmith father), plus Second German / St. Paul’s Lutheran burials via Gary B. Ruppert’s 1835–1867 index (F189.B1 R87) for Sept. 15–19, 1839'
+      ],
     },
     {
       id: 'louisa-eitel',
@@ -4947,8 +5044,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Baltimore-Born Muhly Children & Open 1861 Burial Check',
-          text: 'While the March 1840 Zion Lutheran register anchors her marriage to Eberhard and the 1850 census and 1933 death certificate verify her maternity of Henry A. Muhly, exact baptismal maternity for earlier children (including Christian—do not infer maternity from the 1840 wedding year alone) and her reported 1861 Baltimore death still await primary registers (a targeted Zion Lutheran SCM 1546 p. 312 burial check found no secure Louisa Muhly entry; do not conflate with unrelated Louisa Bitter).',
+          title: 'Baltimore-Born Muhly Children & Retrospective July 2, 1861 Death Date',
+          text: 'While the March 1840 Zion Lutheran register anchors her marriage to Eberhard and the 1850 census and 1933 death certificate verify her maternity of Henry A. Muhly, exact baptismal maternity for earlier children (including Christian—do not infer maternity from the 1840 wedding year alone) and her primary burial entry remain open. Eberhard’s Aug. 25, 1885 Der Deutsche Correspondent funeral report (p. 4 col. 5) retrospectively dates his unnamed second wife’s death to July 2, 1861 (eight children, five surviving in 1885: three sons, two daughters—aligning with the 1840 Zion entry and preceding the Oct. 1862 Schneider license card, with no third ceremony established; targeted Zion SCM 1546 p. 312 checks found no secure Louisa Muhly burial, do not conflate with unrelated Louisa Bitter, and do not assign Eberhard’s Druid Hill Park cemetery to her without a lot or register entry).',
           confidence: 'strong-lead'
         }
       ],
@@ -4982,16 +5079,17 @@
         }
       ],
       nextLookups: [
-        'Check St. Paul’s German Lutheran, Immanuel/Druid Hill Park Cemetery, and Baltimore Reformed burial registers (c. 1861) plus 1830s passenger/church records for Louisa Eitel’s German hometown, parents, and exact death date'
+        'Check Second German / St. Paul’s German Lutheran burials via Gary B. Ruppert’s 1835–1867 index (F189.B1 R87) for July 2–6, 1861 and July 3–5, 1861 Baltimore Sun issues (after Library of Congress JSON checks for July 3–5, 1861 Correspondent returned 503), plus 1830s passenger/church records for Louisa Eitel’s German hometown and parents'
       ],
       sources: [
         { label: 'Zion Lutheran Church (Baltimore) — Marriage Register 1840 #2, Eberhard Muhlie & Louisa Eitel (MSA SCM 1546, p. 281)', url: 'https://msa.maryland.gov/megafile/msa/speccolm/m1000/m1500/m1546/pdf/m1546.pdf#page=149' },
+        { label: 'Der Deutsche Correspondent (Aug. 25, 1885, p. 4) — Eberhard Muhly Funeral Report (Retrospective July 2, 1861 Date for Unnamed 2nd Wife, LoC)', url: 'https://www.loc.gov/resource/sn83045081/1885-08-25/ed-1/?sp=4' },
         { label: 'Baltimore City Death Certificate E89319 — Henry A. Muhly (Apr. 7, 1933, MSA CM1132-186)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-cm-1132-000150-248/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_cm1132_000186/page/n3034.jpg' },
         { label: '1850 U.S. Federal Census — Baltimore Ward 17 ("Everhart Mailey" household, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4199327_00601' },
         { label: 'FamilySearch — Louisa (Luisa) Eitel & Eberhard Muhly', url: 'https://www.familysearch.org/' },
         { label: 'WikiTree — Baltimore Muhly Children', url: 'https://www.wikitree.com/' }
       ],
-      chartNotes: 'Zion Lutheran Church Record (MSA SCM 1546, p. 281, 1840 #2) confirms "Eberhard Muhlie Louisa Eitel" ("pub. 29 Mar[z]"—preserve banns vs. solemnization-date distinction; no parents or birthplace given), corroborated by the 1850 Baltimore census ("Mailey") and son Henry A. Muhly’s 1933 death cert E89319. Targeted Zion SCM 1546 p. 312 burial screening found no secure 1861 Louisa Muhly entry (do not attach Louisa Bitter); exact parents, German origin, and 1861 death date remain open.',
+      chartNotes: 'Zion Lutheran Church Record (MSA SCM 1546, p. 281, 1840 #2) confirms "Eberhard Muhlie Louisa Eitel" ("pub. 29 Mar[z]"—preserve banns vs. solemnization-date distinction; no parents or birthplace given), corroborated by the 1850 Baltimore census ("Mailey") and son Henry A. Muhly’s 1933 death cert E89319. Eberhard’s Aug. 25, 1885 Der Deutsche Correspondent obituary retrospectively dates his unnamed second wife’s death to July 2, 1861 (compare the Oct. 1862 Schneider license card, no third ceremony proved; do not apply Eberhard’s Druid Hill Park cemetery without a register/lot entry). Targeted Zion SCM 1546 p. 312 burial screening found no secure 1861 Louisa Muhly entry (do not attach Louisa Bitter); exact parents, German origin, and primary 1861 burial register remain open.',
     },
 
     // =========================================================================
@@ -5014,6 +5112,11 @@
         {
           title: '1779 Baptism (#15), 1801 Acknowledgment (#14), 1802 Court Index & 1806 Marriage (#5)',
           text: 'Allendorf Church Book 01 proves his July 4, 1779 birth (bapt. July 6) as son of Gießen grenadier Anton Muly, his June 1801 paternity acknowledgment of Eberhard ("welcher es auch eingestanden hat"), and his Oct. 17, 1806 marriage to Catharina Stroh under special permission of the Grand Duke of Hesse ("ob praeventas nuptias," Darmstadt certificate from Kirchenrat & Garnisons-Prediger Wagner). A Hessian State Archive catalogue entry (HStAD, G 26 A, 469/14, 1802) independently indexes a paternity suit: "Katharina Stroh zu Allendorf an der Lumda ./. Christoph Muli, Musketier im 1. Bataillon des Leibregiments: Schwängerung."',
+          confidence: 'verified'
+        },
+        {
+          title: 'Pentecost 1793 Allendorf Confirmation Roster With Future Bride Anna Catharina Stroh',
+          text: 'Allendorf an der Lumda Church Book 01 (ARCHION 344222, image 146 of 257, p. 278, headed "Confirmirte 1793. Fer: I. Pentecostes"—calculated Gregorian Sunday, May 19, 1793) lists "Pueri 7, Joh: Christoph Muhli" and "Puellae 18, Anna Catharina Strohin, [H.] Försters Stroh Tochter" in the very same 18-youth confirmation class at age 13 (fitting their July and Dec. 1779 baptisms on image 77; no father named for the boy, no ages/birth dates recorded, neither signed, and shared confirmation documents a common parish occasion rather than when they first met).',
           confidence: 'verified'
         },
         {
@@ -5090,7 +5193,7 @@
         'Hessian State Archive Darmstadt military rolls: HStAD G 61, 17/2 (1809 2nd Bn Leibgarde marksmen), HStAD O 59 Roeder, 3 (1812 Capt. Röder’s company, 1st Bn Leibgarde oversize roster), HStAD E 8 B, 125/2 (1811–12 Danzig reinforcement), and original 1802 court file HStAD G 26 A, 469/14'
       ],
       sources: [
-        { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 01 (Images 77, 121, 180: 1779 Baptism, 1801 Eberhard Baptism & 1806 Marriage)', url: 'https://www.archion.de/de/viewer/churchRegister/344222?cHash=fa0c3ab43fbba122a2ff559eb30539c7' },
+        { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 01 (Images 77, 121, 146, 180: 1779 Baptism, 1793 Pentecost Confirmation, 1801 Eberhard Baptism & 1806 Marriage)', url: 'https://www.archion.de/de/viewer/churchRegister/344222?cHash=fa0c3ab43fbba122a2ff559eb30539c7' },
         { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 02 (Image 37, p. 78, #8: Counterevidence Christina Muhly Nispel, 1812)', url: 'https://www.archion.de/de/viewer/churchRegister/344223?cHash=8e613710a6b972346fcc29c679719f71' },
         { label: 'Hessisches Staatsarchiv Darmstadt (Arcinsys) — HStAD, G 26 A, 469/14 (1802: Katharina Stroh ./. Christoph Muli, Schwängerung)', url: 'https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=2401283' },
         { label: 'Landesarchiv NRW — Elberfeld Civil Marriage #113, Eberhard Muhly (May 18, 1829)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~013/01384/LAV_NRW_R_PA_2104_01384_0233.jpg' },
@@ -5098,7 +5201,7 @@
         { label: 'CompGen OFB Rabenau / Gießen — Allendorf an der Lumda', url: 'https://www.online-ofb.de/rabenau/' },
         { label: 'WikiTree — Johann Christoph Muhly (b. 1779)', url: 'https://www.wikitree.com/' }
       ],
-      chartNotes: 'Allendorf Church Book 01 directly verifies his July 4/6, 1779 birth/baptism (father: Gießen grenadier Anton Muly), 1801 paternity acknowledgment of Eberhard, and Oct. 17, 1806 marriage to Catharina Stroh (father: Kleinmühle miller Anthon Muhli); 1802 HStAD G 26 A, 469/14 confirms his 1st Bn Leibregiment service. His Pillau death remains undated between Oct. 17, 1806 and May 18, 1829 (1812 Christina Nispel baptism #8 excluded as counterevidence). Maternal link to Anna Sabina Pickhardt stays candidate-parent because the 1779 baptism omits a mother column.',
+      chartNotes: 'Allendorf Church Book 01 directly verifies his July 4/6, 1779 birth/baptism (father: Gießen grenadier Anton Muly), Pentecost 1793 confirmation alongside Anna Catharina Strohin (image 146, p. 278, Pueri #7), 1801 paternity acknowledgment of Eberhard, and Oct. 17, 1806 marriage to Catharina Stroh (father: Kleinmühle miller Anthon Muhli); 1802 HStAD G 26 A, 469/14 confirms his 1st Bn Leibregiment service. His Pillau death remains undated between Oct. 17, 1806 and May 18, 1829 (1812 Christina Nispel baptism #8 excluded as counterevidence). Maternal link to Anna Sabina Pickhardt stays candidate-parent because the 1779 baptism omits a mother column.',
     },
     {
       id: 'anna-catharina-stroh',
@@ -5122,6 +5225,11 @@
           confidence: 'verified'
         },
         {
+          title: 'Pentecost 1793 Confirmation, Feb. 1795 Forester Stroh Burial & 1795–97 Hesse-Darmstadt State Directories',
+          text: 'Three newly verified primary sources sharpen her youth and her forester father’s identity: (1) Allendorf Book 01 (image 146, p. 278, "Confirmirte 1793. Fer: I. Pentecostes"—calculated May 19, 1793) confirms "Puellae 18, Anna Catharina Strohin, [H.] Försters Stroh Tochter" at age 13 in the same class as future husband Joh. Christoph Muhli (Pueri #7); (2) Allendorf Book 01 (image 232, p. 451, 1795 #4) records the death of serving Allendorf forester "Herr Johann Wilhelm Stroh, zeitiger Förster allhier" on Feb. 19, 1795 (buried Feb. 21, aged 68 [-> b. c. 1726–27]; illness tentatively read "Ein [Krebsschaden?] am Kopf"; names no family, matching her 1779 baptism, 1793 confirmation, deceased-forester citations in 1801/1806, and 1836 Elberfeld death #67 when Anna Catharina was 15); and (3) the 1795 Hessen-Darmstadt Staats- und Adreßkalender (p. 65, SUB Göttingen PPN1730487580 scan 87, Forst Grünberg) independently prints "Förster, Herr Joh. Wilh. Stroh, zu Allendorf" while p. 66 simultaneously lists Unterförster Joh. Mart. Stroh at Burggemünden—and after Johann Wilhelm’s Feb. 1795 death, the 1796–97 directories list Förster Herr Martin Stroh at Allendorf (p. 65) alongside Unterförster Joh. Martin Stroh at Burggemünden (p. 66), proving the Hessian archive catalogue entry HStAD R 21 C 3 is unsafe in conflating Johann Wilhelm with Johann Martin (1796).',
+          confidence: 'verified'
+        },
+        {
           title: '1801 Acknowledgment, 1802 HStAD Court File & Oct. 17, 1806 Darmstadt Marriage',
           text: 'At Eberhard’s June 8/10, 1801 Allendorf baptism (#14), Catharina Strohin named Johann Christoph Muhli as father; in 1802 she pursued a Gießen court action against musketeer Christoph Muli (HStAD, G 26 A, 469/14, "Schwängerung"); and on Oct. 17, 1806 (#5) they married with Grand Ducal permission in Darmstadt. Note that June 2, 1812 Allendorf baptism #8 (Christina, daughter of Anton Muhly & Catharina Nispelin) belongs to a different couple.',
           confidence: 'verified'
@@ -5142,6 +5250,15 @@
           type: 'birth',
           citation: 'ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 77 (right), p. 145, Entry #28 (Dec. 13 / Dec. 16 [or 14], 1779)',
           notes: 'Facing page to Johann Christoph Muhly’s 1779 baptism: Anna Catharina born Dec. 13, 1779 (baptized Dec. 16, overwritten digit possibly 14) to local forester H. J. W. Stroh ("H." likely honorific Herr; no mother column). Strong provisional match—note 1-year age variance against age 55 at her Jan. 25, 1836 Elberfeld death (would be 56).'
+        },
+        {
+          file: 'sources/anna-catharina-stroh-1795-hessen-kalender-p65.jpg',
+          thumb: 'sources/thumbs/anna-catharina-stroh-1795-hessen-kalender-p65.jpg',
+          title: 'Forester Joh. Wilh. Stroh at Allendorf — 1795 Hessen-Darmstadt Staats- und Adreßkalender (p. 65)',
+          year: 1795,
+          type: 'vital',
+          citation: 'Hochfürstlich Hessen-Darmstädtischer Staats- und Adreß-Kalender 1795, p. 65, Forst Grünberg (SUB Göttingen PPN1730487580, scan 87)',
+          notes: 'Contemporary state directory entry ("Förster, Herr Joh. Wilh. Stroh, zu Allendorf") corroborating Anna Catharina’s probable father’s Feb. 19, 1795 Allendorf burial and—with 1795 p. 66 and 1796–97 pp. 65–66 controls—refuting HStAD R 21 C 3’s conflation with Joh. Martin Stroh (no relatives named).'
         },
         {
           file: 'sources/eberhard-muhly-1801-allendorf-baptism.jpg',
@@ -5190,10 +5307,18 @@
         }
       ],
       nextLookups: [
-        'Check forester Johann Wilhelm Stroh’s Allendorf estate/probate record and marriage to Anna Maria Kraft to confirm Anna Catharina (b. Dec. 13, 1779, #28) explicitly as Catharina Muhly and resolve the 1-year age variance (age 55 in Jan. 1836 Elberfeld death #67 vs. 56)'
+        'Check forester Johann Wilhelm Stroh’s 1795 Allendorf inventory, minor-children guardianship, widow’s pension, Oberforst Romrod vacancy/appointment records (after Feb. 19, 1795), HStAD E 14 E 225/10 (1780–1797 forestry complaint—seek dated replies before Feb. 1795; no given name in catalogue), and his marriage to Anna Maria Kraft to confirm Anna Catharina (b. Dec. 13, 1779, #28) explicitly and resolve the 1-year age variance (age 55 in Jan. 1836 Elberfeld death #67 vs. 56)'
       ],
       sources: [
-        { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 01 (Images 77, 121, 180: 1779 Stroh Baptism #28, 1801 Eberhard Baptism & 1806 Marriage)', url: 'https://www.archion.de/de/viewer/churchRegister/344222?cHash=fa0c3ab43fbba122a2ff559eb30539c7' },
+        { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 01 (Images 77, 121, 146, 180, 232: 1779 Stroh Baptism #28, 1793 Confirmation, 1795 Forester Stroh Burial #4, 1801 Eberhard Baptism & 1806 Marriage)', url: 'https://www.archion.de/de/viewer/churchRegister/344222?cHash=fa0c3ab43fbba122a2ff559eb30539c7' },
+        { label: 'SUB Göttingen — 1795 Hessen-Darmstadt Staats- und Adreßkalender (p. 65, Scan 87: Förster Joh. Wilh. Stroh, Allendorf)', url: 'https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN1730487580:00000087/full/full/0/default.jpg' },
+        { label: 'SUB Göttingen — Control Lead: 1795 Staats- und Adreßkalender (p. 66, Scan 88: Unterförster Joh. Mart. Stroh, Burggemünden)', url: 'https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN1730487580:00000088/full/full/0/default.jpg' },
+        { label: 'BSB München — Control Lead: 1796 Staats- und Adreßkalender (p. 65, Scan 83: Förster Martin Stroh, Allendorf)', url: 'https://api.digitale-sammlungen.de/iiif/image/v2/bsb10021584_00083/full/full/0/default.jpg' },
+        { label: 'BSB München — Control Lead: 1796 Staats- und Adreßkalender (p. 66, Scan 84: Unterförster Joh. Martin Stroh, Burggemünden)', url: 'https://api.digitale-sammlungen.de/iiif/image/v2/bsb10021584_00084/full/full/0/default.jpg' },
+        { label: 'SUB Göttingen — Control Lead: 1797 Staats- und Adreßkalender (p. 65, Scan 87: Förster Martin Stroh, Allendorf)', url: 'https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN1730487718:00000087/full/full/0/default.jpg' },
+        { label: 'SUB Göttingen — Control Lead: 1797 Staats- und Adreßkalender (p. 66, Scan 88: Unterförster Joh. Martin Stroh, Burggemünden)', url: 'https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN1730487718:00000088/full/full/0/default.jpg' },
+        { label: 'Hessisches Staatsarchiv Darmstadt (Arcinsys) — Control Warning: HStAD R 21 C 3 (Unsafe Conflation of Johann Wilhelm & Johann Martin Stroh)', url: 'https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=3439014' },
+        { label: 'Hessisches Staatsarchiv Darmstadt (Arcinsys) — Lookup Lead: HStAD E 14 E 225/10 (1780–1797 Forestry Complaint, Original Only)', url: 'https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=5194254' },
         { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 02 (Image 37, p. 78, #8: Counterevidence Christina Muhly Nispel, 1812)', url: 'https://www.archion.de/de/viewer/churchRegister/344223?cHash=8e613710a6b972346fcc29c679719f71' },
         { label: 'Hessisches Staatsarchiv Darmstadt (Arcinsys) — HStAD, G 26 A, 469/14 (1802: Katharina Stroh ./. Christoph Muli, Schwängerung)', url: 'https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=2401283' },
         { label: 'Landesarchiv NRW — Elberfeld Civil Death #67, Catharina Muhly geb. Stroh (Jan. 25, 1836)', url: 'https://www.landesarchiv-nrw.de/data02/Abt_Rheinland/PA_2104/~014/01478-a/LAV_NRW_R_PA_2104_01478-a_0084.jpg' },
@@ -5201,7 +5326,7 @@
         { label: 'CompGen OFB Rabenau — Anna Catharina Stroh (Dec. 13, 1779)', url: 'https://www.online-ofb.de/rabenau/' },
         { label: 'FamilySearch — Eberhard Muhly Parents', url: 'https://www.familysearch.org/' }
       ],
-      chartNotes: 'Allendorf Book 01 (#28, Dec. 13 / bapt. Dec. 16 [or 14], 1779, father forester H. J. W. Stroh), 1801 baptism #14, 1806 marriage #5, and Elberfeld 1829/1836 acts verify Catharina Stroh as Eberhard’s mother and Johann Christoph’s wife. Preserve the 1-year age discrepancy: Elberfeld Death #67 reports age 55 on Jan. 25, 1836, while a Dec. 13, 1779 birth yields age 56 (baptism #28 omits mother; Elberfeld names Anna Maria Kraft).',
+      chartNotes: 'Allendorf Book 01 (#28, Dec. 13 / bapt. Dec. 16 [or 14], 1779, father forester H. J. W. Stroh; Pentecost 1793 confirmation p. 278 Puellae #18; probable father Johann Wilhelm Stroh’s Feb. 19, 1795 burial p. 451 #4, age 68; 1801 baptism #14; 1806 marriage #5), the 1795 Staats- und Adreßkalender p. 65, and Elberfeld 1829/1836 acts verify Catharina Stroh as Eberhard’s mother and Johann Christoph’s wife. Do NOT merge Johann Wilhelm Stroh with Martin / Joh. Martin Stroh on the basis of HStAD R 21 C 3 alone (1795–97 state directories list both posts simultaneously in 1795 before Martin appears at Allendorf in 1796–97). Preserve the 1-year age discrepancy: Elberfeld Death #67 reports age 55 on Jan. 25, 1836, while a Dec. 13, 1779 birth yields age 56 (baptism #28 omits mother; Elberfeld names Anna Maria Kraft; note Allendorf Book 01 image 233 p. 452 #10 Anna Maria appears to be an inspector’s widow, not forester Stroh’s wife).',
     },
 
     // =========================================================================
@@ -5318,13 +5443,13 @@
           notes: 'Anna Sabina, surviving widow of the late Kleinmüller Anton Muhly, died Jan. 2, 1816 at noon of Brustentzündung (inflammation of the chest), age 56 years 3 months; buried Jan. 4, 1816. Age fits her Oct. 14, 1759 baptism; maiden surname comes from the 1778 marriage.'
         }
       ],
-      chartNotes: 'Directly verified by ARCHION Allendorf Books 01 & 02: bapt. Jan. 24, 1750 (#2, son of councillor Johannes Muli), confirmed Easter 1764 ("Anton Muli," Book 01, image 141, p. 269; no age/parents/occupation stated), m. Feb. 3, 1778 (#3), father on July 1779 baptism (#15) and Oct. 17, 1806 marriage (#5), d. Aug. 1, 1812 (#9, age 62y 6m — eliminating earlier brother Antonius bapt. Apr. 10, 1748 / likely buried Oct. 31, 1748). Note that an apparent March 1748 Muli marriage on image 161 (p. 309) proved to be an abbreviation for a deceased father followed by Conrad and a different surname, leaving councillor Johannes Muli’s marriage still unlocated.',
+      chartNotes: 'Directly verified by ARCHION Allendorf Books 01 & 02: bapt. Jan. 24, 1750 (#2, son of councillor Johannes Muli), confirmed Easter 1764 ("Anton Muli," Book 01, image 141, p. 269; no age/parents/occupation stated), m. Feb. 3, 1778 (#3), father on July 1779 baptism (#15) and Oct. 17, 1806 marriage (#5), d. Aug. 1, 1812 (#9, age 62y 6m — eliminating earlier brother Antonius bapt. Apr. 10, 1748 / likely buried Oct. 31, 1748). Note that an apparent March 1748 Muli marriage on image 161 (p. 309) proved to be an abbreviation for a deceased father followed by Conrad and a different surname. Caveated 1734–1738 same-name earlier-household leads in Allendorf Book 01 (ARCHION 344222; none establishes the 1750 councillor title or names Anton or his mother): (1) image 160, p. 307, 1737 marriage #3 (July 4 [?]): widower Mstr Johannes Mulÿ married Juliana, legitimate daughter of local butcher Mstr Joh. Jost Wetterf…[?] (surname needs corroboration; 12.5 years before Anton’s 1750 baptism—candidate only); (2) image 31, p. 52, 1734 baptism #19 (Sept. 8): son Joh. Henrich of Mstr Johannes Mulÿ (pre-widower same-name control); (3) image 32, 1736 baptism #22 (Aug. 1 [?]): Johannes Mulÿ as witness (same trade word as 1737/1738, left open); (4) image 34, p. 58, 1738 baptism #12 (Oct. 12): daughter Catharina Elisabetha of Mstr Johannes Mulÿ, godmother Cathar. Elisabetha, daughter of Mstr Jost Wetterfel…[?], explicitly styled "recentis natæ matris soror" (sister of the newborn’s mother—linking 1737 and 1738 without yet proving 1750 councillor identity or ruling out an intervening wife’s death before 1750).',
       nextLookups: [
-        'Search Allendorf a.d. Lumda marriages earlier than 1743 on ARCHION (Book 01 / prior register) to locate Gen 9 parents (citizen & town councillor Johannes Muli and wife)'
+        'Test the 1737 widower Johannes Mulÿ & Juliana Wetterf…[?] lead in Allendorf Book 01 (ARCHION 344222) by searching burials of a prior wife c. 1734–1737, checking all Muly baptisms, sponsors, and burials from 1738 through Jan. 1750, and re-reading the trade word after Mulÿ on images 32, 34, and 160'
       ],
       sources: [
         { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 01 (Images 38, 40, 77, 168, 180, 188: 1748–1806 Muhly Entries)', url: 'https://www.archion.de/de/viewer/churchRegister/344222?cHash=fa0c3ab43fbba122a2ff559eb30539c7' },
-        { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 01 (Image 141, p. 269: Easter 1764 Confirmation List, "Anton Muli")', url: 'https://www.archion.de/de/alle-archive/hessen/zentralarchiv-der-evangelischen-kirche-in-hessen-und-nassau/dekanat-kirchberg/allendorf-adlumda/344222' },
+        { label: 'ARCHION — Allendorf Book 01 (Image 141 p. 269: Easter 1764 Confirmation "Anton Muli"; Plus Caveated 1734–1738 Johannes Mulÿ Leads on Images 31, 32, 34 & 160)', url: 'https://www.archion.de/de/alle-archive/hessen/zentralarchiv-der-evangelischen-kirche-in-hessen-und-nassau/dekanat-kirchberg/allendorf-adlumda/344222' },
         { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 02 (Images 223 & 256: 1812 & 1816 Deaths)', url: 'https://www.archion.de/de/viewer/churchRegister/344223?cHash=8e613710a6b972346fcc29c679719f71' },
         { label: 'CompGen OFB Gießen / Rabenau — Allendorf an der Lumda', url: 'https://www.online-ofb.de/rabenau/' },
         { label: 'WikiTree — Johann Anton Muhly', url: 'https://www.wikitree.com/' }
@@ -5391,15 +5516,14 @@
           notes: 'Anna Sabina, surviving widow of the late Kleinmüller Anton Muhly, died Jan. 2, 1816 at noon of Brustentzündung (inflammation of the chest), age 56 years 3 months; buried Jan. 4, 1816. Age fits her Oct. 14, 1759 baptism; maiden surname comes from the 1778 marriage.'
         }
       ],
-      chartNotes: 'Directly verified across ARCHION Allendorf Books 01 & 02: bapt. Oct. 14, 1759 (#24, daughter of Kleinmüller Johannes Pickard[t]), confirmed Pentecost 1774 ("Anna Sabina Pickardin," Book 01, image 142, p. 271, #7; no birth date/parents/mill named), m. Feb. 3, 1778 (#3, as Pickhardin aus der Kleinmühle), d. Jan. 2, 1816 (#2, widow of Kleinmüller Anton Muhly, age 56y 3m). Kept as candidate-parent to Johann Christoph Muhly because the 1779 baptism lacks a mother column (strong indirect proof via 1778 marriage & 1779 Gießen grenadier match). Caveated possible-parents lead: Allendorf Book 01 (ARCHION 344222, image 162, p. 311, 1753 #1, Feb. 22, 1753) records the marriage of "Johannes Pickard, Einwohner und Wittwer von Holtzhausen, und nunmehriger Müller, in der sogenannten Kleinmühl" to "Anna Catharina Frantzin," legitimate daughter of local Kleinmüller "Joh. Henrich Frantz" (working reading—surname endings, abbreviation before father’s name, and place spelling need a second reading; makes no claim of mill ownership/transfer). Neither Anna Sabina nor her 1759 sponsor (maternal aunt Anna Sabina, tentatively read as Franzin) appears by name; treat Johannes Pickard & Anna Catharina Frantzin strictly as possible parents pending Franz-sister baptisms and checks ruling out an intervening 1753–1759 burial/remarriage.',
+      chartNotes: 'Directly verified across ARCHION Allendorf Books 01 & 02: bapt. Oct. 14, 1759 (#24, daughter of Kleinmüller Johannes Pickard[t]), confirmed Pentecost 1774 ("Anna Sabina Pickardin," Book 01, image 142, p. 271, #7; no birth date/parents/mill named), m. Feb. 3, 1778 (#3, as Pickhardin aus der Kleinmühle), d. Jan. 2, 1816 (#2, widow of Kleinmüller Anton Muhly, age 56y 3m). Kept as candidate-parent to Johann Christoph Muhly because the 1779 baptism lacks a mother column (strong indirect proof via 1778 marriage & 1779 Gießen grenadier match). Caveated possible-parents & Kleinmüller Frantz household leads in Allendorf Book 01 (ARCHION 344222): (1) image 162, p. 311, 1753 #1 (Feb. 22, 1753) records the marriage of "Johannes Pickard, Einwohner und Wittwer von Holtzhausen, und nunmehriger Müller, in der sogenannten Kleinmühl" to "Anna Catharina Frantzin," legitimate daughter of local Kleinmüller "Joh. Henrich Frantz" (working reading—surname endings, abbreviation before father’s name, and place spelling need a second reading; makes no claim of mill ownership/transfer; neither Anna Sabina nor her 1759 sponsor maternal aunt Anna Sabina [tentatively Franzin] appears by name); (2) two earlier Kleinmüller Joh. Henrich Frantz daughter baptisms place that father and occupation in Allendorf two decades earlier—image 31, p. 53, 1734 #23 (Oct. 29 [?], daughter Elisabetha; sponsor Anna Elisabetha) and image 34, p. 58, 1738 #16 (Dec. 4 [?], daughter Anna Margaretha; sponsor Anna Elisabetha)—but neither child is the proposed sister (Anna Catharina or Anna Sabina) needed to establish Anna Sabina’s unnamed 1759 mother (no direct descent assigned).',
       nextLookups: [
-        'Test the Feb. 22, 1753 possible-parents marriage lead (Allendorf Book 01, p. 311: widower Johannes Pickard of Holtzhausen & Anna Catharina Frantzin, dau. of Kleinmüller Joh. Henrich Frantz) by checking Allendorf Franz-sister baptisms, ruling out a 1753–1759 Pickard burial/remarriage, and identifying which Holzhausen precedes Johannes Pickard’s first marriage',
+        'Test the Feb. 22, 1753 possible-parents marriage lead (Allendorf Book 01, p. 311: widower Johannes Pickard of Holtzhausen & Anna Catharina Frantzin, dau. of Kleinmüller Joh. Henrich Frantz) by searching Allendorf Kleinmüller Frantz baptisms around 1725–1733 and post-1738 for proposed sisters Anna Catharina and Anna Sabina, ruling out a 1753–1759 Pickard burial/remarriage, and identifying which Holzhausen precedes Johannes Pickard’s first marriage',
         'Check Kleinmühle estate/inheritance records or Anton Muhly’s 1812 probate to directly name Anna Sabina as mother of Johann Christoph'
       ],
       sources: [
         { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 01 (Images 52 & 168: 1759 Baptism #24 & 1778 Marriage #3)', url: 'https://www.archion.de/de/viewer/churchRegister/344222?cHash=fa0c3ab43fbba122a2ff559eb30539c7' },
-        { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 01 (Image 142, p. 271 #7: Pentecost 1774 Confirmation, "Anna Sabina Pickardin")', url: 'https://www.archion.de/de/alle-archive/hessen/zentralarchiv-der-evangelischen-kirche-in-hessen-und-nassau/dekanat-kirchberg/allendorf-adlumda/344222' },
-        { label: 'ARCHION — Caveated Possible-Parents Lead: Allendorf Book 01 (Image 162, p. 311, Feb. 22, 1753: Johannes Pickard & Anna Catharina Frantzin)', url: 'https://www.archion.de/de/alle-archive/hessen/zentralarchiv-der-evangelischen-kirche-in-hessen-und-nassau/dekanat-kirchberg/allendorf-adlumda/344222' },
+        { label: 'ARCHION — Allendorf Book 01 (Image 142 p. 271 #7: Pentecost 1774 Confirmation "Anna Sabina Pickardin"; Plus Caveated Leads: Image 162 p. 311 [1753 Pickard–Frantzin Marriage] & Images 31/34 pp. 53/58 [1734 & 1738 Kleinmüller Frantz Baptisms])', url: 'https://www.archion.de/de/alle-archive/hessen/zentralarchiv-der-evangelischen-kirche-in-hessen-und-nassau/dekanat-kirchberg/allendorf-adlumda/344222' },
         { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 02 (Image 256, p. 633, #2: Jan. 2, 1816 Death)', url: 'https://www.archion.de/de/viewer/churchRegister/344223?cHash=8e613710a6b972346fcc29c679719f71' },
         { label: 'WikiTree — Anna Sabine Pickhardt (1759–1816)', url: 'https://www.wikitree.com/' },
         { label: 'CompGen OFB Rabenau — Lumda Valley Families', url: 'https://www.online-ofb.de/rabenau/' }
@@ -7577,6 +7701,72 @@
         'English translation: Death notice announcing that our faithful husband and father Georg König [George Koenig] passed away peacefully Monday morning at 7:30 a.m. (Sept. 5, 1881); funeral today, Wednesday at 10 a.m., from the mourning home at 29 North Caroline Street — The bereaved family',
         'Address comparison: Funeral address 29 N. Caroline matches 1880–81 directory dwelling (vs. Permit 51001 place of death 27 N. Caroline and 1880 census / 1882 widow listing 25 N. Caroline)',
         'Evidentiary caveat: Collective family notice with no individual author; probable widow Margaret and children are unnamed, and parentage of tailor William Frederick Koenig remains provisional'
+      ].join('\n')
+    },
+    'lotti-odonnell-1921-buffalo-courier-photo.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/1138102607/',
+      transcript: [
+        '### BUFFALO COURIER • NOV. 25, 1921, PAGE 9 (PORTRAIT)',
+        'Publication: Buffalo Courier (Buffalo, NY), Friday, November 25, 1921, p. 9 (Newspapers.com)',
+        'Image: Seated newspaper portrait of Mrs. Lottie Donovan from New York’s Grand Central Palace Health Show',
+        'Caption (public domain): "PRETTIEST FEET IN NEW YORK. The \'flappers\' can\'t have everything their own way. Here\'s Mrs. Lottie Donovan, thirty-nine, who beat them all in the \'perfect foot\' contest at New York\'s recent Health Show, her feet most nearly approaching the ideal."',
+        'Evidentiary caveat: First known photograph of Lottie Jean (O’Donnell) Donovan; printed age 39 conflicts with her March 5, 1880 NYC vital records (#1491, #27333, #1850)'
+      ].join('\n')
+    },
+    'eberhard-muhly-1885-correspondent-funeral.jpg': {
+      sourceUrl: 'https://www.loc.gov/resource/sn83045081/1885-08-25/ed-1/?sp=4',
+      transcript: [
+        '### DER DEUTSCHE CORRESPONDENT (BALTIMORE) • AUG. 25, 1885, PAGE 4',
+        'Publication: Der Deutsche Correspondent (Baltimore), Tuesday, August 25, 1885, p. 4, col. 5, "Zur Erde bestattet." (Library of Congress sn83045081, reel 00294559176, frame 0548)',
+        'Funeral and service: Held Aug. 24 at 2 p.m. from last residence 296 Light St. to St. Paul’s Evangelical Lutheran Church (Fremont & Saratoga Sts.) because Martini Church (Sharp St.) was under repair; Pastor Karl Frinke was telegraphed back from the New York Synod to preach on Rev. 14:13',
+        'Music, pallbearers, and burial: Organist C. M. Müller led Psalm 409 ("Ich bin ein Gast auf Erden"); pallbearers Nik. Meck, Georg Frank, Heinrich Seick, Christ. Krüger, Jak. Eichler, and Alex. Einwächter; buried at old Lutheran St. Paul’s Cemetery in Druid Hill Park (reported for Eberhard alone)',
+        'Biographical summary: Born June 8, 1801 in Allendorf a. d. Lumda, Grand Duchy of Hesse-Darmstadt; emigrated 1836 to America; worked as joiner/cabinetmaker (Tischler) and for ~30 years as homeopathic physician in Baltimore',
+        'Marriages and descendants (public domain): "Er war zweimal verheirathet: die erste Frau starb am 15. Sept. 1839, die zweite am 2. Juli 1861; aus der ersten Ehe stammen sechs Kinder, wovon noch drei — zwei Söhne und eine Tochter — am Leben sind; aus der zweiten Ehe acht Kinder, wovon noch fünf — drei Söhne u. zwei Töchter — leben. Enkel waren es im Ganzen 63, davon leben noch 42, ferner noch drei Urenkel."',
+        'Evidentiary caveat: Retrospective report naming neither wife (compare 1829 Elberfeld marriage #113, 1840 Zion entry SCM 1546, and Oct. 1862 Schneider license card—no third ceremony proved); verify Sept. 15, 1839 and July 2, 1861 in contemporary burial registers and do not assume Druid Hill Park burial for either wife'
+      ].join('\n')
+    },
+    'christian-muhly-1887-correspondent-sarah-notice.jpg': {
+      sourceUrl: 'https://www.loc.gov/resource/sn83045081/1887-11-29/ed-1/?sp=2',
+      transcript: [
+        '### DER DEUTSCHE CORRESPONDENT (BALTIMORE) • NOV. 29, 1887, PAGE 2',
+        'Publication: Der Deutsche Correspondent (Baltimore), Tuesday, November 29, 1887, p. 2, col. 2, "Es entschlief" (285-6) (Library of Congress sn83045081, frame 0308)',
+        'German notice (public domain): "Es entschlief am 27. November, um 7 Uhr 50 Minuten Abends, nach langem und schmerzlichen Leiden, welche er mit christlichem Muthe und Ergebung ertrug, unser theurer Gatte und Vater Christian Muhly im Alter von 46 Jahren, 9 Monaten und 13 Tagen. Die Beerdigung findet morgen, Mittwoch, Nachmittags um 1 Uhr, vom Trauerhause Nr. 1115, Süd-Charlesstraße, und dann von der evangelisch-lutherischen Martini-Kirche, Ecke Sharp- und Henrietta-Straße, aus statt."',
+        'Hymn verse (public domain): Eight-line adaptation of Paul Gerhardt’s "Befiehl du deine Wege" stanza 11 ("Wohl Dir, Du Kind der Treue...") — printed without attributing drafting or verse choice to Sarah or Christian',
+        'Closing credit: "Die trauernde Wittwe Sarah Muhly nebst 6 unmündigen Kindern." (The mourning widow Sarah Muhly together with 6 minor children)',
+        'Age comparison: Age 46y 9m 13d matches Baltimore Death Permit A4612 and Dec. 1 Correspondent funeral account (implying Feb. 14, 1841) against Nov. 29 Baltimore Sun 46y 9m 18d (implying Feb. 9, 1841); neither is a birth record'
+      ].join('\n')
+    },
+    'anna-catharina-stroh-1795-hessen-kalender-p65.jpg': {
+      sourceUrl: 'https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN1730487580:00000087/full/full/0/default.jpg',
+      transcript: [
+        '### HESSEN-DARMSTADT STAATS- UND ADRESSKALENDER • 1795, PAGE 65',
+        'Publication: Hochfürstlich Hessen-Darmstädtischer Staats- und Adreß-Kalender auf das Jahr 1795 (Darmstadt: Verlag der Invaliden-Anstalt), p. 65 (SUB Göttingen PPN1730487580, scan 87)',
+        'District heading: Forst Grünberg (between Forst Grebenau above and Forst Romrod below)',
+        'Verbatim entry (public domain): "Förster, Herr Joh. Wilh. Stroh, zu Allendorf." (listed between Reitender Förster Friedrich Wilhelm Rieß zu Lauter and Unterförster Johann Georg Bender zu Lauter)',
+        'Control comparison: Same 1795 edition p. 66 separately lists Unterförster Joh. Mart. Stroh at Burggemünden; after Johann Wilhelm Stroh’s Feb. 19, 1795 Allendorf death (Book 01 p. 451 #4), the 1796–97 editions list Förster Herr Martin Stroh at Allendorf (p. 65) and Unterförster Joh. Martin Stroh at Burggemünden (p. 66), refuting HStAD R 21 C 3’s conflation of Johann Wilhelm with Johann Martin',
+        'Evidentiary caveat: Contemporary state directory corroborating Anna Catharina’s probable father’s office and given names; names no family members'
+      ].join('\n')
+    },
+    'frank-robert-donovan-1939-five-times-five-ad.jpg': {
+      sourceUrl: 'https://archive.org/download/filmdaily76wids/page/n157.jpg',
+      transcript: [
+        '### THE FILM DAILY • JULY 24–25, 1939 (RKO TRADE ADVERTISEMENT)',
+        'Publication: The Film Daily, Vol. 76, unnumbered full-page ad between July 24, 1939 p. 7 and July 25 p. 1 (Internet Archive filmdaily76wids n157)',
+        'Subject and venue: Two-reel fifth-birthday featurette "Five Times Five" starring the Dionne Quintuplets with Alexander Woollcott, opening at Radio City Music Hall',
+        'Credits printed: RKO Pathé Production; Produced by Frederic Ullman, Jr.; Directed by Frank Donovan; Distributed by RKO Radio Pictures',
+        'Corroboration: Linked to Pathé office via July 26, 1939 Film Daily p. 3 (screening for Dr. Dafoe hosted by Frank Donovan), July 27 p. 6 review (20 min, photographer Harry Smith), and U.S. Copyright MP9550 (July 21, 1939, 19 min, editor Jay Bonafield)',
+        'Evidentiary caveat: Prints no middle initial; tied to Frank Robert Donovan via RKO Pathé and recurring Frederic Ullman Jr. production pairing (distinct from 1938 Quintupland)'
+      ].join('\n')
+    },
+    'frank-robert-donovan-1940-siege-title-frame.jpg': {
+      sourceUrl: 'https://archive.org/details/34444SiegePoland#t=25',
+      transcript: [
+        '### RKO PATHÉ "SIEGE" (1939 / 1940) • ON-SCREEN TITLE CARD (00:25)',
+        'Source film: Periscope Film transfer PF# 34444 ("Siege", Warsaw 1939, Internet Archive 34444SiegePoland), single unaltered frame at 00:00:25.021 (854 × 480, timecode retained)',
+        'On-screen credit: "AN RKO PATHE PRESENTATION / SIEGE / Produced and Edited by FREDERIC ULLMAN JR. AND FRANK DONOVAN / DISTRIBUTED BY RKO RADIO PICTURES, INC."',
+        'Other screen credits: Opening re-release card (00:10) dates original film to 1939; photography and description credited at 00:34 to Julien H. Bryan',
+        'Corroboration: Matches The Film Daily review (Feb. 9, 1940, p. 7, Reviews of Short Subjects) crediting Frederic Ullman Jr. and Frank Donovan jointly as producers and editors',
+        'Evidentiary caveat: Joint production/editing credit only (no script or sole-editing claim; no middle initial on screen; attributed via RKO Pathé and Frederic Ullman Jr. pairing)'
       ].join('\n')
     }
   };

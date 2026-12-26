@@ -416,12 +416,13 @@
           notes: 'The notice says Saturday. September 29, 2018 is the preceding Saturday based on the October 3 issue date.'
         }
       ],
-      chartNotes: 'The obituary reports death on a Saturday (Sept. 29, 2018 from the Oct. 3 issue date); Phillips Academy 1948 Pot Pourri (p. 80), Dec. 14, 1953 Times-Dispatch engagement notice (viewer p. 22), and Johns Hopkins Conferring of Degrees (June 14, 1960, p. 12, B.S. in Engineering) corroborate his Andover, UVA, and Hopkins milestones. Unconfirmed Charlottesville namesake lead (NOT claimed as military service): The Daily Progress (Jan. 8, 1951, p. 3, "Four Men Enlist In Artillery Unit Here") names Recruit Philip N. Powell at 169 Rugby Rd. assigned to "C" Battery, Army ORC (battalion number appears as 787th Field Artillery Bn. — verify from a second source; the 3-year reenlistment in the item describes another man, Sgt. William P. Shulhof). Compare the 1950–51 UVA student directory and ORC unit roll before linking to this Philip; check the death return for independent confirmation.',
+      chartNotes: 'The obituary reports death on a Saturday (Sept. 29, 2018 from the Oct. 3 issue date); Phillips Academy 1948 Pot Pourri (p. 80), Dec. 14, 1953 Times-Dispatch engagement notice (viewer p. 22), and Johns Hopkins Conferring of Degrees (June 14, 1960, p. 12, B.S. in Engineering) corroborate his Andover, UVA, and Hopkins milestones (his father’s Dec. 3, 1968 Baltimore Afro-American obituary, p. 18, also names him among survivors with extra-letter typo "Phillpp N. Powell"). Unconfirmed Charlottesville namesake lead (NOT claimed as military service): The Daily Progress (Jan. 8, 1951, p. 3, "Four Men Enlist In Artillery Unit Here") names Recruit Philip N. Powell at 169 Rugby Rd. assigned to "C" Battery, Army ORC (battalion number appears as 787th Field Artillery Bn. — verify from a second source; the 3-year reenlistment in the item describes another man, Sgt. William P. Shulhof). Compare the 1950–51 UVA student directory and ORC unit roll before linking to this Philip; check the death return for independent confirmation.',
       nextLookups: [
         'Compare the 1950–51 UVA student directory (for 169 Rugby Rd.), UVA 1952 commencement rolls, and Army ORC 787th Field Artillery Bn. unit roll before connecting the Jan. 8, 1951 Daily Progress enlistment lead to Philip Noble Powell.',
         'Inspect the Dec. 12, 1953 Richmond News Leader engagement notice (Newspapers.com image 760689988) and Philip’s 2018 Maryland death return for independent confirmation.'
       ],
       sources: [
+        { label: 'The Baltimore Afro-American — Bishop Powell Obituary Naming Survivors (Dec. 3, 1968, pp. 26 & 18, MSA SC 5458)', url: 'https://msa.maryland.gov/megafile/ecpdata/webroot/msaref14/msa_sc5458_000045_000324/pdf/msa_afro_1968_07_12-0283.pdf' },
         { label: 'The Baltimore Sun Obituary (Oct. 3, 2018, p. A14 via Newspapers.com)', url: 'https://www.newspapers.com/image/491319266/?article=53174b35-87da-4572-8f09-a14ec6593da2' },
         { label: '1940 U.S. Federal Census — Washington, D.C. ED 1-254, Sheet 5A (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/dc/district-of-columbia-county/ed/1-254/m-t0627-00561-00635.jpg' },
         { label: 'Phillips Academy, Andover — The 1948 Pot Pourri, p. 80 (Internet Archive)', url: 'https://archive.org/download/potpourri00unse_55/potpourri00unse_55.pdf#page=84' },
@@ -460,8 +461,8 @@
           confidence: 'verified'
         },
         {
-          title: 'AMA Volunteer Physicians for Viet Nam — Two Two-Month Orthopedic Tours (1967–69) & MedChi Plaque',
-          text: 'Seven Maryland State Medical Journal (MSMJ) notices corroborate and extend the Nov. 7, 1967 Baltimore Sun report ("Doctor Is Viet Volunteer") that Johns Hopkins Hospital orthopedic surgeon Dr. Thomas H. Powell of Baltimore was serving a two-month volunteer tour in South Vietnam: MSMJ Nov. 1967 (Vol. 16, Executive Secretary’s Newsletter) names Baltimore orthopedic surgeon Thomas H. Powell, M.D., in the Volunteer Physician for Viet Nam program; Jan. 1968 (Vol. 17, News Notes) names Powell and Baltimore colleague Michael B. Flynn, M.D., in the American Medical Association program (issue date alone does not establish a second tour); Nov. 1968 (Vol. 17, pp. 69, 71; Sept. 6 Ocean City House of Delegates) defers Viet Nam plaque presentations for Thomas Powell, Louis Padovano, and Glendon E. Royson; Jan. 1969 (Vol. 18, p. 37) reports that Powell and Padovano volunteered for a second tour; June 1969 (Vol. 18, pp. 35, 37; Apr. 9, 1969 171st Annual Session at The Alcazar, Baltimore) records MedChi awarding AMA Viet Nam plaques to five Baltimore physicians including Thomas H. Powell, M.D. (no speech or personal attendance recorded); Jan. 1970 (Vol. 19, p. 54) specifically credits Powell and Padovano with two two-month tours each (giving no service dates or hospital assignment); and Dec. 1972 (Vol. 21, p. 27, Doctors in the News) summarizes the AMA’s Volunteer Physicians for Viet Nam Maryland honor roll under his full name "Thomas Hooker Powell" alongside Flynn and Padovano, tying the 1967–70 notices directly to his 1962 Johns Hopkins M.D.',
+          title: 'AMA Volunteer Physicians for Viet Nam — Two Two-Month Orthopedic Tours (1967–69), Congressional Record (1968) & MedChi Plaque',
+          text: 'The Congressional Record (House, Sept. 18, 1968, pp. 27353–27356, inserted by Rep. Hall — public AMA Volunteer Physicians for Viet Nam roster covering July 1, 1965 through June 30, 1968) lists Baltimore physician Thomas H. Powell under Maryland (p. 27354 right col.) with superscript "2" (explained p. 27356 left) crediting a second tour without stating dates, hospital, or words by Powell. Seven Maryland State Medical Journal (MSMJ) notices corroborate and extend the Nov. 7, 1967 Baltimore Sun report ("Doctor Is Viet Volunteer") that Johns Hopkins Hospital orthopedic surgeon Dr. Thomas H. Powell of Baltimore was serving a two-month volunteer tour in South Vietnam: MSMJ Nov. 1967 (Vol. 16, Executive Secretary’s Newsletter) names Baltimore orthopedic surgeon Thomas H. Powell, M.D., in the Volunteer Physician for Viet Nam program; Jan. 1968 (Vol. 17, News Notes) names Powell and Baltimore colleague Michael B. Flynn, M.D., in the American Medical Association program (issue date alone does not establish a second tour); Nov. 1968 (Vol. 17, pp. 69, 71; Sept. 6 Ocean City House of Delegates) defers Viet Nam plaque presentations for Thomas Powell, Louis Padovano, and Glendon E. Royson; Jan. 1969 (Vol. 18, p. 37) reports that Powell and Padovano volunteered for a second tour; June 1969 (Vol. 18, pp. 35, 37; Apr. 9, 1969 171st Annual Session at The Alcazar, Baltimore) records MedChi awarding AMA Viet Nam plaques to five Baltimore physicians including Thomas H. Powell, M.D. (no speech or personal attendance recorded); Jan. 1970 (Vol. 19, p. 54) specifically credits Powell and Padovano with two two-month tours each (giving no service dates or hospital assignment); and Dec. 1972 (Vol. 21, p. 27, Doctors in the News) summarizes the AMA’s Volunteer Physicians for Viet Nam Maryland honor roll under his full name "Thomas Hooker Powell" alongside Flynn and Padovano, tying the 1967–70 notices directly to his 1962 Johns Hopkins M.D.',
           confidence: 'verified'
         }
       ],
@@ -489,6 +490,7 @@
         { label: 'Johns Hopkins University — Conferring of Degrees Commencement Program (June 12, 1962, pp. 17–18, JScholarship)', url: 'https://jscholarship.library.jhu.edu/bitstream/handle/1774.2/36816/commencement1962.pdf#page=20' },
         { label: 'Maryland State Medical Journal Vol. 16 (Nov. 1967, Executive Secretary’s Newsletter, PDF p. 1609 — Volunteer Physician for Viet Nam)', url: 'https://archive.org/details/2985229RX3.nlm.nih.gov/page/n1608/mode/1up' },
         { label: 'Maryland State Medical Journal Vol. 17 (Jan. 1968, Executive Secretary’s Newsletter, PDF pp. 19–20 — Powell & Flynn, AMA program)', url: 'https://archive.org/details/2985229RX4.nlm.nih.gov/page/n19/mode/1up' },
+        { label: 'Congressional Record (House, Sept. 18, 1968, pp. 27353–27356 — AMA Volunteer Physicians Roster Crediting 2nd Tour, GovInfo)', url: 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt21/pdf/GPO-CRECB-1968-pt21-2-1.pdf#page=43' },
         { label: 'Maryland State Medical Journal Vol. 17 (Nov. 1968, pp. 69, 71 — Sept. 6 Ocean City House of Delegates deferral)', url: 'https://archive.org/details/2985229RX4.nlm.nih.gov/page/n1598/mode/1up' },
         { label: 'Maryland State Medical Journal Vol. 18 (Jan. 1969, p. 37 — Medical News, volunteered for a second tour)', url: 'https://archive.org/details/2985229RX5.nlm.nih.gov/page/n38/mode/1up' },
         { label: 'Maryland State Medical Journal Vol. 18 (June 1969, pp. 35, 37 — Apr. 9, 1969 MedChi House of Delegates Viet Nam plaque)', url: 'https://archive.org/details/2985229RX5.nlm.nih.gov/page/n716/mode/1up' },
@@ -857,8 +859,8 @@
         'Husband of Katharine Spalding "Kathy" (Morris) Loomis (married Nov. 14, 1964 at St. James’s Episcopal Church, Richmond, as Lt. Robert Charles Loomis Jr., USN, of Washington, before posting to Hawaii) and brother-in-law of Margie Morris Powell. Served 25 years as a U.S. Navy officer in remarkably varied theaters—from combat duty with the Mobile Riverine Force in Vietnam’s Mekong Delta to Antarctic logistical support based in Christchurch, New Zealand. Retired in Virginia Beach, where he was an active birder and member of the Virginia Beach Audubon Society.',
       tidbits: [
         {
-          title: 'U.S. Navy Register Progression: OCS Ensign (1959) to Regular Navy LCDR (1968)',
-          text: 'Six annual NAVPERS 15018 Navy Registers trace his active-duty rise: Line Ensign from Nov. 20, 1959 (Jan. 1, 1960, p. 467, OCS Source Code 06, USNR 1105), LTJG May 20, 1961 (1962), Unrestricted Line Lieutenant from Dec. 1, 1963 (Jan. 1, 1964), augmented to Regular Navy (Designator 1100, Source Code 51, Service Date 60) between Jan. 1964 and Jan. 1, 1965 (1965 p. 222 & 1968 p. 169), and Unrestricted Line Lieutenant Commander from Oct. 1, 1968 (Jan. 1, 1970 p. 133).',
+          title: 'U.S. Navy Register Progression: OCS Ensign (1959) to Regular Navy LCDR (1968) & Surface Warfare Commander (1975–80)',
+          text: 'Nine annual NAVPERS 15018 Navy Registers lock his active-duty rise from OCS through full Commander: Line Ensign from Nov. 20, 1959 (Jan. 1, 1960, p. 467, OCS Source Code 06, USNR 1105), LTJG May 20, 1961 (1962), Unrestricted Line Lieutenant from Dec. 1, 1963 (Jan. 1, 1964), augmented to Regular Navy (Designator 1100, Source Code 51, Year Group 60) between Jan. 1964 and Jan. 1, 1965 (1965 p. 222 & 1968 p. 169), Unrestricted Line Lieutenant Commander from Oct. 1, 1968 (Jan. 1, 1970 p. 133), and full Commander (Unrestricted Line Surface Warfare Designator 1110, Source Code 51, Year Group 60) with date of present rank July 1, 1975 ("750701" / "070175") across the Oct. 1, 1976 (p. 27), Oct. 1, 1978 (p. 21; index p. 458 separating Robert Charles on p. 21 from separate CDR Robert Ralph Loomis on p. 12; code keys pp. VII/X/XII), and Oct. 1, 1980 (p. 15) active-duty registers (no duty station, exact qualification date, or retirement date shown).',
           confidence: 'verified'
         },
         {
@@ -916,6 +918,9 @@
         { label: 'U.S. Navy Officer Register (Jan. 1, 1965, p. 222 / leaf n247 — Regular Navy 1100 Augmentation, Internet Archive)', url: 'https://archive.org/details/registerofcommis1965wash/page/n247' },
         { label: 'U.S. Navy Officer Registers (1966 leaf n229 & Jan. 1, 1968 p. 169 / leaf n192, Internet Archive)', url: 'https://archive.org/details/registerofcommis1968wash/page/n192' },
         { label: 'U.S. Navy Officer Register (Jan. 1, 1970, p. 133 / leaf n162 — LCDR 10/01/1968, Internet Archive)', url: 'https://archive.org/details/registerofcommis1970wash/page/n162' },
+        { label: 'U.S. Navy Officer Register (Oct. 1, 1976, NAVPERS 15,018, p. 27 — CDR 07/01/1975, Designator 1110, Google Books)', url: 'https://books.google.com/books?id=GLVDndK5sDAC&pg=PA27' },
+        { label: 'U.S. Navy Officer Register (Oct. 1, 1978, NAVPERS 15,018, pp. 21 & 458 — CDR Robert Charles vs. Robert Ralph Loomis, Google Books)', url: 'https://books.google.com/books?id=gWV6rRU0aMgC&pg=PA21' },
+        { label: 'U.S. Navy Officer Register (Oct. 1, 1980, NAVPERS 15,018, p. 15 — Active-Duty CDR 07/01/1975, Google Books)', url: 'https://books.google.com/books?id=HanfAAAAMAAJ&pg=PA15' },
         { label: 'Richmond Times-Dispatch — Loomis–Morris Wedding (Nov. 15, 1964, p. 104 via Newspapers.com)', url: 'https://www.newspapers.com/image/829033605/' },
         { label: 'The Baltimore Sun — Norfolk Notice: Second Vietnam Tour (Feb. 12, 1969, p. 16 via Newspapers.com)', url: 'https://www.newspapers.com/image/377481168/' },
         { label: 'Sarasota Journal — Christchurch Navy Communications Unit Command (Nov. 1, 1974, p. 26; cf. Nov. 3 Herald-Tribune p. 25, Newspapers.com)', url: 'https://www.newspapers.com/image/1246212617/' },
@@ -923,9 +928,9 @@
         { label: 'The Herald-Mail (Hagerstown, MD) — UPI Wellington Dispatch on McMurdo Communications (Aug. 30, 1976, p. 5 via Newspapers.com)', url: 'https://www.newspapers.com/image/1359650625/' },
         { label: 'CDR Robert Charles "Bob" Loomis Obituary (Virginian-Pilot / Legacy.com, Jan. 2023)', url: 'https://www.legacy.com/' }
       ],
-      chartNotes: 'Six U.S. Navy Officer Registers (1960, 1962, 1964, 1965, 1968, 1970) lock his progression from OCS Ensign (Nov. 20, 1959) and LTJG (May 20, 1961) to LT (Dec. 1, 1963), Regular Navy augmentation (1105 to 1100 between Jan. 1964 and Jan. 1, 1965), and LCDR (Oct. 1, 1968). Press notices add a 2nd Vietnam tour (Feb. 1969; no unit/dates or proof of 1st tour) and Christchurch, New Zealand Navy Communications Unit command for Operation Deep Freeze (Nov. 1974–Aug. 1976; count Sarasota Journal/Herald-Tribune appointment once; note Dec. 1974 photo’s promotion and May 1973 arrival date belong to the sailor on the right, and Christchurch postings do not prove a personal Antarctic landing). Full Commander promotion, retirement date, Mobile Riverine Force orders, and exact birth/death dates await post-1970 registers, Navy records, and the full 2023 obituary.',
+      chartNotes: 'Nine U.S. Navy Officer Registers (1960, 1962, 1964, 1965, 1968, 1970, 1976, 1978, 1980) lock his complete active-duty progression from OCS Ensign (Nov. 20, 1959) and LTJG (May 20, 1961) to LT (Dec. 1, 1963), Regular Navy augmentation (1105 to 1100 between Jan. 1964 and Jan. 1, 1965), LCDR (Oct. 1, 1968), and full Commander (July 1, 1975, Surface Warfare Designator 1110, Source Code 51, active through at least Oct. 1, 1980; 1978 index p. 458 distinguishes Robert Charles Loomis Jr. from separate CDR Robert Ralph Loomis on p. 12). Press notices add a 2nd Vietnam tour (Feb. 1969; no unit/dates or proof of 1st tour) and Christchurch, New Zealand Navy Communications Unit command for Operation Deep Freeze (Nov. 1974–Aug. 1976; count Sarasota Journal/Herald-Tribune appointment once; note Dec. 1974 photo’s promotion and May 1973 arrival date belong to the sailor on the right, and Christchurch postings do not prove a personal Antarctic landing). Exact retirement date (after Oct. 1, 1980), Mobile Riverine Force orders, and exact birth/death dates await post-1980 registers, Navy records, and the full 2023 obituary.',
       nextLookups: [
-        'Check post-1970 U.S. Navy Officer Registers / promotion lists for full Commander (CDR) date of rank and retirement year.',
+        'Check post-1980 U.S. Navy Officer Registers / retired lists for exact retirement year (after Oct. 1, 1980 active-duty listing).',
         'Check Operation Deep Freeze 1974–1976 command histories and change-of-command records for exact Christchurch tenure and any personal Antarctic travel.',
         'Consult official Navy service records for Vietnam tour dates/units (including Mobile Riverine Force) and retrieve the complete Jan. 2023 Virginian-Pilot obituary for exact birth date.'
       ]
@@ -991,8 +996,8 @@
           confidence: 'verified'
         },
         {
-          title: '1947 Andover Chapel Schedule, 1950 Charlottesville Visit & 1953–54 Richmond Family Notices',
-          text: 'The Phillipian (Phillips Academy, Andover, Oct. 1, 1947, p. 1) lists "Nov. 9 — Rt. Rev. Noble C. Powell, Diocese of Maryland, Baltimore, Md." on the fall 11 a.m. Cochran Chapel preaching schedule (followed Nov. 16 by Rabbi Morris S. Lazaron; printed schedule at son Philip’s school establishes neither attendance nor a delivered sermon). The Daily Progress (Dec. 1, 1950, p. 6) places Bishop and Mrs. Noble C. Powell of Baltimore at the "Old Manse" in Charlottesville visiting son Philip N. Powell at the University and Mrs. Powell’s sister Miss Jennette Rustin on Chancellor Street, while Richmond’s Dec. 14, 1953 engagement notice (Times-Dispatch, p. 22) and Aug. 28, 1954 advance wedding notice (News Leader, p. 18) name him as Philip’s father and co-officiant with Dr. Churchill J. Gibson.',
+          title: '1947 Andover Chapel Schedule, 1950 Charlottesville Visit, 1963 Ecumenical Meeting with Archbishop Shehan & 1968 Afro-American Obituary',
+          text: 'The Phillipian (Phillips Academy, Andover, Oct. 1, 1947, p. 1) lists "Nov. 9 — Rt. Rev. Noble C. Powell, Diocese of Maryland, Baltimore, Md." on the fall 11 a.m. Cochran Chapel preaching schedule (followed Nov. 16 by Rabbi Morris S. Lazaron; printed schedule at son Philip’s school establishes neither attendance nor a delivered sermon). The Daily Progress (Dec. 1, 1950, p. 6) places Bishop and Mrs. Noble C. Powell of Baltimore at the "Old Manse" in Charlottesville visiting son Philip N. Powell at the University and Mrs. Powell’s sister Miss Jennette Rustin on Chancellor Street, while Richmond’s Dec. 14, 1953 engagement notice (Times-Dispatch, p. 22) and Aug. 28, 1954 advance wedding notice (News Leader, p. 18) name him as Philip’s father and co-officiant with Dr. Churchill J. Gibson. In early 1963, three press releases document Bishop Powell inviting Roman Catholic Archbishop Lawrence J. Shehan to address Episcopal clergy at St. Michael’s and All Angels parish house in Baltimore (The Criterion, Jan. 25, 1963, p. 12; The Living Church, Feb. 3, p. 10 [RNS overlap — not independent proof of a letter]; Diocesan Press Service VIII-15, Mar. 11 — Vatican II remarks belong to Shehan), and contemporary Episcopal press records both prospective plans (The Witness, Feb. 21, p. 18, listing earlier Apr. 10 date & Lichtenberger) and completion of Bishop Cedric E. Mills’s Apr. 19, 1963 consecration (The Living Church, May 5, p. 4, Powell consecrating with Swift & Bentley assisting; sermon quotes belong to Bishop Doll). Following his death, The Baltimore Afro-American (Dec. 3, 1968, pp. 26 & 18) profiled his USDA boll-weevil work, presidency of Church Home & Hospital and the Maryland Home for Colored Children, 1963 invitation to Shehan, and parents Benjamin Shelley Powell & Mary Irving Whitman Powell (noting press typos "Novbe", "Phillpp", and unreliable "1943" consecration year; see also Bernard P. Chamberlain’s 1974 St. Paul’s historical sketch noting Jan. 25 vs. Jan. 31, 1931 resignation dates and debt committee service).',
           confidence: 'verified'
         }
       ],
@@ -1284,6 +1289,15 @@
           type: 'newspaper',
           citation: 'The Baltimore Sun, Saturday, November 30, 1968, p. B20 / p. 36 (Newspapers.com)',
           notes: 'Portrait obituary reporting his death late Thursday night (Nov. 28, 1968) at Church Home and Hospital at age 77, tribute from successor Bishop Harry Lee Doll, and Emmanuel Church funeral.'
+        },
+        {
+          file: 'sources/noble-cilley-powell-1968-afro-american-obit.jpg',
+          thumb: 'sources/thumbs/noble-cilley-powell-1968-afro-american-obit.jpg',
+          title: '"Bishop Powell dies after long illness" (p. 26; cont. p. 18) — Dec. 3, 1968 Baltimore Afro-American',
+          year: 1968,
+          type: 'newspaper',
+          citation: 'The Baltimore Afro-American, Tuesday, December 3, 1968, p. 26 (cont. p. 18; Maryland State Archives SC 5458, images 283 & 279)',
+          notes: 'Obituary naming parents Benjamin Shelley Powell and Mrs. Mary Irving Whitman Powell, USDA boll-weevil work, Maryland Home for Colored Children trusteeship, and 1963 Shehan invitation (flags press typos "Novbe", "Phillpp", and unreliable "1943" consecration year).'
         }
       ],
       sources: [
@@ -1334,6 +1348,14 @@
         { label: 'The Living Church — "Race Relations: Peace, Justice, Right" (Oct. 31, 1954, p. 9)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1954/10.31.1954.pdf#page=9' },
         { label: 'The Living Church — "Race Relations: Peace, Justice, Right" Continuation (Oct. 31, 1954, p. 10)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1954/10.31.1954.pdf#page=10' },
         { label: 'Episcopal General Convention Journal 1964 — Appendix 30, Entry DXCIII: Cedric Earl Mills Consecration (pp. 863–864)', url: 'https://www.episcopalarchives.org/files/publications/1964_GC_Journal.pdf#page=901' },
+        { label: 'The Criterion — "Bishop talks to ministers" (Jan. 25, 1963, p. 12: Bishop Powell Inviting Archbishop Shehan)', url: 'https://www.criteriononline.com/files/1963/pdfs/19630125.pdf#page=12' },
+        { label: 'The Living Church — "Unity Briefs, Baltimore" (Feb. 3, 1963, p. 10: Shehan Clergy Meeting, RNS)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1963/2.3.1963.pdf#page=10' },
+        { label: 'Diocesan Press Service VIII-15 — "Ecumenically Speaking" (Mar. 11, 1963: Powell Hosting Archbishop Shehan)', url: 'https://digitalarchives.episcopalarchives.org/cgi-bin/ENS/ENSpress_release.pl?pr_number=VIII-15' },
+        { label: 'The Witness — "Consecration in Baltimore" Advance Notice (Feb. 21, 1963, p. 18: Prospective Apr. 10 Plan)', url: 'https://digitalarchives.episcopalarchives.org/the_witness/pdf/1963_Watermarked/Witness_19630221.pdf#page=18' },
+        { label: 'The Living Church — "Bishop of the Islands" (May 5, 1963, p. 4: Apr. 19 Consecration of Cedric E. Mills)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1963/5.5.1963.pdf#page=4' },
+        { label: 'The Baltimore Afro-American — "Bishop Powell dies after long illness" (Dec. 3, 1968, pp. 26 & 18, MSA SC 5458)', url: 'https://msa.maryland.gov/megafile/ecpdata/webroot/msaref14/msa_sc5458_000045_000324/pdf/msa_afro_1968_07_12-0283.pdf' },
+        { label: 'Lead — Bernard P. Chamberlain, Historical Sketch of St. Paul’s Memorial Church (1974, Charlottesville Survey p. 26)', url: 'https://weblink.charlottesville.org/public/0/edoc/652594/1701%20University%20Avenue_Historic%20Survey.pdf#page=26' },
+        { label: 'Lead — Frank H. Hawthorne, Historic Lowndesboro Memoir (Jan. 2001, 34(1), pp. 4–8, ADAH 40463)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/40463' },
         { label: 'Episcopal Maryland — From the Archives: Lambeth Conference, 1948 (Mary Klein, Aug. 21, 2018)', url: 'https://episcopalmaryland.org/2018/08/21/from-the-archives-lambeth-conference-1948/' },
         { label: 'The Living Church — VTS Degrees Conferred (June 21, 1930, p. 276) & Earlier D.D.s (June 19, 1920)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1930/6.21.1930.pdf#page=16' },
         { label: 'The Baltimore Sun Obituary (Nov. 30, 1968, p. 36 via Newspapers.com)', url: 'https://www.newspapers.com/image/377351138/' },
@@ -1519,6 +1541,8 @@
         { label: 'Richmond News Leader — "BRIDE TODAY" Advance Wedding Notice (Aug. 28, 1954, viewer p. 18 via Newspapers.com)', url: 'https://www.newspapers.com/image/760944881/' },
         { label: 'Episcopal Maryland — From the Archives: Lambeth Conference, 1948 (Mary Klein, Aug. 21, 2018)', url: 'https://episcopalmaryland.org/2018/08/21/from-the-archives-lambeth-conference-1948/' },
         { label: 'The Baltimore Sun Obituary (May 29, 1974, p. 15 via Newspapers.com)', url: 'https://www.newspapers.com/image/377008458/' },
+        { label: 'The Baltimore Afro-American — Bishop Powell Obituary Naming Surviving Wife Mrs. Mary Rustin Powell (Dec. 3, 1968, pp. 26 & 18, MSA SC 5458)', url: 'https://msa.maryland.gov/megafile/ecpdata/webroot/msaref14/msa_sc5458_000045_000324/pdf/msa_afro_1968_07_12-0283.pdf' },
+        { label: 'Lead — Bernard P. Chamberlain, Historical Sketch of St. Paul’s Memorial Church (1974, Charlottesville Survey p. 26)', url: 'https://weblink.charlottesville.org/public/0/edoc/652594/1701%20University%20Avenue_Historic%20Survey.pdf#page=26' },
         { label: 'Omaha World-Herald (Apr. 20, 1924) & Daily Progress (Apr. 21, 1924) Wedding Reports', url: 'https://www.newspapers.com/image/862754310/' },
         { label: '1910 Omaha, 1930 Charlottesville & 1950 Baltimore Censuses', url: 'https://www.ancestry.com/' },
         { label: 'David Hein, Noble Powell and the Episcopal Establishment (2001)', url: 'https://www.worldcat.org/' }
@@ -1549,8 +1573,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Charlottesville Civic & Horticultural Leader (1920–1983) & Feb. 7, 1985 Passing',
-          text: 'Moved to Charlottesville in 1920 with her mother Grace and sister Mary; served as parish secretary of St. Paul’s Memorial Church, president of the Albemarle Garden Club, and chair of the Garden Club of Virginia’s Daffodil Test Committee (honored by the annual Jennette H. Rustin Trophy). The Daily Progress (Dec. 1, 1950, p. 6) places Miss Jennette Rustin (name in soft print) on Chancellor Street during a visit by Bishop and Mrs. Noble C. Powell of Baltimore (staying at the "Old Manse" to see son Philip at UVA and Mary’s sister Jennette). Spent her final two years in Lutherville, MD near nephews Philip & Dr. Thomas H. Powell, dying Feb. 7, 1985.',
+          title: 'Charlottesville Civic & Horticultural Leader (1920–1983), 1950 Census (C5 Graduate Study) & Feb. 7, 1985 Passing',
+          text: 'Moved to Charlottesville in 1920 with her mother Grace and sister Mary; served as parish secretary of St. Paul’s Memorial Church (recalled in Bernard P. Chamberlain’s 1974 parish sketch p. 3 without service dates or authorship), president of the Albemarle Garden Club, and chair of the Garden Club of Virginia’s Daffodil Test Committee (honored by the annual Jennette H. Rustin Trophy). The 1950 U.S. Census (Charlottesville ED 104-28, sheet 21 line 3 absence -> sheet 89 line 19) enumerates single 50-year-old Connecticut-born "Rustin, Jennette H." at 144 Chancellor St. working 48 hours/week as a secretary in a doctor’s office, with sample line 19 recording "C5" + "Yes" (completion of graduate/professional study; no school, degree, employer, or respondent stated), matching the Dec. 1, 1950 Daily Progress (p. 6) report of Bishop and Mrs. Noble C. Powell visiting her on Chancellor St. Ella Williams Smith’s 1948 Pursuits of War (pp. 136–137, 142–143 & Pt. 2 p. 413 n. 7, lead) also lists Miss Jennette Rustin as 1944–45 Albemarle County Red Cross Camp & Hospital chair supporting patients near Staunton (garden project credited to Mrs. Theodore Hough; no middle initial/address). Spent her final two years in Lutherville, MD near nephews Philip & Dr. Thomas H. Powell, dying Feb. 7, 1985 (corroborated by Maryland State Archives death index SE151-13 p. 550, cert. #3851, age 85, Baltimore Co. code 3 — index only, certificate unexamined).',
           confidence: 'verified'
         }
       ],
@@ -1610,6 +1634,15 @@
           notes: 'Enumerates Jennette (40, single, C-4 education, b. Connecticut, office secretary) as census respondent living with widowed mother Grace H. Rustin.'
         },
         {
+          file: 'sources/jennette-how-rustin-1950-charlottesville-census.jpg',
+          thumb: 'sources/thumbs/jennette-how-rustin-1950-charlottesville-census.jpg',
+          title: 'Jennette H. Rustin (144 Chancellor St., C5 Graduate Study) — 1950 U.S. Census (Charlottesville, VA)',
+          year: 1950,
+          type: 'census',
+          citation: '1950 U.S. Federal Census, Charlottesville, VA, Ward 4, ED 104-28, sheet 89 line 19 (callback from sheet 21 line 3, serial 176; NARA)',
+          notes: 'Enumerates single head Jennette H. Rustin (50, b. Connecticut, 48 hrs secretary in doctor’s office) at 144 Chancellor St.; sample line 19 records C5 + Yes (graduate/professional year completed, 50 wks, $1,800 wages + $1,800 other income; no school/degree/employer/respondent stated).'
+        },
+        {
           file: 'sources/jennette-how-rustin-1985-dailyprogress-obit.jpg',
           thumb: 'sources/thumbs/jennette-how-rustin-1985-dailyprogress-obit.jpg',
           title: 'Jennette How Rustin — Feb. 10, 1985 Charlottesville Daily Progress Obituary',
@@ -1624,7 +1657,11 @@
         { label: 'University of Pennsylvania — 1924 Women’s Yearbook (School of Education Freshmen, pp. 133, 143, 145, UPenn Archives)', url: 'https://archives.upenn.edu/wp-content/uploads/2018/02/womens-yearbook-1924.pdf#page=138' },
         { label: '1930 U.S. Federal Census — Albemarle Co., VA ED 2-1, Sheet 11B (Internet Archive)', url: 'https://archive.org/download/15thcensus2434unit/page/n24.jpg' },
         { label: '1940 U.S. Federal Census — Charlottesville, VA ED 104-8, Sheet 61A (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/va/charlottesville-city-county/ed/104-8/m-t0627-04305-00667.jpg' },
+        { label: 'Lead — Ella Williams Smith, Pursuits of War (1948, pp. 136–137, 142–143 & Pt. 2 p. 413 n. 7: 1944–45 Red Cross Chair)', url: 'https://worldwartwoveterans.org/wp-content/uploads/2021/10/Albemarle-County-Virginia-Pursuit-of-War-Part-1-of-2-WM.pdf#page=175' },
+        { label: '1950 U.S. Federal Census — Charlottesville, VA ED 104-28, Sheet 89 Line 19 (144 Chancellor St., NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Virginia/43290879-Virginia-177219/43290879-Virginia-177219-0049.jpg' },
         { label: 'The Daily Progress (Charlottesville) — Bishop & Mrs. Powell Visiting Son Philip & Sister Jennette Rustin on Chancellor St. (Dec. 1, 1950, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/1070420085/' },
+        { label: 'Lead — Bernard P. Chamberlain, Historical Sketch of St. Paul’s Memorial Church (1974, Charlottesville Survey p. 26)', url: 'https://weblink.charlottesville.org/public/0/edoc/652594/1701%20University%20Avenue_Historic%20Survey.pdf#page=26' },
+        { label: 'Maryland State Archives Death Index SE151-13 (p. 550: Jennette H. Rustin, Cert #3851, Feb. 7, 1985, Age 85, Baltimore Co.)', url: 'https://msa.maryland.gov/megafile/msa/stagsere/se100/se151/000000/000013/pdf/mdsa_se151_13.pdf#page=550' },
         { label: 'Garden Club of Virginia — Daffodil Day 2026 Horticulture Schedule (Jennette H. Rustin Trophy, p. 23)', url: 'https://gcvirginia.org/wp-content/uploads/2026/01/Daffodil-Day-2026-Horticulture-Schedule.pdf' },
         { label: 'Smithsonian Institution Archives — RU 7335 S. Stillman Berry Papers Finding Aid (p. 39: unconfirmed 1942 "Jeannette H. Rustin" lead)', url: 'https://sirismm.si.edu/EADpdfs/SIA.FARU7335.pdf#page=41' },
         { label: 'The Daily Progress Obituary (Feb. 10, 1985, p. 26 via Newspapers.com)', url: 'https://www.newspapers.com/image/965535776/' },
@@ -2120,6 +2157,14 @@
           notes: 'Links full name to University of Maryland class of 1891 and eye, ear, nose, and throat specialty, citing ~15-year health retirement and split Maryland/Richmond residence; prints Feb. 18 (preserve alongside Feb. 17 11:30 p.m. on VA death certificate #3103).'
         },
         {
+          file: 'sources/basil-d-spalding-1934-umd-medicine-bulletin.pdf',
+          title: 'Dr. Basil Dennis Spalding (Class of 1891, d. Feb. 17, 1934) — July 1934 UMD School of Medicine Bulletin (p. 38)',
+          year: 1934,
+          type: 'vital',
+          citation: 'Bulletin of the School of Medicine, University of Maryland, Vol. 19 No. 1 (July 1934), title, p. 1 & Deaths p. 38 / PDF p. 46 (Internet Archive)',
+          notes: 'Three-page lossless alumni bulletin extract naming "Dr. Basil Dennis Spalding, Richmond, Va.; class of 1891; aged 70; died, February 17, 1934, of myocarditis" — corroborating Feb. 17 death certificate #3103 over Virginia Medical Monthly’s Feb. 18 (cause wording differs).'
+        },
+        {
           file: 'sources/priscilla-spalding-morris-1978-va-death-cert.jpg',
           thumb: 'sources/thumbs/priscilla-spalding-morris-1978-va-death-cert.jpg',
           title: 'Priscilla Spalding Morris — Dec. 14, 1978 Virginia Certificate of Death',
@@ -2146,6 +2191,7 @@
         { label: 'The Aegis (Bel Air, MD) — Canada Motor Trip: Dr. & Mrs. Dennis Spalding (July 30, 1926, p. 8 via Newspapers.com)', url: 'https://www.newspapers.com/image/868362541/' },
         { label: 'The Richmond News Leader — Dr. & Mrs. Basil Dennis Spalding Move to 1108 Grove Ave. (Sept. 28, 1927, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/759095785/' },
         { label: 'Virginia Medical Monthly Vol. 60 (Mar. 1934, p. 762 — Obituary Record: Dr. Basil Dennis Spalding, Internet Archive)', url: 'https://archive.org/download/virginiamedicalm60unse/virginiamedicalm60unse.pdf#page=836' },
+        { label: 'Bulletin of the School of Medicine, University of Maryland Vol. 19 No. 1 (July 1934, p. 38 — Deaths: Dr. Basil Dennis Spalding, Class of 1891, Feb. 17, 1934, Internet Archive)', url: 'https://archive.org/download/bulletinofuniver19unse/bulletinofuniver19unse.pdf#page=46' },
         { label: 'Virginia Certificate of Death — Basil Dennis Spalding (#3103, Feb. 17, 1934 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9278/images/43004_172028008151_0103-00169' },
         { label: '1930 U.S. Federal Census — Richmond, VA ED 116-33, Sheet 5B (Internet Archive)', url: 'https://archive.org/download/15thcensus2477unit/page/n209.jpg' },
         { label: 'American Medical Directories (1906, 1912, 1921 Churchville & 1923 Aberdeen — Md. 1 ’91, Internet Archive)', url: 'https://archive.org/download/americanmedicald1921ameruoft/page/n716.jpg' },
@@ -2277,11 +2323,15 @@
           notes: 'Corroborates Margaret Cannon as mother of Priscilla Spalding Morris.'
         }
       ],
-      chartNotes: 'Blairs of Richmond, Virginia (1933, p. ix) credits Mrs. Basil Dennis Spalding as an acknowledged contributor of data (content, medium, and date unspecified — do NOT claim authorship of p. 51 entry 362) and supplies "Margaret Antoinette Cannon" as a search variant; her verified death date remains Oct. 9, 1943 (Oct. 10, 1943 Richmond Times-Dispatch). Contemporary 1926–27 notices trace her return from Churchville/Baltimore to Richmond: Bel Air Aegis notices (July 2 & July 30, 1926, p. 8) place Dr. & Mrs. Denis/Dennis Spalding at Churchville and on a Canada motor trip; The Richmond News Leader (Sept. 28, 1927, p. 6) identifies Mrs. Basil Dennis Spalding of 1108 Grove Ave. as formerly Miss Margaret Cannon of Richmond and names brothers Arthur and James Cannon; and the Richmond Times-Dispatch (Dec. 8, 1927, p. 7) reports her hosting daughter Priscilla’s debut tea assisted by Mrs. Arthur M. Cannon, Mrs. George M. Cannon, Mrs. Henry Cannon, Mrs. Milnor Price, Mrs. F. Dallam Barksdale, and Miss May Spalding.',
+      chartNotes: 'Blairs of Richmond, Virginia (1933, p. ix) credits Mrs. Basil Dennis Spalding as an acknowledged contributor of data (content, medium, and date unspecified — do NOT claim authorship of p. 51 entry 362) and supplies "Margaret Antoinette Cannon" as a search variant; her verified death date remains Oct. 9, 1943 (Oct. 10, 1943 Richmond Times-Dispatch). Contemporary 1926–27 notices trace her return from Churchville/Baltimore to Richmond: Bel Air Aegis notices (July 2 & July 30, 1926, p. 8) place Dr. & Mrs. Denis/Dennis Spalding at Churchville and on a Canada motor trip; The Richmond News Leader (Sept. 28, 1927, p. 6) identifies Mrs. Basil Dennis Spalding of 1108 Grove Ave. as formerly Miss Margaret Cannon of Richmond and names brothers Arthur and James Cannon; and the Richmond Times-Dispatch (Dec. 8, 1927, p. 7) reports her hosting daughter Priscilla’s debut tea assisted by Mrs. Arthur M. Cannon, Mrs. George M. Cannon, Mrs. Henry Cannon, Mrs. Milnor Price, Mrs. F. Dallam Barksdale, and Miss May Spalding. Candidate Cannon directory leads (Margaret ABSENT from all three; no kinship or residence proved): 1892 Richmond City Directory Pt. 1 p. 195 & Pt. 2 street index p. 923 list Henry G. Cannon (Cannon & Collins, 1301 E. Main) and clerk Thomas B. Cannon at 301 E. Grace St. (separate from laborer Thomas at 106 W. Jackson); 1893 Richmond Elite Directory p. 54 (incomplete first edition) lists Henry G., Mrs. Henry G., Miss Lilly, and Thomas B. Cannon at 1005 Grove Ave. (distinct from 1108 Grove; do NOT infer Miss Lilly is Elizabeth or that Margaret resided there).',
       nextLookups: [
-        'Search Virginia archival repositories for Louisa Coleman Gordon Blair or Rolfe Eldridge Glover correspondence and contributor forms (winter 1930 – July 1933) behind Blairs of Richmond, Virginia (1933).'
+        'Search Virginia archival repositories for Louisa Coleman Gordon Blair or Rolfe Eldridge Glover correspondence and contributor forms (winter 1930 – July 1933) behind Blairs of Richmond, Virginia (1933).',
+        'Check 1880/1900 Richmond censuses and marriage/household records to test whether Henry G. & Thomas B. Cannon (301 E. Grace / 1005 Grove Ave.) were Margaret’s parental household.'
       ],
       sources: [
+        { label: 'Lead — 1892 Richmond City Directory Pt. 1 (p. 195: Henry G. & Thomas B. Cannon, 301 E. Grace — Margaret Absent, Internet Archive)', url: 'https://archive.org/download/richmondvirginia01unse_1/richmondvirginia01unse_1.pdf#page=363' },
+        { label: 'Lead — 1892 Richmond City Directory Pt. 2 Street Index (p. 923: 301 E. Grace Cannon Reverse Check, Internet Archive)', url: 'https://archive.org/download/richmondvirginia02unse_1/richmondvirginia02unse_1.pdf#page=771' },
+        { label: 'Lead — 1893 Richmond Elite Directory (p. 54: Henry G., Miss Lilly & Thomas B. Cannon at 1005 Grove Ave. — Margaret Absent, Internet Archive)', url: 'https://archive.org/download/richmondelitedir00hill/richmondelitedir00hill.pdf#page=68' },
         { label: 'The Aegis (Bel Air, MD) — Churchville Notice: Dr. & Mrs. Denis Spalding (July 2, 1926, p. 8 via Newspapers.com)', url: 'https://www.newspapers.com/image/868361942/' },
         { label: 'The Aegis (Bel Air, MD) — Canada Motor Trip: Dr. & Mrs. Dennis Spalding (July 30, 1926, p. 8 via Newspapers.com)', url: 'https://www.newspapers.com/image/868362541/' },
         { label: 'The Richmond News Leader — Priscilla Debutante Notice Naming Formerly Margaret Cannon & Uncles Arthur/James Cannon (Sept. 28, 1927, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/759095785/' },
@@ -2403,9 +2453,13 @@
           notes: 'The return names Thomas Owen Morris and Addie Glenn. No generational suffix appears.'
         }
       ],
-      chartNotes: 'The Nov. 9, 1926 Nashville Banner obituary of youngest brother K. J. Morris explicitly distinguishes T. O. Morris Jr. from younger-generation pallbearers T. O. Morris III, Glenn S. Morris, and Owen Morris (without stating whether Jr. resided at 605 Demonbreun in 1926); seek Davidson County’s original late-May 1901 marriage license return adjacent to Wade–Kain.',
+      chartNotes: 'The Nov. 9, 1926 Nashville Banner obituary of youngest brother K. J. Morris explicitly distinguishes T. O. Morris Jr. from younger-generation pallbearers T. O. Morris III, Glenn S. Morris, and Owen Morris (without stating whether Jr. resided at 605 Demonbreun in 1926); seek Davidson County’s original late-May 1901 marriage license return adjacent to Wade–Kain. Nashville church & map leads (no individual Morris entry or occupancy proved): Rev. William M. Anderson’s 1915 First Presbyterian centennial address (pp. 64, 90–91, 228) cites a private register of 453 marriages & 387 funerals during his 1901–10 pastorate (begun May 1, 1901 per Jacobs 1904 pp. 32, 68, which also names elder Chas. B. Glenn); 1908 Hopkins Nashville Atlas street index 0A & Plate 29A show Linden Ave. (plates 26/29, east of Belmont) vs. 16th Ave. S. (plates 9/27) without a shared plate — verify street-name changes before mapping the 1910 funeral notice.',
       sources: [
         { label: 'Tennessee Certificate of Death — Thomas Owen Morris Jr. (#22464, Oct. 10, 1930 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2376/images/33113_257937-02486' },
+        { label: 'Lead — William States Jacobs, Presbyterianism in Nashville (1904, pp. 32 & 68: Rev. W. M. Anderson & Elder Chas. B. Glenn, Internet Archive)', url: 'https://archive.org/download/cu31924050004831/cu31924050004831.pdf#page=9' },
+        { label: 'Lead — First Presbyterian Church Nashville Centennial Addresses (1915, pp. 64, 90–91, 228: Rev. W. M. Anderson Private Register, Internet Archive)', url: 'https://archive.org/download/firstpresbyteria00nash/firstpresbyteria00nash.pdf#page=11' },
+        { label: 'Lead — G. M. Hopkins 1908 Nashville Atlas Street Index 0A & Plate 29A (Linden / 16th Ave. Check, Nashville Public Library)', url: 'https://nashville.contentdm.oclc.org/iiif/2/nr:909/full/full/0/default.jpg' },
+        { label: 'Lead — G. M. Hopkins 1908 Nashville Atlas Plate 29A (Linden / West Linden Check, Nashville Public Library)', url: 'https://nashville.contentdm.oclc.org/iiif/2/nr:1020/full/full/0/default.jpg' },
         { label: 'Nashville Banner — Morris–Glenn Wedding (May 30, 1901, p. 5 via Newspapers.com)', url: 'https://www.newspapers.com/image/603723896/' },
         { label: 'The Nashville American — Marriage Licenses & Cincinnati Return (May 30 p. 7 & June 4, 1901 p. 8 via Newspapers.com)', url: 'https://www.newspapers.com/image/604241165/' },
         { label: 'The Nashville American — Woman and Society: Return to Demonbreun St. (June 4, 1901, p. 8 via Newspapers.com)', url: 'https://www.newspapers.com/image/604242068/' },
@@ -2494,14 +2548,19 @@
         { label: 'Nashville Banner — Morris–Glenn Wedding (May 30, 1901, p. 5 via Newspapers.com)', url: 'https://www.newspapers.com/image/603723896/' },
         { label: 'The Nashville American — Marriage Licenses: T. O. Morris Jr. & Addie M. Glenn (May 30, 1901, p. 7 via Newspapers.com)', url: 'https://www.newspapers.com/image/604241165/' },
         { label: 'The Nashville American — Woman and Society: Return from Cincinnati (June 4, 1901, p. 8 via Newspapers.com)', url: 'https://www.newspapers.com/image/604242068/' },
+        { label: 'Lead — William States Jacobs, Presbyterianism in Nashville (1904, pp. 32 & 68: Rev. W. M. Anderson & Elder Chas. B. Glenn, Internet Archive)', url: 'https://archive.org/download/cu31924050004831/cu31924050004831.pdf#page=9' },
+        { label: 'Lead — First Presbyterian Church Nashville Centennial Addresses (1915, pp. 64, 90–91, 228: Rev. W. M. Anderson Private Register, Internet Archive)', url: 'https://archive.org/download/firstpresbyteria00nash/firstpresbyteria00nash.pdf#page=11' },
+        { label: 'Lead — G. M. Hopkins 1908 Nashville Atlas Street Index 0A (Linden / 16th Ave. Check, Nashville Public Library)', url: 'https://nashville.contentdm.oclc.org/iiif/2/nr:909/full/full/0/default.jpg' },
+        { label: 'Lead — G. M. Hopkins 1908 Nashville Atlas Plate 29A (Linden / Belmont Check, Nashville Public Library)', url: 'https://nashville.contentdm.oclc.org/iiif/2/nr:1020/full/full/0/default.jpg' },
+        { label: 'Lead — G. M. Hopkins 1908 Nashville Atlas Plate 27A (C. B. Glenn on 17th Ave. Frontage, Nashville Public Library)', url: 'https://nashville.contentdm.oclc.org/iiif/2/nr:1016/full/full/0/default.jpg' },
         { label: 'Nashville Banner — "Mrs. T. O. Morris, Jr., Dies of Pneumonia" (Jan. 10, 1910, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/604415023/' },
         { label: 'The Nashville Tennessean Obituary & Death Notice (Jan. 10, 1910, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/604192669/' },
         { label: 'Tennessee Certificate of Death — Thomas Owen Morris Jr. (#22464, Oct. 10, 1930 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2376/images/33113_257937-02486' }
       ],
       nextLookups: [
-        'Locate Davidson County’s original late-May 1901 marriage license application and return (adjacent to Wade–Kain, listed alongside Morris–Glenn in the May 30 American p. 7 and Banner p. 9), and check Nashville First Presbyterian Church session rolls and women’s society minutes.'
+        'Locate Davidson County’s original late-May 1901 marriage license application and return (adjacent to Wade–Kain, listed alongside Morris–Glenn in the May 30 American p. 7 and Banner p. 9), check Nashville First Presbyterian Church session rolls/women’s society minutes and whether Rev. William M. Anderson’s 1901–10 private marriage/funeral register survives, and check 1908–10 Nashville directories for Linden/16th Ave. street-name changes.'
       ],
-      chartNotes: 'Previously flagged as a given-name conflict ("Annie" in 1930 vs. "Addie" in 1960); resolved by her Jan. 10, 1910 Tennessean and Banner obituaries naming Mrs. Addie Martin Glenn Morris (Linden & 16th Aves., First Presbyterian Church, daughter of Mr. & Mrs. John L. Glenn and sister of wedding host Dr. Frank Glenn).',
+      chartNotes: 'Previously flagged as a given-name conflict ("Annie" in 1930 vs. "Addie" in 1960); resolved by her Jan. 10, 1910 Tennessean and Banner obituaries naming Mrs. Addie Martin Glenn Morris (Linden & 16th Aves., First Presbyterian Church, daughter of Mr. & Mrs. John L. Glenn and sister of wedding host Dr. Frank Glenn). Church & map leads (no individual entry, occupancy, or kinship proved): Rev. William M. Anderson’s 1915 centennial address notes a private 1901–10 register (453 marriages, 387 funerals), Jacobs (1904) names First Church elder Chas. B. Glenn, and 1908 Hopkins Atlas plates 0A/29A/27A show no shared Linden/16th plate and mark a "C. B. Glenn" frontage on 17th Ave. (do not infer occupancy or identity with elder/brother).',
     },
 
     {
@@ -2604,7 +2663,7 @@
           notes: 'Names Benjamin Powell and Mary Whitman as parents of Bishop Noble C. Powell.'
         }
       ],
-      chartNotes: 'Parentage to Seymour H. Powell and Josephine Judson Rice is triangulated across the 1860, 1870, 1880 (pp. 6–7), 1890, 1910, and 1920 Lowndesboro records and corroborated by his 1928 Montgomery Advertiser obituary (naming siblings Gaston, Frank C., and Kate Powell). Published July 1976 Oakview Cemetery survey (Lowndes Co. Historical Society IX:3, p. 10) transcribes "Benjamin Shell Powell, B. 1 November, 1859, D. _ October, 1928" with the death day left blank — transcription only (does not supply the death day or settle Shelley vs. Shelly). Sampling 1900 Alabama Soundex roll T1030 r.125 (P400) excluded a Dale Co. March 1879 namesake and located no B. S./Mary household (do not infer absence — check Cilley or P4xx index variants). Inspect the original Oct. 3, 1928 Alabama death certificate (#25130) at an FSC/affiliate for cause of death and informant.',
+      chartNotes: 'Parentage to Seymour H. Powell and Josephine Judson Rice is triangulated across the 1860, 1870, 1880 (pp. 6–7), 1890, 1910, and 1920 Lowndesboro records and corroborated by his 1928 Montgomery Advertiser obituary (naming siblings Gaston, Frank C., and Kate Powell) and son Noble’s Dec. 3, 1968 Baltimore Afro-American obituary (p. 26, printing "Benjamin Shelley Powell"). Published July 1976 Oakview Cemetery survey (Lowndes Co. Historical Society IX:3, p. 10) transcribes "Benjamin Shell Powell, B. 1 November, 1859, D. _ October, 1928" with the death day left blank — transcription only (compare also Frank H. Hawthorne’s 1999/2001 Historic Lowndesboro memoir pp. 4–8, ADAH 40463, using "Benjamin Shell" — does not supply death day or settle Shelley vs. Shelly). Sampling 1900 Alabama Soundex roll T1030 r.125 (P400) excluded a Dale Co. March 1879 namesake and located no B. S./Mary household (do not infer absence — check Cilley or P4xx index variants). Inspect the original Oct. 3, 1928 Alabama death certificate (#25130) at an FSC/affiliate for cause of death and informant.',
       nextLookups: [
         '[FSC/Affiliate Lookup] View scanned Oct. 3, 1928 Alabama Certificate of Death (FHL Film 1908458, DGS 004025729, Image 2780, Cert #25130, ARK https://www.familysearch.org/ark:/61903/1:1:JDNM-9R9) for medical cause of death and informant.'
       ],
@@ -2612,8 +2671,10 @@
         { label: 'The Alabama Baptist — Powell–Whitman Wedding (Jan. 8, 1891, p. 2 via Samford University)', url: 'https://library.samford.edu/digitallibrary/tab/1891/1891010801rc.pdf#page=2' },
         { label: '1920 U.S. Federal Census — Lowndesboro, AL ED 117, Sheet 7B (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/6061/images/4294325-00995' },
         { label: 'Baltimore City Death Certificate — Rev. Noble C. Powell (MSA CE502-493, n126, Internet Archive)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-ce-502-000388-523/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_ce502_000493/page/n126.jpg' },
+        { label: 'The Baltimore Afro-American — Bishop Powell Obituary Naming Benjamin Shelley Powell (Dec. 3, 1968, p. 26, MSA SC 5458)', url: 'https://msa.maryland.gov/megafile/ecpdata/webroot/msaref14/msa_sc5458_000045_000324/pdf/msa_afro_1968_07_12-0283.pdf' },
         { label: 'The Montgomery Advertiser Obituary (Oct. 4, 1928, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/413598459/' },
         { label: 'Lowndes County Historical Society IX:3 — Oakview Cemetery Survey (July 1976, p. 10, ADAH)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38904' },
+        { label: 'Lead — Frank H. Hawthorne, Historic Lowndesboro Memoir (Jan. 2001, 34(1), pp. 4–8, ADAH 40463)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/40463' },
         { label: 'Alabama Deaths Index (Oct. 3, 1928, Cert #25130, FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/1:1:JDNM-9R9' }
       ]
     },
@@ -2764,15 +2825,17 @@
         { label: '1930 U.S. Federal Census — Lowndesboro, AL ED 43-19, Sheet 13B (Internet Archive)', url: 'https://archive.org/download/15thcensus36usce/page/n552.jpg' },
         { label: '1940 U.S. Federal Census — Lowndesboro, AL ED 43-20, Sheet 2A (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/al/lowndes-county/ed/43-20/m-t0627-00054-00545.jpg' },
         { label: 'Baltimore City Death Certificate — Rev. Noble C. Powell (MSA CE502-493, n126, Internet Archive)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-ce-502-000388-523/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_ce502_000493/page/n126.jpg' },
+        { label: 'The Baltimore Afro-American — Bishop Powell Obituary Naming Mary Irving Whitman Powell (Dec. 3, 1968, p. 26, MSA SC 5458)', url: 'https://msa.maryland.gov/megafile/ecpdata/webroot/msaref14/msa_sc5458_000045_000324/pdf/msa_afro_1968_07_12-0283.pdf' },
         { label: 'The Baltimore Sun — "Bishop N. C. Powell At Mother’s Rites" (Apr. 22, 1942, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/373842602/' },
         { label: 'Lowndes County Historical Society IX:3 — Oakview Cemetery Survey (July 1976, pp. 10 & 12, ADAH)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38904' },
+        { label: 'Lead — Frank H. Hawthorne, Historic Lowndesboro Memoir (Jan. 2001, 34(1), pp. 4–8: Mockingbird Place Recollections, ADAH 40463)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/40463' },
         { label: 'ADAH Watts Files — Cecil D. Whitman Letter (Feb. 11, 1864, Probable Collateral Lead, ADAH 45843)', url: 'https://digital.archives.alabama.gov/digital/collection/cwrg/id/45843' }
       ],
       nextLookups: [
         'Obtain original Apr. 19, 1942 Alabama death certificate or James K. Whitman estate distribution to confirm parentage and settle middle-name variant Irvin (Farnam) vs. Irving.',
         'Search 1900 Alabama census schedules under Cilley or P4xx Soundex misreadings for Benjamin and Mary Powell (no household located in P400 Soundex roll 125; do not infer absence).'
       ],
-      chartNotes: 'The June 10, 1870 Lowndesboro Beat 2 census (sheet 34, dwelling 267: James K. 56 VA, Mary B. 51 SC, William 18, Harrison 16, Mary 11, Halifax 9 — matching Farnam #14122–14125 order with a 1-year age variance) and the 1880 Lowndesboro household of physician Philip Cilley & wife Sarah (matching Virginia/South Carolina parental birthplaces) strongly bridge 1860 child M. B. Whitman (3) to Mamie I. Whitman (m. 1890) and 1910–40 Mamie W. Powell, though 1870 lacks a relationship column so parentage remains provisional pending original 1942 Alabama death certificate or estate distribution. Middle-name variant: Charles H. Farnam (1889, p. 941 entry 14124, secondary) clearly prints "Mary Irvin, b. Dec. 23, 1857" — preserve Irvin alongside profile’s Irving and the 1891 wedding notice’s "Mamie I." The July 1976 Oakview Cemetery survey (p. 10, transcription only) prints "Mary Whitman Powell, Dec. 23, 1857 – Apr. 19, 1942" near James K. & Mary B. Whitman and Mrs. S. K. Cilley (noting p. 10 prints "Dr. P. M. Cilley" vs. "Dr. Philip Noble Cilley" on p. 12, where Caroline Sarah’s stated age 26 conflicts with 1830–57 arithmetic); cemetery proximity alone does not prove parentage. ADAH 45843 (Feb. 11, 1864 letter of probable brother Cecil D. Whitman to Gov. Watts) does not name Mamie.',
+      chartNotes: 'The June 10, 1870 Lowndesboro Beat 2 census (sheet 34, dwelling 267: James K. 56 VA, Mary B. 51 SC, William 18, Harrison 16, Mary 11, Halifax 9 — matching Farnam #14122–14125 order with a 1-year age variance) and the 1880 Lowndesboro household of physician Philip Cilley & wife Sarah (matching Virginia/South Carolina parental birthplaces) strongly bridge 1860 child M. B. Whitman (3) to Mamie I. Whitman (m. 1890) and 1910–40 Mamie W. Powell, though 1870 lacks a relationship column so parentage remains provisional pending original 1942 Alabama death certificate or estate distribution. Middle-name variant: Charles H. Farnam (1889, p. 941 entry 14124, secondary) clearly prints "Mary Irvin, b. Dec. 23, 1857" vs. "Mary Irving Whitman Powell" in Noble’s Dec. 3, 1968 Baltimore Afro-American obituary (p. 26) and "Mamie I." in the 1891 wedding notice. Retrospective memoir lead (NOT her own writing): Frank H. Hawthorne’s 1999/2001 Historic Lowndesboro (ADAH 40463, pp. 4–8, warning of courtesy kinship terms) recalls Mamie at Mockingbird Place preferring Santa, snow, reindeer, and poinsettia Christmas cards to religious cards from Bishop Powell and quotes her remembered invitation response ("Come on Ease, Get your hat"). The July 1976 Oakview Cemetery survey (p. 10, transcription only) prints "Mary Whitman Powell, Dec. 23, 1857 – Apr. 19, 1942" near James K. & Mary B. Whitman and Mrs. S. K. Cilley (noting p. 10 prints "Dr. P. M. Cilley" vs. "Dr. Philip Noble Cilley" on p. 12, where Caroline Sarah’s stated age 26 conflicts with 1830–57 arithmetic); cemetery proximity alone does not prove parentage. ADAH 45843 (Feb. 11, 1864 letter of probable brother Cecil D. Whitman to Gov. Watts) does not name Mamie.',
     },
 
     {
@@ -2993,6 +3056,15 @@
           notes: 'Morning edition follow-up (distinct from Dec. 10 evening issue) covering English’s response, Mrs. Rice’s release, and Grace leaving Tuesday (Dec. 8) with both daughters for Haverhill, MA.'
         },
         {
+          file: 'sources/frederick-rustin-1908-oregonian-denies-rice.jpg',
+          thumb: 'sources/thumbs/frederick-rustin-1908-oregonian-denies-rice.jpg',
+          title: '"Denies Rice Story" (Emily Allen Mistaken Identity & Officers’ Testimony) — Dec. 8, 1908 Morning Oregonian',
+          year: 1908,
+          type: 'newspaper',
+          citation: 'The Morning Oregonian (Portland, OR), Tuesday, December 8, 1908, p. 6, cols. 5–6 (Omaha dispatch Dec. 7; Historic Oregon Newspapers)',
+          notes: 'Reports Emily Allen describing mistaking Abbie Rice for Mrs. Rustin at 4 a.m., Officers Lahey & Morgan contesting hospital statements, denials by Dr. Lord and Mrs. Rustin, and insurance-policy lapse claims (which diverge from same-day Omaha Daily Bee p. 3).'
+        },
+        {
           file: 'sources/grace-rustin-1909-insurance-suits.jpg',
           thumb: 'sources/thumbs/grace-rustin-1909-insurance-suits.jpg',
           title: 'Mrs. Grace Rustin Files $33,170 Insurance Suits — March 17, 1909 Evening World-Herald',
@@ -3041,7 +3113,14 @@
         { label: 'The Omaha Daily Bee — Grace How Rustin Inquest Q&A & Autopsy (Sept. 9, 1908, pp. 2–3, LOC Chronicling America)', url: 'https://www.loc.gov/resource/sn99021999/1908-09-09/ed-1/?sp=2' },
         { label: 'The Omaha Daily Bee — "About That Check" ($500 Aug. 28 Check Testimony, Sept. 10, 1908, p. 2, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-09-10/ed-1/?sp=2' },
         { label: 'The Omaha Daily Bee — Preliminary Hearing ("Polly, oh, Polly", Sept. 25, 1908, p. 2, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-09-25/ed-1/?sp=2' },
+        { label: 'The Omaha Daily Bee — "State Wins Point" Preliminary Hearing Ruling (Sept. 26, 1908, p. 1, LOC Chronicling America)', url: 'https://www.loc.gov/resource/sn99021999/1908-09-26/ed-1/?sp=1' },
+        { label: 'Danville Press Democrat — "Mrs. Rice Tells of Suicide Pact" AP Wire Report (Sept. 26, 1908, p. 1)', url: 'https://www.digifind-it.com/danville/data/newspapers/Danville%20Press%20Democrat/1908/1908-09-26.pdf#page=1' },
+        { label: 'Eugene Daily Guard — Preliminary Hearing Wire Coverage (Sept. 26, 1908, p. 1, Historic Oregon Newspapers)', url: 'https://oregonnews.uoregon.edu/lccn/sn96088107/1908-09-26/ed-1/seq-1.pdf' },
         { label: 'The Omaha Daily Bee — Trial Testimony & Insurance Estimates (Dec. 2 & Dec. 3, 1908, p. 2, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-12-02/ed-1/?sp=2' },
+        { label: 'Oregon Daily Journal — "Mrs. Rustin on the Stand" Keys & Watch Handover (Dec. 2, 1908, p. 2, Historic Oregon Newspapers)', url: 'https://oregonnews.uoregon.edu/lccn/sn85042444/1908-12-02/ed-1/seq-2.pdf' },
+        { label: 'Sunday Oregonian — "Try to Impeach Mrs. Rice" Conflicting Chronology (Dec. 6, 1908, p. 2, Historic Oregon Newspapers)', url: 'https://oregonnews.uoregon.edu/lccn/sn83045782/1908-12-06/ed-1/seq-2.pdf' },
+        { label: 'The Morning Oregonian — "Denies Rice Story" Mistaken Identity & Contested Statements (Dec. 8, 1908, p. 6, Historic Oregon Newspapers)', url: 'https://oregonnews.uoregon.edu/lccn/sn83025138/1908-12-08/ed-1/seq-6.pdf' },
+        { label: 'Lead — Nebraska State Historical Society RG0230 Douglas County Finding Aid (pp. 178–179, 195, 204, 423, 469 — Estate & Trial Search Route)', url: 'https://history.nebraska.gov/wp-content/uploads/2026/11/RG0230_Douglas_County_Nebraska_2026.pdf#page=195' },
         { label: 'The Omaha Daily Bee — Dineen/Pease Sightings & Cross-Examination (Dec. 3, 1908, pp. 1–2, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-12-03/ed-1/?sp=2' },
         { label: 'The Omaha Daily Bee — Rice on First National Bank Note (Dec. 4, 1908, p. 1, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-12-04/ed-1/?sp=1' },
         { label: 'The Omaha Daily Bee — Rice’s Own "Polly" Office Letter & Sutcliffe Inquest Transcript (Dec. 5, 1908, pp. 1 & 5, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-12-05/ed-1/?sp=1' },
@@ -3052,10 +3131,10 @@
       ],
       nextLookups: [
         'Check New Haven coverage (Feb. 26–28, 1891) and Yale Andover Club minutes for the text of Rustin’s Feb. 25, 1891 banquet toast; inspect Andover class annuals/musical programs to determine whether the surname-only "Rustin" selected for the Sept. 27, 1890 Banjo Club was Frederick or a brother.',
-        'Search Douglas County coroner proceedings (Sept. 8–9, 1908, incl. Frank J. Sutcliffe’s transcript), State v. Charles E. Davis district court exhibits (Dec. 1908, Judge Sears, incl. John Dale’s unreturned signed Aetna extension note), and Nebraska Supreme Court case 18004 (1915) / Jefferson Circuit Court RG6275 civil files (1910–13).',
+        'Search Douglas County records via NSHS RG0230: County Court estate administrative index rolls 1–2 (pp. 178–179, staff-restricted) & fee book MP4142 vol. 14 est. 4577–5073 on roll 8 (pp. 195, 204) for Rustin probate petitions/notes; note District Court criminal files (pp. 423, 469) miss 1908 and civil Book 71 (roll 97) is NOT a Davis criminal docket — check county criminal indexes & Frank J. Sutcliffe’s Sept. 8–9 inquest notes alongside Nebraska Supreme Court case 18004 (1915) / Jefferson Circuit Court RG6275 civil files (1910–13).',
         'Search Yale 1894–95 baseball captain/manager papers for signed correspondence, and seek Nebraska State Medical Association discussion transcripts separate from his 1906 paper.'
       ],
-      chartNotes: 'All 14 Omaha Daily Bee LOC reports (Sept. 3 – Dec. 11, 1908) are reporter-mediated accounts — no certified court transcript, autograph, or reproduced check/note survives in press coverage. Evidentiary distinctions preserved: Sept. 3 police account ("I’ve been shot", .38 cal.) vs. Sept. 9 inquest Q&A ("A man shot me", Dr. Lavender’s .32-cal. autopsy); Sept. 6 Sunday Bee erroneous middle initial "Frederick T. Rustin" & qualified ("it is said") piano hymns; Sept. 9 "$75,000" vs. Dec. 2 "$78,000 / $28,000 accident" estimates (neither documents actual payout); Sept. 10 disputed $500 check, Dec. 4 First National note, Dec. 5 Rice’s own incoming "Polly" letter, and Dec. 8 John Dale’s signed/unreturned Aetna extension note remain separate items (distinct from the July 1906 joint loan in 98 Neb. 426). Kentucky Court of Appeals 151 Ky. 103 (1912; reh’g 152 Ky. 42) affirmed Grace’s Louisville accident-insurance verdict. Andover/Yale caveats: Sept. 27, 1890 Phillipian Banjo Club surname-only "Rustin" stays a lead (brother also played sports; June 10, 1891 Phillipian places a brother on Yale’s freshman nine); no individual Phillipian editorial or speech text attributed.',
+      chartNotes: 'All 15 Omaha Daily Bee LOC reports (Sept. 3 – Dec. 11, 1908, including Sept. 26 p. 1 "State Wins Point" admitting Rice testimony and reserving ruling on Grace while printing unverified middle initial "T.") and wire dispatches (Sept. 26 Danville Press Democrat & Eugene Daily Guard [sensational headline framing Rice’s allegation as fact]; Dec. 2 Oregon Daily Journal [Dr. Langfeld handing keys & watch to Grace]; Dec. 6 Sunday Oregonian [watchman vs. Councilman Zimman chronology]; Dec. 8 Morning Oregonian p. 6 [Emily Allen mistaking Rice for Grace, Officers Lahey & Morgan contesting speech, Grace & Dr. Lord denials, policy-lapse claims diverging from Dec. 8 Bee p. 3]) are reporter-mediated accounts — no certified court transcript, autograph, or reproduced check/note survives in press coverage. Evidentiary distinctions preserved: Sept. 3 police account ("I’ve been shot", .38 cal.) vs. Sept. 9 inquest Q&A ("A man shot me", Dr. Lavender’s .32-cal. autopsy); Sept. 6 Sunday Bee erroneous middle initial "Frederick T. Rustin" & qualified ("it is said") piano hymns; Sept. 9 "$75,000" vs. Dec. 2 "$78,000 / $28,000 accident" estimates (neither documents actual payout); Sept. 10 disputed $500 check, Dec. 4 First National note, Dec. 5 Rice’s own incoming "Polly" letter, and Dec. 8 John Dale’s signed/unreturned Aetna extension note remain separate items (distinct from the July 1906 joint loan in 98 Neb. 426). Kentucky Court of Appeals 151 Ky. 103 (1912; reh’g 152 Ky. 42) affirmed Grace’s Louisville accident-insurance verdict. Andover/Yale caveats: Sept. 27, 1890 Phillipian Banjo Club surname-only "Rustin" stays a lead (brother also played sports; June 10, 1891 Phillipian places a brother on Yale’s freshman nine); no individual Phillipian editorial or speech text attributed.',
     },
 
     {
@@ -3320,7 +3399,11 @@
         { label: 'The Omaha Sunday Bee — "Dr. Fred Rustin Is at Rest" (Sept. 6, 1908, p. 11, LOC Chronicling America)', url: 'https://www.loc.gov/resource/sn99021999/1908-09-06/ed-1/?sp=11' },
         { label: 'The Omaha Daily Bee — Grace How Rustin Inquest Q&A (Sept. 9, 1908, pp. 2–3, LOC Chronicling America)', url: 'https://www.loc.gov/resource/sn99021999/1908-09-09/ed-1/?sp=2' },
         { label: 'The Omaha Daily Bee — Preliminary Hearing ("Polly, oh, Polly", Sept. 25, 1908, p. 2, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-09-25/ed-1/?sp=2' },
+        { label: 'The Omaha Daily Bee — "State Wins Point" Preliminary Hearing Ruling (Sept. 26, 1908, p. 1, LOC Chronicling America)', url: 'https://www.loc.gov/resource/sn99021999/1908-09-26/ed-1/?sp=1' },
         { label: 'The Omaha Daily Bee — Grace H. Rustin Trial Testimony & Insurance Estimates (Dec. 2, 1908, p. 2, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-12-02/ed-1/?sp=2' },
+        { label: 'Oregon Daily Journal — "Mrs. Rustin on the Stand" Keys & Watch Handover (Dec. 2, 1908, p. 2, Historic Oregon Newspapers)', url: 'https://oregonnews.uoregon.edu/lccn/sn85042444/1908-12-02/ed-1/seq-2.pdf' },
+        { label: 'The Morning Oregonian — "Denies Rice Story" Mistaken Identity & Denials (Dec. 8, 1908, p. 6, Historic Oregon Newspapers)', url: 'https://oregonnews.uoregon.edu/lccn/sn83025138/1908-12-08/ed-1/seq-6.pdf' },
+        { label: 'Lead — Nebraska State Historical Society RG0230 Douglas County Finding Aid (pp. 178–179, 195, 204, 423, 469 — Estate & Trial Search Route)', url: 'https://history.nebraska.gov/wp-content/uploads/2026/11/RG0230_Douglas_County_Nebraska_2026.pdf#page=195' },
         { label: 'The Omaha Daily Bee — Dineen/Pease Sightings & Cross-Examination (Dec. 3, 1908, pp. 1–2, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-12-03/ed-1/?sp=2' },
         { label: 'The Omaha Daily Bee — Contested Identification Testimony (Dec. 9, 1908, pp. 1–2, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-12-09/ed-1/?sp=2' },
         { label: 'The Omaha Daily Bee — Davis Acquittal & "Mrs. Rustin Leaves Omaha" (Dec. 11, 1908, pp. 1–2, LOC)', url: 'https://www.loc.gov/resource/sn99021999/1908-12-11/ed-1/?sp=2' },
@@ -3334,7 +3417,7 @@
         { label: 'The Daily Progress Obituary (Jan. 12, 1943, p. 7 via Newspapers.com)', url: 'https://www.newspapers.com/image/1070034469/' }
       ],
       nextLookups: [
-        'Douglas County Coroner proceedings (Sept. 8–9, 1908, incl. court reporter Frank J. Sutcliffe’s transcript) and District Court criminal appearance docket for State v. Charles E. Davis (Judge Sears, Dec. 1–10, 1908) to obtain certified stenographic records.'
+        'Douglas County records via NSHS RG0230: County Court estate administrative index rolls 1–2 (pp. 178–179) & fee book MP4142 vol. 14 est. 4577–5073 on roll 8 (pp. 195, 204) for an original petition/signature by Grace; note District Court criminal files (pp. 423, 469) miss 1908 and civil Book 71 (roll 97) is NOT a Davis criminal docket — search county criminal indexes & Frank J. Sutcliffe’s Sept. 8–9 inquest notes.'
       ]
     },
 
@@ -3898,13 +3981,15 @@
           notes: 'Confirms Mar. 16, 1902 death at Lowndesboro, 1817 Oglethorpe Co. GA birth, 1819 arrival in Alabama, widow, five sons & two daughters (incl. Gaston Powell & Mrs. Arthur Tyson of Montgomery), and Methodist funeral.'
         }
       ],
-      chartNotes: 'Slaughter Cowling’s July 23, 1837 will (Lowndes Will Book pp. 63–65) proves maternal parentage to Martha U. Powell (upgraded to verified parent), while paternal parentage to Seymour Powell Jr. remains candidate-parent pending Lowndes estate distribution naming Seymour H. as son of Seymour Powell dec’d. Note 1850 Lowndes census sheet 167A lists Seymour H. at age 31 (vs. 33 for Jan. 1817) in brother Wm. F. Powell’s household with "Martha A." (50), whereas 1860 p. 503 lists S. H. Powell (43, GA) near a separate 65-yr-old Georgia-born "M. U. Powell." A Mar. 17, 1881 Hayneville Citizen-Examiner (p. 1; repeated Mar. 24 — count once) commissioner’s notice in M. E. Russell as guardian v. "S. H., J. W. Powell, et al." sets a Mar. 24, 1881 probate sale of "the house and lot known as the Mrs. M. U. Powell residence in Lowndesboro" (five commissioners Shemei Gresham through W. R. Polley; initials alone neither prove kinship nor confirm sale completion). Candidate 1866 Alabama State Census lead (NOT attached as scan): Lowndes Co. Schedule 3 p. 63 (T15 R14, Tracking Your Roots DSC01203) and Schedule 1 p. 27 (DSC01237, between E. Alexander and Rug[e]ly) list a 7-person white household (4 males, 3 females; male 40–50, female 30–40 matching Seymour & Josephine) whose first initial resembles S but is web-indexed "L. H. Powell" — check T15 R14 tax/land registers before confirming identity. NARA 1900 Alabama Soundex (T1030 r.125 P400, image 3869, ED 90 sheet 15 line 26) indexes S. H. (Jan. 1817, GA) with Josephine, William, and Kate (reference index only, not an independent birth record). Published July 1976 Oakview Cemetery survey (p. 4, transcription only) records Oglethorpe Co., GA Jan. 20, 1817 – Mar. 16, 1902 and Aug. 24, 1852 Hayneville marriage to Josephine J. Rice (noting nearby "Mrs. Martha U. Powell, d. Dec. 10, 1865, age 21" is a younger woman — do NOT conflate with elder Martha Ursula Cowling).',
+      chartNotes: 'Slaughter Cowling’s July 23, 1837 will (Lowndes Will Book pp. 63–65; also abstracted in Lowndes Co. Historical Society 9(2) p. 12, ADAH 38955) proves maternal parentage to Martha U. Powell (upgraded to verified parent), while paternal parentage to Seymour Powell Jr. remains candidate-parent pending Lowndes estate distribution naming Seymour H. as son of Seymour Powell dec’d. Note 1850 Lowndes census sheet 167A lists Seymour H. at age 31 (vs. 33 for Jan. 1817) in brother Wm. F. Powell’s household with "Martha A." (50), whereas 1860 p. 503 lists S. H. Powell (43, GA) near a separate 65-yr-old Georgia-born "M. U. Powell." A 1970 DAR printed transcription of the 1857 Wesley P. Rice Bible (LCHS Apr. 1995 28(2) pp. 26–27, ADAH 40184 — same Bible as the earlier printed variant, no independent corroboration) prints "Seymour N. Powell" married Aug. 24, 1853 (conflicting with verified "H." & Aug. 24, 1852 county return) and places Charlie Judge Rice’s death at S. N. Powell’s Lowndesboro residence Sept. 23, 1855. A Mar. 17, 1881 Hayneville Citizen-Examiner (p. 1; repeated Mar. 24 — count once) commissioner’s notice in M. E. Russell as guardian v. "S. H., J. W. Powell, et al." sets a Mar. 24, 1881 probate sale of "the house and lot known as the Mrs. M. U. Powell residence in Lowndesboro" (five commissioners Shemei Gresham through W. R. Polley; initials alone neither prove kinship nor confirm sale completion). Candidate 1866 Alabama State Census lead (NOT attached as scan): Lowndes Co. Schedule 3 p. 63 (T15 R14, Tracking Your Roots DSC01203) and Schedule 1 p. 27 (DSC01237, between E. Alexander and Rug[e]ly) list a 7-person white household (4 males, 3 females; male 40–50, female 30–40 matching Seymour & Josephine) whose first initial resembles S but is web-indexed "L. H. Powell" — check T15 R14 tax/land registers before confirming identity. NARA 1900 Alabama Soundex (T1030 r.125 P400, image 3869, ED 90 sheet 15 line 26) indexes S. H. (Jan. 1817, GA) with Josephine, William, and Kate (reference index only, not an independent birth record). Published July 1976 Oakview Cemetery survey (p. 4, transcription only) records Oglethorpe Co., GA Jan. 20, 1817 – Mar. 16, 1902 and Aug. 24, 1852 Hayneville marriage to Josephine J. Rice (noting nearby "Mrs. Martha U. Powell, d. Dec. 10, 1865, age 21" is a younger woman — do NOT conflate with elder Martha Ursula Cowling).',
       nextLookups: [
         'Inspect Lowndes County partition proceedings (M. E. Russell, guardian v. S. H., J. W. Powell, et al., Mar. 1881), commissioners’ return, and Lowndesboro deed for the "Mrs. M. U. Powell residence" alongside John W. Powell’s Jan. 2, 1866 administration petition.',
-        'Inspect Lowndes County Orphans’ Court minutes (Mar. 29 & May 1850 settlement docket) for Seymour H. Powell’s signed guardianship account/vouchers, T15 R14 1866 tax rolls to test "L. H. vs. S. H. Powell", and NARA M1900 roll 25 vols. 196–199 (Montgomery Freedmen’s Bureau contracts) if Lowndesboro township appears.'
+        'Inspect Lowndes County Orphans’ Court minutes (Mar. 29 & May 1850 settlement docket) for Seymour H. Powell’s signed guardianship account/vouchers, T15 R14 1866 tax rolls to test "L. H. vs. S. H. Powell", original leaves of the 1857 Wesley P. Rice Bible, and NARA M1900 roll 25 vols. 196–199 (Montgomery Freedmen’s Bureau contracts) if Lowndesboro township appears.'
       ],
       sources: [
         { label: 'Lowndes County, AL Will Book pp. 63–65 — Will of Slaughter Cowling (July 23, 1837 / Mar. 14, 1838 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/005175961_00059' },
+        { label: 'Lowndes County Historical Society 9(2) — Will Book B Abstracts (Apr. 1976, p. 12: Slaughter Cowling, ADAH 38955)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38955' },
+        { label: 'Lead — Wesley P. Rice 1857 Bible Variant Transcription (LCHS Apr. 1995, 28(2), pp. 26–27: "Seymour N. Powell" 1853 Conflict, ADAH 40184)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/40184' },
         { label: 'Lowndes County Chronicle — Guardianship Account Notice (Apr. 20, 1850, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/607518098/' },
         { label: 'Lowndes County Chronicle — Southern Rights Club Delegate (June 5, 1851, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/607523593/' },
         { label: 'Lowndes County Chronicle — Lowndesboro Election Managers (July 31, 1851, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/607524167/' },
@@ -4018,12 +4103,13 @@
           notes: 'The handwritten abstract reports a birth near Prattville in June 1833 with the day left blank.'
         }
       ],
-      chartNotes: 'The 1850 Lowndes census (sheet 104, family 16) independently places 17-year-old Josephine J. in Rev. William & Charlotte Rice’s home (showing M.P. Clergyman, not Baptist); the day of birth remains blank in the 1909 Advocate abstract. Published July 1976 Oakview Cemetery survey (p. 4, transcription only) prints "B. 12th June, 1833 / D. 3rd January, 1909" — seek stone photographs, original cemetery register, or family Bible before elevating June 12 as verified. Note the Jan. 7, 1909 Montgomery Advertiser obituary omits son Benjamin Shelley among six listed survivors (whereas 1860–80 censuses, 1900 "7 living", and 1909 Advocate "7 surviving children" include him — check Hayneville church/estate notices). NARA 1900 Alabama Soundex (T1030 r.125 P400, image 3869) indexes Josephine (June 1833, AL) in S. H. Powell’s household.',
+      chartNotes: 'The 1850 Lowndes census (sheet 104, family 16) independently places 17-year-old Josephine J. in Rev. William & Charlotte Rice’s home (showing M.P. Clergyman, not Baptist); the day of birth remains blank in the 1909 Advocate abstract. Two later printed transcriptions conflict on her exact June 1833 birth day: the July 1976 Oakview Cemetery survey (p. 4) prints "12th June, 1833," whereas the 1970 DAR printed transcription of Wesley P. Rice’s 1857 Bible (LCHS Apr. 1995 28(2) pp. 26–27, ADAH 40184 — same Bible as the earlier printed variant, no independent corroboration) prints "June 21, 1833" alongside "Seymour N. Powell" & Aug. 24, 1853 (conflicting with verified Aug. 24, 1852 county return) — seek stone photographs, original cemetery register, and original Bible leaves before elevating either day as verified. Note the Jan. 7, 1909 Montgomery Advertiser obituary omits son Benjamin Shelley among six listed survivors (whereas 1860–80 censuses, 1900 "7 living", and 1909 Advocate "7 surviving children" include him — check Hayneville church/estate notices). NARA 1900 Alabama Soundex (T1030 r.125 P400, image 3869) indexes Josephine (June 1833, AL) in S. H. Powell’s household.',
       nextLookups: [
-        'Inspect Oakview Cemetery headstone photographs or original register to verify the June 12, 1833 birth day reported in the July 1976 Lowndes County Historical Society survey (p. 4), and check Jan. 1909 Hayneville church/estate notices for Benjamin Shelley.'
+        'Inspect Oakview Cemetery headstone photographs/original register and original leaves of the 1857 Wesley P. Rice Bible (owned by Elizabeth Speed Fidler) to resolve June 12 vs. June 21, 1833, and check Jan. 1909 Hayneville church/estate notices for Benjamin Shelley.'
       ],
       sources: [
         { label: '1850 U.S. Federal Census — Lowndes District, AL Sheet 104 (William Rice Household, Internet Archive)', url: 'https://archive.org/download/7thcensus0007unit/7thcensus0007unit.pdf#page=453' },
+        { label: 'Lead — Wesley P. Rice 1857 Bible Variant Transcription (LCHS Apr. 1995, 28(2), pp. 26–27: June 21, 1833 / 1853 Variant, ADAH 40184)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/40184' },
         { label: '1880 U.S. Federal Census — Lowndesboro, AL ED 111, p. 6 (Internet Archive)', url: 'https://archive.org/download/10thcensus0020unit/page/n820.jpg' },
         { label: '1900 Alabama Soundex Card — S. H. & Josephine Powell (NARA T1030 r.125, image 3869, Internet Archive)', url: 'https://archive.org/download/soundex1900al125/soundex1900al125.pdf#page=3869' },
         { label: 'The Montgomery Advertiser — Death of Mrs. Josephine Powell (Jan. 7, 1909, p. 5 via Newspapers.com)', url: 'https://www.newspapers.com/image/412794076/' },
@@ -4156,13 +4242,19 @@
         { label: 'Lowndes County, AL Probate Vouchers — Caroline M. Powell / Whitman & Tatum (1846–47, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/007736899_02879' },
         { label: 'Namesake Warning — 1843 Estate of James Powell (Misfiled under Seymour Powell Tab, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/007736899_03118' },
         { label: 'Lowndes Court House (1843 J. K. Whitman, Esq., p. 89) & 1840–60 Lowndes Censuses (Internet Archive)', url: 'https://archive.org/download/lowndescourthouse/lowndescourthouse.pdf#page=105' },
+        { label: 'Alabama Secretary of State — St. Stephens Meridian Tract Register T15N R14E, p. 138 (Oct. 8, 1849 James K. Whitman Sec. 18; cite-only)', url: 'https://arc-sos.state.al.us/ucp/B03136AA.ACR.PDF' },
+        { label: 'Alabama Secretary of State — Cahaba Township Survey T15N R14E (Geographic Context Only; cite-only)', url: 'https://arc-sos.state.al.us/ucp/B03154AA.BTY.PDF' },
+        { label: 'Lowndes County Historical Society — Tract Index (Jan. 1974, 7(1), pp. 2–4, ADAH 39096)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/39096' },
+        { label: 'Lowndes County Historical Society 9(2) — Will Book B p. 78 Elijah Ivey Abstract (Apr. 1976, p. 15, ADAH 38955)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38955' },
+        { label: 'Namesake Exclusion — ADAH Supreme Court Case 2692, O’Conner v. Youngblood (June 1849, pp. 740–742: Constable Walter C. Whitman)', url: 'https://digital.archives.alabama.gov/digital/collection/supreme_court/id/7958' },
+        { label: 'Lead — Frank H. Hawthorne, Historic Lowndesboro Memoir (Jan. 2001, 34(1), p. 7: 1852 Homestead / 1871 McCurdy Dates, ADAH 40463)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/40463' },
         { label: 'The Greenville Advocate — Lowndes County News Death Brief (Apr. 1, 1880, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/244614479/' }
       ],
       nextLookups: [
         'Inspect NARA Atlanta RG 21 Montgomery bankruptcy case 693 (James K. Whitman, Lowndes, Apr. 25, 1868 — separate from Cecil D. Whitman case 798 on May 18, 1868; check petition signature & age to distinguish elder James from son James K. Jr.).',
-        'Pull Lowndes County Mortgage Book C pp. 257–258 (1866? joint deed by James K. & Mary B. Whitman to J. Beasley), Lowndes Circuit Court Mar. 1854 original note in Duramus v. Harrison & Whitman, William Gordon Dec. 1851 estate bond/vouchers, 1867 Voter Oath Book B pp. 180 & 187, and James K. Whitman’s Lowndes probate distribution.'
+        'Pull Lowndes County Mortgage Book C pp. 257–258 (1866? joint deed by James K. & Mary B. Whitman to J. Beasley), Lowndes Circuit Court Mar. 1854 original note in Duramus v. Harrison & Whitman, warrant files #4774/#4740 behind his Oct. 8, 1849 Sec. 18 tract entries, Lowndes Circuit Final Record pp. 375–380 & 385–392 (separately assessing UNCG petition 3222), William Gordon Dec. 1851 estate bond/vouchers, 1867 Voter Oath Book B pp. 180 & 187, and James K. Whitman’s Lowndes probate distribution.'
       ],
-      chartNotes: 'The 1850 (sheet 123B), 1855 (p. 45), and 1870 (Beat 2 sheet 34: James K. 56 VA, Mary B. 51 SC, William 18, Harrison 16, Mary 11, Halifax 9) censuses plus two ADAH autographs (Aug. 8, 1864 bond & Aug. 4, 1865 Beat 2 JP oath) anchor his Lowndesboro life (note 1854 Supreme Court case 4111 / 26 Ala. 326 copies the Feb. 1, 1852 $1,500 note in a clerk’s hand — NOT autograph — and reversed/remanded with unknown final collection). NARA Atlanta RG 21 lists Montgomery bankruptcy case 693 "WHITMAN, JAMES K., Lowndes, 4/25/1868" separately from case 798 Cecil D. Whitman (5/18/1868; May 31, 1868 Advertiser warrant belongs to Cecil D., NOT James K.) — younger son James K. Jr. (b. Sept. 1847) remains a possible namesake until the petition is inspected. Leads not copied as scans: 1867 Lowndes Precinct 2 voter register Vol. 1 p. 50 clerk entry no. 1360 "[J./F.] K. Whitman"; Feb. 11, 1864 Cecil D. Whitman collateral letter (ADAH 45843); Farnam 1889 pp. 923–929 (entry 13904 listing James Kast tenth, preceding nephew Harrison T. Carr’s Apr. 26, 1886 recollections of Halifax/Huntsville — editorial linkage still conflicts with 1880 Henniker history) & pp. 940–941 (secondary; "Mary Irvin"); July 1976 Oakview Cemetery survey p. 10 (transcription only). Namesake caution: 1843 Lowndes probate accounts (frames 3118–3121) belong to decedent James Powell, NOT Seymour Powell; ADAH case 2692 constable Walter C. Whitman is a different man.',
+      chartNotes: 'The 1850 (sheet 123B), 1855 (p. 45), and 1870 (Beat 2 sheet 34: James K. 56 VA, Mary B. 51 SC, William 18, Harrison 16, Mary 11, Halifax 9) censuses plus two ADAH autographs (Aug. 8, 1864 bond & Aug. 4, 1865 Beat 2 JP oath) anchor his Lowndesboro life (note 1854 Supreme Court case 4111 / 26 Ala. 326 copies the Feb. 1, 1852 $1,500 note in a clerk’s hand — NOT autograph — and reversed/remanded with unknown final collection). Official Alabama Secretary of State tract register T15N R14E p. 138 (cite-only, private-use scan NOT copied) records James K. Whitman’s Oct. 8, 1849 entries in Sec. 18 (NW¼ & SW¼ of SE¼, 40.20 acres each; apparent assignee notation & warrant nos. 4774/4740 require warrant file confirmation — 1847 act column does NOT establish personal military service; Cahaba survey T15 R14 shows Sec. 18 on west edge distinct from Sec. 13 east edge). Lowndes Will Book B p. 78 abstract (LCHS 9(2) p. 15, ADAH 38955) lists James K. Whitman as witness to Elijah Ivey’s will (verify Oct. 17, 1839 / Feb. 3, 1840 dates since adjacent Kinchen Harris abstract repeats them), and Hawthorne’s 1999/2001 memoir (p. 7) retrospectively dates the Whitman Old Homestead purchase to 1852 (sold to McCurdy 1871). NARA Atlanta RG 21 lists Montgomery bankruptcy case 693 "WHITMAN, JAMES K., Lowndes, 4/25/1868" separately from case 798 Cecil D. Whitman (5/18/1868; May 31, 1868 Advertiser warrant belongs to Cecil D., NOT James K.) — younger son James K. Jr. (b. Sept. 1847) remains a possible namesake until the petition is inspected. Leads not copied as scans: 1867 Lowndes Precinct 2 voter register Vol. 1 p. 50 clerk entry no. 1360 "[J./F.] K. Whitman"; Feb. 11, 1864 Cecil D. Whitman collateral letter (ADAH 45843); Farnam 1889 pp. 923–929 (entry 13904 listing James Kast tenth, preceding nephew Harrison T. Carr’s Apr. 26, 1886 recollections of Halifax/Huntsville — editorial linkage still conflicts with 1880 Henniker history) & pp. 940–941 (secondary; "Mary Irvin"); July 1976 Oakview Cemetery survey p. 10 (transcription only). Namesake exclusions: 1843 Lowndes probate accounts (frames 3118–3121) belong to decedent James Powell, NOT Seymour Powell; ADAH Supreme Court Case 2692 (O’Conner v. Youngblood, June 1849, pp. 740–742) evidence on the Mar. 1848 Hayneville sale of enslaved woman Mourning to Thomas B. Youngblood was given by constable Walter C. Whitman — EXCLUDE and do NOT attribute to James K. Whitman (obtain Lowndes Circuit Final Record pp. 375–380 & 385–392 before evaluating UNCG petition 3222 separately).',
     },
 
     {
@@ -4221,13 +4313,14 @@
         { label: 'The Montgomery Advertiser — J. Beasley Mortgage Sale on James K. & Mary B. Whitman Deed (Dec. 31, 1870, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/355642301/' },
         { label: 'Charles H. Farnam, History of the Descendants of John Whitman (1889, pp. 940–941 entry 14104, Internet Archive)', url: 'https://archive.org/download/historyofdescenda00farn/historyofdescenda00farn.pdf#page=958' },
         { label: 'Lowndes County Historical Society IX:3 — Oakview Cemetery Survey (July 1976, p. 10, ADAH)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38904' },
+        { label: 'Lead — Frank H. Hawthorne, Historic Lowndesboro Memoir (Jan. 2001, 34(1), p. 7: Mary Brown McCall / 1852 Homestead, ADAH 40463)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/40463' },
         { label: 'ADAH Watts Files — Cecil D. Whitman Letter (Feb. 11, 1864, Probable Collateral Lead, ADAH 45843)', url: 'https://digital.archives.alabama.gov/digital/collection/cwrg/id/45843' },
         { label: '1860 Lowndes County, AL Census & Mamie Powell 1942 AL Death Record', url: 'https://www.ancestry.com/' }
       ],
       nextLookups: [
         'Inspect Lowndes County Mortgage Book C pp. 257–258 (Sept. 28 [1866?] joint deed by James K. & Mary B. Whitman to J. Beasley), pre-1870 deeds explaining the $1,200 real estate valuation on Mary B.’s 1870 census line, original 1837 marriage return, and post-1874 estate records.'
       ],
-      chartNotes: 'The 1850, 1860, and June 10, 1870 (Beat 2 sheet 34: Mary B., 51, SC, $1,200 real estate on her line) schedules plus J. Beasley’s Dec. 31, 1870 Montgomery Advertiser mortgage sale notice (Lowndes Mortgage Book C pp. 257–258, repeated Jan. 17, 1871; signatures and sale completion unestablished) document Mary B. alongside James K. Whitman without stating maiden surname McCall or explicit relationships; Farnam (1889, p. 940 entry 14104, secondary) names Mary Brown McCall (b. Camden, SC Jan. 15, 1818; d. Mar. 15, 1874) and the July 1976 Oakview Cemetery survey (p. 10, transcription only) reads "Mary B., consort of James K. Whitman, B. in Camden, S. C. 15th January, 1818 / D. 15th March, 1874" (explicitly linking only adjacent Willie R. to J. K. & M. B. Whitman; Cecil D. Whitman’s Feb. 11, 1864 letter ADAH 45843 does not name her). Verify via original marriage return, headstone photographs, and probate distribution.',
+      chartNotes: 'The 1850, 1860, and June 10, 1870 (Beat 2 sheet 34: Mary B., 51, SC, $1,200 real estate on her line) schedules plus J. Beasley’s Dec. 31, 1870 Montgomery Advertiser mortgage sale notice (Lowndes Mortgage Book C pp. 257–258, repeated Jan. 17, 1871; signatures and sale completion unestablished) document Mary B. alongside James K. Whitman without stating maiden surname McCall or explicit relationships; Farnam (1889, p. 940 entry 14104, secondary) and Hawthorne’s 1999/2001 Historic Lowndesboro memoir (p. 7, ADAH 40463) name Mary Brown McCall (b. Camden, SC Jan. 15, 1818; d. Mar. 15, 1874), and the July 1976 Oakview Cemetery survey (p. 10, transcription only) reads "Mary B., consort of James K. Whitman, B. in Camden, S. C. 15th January, 1818 / D. 15th March, 1874" (explicitly linking only adjacent Willie R. to J. K. & M. B. Whitman; Cecil D. Whitman’s Feb. 11, 1864 letter ADAH 45843 does not name her). Namesake caution: do NOT assign the Mar. 1831 Lowndes Deed Book 1 p. 181 witness "Mary McCall" (LCHS Apr. 1994, ADAH 40098) to adolescent Mary Brown McCall. Verify via original marriage return, headstone photographs, and probate distribution.',
     },
 
     {
@@ -4257,8 +4350,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Builder of Omaha Industry (Smelting, Board of Trade, Tramways & Iowa Frontier Service)',
-          text: 'Listed as Omaha smelter in the 1875 Nebraska Legislative Manual (serving on Finance, Incorporations, and Railroads committees) and signer of the May 3, 1880 Omaha Board of Trade U.S. Senate mint memorial; regional histories also credit him with the Omaha Smelting & Refining Co. (ASARCO), Cable Tramway Co., and 1862–63 service as 1st Lt., Co. E, Iowa Northern Border Brigade.',
+          title: 'Builder of Omaha Industry, 1857 School Subscriber & 1862–63 Iowa Northern Border Brigade Portrait',
+          text: 'Listed among the 1857 business subscribers funding Sioux City’s very first school (History of Woodbury & Plymouth Counties, 1890–91, p. 100 — where teacher Mary E. Wilkins met him), and documented in Capt. William H. Ingham’s Annals of Iowa (Oct. 1902, Vol. V No. 7, p. 504 & unnumbered plate after p. 506): Lt. Col. James A. Sawyers’s Apr. 7, 1863 official report to Gov. Kirkwood credits "Lieut. Rustin, of Company E" with taking charge of and completing the Cherokee blockhouse and double-row log stockade after Capt. J. M. Butler’s Co. D disbanded (neither report nor plans authored by Charles), and the accompanying portrait plate identifies "Charles B. Rustin, First Lieutenant of Company E, Enlisted from Sioux City, Woodbury county, September 27, 1862" (compare 1911 roster listing Sept. 27 appointment & Oct. 7 muster; no sitting date or signature). Later served as 1875 Nebraska State Senator and smelter (Finance, Incorporations, Railroads committees) and signed the May 3, 1880 Omaha Board of Trade U.S. Senate mint memorial; regional histories also credit him with the Omaha Smelting & Refining Co. (ASARCO), Cable Tramway Co., and Sioux City Royal Arch Masons Chapter No. 26 (Apr. 1860 officer list lead).',
           confidence: 'verified'
         },
         {
@@ -4285,6 +4378,15 @@
           type: 'census',
           citation: '1860 U.S. Federal Census, Sioux City, Woodbury County, Iowa, p. 9, dwelling 99, family 80, lines 27–28 (Ancestry)',
           notes: 'Lists C. B. Rustin (24, farmer, Vermont) and Mary (24, Ohio) marked married within the year, one page after brother Gilbert and mother Sarah Rustin.'
+        },
+        {
+          file: 'sources/charles-bradley-rustin-1902-annals-iowa-portrait.jpg',
+          thumb: 'sources/thumbs/charles-bradley-rustin-1902-annals-iowa-portrait.jpg',
+          title: '1st Lt. Charles B. Rustin (Co. E, Iowa Northern Border Brigade) — Oct. 1902 Annals of Iowa Portrait Plate',
+          year: 1902,
+          type: 'photo',
+          citation: 'William H. Ingham, "The Iowa Northern Border Brigade of 1862–3," Annals of Iowa, 3rd Ser., Vol. V No. 7 (Oct. 1902), unnumbered plate after p. 506 (with Apr. 7, 1863 Sawyers report p. 504; Internet Archive)',
+          notes: 'Published portrait captioned "Charles B. Rustin, First Lieutenant of Company E. Enlisted from Sioux City, Woodbury county, September 27, 1862" (compare 1911 roster Sept. 27 appointment / Oct. 7 muster; no sitting date or signature).'
         },
         {
           file: 'sources/charles-rustin-1880-census.jpg',
@@ -4332,21 +4434,26 @@
           notes: 'Summarizes the passing of Col./Capt. C. B. Rustin in Alaska and all three of his sons (Henry, Wilkins, and Frederick).'
         }
       ],
-      chartNotes: 'The Mar. 28, 1849 Rutland Weekly Herald probate orders prove Charles B. & Gilbert Rustin were heirs of intestate James Rustin of Wallingford under separate guardians Sally L. Rustin and Lincoln Andrus (without expressly stating "sons" or confirming a completed sale). Secondary leads (NOT copied): Past and Present of Sioux City and Woodbury County, Iowa (1904, pp. 800, 807) attributes two 1857 joint plats to C. B. Rustin (May 10 & June 8, 1857 — verify original signatures); Winona Evans Reeves’s 1916 Blue Book of Nebraska Women (pp. 138–139) explicitly links Charles Bradley Rustin & Mary Elizabeth Wilkins in Omaha and credits Charles with the frontier ride/telegram (retrospective compilation; verify in Gov. Kirkwood’s papers).',
+      chartNotes: 'The Mar. 28, 1849 Rutland Weekly Herald probate orders prove Charles B. & Gilbert Rustin were heirs of intestate James Rustin of Wallingford under separate guardians Sally L. Rustin and Lincoln Andrus (without expressly stating "sons" or confirming a completed sale). Annals of Iowa (Oct. 1902, p. 504 & plate after p. 506) documents his Apr. 1863 command completing the Cherokee stockade and preserves his published portrait (compare Sept. 27, 1862 "enlisted" vs. 1911 roster "appointed" / Oct. 7 muster; neither report nor plans authored by Charles). Secondary leads (NOT copied): History of the Counties of Woodbury and Plymouth, Iowa (1890–91, p. 100 school subscriber; p. 202 retrospective officer list naming C. B. Rustin secretary of Sioux City Chapter No. 26, Royal Arch Masons, instituted Apr. 9, 1860 — no proof he signed charter); Past and Present of Sioux City and Woodbury County, Iowa (1904, pp. 800, 807) attributes two 1857 joint plats to C. B. Rustin (May 10 & June 8, 1857 — verify original signatures); Feb. 1890 Omaha High School Register (p. 6) reports Wilk Rustin and his unnamed father in Mexico (next item Fred at Andover; do NOT attribute nearby assay-office visit); Winona Evans Reeves’s 1916 Blue Book of Nebraska Women (pp. 138–139) and Wakeley’s 1917 Omaha, The Gate City Vol. II (pp. 269–270, preserving "Sawyer" vs. 1863 "Sawyers", naming Mary’s father Daniel Putnam Wilkins & June 29, 1859 Keosauqua marriage, and summarizing smelting/rail/mining/tramway roles — neither telegram nor service record) require verification in primary corporate/government records.',
       nextLookups: [
         'Inspect Rutland District Probate special sessions of Mar. 20 & Apr. 16, 1849 (original guardian applications, orders & guardian’s deeds) for Sally L. Rustin’s signature and explicit heirship of Charles B. & Gilbert Rustin.',
-        'Woodbury County Recorder (Sioux City, IA): inspect original May 10, 1857 (C. B. Rustin & Co. Addition) and June 8, 1857 (Central Sioux City) plat acknowledgments for C. B. Rustin’s signature, plus post-1859 deeds naming Mary Rustin, Gov. Kirkwood papers for the frontier telegram, and 1875 Nebraska Senate journals/committee reports.'
+        'Woodbury County Recorder (Sioux City, IA): inspect original May 10, 1857 (C. B. Rustin & Co. Addition) and June 8, 1857 (Central Sioux City) plat acknowledgments for C. B. Rustin’s signature, Sioux City Royal Arch Masons Chapter No. 26 minutes/returns (1860), post-1859 deeds naming Mary Rustin, Gov. Kirkwood papers for the frontier telegram, and 1875 Nebraska Senate journals/committee reports.'
       ],
       sources: [
         { label: 'Rutland Weekly Herald — District of Rutland Probate Guardian Orders for Charles B. & Gilbert Rustin (Mar. 28, 1849, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/519096245/' },
         { label: '1850 U.S. Federal Census — Mount Holly, VT (Charles Rustin in Orlando Dickerman Home, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4206190_00731' },
+        { label: 'History of the Counties of Woodbury and Plymouth, Iowa (1890–91, p. 100 — 1857 Sioux City School Subscriber C. B. Rustin, Internet Archive)', url: 'https://archive.org/download/historyofcountie00warn/historyofcountie00warn.pdf#page=108' },
+        { label: 'Lead — History of Woodbury & Plymouth Counties (1890–91, p. 202: Sioux City Chapter No. 26 Royal Arch Masons, Internet Archive)', url: 'https://archive.org/download/historyofcountie00warn/historyofcountie00warn.pdf#page=210' },
         { label: 'Past and Present of Sioux City and Woodbury County, Iowa (1904, pp. 800 & 807 — 1857 Plat Leads, Internet Archive)', url: 'https://archive.org/download/pastpresentofsio00inmark/pastpresentofsio00inmark.pdf#page=807' },
         { label: '1860 U.S. Federal Census — Sioux City, IA p. 9 (C. B. & Mary Rustin, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7667/images/4230555_00451' },
+        { label: 'Annals of Iowa Vol. V No. 7 (Oct. 1902, p. 504 Sawyers Report & Portrait Plate — 1st Lt. Charles B. Rustin, Internet Archive)', url: 'https://archive.org/download/iowanorthernbord00ingh/iowanorthernbord00ingh.pdf#page=40' },
+        { label: 'Lead — Omaha High School Register (Feb. 1890, p. 6: Wilk Rustin & Unnamed Father in Mexico, CHS Omaha)', url: 'https://archive.chsfomaha.org/wp-content/uploads/2022/11/1890-02.pdf#page=5' },
         { label: '1900 U.S. Federal Census — Omaha Ward 9, ED 96, Sheet 1A (Chas. B. Rustin, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7602/images/4119887_00341' },
         { label: 'Nebraska Legislative Manual (1875, p. 6 — Senator C. B. Rustin, Smelter)', url: 'https://govdocs.nebraska.gov/epubs/L3000/H001-1875.pdf#page=5' },
         { label: 'Omaha Daily Bee — Funeral of Capt. C. B. Rustin (Aug. 7, 1900, p. 7 via Library of Congress)', url: 'https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_julius_ver01:data:sn99021999:00237284975:1900080701:0166/full/full/0/default.jpg' },
         { label: 'Congressional Record, U.S. Senate (May 3, 1880, p. 2942 — Omaha Mint Memorial, GovInfo)', url: 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1880-pt3-v10/pdf/GPO-CRECB-1880-pt3-v10-28.pdf' },
-        { label: 'Lead — Winona Evans Reeves, The Blue Book of Nebraska Women (1916, pp. 138–139, Google Books)', url: 'https://books.google.com/books?id=RBo1AQAAMAAJ&pg=PA138' }
+        { label: 'Lead — Winona Evans Reeves, The Blue Book of Nebraska Women (1916, pp. 138–139, Google Books)', url: 'https://books.google.com/books?id=RBo1AQAAMAAJ&pg=PA138' },
+        { label: 'Lead — Arthur C. Wakeley, Omaha, The Gate City and Douglas County Vol. II (1917, pp. 269–270, Internet Archive)', url: 'https://archive.org/download/omahagatecitydou02wake/omahagatecitydou02wake.pdf#page=275' }
       ]
     },
 
@@ -4369,6 +4476,11 @@
           title: 'Sioux City Newlyweds (1860) & Birth-Year Conflict (1835 vs. 1836)',
           text: 'The June 6, 1860 Sioux City census (p. 9, dwelling 99) captures Ohio-born Mary (24) and C. B. Rustin (24, VT) marked married within the year, corroborating their 41-year marriage count in 1900. Across censuses her implied birth year favors Feb. 1836 (1860 age 24, 1880 age 44, 1900 "Feb. 1836, age 64"), conflicting by one year with her reported Feb. 4, 1835 birth date and 1910 age 75.',
           confidence: 'conflict'
+        },
+        {
+          title: 'Sioux City’s First Schoolteacher (1857–58) — Own Private Letter & Written Recollections (1890–91)',
+          text: 'Prof. J. S. Shoup’s Chapter VII in History of the Counties of Woodbury and Plymouth, Iowa (1890–91, pp. 100–103) preserves Mary Elizabeth Wilkins Rustin’s own printed words from a private letter and recollections of teaching Sioux City’s very first school (arriving from Keosauqua on the steamer Omaha Apr. 26, 1857 [vs. Apr. 27 in the 1916 Blue Book], opening May 8 with 15 frontier children and growing past 60 after passing Woodbury County’s first teacher examination in spring 1858; C. B. Rustin appears among the 1857 school subscribers on p. 100). Her quoted passages describe devoting special care to older frontier pupils unable to read, wryly explaining why no formal report was demanded ("they were mainly young bachelors, and, perhaps, too gallant to think of such a step"), naming her pupils thirty years later ("How plainly in memory," writes Mrs. Rustin, recalling the hilltop schoolhouse, its bell and tripod, and a farewell visit by Capt. Nathaniel Lyon and his Fort Randall staff). Only the explicitly quoted passages represent her own words; no date, manuscript, or signature is reproduced.',
+          confidence: 'verified'
         },
         {
           title: 'Secretary of Omaha First Church Mission Society (1891, 1894 & 1895 WBMI Reports)',
@@ -4399,6 +4511,15 @@
           type: 'census',
           citation: '1880 U.S. Federal Census, Omaha, Douglas County, Nebraska',
           notes: 'The mother is entered as Sarah, 79. Confirm her maiden name independently.'
+        },
+        {
+          file: 'sources/mary-elizabeth-wilkins-1890-woodbury-letter-p102.jpg',
+          thumb: 'sources/thumbs/mary-elizabeth-wilkins-1890-woodbury-letter-p102.jpg',
+          title: 'Mary Wilkins Rustin Recalling Sioux City’s First School (1857–58) — 1890–91 Woodbury History (p. 102)',
+          year: 1890,
+          type: 'vital',
+          citation: 'History of the Counties of Woodbury and Plymouth, Iowa (A. Warner & Co., 1890–91), Ch. VII (by Prof. J. S. Shoup), p. 102 (pp. 100–103, Internet Archive)',
+          notes: 'Quotes Mrs. C. B. Rustin’s own recollections of her 1857–58 Sioux City classroom, pupils, and Capt. Nathaniel Lyon’s farewell visit (pp. 100–101 & 103 quote her private letter; no manuscript/signature reproduced).'
         },
         {
           file: 'sources/mary-elizabeth-wilkins-1895-wbmi-omaha.pdf',
@@ -4456,17 +4577,19 @@
       ],
       sources: [
         { label: '1860 U.S. Federal Census — Sioux City, IA p. 9 (C. B. & Mary Rustin, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7667/images/4230555_00451' },
+        { label: 'History of the Counties of Woodbury and Plymouth, Iowa (1890–91, pp. 100–103 & 738–739 — Mary Wilkins Rustin Private Letter & Recollections, Internet Archive)', url: 'https://archive.org/download/historyofcountie00warn/historyofcountie00warn.pdf#page=108' },
         { label: 'Woman’s Board of Missions of the Interior — 23rd Annual Report (1891, pp. 77 & 111, 1623 Har[u/n]ey St., Google Books)', url: 'https://books.google.com/books?id=SdhMAAAAMAAJ&pg=PA111' },
         { label: 'Woman’s Board of Missions of the Interior — 26th Annual Report (1894, p. 125, 305 So. 37th St. Discrepancy, Google Books)', url: 'https://books.google.com/books?id=sAPohUp2_xQC&pg=PA125' },
         { label: 'Woman’s Board of Missions of the Interior — 27th Annual Report (1895, p. 116, Mrs. C. B. Rustin, 205 So. 37th St., Google Books)', url: 'https://books.google.com/books?id=OthMAAAAMAAJ&pg=PA116' },
         { label: 'Lead — Winona Evans Reeves, The Blue Book of Nebraska Women (1916, pp. 138–139, 1836 vs. 1835 Conflict, Google Books)', url: 'https://books.google.com/books?id=RBo1AQAAMAAJ&pg=PA138' },
+        { label: 'Lead — Arthur C. Wakeley, Omaha, The Gate City Vol. II (1917, p. 270: Father Daniel Putnam Wilkins & June 29, 1859 Marriage, Internet Archive)', url: 'https://archive.org/download/omahagatecitydou02wake/omahagatecitydou02wake.pdf#page=275' },
         { label: '1880, 1900 & 1910 Omaha Censuses & 1898 Haverhill, MA Marriage Register', url: 'https://www.ancestry.com/' },
         { label: 'Yale Sheffield Class of 1895 Quindecennial Record (1912, Internet Archive)', url: 'https://archive.org/download/quindecennialrec00yalerich/quindecennialrec00yalerich.pdf#page=148' }
       ],
       nextLookups: [
-        'Test the three WBMI Omaha addresses (1891 "1623 Har[u/n]ey St.", 1894 "305 So. 37th St.", 1895 "205 So. 37th St.") against 1891–95 Omaha city directories, check Omaha Garden Club presidential correspondence, and retrieve the 1859–60 Woodbury County marriage return and Ohio birth record.'
+        'Test the three WBMI Omaha addresses (1891 "1623 Har[u/n]ey St.", 1894 "305 So. 37th St.", 1895 "205 So. 37th St.") against 1891–95 Omaha city directories, search Joseph Snowden Shoup’s papers & Woodbury County Teacher (1880s–90s) for Mary’s original Sioux City manuscript letter, check Omaha Garden Club presidential correspondence, and retrieve the June 1859 Van Buren/Woodbury County marriage return and Ohio birth record.'
       ],
-      chartNotes: 'The 1860 Sioux City census (age 24, married within year), 1880/1900 Omaha schedules, and 1916 Blue Book of Nebraska Women (pp. 138–139) favor a Feb. 1836 birth year over 1835 (1910 census age 75). WBMI reports confirm her 1891–95 Omaha First Church society secretaryship while preserving the 1894 "305" vs. 1895 "205 So. 37th St." and 1891 "1623 Har[u/n]ey St." printings (society contributions are not personal donations).',
+      chartNotes: 'The 1860 Sioux City census (age 24, married within year), 1880/1900 Omaha schedules, and 1916 Blue Book of Nebraska Women (pp. 138–139) favor a Feb. 1836 birth year over 1835 (1910 census age 75). History of Woodbury & Plymouth Counties (1890–91, pp. 100–103) preserves direct printed excerpts from her private letter and 1857–58 Sioux City teaching recollections (noting arrival Apr. 26 vs. 1916 Blue Book Apr. 27; only quoted lines are her words; Wakeley 1917 p. 270 adds father Daniel Putnam Wilkins & June 29, 1859 Keosauqua marriage as secondary leads). WBMI reports confirm her 1891–95 Omaha First Church society secretaryship while preserving the 1894 "305" vs. 1895 "205 So. 37th St." and 1891 "1623 Har[u/n]ey St." printings (society contributions are not personal donations).',
     },
 
     {
@@ -4540,12 +4663,30 @@
           notes: 'Names George C. How and Frances (Seeley) as parents of bride Grace F. How.'
         },
         {
+          file: 'sources/george-calvin-how-1902-haverhill-dir-p228.jpg',
+          thumb: 'sources/thumbs/george-calvin-how-1902-haverhill-dir-p228.jpg',
+          title: 'George C. How (Shoe Mfr., 23 Essex / h. 82 Main) — 1902 Haverhill Directory (p. 228)',
+          year: 1902,
+          type: 'vital',
+          citation: 'Haverhill, Massachusetts Directory (Price & Lee / Greenough, 1902), p. 228 / leaf n235 (Internet Archive)',
+          notes: 'Lists "How George C. shoe mnfr. 23 Essex, h. 82 Main" separately from shoe manufacturer Charles M. How (55 Wingate, h. 42 Arlington).'
+        },
+        {
           file: 'sources/george-calvin-how-1907-whittier-exhibition.pdf',
           title: 'Whittier Centenary Exhibition Contributor List — 1907 Haverhill Public Library Report (pp. 34–38)',
           year: 1907,
           type: 'vital',
           citation: '33rd Annual Report of the Trustees of the Haverhill Public Library (for 1907, pub. 1908), pp. 34–38 (Google Books)',
           notes: 'Reprints the Apr. 25, 1908 Haverhill Gazette exhibition account and lists George C. How (separately from James How) on p. 38 among those making gifts or loans (no specific item assigned to George).'
+        },
+        {
+          file: 'sources/george-calvin-how-1910-haverhill-census.jpg',
+          thumb: 'sources/thumbs/george-calvin-how-1910-haverhill-census.jpg',
+          title: 'George C. & Frances H. How (82 Main St., Supplementary Sheet 8A) — 1910 Census (Haverhill, MA)',
+          year: 1910,
+          type: 'census',
+          citation: '1910 U.S. Federal Census, Haverhill Ward 1, Essex Co., MA, ED 304, supplementary sheet 8A, lines 1–4 (NARA T624 r.582, Internet Archive)',
+          notes: 'Enumerates George C. How (62, MA, shoe manufacturer/employer) & wife Frances H. (62, CT, married 42 yrs) with two servants at 82 Main St.; cols. 10–11 read 0/0 children (conflicting with 4 born / 2 living on 1900 sheet 8B).'
         },
         {
           file: 'sources/george-calvin-how-1911-shoe-leather-enc.pdf',
@@ -4597,9 +4738,11 @@
         { label: '1880 U.S. Federal Census — Haverhill, MA ED 182, p. 53 (Internet Archive)', url: 'https://archive.org/download/10thcensus0529unit/page/n479.jpg' },
         { label: 'Greenough’s 1880 Haverhill Directory (p. 260 — Shoe Manufacturers, Internet Archive)', url: 'https://archive.org/download/greenoughsdirect1880unse/page/n564.jpg' },
         { label: 'Haverhill Board of Trade — An Industrial and Commercial Center (1889, pp. 7–10, Internet Archive)', url: 'https://archive.org/download/haverhillmassach00have/haverhillmassach00have.pdf#page=22' },
+        { label: '1902 Haverhill Directory (p. 228 — George C. How, 23 Essex / h. 82 Main, Internet Archive)', url: 'https://archive.org/download/haverhillmassach00pric/page/n235.jpg' },
         { label: 'Haverhill Board of Trade — History of the City of Haverhill (1905, p. 99 Library Trustees, Internet Archive)', url: 'https://archive.org/download/historyofcityofh00have/historyofcityofh00have.pdf#page=107' },
         { label: 'Haverhill Public Library — Trustees’ Annual Reports (1905–09: Life Election 1890, Google Books)', url: 'https://books.google.com/books?id=OyJFAQAAMAAJ&pg=PA3' },
         { label: 'Haverhill Public Library 1907 Report — Whittier Centenary Exhibition Contributors (pp. 34–38, Google Books)', url: 'https://books.google.com/books?id=OyJFAQAAMAAJ&pg=RA2-PA38' },
+        { label: '1910 U.S. Federal Census — Haverhill Ward 1, MA ED 304, Supplementary Sheet 8A (82 Main St., Internet Archive)', url: 'https://archive.org/download/13thcensus1910po582unit/page/n18.jpg' },
         { label: 'Shoe and Leather Encyclopedia (St. Louis, 1911, pp. 47 & 59: Geo. C. How, Internet Archive)', url: 'https://archive.org/download/shoeleatherencyc00sain/shoeleatherencyc00sain.pdf#page=59' },
         { label: 'Congregational Library & Archives — RG5027 North Church Records Finding Aid (p. 22: 1908 Appreciation & Clerk Records)', url: 'https://www.congregationallibrary.org/wp-content/uploads/2023/08/HaverhillMAFirst-5027.pdf#page=25' },
         { label: 'Haverhill Public Library — MSS 55, MSS-B, MSS 86 (George How House) & HG1 Finding Aids', url: 'https://haverhillpl.org/wp-content/uploads/2024/08/Winfield_Scott_Thomas_WPA_FA_rvsd2024.pdf#page=8' },
@@ -4719,6 +4862,7 @@
         { label: '1850 U.S. Federal Census — Springfield, MA Family 762 (Seeley Household, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4199348_00098' },
         { label: 'Massachusetts Marriage Register — George C. How & Frances H. Seeley (#122, Oct. 14, 1868 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139170-00189' },
         { label: '1880 U.S. Federal Census — Haverhill, MA ED 182, p. 53 (Internet Archive)', url: 'https://archive.org/download/10thcensus0529unit/page/n479.jpg' },
+        { label: '1910 U.S. Federal Census — Haverhill Ward 1, MA ED 304, Supplementary Sheet 8A (82 Main St. — 0/0 vs. 1900 4/2 Conflict, Internet Archive)', url: 'https://archive.org/download/13thcensus1910po582unit/page/n18.jpg' },
         { label: 'Haverhill Public Library — MSS-B Biographical Files (How & Seeley) & MSS 86 (George How House 82–84 Main St.)', url: 'https://haverhillpl.org/wp-content/uploads/2023/09/Haverhill_Public_Library_Biographical_File_Collection.pdf#page=14' },
         { label: 'Massachusetts Certificate of Death — George C. How (#702, Dec. 14, 1912 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b132141-00357' },
         { label: 'Massachusetts Certificate of Death — Frances Seeley How (#3, Jan. 1, 1913 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b132251-00362' },
@@ -4728,7 +4872,7 @@
       nextLookups: [
         'Haverhill Public Library Special Collections: check MSS-B (box 6 How & box 9 Seeley undated surname folders), MSS 86 container 2 f. 38 (1934 WPA artwork of 82–84 / 204–206 Main St.), and Congregational Library RG5027 box 3 folders 10–11 for any North Church signatures.'
       ],
-      chartNotes: 'The 1868 Haverhill marriage register directly proves Catharine L. Seeley (Cowles) as her mother (upgraded to verified parent), and the 1865 Essex North sketch supplies middle name "Hooker" and birth Aug. 31, 1846 (confirming 1850/1900 censuses against the 1847 typo on her 1913 death certificate). Note the 1882 Pentucket Housewife lists recipe credits for "Mrs. R. H. Seeley", "Phebe How", and "Mrs. M. C. How" — none securely identifies Frances (do NOT assign "Mrs. R. H. Seeley" on married name alone).',
+      chartNotes: 'The 1868 Haverhill marriage register directly proves Catharine L. Seeley (Cowles) as her mother (upgraded to verified parent), and the 1865 Essex North sketch supplies middle name "Hooker" and birth Aug. 31, 1846 (confirming 1850/1900 censuses against the 1847 typo on her 1913 death certificate). Note the 1910 Haverhill ED 304 supplementary sheet 8A (82 Main St., age 62, married 42 yrs) erroneously marks cols. 10–11 as 0/0 children — conflicting with 4 born / 2 living on 1900 sheet 8B (day/month blank, no informant identified). Note the 1882 Pentucket Housewife lists recipe credits for "Mrs. R. H. Seeley", "Phebe How", and "Mrs. M. C. How" — none securely identifies Frances (do NOT assign "Mrs. R. H. Seeley" on married name alone).',
     },
 
     // -----------------------------------------------------------------------
@@ -4814,11 +4958,12 @@
         { label: 'Wetumpka Spectator — Zeigler–Graves Wedding Officiant Rev. Wm. Rice (Sept. 15, 1857, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/577386349/' },
         { label: 'Lowndes County Chronicle Extracts (1841–43, Methodist-Protestant Church, Russell p. 78–79, Internet Archive)', url: 'https://archive.org/download/lowndescourthouse/lowndescourthouse.pdf#page=94' },
         { label: '1860 U.S. Federal Census — Escambia County, FL Family 88 (Wm. & Elizabeth Rice, Internet Archive)', url: 'https://archive.org/download/populationschedu106unit/populationschedu106unit.pdf#page=423' },
-        { label: 'Alabama Christian Advocate Abstract (Feb. 18, 1909, FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SH-W367-6' }
+        { label: 'Alabama Christian Advocate Abstract (Feb. 18, 1909, FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SH-W367-6' },
+        { label: 'Lead — Wesley P. Rice 1857 Bible Variant Transcription (LCHS Apr. 1995, 28(2), pp. 26–27: Aug. 10 vs. Mar. 10, 1809 Marriage, ADAH 40184)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/40184' }
       ],
       nextLookups: [
         'Check Maryland State Archives Methodist Protestant microfilm reels SC 3879/3881 (SCM 8673-7 / 8674-1 for Charlotte late 1855–56; SCM 8675-1 for William from Feb. 1867) and ADAH Church Records box 023/folder 003 (Greenville/Lowndes M.P. minute book 1867–79) & box 163/folder 007 (1862 Autaugaville conference).',
-        'Check Lowndes County T12 R15 land/probate records, Cedar Creek 1832 quarterly conference minutes, original June 24, 1851 Hayneville Academies appeal, and Lowndes civil marriage returns (1839 Judge–Graves & 1857 Zeigler–Graves) alongside Escambia Co., FL probate.'
+        'Check Lowndes County T12 R15 land/probate records, Cedar Creek 1832 quarterly conference minutes, original June 24, 1851 Hayneville Academies appeal, original leaves of the 1857 Wesley P. Rice Bible (reconciling Aug. 10 vs. Mar. 10, 1809 marriage), and Lowndes civil marriage returns (1839 Judge–Graves & 1857 Zeigler–Graves) alongside Escambia Co., FL probate.'
       ],
       chartNotes: 'The 1831–34 Mutual Rights and Methodist Protestant minutes, 1839–57 Alabama press, 1841–43 Chronicle, and 1850 Lowndes census ("M P Clergyman") lock his Methodist Protestant ministry and Virginia birth (~1787). Lead caveats: (1) May 1850 Baltimore Fifth General Conference journal (mislabeled 1842 on Internet Archive, p. 5) lists "W. Rice*" as absent Alabama minister — Illinois layman Joel Rice (p. 4) is the active layman "Rice", so do NOT credit votes/motions to Rev. William Rice; (2) explicit namesake exclusions (NOT copied): separate younger "Wm A Rice" in 1855 (DSC01151: 6 white, 6 enslaved) and "W A Rice" in 1866 (DSC01213, Sched. 1 p. 3: 10 white), separate "Wm. A. Rice" on the July 10, 1851 Hayneville Academies petition, and Hunley v. Hunley witness William A. Rice — do NOT merge with "Wm Rice sen./Sr." (1855 DSC01147; 1866 DSC01181/1237; DSC01166 cancelled) or infer kinship.',
     },
@@ -4864,9 +5009,10 @@
       ],
       sources: [
         { label: '1850 U.S. Federal Census — Lowndes District, AL Sheet 104 (William & Charlotte Rice, Internet Archive)', url: 'https://archive.org/download/7thcensus0007unit/7thcensus0007unit.pdf#page=453' },
-        { label: 'Alabama Christian Advocate Abstract (Feb. 18, 1909, FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SH-W367-6' }
+        { label: 'Alabama Christian Advocate Abstract (Feb. 18, 1909, FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SH-W367-6' },
+        { label: 'Lead — Wesley P. Rice 1857 Bible Variant Transcription (LCHS Apr. 1995, 28(2), pp. 26–27: Aug. 10 vs. Mar. 10, 1809 Marriage, ADAH 40184)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/40184' }
       ],
-      chartNotes: 'The 1850 Lowndes census establishes Georgia birthplace (~1793) and household with William & Josephine J. Rice; seek a Georgia/Alabama marriage record confirming maiden surname Huddleston and her exact 1850s death date.',
+      chartNotes: 'The 1850 Lowndes census establishes Georgia birthplace (~1793) and household with William & Josephine J. Rice; a 1970 DAR printed transcription of Wesley P. Rice’s 1857 Bible (LCHS Apr. 1995 28(2) pp. 26–27, ADAH 40184) prints "William Rice and Charlotte Huddleston married August 10, 1809" (whereas another printed copy reads "March 10" — same Bible, no independent corroboration). Seek original Bible leaves, a Georgia/Alabama marriage return, and her exact 1850s death date.',
     },
     {
       id: 'seymour-powell-jr',
@@ -4967,16 +5113,23 @@
           notes: 'Names "one Seymour Powell, since deceased" as surety on Hugh P. Caffey’s Nov. 15, 1830 Lowndes County guardianship bond ($800), separating this adult Seymour from Seymour H. Powell (b. 1817).'
         }
       ],
-      chartNotes: 'Keep BOTH edges (seymour-powell-sr -> seymour-powell-jr and seymour-powell-jr -> seymour-h-powell) as candidate-parent: Oglethorpe 1816 will does not follow son Seymour to Columbia Co./Alabama, Slaughter Cowling’s 1837/38 will proves Martha U. -> Seymour H. without naming Seymour H.’s father, and the 1831–34 Methodist Protestant minutes prove his adult Lowndes leadership alongside Rev. William Rice without using "Jr." or stating family ties. In Seymour Powell Sr.’s 1818 Oglethorpe probate packet (film 007702317, frame 1063), a separate executors’ statement valuing $2,105.17 of estate property in the Alabama Territory (incl. an $81.17 Drury Powell note dated/due Nov. 16, 1817) carries the bracketed names "Thos Powell" & "Sey. Powell" (no "Jr.", no stated Alabama county or residence, and unverified handwriting). Also check Georgia Archives RG 209-2-6 court files (1811 Robert Allison v. Seymour Powell — defendant identity unverified; 1812 Stephen Upson v. Hudson & Seymour Powell, Sr.). Exclude July 21, 1838 Cahawba postal list entry "Seymore B. Powell" (different initial/date). Published July 1976 Oakview Cemetery survey (p. 8, ADAH 38902, transcription only) transcribes Josiah Whittaker Powell (1832–91) as "son of Seymour Powell and Martha Ursula Cowling" (no "Jr." suffix on Seymour) — a late cemetery transcription cannot by itself prove the parents of Seymour H. Resolve 1834 vs. 1844 death year and Martha U. vs. Martha A. in full Lowndes probate packet (excluding misfiled frames 3118–3121 of James Powell).',
+      chartNotes: 'Keep BOTH edges (seymour-powell-sr -> seymour-powell-jr and seymour-powell-jr -> seymour-h-powell) as candidate-parent: Oglethorpe 1816 will does not follow son Seymour to Columbia Co./Alabama, Slaughter Cowling’s 1837/38 will proves Martha U. -> Seymour H. without naming Seymour H.’s father, and the 1831–34 Methodist Protestant minutes prove his adult Lowndes leadership alongside Rev. William Rice without using "Jr." or stating family ties. Newly cited Lowndes County transcriptions & official land registers (cite-only; Alabama Secretary of State scans NOT copied due to private-use restriction): (1) Lowndes Co. Historical Society Oct. 1995 28(4) pp. 78–81, 83, 86–87 (ADAH 40263) transcribes his Apr. 27, 1830 $10,000 Circuit Clerk conditional bond (co-obligors Francis Lewis, Elias Bonnell, Hudson Powell), office/constitutional/anti-dueling oaths (since Jan. 1821; attested by Peter Williamson, certified May 19 by John Varner), and witnessing bonds for Patrick, Meriweather, Auld & Robinson (older adult clerk vs. child Seymour H.; no autograph/suffix); (2) Lowndes Deed Book 1 abstracts name him witnessing the Aug. 15, 1831 Givhan->Williamson public-square lots 15 & 11 deed alongside James L. F. Cottrell (ADAH 39463) and (lead, ADAH 40098) conveying Hayneville lot 8 to John W. Carruthers on Jan. 28/29, 1833 with Martha [W.? vs. U. — verify original]; (3) Alabama Secretary of State St. Stephens Meridian tract register T15N R14E p. 136 (cite-only, B03136AA.ACP.PDF) records 7 entries in Sec. 10 & 2 in Sec. 11 under Seymour Powell (Slaughter Cowling in Sec. 12; clerk register, no suffix, older Powell provisional; see also Cahaba survey B03154AA.BTY.PDF & 1974 tract index ADAH 39096). In Seymour Powell Sr.’s 1818 Oglethorpe probate packet (film 007702317, frame 1063), a separate executors’ statement valuing $2,105.17 of estate property in the Alabama Territory (incl. an $81.17 Drury Powell note dated/due Nov. 16, 1817) carries the bracketed names "Thos Powell" & "Sey. Powell" (no "Jr.", no stated Alabama county or residence, and unverified handwriting). Also check Georgia Archives RG 209-2-6 court files (1811 Robert Allison v. Seymour Powell — defendant identity unverified; 1812 Stephen Upson v. Hudson & Seymour Powell, Sr.). Exclude July 21, 1838 Cahawba postal list entry "Seymore B. Powell" (different initial/date). Published July 1976 Oakview Cemetery survey (p. 8, ADAH 38902, transcription only) transcribes Josiah Whittaker Powell (1832–91) as "son of Seymour Powell and Martha Ursula Cowling" (no "Jr." suffix on Seymour) — a late cemetery transcription cannot by itself prove the parents of Seymour H. Resolve 1834 vs. 1844 death year and Martha U. vs. Martha A. in full Lowndes probate packet (excluding misfiled frames 3118–3121 of James Powell).',
       nextLookups: [
         'Inspect Maryland State Archives Methodist Protestant microfilm SC 3879 reel SCM 8672-1 (winter 1834–35, Dec. 1834 Montgomery conference minutes) for a replacement secretary or memorial for Seymour Powell, and seek original 1831–33 conference manuscripts sent to publisher John J. Harrod.',
-        'Inspect Oglethorpe County executor bonds, receipted vouchers, Drury Powell’s Nov. 16, 1817 note, and Georgia Archives RG 209-2-6 court files (Allison v. Seymour Powell 1811; Upson v. Hudson & Seymour Powell Sr. 1812) alongside Lowndes probate heir distributions and patent 2636.'
+        'Inspect original Lowndes Deed Book 1 p. 185 (Jan. 1833 Hayneville lot 8, verifying Martha W. vs. U.), Oglethorpe County executor bonds, receipted vouchers, Drury Powell’s Nov. 16, 1817 note, and Georgia Archives RG 209-2-6 court files (Allison v. Seymour Powell 1811; Upson v. Hudson & Seymour Powell Sr. 1812) alongside Lowndes probate heir distributions and patent 2636.'
       ],
       sources: [
         { label: 'Georgia Archives — Columbia County Marriage Book A, p. 80 (Oct. 1/4, 1814)', url: 'https://vault.georgiaarchives.org/digital/collection/countyfilm/id/41562/' },
         { label: 'Oglethorpe County, GA Estate Packet — Will of Seymour Powell Sr. (1816–18 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8635/images/007702317_01056' },
         { label: 'Oglethorpe County, GA Estate Packet — 1818 Alabama Territory Executors’ Return ("Thos Powell" & "Sey. Powell", Frame 1063 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8635/images/007702317_01063' },
         { label: 'Georgia Archives RG 209-2-6 — Oglethorpe Unbound Court Inventory (1811–15 Powell Debts & Cases)', url: 'https://georgiaarchives.org/what_do_we_have/online_indexes/pdi/RG209/209-02-006.htm' },
+        { label: 'Lowndes County Historical Society 28(4) — Apr. 27, 1830 Circuit Clerk Bond & Anti-Dueling Oaths (Oct. 1995, pp. 78–87, ADAH 40263)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/40263' },
+        { label: 'Lowndes County Historical Society — Deed Book 1 Abstract: Aug. 15, 1831 Clerk Witness (Apr. 1983, ADAH 39463)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/39463' },
+        { label: 'Lead — Lowndes Deed Book 1 p. 185 Abstract: Jan. 1833 Hayneville Lot 8 (LCHS Apr. 1994, 27(2), pp. 25–26, ADAH 40098)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/40098' },
+        { label: 'Alabama Secretary of State — St. Stephens Meridian Tract Register T15N R14E, p. 136 (Seymour Powell Secs. 10–11; cite-only)', url: 'https://arc-sos.state.al.us/ucp/B03136AA.ACP.PDF' },
+        { label: 'Alabama Secretary of State — Cahaba Township Survey T15N R14E (Geographic Context Only; cite-only)', url: 'https://arc-sos.state.al.us/ucp/B03154AA.BTY.PDF' },
+        { label: 'Lowndes County Historical Society — Lowndes Land Entries Tract Index (Jan. 1974, 7(1), pp. 2–4, ADAH 39096)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/39096' },
+        { label: 'Lead — Frank H. Hawthorne, Historic Lowndesboro Memoir (Jan. 2001, 34(1), pp. 4–8, ADAH 40463)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/40463' },
         { label: 'Mutual Rights & Methodist Protestant — Leads: Letters/Remittances (Sept. 16 p. 296, Sept. 23 p. 304, 1831 & Feb. 15, 1833 p. 56, Internet Archive)', url: 'https://archive.org/download/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protesta_1831-09-23_1_38/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protesta_1831-09-23_1_38.pdf#page=8' },
         { label: 'Mutual Rights & Methodist Protestant — Alabama Conference Minutes (Dec. 16, 1831, pp. 397–398, Internet Archive)', url: 'https://archive.org/download/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protesta_1831-12-16_1_50/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protesta_1831-12-16_1_50.pdf#page=5' },
         { label: 'Mutual Rights & Methodist Protestant — Lowndes Co. Jan. 15, 1833 Dispatch (Feb. 22, 1833, front page, Internet Archive)', url: 'https://archive.org/download/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protestan_1833-02-22_3_8/sim_mutual-rights-and-methodist-protestant_mutual-rights-and-methodist-protestan_1833-02-22_3_8.pdf#page=1' },
@@ -5070,12 +5223,15 @@
           notes: 'Lowndes voucher for daughter Caroline M. Powell paid via guardian J. H. Howard (executor Joseph H. Howard of Slaughter Cowling’s will) and signed J. K. Whitman.'
         }
       ],
-      chartNotes: 'Slaughter Cowling’s July 23, 1837 will proves martha-ursula-cowling -> seymour-h-powell (upgraded to verified parent), though no primary contemporary record yet expands "U." to "Ursula" or reconciles "Martha U." with "Martha A. / M. A. Powell" in 7 Ala. 582, 10 Ala. 900, and the 1850 census. Explicit 1866 namesake exclusions (NOT copied): Lowndes 1866 State Census Schedule 3 p. 61 T15 R13 (DSC01202: "Mrs Martha Powell" next to a Cowling, 2 males / 3 females) and Schedule 1 p. 32 (DSC01242: female bands <10, 10–20, 40–50) have NO female old enough to be the Oct. 1814 bride — exclusion only, NOT proof of survival in 1866. Test the Jan. 2, 1866 Lowndes letters of administration (John W. Powell, admr. of Martha U. Powell dec’d) against both elder Martha U. Cowling Powell and the younger "Mrs. Martha U. Powell, d. Dec. 10, 1865, age 21" transcribed on Oakview Cemetery survey p. 4 (p. 8 also transcribes Josiah Whittaker Powell [1832–91] as "son of Seymour Powell and Martha Ursula Cowling").',
+      chartNotes: 'Slaughter Cowling’s July 23, 1837 will proves martha-ursula-cowling -> seymour-h-powell (upgraded to verified parent; also abstracted LCHS 9(2) p. 12, ADAH 38955), though no primary contemporary record yet expands "U." to "Ursula" or reconciles "Martha U." with "Martha A. / M. A. Powell" in 7 Ala. 582, 10 Ala. 900, and the 1850 census (compare also Lowndes Deed Book 1 p. 185 abstract, Jan. 28/29, 1833 Hayneville lot 8, ADAH 40098 — verify wife’s apparent "W." vs. "U." on original deed). Explicit 1866 namesake exclusions (NOT copied): Lowndes 1866 State Census Schedule 3 p. 61 T15 R13 (DSC01202: "Mrs Martha Powell" next to a Cowling, 2 males / 3 females) and Schedule 1 p. 32 (DSC01242: female bands <10, 10–20, 40–50) have NO female old enough to be the Oct. 1814 bride — exclusion only, NOT proof of survival in 1866. Test the Jan. 2, 1866 Lowndes letters of administration (John W. Powell, admr. of Martha U. Powell dec’d) against both elder Martha U. Cowling Powell and the younger "Mrs. Martha U. Powell, d. Dec. 10, 1865, age 21" transcribed on Oakview Cemetery survey p. 4 (p. 8 also transcribes Josiah Whittaker Powell [1832–91] as "son of Seymour Powell and Martha Ursula Cowling").',
       nextLookups: [
-        'Pull Lowndes County Probate Jan. 2, 1866 administration order, bond, petition, and heir list for Martha U. Powell (John W. Powell, admr.) plus the Mar. 1881 partition file (M. E. Russell guardian v. S. H., J. W. Powell et al.) for the Mrs. M. U. Powell residence in Lowndesboro.'
+        'Pull Lowndes County Probate Jan. 2, 1866 administration order, bond, petition, and heir list for Martha U. Powell (John W. Powell, admr.), original Lowndes Deed Book 1 p. 185 (verifying Martha W. vs. U.), plus the Mar. 1881 partition file (M. E. Russell guardian v. S. H., J. W. Powell et al.) for the Mrs. M. U. Powell residence in Lowndesboro.'
       ],
       sources: [
         { label: 'Georgia Archives — Columbia County Marriage Book A, p. 80 (Oct. 1/4, 1814)', url: 'https://vault.georgiaarchives.org/digital/collection/countyfilm/id/41562/' },
+        { label: 'Lead — Lowndes Deed Book 1 p. 185 Abstract: Jan. 1833 Hayneville Lot 8 (LCHS Apr. 1994, 27(2), pp. 25–26, ADAH 40098)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/40098' },
+        { label: 'Lowndes County Historical Society 9(2) — Will Book B p. 63 Slaughter Cowling Abstract (Apr. 1976, p. 12, ADAH 38955)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38955' },
+        { label: 'Lead — Frank H. Hawthorne, Historic Lowndesboro Memoir (Jan. 2001, 34(1), pp. 4–8, ADAH 40463)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/40463' },
         { label: 'Lowndes County Estate Jacket — Martha U. Powell Horse Receipt (Nov. 26, 1835 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/007736899_02547' },
         { label: 'Lowndes County, AL Will Book pp. 63–65 — Will of Slaughter Cowling (July 23, 1837 / Mar. 14, 1838 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/005175961_00059' },
         { label: 'Lowndes County Estate Jacket — Caroline M. Powell / J. K. Whitman Voucher (Jan. 1847 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8799/images/007736899_02879' },
@@ -11265,6 +11421,93 @@
         'Event Summary: Owen Morris of Owens-Corning Fiberglass Corporation addressed the Suffolk Rotary Club luncheon at the Hotel Elliott (Floyd Turner presiding), screening a moving picture on fiberglass uses and displaying fiberglass products',
         'Company & Location Note: "of Toledo, Ohio" refers to Owens-Corning corporate headquarters rather than Morris’s personal residence',
         'Audit Caveat: Post-1928 structured extract; reports appearance and demonstration without printing speech text, job title, or claiming film authorship.'
+      ].join('\n')
+    },
+    'sources/charles-bradley-rustin-1902-annals-iowa-portrait.jpg': {
+      sourceUrl: 'https://archive.org/download/iowanorthernbord00ingh/iowanorthernbord00ingh.pdf#page=40',
+      transcript: [
+        '### ANNALS OF IOWA VOL. V NO. 7 (OCT. 1902 — PORTRAIT PLATE AFTER P. 506)',
+        'Publication: William H. Ingham, "The Iowa Northern Border Brigade of 1862–3," Annals of Iowa, 3rd Series, Vol. V No. 7 (Des Moines, Oct. 1902), unnumbered plate after p. 506 (accompanying p. 504 report)',
+        'Portrait Caption: "CHARLES B. RUSTIN, First Lieutenant of Company E. Enlisted from Sioux City, Woodbury county, September 27, 1862."',
+        'Companion Report (p. 504): Lt. Col. James A. Sawyers to Gov. Samuel J. Kirkwood (Spirit Lake, Apr. 7, 1863) reports that after Capt. J. M. Butler’s Co. D disbanded, "Lieut. Rustin, of Company E, has had charge of the work [at Cherokee], and the same is now complete in accordance with plans submitted" (timber blockhouse with walnut shingles, double-row log stockade, 17-foot boulder-walled well)',
+        'Date Comparison: Caption gives Sept. 27, 1862 as enlistment; compare Iowa 1911 service roster listing Sept. 27 as appointment date and Oct. 7 as muster',
+        'Audit Caveat: Pre-1928 published halftone portrait (no sitting date, studio credit, or autograph; neither Sawyers’s report nor accompanying plans are authored by Rustin).'
+      ].join('\n')
+    },
+    'sources/mary-elizabeth-wilkins-1890-woodbury-letter-p102.jpg': {
+      sourceUrl: 'https://archive.org/download/historyofcountie00warn/historyofcountie00warn.pdf#page=108',
+      transcript: [
+        '### HISTORY OF WOODBURY & PLYMOUTH COUNTIES, IOWA (1890–91, P. 102)',
+        'Publication: History of the Counties of Woodbury and Plymouth, Iowa (Chicago: A. Warner & Co., 1890–91), Ch. VII Educational Interests (by Prof. J. S. Shoup), p. 102 (spanning pp. 100–103)',
+        'Teacher Examination & Pay: Miss Wilkins passed Woodbury County’s first teachers’ examination (County Supt. Chaffee, Rev. Mr. Chestnut, John H. Charles) in spring 1858 and taught more than sixty enrolled pupils under a proportionate public-fund salary ($30/mo. base for 25 scholars)',
+        'Quoted Recollection: "How plainly in memory," writes Mrs. Rustin, "do I recall many of the pleasant faces that greeted me as I entered the little school-house, half way up the hill!... they all go trooping by, though it was more than thirty years ago." Recalls parents and business men visiting, including "a visit in state from Gen. (then Capt.) Nathaniel Lyons and his staff" departing Fort Randall',
+        'Companion Pages (pp. 100–101, 103): P. 100 lists C. B. Rustin among 1857 school subscribers and dates Miss Mary E. Wilkins’s arrival on steamer "Omaha" to Apr. 26, 1857 (compare 1916 Blue Book Apr. 27); pp. 101 & 103 quote her private letter ("too gallant to think of such a step"; "the bell and tripod, the six steps and the little brick pillars in front")',
+        'Audit Caveat: Pre-1928 printed extracts mediated by Prof. J. S. Shoup; only explicitly quoted passages represent her own words (no letter date, manuscript, or signature shown).'
+      ].join('\n')
+    },
+    'sources/george-calvin-how-1902-haverhill-dir-p228.jpg': {
+      sourceUrl: 'https://archive.org/download/haverhillmassach00pric/page/n235.jpg',
+      transcript: [
+        '### 1902 HAVERHILL, MASSACHUSETTS DIRECTORY (P. 228)',
+        'Publication: Haverhill Directory (1902), printed p. 228 (Internet Archive leaf n235)',
+        'Target Listing: How George C. shoe mnfr. 23 Essex, h. 82 Main',
+        'Nearby Same-Surname Listings: How Caroline T. h. 42 Arlington · How Charles M. shoe mnfr. 55 Wingate, h. 42 Arlington (distinct shoe manufacturer) · How Elmer, rms. 23 How · How Helen L. widow of James C. h. 8 Cedar · How Martha C. widow of Phineas, h. 166 Winter · HOW WILLIAM E. books, newspaper, etc. 27 Washington sq. b. 8 Cedar',
+        'Audit Caveat: Pre-1928 commercial directory verifying both factory (23 Essex) and home (82 Main) addresses; no personal authorship.'
+      ].join('\n')
+    },
+    'sources/george-calvin-how-1910-haverhill-census.jpg': {
+      sourceUrl: 'https://archive.org/download/13thcensus1910po582unit/page/n18.jpg',
+      transcript: [
+        '### 1910 U.S. FEDERAL CENSUS — HAVERHILL WARD 1, ESSEX CO., MA (SUPPL. SHEET 8A)',
+        'Citation: NARA T624 Roll 582, Massachusetts, Essex County, Haverhill City, Ward 1 (Part), ED 304, Supplementary Sheet 8A, lines 1–4 (day/month blank)',
+        'Address: 82 Main St. (dwelling 3, family 4, owned free home)',
+        'Line 1 — Head: How, George C. · Male, White, 62, Married 1st time, 42 yrs · Born MA (parents MA/MA) · Occupation: Manufacturer, Shoes (Employer)',
+        'Line 2 — Wife: How, Frances H. · Female, White, 62, Married 1st time, 42 yrs · Children cols. 10–11 appear to read 0 / 0 · Born CT (parents CT/CT) · Occupation: None',
+        'Lines 3–4 — Servants: Barnes, Nellie (20, Irish-English, imm. 1908, private-family servant) · Olson, Anna (32, Swedish, imm. 1896, private-family servant)',
+        'Audit Caveat: Pre-1928 federal schedule; cols. 10–11 ("0 / 0" children) directly conflict with 4 born / 2 living on 1900 Haverhill sheet 8B; no informant or signature identified.'
+      ].join('\n')
+    },
+    'sources/jennette-how-rustin-1950-charlottesville-census.jpg': {
+      sourceUrl: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Virginia/43290879-Virginia-177219/43290879-Virginia-177219-0049.jpg',
+      transcript: [
+        '### 1950 U.S. FEDERAL CENSUS — CHARLOTTESVILLE, VA (ED 104-28, SHEET 89 LINE 19)',
+        'Citation: NARA 1950 Census, Roll 4733, Albemarle Co. / Charlottesville, Ward 4, ED 104-28, Sheet 89, Line 19 (callback from Sheet 21 Line 3 absence, Serial 176)',
+        'Address: 144 Chancellor St. (non-farm, non-acreage)',
+        'Household Line 19: Rustin, Jennette H. [forename slightly indistinct] · Head, White, Female, age 50, Never married · Born Connecticut · Working (Wk), 48 hours · Secretary, Doctor’s office (Private worker)',
+        'Sample Line 19 Details: Same house 1 yr ago (Yes); parents born U.S.; Highest grade attended C5 (1+ yr graduate/professional school), Finished grade: Yes; 50 weeks worked in 1949; $1,800 wages + $1,800 other income',
+        'Audit Caveat: Post-1928 structured census extract; confirms 144 Chancellor St. and C5 graduate completion (compare 1940 C4/apparent H4) without naming school, degree, employer, or respondent.'
+      ].join('\n')
+    },
+    'sources/basil-d-spalding-1934-umd-medicine-bulletin.pdf': {
+      sourceUrl: 'https://archive.org/download/bulletinofuniver19unse/bulletinofuniver19unse.pdf#page=46',
+      transcript: [
+        '### BULLETIN OF THE SCHOOL OF MEDICINE, UNIVERSITY OF MARYLAND (JULY 1934, P. 38)',
+        'Publication: Bulletin of the School of Medicine, University of Maryland, Vol. 19 No. 1 (July 1934), title, p. 1, and Deaths p. 38 (PDF p. 46; 3-page lossless extract)',
+        'Entry (3rd from foot, p. 38): Dr. Basil Dennis Spalding, Richmond, Va.; class of 1891; aged 70; died, February 17, 1934, of myocarditis',
+        'Date Corroboration: Agrees with Virginia Death Certificate #3103 (Feb. 17, 1934 at 11:30 p.m.; cause worded myocardial degeneration with bundle branch block) against Virginia Medical Monthly’s Feb. 18',
+        'Audit Caveat: Post-1928 structured alumni-bulletin extract; unsigned institutional notice, no personal writing.'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1968-afro-american-obit.jpg': {
+      sourceUrl: 'https://msa.maryland.gov/megafile/ecpdata/webroot/msaref14/msa_sc5458_000045_000324/pdf/msa_afro_1968_07_12-0283.pdf',
+      transcript: [
+        '### THE BALTIMORE AFRO-AMERICAN (DEC. 3, 1968, P. 26 & CONT. P. 18)',
+        'Publication: The Baltimore Afro-American, Tuesday, December 3, 1968, p. 26 (MSA SC 5458, image 283; continued on p. 18, image 279)',
+        'Headline: Bishop Powell dies after long illness',
+        'Key Facts (p. 26): Reports death Thursday night at Church Home and Hospital (age 77, retired 1963), Monday Emmanuel Church funeral, parents Benjamin Shelley Powell and Mrs. Mary Irving Whitman Powell (Lowndesboro, AL, 1891), Alabama Polytechnic entomology & USDA boll-weevil work, VTS 1920 / D.D. 1930, Emmanuel rector (1931–37), and trustee presidency of Church Home & Hospital and Maryland Home for Colored Children',
+        'Continuation (p. 18): Notes Washington Cathedral deanery, Blue Ridge cabin built himself, 1963 written invitation to Archbishop Shehan (no text reproduced), residence 5903 Charlesmeade Rd., and survivors Mrs. Mary Rustin Powell, Philip [printed "Phillpp"] N. Powell, and Dr. Thomas H. Powell',
+        'Audit Caveat: Post-1928 structured extract; flags press typos ("Novbe", "Phillpp") and erroneous "1943" consecration date (consecrated Oct. 17, 1941 per contemporary reports).'
+      ].join('\n')
+    },
+    'sources/frederick-rustin-1908-oregonian-denies-rice.jpg': {
+      sourceUrl: 'https://oregonnews.uoregon.edu/lccn/sn83025138/1908-12-08/ed-1/seq-6.pdf',
+      transcript: [
+        '### THE MORNING OREGONIAN (DEC. 8, 1908, P. 6, COLS. 5–6)',
+        'Publication: The Morning Oregonian (Portland, Ore.), Tuesday, December 8, 1908, p. 6, cols. 5–6 (Omaha dispatch dated Dec. 7)',
+        'Headline: DENIES RICE STORY · Witness Contradicts Evidence Against Davis',
+        'Mistaken-Identity Testimony: Defense witness Emily Allen testifies she encountered Mrs. Abbie Rice buying an early-morning paper near 16th St. about 4 a.m., initially mistaking Rice for Mrs. Rustin until later realizing her error (contradicting prosecution placement of Rice at Clara Gleason’s house)',
+        'Police & Medical Testimony: Officers Lahey and Morgan testify Dr. Rustin’s statements at Clarkson Hospital were contested/denied; Dr. Lord and Mrs. Rustin deny statements attributed to them; Latham Davis testifies to a prior conversation with Dr. Rustin',
+        'Insurance & Chronology Caveat: Wire summary of agents M. E. Gould and John Dale claiming lapsed policies diverges from the local Dec. 8 Omaha Daily Bee p. 3 account (describing a signed, unreturned Aetna extension note); reporter-mediated press dispatch, not a certified court transcript.'
       ].join('\n')
     }
   };

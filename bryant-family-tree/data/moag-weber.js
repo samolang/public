@@ -2384,6 +2384,158 @@
         'Verbatim Extract: "Jos. B. Weber, 4834 Broadway, Chicago, Ill., has lately returned from a several days\' trip to northern Wisconsin, about 300 miles from Chicago, where he has the contract for a $2,500 plumbing job in a residence being built by a Chicago man, in the woods near Pennington, Wis."',
         'Illustration Caveat: No client is named; the adjacent Jan. 9 Chicago Master Plumbers’ Association banquet group photo and officer portraits (Pres. Chas. F. Taffe, Sec’y F. W. Page) do not establish Joseph B. Weber’s attendance.'
       ].join('\n')
+    },
+    stewartMoagBirth1871: {
+      file: 'sources/stewart-moag-1871-hamilton-birth.jpg',
+      thumb: 'sources/thumbs/stewart-moag-1871-hamilton-birth.jpg',
+      title: 'Stewart Moag Birth Registration #002531 — City of Hamilton, Ontario (Dec. 11, 1871; reg. Dec. 28)',
+      year: 1871,
+      type: 'vital',
+      citation: 'Archives of Ontario, Registrations of Births and Stillbirths (MS 929, Reel 4, Entry 002531, City of Hamilton, Wentworth County; parallel return MS 940, Reel 10, Entry 480; Ancestry.com).',
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS929_4-0158',
+      notes: 'Enlarged lower-half register view of Entry 002531 recording Stewart Moag born Dec. 11, 1871 in City of Hamilton to cabinet maker Andrew Moag (named as informant) and Rachel Isabella Jones, registered Dec. 28, 1871 by Registrar Thos. Beasley (accoucheur D. Mackintosh). Resolves the Jan. 1906 "Smiths Falls" birthplace overwrite on infant daughter Dorothy Marie’s birth return. Uniform clerk script across adjacent columns precludes treating Andrew Moag’s name as an autograph.',
+      transcript: [
+        '### ONTARIO BIRTH REGISTER — CITY OF HAMILTON, WENTWORTH COUNTY (ENTRY 002531, 1871)',
+        'When Born: Dec. 11th, 1871',
+        'Child & Sex: Stewart · Male (M)',
+        'Father & Occupation: Andrew Moag · Cabinet Maker',
+        'Mother (Maiden Name): Rachel Isabella Jones',
+        'Informant: Andrew Moag (clerk-entered; uniform register hand)',
+        'When Registered: Dec. 28th, 1871',
+        'Accoucheur & Registrar: D. Mackintosh · Thos. Beasley, City of Hamilton, Wentworth County',
+        'Parallel Return: Duplicate register MS 940 Entry 480 records the same Dec. 11 / Dec. 28 event with "Rachel I. Jones."'
+      ].join('\n')
+    },
+    maryLouiseMoagDelayedBirth1943: {
+      file: 'sources/edwin-stewart-moag-1943-notary-mary-louise-birth.jpg',
+      thumb: 'sources/thumbs/edwin-stewart-moag-1943-notary-mary-louise-birth.jpg',
+      title: 'Mary Louise Moag Delayed Birth #901596 — Aunt Louisa Brooks Declaration & Edwin S. Moag Notarial Certificate B 224028 (Oct. 1943)',
+      year: 1943,
+      type: 'vital',
+      citation: 'Archives of Ontario, Delayed Registrations of Births (MS 933, Reel 7, #901596, frames 34–35, Ancestry.com; stamped May 2, 1944).',
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS933_7-0871',
+      notes: 'Side-by-side two-frame archival composite: Frame 34 (left) shows Wayne County Circuit Court Notarial Acknowledgment No. B 224028 (Oct. 30, 1943) certifying Notary Public EDWIN S. MOAG; Frame 35 (right, certificate lifted) reveals the full declaration signed by maternal aunt Louisa Brooks of Detroit and notarized by Ed S. Moag (commission expiring Jan. 26, 1946). The notary attests execution only, not the birth or authorship; keep this May 4, 1879 delayed statement separate from the contemporaneous June 22, 1877 Paisley birth entry #002518 pending further evidence.',
+      transcript: [
+        '### ONTARIO DELAYED BIRTH DECLARATION #901596 & WAYNE CO. CERT. B 224028 (OCT. 1943)',
+        'Child & Stated Birth: Mary Louise Moag · Female · May 4th, 1879 · Paisley, County of Bruce, Ontario',
+        'Parents Named: Andrew Moag (Cabinet Maker, Paisley) & Rachael Isabelle Jones (both stated deceased)',
+        'Declarant & Signature: Louisa Brooks, City of Detroit, Wayne Co., Mich. (aunt; states she assisted her sister at birth)',
+        'Notary Signature: Ed S. Moag, Notary Public, Wayne County, Michigan (commission expires Jan. 26th, 1946)',
+        'Declaration Date: October 1943 (day partly under signature, reads 6th; Ontario filing stamp May 2, 1944)',
+        'Wayne Co. Clerk Cert.: No. B 224028 (Oct. 30, 1943), Caspar J. Lingeman, Clerk, certifying EDWIN S. MOAG',
+        'Scope Caveats: Retrospective testimony 64 years later; notary attests execution only; keep distinct from 1877 Paisley birth #002518.'
+      ].join('\n')
+    },
+    isabelMoagEdwardsMarriage1904: {
+      file: 'sources/andrew-moag-1904-edwards-moag-marriage.jpg',
+      thumb: 'sources/thumbs/andrew-moag-1904-edwards-moag-marriage.jpg',
+      title: 'Isabel L. Moag & Robert [T.?] Edwards Marriage #007508 — Windsor, Essex Co., Ontario (July 21, 1904)',
+      year: 1904,
+      type: 'vital',
+      citation: 'Archives of Ontario, Registrations of Marriages (MS 932, Reel 113, Schedule B, Essex County, Division of Windsor, pp. 532–533, #007508, Ancestry.com).',
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_113-1304',
+      notes: 'Stacked detail composite of facing Schedule B pages 532 and 533 resolving the August 10, 1904 Detroit News wedding announcement: confirms Isabel L. Moag (19, b. Ontario, parents Andrew Moag & Isabel Jones) married Detroit barber Robt [T.?] Edwards at Windsor on July 21, 1904 (by licence, D. H. Hind; recurring Windsor witnesses James & Amelia Oliver). Retain initial discrepancies vs. the 1904 press notice ("Isabell P." / "Robert E.") and age variance vs. her July 31, 1883 Owen Sound birth (#009540).',
+      transcript: [
+        '### ONTARIO SCHEDULE B MARRIAGE REGISTER — WINDSOR, ESSEX CO. (#007508, JULY 21, 1904)',
+        'Groom: Robt [T.?] Edwards · Age 22 · Res. Detroit · Born Ohio · Bachelor · Barber · Presbyterian',
+        'Groom Parents: Ed. W. Edwards & Ida Edwards',
+        'Bride: Isabel L. Moag · Age 19 · Res. Detroit · Born Ontario · Spinster · Episcopalian',
+        'Bride Parents: Andrew Moag & Isabel Jones',
+        'Date, Place & Officiant: July 21, 1904 · Windsor, Ontario · D. H. Hind (Licence; reg. Aug. 19, 1904)',
+        'Witnesses: James Oliver & Amelia Oliver, Windsor (recurring register witnesses; registrar copy, no family autographs)',
+        'Discrepancy Note: Retain groom/bride initial variances vs. Aug. 10, 1904 Detroit News and age 19 vs. July 31, 1883 birth #009540.'
+      ].join('\n')
+    },
+    isabellaEdwardsMoebsMarriage1913: {
+      file: 'sources/andrew-moag-1913-moebs-edwards-marriage.jpg',
+      thumb: 'sources/thumbs/andrew-moag-1913-moebs-edwards-marriage.jpg',
+      title: 'Isabella L. Edwards (née Moag) & Wm. D. C. Moebs Marriage #92305 — Detroit, Michigan (Mar. 24, 1913)',
+      year: 1913,
+      type: 'vital',
+      citation: 'Michigan Department of Community Health, Marriage Returns, Wayne County (p. 98, Record #92305, Mar. 24, 1913, Detroit, Ancestry.com).',
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/9093/images/41326_342302-00248',
+      notes: 'County clerk marriage return directly bridging the 1904 Edwards marriage and 1909 divorce to the "Mrs. W. D. C. Moebs" named among Isobelle Moag’s seven children in August 1930: identifies bride Isabella L. Edwards, maiden surname Moog [Moag] (one prior marriage), parents Andrew Moog [Moag] and Isabelle Jones. Clerk transcript (no family autographs); stated age 26 differs from her July 31, 1883 Owen Sound birth (#009540).',
+      transcript: [
+        '### MICHIGAN MARRIAGE RETURN — WAYNE COUNTY (RECORD #92305, MARCH 24, 1913)',
+        'Groom: Wm. D. C. Moebs · Res. Detroit, Mich. · Born Michigan · Hotel · Parents Geo. Moebs & Frederika Baumann · One prior marriage',
+        'Bride: Isabella L. Edwards (maiden name Moog [Moag]) · Age 26 · Res. Detroit, Mich. · One prior marriage',
+        'Bride Parents: Andrew Moog [Moag] & Isabelle Jones',
+        'Date, Place & Officiant: March 24, 1913 · Detroit, Michigan · Geo. C. Haas, Clergyman',
+        'Witnesses: Eugene Moebs & Jennie Faer, Detroit, Mich.',
+        'Research Significance: Proves Isabell Edwards (m. 1904, div. 1909) was Mrs. W. D. C. Moebs of Isobelle Moag’s 1930 death notices.'
+      ].join('\n')
+    },
+    maryMoagLeavensMarriage1905: {
+      file: 'sources/andrew-moag-1905-leavens-moag-marriage.jpg',
+      thumb: 'sources/thumbs/andrew-moag-1905-leavens-moag-marriage.jpg',
+      title: 'Mary L. Moag & William H. Leavens Marriage #46534 — Detroit, Wayne Co., Michigan (July 1, 1905)',
+      year: 1905,
+      type: 'vital',
+      citation: 'Michigan Department of Community Health, Marriage Returns, Wayne County (p. 274 / 128, Record #46534, July 1, 1905, Detroit, Ancestry.com).',
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/9093/images/41326_342378-00519',
+      notes: 'Official county clerk marriage return corroborating the June 25, 1905 Detroit Free Press engagement notice for daughter Mary Louise Moag and William H. Leavens, naming parents Andrew Moag and Rachel [E.?] Jones (middle initial uncertain) with witnesses Walter Jones and Margaret Moag, officiated by Rector John McCarroll (Grace Episcopal Church, Detroit in 1905 clergy directory; return states no building). Clerk copy, no family autographs.',
+      transcript: [
+        '### MICHIGAN MARRIAGE RETURN — WAYNE COUNTY (RECORD #46534, JULY 1, 1905)',
+        'Groom: William H. Leavens · Age 35 · White · Res. Detroit, Mich. · Born New York St. · Salesman · No prior marriage',
+        'Groom Parents: John Leavens & Jennette Sills',
+        'Bride: Mary L. Moag · Age 26 · White · Res. Detroit, Mich. · Born Canada · No prior marriage',
+        'Bride Parents: Andrew Moag & Rachel [E.?] Jones (middle initial uncertain)',
+        'Date, Place & Officiant: July 1, 1905 · Detroit, Mich. · John McCarroll, Rector',
+        'Witnesses: Walter Jones & Margaret Moag, Detroit, Mich. (clerk transcript; no autographs)'
+      ].join('\n')
+    },
+    louiseHorsburghBrooksMarriage1882: {
+      file: 'sources/benjamin-jones-wales-1882-louisa-brooks-marriage.jpg',
+      thumb: 'sources/thumbs/benjamin-jones-wales-1882-louisa-brooks-marriage.jpg',
+      title: 'Widow Louise Horsburgh (Parents Benjamin & Phoebe Jones) & Richard O. Brooks Marriage #002782 — Windsor, ON (Feb. 22, 1882)',
+      year: 1882,
+      type: 'vital',
+      citation: 'Archives of Ontario, Registrations of Marriages (MS 932, Reel 39, Schedule B, Essex County, Division of Windsor, p. 146, #002782 / No. 11, Ancestry.com).',
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_39-0659',
+      notes: 'Ontario Schedule B marriage return identifying Hamilton-born widow Louise Horsburgh (age 26, parents Benjamin Jones & Phoebe Jones) marrying Windsor cutter Richard O. Brooks (widower, 28, b. Niagara Co., NY) with witnesses Charles B. Jones and Charlotte Jones of Windsor. Strong evidence of a sister to Rachel Isabella (Jones) Moag and John M. Jones, though it omits Phoebe’s maiden surname (Phillips) and does not by itself establish Detroit residence for the 1940–43 Moag birth declarant Louisa Brooks.',
+      transcript: [
+        '### ONTARIO SCHEDULE B MARRIAGE REGISTER — WINDSOR, ESSEX CO. (#002782, FEB. 22, 1882)',
+        'Groom: Richard O. Brooks · Age 28 · Res. Windsor · Born Niagara Co., N.Y. · Widower · Cutter · Baptist',
+        'Groom Parents: Robert Brooks & Debora Brooks',
+        'Bride: Louise Horsburgh · Age 26 · Res. Windsor · Born Hamilton, Ont. · Widow · Methodist',
+        'Bride Parents: Benjamin Jones & Phoebe Jones (no mother’s maiden surname given)',
+        'Witnesses: Charles B. Jones (Windsor) & Charlotte Jones (Windsor)',
+        'Date, Place & Officiant: Feb. 22, 1882 · Windsor · Rev. W. Smith · By Licence (certified July 15, 1882, Stephen Lusted)',
+        'Scope Caveat: Strong sister match for Rachel Isabella & John M. Jones; cross-border proof tying Windsor family to 1940–43 Detroit declarant Louisa Brooks remains open.'
+      ].join('\n')
+    },
+    peterBiesDirectory1871: {
+      file: 'sources/peter-bies-1871-edwards-directory-ogden.jpg',
+      thumb: 'sources/thumbs/peter-bies-1871-edwards-directory-ogden.jpg',
+      title: 'Peter Bies, Expressman, 5 Ogden Place — Edwards’ Chicago Directory (1871, p. 122)',
+      year: 1871,
+      type: 'vital',
+      citation: 'Edwards’ Fourteenth Annual Directory of the City of Chicago, 1871, p. 122, col. 1 (Archive.org, page n111).',
+      sourceUrl: 'https://archive.org/download/edwardsannualdir141871chic/page/n111.jpg',
+      notes: 'Earliest located Chicago directory entry for expressman Peter Bies — significant because it records the exact same "5 Ogden pl." residence given by Burley & Tyrrell porter John Sturzel on p. 866 of the same volume. Mary Sturzel is not named, no kinship or household grouping is stated, and continuity to 733 Milwaukee Ave. as well as Ida’s parentage remain provisional.',
+      transcript: [
+        '### EDWARDS’ ANNUAL DIRECTORY OF CHICAGO (1871, PAGE 122, COL. 1)',
+        'Entry (2nd line below coal ad): "Bies Peter, expressman, r. 5 Ogden pl."',
+        'Same-Address Comparison (p. 866): "Sturzel John, porter, Burley & Tyrrell, r. 5 Ogden pl." (below Gottlieb Sturzel, 40 Orchard)',
+        'Scope Caveats: Matches expressman trade of later 733 Milwaukee Ave. listings (1880/1885), but Mary is unnamed, no kinship to John Sturzel is proved, and Ida’s parentage remains provisional.'
+      ].join('\n')
+    },
+    johnClancyDirectory1870: {
+      file: 'sources/john-clancy-1870-detroit-directory.pdf',
+      title: 'John Clancy (Stone & Wood Yard, o. 399 Woodbridge W.) & Neighbor George S. Hazard — 1870–71 Detroit Directory (pp. 167, 247 & Key)',
+      year: 1870,
+      type: 'vital',
+      citation: 'Charles F. Clark & Co.’s Detroit City Directory for the Years 1870–71, printed pp. 167 (Clancy), 247 (Hazard), & 15 (Abbreviation Key; Wayback Machine archive of JewishGen KehilaLinks PDF).',
+      sourceUrl: 'https://web.archive.org/web/20260730131012/https://kehilalinks.jewishgen.org/detroit/1870%20Detroit%20Directory.pdf#page=154',
+      notes: 'Three-page lossless directory extract locking John Clancy’s 1870 Ward 9 wood-dealer occupation and Fort Street neighborhood alongside immediate 1870 census neighbor George S. Hazard (lines 4 and 8 of Ward 9 p. 112), while separating the contemporary potashmaker John Clancy at 28 Seventeenth. The abbreviation key confirms "o." denotes old street numbering — verify cross-streets and renumbering before treating the 1872 "511, 513 Woodbridge W." dock listing as a relocation.',
+      transcript: [
+        '### CHARLES F. CLARK & CO.’S DETROIT CITY DIRECTORY (1870–71, PAGES 167, 247 & 15)',
+        'John Clancy (p. 167, col. 1): "Clancy, John, stone and wood yard, o. 399 Woodbridge w., h. s. s. Fort, bet. Thirteenth and Fourteenth."',
+        'Distinct Namesake (p. 167, col. 1): "Clancy, John, potashmaker, h. 28 Seventeenth." (separate household)',
+        'Census Neighbor (p. 247, col. 2): "Hazard, George S., Superintendent Fort street and Elmwood R. R., h. 626 Fort w." (cf. 1870 Ward 9 p. 112 lines 4 & 8)',
+        'Abbreviation Key (p. 15): "o. preceding a number signifies old number." · "s. s. south side."',
+        'Scope Caveat: Strong identification by trade and census neighbor order; neither wife Ann nor exact Fort St. house number is stated.'
+      ].join('\n')
     }
   };
 
@@ -3071,7 +3223,15 @@
           title: '1906 Birth Certificate Resolves Family Birth Order; 1935 Christ the King Marriage',
           text: 'Edwin’s Dec. 2, 1906 birth certificate (#7355) documents him as child #3 with 2 living — accounting for infant sister Dorothy Marie Moag (Jan. 14 – Feb. 18, 1906). Wayne County Marriage Certificate #455826 confirms his May 9, 1935 wedding to Catherine Walsh (noting Illinois birthplace vs. Iowa on 1940/1950 censuses) officiated by Rev. F. J. Delaney. Daughter Maureen "Mo" Moag (d. July 11, 2016) taught in Livonia Public Schools for 40 years.',
           confidence: 'verified'
+        },
+        {
+          title: 'Oct. 1943 Detroit Notarization of Aunt Mary Louise & Aunt Margaret’s Delayed Births',
+          text: 'Ontario delayed birth declaration #901596 for paternal aunt Mary Louise Moag (sworn in Detroit in Oct. 1943 by great-aunt Louisa Brooks; filed May 2, 1944) carries Wayne County Circuit Court Notarial Acknowledgment No. B 224028 (Oct. 30, 1943) explicitly certifying Notary Public "EDWIN S. MOAG," with his handwritten signature "Ed S. Moag" (commission expiring Jan. 26, 1946) visible on the lifted second frame. A companion Oct. 6, 1943 Detroit declaration for paternal aunt Margaret Moag (#901699, same Jan. 1946 expiry and May 2, 1944 stamp) shows closely matching notarial handwriting (strong comparison, though without a printed clerk expansion). The notary attests execution only, not the birth facts or authorship.',
+          confidence: 'verified'
         }
+      ],
+      nextLookups: [
+        'Inspect NARA Chicago U.S. District Court (Detroit) Civil Action 15597 (King v. Chrysler Corp., Mar. 14, 1957; docket series 7489318, case files 587749 / 7479853) for possible signed federal pleadings by Edwin S. Moag.'
       ],
       documents: [
         doc('edwinMoagBirth1906'),
@@ -3083,6 +3243,7 @@
         doc('edwinMoagMarriage1935'),
         doc('edwinMoagCensus1940'),
         doc('edwinMoagDraft1940'),
+        doc('maryLouiseMoagDelayedBirth1943'),
         doc('maryClancyObit1954'),
         doc('edwinMoagCatherineObit1960'),
         doc('edwinMoagObit1994')
@@ -3098,9 +3259,12 @@
         { label: 'Detroit Free Press — Marriage License: Edwin S. Moag & Catherine Walsh (May 10, 1935, p. 26)', url: 'https://www.newspapers.com/image/97829214/' },
         { label: 'The Detroit News — Marriage Licenses: Ed. Moag & Catherine Walsh (May 10, 1935, p. 41)', url: 'https://www.newspapers.com/image/1379307000/' },
         { label: '1940 U.S. Federal Census — Edwin & Catherine Moag, 12265 Washburn (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/mi/wayne-county/ed/84-1000/m-t0627-01870-00013.jpg' },
+        { label: 'Ontario Delayed Birth #901596 — Mary Louise Moag, Notarized by Edwin S. Moag (Oct. 1943, Cert. B 224028)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS933_7-0871' },
+        { label: 'Ontario Delayed Birth #901699 — Margaret Moag, Probable Second Notarial Signature (Oct. 6, 1943)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS933_8-1735' },
         { label: '1950 U.S. Federal Census — Edwin S. & Catherine B. Moag, 16840 Littlefield (NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Michigan/43290879-Michigan-182437/43290879-Michigan-182437-0019.jpg' },
         { label: 'U.S. WWII Draft Registration Card — Edwin Stewart Moag (1940, Detroit)', url: 'https://www.ancestry.com/' },
         { label: 'Detroit Free Press — Mother Mary Ann Moag Obituary (Sept. 13, 1954, p. 32)', url: 'https://www.newspapers.com/image/98298987/?article=d8fc0b83-ad33-4dad-bad6-b31b6f39aa3c' },
+        { label: 'NARA Chicago Finding Aid — U.S. Courts Detroit (King v. Chrysler Civil Action 15597 Locator)', url: 'https://www.archives.gov/chicago/finding-aids/courts/us-courts-detroit.html' },
         { label: 'The Detroit News — Catherine Moag Death Notice (Mar. 23, 1960, p. 7-D)', url: 'https://www.newspapers.com/image/1409443182/' },
         { label: 'Detroit Free Press — Edwin S. Moag Death Notice (Mar. 23, 1994, p. 2B)', url: 'https://www.newspapers.com/image/97751152/' },
         { label: 'CaseMine — King v. Chrysler Corporation (E.D. Mich. 1957)', url: 'https://www.casemine.com/' }
@@ -3196,6 +3360,11 @@
         'Stewart married Mary Clancy in Detroit on July 12, 1899. Michigan vital records from 1906 pinpoint both his career shift from pattern maker (Jan. 1906) to U.S. letter carrier (Dec. 1906) and his family’s brief loss of infant daughter Dorothy Marie Moag (Jan. 14 – Feb. 18, 1906). His death certificate records birth in Hamilton on December 11, 1871 and death at Grace Hospital on September 11, 1926.',
       tidbits: [
         {
+          title: 'Original Dec. 11, 1871 Hamilton, Ontario Civil Birth Registers (#002531 & #480)',
+          text: 'Two parallel Ontario civil birth registers for City of Hamilton, Wentworth County (#002531 and shorter return #480, both registered Dec. 28, 1871 by Registrar Thos. Beasley; accoucheur D. Mackintosh) record Stewart born Dec. 11, 1871 to cabinet maker Andrew Moag (named as informant; uniform clerk script precludes autograph attribution) and Rachel Isabella Jones ("Rachel I. Jones" in #480) — confirming Hamilton at the source and resolving the Jan. 1906 "Smiths Falls" overwrite on daughter Dorothy Marie’s birth certificate.',
+          confidence: 'verified'
+        },
+        {
           title: 'Missing Child Mystery Solved: Infant Daughter Dorothy Marie Moag (Jan.–Feb. 1906)',
           text: 'Michigan Birth Certificate #291 (Jan. 14, 1906) and Death Certificate #742 (Feb. 18, 1906) at 101 Leicester Court identify Stewart and Mary’s previously unknown second child, Dorothy Marie Moag, who died at 1 month 4 days ("Inanition due to Congenital mal development blue baby," buried Mt. Elliott). Notably, Dorothy’s birth certificate overwrites Stewart’s birthplace as "Smiths Falls Canada" (his father’s Lanark Co. hometown), while Edwin’s Dec. 2, 1906 birth certificate (#7355, child 3 / 2 living) reverts to Hamilton, Ontario — fully explaining the 1910 census "3 born, 2 living" count.',
           confidence: 'verified'
@@ -3225,6 +3394,7 @@
         'Query NARA St. Louis (Post Office Department OPFs 1919–1951 / CSC 1883–1950) for a possible postal personnel file or appointment affidavit, and inspect DPL Burton BHC 1593 (Mt. Elliott interments) for Dorothy Marie’s Feb. 20, 1906 burial.'
       ],
       documents: [
+        doc('stewartMoagBirth1871'),
         doc('andrewMoagOwenSound1881'),
         doc('moagClancyMarriage1899'),
         doc('johnMoagBirth1900'),
@@ -3241,6 +3411,8 @@
         doc('maryClancyObit1954')
       ],
       sources: [
+        { label: 'Ontario Birth Register #002531 — Stewart Moag (Dec. 11, 1871, City of Hamilton, Wentworth Co.)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS929_4-0158' },
+        { label: 'Ontario Parallel Birth Register #480 — Stewart Moag (Dec. 11, 1871, City of Hamilton)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS940_10-0945' },
         { label: '1881 Census of Canada — Owen Sound, Grey North, Ontario', url: 'https://www.ancestry.com/' },
         { label: 'Michigan Marriage Return — Stewart Moag & Mary Clancy (July 12, 1899, Detroit)', url: 'https://www.ancestry.com/' },
         { label: 'Detroit Public Library BHC 1286 — St. Vincent Parish Reel Index (p. 56, Reel 78)', url: 'https://d2qp1eesgvzzix.cloudfront.net/uploads/forms/Index-of-Roman-Catholic-Church-Records-from-Archdiocese-of-Detroit.pdf#page=50' },
@@ -3358,8 +3530,8 @@
           confidence: 'verified'
         },
         {
-          title: '1906 Weber-Hofmann Co. Presidency & 1912–15 Plumbers’ Trade Journal Reports',
-          text: 'The 1906 Lakeside Directory (pp. 2405–2406) identifies Joseph B. Weber (residing at 849 Burling, matching 1902) as president of Weber-Hofmann Co., plumbers at 1410 N. Clark with secretary Fred F. Hofmann (renumbered 2841 N. Clark in 1909; by 1911 Henry H. Diedesch and Wm. Blome ran Weber-Hofmann while Joseph operated separately at 4753 Evanston Ave.; keep Jacob G. Weber Co. distinct). Two address-verified Plumbers’ Trade Journal items capture his personality and regional contracting: on Oct. 15, 1912 (p. 589), the journal teased that "Jos. B. Weber, 4753 Evanston avenue" returned from a Northern Wisconsin hunting and fishing trip with forty ducks, a ten-pound "musky," a "crop of alfalfa" on his face, and tall tales of dodging the game warden (trade-press banter; the portrait printed beneath the item depicts salesman H. Vollum, NOT Weber); on Feb. 1, 1915 (p. 163), it reported "Jos. B. Weber, 4834 Broadway" returning from northern Wisconsin (~300 miles from Chicago) with a $2,500 plumbing contract on a Chicago client’s residence near Pennington, Wis. (no client named; the neighboring Jan. 9 Chicago Master Plumbers’ Association banquet photo does not establish his attendance).',
+          title: '1887–1906 Directory Continuity (341 N. Franklin -> 849 Burling -> Weber-Hofmann Co.) & 1912–15 Trade Journal Reports',
+          text: 'Chicago Lakeside Directories trace Joseph’s plumbing career from 1887 (p. 1614: "Webber Joseph, plumber" sharing 341 N. Franklin with carpenter M. S. and plumber Harry Webber; no kinship stated on line) and 1900 (p. 1970: "Joseph Weber, plumber, 849 Burling," matching the 1900 census & 1902 listing) to 1906 (pp. 2405–2406), identifying Joseph B. Weber (home 849 Burling) as president of Weber-Hofmann Co., plumbers at 1410 N. Clark with secretary Fred F. Hofmann (renumbered 2841 N. Clark in 1909; by 1911 Henry H. Diedesch and Wm. Blome ran Weber-Hofmann while Joseph operated separately at 4753 Evanston Ave.; keep Jacob G. Weber Co. distinct). Two address-verified Plumbers’ Trade Journal items capture his personality and regional contracting: on Oct. 15, 1912 (p. 589), the journal teased that "Jos. B. Weber, 4753 Evanston avenue" returned from a Northern Wisconsin hunting and fishing trip with forty ducks, a ten-pound "musky," a "crop of alfalfa" on his face, and tall tales of dodging the game warden (trade-press banter; the portrait printed beneath the item depicts salesman H. Vollum, NOT Weber); on Feb. 1, 1915 (p. 163), it reported "Jos. B. Weber, 4834 Broadway" returning from northern Wisconsin (~300 miles from Chicago) with a $2,500 plumbing contract on a Chicago client’s residence near Pennington, Wis. (no client named; the neighboring Jan. 9 Chicago Master Plumbers’ Association banquet photo does not establish his attendance).',
           confidence: 'verified'
         },
         {
@@ -3401,6 +3573,8 @@
         doc('josephWeberDirectory1943')
       ],
       sources: [
+        { label: 'Lakeside Annual Directory of Chicago (1887, p. 1614 — M. S., Joseph & Harry Webber at 341 N. Franklin, Google Books)', url: 'https://books.google.com/books?id=VB9WoDuBaKAC&pg=PA1614&vq=Webber+Mathias' },
+        { label: 'Lakeside Annual Directory of Chicago (1900, p. 1970 — Joseph Weber, plumber, 849 Burling, Newberry)', url: 'https://collections.newberry.org/asset-management/2KXJ8Z8MIXJC8' },
         { label: 'Lakeside Annual Directory of Chicago (1906, p. 2405 — Weber-Hofmann Co., 1410 N. Clark, Google Books)', url: 'https://books.google.com/books?id=LvWS04kgczcC&pg=PA2405&vq=Hofmann+Co' },
         { label: 'Lakeside Annual Directory of Chicago (1906, p. 2406 — Joseph B. Weber, pres., 849 Burling, Google Books)', url: 'https://books.google.com/books?id=LvWS04kgczcC&pg=PA2406&vq=Joseph+B+pres' },
         { label: 'Chicago Street Renumbering Table (1909, p. 26 — 1410 to 2841 N. Clark, Northwestern Homicide Project)', url: 'https://homicide.northwestern.edu/docs_hc/renumbering/Chicago-Street-Renumbering-1909-Citywide-House-Numbers.pdf#page=30' },
@@ -3487,15 +3661,20 @@
           confidence: 'verified'
         },
         {
-          title: '1861–1871 Montague Childhood, 1905 Detroit Society Notice & 1916 Death Listings',
-          text: 'The 1861 Montague census shows Irish-born children Mary (14), James (12), and Andrew (10) followed by younger brothers Stuart Jr. (8) and John (6) born in Upper Canada — bracketing the Moag family’s Ireland-to-Ontario migration to c. 1851–53. In Detroit, the June 25, 1905 Detroit Free Press (p. 28) recorded "Mr. and Mrs. Andrew Moag" announcing daughter Miss Mary Louise’s engagement to William H. Leavens (matching Mrs. W. H. Leavens in Isobelle’s 1930 notices); the March 28, 1916 Detroit Evening Times (p. 11) independently confirmed Andrew’s death at 188 Owen (age 65, lobar pneumonia).',
+          title: '1861–1871 Montague Childhood, Ontario Births (Hamilton -> Paisley -> Owen Sound) & 1916 Death Listings',
+          text: 'The 1861 Montague census shows Irish-born children Mary (14), James (12), and Andrew (10) followed by younger brothers Stuart Jr. (8) and John (6) born in Upper Canada — bracketing the Moag family’s Ireland-to-Ontario migration to c. 1851–53. Ontario civil birth registers and 1940–43 delayed declarations by maternal aunt Louisa Brooks track Andrew and Rachel Isabella’s family across Ontario: Stewart (b. Dec. 11, 1871 Hamilton, #002531 & #480, informant cabinet maker Andrew Moag), Benjamin F. (b. June 23, 1875 Paisley, delayed #901674; m. Etta B. Hunter Mar. 8, 1905 Smiths Falls #011803), Mary / Mary Louise (contemporaneous June 22, 1877 Paisley birth #002518 [indexed R S Jones] kept strictly separate from May 4, 1879 delayed declaration #901596 notarized by grandson Edwin S. Moag; m. William H. Leavens July 1, 1905 Detroit #46534, witnesses Walter Jones & Margaret Moag), Margaret (b. July 15, 1881 Owen Sound, delayed #901699), Isabella (b. July 31, 1883 Owen Sound #009540, father Andrew Moag mechanic), and John (b. Apr. 3, 1886 Owen Sound #010249, father cabinet maker; later Dr. J. A. Moag — distinct from Detroit-born grandson John Andrew Moag, 1900–1937). The March 28, 1916 Detroit Evening Times (p. 11) independently confirmed Andrew’s death at 188 Owen (age 65, lobar pneumonia).',
+          confidence: 'verified'
+        },
+        {
+          title: '1904 Edwards Mystery Solved: Daughter Isabella Married Robert Edwards (1904), Divorced (1909) & Wed Wm. D. C. Moebs (1913)',
+          text: 'Civil vital records completely solve why the Aug. 10, 1904 Detroit News announcement of daughter "Isabell P." marrying "Robert E. Edwards" left no Edwards surname in Isobelle’s 1930 notices: Windsor Schedule B marriage #007508 (July 21, 1904, D. H. Hind) confirms Isabel L. Moag (19, b. Ontario, parents Andrew Moag & Isabel Jones) wed Detroit barber Robt [T.?] Edwards (22, b. Ohio); two Michigan divorce returns follow — #32569 (Wayne Circuit, filed Feb. 7, 1908, citing Sandwich, withdrawn Oct. 24, 1908; allegations not findings) and #33830 (filed Oct. 27, 1908, citing Windsor, uncontested absolute divorce granted Jan. 5, 1909); and Detroit marriage #92305 (Mar. 24, 1913, Geo. C. Haas) records "Isabella L. Edwards" (maiden name Moog [Moag], one prior marriage, parents Andrew Moag & Isabelle Jones) marrying Wm. D. C. Moebs — directly matching "Mrs. W. D. C. Moebs" in 1930 (retain initial differences and age discrepancies vs. her July 31, 1883 Owen Sound birth #009540).',
           confidence: 'verified'
         }
       ],
       chartNotes:
-        'Unresolved 1904 lead: The Detroit News (Aug. 10, 1904, p. 8) printed an announcement by "Mr. and Mrs. Andrew Moag" of daughter Isabell P.’s July 21, 1904 marriage to Robert E. Edwards, but no Edwards surname appears among Isobelle’s seven children in her Aug. 27, 1930 Detroit Free Press and Detroit News notices; check the July 21, 1904 civil marriage return before assigning parentage or a later remarriage. Naturalization lead: the 1920 Census Instructions to Enumerators (p. 29, ¶¶129 & 132) explain son Stewart’s 1920 Detroit col. 14–15 notation ("Na" / "fathers Papers") as derivative citizenship through a parent naturalized before age 21 — making Andrew’s final papers (~1885–92) the primary search target across DPL Burton BHC 1257 (Detroit Recorder’s Court naturalizations 1854–1906 & MS/Detroit Recorders Court declarations 1860–1906), Wayne Co. RG 85-36, and NARA Chicago RG 21 (registers 71962661/18215980 & applications 71962684/1151178; neither the census line nor instructions names Andrew directly).',
+        'Keep the contemporaneous June 22, 1877 Paisley birth entry #002518 (Mary Moag, indexed R S Jones) strictly separate from the May 4, 1879 delayed declaration #901596 for Mary Louise Moag until Paisley parish/burial checks or a clearer 1881 census scan resolve whether one or two children existed. Collateral lead: Arnprior birth #039411 (Dec. 29, 1905 [indexed 1906], Renfrew Co.) records Gertrude Isabel Moag to merchant Benjamin Frederick Moag & Henrietta Isabella Hunter (neither grandparent named). Naturalization lead: the 1920 Census Instructions to Enumerators (p. 29, ¶¶129 & 132) explain son Stewart’s 1920 Detroit col. 14–15 notation ("Na" / "fathers Papers") as derivative citizenship through a parent naturalized before age 21 — making Andrew’s final papers (~1885–92) the primary search target across DPL Burton BHC 1257 (Detroit Recorder’s Court naturalizations 1854–1906 & MS/Detroit Recorders Court declarations 1860–1906), Wayne Co. RG 85-36, and NARA Chicago RG 21 (registers 71962661/18215980 & applications 71962684/1151178; neither the census line nor instructions names Andrew directly).',
       nextLookups: [
-        'Inspect the July 21, 1904 civil marriage return for Isabell P. Moag and Robert E. Edwards (Detroit News, Aug. 10, 1904, p. 8) to verify parental names and test any link to the seven children named in 1930.',
+        'Search Paisley, Bruce Co. baptism/burial registers (1877–80) and obtain a clearer scan of the 1881 Owen Sound census household to reconcile the June 22, 1877 birth (#002518) vs. May 4, 1879 delayed birth (#901596) for Mary / Mary Louise Moag; check Grace Episcopal Church (Detroit; Rector John McCarroll, 1905 Clerical Directory pp. 188, 364) for the July 1, 1905 Leavens–Moag register.',
         'Search Andrew Moag’s naturalization (~1885–92) in DPL Burton BHC 1257 (Detroit Recorder’s Court 1854–1906) / MS/Detroit Recorders Court (declarations 1860–1906), Wayne Co. RG 85-36, and NARA Chicago RG 21 to test son Stewart’s 1920 "fathers Papers" entry.'
       ],
       dnaLinks: ['dna-ulster', 'dna-scotland'],
@@ -3503,21 +3682,42 @@
         doc('stuartMoagCensus1861'),
         doc('stewartMoagLanark1871'),
         doc('andrewMoagMarriage1871'),
+        doc('stewartMoagBirth1871'),
         doc('andrewMoagOwenSound1881'),
         doc('moagClancyMarriage1899'),
+        doc('isabelMoagEdwardsMarriage1904'),
+        doc('maryMoagLeavensMarriage1905'),
+        doc('isabellaEdwardsMoebsMarriage1913'),
         doc('andrewMoagDeath1916'),
         doc('andrewMoagNotice1916'),
         doc('andrewMoagDeathList1916'),
         doc('stewartMoagDeath1926'),
-        doc('isobelleMoagDeath1930')
+        doc('isobelleMoagDeath1930'),
+        doc('maryLouiseMoagDelayedBirth1943')
       ],
       sources: [
         { label: '1861 Census of Canada West — Montague, Lanark Co., ON (Stuart, Margaret & Andrew Moag, LAC)', url: 'https://data2.collectionscanada.gc.ca/1861/jpg/4391940_00504.jpg' },
         { label: '1871 Census of Canada — Montague, Lanark South, ON (Stewart & Andrew Moag)', url: 'https://www.ancestry.com/' },
         { label: 'Ontario Marriage Register — Andrew Moag & Rachel Isabella Jones (Aug. 22, 1871, Hamilton)', url: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_4-0512' },
+        { label: 'Ontario Birth Register #002531 — Son Stewart Moag (Dec. 11, 1871, Hamilton; parallel #480)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS929_4-0158' },
+        { label: 'Ontario Parallel Birth Register #480 — Son Stewart Moag (Dec. 11, 1871, Hamilton)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS940_10-0945' },
+        { label: 'Ontario Delayed Birth #901674 — Son Benjamin Moag (June 23, 1875, Paisley; Louisa Brooks, Apr. 3, 1940)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS933_4-0840' },
+        { label: 'Ontario Birth Register #002518 — Mary Moag (June 22, 1877, Paisley; indexed R S Jones)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS929_27-0390' },
+        { label: 'Ontario Delayed Birth #901596 — Mary Louise Moag (May 4, 1879, Paisley; Louisa Brooks & Notary Edwin S. Moag, Oct. 1943)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS933_7-0871' },
         { label: '1881 Census of Canada — Owen Sound, Grey North, ON (Andrew & Isabella Moag)', url: 'https://www.ancestry.com/' },
-        { label: 'The Detroit News — Moag & Edwards Marriage Notice (Aug. 10, 1904, p. 8, Unresolved Lead)', url: 'https://www.newspapers.com/image/1377941353/' },
+        { label: 'Ontario Delayed Birth #901699 — Daughter Margaret Moag (July 15, 1881, Owen Sound; Louisa Brooks, Oct. 6, 1943)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS933_8-1735' },
+        { label: 'Ontario Birth Register #009540 — Daughter Isabella Moag (July 31, 1883, Owen Sound)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS929_59-0156' },
+        { label: 'Ontario Birth Register #010249 — Son John Moag (Apr. 3, 1886, Owen Sound)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS929_76-0105' },
+        { label: 'Ontario Marriage Register #007508 — Daughter Isabel L. Moag & Robt [T.?] Edwards (July 21, 1904, Windsor)', url: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_113-1304' },
+        { label: 'The Detroit News — Moag & Edwards Marriage Notice (Aug. 10, 1904, p. 8)', url: 'https://www.newspapers.com/image/1377941353/' },
+        { label: 'Ontario Marriage Register #011803 — Son Benjamin F. Moag & Etta B. Hunter (Mar. 8, 1905, Smiths Falls)', url: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_118-0860' },
         { label: 'Detroit Free Press — Daughter Mary Louise Moag & William H. Leavens Engagement (June 25, 1905, p. 28)', url: 'https://www.newspapers.com/image/1048668242/' },
+        { label: 'Michigan Marriage Return #46534 — Daughter Mary L. Moag & William H. Leavens (July 1, 1905, Detroit)', url: 'https://www.ancestry.com/imageviewer/collections/9093/images/41326_342378-00519' },
+        { label: 'American Church Clergy (1905, pp. 188 & 364 — Rector John McCarroll, Grace Episcopal, Detroit Locator)', url: 'https://www.episcopalarchives.org/files/clerical-directories/1905_Clerical_Directory.pdf#page=184' },
+        { label: 'Collateral Lead: Ontario Birth Register #039411 — Gertrude Isabel Moag (Dec. 29, 1905 [indexed 1906], Arnprior)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS929_181-0887' },
+        { label: 'Michigan Divorce Return #32569 — Isabella & Robert L. Edwards (Wayne Circuit, 1908 Withdrawn Lead)', url: 'https://www.ancestry.com/imageviewer/collections/9092/images/41327_335104-00078' },
+        { label: 'Michigan Divorce Return #33830 — Isabelle Moag Edwards & Robert Edwards (Divorce Granted Jan. 5, 1909 Lead)', url: 'https://www.ancestry.com/imageviewer/collections/9092/images/41327_335104-00453' },
+        { label: 'Michigan Marriage Return #92305 — Daughter Isabella L. Edwards (née Moag) & Wm. D. C. Moebs (Mar. 24, 1913, Detroit)', url: 'https://www.ancestry.com/imageviewer/collections/9093/images/41326_342302-00248' },
         { label: 'Michigan Certificate of Death — Andrew Moag (Mar. 22, 1916, Detroit)', url: 'https://www.ancestry.com/' },
         { label: 'The Detroit News — Death Notice (Mar. 23, 1916, p. 27)', url: 'https://www.newspapers.com/image/1378321874/' },
         { label: 'The Detroit News Tribune — The Death List (Mar. 26, 1916, p. 17)', url: 'https://www.newspapers.com/image/1378322456/' },
@@ -3530,7 +3730,8 @@
     {
       id: 'isobelle-jones-moag',
       nextLookups: [
-        "Compare 1852–53 baptisms in Hamilton and Brantford for a daughter of Benjamin Jones and Phoebe. Check the parents’ residence on the entry."
+        "Compare 1852–53 baptisms in Hamilton and Brantford for a daughter of Benjamin Jones and Phoebe. Check the parents’ residence on the entry.",
+        "Check 1940–43 Detroit directories, 1940 census, or Detroit–Windsor border crossings to test whether Windsor resident Sarah Louise (Jones) Horsburgh Brooks (d. Sept. 6, 1946) was the Detroit declarant Louisa J. Brooks on the 1940–43 Moag birth statements, and check Paisley 1877–80 parish records to reconcile Mary’s 1877 (#002518) vs. 1879 (#901596) dates."
       ],
       name: 'Isobelle Rachel (Jones) Moag',
       maidenName: 'Jones',
@@ -3552,33 +3753,70 @@
           confidence: 'conflict'
         },
         {
-          title: '1905 Leavens Engagement & Seven Children Named in 1930 Detroit Obituaries',
-          text: 'Five younger Moags follow Andrew and Isabella in the 1881 Owen Sound schedule. On June 25, 1905, the Detroit Free Press (p. 28) recorded "Mr. and Mrs. Andrew Moag" announcing daughter Miss Mary Louise’s engagement to William H. Leavens, and both Aug. 27, 1930 death notices (Detroit Free Press p. 22 & The Detroit News p. 34, 13398 Terry Ave.) name her surviving and deceased children: Doctor J. A., Benjamin F., Miss Margaret, Mrs. W. H. Leavens, Mrs. W. D. C. Moebs, the late Stewart, and Mrs. R. S. Hutton.',
+          title: 'Seven Children Documented Across Ontario & Detroit (Solving the 1904 Edwards -> 1913 Moebs Link)',
+          text: 'Ontario civil births and 1940–43 delayed declarations by maternal aunt Louisa Brooks corroborate all children named in Isobelle’s Aug. 27, 1930 notices (13398 Terry Ave.): Stewart (Dec. 11, 1871 Hamilton #002531/#480), Benjamin F. (June 23, 1875 Paisley #901674; m. Etta B. Hunter Mar. 8, 1905 Smiths Falls #011803), Mary / Mary Louise (June 22, 1877 Paisley #002518 kept distinct from May 4, 1879 delayed #901596 notarized by grandson Edwin S. Moag; m. William H. Leavens July 1, 1905 Detroit #46534, witnesses Walter Jones & Margaret Moag), Margaret (July 15, 1881 Owen Sound #901699), Isabella (July 31, 1883 Owen Sound #009540), and John (Apr. 3, 1886 Owen Sound #010249; Dr. J. A. Moag). Civil records also resolve the Aug. 10, 1904 Edwards announcement: daughter Isabel L. Moag wed barber Robt [T.?] Edwards in Windsor on July 21, 1904 (#007508), divorced him on Jan. 5, 1909 (#33830, after withdrawing #32569), and married Wm. D. C. Moebs in Detroit on Mar. 24, 1913 (#92305, maiden name Moag, parents Andrew Moag & Isabelle Jones) — directly matching Mrs. W. D. C. Moebs in 1930.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Sister Louisa Brooks — 1882 Windsor Remarriage (#002782) & 1940–43 Birth Declarations',
+          text: 'Maternal aunt Louisa J. Brooks of Detroit signed three retrospective Ontario birth declarations (1940 for Benjamin #901674; Oct. 1943 for Mary Louise #901596 & Margaret #901699) attesting she assisted her sister Rachael Isabelle Jones in Paisley and Owen Sound. Windsor marriage #002782 (Feb. 22, 1882) documents Hamilton-born widow Louise Horsburgh (26, parents Benjamin Jones & Phoebe Jones; witnesses Charles B. & Charlotte Jones) marrying cutter Richard O. Brooks (28, NY) — strongly matching Isobelle’s 1871 wedding witness Louisa Jones, though cross-border proof tying Windsor’s Sarah Louise Brooks (d. Sept. 6, 1946 Windsor, 3 children in Detroit) directly to the 1940–43 Detroit declarant remains open.',
           confidence: 'verified'
         }
       ],
       chartNotes:
-        'Unresolved 1904 lead: The Detroit News (Aug. 10, 1904, p. 8) printed a notice by "Mr. and Mrs. Andrew Moag" announcing daughter Isabell P.’s July 21, 1904 marriage to Robert E. Edwards, but no Edwards appears in Isobelle’s Aug. 27, 1930 notices; verify parents on the 1904 civil marriage return before linking.',
+        'Keep the contemporaneous June 22, 1877 Paisley birth entry #002518 (Mary Moag, indexed R S Jones) strictly separate from the May 4, 1879 delayed declaration #901596 for Mary Louise Moag, and retain daughter Isabella’s age discrepancies (19 in July 1904 and 26 in Mar. 1913 vs. July 31, 1883 birth #009540). Collateral Windsor/Detroit Brooks leads (do not merge without a cross-border address bridge): 1891 (indexed Brookes; Sarah 36, both parents born Wales) & 1901 (Sarah L b. Feb. 21?, 1854; Ethel, Charles R., Russell A., Florence L. [corrected from Thomas]) Windsor censuses; marriages of Charles R. Brooks (1912 Detroit #88833, Louisa Jones), Russel A. Brooks (1913 Windsor #004338, Louise Jones), Ethel Olive Brooks (1914 Windsor #010508, Sarah L. Jones), and Florence Louise Brooks (1915 Walkerville #004099, Sarah Louise Jones); Sept. 7, 1946 Windsor Star obituary (p. 5, 72 yrs in Windsor, 3 children in Detroit, no Moag mention); and Sept. 6, 1946 Ontario death #026882 (30 Ellis Ave. E., Sarah Louise Brooks, b. Feb. 23, 1854 Hamilton, signed by daughter Florence L. Totten — gives mother Phoebe Phillips [Wales] but enters father "Phillip Jones," conflicting with Benjamin Jones in 1882).',
       dnaLinks: ['dna-wales'],
       documents: [
         doc('benjaminJonesCensus1871'),
         doc('andrewMoagMarriage1871'),
+        doc('stewartMoagBirth1871'),
         doc('andrewMoagOwenSound1881'),
+        doc('louiseHorsburghBrooksMarriage1882'),
+        doc('isabelMoagEdwardsMarriage1904'),
+        doc('maryMoagLeavensMarriage1905'),
+        doc('isabellaEdwardsMoebsMarriage1913'),
         doc('stewartMoagDeath1926'),
         doc('isobelleMoagDeath1930'),
         doc('isobelleMoagObit1930'),
-        doc('isobelleMoagVitals1930')
+        doc('isobelleMoagVitals1930'),
+        doc('maryLouiseMoagDelayedBirth1943')
       ],
       sources: [
         { label: 'Ontario Marriage Register — Andrew Moag & Rachel Isabella Jones (Aug. 22, 1871, Hamilton)', url: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_4-0512' },
+        { label: 'Ontario Birth Register #002531 — Son Stewart Moag (Dec. 11, 1871, Hamilton; parallel #480)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS929_4-0158' },
+        { label: 'Ontario Parallel Birth Register #480 — Son Stewart Moag (Dec. 11, 1871, Hamilton)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS940_10-0945' },
+        { label: 'Ontario Delayed Birth #901674 — Son Benjamin Moag (June 23, 1875, Paisley; Louisa Brooks, Apr. 3, 1940)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS933_4-0840' },
+        { label: 'Ontario Birth Register #002518 — Mary Moag (June 22, 1877, Paisley; indexed R S Jones)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS929_27-0390' },
+        { label: 'Ontario Delayed Birth #901596 — Mary Louise Moag (May 4, 1879, Paisley; Louisa Brooks & Notary Edwin S. Moag, Oct. 1943)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS933_7-0871' },
         { label: '1871 Census of Canada — St. Lawrence Ward, Hamilton, ON (Benjamin & Isabella Jones)', url: 'https://www.ancestry.com/' },
         { label: '1881 Census of Canada — Owen Sound, Grey North, ON (Andrew & Isabella Moag)', url: 'https://www.ancestry.com/' },
-        { label: 'The Detroit News — Moag & Edwards Marriage Notice (Aug. 10, 1904, p. 8, Unresolved Lead)', url: 'https://www.newspapers.com/image/1377941353/' },
+        { label: 'Ontario Delayed Birth #901699 — Daughter Margaret Moag (July 15, 1881, Owen Sound; Louisa Brooks, Oct. 6, 1943)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS933_8-1735' },
+        { label: 'Ontario Marriage Register #002782 — Sister Louise Horsburgh & Richard O. Brooks (Feb. 22, 1882, Windsor)', url: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_39-0659' },
+        { label: 'Ontario Birth Register #009540 — Daughter Isabella Moag (July 31, 1883, Owen Sound)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS929_59-0156' },
+        { label: 'Ontario Birth Register #010249 — Son John Moag (Apr. 3, 1886, Owen Sound)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS929_76-0105' },
+        { label: 'Collateral Lead: 1891 Census of Canada — Richard & Sarah Brookes [Brooks] Household (Windsor, LAC)', url: 'https://data2.collectionscanada.gc.ca/1891/jpg/30953_148137-00292.jpg' },
+        { label: 'Collateral Lead: 1901 Census of Canada — Richard & Sarah L. Brooks Household, p. 4 (Windsor, LAC)', url: 'https://data2.collectionscanada.ca/1901/z/z002/jpg/z000060710.jpg' },
+        { label: 'Collateral Lead: 1901 Census of Canada — Brooks Household Continuation, Russell A. & Florence L., p. 5 (Windsor, LAC)', url: 'https://data2.collectionscanada.ca/1901/z/z002/jpg/z000060711.jpg' },
+        { label: 'Ontario Marriage Register #007508 — Daughter Isabel L. Moag & Robt [T.?] Edwards (July 21, 1904, Windsor)', url: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_113-1304' },
+        { label: 'The Detroit News — Moag & Edwards Marriage Notice (Aug. 10, 1904, p. 8)', url: 'https://www.newspapers.com/image/1377941353/' },
+        { label: 'Ontario Marriage Register #011803 — Son Benjamin F. Moag & Etta B. Hunter (Mar. 8, 1905, Smiths Falls)', url: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_118-0860' },
         { label: 'Detroit Free Press — Daughter Mary Louise Moag & William H. Leavens Engagement (June 25, 1905, p. 28)', url: 'https://www.newspapers.com/image/1048668242/' },
+        { label: 'Michigan Marriage Return #46534 — Daughter Mary L. Moag & William H. Leavens (July 1, 1905, Detroit)', url: 'https://www.ancestry.com/imageviewer/collections/9093/images/41326_342378-00519' },
+        { label: 'American Church Clergy (1905, pp. 188 & 364 — Rector John McCarroll, Grace Episcopal, Detroit Locator)', url: 'https://www.episcopalarchives.org/files/clerical-directories/1905_Clerical_Directory.pdf#page=184' },
+        { label: 'Collateral Lead: Ontario Birth Register #039411 — Gertrude Isabel Moag (Dec. 29, 1905 [indexed 1906], Arnprior)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS929_181-0887' },
+        { label: 'Michigan Divorce Return #32569 — Isabella & Robert L. Edwards (Wayne Circuit, 1908 Withdrawn Lead)', url: 'https://www.ancestry.com/imageviewer/collections/9092/images/41327_335104-00078' },
+        { label: 'Michigan Divorce Return #33830 — Isabelle Moag Edwards & Robert Edwards (Divorce Granted Jan. 5, 1909 Lead)', url: 'https://www.ancestry.com/imageviewer/collections/9092/images/41327_335104-00453' },
+        { label: 'Collateral Lead: Michigan Marriage Return #88833 — Charles R. Brooks (Oct. 10, 1912, Detroit; Parents Richard O. & Louisa Jones)', url: 'https://www.ancestry.com/imageviewer/collections/9093/images/41326_342374-00492' },
+        { label: 'Collateral Lead: Ontario Marriage Register #004338 — Russel A. Brooks & May Scott (Jan. 1, 1913, Windsor; Mother Louise Jones)', url: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_252-0639' },
+        { label: 'Michigan Marriage Return #92305 — Daughter Isabella L. Edwards (née Moag) & Wm. D. C. Moebs (Mar. 24, 1913, Detroit)', url: 'https://www.ancestry.com/imageviewer/collections/9093/images/41326_342302-00248' },
+        { label: 'Collateral Lead: Ontario Marriage Register #010508 — Ethel Olive Brooks & Wm. H. McLellan (Apr. 9, 1914, Windsor)', url: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_306-0906' },
+        { label: 'Collateral Lead: Ontario Marriage Register #004099 — Florence Louise Brooks & O. Raymond Totten (Jan. 9, 1915, Walkerville)', url: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_335-0104' },
         { label: 'Michigan Certificate of Death — Isobelle Rachel Moag (Aug. 25, 1930, Detroit)', url: 'https://www.ancestry.com/' },
         { label: 'Detroit Free Press — Isobelle Moag Death Notice (Aug. 27, 1930, p. 22)', url: 'https://www.newspapers.com/image/97549739/' },
         { label: 'The Detroit News — Isobelle Moag Death Notice (Aug. 27, 1930, p. 34)', url: 'https://www.newspapers.com/image/1379017239/' },
-        { label: 'The Detroit News — Vital Statistics: Isobelle Rachel Moag (Aug. 30, 1930, p. 11)', url: 'https://www.newspapers.com/image/1379017669/' }
+        { label: 'The Detroit News — Vital Statistics: Isobelle Rachel Moag (Aug. 30, 1930, p. 11)', url: 'https://www.newspapers.com/image/1379017669/' },
+        { label: 'Collateral Lead: Ontario Death #026882 — Sarah Louise Brooks (Sept. 6, 1946, Windsor; Parent Conflict "Phillip Jones" & Phoebe Phillips)', url: 'https://www.ancestry.com/imageviewer/collections/8946/images/47659_302022005561_2209-00392' },
+        { label: 'Collateral Lead: The Windsor Star — Sarah Louise Brooks Obituary (Sept. 7, 1946, p. 5)', url: 'https://www.newspapers.com/image/501217281/?article=9edc176a-9364-4e08-958b-b252e98de16e' }
       ]
     },
     {
@@ -3602,8 +3840,8 @@
         'Both the original Ste-Marie Maidstone parish entry (Rev. Jas. Scanlan) and tabular register record John Clancy’s February 5, 1867 marriage to Ann McFarlane, naming parents Thomas Clancy and Ann Dolan. In 1870 Detroit’s 9th Ward he appears as a 28-year-old Irish-born wood dealer ($3,000 real / $5,000 personal estate — matching his wood-dealer listing on daughter Mary’s 1872 birth return and a March 27, 1872 Free Press ad for Clancy & Co.’s wood dock at 511–513 W. Woodbridge) before working as a carpenter by 1880. His October 18, 1906 Detroit News notices reveal middle initial T., Branch 5 C.M.B.A. membership, and surviving daughter Mrs. S. Moag (burial Mt. Elliott).',
       tidbits: [
         {
-          title: '1870 Ward 9 Wood Dealer, 1872 "Clancy & Co.’s Dock" Ad & Mary’s Birth Return',
-          text: 'The 1870 Detroit 9th Ward census (p. 112, indexed Claney) places John Clancy (28, Ireland, Wood Dealer, $3,000 real / $5,000 personal) with Ann (27, Lower Canada), Thomas (3), and Kate (2) — directly matching the "John Clancy, Wood Dealer" recorded on daughter Mary’s March 10, 1872 Ward 9 birth return (#1649). Seventeen days later, the March 27, 1872 Detroit Free Press (p. 1) advertised "WOOD, WOOD—First cargo per steamer Petronelle, this season, just arrived at CLANCY & CO’S dock, 511, 513 Woodbridge st. west" near the M.C.R.R. crossing (matching the 1871 directory lead; verify original 1871–73 directories for company partners and ship spelling).',
+          title: '1870–71 Detroit Directory (Wood Yard & Fort St. Neighbor), 1872 Dock Ad & Mary’s Birth Return',
+          text: 'The 1870 Detroit 9th Ward census (p. 112, indexed Claney) places John Clancy (28, Ireland, Wood Dealer, $3,000 real / $5,000 personal) with Ann (27, Lower Canada), Thomas (3), and Kate (2) immediately beside streetcar superintendent George S. Hazard (line 4) — directly corroborated by Clark’s 1870–71 Detroit Directory (pp. 167, 247 & abbreviation key p. 15), which lists "Clancy, John, stone and wood yard, o. [old no.] 399 Woodbridge w., h. s. s. Fort, bet. Thirteenth and Fourteenth" alongside Hazard at 626 Fort W. while separating potashmaker John Clancy at 28 Seventeenth. Daughter Mary’s March 10, 1872 Ward 9 birth return (#1649) again calls him "Wood Dealer," and seventeen days later the March 27, 1872 Detroit Free Press (p. 1) advertised "WOOD, WOOD—First cargo per steamer Petronelle, this season, just arrived at CLANCY & CO’S dock, 511, 513 Woodbridge st. west" near the M.C.R.R. crossing (check cross-streets/renumbering before treating old 399 vs. 511–513 Woodbridge W. as a relocation).',
           confidence: 'verified'
         },
         {
@@ -3618,12 +3856,13 @@
         }
       ],
       chartNotes:
-        'Unresolved 1873 lead: an Oct. 12, 1873 Detroit Free Press notice (p. 3) offering the steam barge Jacques Cartier for sale directs inquiries to "JOHN CLANCY, Coal Merchant, FOOT OF THIRD STREET" — kept strictly open because the Third Street coal-merchant address differs from 511–513 W. Woodbridge / 397 Howard and mentions neither wood nor stone (also keep separate from the Seventeenth St. potash maker).',
+        'Unresolved 1873–75 coal vs. carpenter leads: Weeks’s Detroit directories sharpen the identification problem around the Oct. 12, 1873 Free Press barge ad ("JOHN CLANCY, Coal Merchant, FOOT OF THIRD STREET"). Weeks 1873–74 (pp. 195 & 601) lists coal & pig iron at foot of Third with house on s. s. Howard bet. 11th & 12th; Weeks 1874–75 (p. 189) prints two consecutive Howard entries — coal dealer at 395 Howard immediately followed by carpenter on Howard bet. 11th & 12th (leaving open whether one man changed trades or two namesakes overlapped); and Weeks 1875–76 (p. 202) lists carpenter on s. s. Howard bet. 10th & 12th with no separate coal entry (separating the potashmaker/brickmaker at 28 Seventeenth, butcher at 407 Seventeenth, and unrelated widow Mary of Thomas at 127 Labrosse). Keep the 1873 coal/barge attribution open pending a property or trade bridge.',
       dnaLinks: ['journey-munster', 'dna-munster'],
       documents: [
         doc('clancyMcFarlaneMarriage1867'),
         doc('clancyMcFarlaneParish1867'),
         doc('johnClancyCensus1870'),
+        doc('johnClancyDirectory1870'),
         doc('maryClancyBirth1872'),
         doc('johnClancyCensus1880'),
         doc('moagClancyMarriage1899'),
@@ -3634,9 +3873,13 @@
       sources: [
         { label: 'Paroisse Ste-Marie (Maidstone, ON) — Original Parish Marriage Entry (Feb. 5, 1867, Drouin Image 150)', url: 'https://www.ancestry.com/imageviewer/collections/1109/images/d13p_32180150' },
         { label: '1870 U.S. Federal Census — John & Ann Clancy, Ward 9 Detroit (Wood Dealer)', url: 'https://www.ancestry.com/imageviewer/collections/7163/images/4273772_00116' },
+        { label: 'Charles F. Clark & Co. Detroit Directory (1870–71, pp. 167 & 247 — Stone & Wood Yard & Neighbor Hazard, Wayback)', url: 'https://web.archive.org/web/20260730131012/https://kehilalinks.jewishgen.org/detroit/1870%20Detroit%20Directory.pdf#page=154' },
         { label: 'Michigan Birth Return #1649 — Daughter Mary Clancy (Mar. 10, 1872, Ward 9 Detroit)', url: 'https://www.ancestry.com/imageviewer/collections/62374/images/i2283833-00572' },
         { label: 'Detroit Free Press — Clancy & Co.’s Dock First Wood Cargo (Mar. 27, 1872, p. 1)', url: 'https://www.newspapers.com/image/1049353129/' },
         { label: 'Detroit Free Press — Steam Barge Jacques Cartier / Third St. Coal Merchant (Oct. 12, 1873, p. 3, Unresolved Lead)', url: 'https://www.newspapers.com/image/1048489581/' },
+        { label: 'Unresolved Lead: J. W. Weeks Detroit Directory (1873–74, pp. 195 & 601 — Coal & Pig Iron, Foot of Third, Wayback)', url: 'https://web.archive.org/web/20260730125708/https://kehilalinks.jewishgen.org/detroit/1873%20Detroit%20Directory.pdf#page=177' },
+        { label: 'Unresolved Lead: J. W. Weeks Detroit Directory (1874–75, p. 189 — Two Consecutive Howard St. Entries, Wayback)', url: 'https://web.archive.org/web/20260730090808/https://kehilalinks.jewishgen.org/detroit/1874%20detroit%20directory.pdf#page=191' },
+        { label: 'Unresolved Lead: J. W. Weeks Detroit Directory (1875–76, p. 202 — Carpenter on Howard St., Wayback)', url: 'https://web.archive.org/web/20260730124331/https://kehilalinks.jewishgen.org/detroit/1875%20Detroit%20Directory.pdf#page=212' },
         { label: 'The Detroit News — "John Clancy Dead" Obituary (Oct. 18, 1906, p. 5)', url: 'https://www.newspapers.com/image/1377987111/' },
         { label: 'The Detroit News — John T. Clancy Paid Notice & C.M.B.A. Meeting (Oct. 18, 1906, p. 14)', url: 'https://www.newspapers.com/image/1377987182/' },
         { label: 'Ontario Catholic Marriage Register (Tabular) & 1880/1900 U.S. Censuses', url: 'https://www.ancestry.com/' }
@@ -3697,8 +3940,8 @@
     {
       id: 'matthew-weber',
       nextLookups: [
-        "Check Newberry Church Guide Chicago German Catholic parish microfilms: St. Joseph (Hill & Orleans, p. 128 — deaths FHL 1579730 item 1, baptisms 1579728 items 7–8 from 1856 including Jacob c. 1857–58, marriages 1579729; avoid Bohemian/Polish St. Joseph) and St. Michael (Eugenie & Cleveland, p. 137 — deaths 1579541 items 1–3, baptisms 1579537 items 4–7 & 1579538 items 1–4); neither parish is established yet.",
-        "Locate the Aug. 7, 1892 Cook County death return (and Anna’s Sept. 27, 1903 return) under Weber/Webber variants; check 1888, 1890, and 1892 Chicago voter books for 335 N. Franklin, 48 Hill, and 50 Hill; test 109 N. Dearborn, 300 Chicago Ave., and 42 E. Pearson against 1860 U.S. census neighbors.",
+        "Check Newberry Church Guide Chicago German Catholic parish microfilms: St. Joseph (Cass & Chicago Ave. pre-1878, later Hill & Orleans, p. 128 — deaths FHL 1579730 item 1, baptisms 1579728 items 7–8 from 1856 including Joseph c. 1865–66 & Ann c. 1867–68 for mother’s maiden name and Simon sponsors, marriages 1579729; avoid Bohemian/Polish St. Joseph) and St. Michael (Eugenie & Cleveland, p. 137 — deaths 1579541 items 1–3, baptisms 1579537 items 4–7 & 1579538 items 1–4); neither parish is established yet.",
+        "Locate the Aug. 7, 1892 Cook County death return (and Anna’s Sept. 27, 1903 return) under Weber/Webber variants; check 1888, 1890, and 1892 Chicago voter books for 335 N. Franklin, 48 Hill, and 50 Hill; seek Illinois Burnt Records Act / pre-fire tax abstracts for 42 E. Pearson ($12,000 real estate in 1870) and check Nicholas Simon’s death/naturalization before linking him to Anna.",
         "Inspect Nonnweiler St. Hubertus registers (Kb 6, Kb 8) and Walter Petto’s 1841–1870 emigration index to test the Bierfeld/Trier link without conflating the 1819 and 1826 Anna Maria Simon sisters."
       ],
       name: 'Matthew S. Weber',
@@ -3733,7 +3976,7 @@
       ],
       dnaLinks: ['journey-saarland', 'dna-nw-germany', 'dna-belgium'],
       chartNotes:
-        'Four pre-1872 Chicago directory leads remain strictly unconfirmed because two spellings (Weber/Webber) and competing Chicago carpenters overlap: (1) E. H. Hall 1855–56 (p. 150, PDF p. 190): "Webber Mat. S. ship carpenter, h 109 N. Dearb." (scan reads S., not OCR "8"; separate Peter Webber at 97 N. Dearborn, no kinship stated); (2) Halpin & Bailey 1863–64 (p. 473, PDF p. 477): "Weber Matthew, ship carpenter, 300 Chicago av." sharing 300 Chicago av. with "Weber Martin, sausagemaker, 186 Van Buren, h. 300 Chicago, av." (no kinship or continuity with 1855 proven); (3) Edwards 1869–70 (Vol. 12, p. 928, n935): "Weber Matthias, carpenter, r. 42 E. Pearson" matching 1867 p. 801 "Mathias S. Webber, carpenter, 42 E. Pearson" (competing 1867 p. 802 carpenter Mathias Weber at 188 Ohio / h. 9 Rush; distinct 1869–70 cigarmaker Matthias Weber bds. 216 W. Chicago av.); (4) Edwards 1871 (Vol. 14, p. 930, n925): three adjacent entries distinguish "Weber Mathias, carpenter, r. 42 Pearson" (no "E."), "Weber Mathias J. cigarmnfr. r. 310 Milwaukee av.", and competing "Weber Matthew, carpenter, r. 529 S. Jefferson". Do not append the ship-carpenter trade, Martin Weber kinship, or Pearson continuity as fact until a household or parish bridge confirms identity.',
+        'North Franklin Street directory continuity (1885–87): Lakeside 1885 (pp. 1426–27, Newberry) lists "M. S. Weber, carpenter, 335 N. Franklin" (matching 1880 ED 184 family 35; Nicholas J. Weber of store-fixture firm Weber Bros. & Co. [with Peter F. at 44 Wendell] shares 335 N. Franklin — kinship open; keep separate Mathew at rear 369 Chestnut & woodworker Matthias Webber at 23 Moore), and Lakeside 1887 (p. 1614) lists "Webber M. S., carpenter" with plumbers Joseph and Harry Webber at 341 N. Franklin (separate Henry, printer, at 36 Reese; no assumption that Harry == son Henry or that 335 -> 341 was a move). Pre-1872 directory & Ward 19 neighborhood leads (unconfirmed; no kinship proved): (1) E. H. Hall 1855–56 (p. 150): "Webber Mat. S. ship carpenter, h 109 N. Dearb." (separate Peter at 97 N. Dearborn); (2) Halpin & Bailey 1863–64 (p. 473): "Weber Matthew, ship carpenter, 300 Chicago av." (sharing address with sausagemaker Martin Weber); (3) Edwards 1869–70 (p. 928) & 1871 (p. 930): Matthias/Mathias carpenter at 42 E. Pearson / 42 Pearson (distinct from cigarmaker Matthias J. and 529 S. Jefferson carpenter Matthew). Supporting the 42 E. Pearson cluster: 1869–70 Edwards p. 818 lists moulder Nicholas Simon at 42 E. Pearson (print reads 42, not OCR 43; later rear 271 Rush in 1871 p. 825; widow Maggie Sevalia also at 42 Pearson — do NOT assign Nicholas as Anna’s brother!), and 1870 Ward 19 census pp. 123–124 places Mathias & Ann (dwelling 827, $12,000 real / $500 personal) right beside neighbors matching Joseph B. Sellers (46 Pearson, 1871 p. 810), Quirin & Lambert Regneri (196 Cass, 1869–70 p. 737), and six dwellings from German St. Joseph Church clergy (dwelling 821, Cass & Chicago Ave., prior to 1878 Hill & Orleans relocation — matching 1869–70 p. 771 Rev. Leander M. Schneir & 1871 pp. 44/557 Benedictine pastor Valentine Lobmayer at 187 Cass, D. Stolz & A. Stubinger).',
       documents: [
         doc('matthewWeberCensus1870'),
         doc('matthewWeberObit1892')
@@ -3741,10 +3984,20 @@
       sources: [
         { label: 'The Inter Ocean (Chicago) — Mathias Weber Death Notice (Aug. 9, 1892, p. 7)', url: 'https://www.newspapers.com/image/34353822/' },
         { label: '1870 & 1880 U.S. Federal Censuses (Chicago, Cook Co., IL)', url: 'https://www.ancestry.com/' },
+        { label: 'Lakeside Annual Directory of Chicago (1885, pp. 1426–27 — M. S. Weber, carpenter, 335 N. Franklin, Newberry)', url: 'https://collections.newberry.org/asset-management/2KXJ8Z8MIAWLX' },
+        { label: 'Lakeside Annual Directory of Chicago (1887, p. 1614 — M. S., Joseph & Harry Webber at 341 N. Franklin, Google Books)', url: 'https://books.google.com/books?id=VB9WoDuBaKAC&pg=PA1614&vq=Webber+Mathias' },
         { label: 'Unconfirmed Lead: E. H. Hall Chicago Directory (1855–56, p. 150 — Mat. S. Webber, ship carpenter, 109 N. Dearb., Archive.org)', url: 'https://archive.org/download/chicagocitydire01unkngoog/chicagocitydire01unkngoog.pdf#page=190' },
         { label: 'Unconfirmed Lead: Halpin & Bailey Chicago Directory (1863–64, p. 473 — Matthew Weber, ship carpenter, 300 Chicago av., Archive.org)', url: 'https://archive.org/download/chicagocitydirec18631864chic/chicagocitydirec18631864chic.pdf#page=477' },
         { label: 'Unconfirmed Lead: Edwards Chicago Directory (1869–70, Vol. 12, p. 928 — Matthias Weber, carpenter, 42 E. Pearson, Archive.org)', url: 'https://archive.org/download/edwardsannualdir12186970chic/page/n935.jpg' },
+        { label: 'Unconfirmed Lead: Edwards Chicago Directory (1869–70, p. 818 — Nicholas Simon, moulder, 42 E. Pearson, Archive.org)', url: 'https://archive.org/download/edwardsannualdir12186970chic/page/n825.jpg' },
+        { label: 'Neighborhood Lead: Edwards Chicago Directory (1869–70, p. 771 — St. Joseph German Catholic Church, Cass & Chicago Ave., Archive.org)', url: 'https://archive.org/download/edwardsannualdir12186970chic/page/n778.jpg' },
+        { label: 'Neighborhood Lead: Edwards Chicago Directory (1869–70, p. 737 — Quirin & Lambert Regneri, 196 Cass, Archive.org)', url: 'https://archive.org/download/edwardsannualdir12186970chic/page/n744.jpg' },
+        { label: 'Neighborhood Lead: 1870 U.S. Census Ward 19 p. 123 — St. Joseph Clergy Six Dwellings Before Webber (M593 Roll 211, Archive.org)', url: 'https://archive.org/download/populationschedu0211unit/page/n124.jpg' },
         { label: 'Unconfirmed Lead: Edwards Chicago Directory (1871, Vol. 14, p. 930 — Mathias at 42 Pearson vs. Matthew at 529 S. Jefferson & Mathias J. cigarmnfr., Archive.org)', url: 'https://archive.org/download/edwardsannualdir141871chic/page/n925.jpg' },
+        { label: 'Unconfirmed Lead: Edwards Chicago Directory (1871, p. 825 — Nicholas Simon, moulder, rear 271 Rush, Archive.org)', url: 'https://archive.org/download/edwardsannualdir141871chic/page/n820.jpg' },
+        { label: 'Neighborhood Lead: Edwards Chicago Directory (1871, pp. 44 & 557 — St. Joseph Clergy & Pastor Valentine Lobmayer, Archive.org)', url: 'https://archive.org/download/edwardsannualdir141871chic/page/n35.jpg' },
+        { label: 'Neighborhood Lead: Edwards Chicago Directory (1871, p. 557 — Valentine Lobmayer, 187 Cass, Archive.org)', url: 'https://archive.org/download/edwardsannualdir141871chic/page/n550.jpg' },
+        { label: 'Neighborhood Lead: Edwards Chicago Directory (1871, p. 810 — Joseph B. Sellers, 46 Pearson, Archive.org)', url: 'https://archive.org/download/edwardsannualdir141871chic/page/n805.jpg' },
         { label: 'Research Target: Newberry Library Chicago Church Guide — St. Joseph German Parish (Hill & Orleans, p. 128)', url: 'https://www.newberry.org/uploads/files/churchguide.pdf#page=128' },
         { label: 'Research Target: Newberry Library Chicago Church Guide — St. Michael German Parish (Eugenie & Cleveland, p. 137)', url: 'https://www.newberry.org/uploads/files/churchguide.pdf#page=137' }
       ]
@@ -3779,6 +4032,11 @@
         }
       ],
       dnaLinks: ['journey-saarland', 'dna-nw-germany', 'dna-belgium', 'dna-france'],
+      chartNotes:
+        'Unconfirmed Ward 19 / Pearson St. comparison leads (no new record names Anna directly; do NOT assign Nicholas Simon as her brother): Edwards 1869–70 (p. 818) lists moulder Nicholas Simon at 42 E. Pearson (same address as carpenter Matthias Weber on p. 928, alongside widow Maggie Sevalia; scan reads 42 despite OCR 43; later rear 271 Rush in 1871 p. 825, distinct from S. Morgan entries), and 1870 Ward 19 census pp. 123–124 locates Mathias & Ann (dwelling 827) six dwellings from German St. Joseph Church clergy (dwelling 821, Cass & Chicago Ave., prior to 1878 Hill & Orleans relocation — matching 1869–70 p. 771 & 1871 pp. 44/557 Lobmayer, Stolz, Stubinger) and adjacent to neighbors matching Regneri (196 Cass) and Sellers (46 Pearson).',
+      nextLookups: [
+        'Inspect German St. Joseph Catholic Church baptism film FHL 1579728 items 7–8 (Joseph c. 1865–66, Ann c. 1867–68) for Anna’s maiden surname Simon and any sponsors named Nicholas Simon.'
+      ],
       documents: [
         doc('annaSimonPortrait'),
         doc('annaSimonBirth1826'),
@@ -3792,6 +4050,11 @@
         { label: 'Chicago Tribune — Annie Weber Official Death Record (Oct. 1, 1903, p. 9)', url: 'https://www.newspapers.com/image/350219915/' },
         { label: 'Standesamt Otzenhausen Civil Birth Register, Act #130 (Nov. 21, 1826, Bierfeld)', url: 'https://www.ancestry.com/' },
         { label: '1870, 1880 & 1900 U.S. Federal Censuses (Chicago, IL)', url: 'https://www.ancestry.com/' },
+        { label: 'Unconfirmed Lead: Edwards Chicago Directory (1869–70, p. 818 — Nicholas Simon, moulder, 42 E. Pearson, Archive.org)', url: 'https://archive.org/download/edwardsannualdir12186970chic/page/n825.jpg' },
+        { label: 'Unconfirmed Lead: Edwards Chicago Directory (1871, p. 825 — Nicholas Simon, moulder, rear 271 Rush, Archive.org)', url: 'https://archive.org/download/edwardsannualdir141871chic/page/n820.jpg' },
+        { label: 'Neighborhood Lead: 1870 U.S. Census Ward 19 p. 123 — St. Joseph Clergy Six Dwellings Before Webber (M593 Roll 211, Archive.org)', url: 'https://archive.org/download/populationschedu0211unit/page/n124.jpg' },
+        { label: 'Neighborhood Lead: Edwards Chicago Directory (1869–70, p. 771 — St. Joseph Church & 1869–70 p. 737 Regneri, Archive.org)', url: 'https://archive.org/download/edwardsannualdir12186970chic/page/n778.jpg' },
+        { label: 'Neighborhood Lead: Edwards Chicago Directory (1871, p. 44 — St. Joseph Clergy, Archive.org)', url: 'https://archive.org/download/edwardsannualdir141871chic/page/n35.jpg' },
         { label: 'St. Boniface Catholic Cemetery Burial Record (Chicago, Sept. 27, 1903)', url: 'https://www.ancestry.com/' }
       ]
     },
@@ -3799,7 +4062,7 @@
       id: 'peter-bies',
       nextLookups: [
         "Inspect the original May 14, 1886 Cook County coroner’s inquest (Vol. 14, p. 36) and original 1886 death return (plus Ida Weber’s 1943 death certificate) for birthplace, informant, or spouse to test whether the 1886 Milwaukee Ave. death belongs to Mary Sturzel’s husband.",
-        "Compare 1885–86 Chicago directories with Mary’s 1887 listing at 733 Milwaukee Ave. and search Cook County naturalization declarations or probate petitions for a signature; do not assign the 1853 Helvetia Baden lead or search a Baden parish without primary corroboration."
+        "Browse the 1880 Chicago census along the odd side of Milwaukee Ave. between Emma/Noble (715) and Tell Place (751, per 1880 Street Guide p. 98) for 733 Milwaukee Ave., check both 1870 Chicago enumerations around 5 Ogden Place for Peter Bies and John Sturzel, and search Cook County naturalization/express-license/probate records; do not assign the 1853 Helvetia Baden lead without primary corroboration."
       ],
       name: 'Peter Bies',
       dates: 'fl. 1870 – bef. 1887',
@@ -3808,18 +4071,18 @@
       branch: 'weber',
       generation: 5,
       status: 'verified',
-      tagline: 'Provisional father of Ida (Bies) Weber & husband of Mary (Sturzel) Bies (widowed at 733 Milwaukee Ave. by 1887)',
+      tagline: 'Provisional father of Ida (Bies) Weber & husband of Mary (Sturzel) Bies (expressman at 5 Ogden Pl. 1871 & 733 Milwaukee Ave. 1880–85)',
       summary:
-        'Verified as husband of Mary (née Sturzel) Bies by her March 28, 1929 Chicago Tribune death notice ("beloved wife of the late Peter," naming George M., Ida Weber, Amelia Olson, and Dorothea Juhnke; both parent links to Ida remain provisional pending primary vital proof). Chicago Lakeside Directories from 1887 (p. 213), 1892 (p. 196), 1902 (p. 270), and 1906 (p. 302) continuously list "Mary, wid. Peter" at 733 Milwaukee Ave., narrowing his death prior to 1887.',
+        'Verified as husband of Mary (née Sturzel) Bies by her March 28, 1929 Chicago Tribune death notice ("beloved wife of the late Peter," naming George M., Ida Weber, Amelia Olson, and Dorothea Juhnke; both parent links to Ida remain provisional pending primary vital proof). Chicago directories trace expressman Peter Bies from 5 Ogden Place in 1871 (sharing the address with Burley & Tyrrell porter John Sturzel) to 733 Milwaukee Ave. in 1880 and 1885 — the exact house where Lakeside Directories continuously list "Mary, wid. Peter" from 1887 through 1906, narrowing his death between 1885 and 1887.',
       tidbits: [
         {
-          title: 'Confirmed Husband of Mary Sturzel & Widowed at 733 Milwaukee Ave. by 1887 (1887–1906 Directories & 1929 Notice)',
-          text: 'The 1887 (p. 213), 1892 (p. 196), 1902 (p. 270), and 1906 (p. 302) Lakeside Chicago Directories continuously list "Mary, wid. Peter" at 733 Milwaukee Ave. — alongside clerk George M. Bies (174 State) in 1887 and 1892 and music teacher Miss Dorothea Bies in 1902 and 1906 (with George M. at 1003 N. California Ave. by 1906, no kinship stated) — matching Mary (née Sturzel) Bies’s March 28, 1929 Tribune obituary. Both parent links to Ida remain provisional.',
+          title: '1871 Ogden Place Sturzel Overlap & 1880–1906 Milwaukee Ave. Directory Chain',
+          text: 'Edwards’ 1871 Chicago Directory (p. 122) records "Bies Peter, expressman, r. 5 Ogden pl." — the exact same address given by Burley & Tyrrell porter John Sturzel on p. 866 (Mary is unnamed and no kinship or shared household is proved, making John Sturzel a key lead for Mary’s origin). Lakeside Directories then place "Bies Peter, express, house 733 Milwaukee av." in both 1880 (p. 182, immediately following an unrelated clerk Peter Bies boarding at 301 N. Market — keep apart!) and 1885 (p. 202, one year before the unconfirmed May 1886 inquest, with George Bies listed as a business college student), directly preceding continuous "Mary, wid. Peter" listings at 733 Milwaukee Ave. in 1887 (p. 213), 1892 (p. 196), 1900 (p. 254, alongside music teacher Miss Dorothea; clerk George M. at 36 Frances Pl.), 1902 (p. 270), and 1906 (p. 302). Both parent links to Ida remain provisional.',
           confidence: 'verified'
         },
         {
           title: 'Unconfirmed Research Lead: May 14, 1886 Cook County Inquest & Death Index',
-          text: 'Illinois State Archives indexes record a Cook County coroner’s inquest (Vol. 14, p. 36) and death entry (age 50) for a Peter Bies on May 14, 1886. Contemporary May 15, 1886 press reports conflict: the Daily Inter Ocean (p. 6) prints 733 Milwaukee Ave. (matching Mary’s 1887–1906 address) but spells the surname Beis and gives age "over 70," while the Chicago Tribune (p. 8) prints expressman Peter Bies, age 50, at 783 Milwaukee Ave. While the 1887 directory narrows widowhood at 733 Milwaukee Ave. to within one directory year of May 1886 and favors the Inter Ocean address, neither press notice names Mary Sturzel and the 1887 listing does not date the death; keep strictly unconfirmed pending the original coroner’s file or death return.',
+          text: 'Illinois State Archives indexes record a Cook County coroner’s inquest (Vol. 14, p. 36) and death entry (age 50) for a Peter Bies on May 14, 1886. Contemporary May 15, 1886 press reports conflict: the Daily Inter Ocean (p. 6) prints 733 Milwaukee Ave. (matching Peter’s 1880/1885 and Mary’s 1887–1906 address) but spells the surname Beis and gives age "over 70," while the Chicago Tribune (p. 8) prints expressman Peter Bies, age 50, at 783 Milwaukee Ave. Pairing 1885 Peter (express, 733 Milwaukee) with 1887 Mary (wid. Peter, 733 Milwaukee) strongly favors 733 over 783, but neither newspaper names Mary Sturzel; keep strictly unconfirmed pending the original coroner’s file or death return.',
           confidence: 'strong-lead'
         },
         {
@@ -3829,15 +4092,22 @@
         }
       ],
       chartNotes:
-        'Both parent links to Ida (ida-bies) remain provisional (candidate-parent). The 1887 (p. 213) and 1906 (p. 302) Lakeside Chicago Directories bracket the 1892/1902 directories and 1900 census, establishing "Mary, wid. Peter" at 733 Milwaukee Ave. by 1887 (five years earlier than 1892, within one directory year of the unconfirmed May 14, 1886 Cook County inquest lead). Keep the May 14, 1886 inquest and both NARA NY passenger namesakes (Aug. 16, 1853 Helvetia M237 Roll 130 entry 373, age 19, Baden; July 9, 1867 Ottawa M237 Roll 282, age 46, Germany) strictly unconfirmed until a primary Chicago/Illinois record proves identity.',
+        'Both parent links to Ida (ida-bies) remain provisional (candidate-parent). Newberry 1880 (p. 182) and 1885 (p. 202) Lakeside Directories bracket Peter Bies, express, at 733 Milwaukee Ave. directly before 1887–1906 "Mary, wid. Peter" listings there (keep 1880 clerk Peter Bies at 301 N. Market and unassigned 1875 expressman Peter Bye at 150 N. Desplaines separate); 1880 Street Guide p. 98 locates 733 Milwaukee on the odd side between Emma/Noble (715) and Tell Place (751). The 1871 Edwards p. 122 entry ("5 Ogden pl.") shares an address with John Sturzel (p. 866) without proving continuity or kinship. Keep the May 14, 1886 inquest and both NARA NY passenger namesakes (1853 Helvetia; 1867 Ottawa) strictly unconfirmed until a primary Chicago/Illinois record proves identity.',
       documents: [
+        doc('peterBiesDirectory1871'),
         doc('maryBiesLakeside1887'),
         doc('maryBiesLakeside1906'),
         doc('marySturzelBiesObit1929')
       ],
       sources: [
+        { label: 'Edwards’ Annual Directory of Chicago (1871, p. 122 — Peter Bies, expressman, 5 Ogden pl., Archive.org)', url: 'https://archive.org/download/edwardsannualdir141871chic/page/n111.jpg' },
+        { label: 'Same-Address Lead: Edwards’ Chicago Directory (1871, p. 866 — John Sturzel, porter, 5 Ogden pl., Archive.org)', url: 'https://archive.org/download/edwardsannualdir141871chic/page/n861.jpg' },
+        { label: 'Lakeside Annual Directory of Chicago (1880, p. 182 — Peter Bies, express, 733 Milwaukee vs. clerk 301 N. Market, Newberry)', url: 'https://collections.newberry.org/asset-management/2KXJ8Z8MDKTNU' },
+        { label: 'Lakeside Chicago Street Guide (1880, p. 98 — 733 Milwaukee Ave. Between Emma/Noble & Tell Pl., Newberry)', url: 'https://collections.newberry.org/asset-management/2KXJ8Z8MIWV_5' },
+        { label: 'Lakeside Annual Directory of Chicago (1885, p. 202 — Peter Bies, express, 733 Milwaukee Ave., Newberry)', url: 'https://collections.newberry.org/asset-management/2KXJ8Z8MD2BU5' },
         { label: 'Lakeside Annual Directory of Chicago (1887, p. 213 — Mary, wid. Peter & George M., 733 Milwaukee Ave., Google Books)', url: 'https://books.google.com/books?id=VB9WoDuBaKAC&pg=PA213&vq=Bies' },
         { label: 'Lakeside Annual Directory of Chicago (1892, p. 196 — Mary, wid. Peter, 733 Milwaukee Ave., Newberry)', url: 'https://collections.newberry.org/asset-management/2KXJ8ZSLUHGRD' },
+        { label: 'Lakeside Annual Directory of Chicago (1900, p. 254 — Mary, wid. Peter & Dorothea, 733 Milwaukee Ave., Newberry)', url: 'https://collections.newberry.org/asset-management/2KXJ8Z8MIKA3O' },
         { label: 'Lakeside City Directory of Chicago (1902, p. 270 — Mary, wid. Peter & Dorothea, Archive.org)', url: 'https://archive.org/download/LakesideCityDirectoryOfChicago1902/Lakeside%20City%20Directory%20of%20Chicago%2C%201902.pdf#page=274' },
         { label: 'Lakeside Annual Directory of Chicago (1906, p. 302 — Mary, wid. Peter & Dorothea, 733 Milwaukee Ave., Google Books)', url: 'https://books.google.com/books?id=LvWS04kgczcC&pg=PA302&vq=Bies' },
         { label: 'Chicago Tribune — Mary (Sturzel) Bies Death Notice Naming Late Husband Peter (Mar. 28, 1929, p. 36)', url: 'https://www.newspapers.com/image/355050852/' },
@@ -3849,7 +4119,8 @@
     {
       id: 'mary-sturzel-bies',
       nextLookups: [
-        "Locate Mary Bies’s March 26, 1929 Cook County death certificate to check her German village of birth and parents’ names."
+        "Locate Mary Bies’s March 26, 1929 Cook County death certificate and original Bies–Sturzel marriage entry to check her German village of birth, parents’ names, and any kinship to John Sturzel (5 Ogden Pl. in 1871 alongside Peter Bies).",
+        "Check both 1870 Chicago censuses around 5 Ogden Place and the 1880 census along the odd side of Milwaukee Ave. between Emma/Noble (715) and Tell Place (751)."
       ],
       name: 'Mary (Sturzel) Bies',
       maidenName: 'Sturzel',
@@ -3863,11 +4134,11 @@
       status: 'verified',
       tagline: 'Provisional mother of Ida (Bies) Weber & widow of Peter Bies (733 Milwaukee Ave., 1887–1906); died Mar. 26, 1929 at 2916 Burling St.',
       summary:
-        'Born in Germany c. 1846–47 (Sept. 1847, immig. 1854, 6 children born / 4 living on the 1900 Chicago census at 733 Milwaukee Ave.; age 73, immig. 1852 in 1920; age 82 at death); listed continuously as widow of Peter Bies at 733 Milwaukee Ave. across the 1887, 1892, 1902, and 1906 Chicago Lakeside Directories (both parent links to Ida remain provisional pending primary vital proof). Later resided with daughter Ida and son-in-law Joseph B. Weber at 2916 Burling Street, where she died March 26, 1929 (St. Sebastian Church; St. Boniface Cemetery).',
+        'Born in Germany c. 1846–47 (Sept. 1847, immig. 1854, 6 children born / 4 living on the 1900 Chicago census at 733 Milwaukee Ave.; age 73, immig. 1852 in 1920; age 82 at death); listed continuously as widow of Peter Bies at 733 Milwaukee Ave. across the 1887, 1892, 1900, 1902, and 1906 Chicago Lakeside Directories (both parent links to Ida remain provisional pending primary vital proof). Later resided with daughter Ida and son-in-law Joseph B. Weber at 2916 Burling Street, where she died March 26, 1929 (St. Sebastian Church; St. Boniface Cemetery).',
       tidbits: [
         {
           title: '1887–1906 Milwaukee Ave. Household & 1900 Census (6 Born, 4 Living)',
-          text: 'The 1887 (p. 213), 1892 (p. 196), 1902 (p. 270), and 1906 (p. 302) Lakeside Chicago Directories continuously list "Mary, wid. Peter" at 733 Milwaukee Ave. — with clerk George M. Bies (174 State) in 1887 and 1892 and music teacher Miss Dorothea Bies in 1902 and 1906 (while George M. moved to 1003 N. California Ave. by 1906, with no kinship stated on the directory line). The 1900 census enumerates her there as a widowed German-born house owner (immig. 1854) with 6 children born and 4 living alongside daughter Dorothy (b. Aug. 1881, assistant cashier). Both parent links to Ida remain provisional.',
+          text: 'The 1887 (p. 213), 1892 (p. 196), 1900 (p. 254, Newberry), 1902 (p. 270), and 1906 (p. 302) Lakeside Chicago Directories continuously list "Mary, wid. Peter" at 733 Milwaukee Ave. — with clerk George M. Bies (174 State in 1887/1892; 36 Frances Pl. in 1900; 1003 N. California Ave. in 1906, no kinship stated on line) and music teacher Miss Dorothea Bies (1900–06). The 1900 census enumerates Mary there as a widowed German-born house owner (immig. 1854) with 6 children born and 4 living alongside daughter Dorothy (b. Aug. 1881, assistant cashier). Both parent links to Ida remain provisional.',
           confidence: 'verified'
         },
         {
@@ -3877,7 +4148,7 @@
         }
       ],
       chartNotes:
-        'Both parent links to Ida (ida-bies) remain provisional (candidate-parent). The 1887 (p. 213) and 1906 (p. 302) Lakeside Directories extend continuous "Mary, wid. Peter" occupancy at 733 Milwaukee Ave. across nearly two decades (1887–1906), bringing widowhood within one directory year of the unconfirmed May 14, 1886 Cook County inquest lead without dating Peter’s death. NARA Germans to America Sturzel/Sterzel passenger candidates (1853 Samuel Badger, 1857 Hammonia infant, 1863 Washington Marie Sterzel age 16 from Breslau) all conflict on age or arrival year; no passenger match assigned.',
+        'Both parent links to Ida (ida-bies) remain provisional (candidate-parent). Sturzel research lead (no kinship proved; Mary is unnamed): in Edwards’ 1871 Chicago Directory, Burley & Tyrrell porter John Sturzel (p. 866, below Gottlieb Sturzel at 40 Orchard) gives the exact same "5 Ogden pl." residence as expressman Peter Bies (p. 122). Compare John J. Sturzel, packer at Burley & Tyrrell, 219 Elm (1867 p. 749), laborer John Sturzel at 5 Ogden av. (1875 p. 957 — retain av. vs. pl. discrepancy; separate John Sturzl at 221 Hurlbut), and porter John J. Sturzel at 5 Ritchie pl. (1880 p. 1076 — distinct North Division street from West Division Ogden Ave.; do not collapse). The 1880 Lakeside Street Guide (p. 98) places 733 Milwaukee on the odd side between Emma/Noble (715) and Tell Place (751). NARA Germans to America Sturzel/Sterzel passenger candidates (1853, 1857, 1863) all conflict on age or arrival year; no passenger match assigned.',
       documents: [
         doc('maryBiesLakeside1887'),
         doc('maryBiesCensus1900'),
@@ -3886,7 +4157,13 @@
         doc('marySturzelBiesObit1929')
       ],
       sources: [
+        { label: 'Sturzel Comparison Lead: Edwards’ Chicago Directory (1867, p. 749 — John J. Sturzel, 219 Elm, Archive.org)', url: 'https://archive.org/download/edwardsannualdir00unse_0/page/n712.jpg' },
+        { label: 'Same-Address Lead: Edwards’ Chicago Directory (1871, p. 866 — John Sturzel, 5 Ogden pl., Archive.org)', url: 'https://archive.org/download/edwardsannualdir141871chic/page/n861.jpg' },
+        { label: 'Sturzel Comparison Lead: Lakeside Directory (1875, p. 957 — John Sturzel, 5 Ogden av., Newberry)', url: 'https://collections.newberry.org/asset-management/2KXJ8Z8MDU6JB' },
+        { label: 'Sturzel Comparison Lead: Lakeside Directory (1880, p. 1076 — John J. Sturzel, 5 Ritchie pl., Newberry)', url: 'https://collections.newberry.org/asset-management/2KXJ8Z8MD2K8P' },
+        { label: 'Lakeside Chicago Street Guide (1880, p. 98 — 733 Milwaukee Ave. Locator, Newberry)', url: 'https://collections.newberry.org/asset-management/2KXJ8Z8MIWV_5' },
         { label: 'Lakeside Annual Directory of Chicago (1887, p. 213 — Mary, wid. Peter & George M., 733 Milwaukee Ave., Google Books)', url: 'https://books.google.com/books?id=VB9WoDuBaKAC&pg=PA213&vq=Bies' },
+        { label: 'Lakeside Annual Directory of Chicago (1900, p. 254 — Mary, wid. Peter & Dorothea, 733 Milwaukee Ave., Newberry)', url: 'https://collections.newberry.org/asset-management/2KXJ8Z8MIKA3O' },
         { label: '1900 U.S. Federal Census — Widowed Mary & Dorothy Bies, 733 Milwaukee Ave. (Archive.org)', url: 'https://archive.org/download/12thcensusofpopu266unit/page/n779.jpg' },
         { label: 'Lakeside Annual Directory of Chicago (1892, p. 196 — Newberry) & 1902 Directory (p. 270, Archive.org)', url: 'https://archive.org/download/LakesideCityDirectoryOfChicago1902/Lakeside%20City%20Directory%20of%20Chicago%2C%201902.pdf#page=274' },
         { label: 'Lakeside Annual Directory of Chicago (1906, p. 302 — Mary, wid. Peter & Dorothea, 733 Milwaukee Ave., Google Books)', url: 'https://books.google.com/books?id=LvWS04kgczcC&pg=PA302&vq=Bies' },
@@ -4036,13 +4313,13 @@
           confidence: 'verified'
         },
         {
-          title: 'Two Independent Ontario Marriages & Unresolved 1852 vs. 1871 / Rachel Conflicts',
-          text: 'Both Rachel Isabella’s Aug. 22, 1871 Hamilton marriage (parents Benjamin & Phebe Jones, witness Louisa Jones) and Hamilton-born Baptist John M. Jones’s Feb. 10, 1883 Windsor marriage (#003015, parents Benjamin Jones & Phoebe Phillips) corroborate the 1930 Detroit death certificate. Two unresolved conflicts remain open: (1) the Jan. 1852 schedule already lists Rachel at age 2 next birthday (cannot reconcile as written with Isobelle’s Aug. 23, 1852 death-certificate birth date; marks after Rachel are unclear); and (2) the Welsh Baptist livery household’s ages advance irregularly between Jan. 1852 (33/32) and 1861 (46/45), while the 1871 St. Lawrence Ward widower with Isabella (18) and Louisa (17) is listed as an England-born carpenter (55).',
+          title: 'Three Independent Ontario Marriages (1871, 1882 & 1883) & Unresolved Conflicts',
+          text: 'Three Ontario marriages name Benjamin and Phoebe Jones as parents of Hamilton-born children: Rachel Isabella (Aug. 22, 1871 Hamilton, witness Louisa Jones), widow Louise Horsburgh (Feb. 22, 1882 Windsor #002782, age 26, marrying Richard O. Brooks, witnessed by Charles B. & Charlotte Jones of Windsor), and Baptist John M. Jones (Feb. 10, 1883 Windsor #003015, explicitly naming Phoebe Phillips). Keep three open tensions: (1) Jan. 1852 lists Rachel age 2 next birthday (cannot reconcile as written with Isobelle’s Aug. 23, 1852 death-certificate birth date); (2) continuity from the Welsh livery stable keeper (1852–61) to the England-born 1871 St. Lawrence Ward carpenter (55) awaits church/assessment proof; and (3) Windsor’s Sept. 6, 1946 collateral death certificate (#026882) for Sarah Louise Brooks (b. Feb. 23, 1854 Hamilton, signed by daughter Florence L. Totten) names Phoebe Phillips (Wales) but enters father "Phillip Jones," conflicting with Benjamin Jones on the 1882 marriage (do not assume copying error).',
           confidence: 'conflict'
         }
       ],
       chartNotes:
-        'Jan. 1852 Hamilton return (e002380410/e002380411), 1856 Shepard’s Directory (pp. 30 & 118), and 1861 return anchor Welsh Baptist livery stable keeper Benjamin Jones & Phebe on Catharine St. with ostler John Temple and son John M. Jones (matching 1883 Windsor marriage #003015). Keep two tensions explicitly open: (1) Rachel age 2 next birthday in Jan. 1852 cannot reconcile as written with Rachel Isabella’s Aug. 23, 1852 birth date on her 1930 death certificate (do not infer a second Rachel without a further record); and (2) continuity from the Welsh livery stable keeper (1852–61) to the England-born 1871 St. Lawrence Ward carpenter (55) awaits municipal assessment or Baptist church proof. Reverse "B Jones" declaration carries no forensic handwriting authentication.',
+        'Jan. 1852 Hamilton return (e002380410/e002380411), 1856 Shepard’s Directory (pp. 30 & 118), 1861 return, and Feb. 22, 1882 Windsor marriage #002782 (widow Louise Horsburgh -> Richard O. Brooks, witnesses Charles B. & Charlotte Jones) reinforce the Hamilton family cluster. Keep three tensions explicitly open: (1) Rachel age 2 next birthday in Jan. 1852 vs. Aug. 23, 1852 on Isobelle’s 1930 death certificate; (2) continuity from the Welsh livery stable keeper (1852–61) to the England-born 1871 St. Lawrence Ward carpenter (55); and (3) the collateral Sept. 6, 1946 Windsor death certificate #026882 for Sarah Louise Brooks naming "Phillip Jones" & Phoebe Phillips (Wales) vs. Benjamin Jones in 1882. Reverse "B Jones" declaration carries no forensic handwriting authentication.',
       dnaLinks: ['dna-wales'],
       documents: [
         doc('benjaminJonesCensus1852'),
@@ -4050,6 +4327,7 @@
         doc('benjaminJonesDirectory1856'),
         doc('benjaminJonesCensus1871'),
         doc('andrewMoagMarriage1871'),
+        doc('louiseHorsburghBrooksMarriage1882'),
         doc('benjaminJonesSonMarriage1883'),
         doc('isobelleMoagDeath1930')
       ],
@@ -4060,8 +4338,10 @@
         { label: 'Shepard’s City of Hamilton Directory (1856, p. 118 — Benjamin Jones Cross-Reference to Adv. p. 30, Archive.org)', url: 'https://archive.org/download/1856ShepardsHamiltonCityDirectory/page/n121.jpg' },
         { label: '1871 Census of Canada — St. Lawrence Ward, Hamilton, ON', url: 'https://www.ancestry.com/' },
         { label: 'Ontario Marriage Register — Daughter Rachel Isabella Jones & Andrew Moag (Aug. 22, 1871, Hamilton)', url: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_4-0512' },
+        { label: 'Ontario Marriage Register #002782 — Probable Daughter Louise Horsburgh & Richard O. Brooks (Feb. 22, 1882, Windsor)', url: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_39-0659' },
         { label: 'Ontario Marriage Register #003015 — Son John M. Jones (Feb. 10, 1883, Windsor)', url: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_42-1209' },
-        { label: 'Michigan Certificate of Death of Daughter Isobelle Rachel Moag (Aug. 25, 1930, Detroit)', url: 'https://www.ancestry.com/' }
+        { label: 'Michigan Certificate of Death of Daughter Isobelle Rachel Moag (Aug. 25, 1930, Detroit)', url: 'https://www.ancestry.com/' },
+        { label: 'Collateral Lead: Ontario Death #026882 — Sarah Louise Brooks (Sept. 6, 1946, Windsor; Parent Conflict "Phillip Jones")', url: 'https://www.ancestry.com/imageviewer/collections/8946/images/47659_302022005561_2209-00392' }
       ]
     },
     {
@@ -4088,25 +4368,28 @@
           confidence: 'verified'
         },
         {
-          title: 'Maiden Surname "Phillips" Independently Verified in 1883 Windsor Marriage',
-          text: 'Whereas Rachel Isabella’s 1871 Hamilton marriage entered only "Phebe Jones," Hamilton-born Baptist John M. Jones’s Feb. 10, 1883 Windsor marriage (#003015) explicitly names "Benjamin Jones & Phoebe Phillips" — confirming her maiden surname 47 years before Isobelle’s 1930 death certificate.',
+          title: 'Maiden Surname "Phillips" Verified in 1883 Marriage; 1882 & 1946 Windsor Records for Louise Brooks',
+          text: 'Whereas Rachel Isabella’s 1871 Hamilton marriage and widow Louise Horsburgh’s Feb. 22, 1882 Windsor marriage to Richard O. Brooks (#002782, witnesses Charles B. & Charlotte Jones) enter only "Phebe/Phoebe Jones," Hamilton-born Baptist John M. Jones’s Feb. 10, 1883 Windsor marriage (#003015) explicitly names "Benjamin Jones & Phoebe Phillips" — confirming her maiden surname 47 years before Isobelle’s 1930 death certificate. Collateral Sept. 6, 1946 Ontario death #026882 for Windsor resident Sarah Louise Brooks (signed by daughter Florence L. Totten) likewise names "Phoebe Phillips" of Wales while conflicting on the father’s name ("Phillip Jones" vs. Benjamin in 1882).',
           confidence: 'verified'
         }
       ],
       chartNotes:
-        'Jan. 1852 Hamilton census (e002380410) leaves Phebe’s birthplace/religion blank on line 2 and gives no maiden surname or relationship column; her Welsh birthplace rests on 1861/1930 records and her maiden name Phillips on son John M.’s 1883 Windsor marriage & Isobelle’s 1930 death certificate. Preserve the unresolved Jan. 1852 Rachel (age 2) vs. Aug. 23, 1852 birth discrepancy and the open 1871 carpenter link.',
+        'Jan. 1852 Hamilton census (e002380410) leaves Phebe’s birthplace/religion blank on line 2 and gives no maiden surname or relationship column; her Welsh birthplace rests on 1861/1930 (and collateral 1891/1946 Brooks) records and her maiden name Phillips on son John M.’s 1883 Windsor marriage, Isobelle’s 1930 death certificate, and collateral Sarah Louise Brooks’s 1946 Windsor death (#026882, which conflicts on father "Phillip Jones"). Preserve the unresolved Jan. 1852 Rachel (age 2) vs. Aug. 23, 1852 birth discrepancy and the open 1871 carpenter link.',
       dnaLinks: ['dna-wales'],
       documents: [
         doc('benjaminJonesCensus1852'),
         doc('andrewMoagMarriage1871'),
+        doc('louiseHorsburghBrooksMarriage1882'),
         doc('benjaminJonesSonMarriage1883'),
         doc('isobelleMoagDeath1930')
       ],
       sources: [
         { label: '1851 Census of Canada West (Jan. 1852) — Hamilton, St. Lawrence Ward, stamped p. 313 (LAC C-11768)', url: 'https://data2.collectionscanada.gc.ca/e/e096/e002380410.jpg' },
         { label: 'Ontario Marriage Register — Daughter Rachel Isabella Jones & Andrew Moag (Aug. 22, 1871, Hamilton)', url: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_4-0512' },
+        { label: 'Ontario Marriage Register #002782 — Probable Daughter Louise Horsburgh & Richard O. Brooks (Feb. 22, 1882, Windsor)', url: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_39-0659' },
         { label: 'Ontario Marriage Register #003015 — Son John M. Jones Naming Phoebe Phillips (Feb. 10, 1883, Windsor)', url: 'https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_42-1209' },
-        { label: 'Michigan Certificate of Death of Daughter Isobelle Rachel Moag (Aug. 25, 1930, Detroit)', url: 'https://www.ancestry.com/' }
+        { label: 'Michigan Certificate of Death of Daughter Isobelle Rachel Moag (Aug. 25, 1930, Detroit)', url: 'https://www.ancestry.com/' },
+        { label: 'Collateral Lead: Ontario Death #026882 — Sarah Louise Brooks Naming Phoebe Phillips, Wales (Sept. 6, 1946, Windsor; Father Conflict)', url: 'https://www.ancestry.com/imageviewer/collections/8946/images/47659_302022005561_2209-00392' }
       ]
     },
     {
@@ -4178,10 +4461,10 @@
         }
       ],
       chartNotes:
-        'Unconfirmed Maidstone parish, census, farm & press leads (no relationships or maiden names stated): (1) Ste-Marie baptism register (Drouin 3218, probable locator d13p_32180080, bottom right): June 26, 1853 baptism of Catherine (parents John Shields? & Catherine Price?) names godparents John McPharlen & Mary McPharlen (no ages, marital status, or maiden surname — could be younger John or another Mary). (2) 1871 Census of Canada (LAC C-9890, Maidstone, Essex, Schedule 1 p. 17) lists four adjacent "McParlane/McParline" households (HH 62 Hugh & Margaret; HH 63 U.S.-born John ~38, Catherine & Thomas; HH 64 Ireland-born John late 60s, Mary 60 & Ontario-born Elizabeth; HH 65 Feb. newlyweds recorded as John 23 & Mary 20 — do not silently substitute Hugh despite Hugh McFarlane’s Feb. 14, 1871 marriage). Companion Schedules 3/4/5/7 link those four entries to Middle Road Lots 11 & 10 (HH 64 ref. 17/16: 75 acres owned total, 25 acres occupied/improved & 10 pasture on Lot 10, 1 house, 2 barns/stables, 1 carriage/sleigh, 2 carts/wagons, 30 cords firewood; Schedule 5 row "16/17" appears reversed so its livestock/butter are not assigned to 17/16). (3) The 1882 Belden Essex & Kent Atlas (p. 17) locates Middle Road Lot 10 near Luttrell P.O. with Hugh McPharlin south of the road (John not shown); the derivative 1874 Essex County Surrogate Court estate index lists "MCPHARLIN JOHN .. 1874" without file number, will, or heirs. (4) Uninspected Windsor INK2 OCR word-box hits for "John McPharlin" in the Essex Record (Mar. 7, 1873 p. 3; Jan. 2, 1874 p. 2) await visual verification to distinguish John Sr. vs. Jr. Note Ann’s Feb. 1867 row on d13p_32180432 appears to give Ireland as birthplace (conflicting with Canada in 1870 Detroit), and LAC reports the 1851 Maidstone census missing.',
+        'Unconfirmed Maidstone parish, census, farm & press leads (no relationships or maiden names stated): (1) Ste-Marie baptism register (Drouin 3218, probable locator d13p_32180080, bottom right): June 26, 1853 baptism of Catherine (parents John Shields? & Catherine Price?) names godparents John McPharlen & Mary McPharlen (no ages, marital status, or maiden surname — could be younger John or another Mary). (2) 1871 Census of Canada (LAC C-9890, Maidstone, Essex, Schedule 1 p. 17) lists four adjacent "McParlane/McParline" households (HH 62 Hugh & Margaret; HH 63 U.S.-born John ~38, Catherine & Thomas; HH 64 Ireland-born John late 60s, Mary 60 & Ontario-born Elizabeth; HH 65 Feb. newlyweds recorded as John 23 & Mary 20 — do not silently substitute Hugh despite Hugh McFarlane’s Feb. 14, 1871 marriage). Companion Schedules 3/4/5/7 link those four entries to Middle Road Lots 11 & 10 (HH 64 ref. 17/16: 75 acres owned total, 25 acres occupied/improved & 10 pasture on Lot 10, 1 house, 2 barns/stables, 1 carriage/sleigh, 2 carts/wagons, 30 cords firewood; Schedule 5 row "16/17" appears reversed so its livestock/butter are not assigned to 17/16). (3) The 1882 Belden Essex & Kent Atlas (p. 17) locates Middle Road Lot 10 near Luttrell P.O. with Hugh McPharlin south of the road (John not shown); the derivative 1874 Essex County Surrogate Court estate index lists "MCPHARLIN JOHN .. 1874" without file number, will, or heirs. (4) Visually verified Essex Record (Windsor INK2) Maidstone local-office comparison leads (1871–74 — none proves older John Sr.’s officeholding or parentage of John Jr.): Dec. 21, 1871 (p. 2) & Jan. 4, 1872 (p. 2, "Witness," 190 votes) and Jan. 10, 1873 (p. 2, "An Elector," 176 votes, alongside H. McPharlin for deputy reeve) name councillor John/J. McPharlin without suffix, while Jan. 2, 1874 (p. 2) and Jan. 9, 1874 (p. 2, "Tight Boots," 142 votes over T. F. Kane’s 137) explicitly identify the re-elected councillor as "John McPharlin, jr." — strongly favoring the younger namesake for the earlier council term. Separately, Mar. 7, 1873 (p. 3) prints the joint Feb. 8–9, 1873 auditors’ report ($327.95 balance) in type under "Michael McAuliffe and John McPharlin" (no signatures or suffix; alongside J. McPharlin Jr. Puce bridge commissioner, H. McPharlin Jr. Middle Road, and a Jan. 22, 1873 $28.70 councillor/road-commissioner payment repeated in Hugh McPharlin & Moses Archibold’s Apr. 10, 1874 p. 3 comparison audit — count once). Note Ann’s Feb. 1867 row on d13p_32180432 appears to give Ireland as birthplace (conflicting with Canada in 1870 Detroit), and LAC reports the 1851 Maidstone census missing.',
       nextLookups: [
         'Inspect the Archives of Ontario Essex County Surrogate Court estate file/register for John McPharlin (1874), Essex land registry books (onland.ca, Maidstone Middle Road Lot 10), and 1871–80 Maidstone tax rolls (FHL film 8481255) for signatures, Ann Clancy of Detroit, and Sr./Jr. distinction.',
-        'Visually verify uninspected Windsor INK2 OCR word-box hits in the Essex Record (Mar. 7, 1873 p. 3 & Jan. 2, 1874 p. 2) before attributing either notice to John Sr. or John Jr.'
+        'Seek Maidstone Township’s 1873 municipal resolution appointing auditors and the original signed Feb. 1873 audit return to determine whether auditor John McPharlin was senior or junior.'
       ],
       documents: [
         doc('clancyMcFarlaneMarriage1867'),
@@ -4194,6 +4477,13 @@
         { label: 'Paroisse Ste-Marie (Maidstone, ON) — 1871 Marriages of Children Jane & Hugh McFarlane (Drouin Image 433)', url: 'https://www.ancestry.com/imageviewer/collections/1109/images/d13p_32180433' },
         { label: 'Unconfirmed Lead: Paroisse Ste-Marie (Maidstone) — June 26, 1853 Paired Sponsors John & Mary McPharlen (Drouin 3218, probable d13p_32180080)', url: 'https://www.ancestry.com/imageviewer/collections/1109/images/d13p_32180080' },
         { label: '1871 Census of Canada — Maidstone, Essex, Schedules 1, 3, 4, 5 & 7 (LAC C-9890, Unconfirmed Leads)', url: 'https://data2.collectionscanada.gc.ca/1871/jpg/4396284_00165.jpg' },
+        { label: 'Comparison Lead: The Essex Record — Maidstone Nominations, John McPharlin (Dec. 21, 1871, p. 2, Windsor INK2)', url: 'https://swoda.uwindsor.ca/ink2/zipit?page=ER_1871-12-21-00002&qterms=mcpharlin&sort=&box=true' },
+        { label: 'Comparison Lead: The Essex Record — Maidstone Election Report by "Witness" (Jan. 4, 1872, p. 2, Windsor INK2)', url: 'https://swoda.uwindsor.ca/ink2/zipit?page=ER_1872-01-04-00002&qterms=mcpharlin&sort=&box=true' },
+        { label: 'Comparison Lead: The Essex Record — Maidstone District Poll, J. & H. McPharlin (Jan. 10, 1873, p. 2, Windsor INK2)', url: 'https://swoda.uwindsor.ca/ink2/zipit?page=ER_1873-01-10-00002&qterms=mcpharlin&sort=&box=true' },
+        { label: 'Comparison Lead: The Essex Record — Maidstone Treasurer’s Accounts & Joint Auditors’ Report (Mar. 7, 1873, p. 3, Windsor INK2)', url: 'https://swoda.uwindsor.ca/ink2/zipit?page=ER_1873-03-07-00003&qterms=mcpharlin&sort=&box=true' },
+        { label: 'Comparison Lead: The Essex Record — Maidstone Candidates, John McPharlin Jr. (Jan. 2, 1874, p. 2, Windsor INK2)', url: 'https://swoda.uwindsor.ca/ink2/zipit?page=ER_1874-01-02-00002&qterms=mcpharlin&sort=&box=true' },
+        { label: 'Comparison Lead: The Essex Record — Maidstone Re-election, J. McPharlin Jr. (Jan. 9, 1874, p. 2, Windsor INK2)', url: 'https://swoda.uwindsor.ca/ink2/zipit?page=ER_1874-01-09-00002&qterms=mcpharlin&sort=&box=true' },
+        { label: 'Comparison Lead: The Essex Record — 1874 Auditors’ Comparison Report, Hugh McPharlin (Apr. 10, 1874, p. 3, Windsor INK2)', url: 'https://swoda.uwindsor.ca/ink2/zipit?page=ER_1874-04-10-00003&qterms=mcpharlin&sort=&box=true' },
         { label: '1882 Belden Illustrated Historical Atlas of Essex & Kent — Maidstone p. 17, Middle Rd. Lot 10 / Luttrell P.O. (SWODA Lead)', url: 'https://swoda.uwindsor.ca/node/3403' },
         { label: 'Essex County Surrogate Court Estate Index — John McPharlin (1874, Derivative Finding Aid)', url: 'https://www.ontariogenealogy.com/uppercanadaontariopioneerwillsestatefiles/essexcountywillssurrogaterecords/essexcountywillestateindex.html' },
         { label: 'Ontario Catholic Marriage Register — Daughter Ann McFarlane (Feb. 5, 1867, Maidstone)', url: 'https://www.ancestry.com/' }

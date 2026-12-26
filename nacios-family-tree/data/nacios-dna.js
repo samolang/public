@@ -7,7 +7,7 @@
   }
 
   // =========================================================================
-  // 0. TYPED-PRINT EXTRACTS (115 Nacios & Wormelle Audited Primary Records)
+  // 0. TYPED-PRINT EXTRACTS (123 Nacios & Wormelle Audited Primary Records)
   // =========================================================================
   const TR = {
     'william-nacios-sr-1960-scranton-obit.jpg': `### HEADLINE & PUBLICATION
@@ -1416,7 +1416,74 @@ Publication: Annual Report of the Town of Falmouth, Massachusetts (1966)
 Election & Page: Annual Town Election, March 15, 1966 (pp. 19 & 93; index p. 13 prints March 7, opening date of Town Meeting) · Printed p. 95 (roster p. 11)
 Office & Precinct: Town Meeting Members, Precinct 3 (For 3 Years — Elect 27; asterisk * marks elected candidates per p. 93)
 Wormelle Returns: *Beatrice H. Wormelle — 711 votes (elected, term expires 1969) · *Frederick W. Wormelle, Jr. — 726 votes (elected, term expires 1969) · *Fred Phillips Wormelle — 656 votes (separate elected entry, term expires 1969)
-Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Precinct III Town Meeting elections through 1969 alongside son Fred Phillips Wormelle; official returns record ballot totals only (no individual roll-call votes or statements).`
+Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Precinct III Town Meeting elections through 1969 alongside son Fred Phillips Wormelle; official returns record ballot totals only (no individual roll-call votes or statements).`,
+
+    'frederick-wormelle-sr-1906-normal-offering-ad.jpg': `### SCHOOL ANNUAL ADVERTISEMENT (1906)
+Publication: The Normal Offering (State Normal School, Bridgewater, Massachusetts, 1906, Eighth Annual)
+Page & Placement: Unnumbered advertising leaf n148 (PDF p. 149), bottom panel
+Advertiser & Profession: F. W. WORMELLE — Optometrist (print clearly reads F. W., correcting P. W. in OCR)
+Office & Hours: Times Building, Brockton · Office Hours 9 to 12 and 1 to 6; Wed. and Sat. evenings · Telephone
+Advertisement Text: "NORMAL" EYES may need glasses. If you have headaches or if your eyes tire, ache, smart, itch, water or burn, they should have immediate attention and thorough examination. If you need the services of a physician, I will frankly tell you so. If you need glasses, I'll be pleased to furnish the right kind at a reasonable price. Consultation free.
+Portrait Note: Ornate oval halftone portrait of a bespectacled, mustachioed man inside the bottom panel is likely F. W. Wormelle (no separate caption; distinct from Thos. H. Sutcliffe, Fancy Baker at top, and Gurney Bros. Co., 122–124 Main St., in middle). No autograph or proof of personal copywriting.`,
+
+    'frederick-wormelle-sr-1940-brockton-census.jpg': `### 1940 U.S. FEDERAL CENSUS SCHEDULE (POST-1928 EXTRACT)
+Jurisdiction & Sheet: Brockton City, Ward 7, Block 383, Plymouth County, Massachusetts · S.D. 15, E.D. 12-76, Sheet 1A (NARA T627 roll 1637, frame 501)
+Enumeration Date & Enumerator: April 2, 1940 · Arthur T. Weeks
+Residence & Tenure: 15 Oakdale Street, Household 11 · Owned, value $6,000 (non-farm)
+Head (Line 33): Wormelle, Frederick W. · M, W, 59, Married · School C-4 · Born Massachusetts · Same house 1935 · Optometrist, own office (OA), 45 hrs./wk., 50 wks. in 1939, $0 wages, Yes other income
+Wife & Informant (Line 34): Wormelle, Edith D. · Circled X informant mark · F, W, 56, Married · Born England, Naturalized (Na) · Same house 1935 · Home housework (H)
+Daughter (Line 35): Wormelle, Betty P. · F, W, 16, Single · Attending school (H-2) · Born Massachusetts · Same house 1935
+Father-in-Law (Line 36): Dalton, Walter [W.?] · Father in law · M, W, 86, Widowed · Born England, Naturalized (Na) · Same house 1935 · Unable to work (U), Yes other income
+Archival Caveats: Circled X identifies Edith D. Wormelle as respondent (no family autograph); Walter's entered age 86 differs by one year from 85 expected from Oct. 24, 1854 petition DOB.`,
+
+    'emma-bradbury-1930-gleaner-obit.jpg': `### DENOMINATIONAL OBITUARY NOTICE (POST-1928 EXTRACT)
+Publication: Atlantic Union Gleaner (South Lancaster, Massachusetts), Vol. XXIX, No. 14, April 2, 1930, p. 6 (center column, Obituary Notices)
+Subject & Death: Sister Emma Dalton, wife of Walter Dalton of Brockton, Mass., died at home March 19, 1930, aged 71 years, after a lingering illness
+Church Affiliation: Baptized nine years earlier at the South Lancaster campmeeting by Elder Stephens
+Survivors Listed: Husband, two daughters, and one son (individual children unnamed)
+Funeral & Favorite Scripture: Officiant Wm. C. Young (assisted by Elder Knipschild) preached from Isaiah 35:10, identified as Emma's favorite text of scripture
+Burial: Pine Hill Cemetery (Brockton)
+Archival Caveats: Written by officiant Wm. C. Young; supplies exact death date (March 19, 1930) and burial place, but omits maiden surname Bradbury and contains no direct quotation by Emma.`,
+
+    'walter-dalton-1945-gleaner-obit.jpg': `### DENOMINATIONAL OBITUARY NOTICE (POST-1928 EXTRACT)
+Publication: Atlantic Union Gleaner (South Lancaster, Massachusetts), Vol. XLIV, No. 29, July 27, 1945, p. 6 (right column, Obituary Notices)
+Subject & Dates: Walter Dalton · Born October 24, 1854 at Newark on Trent, England · Died April 22, 1945 at the Brockton home of daughter Mrs. Wormelle
+Church Service: Embraced Seventh-day Adventist faith 24 years earlier with his wife (unnamed); long-serving deacon of the Brockton church, held honorarily until within four months of death
+Survivors Listed: Two daughters — Mrs. Fischer (New York City) and Mrs. Wormelle (Brockton); one son — Mr. William Dalton (Brockton); eight grandchildren and fourteen great-grandchildren
+Funeral & Burial: Services at Bion Hall Funeral Home, Brockton, officiated by A. E. Brendel; interment at Pine Hill Cemetery
+Archival Caveats: Retrospective officiant notice resolving Walter's April 22, 1945 death date and surviving children; wife Emma unnamed; verify daughter Verna's later surname independently before equating Mrs. Fischer.`,
+
+    'moses-phillips-1881-palmer-journal-barber.jpg': `### LOCAL NEWSPAPER NOTICE (1881)
+Publication: The Palmer Journal (Palmer, Massachusetts), Vol. XXXII, No. 27, Saturday, September 24, 1881, p. 3, col. 1, para. 6 (Archive.org frame n156)
+Column Context: Continuation of North Wilbraham local items begun at foot of p. 2, col. 6
+Verbatim Item: "Moses Phillips has opened a barber's shop in the basement of the brick block, where he will be found each evening of the week."
+Archival Note: Unsigned local report; barber trade aligns with 22-year-old Moses Philips Jr. on the June 1880 Wilbraham census (father Moses Sr. was a carpenter) and the Oct. 22, 1886 Holyoke Daily Transcript notice recalling evening barbering alongside mill work after coming from Collins Depot. Supplies no street number, middle initial, spouse, or day job.`,
+
+    'theresa-pendel-1928-baron-marriage-app.jpg': `### MARRIAGE LICENSE APPLICATION & RETURN (1928)
+Court & Docket: Clerk of the Orphans' Court, Lackawanna County, Pennsylvania · Docket p. 140, No. 2640 (Year 1928; Film 002313045, frame 489)
+Male Applicant: Stephen Baron (signed Stephen Baron) · White, 46, Laborer, born Austria, res. 820 Waverly St., Throop, Pa. · Prev. marriage Yes, former wife died Feb. 23, 1926 · Parents Peter (deceased, Austria) & Mary (Austria)
+Female Applicant: Tresea Sukorsky [Theresa Pendel] (signed Tresa/Trisa Sukorski) · White, 44, House Keeper, born Austria, res. 158 Brigg [Brick] St., Throop, Pa. · Prev. marriage Yes, former husband died March 11, 1926 (matches Michael Sukovsky cert 37082; prior husband unnamed)
+Female's Parents Recorded: Father John Pender (deceased, Austria) · Mother Mary, maiden name Flesher (deceased, Austria)
+Oath & Clerk: Sworn and subscribed Dec. 20, 1928 before Harry T. Madden, Clerk O. C. / Albert Pilling, Asst. Clerk O. C. (distinct apparent signatures of Stephen Baron & Trisa Sukorski)
+Marriage Return: Duplicate certificate filed Dec. 22, 1928 — Rev. Martin A. Yatako [Yatko] certified uniting Stephen Baron and Teresa Sukorsky at Throop, Pa. on December 20, 1928
+Archival Caveats: First direct primary statement from Theresa supplying a maternal surname (Mary Flesher alongside father John Pender — preserve spellings separate from John Pendel & Mary Fletcher on brother Andrew's 1964 death cert); age 44 differs by one year from June 23, 1883 death cert.`,
+
+    'mary-visotski-1934-obell-marriage-app.jpg': `### MARRIAGE LICENSE APPLICATION & RETURN (POST-1928 EXTRACT)
+Court & Docket: Clerk of the Orphans' Court, Lackawanna County, Pennsylvania · Docket p. 12, No. 2012 (Year 1934; Film 002313060, frame 860)
+Male Applicant: Louis M. O'Bell (apparent signature Louis M. O'Bell) · White, 23, Labor, born Mayfield, Pa., res. 312 Whitmore Ave., Mayfield, Pa., no prior marriage · Parents Frank (Mayfield, Italy) & Carmela Gambetti (Italy)
+Female Applicant: Mary G. Sakosky (apparent signature Mary G. Sakosky) · White, 21, Waitress, born Throop, Pa., res. 158 Brick St., Throop, Pa., no prior marriage · Parents Michael (deceased, Austria) & Theresa Pendel (res. Throop, Pa., Austria)
+Oath & Filing: Sworn Sept. 13, 1934 before Thos. A. Quinlan, Clerk O. C. / P. A. Ryan, Asst. Clerk O. C. (distinct apparent signatures of Louis M. O'Bell & Mary G. Sakosky)
+Marriage Return: Duplicate certificate filed Oct. 9, 1934 — Rev. A. C. Klobusicky (Throop, Pa.; compare regional clergy locator Andrew E. Klobusicky, St. John the Baptist, Throop) certified marriage at Throop, Pa. on October 6, 1934
+Archival Caveats: Confirms exact Oct. 6, 1934 marriage date and parents Michael & Theresa Pendel (resolving Sept. 14, 1934 press spelling "Sabosky"); both stated ages conflict with birth records (Mary 21 vs. Sept. 17, 1914 birth = 19/20; Louis 23 vs. Nov. 8, 1912 draft DOB = 21).`,
+
+    'frederick-phillips-1942-wwii-draft.jpg': `### WWII FOURTH REGISTRATION DRAFT CARD (POST-1928 EXTRACT)
+Collection & Serial: U.S. Selective Service Fourth Registration (D.S.S. Form 1, NARA, frame 7289 / miusa1939b_082574-00854; reverse -00855) · Serial No. U 2166
+Registrant Name & Birth: FRED CAMILE PHILLIPS (hand-printed with single L) · Age 57 · Born July 16, 1884 at North Wilbarham [Wilbraham], Mass.
+Addresses & Phones: Residence 42 Warren Avenue, Stoughton, Norfolk, Mass. · Mailing & Business 471 Washington St., Stoughton, Mass. · Telephone Bus. STO. 231, Home STO. 650
+Employment & Contact: Manufacturer — owns F. C. Phillips · Contact Ethel A. Phillips, 42 Warren Ave., Stoughton, Mass.
+Signature: Signed Fred C. Phillips on front (and above registrar Margaret E. Flynn on reverse)
+Reverse Physical & Board Summary: White, 5' 7", 197 lbs., brown eyes, gray hair, ruddy complexion, scar on end of right index finger · Local Board #39, Police Headquarters, Braintree, Norfolk County, Mass. · Registered April 26, 1942
+Archival Caveats: Preserves hand-printed "CAMILE" and "North Wilbarham"; Fourth Registration does not imply military service; zero SSN fields.`
   };
 
   // =========================================================================
@@ -1827,7 +1894,7 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
       nextLookups: [
         "Obtain the 1916 Stoughton birth return, 1939 Massachusetts marriage entry, and Falmouth Marine Railway, Inc. corporate annual returns / wartime cashbooks (MA state ID 041299555) to supplement the 1940 draft card, Precinct III Town Reports, 1963 Globe feature, and 1998 Patriot Ledger obituary."
       ],
-      chartNotes: 'Verified by husband’s Oct. 16, 1940 Falmouth draft card (naming Mrs. Beatrice Hall Wormelle), 1920 Stoughton census, 1934 Stoughton HS Semaphore, 1942–1966 Falmouth Precinct III Town Meeting elections (terms through 1969, incl. Mar. 15, 1966 return p. 95 with 711 votes alongside Frederick W. Jr. 726 & son Fred Phillips Wormelle 656), 1963 Boston Globe feature, and June 16, 1998 Patriot Ledger obituary. Cited-only leads: 1943 Water Dept. p. 166 & Nov. 19, 1943 Woods Hole clipping index (spouses unnamed), 1995 Spritsail 9(1) p. 10 Turkington recollection (attributing wartime yard bookkeeping to Beatrice & ketch Kingfisher to father Fred C. Phillips — no primary ledger), 2020 Donald Fish oral history (generation uncertain), and undated Digital Commonwealth Shipmate/Flying Bridge postcards (ca. 1900–1999 range cannot place during couple’s management).',
+      chartNotes: 'Verified by husband’s Oct. 16, 1940 Falmouth draft card (naming Mrs. Beatrice Hall Wormelle), 1920 Stoughton census, April 21, 1930 Stoughton census (ED 11-124 sheet 22B, 40 Warren Ave.: Beatrice 14 alongside sisters Marjorie 12 & Caroline 9 in parents Fred C. & Ethel P. Phillips’s household), 1934 Stoughton HS Semaphore, 1942–1966 Falmouth Precinct III Town Meeting elections (terms through 1969, incl. Mar. 15, 1966 return p. 95 with 711 votes alongside Frederick W. Jr. 726 & son Fred Phillips Wormelle 656), 1963 Boston Globe feature, and June 16, 1998 Patriot Ledger obituary. Cited-only leads: 1943 Water Dept. p. 166 & Nov. 19, 1943 Woods Hole clipping index (spouses unnamed), 1995 Spritsail 9(1) p. 10 Turkington recollection (attributing wartime yard bookkeeping to Beatrice & ketch Kingfisher to father Fred C. Phillips — no primary ledger), 2020 Donald Fish oral history (generation uncertain), and undated Digital Commonwealth Shipmate/Flying Bridge postcards (ca. 1900–1999 range cannot place during couple’s management).',
       name: 'Beatrice Hall Phillips',
       maidenName: 'Phillips',
       nicknames: ['Bea'],
@@ -1917,6 +1984,7 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
         { label: 'The Patriot Ledger — Beatrice H. Wormelle Obituary (June 16, 1998, p. 16)', url: 'https://www.newspapers.com/image/1344956600/' },
         { label: 'The Boston Globe — "Fiberglass Boom No Problem to Boat Yards" (Apr. 14, 1963, p. 69)', url: 'https://www.newspapers.com/image/428555205/' },
         { label: '1920 U.S. Census (Stoughton, MA, ED 269, Archive.org)', url: 'https://archive.org/download/14thcensusofpopu724unit/14thcensusofpopu724unit.pdf#page=722' },
+        { label: '1930 U.S. Census — Fred C. & Ethel P. Phillips with Beatrice (14), Marjorie (12) & Caroline (9), Stoughton, MA (ED 11-124 Sheet 22B, Archive.org)', url: 'https://archive.org/download/massachusettscensus00reel935/page/n1097.jpg' },
         { label: 'Stoughton High School, The Semaphore (June 1934, Archive.org)', url: 'https://archive.org/download/stoughtonhighsch1934stou/stoughtonhighsch1934stou.pdf#page=8' }
       ]
     },
@@ -2211,9 +2279,9 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
     {
       id: 'mary-visotski',
       nextLookups: [
-        "Retrieve Lackawanna County marriage license application & return shortly before Sept. 14, 1934 (testing Scranton Republican lead 'Louis O’Bell, Mayfield / Mary Sabosky, Throop') and locate her later marriage to Edward Visotski."
+        "Inspect St. John the Baptist (Throop) parish marriage register for Oct. 6, 1934 (verifying officiant Rev. A. C. / Andrew E. Klobusicky), and locate any post-1950 divorce docket and Mary’s subsequent marriage license to Edward Visotski."
       ],
-      chartNotes: 'Verified by Sept. 17, 1914 PA birth certificate 227931 (Mary Sukoski, 158 Brick St., Throop — Ancestry misreads July 17), 1920 Throop census, mother Theresa Baran’s 1955 PA death certificate (signed by Mrs. Mary Obell, 158 Brick St.) & obit, and Apr. 8, 2007 Philadelphia Inquirer funeral notice. Unresolved earlier-marriage lead: The Scranton Republican (Sept. 14, 1934, p. 6) prints marriage license "Louis O’Bell, Mayfield, / Mary Sabosky, Throop" (no parents, ages, or ceremony date — verify original Lackawanna application/return before confirming).',
+      chartNotes: 'Verified by Sept. 17, 1914 PA birth certificate 227931 (Mary Sukoski, 158 Brick St., Throop — Ancestry misreads July 17), 1920 Throop census, signed Lackawanna County Marriage Application & Return #2012 (sworn Sept. 13, married Oct. 6, 1934 in Throop to Louis M. O’Bell; resolves Sept. 14, 1934 Scranton Republican "Sabosky" lead; preserves age conflict: Mary 21 vs. 1914 birth = 19/20, Louis 23 vs. Nov. 8, 1912 draft DOB = 21), Louis Michael O’Bell’s signed Oct. 16, 1940 WWII draft card (naming wife Mrs. Mary O’Bell at 727 Washington Ave., Jermyn, corroborating 1940 census 14B informant mark), mother Theresa Baran’s 1955 PA death certificate (signed by Mrs. Mary Obell, 158 Brick St.) & obit, and Apr. 8, 2007 Philadelphia Inquirer funeral notice.',
       name: 'Mary Gloria Sakosky',
       maidenName: 'Sakosky',
       nicknames: ['Mary Visotski', 'Mary O’Bel', 'Mary Obell'],
@@ -2225,9 +2293,14 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
       branch: 'nacios',
       generation: 2,
       status: 'verified',
-      tagline: 'Sister of Jule Nacios; 1914 birth cert, 1955 informant & 2007 obit lock Sakosky family together',
-      summary: 'Born September 17, 1914 at 158 Brick St., Throop, Lackawanna County, Pennsylvania (PA birth certificate 227931 as "Mary Sukoski", daughter of Michael Sukoski and Teresa Pendal). Enumerated in 1920 at 158 Brick St. (age 5); married Louis Obell (enumerated in Jermyn 1940 and Throop 1950), signed her mother Theresa Baran’s July 1955 PA death certificate as informant "Mrs. Mary Obell, 158 Brick St., Throop," and later married Edward Visotski. Died April 3, 2007 at age 92, with Mass at St. Timothy Church, Philadelphia, and burial at St. Anthony Cemetery, Dickson City.',
+      tagline: 'Sister of Jule Nacios; 1914 birth cert, signed 1934 O’Bell marriage app, 1955 informant & 2007 obit lock Sakosky line',
+      summary: 'Born September 17, 1914 at 158 Brick St., Throop, Lackawanna County, Pennsylvania (PA birth certificate 227931 as "Mary Sukoski", daughter of Michael Sukoski and Teresa Pendal). Enumerated in 1920 at 158 Brick St. (age 5); signed Lackawanna County Marriage Application #2012 on September 13, 1934 (waitress, 158 Brick St.) and married Louis M. O’Bell in Throop on October 6, 1934 (enumerated in Jermyn in 1940 — corroborated by Louis’s Oct. 16, 1940 WWII draft card — and in Throop in 1950). Signed mother Theresa Baran’s July 1955 PA death certificate as informant "Mrs. Mary Obell, 158 Brick St., Throop," later married Edward Visotski, and died April 3, 2007 at age 92 (Mass at St. Timothy Church, Philadelphia; burial at St. Anthony Cemetery, Dickson City).',
       tidbits: [
+        {
+          title: 'Signed Oct. 6, 1934 Marriage Application (#2012) & Louis O’Bell’s 1940 Draft Card',
+          text: 'Lackawanna County Marriage Docket p. 12, No. 2012 (film 002313060 frame 860) carries apparent signatures of Mary G. Sakosky (waitress, 158 Brick St., Throop) and Louis M. O’Bell (laborer, 312 Whitmore Ave., Mayfield) on both application and Sept. 13, 1934 oath, naming Mary’s parents Michael (deceased, Austria) and Theresa Pendel (Throop, Austria), with duplicate return filed Oct. 9 certifying their Oct. 6, 1934 Throop wedding by Rev. A. C. Klobusicky (compare regional clergy locator Andrew E. Klobusicky, St. John the Baptist, Throop). Both entered ages (21 & 23) conflict with primary birth evidence (Mary born Sept. 17, 1914; Louis’s signed Oct. 16, 1940 WWII draft card serial 2363 — WPA Project, Archbald Local Board 2, naming wife Mrs. Mary O’Bell at 727 Washington Ave., Jermyn, no service implied — reports Nov. 8, 1912 Mayfield birth).',
+          confidence: 'verified'
+        },
         {
           title: 'Key Genealogical Rosetta Stone (1914 Birth, 1955 Death Informant & 2007 Obit)',
           text: 'PA birth cert 227931 (Sept. 17, 1914; Ancestry misindexes July 17), her signature as informant "Mrs. Mary Obell, 158 Brick St., Throop" on mother Theresa Baran’s 1955 PA death certificate 60847, and her April 8, 2007 Philadelphia Inquirer notice naming sister "Jule Nacios" form a complete primary bridge across three generations.',
@@ -2263,6 +2336,17 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
           transcript: TR['michael-sakosky-1920-census.jpg']
         },
         {
+          file: 'sources/mary-visotski-1934-obell-marriage-app.jpg',
+          thumb: 'sources/thumbs/mary-visotski-1934-obell-marriage-app.jpg',
+          title: 'Mary G. Sakosky & Louis M. O’Bell — Signed Application & Oct. 6, 1934 Marriage Return (#2012)',
+          year: 1934,
+          type: 'vital',
+          citation: 'Pennsylvania, Marriages, 1852–1968 — Lackawanna County Orphans’ Court Docket p. 12, No. 2012, Film 002313060 frame 860 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/61381/images/TH-266-12055-11306-78',
+          notes: 'Carries distinct apparent signatures of Mary G. Sakosky (158 Brick St., Throop) & Louis M. O’Bell, naming parents Michael (deceased) & Theresa Pendel, with Oct. 6, 1934 marriage return by Rev. A. C. Klobusicky (ages in conflict with birth dates).',
+          transcript: TR['mary-visotski-1934-obell-marriage-app.jpg']
+        },
+        {
           file: 'sources/theresa-pendel-1955-pa-death-cert.jpg',
           thumb: 'sources/thumbs/theresa-pendel-1955-pa-death-cert.jpg',
           title: 'Theresa Baran PA Death Certificate (Informant Mrs. Mary Obell) — July 23, 1955',
@@ -2288,7 +2372,9 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
       sources: [
         { label: 'Pennsylvania Certificate of Birth 227931 — Mary Sukoski (Sept. 17, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_0766-00180' },
         { label: '1920 U.S. Census — Mike & Theresa Sukoskey Household, Throop, PA (Archive.org)', url: 'https://archive.org/download/14thcensusofpopu1581unit/page/n813.jpg' },
-        { label: 'The Scranton Republican — Marriage License Lead: Louis O’Bell & Mary Sabosky (Sept. 14, 1934, p. 6)', url: 'https://www.newspapers.com/image/527289386/' },
+        { label: 'Lackawanna County Marriage Application & Return #2012 — Mary G. Sakosky & Louis M. O’Bell (Sept. 13 / Oct. 6, 1934, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61381/images/TH-266-12055-11306-78' },
+        { label: 'The Scranton Republican — Marriage License Notice: Louis O’Bell & Mary Sabosky (Sept. 14, 1934, p. 6)', url: 'https://www.newspapers.com/image/527289386/' },
+        { label: '1940 WWII Draft Card — Louis Michael O’Bell (Names Wife Mrs. Mary O’Bell, 727 Washington Ave., Jermyn, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2238/images/44033_09_00284-00357' },
         { label: 'Pennsylvania Certificate of Death 60847 — Theresa Baran (July 23, 1955, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/42410_3421606189_0988-03533' },
         { label: 'The Philadelphia Inquirer — Mary Visotski Notice (Apr. 8, 2007, p. B13)', url: 'https://www.newspapers.com/image/201032670/' },
         { label: 'The Scrantonian — Theresa Baran Obituary (July 24, 1955, p. 14)', url: 'https://www.newspapers.com/image/527659169/' }
@@ -2311,6 +2397,11 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
       tagline: 'Brockton optometrist (106 & 126 Main St.) & Masonic leader; retired to Hollywood, FL (d. 1952)',
       summary: 'His 1904 Brockton marriage return gives Boston as birthplace and age 23; both his 1918 WWI and signed April 27, 1942 WWII draft cards report January 7, 1881 in Boston, wife Edith at 15 Oakdale St., and his Brockton optometry practice (126 Main St. in 1918, 106 Main St. in 1942; the 1900 census gives January 1882). Moved to Hollywood, Florida in late 1951 and died there December 31, 1952 at age 71.',
       tidbits: [
+        {
+          title: '1906 "NORMAL" EYES Optometry Ad (Probable Portrait) & 1940–50 Brockton Oakdale St. Censuses',
+          text: 'Bridgewater State Normal School’s 1906 Normal Offering (leaf n148, bottom panel) prints a first-person optometry advertisement under "F. W. WORMELLE, Optometrist, Times Building, Brockton" ("If you need the services of a physician, I will frankly tell you so") alongside an uncaptioned oval halftone portrait likely depicting him (distinct from baker Thos. H. Sutcliffe above and Gurney Bros. Co. in middle; no proof he wrote the copy, and L. H. Nelson’s 1905 Views of Brockton n14 shows the Times Building without a legible Wormelle sign). On April 2, 1940 (Brockton Ward 7, Block 383, ED 12-76 sheet 1A, 15 Oakdale St., owned $6,000), wife Edith D. (56, circled-X informant) reported Frederick W. (59, optometrist in own office, 45 hrs./wk., 50 wks.), daughter Betty P. (16), and widowed father-in-law Walter Dalton (entered 86, Na; compare 1940 ED description T1224 p. 51 placing Oakdale Block 383 in Ward 7 Part vs. 1930 catalog "Ward 4"). The April 1950 census (ED 16-111 sheet 9, dwelling 82) still enumerates Fred W. (68, fitting Jan. 1882 vs. 59 in 1940 fitting Jan. 1881; proprietor) and Edith (66, naturalized) at 15 Oakdale St.',
+          confidence: 'verified'
+        },
         {
           title: 'Founding Secretary of Southeastern MA Optometrists (1907), Masonic Leader & 1952 Obituary',
           text: 'The Jewelers’ Circular—Weekly (Apr. 3, 1907, p. 70) reports that F. W. Wormelle of Brockton was elected founding secretary of the Southeastern Massachusetts Association of Optometrists at its March 26, 1907 organization in Brockton (predating the Nov.–Dec. 1907 Keystone officer roster; R. M. Sawyer succeeded on Mar. 24, 1908). Enumerated in Brockton in 1920 & 1930; his Dec. 31, 1952 Fort Lauderdale News obituary documents his retirement to 1635 Hayes St., Hollywood, FL, Masonic leadership in Brockton (Past Worshipful Master of Paul Revere Lodge F&AM, Past Eminent Commander of Bay State Commandery No. 38, Shedad Grotto), surviving wife Edith, son F. W. Jr. (Falmouth), three daughters (Mrs. Robert B. Nelson, Mrs. D. M. Ebberts, Mrs. Donald Holt), and 14 grandchildren.',
@@ -2351,6 +2442,17 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
           transcript: TR['frederick-wormelle-sr-1942-wwii-draft.jpg']
         },
         {
+          file: 'sources/frederick-wormelle-sr-1940-brockton-census.jpg',
+          thumb: 'sources/thumbs/frederick-wormelle-sr-1940-brockton-census.jpg',
+          title: 'Frederick W. & Edith D. Wormelle with Walter Dalton (86) at 15 Oakdale St. — 1940 U.S. Census',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Brockton City, Ward 7, Plymouth County, MA, ED 12-76, Sheet 1A, 15 Oakdale St., lines 33–36 (NARA T627 roll 1637, frame 501)',
+          sourceUrl: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ma/plymouth-county/ed/12-76/m-t0627-01637-00501.jpg',
+          notes: 'Wife Edith D. Wormelle is marked circled-X informant; enumerates Frederick W. (59, optometrist in own office), daughter Betty P. (16), and widowed father-in-law Walter Dalton (86, Na) at 15 Oakdale St.',
+          transcript: TR['frederick-wormelle-sr-1940-brockton-census.jpg']
+        },
+        {
           file: 'sources/william-wormell-1900-census.jpg',
           thumb: 'sources/thumbs/william-wormell-1900-census.jpg',
           title: 'William C. & Elizabeth Wormell (Boston Ward 1) — 1900 U.S. Census',
@@ -2369,6 +2471,17 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
           citation: 'Massachusetts, Marriage Records, 1840–1915 — Brockton, Plymouth County (Aug. 30, 1904)',
           notes: 'Primary Massachusetts marriage return uniting Frederick W. Wormelle and Edith Emily Dalton on Aug. 30, 1904 in Brockton, confirming parents on both sides.',
           transcript: TR['wormelle-dalton-1904-ma-marriage.jpg']
+        },
+        {
+          file: 'sources/frederick-wormelle-sr-1906-normal-offering-ad.jpg',
+          thumb: 'sources/thumbs/frederick-wormelle-sr-1906-normal-offering-ad.jpg',
+          title: '"NORMAL" EYES — F. W. Wormelle, Optometrist, Times Building, Brockton (1906 Normal Offering)',
+          year: 1906,
+          type: 'newspaper',
+          citation: 'State Normal School (Bridgewater, MA), The Normal Offering (1906), advertising leaf n148 (Archive.org)',
+          sourceUrl: 'https://archive.org/download/normaloffering1906stat/page/n148.jpg',
+          notes: 'First-person optometry ad under F. W. Wormelle (Times Building, Brockton) with probable oval halftone portrait (uncaptioned; distinct from baker above and Gurney Bros. watch).',
+          transcript: TR['frederick-wormelle-sr-1906-normal-offering-ad.jpg']
         },
         {
           file: 'sources/frederick-wormelle-sr-1907-jewelers-circular.jpg',
@@ -2392,15 +2505,21 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
           transcript: TR['frederick-wormelle-1918-wwi-draft.jpg']
         }
       ],
-      chartNotes: 'Both signed WWI (1918) and WWII (1942) draft cards plus 1904 marriage age confirm Jan. 7, 1881 (vs. Jan. 1882 on 1900 census & its NARA T1051 W654 Soundex abstract, roll 312 p. 1196 — no independent birth evidence; check 1881 Boston birth lead "Charles Frederick William Wormell"). Cemetery index lead: Lauderdale Memorial Park (Fort Lauderdale, FL, Block 3 Row 6) lists Frederick W. Wormelle (1881–1952, IMG0528) adjacent in transcription to Edith D. Wormelle (1883–1969, IMG0529); marker images & burial register not yet inspected.',
+      chartNotes: 'Both signed WWI (1918) and WWII (1942) draft cards plus 1904 marriage age and 1940 Brockton census (age 59) support Jan. 7, 1881 (vs. Jan. 1882 on 1900 census, NARA T1051 W654 Soundex roll 312 p. 1196, and April 1950 Brockton census age 68 — check 1881 Boston birth lead "Charles Frederick William Wormell"). Plymouth County Recorded Land index (TitleView, no images viewed yet) links Frederick W. & Edith with Walter & Emma Dalton across 1908–1933 Brockton/Wareham deeds (1012/114 Avon St., 1201/526 Oakdale/Avon 1914, 1477/206–207 & 1503/342–343 Oakdale/Wareham 1925–26, and 6-grantor June 9, 1933 Exeter St. lot 116 deed 1644/522 to Walter Dalton). Cemetery index lead: Lauderdale Memorial Park (Fort Lauderdale, FL, Block 3 Row 6) lists Frederick W. Wormelle (1881–1952, IMG0528) adjacent in transcription to Edith D. Wormelle (1883–1969, IMG0529); marker images & burial register not yet inspected.',
       nextLookups: [
         "Verify the 1881 Boston birth entry indexed as Charles Frederick William Wormell against marriage no. 347 in Brockton.",
-        "Inspect Lauderdale Memorial Park (Block 3 Row 6) burial register/markers and Southeastern MA Optometrists 1907–08 minutes."
+        "Inspect 1904–08 Brockton Times Building tenant listings / Brockton Times for the 'NORMAL' EYES ad and portrait caption, Plymouth County deeds (1477/206–207, 1644/522), and Lauderdale Memorial Park (Block 3 Row 6) burial register/markers."
       ],
       sources: [
         { label: '1900 U.S. Census Soundex Card (MA W654, NARA T1051 roll 312, p. 1196, Archive.org)', url: 'https://archive.org/download/soundex1900ma312/soundex1900ma312.pdf#page=1196' },
+        { label: 'L. H. Nelson, Views of Brockton (1905), n14 — Contextual Times Building Street View (Lead, Archive.org)', url: 'https://archive.org/download/viewsofbrocktonm00port/page/n14.jpg' },
+        { label: 'State Normal School (Bridgewater), The Normal Offering (1906), leaf n148 — "NORMAL" EYES Ad (Archive.org)', url: 'https://archive.org/download/normaloffering1906stat/page/n148.jpg' },
         { label: 'The Jewelers’ Circular—Weekly — Southeastern MA Optometrists Founded (Apr. 3, 1907, p. 70, Archive.org)', url: 'https://archive.org/download/jewelerscircular00unse_62/page/n1163.jpg' },
+        { label: '1940 U.S. Census — Frederick W. & Edith D. Wormelle with Walter Dalton (86), 15 Oakdale St., Brockton (NARA T627)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ma/plymouth-county/ed/12-76/m-t0627-01637-00501.jpg' },
+        { label: '1940 Census ED Description (Brockton Ward 7 Block 383 / 1930 ED 12-52, NARA T1224 p. 51)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/ed-descriptions/ma/plymouth-county/m-t1224-00101-00569.jpg' },
         { label: '1942 WWII Draft Card — Frederick William Wormelle (Brockton, Fold3)', url: 'https://www.fold3.com/file/276445510' },
+        { label: '1950 U.S. Census — Fred W. (68) & Edith (66) Wormelle, 15 Oakdale St., Brockton (ED 16-111 Sheet 9, NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Massachusetts/43290879-Massachusetts-167617/43290879-Massachusetts-167617-0010.jpg' },
+        { label: 'Plymouth County Registry of Deeds Recorded Land Index (1908–1933 Wormelle–Dalton Transactions, TitleView)', url: 'https://titleview.org/plymouthdeeds/' },
         { label: 'Fort Lauderdale News — Dr. Frederick W. Wormelle Obituary (Dec. 31, 1952, p. 22)', url: 'https://www.newspapers.com/image/232433979/' },
         { label: 'Lauderdale Memorial Park W-Section Transcription Lead (Block 3 Row 6, Broward County)', url: 'https://learnwebskills.com/browardcem/lauderdalew.htm' },
         { label: '1920 U.S. Census (Brockton, MA, ED 94, Archive.org)', url: 'https://archive.org/download/14thcensusofpopu725unit/14thcensusofpopu725unit.pdf#page=441' },
@@ -2429,6 +2548,11 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
           title: 'Cast as "Truth" in the 1921 Brockton Centennial Pageant (Mrs. F. W. Wormelle)',
           text: 'Suzanne Cary Gruver’s The Book of the Pageant of Brockton (Fair Grounds, June 15–16, 1921; p. 39 & cast appendix p. 9) lists "Mrs. F. W. Wormelle" in the role of Truth in Episode IV, Scene III ("Arrival of the City, 1881," directed by the Woman’s Club under Mrs. Ralph G. Swain). Caveats: Gruver holds sole writing credit, the roster gives married initials without Edith’s given name, and a printed cast list does not prove stage attendance or a speaking part.',
           confidence: 'verified'
+        },
+        {
+          title: '1940 Census Informant at 15 Oakdale St., Care for Father Walter (d. 1945) & Plymouth Deeds',
+          text: 'On April 2, 1940 (Brockton Ward 7, ED 12-76 sheet 1A, 15 Oakdale St.), Edith D. Wormelle (56, England, Na) is marked with the circled X as household informant, reporting Frederick W. (59), daughter Betty P. (16), and her widowed father Walter Dalton (entered 86, Na; same house in 1935). Walter’s July 27, 1945 Atlantic Union Gleaner obituary confirms he died April 22, 1945 "at the home of his daughter, Mrs. Wormelle, in Brockton." Still at 15 Oakdale St. in April 1950 (age 66, naturalized). Plymouth County land index entries (1908–1946, uninspected books) record Edith D. Wormelle with parents Emma & Walter Dalton on Ash/Avon/Oakdale/Wareham parcels, in the June 9, 1933 6-grantor Exeter St. deed (1644/522, preserving "Edith E. Wormelle" alongside sister-in-law "Edith E. Dalton"), and as "Edith Wormelle, Admx." for Emma Dalton on Aug. 2, 1946 (1924/361).',
+          confidence: 'verified'
         }
       ],
       documents: [
@@ -2442,6 +2566,28 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
           sourceUrl: 'https://archive.org/download/bookofpageantofb00gruv/bookofpageantofb00gruv.pdf#page=45',
           notes: 'Lists "Mrs. F. W. Wormelle" as Truth in the Woman’s Club scene "Arrival of the City, 1881" (married initials only; Gruver authored the pageant).',
           transcript: TR['edith-dalton-1921-brockton-pageant.jpg']
+        },
+        {
+          file: 'sources/frederick-wormelle-sr-1940-brockton-census.jpg',
+          thumb: 'sources/thumbs/frederick-wormelle-sr-1940-brockton-census.jpg',
+          title: 'Edith D. Wormelle (Informant) with Husband Frederick & Father Walter Dalton — 1940 U.S. Census',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Brockton City, Ward 7, Plymouth County, MA, ED 12-76, Sheet 1A, 15 Oakdale St., lines 33–36 (NARA T627 roll 1637, frame 501)',
+          sourceUrl: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ma/plymouth-county/ed/12-76/m-t0627-01637-00501.jpg',
+          notes: 'Circled X identifies Edith D. Wormelle (56, England, Na) as household respondent at 15 Oakdale St., Brockton with husband Frederick W., daughter Betty P., and widowed father Walter Dalton (86).',
+          transcript: TR['frederick-wormelle-sr-1940-brockton-census.jpg']
+        },
+        {
+          file: 'sources/walter-dalton-1945-gleaner-obit.jpg',
+          thumb: 'sources/thumbs/walter-dalton-1945-gleaner-obit.jpg',
+          title: 'Walter Dalton Obituary (Died at Brockton Home of Daughter Mrs. Wormelle) — July 27, 1945 Atlantic Union Gleaner',
+          year: 1945,
+          type: 'newspaper',
+          citation: 'Atlantic Union Gleaner (South Lancaster, MA), Vol. XLIV, No. 29, July 27, 1945, p. 6 (Adventist Archives)',
+          sourceUrl: 'https://documents.adventistarchives.org/Periodicals/ALUG/ALUG19450727-V44-29.pdf#page=6',
+          notes: 'Officiant A. E. Brendel reports Walter Dalton died April 22, 1945 at the Brockton home of daughter Mrs. Wormelle, survived by Mrs. Wormelle, Mrs. Fischer (NYC), and William Dalton.',
+          transcript: TR['walter-dalton-1945-gleaner-obit.jpg']
         },
         {
           file: 'sources/frederick-wormelle-sr-1952-ftlauderdale-obit.jpg',
@@ -2496,14 +2642,19 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
           transcript: TR['edith-dalton-1900-census.jpg']
         }
       ],
-      chartNotes: 'The Brockton census and marriage entry agree on an 1883 Leicester birth; 1900 MA Soundex D435 (T1051 roll 78, p. 1388) supports "150 Ford Street" over the earlier "150 North Warren Ave." transcription for her parents’ 1900 household. The 1920 census gives naturalization year 1904 (matching marriage year; no independent petition located). Do NOT conflate Edith Emily (Dalton) Wormelle with the distinct English-born "Edith E. Dalton" (33) enumerated in 1920 at 729 Belmont, Brockton as wife of candidate brother William W. Dalton (32, MA; Soundex D435 n2674). Cemetery index lead: Lauderdale Memorial Park (Fort Lauderdale, FL, Block 3 Row 6) lists "Edith D. Wormelle, 1883–1969" (IMG0529) alongside Frederick W. (1881–1952, IMG0528) — unverified until the official Florida death index, burial register, and gravestone photos are inspected.',
+      chartNotes: 'The Brockton census and marriage entry agree on an 1883 Leicester birth; 1900 MA Soundex D435 (T1051 roll 78, p. 1388) supports "150 Ford Street" over the earlier "150 North Warren Ave." transcription for her parents’ 1900 household. The 1920 census gives naturalization year 1904 (matching marriage year; 1940 & 1950 censuses confirm Na/Yes without petition date). Edith is circled-X informant on the 1940 Brockton census (15 Oakdale St., housing father Walter Dalton, who died at her home Apr. 22, 1945). Do NOT conflate Edith Emily (Dalton) Wormelle (indexed "Edith E. Wormelle" on 1933 Plymouth deed 1644/522) with sister-in-law "Edith E. Dalton" (33, England), wife of brother William Walter Dalton at 779 Belmont St. (original 1920 sheet 3B corrects Soundex "729"). Cemetery index lead: Lauderdale Memorial Park (Fort Lauderdale, FL, Block 3 Row 6) lists "Edith D. Wormelle, 1883–1969" (IMG0529) alongside Frederick W. (1881–1952, IMG0528) — unverified until the official Florida death index, burial register, and gravestone photos are inspected.',
       nextLookups: [
-        'Inspect Florida 1969 death index and Lauderdale Memorial Park (Block 3 Row 6) burial register/markers to verify the "Edith D. Wormelle, 1883–1969" transcription lead, plus her Q2 1883 Leicester civil birth certificate.'
+        'Inspect Florida 1969 death index and Lauderdale Memorial Park (Block 3 Row 6) burial register/markers to verify the "Edith D. Wormelle, 1883–1969" transcription lead, her Q2 1883 Leicester civil birth certificate, and Plymouth County deeds/probate (1064/99, 1644/522, 1924/361 administratrix).'
       ],
       sources: [
         { label: 'The Book of the Pageant of Brockton (1921), pp. 39 & 9 — "Truth: Mrs. F. W. Wormelle" (Archive.org)', url: 'https://archive.org/download/bookofpageantofb00gruv/bookofpageantofb00gruv.pdf#page=45' },
         { label: '1900 MA Soundex D435 (T1051 Roll 78, p. 1388) — Walter Dalton Household, 150 Ford St., Brockton (Archive.org)', url: 'https://archive.org/download/soundex1900ma078/soundex1900ma078.pdf#page=1388' },
-        { label: '1920 MA Soundex D435 (n2674) — Distinct Wife Edith E. Dalton with Candidate Brother William W. Dalton, 729 Belmont (Archive.org)', url: 'https://archive.org/download/soundex1920ma080/page/n2674.jpg' },
+        { label: '1920 MA Soundex D435 (n2674) — Distinct Wife Edith E. Dalton with William W. Dalton, Belmont St. (Archive.org)', url: 'https://archive.org/download/soundex1920ma080/page/n2674.jpg' },
+        { label: '1940 U.S. Census — Edith D. Wormelle (Informant), 15 Oakdale St., Brockton (NARA T627)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ma/plymouth-county/ed/12-76/m-t0627-01637-00501.jpg' },
+        { label: '1940 Census ED Description (Brockton Ward 7 Block 383 / 1930 ED 12-52, NARA T1224 p. 51)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/ed-descriptions/ma/plymouth-county/m-t1224-00101-00569.jpg' },
+        { label: 'Atlantic Union Gleaner — Walter Dalton Obituary, Died at Mrs. Wormelle’s Home (July 27, 1945, p. 6)', url: 'https://documents.adventistarchives.org/Periodicals/ALUG/ALUG19450727-V44-29.pdf#page=6' },
+        { label: '1950 U.S. Census — Fred W. (68) & Edith (66) Wormelle, 15 Oakdale St., Brockton (ED 16-111 Sheet 9, NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Massachusetts/43290879-Massachusetts-167617/43290879-Massachusetts-167617-0010.jpg' },
+        { label: 'Plymouth County Registry of Deeds Recorded Land Index (1908–1946 Wormelle–Dalton & Admx. 1924/361, TitleView)', url: 'https://titleview.org/plymouthdeeds/' },
         { label: 'Lauderdale Memorial Park W-Section Transcription Lead — Edith D. Wormelle 1883–1969 (Broward County)', url: 'https://learnwebskills.com/browardcem/lauderdalew.htm' },
         { label: '1942 WWII Draft Card — Frederick William Wormelle (Brockton, Fold3)', url: 'https://www.fold3.com/file/276445510' },
         { label: 'Fort Lauderdale News — Dr. Frederick W. Wormelle Obituary (Dec. 31, 1952, p. 22)', url: 'https://www.newspapers.com/image/232433979/' },
@@ -2514,10 +2665,10 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
       id: 'frederick-phillips',
       nextLookups: [
         "Check Chicopee school and guardianship records (1899–1901) following Viola L. Connors’s April 1899 death.",
-        "Obtain Fred C. Phillips’s Norfolk County probate file to confirm will provisions for executors Frederick W. Wormelle Jr., Robert B. Snow, and Robert C. Howard.",
+        "Inspect 1929–31 Stoughton Annual Town Reports, warrants, and Selectmen minutes (comparing signatures against Fred’s signed 1918 & 1942 draft cards) and Norfolk County probate to confirm will provisions for executors Frederick W. Wormelle Jr., Robert B. Snow, and Robert C. Howard.",
         "Inspect original USPTO declarations for Serial Nos. 215,095 (1927) & 324,556 (1928) for manuscript signatures, and Stoughton Co-operative Bank minutes prior to Oct. 1920."
       ],
-      chartNotes: 'Birth (July 16, 1884 Wilbraham #12), 1900 Chicopee census (ED 510 Sheet 15B, 62 Chicopee, age 15 stepson of widowed John Connors; mother’s birthplace entered Ireland in conflict with Viola’s MA records, father Canada [Fr]), marriage (Aug. 15, 1914 Stoughton #40), Stoughton Co-operative Bank directorship (1920, 1921, 1936, 1944–63), patents (1929–1964, incl. US2120711A shoe-calk tooling & US3133363 Warmelle → Wormelle correction; US2266580A assignee interest only), and May 7, 1963 Fort Lauderdale death verified by primary scans. Leads cited only: unsigned 1918 History of Norfolk County Vol. II pp. 256–258 (Springfield toolmaking/Mellor partnership, Nov. 16, 1911 move to Stoughton, 471 Washington St. — prints conflicting July 18, 1914 marriage vs. primary Aug. 15!), Feb. 1959 Fort Lauderdale phone directory p. 127 (705 SE 5 Court address lead; distinct namesakes in 1960), and Frederick T. Turkington’s 1995 Spritsail 9(1) p. 10 wartime recollection naming Fred C. Phillips as Beatrice Wormelle’s father and owner of the ketch Kingfisher (secondary account).',
+      chartNotes: 'Birth (July 16, 1884 Wilbraham #12), 1900 Chicopee census (ED 510 Sheet 15B, 62 Chicopee, age 15 stepson of widowed John Connors; mother’s birthplace entered Ireland in conflict with Viola’s MA records, father Canada [Fr]), marriage (Aug. 15, 1914 Stoughton #40), signed 1918 WWI (serial 2201, Canton Div. 35) & April 26, 1942 WWII (U2166, Braintree Board 39, hand-printed "CAMILE" & "North Wilbarham", 42 Warren Ave. / 471 Washington St., right index finger scar; no service implied) draft cards, Stoughton Co-operative Bank directorship (1920–63), 1930–31 Board of Selectmen (Polk p. 85), 1930–50 Stoughton censuses (40/42 Warren Ave.), patents (1929–1964, incl. US2120711A shoe-calk tooling & US3133363 Warmelle → Wormelle correction; US2266580A assignee interest only), and May 7, 1963 Fort Lauderdale death verified by primary scans. Leads cited only: unsigned 1918 History of Norfolk County Vol. II pp. 256–258 (prints conflicting July 18, 1914 marriage vs. primary Aug. 15!), 1940 Stoughton ED map (A3378 r28 img 140), Feb. 1959 Fort Lauderdale phone directory p. 127 (705 SE 5 Court lead), and Frederick T. Turkington’s 1995 Spritsail 9(1) p. 10 wartime recollection naming Fred C. Phillips as Beatrice Wormelle’s father and owner of ketch Kingfisher.',
       name: 'Frederick Camille "Fred" Phillips',
       nicknames: ['Fred'],
       dates: 'July 16, 1884 – May 7, 1963',
@@ -2544,6 +2695,11 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
         {
           title: '"The Largest Manufacturer of Golf Spikes in America", Earlier Patents (1929–1964) & Bank Board (1920–63)',
           text: 'Primary USPTO grants trace his inventive trajectory from automotive lubrication devices — U.S. Patent 1,730,684 (Fluid-Projecting Apparatus, filed Aug. 1927, granted Oct. 8, 1929) and U.S. Patent 1,795,314 (Fine-Stream Nozzle, filed Dec. 1928, granted Mar. 10, 1931) — to athletic-shoe calk tooling in U.S. Patent 2,120,711 (filed Sept. 22, 1936, granted June 14, 1938, improving on Daniel J. Golden’s 1931 design and predating his 1940–64 US2194720A–US3133364A golf-spike series). U.S. Patent 2,266,580 (Dec. 16, 1941, Display Case by inventor Henry A. Alheit of Milton) documents a separate commercial assignee interest only (attorney firm Heard Smith & Tennant signed the patent drawings; no autograph). Massachusetts Commissioner of Banks reports confirm F. C. Phillips on the Stoughton Co-operative Bank Board of Directors as early as Oct. 1920 (p. 291), 1921 (p. 320), and 1936 (p. 178; board colleague W. G. Pratt unlinked on initials alone), alongside 1944–63 rosters, 1946–59 Golfdom ads, and posthumous Patent 3,133,363 naming sons-in-law Frederick W. Wormelle Jr. (corrected from "Warmelle"), Robert B. Snow, and Robert C. Howard as executors.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Signed 1918 & 1942 Draft Registrations, Stoughton Selectman (1930–31) & 1930–50 Warren Ave. Censuses',
+          text: 'Both NARA draft cards bear Fred C. Phillips’s signature (neither implies military service): Sept. 12, 1918 (Canton Div. 35, serial 2201, order 1639: manufacturer self-employed F. C. Phillips, 42 Warren Ave., wife Ethel Pratt Phillips) and April 26, 1942 (Braintree Board 39, serial U2166: hand-printed "FRED CAMILE PHILLIPS" [one L], July 16, 1884, "North Wilbarham, Mass.", 42 Warren Ave., business/mail 471 Washington St., telephones STO. 231 & STO. 650, contact Ethel A. Phillips, 5\' 7", 197 lbs., scar on end of right index finger). Polk’s 1930–31 Stoughton Directory (p. 85) lists Fred C. Phillips among the five Stoughton Selectmen (alongside Frank I. Capen, Stephen S. Greene, Chas. F. Curtis & Henry L. Doherty). Federal censuses track the family continuously on Warren Avenue: April 21, 1930 (ED 11-124 sheet 22B, entered 40 Warren Ave. with same neighbors at 35 & 32 as 42 Warren in Polk: Fred 45, Ethel P. 46, daughters Beatrice 14, Marjorie 12, Caroline 9; father Canada French, mother MA), 1940 (ED 11-259 sheet 14A, 42 Warren Ave., machine shop proprietor, owner $5,000, both H4), and April 1950 (ED 11-312 sheet 31, 42 Warren Ave., owner of screw machine factory, 40 hrs.).',
           confidence: 'verified'
         },
         {
@@ -2639,6 +2795,17 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
           transcript: TR['frederick-phillips-1941-patent-us2266580.jpg']
         },
         {
+          file: 'sources/frederick-phillips-1942-wwii-draft.jpg',
+          thumb: 'sources/thumbs/frederick-phillips-1942-wwii-draft.jpg',
+          title: 'Fred Camile Phillips — Signed Apr. 26, 1942 WWII Draft Card (Serial U2166, Stoughton)',
+          year: 1942,
+          type: 'military',
+          citation: 'U.S., WWII Draft Registration Cards (Fourth Registration), 1942 — Braintree Local Board #39, Norfolk County, MA, Serial U2166 (NARA / Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/1002/images/miusa1939b_082574-00854',
+          notes: 'Signed Fred C. Phillips (hand-printed CAMILE & North Wilbarham), giving July 16, 1884 DOB, 42 Warren Ave. home, 471 Washington St. plant, contact Ethel A. Phillips, and reverse right-index-finger scar.',
+          transcript: TR['frederick-phillips-1942-wwii-draft.jpg']
+        },
+        {
           file: 'sources/frederick-phillips-1964-patent-us3133363.pdf',
           title: 'U.S. Patent 3,133,363 & Aug. 4, 1964 Certificate of Correction (Warmelle → Wormelle)',
           year: 1964,
@@ -2689,9 +2856,16 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
         { label: '1900 MA Soundex C562 (T1051 Roll 60, Frame 1612) — John Connors Household Card (Archive.org)', url: 'https://archive.org/download/soundex1900ma060/soundex1900ma060.pdf#page=1612' },
         { label: 'Massachusetts Marriage Register — Fred C. Phillips & Ethel A. Pratt (Stoughton, Aug. 15, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132' },
         { label: 'History of Norfolk County, MA (1918), Vol. II, pp. 256–258 — Unsigned Biographical Lead (Archive.org)', url: 'https://archive.org/download/historyofnorfolk02cook/historyofnorfolk02cook.pdf#page=262' },
+        { label: '1918 WWI Draft Card — Fred Camile Phillips (Sept. 12, 1918, Serial 2201, Canton Div. 35, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/6482/images/005216182_05335' },
         { label: 'MA Commissioner of Banks Report (1920), Part II, p. 291 — Stoughton Co-operative Bank Board (Archive.org)', url: 'https://archive.org/download/annualreportofco1920mass2/annualreportofco1920mass2.pdf#page=335' },
         { label: 'MA Commissioner of Banks Report (1921), Part II, p. 320 — Stoughton Co-operative Bank Board (Archive.org)', url: 'https://archive.org/download/annualreportofcomm1921mass2/annualreportofcomm1921mass2.pdf#page=376' },
+        { label: '1930 U.S. Census — Fred C. & Ethel P. Phillips with Three Daughters, Warren Ave., Stoughton (ED 11-124 Sheet 22B, Archive.org)', url: 'https://archive.org/download/massachusettscensus00reel935/page/n1097.jpg' },
+        { label: 'Polk’s Stoughton Directory (1930–31), p. 85 — Fred C. Phillips on Stoughton Board of Selectmen (Archive.org)', url: 'https://archive.org/download/polksstoughtonma00unse/polksstoughtonma00unse.pdf#page=137' },
         { label: 'MA Commissioner of Banks Report (1936), Part III, p. 178 — Stoughton Co-operative Bank Board (Archive.org)', url: 'https://archive.org/download/annualreportofcomm1936mass/annualreportofcomm1936mass.pdf#page=208' },
+        { label: '1940 U.S. Census — Fred C. & Ethel Phillips, 42 Warren Ave., Stoughton (ED 11-259 Sheet 14A, NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ma/norfolk-county/ed/11-259/m-t0627-01633-00029.jpg' },
+        { label: '1940 Stoughton Enumeration District Map — Warren Ave. in ED 11-259 (Lead, NARA A3378 Roll 28 Img 140)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/ed-maps/ma/norfolk-county/m-a3378-00028-00140.jpg' },
+        { label: '1942 WWII Draft Card — Fred Camile Phillips (Apr. 26, 1942, Serial U2166, Braintree Board 39, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1002/images/miusa1939b_082574-00854' },
+        { label: '1950 U.S. Census — Fred C. & Ethel Phillips, 42 Warren Ave., Stoughton (ED 11-312 Sheet 31, NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Massachusetts/43290879-Massachusetts-109964/43290879-Massachusetts-109964-0033.jpg' },
         { label: 'U.S. Patent 1,730,684 — Fluid-Projecting Apparatus (USPTO, Oct. 8, 1929)', url: 'https://patentimages.storage.googleapis.com/5d/c5/d4/59f0abacfbdd05/US1730684.pdf' },
         { label: 'U.S. Patent 1,795,314 — Nozzle for Projecting a Fine Stream of Fluid (USPTO, Mar. 10, 1931)', url: 'https://patentimages.storage.googleapis.com/b6/a1/f8/481faf03b3d29f/US1795314.pdf' },
         { label: 'U.S. Patent 2,120,711 — Apparatus for Securing Calks to Athletic Shoe Soles (USPTO, June 14, 1938)', url: 'https://patentimages.storage.googleapis.com/b3/bc/3f/026a637b4655b3/US2120711.pdf' },
@@ -2709,9 +2883,9 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
     {
       id: 'ethel-pratt',
       nextLookups: [
-        "Obtain Ethel’s Florida death certificate (Dec. 14, 1966, Broward County) and check Stoughton 1908–14 job-printing/composing records."
+        "Obtain Ethel’s Florida death certificate (Dec. 14, 1966, Broward County), check July–August 1914 Stoughton Sentinel / News-Sentinel for composing-room notices (distinguishing Pequa Press from six competing Stoughton print offices), and inspect Norfolk deeds/probate for 630 Washington St. after George W. Pratt’s 1927 death."
       ],
-      chartNotes: 'Verified by July 19, 1883 Stoughton birth register #55, March 19, 1903 Boston Globe portrait feature, May 5, 1910 Stoughton census (age 26, compositor in Job Print on Washington St.), Aug. 15, 1914 Stoughton marriage return #40 (correcting unsigned 1918 History of Norfolk County Vol. II p. 256 July 18 date; occupation printer), and Dec. 15, 1966 Patriot Ledger & Fort Lauderdale News obituaries.',
+      chartNotes: 'Verified by July 19, 1883 Stoughton birth register #55, March 19, 1903 Boston Globe portrait feature, May 5, 1910 Stoughton census (age 26, compositor in Job Print on Washington St.), Aug. 15, 1914 Stoughton marriage return #40 (correcting unsigned 1918 History of Norfolk County Vol. II p. 256 July 18 date; occupation printer), husband Fred C. Phillips’s signed Sept. 12, 1918 WWI & April 26, 1942 WWII draft cards (42 Warren Ave.), 1930–50 Stoughton censuses (40/42 Warren Ave.; 1930 gives "Ethel P.", unclear 1940/50 initials do not override birth "Ethel A."), and Dec. 15, 1966 Patriot Ledger & Fort Lauderdale News obituaries. Namesake exclusion: Polk’s 1930–31 Stoughton Directory p. 75 lists a distinct manufacturer Ralph W. Pratt with wife Ethel at 59 Chestnut St. (no kinship inferred; same page lists brother Albert Pratt at 630 Washington St., matching 1930 census ED 11-124 sheet 5A).',
       name: 'Ethel Alice Pratt',
       maidenName: 'Pratt',
       dates: 'July 19, 1883 – Dec. 14, 1966',
@@ -2733,6 +2907,11 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
         {
           title: 'Featured in the March 19, 1903 Boston Globe Family Portrait',
           text: 'Pictured and labeled "ETHEL A." alongside her parents and 11 siblings in the March 19, 1903 Boston Globe profile ("Stoughton’s Interesting Family"), which records her exact birth date, July 19, 1883.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Warren Avenue Household (1918–1950) & Stoughton Namesake Guard',
+          text: 'Fred C. Phillips’s signed 1918 WWI ("Ethel Pratt Phillips, wife") and April 26, 1942 WWII ("Ethel A. Phillips") draft cards anchor the couple at 42 Warren Avenue, Stoughton, corroborated across three federal censuses: 1930 (ED 11-124 sheet 22B, entered 40 Warren Ave., with daughters Beatrice 14, Marjorie 12, Caroline 9), 1940 (ED 11-259 sheet 14A, 42 Warren Ave., H4 schooling, no clear circled-X informant mark), and 1950 (ED 11-312 sheet 31, 42 Warren Ave.). Keep Ethel (Pratt) Phillips strictly separate from the unrelated "Ralph W. & Ethel Pratt" (manufacturer, 59 Chestnut St.) printed on p. 75 of Polk’s 1930–31 Stoughton Directory.',
           confidence: 'verified'
         }
       ],
@@ -2782,6 +2961,17 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
           transcript: TR['ethel-pratt-1910-stoughton-census.jpg']
         },
         {
+          file: 'sources/frederick-phillips-1942-wwii-draft.jpg',
+          thumb: 'sources/thumbs/frederick-phillips-1942-wwii-draft.jpg',
+          title: 'Fred Camile Phillips WWII Draft Card (Names Ethel A. Phillips, 42 Warren Ave.) — Apr. 26, 1942',
+          year: 1942,
+          type: 'military',
+          citation: 'U.S., WWII Draft Registration Cards (Fourth Registration), 1942 — Braintree Local Board #39, Norfolk County, MA, Serial U2166 (NARA / Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/1002/images/miusa1939b_082574-00854',
+          notes: 'Names "Ethel A. Phillips, 42 Warren Ave., Stoughton, Mass." as person always knowing Fred C. Phillips’s address (corroborating 1918 WWI draft card & 1930–50 Warren Ave. censuses).',
+          transcript: TR['frederick-phillips-1942-wwii-draft.jpg']
+        },
+        {
           file: 'sources/ethel-pratt-1966-patriotledger-obit.jpg',
           thumb: 'sources/thumbs/ethel-pratt-1966-patriotledger-obit.jpg',
           title: 'Mrs. Ethel A. (Pratt) Phillips Obituary — Dec. 15, 1966 Patriot Ledger',
@@ -2809,6 +2999,14 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
         { label: '1910 U.S. Census — George W., Clara I. & Ethel A. Pratt, Stoughton, MA (Archive.org)', url: 'https://archive.org/details/13thcensus1910po610unit/page/n276/mode/1up' },
         { label: 'Massachusetts Marriage Register — Fred C. Phillips & Ethel A. Pratt (Stoughton, Aug. 15, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132' },
         { label: 'History of Norfolk County, MA (1918), Vol. II, pp. 256–258 — Biographical Lead (Archive.org)', url: 'https://archive.org/download/historyofnorfolk02cook/historyofnorfolk02cook.pdf#page=262' },
+        { label: '1918 WWI Draft Card — Fred Camile Phillips Naming Wife Ethel Pratt Phillips (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/6482/images/005216182_05335' },
+        { label: '1930 U.S. Census — Fred C. & Ethel P. Phillips Household, Warren Ave., Stoughton (ED 11-124 Sheet 22B, Archive.org)', url: 'https://archive.org/download/massachusettscensus00reel935/page/n1097.jpg' },
+        { label: 'Polk’s Stoughton Directory (1930–31), p. 75 — Pratt Listings & Namesake Guard (Lead, Archive.org)', url: 'https://archive.org/download/polksstoughtonma00unse/polksstoughtonma00unse.pdf#page=117' },
+        { label: '1930 U.S. Census Lead — Brother Albert W. Pratt at 630 Washington St., Stoughton (ED 11-124 Sheet 5A, Archive.org)', url: 'https://archive.org/download/massachusettscensus00reel935/page/n1062.jpg' },
+        { label: '1940 U.S. Census — Fred C. & Ethel Phillips, 42 Warren Ave., Stoughton (ED 11-259 Sheet 14A, NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ma/norfolk-county/ed/11-259/m-t0627-01633-00029.jpg' },
+        { label: '1940 Stoughton Enumeration District Map — Warren Ave. in ED 11-259 (Lead, NARA A3378 Roll 28 Img 140)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/ed-maps/ma/norfolk-county/m-a3378-00028-00140.jpg' },
+        { label: '1942 WWII Draft Card — Fred Camile Phillips Naming Ethel A. Phillips (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1002/images/miusa1939b_082574-00854' },
+        { label: '1950 U.S. Census — Fred C. & Ethel Phillips, 42 Warren Ave., Stoughton (ED 11-312 Sheet 31, NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Massachusetts/43290879-Massachusetts-109964/43290879-Massachusetts-109964-0033.jpg' },
         { label: 'The Boston Globe — "Stoughton’s Interesting Family" (Mar. 19, 1903, p. 4)', url: 'https://www.newspapers.com/image/430674818/' },
         { label: 'The Patriot Ledger — Mrs. Fred C. Phillips Obituary (Dec. 15, 1966, p. 4)', url: 'https://www.newspapers.com/image/1345232420/' },
         { label: 'Fort Lauderdale News — Mrs. Ethel A. Phillips Notice (Dec. 15, 1966, p. 13C)', url: 'https://www.newspapers.com/image/272514486/' },
@@ -2959,19 +3157,25 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
           transcript: TR['anna-nacios-1914-pa-birth-cert.jpg']
         }
       ],
-      chartNotes: 'Signed 1942 draft card supplies Dec. 15, 1880 (agreeing with 1930/1940 census ages; 1960 death cert gives 1883). Unconfirmed leads cited only: (1) 1910 Throop ED 142 sheet 43B boarder "William Nutchias/Natchias" in Victor & Mary Nietupski’s household; (2) Aug. 3, 1916 Scranton Times p. 7 & Aug. 4 Republican bail-surety list naming "Vincent Nacios, of Boulevard avenue, Throop" ($500 surety for Anthony Dandowicz — Boulevard Ave. conflicts with Jan. 1916 Bellman St. & no charge against William); (3) Jan. 16, 1920 Throop ED 204 sheet 4A lines 16–18 ("William & Hannah Nachey/Nachy", son age 8, Bellman St. house marked X between 110 & 108, Na 1919).',
+      chartNotes: 'Signed 1942 draft card supplies Dec. 15, 1880 (agreeing with 1930/1940 census ages; on public 1940 NARA sheet 11A, 110 Bellman St., William Sr. is marked circled-X respondent, and neighbor John Cimoch 66 & Anthony 26 at 112 Bellman match 1920 neighbor John 46 & son 6 on ED 204 sheet 4A — supporting the block identification for the uncertain 1920 "William & Hannah Nachey/Nachy" household while leaving wife/son/house number open). Original 1960 PA death cert 16244 (frame 4393) gives 1883 overwritten, spouse "Mary Metupski Nacios" (box 10), father "William Nacios" (box 13), mother "Dont Know" (box 14), and informant William Jr. (correcting misleading indexed parents). Unconfirmed leads cited only: (1) 1910 Throop ED 142 sheet 43B boarder "William Nutchias/Natchias" in Victor & Mary Nietupski’s household; (2) Aug. 3, 1916 Scranton Times p. 7 & Aug. 4 Republican bail-surety list ("Vincent Nacios, Boulevard Ave."); (3) Podlaskie/Korycin Geneteka marriage leads for a possible sister Julianna Nacios (1907 act 5 to Wiktor Pośpiech, parents Andrzej & Zuzanna Burzyńska; Mar. 2, 1919 act 19 at Kumiała to Wincenty Sienkiewicz, other surname Nacios, parents Andrzej & Zuzanna Kropiwnicka; plus 1908–18 Kumiała Pośpiech deaths — note conflicting maternal surnames, father Andrzej vs. William in box 13, and two distinct men named Wincenty; provisional only!).',
       nextLookups: [
-        'Inspect Lackawanna County marriage application #2330 (1911, Vol. 103, p. 311: Wincenty Nacios & Mary Anna Nertupska) and Middle District of PA (Scranton) naturalization declarations/petitions (NARA 573390 / 580015, c. 1919) for Polish village.',
-        'Check Aug. 3, 1916 Lackawanna recognizance docket (Boulevard Ave. surety lead) against signed 1942 draft card.'
+        'Inspect Lackawanna County marriage docket roll 12922 (PHMC p. 4 crosswalk for 1911 Vol. 103, p. 311, #2330: Wincenty Nacios & Mary Anna Nertupska) and Middle District of PA (Scranton) naturalization declarations/petitions (NARA 573390 / 580015, c. 1919) plus ship lists to test Kumiała, Korycin, or Janów independently of Julianna.',
+        'Check Białystok Archdiocesan Archive (AMAB, Sokółka deanery files 1.1.418 & 1.1.421 near Dec. 1880 and 1.1.427 for 1883 — covering the 1864–90 Geneteka Korycin birth gap) and Aug. 3, 1916 Lackawanna recognizance docket.'
       ],
       sources: [
         { label: '1910 U.S. Census — Victor & Mary Netopsky with Boarder William Nutchias/Natchias, Throop (Archive.org)', url: 'https://archive.org/download/13thcensus1910po1358unit/13thcensus1910po1358unit.pdf#page=415' },
         { label: '1920 U.S. Census Lead — William & Hannah Nachey/Nachy, Bellman St., Throop (Archive.org)', url: 'https://archive.org/download/14thcensusofpopu1581unit/14thcensusofpopu1581unit.pdf#page=804' },
+        { label: '1940 U.S. Census (Public NARA Sheet 11A) — William Nacios Sr. Marked Respondent at 110 Bellman St., Throop', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/lackawanna-county/ed/35-140/m-t0627-03527-00449.jpg' },
         { label: 'The Scranton Times — Bail Surety Lead: "Vincent Nacios, Boulevard Ave., Throop" (Aug. 3, 1916, p. 7)', url: 'https://www.newspapers.com/image/533928885/' },
         { label: '1942 WWII Draft Card — William Nacios (Lackawanna Co., Fold3)', url: 'https://www.fold3.com/file/289945811' },
         { label: 'Pennsylvania Birth Cert 110847 (July 11, 1912) — William Nacios (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04309' },
         { label: 'Pennsylvania Death Cert 28336 (Mar. 22, 1915) — Anna Nacies (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/41381_620305176_0829-01563' },
+        { label: 'Pennsylvania Death Cert 16244 (Feb. 20, 1960, Original Box 10/13/14 Review) — William Nacios Sr. (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/42410_2421401759_0487-04393' },
         { label: 'Lackawanna County Marriage License Index Vol. 103, p. 311 (1911 #2330, PAGenWeb)', url: 'https://lackawanna.pagenweb.org/marriages/marriage412.html' },
+        { label: 'PHMC Lackawanna County Digitized Marriage Docket Roll Guide p. 4 — Roll 12922 for 1911 Vol. 103 #2330 (PA State Archives)', url: 'https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/Lackawanna.pdf#page=4' },
+        { label: 'Geneteka Index Lead — Korycin Marriages 1907 (#5) & 1919 (#19): Julianna Nacios / Pośpiech / Sienkiewicz', url: 'https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=S&w=10pl&rid=S&search_lastname=Nacios&search_name=Julianna&search_lastname2=&search_name2=&from_date=1880&to_date=1928' },
+        { label: 'Geneteka Index Lead — Kumiała / Korycin Pośpiech Deaths (1908, 1909, 1918)', url: 'https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=D&w=10pl&rid=D&search_lastname=Pospiech&search_name=Wiktor&search_lastname2=&search_name2=&from_date=1907&to_date=1919' },
+        { label: 'Białystok Archdiocesan Archive Inventory (AMAB Part 3, pp. 1–5) — Janów & Korycin 1879–1884 Files (Lead)', url: 'https://arch.apogelion.pl/wp-content/uploads/2026/01/Zespo%CC%81%C5%82%201.%20KMB-Archiwum%20Metryczne%20%28cz.%203%29.pdf#page=2' },
         { label: 'The Scrantonian Tribune Obituary — William Nacios Sr. (Feb. 21, 1960, p. 19)', url: 'https://www.newspapers.com/image/529356087/?article=411f247e-26fb-4a97-b8d7-a021d5c3cbf5' },
         { label: 'The Scranton Times Obituary — William Nacios Sr. (Feb. 22, 1960, p. 18)', url: 'https://www.newspapers.com/image/534216314/' }
       ]
@@ -3088,9 +3292,9 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
           transcript: TR['anna-nacios-1914-pa-birth-cert.jpg']
         }
       ],
-      chartNotes: 'Maiden name Domyslowska/Domalofski verified on 1912 & 1915 PA vital returns; 1910 Throop census (ED 142 sheet 43B: Victor & Mary Netopsky, married 5 yrs., son Victor 2) strengthens the prior Nietupski marriage while conflicting with the Wigry 1898 lead. Note also unverified 1920 Throop Bellman St. lead (ED 204 sheet 4A: William & "Hannah" Nachey/Nachy, house marked X between 110 & 108).',
+      chartNotes: 'Maiden name Domyslowska/Domalofski verified on 1912 & 1915 PA vital returns (and spouse entry "Mary Metupski Nacios" verified in box 10 of William Sr.’s original 1960 death cert 16244); 1910 Throop census (ED 142 sheet 43B: Victor & Mary Netopsky, married 5 yrs., son Victor 2) strengthens the prior Nietupski marriage while conflicting with the Wigry 1898 lead. Additional unconfirmed leads cited only: (1) Geneteka Wigry 1871 birth act 151 ("Marianna Domysławski", B 13519374 — parents/locality blank; compatible with May 1910 age 38 vs. Aug. 1882 on 1930 death cert; JZI notes Wigry Duplikaty gap in 1871 & 1894–98); (2) 1920 Throop Bellman St. lead (ED 204 sheet 4A: William & "Hannah" Nachey/Nachy, house marked X between 110 & 108).',
       nextLookups: [
-        'Inspect Lackawanna County marriage application #2330 (1911, Vol. 103, p. 311) and AP Suwałki Wigry 1898 marriage act 32 + supplements (63/167/0/2/56) before asserting Wigry origin.'
+        'Inspect Lackawanna County marriage docket roll 12922 (PHMC p. 4 crosswalk for 1911 Vol. 103, p. 311, #2330 — testing Metupski/Nertupska/Nietupska spellings) and AP Suwałki Wigry 1898 marriage supplements (63/167/0/2/56, for an attached birth extract testing father Joseph) plus 1871 birth act 151 before asserting Wigry origin.'
       ],
       sources: [
         { label: '1910 U.S. Census — Victor & Mary Netopsky Household, Throop, PA (Archive.org)', url: 'https://archive.org/download/13thcensus1910po1358unit/13thcensus1910po1358unit.pdf#page=415' },
@@ -3100,14 +3304,16 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
         { label: 'Pennsylvania Birth Cert 110847 — William Nacios (July 11, 1912, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04309' },
         { label: 'Pennsylvania Death Cert 28336 — Anna Nacies (Mar. 22, 1915, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/41381_620305176_0829-01563' },
         { label: 'Lackawanna County Marriage License Index Vol. 103, p. 311 (1911 #2330, PAGenWeb)', url: 'https://lackawanna.pagenweb.org/marriages/marriage412.html' },
+        { label: 'PHMC Lackawanna County Digitized Marriage Docket Roll Guide p. 4 — Roll 12922 for 1911 Vol. 103 #2330 (PA State Archives)', url: 'https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/Lackawanna.pdf#page=4' },
+        { label: 'Geneteka Index Lead — Wigry 1871 Birth Act 151 (Marianna Domysławski, B 13519374)', url: 'https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=B&w=10pl&rid=B&search_lastname=Domyslawska&search_name=Marianna&search_lastname2=&search_name2=&from_date=1870&to_date=1885' },
         { label: 'Geneteka Index Lead — Wigry 1898 Marriage Act 32 (Nietupski–Domysłowski)', url: 'https://geneteka.genealodzy.pl/index.php?op=gt&lang=pol&bdm=S&w=10pl&rid=S&search_lastname=Nietupski&search_name=Wiktor&search_lastname2=Domyslawska&search_name2=&pair=1&from_date=1888&to_date=1910' }
       ]
     },
     {
       id: 'michael-sakosky',
       nextLookups: [
-        "Retrieve Lackawanna County marriage application #22493 (Vol. 57, p. 193, July 1901: Michael Sukorski of Dunmore & Theresa Pendall of Pittston) for original signatures and Austro-Hungarian village.",
-        "Inspect Lackawanna Quarter Sessions naturalization leads (Michael Sukorski 1904 reel 23 file 6507 / PHMC roll 10257; Mike Sukorski 1905 reel 11 file 8739 / PHMC roll 10249 — differ from 1920 census year 1902) plus Throop Wilson School 1924–26 payrolls and Slovak church burial register."
+        "Retrieve Lackawanna County marriage docket roll 10585 (PHMC p. 4 crosswalk for July 1901 Vol. 57, p. 193, #22493: Michael Sukorski of Dunmore & Theresa Pendall of Pittston; Ancestry 61381 Lackawanna browse starts 1926) for original signatures and Austro-Hungarian village.",
+        "Inspect Lackawanna Quarter Sessions naturalization leads (Michael Sukorski 1904 reel 23 file 6507 / PHMC roll 10257; Mike Sukorski 1905 reel 11 file 8739 / PHMC roll 10249 — differ from 1920 census year 1902) plus Throop borough auditors’ accounts for 1924–26 Wilson School janitor pay and Slovak church burial register."
       ],
       name: 'Michael Sakosky',
       nicknames: ['Mike Sukosky', 'Michael Sukovsky', 'Michael Sukoski'],
@@ -3200,11 +3406,13 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
           transcript: TR['michael-sakosky-1926-pa-death-cert.jpg']
         }
       ],
-      chartNotes: 'Verified by six primary PA scans (1910 & 1920 censuses, 1912/1914/1916 births, Mar. 11, 1926 death cert 37082) plus 1901 & 1926 Scranton Republican reports (note coal miner vs. Wilson School janitor, Mar. 14 cert vs. Mar. 15 press funeral, and age spread b. c. 1870–1876). Unverified naturalization leads: PAGenWeb Q–Z rows 4469–70 (Michael Sukorski 1904 reel 23 file 6507; Mike Sukorski 1905 reel 11 file 8739; PHMC Lackawanna rolls 10257 & 10249 — check addresses/parties before assigning).',
+      chartNotes: 'Verified by six primary PA scans (1910 & 1920 censuses, 1912/1914/1916 births, Mar. 11, 1926 death cert 37082) plus 1901 & 1926 Scranton Republican reports (note coal miner vs. Wilson School janitor, Mar. 14 cert vs. Mar. 15 press funeral, and age spread b. c. 1870–1876) and two children’s signed PA marriage applications naming deceased father Michael: daughter Mary G. Sakosky (Lackawanna #2012, Sept. 13 / Oct. 6, 1934, parents Michael & Theresa Pendel, Austria) and son Joseph M. Sakosky of 158 Brick St. (Luzerne #3186 H, Aug. 15/22, 1949 at Plains to Helen T. Kosierowski, parents Michael deceased & Theresa Baron/Pendel, both "Czech Slovakia"). Unverified naturalization leads: PAGenWeb Q–Z rows 4469–70 (Michael Sukorski 1904 reel 23 file 6507; Mike Sukorski 1905 reel 11 file 8739; PHMC Lackawanna rolls 10257 & 10249 — check addresses/parties before assigning).',
       sources: [
         { label: 'The Scranton Republican — Marriage License: Michael Sukorski (Dunmore) & Theresa Pendall (Pittston) (July 4, 1901, p. 4)', url: 'https://www.newspapers.com/image/48205357/' },
         { label: '1910 U.S. Census — Mike & Terease Sukofsky Household, Brick St., Throop (Archive.org)', url: 'https://archive.org/download/13thcensus1910po1358unit/13thcensus1910po1358unit.pdf#page=413' },
         { label: 'Pennsylvania Death Cert 37082 — Michael Sukovsky (Mar. 11, 1926, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/42342_2421406260_0635-00089' },
+        { label: 'Lackawanna County Marriage Application #2012 — Daughter Mary G. Sakosky Naming Deceased Father Michael (1934, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61381/images/TH-266-12055-11306-78' },
+        { label: 'Luzerne County Marriage Application #3186 H — Son Joseph M. Sakosky Naming Deceased Father Michael (Aug. 1949, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61381/images/TH-1-9882-10748-97' },
         { label: 'The Scranton Republican — Michael Sokosky, Wilson School Janitor (Mar. 12, 1926, p. 14)', url: 'https://www.newspapers.com/image/48834939/' },
         { label: 'The Scranton Republican — Michal Sokosky Funeral Notice, Throop Slovak Church (Mar. 13, 1926, p. 22)', url: 'https://www.newspapers.com/image/48835032/' },
         { label: 'The Scranton Republican — Michael Sokosky Funeral Report, Mar. 15 Service (Mar. 17, 1926, p. 20)', url: 'https://www.newspapers.com/image/48835198/' },
@@ -3213,6 +3421,7 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
         { label: 'Pennsylvania Birth Cert 227931 — Mary Sukoski (Sept. 17, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_0766-00180' },
         { label: 'Pennsylvania Birth Cert 140030 — Theresa Sukosky (Aug. 14, 1916, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_2133-00171' },
         { label: 'Lackawanna County Marriage License Index Vol. 57, p. 193 (1901 #22493, PAGenWeb)', url: 'https://lackawanna.pagenweb.org/marriages/marriage228.html' },
+        { label: 'PHMC Lackawanna County Digitized Marriage Docket Roll Guide p. 4 — Roll 10585 for 1901 Vol. 57 #22493 (PA State Archives)', url: 'https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/Lackawanna.pdf#page=4' },
         { label: 'Lackawanna Naturalization Index Lead — Michael/Mike Sukorski 1904–05 (PAGenWeb Q–Z)', url: 'https://lackawanna.pagenweb.org/naturalizations/LackawannaCountyNaturalizationsQ-Z.xlsx' },
         { label: 'PHMC Lackawanna County Digitized Naturalization Roll Guide pp. 1–2 (PA State Archives)', url: 'https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/Lackawanna.pdf#page=1' }
       ]
@@ -3220,8 +3429,8 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
     {
       id: 'theresa-pendel',
       nextLookups: [
-        "Retrieve Lackawanna County marriage application #22493 (1901, Vol. 57, p. 193: Michael Sukorski of Dunmore & Theresa Pendall of Pittston), Theresa’s second marriage to Stephen Baran, and St. John the Baptist parish burial register (July 26, 1955).",
-        "Test Lackawanna naturalization index lead John Pendell (Austria, 1898, reel 32 file 6959) against father John Pendel and 1901 Pittston residence."
+        "Retrieve Lackawanna County marriage docket roll 10585 (PHMC p. 4 crosswalk for 1901 Vol. 57, p. 193, #22493: Michael Sukorski of Dunmore & Theresa Pendall of Pittston), Rev. Martin A. Yatako’s Dec. 20, 1928 parish register entry, and St. John the Baptist parish burial register (July 26, 1955).",
+        "Test Lackawanna naturalization index lead John Pendell (Austria, 1898, reel 32 file 6959) and brother Andrew John Pendel’s May 1916 Berks declaration against the Stropkov ('Stopko') locality hypothesis before selecting a Slovak parish."
       ],
       name: 'Theresa Pendel',
       maidenName: 'Pendel',
@@ -3234,9 +3443,19 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
       branch: 'nacios',
       generation: 3,
       status: 'verified',
-      tagline: 'Immigrated 1900 to Olyphant/Throop, PA; 1955 PA death cert 60847 confirms father John Pendel',
-      summary: 'Born June 23, 1883 in Austria-Hungary (1920 census reports Slovak mother tongue and 1900 immigration), daughter of John Pendel (per her 1955 PA death certificate 60847; collateral brother Andrew Pendel’s 1964 PA death cert names mother Mary Fletcher). Raised eight Sakosky/Sukosky children at 158 Brick St., Throop including Julia (Mrs. William Nacios) and Mary (Obell / Visotski), remarried under the surname Baran by 1930, and died July 23, 1955 at Scranton State Hospital (usual residence Clarks Summit State Hospital; informant daughter Mrs. Mary Obell).',
+      tagline: 'Immigrated 1900 to Olyphant/Throop; signed 1928 marriage app names John Pender & Mary Flesher',
+      summary: 'Born June 23, 1883 in Austria-Hungary (1920 census reports Slovak mother tongue and 1900 immigration). Her own signed December 20, 1928 Lackawanna County marriage application (#2640, marrying Stephen Baron in Throop) names her deceased Austrian-born parents as "John Pender" and "Mary Flesher" — directly corroborating "John Pendel" on her 1955 PA death certificate (#60847) and "John Pendel & Mary Fletcher" on brother Andrew Pendel’s 1964 Reading death cert. Raised eight Sakosky/Sukosky children at 158 Brick St., Throop including Julia (Mrs. William Nacios) and Mary (Obell / Visotski), served as circled-X informant for the 1940 Throop census at 158 Brick St., and died July 23, 1955 at Scranton State Hospital (informant daughter Mrs. Mary Obell).',
       tidbits: [
+        {
+          title: 'Signed Dec. 20, 1928 Marriage Application (#2640) Names Parents "John Pender & Mary Flesher"',
+          text: 'Lackawanna County Marriage Docket p. 140, No. 2640 (film 002313045 frame 489) preserves apparent signatures of "Stephen Baron" (46, laborer, 820 Waverly St.) and "Tresa/Trisa Sukorski" (entered "Tresea Sukorsky", 44, housekeeper, 158 Brigg [Brick] St., Throop — confirming prior husband died March 11, 1926, matching Michael Sukovsky cert 37082) on both the application and Dec. 20, 1928 oath, with marriage return filed Dec. 22 by Rev. Martin A. Yatako [Yatko]. Bride lines 11–15 supply Theresa’s own direct account of her parents — "John Pender" and "Mary Flesher," both deceased, Austria — furnishing the maternal surname missing from her 1955 death cert (keep Pender/Flesher distinct from Pendel/Fletcher on brother Andrew’s 1964 cert pending European parish comparison; age 44 differs by 1 yr. from June 1883).',
+          confidence: 'verified'
+        },
+        {
+          title: '1940 Census Informant (158 Brick St.) & Children’s 1934 / 1949 Marriage Applications',
+          text: 'On April 6, 1940 (Throop Ward 3, ED 35-140 sheet 6A, 158 Brick St.), a circled X identifies Theresa Barron (55, grade 6, Austria, Na) as informant for husband Stephen Barron (57, WPA laborer, Austria, Na) and stepsons Michael (21) and Joseph (18), all in the same house in 1935. Two children’s signed PA marriage applications independently corroborate her maiden name Pendel: daughter Mary G. Sakosky (Lackawanna #2012, Oct. 6, 1934, naming mother Theresa Pendel of Throop) and son Joseph M. Sakosky of 158 Brick St. (Luzerne #3186 H, Aug. 22, 1949 at Plains to Helen T. Kosierowski, naming mother Theresa BARON / Pendel, born "Czech Slovakia").',
+          confidence: 'verified'
+        },
         {
           title: '1955 PA Death Certificate 60847 & Brother Andrew’s 1964 Death Certificate',
           text: 'Theresa Baran’s PA death cert 60847 (July 23, 1955, signed by daughter Mrs. Mary Obell of 158 Brick St., Throop) confirms exact birth June 23, 1883 in Austria, father "John Pendel," and mother "Don’t Know." Her July 24, 1955 Scrantonian obituary explicitly names brother Andrew Pendel of Reading, whose Nov. 13, 1964 Reading PA death cert 104080-64 names both parents John Pendel and Mary Fletcher.',
@@ -3351,13 +3570,44 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
           sourceUrl: 'https://www.ancestry.com/imageviewer/collections/5164/images/42342_2421406260_0635-00089',
           notes: 'Lists informant Terisa Sukowsky at 158 Brick St., Throop for first husband Michael Sukovsky.',
           transcript: TR['michael-sakosky-1926-pa-death-cert.jpg']
+        },
+        {
+          file: 'sources/theresa-pendel-1928-baron-marriage-app.jpg',
+          thumb: 'sources/thumbs/theresa-pendel-1928-baron-marriage-app.jpg',
+          title: 'Tresea Sukorsky [Theresa Pendel] & Stephen Baron — Signed Dec. 20, 1928 Marriage App (#2640)',
+          year: 1928,
+          type: 'vital',
+          citation: 'Pennsylvania, Marriages, 1852–1968 — Lackawanna County Orphans’ Court Docket p. 140, No. 2640, Film 002313045 frame 489 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/61381/images/TH-1-159363-33258-81',
+          notes: 'Theresa’s signed 2nd marriage application naming parents "John Pender" & "Mary Flesher" (deceased, Austria), confirming prior husband died Mar. 11, 1926, and recording Dec. 20, 1928 Throop wedding by Rev. Martin A. Yatako.',
+          transcript: TR['theresa-pendel-1928-baron-marriage-app.jpg']
+        },
+        {
+          file: 'sources/mary-visotski-1934-obell-marriage-app.jpg',
+          thumb: 'sources/thumbs/mary-visotski-1934-obell-marriage-app.jpg',
+          title: 'Mary G. Sakosky & Louis M. O’Bell Marriage App (Names Mother Theresa Pendel) — Oct. 6, 1934',
+          year: 1934,
+          type: 'vital',
+          citation: 'Pennsylvania, Marriages, 1852–1968 — Lackawanna County Orphans’ Court Docket p. 12, No. 2012, Film 002313060 frame 860 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/61381/images/TH-266-12055-11306-78',
+          notes: 'Daughter Mary G. Sakosky’s signed marriage application naming father Michael (deceased) and mother Theresa Pendel (resident Throop, Pa., born Austria).',
+          transcript: TR['mary-visotski-1934-obell-marriage-app.jpg']
         }
       ],
-      chartNotes: 'Verified across nine primary PA/U.S. records (1910–1964) plus 1901 & July 1955 Scranton press, confirming Pendel maiden name, June 23, 1883 birth, 1900 immigration, 158 Brick St. household, father John Pendel, and July 23, 1955 death (note St. Anthony’s membership vs. St. John the Baptist funeral). Provisional collateral leads cited only: (1) 1898 Lackawanna naturalization index entry for John Pendell (Austria, reel 32 file 6959); (2) May 30, 1916 Reading Times p. 3 naturalization applicants list naming "Andrew John Pendel, Austrian, 27 years old, polisher, 1837 River Road" (implies b. ~1888–89 vs. 1891 on 1964 death cert; no grant/village/kinship stated).',
+      chartNotes: 'Verified across eleven primary PA/U.S. records (1910–1964) plus 1901 & July 1955 Scranton press, confirming Pendel maiden name, June 23, 1883 birth (vs. age 44 in Dec. 1928), 1900 immigration, 158 Brick St. household (circled-X informant on April 6, 1940 census ED 35-140 sheet 6A), Dec. 20, 1928 remarriage to Stephen Baron (directly naming deceased parents John Pender & Mary Flesher), children’s 1934 & 1949 marriage apps, and July 23, 1955 death (St. Anthony’s membership vs. St. John the Baptist funeral). Collateral leads cited only: (1) 1898 Lackawanna naturalization index entry for John Pendell (Austria, reel 32 file 6959); (2) Reading brother Andrew John Pendel’s May 30, 1916 Reading Times lead, signed 1917 WWI (Jan. 8, 1889, Strop..., Carpenter Steel) & 1942 WWII (Jan. 11, 1889, "Stopko, Czecho-Slovakia" — Stropkov search hypothesis, does NOT place Theresa there; do NOT conflate 919 Weiser with 919 McKnight in 1950 ED 78-140) draft cards, plus Reading 1913–15 birth returns & 1966/1976 correction affidavits.',
       sources: [
         { label: 'The Scranton Republican — Marriage License: Michael Sukorski (Dunmore) & Theresa Pendall (Pittston) (July 4, 1901, p. 4)', url: 'https://www.newspapers.com/image/48205357/' },
         { label: '1910 U.S. Census — Mike & Terease Sukofsky Household, Brick St., Throop (Archive.org)', url: 'https://archive.org/download/13thcensus1910po1358unit/13thcensus1910po1358unit.pdf#page=413' },
+        { label: 'Lackawanna County Marriage Application & Return #2640 — Tresea Sukorsky & Stephen Baron (Dec. 20, 1928, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61381/images/TH-1-159363-33258-81' },
+        { label: 'Lackawanna County Marriage Application & Return #2012 — Daughter Mary G. Sakosky & Louis M. O’Bell (1934, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61381/images/TH-266-12055-11306-78' },
+        { label: '1940 U.S. Census — Theresa Barron (Circled-X Informant) & Stephen Barron, 158 Brick St., Throop (ED 35-140 Sheet 6A, NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/lackawanna-county/ed/35-140/m-t0627-03527-00439.jpg' },
+        { label: 'Luzerne County Marriage Application #3186 H — Son Joseph M. Sakosky Naming Mother Theresa Baron/Pendel (Aug. 1949, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61381/images/TH-1-9882-10748-97' },
         { label: 'Reading Times — Collateral Naturalization Lead: Andrew John Pendel, Reading (May 30, 1916, p. 3)', url: 'https://www.newspapers.com/image/45291947/' },
+        { label: 'Collateral Lead: Andrew John Pendel Signed WWI Draft Card (Reading, June 5, 1917, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/6482/images/005271263_05144' },
+        { label: 'Collateral Lead: Andrew John Pendel Signed WWII Draft Card (Apr. 27, 1942, Stopko, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1002/images/PA-2139469-0596' },
+        { label: 'Collateral Lead: Reading Ward 15 Birth Returns for Andrew & Mary Pendel (1913–15, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_302022005604_0345-02992' },
+        { label: 'Collateral Lead: 1966 Correction Affidavit — Mary Elizabeth (Pendel) Simchak (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_1360_00353' },
+        { label: 'Collateral Lead: 1976 Correction Affidavit — Irene Anna (Pendel) Dvorchak (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_0397_00050' },
         { label: 'Pennsylvania Death Cert 60847 — Theresa Baran (July 23, 1955, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/42410_3421606189_0988-03533' },
         { label: 'Pennsylvania Death Cert 104080-64 — Andrew Pendel (Nov. 13, 1964, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/46628_520306900_0047-02580' },
         { label: 'The Scranton Times — "Theresa S. Baran, Throop, Is Dead" (July 23, 1955, p. 16)', url: 'https://www.newspapers.com/image/531408850/' },
@@ -3369,6 +3619,7 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
         { label: 'Pennsylvania Birth Cert 140030 — Theresa Sukosky (Aug. 14, 1916, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_2133-00171' },
         { label: 'Pennsylvania Death Cert 37082 — Michael Sukovsky (Mar. 11, 1926, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/42342_2421406260_0635-00089' },
         { label: 'Lackawanna County Marriage License Index Vol. 57, p. 193 (1901 #22493, PAGenWeb)', url: 'https://lackawanna.pagenweb.org/marriages/marriage228.html' },
+        { label: 'PHMC Lackawanna County Digitized Marriage Docket Roll Guide p. 4 — Roll 10585 for 1901 Vol. 57 #22493 (PA State Archives)', url: 'https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/Lackawanna.pdf#page=4' },
         { label: 'Lackawanna Naturalization Index Lead — John Pendell 1898 (PAGenWeb L–P)', url: 'https://lackawanna.pagenweb.org/naturalizations/LackawannaCountyNaturalizationsL-P.xlsx' },
         { label: 'PA 1919 Birth Index Lead #9667 — Michael Sukasky (PA State Archives)', url: 'https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/1919-S.pdf#page=1109' }
       ]
@@ -3608,15 +3859,22 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
     {
       id: 'walter-dalton',
       name: 'Walter Dalton',
-      dates: 'Oct. 24, 1854 – post-Apr. 1930',
+      dates: 'Oct. 24, 1854 – Apr. 22, 1945',
       birthYear: 1854,
+      deathYear: 1945,
       birthPlace: 'Newark, Nottinghamshire, England',
+      deathPlace: 'Brockton, MA',
       branch: 'wormelle',
       generation: 4,
       status: 'verified',
-      tagline: 'Newark-born elastic weaver; 1889 Brockton naturalization proves Oct. 24, 1854 birth & Oct. 17, 1883 arrival',
-      summary: 'Born October 24, 1854 in Newark, Nottinghamshire, England (per his signed 1889 Brockton Police Court naturalization petition #182; GRO Q4 1854 Newark 7b 256), son of millwright William Dalton and Mary Ann Noble. Enumerated in Leicester with his parents in 1861 (age 6), with his widowed mother and Bedworth lodger Thomas Spencer in 1871 (age 16, elastic weaver), and as Spencer’s stepson in 1881 (age 25, greengrocer). Married Emma Bradbury (Q2 1881, Leicester), arrived in New York October 17, 1883, naturalized in Brockton November 6, 1889, and appears as a widowed hotel clerk in Brockton in April 1930.',
+      tagline: 'Newark-born elastic weaver & Brockton Adventist deacon (1854–1945); buried Pine Hill Cemetery',
+      summary: 'Born October 24, 1854 in Newark, Nottinghamshire, England (per his signed 1889 Brockton Police Court naturalization petition #182; GRO Q4 1854 Newark 7b 256), son of millwright William Dalton and Mary Ann Noble. Enumerated in Leicester with his parents (1861), widowed mother and Bedworth lodger Thomas Spencer (1871, elastic weaver), and stepfather Spencer (1881, greengrocer). Married Emma Bradbury (Q2 1881, Leicester), arrived in New York October 17, 1883, naturalized in Brockton November 6, 1889, embraced the Seventh-day Adventist faith with Emma in 1921 (serving many years as deacon of the Brockton church), lived with daughter Edith & son-in-law Frederick W. Wormelle at 15 Oakdale St., Brockton by 1935–40, and died at Edith’s Brockton home on April 22, 1945 (aged 90; buried Pine Hill Cemetery).',
       tidbits: [
+        {
+          title: '1940 Brockton Census & July 27, 1945 Atlantic Union Gleaner Obituary Resolve Death Date (Apr. 22, 1945)',
+          text: 'The April 2, 1940 Brockton census (15 Oakdale St., ED 12-76 sheet 1A, informant daughter Edith D. Wormelle) enumerates widowed father-in-law Walter [W.?] Dalton (entered age 86 vs. 85 expected from Oct. 24, 1854; Na; same house in 1935). A. E. Brendel’s July 27, 1945 Atlantic Union Gleaner funeral notice (p. 6) confirms birth Oct. 24, 1854 at Newark on Trent and death April 22, 1945 at daughter Mrs. Wormelle’s Brockton home, his 1921 conversion (compare June 23–July 3, 1921 South Lancaster camp meeting notice & Emma’s Apr. 2, 1930 Gleaner obit) and long service as Brockton Adventist deacon (honorary until within 4 months of death), services at Bion Hall Funeral Home, Pine Hill Cemetery interment, and survivors Mrs. Wormelle (Brockton), Mrs. Fischer (NYC — verify Verna’s later surname independently), son William Dalton (Brockton — compare 1920 sheet 3B 779 Belmont St. correcting Soundex 729 & 1933 deed 1644/522 "William Walter Dalton"), 8 grandchildren, and 14 great-grandchildren.',
+          confidence: 'verified'
+        },
         {
           title: '1889 Brockton Naturalization Resolves Birth Date, Arrival & "Elastic Weaver" Trade',
           text: 'Brockton Police Court Petition #182 (Vol. 1, 1889; oath Nov. 6, 1889) gives his signed testimony: born Oct. 24, 1854 in Newark, Nottinghamshire, arrived at New York Oct. 17, 1883 (matching the Oct. 1883 Persian Monarch lead and correcting the 1900 census’s "Oct. 1855 / 1882"), and practiced the trade of "Elastic Weaver" — matching both the 1871 Leicester census and the unclear first word of his 1900 Brockton occupation.',
@@ -3686,11 +3944,44 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
           citation: '1900 U.S. Federal Census, Brockton, Plymouth County, Massachusetts (NARA)',
           notes: 'Documents Walter and Emma Dalton in Brockton with daughter Edith (b. May 1883, England; immig. 1884).',
           transcript: TR['edith-dalton-1900-census.jpg']
+        },
+        {
+          file: 'sources/emma-bradbury-1930-gleaner-obit.jpg',
+          thumb: 'sources/thumbs/emma-bradbury-1930-gleaner-obit.jpg',
+          title: 'Sister Emma Dalton Obituary (Wife of Walter Dalton) — Apr. 2, 1930 Atlantic Union Gleaner',
+          year: 1930,
+          type: 'newspaper',
+          citation: 'Atlantic Union Gleaner (South Lancaster, MA), Vol. XXIX, No. 14, April 2, 1930, p. 6 (Adventist Archives)',
+          sourceUrl: 'https://documents.adventistarchives.org/Periodicals/ALUG/ALUG19300402-V29-14.pdf#page=6',
+          notes: 'Officiant Wm. C. Young reports Emma, wife of Walter Dalton of Brockton, died March 19, 1930 aged 71 (baptized 1921 South Lancaster camp meeting, favorite text Isaiah 35:10, Pine Hill burial).',
+          transcript: TR['emma-bradbury-1930-gleaner-obit.jpg']
+        },
+        {
+          file: 'sources/frederick-wormelle-sr-1940-brockton-census.jpg',
+          thumb: 'sources/thumbs/frederick-wormelle-sr-1940-brockton-census.jpg',
+          title: 'Walter Dalton (86, Father-in-Law) in Wormelle Household, 15 Oakdale St. — 1940 U.S. Census',
+          year: 1940,
+          type: 'census',
+          citation: '1940 U.S. Federal Census, Brockton City, Ward 7, Plymouth County, MA, ED 12-76, Sheet 1A, 15 Oakdale St., lines 33–36 (NARA T627 roll 1637, frame 501)',
+          sourceUrl: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ma/plymouth-county/ed/12-76/m-t0627-01637-00501.jpg',
+          notes: 'Enumerated widowed (age entered 86 vs. 85 expected from Oct. 1854, Na) in daughter Edith D. Wormelle’s household at 15 Oakdale St., Brockton (same house in 1935).',
+          transcript: TR['frederick-wormelle-sr-1940-brockton-census.jpg']
+        },
+        {
+          file: 'sources/walter-dalton-1945-gleaner-obit.jpg',
+          thumb: 'sources/thumbs/walter-dalton-1945-gleaner-obit.jpg',
+          title: 'Walter Dalton, Brockton Adventist Deacon Obituary — July 27, 1945 Atlantic Union Gleaner',
+          year: 1945,
+          type: 'newspaper',
+          citation: 'Atlantic Union Gleaner (South Lancaster, MA), Vol. XLIV, No. 29, July 27, 1945, p. 6 (Adventist Archives)',
+          sourceUrl: 'https://documents.adventistarchives.org/Periodicals/ALUG/ALUG19450727-V44-29.pdf#page=6',
+          notes: 'Confirms Oct. 24, 1854 Newark on Trent birth, April 22, 1945 death at daughter Mrs. Wormelle’s Brockton home, long service as Brockton Adventist deacon, Bion Hall service, Pine Hill burial, and surviving children.',
+          transcript: TR['walter-dalton-1945-gleaner-obit.jpg']
         }
       ],
-      chartNotes: 'Newark birth (Oct. 24, 1854), 1861/1871/1881 Leicester trajectory (Leicester directories pp. 168 & 227 identify stepfather Thomas Spencer’s beerhouse at 42 Upper Conduit St. as the Tower Mill — Walter appears on the 1881 census only, not in the directory), Oct. 17, 1883 NY arrival, Nov. 6, 1889 Brockton naturalization, and 1906–09 Sons of St. George office (D.D.G.P., Earl Shaftesbury Lodge) verified by primary UK & MA records. 1900 Soundex D435 supports "150 Ford Street" (over "150 North Warren Ave."); 1920 Soundex D435 places Walter, Emma & Verna at 370 North Warren Ave. while distinguishing namesake Walter E. Dalton (29, 309 Belmont). Enumerated widowed in Brockton in April 1930; seek post-1930 MA death record.',
+      chartNotes: 'Newark birth (Oct. 24, 1854), 1861/1871/1881 Leicester trajectory (Leicester directories pp. 168 & 227 identify stepfather Thomas Spencer’s beerhouse at 42 Upper Conduit St. as the Tower Mill — Walter appears on the 1881 census only), Oct. 17, 1883 NY arrival, Nov. 6, 1889 Brockton naturalization, 1906–09 Sons of St. George office (History of Brockton 1894 p. 452 identifies Earl Shaftsbury Lodge No. 188, Ryder’s Hall 246 Main St.; Walter absent from 1892 officers), 1921 Adventist conversion, 1940 Brockton residence with daughter Edith (15 Oakdale St.), and April 22, 1945 death (Pine Hill burial) verified by primary UK & MA records. Street & deed index audit: 1900 Soundex supports 150 Ford St.; 1920 Soundex 370 North Warren Ave. (distinguishing namesake Walter E. Dalton at 309 Belmont); 1930 ED 12-22 sheet 15B confirms Leavitt St. running onto sheet 16A where Walter lives at 30 Leavitt St.; original 1920 sheet 3B corrects son William W. Dalton’s address to 779 Belmont St. (vs. Soundex 729; corroborated by 1945 obit & June 9, 1933 Plymouth deed 1644/522 "William Walter Dalton"). Plymouth County TitleView index (1888–1946, uninspected books) tracks Warren Ave., 1903 declaration of trust 871/283, Oakdale/Avon/Leavitt, Feb. 1, 1930 deeds from Emma (1588/154–155), and 1933 6-grantor Exeter St. deed 1644/522 (William Walter & Edith E. Dalton, Frederick W. & Edith E. Wormelle, Valmore E. & Verna G. Shaw — verify Mrs. Fischer of NYC separately!).',
       nextLookups: [
-        'Locate Walter Dalton’s post-April 1930 Massachusetts death record, Q2 1881 Leicester civil marriage certificate to Emma Bradbury, and Sons of St. George Earl Shaftesbury Lodge (Brockton) proceedings/returns.'
+        'Obtain Walter Dalton’s April 22, 1945 Brockton civil death certificate and Plymouth County probate file, inspect Plymouth deeds (871/283, 1588/154–155, 1644/522, 1924/361), locate Q2 1881 Leicester civil marriage to Emma Bradbury, and check Brockton Adventist deacon minutes & 1921 South Lancaster camp meeting register.'
       ],
       sources: [
         { label: 'Brockton Police Court Naturalization Petition #182 — Walter Dalton (1889, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2361/images/007187264_00389' },
@@ -3699,21 +3990,30 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
         { label: '1881 England Census — Thomas & Mary Ann Spencer with Walter Dalton, Leicester (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7572/images/LEIRG11_3156_3159-0512' },
         { label: 'Leicester Directory (LRO9018, p. 168) — Thomas Spencer, Tower Mill, 42 Upper Conduit St. (Univ. of Leicester)', url: 'https://leicester.contentdm.oclc.org/digital/collection/p15407coll9/id/11007' },
         { label: 'Leicester Directory (LRO9018, p. 227) — Trade List: Thomas Spencer, Tower Mill (Univ. of Leicester)', url: 'https://leicester.contentdm.oclc.org/digital/collection/p15407coll9/id/11066' },
+        { label: 'History of Brockton, Plymouth County, MA (1894), p. 452 — Earl Shaftsbury Lodge No. 188 Lead (Archive.org)', url: 'https://archive.org/download/historyofbrockto00king/page/452.jpg' },
         { label: '1893 Sanborn Fire Insurance Map, Brockton Sheet 37 — Ford St. & Hub Gore Makers Context (Library of Congress)', url: 'https://www.loc.gov/resource/g3764bm.g036981893/?sp=39' },
         { label: '1900 MA Soundex D435 (T1051 Roll 78, p. 1388) — Walter Dalton Household, 150 Ford St. (Archive.org)', url: 'https://archive.org/download/soundex1900ma078/soundex1900ma078.pdf#page=1388' },
         { label: 'The Standard-Times (New Bedford) — Probable "Mr. & Mrs. Walter Dalton" Artillery Camp Visit (July 13, 1906, p. 8)', url: 'https://www.newspapers.com/image/1260434184/' },
         { label: 'Worcester Telegram — Sons of St. George Assistant Messenger Nominee Walter Dalton (July 26, 1906, p. 12)', url: 'https://www.newspapers.com/image/1375666127/' },
         { label: 'Quincy Daily Ledger — D.D.G.P. Walter Dalton (Earl Shaftesbury Lodge, Brockton) Remarks (June 11, 1909, p. 2)', url: 'https://www.newspapers.com/image/1326210984/' },
+        { label: '1920 U.S. Census (Original Sheet 3B) — William W. & Edith E. Dalton at 779 Belmont St., Brockton (Lead, Archive.org)', url: 'https://archive.org/download/14thcensusofpopu725unit/page/n169.jpg' },
         { label: '1920 MA Soundex D435 (n2633) — Walter, Emma & Verna Dalton, 370 North Warren Ave. (Archive.org)', url: 'https://archive.org/download/soundex1920ma080/page/n2633.jpg' },
         { label: '1920 MA Soundex D435 (n2634) — Distinct Namesake Walter E. Dalton (29), 309 Belmont (Archive.org)', url: 'https://archive.org/download/soundex1920ma080/page/n2634.jpg' },
-        { label: '1920 MA Soundex D435 (n2674) — Candidate Son William W. & Edith E. Dalton, 729 Belmont (Archive.org)', url: 'https://archive.org/download/soundex1920ma080/page/n2674.jpg' }
+        { label: '1920 MA Soundex D435 (n2674) — Candidate Son William W. & Edith E. Dalton, 729 Belmont (Archive.org)', url: 'https://archive.org/download/soundex1920ma080/page/n2674.jpg' },
+        { label: 'Atlantic Union Gleaner — June 23–July 3, 1921 South Lancaster Camp Meeting & Verna Dalton Lead (June 8, 1921, pp. 7–8)', url: 'https://documents.adventistarchives.org/Periodicals/ALUG/ALUG19210608-V20-23.pdf#page=8' },
+        { label: 'Year Book of the Seventh-day Adventist Denomination (1924 p. 22 & 1930 p. 26) — Brockton Church, 330 Crescent St. (Lead)', url: 'https://documents.adventistarchives.org/Yearbooks/YB1930.pdf#page=28' },
+        { label: 'Atlantic Union Gleaner — Sister Emma Dalton Obituary (Apr. 2, 1930, p. 6)', url: 'https://documents.adventistarchives.org/Periodicals/ALUG/ALUG19300402-V29-14.pdf#page=6' },
+        { label: '1930 U.S. Census (ED 12-22 Sheet 15B) — Preceding Leavitt St. Page Confirming Walter’s 30 Leavitt St. Address (Lead, Archive.org)', url: 'https://archive.org/download/massachusettscensus00reel938/page/n1071.jpg' },
+        { label: '1940 U.S. Census — Walter Dalton (86) in Wormelle Household, 15 Oakdale St., Brockton (NARA T627)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ma/plymouth-county/ed/12-76/m-t0627-01637-00501.jpg' },
+        { label: 'Atlantic Union Gleaner — Walter Dalton Obituary (July 27, 1945, p. 6)', url: 'https://documents.adventistarchives.org/Periodicals/ALUG/ALUG19450727-V44-29.pdf#page=6' },
+        { label: 'Plymouth County Registry of Deeds Recorded Land Index (1888–1946 Dalton–Wormelle Transactions, TitleView)', url: 'https://titleview.org/plymouthdeeds/' }
       ]
     },
     {
       id: 'emma-bradbury',
       name: 'Emma Bradbury',
       maidenName: 'Bradbury',
-      dates: 'Mar. 16, 1859 – 1930',
+      dates: 'Mar. 16, 1859 – Mar. 19, 1930',
       birthYear: 1859,
       deathYear: 1930,
       birthPlace: 'Bedworth, Warwickshire, England',
@@ -3722,8 +4022,13 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
       generation: 4,
       status: 'verified',
       tagline: 'Bedworth-born daughter of miner William Bradbury & Emma Beasley; married Walter Dalton in Leicester',
-      summary: 'Born March 16, 1859 and baptized September 4, 1859 in Bedworth, Warwickshire, England (Bedworth parish register #3250, daughter of miner William Bradbury and Emma Beasley; GRO Q1 1859 Foleshill). Enumerated in Bedworth (1861) and St. Margaret, Leicester (1871, 1881) before marrying Walter Dalton (Q2 1881 Leicester), immigrating to Brockton, Massachusetts in 1884 with infant Edith, and dying in Brockton in early 1930 (prior to the April 14, 1930 census).',
+      summary: 'Born March 16, 1859 and baptized September 4, 1859 in Bedworth, Warwickshire, England (Bedworth parish register #3250, daughter of miner William Bradbury and Emma Beasley; GRO Q1 1859 Foleshill). Enumerated in Bedworth (1861) and St. Margaret, Leicester (1871, 1881) before marrying Walter Dalton (Q2 1881 Leicester), immigrating to Brockton, Massachusetts in 1884 with infant Edith, joining the Seventh-day Adventist Church at the 1921 South Lancaster camp meeting, and dying at her Brockton home on March 19, 1930 at age 71 (buried Pine Hill Cemetery).',
       tidbits: [
+        {
+          title: 'Apr. 2, 1930 Atlantic Union Gleaner Obituary: Died March 19, 1930, Favorite Verse Isaiah 35:10 & Pine Hill Burial',
+          text: 'Wm. C. Young’s April 2, 1930 Atlantic Union Gleaner obituary (p. 6) reports that Sister Emma Dalton, wife of Walter Dalton of Brockton, died at home March 19, 1930 aged 71 after a lingering illness, leaving her husband, two daughters, and one son (omits maiden name Bradbury and contains no direct quotation). Young records her baptism nine years earlier at the South Lancaster camp meeting by Elder Stephens (compare June 23–July 3, 1921 meeting notice), notes he preached from her favorite scripture Isaiah 35:10 assisted by Elder Knipschild, and confirms interment at Pine Hill Cemetery. Plymouth County land index leads (uninspected books) record "Emma Dalton TR" with Harold N. Williams TR on 1923–24 deeds/mortgages at 330–334 Crescent St. (1459/508, 1462/144 — matching the Brockton Adventist church’s 330 Crescent St. address in 1924/1930 Yearbooks; inspect the trust instrument before crediting church office), two deeds from Emma to Walter recorded Feb. 1, 1930 (1588/154–155) weeks before her death (1932 index entries cannot prove posthumous action), and an Aug. 2, 1946 deed by "Emma Dalton by Admx. / Edith Wormelle, Admx." (1924/361).',
+          confidence: 'verified'
+        },
         {
           title: '1859 Bedworth Baptism Confirms Exact Birth Date (March 16, 1859) & Parents',
           text: 'Bedworth Parish Baptism #3250 (Sept. 4, 1859) explicitly enters "Born March 16th [1859]" for Emma, daughter of William and Emma Bradbury, miner of Bedworth — matching the 1900 Brockton census ("March 1859"), 1861 Bedworth census (age 2 at The Grove), and 1871/1881 St. Margaret, Leicester households.',
@@ -3766,15 +4071,35 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
           citation: '1900 U.S. Federal Census, Brockton, Plymouth County, Massachusetts (NARA)',
           notes: 'Enumerates Emma (Bradbury) Dalton in Brockton alongside husband Walter and English-born daughter Edith (b. May 1883, immig. 1884).',
           transcript: TR['edith-dalton-1900-census.jpg']
+        },
+        {
+          file: 'sources/emma-bradbury-1930-gleaner-obit.jpg',
+          thumb: 'sources/thumbs/emma-bradbury-1930-gleaner-obit.jpg',
+          title: 'Sister Emma Dalton Obituary (Died Mar. 19, 1930; Isaiah 35:10) — Apr. 2, 1930 Atlantic Union Gleaner',
+          year: 1930,
+          type: 'newspaper',
+          citation: 'Atlantic Union Gleaner (South Lancaster, MA), Vol. XXIX, No. 14, April 2, 1930, p. 6 (Adventist Archives)',
+          sourceUrl: 'https://documents.adventistarchives.org/Periodicals/ALUG/ALUG19300402-V29-14.pdf#page=6',
+          notes: 'Funeral account by Wm. C. Young recording Emma’s March 19, 1930 death at age 71, 1921 South Lancaster baptism by Elder Stephens, favorite text Isaiah 35:10, and Pine Hill Cemetery burial (no maiden name).',
+          transcript: TR['emma-bradbury-1930-gleaner-obit.jpg']
         }
       ],
-      chartNotes: 'Bedworth origin, exact March 16, 1859 birth, and parentage verified by Bedworth baptism #3250 and 1861–1920 UK/US censuses (1900 Soundex D435 supports 150 Ford St., boarder Wm. Bradbury kinship unproved; 1920 Soundex places household at 370 North Warren Ave.); obtain Q2 1881 Leicester marriage certificate and 1930 Brockton death certificate.',
+      chartNotes: 'Bedworth origin, exact March 16, 1859 birth, parentage, 1861–1920 UK/US censuses (1900 Soundex D435 supports 150 Ford St., boarder Wm. Bradbury kinship unproved; 1920 Soundex 370 North Warren Ave.), and exact March 19, 1930 death & Pine Hill burial (Apr. 2, 1930 Atlantic Union Gleaner p. 6) verified by primary scans. Plymouth County land index leads (uninspected books): 1923–24 "Emma Dalton TR" 330–334 Crescent St. (1459/508, 1462/144 — compare 1924/1930 Adventist Yearbooks; inspect trust before crediting church office), Feb. 1, 1930 deeds to Walter (1588/154–155), and Aug. 2, 1946 administratrix deed by Edith Wormelle (1924/361).',
+      nextLookups: [
+        'Inspect Plymouth County deeds (1459/508, 1462/144 Crescent St. trust; 1588/154–155; 1924/361 administratrix), Brockton 1930 civil death certificate, Q2 1881 Leicester civil marriage, and 1921 South Lancaster camp meeting register.'
+      ],
       sources: [
         { label: 'Bedworth Parish Baptism #3250 — Emma Bradbury (Mar. 16 / Sept. 4, 1859, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2446/images/4290980_00122' },
         { label: '1861 England Census — William & Emma Bradbury with Emma (2), Bedworth (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8767/images/WARRG9_2197_2199-0537' },
         { label: '1900 MA Soundex D435 (T1051 Roll 78, p. 1388) — Walter & Emma Dalton, 150 Ford St. (Archive.org)', url: 'https://archive.org/download/soundex1900ma078/soundex1900ma078.pdf#page=1388' },
         { label: 'The Standard-Times (New Bedford) — Probable "Mr. & Mrs. Walter Dalton" Artillery Camp Visit (July 13, 1906, p. 8)', url: 'https://www.newspapers.com/image/1260434184/' },
+        { label: '1920 U.S. Census (Original Sheet 3B) — William W. & Edith E. Dalton, 779 Belmont St. (Lead, Archive.org)', url: 'https://archive.org/download/14thcensusofpopu725unit/page/n169.jpg' },
         { label: '1920 MA Soundex D435 (n2633) — Walter, Emma & Verna Dalton, 370 North Warren Ave. (Archive.org)', url: 'https://archive.org/download/soundex1920ma080/page/n2633.jpg' },
+        { label: 'Atlantic Union Gleaner — June 23–July 3, 1921 South Lancaster Camp Meeting & Verna Dalton Lead (June 8, 1921, pp. 7–8)', url: 'https://documents.adventistarchives.org/Periodicals/ALUG/ALUG19210608-V20-23.pdf#page=8' },
+        { label: 'Year Book of the Seventh-day Adventist Denomination (1924 & 1930) — 330 Crescent St. Church Address (Lead)', url: 'https://documents.adventistarchives.org/Yearbooks/YB1930.pdf#page=28' },
+        { label: 'Atlantic Union Gleaner — Sister Emma Dalton Obituary (Apr. 2, 1930, p. 6)', url: 'https://documents.adventistarchives.org/Periodicals/ALUG/ALUG19300402-V29-14.pdf#page=6' },
+        { label: 'Atlantic Union Gleaner — Walter Dalton Obituary (July 27, 1945, p. 6)', url: 'https://documents.adventistarchives.org/Periodicals/ALUG/ALUG19450727-V44-29.pdf#page=6' },
+        { label: 'Plymouth County Registry of Deeds Recorded Land Index (1888–1946 Emma Dalton & TR Leads, TitleView)', url: 'https://titleview.org/plymouthdeeds/' },
         { label: 'Daltons in History (Dalton Genealogical Society)', url: 'https://www.daltongenealogicalsociety.org/' }
       ]
     },
@@ -3802,6 +4127,11 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
           title: 'Oct. 22, 1886 Holyoke Daily Transcript Reconciles Barber & Mill Trades (vs. Secondary 1887 Death)',
           text: 'The Holyoke Daily Transcript (Fri., Oct. 22, 1886, p. 1, no. 1248) reports that Moses H. Phillips died that morning of typhoid fever, leaving a family (unnamed). It places his shop in Maegdefrau’s building, traces him from Collins Depot, notes he belonged to Court Pride of the Valley of Foresters, and resolves the apparent trade conflict between the June 1880 Wilbraham census / Oct. 22, 1886 South Hadley death #47 ("Moses Philips", married barber, 30, Canada, typhoid) and his July 16, 1884 Wilbraham birth entry ("paper maker"): he first "worked in a mill, running his barber shop evenings," then left mill work. Sharing middle initial H. and the barber trade with groom Moses H. Hoyle (Aug. 1, 1880 marriage #9) strengthens the case for inspecting the Palmer parish register without proving an alias; check the Foresters death-benefit ledger for a named spouse to settle 1886 vs. secondary 1887.',
           confidence: 'strong-lead'
+        },
+        {
+          title: 'Sept. 24, 1881 North Wilbraham Evening Barber Shop Notice & Regional Parish/Lodge Controls',
+          text: 'The Palmer Journal (Sept. 24, 1881, p. 3, col. 1, continuing North Wilbraham local items) reports: "Moses Phillips has opened a barber’s shop in the basement of the brick block, where he will be found each evening of the week" — favoring 22-year-old barber Moses Jr. (father was a carpenter) and directly matching his Oct. 22, 1886 Holyoke obituary recalling evening barbering alongside mill work after coming from Collins Depot (Chauncey Peck’s 1914 History of Wilbraham pp. 282–283 equates Collins Depot = North Wilbraham, distinct from Collins station in Ludlow). Contextual leads cited only: (1) Palmer Journal Sept. 9, 1882 p. 2 reports a state agent removing one bottle of lager from premises called "Moses Phillips’ saloon" — gives no age, address, occupation, arrest, or charge; do NOT assign to Moses Sr. or Jr., infer an offense, or equate with the 1881 barber shop; (2) 1884 Palmer Directory (pp. 6, 35) & J. H. Temple’s 1889 History of Palmer (pp. 249–250) confirm North Wilbraham belonged to St. Thomas’s Catholic parish under Rev. Thomas J. Sullivan (1878–June 20, 1889, distinct from agent T. J. Sullivan); (3) 1885 Holyoke City Directory (South Hadley Falls section, pp. 294, 311) identifies Ancient Order of Foresters Court Pride of the Valley No. 6528 (Forester’s Hall, Main St., Sec. C. H. Bellamy, 2nd & 4th Tuesdays) and carpet weaver Frederick Maegdefrau on Main St. (Hampshire County).',
+          confidence: 'verified'
         },
         {
           title: '1880 North Wilbraham Newspaper Leads & 1900 Census Nativity (Cited Only)',
@@ -3833,6 +4163,17 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
           transcript: TR['viola-hall-1880-hoyle-marriage.jpg']
         },
         {
+          file: 'sources/moses-phillips-1881-palmer-journal-barber.jpg',
+          thumb: 'sources/thumbs/moses-phillips-1881-palmer-journal-barber.jpg',
+          title: 'Moses Phillips Opens Evening Barber Shop in North Wilbraham — Sept. 24, 1881 Palmer Journal',
+          year: 1881,
+          type: 'newspaper',
+          citation: 'The Palmer Journal (Palmer, MA), Vol. XXXII, No. 27, Saturday, September 24, 1881, p. 3, col. 1 (Archive.org frame n156)',
+          sourceUrl: 'https://archive.org/download/palmerjournal1881/page/n156.jpg',
+          notes: 'Unsigned North Wilbraham item reporting Moses Phillips opened a basement barber shop in the brick block with evening hours — matching 1880 barber trade & 1886 Holyoke obituary.',
+          transcript: TR['moses-phillips-1881-palmer-journal-barber.jpg']
+        },
+        {
           file: 'sources/frederick-phillips-1884-ma-birth.jpg',
           thumb: 'sources/thumbs/frederick-phillips-1884-ma-birth.jpg',
           title: 'Frederick C. Phillips — July 16, 1884 Wilbraham, MA Birth Register',
@@ -3855,25 +4196,31 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
           transcript: TR['phillips-pratt-1914-ma-marriage.jpg']
         }
       ],
-      chartNotes: 'Primary 1880–1886 Massachusetts records confirm Canada birthplace (1900 Chicopee census adds "Canada [Fr]") and reconcile his barber & paper-maker trades via the Oct. 22, 1886 Holyoke Daily Transcript notice ("worked in a mill, running his barber shop evenings"; Court Pride of the Valley of Foresters; typhoid death matching South Hadley #47). Open conflicts: June 1880 "Moses Philips Jr." vs. Aug. 1, 1880 "Moses H. Hoyle" civil marriage #9 vs. July 31, 1880 Palmer Journal ("last Sunday" = July 25, unnamed bride); and Oct. 22, 1886 death vs. secondary 1887.',
+      chartNotes: 'Primary 1880–1886 Massachusetts records confirm Canada birthplace (1900 Chicopee census adds "Canada [Fr]") and reconcile his barber & paper-maker trades via the Sept. 24, 1881 Palmer Journal evening barber shop notice (North Wilbraham = Collins Depot per Peck 1914 p. 283) and the Oct. 22, 1886 Holyoke Daily Transcript notice (Court Pride of the Valley No. 6528 of Foresters, Main St., South Hadley Falls per 1885 directory p. 311; typhoid death matching South Hadley #47). Open conflicts & strict caveats: June 1880 "Moses Philips Jr." vs. Aug. 1, 1880 "Moses H. Hoyle" civil marriage #9 vs. July 31, 1880 Palmer Journal ("last Sunday" = July 25, unnamed bride); Oct. 22, 1886 death vs. secondary 1887; and Sept. 9, 1882 Palmer Journal "Moses Phillips’ saloon" lead (cannot be assigned to father or son, no charge/outcome, do not link to 1881 barber shop).',
       nextLookups: [
-        'Inspect Palmer Catholic parish records (Rev. Thos. J. Sullivan, checking both July 25 and Aug. 1, 1880), Court Pride of the Valley of Foresters death-benefit ledgers (Oct. 1886), and South Hadley probate to resolve the Hoyle/Phillips surname shift and confirm Viola as beneficiary.'
+        'Inspect St. Thomas’s Catholic parish registers in Palmer Village (Rev. Thos. J. Sullivan, 1878–June 20, 1889; checking July 25 & Aug. 1, 1880 marriages/banns under Hoyle/Houle/Phillips and post-July 16, 1884 baptisms), Wilbraham marriage intentions (July 1880), AOF Court Pride of the Valley No. 6528 minutes/death rolls (Oct. 26 & Nov. 9, 1886), and both Hampshire & Hampden County probate.'
       ],
       sources: [
         { label: '1880 U.S. Census — Moses Philips Jr. (Barber), Wilbraham, MA, ED 285 p. 23 (Archive.org)', url: 'https://archive.org/download/10thcensus0534unit/page/n383.jpg' },
         { label: 'The Palmer Journal — North Wilbraham Notice of Moses Phillips Marriage Lead (July 31, 1880, n122, Archive.org)', url: 'https://archive.org/download/palmerjournal1880/page/n122.jpg' },
         { label: 'Massachusetts Marriage Register — Moses H. Hoyle & Viola Hall (Wilbraham, Aug. 1, 1880, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_b139278-00438' },
         { label: 'The Palmer Journal — North Wilbraham Liberty Hall Dance Supper Lead (Sept. 18, 1880, n150, Archive.org)', url: 'https://archive.org/download/palmerjournal1880/page/n150.jpg' },
+        { label: 'The Palmer Journal — Moses Phillips Opens North Wilbraham Evening Barber Shop (Sept. 24, 1881, p. 3, Archive.org)', url: 'https://archive.org/download/palmerjournal1881/page/n156.jpg' },
+        { label: 'The Palmer Journal — Unattributed Namesake Lead: "Moses Phillips’ Saloon" (Sept. 9, 1882, p. 2, Archive.org)', url: 'https://archive.org/download/palmerjournal1882/page/n143.jpg' },
+        { label: 'Palmer & Monson Directory (1884), pp. 6 & 35 — Rev. Thomas J. Sullivan at St. Thomas’s (Lead, Archive.org)', url: 'https://archive.org/download/palmmondirectory1884/palmmondirectory1884.pdf#page=10' },
         { label: 'Massachusetts Birth Register — Frederick C. Phillips (Wilbraham, July 16, 1884, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139311-00495' },
+        { label: 'Holyoke City Directory (1885), South Hadley Falls pp. 294 & 311 — AOF Court 6528 & Maegdefrau (Lead, Archive.org)', url: 'https://archive.org/download/holyokemassachus00pric/holyokemassachus00pric.pdf#page=325' },
         { label: 'The Daily Transcript (Holyoke, MA) — Moses H. Phillips Death Notice & Barber/Mill Reconciliation (Oct. 22, 1886, p. 1)', url: 'https://www.newspapers.com/image/836555874/' },
         { label: 'Candidate Death Lead — Moses Philips (South Hadley, Oct. 22, 1886, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b139336-00035' },
+        { label: 'J. H. Temple, History of the Town of Palmer (1889), pp. 249–250 — St. Thomas Parish & North Wilbraham (Lead, Archive.org)', url: 'https://archive.org/download/historyoftownofp00temp/page/n271.jpg' },
         { label: '1900 U.S. Census — Stepson Fred Phillips (Father Born Canada [Fr]), Chicopee, MA, ED 510 Sheet 15B (Archive.org)', url: 'https://archive.org/download/12thcensusofpopu649unit/page/n709.jpg' },
+        { label: 'Chauncey E. Peck, History of Wilbraham (1914), pp. 216, 282–283, 430 — Collins Depot = North Wilbraham (Lead, Archive.org)', url: 'https://archive.org/download/historyofwilbrah00peck/historyofwilbrah00peck.pdf#page=301' },
         { label: 'Massachusetts Marriage Register — Fred C. Phillips & Ethel A. Pratt (Stoughton, Aug. 15, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132' }
       ]
     },
     {
       id: 'viola-hall',
-      chartNotes: 'Verified across primary MA vital returns (1880–1914): Tyringham/Lee birth c. 1856, father Jacob Hall, 1880 marriage to Moses H. Hoyle (surname puzzle; compare July 31, 1880 Palmer Journal lead citing "last Sunday" = July 25 without naming bride), 1884 birth of Frederick C. Phillips, Feb. 10, 1891 remarriage as "Viola Phillips" to John Connors, Sept. 6, 1891 Chicopee birth #323 of son William Connors ("Viola M Hall", Tyringham — middle initial M vs. L.), and Apr. 13, 1899 Chicopee death (pneumonia, age 43). Fourteen months post-death, the 1900 Chicopee census (ED 510 Sheet 15B) places Fred Phillips (15, stepson) and William (8) with widowed John Connors (mother unnamed; erroneous "Ireland" birthplace entry). Maternal name differs between Fidelia (1870/1880/1899) and Ann D./Ann Dee (1891).',
+      chartNotes: 'Verified across primary MA vital returns (1880–1914): Tyringham/Lee birth c. 1856, father Jacob Hall, 1880 marriage to Moses H. Hoyle (surname puzzle; compare July 31, 1880 Palmer Journal lead citing "last Sunday" = July 25 without naming bride; 1884 Palmer Directory & Temple 1889 pp. 249–250 confirm North Wilbraham belonged to St. Thomas’s parish, Palmer Village under Rev. Thomas J. Sullivan through June 20, 1889), 1884 birth of Frederick C. Phillips, Feb. 10, 1891 remarriage as "Viola Phillips" to John Connors (officiant Rev. Thos. P. McDonnell, Catholic priest at Palmer — distinct from Sullivan; all three 1891 town copies support second marriage), Sept. 6, 1891 Chicopee birth #323 of son William Connors ("Viola M Hall", Tyringham — middle initial M vs. L.), and Apr. 13, 1899 Chicopee death (pneumonia, age 43). Fourteen months post-death, the 1900 Chicopee census (ED 510 Sheet 15B) places Fred Phillips (15, stepson) and William (8) with widowed John Connors (mother unnamed; erroneous "Ireland" birthplace entry). Maternal name differs between Fidelia (1870/1880/1899) and Ann D./Ann Dee (1891).',
       name: 'Viola L. Hall',
       maidenName: 'Hall',
       nicknames: ['Viola Phillips', 'Viola L. Connors'],
@@ -3962,12 +4309,14 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
         }
       ],
       nextLookups: [
-        'Inspect Tyringham/Lee birth records (1855–56) and Palmer Catholic marriage registers (checking both July 25 and Aug. 1, 1880, plus Feb. 1891) to explain the "Ann Dee" vs. "Fidelia" maternal discrepancy, the Viola L./M. initial variant, and Moses Hoyle/Phillips.'
+        'Inspect Tyringham/Lee birth records (1855–56), Wilbraham marriage intentions (July 1880), and St. Thomas’s Catholic parish registers in Palmer Village (checking July 25 & Aug. 1, 1880 under Rev. Thomas J. Sullivan, post-July 16, 1884 baptisms, and Feb. 10, 1891 under Rev. Thos. P. McDonnell) to explain "Ann Dee" vs. "Fidelia," Viola L./M., and Moses Hoyle/Phillips.'
       ],
       sources: [
         { label: 'The Palmer Journal — North Wilbraham Notice of Moses Phillips Marriage Lead (July 31, 1880, n122, Archive.org)', url: 'https://archive.org/download/palmerjournal1880/page/n122.jpg' },
         { label: 'Massachusetts Marriage Register — Moses H. Hoyle & Viola Hall (Wilbraham, Aug. 1, 1880, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_b139278-00438' },
+        { label: 'Palmer & Monson Directory (1884), pp. 6 & 35 — Rev. Thomas J. Sullivan at St. Thomas’s (Lead, Archive.org)', url: 'https://archive.org/download/palmmondirectory1884/palmmondirectory1884.pdf#page=10' },
         { label: 'Massachusetts Birth Register — Frederick C. Phillips (Wilbraham, July 16, 1884, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139311-00495' },
+        { label: 'J. H. Temple, History of the Town of Palmer (1889), pp. 249–250 — St. Thomas Parish & North Wilbraham (Lead, Archive.org)', url: 'https://archive.org/download/historyoftownofp00temp/page/n271.jpg' },
         { label: 'Massachusetts Marriage Register — Viola Phillips & John Connors (Chicopee, Feb. 10, 1891, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_b139377-00566' },
         { label: 'Massachusetts Birth Register — William Connors (Parents John & Viola M. Hall, Chicopee, Sept. 6, 1891, #323, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5062/images/41262_b139374-00584' },
         { label: 'Massachusetts Death Register — Viola L. Connors (Chicopee, Apr. 13, 1899, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b139455-00084' },
@@ -3984,7 +4333,7 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
         "Locate Stoughton Selectmen / Post 72 records for the 363-veteran biographical form credited to Pratt in the 1921 G.A.R. proceedings, and check the Jan. 1924 Massachusetts Legal Affairs petition packet (Washington–Lincoln Day, Pratt & Weatherbee).",
         "Search the Edward T. Clark papers and Massachusetts G.A.R. outgoing letterbooks to resolve the 10-day printed chronology conflict in the 1924 G.A.R. journal (Pratt’s letter printed Aug. 23, 1923 vs. White House reply Aug. 13, 1923; August 1923 LOC Coolidge Papers Series 1 Case 70 film sampled without locating the incoming letter)."
       ],
-      chartNotes: 'PARENTAGE CONFLICT CONFIRMED BY TWO PRIMARY MA RETURNS: Both Chelsea birth p. 179 (July 10, 1843: "Geo. W. C. Pratt", parents "Will. & Phebe A.") AND Chelsea marriage #72 (May 26, 1868: parents "William, Phebe A.") directly contradict the Allen Pratt & Oriann Lawrence link! Preserve extra initial C. and do NOT supply Phebe’s maiden name from the 1843 return alone.',
+      chartNotes: 'PARENTAGE CONFLICT CONFIRMED BY TWO PRIMARY MA RETURNS: Both Chelsea birth p. 179 (July 10, 1843: "Geo. W. C. Pratt", parents "Will. & Phebe A.") AND Chelsea marriage #72 (May 26, 1868: parents "William, Phebe A.") directly contradict the Allen Pratt & Oriann Lawrence link! Preserve extra initial C. and do NOT supply Phebe’s maiden name from the 1843 return alone. Address corroboration (leads cited only): son Albert W. Pratt (52, single owner) appears at 630 Washington St., Stoughton in both Polk’s 1930–31 Directory (p. 75 — also distinguishing unrelated Ralph W. & Ethel Pratt at 59 Chestnut) and the April 3, 1930 census (ED 11-124 sheet 5A), supporting the 630 Washington St. reading on George & Clara’s 1920 census (not evidence of title transfer; other households occupy 630 by 1940).',
       name: 'George William Pratt',
       nicknames: ['Geo. W. C. Pratt'],
       dates: 'July 10, 1843 – Aug. 18, 1927',
@@ -4209,7 +4558,9 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
         { label: '60th Annual Encampment, Dept. of Mass. G.A.R. (1926), pp. 62, 70–72, 76–78 — Resolutions Chair Reports (Archive.org)', url: 'https://archive.org/download/journalofsixtiet00gran/journalofsixtiet00gran.pdf#page=80' },
         { label: '61st Annual Encampment, Dept. of Mass. G.A.R. (1927), p. 66 — Escort & Introduction at Faneuil Hall (Archive.org)', url: 'https://archive.org/download/sixtyfirstannual00gran/sixtyfirstannual00gran.pdf#page=76' },
         { label: 'The Boston Globe — George W. Pratt Obituary (Aug. 19, 1927, p. 24)', url: 'https://www.newspapers.com/image/431068167/' },
-        { label: 'Boston Evening Globe — George W. Pratt Funeral (Aug. 22, 1927, p. 7)', url: 'https://www.newspapers.com/image/431073768/' }
+        { label: 'Boston Evening Globe — George W. Pratt Funeral (Aug. 22, 1927, p. 7)', url: 'https://www.newspapers.com/image/431073768/' },
+        { label: 'Polk’s Stoughton Directory (1930–31), p. 75 — Son Albert Pratt at 630 Washington St. & Namesake Guard (Lead, Archive.org)', url: 'https://archive.org/download/polksstoughtonma00unse/polksstoughtonma00unse.pdf#page=117' },
+        { label: '1930 U.S. Census Lead — Son Albert W. Pratt at 630 Washington St., Stoughton (ED 11-124 Sheet 5A, Archive.org)', url: 'https://archive.org/download/massachusettscensus00reel935/page/n1062.jpg' }
       ]
     },
     {
@@ -4217,7 +4568,7 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
       nextLookups: [
         "Inspect Stoughton town death records and the Evergreen Cemetery interment ledger around March 11, 1922 (unverified grave-listing date lead; no original obtained yet) and verify parents Amos & Delaney Pierce’s marriage and earlier East Boston vs. West Townsend birthplace records (1918 Norfolk County biography gives West Townsend vs. 1868 Chelsea marriage East Boston)."
       ],
-      chartNotes: 'Verified by May 26, 1868 Chelsea marriage return #72 (age 18, resident W. Townsend, born East Boston, parents Amos & Delaney Pierce), 1860 Townsend census, 1883 Ethel birth, 1903 Boston Globe portrait, May 5, 1910 Stoughton census (60, married 42 yrs., 13 children born / 12 living), and 1914 Phillips–Pratt marriage ("Clara Isabel Pierce"). Note: unsigned 1918 History of Norfolk County Vol. II p. 256 gives West Townsend birthplace — keep checked against 1868 primary return.',
+      chartNotes: 'Verified by May 26, 1868 Chelsea marriage return #72 (age 18, resident W. Townsend, born East Boston, parents Amos & Delaney Pierce), 1860 Townsend census, 1883 Ethel birth, 1903 Boston Globe portrait, May 5, 1910 Stoughton census (60, married 42 yrs., 13 children born / 12 living), and 1914 Phillips–Pratt marriage ("Clara Isabel Pierce"). Note: unsigned 1918 History of Norfolk County Vol. II p. 256 gives West Townsend birthplace — keep checked against 1868 primary return. Collateral 1930 Stoughton directory (Polk p. 75) & census (ED 11-124 sheet 5A) leads placing son Albert W. Pratt at 630 Washington St. corroborate the 1920 family address without proving inheritance (keep Ralph W. & Ethel Pratt at 59 Chestnut distinct).',
       name: 'Clara Isabelle "Carrie" Pierce',
       maidenName: 'Pierce',
       nicknames: ['Carrie', 'Clara Isabel Pierce'],
@@ -4308,7 +4659,9 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
         { label: 'Massachusetts Marriage Register — Fred C. Phillips & Ethel A. Pratt (Stoughton, Aug. 15, 1914, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/42648_b159555-00132' },
         { label: 'History of Norfolk County, MA (1918), Vol. II, pp. 256–258 — Biographical Lead (Archive.org)', url: 'https://archive.org/download/historyofnorfolk02cook/historyofnorfolk02cook.pdf#page=262' },
         { label: 'The Boston Globe — "Stoughton’s Interesting Family" (Mar. 19, 1903, p. 4)', url: 'https://www.newspapers.com/image/430674818/' },
-        { label: 'The Boston Daily Globe — Mabel Gertrude Pratt / Burt Engagement Notice (May 8, 1911, p. 12)', url: 'https://www.newspapers.com/image/430226050/' }
+        { label: 'The Boston Daily Globe — Mabel Gertrude Pratt / Burt Engagement Notice (May 8, 1911, p. 12)', url: 'https://www.newspapers.com/image/430226050/' },
+        { label: 'Polk’s Stoughton Directory (1930–31), p. 75 — Son Albert Pratt at 630 Washington St. (Lead, Archive.org)', url: 'https://archive.org/download/polksstoughtonma00unse/polksstoughtonma00unse.pdf#page=117' },
+        { label: '1930 U.S. Census Lead — Son Albert W. Pratt at 630 Washington St., Stoughton (ED 11-124 Sheet 5A, Archive.org)', url: 'https://archive.org/download/massachusettscensus00reel935/page/n1062.jpg' }
       ]
     },
 
@@ -4316,23 +4669,39 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
     {
       id: 'john-joseph-pendel-sr',
       name: 'John Joseph Pendel Sr.',
-      nicknames: ['John Pendel'],
+      nicknames: ['John Pendel', 'John Pender'],
       dates: 'b. c. 1850',
       birthYear: 1850,
       birthPlace: 'Austria-Hungary',
       branch: 'nacios',
       generation: 4,
       status: 'strong-lead',
-      tagline: 'Father "John Pendel" corroborated by Theresa’s 1955 & brother Andrew’s 1964 PA death certificates',
-      summary: 'Recorded directly as father "John Pendel" on daughter Theresa (Pendel) Baran’s July 23, 1955 Pennsylvania death certificate (#60847) and alongside wife "Mary Fletcher" on son Andrew Pendel’s November 13, 1964 Reading, PA death certificate (#104080-64; Andrew is named as Theresa’s Reading brother in her July 24, 1955 Scrantonian obituary). Neither primary death certificate supplies the middle name "Joseph," the suffix "Sr.," or a specific village in Austria-Hungary.',
+      tagline: 'Confirmed by Theresa’s signed 1928 marriage app ("John Pender"), 1955 death cert & brother Andrew’s 1964 cert',
+      summary: 'Recorded directly as father "John Pender" (deceased, born Austria, alongside mother "Mary Flesher") on daughter Theresa’s own signed December 20, 1928 Lackawanna County marriage application (#2640), as "John Pendel" on Theresa’s July 23, 1955 PA death certificate (#60847), and alongside "Mary Fletcher" on son Andrew Pendel’s November 13, 1964 Reading, PA death certificate (#104080-64). None of these primary records supplies the middle name "Joseph," the suffix "Sr.," or a specific Austro-Hungarian village.',
       tidbits: [
         {
-          title: 'Two Primary PA Death Certificates Confirm "John Pendel"',
-          text: 'Theresa Baran’s 1955 PA death cert (Field 13) names father "John Pendel" (mother unknown). Her brother Andrew Pendel’s 1964 Reading PA death cert (Field 18) and Nov. 14, 1964 Reading Eagle obituary corroborate father John Pendel and mother Mary Fletcher (distinguished from Andrew’s own wife, Mary Gombar Pendel, d. July 26, 1954).',
+          title: 'Theresa’s Signed 1928 Marriage App ("John Pender") & 1955/1964 PA Death Certs ("John Pendel")',
+          text: 'Theresa’s signed Dec. 20, 1928 Lackawanna County marriage application (#2640, bride lines 11–15) supplies her own direct testimony of deceased Austrian-born parents "John Pender" and "Mary Flesher" — complementing father "John Pendel" on her 1955 PA death cert (Field 13) and parents "John Pendel & Mary Fletcher" on Reading brother Andrew Pendel’s 1964 PA death cert (Field 18; distinct from Andrew’s wife Mary Gombar). Keep Pender/Flesher distinct from Pendel/Fletcher until European parish registers are checked.',
           confidence: 'verified'
+        },
+        {
+          title: 'Collateral Reading Leads: Brother Andrew John Pendel’s 1917/1942 Draft Cards & Birth Returns',
+          text: 'Collateral records for probable son Andrew John Pendel in Reading (Carpenter Steel polisher, wife Mary Gomba/Gumba/Gombila/Gombar; no parents named on these filings) record conflicting birth dates — Jan. 8, 1889 (signed June 5, 1917 WWI draft card 24, 1837 River Rd., birthplace beginning "Strop...") vs. Jan. 11, 1889 (signed Apr. 27, 1942 WWII draft card U2600, 919 Weiser St., birthplace "Stopko, Czecho-Slovakia" — suggesting Stropkov / Sztropkó as a search hypothesis only; neither card places John or Theresa there, and 919 Weiser must not be conflated with 919 McKnight in 1950 ED 78-140) vs. 1891 on his 1964 death cert — alongside three 1913–15 Reading birth returns (8023, 156021, 194543) and 1966/1976 correction affidavits by daughters Mary Elizabeth Simchak & Irene Anna Dvorchak.',
+          confidence: 'strong-lead'
         }
       ],
       documents: [
+        {
+          file: 'sources/theresa-pendel-1928-baron-marriage-app.jpg',
+          thumb: 'sources/thumbs/theresa-pendel-1928-baron-marriage-app.jpg',
+          title: 'Theresa (Pendel) Sukorsky & Stephen Baron Marriage App (Names Father John Pender) — Dec. 20, 1928',
+          year: 1928,
+          type: 'vital',
+          citation: 'Pennsylvania, Marriages, 1852–1968 — Lackawanna County Orphans’ Court Docket p. 140, No. 2640, Film 002313045 frame 489 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/61381/images/TH-1-159363-33258-81',
+          notes: 'Bride line 11–14 names father "John Pender" (deceased, Austria) alongside mother "Mary Flesher" in Theresa’s own signed 1928 marriage application (no Joseph or Sr.).',
+          transcript: TR['theresa-pendel-1928-baron-marriage-app.jpg']
+        },
         {
           file: 'sources/theresa-pendel-1955-pa-death-cert.jpg',
           thumb: 'sources/thumbs/theresa-pendel-1955-pa-death-cert.jpg',
@@ -4356,13 +4725,19 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
           transcript: TR['andrew-pendel-1964-pa-death-cert.jpg']
         }
       ],
-      chartNotes: 'Primary 1955 & 1964 PA death returns confirm father "John Pendel" (with collateral maternal name Mary Fletcher), but middle name "Joseph," suffix "Sr.," and exact Austro-Hungarian village remain unverified. Collateral naturalization lead: Reading Times (May 30, 1916, p. 3) lists applicant "Andrew John Pendel, Austrian, 27 years old, polisher, 1837 River Road" (implies b. ~1888–89 vs. 1891 on 1964 death cert; no grant, village, or parents named).',
+      chartNotes: 'Primary 1928 marriage app ("John Pender", deceased, Austria) plus 1955 & 1964 PA death returns ("John Pendel") confirm father John, but middle name "Joseph," suffix "Sr.," and exact Austro-Hungarian village remain unverified. Collateral Reading leads cited only (no parental handwriting): Andrew John Pendel’s May 30, 1916 Reading Times lead, signed 1917 WWI (Jan. 8, 1889, "Strop...") & 1942 WWII (Jan. 11, 1889, "Stopko, Czecho-Slovakia" — Stropkov search hypothesis only; do not conflate 919 Weiser with 919 McKnight in 1950 ED 78-140) draft cards, 1913–15 Reading birth returns (8023, 156021, 194543), and 1966/1976 daughter correction affidavits.',
       nextLookups: [
-        'Inspect Berks County naturalization declarations/petitions around May 1916 for Reading polisher Andrew John Pendel (using both 1888–89 and 1891 birth windows) and Slovak/Austro-Hungarian parish registers for John Pendel’s village.'
+        'Inspect Berks County naturalization declarations/petitions around May 1916 for Reading polisher Andrew John Pendel, Andrew’s pre-1913 marriage to Mary Gombar, and Theresa’s 1901 Lackawanna marriage docket roll 10585 (#22493) to verify village and parents before selecting Stropkov/Slovak parish registers.'
       ],
       sources: [
+        { label: 'Lackawanna County Marriage Application #2640 — Daughter Theresa Naming Father John Pender (Dec. 20, 1928, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61381/images/TH-1-159363-33258-81' },
         { label: 'Pennsylvania Death Cert 60847 — Theresa Baran (July 23, 1955, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/42410_3421606189_0988-03533' },
         { label: 'Reading Times — Collateral Naturalization Lead: Andrew John Pendel, Reading (May 30, 1916, p. 3)', url: 'https://www.newspapers.com/image/45291947/' },
+        { label: 'Collateral Lead: Andrew John Pendel Signed WWI Draft Card (Reading, June 5, 1917, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/6482/images/005271263_05144' },
+        { label: 'Collateral Lead: Andrew John Pendel Signed WWII Draft Card (Apr. 27, 1942, Stopko, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1002/images/PA-2139469-0596' },
+        { label: 'Collateral Lead: Reading Ward 15 Birth Returns for Andrew & Mary Pendel (1913–15, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_302022005604_0345-02992' },
+        { label: 'Collateral Lead: 1966 Correction Affidavit — Mary Elizabeth (Pendel) Simchak (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_1360_00353' },
+        { label: 'Collateral Lead: 1976 Correction Affidavit — Irene Anna (Pendel) Dvorchak (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_0397_00050' },
         { label: 'Pennsylvania Death Cert 104080-64 — Andrew Pendel (Nov. 13, 1964, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/46628_520306900_0047-02580' },
         { label: 'Reading Eagle — A. J. Pendel Obituary (Nov. 14, 1964, p. 13)', url: 'https://news.google.com/newspapers?id=tFlWAAAAIBAJ&sjid=XkMNAAAAIBAJ&pg=1088,7120088' }
       ]
@@ -4371,22 +4746,34 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
       id: 'mary-fletcher',
       name: 'Mary Fletcher',
       maidenName: 'Fletcher',
+      nicknames: ['Mary Flesher'],
       dates: 'b. c. 1855',
       birthYear: 1855,
       birthPlace: 'Austria-Hungary',
       branch: 'nacios',
       generation: 4,
       status: 'strong-lead',
-      tagline: 'Named "Mary Fletcher" on son Andrew Pendel’s 1964 PA death cert (collateral support for Theresa)',
-      summary: 'Identified as "Mary Fletcher" alongside husband "John Pendel" on Field 17–18 of Andrew Pendel’s November 13, 1964 Reading, Pennsylvania death certificate (#104080-64; informant Dr. Elmer Pendel). Theresa (Pendel) Baran’s 1955 obituary names Andrew of Reading as her brother, providing strong collateral primary support for Mary Fletcher as Theresa’s mother (though Theresa’s own 1955 death cert leaves the mother’s maiden name "Don’t Know").',
+      tagline: 'Direct "Mary Flesher" on Theresa’s signed 1928 marriage app + "Mary Fletcher" on Andrew’s 1964 death cert',
+      summary: 'Directly named by daughter Theresa herself as "Mary Flesher" (deceased, born Austria, alongside father "John Pender") on Theresa’s signed December 20, 1928 Lackawanna County marriage application (#2640) — independently corroborating "Mary Fletcher" alongside husband "John Pendel" on collateral son Andrew Pendel’s November 13, 1964 Reading, PA death certificate (#104080-64; informant Dr. Elmer Pendel). Preserve both "Flesher" and "Fletcher" spellings separately until European parish registers establish her original surname.',
       tidbits: [
         {
-          title: 'Collateral Confirmation & Wife Disambiguation (1954 & 1964 Reading Records)',
-          text: 'Andrew Pendel’s 1964 PA death cert (#104080-64) explicitly distinguishes his wife Mary Gombar (Field 16; Reading Eagle obit July 26, 1954, p. 22) from his mother Mary Fletcher (Field 17). For an Austro-Hungarian mother, "Fletcher" may anglicize Fleischer or Fleszar; European parish lookup is still needed.',
+          title: 'Direct Testimony from Theresa (1928: "Mary Flesher") & Collateral Reading Cert (1964: "Mary Fletcher")',
+          text: 'Theresa’s own signed Dec. 20, 1928 Lackawanna marriage application (#2640, bride lines 12–15) supplies the maternal surname missing from Theresa’s 1955 death cert: "Mary Flesher" (deceased, Austria). Together with Reading brother Andrew Pendel’s 1964 PA death cert (#104080-64, Field 17 "Mary Fletcher", explicitly distinct from Andrew’s wife Mary Gombar, Reading Eagle July 26, 1954), both primary records point to an Austro-Hungarian surname likely anglicized from Fleischer/Fleszar — keep Flesher and Fletcher distinct pending parish verification. Collateral Reading leads (Andrew’s 1917/1942 draft cards, 1913–15 Reading birth returns & 1966/1976 affidavits) suggest Stropkov ("Stopko") only as an unproved search hypothesis for Andrew.',
           confidence: 'strong-lead'
         }
       ],
       documents: [
+        {
+          file: 'sources/theresa-pendel-1928-baron-marriage-app.jpg',
+          thumb: 'sources/thumbs/theresa-pendel-1928-baron-marriage-app.jpg',
+          title: 'Theresa (Pendel) Sukorsky & Stephen Baron Marriage App (Names Mother Mary Flesher) — Dec. 20, 1928',
+          year: 1928,
+          type: 'vital',
+          citation: 'Pennsylvania, Marriages, 1852–1968 — Lackawanna County Orphans’ Court Docket p. 140, No. 2640, Film 002313045 frame 489 (Ancestry)',
+          sourceUrl: 'https://www.ancestry.com/imageviewer/collections/61381/images/TH-1-159363-33258-81',
+          notes: 'Bride lines 12–15 record mother "Mary Flesher" (deceased, Austria) alongside father "John Pender" in Theresa’s own signed Dec. 20, 1928 marriage application.',
+          transcript: TR['theresa-pendel-1928-baron-marriage-app.jpg']
+        },
         {
           file: 'sources/andrew-pendel-1964-pa-death-cert.jpg',
           thumb: 'sources/thumbs/andrew-pendel-1964-pa-death-cert.jpg',
@@ -4399,12 +4786,18 @@ Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Prec
           transcript: TR['andrew-pendel-1964-pa-death-cert.jpg']
         }
       ],
-      chartNotes: 'Corroborated via collateral son Andrew Pendel’s 1964 PA death cert (Theresa’s own 1955 cert leaves mother unknown). Keep distinct from Andrew’s wife Mary (Gombar) Pendel. Collateral naturalization lead: Reading Times (May 30, 1916, p. 3) lists applicant "Andrew John Pendel, Austrian, 27 years old, polisher, 1837 River Road" (no village or parents printed; test Berks County naturalization papers).',
+      chartNotes: 'Now corroborated directly by daughter Theresa’s signed Dec. 20, 1928 marriage application ("Mary Flesher", deceased, Austria) AND collaterally by Reading brother Andrew Pendel’s 1964 PA death cert ("Mary Fletcher"); preserve both spellings separately and keep distinct from Andrew’s wife Mary (Gombar) Pendel. Collateral Reading leads cited only (no maternal handwriting): Andrew John Pendel’s May 30, 1916 Reading Times lead, signed 1917 WWI & 1942 WWII draft cards ("Stopko" -> Stropkov search hypothesis only), 1913–15 Reading birth returns, and 1966/1976 correction affidavits.',
       nextLookups: [
-        'Inspect Berks County naturalization papers (May 1916 lead for Andrew John Pendel) and Slovak/Austro-Hungarian baptismal records for Theresa (1883) and Andrew (1888–91) to verify Mary Fletcher’s original European surname.'
+        'Inspect Berks County naturalization papers (May 1916 lead for Andrew John Pendel), Theresa’s 1901 Lackawanna marriage docket roll 10585 (#22493), and Slovak/Austro-Hungarian parish registers for Theresa (1883) and Andrew (1888–91) to verify Mary Flesher/Fletcher’s original European surname.'
       ],
       sources: [
+        { label: 'Lackawanna County Marriage Application #2640 — Daughter Theresa Naming Mother Mary Flesher (Dec. 20, 1928, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61381/images/TH-1-159363-33258-81' },
         { label: 'Reading Times — Collateral Naturalization Lead: Andrew John Pendel, Reading (May 30, 1916, p. 3)', url: 'https://www.newspapers.com/image/45291947/' },
+        { label: 'Collateral Lead: Andrew John Pendel Signed WWI Draft Card (Reading, June 5, 1917, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/6482/images/005271263_05144' },
+        { label: 'Collateral Lead: Andrew John Pendel Signed WWII Draft Card (Apr. 27, 1942, Stopko, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1002/images/PA-2139469-0596' },
+        { label: 'Collateral Lead: Reading Ward 15 Birth Returns for Andrew & Mary Pendel (1913–15, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_302022005604_0345-02992' },
+        { label: 'Collateral Lead: 1966 Correction Affidavit — Mary Elizabeth (Pendel) Simchak (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_1360_00353' },
+        { label: 'Collateral Lead: 1976 Correction Affidavit — Irene Anna (Pendel) Dvorchak (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/60484_78164b65_0397_00050' },
         { label: 'Pennsylvania Death Cert 104080-64 — Andrew Pendel (Nov. 13, 1964, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/5164/images/46628_520306900_0047-02580' },
         { label: 'Reading Eagle — Mrs. Andrew (Mary Gombar) Pendel Notice (July 26, 1954, p. 22)', url: 'https://news.google.com/newspapers?id=PbleAAAAIBAJ&sjid=t2QNAAAAIBAJ&pg=448,2896972' },
         { label: 'Reading Eagle — A. J. Pendel Obituary (Nov. 14, 1964, p. 13)', url: 'https://news.google.com/newspapers?id=tFlWAAAAIBAJ&sjid=XkMNAAAAIBAJ&pg=1088,7120088' }
