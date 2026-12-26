@@ -430,13 +430,14 @@
           notes: 'The notice says Saturday. September 29, 2018 is the preceding Saturday based on the October 3 issue date.'
         }
       ],
-      chartNotes: 'The obituary reports death on a Saturday (Sept. 29, 2018 from the Oct. 3 issue date); Phillips Academy 1948 Pot Pourri (p. 80), 1950 UVA census (ED 2-3B Sheet 64 line 30, scanned: "Powell, Phillip N", 169 Rugby Rd. Zeta Psi House, age 21 [1-yr conflict with 1940/Andover], Maryland struck out -> Va; continuation Sheet 65 confirms Zeta Psi House at 169 Rugby Rd. without re-enumerating Powell; 1984 VA DHR VHLC 104-0133 Sec. 7 sheets 7 & 34 independently identify the 1926 Zeta Psi house), Dec. 14, 1953 Times-Dispatch engagement notice (viewer p. 22), and Johns Hopkins Conferring of Degrees (June 14, 1960, p. 12, B.S. in Engineering) corroborate his Andover, UVA, and Hopkins milestones (his father’s Dec. 3, 1968 Baltimore Afro-American obituary, p. 18, also names him among survivors with extra-letter typo "Phillpp N. Powell"). Charlottesville ORC lead (strong address match, military service still unproved): The Daily Progress (Jan. 8, 1951, p. 3, "Four Men Enlist In Artillery Unit Here") names Recruit Philip N. Powell at 169 Rugby Rd. assigned to "C" Battery, Army ORC (battalion number appears as 787th Field Artillery Bn. — verify from a second source; the 3-year reenlistment describes Sgt. William P. Shulhof). The 1950 census confirms the exact 169 Rugby Rd. address, but verify the 1950–51 UVA directory and ORC unit roll before claiming military service; check the death return for independent confirmation.',
+      chartNotes: 'The obituary reports death on a Saturday (Sept. 29, 2018 from the Oct. 3 issue date); Phillips Academy 1948 Pot Pourri (p. 80), 1950 UVA census (ED 2-3B Sheet 64 line 30, scanned: "Powell, Phillip N", 169 Rugby Rd. Zeta Psi House, age 21 [1-yr conflict with 1940/Andover], Maryland struck out -> Va; continuation Sheet 65 confirms Zeta Psi House at 169 Rugby Rd. without re-enumerating Powell; 1984 VA DHR VHLC 104-0133 Sec. 7 sheets 7 & 34 independently identify the 1926 Zeta Psi house), Dec. 14, 1953 Times-Dispatch engagement notice (viewer p. 22), The Living Church Oct. 10, 1954 marriage notice (p. 15, naming Philip Noble Powell as son of the Bishop of Maryland marrying Margaret Glenn Morris of Richmond on Aug. 28; officiant & ceremony place unstated there), Johns Hopkins Conferring of Degrees (June 14, 1960, p. 12, B.S. in Engineering), and Bishop Powell’s Dec. 1968 obituaries (Baltimore Afro-American Dec. 3, p. 18 [extra-letter typo "Phillpp N. Powell"] and The Living Church Dec. 22, p. 5, naming sons Philip and Thomas) corroborate his milestones. Charlottesville ORC lead (strong address match, military service still unproved): The Daily Progress (Jan. 8, 1951, p. 3, "Four Men Enlist In Artillery Unit Here") names Recruit Philip N. Powell at 169 Rugby Rd. assigned to "C" Battery, Army ORC (battalion number appears as 787th Field Artillery Bn. — verify from a second source; the 3-year reenlistment describes Sgt. William P. Shulhof). The 1950 census confirms the exact 169 Rugby Rd. address, but verify the 1950–51 UVA directory and ORC unit roll before claiming military service; check the death return for independent confirmation.',
       nextLookups: [
         'Compare the 1950–51 UVA student directory, UVA 1952 commencement rolls, and Army ORC 787th Field Artillery Bn. unit roll to confirm the Jan. 8, 1951 Daily Progress enlistment notice for Philip N. Powell at 169 Rugby Rd.',
         'Inspect the Dec. 12, 1953 Richmond News Leader engagement notice (Newspapers.com image 760689988) and Philip’s 2018 Maryland death return for independent confirmation.'
       ],
       sources: [
         { label: 'The Baltimore Afro-American — Bishop Powell Obituary Naming Survivors (Dec. 3, 1968, pp. 26 & 18, MSA SC 5458)', url: 'https://msa.maryland.gov/megafile/ecpdata/webroot/msaref14/msa_sc5458_000045_000324/pdf/msa_afro_1968_07_12-0283.pdf' },
+        { label: 'The Living Church — "Bp. Powell Dies" Naming Surviving Sons Philip & Thomas (Dec. 22, 1968, p. 5)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1968/12.22.1968.pdf#page=5' },
         { label: 'The Baltimore Sun Obituary (Oct. 3, 2018, p. A14 via Newspapers.com)', url: 'https://www.newspapers.com/image/491319266/?article=53174b35-87da-4572-8f09-a14ec6593da2' },
         { label: '1940 U.S. Federal Census — Washington, D.C. ED 1-254, Sheet 5A (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/dc/district-of-columbia-county/ed/1-254/m-t0627-00561-00635.jpg' },
         { label: 'Phillips Academy, Andover — The 1948 Pot Pourri, p. 80 (Internet Archive)', url: 'https://archive.org/download/potpourri00unse_55/potpourri00unse_55.pdf#page=84' },
@@ -447,6 +448,7 @@
         { label: 'The Daily Progress (Charlottesville) — Unconfirmed Army ORC Enlistment Lead for Recruit Philip N. Powell, 169 Rugby Rd. (Jan. 8, 1951, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/1070423428/' },
         { label: 'Richmond Times-Dispatch — "Morris Betrothal Announced" (Dec. 14, 1953, viewer p. 22 via Newspapers.com)', url: 'https://www.newspapers.com/image/828665297/' },
         { label: 'Richmond News Leader — "BRIDE TODAY" Bridal Portrait & Advance Notice (Aug. 28, 1954, viewer p. 18 via Newspapers.com)', url: 'https://www.newspapers.com/image/760944881/' },
+        { label: 'The Living Church — Marriages: Philip Noble Powell & Margaret Glenn Morris (Oct. 10, 1954, p. 15)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1954/10.10.1954.pdf#page=15' },
         { label: 'Johns Hopkins University — Conferring of Degrees, June 14, 1960, p. 12 (JScholarship)', url: 'https://jscholarship.library.jhu.edu/server/api/core/bitstreams/4591f3d1-fb51-485d-84aa-9e0147118616/content#page=14' },
         { label: 'Sweet Briar Alumnae Magazine — Class of 1954 Retirement Update on Margie & Philip (Spring/Summer 2006, p. 45, Internet Archive)', url: 'https://archive.org/details/alumnaemagazine7576swee/page/n562/mode/1up' },
         { label: 'Richmond Times-Dispatch Wedding Report (Aug. 30, 1954 via Newspapers.com)', url: 'https://www.newspapers.com/image/828637025/' },
@@ -698,7 +700,7 @@
         }
       ],
       chartNotes:
-        'The 1950 census, Dec. 14, 1953 Richmond engagement notice (St. Catherine’s graduation, Sweet Briar attendance, 1951 debut), Aug. 28, 1954 bridal portrait & marriage certificate, Sweet Briar College 1951–95 yearbooks/directories, Apr. 20, 1975 Sun & Mar. 4, 1976 Evening Sun Pilgrimage photos, Boxwood Bulletin (Jan. 1999), and 2004/2008 Washington Post & Bay Times press features verify her parentage, wedding, Sweet Briar Class of 1954 affiliation, and decades of MHGP leadership. Death-date caveat: Legacy.com index record 62727961 displays "Margaret M. Powell (1931–2026)" with intro identifying Margie, Richmond, Sweet Briar College, and her 1954 marriage/move to Baltimore, while "Oct. 16, 2026", "age 95", and index locality "Baltimore, Maryland" appear in the browser title only (not a proven death place, full dated notice, death certificate, or confirmation of Oct. 3 birthday) — keep exact 2026 death date and Colonial Dames application details provisional pending direct documentation.',
+        'The 1950 census, Dec. 14, 1953 Richmond engagement notice (St. Catherine’s graduation, Sweet Briar attendance, 1951 debut), Aug. 28, 1954 bridal portrait & marriage certificate, Oct. 10, 1954 Living Church marriage notice (p. 15, noting her Aug. 28 wedding to Philip Noble Powell, son of the Bishop of Maryland, without naming officiant or venue), Sweet Briar College 1951–95 yearbooks/directories, Apr. 20, 1975 Sun & Mar. 4, 1976 Evening Sun Pilgrimage photos, Boxwood Bulletin (Jan. 1999), and 2004/2008 Washington Post & Bay Times press features verify her parentage, wedding, Sweet Briar Class of 1954 affiliation, and decades of MHGP leadership. Death-date caveat: Legacy.com index record 62727961 displays "Margaret M. Powell (1931–2026)" with intro identifying Margie, Richmond, Sweet Briar College, and her 1954 marriage/move to Baltimore, while "Oct. 16, 2026", "age 95", and index locality "Baltimore, Maryland" appear in the browser title only (not a proven death place, full dated notice, death certificate, or confirmation of Oct. 3 birthday) — keep exact 2026 death date and Colonial Dames application details provisional pending direct documentation.',
       nextLookups: [
         'Request Margie Morris Powell’s qualifying ancestor record from NSCDA-MD (Mount Clare Museum House / Baltimore archives).',
         'Check Maryland House and Garden Pilgrimage board minutes (1983 and 1993–96), the Apr. 30, 1975 Ruxton & Lake Roland tour program, and 1973/1977/1980 Sun clippings (Newspapers.com images 377256939, 373139657, 377703888) plus Sweet Briar Class of 1954 correspondent files for Spring/Summer 2006.'
@@ -708,6 +710,7 @@
         { label: 'Richmond Times-Dispatch — "Morris Betrothal Announced" (Dec. 14, 1953, viewer p. 22 via Newspapers.com)', url: 'https://www.newspapers.com/image/828665297/' },
         { label: 'Richmond News Leader — "BRIDE TODAY" Bridal Portrait & Advance Notice (Aug. 28, 1954, viewer p. 18 via Newspapers.com)', url: 'https://www.newspapers.com/image/760944881/' },
         { label: 'Richmond Times-Dispatch Wedding Report (Aug. 30, 1954 via Newspapers.com)', url: 'https://www.newspapers.com/image/828637025/' },
+        { label: 'The Living Church — Marriages: Philip Noble Powell & Margaret Glenn Morris (Oct. 10, 1954, p. 15)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1954/10.10.1954.pdf#page=15' },
         { label: 'Sweet Briar Alumnae Magazine — Summer 1967, p. 24 (Flower Shows & Ballet, Internet Archive)', url: 'https://archive.org/details/alumnaemagazine3740swee/page/n163/mode/1up' },
         { label: 'The Sun (Baltimore) — Annual Pilgrimage Photo by Ellis J. Malashuk & Ruxton Tour Chair (Apr. 20, 1975, p. E2 / viewer 78 via Newspapers.com)', url: 'https://www.newspapers.com/image/377546592/' },
         { label: 'The Evening Sun (Baltimore) — "Women Prepare For Pilgrimage" Photo by Joseph A. DiPaola (Mar. 4, 1976, p. B3 / viewer 19 via Newspapers.com)', url: 'https://www.newspapers.com/image/371509963/' },
@@ -1040,6 +1043,11 @@
           title: 'Auburn Glomerata (1913–15), UVA Mission (1929), Cathedral Age Addresses (1939–59) & 1955 Claggett Integration Reply',
           text: 'Additional archival publications trace his voice from Auburn through his late Maryland episcopate: Alabama Polytechnic Institute’s 1913 Glomerata (Vol. 16, pp. 188–189, 275) lists N. C. Powell as YMCA Bible Study chair and in the Lowndes County Club (no photo key; club lists 12 and pictures 11; keep p. 296 surname-only "Powell" literary thanks unassigned among multiple Powells), and the 1915 Glomerata (Vol. 18, p. 258) lists Noble C. Powell as an Alpha Sigma "frater in urbe" (town brother outside class lists — association, not 1915 enrollment/degree; compare Jan. 3, 1906 Alabama Baptist p. 8 Eliot Sunbeam Band $2.75 home-missions receipt lead naming no donor). The Spirit of Missions (Feb. 1929, p. 126, private-use citation only) reports Powell leading a multi-day UVA student mission after Bishop H. St. George Tucker ordained Stabler on Jan. 13 (adjacent prayer unattributed), while Bishop Beverley D. Tucker later recalled Powell as his UVA student and successor in a May 6, 1951 installation sermon (Cathedral Age Summer 1951, pp. 2–3). Seventeen Cathedral Age issues (1943–59) preserve his Washington and Baltimore ministry: 1939/1941 Flower Mart letters quoted by Catherine P. Dun (Summer 1959, pp. 19–20 — 1939 fortune-telling note by office, incoming memo separate, 1941 thanks to Mrs. Lewis Clark naming Dean Powell); July 2, 1943 St. Paul’s Toronto stone dedication sentence (Michaelmas 1943, p. 44); July 8, 1943 apse-window dedication prayer (p. 8 & p. 39 — no claim of authorship, color quote is donor’s); bylined article "Bishop Freeman and the College of Preachers" with 1941 Emmanuel Church photo (Michaelmas 1943, pp. 19–20 — Cochran Paris story secondhand); Nov. 18, 1943 Dean Phillips tablet remarks reported by Albert H. Lucas (Easter 1944, p. 17 — closing lines Lucas’s); Apr. 19, 1944 Bishop Angus Dun consecration photo & document reader (Summer 1944, pp. 1, 9–11 — pledge is Dun’s); Nov. 14, 1944 Bishop Rhinelander tablet Evensong address (Christmas 1944, pp. 31, 43 — quoted letter is Archbishop of Canterbury’s); Dec. 3, 1945 Washington Diocese 50th-anniversary preacher notice (Christmas 1945, p. 186 — distinct from 1957); Easter 1946 Chapter departure letter to Bishop Dun (p. 18, undated, citing Nov. 19, 1936 election) alongside C. W. F. Smith’s profile of his 1937 secretary Genevieve E. Cooper moving to Baltimore in 1946 (p. 11 — archival route, no claim she moved Cathedral files); 1947 recollections by Mrs. Brent S. Drane (Summer, pp. 20–21, Herb Cottage — garden sign writer unspecified) and Elizabeth G. Houghton (Autumn, pp. 26, 35, Beauvoir parting words); Nov. 6, 1955 Cathedral of the Incarnation consecration report by Dean Peabody (Christmas 1955, pp. 4–6, 34 — heading prints "Diocese of Baltimore" vs. Maryland in body); and his Sept. 29, 1957 Washington Cathedral 50th Anniversary 11 a.m. sermon "What Mean Ye by These Stones?" addressing racism and religious division with James Dunlop photo (Christmas 1957, pp. 12–14, 38; advance schedule Autumn 1957, pp. 37, 39; afternoon north-transept coverage & Washington Post group photo Christmas 1957, pp. 2–3 — do NOT attribute the Coventry bishop’s afternoon sermon or p. 38 dinner speaker to Powell). Finally, Episcopal Maryland archivist Mary Klein (Nov. 13, 2018) transcribes two excerpts from Powell’s 1955 reply to a parent’s segregation complaint defending integration at Claggett Center (exact outgoing date unshown).',
           confidence: 'verified'
+        },
+        {
+          title: '1937–68 Denominational Press: Louisiana Declinations, Maryland Election, 1963 Retirement & 1964 Loyola Andrew White Medal',
+          text: 'Contemporary Episcopal and Baltimore campus newspapers fill out his institutional arc from 1937 to 1968: The Living Church (May 22, 1937, p. 656) captions a Washington National Cathedral photograph with Dean Powell’s announcement of accelerated construction ($25,000 Woman’s Porch gift by Mrs. William Procter, enlarged seating, choir stalls, and great organ; indirect speech, uncredited photo). Six 1939 reports trace his twice-declined election as Bishop of Louisiana: Apr. 12 Alexandria special council unanimous 5th ballot after a 17–17 fourth-ballot clergy tie with Don Frank Fenn (Living Church, Apr. 26, p. 459, Bachrach portrait; bio names Mary Wilkins Rustin, 1924 marriage, two sons, and gives 9 years at St. Paul’s Memorial vs. 11 years in June 18, 1941 — keep parish tenure open); May 12 refusal citing unfinished College of Preachers work (Living Church, May 24, p. 555) conveyed in a letter read to the standing committee (The Witness, May 25, p. 8 — May 12 is reading date, not necessarily composition date); May 28 call for a Sept. 20 Baton Rouge convention after he declined reconsideration (Living Church, June 7, p. 612); Sept. 20 single-ballot re-election at St. James’, Baton Rouge (clergy 23, laity 27 vs. Donald H. Wattley 15/9; Living Church, Sept. 27, p. 13, scanned — Archbishop of Canterbury war text beneath box is unrelated); and Oct. 9 second refusal calling it a "grueling experience" (Living Church, Oct. 18, p. 13 — paraphrased, no verbatim letter). Five 1941 dispatches cover his Maryland Coadjutor election and autumn ministry: May 28 second-ballot election at Baltimore’s 157th Diocesan Convention (The Witness, June 5, pp. 8–9 [phoned notice, May 30 committee visit; same portrait sitting as 1939]; Living Church, June 11, p. 5 [Kinsolving committee]), separate acceptance report (Living Church, June 18, p. 6, age 49, 11-yr St. Paul’s tenure conflict; woman pictured is Miss Ruth E. Feider), the Oct. 1941 College of Preachers military-chaplains conference (Living Church, Oct. 22, pp. 4–5 — Powell & Canon Wedel led daily intercessions/meditations; Powell & Chaplain Lewis C. Beissig paired on "Preaching to Men in the Service", no paper text or individual credit for conclusions; Rev. Chilton Powell on p. 5 is unrelated), and Lewis T. Boynton’s Nov. 5 Living Church account (pp. 5–8) quoting newly consecrated Bishop Powell presenting Presiding Bishop Henry St. George Tucker at Washington Cathedral on Oct. 22 (liturgical formula — no claim Powell composed it; reply is Bishop Freeman’s; photo depicts Orthodox Bishops Andrey & Bohdon/Bohdan), reading the lesson at the Province of Washington synod (p. 7), and inviting the next synod to Baltimore (p. 8). Later milestones include son Philip’s marriage notice (Living Church, Oct. 10, 1954, p. 15), Presiding Bishop Lichtenberger’s announcement of Powell’s diocesan resignation effective Oct. 27, 1963 on his 72nd birthday (Living Church, Aug. 18, 1963, p. 4, scanned; pictured bishop is Stark of Newark), the obituary of longtime 25-year secretary Genevieve Evelyn Cooper (d. Aug. 30, 1963, Sibley Memorial Hospital; Living Church, Oct. 6, 1963, p. 22 — key archival search name for Washington/Maryland office correspondence without proving authorship of any letter), Loyola College’s The Greyhound front-page portrait & advance Maryland Day notice of his Mar. 25, 1964 Andrew White Medal alongside R. Sargent Shriver, Gen. Henry C. Evans, and Henry P. Irr (Mar. 20, 1964, p. 1, scanned; speaker Prof. Aubrey C. Land; misstates diocese as "Baltimore" instead of Maryland; advance notice only — no remarks or attendance proof), his separate resignation from the Church Pension Fund board with Kempton Dunn under President J. Brooke Mosley (Living Church, June 14, 1964, p. 7), and national Episcopal obituaries in The Witness (Dec. 12, 1968, p. 6 — explicit Nov. 28 death, age 77) and The Living Church (Dec. 22, 1968, p. 5, scanned — Church Home & Hospital, Emmanuel Church, VTS/Sewanee/Washington College D.D.s, Church Pension Fund trustee & VP, 1934/1940 General Convention deputy, widow Mary Wilkins Rustin, sons Philip & Thomas, 4 grandchildren; omits exact Nov. 28 date; repeated Andrew White Medal wording across both issues suggests a shared release).',
+          confidence: 'verified'
         }
       ],
       documents: [
@@ -1183,6 +1191,14 @@
           notes: 'Printed signed message ("Noble C. Powell, Warden Elect") below Bishop Rhinelander’s farewell, noting the July 1 changeover and his service since the first conference.'
         },
         {
+          file: 'sources/noble-cilley-powell-1939-livingchurch-la-ballot.pdf',
+          title: '"Dean Powell is Elected Once More by Louisiana" (Sept. 20 Ballot) — Sept. 27, 1939 Living Church',
+          year: 1939,
+          type: 'newspaper',
+          citation: 'The Living Church, September 27, 1939, p. 13, upper center box (Living Church Back Issues)',
+          notes: 'Reports Dean Powell’s second election as Bishop of Louisiana on the first and only ballot at St. James’ Church, Baton Rouge (clergy 23, laity 27 vs. Rev. Donald H. Wattley 15/9) and recaps his Apr. 12 election and May 12 refusal (Archbishop of Canterbury war commentary below box is unrelated).'
+        },
+        {
           file: 'sources/noble-cilley-powell-1939-senate-prayer-p1.jpg',
           thumb: 'sources/thumbs/noble-cilley-powell-1939-senate-prayer-p1.jpg',
           title: 'Dean Noble Cilley Powell’s U.S. Senate Opening Prayer (Part 1, p. 308) — Oct. 12, 1939',
@@ -1314,6 +1330,23 @@
           notes: 'Collective consecration instrument for Cedric Earl Mills, Bishop of the Virgin Islands, at St. James’ Church, Baltimore; Noble Cilley Powell heads the text and signs first (printed seal markers, no autograph).'
         },
         {
+          file: 'sources/noble-cilley-powell-1963-livingchurch-retirement.pdf',
+          title: '"EPISCOPATE — Retirement" (Effective Oct. 27, 1963) — Aug. 18, 1963 Living Church',
+          year: 1963,
+          type: 'newspaper',
+          citation: 'The Living Church, August 18, 1963, p. 4, upper left (Living Church Back Issues)',
+          notes: 'Presiding Bishop Lichtenberger announces Bishop Powell’s resignation effective October 27, 1963 (his 72nd birthday), summarizing his birth and career (no resignation letter printed; pictured bishop below is Stark of Newark).'
+        },
+        {
+          file: 'sources/noble-cilley-powell-1964-greyhound-medal.jpg',
+          thumb: 'sources/thumbs/noble-cilley-powell-1964-greyhound-medal.jpg',
+          title: '"Four To Receive Andrew White Medal" (Portrait & Loyola Maryland Day Notice) — Mar. 20, 1964 Greyhound',
+          year: 1964,
+          type: 'newspaper',
+          citation: 'The Greyhound (Loyola College, Baltimore), Vol. XXXVII No. 19, March 20, 1964, p. 1 (Internet Archive)',
+          notes: 'Front-page named portrait of Rt. Rev. Noble C. Powell beside R. Sargent Shriver announcing Loyola’s Mar. 25 Maryland Day Andrew White Medal for spiritual service and ecumenism (misstates diocese as "Baltimore" rather than Maryland; advance notice only — no remarks or attendance proof).'
+        },
+        {
           file: 'sources/noble-cilley-powell-1968-md-death-cert.jpg',
           thumb: 'sources/thumbs/noble-cilley-powell-1968-md-death-cert.jpg',
           title: 'Rev. Noble C. Powell — Nov. 28, 1968 Baltimore City Death Certificate Extract',
@@ -1339,6 +1372,14 @@
           type: 'newspaper',
           citation: 'The Baltimore Afro-American, Tuesday, December 3, 1968, p. 26 (cont. p. 18; Maryland State Archives SC 5458, images 283 & 279)',
           notes: 'Obituary naming parents Benjamin Shelley Powell and Mrs. Mary Irving Whitman Powell, USDA boll-weevil work, Maryland Home for Colored Children trusteeship, and 1963 Shehan invitation (flags press typos "Novbe", "Phillpp", and unreliable "1943" consecration year).'
+        },
+        {
+          file: 'sources/noble-cilley-powell-1968-livingchurch-obit.pdf',
+          title: '"MARYLAND — Bp. Powell Dies" (Naming Widow Mary Wilkins Rustin & Sons) — Dec. 22, 1968 Living Church',
+          year: 1968,
+          type: 'newspaper',
+          citation: 'The Living Church, December 22, 1968, p. 5, lower center & upper right (Living Church Back Issues)',
+          notes: 'Denominational obituary reporting death at Church Home and Hospital (age 77), Emmanuel Church services, D.D. degrees (VTS, Sewanee, Washington College), Church Pension Fund VP role, 1964 Loyola Andrew White Medal, widow Mary Wilkins Rustin, sons Philip & Thomas, and 4 grandchildren (omits exact Nov. 28 date).'
         }
       ],
       sources: [
@@ -1417,6 +1458,25 @@
         { label: 'Diocesan Press Service VIII-15 — "Ecumenically Speaking" (Mar. 11, 1963: Powell Hosting Archbishop Shehan)', url: 'https://digitalarchives.episcopalarchives.org/cgi-bin/ENS/ENSpress_release.pl?pr_number=VIII-15' },
         { label: 'The Witness — "Consecration in Baltimore" Advance Notice (Feb. 21, 1963, p. 18: Prospective Apr. 10 Plan)', url: 'https://digitalarchives.episcopalarchives.org/the_witness/pdf/1963_Watermarked/Witness_19630221.pdf#page=18' },
         { label: 'The Living Church — "Bishop of the Islands" (May 5, 1963, p. 4: Apr. 19 Consecration of Cedric E. Mills)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1963/5.5.1963.pdf#page=4' },
+        { label: 'The Living Church — Washington Cathedral Construction Announcement (May 22, 1937, p. 656)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1937/5.22.1937.pdf#page=16' },
+        { label: 'The Living Church — Louisiana First Election, Ballot Table & Bachrach Portrait (Apr. 26, 1939, p. 459)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1939/4.26.1939.pdf#page=15' },
+        { label: 'The Living Church — Dean Turns Down Louisiana Citing College of Preachers (May 24, 1939, p. 555)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1939/5.24.1939.pdf#page=15' },
+        { label: 'The Witness — Dean Powell Declines Louisiana in Letter Read May 12 (May 25, 1939, p. 8; DFMS archive)', url: 'https://digitalarchives.episcopalarchives.org/the_witness/pdf/1939_Watermarked/Witness_19390525.pdf#page=8' },
+        { label: 'The Living Church — Louisiana Calls Second Convention After Refusal to Reconsider (June 7, 1939, p. 612)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1939/6.7.1939.pdf#page=16' },
+        { label: 'The Living Church — "Dean Powell is Elected Once More by Louisiana" Sept. 20 Ballot (Sept. 27, 1939, p. 13)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1939/9.27.1939.pdf#page=13' },
+        { label: 'The Living Church — "Election to Episcopate Is Declined by Dean Powell" Oct. 9 Refusal (Oct. 18, 1939, p. 13)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1939/10.18.1939.pdf#page=13' },
+        { label: 'The Witness — Maryland Coadjutor Election, Phone Notice & Portrait (June 5, 1941, pp. 8–9; DFMS archive)', url: 'https://digitalarchives.episcopalarchives.org/the_witness/pdf/1941_Watermarked/Witness_19410605.pdf#page=8' },
+        { label: 'The Living Church — Dean Noble C. Powell Elected Bishop Coadjutor of Maryland (June 11, 1941, p. 5)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1941/6.11.1941.pdf#page=5' },
+        { label: 'The Living Church — Dean Powell Accepts Election as Maryland’s Coadjutor (June 18, 1941, p. 6)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1941/6.18.1941.pdf#page=6' },
+        { label: 'The Living Church — College of Preachers Chaplains Conference ("Preaching to Men in the Service", Oct. 22, 1941, pp. 4–5)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1941/10.22.1941.pdf#page=4' },
+        { label: 'The Living Church — Presenting Presiding Bishop Tucker & 17th Province Synod (Nov. 5, 1941, pp. 5–8; Lewis T. Boynton)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1941/11.5.1941.pdf#page=6' },
+        { label: 'The Living Church — Marriages: Philip Noble Powell & Margaret Glenn Morris (Oct. 10, 1954, p. 15)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1954/10.10.1954.pdf#page=15' },
+        { label: 'The Living Church — "EPISCOPATE — Retirement" Effective Oct. 27, 1963 (Aug. 18, 1963, p. 4)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1963/8.18.1963.pdf#page=4' },
+        { label: 'The Living Church — Obituary of 25-Year Secretary Genevieve Evelyn Cooper (Oct. 6, 1963, p. 22)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1963/10.6.1963.pdf#page=22' },
+        { label: 'The Greyhound (Loyola College, Baltimore) — "Four To Receive Andrew White Medal" Portrait & Maryland Day Notice (Mar. 20, 1964, p. 1, Internet Archive)', url: 'https://archive.org/download/greyhound37loyo_17/page/n0.jpg' },
+        { label: 'The Living Church — Church Pension Fund Board Resignation (June 14, 1964, p. 7)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1964/6.14.1964.pdf#page=7' },
+        { label: 'The Witness — "Bishop Powell Dies in Baltimore" Nov. 28 Death & Andrew White Medal (Dec. 12, 1968, p. 6; DFMS archive)', url: 'https://digitalarchives.episcopalarchives.org/the_witness/pdf/1968_Watermarked/Witness_19681212.pdf#page=6' },
+        { label: 'The Living Church — "MARYLAND — Bp. Powell Dies" Naming Widow & Sons (Dec. 22, 1968, p. 5)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1968/12.22.1968.pdf#page=5' },
         { label: 'The Baltimore Afro-American — "Bishop Powell dies after long illness" (Dec. 3, 1968, pp. 26 & 18, MSA SC 5458)', url: 'https://msa.maryland.gov/megafile/ecpdata/webroot/msaref14/msa_sc5458_000045_000324/pdf/msa_afro_1968_07_12-0283.pdf' },
         { label: 'Lead — Bernard P. Chamberlain, Historical Sketch of St. Paul’s Memorial Church (1974, Charlottesville Survey p. 26)', url: 'https://weblink.charlottesville.org/public/0/edoc/652594/1701%20University%20Avenue_Historic%20Survey.pdf#page=26' },
         { label: 'Lead — Frank H. Hawthorne, Historic Lowndesboro Memoir (Jan. 2001, 34(1), pp. 4–8, ADAH 40463)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/40463' },
@@ -1428,10 +1488,10 @@
         { label: 'David Hein, Noble Powell and the Episcopal Establishment in the Twentieth Century (Univ. of Illinois Press, 2001)', url: 'https://www.worldcat.org/' }
       ],
       nextLookups: [
-        'Diocese of Maryland Archives: check Bishop Noble C. Powell’s 1945 transport-desegregation correspondence, 1947 diocesan journal/itinerary (with Phillips Academy Cochran Chapel’s Nov. 9, 1947 register to confirm whether his scheduled sermon was delivered), Oct. 1951 outgoing messages, Oct. 1954 school desegregation statements, and annual diocesan addresses',
+        'Diocese of Maryland Archives: check Bishop Noble C. Powell’s 1945 transport-desegregation correspondence, office correspondence files indexed under longtime 25-year secretary Genevieve Evelyn Cooper (d. Aug. 30, 1963), 1947 diocesan journal/itinerary (with Phillips Academy Cochran Chapel’s Nov. 9, 1947 register to confirm whether his scheduled sermon was delivered), Oct. 1951 outgoing messages, Oct. 1954 school desegregation statements, and annual diocesan addresses',
         'Emmanuel Episcopal Church (Baltimore) & Calvary Church / Diocese of Tennessee Archives: locate the late-1930 vestry acceptance letter behind the "free pulpit" quote and any surviving text of his Sept. 21, 1948 consecration sermon for Bishop Theodore Nott Barth',
-        'Washington National Cathedral Archives: check Dean Powell’s 1939–40 files for copies of the two Senate prayers, autumn 1939 Louisiana declination letters, and the June 1937 choir-awards ledger (June 26 vs. June 27 conflict)',
-        'Seabury-Western Theological Seminary historical files: locate the 1939 Hale Memorial Sermon program and any retained manuscript of "The Post-Ordination Training of the Clergy"'
+        'Washington National Cathedral & Diocese of Louisiana Archives: check Dean Powell’s 1939–41 files, Louisiana Standing Committee minutes/incoming letters for the May 12 & Oct. 9, 1939 declination letters, College of Preachers Oct. 1941 military-chaplains conference papers, St. Paul’s Memorial Charlottesville vestry dates (9 vs. 11 yr tenure conflict), Senate prayers, and the June 1937 choir-awards ledger',
+        'Loyola University Maryland & Seabury-Western Theological Seminary Archives: locate Loyola’s Mar. 25, 1964 Maryland Day gymnasium program/ceremony script for the Andrew White Medal (and any remarks by Powell) plus the 1939 Hale Memorial Sermon program/manuscript'
       ]
     },
 
@@ -1468,7 +1528,7 @@
         },
         {
           title: '1950 Charlottesville Family Visit & 1953–54 Richmond Engagement/Wedding Notices',
-          text: 'The Daily Progress (Dec. 1, 1950, p. 6) reports Bishop and Mrs. Noble C. Powell of Baltimore staying at Charlottesville’s "Old Manse" to visit son Philip N. Powell (student at the University) and Mrs. Powell’s sister Miss Jennette Rustin on Chancellor Street. Richmond’s Dec. 14, 1953 engagement notice (Times-Dispatch, p. 22) and Aug. 28, 1954 advance wedding notice (News Leader, p. 18) reference her through her husband as "Mrs. Noble C. Powell" / "Mrs. Powell" without printing either mother’s given name.',
+          text: 'The Daily Progress (Dec. 1, 1950, p. 6) reports Bishop and Mrs. Noble C. Powell of Baltimore staying at Charlottesville’s "Old Manse" to visit son Philip N. Powell (student at the University) and Mrs. Powell’s sister Miss Jennette Rustin on Chancellor Street. Richmond’s Dec. 14, 1953 engagement notice (Times-Dispatch, p. 22) and Aug. 28, 1954 advance wedding notice (News Leader, p. 18) reference her through her husband as "Mrs. Noble C. Powell" / "Mrs. Powell" without printing either mother’s given name; by contrast, The Living Church printed her full maiden name "Mary Wilkins Rustin" in both Dean Powell’s Apr. 26, 1939 Louisiana election biography (p. 459, citing the 1924 marriage and two sons) and his Dec. 22, 1968 obituary (p. 5, naming her as his surviving widow alongside sons Philip and Thomas and four grandchildren).',
           confidence: 'verified'
         },
         {
@@ -1606,6 +1666,8 @@
         { label: 'Episcopal Maryland — From the Archives: Lambeth Conference, 1948 (Mary Klein, Aug. 21, 2018)', url: 'https://episcopalmaryland.org/2018/08/21/from-the-archives-lambeth-conference-1948/' },
         { label: 'The Baltimore Sun Obituary (May 29, 1974, p. 15 via Newspapers.com)', url: 'https://www.newspapers.com/image/377008458/' },
         { label: 'The Baltimore Afro-American — Bishop Powell Obituary Naming Surviving Wife Mrs. Mary Rustin Powell (Dec. 3, 1968, pp. 26 & 18, MSA SC 5458)', url: 'https://msa.maryland.gov/megafile/ecpdata/webroot/msaref14/msa_sc5458_000045_000324/pdf/msa_afro_1968_07_12-0283.pdf' },
+        { label: 'The Living Church — Louisiana Election Bio Naming Mary Wilkins Rustin (Apr. 26, 1939, p. 459)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1939/4.26.1939.pdf#page=15' },
+        { label: 'The Living Church — "Bp. Powell Dies" Naming Widow Mary Wilkins Rustin (Dec. 22, 1968, p. 5)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1968/12.22.1968.pdf#page=5' },
         { label: 'Lead — Bernard P. Chamberlain, Historical Sketch of St. Paul’s Memorial Church (1974, Charlottesville Survey p. 26)', url: 'https://weblink.charlottesville.org/public/0/edoc/652594/1701%20University%20Avenue_Historic%20Survey.pdf#page=26' },
         { label: 'Omaha World-Herald (Apr. 20, 1924) & Daily Progress (Apr. 21, 1924) Wedding Reports', url: 'https://www.newspapers.com/image/862754310/' },
         { label: '1910 Omaha, 1930 Charlottesville & 1950 Baltimore Censuses', url: 'https://www.ancestry.com/' },
@@ -12835,6 +12897,49 @@
         'Entry (Line 30): "Powell, Phillip N" — student, White, Male, age 21, Never married ("nev"), birthplace "Maryland" struck through with "Va" written above',
         'Activity Status: "OT" (other / attending school), not working or seeking work ("no / no / no"); not a sample line',
         'Audit Caveat: Age 21 conflicts by one year with verified Jan. 12, 1930 birth (1940 census & 1948 Andover yearbook); exact 169 Rugby Rd. address strongly matches the Jan. 8, 1951 Daily Progress ORC notice without proving fraternity initiation, graduation, or military service.'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1939-livingchurch-la-ballot.pdf': {
+      sourceUrl: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1939/9.27.1939.pdf#page=13',
+      transcript: [
+        '### THE LIVING CHURCH · SEPT. 27, 1939, P. 13 ("DEAN POWELL IS ELECTED ONCE MORE BY LOUISIANA")',
+        'Source: The Living Church, September 27, 1939, p. 13, upper center box (Living Church Back Issues)',
+        'Second Election (Sept. 20, 1939): Very Rev. Noble C. Powell, Dean of Washington National Cathedral, elected Bishop of Louisiana to succeed retired Bishop Morris on the first and only ballot at St. James’ Church, Baton Rouge',
+        'Ballot Tally: Clergy 23, laity 27 for Dean Powell; clergy 15, laity 9 for Rev. Donald H. Wattley',
+        'Prior Election Recap: Notes initial election April 12 (after clergy/laity deadlock), May 12 declination announcement, and standing committee’s appeal to reconsider',
+        'Audit Caveat: Distinct from April’s election (subsequently declined Oct. 9 per Oct. 18, 1939 issue); Archbishop of Canterbury war commentary below the box is unrelated.'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1963-livingchurch-retirement.pdf': {
+      sourceUrl: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1963/8.18.1963.pdf#page=4',
+      transcript: [
+        '### THE LIVING CHURCH · AUG. 18, 1963, P. 4 ("EPISCOPATE — RETIREMENT")',
+        'Source: The Living Church, August 18, 1963 (Tenth Sunday after Trinity), p. 4, upper left column (Living Church Back Issues)',
+        'Resignation Announcement: Presiding Bishop Lichtenberger announces resignation of Bishop Powell of Maryland, effective October 27, 1963 — Powell’s 72nd birthday',
+        'Career Summary: Notes 1941 Coadjutor consecration, 1943 succession as Diocesan, 1937–41 Washington National Cathedral Dean & College of Preachers Warden, Oct. 27, 1891 Lowndesboro AL birth, API / UVA / VTS education, 1921 priesthood ordination, St. Paul’s Memorial Charlottesville, and Emmanuel Church Baltimore',
+        'Audit Caveat: News announcement only (no resignation letter printed); lower-page photograph shows Dr. Leiper, Bishop Stark of Newark, and Fr. Easton — NOT Bishop Powell.'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1964-greyhound-medal.jpg': {
+      sourceUrl: 'https://archive.org/download/greyhound37loyo_17/page/n0.jpg',
+      transcript: [
+        '### THE GREYHOUND (LOYOLA COLLEGE, BALTIMORE) · MAR. 20, 1964, P. 1 (ANDREW WHITE MEDAL)',
+        'Source: The Greyhound, Loyola College, Baltimore, Vol. XXXVII No. 19, March 20, 1964, p. 1, upper right portrait & rightmost column (Internet Archive)',
+        'Portrait & Co-Recipients: Named portrait "Rt. Rev. Noble C. Powell" beside R. Sargent Shriver (Peace Corps Director), alongside Gen. Henry C. Evans and Henry P. Irr',
+        'Scheduled Ceremony: Maryland Day commemoration set for Wednesday, March 25, 1964 at 11:15 a.m. in the Gymnasium; speaker Prof. Aubrey C. Land (Univ. of Maryland) on "Myths and Realities in Maryland History"; music by U.S. Army Band, Edgewood Arsenal',
+        'Award Citation: Cites doctorates from Virginia Theological Seminary and the University of the South, recognizing long service to the spiritual welfare of Marylanders and active interest in ecumenism',
+        'Audit Caveat: Misstates title as "retired Episcopal Bishop of Baltimore" (his diocese was Maryland); advance campus notice only — no remarks by Powell or proof of physical attendance.'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1968-livingchurch-obit.pdf': {
+      sourceUrl: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1968/12.22.1968.pdf#page=5',
+      transcript: [
+        '### THE LIVING CHURCH · DEC. 22, 1968, P. 5 ("MARYLAND — BP. POWELL DIES")',
+        'Source: The Living Church, December 22, 1968 (Advent IV), p. 5, lower center & upper right (Living Church Back Issues)',
+        'Death & Funeral: Rt. Rev. Noble C. Powell, retired Bishop of Maryland, died at Church Home and Hospital in Baltimore at age 77; services conducted from Emmanuel Church, Baltimore',
+        'Education & Service: Born Lowndesboro, AL; API, UVA, VTS B.D. (1920), D.D. degrees (VTS, Univ. of the South, Washington College); priest Jan. 1921; consecrated Coadjutor Oct. 17, 1941, Diocesan 1943–63; 1934 & 1940 General Convention deputy; Church Pension Fund trustee & vice president',
+        'Loyola Award & Survivors: Cites 1964 Loyola College Andrew White Medal; survived by widow "the former Mary Wilkins Rustin", sons Philip and Thomas, and four grandchildren',
+        'Audit Caveat: Omits exact Nov. 28 death date (independently verified by MSA CE502-493 & Dec. 12 Witness); repeated Andrew White Medal wording with Dec. 12 Witness likely reflects a shared press release.'
       ].join('\n')
     }
   };

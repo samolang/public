@@ -738,8 +738,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Camden Business, Politics, Music & Community Theatre (1929–1938 Camden Chronicle)',
-          text: 'Contemporary Camden Chronicle coverage fills in his decade between Kershaw marriage and wartime aviation: musical appearances with brother Edward at Camden Rotary (May 31, 1929, p. 1) and singing "I Will Always Be in Love With You" at a cabaret (Dec. 6, 1929, p. 5); co-hosting St. Mary’s Valentine Dance with Inez and the Frank Curetons (Feb. 16, 1934, p. 5) and attending John Wooten’s Porter Military Academy graduation in Charleston (June 4, 1937, p. 5); S.C. House of Representatives bids — July 6, 1934 printed first-person candidacy notice (p. 5, signed in type "Frederic M. Bryant, Jr."; p. 1 profile noting the wood, ice, and coal dealer arrived from Marion County ~6 years prior, though its "new to politics" remark requires qualification against his Aug. 1930 withdrawal), Aug. 17, 1934 Kershaw rally report (p. 8) distinguishing Conway High graduation from Clemson attendance, 879 primary votes (Aug. 31, 1934, p. 1) & printed Card of Thanks (Sept. 7, 1934, p. 8), Jan. 1935 special-election bid (36 votes for J. R. Belk’s seat, Jan. 18 p. 4 & Jan. 25 p. 1), and July 22, 1938 Chamber candidate inquiry (p. 1, preceding his Aug. 5 reply); April 22, 1938 announcement of plans for a new Bryant Fuel Co. DeKalb St. office & appliance/HVAC showroom (p. 1, plans only); and community stage roles as fictional radio-station proprietor Jimmie Waddell in the Kershaw Guards’ "The World’s All Right" (Mar. 22, 1935, p. 1 — stage role only!) and as defense attorney in Playmakers’ Guild stagings of "The Night of January 16th" (June 24 & July 8, 1938, p. 1; reviewer Frank H. Heath’s criminal-trial comparison reflects Heath’s experience, not Bryant’s profession).',
+          title: '1929 Brooks Field Cadet Designation, San Antonio Return & 1928–43 Camden Press (Wateree Messenger & Camden Chronicle)',
+          text: 'Contemporary Camden press now documents his aviation origin and decade in Kershaw County: The Wateree Messenger introduces F. M. Bryant, Jr. as manager of the Katherine DeLoache Coal Company alongside a Methodist church solo (Sept. 25, 1928, p. 1, col. 2; Katherine DeLoache named proprietress, no song title); reports in a Jan. 20 Washington dispatch (Jan. 22, 1929, p. 1, col. 4, signed P. H. McG.) his War Department designation as a flying cadet to begin training at Brooks Field, San Antonio on March 1 (alongside col. 1 notes that brother John Bryant ran the coal yard while Fred hunted and brother Edward visited from Marion); and contemporaneously confirms his actual attendance and return from the government air school in San Antonio (May 21, 1929, p. 1, col. 6 — without stating field, graduation, rating, duration, or reason for leaving). Back in Camden, a half-page July 16, 1929 Wateree Messenger display ad (p. 4, paired with p. 1 report — treat as one issue, not two independent witnesses) announces an ice house on the Seaboard tracks on West DeKalb St. under Katherine DeLoache Coal Company printing F. M. Bryant, Jr. and J. Edward Bryant (tel. 320 J; Sept. 24, 1929, p. 1 explicitly calls Edward his brother upon returning to Marion without stating a permanent departure). Additional coverage traces musical appearances with brother Edward at Camden Rotary (May 31, 1929, p. 1) and cabaret solo "I Will Always Be in Love With You" (Dec. 6, 1929, p. 5); his first-person printed candidacy notice for DeKalb Township Magistrate (Wateree Messenger, Mar. 18, 1930, p. 4 & p. 1 list with C. B. Blyther and incumbent B. M. Smith — a distinct 1930 race from which he withdrew per Aug. 22 Camden Chronicle); co-hosting St. Mary’s Valentine Dance with Inez and the Curetons (Feb. 16, 1934, p. 5) and attending John Wooten’s Porter Military Academy graduation (June 4, 1937, p. 5); S.C. House bids in 1934 (July 6, 1934 p. 5 notice & p. 1 profile; Aug. 17 rally p. 8; Aug. 22 printed ticket p. 1; Aug. 29 incomplete 31/33-precinct count of 809 superseded by Aug. 31 tally of 879; Sept. 7 Card of Thanks), Jan. 1935 special election (36 votes), 1936 (July 17 Raley’s Mill speaking-order lead among eight House candidates, p. 1 — no speech text or personal remark on Gov. Johnston), and July 22, 1938 Chamber inquiry; Apr. 22, 1938 DeKalb St. showroom plans (p. 1, plans only); community stage roles (Mar. 22, 1935; June 24 & July 8, 1938); and a Mar. 5, 1943 Camden Chronicle notice (p. 3) reporting Fred M. Bryant, Jr. of Baltimore visiting Camden en route to Kansas (no employer or flight-test details stated).',
           confidence: 'verified'
         },
         {
@@ -793,6 +793,42 @@
           type: 'newspaper',
           citation: 'The Horry Herald (Conway, SC), Thursday, June 14, 1923, p. 3 (Historic Newspapers of South Carolina)',
           notes: 'Reports Burroughs High School closing exercises June 7–8, 1923, listing Frederick Bryant fifth among Friday evening diploma recipients (no middle name/suffix on page; strong match to Jr. tying 1922 Burroughs debate & 1934 Conway graduation report).'
+        },
+        {
+          file: 'sources/fred-bryant-jr-1929-brooks-cadet.jpg',
+          thumb: 'sources/thumbs/fred-bryant-jr-1929-brooks-cadet.jpg',
+          title: 'Young Camden Man Made Flying Cadet (Brooks Field Designation) — Jan. 22, 1929 Wateree Messenger',
+          year: 1929,
+          type: 'newspaper',
+          citation: 'The Wateree Messenger (Camden, SC), Tuesday, January 22, 1929, p. 1 (Historic Newspapers of South Carolina)',
+          notes: 'Col. 4 Washington dispatch (Jan. 20, signed P. H. McG.) reporting War Dept. designation of Frederick M. Bryant, Jr. of Camden for Brooks Field aviation training starting Mar. 1 (report of proposed assignment, not official order); col. 1 notes coal-yard operator Fred M. Bryant, Jr. hunting while brother John filled in.'
+        },
+        {
+          file: 'sources/fred-bryant-jr-1929-air-school-return.jpg',
+          thumb: 'sources/thumbs/fred-bryant-jr-1929-air-school-return.jpg',
+          title: 'F. M. Bryant Jr. Returns From San Antonio Government Air School — May 21, 1929 Wateree Messenger',
+          year: 1929,
+          type: 'newspaper',
+          citation: 'The Wateree Messenger (Camden, SC), Tuesday, May 21, 1929, p. 1 (Historic Newspapers of South Carolina)',
+          notes: 'Col. 6 Social and Personal item confirming F. M. Bryant, Jr. attended the government air school in San Antonio, TX and returned home (proves actual attendance without stating field, graduation, rating, duration, or reason for leaving).'
+        },
+        {
+          file: 'sources/fred-bryant-jr-1929-ice-house-ad.jpg',
+          thumb: 'sources/thumbs/fred-bryant-jr-1929-ice-house-ad.jpg',
+          title: 'Joint Ice House Announcement (F. M. Bryant, Jr. & J. Edward Bryant) — July 16, 1929 Wateree Messenger',
+          year: 1929,
+          type: 'newspaper',
+          citation: 'The Wateree Messenger (Camden, SC), Tuesday, July 16, 1929, p. 4 (Historic Newspapers of South Carolina)',
+          notes: 'Half-page illustrated display ad ("To Our Friends and Patrons") for Katherine DeLoache Coal Company opening an ice house at the Seaboard tracks on West DeKalb St. (Tel. 320 J), printing F. M. Bryant, Jr. and J. Edward Bryant (firm speaker; neither handwriting nor sole authorship established).'
+        },
+        {
+          file: 'sources/fred-bryant-jr-1930-magistrate-notice.jpg',
+          thumb: 'sources/thumbs/fred-bryant-jr-1930-magistrate-notice.jpg',
+          title: 'For Magistrate, DeKalb Township at Camden (F. M. Bryant, Jr.) — Mar. 18, 1930 Wateree Messenger',
+          year: 1930,
+          type: 'newspaper',
+          citation: 'The Wateree Messenger (Camden, SC), Tuesday, March 18, 1930, p. 4 (Historic Newspapers of South Carolina)',
+          notes: 'Col. 6 first-person Democratic primary candidacy announcement signed in type "F. M. BRYANT, JR." between C. B. Blyther and incumbent B. M. Smith (printed type only, no autograph; withdrew per Aug. 22, 1930 Camden Chronicle).'
         },
         {
           file: 'sources/fred-bryant-jr-1934-camden-house-candidacy.jpg',
@@ -904,27 +940,39 @@
         }
       ],
       chartNotes:
-        'Signed 1942 WWII draft card gives April 7, 1904 (earlier family summaries cited April 4); 1988 feature prints age 82. Horry Herald coverage corroborates his Conway high school graduation — June 14, 1923 p. 3 lists "Frederick Bryant" fifth among June 8 Burroughs High School diploma recipients (no middle initial/suffix; strong match to Jr., alongside Apr. 5, 1923 p. 3 quartettes lead "The Old Flag" & "The Brownies"). Both 1940 (C-1) and 1950 (C 1) censuses and the Aug. 17, 1934 Camden Chronicle rally report (p. 8, distinguishing Conway High graduation from Clemson attendance) corroborate Clemson attendance without a degree against The State’s "1923 graduate" obituary claim. Camden Chronicle coverage (1929–38) documents music, 1934/1935/1938 House runs (879 votes Aug. 1934; 36 votes Jan. 1935 special election; July 6, 1934 "new to politics" remark must be qualified by his Aug. 1930 withdrawal), 1938 DeKalb St. showroom plans, fictional 1935 radio-play & 1938 Playmakers’ Guild courtroom roles, and Augusta visitor Mrs. T. B. McDowe (June 5, 1936 p. 5; maiden name unstated). Keep Dec. 31, 1937 Camden Chronicle p. 3 softball column ("The Skipper") strictly as an unconfirmed namesake lead (no initial, suffix, trade, or family). Contemporary press also places him singing "O Sole Mio" with brother Richard at brother James Edward Bryant’s May 17, 1939 Marion wedding (Florence Morning News, May 22, 1939, p. 8) and stationed in Omaha in brother Capt. Ralph Sherwood Bryant’s May 18, 1944 KIA notice (p. 4).',
+        'Signed 1942 WWII draft card gives April 7, 1904 (earlier family summaries cited April 4); 1988 feature prints age 82. Horry Herald coverage corroborates his Conway high school graduation — June 14, 1923 p. 3 lists "Frederick Bryant" fifth among June 8 Burroughs High School diploma recipients (no middle initial/suffix; strong match to Jr., alongside Apr. 5, 1923 p. 3 quartettes lead "The Old Flag" & "The Brownies"). Both 1940 (C-1) and 1950 (C 1) censuses and the Aug. 17, 1934 Camden Chronicle rally report (p. 8, distinguishing Conway High graduation from Clemson attendance) corroborate Clemson attendance without a degree against The State’s "1923 graduate" obituary claim. Wateree Messenger & Camden Chronicle coverage (1928–43) documents Katherine DeLoache Coal Co. management & Methodist solo (Sept. 25, 1928), Brooks Field cadet designation (Jan. 22, 1929) & actual San Antonio air school return (May 21, 1929 — strengthens tie to Brooks Field "Bryan" candidate record without settling spelling, graduation, or reason for leaving), July 16, 1929 ice-house ad & p. 1 note with brother J. Edward Bryant (treat same-issue notice & ad as one witness; Sept. 24, 1929 confirms brotherhood without claiming permanent exit), Mar. 18, 1930 DeKalb Magistrate candidacy (withdrew Aug. 22, 1930), 1934/1935/1936/1938 House bids (preserve Aug. 31, 1934 tally of 879 over Aug. 29 incomplete 31/33-precinct 809; Aug. 22 ticket omits Wade H. Jones; July 17, 1936 Raley’s Mill gives speaking order only, no speech text or personal remark on Gov. Johnston), 1938 DeKalb St. showroom plans, fictional 1935/1938 stage roles, Augusta visitor Mrs. T. B. McDowe (June 5, 1936 p. 5; maiden name unstated), and Mar. 5, 1943 Baltimore-to-Kansas Camden stopover (no employer or flight-test details). Keep these strictly as leads: July 3, 1935 Wateree Messenger p. 5 County Treasurer District 14 payment of $112.50 to "Bryant Fuel & Ice Co." (business-only, no individual payee), Dec. 31, 1937 Camden Chronicle p. 3 softball column ("The Skipper", no initial/suffix/trade/family), and Mar. 15, 1940 Camden Chronicle p. 1 Grace Episcopal Good Friday "Crucifixion" tenor listing for unsuffixed "Fred Bryant" (no suffix or proof of performance). Contemporary press also places him singing "O Sole Mio" with brother Richard at brother James Edward Bryant’s May 17, 1939 Marion wedding (Florence Morning News, May 22, 1939, p. 8) and stationed in Omaha in brother Capt. Ralph Sherwood Bryant’s May 18, 1944 KIA notice (p. 4).',
       nextLookups: [
-        'Archive a scanned copy of his book "Memoirs of a Test Pilot" alongside Glenn L. Martin Maryland Aviation Museum flight-test records (Middle River, MD).',
+        'Seek March–May 1929 Brooks Field flying cadet rolls and school orders (testing the "Bryan" entry, graduation, and reason for return), underlying Kershaw District 14 voucher for the 1934–35 Bryant Fuel & Ice Co. $112.50 payment, and a scanned copy of "Memoirs of a Test Pilot" alongside Glenn L. Martin Maryland Aviation Museum flight-test records (Middle River, MD).',
         'Check Jan. 16, 1945 Omaha Chamber of Commerce Aerial Transportation Committee minutes, summer 1943 Martin Marauder issues, Camden/Kershaw Chamber correspondence (July 22–Aug. 5, 1938), and 1938 Playmakers’ Guild programs.'
       ],
       sources: [
         { label: 'The Horry Herald (Conway, SC) — Burroughs High School Music & Expression Quartettes (Apr. 5, 1923, p. 3 — Probable Lead)', url: 'https://historicnewspapers.sc.edu/lccn/sn93067628/1923-04-05/ed-1/seq-3.pdf' },
         { label: 'The Horry Herald (Conway, SC) — Burroughs High School Diplomas Awarded June 8 (Frederick Bryant, June 14, 1923, p. 3)', url: 'https://historicnewspapers.sc.edu/lccn/sn93067628/1923-06-14/ed-1/seq-3.pdf' },
+        { label: 'The Wateree Messenger (Camden, SC) — "A New Enterprise" (Katherine DeLoache Coal Co. Manager) & Methodist Church Solo (Sept. 25, 1928, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063784/1928-09-25/ed-1/seq-1.pdf' },
+        { label: 'The Wateree Messenger (Camden, SC) — "Young Camden Man Made Flying Cadet" (Brooks Field Designation) & Coal Yard / Brothers Note (Jan. 22, 1929, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063784/1929-01-22/ed-1/seq-1.pdf' },
+        { label: 'The Wateree Messenger (Camden, SC) — F. M. Bryant, Jr. Returns From San Antonio Government Air School (May 21, 1929, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063784/1929-05-21/ed-1/seq-1.pdf' },
         { label: 'The Camden Chronicle — Camden Rotary Musical Program (Fred & Edward Bryant, May 31, 1929, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1929-05-31/ed-1/seq-1.pdf' },
+        { label: 'The Wateree Messenger (Camden, SC) — "Now Selling Ice" (F. M. Bryant, Jr. & J. Edward Bryant, West DeKalb St., July 16, 1929, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063784/1929-07-16/ed-1/seq-1.pdf' },
+        { label: 'The Wateree Messenger (Camden, SC) — "To Our Friends and Patrons" Joint Ice House Display Ad (Katherine DeLoache Coal Co., July 16, 1929, p. 4)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063784/1929-07-16/ed-1/seq-4.pdf' },
+        { label: 'The Wateree Messenger (Camden, SC) — Edward Bryant Returns to Marion (Calls Fred Brother & Coal/Ice Partner, Sept. 24, 1929, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063784/1929-09-24/ed-1/seq-1.pdf' },
         { label: 'The State (Columbia, SC) — Wooten–Bryant Wedding Report (Nov. 18, 1929, p. 3)', url: 'https://www.newspapers.com/image/748540172/' },
         { label: 'The Camden Chronicle — Cabaret Soloist ("I Will Always Be in Love With You", Dec. 6, 1929, p. 5)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1929-12-06/ed-1/seq-5.pdf' },
+        { label: 'The Wateree Messenger (Camden, SC) — Announcements for DeKalb Township Magistrate (C. B. Blyther, F. M. Bryant, Jr. & B. M. Smith, Mar. 18, 1930, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063784/1930-03-18/ed-1/seq-1.pdf' },
+        { label: 'The Wateree Messenger (Camden, SC) — "For Magistrate, DeKalb Township at Camden" First-Person Candidacy Notice (F. M. Bryant, Jr., Mar. 18, 1930, p. 4)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063784/1930-03-18/ed-1/seq-4.pdf' },
         { label: 'The Camden Chronicle — Valentine Dance at St. Mary’s Co-Hosts (Feb. 16, 1934, p. 5)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1934-02-16/ed-1/seq-5.pdf' },
         { label: 'The Camden Chronicle — "Fred M. Bryant Has Announced" (Fuel Dealer Profile, July 6, 1934, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1934-07-06/ed-1/seq-1.pdf' },
         { label: 'The Camden Chronicle — "For House of Representatives" Candidacy Notice (Frederic M. Bryant, Jr., July 6, 1934, p. 5)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1934-07-06/ed-1/seq-5.pdf' },
         { label: 'The Camden Chronicle — Kershaw Campaign Meeting (Conway High Grad vs. Clemson Attendance, Aug. 17, 1934, p. 8)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1934-08-17/ed-1/seq-8.pdf' },
+        { label: 'The Wateree Messenger (Camden, SC) — Democratic Primary Ticket for Aug. 28 (For Representative: Fred Bryant, Aug. 22, 1934, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063784/1934-08-22/ed-1/seq-1.pdf' },
+        { label: 'The Wateree Messenger (Camden, SC) — Early Incomplete Kershaw Primary Returns (31/33 Precincts: Fred Bryant 809, Aug. 29, 1934, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063784/1934-08-29/ed-1/seq-1.pdf' },
         { label: 'The Camden Chronicle — Kershaw County Primary Totals (879 Votes for S.C. House, Aug. 31, 1934, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1934-08-31/ed-1/seq-1.pdf' },
         { label: 'The Camden Chronicle — Card of Thanks (Fred M. Bryant, Jr., Sept. 7, 1934, p. 8)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1934-09-07/ed-1/seq-8.pdf' },
         { label: 'The Camden Chronicle — Announces for House Special Election (J. R. Belk Vacancy, Jan. 18, 1935, p. 4)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1935-01-18/ed-1/seq-4.pdf' },
         { label: 'The Camden Chronicle — M. M. Johnson Elected to House (36 Votes for Fred M. Bryant, Jan. 25, 1935, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1935-01-25/ed-1/seq-1.pdf' },
         { label: 'The Camden Chronicle — Kershaw Guards Play "The World’s All Right" (Stage Role Only, Mar. 22, 1935, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1935-03-22/ed-1/seq-1.pdf' },
+        { label: 'The Wateree Messenger (Camden, SC) — Kershaw County Treasurer 1934–35 School Claims (District 14: Bryant Fuel & Ice Co. $112.50, July 3, 1935, p. 5 — Business Lead Only)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063784/1935-07-03/ed-1/seq-5.pdf' },
         { label: 'The Camden Chronicle — Mrs. T. B. McDowe Visits Mr. & Mrs. Fred M. Bryant, Jr. (June 5, 1936, p. 5)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1936-06-05/ed-1/seq-5.pdf' },
+        { label: 'The Camden Chronicle — "Raley’s Mill Folks Hear Speakers First" (Fred M. Bryant, Jr. Heads 8 House Speakers, July 17, 1936, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1936-07-17/ed-1/seq-1.pdf' },
         { label: 'The Camden Chronicle — Porter Military Academy Commencement (John Wooten Graduation, June 4, 1937, p. 5)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1937-06-04/ed-1/seq-5.pdf' },
         { label: 'The Camden Chronicle — "Outlook For Soft Ball Next Summer" (Dec. 31, 1937, p. 3 — Unconfirmed Namesake Lead Only)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1937-12-31/ed-1/seq-3.pdf' },
         { label: 'The Camden Chronicle — "To Build New Office" (Bryant Fuel Co. DeKalb St. Showroom Plans, Apr. 22, 1938, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1938-04-22/ed-1/seq-1.pdf' },
@@ -932,6 +980,8 @@
         { label: 'The Camden Chronicle — Guilty Verdict in Second Mock Trial (Frank H. Heath Review, July 8, 1938, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1938-07-08/ed-1/seq-1.pdf' },
         { label: 'The Camden Chronicle — Chamber Requests Views of Candidates (July 22, 1938, p. 1)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1938-07-22/ed-1/seq-1.pdf' },
         { label: 'Florence Morning News — James Edward Bryant Marion Wedding ("O Sole Mio" duet, May 22, 1939, p. 8)', url: 'https://www.newspapers.com/image/983397477/' },
+        { label: 'The Camden Chronicle — "Crucifixion Will Be Good Friday Offering" (Grace Episcopal Tenors: Unsuffixed Fred Bryant, Mar. 15, 1940, p. 1 — Lead Only)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1940-03-15/ed-1/seq-1.pdf' },
+        { label: 'The Camden Chronicle — Visit by Fred M. Bryant, Jr. of Baltimore En Route to Kansas (Mar. 5, 1943, p. 3)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1943-03-05/ed-1/seq-3.pdf' },
         { label: 'The Martin Marauder (Omaha) — "Martin Pilots Get ’em Flying" (Aug. 27, 1943, p. 3)', url: 'https://www.newspapers.com/image/673299578/' },
         { label: 'Florence Morning News — Capt. Ralph S. Bryant KIA Notice (May 18, 1944, p. 4, places Frederick in Omaha)', url: 'https://www.newspapers.com/image/983266861/' },
         { label: 'Omaha World-Herald — "Test Pilot Criticizes View Superairports Not Needed" (Jan. 17, 1945, p. 1)', url: 'https://www.newspapers.com/image/882432945/' },
@@ -973,8 +1023,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Hemingway School (1922), USC Gamecock / Collegiate Club (1925–27), Teaching (1928–29) & Camden Social Circle (1931–37)',
-          text: 'Contemporary Carolina press documents Inez Wooten’s student, teaching, and early Camden years: second place in the girls’ expression contest ("Dady-Long-Legs") at Hemingway School commencement (The County Record, May 25, 1922, p. 1 — probable match); University of South Carolina student activities in The Gamecock (Nov. 13, 1925, p. 2, appearing in the modern group "glorifying Ziegfeld" at the annual Y.W.C.A. chapel benefit fashion show; Nov. 20, 1925, p. 2, serving at the Legion Auxiliary American Education Week program) and as USC Collegiate Club vice-president ("Miss Inez Wooten of Florence," Columbia Sunday Record "Carolina Co-Ed," Mar. 6, 1927, p. 13); visiting Myrtle Beach with aunt Miss Annie Burney from Clarkton, N.C. (Florence Morning News, Apr. 29, 1928, p. 7) and moving to Myrtle Beach after teaching in North Carolina (Apr. 28, 1929, p. 7; Jan. 30, 1929 Whiteville teaching item remains an unconfirmed lead pending Columbus County faculty lists). In Camden, The Camden Chronicle notes sister Sarah Wooten’s visit (July 17, 1931, p. 5), hosting Miss Sterne & Augusta house guest Mrs. Thomas McDow / Mrs. T. B. McDowe (Nov. 18, 1932 & June 5, 1936, p. 5 — maiden name unstated), co-hosting St. Mary’s Valentine Dance with Fred and the Curetons (Feb. 16, 1934, p. 5), and attending Porter Military Academy commencement in Charleston listing graduate John Wooten (June 4, 1937, p. 5).',
+          title: 'Hemingway School (1922), USC Gamecock / Collegiate Club (1925–27), Teaching (1928–29) & Camden Social Circle (1931–38)',
+          text: 'Contemporary Carolina press documents Inez Wooten’s student, teaching, and early Camden years: second place in the girls’ expression contest ("Dady-Long-Legs") at Hemingway School commencement (The County Record, May 25, 1922, p. 1 — probable match); University of South Carolina student activities in The Gamecock (Nov. 13, 1925, p. 2, appearing in the modern group "glorifying Ziegfeld" at the annual Y.W.C.A. chapel benefit fashion show; Nov. 20, 1925, p. 2, serving at the Legion Auxiliary American Education Week program) and as USC Collegiate Club vice-president ("Miss Inez Wooten of Florence," Columbia Sunday Record "Carolina Co-Ed," Mar. 6, 1927, p. 13); visiting Myrtle Beach with aunt Miss Annie Burney from Clarkton, N.C. (Florence Morning News, Apr. 29, 1928, p. 7) and moving to Myrtle Beach after teaching in North Carolina (Apr. 28, 1929, p. 7; Jan. 30, 1929 Whiteville teaching item remains an unconfirmed lead pending Columbus County faculty lists). In Camden, The Camden Chronicle notes sister Sarah Wooten’s visit (July 17, 1931, p. 5), hosting Miss Sterne & Augusta house guest Mrs. Thomas McDow / Mrs. T. B. McDowe (Nov. 18, 1932 & June 5, 1936, p. 5 — maiden name unstated), co-hosting St. Mary’s Valentine Dance with Fred and the Curetons (Feb. 16, 1934, p. 5), attending Porter Military Academy commencement in Charleston listing graduate John Wooten (June 4, 1937, p. 5), and a June 10, 1938 Personal Mention (p. 5, col. 3 — clearly reading "Wooten" despite OCR "Woolen") noting Citadel student John Wooten visiting his sister Mrs. Fred Bryant in Camden.',
           confidence: 'verified'
         }
       ],
@@ -1070,9 +1120,9 @@
           notes: 'Lines 5–8. The house number is overwritten.'
         }
       ],
-      chartNotes: 'Complete Feb. 18, 1998 Baltimore Sun obituary, Nov. 18, 1929 State wedding report, Nov. 1925 USC Gamecock notices (Y.W.C.A. chapel fashion show & Legion Auxiliary), and 1920 Florence census (with parents John H. & Amelia B. Wooten) now archived, alongside 1922–37 Hemingway, Columbia (USC Collegiate Club), Florence/Myrtle Beach, and Camden Chronicle notices (sister Sarah Wooten 1931; Augusta visits by Mrs. Thomas McDow / Mrs. T. B. McDowe 1932/1936 [maiden name unstated]; 1934 St. Mary’s Valentine Dance; 1937 Porter Military Academy commencement for John Wooten). Note minor date discrepancy between Nov. 9 marriage return and Nov. 18 State dispatch ("high noon Saturday" = Nov. 16); treat the Jan. 30, 1929 Florence Morning News Whiteville teaching notice strictly as a probable lead until corroborated by Columbus County / G. O. Rogers 1928–29 faculty rolls.',
+      chartNotes: 'Complete Feb. 18, 1998 Baltimore Sun obituary, Nov. 18, 1929 State wedding report, Nov. 1925 USC Gamecock notices (Y.W.C.A. chapel fashion show & Legion Auxiliary), and 1920 Florence census (with parents John H. & Amelia B. Wooten) now archived, alongside 1922–38 Hemingway, Columbia (USC Collegiate Club), Florence/Myrtle Beach, and Camden Chronicle notices (sister Sarah Wooten 1931; Augusta visits by Mrs. Thomas McDow / Mrs. T. B. McDowe 1932/1936 [maiden name unstated]; 1934 St. Mary’s Valentine Dance; 1937 Porter Military Academy commencement & June 10, 1938 Citadel student visit for brother John Wooten [image reads "Wooten" despite OCR "Woolen"; no parent named]). Note minor date discrepancy between Nov. 9 marriage return and Nov. 18 State dispatch ("high noon Saturday" = Nov. 16); treat the Jan. 30, 1929 Florence Morning News Whiteville teaching notice strictly as a probable lead until corroborated by Columbus County / G. O. Rogers 1928–29 faculty rolls.',
       nextLookups: [
-        'Trace parents John H. Wooten and Amelia B. (Burney) Wooten in 1900–1910 Bladen County, North Carolina censuses.',
+        'Trace parents John H. Wooten and Amelia B. (Burney) Wooten in 1900–1910 Bladen County, North Carolina censuses, and check the 1938 Citadel cadet register for brother John Wooten’s identifying details.',
         'Check G. O. Rogers’s 1928–29 Whiteville High School / Columbus County principal’s annual report to verify the Jan. 30, 1929 teaching lead, plus USC 1925 YWCA program and Collegiate Club papers.'
       ],
       sources: [
@@ -1085,6 +1135,7 @@
         { label: 'The Camden Chronicle — Valentine Dance at St. Mary’s Co-Hosts (Feb. 16, 1934, p. 5)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1934-02-16/ed-1/seq-5.pdf' },
         { label: 'The Camden Chronicle — Mrs. T. B. McDowe Visits Mr. & Mrs. Fred M. Bryant, Jr. (June 5, 1936, p. 5)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1936-06-05/ed-1/seq-5.pdf' },
         { label: 'The Camden Chronicle — Porter Military Academy Commencement (John Wooten Graduation, June 4, 1937, p. 5)', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1937-06-04/ed-1/seq-5.pdf' },
+        { label: 'The Camden Chronicle — Citadel Student John Wooten Visits Sister Mrs. Fred Bryant (June 10, 1938, p. 5 — Image Reads "Wooten" Despite OCR "Woolen")', url: 'https://historicnewspapers.sc.edu/lccn/sn86063785/1938-06-10/ed-1/seq-5.pdf' },
         { label: 'The County Record (Kingstree, SC) — Hemingway School Commencement Expression Contest (May 25, 1922, p. 1)', url: 'https://www.newspapers.com/image/839036656/' },
         { label: 'The Sunday Record (Columbia, SC) — "Carolina Co-Ed" USC Collegiate Club Vice-President (Mar. 6, 1927, p. 13)', url: 'https://www.newspapers.com/image/744585373/' },
         { label: 'Florence Morning News — Myrtle Beach Visit With Aunt Annie Burney (Apr. 29, 1928, p. 7)', url: 'https://www.newspapers.com/image/983277285/' },
@@ -7930,6 +7981,46 @@
         'Commanding officer approval: Bears handwritten signature "R. G. Herring Lt (jg) USNR" over typed Commanding Officer block dated Sept. 30, 1944 (forwarded Oct. 2, 1944, c/o FPO San Francisco)',
         'Executive officer certification: Certified by B. C. Yarbrough, Lt. (jg), USNR, Executive Officer; lists 2 roll pages, 12 change sheets, and 1 recapitulation sheet',
         'Archival caveat: Proves command of LCI(G)-449 by Sept. 30, 1944 (after W. V. Nash’s June 30 cover, refuting continuous Aug. 1943 claims); exact relief date remains open, and document date supersedes catalog label July 31, 1944'
+      ].join('\n')
+    },
+    'fred-bryant-jr-1929-brooks-cadet.jpg': {
+      sourceUrl: 'https://historicnewspapers.sc.edu/lccn/sn86063784/1929-01-22/ed-1/seq-1.pdf',
+      transcript: [
+        '### THE WATEREE MESSENGER • JAN. 22, 1929, P. 1 (CAMDEN, SC)',
+        'Publication: The Wateree Messenger (Camden, Kershaw County, SC), Vol. 45, No. 17, Jan. 22, 1929, p. 1 (Historic Newspapers of South Carolina)',
+        'Flying cadet dispatch: Col. 4 ("Young Camden Man Made Flying Cadet", Washington, Jan. 20, signed P. H. McG.) reports War Dept. designation of Frederick M. Bryant, Jr. of Camden to begin aviation training at Brooks Field, San Antonio, TX on Mar. 1',
+        'Local business and kin: Col. 1 ("Social and Personal Items") notes coal-yard operator Fred M. Bryant, Jr. away hunting while brother John Bryant filled in, plus Monday visit by Edward Bryant and Arthur DeLoache returning to Marion',
+        'Archival caveat: Newspaper notice of proposed training assignment only (not the War Dept. order itself); pair with May 21, 1929 return report for proof of actual attendance'
+      ].join('\n')
+    },
+    'fred-bryant-jr-1929-air-school-return.jpg': {
+      sourceUrl: 'https://historicnewspapers.sc.edu/lccn/sn86063784/1929-05-21/ed-1/seq-1.pdf',
+      transcript: [
+        '### THE WATEREE MESSENGER • MAY 21, 1929, P. 1 (CAMDEN, SC)',
+        'Publication: The Wateree Messenger (Camden, Kershaw County, SC), Vol. 45, No. 43, May 21, 1929, p. 1 (Historic Newspapers of South Carolina)',
+        'Air school return item: Col. 6 ("Social and Personal", below Mandeville item) reports F. M. Bryant, Jr., who had attended the government air school at San Antonio, TX, returned home',
+        'Biographical weight: Contemporaneous press confirmation of actual attendance and return (going beyond the Jan. 22 designation notice)',
+        'Archival caveat: Does not name Brooks Field, graduation status, rating, length of attendance, or reason for returning home'
+      ].join('\n')
+    },
+    'fred-bryant-jr-1929-ice-house-ad.jpg': {
+      sourceUrl: 'https://historicnewspapers.sc.edu/lccn/sn86063784/1929-07-16/ed-1/seq-4.pdf',
+      transcript: [
+        '### THE WATEREE MESSENGER • JULY 16, 1929, P. 4 (CAMDEN, SC)',
+        'Publication: The Wateree Messenger (Camden, SC), July 16, 1929, p. 4, upper half display ad (Historic Newspapers of South Carolina)',
+        'Firm and operators: The Katherine DeLoache Coal Company ("Service and Courtesy" motto; Telephone No. 320 J), printing F. M. Bryant, Jr. at left and J. Edward Bryant at right',
+        'Business notice: Announces same-day opening of an ice house run with the existing coal business on the Seaboard tracks on West DeKalb Street',
+        'Archival caveat: Commercial announcement in firm voice paired with same-issue p. 1 news item (do not count as two independent witnesses; proves neither handwriting nor sole authorship)'
+      ].join('\n')
+    },
+    'fred-bryant-jr-1930-magistrate-notice.jpg': {
+      sourceUrl: 'https://historicnewspapers.sc.edu/lccn/sn86063784/1930-03-18/ed-1/seq-4.pdf',
+      transcript: [
+        '### THE WATEREE MESSENGER • MAR. 18, 1930, P. 4 (CAMDEN, SC)',
+        'Publication: The Wateree Messenger (Camden, SC), Mar. 18, 1930, p. 4, col. 6 (Historic Newspapers of South Carolina)',
+        'Candidacy notice: First-person Democratic primary announcement for Magistrate in DeKalb Township at Camden, signed in print "F. M. BRYANT, JR."',
+        'Field context: Appears between fellow candidates C. B. Blyther and incumbent B. M. Smith (paired with p. 1 publisher list)',
+        'Archival caveat: Typeset announcement only (no autograph); distinct 1930 campaign from which Bryant later withdrew (reported Aug. 22, 1930 in The Camden Chronicle)'
       ].join('\n')
     }
   };
