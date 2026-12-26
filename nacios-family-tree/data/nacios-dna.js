@@ -1598,7 +1598,34 @@ Archival Caveats: Commercial notice naming master by surname only without given 
 Publication: The Public Ledger and Newfoundland General Advertiser (St. John’s), Friday, February 16, 1855, image 2, col. 2 foot ("Shipping Intelligence.—Port of St. John’s") (MUN DAI)
 Cleared Feb. 15, 1855: "Fairy, Ferris, Porto—W. & H. Thomas & Co." immediately followed by "Isabella Lawley, Lawley, Porto—L. O’Brien & Co."
 Companion Arrival Lead (Cited): April 17, 1855 St. John’s Morning Post p. 2 (citing Willmer, Mar. 24–31) lists both "Fairy" and "Isabelle Lawly" in the March 13 Oporto arrival group from Newfoundland (no master named)
-Archival Caveats: Contemporary shipping clearance (same event reported in Feb. 17 Express) naming vessel, surname Lawley, destination Porto, and shipper L. O’Brien & Co.; supplies no given name, cargo manifest, sailing date, or personal signature.`
+Archival Caveats: Contemporary shipping clearance (same event reported in Feb. 17 Express) naming vessel, surname Lawley, destination Porto, and shipper L. O’Brien & Co.; supplies no given name, cargo manifest, sailing date, or personal signature.`,
+
+    'beatrice-phillips-1934-stoughton-semaphore.pdf': `### STOUGHTON HIGH SCHOOL — THE SEMAPHORE (JUNE 1934) CLASS HUMOR & MOCK WILL
+Publication: Stoughton High School, The Semaphore (June 1934), printed pp. 15–16, 31, & 39 (Archive.org PDF pp. 17, 18, 33, 41)
+Mock Class Will (pp. 15–16, By Lillian Gemme ’34): Dated June 6, 1934 — "‘Bea’ Phillips leaves her incessant giggle to ‘Pat’ O’Brien—not wishing ‘Pat’ any too many sessions for it." (echoing class vote on p. 32 in earlier extract)
+Senior Prophecy Table (p. 31): Senior "Beatrice Phillips" · What Noted For: "That yellow ‘Chevvy’" · Future: "The unconcerned wife"
+Wordplay List (p. 39, "Supposin’ It Were"): First line — "B. Phil (eyes) instead of B. Phillips" (likely Beatrice Phillips)
+Archival Caveats: Contemporary senior yearbook entries written by classmates as humorous satire — no authorship by Beatrice Phillips, no actual will or vehicle ownership record, and no biographical value in the mock forecast.`,
+
+    'william-nacios-jr-1932-collegian-pitt-par70.pdf': `### THE PENN STATE COLLEGIAN — PAR 70 MEDALIST IN 6–0 SWEEP OF PITT (MAY 3, 1932)
+Publication: The Penn State Collegian (State College, PA), Tuesday, May 3, 1932, Edition 1, p. 3, col. 3 (PA Newspaper Archive)
+Headline: "GOLFERS CAPTURE MATCH SATURDAY — Flash Fine Form To Overcome Pitt Linksmen, 6-0, in Spite of Adverse Weather"
+Individual & Doubles Play: "Bill Nacios played a brilliant game, shooting a par 70, the lowest score of the afternoon, to win over Bernacky"; Captain Freddy Brand paired with Nacios to defeat Regis Wolf and Bernacky in the first doubles match
+Team Context: Penn State swept Pitt 6–0 in wet conditions (Chick Musser and Bill McKay won the remaining singles and doubles matches for Coach Bob Rutherford)
+Archival Caveats: Contemporary match report establishing his first reported par 70 of spring 1932 (paired with his May 17, 1932 Storm King par 70 against Army); 6–0 was the team score and no original scorecard accompanies the report.`,
+
+    'william-nacios-jr-1932-collegian-colgate-69.pdf': `### THE PENN STATE COLLEGIAN — ONE-UNDER 69 AT COLGATE & CORNELL WIN (MAY 24, 1932)
+Publication: The Penn State Collegian (State College, PA), Tuesday, May 24, 1932, Edition 1, p. 3, col. 5 (PA Newspaper Archive)
+Headline: "LINKSMEN DEFEATED BY COLGATE—BEAT CORNELL — Golf Team Suffers First Loss of Year in Last Match Saturday"
+Cornell Match (Ithaca, Friday): Penn State defeated Cornell 5–1; Nacios, Chick Musser, and Sickels won their singles matches and both Penn State pairings won best-ball play
+Colgate Finale (Hamilton, Saturday): "Nacios closed a brilliant season, shooting a 69 one below par for the Colgate course" as Colgate handed Penn State its sole 1932 defeat, 4–2
+Archival Caveats: Archive OCR missed both surname occurrences; report gives no individual match outcome against Colgate’s projected opponent Fletcher (named in the May 20 preview) and includes no scorecard.`,
+
+    'william-nacios-jr-1933-collegian-walsh-semifinal.pdf': `### THE PENN STATE COLLEGIAN — ALL-COLLEGE GOLF SEMIFINAL (OCT. 20, 1933)
+Publication: The Penn State Collegian (State College, PA), Edition 1, p. 3, upper right ("Thursday Evening, October 20, 1933" printed masthead; Oct. 20, 1933 was a Friday) (PA Newspaper Archive)
+Headline: "WALSH WINS GOLF MATCH"
+Reported Result: "Mason Walsh ’37 defeated William A. Nacios ’34 in the first semi-final round of the all-College golf tournament which concludes this week. Walsh, who defeated Nacios one up, will play the winner of the match between Thomas E. Marshall ’35 and James Hunter ’37, scheduled for today."
+Archival Caveats: Explicitly records full name, middle initial, and class year ("William A. Nacios ’34"); match date is unstated, and because Walsh was absent from the Oct. 9 quarterfinalist notice (which paired Nacios against Robert Siegler ’37), do NOT reconstruct the intermediate bracket from these two items alone.`
   };
 
   // =========================================================================
@@ -1800,10 +1827,11 @@ Archival Caveats: Contemporary shipping clearance (same event reported in Feb. 1
     {
       id: 'frederick-wormelle-jr',
       nextLookups: [
-        "Obtain the 1916 Brockton birth return, 1939 Massachusetts marriage entry, and Fred C. Phillips’s Norfolk County probate file to confirm middle-name usage (William vs. Walter) and estate distribution.",
-        "Check Falmouth Marine Railway, Inc. 1940 articles / corporate annual returns (MA state ID 041299555), the Nov. 19, 1943 Falmouth Enterprise clipping ('Army Gives Back Wormelle Boatyard', Woods Hole WWII register item 12-14), Feb. 1947 stenographer notes / original harbor resolution, JFK Library Senate files (1957–59 Menauhant & Eel River dredging), and Falmouth School Committee 1965 incoming files."
+        "Obtain the 1916 Brockton birth return, 1939 Massachusetts marriage entry, 1950 Falmouth street list / town assessors (1950 census ED 1-37/1-43 Scranton Ave. scan yielded no persuasive household), and Fred C. Phillips’s Norfolk County probate file to confirm middle-name usage (William vs. Walter) and estate distribution.",
+        "Check Falmouth Marine Railway, Inc. 1940 articles / corporate annual returns (MA state ID 041299555), the signed June 1, 1942 Corps of Engineers lease / vouchers / Maj. R. R. Arnold May 18, 1942 memo (CMH Pub 10-4 p. 364 n. 21), Falmouth Historical Society’s original dated Marine Railway photo print, Falmouth Water Dept. Scranton Ave. main/sprinkler records (1989 Spritsail p. 21), Nov. 19, 1943 Falmouth Enterprise clipping (Woods Hole item 12-14), Feb. 1947 stenographer notes, JFK Library Senate files (1957–59), and Falmouth School Committee 1965 files.",
+        "Check Knox County (ME) Registry of Deeds (grantees Wormelle / grantor Kenneth J. McLeod pre-Sept. 1, 1971) and Knox County Superior Court docket (Sept. 1, 1971 complaint, July 10, 1972 hearing, Dec. 13, 1972 notice) before linking Maine’s Wormelle v. George (325 A.2d 4, Sept. 9, 1974) to this Falmouth couple."
       ],
-      chartNotes: 'Verified by signed Oct. 16, 1940 Falmouth WWII draft card ("Frederick William Wormelle Jr.", Apr. 16, 1916 Brockton, Falmouth Marine Railways, wife Beatrice Hall Wormelle), 40+ Falmouth Town Report entries (1941–1968, incl. Feb. 13, 1947 Inner Harbor LCT Susanna Marie resolution & Mar. 15, 1966 Precinct III re-election alongside Beatrice & son Fred Phillips Wormelle), U.S. Patent 3,133,363 (Aug. 4, 1964 Certificate of Correction Warmelle → Wormelle), 1963 Boston Globe feature, and Dec. 22, 1999 Patriot Ledger obituary. Cited-only leads: 1943 Water Dept. p. 166 (Army closing at Marine Railway, spouses unnamed), 1946 alarm box p. 122, Nov. 19, 1943 Woods Hole clipping index, 1995 Spritsail Turkington wartime recollection, 2020 Donald Fish oral history (generation uncertain), and undated Digital Commonwealth Shipmate/Flying Bridge postcards (ca. 1900–1999 range cannot date to couple’s management).',
+      chartNotes: 'Verified by signed Oct. 16, 1940 Falmouth WWII draft card ("Frederick William Wormelle Jr.", Apr. 16, 1916 Brockton, Falmouth Marine Railways, wife Beatrice Hall Wormelle), 40+ Falmouth Town Report entries (1941–1968, incl. Feb. 13, 1947 Inner Harbor LCT Susanna Marie resolution & Mar. 15, 1966 Precinct III re-election alongside Beatrice & son Fred Phillips Wormelle), U.S. Patent 3,133,363 (Aug. 4, 1964 Certificate of Correction Warmelle → Wormelle), 1963 Boston Globe feature, and Dec. 22, 1999 Patriot Ledger obituary. Cited-only leads: U.S. Army CMH history (1988, p. 364 & n. 21, dating the Corps of Engineers maintenance lease of Falmouth Marine Railway to June 1, 1942; no original lease or named lessor), 1943 Water Dept. p. 166 & Nov. 19, 1943 Woods Hole clipping index (spouses unnamed), 1946 alarm box p. 122, Turkington’s 1989 (3[2], pp. 21–23, hearsay power-plant shelter story & Scranton Ave. sprinkler main) & 1995 (9[1], p. 10) Spritsail recollections, Miner’s 2011 Spritsail p. 4 undated Falmouth Historical Society yard view (no family identified), 2020 Donald Fish oral history (generation uncertain), undated Digital Commonwealth Shipmate/Flying Bridge postcards, and Maine Supreme Judicial Court Wormelle v. George (325 A.2d 4–6, Sept. 9, 1974 — unusual name match "Frederick W. and Beatrice H. Wormelle" vs. Warren F. & Barbara R. George over Knox County restrictive covenants from common grantor Kenneth J. McLeod, dismissed procedurally under Rule 54[b] and remanded, but prints no "Jr.", residence, kinship, or merits ruling; deeds & trial file required before linkage).',
       name: 'Frederick Walter Wormelle Jr.',
       nicknames: ['Frederick William Wormelle Jr.'],
       dates: 'Apr. 16, 1916 – Dec. 20, 1999',
@@ -1828,8 +1856,8 @@ Archival Caveats: Contemporary shipping clearance (same event reported in Feb. 1
           confidence: 'verified'
         },
         {
-          title: 'WWII Army Use of Falmouth Marine Railway & Postwar Recollections (Cited Only)',
-          text: 'Falmouth’s 1943 Water Department report (p. 166; neither spouse named) links late-1943 reduced military water consumption in part to ending Army operations at Falmouth Marine Railway, matching an unchecked Woods Hole Historical Collection register entry for a Nov. 19, 1943 Falmouth Enterprise clipping ("Army Gives Back Wormelle Boatyard," Folder 12, Item 12-14). Secondary local recollections add color without primary ledgers or transcripts: Frederick T. Turkington’s 1995 Spritsail article (9[1], p. 10) names Fred and Beatrice (noting Beatrice kept yard books near the sheds for several months and identifying her father Fred C. Phillips as owner of the ketch Kingfisher; attributes a harbor-freezing remark to Mr. Wormelle without interview date); Donald Fish’s Jan. 17, 2020 oral history (Falmouth Public Library item 375, pp. 1–2 & 7; audio unchecked) recalls the 1944 boatyard and Flying Bridge site while leaving the couple’s generation unclear; and two undated Digital Commonwealth CC BY-NC-ND postcards (Anita Gunning 0377 Shipmate interior & 0382 Flying Bridge exterior; broad ca. 1900–1999 range cannot place them during the couple’s management and neither spouse is named).',
+          title: 'WWII Army Lease (June 1, 1942), Spritsail Recollections & 1974 Maine Lead (Cited Only)',
+          text: 'U.S. Army Center of Military History’s The Corps of Engineers: Troops and Equipment (Coll, Keith & Rosenthal, 1988, p. 364 & n. 21; no original lease or lessor named) dates the Corps of Engineers maintenance lease of Falmouth Marine Railway to June 1, 1942, aligning with Falmouth’s 1943 Water Department report (p. 166; spouses unnamed) noting late-1943 termination of Army operations and an unchecked Woods Hole Historical Collection register entry for a Nov. 19, 1943 Falmouth Enterprise clipping ("Army Gives Back Wormelle Boatyard," Item 12-14). Secondary local recollections and undated views add context without primary ledgers: Frederick T. Turkington’s Summer 1989 Spritsail article (3[2], pp. 21–23) notes Wormelle’s Scranton Ave. home north of the former electric plant (recording his hearsay recollection about shacks warmed by its exhaust line and a later garage-sprinkler water-main upgrade; p. 22 states Falmouth Marine Railways acquired the plant site); Turkington’s 1995 Spritsail (9[1], p. 10) names Fred and Beatrice (attributing wartime yard bookkeeping to Beatrice and ketch Kingfisher to Fred C. Phillips); T. Richardson Miner Jr.’s 2011 Spritsail (25[1], p. 4) reproduces an undated Falmouth Historical Society elevated view of the yard (no family named); Donald Fish’s Jan. 17, 2020 oral history (Falmouth Library item 375, generation uncertain) recalls the 1944 boatyard/Flying Bridge site; and two undated Digital Commonwealth CC BY-NC-ND postcards (Anita Gunning 0377 & 0382) depict the Shipmate/Flying Bridge. Unlinked legal lead: Maine Supreme Judicial Court Wormelle v. George (325 A.2d 4–6, Sept. 9, 1974; Harvard scan corrects Justia OCR to "Frederick W. and Beatrice H. Wormelle" vs. Warren F. & Barbara R. George over Knox County restrictive covenants from common grantor Kenneth J. McLeod, appeal dismissed procedurally under Rule 54[b] and remanded) prints no "Jr.", residence, or kinship — Knox County deeds & Superior Court filings are required before linkage or attribution.',
           confidence: 'strong-lead'
         },
         {
@@ -1983,6 +2011,7 @@ Archival Caveats: Contemporary shipping clearance (same event reported in Feb. 1
         { label: 'Falmouth Town Report 1941, pp. 302–303 — Fire Dept. Harbor Search Thanks (Archive.org)', url: 'https://archive.org/download/falmouth-town-report-1941/Falmouth%20Town%20Report%201941_text.pdf#page=303' },
         { label: 'Falmouth Town Report 1942, pp. 7 & 36 — Precinct III Town Meeting Roster (Archive.org)', url: 'https://archive.org/download/falmouth-town-report-1942/Falmouth%20Town%20Report%201942_text.pdf#page=8' },
         { label: 'Falmouth Town Report 1942, pp. 22–23 — Marine Railways Art. 44 Rezoning (Archive.org)', url: 'https://archive.org/download/falmouth-town-report-1942/Falmouth%20Town%20Report%201942_text.pdf#page=23' },
+        { label: 'U.S. Army Center of Military History, Corps of Engineers: Troops & Equipment (1988, p. 364, Lead) — June 1, 1942 Falmouth Marine Railway Lease (Archive.org)', url: 'https://archive.org/download/CMHPub10-4/CMHPub10-4.pdf#page=383' },
         { label: 'Falmouth Town Report 1943, p. 166 (Lead) — Water Dept. Note on Army Closing at Marine Railway (Archive.org)', url: 'https://archive.org/details/falmouth-town-report-1943/page/n166/mode/1up' },
         { label: 'Woods Hole Historical Collection WWII Register (p. 10, Item 12-14) — Index to Nov. 19, 1943 Clipping', url: 'https://woodsholemuseum.org/oldpages/archive/WorldWarII.pdf#page=10' },
         { label: 'Falmouth Town Report 1946, pp. 121–122 (Lead) — Scranton Ave. Fire Alarm Box Near Marine Railways (Archive.org)', url: 'https://archive.org/details/falmouth-town-report-1946/page/n122/mode/1up' },
@@ -1994,7 +2023,10 @@ Archival Caveats: Contemporary shipping clearance (same event reported in Feb. 1
         { label: 'Falmouth Town Report 1965, p. 124 — Waterways Letter to Dr. Mary Sears (Archive.org)', url: 'https://archive.org/details/falmouthtownrepo1963town/page/n911/mode/1up' },
         { label: 'Falmouth Town Report 1966, p. 95 — Mar. 15 Precinct III Election Returns (Archive.org)', url: 'https://archive.org/details/falmouthtownrepo1966town/page/n102/mode/1up' },
         { label: 'Falmouth Town Report 1968, pp. 21 & 109–110 — Waterways Retirement Vote of Thanks (Archive.org)', url: 'https://archive.org/details/falmouthtownrepo1966town/page/n796/mode/1up' },
+        { label: 'Maine Supreme Judicial Court, Wormelle v. George (325 A.2d 4–6, Sept. 9, 1974, Unlinked Lead — Harvard Case Law)', url: 'https://static.case.law/a2d/325/case-pdfs/0004-01.pdf' },
+        { label: 'Frederick T. Turkington, "The More Things Change…," Spritsail 3(2) (Summer 1989), pp. 21–23 (Lead, Woods Hole Museum)', url: 'https://www.woodsholemuseum.org/oldpages/sprtsl/v3n2-Change.pdf#page=4' },
         { label: 'Frederick T. Turkington, "The War Years in Falmouth," Spritsail 9(1) (1995), p. 10 (Lead, Woods Hole Museum)', url: 'https://www.woodsholemuseum.org/oldpages/sprtsl/v9n1-WarFal.pdf#page=9' },
+        { label: 'T. Richardson Miner Jr., Spritsail 25(1) (2011), p. 4 (Lead) — Undated Falmouth Historical Society Marine Railway View (Woods Hole Museum)', url: 'https://woodsholemuseum.org/oldpages/sprtsl/v25n1-ImpactWWII.pdf#page=2' },
         { label: 'Donald Fish Oral History (Jan. 17, 2020, Lead) — Wormelle Boatyard & Flying Bridge Site (Falmouth Library)', url: 'https://falmouthpubliclibrary.omeka.net/items/show/375' },
         { label: 'Anita Gunning Postcard 0377 (Undated Lead, CC BY-NC-ND) — Flying Bridge / Shipmate Interior (Digital Commonwealth)', url: 'https://ark.digitalcommonwealth.org/ark:/50959/1257cm849' },
         { label: 'Anita Gunning Postcard 0382 (Undated Lead, CC BY-NC-ND) — Flying Bridge Restaurant Exterior (Digital Commonwealth)', url: 'https://ark.digitalcommonwealth.org/ark:/50959/1257cm99x' },
@@ -2009,9 +2041,10 @@ Archival Caveats: Contemporary shipping clearance (same event reported in Feb. 1
     {
       id: 'beatrice-phillips',
       nextLookups: [
-        "Obtain the 1916 Stoughton birth return, 1939 Massachusetts marriage entry, and Falmouth Marine Railway, Inc. corporate annual returns / wartime cashbooks (MA state ID 041299555) to supplement the 1940 draft card, Precinct III Town Reports, 1963 Globe feature, and 1998 Patriot Ledger obituary."
+        "Obtain the 1916 Stoughton birth return, 1939 Massachusetts marriage entry, Stoughton High 1934 Class Gifts script (adviser Mr. Burke), Falmouth Marine Railway, Inc. corporate annual returns / wartime cashbooks (MA state ID 041299555), June 1, 1942 Corps of Engineers lease files, and Falmouth Historical Society’s original dated yard photo.",
+        "Check Knox County (ME) Registry of Deeds (grantees Wormelle / grantor Kenneth J. McLeod pre-Sept. 1, 1971) and Knox County Superior Court docket (Sept. 1, 1971 complaint, July 10, 1972 hearing, Dec. 13, 1972 notice) before linking Maine’s Wormelle v. George (325 A.2d 4, Sept. 9, 1974) to Beatrice and Frederick Jr."
       ],
-      chartNotes: 'Verified by husband’s Oct. 16, 1940 Falmouth draft card (naming Mrs. Beatrice Hall Wormelle), 1920 Stoughton census, April 21, 1930 Stoughton census (ED 11-124 sheet 22B, 40 Warren Ave.: Beatrice 14 alongside sisters Marjorie 12 & Caroline 9 in parents Fred C. & Ethel P. Phillips’s household), 1934 Stoughton HS Semaphore, 1942–1966 Falmouth Precinct III Town Meeting elections (terms through 1969, incl. Mar. 15, 1966 return p. 95 with 711 votes alongside Frederick W. Jr. 726 & son Fred Phillips Wormelle 656), 1963 Boston Globe feature, and June 16, 1998 Patriot Ledger obituary. Cited-only leads: 1943 Water Dept. p. 166 & Nov. 19, 1943 Woods Hole clipping index (spouses unnamed), 1995 Spritsail 9(1) p. 10 Turkington recollection (attributing wartime yard bookkeeping to Beatrice & ketch Kingfisher to father Fred C. Phillips — no primary ledger), 2020 Donald Fish oral history (generation uncertain), and undated Digital Commonwealth Shipmate/Flying Bridge postcards (ca. 1900–1999 range cannot place during couple’s management).',
+      chartNotes: 'Verified by husband’s Oct. 16, 1940 Falmouth draft card (naming Mrs. Beatrice Hall Wormelle), 1920 Stoughton census, April 21, 1930 Stoughton census (ED 11-124 sheet 22B, 40 Warren Ave.: Beatrice 14 alongside sisters Marjorie 12 & Caroline 9 in parents Fred C. & Ethel P. Phillips’s household), 1934 Stoughton HS Semaphore (incl. pp. 15–16 mock will, p. 31 yellow "Chevvy" table, & p. 39 wordplay — classmates’ humor only, no authorship/car title/real will), 1942–1966 Falmouth Precinct III Town Meeting elections (terms through 1969, incl. Mar. 15, 1966 return p. 95 with 711 votes alongside Frederick W. Jr. 726 & son Fred Phillips Wormelle 656), 1963 Boston Globe feature, and June 16, 1998 Patriot Ledger obituary. Cited-only leads: U.S. Army CMH history (1988, p. 364 & n. 21, June 1, 1942 Falmouth Marine Railway lease — no named lessor), 1943 Water Dept. p. 166 & Nov. 19, 1943 Woods Hole clipping index (spouses unnamed), 1995 Spritsail 9(1) p. 10 Turkington recollection (attributing wartime yard bookkeeping to Beatrice & ketch Kingfisher to father Fred C. Phillips — no primary ledger), 2011 Spritsail 25(1) p. 4 undated Falmouth Historical Society yard view (no family named), 2020 Donald Fish oral history (generation uncertain), undated Digital Commonwealth Shipmate/Flying Bridge postcards, and Maine Supreme Judicial Court Wormelle v. George (325 A.2d 4–6, Sept. 9, 1974 — "Frederick W. and Beatrice H. Wormelle" vs. Warren F. & Barbara R. George over Knox County restrictive covenants from common grantor Kenneth J. McLeod, dismissed under Rule 54[b] and remanded; prints no "Jr.", residence, or kinship — deeds & trial record required before linkage).',
       name: 'Beatrice Hall Phillips',
       maidenName: 'Phillips',
       nicknames: ['Bea'],
@@ -2027,13 +2060,18 @@ Archival Caveats: Contemporary shipping clearance (same event reported in Feb. 1
       summary: 'Born January 8, 1916 in Stoughton, Massachusetts, daughter of Frederick Camille "Fred" Phillips and Ethel Alice Pratt; graduated Stoughton High School (1934, The Semaphore) and House In The Pines in Norton (1936). Married Frederick Walter Wormelle Jr. in 1939, moved to Falmouth to run Falmouth Marine Railways and decorate The Flying Bridge Restaurant, served as past matron of Falmouth Chapter Order of Eastern Star, and died June 14, 1998 at Falmouth Hospital.',
       tidbits: [
         {
+          title: 'Stoughton High School Class of 1934 (The Semaphore)',
+          text: 'Stoughton High’s June 1934 yearbook The Semaphore records classmates’ affectionate humor about Beatrice: Lillian Gemme’s mock class will (p. 16, dated June 6, 1934) jokes that "‘Bea’ Phillips leaves her incessant giggle to ‘Pat’ O’Brien," the senior table (p. 31) pairs Beatrice Phillips with "That yellow ‘Chevvy’" and mock forecast "The unconcerned wife," and the wordplay column (p. 39) opens with "B. Phil (eyes) instead of B. Phillips" (humor written by classmates — not Bea’s own writing, a real will, or vehicle title).',
+          confidence: 'verified'
+        },
+        {
           title: 'Decorator of Falmouth’s Flying Bridge Restaurant (1963 Globe)',
           text: 'The April 14, 1963 Boston Globe credits "Wormelle’s wife, Bea" with designing the nautical interiors of The Flying Bridge Restaurant and its lounges — incorporating old ship models, swordfish and harpoons, an 1870 hand-carved figurehead, Adm. Farragut’s old gangway board, and a tarnished gargoyle that once adorned Scollay Square’s Old Howard (picked up in a rummage sale).',
           confidence: 'verified'
         },
         {
           title: 'Elected Falmouth Precinct III Town Meeting Member (1942–1969)',
-          text: 'Falmouth Annual Town Reports record Beatrice H. Wormelle elected alongside husband Frederick across seven three-year Precinct III Town Meeting terms: 1942 (222 votes), 1945 (150), 1948 (328), 1951 (326), 1954 (316), 1963 (646 votes, outpolling Frederick’s 639), and March 15, 1966 (p. 95: 711 votes alongside Frederick W. Jr.’s 726 and separate entry Fred Phillips Wormelle’s 656, terms expiring 1969; index p. 13 prints March 7). Official returns document election and roster service only (no roll-call votes or personal writings preserved). Note: Frederick T. Turkington’s 1995 Spritsail wartime recollection (p. 10, lead) also attributes several months of wartime Falmouth Marine Railway bookkeeping to Beatrice (no primary cashbook located).',
+          text: 'Falmouth Annual Town Reports record Beatrice H. Wormelle elected alongside husband Frederick across seven three-year Precinct III Town Meeting terms: 1942 (222 votes), 1945 (150), 1948 (328), 1951 (326), 1954 (316), 1963 (646 votes, outpolling Frederick’s 639), and March 15, 1966 (p. 95: 711 votes alongside Frederick W. Jr.’s 726 and separate entry Fred Phillips Wormelle’s 656, terms expiring 1969; index p. 13 prints March 7). Official returns document election and roster service only (no roll-call votes or personal writings preserved). Note: Frederick T. Turkington’s 1995 Spritsail wartime recollection (p. 10, lead) also attributes several months of wartime Falmouth Marine Railway bookkeeping to Beatrice (no primary cashbook located; Army history p. 364 dates the yard’s Corps of Engineers lease to June 1, 1942 without naming a lessor).',
           confidence: 'verified'
         },
         {
@@ -2043,6 +2081,16 @@ Archival Caveats: Contemporary shipping clearance (same event reported in Feb. 1
         }
       ],
       documents: [
+        {
+          file: 'sources/beatrice-phillips-1934-stoughton-semaphore.pdf',
+          title: 'Stoughton High School — The Semaphore (June 1934, pp. 15–16, 31, 39: Bea Phillips)',
+          year: 1934,
+          type: 'vital',
+          citation: 'Stoughton High School, The Semaphore (June 1934), printed pp. 15–16, 31, & 39 / Archive.org PDF pp. 17, 18, 33, 41',
+          sourceUrl: 'https://archive.org/download/stoughtonhighsch1934stou/stoughtonhighsch1934stou.pdf#page=18',
+          notes: 'Contemporary senior yearbook pages preserving Lillian Gemme’s mock class will ("Bea" Phillips’s giggle), senior table (Beatrice Phillips — yellow "Chevvy"), and p. 39 wordplay (classmates’ humor only; no authorship or car title).',
+          transcript: TR['beatrice-phillips-1934-stoughton-semaphore.pdf']
+        },
         {
           file: 'sources/frederick-wormelle-jr-1940-wwii-draft.jpg',
           thumb: 'sources/thumbs/frederick-wormelle-jr-1940-wwii-draft.jpg',
@@ -2090,11 +2138,14 @@ Archival Caveats: Contemporary shipping clearance (same event reported in Feb. 1
       sources: [
         { label: '1940 WWII Draft Card — Frederick William Wormelle Jr. (Falmouth, Fold3)', url: 'https://www.fold3.com/file/688821345' },
         { label: 'Falmouth Town Report 1942, pp. 7 & 36 — Precinct III Town Meeting (Beatrice H. Wormelle, Archive.org)', url: 'https://archive.org/download/falmouth-town-report-1942/Falmouth%20Town%20Report%201942_text.pdf#page=8' },
+        { label: 'U.S. Army Center of Military History, Corps of Engineers: Troops & Equipment (1988, p. 364, Lead) — June 1, 1942 Falmouth Marine Railway Lease (Archive.org)', url: 'https://archive.org/download/CMHPub10-4/CMHPub10-4.pdf#page=383' },
         { label: 'Falmouth Town Report 1943, p. 166 (Lead) — Water Dept. Note on Army Closing at Marine Railway (Archive.org)', url: 'https://archive.org/details/falmouth-town-report-1943/page/n166/mode/1up' },
         { label: 'Woods Hole Historical Collection WWII Register (p. 10, Item 12-14) — Index to Nov. 19, 1943 Clipping', url: 'https://woodsholemuseum.org/oldpages/archive/WorldWarII.pdf#page=10' },
         { label: 'Falmouth Town Report 1963, pp. 11 & 98 — Precinct III Town Meeting (646 Votes, Archive.org)', url: 'https://archive.org/details/falmouthtownrepo1963town/page/n18/mode/1up' },
         { label: 'Falmouth Town Report 1966, p. 95 — Mar. 15 Precinct III Election (Beatrice H. 711 Votes, Archive.org)', url: 'https://archive.org/details/falmouthtownrepo1966town/page/n102/mode/1up' },
+        { label: 'Maine Supreme Judicial Court, Wormelle v. George (325 A.2d 4–6, Sept. 9, 1974, Unlinked Lead — Harvard Case Law)', url: 'https://static.case.law/a2d/325/case-pdfs/0004-01.pdf' },
         { label: 'Frederick T. Turkington, "The War Years in Falmouth," Spritsail 9(1) (1995), p. 10 (Lead, Woods Hole Museum)', url: 'https://www.woodsholemuseum.org/oldpages/sprtsl/v9n1-WarFal.pdf#page=9' },
+        { label: 'T. Richardson Miner Jr., Spritsail 25(1) (2011), p. 4 (Lead) — Undated Falmouth Historical Society Marine Railway View (Woods Hole Museum)', url: 'https://woodsholemuseum.org/oldpages/sprtsl/v25n1-ImpactWWII.pdf#page=2' },
         { label: 'Donald Fish Oral History (Jan. 17, 2020, Lead) — Wormelle Boatyard & Flying Bridge Site (Falmouth Library)', url: 'https://falmouthpubliclibrary.omeka.net/items/show/375' },
         { label: 'Anita Gunning Postcard 0377 (Undated Lead, CC BY-NC-ND) — Flying Bridge / Shipmate Interior (Digital Commonwealth)', url: 'https://ark.digitalcommonwealth.org/ark:/50959/1257cm849' },
         { label: 'Anita Gunning Postcard 0382 (Undated Lead, CC BY-NC-ND) — Flying Bridge Restaurant Exterior (Digital Commonwealth)', url: 'https://ark.digitalcommonwealth.org/ark:/50959/1257cm99x' },
@@ -2102,7 +2153,8 @@ Archival Caveats: Contemporary shipping clearance (same event reported in Feb. 1
         { label: 'The Boston Globe — "Fiberglass Boom No Problem to Boat Yards" (Apr. 14, 1963, p. 69)', url: 'https://www.newspapers.com/image/428555205/' },
         { label: '1920 U.S. Census (Stoughton, MA, ED 269, Archive.org)', url: 'https://archive.org/download/14thcensusofpopu724unit/14thcensusofpopu724unit.pdf#page=722' },
         { label: '1930 U.S. Census — Fred C. & Ethel P. Phillips with Beatrice (14), Marjorie (12) & Caroline (9), Stoughton, MA (ED 11-124 Sheet 22B, Archive.org)', url: 'https://archive.org/download/massachusettscensus00reel935/page/n1097.jpg' },
-        { label: 'Stoughton High School, The Semaphore (June 1934, Archive.org)', url: 'https://archive.org/download/stoughtonhighsch1934stou/stoughtonhighsch1934stou.pdf#page=8' }
+        { label: 'Stoughton High School, The Semaphore (June 1934, p. 8, Archive.org)', url: 'https://archive.org/download/stoughtonhighsch1934stou/stoughtonhighsch1934stou.pdf#page=8' },
+        { label: 'Stoughton High School, The Semaphore (June 1934, pp. 15–16, 31, 39) — Bea Phillips Mock Will & Class Humor (Archive.org)', url: 'https://archive.org/download/stoughtonhighsch1934stou/stoughtonhighsch1934stou.pdf#page=18' }
       ]
     },
 
@@ -2132,8 +2184,8 @@ Archival Caveats: Contemporary shipping clearance (same event reported in Feb. 1
           confidence: 'verified'
         },
         {
-          title: 'Penn State Collegian Trail (1931–1935): Two All-College Titles, Storm King Par-70 & 1936 M.S. Lead',
-          text: 'Fourteen Penn State Collegian issues trace his varsity golf and academic path: Colgate match (May 26, 1931, p. 3 — preserving an internal printing conflict between a 25-yard and 25-foot extra-hole putt defeating Nelson); prospective Olympia Chicago intercollegiate entry (June 2, 1931, p. 3); first All-College title beating Chick Musser 3 & 1 (Oct. 30, 1931, p. 6; trophy presentation unverified); unsigned classified reward for a lost Johnny Farrell #6 mashie returned to "Bill Nacios, 210 Frear Hall" (Apr. 19, 1932, p. 4); tying the Storm King amateur course record with par 70 in Penn State’s 5–1 victory over Army (May 17, 1932, p. 4; no scorecard seen); reaching the national collegiate quarterfinals at Hot Springs, VA in June 1932 before falling to Yale’s Sydney Noyes (Sept. 15, 1932, p. 4; separate from 1931 Chicago); winning his second All-College title 6 & 4 over J. Richmond Ritenour after defeating H. Lloyd Beyer Jr. (Nov. 1, 1932, p. 3); Skull and Bones listing ("William A. Nacios ’34", Dec. 16, 1932, p. 3 — confirming La Vie p. 126 despite p. 444 omission); convalescence at Bellefonte General Hospital since Dec. 16 (Jan. 13, 1933, p. 1), leaving the spring 1933 captaincy vacant after surgery (Apr. 21, p. 3) with Dick Ritenour acting captain (May 9, p. 3); returning as Oct. 2, 1933 qualifying medalist with 72 (p. 3); appearing on the Jan. 25, 1934 tentative Mid-Year Registrar’s list in Arts & Letters (p. 1, separate from Commerce & Finance); and a later Oct. 11, 1935 column (p. 3) calling him a Penn State graduate student ("eleven course records" hearsay). Secondary lead: Albert R. Jarrett’s History of the State College Water System (2021, pp. 19 & 80) cites a 1936 Penn State M.S. thesis on acquiring privately owned water systems by "W. A. Nacios" (original thesis and degree confirmation still needed).',
+          title: 'Penn State Collegian Trail (1931–1935): Par 70s, One-Under 69 at Colgate, Two Titles & 1935/36 Leads',
+          text: 'Twenty-five Penn State Collegian issues trace his varsity golf and academic path: spring 1931 eastern trip selection (May 1, p. 3; Swarthmore 5–1 sole singles loss & Army 3–3 foursome win with Freddy Brand on May 5, p. 3 — distinct from May 17, 1932 Army; Colgate preview May 19, p. 3; May 26, p. 3 Colgate extra-hole putt with 25-yard vs. 25-foot print conflict; prospective Olympia Chicago entry June 2, p. 3); first All-College title beating Chick Musser 3 & 1 (Oct. 30, 1931, p. 6; trophy presentation unverified); spring 1932 junior breakout as defending College champion (Apr. 15, p. 4), lost Johnny Farrell #6 mashie ad ("Bill Nacios, 210 Frear Hall", Apr. 19, p. 4), #2 Pitt selection (Apr. 29, p. 3), par 70 medalist & doubles win with Brand in 6–0 Pitt sweep (May 3, p. 3), Swarthmore 6–0 singles & 3 & 2 best-ball win (May 10, p. 3; Musser shot the 70), Storm King amateur-record-tying par 70 vs. Army (May 17, p. 4), Bernard H. Rosenzweig ’34 preview citing his two par 70s (May 20, p. 4; photo depicts Brand), and closing Cornell singles win plus one-under 69 at Colgate in a 4–2 team loss (May 24, p. 3, missed by OCR; individual result vs. Fletcher unstated); Hot Springs national collegiate quarterfinals loss to Yale’s Sydney Noyes (Sept. 15, 1932, p. 4); second All-College title 6 & 4 over J. Richmond Ritenour (Nov. 1, 1932, p. 3); Skull and Bones listing ("William A. Nacios ’34", Dec. 16, 1932, p. 3); Bellefonte General Hospital convalescence & vacant spring 1933 captaincy after surgery (Jan. 13, Apr. 21, May 9, 1933); fall 1933 return as All-College qualifying medalist with 72 (Oct. 2, p. 3), Oct. 9 quarterfinal pairing ("William A. Nacios ’34" vs. Robert Siegler ’37, p. 3 — omits Walsh), and Oct. 20 semifinal 1-up loss to Mason Walsh ’37 (p. 3, printed "Thursday Evening, October 20" though Friday; bracket kept uninterpolated); Jan. 25, 1934 tentative Mid-Year Registrar’s list in Arts & Letters (p. 1); and Oct. 11, 1935 graduate-student column (p. 3; "eleven course records" hearsay). Unverified secondary leads: Williamsport Country Club’s retrospective Past Champions roll lists "1935: WM. A. Nacios" (individual Invitational; no hometown, college, opponent, or scorecard — needs contemporary 1935 Williamsport press), and Albert R. Jarrett’s History of the State College Water System (2021, pp. 19 & 80) cites a 1936 Penn State M.S. thesis on acquiring privately owned water systems by "W. A. Nacios" (original thesis and degree confirmation still needed).',
           confidence: 'verified'
         },
         {
@@ -2153,6 +2205,26 @@ Archival Caveats: Contemporary shipping clearance (same event reported in Feb. 1
           sourceUrl: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04309',
           notes: 'Primary birth return verifying July 11, 1912 in Throop, handwritten surname corrections Nachic → Nacios / Wicenty Nacios, and mother’s maiden name Mary Domalofski.',
           transcript: TR['william-nacios-jr-1912-pa-birth-cert.jpg']
+        },
+        {
+          file: 'sources/william-nacios-jr-1932-collegian-pitt-par70.pdf',
+          title: 'Bill Nacios Shoots Par 70 Medalist Round vs. Pitt (6–0) — May 3, 1932 Penn State Collegian',
+          year: 1932,
+          type: 'newspaper',
+          citation: 'The Penn State Collegian (State College, PA), Tuesday, May 3, 1932, Edition 1, p. 3 (PA Newspaper Archive)',
+          sourceUrl: 'https://panewsarchive.psu.edu/lccn/sn85054903/1932-05-03/ed-1/seq-3/',
+          notes: 'Contemporary report of Bill Nacios shooting a low par 70 over Bernacky and pairing with Capt. Freddy Brand to win first doubles in Penn State’s 6–0 sweep of Pitt.',
+          transcript: TR['william-nacios-jr-1932-collegian-pitt-par70.pdf']
+        },
+        {
+          file: 'sources/william-nacios-jr-1932-collegian-colgate-69.pdf',
+          title: 'Nacios Closes Season With One-Under 69 at Colgate & Cornell Win — May 24, 1932 Penn State Collegian',
+          year: 1932,
+          type: 'newspaper',
+          citation: 'The Penn State Collegian (State College, PA), Tuesday, May 24, 1932, Edition 1, p. 3 (PA Newspaper Archive)',
+          sourceUrl: 'https://panewsarchive.psu.edu/lccn/sn85054903/1932-05-24/ed-1/seq-3/',
+          notes: 'Contemporary report (missed by surname OCR) crediting Nacios with a Cornell singles win and a one-under-par 69 at Colgate in Penn State’s 4–2 finale loss (individual match result vs. Fletcher unstated).',
+          transcript: TR['william-nacios-jr-1932-collegian-colgate-69.pdf']
         },
         {
           file: 'sources/william-nacios-jr-1932-collegian-golf-title.jpg',
@@ -2175,6 +2247,16 @@ Archival Caveats: Contemporary shipping clearance (same event reported in Feb. 1
           sourceUrl: 'https://digital.libraries.psu.edu/iiif/2/lavie:51651/full/full/0/default.jpg',
           notes: 'Senior studio portrait from Penn State’s 1933 La Vie confirming Throop hometown, Arts and Letters, Skull and Bones, International Relations Club, and varsity Golf Captain (4).',
           transcript: TR['william-nacios-jr-1933-pennstate-portrait.jpg']
+        },
+        {
+          file: 'sources/william-nacios-jr-1933-collegian-walsh-semifinal.pdf',
+          title: 'William A. Nacios ’34 All-College Semifinal vs. Mason Walsh — Oct. 20, 1933 Penn State Collegian',
+          year: 1933,
+          type: 'newspaper',
+          citation: 'The Penn State Collegian (State College, PA), Edition 1, Oct. 20, 1933, p. 3 (PA Newspaper Archive)',
+          sourceUrl: 'https://panewsarchive.psu.edu/lccn/sn85054903/1933-10-20/ed-1/seq-3/',
+          notes: 'Contemporary match report explicitly naming "William A. Nacios ’34" in his 1-up semifinal loss to Mason Walsh ’37 (masthead prints "Thursday Evening, October 20" though Friday; match date unstated).',
+          transcript: TR['william-nacios-jr-1933-collegian-walsh-semifinal.pdf']
         },
         {
           file: 'sources/william-nacios-jr-1934-collegian-graduation.jpg',
@@ -2253,19 +2335,28 @@ Archival Caveats: Contemporary shipping clearance (same event reported in Feb. 1
       chartNotes: 'Exact July 11, 1912 Throop birth, parents Wicenty Nacios & Mary Domalofski, and Penn State golf captaincy verified by PA Birth Cert 110847, 1933 La Vie yearbook, 1940 draft card, and 1993 obituary (1940 census overstated age as 29). Note: a Jan. 16, 1920 Throop census entry on Bellman St. (ED 204 sheet 4A, lines 16–18; indexed on 1920 PA Soundex N220, M1584 r462 pp. 1676–1677, surname resembling "Nachuz", house number marked N.R./X between 110 & 108) reads head & son as "W…centi…" (Wicentin/Wiecentin vs. clear "William" on line 9 — do NOT silently transcribe line 16 as William!), head 42 Na, wife "Hannah" 44 (Al on Soundex vs. overwritten cell on schedule conflicting with 1920 enumerator instructions p. 29 §130), and son age 8 PA (vs. age 7 from July 11, 1912); remains an unverified lead.',
       nextLookups: [
         "Obtain Lackawanna County marriage license & return for William A. Nacios Jr. and Julia Sakosky using PHMC film guide pp. 6–8 (1937–57: Nacios roll 13127 / Sakosky roll 13126; 1915–36: 13123 / 13125; check 1937–40 first against 1940 census).",
-        "Check Penn State Libraries print/microfilm theses for the cited 1936 M.S. thesis on acquiring privately owned water systems by 'W. A. Nacios' (Jarrett 2021 pp. 19, 80) and 1936 graduate roster.",
-        "Inspect Lackawanna County Common Pleas Docket No. 610, Sept. Term 1958 (William & Jule Nacios Action to Quiet Title, Watson St.; pre-1996 archivist search) for original signed complaint and disposition, plus Penn State / Dickinson commencement programs."
+        "Check Penn State Libraries print/microfilm theses for the cited 1936 M.S. thesis on acquiring privately owned water systems by 'W. A. Nacios' (Jarrett 2021 pp. 19, 80), 1935 Williamsport Sun sports coverage & player entry card to verify the retrospective '1935: WM. A. Nacios' Williamsport Invitational listing, and 1932 Hot Springs collegiate bracket (LOC Evening Star batch_dlc_1bernal_ver01 reel 00280601093).",
+        "Inspect Lackawanna County Common Pleas Docket No. 610, Sept. Term 1958 (William & Jule Nacios Action to Quiet Title, Watson St.; pre-1996 archivist search) for original signed complaint and disposition, plus Penn State / Dickinson Law Review student notes & commencement programs."
       ],
       sources: [
         { label: 'Pennsylvania Certificate of Birth 110847 — William Nacios (July 11, 1912, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04309' },
         { label: '1920 U.S. Census Lead — Bellman St., Throop ED 204 Sheet 4A ("W…centi…" & Hannah, Archive.org)', url: 'https://archive.org/download/14thcensusofpopu1581unit/14thcensusofpopu1581unit.pdf#page=804' },
         { label: '1920 PA Soundex N220 Lead (M1584 Roll 462, pp. 1676–1677) — "Nachuz", Bellman St., Throop (Archive.org)', url: 'https://archive.org/download/soundex1920pa462/soundex1920pa462.pdf#page=1676' },
         { label: 'The Scranton Republican — Throop High School Graduating Class Photo (June 12, 1929, p. 24)', url: 'https://www.newspapers.com/image/529192585/' },
+        { label: 'Penn State Collegian — Eastern Trip Lineup vs. Swarthmore & Army (May 1, 1931, p. 3)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1931-05-01/ed-1/seq-3/' },
+        { label: 'Penn State Collegian — Swarthmore 5–1 & Army 3–3 Tie Results (May 5, 1931, p. 3)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1931-05-05/ed-1/seq-3/' },
+        { label: 'Penn State Collegian — Colgate Match Expected Lineup (May 19, 1931, p. 3)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1931-05-19/ed-1/seq-3/' },
         { label: 'Penn State Collegian — Colgate Match (25-yd vs. 25-ft Putt, May 26, 1931, p. 3)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1931-05-26/ed-1/seq-3/' },
         { label: 'Penn State Collegian — Prospective Chicago Olympia Golf Entry (June 2, 1931, p. 3)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1931-06-02/ed-1/seq-3/' },
         { label: 'Penn State Collegian — Nacios Downs Musser 3 & 1 for Links Title (Oct. 30, 1931, p. 6)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1931-10-30/ed-1/seq-6/' },
+        { label: 'Penn State Collegian — Junior & Defending College Champion Preview (Apr. 15, 1932, p. 4)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1932-04-15/ed-1/seq-4/' },
         { label: 'Penn State Collegian — Lost Johnny Farrell #6 Mashie, 210 Frear Hall (Apr. 19, 1932, p. 4)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1932-04-19/ed-1/seq-4/' },
+        { label: 'Penn State Collegian — No. 2 Selection for Pitt Opener (Apr. 29, 1932, p. 3)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1932-04-29/ed-1/seq-3/' },
+        { label: 'Penn State Collegian — Par 70 Medalist & Doubles Win vs. Pitt 6–0 (May 3, 1932, p. 3)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1932-05-03/ed-1/seq-3/' },
+        { label: 'Penn State Collegian — Swarthmore 6–0 Singles & Best-Ball Win (May 10, 1932, p. 3)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1932-05-10/ed-1/seq-3/' },
         { label: 'Penn State Collegian — Storm King Par-70 Record Tie vs. Army (May 17, 1932, p. 4)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1932-05-17/ed-1/seq-4/' },
+        { label: 'Penn State Collegian — Rosenzweig Preview Citing Two Par 70s (May 20, 1932, p. 4)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1932-05-20/ed-1/seq-4/' },
+        { label: 'Penn State Collegian — One-Under 69 at Colgate & Cornell Win (May 24, 1932, p. 3)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1932-05-24/ed-1/seq-3/' },
         { label: 'Scranton Times-Tribune — "Nacios Named Golf Captain of Penn State College Team" (June 10, 1932, p. 29)', url: 'https://www.newspapers.com/image/532238784/' },
         { label: 'Penn State Collegian — Hot Springs National Quarterfinals vs. Sydney Noyes (Sept. 15, 1932, p. 4)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1932-09-15/ed-1/seq-4/' },
         { label: 'Penn State Collegian — Second All-College Golf Title 6 & 4 Over Ritenour (Nov. 1, 1932, p. 3)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1932-11-01/ed-1/seq-3/' },
@@ -2276,9 +2367,12 @@ Archival Caveats: Contemporary shipping clearance (same event reported in Feb. 1
         { label: 'Penn State La Vie 1933, p. 126 — William A. Nacios Portrait (PSU Digital Collections)', url: 'https://digital.libraries.psu.edu/iiif/2/lavie:51651/full/full/0/default.jpg' },
         { label: 'Harrisburg Telegraph — "Penn State Golf Captain Returns" (Sept. 18, 1933, p. 15)', url: 'https://www.newspapers.com/image/41550986/' },
         { label: 'Penn State Collegian — All-College Qualifying Medalist 72 (Oct. 2, 1933, p. 3)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1933-10-02/ed-1/seq-3/' },
+        { label: 'Penn State Collegian — All-College Quarterfinal Pairing vs. Siegler (Oct. 9, 1933, p. 3)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1933-10-09/ed-1/seq-3/' },
+        { label: 'Penn State Collegian — All-College Semifinal Loss 1-Up to Mason Walsh (Oct. 20, 1933, p. 3)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1933-10-20/ed-1/seq-3/' },
         { label: 'Penn State Collegian — Mid-Year Graduation Registrar’s List, Arts & Letters (Jan. 25, 1934, p. 1)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1934-01-25/ed-1/seq-1/' },
         { label: 'The Tribune (Scranton) — Midyear Penn State B.A. Degree (Feb. 3, 1934, p. 5)', url: 'https://www.newspapers.com/image/49481004/' },
         { label: 'Lancaster Intelligencer Journal — "Beyer Named Captain" (May 7, 1934, p. 8)', url: 'https://www.newspapers.com/image/557500498/' },
+        { label: 'Williamsport Country Club — 1935 Invitational Past Champions Lead ("WM. A. Nacios", Retrospective Roll)', url: 'https://wcc1909.com/Default.aspx?p=dynamicmodule&pageid=100&ssid=100129&vnf=1' },
         { label: 'Penn State Collegian — Graduate Student Column (Oct. 11, 1935, p. 3)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1935-10-11/ed-1/seq-3/' },
         { label: 'Albert R. Jarrett, History of the State College Water System (2021, pp. 19 & 80) — 1936 M.S. Thesis Lead', url: 'https://www.scbwa.org/sites/default/files/pages/history_of_state_college_water_system.pdf#page=19' },
         { label: 'PHMC Lackawanna County Marriage License Film Guide (pp. 6–8) — Rolls 13123/13125/13126/13127', url: 'https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/Lackawanna.pdf#page=6' },
