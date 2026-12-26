@@ -1503,9 +1503,9 @@
       deathPlace: 'New Milford, Connecticut',
       branch: 'donovan',
       generation: 2,
-      chartNotes: 'Exact vital dates (b. July 2, 1929 in Orange, NJ; d. Feb. 25, 1998 at New Milford Hospital, age 68) and Apr. 28, 1951 Baltimore wedding to Bayard Nicholas are verified across her 1951 Baltimore Sun wedding report and Feb. 27, 1998 Danbury News-Times obituary. Unresolved Baltimore directory leads: (1) the June 1950 Baltimore Yellow Pages (pp. 24–25, LOC usteledirec05085x frame 24) lists both "General Lee The" and "Park Lynn The" under Apartments at 4 Upland Road with the same telephone number—matching her separate 1950 unassigned-persons entry (ED 4-1537, Sheet 77, line 10: 4 Upland, apt 51, Muriel F. Donovan; keep strictly separate from her mother’s three-person ED 4-1538 Sheet 75 callback household, as the entry gives no family relationship), though the Yellow Pages name no tenants, units, leases, or renaming date; (2) the June 1952 Baltimore telephone directory (LOC usteledirec05111, frame 207, p. 388) lists "Bayard Nicholas" at 3016 N Calvrt—matching the groom’s uncommon name and city, but naming only Bayard with no proof Muriel lived or wrote there.',
+      chartNotes: 'Exact vital dates (b. July 2, 1929 in Orange, NJ; d. Feb. 25, 1998 at New Milford Hospital, age 68) and Apr. 28, 1951 Baltimore wedding to Bayard Nicholas are verified across her 1951 Baltimore Sun wedding report and Feb. 27, 1998 Danbury News-Times obituary. Unresolved Baltimore directory & census leads: (1) on her separate 1950 unassigned-persons census entry (Baltimore ED 4-1537, Sheet 77, line 10: 4 Upland, apt 51, age 20, 40 hrs; keep strictly separate from her mother’s three-person ED 4-1538 Sheet 75 callback household, as no family relationship is stated), the occupation/industry description boxes are blank, but clerk-coded Item C reads "350 857 1"—decoded via the 1950 Census Alphabetical Index (pp. ii, xvii, xxiv) as occupation 350 (stenographers, typists, and secretaries) and industry 857 (theaters and motion pictures), with class 1 (private wage/salary, often assigned by default per 1984 1950 PUMS Technical Documentation PDF pp. 106, 130, 150); do NOT infer an exact job, named employer, or link to father Frank’s business despite Frank & Joan also coding 857 in Hempstead; (2) the June 1950 Baltimore Yellow Pages (pp. 24–25, LOC usteledirec05085x frame 24) lists both "General Lee The" and "Park Lynn The" under Apartments at 4 Upland Road with the same telephone number (no tenants, units, leases, or renaming date); (3) the June 1952 Baltimore telephone directory (LOC usteledirec05111, frame 207, p. 388) lists "Bayard Nicholas" at 3016 N Calvrt—matching the groom’s uncommon name and city, but naming only Bayard with no proof Muriel lived or wrote there.',
       nextLookups: [
-        'Inspect Maryland State Archives marriage return in Baltimore City May 1951 N box (MSA S1772-828-1-14, loc. OR/15/31/086; fallback Baltimore County S1772-817-4-14, searchroom only) for Muriel Fischer Donovan & Bayard Nicholas, search both "General Lee" and "Park Lynn" building records plus Maryland BMS21-3 telephone reels (BCA 65–70, Jan. 1947–June 1951), and test the June 1952 3016 N. Calvert St. directory lead in contemporary notices'
+        'Inspect Maryland State Archives marriage return in Baltimore City May 1951 N box (MSA S1772-828-1-14, loc. OR/15/31/086; fallback Baltimore County S1772-817-4-14, searchroom only) for Muriel Fischer Donovan & Bayard Nicholas, check Baltimore film-exchange/theater office payrolls and Frank Donovan’s production correspondence (matching typing initials with a return address) to test 1950 Item C code 350-857-1, search both "General Lee" and "Park Lynn" building records plus Maryland BMS21-3 telephone reels (BCA 65–70, Jan. 1947–June 1951), and test the June 1952 3016 N. Calvert St. directory lead in contemporary notices'
       ],
       status: 'verified',
       tagline: 'Sister of Mara Donovan; Ridgefield resident (1962–96) & proprietor of Washington, CT’s Sugar and Spice ice cream store',
@@ -1545,6 +1545,8 @@
       ],
       sources: [
         { label: 'Library of Congress — Lead: June 1950 Baltimore Yellow Pages, pp. 24–25 (4 Upland Rd. Listed as Both "General Lee" & "Park Lynn"; No Tenants Named)', url: 'https://www.loc.gov/resource/gdcmassbookdig.usteledirec05085x/?sp=24' },
+        { label: 'U.S. Bureau of the Census / IPUMS — 1950 Alphabetical Index of Occupations & Industries (pp. ii, xvii, xxiv: Codes 350 & 857 for ED 4-1537 Item C)', url: 'https://usa.ipums.org/usa/resources/volii/Occupations1950.pdf#page=14' },
+        { label: 'U.S. Bureau of the Census / IPUMS — 1950 PUMS Technical Documentation (1984, PDF pp. 106, 130, 150: Item C Digit Order & Default Class 1 Caveat)', url: 'https://usa.ipums.org/usa/resources/codebooks/1950_PUMS_codebook.pdf#page=130' },
         { label: 'The Baltimore Sun — "Miss Donovan Married" (May 6, 1951, p. 110)', url: 'https://www.newspapers.com/image/373967238/' },
         { label: 'Library of Congress — Unresolved Lead: June 1952 Baltimore Phone Dir. p. 388 (Bayard Nicholas, 3016 N Calvrt; bride unnamed)', url: 'https://www.loc.gov/resource/gdcmassbookdig.usteledirec05111/?sp=207' },
         { label: 'Maryland State Archives Catalogue — Baltimore City Marriage Returns, May 1951 N (MSA S1772-828-1-14)', url: 'https://guide.msa.maryland.gov/pages/item.aspx?ID=S1772-828-1-14' },
@@ -2387,8 +2389,8 @@
           confidence: 'verified'
         },
         {
-          title: '1910 Manhattan Census & Nov. 1921 NYC "Perfect Foot" Press Mention (80 Edgecombe Ave.)',
-          text: 'Enumerated at age 4 at 474 West 146th St., Manhattan (ED 609, Sheet 4B, lines 73–76) with father Donovan, Frank (26, b. Massachusetts, Garage Manager—no middle initial written), mother Lottie J. (30, b. New York, Garage Bookkeeper), and widowed maternal grandmother Sarah J. O’Donnell (59). Eleven years later, Nov. 21, 1921 reports in The Evening World (p. 10) and Brooklyn Daily Times (p. 4) on Lottie Jean Donovan winning the Grand Central Palace Health Exhibit podiatry prize at 80 Edgecombe Ave. note that her husband Frank and proud unnamed 15-year-old son begged her to enter—matching Frank Robert’s June 6, 1906 birth #27333 (identification of the unnamed son remains inferential).',
+          title: '1910–1920 Manhattan Censuses & Nov. 1921 NYC "Perfect Foot" Press Mention (80 Edgecombe Ave.)',
+          text: 'Enumerated at age 4 at 474 West 146th St., Manhattan (1910 ED 609, Sheet 4B, lines 73–76) with father Donovan, Frank (26, b. Massachusetts, Garage Manager—no middle initial written), mother Lottie J. (30, b. New York, Garage Bookkeeper), and widowed maternal grandmother Sarah J. O’Donnell (59). Ten years later, the Jan. 6, 1920 Manhattan census (ED 1497, Sheet 4B, lines 57–59, dwelling 6, family 99; adjacent Sheet 4A confirms 715 West 172nd St., correcting the Soundex card’s "122nd" reading) enumerates Frank (36, MA, automobile salesman, parents Ireland), Lottie (39, NY, parents recorded NY), and son Frank Jr. (13, NY). Nearly two years later, Nov. 21, 1921 reports in The Evening World (p. 10) and Brooklyn Daily Times (p. 4) on Lottie Jean Donovan winning the Grand Central Palace Health Exhibit podiatry prize at 80 Edgecombe Ave. note that her husband Frank and proud unnamed 15-year-old son begged her to enter—matching Frank Robert’s June 6, 1906 birth #27333 (identification of the unnamed son remains inferential).',
           confidence: 'verified'
         },
         {
@@ -2474,6 +2476,15 @@
           type: 'census',
           citation: '1910 U.S. Federal Census, Manhattan, New York (474 West 146th St.)',
           notes: 'Lines 73–76 list Donovan, Frank (26, no middle initial, Garage Manager), wife Lottie J. (30, Garage Bookkeeper), son Frank (4), and mother-in-law Sarah J. O’Donnell (59).'
+        },
+        {
+          file: 'sources/frank-donovan-1884-1920-manhattan-census.jpg',
+          thumb: 'sources/thumbs/frank-donovan-1884-1920-manhattan-census.jpg',
+          title: 'Frank, Lottie & Frank Jr. Donovan (715 W. 172nd St.) — 1920 U.S. Census (Manhattan, NY)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Manhattan, New York, ED 1497, Sheet 4B, Lines 57–59 (Jan. 6, 1920, T625 Roll 1226, Internet Archive n1106)',
+          notes: 'Enumerates Frank Donovan (36, MA, automobile salesman, parents Ireland), wife Lottie (39, NY, parents recorded NY—conflicting with her 1940 death cert), and son Frank Jr. (13, NY) at dwelling 6 (715 West 172nd St. per Sheet 4A, correcting Soundex "122nd").'
         },
         {
           file: 'sources/donovan-fischer-1925-nyc-marriage-index.jpg',
@@ -2639,6 +2650,9 @@
       ],
       sources: [
         { label: 'NYC Historical Vital Records — Birth Cert #27333, Frank R. Donovan (June 6, 1906, Manhattan)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/1760534' },
+        { label: '1920 U.S. Federal Census — Manhattan ED 1497, Sheet 4B, Lines 57–59: Frank, Lottie & Frank Jr. Donovan (T625 r1226, Internet Archive)', url: 'https://archive.org/download/14thcensusofpopu1226unit/page/n1106.jpg' },
+        { label: '1920 U.S. Federal Census — Manhattan ED 1497, Sheet 4A: Street Proof "West 172nd St." for No. 715, Dwelling 6 (Internet Archive)', url: 'https://archive.org/download/14thcensusofpopu1226unit/page/n1105.jpg' },
+        { label: '1920 New York Soundex Index (M1578 r202, D515, n196) — Frank, Lottie & Frank Jr. Donovan (Street Misread "122nd" vs. 4A "172nd")', url: 'https://archive.org/download/soundex1920ny202/page/n196.jpg' },
         { label: 'The Evening World (NY) — "Perfect Foot Prize Won by Woman of 39" (Nov. 21, 1921, p. 10: Frank & Lottie Jean Donavan, unnamed 15-yr-old son)', url: 'https://www.newspapers.com/image/79079535/' },
         { label: 'The Brooklyn Daily Times — "Woman Gets Health Show Prize for Perfect Foot" (Nov. 21, 1921, p. 4: 80 Edgecombe Ave., 15-yr-old son)', url: 'https://www.newspapers.com/image/558214360/' },
         { label: 'NYC Historical Vital Records — Marriage Cert #3516, Frank Donovan & Muriel E. Fischer (Dec. 30, 1925)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/9228215' },
@@ -2712,9 +2726,9 @@
       deathPlace: 'Dawsonville, Georgia',
       branch: 'donovan',
       generation: 3,
-      chartNotes: 'Obtain the Stamford marriage application for November 15, 1947 and inspect the full May 28–29, 2003 AJC obituary columns to bridge "Joan Douglas" (1975 Ridgefield Press) and "Gwendolyn Joan Orner" (May 28, 2003 AJC p. B6 preview, Garden City, KS, birth year cut off). Preserve two age discrepancies: (1) May 29, 2003 AJC p. B6 prints age 89 vs. age 88 in the May 28 p. B5 preview and June 3, 1914 – May 24, 2003; (2) the 1950 Hempstead census (ED 30-277, Sheet 74, line 16) enters Joan age 32 (b. Kansas, "film editor," private employer code P paired with handwritten note "Works in husbands business. No salary."—in tension with NP unpaid family worker under 1950 census instructions §§179–180; occupation alone does not establish editing credit on Flight to the Sun or any specific film) vs. age 35 on June 1914 dates. Contextual lead: the 1945 Radio City Music Hall Pictorial (Columbia AV00084174, pp. 8, 12, 15) documents a 46-member Rockettes roster (36 onstage) without an individual performer list—do NOT identify any unnamed dancer by resemblance.',
+      chartNotes: 'Obtain the Stamford marriage application for November 15, 1947 and inspect the full May 28–29, 2003 AJC obituary columns to bridge "Joan Douglas" (1975 Ridgefield Press) and "Gwendolyn Joan Orner" (May 28, 2003 AJC p. B6 preview, Garden City, KS, birth year cut off). Preserve two age discrepancies: (1) May 29, 2003 AJC p. B6 prints age 89 vs. age 88 in the May 28 p. B5 preview and June 3, 1914 – May 24, 2003; (2) the 1950 Hempstead census (ED 30-277, Sheet 74, line 16) enters Joan age 32 (b. Kansas, "film editor," private employer code P paired with handwritten note "Works in husbands business. No salary."—in tension with NP unpaid family worker under 1950 census instructions §§179–180; occupation alone does not establish editing credit on Flight to the Sun or any specific film) vs. age 35 on June 1914 dates. Strong childhood candidate (1920 Garden City, KS): NARA T625 r532, Finney County, Garden City Third Ward, ED 45, Sheet 8B, lines 95–100 (Jan. 12, 1920, clarified on its dark lower edge by 1920 Kansas Soundex M1562 r87 O656 n2207—one enumeration) records married head Lillian Orner (42, Indiana) at 601 Eleventh St. with five daughters (parents both Indiana; no father named): Fortuna [uncertain] (20, KS), Frances (17, OK), Irene (14, KS), Thelma (11, KS), and "Gwendolyn" (5, KS)—fitting a June 1914 birth and the Garden City preview, but supplying no middle name, exact birth date, father, or direct bridge to adult Joan Donovan (do not infer which sister invited her to NYC in 1935). Contextual lead: the 1945 Radio City Music Hall Pictorial (Columbia AV00084174, pp. 8, 12, 15) documents a 46-member Rockettes roster (36 onstage) without an individual performer list—do NOT identify any unnamed dancer by resemblance.',
       nextLookups: [
-        'Inspect the Nov. 15, 1947 Stamford, CT marriage application (bridging Joan Douglas vs. Gwendolyn Joan Orner), the full May 28 (pp. B5–B6) and lower May 29, 2003 AJC columns, and Radio City Music Hall archival records (costumes under Hattie Rogge; rehearsals under Russell Markert, Gene Snyder, Emilia Sherman; NYPL collection *T-Vim 1993-036)'
+        'Inspect the Nov. 15, 1947 Stamford, CT marriage application (comparing parent names and bridging Joan Douglas vs. Gwendolyn Joan Orner), the Kansas Historical Society 1915 state census (Finney Co. K-87, March 1, checking Lillian and four older daughters), Boulder directories/school files ahead of 1930 Colorado rolls 230–231, a 1939 return passenger list with exact DOB, the full May 28 (pp. B5–B6) and lower May 29, 2003 AJC columns, and Radio City Music Hall archival records (NYPL *T-Vim 1993-036)'
       ],
       status: 'strong-lead',
       tagline: '1939 European cabaret dancer, Rockettes alumna & 1950 Hempstead "film editor" (Joan Donovan / Joan Douglas)',
@@ -2752,6 +2766,8 @@
         }
       ],
       sources: [
+        { label: '1920 U.S. Federal Census — Candidate Childhood Household: Garden City, Finney Co., KS, ED 45, Sheet 8B, Lines 95–100 (Lillian Orner & Gwendolyn, Age 5; T625 r532)', url: 'https://archive.org/download/14thcensusofpopu532unit/page/n69.jpg' },
+        { label: '1920 Kansas Soundex Index (M1562 r87, O656, n2207) — Lillian Orner, 601 Eleventh St., Garden City & Daughter Gwendolyn (5, KS)', url: 'https://archive.org/download/soundex1920ks087/page/n2207.jpg' },
         { label: '1950 U.S. Federal Census — Hempstead, NY (ED 30-277, Sheet 74, Lines 15–16: Frank & Joan Donovan, Ancestry / NARA)', url: 'https://www.ancestry.com/search/collections/62308/records/289223826' },
         { label: 'U.S. Census Bureau — 1950 Census Enumerator Instructions (pp. 1-475–480: §§178–189 Family Workers & Sample Lines)', url: 'https://www.census.gov/content/dam/Census/programs-surveys/decennial/technical-documentation/questionnaires/1950instructions.pdf#page=13' },
         { label: 'Columbia University Libraries — Contextual Lead: 1945 Radio City Music Hall Pictorial (AV00084174, pp. 8, 12, 15: Rockettes Context, No Roster)', url: 'https://archive.org/download/radiocitymusicha00radi/radiocitymusicha00radi.pdf#page=8' },
@@ -3101,11 +3117,12 @@
         { label: 'Bellows Falls Times (Oct. 14, 1954, p. 8) — Rockingham BCA Appraisal Reduced to $4,000: Don R. & Muriel E. Dayhoff', url: 'https://www.newspapers.com/image/656592017/' },
         { label: 'Vermont Certificate of Death (#0798, Mar. 25, 1958) & Nashua, NH Marriage Record (July 26, 1951) — Ancestry', url: 'https://www.ancestry.com/' },
         { label: 'Parker Pen Shoptalker (Aug. 1957, pp. 8–9) — Unconfirmed Lead Naming D. R. Dayhoff Jr. & R. F. Donovan (Internet Archive)', url: 'https://archive.org/download/466SheafferCatalogOfDeskSets1970s39Pages_201410/787-parker-shoptalker-1957-august_text.pdf#page=5' },
+        { label: 'Philip Hull Memoir (Jan. 2002 / 11-2001, p. 5 / PDF p. 9) — Unidentified Lead: Surname-Only "Dayhoff" in 1934 Parker Pen Marketing Staff', url: 'https://parkercollector.com/pdf/philip_hull_memories-pellizzi.pdf#page=9' },
         { label: 'A History of Walpole, New Hampshire, Vol. II (1963)', url: 'https://archive.org/' }
       ],
-      chartNotes: 'Two conflicts remain documented: (1) his mother appears as Almira M. Bordeaux (Kansas) on the 1951 marriage and Almira Mossman (Indiana) on the 1958 death return (1900 Hutchinson census gives Almira, born Kansas); (2) three Jan. 5–8, 1898 Hutchinson birth notices, the 1900 census (Jan. 1898, age 2), and 1942–1958 records strongly favor Jan. 1898 over Jan. 3, 1895 on his 1917 WWI draft card. Rockingham, VT press reports (Oct. 8, 1953 Bellows Falls Times p. 11; Sept. 11, 1954 Brattleboro Reformer p. 8; Oct. 14, 1954 Bellows Falls Times p. 8) document Don R. & Muriel E. Dayhoff’s Saxtons River purchase from Leon & Dorothy A. Parker and a 1954 District 10 assessment appeal ($3,500 -> $5,500 -> $4,000 BCA appraisal on house, barn, 166 acres, and 35-acre pasture; do not sum acreages without the deed). Note: the Aug. 1957 Parker Pen Shoptalker group portrait ("Portrait of a Winning Team," pp. 8–9) names "D. R. Dayhoff Jr." (distinguished by the Jr. suffix from Don Richard Dayhoff Sr.) alongside an "R. F. Donovan" (unconfirmed lead).',
+      chartNotes: 'Two conflicts remain documented: (1) his mother appears as Almira M. Bordeaux (Kansas) on the 1951 marriage and Almira Mossman (Indiana) on the 1958 death return (1900 Hutchinson census gives Almira, born Kansas); (2) three Jan. 5–8, 1898 Hutchinson birth notices, the 1900 census (Jan. 1898, age 2), and 1942–1958 records strongly favor Jan. 1898 over Jan. 3, 1895 on his 1917 WWI draft card. Schooling & military census notes: 1940 Hempstead (ED 30-68 Sheet 12A line 20 "Don R. Bayhoff", 1935 Stewart Manor) col. 14 appears to read C-4, whereas 1950 Harding Twp. (ED 14-62 Sheet 2 sample line 25) records C1 completed (no degree established) and negative military-service entries (items 33a–c, consistent with treating draft cards as registrations alone). Rockingham, VT press reports (Oct. 8, 1953 Bellows Falls Times p. 11; Sept. 11, 1954 Brattleboro Reformer p. 8; Oct. 14, 1954 Bellows Falls Times p. 8) document Don R. & Muriel E. Dayhoff’s Saxtons River purchase from Leon & Dorothy A. Parker and a 1954 District 10 assessment appeal ($3,500 -> $5,500 -> $4,000 BCA appraisal on house, barn, 166 acres, and 35-acre pasture; do not sum acreages without the deed). Unconfirmed Parker Pen leads: (a) Philip Hull’s retrospective memoir (Jan. 2002, p. 5 / PDF p. 9) places surname-only "Dayhoff" between Priest and Morrissey on Parker’s 1934 marketing staff without initials, city, role, or hire date (son Don Jr. was ~17 in 1934; employee remains unidentified); (b) the Aug. 1957 Parker Pen Shoptalker group portrait (pp. 8–9) names "D. R. Dayhoff Jr." alongside an "R. F. Donovan."',
       nextLookups: [
-        'Inspect Clay County, Missouri marriage license, age affidavits, and return for Don Dayhoff & Gertrude George (Feb. 7, 1916, Liberty, MO; FamilySearch Missouri Marriage collection 2060668 / Clay County Recorder) to check Don’s stated age in Feb. 1916, plus Rockingham, VT Sept. 1953 grantee index, land book, and 1954 District 10 BCA appeal papers for signatures'
+        'Inspect Clay County, Missouri marriage license, age affidavits, and return for Don Dayhoff & Gertrude George (Feb. 7, 1916, Liberty, MO; FamilySearch Missouri Marriage collection 2060668 / Clay County Recorder) plus Westport High 1915 graduation/college records (4 yrs vs. 1 yr college discrepancy), Parker Pen 1934 marketing payroll / NY sales office correspondence (Priest, Dayhoff, Morrissey, Gullett, Rhodes), and Rockingham, VT Sept. 1953 grantee index, land book, and 1954 District 10 BCA appeal papers for signatures'
       ],
     },
 
@@ -3318,11 +3335,16 @@
       generation: 4,
       status: 'verified',
       tagline: 'Born July 30, 1847 in Hesse-Darmstadt to Henry Kratz & Louisa Stein (1876 Birth Return 14364 & 1917 Death Cert D5123); wife of Louis Eckhardt & Charles Conrad Lang',
-      summary: 'Born July 30, 1847, in Hesse-Darmstadt, Germany (province recorded on her Oct. 2, 1876 Baltimore birth return #14364) to Henry Kratz and Louisa Stein, and died May 7, 1917, at 1215 Hanover Street, Baltimore (age 69 years, 9 months, 8 days; Baltimore City Death Certificate D5123, informant Charles C. Lang, and May 8, 1917 Sun death notice; buried Loudon Park Cemetery). Previously operated the 614 Light Street grocery after the August 30, 1877 death of probable first husband Louis Eckhart/Eckhardt (Permit 20475, age 33) before marrying Charles Conrad Lang on April 26, 1882 in Baltimore as widow Elizabeth Eckhard (CM206-7, folio 175), matching the 1900 census (married 18 years, 11 children born, 8 living, with stepsons William E. and George).',
+      summary: 'Born July 30, 1847, in Hesse-Darmstadt, Germany (province recorded on her Oct. 2, 1876 Baltimore birth return #14364) to Henry Kratz and Louisa Stein, and died May 7, 1917, at 1215 Hanover Street, Baltimore (age 69 years, 9 months, 8 days; Baltimore City Death Certificate D5123, informant Charles C. Lang, and May 8, 1917 Sun death notice; buried Loudon Park Cemetery). Previously married to 614 Light Street storekeeper Louis/Lewis Eckhardt (d. Aug. 30, 1877, Permit 20475), whose July 31, 1877 Baltimore will (JHB 44 p. 34, witness at 614 Light St.) left his entire estate to wife Elizabeth as sole executrix—verified by her Oct. 5, 1877 inventory oath and Dec. 2, 1878 sworn first account—before she married Charles Conrad Lang on April 26, 1882 in Baltimore as widow Elizabeth Eckhard (CM206-7, folio 175), matching the 1900 census (married 18 years, 11 children born, 8 living, with stepsons William E. and George).',
       tidbits: [
         {
           title: 'Oct. 2, 1876 Birth Return (14364, Hessen-Darmstadt) & Aug. 30, 1877 Death of Storekeeper Louis Eckhart at 614 Light St.',
           text: 'Baltimore City Return of a Birth #14364 (MSA CM1135-4, n2049; indexed CM1134-1 p. 122) documents an unnamed fourth child (male) born Oct. 2, 1876 at 614 Light St. (aligning with stepson George’s Oct. 1876 census birth) to mother "Elize Eckhardt," maiden name "Kratz," and father "Louise Eckhardt," BOTH born in Hessen-Darmstadt (no parent signature; father’s occupation difficult, possibly horse/store dealer). Ten months later, Baltimore Death Permit 20475 (Aug. 30, 1877; indexed CE42-20 p. 6 as Louis Eckart, permit reads Louis Eckhart; Reclaim file 8 n1388 / MSA guide CM1132-7) records married German-born storekeeper Louis Eckhart (33y 3m 16d, 12 yrs in Baltimore) dying of phthisis at 614 Light St. (buried Loudon Park Sept. 2; no spouse or children named). Woods’ directories trace 614 Light St. from Louis Eckhardt, grocery (1876 p. 179) to Mrs. Louis Eckhardt, grocery (1878 p. 213 & 1880 p. 241), and in 1882 (p. 267) list two consecutive widows of Louis—separating the 176 Cross St. beer-saloon Elizabeth Eckhardt from the 614 Light St. grocery widow just before her April 26, 1882 marriage to Charles C. Lang (who appears in pickling at 614 Light St. in 1883).',
+          confidence: 'verified'
+        },
+        {
+          title: '1877–1878 Baltimore Probate Records: Lewis Eckhardt’s Will, Store Inventory & Elizabeth’s Two Sworn Oaths',
+          text: 'Baltimore City Orphans’ Court register copies (none preserves Elizabeth’s personal handwriting or maiden surname) lock the estate of first husband Lewis/Louis Eckhardt: his July 31, 1877 will (JHB 44 pp. 34–35, indexed CM220-1 p. 90; witness Heinrich Staub giving 614 Light St.) bequeaths his entire estate to beloved wife Elizabeth Eckhardt as sole executrix; on Sept. 10, 1877 custodian Sylvester C. Fall swore to his Aug. 30 death (JHB 48 p. 351), and on Sept. 26 (JHB 48 p. 373) the court admitted the will, granted Elizabeth letters testamentary ($3,200 bond), and ordered creditor notices on her application. On Oct. 5, 1877 she swore in open court to the appraisers’ inventory (JHB 108 pp. 249–252, indexed C197-2 img 115) itemizing a brick house and lot east of Howard St., 16 ft north of Hamburg ($500), household goods, store stock (tobacco, mustard, scales, coffee mill, whiskey, and brandy; total $772.20), and $200 cash ($972.20 total; shop goods do not state store address). On Dec. 2, 1878 she swore to her First Account (JHB 101 pp. 379–380, indexed CM194-3 p. 43), charging $972.20 plus Henry Eckhardt’s $800 mortgage debt ($1,772.20 gross; kinship to Henry unstated), crediting $590.36 in outlays (including I. Seewald funeral $122.35 and creditor notices in The Baltimore Sun $4.89 and Der Deutsche Correspondent $4.50), and retaining net $1,181.84. Namesake exclusion: Proceedings Index CM209-5 (p. 91) mixes two Louis Eckhardt estates on one row—the June 14, 1877 administration granted to William H. Weaver (JHB 48 p. 234, $500 bond) and Weaver’s Feb. 15, 1881 litigation account (RTB 106 pp. 56–57, $223.39) predate the Aug. 30 death at 614 Light St. and belong to a separate earlier estate (even though a William H. Weaver appears among Elizabeth’s Sept. 26 securities).',
           confidence: 'verified'
         },
         {
@@ -3337,9 +3359,9 @@
         }
       ],
       dnaLinks: ['dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: '1876 Baltimore birth return #14364 (mother Elize Eckhardt née Kratz & father Louise Eckhardt, both Hessen-Darmstadt, at 614 Light St.), 1877 death permit #20475 (storekeeper Louis Eckhart at 614 Light St., probable first husband; names no spouse/children), 1876–82 Woods directories (distinguishing 614 Light grocery from 176 Cross beer saloon), 1882 marriage register CM206-7, and 1917 death cert D5123 lock her vital dates, Hessen-Darmstadt origin, and parents Henry Kratz & Louisa Stein. Note 1900 census entered July 1848 (one year later than D5123).',
+      chartNotes: '1876 Baltimore birth return #14364 (mother Elize Eckhardt née Kratz & father Louise Eckhardt, both Hessen-Darmstadt, at 614 Light St.), 1877 death permit #20475, Lewis Eckhardt’s 1877–78 Baltimore probate records (JHB 44 p. 34 will naming wife Elizabeth sole executrix with 614 Light witness; JHB 48 pp. 351/373; JHB 108 pp. 249–252 inventory oath; JHB 101 pp. 379–380 sworn account; register copies without personal handwriting, Kratz maiden name, or Lang link), 1876–82 Woods directories (distinguishing 614 Light grocery from 176 Cross beer saloon), 1882 marriage register CM206-7, and 1917 death cert D5123 lock her vital dates, Hessen-Darmstadt origin, and parents Henry Kratz & Louisa Stein. EXCLUSION: Proceedings Index CM209-5 p. 91 mixes an earlier June 14, 1877 William H. Weaver estate (JHB 48 p. 234 & RTB 106 pp. 56–57) on the same line as Elizabeth’s Sept. 1877 case—keep strictly separate. Note 1900 census entered July 1848 (one year later than D5123).',
       nextLookups: [
-        'Check Baltimore Orphans’ Court proceedings/administration indexes after Aug. 30, 1877 (MSA CM220-1, CM194-3/4, CM209-5 under Eckart/Eckhart/Eckhard/Eckhardt) for any bond or receipt signed by Elizabeth, inspect CM205-6 marriage cards for the Kratz–Eckhardt wedding, check the 1880 census at 614 Light St., and verify Loudon Park interment records for Sept. 2, 1877'
+        'Seek original signed executrix bond and inventory papers in Lewis Eckhardt’s Sept. 1877 estate packet, printed Sept. 26–Oct. 1877 creditor notices in The Baltimore Sun and Der Deutsche Correspondent, Baltimore deed resembling G.R. 679 f. 334 (east side of Howard St. 16 ft north of Hamburg, apparent no. 262), CM205-6 marriage cards for the Kratz–Eckhardt wedding, the 1880 census at 614 Light St., and Loudon Park interment records for Sept. 2, 1877'
       ],
       documents: [
         {
@@ -3354,11 +3376,29 @@
         {
           file: 'sources/elizabeth-kratz-1877-louis-eckart-death-20475.jpg',
           thumb: 'sources/thumbs/elizabeth-kratz-1877-louis-eckart-death-20475.jpg',
-          title: 'Louis Eckhart (Probable 1st Husband, Storekeeper, 614 Light St.) — Aug. 30, 1877 Death Permit (#20475)',
+          title: 'Louis Eckhart (1st Husband, Storekeeper, 614 Light St.) — Aug. 30, 1877 Death Permit (#20475)',
           year: 1877,
           type: 'vital',
           citation: 'Baltimore City Board of Health Death Certificate Permit #20475, Aug. 30, 1877 (MSA CM1132-7 / Reclaim file 8 n1388; indexed CE42-20 p. 6 as Louis Eckart)',
-          notes: 'Married German-born storekeeper Louis Eckhart (33y 3m 16d, 12 yrs in Baltimore) died of phthisis at 614 Light St., buried Loudon Park Sept. 2, 1877. Matches 614 Light St. grocery directories; names no spouse or children.'
+          notes: 'Married German-born storekeeper Louis Eckhart (33y 3m 16d, 12 yrs in Baltimore) died of phthisis at 614 Light St., buried Loudon Park Sept. 2, 1877. Matches 614 Light St. grocery directories and July 31, 1877 will; names no spouse or children.'
+        },
+        {
+          file: 'sources/elizabeth-kratz-1877-eckhardt-will.jpg',
+          thumb: 'sources/thumbs/elizabeth-kratz-1877-eckhardt-will.jpg',
+          title: 'Lewis Eckhardt Will Naming Wife Elizabeth Sole Executrix (614 Light St. Witness) — July 31, 1877',
+          year: 1877,
+          type: 'probate',
+          citation: 'Baltimore City Register of Wills, Wills JHB 44, pp. 34–35 (MSA CM219-28, image 36, dated July 31, 1877, proved Sept. 10 & admitted Sept. 26, 1877)',
+          notes: 'Register copy leaving entire estate to beloved wife Elizabeth Eckhardt as sole executrix (witness Heinrich Staub, 614 Light St.; custodian Sylvester C. Fall confirms Aug. 30, 1877 death; no Elizabeth autograph or maiden name).'
+        },
+        {
+          file: 'sources/elizabeth-kratz-1878-eckhardt-account.jpg',
+          thumb: 'sources/thumbs/elizabeth-kratz-1878-eckhardt-account.jpg',
+          title: 'Elizabeth Eckhardt Sworn First Account as Executrix of Lewis Eckhardt — Dec. 2, 1878',
+          year: 1878,
+          type: 'probate',
+          citation: 'Baltimore City Register of Wills, Administration Accounts JHB 101, p. 379 (MSA CM193-44, image 204, sworn Dec. 2, 1878; concludes p. 380, image 205)',
+          notes: 'Register copy of Elizabeth Eckhardt’s sworn executrix account ($972.20 Oct. 1877 inventory + $800 Henry Eckhardt mortgage; funeral $122.35, Baltimore Sun & Correspondent creditor notices, Howard St. lot $500, net $1,181.84 retained; no personal handwriting).'
         },
         {
           file: 'sources/elizabeth-lang-1917-death-cert.jpg',
@@ -3420,6 +3460,20 @@
         { label: 'Baltimore City Birth Index CM1134-1, p. 122 — Louise & Elise Eckhardt, A-14364 (Oct. 2, 1876)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-birth-index-1875-1941-msa-cm-1134-00001/Reclaim_The_Records_-_Baltimore_City_Birth_Index_1875-1941_-_msa_cm1134_-_00001.pdf#page=122' },
         { label: 'Baltimore City Death Permit #20475 — Louis Eckhart, Storekeeper, 614 Light St. (Aug. 30, 1877, MSA CM1132-7 / Reclaim file 8)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-1875-1921-msa-cm-1132-00001-30/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_1875-1921_-_msa_cm1132_-_00008/page/n1388.jpg' },
         { label: 'Baltimore City Death Index CE42-20, p. 6 — Louis Eckart, Permit 20475 (1877)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-index-1875-1972-msa-ce-42/Reclaim_The_Records_-_Baltimore_City_Death_Index_1875-1972_-_msa_ce42_-_00020.pdf#page=6' },
+        { label: 'Baltimore Register of Wills Index CM220-1, p. 90 — Lewis Eckhardt Will Locator (Book 44, f. 34, 1877)', url: 'https://msa.maryland.gov/megafile/msa/coagserm/cm200/cm220/000000/000001/pdf/msa_cm220_000001.pdf#page=46' },
+        { label: 'Baltimore Register of Wills, Wills JHB 44, pp. 34–35 — Lewis Eckhardt Will Naming Wife Elizabeth Sole Executrix (July 31, 1877, MSA CM219-28)', url: 'https://guide.msa.maryland.gov/pages/item.aspx?ID=CM219-28#image=36' },
+        { label: 'Baltimore Orphans’ Court Proceedings Index CM209-5, p. 91 — Mixed Index Line Separating June vs. Sept. 1877 Estates', url: 'https://msa.maryland.gov/megafile/msa/coagserm/cm200/cm209/000000/000005/pdf/msa_cm209_000005.pdf#page=47' },
+        { label: 'Baltimore Orphans’ Court JHB 48, p. 234 — EXCLUSION: June 14, 1877 William H. Weaver Letters for Earlier Louis Eckhardt (MSA CM208-29)', url: 'https://msa.maryland.gov/megafile/msa/coagserm/cm200/cm208/000000/000029/pdf/mdsa_cm208_29.pdf#page=143' },
+        { label: 'Baltimore Orphans’ Court JHB 48, p. 351 — Louis Eckhardt’s Will Proved Sept. 10, 1877 (MSA CM208-29)', url: 'https://msa.maryland.gov/megafile/msa/coagserm/cm200/cm208/000000/000029/pdf/mdsa_cm208_29.pdf#page=201' },
+        { label: 'Baltimore Orphans’ Court JHB 48, p. 373 — Letters Testamentary & Creditor Notice Order to Elizabeth Eckhardt (Sept. 26, 1877, MSA CM208-29)', url: 'https://msa.maryland.gov/megafile/msa/coagserm/cm200/cm208/000000/000029/pdf/mdsa_cm208_29.pdf#page=212' },
+        { label: 'Baltimore Register of Wills Inventory Index C197-2, Image 115 — Lewis Eckhardt Inventory Locator (Book 108, f. 249, 1877)', url: 'https://guide.msa.maryland.gov/pages/item.aspx?ID=C197-2#image=115' },
+        { label: 'Baltimore Register of Wills, Inventories JHB 108, p. 249 — Opening of Louis Eckhardt Inventory (Oct. 5, 1877, MSA CM200-42)', url: 'https://guide.msa.maryland.gov/pages/item.aspx?ID=CM200-42#image=151' },
+        { label: 'Baltimore Register of Wills, Inventories JHB 108, pp. 250–251 — Howard St. Brick House, Store Stock & $972.20 Total (Oct. 5, 1877, MSA CM200-42)', url: 'https://guide.msa.maryland.gov/pages/item.aspx?ID=CM200-42#image=152' },
+        { label: 'Baltimore Register of Wills, Inventories JHB 108, p. 252 — Elizabeth Eckhardt Swears to Inventory in Open Court (Oct. 5, 1877, MSA CM200-42)', url: 'https://guide.msa.maryland.gov/pages/item.aspx?ID=CM200-42#image=153' },
+        { label: 'Baltimore Administration Accounts Index CM194-3, p. 43 — Lewis Eckhardt Account Locator (Book 101, f. 379, 1878)', url: 'https://msa.maryland.gov/megafile/msa/coagserm/cm100/cm194/000000/000003/pdf/msa_cm194_000003.pdf#page=43' },
+        { label: 'Baltimore Administration Accounts JHB 101, p. 379 — Elizabeth Eckhardt First Account as Executrix (Dec. 2, 1878, MSA CM193-44)', url: 'https://guide.msa.maryland.gov/pages/item.aspx?ID=CM193-44#image=204' },
+        { label: 'Baltimore Administration Accounts JHB 101, p. 380 — Conclusion of Elizabeth Eckhardt’s Oath & Allowance (Dec. 2, 1878, MSA CM193-44)', url: 'https://guide.msa.maryland.gov/pages/item.aspx?ID=CM193-44#image=205' },
+        { label: 'Baltimore Administration Accounts RTB 106, pp. 56–57 — EXCLUSION: William H. Weaver Account for Separate Louis Eckhard Estate (Feb. 15, 1881, MSA CM193-49)', url: 'https://guide.msa.maryland.gov/pages/item.aspx?ID=CM193-49#image=42' },
         { label: 'Woods’ Baltimore Directory (1876, p. 179) — Louis Eckhardt, Grocery, 614 Light St.', url: 'https://archive.org/download/woodsbaltimoreci1876balt/page/n190.jpg' },
         { label: 'Woods’ Baltimore Directory (1878, p. 213) — Mrs. Louis Eckhardt, Grocery, 614 Light St.', url: 'https://archive.org/download/woodsbaltimoreci1878balt/page/n220.jpg' },
         { label: 'Woods’ Baltimore Directory (1880, p. 241) — Mrs. Louis Eckhardt, Grocery, 614 Light St.', url: 'https://archive.org/download/woodsbaltimoreci1880balt/page/n240.jpg' },
@@ -3459,7 +3513,7 @@
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: '1888 marriage register CM206-9, 1891 birth return A30769, 1900/1910 censuses, and 1927 death cert E18626 lock his life dates and marriage to Mary/Jennie Kummer. However, E18626 names his father as Frederick Koenig (Germany), conflicting with candidate parent George Koenig in 1880. Caveated 1913–14 directory leads: Polk’s Baltimore directories for 1913 (p. 1216) and 1914 (p. 1160) list "Fredk W Koenig, presser, h 29 Loudon av" (matching the 1912 p. 1205 tailor at 29 Loudon; no spouse or daughter named, and link to the earlier Payson household still needs confirmation), directly below a separate "Fredk W" (mngr / druggist at 1201 Light) and distinct from 1914 "Jeannette Mrs" / Henry (driver) at 1718 N. Port (do not equate with Jennie or the Jan. 1914 accompanist). Caveated competing-family leads (unverified): Woods’ 1884 directory (p. 621) lists tailors "Fred. W. Koenig" and "Fred. W. Koenig Jr." at 22 S. Dallas (distinct from boxmaker Wm. King at 497 Eastern Ave., p. 610). First German United Evangelical (MSA SC 2887, M1549-2 p. 174) records the Feb. 7, 1864 marriage of Friedrich König and Margaretha (surname overwritten above original; indexed Griesmer; no address/occupation), and M1549-3 p. 9 #32 records their daughter ("Töchterlein") Catharina Koenig baptized Mar. 7, 1865 (born Feb. 1[5 or 7], 1865, Baltimore; mother Marg. née Griesmer [reading]; sponsor Cath. Griesmer [reading])—same birth month as William Frederick Koenig, but a girl (do NOT equate with him, infer twins, or confirm the couple as his parents). First-pass scans of M1549 (1864–66) and Zion Lutheran M1546 (1865–early 1866) found no secure Feb. 1865 Frederick Koenig baptism, Zion M1547 K-confirmations (pp. 29–30) gave no clear 1878–81 match, and Feb. 1889 birth index CM1134-5 (pp. 232–234) yielded no secure parents for son Charles. EXCLUSION: Zion Lutheran Church (MSA SC 2600, M1546, fr. 571, ms p. 252, #14, July 18, 1888) records the marriage of "Wm. G. König" and "Jennie M. Hildebrand"—despite the striking name overlap, EXCLUDE this July 1888 entry as corroboration for the Feb. 14, 1888 Koenig–Kummer wedding (Zion fr. 571–572 & First German United M1549-2/M1550-5 have no Feb. 1888 Koenig–Kummer entry). Officiant parish lead (does NOT establish congregation membership or ceremony site): R. L. Polk directories identify 1888 officiant "Ed. Huber" as Rev. Edwd Huber of 1412 E. Fayette (1888 p. 557), pastor of German St. Matthew Evangelical Lutheran on Fayette near Central Ave. (1888 p. 1466 as "Heuber"; 1890 p. 1479 as "Huber"), pointing to MSA SC 5495 (SCM 12953 confirmations through 1882, SCM 12955 Vol. II & SCM 12956 Vol. V).',
+      chartNotes: '1888 marriage register CM206-9, 1891 birth return A30769, 1900/1910 censuses, and 1927 death cert E18626 lock his life dates and marriage to Mary/Jennie Kummer. However, E18626 names his father as Frederick Koenig (Germany), conflicting with candidate parent George Koenig in 1880. Caveated 1904 & 1913–14 directory leads: Polk’s 1904 directory lists "Fredk W Koenig, cigars, 2102 Fdk av" (p. 955, distinct from adjacent sexton at 127 N. Central and clerk Fredk Wm at 1108 Scott) and repeats him under Cigars and Tobacco, Retail (p. 1959, heading p. 1958 cross-referencing confectioners—matching 1900–01 household address 2102 Fdk av without proving transfer from Jennie or ownership; check 1902–03 trader licenses and assessments). Later, Polk’s 1913 (p. 1216) and 1914 (p. 1160) directories list "Fredk W Koenig, presser, h 29 Loudon av" (matching the 1912 p. 1205 tailor at 29 Loudon; no spouse or daughter named, and link to the earlier Payson household still needs confirmation), directly below a separate "Fredk W" (mngr / druggist at 1201 Light) and distinct from 1914 "Jeannette Mrs" / Henry (driver) at 1718 N. Port (do not equate with Jennie or the Jan. 1914 accompanist). Caveated competing-family leads (unverified): Woods’ 1884 directory (p. 621) lists tailors "Fred. W. Koenig" and "Fred. W. Koenig Jr." at 22 S. Dallas (distinct from boxmaker Wm. King at 497 Eastern Ave., p. 610). First German United Evangelical (MSA SC 2887, M1549-2 p. 174) records the Feb. 7, 1864 marriage of Friedrich König and Margaretha (surname overwritten above original; indexed Griesmer; no address/occupation), and M1549-3 p. 9 #32 records their daughter ("Töchterlein") Catharina Koenig baptized Mar. 7, 1865 (born Feb. 1[5 or 7], 1865, Baltimore; mother Marg. née Griesmer [reading]; sponsor Cath. Griesmer [reading])—same birth month as William Frederick Koenig, but a girl (do NOT equate with him, infer twins, or confirm the couple as his parents). First-pass scans of M1549 (1864–66) and Zion Lutheran M1546 (1865–early 1866) found no secure Feb. 1865 Frederick Koenig baptism, Zion M1547 K-confirmations (pp. 29–30) gave no clear 1878–81 match, and Feb. 1889 birth index CM1134-5 (pp. 232–234) yielded no secure parents for son Charles. EXCLUSION: Zion Lutheran Church (MSA SC 2600, M1546, fr. 571, ms p. 252, #14, July 18, 1888) records the marriage of "Wm. G. König" and "Jennie M. Hildebrand"—despite the striking name overlap, EXCLUDE this July 1888 entry as corroboration for the Feb. 14, 1888 Koenig–Kummer wedding (Zion fr. 571–572 & First German United M1549-2/M1550-5 have no Feb. 1888 Koenig–Kummer entry). Officiant parish lead (does NOT establish congregation membership or ceremony site): R. L. Polk directories identify 1888 officiant "Ed. Huber" as Rev. Edwd Huber of 1412 E. Fayette (1888 p. 557), pastor of German St. Matthew Evangelical Lutheran on Fayette near Central Ave. (1888 p. 1466 as "Heuber"; 1890 p. 1479 as "Huber"), pointing to MSA SC 5495 (SCM 12953 confirmations through 1882, SCM 12955 Vol. II & SCM 12956 Vol. V).',
       documents: [
         {
           file: 'sources/jennie-koenig-1891-birth-cert.jpg',
@@ -3535,6 +3589,8 @@
         { label: 'Woods’ Baltimore Directory (1884, p. 621) — Research Lead: Fred. W. Koenig & Jr., Tailors, 22 S. Dallas', url: 'https://archive.org/download/woodsbaltimoreci1884balt/page/n628.jpg' },
         { label: 'MSA SC 2887 (First German United Evangelical, M1549-2 p. 174) — Competing-Family Lead: Friedrich König & Margaretha (Feb. 7, 1864)', url: 'https://msa.maryland.gov/megafile/msa/speccol/sc2800/sc2887/000000/000003/001500/001549/pdf/mdsa_sc2887_scm1549.pdf#page=106' },
         { label: 'MSA SC 2887 (First German United Evangelical, M1549-3 p. 9 #32) — Competing-Family Lead: Catharina Koenig Baptism (Mar. 7, 1865, dau. of Friedrich & Marg. Griesmer [reading])', url: 'https://msa.maryland.gov/megafile/msa/speccol/sc2800/sc2887/000000/000003/001500/001549/pdf/mdsa_sc2887_scm1549.pdf#page=132' },
+        { label: 'R. L. Polk Baltimore Directory (1904, p. 955) — Lead: Fredk W Koenig, Cigars, 2102 Frederick Ave. (Distinct From 127 N. Central & 1108 Scott)', url: 'https://archive.org/download/rlpolkcosbaltimo1904rlpo/page/955.jpg' },
+        { label: 'R. L. Polk Baltimore Directory (1904, p. 1959) — Lead: Cigars & Tobacco Retail Listing for Fredk W Koenig, 2102 Frederick Ave.', url: 'https://archive.org/download/rlpolkcosbaltimo1904rlpo/page/1959.jpg' },
         { label: 'R. L. Polk Baltimore Directory (1913, p. 1216) — Lead: Fredk W Koenig, Presser, 29 Loudon Ave. (Separate Mngr at 1201 Light)', url: 'https://archive.org/download/baltimorecitydir1913rlpo/page/n1081.jpg' },
         { label: 'R. L. Polk Baltimore Directory (1914, p. 1160) — Lead: Fredk W Koenig, Presser, 29 Loudon Ave. (Separate 1201 Light & 1718 N. Port Households)', url: 'https://archive.org/download/baltimorecitydir1914rlpo/page/n1025.jpg' },
         { label: '1880, 1900 & 1910 Baltimore Federal Censuses — Koenig Households', url: 'https://www.ancestry.com/' },
@@ -3573,7 +3629,7 @@
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
-      chartNotes: '1888 marriage register CM206-9, 1891 birth return A30769, 1927 death cert E20392, and 1927 Sun notice verify maiden name Kummer, exact dates (Jan. 24, 1870 – Mar. 19, 1927), and informant-reported parents August Kummer & Johanna Koch; reconcile Germany (1891/1927 vitals) vs. Maryland (census) via Kummer arrival records. EXCLUSION: Zion Lutheran Church (MSA SC 2600, M1546, fr. 571, ms p. 252, #14, July 18, 1888) records the marriage of "Wm. G. König" and "Jennie M. Hildebrand"—EXCLUDE as corroboration for the Feb. 14, 1888 Koenig–Kummer wedding. Officiant parish lead (does NOT establish congregation membership or ceremony site): R. L. Polk directories (1888 pp. 557 & 1466; 1890 p. 1479) identify 1888 wedding officiant Ed. Huber as pastor of German St. Matthew Evangelical Lutheran on Fayette near Central Ave., pointing to MSA SC 5495 (SCM 12955 Vol. II & SCM 12956 Vol. V).',
+      chartNotes: '1888 marriage register CM206-9, 1891 birth return A30769, 1927 death cert E20392, and 1927 Sun notice verify maiden name Kummer, exact dates (Jan. 24, 1870 – Mar. 19, 1927), and informant-reported parents August Kummer & Johanna Koch; reconcile Germany (1891/1927 vitals) vs. Maryland (census) via Kummer arrival records. Caveated 1901 business-directory leads: R. L. Polk’s 1901 directory lists "Jennie M. Koenig, 2102 Fdk av" under "Confectioners and Fruiterers Retail" (p. 1781, heading p. 1779; distinct from Elizab Koenig at 1821 Federal), matching the 1900 household address and alphabetical p. 840 (which calls her trade cigars while Fredk W is a tailor; does not establish exact stock, ownership, duration, or any handover before Fredk W appears in cigars at 2102 Fdk av in 1904). EXCLUSION: Zion Lutheran Church (MSA SC 2600, M1546, fr. 571, ms p. 252, #14, July 18, 1888) records the marriage of "Wm. G. König" and "Jennie M. Hildebrand"—EXCLUDE as corroboration for the Feb. 14, 1888 Koenig–Kummer wedding. Officiant parish lead (does NOT establish congregation membership or ceremony site): R. L. Polk directories (1888 pp. 557 & 1466; 1890 p. 1479) identify 1888 wedding officiant Ed. Huber as pastor of German St. Matthew Evangelical Lutheran on Fayette near Central Ave., pointing to MSA SC 5495 (SCM 12955 Vol. II & SCM 12956 Vol. V).',
       documents: [
         {
           file: 'sources/jennie-koenig-1891-birth-cert.jpg',
@@ -3638,11 +3694,13 @@
         { label: 'R. L. Polk Baltimore Directory (1888, p. 1466) — Officiant Lead: German St. Matthew Evang. Lutheran & Rev. E. Heuber', url: 'https://archive.org/download/rlpolkcosbaltimo1888rlpo/page/1466.jpg' },
         { label: 'R. L. Polk Baltimore Directory (1890, p. 1479) — Officiant Lead: German St. Matthew Evang. Lutheran & Rev. E. Huber (MSA SC 5495)', url: 'https://archive.org/download/rlpolkcosbaltimo1890rlpo/page/1479.jpg' },
         { label: 'MSA SC 2600 (Zion Lutheran M1546, fr. 571, p. 252 #14) — EXCLUSION: Wm. G. König & Jennie M. Hildebrand (July 18, 1888 — NOT Koenig–Kummer)', url: 'https://msa.maryland.gov/megafile/msa/speccolm/m1000/m1500/m1546/pdf/m1546.pdf#page=571' },
+        { label: 'R. L. Polk Baltimore Directory (1901, p. 1779) — Heading Lead: Confectioners and Fruiterers Retail (Governs p. 1781 Entry)', url: 'https://archive.org/download/rlpolkcosbaltimo1901rlpo/page/1779.jpg' },
+        { label: 'R. L. Polk Baltimore Directory (1901, p. 1781) — Lead: Jennie M. Koenig, 2102 Frederick Ave., Retail Confectioners & Fruiterers (vs. p. 840 Cigars)', url: 'https://archive.org/download/rlpolkcosbaltimo1901rlpo/page/1781.jpg' },
         { label: '1900 & 1910 Baltimore Federal Censuses — William F. Koenig', url: 'https://www.ancestry.com/' }
       ],
       nextLookups: [
         'Inspect German St. Matthew Evangelical Lutheran Church registers at Maryland State Archives (MSA SC 5495: SCM 12955 Vol. II for Feb. 14, 1888 marriage; SCM 12956 Vol. V for baptisms — congregation membership unconfirmed)',
-        'Check Baltimore passenger arrivals and 1880 census for August Kummer and Johanna Koch to confirm Mary Jenny Kummer’s German birthplace'
+        'Check 1902–03 Baltimore trader licenses and local assessments for 2102 Frederick Ave., plus Baltimore passenger arrivals and 1880 census for August Kummer and Johanna Koch to confirm Mary Jenny Kummer’s German birthplace'
       ],
     },
     {
@@ -3669,13 +3727,13 @@
           confidence: 'conflict'
         },
         {
-          title: 'Nov. 1921 NYC Health Exhibit Press Connects Frank & Lottie Jean at 80 Edgecombe Ave.',
-          text: 'The Evening World (NY, Nov. 21, 1921, p. 10, "Perfect Foot Prize Won by Woman of 39") and Brooklyn Daily Times (Nov. 21, 1921, p. 4) place Frank and Lottie Jean Donovan [printed Donavan in the World] at 80 Edgecombe Ave., Manhattan—married 16 years with a 15-year-old son (converging with Jan. 1905 marriage #1491 and June 1906 birth #27333)—after husband and son persuaded Lottie to enter the Grand Central Palace podiatry contest. This residence convergence substantially strengthens the 1922–23 Trow directory link to Frank Donovan ("Battery Booster") at 80 Edgecombe Ave. (without transferring to the unconfirmed 1940 Yonkers lodger).',
+          title: '1920 Manhattan Census (715 W. 172nd St.), 1921–22 Battery Booster Sales Co. (RTN) & Nov. 1921 Press',
+          text: 'The Jan. 6, 1920 Manhattan census (ED 1497, Sheet 4B, lines 57–59, dwelling 6, family 99; adjacent Sheet 4A establishes 715 West 172nd St., correcting the Soundex M1578 r202 n196 reading "122nd") enumerates Frank Donovan (36, Massachusetts, automobile salesman, parents born Ireland), wife Lottie (39, NY, both parents recorded NY), and son Frank Jr. (13, NY). By 1921–22, R. L. Polk’s Trow New York Copartnership and Corporation Directory (Vol. 67, for year July 1, 1921, p. 170; key p. n7 defining RTN as trade name registered in the County Clerk’s Office) lists "Battery Booster Sales Co (RTN) (Frank Donovan) 80 Edgecombe av"—predating the 1922–23 listing and directly matching the Nov. 21, 1921 Evening World (p. 10) and Brooklyn Daily Times (p. 4) reports placing Frank and Lottie Jean Donovan [Donavan] at 80 Edgecombe Ave. (married 16 years with a 15-year-old son; no middle initial or filing date in Trow—seek the actual county assumed-name certificate, and do not extend to the unconfirmed 1940 Yonkers lodger).',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['journey-munster', 'dna-munster'],
-      chartNotes: '1905 NYC marriage #1491 (signed Frank Timothy Donovan, naming parents Thomas Donovan & Margaret Kennedy) and 1906/1940 NYC vitals lock his full name and parentage. Nov. 21, 1921 Evening World / Brooklyn Daily Times reports confirm the family at 80 Edgecombe Ave. (married 16 yrs, son 15), reinforcing the 1922–23 Trow directory Battery Booster match (do not extend to the unconfirmed 1940 Yonkers lodger). Retain conflict status until Hampden County MA birth records resolve Springfield ~1880–81 (1905/1906 vitals) vs. Wilbraham July 6, 1884 (1910 census/prior lead).',
+      chartNotes: '1905 NYC marriage #1491 (signed Frank Timothy Donovan, naming parents Thomas Donovan & Margaret Kennedy), 1906/1940 NYC vitals, 1920 Manhattan census (715 W. 172nd St. per Sheet 4A, correcting Soundex "122nd"), and 1921–22 Trow Copartnership Directory (Battery Booster Sales Co. RTN, 80 Edgecombe Ave., matching Nov. 21, 1921 press) lock his name, parentage, and Manhattan auto/battery trade (do not extend to the unconfirmed 1940 Yonkers lodger). Unresolved 1917 directory lead: Trow’s 1917 Manhattan directory (p. 655, col. 1) lists multiple Frank Donovans—a salesman at 563 W. 169th, a chauffeur at 445 W. 28th, and salesman Frank J.—none securely assignable to the 1906 chauffeur or 1920 automobile salesman. Retain conflict status until Hampden County MA birth records resolve Springfield ~1880–81 (1905/1906 vitals) vs. Wilbraham July 6, 1884 (1910/1920 censuses).',
       documents: [
         {
           file: 'sources/donovan-odonnell-1905-nyc-marriage.jpg',
@@ -3723,6 +3781,24 @@
           notes: 'Lines 73–76 list Donovan, Frank (26, no middle initial, Garage Manager), wife Lottie J. (30, Garage Bookkeeper), son Frank (4), and mother-in-law Sarah J. O’Donnell (59).'
         },
         {
+          file: 'sources/frank-donovan-1884-1920-manhattan-census.jpg',
+          thumb: 'sources/thumbs/frank-donovan-1884-1920-manhattan-census.jpg',
+          title: 'Frank, Lottie & Frank Jr. Donovan (715 W. 172nd St.) — 1920 U.S. Census (Manhattan, NY)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Manhattan, New York, ED 1497, Sheet 4B, Lines 57–59 (Jan. 6, 1920, T625 Roll 1226, Internet Archive n1106)',
+          notes: 'Enumerates Frank Donovan (36, MA, automobile salesman, parents Ireland), wife Lottie (39, NY, parents recorded NY), and son Frank Jr. (13, NY) at dwelling 6 (715 West 172nd St. per Sheet 4A, correcting Soundex "122nd").'
+        },
+        {
+          file: 'sources/frank-donovan-1884-1921-battery-booster-dir.jpg',
+          thumb: 'sources/thumbs/frank-donovan-1884-1921-battery-booster-dir.jpg',
+          title: 'Battery Booster Sales Co. (RTN, Frank Donovan, 80 Edgecombe Ave.) — 1921–22 Trow Copartnership Directory (p. 170)',
+          year: 1921,
+          type: 'vital',
+          citation: 'R. L. Polk & Co., Trow New York Copartnership and Corporation Directory, Manhattan & Bronx, Vol. 67 (1921–22), p. 170, col. 2 (Internet Archive n167)',
+          notes: 'Lists "Battery Booster Sales Co (RTN) (Frank Donovan) 80 Edgecombe av" ("Battery" carried by ditto; publisher key defines RTN as registered in County Clerk’s Office; matches Nov. 1921 press address; no middle initial or filing date).'
+        },
+        {
           file: 'sources/lotti-odonnell-1940-eagle-obit.jpg',
           thumb: 'sources/thumbs/lotti-odonnell-1940-eagle-obit.jpg',
           title: 'Lottie J. Donovan Death Notice (Names Husband Francis T.) — Feb. 21, 1940 Brooklyn Eagle',
@@ -3735,12 +3811,18 @@
       sources: [
         { label: 'NYC Historical Vital Records — Marriage Cert #1491, Frank Timothy Donovan & Lottie Jean O’Donnell (Jan. 10, 1905)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/8353531' },
         { label: 'NYC Historical Vital Records — Birth Cert #27333, Frank R. Donovan (June 6, 1906)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/1760534' },
+        { label: 'Trow’s New York General Directory (1917, p. 655) — Unresolved Candidates: Multiple Frank Donovans in Manhattan (Internet Archive)', url: 'https://archive.org/download/trowsgeneraldire1917trow/page/n634.jpg' },
+        { label: '1920 U.S. Federal Census — Manhattan ED 1497, Sheet 4B, Lines 57–59: Frank, Lottie & Frank Jr. Donovan (T625 r1226, Internet Archive)', url: 'https://archive.org/download/14thcensusofpopu1226unit/page/n1106.jpg' },
+        { label: '1920 U.S. Federal Census — Manhattan ED 1497, Sheet 4A: Street Proof "West 172nd St." for No. 715, Dwelling 6 (Internet Archive)', url: 'https://archive.org/download/14thcensusofpopu1226unit/page/n1105.jpg' },
+        { label: '1920 New York Soundex Index (M1578 r202, D515, n196) — Frank, Lottie & Frank Jr. Donovan (Street Misread "122nd" vs. 4A "172nd")', url: 'https://archive.org/download/soundex1920ny202/page/n196.jpg' },
+        { label: 'R. L. Polk Trow Copartnership & Corporation Directory (Vol. 67, 1921–22, p. 170) — Battery Booster Sales Co. (RTN), Frank Donovan, 80 Edgecombe Ave.', url: 'https://archive.org/download/newyorkcopartern0067vari/page/n167.jpg' },
+        { label: 'R. L. Polk Trow Copartnership Directory (Vol. 67, 1921–22, Title & RTN Key) — Publisher Key Defining RTN (County Clerk Registration)', url: 'https://archive.org/download/newyorkcopartern0067vari/page/n7.jpg' },
+        { label: 'R. L. Polk Trow Copartnership Directory (Vol. 67, 1921–22, Title Leaf) — Edition Date July 1, 1921 (Not Business Start Date)', url: 'https://archive.org/download/newyorkcopartern0067vari/page/n6.jpg' },
         { label: 'The Evening World (NY) — "Perfect Foot Prize Won by Woman of 39" (Nov. 21, 1921, p. 10: Frank & Lottie Jean Donavan, 80 Edgecombe Ave.)', url: 'https://www.newspapers.com/image/79079535/' },
         { label: 'The Brooklyn Daily Times — "Woman Gets Health Show Prize for Perfect Foot" (Nov. 21, 1921, p. 4: 80 Edgecombe Ave.)', url: 'https://www.newspapers.com/image/558214360/' },
         { label: 'NYC Historical Vital Records — Death Cert #1850, Lottie J. Donovan (Feb. 20, 1940)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/6836749' },
         { label: 'Brooklyn Eagle — Lottie J. Donovan Death Notice (Feb. 21, 1940, p. 11)', url: 'https://www.newspapers.com/image/685900319/' },
-        { label: '1910 U.S. Federal Census — Manhattan, NY (West 146th St.)', url: 'https://www.ancestry.com/' },
-        { label: 'Massachusetts Vital Records — Wilbraham / Springfield Birth Lead', url: 'https://www.ancestry.com/' }
+        { label: '1910 Manhattan Census & Massachusetts Wilbraham/Springfield Birth Lead (Ancestry)', url: 'https://www.ancestry.com/' }
       ],
       nextLookups: [
         'Check Hampden County (Springfield & Wilbraham, MA) birth registers for 1880–1884 under parents Thomas Donovan & Margaret Kennedy to resolve the 1880–81 vs. July 6, 1884 age discrepancy',
@@ -3780,9 +3862,9 @@
         }
       ],
       dnaLinks: ['journey-munster', 'dna-munster', 'dna-england'],
-      chartNotes: 'Original NYC vital certificates (#1491, #27333, #3516, #1850) lock Lottie Jean O’Donnell, parents Robert O’Donnell & Sarah Jane McCartney, Jan. 10, 1905 marriage, Feb. 20, 1940 death, and Green-Wood burial. Retained conflict status because March 5, 1880 (supported by all four NYC primary records) contradicts both an earlier secondary Sept. 1876 / Margaret Charlotte claim and the age 39 printed in Nov. 1921 Evening World / Buffalo Courier health-show articles.',
+      chartNotes: 'Original NYC vital certificates (#1491, #27333, #3516, #1850) lock Lottie Jean O’Donnell, parents Robert O’Donnell & Sarah Jane McCartney, Jan. 10, 1905 marriage, Feb. 20, 1940 death, and Green-Wood burial. The newly located Jan. 6, 1920 Manhattan census (ED 1497, Sheet 4B, lines 57–59; 715 W. 172nd St. per Sheet 4A, correcting Soundex "122nd") records Lottie age 39 (aligning with her March 5, 1880 birth before her 40th birthday!) but enters both parents as born in New York—conflicting with father Robert O’Donnell’s Ireland birthplace on her 1940 death certificate. Retained conflict status because March 5, 1880 contradicts an earlier secondary Sept. 1876 / Margaret Charlotte claim and the age 39 printed in Nov. 1921 health-show articles.',
       nextLookups: [
-        'Inspect 1920 & 1925 Manhattan census schedules at 80 Edgecombe Ave. and seek an original press print for the Nov. 25, 1921 Buffalo Courier portrait under both Donovan and Donavan'
+        'Inspect the 1925 New York State census at 80 Edgecombe Ave. and seek an original press print for the Nov. 25, 1921 Buffalo Courier portrait under both Donovan and Donavan'
       ],
       documents: [
         {
@@ -3840,6 +3922,15 @@
           notes: 'Lines 73–76 list Donovan, Frank (26, no middle initial, Garage Manager), wife Lottie J. (30, Garage Bookkeeper), son Frank (4), and mother-in-law Sarah J. O’Donnell (59).'
         },
         {
+          file: 'sources/frank-donovan-1884-1920-manhattan-census.jpg',
+          thumb: 'sources/thumbs/frank-donovan-1884-1920-manhattan-census.jpg',
+          title: 'Frank, Lottie & Frank Jr. Donovan (715 W. 172nd St.) — 1920 U.S. Census (Manhattan, NY)',
+          year: 1920,
+          type: 'census',
+          citation: '1920 U.S. Federal Census, Manhattan, New York, ED 1497, Sheet 4B, Lines 57–59 (Jan. 6, 1920, T625 Roll 1226, Internet Archive n1106)',
+          notes: 'Enumerates Frank Donovan (36, MA, automobile salesman), wife Lottie (39, NY—aligning with Mar. 5, 1880 birth; both parents recorded NY, conflicting with 1940 death cert giving Ireland for father), and son Frank Jr. (13, NY) at 715 W. 172nd St. (per Sheet 4A).'
+        },
+        {
           file: 'sources/lotti-odonnell-1921-evening-world-perfect-foot.jpg',
           thumb: 'sources/thumbs/lotti-odonnell-1921-evening-world-perfect-foot.jpg',
           title: '"Perfect Foot Prize Won by Woman of 39" (Direct Quote, Lottie Jean Donovan) — Nov. 21, 1921 Evening World',
@@ -3870,6 +3961,9 @@
       sources: [
         { label: 'NYC Historical Vital Records — Death Cert #1850, Lottie J. Donovan (Feb. 20, 1940, Bronx)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/6836749' },
         { label: 'NYC Historical Vital Records — Marriage Cert #1491, Frank Timothy Donovan & Lottie Jean O’Donnell (Jan. 10, 1905)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/8353531' },
+        { label: '1920 U.S. Federal Census — Manhattan ED 1497, Sheet 4B, Lines 57–59: Frank, Lottie & Frank Jr. Donovan (T625 r1226, Internet Archive)', url: 'https://archive.org/download/14thcensusofpopu1226unit/page/n1106.jpg' },
+        { label: '1920 U.S. Federal Census — Manhattan ED 1497, Sheet 4A: Street Proof "West 172nd St." for No. 715, Dwelling 6 (Internet Archive)', url: 'https://archive.org/download/14thcensusofpopu1226unit/page/n1105.jpg' },
+        { label: '1920 New York Soundex Index (M1578 r202, D515, n196) — Frank, Lottie & Frank Jr. Donovan (Street Misread "122nd" vs. 4A "172nd")', url: 'https://archive.org/download/soundex1920ny202/page/n196.jpg' },
         { label: 'Brooklyn Eagle — Lottie Jeane Donovan Health Show Prize (Nov. 20, 1921, p. 5; variant "Jeane" & "80 Edgemere")', url: 'https://www.newspapers.com/image/686784627/' },
         { label: 'The Brooklyn Daily Times — "Woman Gets Health Show Prize for Perfect Foot" (Nov. 21, 1921, p. 4)', url: 'https://www.newspapers.com/image/558214360/' },
         { label: 'The Evening World (NY) — "Perfect Foot Prize Won by Woman of 39" (Nov. 21, 1921, p. 10)', url: 'https://www.newspapers.com/image/79079535/' },
@@ -3915,9 +4009,9 @@
         }
       ],
       dnaLinks: ['dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: 'Brooklyn marriage #2949 (1907), Brooklyn birth #14183 (1909), Manhattan marriage #3516 (1925), 1910–1940 censuses, PA death cert #070409-65, and his parents’ 1882 Manhattan marriage #13634 lock his NYC birth (Apr. 23, 1886) and parental origins (father Austria; mother Baltimore, Maryland). Unconfirmed 1915 lead: The Brooklyn Citizen (Feb. 19, 1915, p. 3, corroborated by Brooklyn Eagle p. 11) lists "Matthias J. Fischer" speaking on "Deplorable Effect of War" at a Bedford/Central YMCA public-speaking dinner at the University Club—no speech text, occupation, or residence supplied; do not assign identity or personal views from the title alone. Officiant-minister leads (neither spouse named; do not transfer printed surname spelling or assume church membership): The Evangelist (Jan. 2, 1902, p. 30) names 1907 officiant Rev. A. H. Rennie of Glenmore Ave. Presbyterian and his monthly sheet Pleasant Hours, and Upington’s 1907 Brooklyn directory (p. 806) prints "Rev. Arthur Rennier, 496 Lincoln Ave." (matching Rennie’s address on cert #2949; keep distinct from bride’s 458 Linwood St.).',
+      chartNotes: 'Brooklyn marriage #2949 (1907), Brooklyn birth #14183 (1909), Manhattan marriage #3516 (1925), 1910–1940 censuses, PA death cert #070409-65, and his parents’ 1882 Manhattan marriage #13634 lock his NYC birth (Apr. 23, 1886) and parental origins (father Austria; mother Baltimore, Maryland). Note on the Apr. 9, 1930 East Orange census (ED 7-371, Sheet 8B, lines 75–79, 481 Springdale Ave., "$22,000" home): his surname is written "Fisher," age 42 (one year below Apr. 23, 1886), and parental birthplaces name Austria’s capital city (col. 19, see scan) for the father and "New York" for the mother—conflicting with Baltimore, MD on his parents’ 1882 marriage #13634 (do not assign a capital-city Austrian baptism or resolve the maternal discrepancy from this census entry; 1900 NY Soundex T1062 r213 F260 samples yielded no secure family match). Unconfirmed 1915 lead: The Brooklyn Citizen (Feb. 19, 1915, p. 3, corroborated by Brooklyn Eagle p. 11) lists "Matthias J. Fischer" speaking on "Deplorable Effect of War" at a Bedford/Central YMCA public-speaking dinner at the University Club—no speech text, occupation, or residence supplied; do not assign identity or personal views from the title alone. Officiant-minister leads (neither spouse named; do not transfer printed surname spelling or assume church membership): The Evangelist (Jan. 2, 1902, p. 30) names 1907 officiant Rev. A. H. Rennie of Glenmore Ave. Presbyterian and his monthly sheet Pleasant Hours, and Upington’s 1907 Brooklyn directory (p. 806) prints "Rev. Arthur Rennier, 496 Lincoln Ave." (matching Rennie’s address on cert #2949; keep distinct from bride’s 458 Linwood St.).',
       nextLookups: [
-        'Inspect Corn Exchange Bank Trust Co. board minutes around May 14–21, 1929 and Jan. 16, 1935 (plus sworn banking reports) to resolve his Secretary & Treasurer term sequence alongside 1928–42 directory "assistant cashier" listings',
+        'Inspect Corn Exchange Bank Trust Co. board minutes around May 14–21, 1929 and Jan. 16, 1935 (plus signed banking reports rather than ads) to resolve his Secretary & Treasurer term sequence alongside 1928–42 directory "assistant cashier" listings, and seek a church baptism or marriage confirming mother Louise Draeger’s birthplace',
         'Obtain New Jersey Marriage Return Vol. 12, p. 508 (June 7, 1921, Laura Merwin), check April–May 1907 Glenmore Ave. Presbyterian records / Pleasant Hours (Rev. A. H. Rennie), and inspect Kautz YMCA branch records (Y.GNY.1, Y.GNY.24, Y.GNY.48) before assigning the Feb. 18, 1915 speech lead'
       ],
       documents: [
@@ -4012,6 +4106,15 @@
           notes: 'Full-page Corn Exchange Bank officer roster naming Robert F. Crowell and Mathias J. Fischer as the bank’s two Assistant Cashiers under President Walter E. Frew (no attendance or authorship implied).'
         },
         {
+          file: 'sources/mathias-fischer-1930-east-orange-census.jpg',
+          thumb: 'sources/thumbs/mathias-fischer-1930-east-orange-census.jpg',
+          title: 'Mathias J. Fisher [Fischer] (Bank Executive, 481 Springdale Ave.) — 1930 U.S. Census (East Orange, NJ)',
+          year: 1930,
+          type: 'census',
+          citation: '1930 U.S. Federal Census, East Orange Ward 1, Essex County, NJ, ED 7-371, Sheet 8B, Lines 75–79 (Apr. 9, 1930, T626 Roll 1329, Internet Archive n220)',
+          notes: 'Enumerates Mathias J. Fisher (42, bank executive, $22,000 home; father Austria’s capital city [col. 19, see scan]; mother New York—conflicting with 1882 marriage Baltimore, Md.), wife Laura (41, CT), sons Robert M. (7) & Richard (3 6/12), and servant Freda Mohr.'
+        },
+        {
           file: 'sources/mathias-fischer-1965-pa-death-cert.jpg',
           thumb: 'sources/thumbs/mathias-fischer-1965-pa-death-cert.jpg',
           title: 'Mathias J. Fischer — 1965 PA Certificate of Death',
@@ -4038,6 +4141,7 @@
         { label: 'Marist Archives (PRC 3.1.2.25) — 1926 Poughkeepsie Regatta Program Back Cover (p. 28): Corn Exchange Bank Officers Naming Mathias J. Fischer', url: 'https://exhibits.archives.marist.edu/files/original/1b7c88f0186a94a962b277ce0a46482a7e1f4244.pdf#page=28' },
         { label: 'FRASER — The Commercial & Financial Chronicle (May 25, 1929, p. 3454): Corn Exchange Bank Trust Co. Officers Listing Mathias J. Fischer, Sec. & Treas.', url: 'https://fraser.stlouisfed.org/docs/publications/cfc/cfc_19290525.pdf#page=64' },
         { label: 'Staten Island Advance — Corn Exchange Bank Trust Co. Officer Roster (June 13, 1929, p. 3)', url: 'https://www.newspapers.com/image/1349806779/' },
+        { label: '1930 U.S. Federal Census — East Orange Ward 1, Essex Co., NJ (481 Springdale Ave., ED 7-371, Sheet 8B, Lines 75–79: Mathias J. Fisher, T626 r1329)', url: 'https://archive.org/download/newjerseycensus00reel1329/page/n220.jpg' },
         { label: 'Brooklyn Times Union — "M. J. Fischer Promoted" Secretary & Treasurer (Jan. 16, 1935, p. 11)', url: 'https://www.newspapers.com/image/577528917/' },
         { label: 'FRASER — The Commercial & Financial Chronicle (Jan. 19, 1935, p. 418): Corn Exchange Bank Trust Co. Announces Mathias J. Fischer Sec. & Treas.', url: 'https://fraser.stlouisfed.org/docs/publications/cfc/cfc_19350119.pdf#page=70' },
         { label: '1940 U.S. Federal Census — East Orange, Essex Co., NJ (481 Springdale Ave., ED 7-83, Sheet 9A, NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/nj/essex-county/ed/7-83/m-t0627-02331-00142.jpg' },
@@ -4045,8 +4149,7 @@
         { label: 'The Tribune (Scranton, PA) — "M. J. Fischer Dies After Illness" Naming Laura Merwin (July 31, 1965, p. 1)', url: 'https://www.newspapers.com/image/527389139/' },
         { label: 'The Times-Union (Albany, NY) — Mathias J. Fischer Obituary (Aug. 1, 1965, p. B-6)', url: 'https://www.newspapers.com/image/1400960709/' },
         { label: 'The Brooklyn Citizen — Unconfirmed Lead: YMCA Dinner Speaker Matthias J. Fischer (Feb. 19, 1915, p. 3)', url: 'https://www.newspapers.com/image/542493938/' },
-        { label: 'Pennsylvania Certificate of Death #070409-65 — Mathias J. Fischer (July 30, 1965)', url: 'https://www.ancestry.com/' },
-        { label: '1910 Brooklyn, 1918 WWI Draft & 1920 Bloomfield Censuses', url: 'https://www.ancestry.com/' },
+        { label: 'Pennsylvania Death Cert #070409-65 (July 30, 1965) & 1910/1920 Censuses + 1918 WWI Draft (Ancestry)', url: 'https://www.ancestry.com/' },
         { label: 'A History of Walpole, New Hampshire, Vol. II (1963)', url: 'https://archive.org/' }
       ]
     },
@@ -4072,6 +4175,11 @@
           confidence: 'verified'
         },
         {
+          title: 'June 11, 1900 Brooklyn Census (295 Arlington Ave.) With Widowed Mother Sophia Haas',
+          text: 'The 1900 Brooklyn census (Ward 26, ED 468, Sheet 18B, lines 82–85, June 11, 1900, house number 295 Arlington Ave. carried from line 79; located via Soundex T1062 r288 H200 n3770) enumerates widowed English-born dressmaker Sophia Haas (38, 3 children born / 3 living) with Emily (21, "Type Writer"), Ella (11, at school 9 months), and Louis (7, at school 9 months)—all three children listing father born New York and mother born England (no paternal given name). Line 84 enters Ella’s birth as Dec. 29, 1888, one day later than contemporary Brooklyn Birth Certificate #12803 (Dec. 28, 1888; prefer Dec. 28).',
+          confidence: 'verified'
+        },
+        {
           title: 'March 4, 1919 Death Confirmed in NYT & NJ Death Index',
           text: 'The March 6, 1919 New York Times death notice (p. 11) and March 1919 New Jersey Death Index confirm Ella A., wife of Mathias J. Fischer, died March 4, 1919 at home (63 Essex Av., Orange, NJ) in her 31st year, with services March 6 at Weatherhead’s Funeral Parlor, East Orange; neither record specifies a medical cause of death.',
           confidence: 'verified'
@@ -4085,7 +4193,7 @@
       dnaLinks: ['dna-nw-germany', 'dna-bavaria-austria'],
       chartNotes: 'The death index and obituary support the date and place. Neither supplies a medical cause. Unconfirmed Brooklyn leads (not yet verified as Ella Amelia Haas): (1) Jan. 10, 1901 Brooklyn Citizen (p. 10) lists an "Ella Haas" in Trinity Church (East New York) Sunday School’s "Japanese Fan Drill" at Penn-Fulton Hall (plausible age ~12 & locality, but no age, parents, or address); (2) Dec. 2, 1905 Brooklyn Times Union (p. 7) lists an "Ella Haas" on the reception committee of Warren Council, Daughters of Liberty at Arion Hall alongside arrangements chair "Mrs. S. MacLouchlan" (closely resembling 1907 marriage witness Sophie MacLauchlan of 58 Doscher St.) and inside guard "Mrs. Haas"—identity remains provisional. Officiant-minister leads (neither spouse named; do not assume church membership or transfer printed spelling): The Evangelist (Jan. 2, 1902, p. 30) identifies 1907 officiant Rev. A. H. Rennie of Glenmore Ave. Presbyterian and his monthly sheet Pleasant Hours, and Upington’s 1907 Brooklyn directory (p. 806) prints "Rev. Arthur Rennier, 496 Lincoln Ave." (matching cert #2949’s address block; keep 496 Lincoln distinct from bride’s 458 Linwood St.).',
       nextLookups: [
-        'Check Glenmore Ave. Presbyterian marriage/membership registers and April–May 1907 issues of Pleasant Hours (Rev. A. H. Rennie), plus Trinity Church (East New York) Sunday School rolls (c. 1901) and Warren Council, Daughters of Liberty minutes (Dec. 1905) before assigning those Brooklyn leads'
+        'Compare siblings Emily and Louis Haas’s Brooklyn birth returns against the parents named on Ella’s 1907 marriage certificate (#2949), and check Glenmore Ave. Presbyterian marriage/membership registers and April–May 1907 issues of Pleasant Hours (Rev. A. H. Rennie), plus Trinity Church (East New York) Sunday School rolls (c. 1901) and Warren Council, Daughters of Liberty minutes (Dec. 1905) before assigning those Brooklyn leads'
       ],
       documents: [
         {
@@ -4096,6 +4204,15 @@
           type: 'birth',
           citation: 'Brooklyn Dept. of Health Certificate of Birth #12803, Dec. 28, 1888 (NYC Historical Vital Records)',
           notes: 'Original Form B birth return confirming Dec. 28, 1888 birth in Brooklyn Ward 19 (225 Lynch St.) to Brooklyn-born traveling agent Louis Haas (30) and England-born Sophie Galant (27).'
+        },
+        {
+          file: 'sources/ella-haas-1900-brooklyn-census.jpg',
+          thumb: 'sources/thumbs/ella-haas-1900-brooklyn-census.jpg',
+          title: 'Sophia, Emily, Ella (11) & Louis Haas (295 Arlington Ave.) — 1900 U.S. Census (Brooklyn, NY)',
+          year: 1900,
+          type: 'census',
+          citation: '1900 U.S. Federal Census, Brooklyn Ward 26, Kings County, NY, ED 468, Sheet 18B, Lines 82–85 (June 11, 1900, T623 Roll 1064, Internet Archive n785)',
+          notes: 'Enumerates Ella Haas (11, at school 9 mos; birth written Dec. 29, 1888—one day later than contemporary Birth Return #12803, prefer Dec. 28) with widowed English-born dressmaker mother Sophia Haas (38) and siblings Emily (21) & Louis (7) at 295 Arlington Ave.'
         },
         {
           file: 'sources/fischer-haas-1907-nyc-marriage.jpg',
@@ -4172,6 +4289,8 @@
       ],
       sources: [
         { label: 'NYC Historical Vital Records — Birth Cert #12803, Ella Haas (Dec. 28, 1888, Brooklyn)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/314747' },
+        { label: '1900 U.S. Federal Census — Brooklyn Ward 26, ED 468, Sheet 18B, Lines 82–85: Sophia, Emily, Ella & Louis Haas, 295 Arlington Ave. (T623 r1064)', url: 'https://archive.org/download/12thcensusofpopu1064unit/page/n785.jpg' },
+        { label: '1900 New York Soundex Index (T1062 r288, H200, n3770) — Sophia, Emily, Ella & Louis Haas, Brooklyn (Derivative Card)', url: 'https://archive.org/download/soundex1900ny288/page/n3770.jpg' },
         { label: 'NYC Historical Vital Records — Marriage Cert #2949, Matthias J. Fischer & Ella A. Haas (Apr. 2, 1907)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/8143410' },
         { label: 'The Evangelist (Jan. 2, 1902, p. 30) — Officiant Lead: Rev. A. H. Rennie & Glenmore Ave. Presbyterian Monthly "Pleasant Hours"', url: 'https://archive.org/download/sim_evangelist-and-religious-review_1902-01-02_73_1/page/30.jpg' },
         { label: 'Upington’s Brooklyn Directory (1907, p. 806) — Officiant Lead: Rev. Arthur Rennier [Rennie], 496 Lincoln Ave.', url: 'https://archive.org/download/brooklynnewyorkc1907geor/page/806.jpg' },
@@ -4179,8 +4298,7 @@
         { label: 'New York Times Death Notice — Ella A. (Haas) Fischer (Mar. 6, 1919, p. 11)', url: 'https://www.newspapers.com/image/20480242/?article=51b6df37-8523-4567-a10d-662414a6deb8' },
         { label: 'The Brooklyn Citizen — Unconfirmed Lead: Trinity Church "Japanese Fete" Listing Ella Haas (Jan. 10, 1901, p. 10)', url: 'https://www.newspapers.com/image/541903556/' },
         { label: 'Brooklyn Times Union — Unconfirmed Lead: Warren Council, Daughters of Liberty Listing Ella Haas & Mrs. S. MacLouchlan (Dec. 2, 1905, p. 7)', url: 'https://www.newspapers.com/image/542509206/' },
-        { label: 'New Jersey Death Index — Ella A. Fischer (Mar. 1919, Orange, NJ)', url: 'https://www.ancestry.com/' },
-        { label: '1910 Brooklyn Census & 1918 Orange, NJ WWI Draft Card', url: 'https://www.ancestry.com/' },
+        { label: 'New Jersey Death Index (Mar. 1919) & 1910 Brooklyn Census + 1918 Orange WWI Draft Card (Ancestry)', url: 'https://www.ancestry.com/' },
         { label: 'A History of Walpole, New Hampshire, Vol. II (1963)', url: 'https://archive.org/' }
       ]
     },
@@ -8318,6 +8436,72 @@
         'Lang sales entry: "Charles G. Lang, Glen Arm, sold 10 head" (reported alongside Oldfields Farm at Galena 16, Monocacy Farms at Frederick 12, and Edward N. Derr of Union Bridge 12)',
         'Unrelated illustration: Left-column snow photograph depicts G. Ray Bryson’s Knickerbocker at Country Life Farm, Bel Air — another owner',
         'Evidentiary caveat: Annual transfer summary only; do not equate these 10 head sold with the eight Percherons advertised in September 1940'
+      ].join('\n')
+    },
+    'elizabeth-kratz-1877-eckhardt-will.jpg': {
+      sourceUrl: 'https://guide.msa.maryland.gov/pages/item.aspx?ID=CM219-28#image=36',
+      transcript: [
+        '### BALTIMORE CITY WILLS • JHB 44, PAGES 34–35 (JULY 31, 1877)',
+        'Source: Baltimore City Register of Wills, Wills JHB 44, pp. 34–35 (MSA CM219-28, image 36; indexed CM220-1 p. 90)',
+        'Testator and bequest: Lewis Eckhardt of Baltimore City bequeaths all estate (real, personal, and mixed) to beloved wife Elizabeth Eckhardt and appoints her sole executrix; executed by testator’s mark July 31, 1877',
+        'Subscribing witnesses: Heinrich Staub (614 Light Street), William J. Krebs (Heath St. No. 2), and S. C. Fall (478 Light St.)',
+        'Custodian oath and probate: On Sept. 10, 1877 Sylvester C. Fall swore he received the will from the testator and that Lewis Eckhardt died Aug. 30, 1877; witnesses swore Sept. 10; Orphans’ Court admitted the will Sept. 26, 1877',
+        'Evidentiary caveat: Register clerk’s copy with testator’s recorded mark; supplies no autograph or maiden surname for Elizabeth'
+      ].join('\n')
+    },
+    'elizabeth-kratz-1878-eckhardt-account.jpg': {
+      sourceUrl: 'https://guide.msa.maryland.gov/pages/item.aspx?ID=CM193-44#image=204',
+      transcript: [
+        '### BALTIMORE ADMINISTRATION ACCOUNTS • JHB 101, PAGE 379 (DEC. 2, 1878)',
+        'Source: Baltimore City Register of Wills, Administration Accounts JHB 101, p. 379 (MSA CM193-44, image 204; oath concludes p. 380, image 205; indexed CM194-3 p. 43)',
+        'Accountant and estate: First Account of Elizabeth Eckhardt, Executrix of the Will of Lewis Eckhardt deceased',
+        'Charges ($1,772.20): Oct. 5, 1877 personal estate inventory ($972.20) plus mortgage debt of Henry Eckhardt ($800.00; kinship unstated)',
+        'Disbursements ($590.36): Funeral expenses I. Seewald ($122.35), creditor notices in Baltimore Sun ($4.89) and Correspondent ($4.50), appraisement ($9.45), sundry claims, 5% commission ($88.61), and register fees ($12.31)',
+        'Surplus retained ($1,181.84): Personal chattels ($272.20), lot and improvements east side of Howard St. 16 ft north of Hamburg ($500.00), and Henry Eckhardt mortgage ($800.00) less $390.36 cash advanced; sworn Dec. 2, 1878 (register copy, no personal handwriting)'
+      ].join('\n')
+    },
+    'ella-haas-1900-brooklyn-census.jpg': {
+      sourceUrl: 'https://archive.org/download/12thcensusofpopu1064unit/page/n785.jpg',
+      transcript: [
+        '### BROOKLYN WARD 26 • 1900 CENSUS (ED 468, SHEET 18B)',
+        'Source: 1900 U.S. Federal Census, Kings County (Brooklyn Ward 26), NY, ED 468, Sheet 18B, Lines 82–85, June 11, 1900 (T623 Roll 1064, n785)',
+        'Address: 295 Arlington Avenue (carried forward from line 79; confirmed against Soundex T1062 r288 H200 n3770)',
+        'Head: Sophia Haas, 38, widowed, b. Aug. 1861 England (immig. 1865, parents Germany), dressmaker, 3 children born / 3 living',
+        'Children: Emily (21, b. Apr. 1879 NY, "Type Writer"); Ella (11, b. written Dec. 29, 1888 NY, at school 9 mos); Louis (7, b. May 1893 NY, at school 9 mos) — all listing father NY, mother England',
+        'Evidentiary caveat: Line 84 enters Dec. 29, 1888, one day later than contemporary Brooklyn Birth Return #12803 (prefer Dec. 28); no paternal given name or family autograph'
+      ].join('\n')
+    },
+    'mathias-fischer-1930-east-orange-census.jpg': {
+      sourceUrl: 'https://archive.org/download/newjerseycensus00reel1329/page/n220.jpg',
+      transcript: [
+        '### EAST ORANGE, NJ • 1930 CENSUS (ED 7-371, SHEET 8B)',
+        'Source: 1930 U.S. Federal Census, East Orange Ward 1, Essex County, NJ, ED 7-371, Sheet 8B, Lines 75–79, April 9, 1930 (T626 Roll 1329, n220)',
+        'Address and dwelling: 481 Springdale Avenue, Dwelling 159, Family 186, owner-occupied home valued at $22,000',
+        'Head: Mathias J. Fisher [Fischer], 42 (first married at 21), Executive, Bank; birthplace New York, father Austria’s capital city (col. 19, see scan), mother New York',
+        'Household: Wife Laura (41, b. Connecticut), son Robert M. (7, NJ), son Richard (3 6/12, NJ), and servant Freda Mohr (62, Germany)',
+        'Evidentiary caveat: Age 42 is one year below Apr. 23, 1886 birth; mother’s New York entry conflicts with Baltimore, Md. on 1882 marriage #13634; names no parents, bank, or office'
+      ].join('\n')
+    },
+    'frank-donovan-1884-1920-manhattan-census.jpg': {
+      sourceUrl: 'https://archive.org/download/14thcensusofpopu1226unit/page/n1106.jpg',
+      transcript: [
+        '### MANHATTAN • 1920 CENSUS (ED 1497, SHEET 4B)',
+        'Source: 1920 U.S. Federal Census, New York County (Manhattan Ward 23), NY, ED 1497, Sheet 4B, Lines 57–59, January 6, 1920 (T625 Roll 1226, n1106)',
+        'Address and dwelling: 715 West 172nd Street (street confirmed on adjacent Sheet 4A, n1105, correcting Soundex M1578 r202 n196 "122nd"), Dwelling 6, Family 99, rented',
+        'Head: Frank Donovan, 36, married, b. Massachusetts (both parents b. Ireland), Salesman, Automobile',
+        'Wife and son: Lottie Donovan (39, b. New York, both parents recorded b. New York); Frank Jr. (13, b. New York, father Massachusetts, mother New York)',
+        'Evidentiary caveat: Enumerator’s schedule without middle names or maiden name; Lottie’s father’s New York entry conflicts with Ireland on her 1940 death certificate #1850'
+      ].join('\n')
+    },
+    'frank-donovan-1884-1921-battery-booster-dir.jpg': {
+      sourceUrl: 'https://archive.org/download/newyorkcopartern0067vari/page/n167.jpg',
+      transcript: [
+        '### TROW NEW YORK COPARTNERSHIP DIRECTORY • 1921–22, PAGE 170',
+        'Publication: R. L. Polk & Co., Trow New York Copartnership and Corporation Directory, Manhattan & Bronx, Vol. 67 (for year July 1, 1921), printed p. 170, col. 2 (Internet Archive n167)',
+        'Verbatim entry (public domain): "Battery Booster Sales Co (RTN) (Frank Donovan) 80 Edgecombe av" ("Battery" carried down by ditto mark)',
+        'Publisher key (p. n7): RTN denotes a trade name registered in the County Clerk’s Office (distinct from TN)',
+        'Corroboration: Predates the 1922–23 directory listing and matches the Nov. 21, 1921 press residence of Frank & Lottie Jean Donovan at 80 Edgecombe Ave.',
+        'Evidentiary caveat: Contemporary business listing only; gives no middle initial, business start date, or filing date (seek actual County Clerk certificate)'
       ].join('\n')
     }
   };
