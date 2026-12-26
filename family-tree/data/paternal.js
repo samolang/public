@@ -3075,7 +3075,7 @@
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany', 'dna-bavaria-austria'],
-      chartNotes: '1888 marriage register CM206-9, 1891 birth return A30769, 1900/1910 censuses, and 1927 death cert E18626 lock his life dates and marriage to Mary/Jennie Kummer. However, E18626 names his father as Frederick Koenig (Germany), conflicting with candidate parent George Koenig in 1880. Caveated competing-family leads (unverified): Woods’ 1884 directory (p. 621) lists tailors "Fred. W. Koenig" and "Fred. W. Koenig Jr." at 22 S. Dallas (distinct from boxmaker Wm. King at 497 Eastern Ave., p. 610). First German United Evangelical (MSA SC 2887, M1549-2 p. 174) records the Feb. 7, 1864 marriage of Friedrich König and Margaretha (surname overwritten above original; indexed Griesmer; no address/occupation), and M1549-3 p. 9 #32 records their daughter ("Töchterlein") Catharina Koenig baptized Mar. 7, 1865 (born Feb. 1[5 or 7], 1865, Baltimore; mother Marg. née Griesmer [reading]; sponsor Cath. Griesmer [reading])—same birth month as William Frederick Koenig, but a girl (do NOT equate with him, infer twins, or confirm the couple as his parents). First-pass scans of M1549 (1864–66) and Zion Lutheran M1546 (1865–early 1866) found no secure Feb. 1865 Frederick Koenig baptism, and Feb. 1889 birth index CM1134-5 (pp. 232–234) yielded no secure parents for son Charles. Officiant parish lead (does NOT establish congregation membership or ceremony site): R. L. Polk directories identify 1888 officiant "Ed. Huber" as Rev. Edwd Huber of 1412 E. Fayette (1888 p. 557), pastor of German St. Matthew Evangelical Lutheran on Fayette near Central Ave. (1888 p. 1466 as "Heuber"; 1890 p. 1479 as "Huber"), pointing to MSA SC 5495 (SCM 12955 Vol. II & SCM 12956 Vol. V).',
+      chartNotes: '1888 marriage register CM206-9, 1891 birth return A30769, 1900/1910 censuses, and 1927 death cert E18626 lock his life dates and marriage to Mary/Jennie Kummer. However, E18626 names his father as Frederick Koenig (Germany), conflicting with candidate parent George Koenig in 1880. Caveated competing-family leads (unverified): Woods’ 1884 directory (p. 621) lists tailors "Fred. W. Koenig" and "Fred. W. Koenig Jr." at 22 S. Dallas (distinct from boxmaker Wm. King at 497 Eastern Ave., p. 610). First German United Evangelical (MSA SC 2887, M1549-2 p. 174) records the Feb. 7, 1864 marriage of Friedrich König and Margaretha (surname overwritten above original; indexed Griesmer; no address/occupation), and M1549-3 p. 9 #32 records their daughter ("Töchterlein") Catharina Koenig baptized Mar. 7, 1865 (born Feb. 1[5 or 7], 1865, Baltimore; mother Marg. née Griesmer [reading]; sponsor Cath. Griesmer [reading])—same birth month as William Frederick Koenig, but a girl (do NOT equate with him, infer twins, or confirm the couple as his parents). First-pass scans of M1549 (1864–66) and Zion Lutheran M1546 (1865–early 1866) found no secure Feb. 1865 Frederick Koenig baptism, Zion M1547 K-confirmations (pp. 29–30) gave no clear 1878–81 match, and Feb. 1889 birth index CM1134-5 (pp. 232–234) yielded no secure parents for son Charles. EXCLUSION: Zion Lutheran Church (MSA SC 2600, M1546, fr. 571, ms p. 252, #14, July 18, 1888) records the marriage of "Wm. G. König" and "Jennie M. Hildebrand"—despite the striking name overlap, EXCLUDE this July 1888 entry as corroboration for the Feb. 14, 1888 Koenig–Kummer wedding (Zion fr. 571–572 & First German United M1549-2/M1550-5 have no Feb. 1888 Koenig–Kummer entry). Officiant parish lead (does NOT establish congregation membership or ceremony site): R. L. Polk directories identify 1888 officiant "Ed. Huber" as Rev. Edwd Huber of 1412 E. Fayette (1888 p. 557), pastor of German St. Matthew Evangelical Lutheran on Fayette near Central Ave. (1888 p. 1466 as "Heuber"; 1890 p. 1479 as "Huber"), pointing to MSA SC 5495 (SCM 12953 confirmations through 1882, SCM 12955 Vol. II & SCM 12956 Vol. V).',
       documents: [
         {
           file: 'sources/jennie-koenig-1891-birth-cert.jpg',
@@ -3147,6 +3147,7 @@
         { label: 'R. L. Polk Baltimore Directory (1888, p. 557) — Officiant Lead: Rev. Edwd Huber, 1412 E. Fayette (neither spouse named)', url: 'https://archive.org/download/rlpolkcosbaltimo1888rlpo/page/557.jpg' },
         { label: 'R. L. Polk Baltimore Directory (1888, p. 1466) — Officiant Lead: German St. Matthew Evang. Lutheran & Rev. E. Heuber', url: 'https://archive.org/download/rlpolkcosbaltimo1888rlpo/page/1466.jpg' },
         { label: 'R. L. Polk Baltimore Directory (1890, p. 1479) — Officiant Lead: German St. Matthew Evang. Lutheran & Rev. E. Huber (MSA SC 5495)', url: 'https://archive.org/download/rlpolkcosbaltimo1890rlpo/page/1479.jpg' },
+        { label: 'MSA SC 2600 (Zion Lutheran M1546, fr. 571, p. 252 #14) — EXCLUSION: Wm. G. König & Jennie M. Hildebrand (July 18, 1888 — NOT Koenig–Kummer)', url: 'https://msa.maryland.gov/megafile/msa/speccolm/m1000/m1500/m1546/pdf/m1546.pdf#page=571' },
         { label: 'Woods’ Baltimore Directory (1884, p. 621) — Research Lead: Fred. W. Koenig & Jr., Tailors, 22 S. Dallas', url: 'https://archive.org/download/woodsbaltimoreci1884balt/page/n628.jpg' },
         { label: 'MSA SC 2887 (First German United Evangelical, M1549-2 p. 174) — Competing-Family Lead: Friedrich König & Margaretha (Feb. 7, 1864)', url: 'https://msa.maryland.gov/megafile/msa/speccol/sc2800/sc2887/000000/000003/001500/001549/pdf/mdsa_sc2887_scm1549.pdf#page=106' },
         { label: 'MSA SC 2887 (First German United Evangelical, M1549-3 p. 9 #32) — Competing-Family Lead: Catharina Koenig Baptism (Mar. 7, 1865, dau. of Friedrich & Marg. Griesmer [reading])', url: 'https://msa.maryland.gov/megafile/msa/speccol/sc2800/sc2887/000000/000003/001500/001549/pdf/mdsa_sc2887_scm1549.pdf#page=132' },
@@ -3186,7 +3187,7 @@
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
-      chartNotes: '1888 marriage register CM206-9, 1891 birth return A30769, 1927 death cert E20392, and 1927 Sun notice verify maiden name Kummer, exact dates (Jan. 24, 1870 – Mar. 19, 1927), and informant-reported parents August Kummer & Johanna Koch; reconcile Germany (1891/1927 vitals) vs. Maryland (census) via Kummer arrival records. Officiant parish lead (does NOT establish congregation membership or ceremony site): R. L. Polk directories (1888 pp. 557 & 1466; 1890 p. 1479) identify 1888 wedding officiant Ed. Huber as pastor of German St. Matthew Evangelical Lutheran on Fayette near Central Ave., pointing to MSA SC 5495 (SCM 12955 Vol. II & SCM 12956 Vol. V).',
+      chartNotes: '1888 marriage register CM206-9, 1891 birth return A30769, 1927 death cert E20392, and 1927 Sun notice verify maiden name Kummer, exact dates (Jan. 24, 1870 – Mar. 19, 1927), and informant-reported parents August Kummer & Johanna Koch; reconcile Germany (1891/1927 vitals) vs. Maryland (census) via Kummer arrival records. EXCLUSION: Zion Lutheran Church (MSA SC 2600, M1546, fr. 571, ms p. 252, #14, July 18, 1888) records the marriage of "Wm. G. König" and "Jennie M. Hildebrand"—EXCLUDE as corroboration for the Feb. 14, 1888 Koenig–Kummer wedding. Officiant parish lead (does NOT establish congregation membership or ceremony site): R. L. Polk directories (1888 pp. 557 & 1466; 1890 p. 1479) identify 1888 wedding officiant Ed. Huber as pastor of German St. Matthew Evangelical Lutheran on Fayette near Central Ave., pointing to MSA SC 5495 (SCM 12955 Vol. II & SCM 12956 Vol. V).',
       documents: [
         {
           file: 'sources/jennie-koenig-1891-birth-cert.jpg',
@@ -3250,6 +3251,7 @@
         { label: 'R. L. Polk Baltimore Directory (1888, p. 557) — Officiant Lead: Rev. Edwd Huber, 1412 E. Fayette (neither spouse named)', url: 'https://archive.org/download/rlpolkcosbaltimo1888rlpo/page/557.jpg' },
         { label: 'R. L. Polk Baltimore Directory (1888, p. 1466) — Officiant Lead: German St. Matthew Evang. Lutheran & Rev. E. Heuber', url: 'https://archive.org/download/rlpolkcosbaltimo1888rlpo/page/1466.jpg' },
         { label: 'R. L. Polk Baltimore Directory (1890, p. 1479) — Officiant Lead: German St. Matthew Evang. Lutheran & Rev. E. Huber (MSA SC 5495)', url: 'https://archive.org/download/rlpolkcosbaltimo1890rlpo/page/1479.jpg' },
+        { label: 'MSA SC 2600 (Zion Lutheran M1546, fr. 571, p. 252 #14) — EXCLUSION: Wm. G. König & Jennie M. Hildebrand (July 18, 1888 — NOT Koenig–Kummer)', url: 'https://msa.maryland.gov/megafile/msa/speccolm/m1000/m1500/m1546/pdf/m1546.pdf#page=571' },
         { label: '1900 & 1910 Baltimore Federal Censuses — William F. Koenig', url: 'https://www.ancestry.com/' }
       ],
       nextLookups: [
@@ -3810,14 +3812,19 @@
           confidence: 'verified'
         },
         {
+          title: 'Sept. 7, 1881 Der Deutsche Correspondent Todesanzeige (29 N. Caroline St.)',
+          text: 'Baltimore’s Der Deutsche Correspondent (Sept. 7, 1881, p. 2, col. 3) published a collective family Todesanzeige from "Die trauernden Hinterbliebenen" announcing that "unser treuer Gatte und Vater Georg König" passed away peacefully Monday morning at 7:30 ("½8 Uhr," Sept. 5, 1881), with the funeral Wednesday at 10 a.m. from the mourning household at 29 North Caroline St. (matching his 1880–81 directory dwelling, whereas Permit 51001 lists 27 N. Caroline as place of death and the 1880 census / 1882 widow directory give 25 N. Caroline). Probable widow Margaret and children are unnamed, no individual author is identified, and the link to tailor William Frederick Koenig remains provisional.',
+          confidence: 'verified'
+        },
+        {
           title: '1880 Baltimore Census Match vs. 1927 Father-Name Conflict',
           text: 'Enumerates George Koenig (Württemberg) and wife Margaret (Bavaria) raising 16-year-old cooper William Koenig at 25 N. Caroline St. However, William Frederick Koenig’s 1927 death certificate (E18626, informant Charles Koenig) names his father as "Frederick Koenig"—keeping the parental link provisional until a baptismal record is checked.',
           confidence: 'conflict'
         }
       ],
-      chartNotes: '1879 Woods Directory (p. 987) documents the King/Koenig cooper variant at 31 N. Caroline St., and Baltimore Death Permit 51001 records cooper Geo. Koenig dying Sept. 5, 1881 at 27 N. Caroline. Additional Baltimore directory leads (unproven continuity): Woods’ 1868 (p. 289) lists oak cooper George King at 31 N. Caroline (preceding the 1870 Koenig listing), and 1880 (p. 441) lists George King, oak cooper at 31 N. Caroline, box factory Caroline near Thames, dwelling 29 N. Caroline (vs. 25 N. Caroline on the 1880 census). Exclusion note: an 1867 Baltimore passenger entry for Prussian cooper Georg Koenig (age 35 on ship Carl, bound for Cincinnati) conflicts with Permit 51001’s age/40-year Baltimore stay. Retain candidate-parent status pending baptismal verification.',
+      chartNotes: '1879 Woods Directory (p. 987) documents the King/Koenig cooper variant at 31 N. Caroline St., Baltimore Death Permit 51001 records cooper Geo. Koenig dying Sept. 5, 1881 at 27 N. Caroline, and the Sept. 7, 1881 Der Deutsche Correspondent Todesanzeige announces his funeral from 29 N. Caroline St. Additional Baltimore directory leads (unproven continuity): Woods’ 1868 (p. 289) lists oak cooper George King at 31 N. Caroline (preceding the 1870 Koenig listing), and 1880 (p. 441) lists George King, oak cooper at 31 N. Caroline, box factory Caroline near Thames, dwelling 29 N. Caroline (vs. 25 N. Caroline on the 1880 census). Exclusion notes: (1) an 1867 Baltimore passenger entry for Prussian cooper Georg Koenig (age 35 on ship Carl, bound for Cincinnati) conflicts with Permit 51001’s age/40-year Baltimore stay; (2) Baltimore Death Permit 86848 (Sept. 28, 1885, indexed CE42-46 p. 34 as "Margaret King") is 10-year-old child "Maggie King" at 497 East[ern] Av. (Dr. R. W. Mansfield, Baltimore Cemetery—parents unnamed; neither kinship nor shared lot proved, and MUST NOT be used to date widow Margaret’s death). Retain candidate-parent status pending baptismal verification.',
       nextLookups: [
-        'Compare Baltimore naturalization docket entries (MSA CM1329-1, docket 1 folios 76 & 95 for George Konig/King) and Zion Lutheran (M1546/M1547) ~1850 marriages & ~1865 baptisms before confirming parentage'
+        'Check Baltimore Cemetery lot records for Sept. 7, 1881 (Geo. Koenig) and Sept. 29, 1885 (child Maggie King), compare Baltimore naturalization dockets (MSA CM1329-1, docket 1 ff. 76 & 95), and check non-Zion church registers (Zion M1546 fr. 489–501 & M1547 K-confirmations checked with no secure pair)'
       ],
       documents: [
         {
@@ -3837,6 +3844,15 @@
           type: 'census',
           citation: '1880 U.S. Federal Census, Baltimore, Maryland (25 N. Caroline St.)',
           notes: 'Enumerates Württemberg-born George Koenig (b. c. 1823) and Bavarian-born Margaret with 16-year-old cooper son William Koenig.'
+        },
+        {
+          file: 'sources/george-koenig-1881-correspondent-todesanzeige.jpg',
+          thumb: 'sources/thumbs/george-koenig-1881-correspondent-todesanzeige.jpg',
+          title: 'Georg König Todesanzeige (29 N. Caroline St.) — Sept. 7, 1881 Der Deutsche Correspondent (p. 2)',
+          year: 1881,
+          type: 'newspaper',
+          citation: 'Der Deutsche Correspondent (Baltimore), Wednesday, Sept. 7, 1881, p. 2, col. 3 (Library of Congress Chronicling America, sn83045081, frame 0333)',
+          notes: 'Collective German family death notice ("unser treuer Gatte und Vater Georg König," Monday 7:30 a.m., funeral Wednesday 10 a.m. from 29 N. Caroline St.); probable widow Margaret unnamed, no individual author, link to tailor provisional.'
         }
       ],
       sources: [
@@ -3844,7 +3860,9 @@
         { label: 'Woods’ Baltimore Business Directory (1879, p. 987) — King George & Koenig George, Coopers, 31 N. Caroline', url: 'https://archive.org/download/woodsbaltimoreci1879balt/page/n1000.jpg' },
         { label: 'Woods’ Baltimore Directory (1880, p. 441) — Lead: George King, Cooper (31 N. Caroline) & Box Factory (Caroline nr. Thames, dw 29 N. Caroline)', url: 'https://archive.org/download/woodsbaltimoreci1880balt/page/n438.jpg' },
         { label: 'Baltimore City Death Certificate Permit 51001 — Geo. Koenig, Cooper (Sept. 5, 1881, MSA CM1132-16)', url: 'https://msa.maryland.gov/megafile/msa/coagserm/cm1100/cm1132/000000/000016/pdf/msa_cm1132_000016.pdf#page=2503' },
+        { label: 'Der Deutsche Correspondent (Baltimore, Sept. 7, 1881, p. 2, col. 3) — Georg König Todesanzeige (Library of Congress)', url: 'https://www.loc.gov/resource/sn83045081/1881-09-07/ed-1/?sp=2' },
         { label: 'Woods’ Baltimore Directory (1882, p. 494) — Margaret King, widow of Geo., 25 N. Caroline', url: 'https://archive.org/download/woodsbaltimoreci1882balt/page/n495.jpg' },
+        { label: 'Baltimore City Death Permit 86848 — Comparison Lead: Maggie King, Age 10, 497 East Av. (Sept. 28, 1885, MSA CM1132-27 / Reclaim file 28; parents unnamed)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-1875-1921-msa-cm-1132-00001-30/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_1875-1921_-_msa_cm1132_-_00028/page/n2564.jpg' },
         { label: '1880 U.S. Federal Census — Baltimore, MD (25 N. Caroline St.)', url: 'https://www.ancestry.com/' }
       ]
     },
@@ -3862,14 +3880,14 @@
       summary: 'Born circa 1832 in Bavaria, Germany; enumerated in the 1880 Baltimore Federal Census at 25 N. Caroline St. with Württemberg-born husband George Koenig (b. c. 1823) and 16-year-old Maryland-born son William Koenig (Cooper). Classified Strong Lead pending direct marriage-record confirmation.',
       tidbits: [
         {
-          title: 'Bavarian Root in 1880 Baltimore Census',
-          text: 'Her Bavarian birth alongside husband George Koenig\'s Württemberg origin adds a compelling southern German anchor on the Koenig branch behind Jennie Koenig Lang.',
+          title: 'Bavarian Root in 1880 Baltimore Census & 1881 Georg König Todesanzeige',
+          text: 'Her Bavarian birth alongside husband George Koenig’s Württemberg origin adds a compelling southern German anchor on the Koenig branch behind Jennie Koenig Lang. She is the probable (unnamed) widow in the Sept. 7, 1881 Der Deutsche Correspondent Todesanzeige announcing the funeral of "unser treuer Gatte und Vater Georg König" from 29 North Caroline St. (signed collectively "Die trauernden Hinterbliebenen").',
           confidence: 'strong-lead'
         }
       ],
-      chartNotes: 'Strong-lead Gen 5 mother of William Frederick Koenig via 1880 Baltimore Census; maiden surname awaits marriage/church record. Caveated 1883–1892 Baltimore directory leads (kinship and address continuity unproven): Woods’ 1883 (p. 562), 1884 (p. 609), and 1885 (p. 747) list "Margaret King, widow of George" at 497 Eastern Ave. (distinct from the widow of Fred. at 205 E. Lombard), sharing 497 Eastern Ave. in 1884 (p. 610) with boxmaker Wm. King; Polk’s 1892 directory (p. 689) lists "Mrs. Margaret" and sawyer "Valentine King" at 1500 Thames (echoing the 1882 25 N. Caroline pair without stating widowhood or family relationship).',
+      chartNotes: 'Strong-lead Gen 5 mother of William Frederick Koenig via 1880 Baltimore Census; maiden surname awaits marriage/church record. CRITICAL EXCLUSION: Baltimore death index MSA CE42-46 (p. 34, ms p. 288) lists "Margaret King" dying Sept. 28, 1885 under Permit 86848, which on the actual death return (CM1132-27 / Reclaim file 28 n2564) is 10-year-old child "Maggie King" at 497 East[ern] Av. (diphtheria, Dr. R. W. Mansfield, Baltimore Cemetery; parents unnamed)—MUST NOT be used to date widow Margaret King’s death (separate 1886 returns for a May child and an Aug. 4 81-year-old PA-born woman are also excluded). Caveated 1883–1892 Baltimore directory leads (kinship and address continuity unproven): Woods’ 1883 (p. 562), 1884 (p. 609), and 1885 (p. 747) list "Margaret King, widow of George" at 497 Eastern Ave. (distinct from the widow of Fred. at 205 E. Lombard), sharing 497 Eastern Ave. in 1884 (p. 610) with boxmaker Wm. King; Polk’s 1892 directory (p. 689) lists "Mrs. Margaret" and sawyer "Valentine King" at 1500 Thames (echoing the 1882 25 N. Caroline pair without stating widowhood or family relationship).',
       nextLookups: [
-        'Search Baltimore death indices (CE42-46/47) for Margaret King/Koenig after 1885/1892 and verify any link between 497 Eastern Ave. (1883–85) and 1500 Thames (1892)'
+        'Compare youngest children in the 1880 Koenig household against 10-year-old Maggie King (Sept. 28, 1885, 497 East Av.), inspect Baltimore Cemetery lot records for Sept. 7, 1881 & Sept. 29, 1885, and search post-1885/1892 Baltimore death indices for adult widow Margaret King/Koenig'
       ],
       documents: [
         {
@@ -3883,7 +3901,10 @@
         }
       ],
       sources: [
+        { label: 'Der Deutsche Correspondent (Baltimore, Sept. 7, 1881, p. 2, col. 3) — Georg König Todesanzeige (probable widow unnamed)', url: 'https://www.loc.gov/resource/sn83045081/1881-09-07/ed-1/?sp=2' },
         { label: 'Woods’ Baltimore Directory (1883 p. 562, 1884 p. 609 & 1885 p. 747) — Leads: Margaret King (widow of Geo.) & Wm. King (boxmaker, 1884 p. 610), 497 Eastern Ave.', url: 'https://archive.org/download/woodsbaltimoreci1884balt/page/n616.jpg' },
+        { label: 'Baltimore Death Index CE42-46, p. 34 — EXCLUSION: Margaret King Permit 86848 (Sept. 28, 1885 = 10-yr-old child Maggie King, NOT widow)', url: 'https://msa.maryland.gov/megafile/msa/coagsere/ce1/ce42/000000/000046/pdf/ce42-000046.pdf#page=34' },
+        { label: 'Baltimore Death Permit 86848 — EXCLUSION: Maggie King, Age 10, 497 East Av. (Sept. 28, 1885, MSA CM1132-27 / Reclaim file 28; parents unnamed)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-1875-1921-msa-cm-1132-00001-30/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_1875-1921_-_msa_cm1132_-_00028/page/n2564.jpg' },
         { label: 'Polk’s Baltimore Directory (1892, p. 689) — Lead: Mrs. Margaret & Valentine King (sawyer), 1500 Thames', url: 'https://archive.org/download/rlpolkcosbaltimo1892rlpo/page/n738.jpg' },
         { label: '1880 U.S. Federal Census — Baltimore, MD (25 N. Caroline St.)', url: 'https://www.ancestry.com/' }
       ]
@@ -3939,15 +3960,21 @@
         }
       ],
       sources: [
+        { label: 'Trow’s NYC Directory (1865–66, p. 739) — Lead: Hugh O’Donnell, Coachman, 43 W. 13th St.', url: 'https://archive.org/download/1865-new-york-city-city-directory/page/n736.jpg' },
+        { label: 'Trow’s NYC Directory (1866–67, p. 768) — Lead: Hugh O’Donnell, Driver, 43 W. 13th St.', url: 'https://archive.org/download/1866-new-york-city-city-directory/page/n771.jpg' },
+        { label: 'A Church Directory for NYC (1867, p. 43) — Officiant Lead: Rev. W. D. Walker, 82 E. 23rd & Mission 133 E. 23rd', url: 'https://archive.org/download/ldpd_5684799_000/page/n46.jpg' },
+        { label: 'A Church Directory for NYC (1867, p. 56) — Parish Lead: Calvary Chapel, 133 E. 23rd St. (18th Ward)', url: 'https://archive.org/download/ldpd_5684799_000/page/n59.jpg' },
+        { label: 'Trow’s NYC Directory (1868–69, p. 825) — Lead: Hugh O’Donnell, Coachman, 37 W. 13th St.', url: 'https://archive.org/download/1868-new-york-city-city-directory/page/n834.jpg' },
+        { label: 'Trow’s NYC Directory (1868–69, p. 826) — Lead: Robert O’Donnell, Porter, 37 W. 13th St. (no link to 1893 watchman)', url: 'https://archive.org/download/1868-new-york-city-city-directory/page/n835.jpg' },
         { label: 'Green-Wood Cemetery Burial Register Vol. 37, p. 51 — Robert O’Donnell (#271612, Jan. 20, 1893)', url: 'https://www.green-wood.com/scans/Volume%2037/Volume%2037_051.jpg' },
         { label: 'Trow’s New York City Directory (1886–87, p. 1482) — Research Lead: Robert O’Donnell, Electrician, 960 First Ave. (NYPL)', url: 'https://spacetime-nypl-org.s3.amazonaws.com/city-directories/pdfs/1886-1887.pdf#page=1517' },
         { label: 'Sanborn-Perris NY Insurance Map (1892, Vol. 6, Plate 108L) — 400 E. 53rd St. (= 966 First Ave.) vs. 960 First Ave. (Library of Congress)', url: 'https://www.loc.gov/resource/g3804nm.g3804nm_g06116189206/?sp=16' },
         { label: 'NYC Historical Vital Records — Marriage Cert #1491, Donovan & O’Donnell (Jan. 10, 1905)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/8353531' },
         { label: 'NYC Historical Vital Records — Death Cert #1850, Lottie J. Donovan (Feb. 20, 1940)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/6836749' }
       ],
-      chartNotes: 'Green-Wood Cemetery Vol. 37 p. 51 (lot 27263 grave 2156, shared with Sarah J. O’Donnell) verifies Jan. 18, 1893 death at 400 E. 53rd St., age 53y 3m 19d (~1839), but enters birthplace "New York" versus "Ireland" on 1910 census and Lottie’s 1940 death cert. First Avenue address leads (unconfirmed identity): Trow’s 1886–87 NY directory (p. 1482, right) lists "O’Donnell Robert, electrician, h 960 First av." (alongside 1887 police & 1890 operator listings at 960 First Ave., with no wife or daughter named). The 1892 Sanborn map (Vol. 6, plate 108L, LOC scan 16) proves 400 E. 53rd St. shares the corner building numbered 966 First Ave., whereas 960 First Ave. sits across 53rd St. two doors south of 964—nearby but separate buildings, ruling out dual frontage while leaving a short move or distinct namesake open (1891–92 watchman listings at 400 E. 53rd remain the stronger match).',
+      chartNotes: 'Green-Wood Cemetery Vol. 37 p. 51 (lot 27263 grave 2156, shared with Sarah J. O’Donnell) verifies Jan. 18, 1893 death at 400 E. 53rd St., age 53y 3m 19d (~1839), but enters birthplace "New York" versus "Ireland" on 1910 census and Lottie’s 1940 death cert. Caveated 1865–68 West 13th St. & Calvary Chapel leads (no kinship, membership, or link to 1893 watchman proved): Trow’s NYC directories list possible father "Hugh O’Donnell" at 43 W. 13th St. (1865 p. 739 coachman; 1866 p. 768 driver—matching groom Robert’s 1866 marriage address & father’s name) and at 37 W. 13th St. (1868 p. 825 coachman) alongside "Robert O’Donnell, porter, 37 W. 13th" (1868 p. 826; note W. 13th renumbering between 1866 and 1868 cautions against assuming a move, and 1870 M593-1033 2nd enum. found no secure O’Donnell at 37/43 W. 13th). A Church Directory for NYC (1867, pp. 43 & 56) connects 1866 officiant Rev. W. D. Walker (82 E. 23rd) to Calvary Chapel (133 E. 23rd, 18th Ward; membership unproved). First Avenue address leads (unconfirmed identity): Trow’s 1886–87 NY directory (p. 1482, right) lists "O’Donnell Robert, electrician, h 960 First av." (alongside 1887 police & 1890 operator listings at 960 First Ave., with no wife or daughter named). The 1892 Sanborn map (Vol. 6, plate 108L, LOC scan 16) proves 400 E. 53rd St. shares the corner building numbered 966 First Ave., whereas 960 First Ave. sits across 53rd St. two doors south of 964—nearby but separate buildings, ruling out dual frontage while leaving a short move or distinct namesake open (1891–92 watchman listings at 400 E. 53rd remain the stronger match).',
       nextLookups: [
-        'Inspect original Manhattan civil death return #2378 (Jan. 1893) to reconcile birthplace (NY vs. Ireland) and parents, check the 1890 NYC Police Census (NYC Municipal Archives) for 400 E. 53rd / 966 First & 960 First Ave. (seeking Sarah and Lottie), check 1886–90 police/telegraph payrolls, and seek Calvary Chapel’s Sept. 5, 1866 marriage register'
+        'Inspect original Manhattan civil death return #2378 (Jan. 1893) to reconcile birthplace (NY vs. Ireland) and parents, request Calvary Chapel (133 E. 23rd St., Rev. W. D. Walker) Sept. 5, 1866 marriage & 1867–80 baptismal registers, check NY naturalization petitions under O’Donnell/ODonnell/Donnell (and witness John Wallace), and inspect the 1890 NYC Police Census for 400 E. 53rd / 966 & 960 First Ave.'
       ],
     },
     {
@@ -3978,7 +4005,10 @@
         }
       ],
       dnaLinks: ['dna-england'],
-      chartNotes: 'Profile ID sarah-mayfield retained for stable links, while three original NYC vital certificates (#1491, #3481, #1850) verify her maiden surname as Sarah Jane McCartney (parents George McCartney & Elizabeth Hobson, Ireland) and exact vital dates Nov. 5, 1849 – May 25, 1915.',
+      chartNotes: 'Profile ID sarah-mayfield retained for stable links, while three original NYC vital certificates (#1491, #3481, #1850) verify her maiden surname as Sarah Jane McCartney (parents George McCartney & Elizabeth Hobson, Ireland) and exact vital dates Nov. 5, 1849 – May 25, 1915 (note Sept. 5, 1866 marriage return #2351 states age 18 vs. Nov. 1849 birth). Caveated 1865–67 NYC directory leads (neither Elizabeth nor Sarah Jane listed; residence/membership unproved): Trow’s NYC directories list possible father "George McCartney" at 141 E. 22nd St. (1865 p. 604 bootmaker; 1866 p. 627 shoemaker; cf. 1868 p. 674 at 241 E. 22nd), one block from Calvary Chapel (133 E. 23rd St., 18th Ward, mission of 1866 officiant Rev. W. D. Walker at 82 E. 23rd per 1867 NYC Church Directory pp. 43 & 56).',
+      nextLookups: [
+        'Check Calvary Chapel (133 E. 23rd St., Rev. W. D. Walker) Sept. 5, 1866 marriage register & 1867–80 baptisms, and inspect 1870 NYC 18th Ward censuses near 141 & 241 E. 22nd St. for shoemaker George McCartney and wife Elizabeth Hobson'
+      ],
       documents: [
         {
           file: 'sources/sarah-odonnell-1915-death-cert.jpg',
@@ -4018,6 +4048,10 @@
         }
       ],
       sources: [
+        { label: 'Trow’s NYC Directory (1865–66, p. 604) — Lead: George McCartney, Bootmaker, 141 E. 22nd St.', url: 'https://archive.org/download/1865-new-york-city-city-directory/page/n601.jpg' },
+        { label: 'Trow’s NYC Directory (1866–67, p. 627) — Lead: George McCartney, Shoemaker, 141 E. 22nd St.', url: 'https://archive.org/download/1866-new-york-city-city-directory/page/n630.jpg' },
+        { label: 'A Church Directory for NYC (1867, p. 43) — Officiant Lead: Rev. W. D. Walker, 82 E. 23rd & Mission 133 E. 23rd', url: 'https://archive.org/download/ldpd_5684799_000/page/n46.jpg' },
+        { label: 'A Church Directory for NYC (1867, p. 56) — Parish Lead: Calvary Chapel, 133 E. 23rd St. (18th Ward)', url: 'https://archive.org/download/ldpd_5684799_000/page/n59.jpg' },
         { label: 'NYC Historical Vital Records — Death Cert #3481, Sarah J. O’Donnell (May 25, 1915, Bronx)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/4957813' },
         { label: 'Green-Wood Cemetery Burial Register Vol. 51, p. 120 — Sarah J. O’Donnell (#370156, May 1915)', url: 'https://www.green-wood.com/scans/Volume%2051/Volume%2051_120.jpg' },
         { label: '1910 U.S. Federal Census — Manhattan, NY (West 146th St.)', url: 'https://www.ancestry.com/' }
@@ -4075,10 +4109,17 @@
       ],
       sources: [
         { label: 'NYC Historical Vital Records — Marriage Cert #13634, Mathias Fischer Jr. & Louise Drager (May 11, 1882)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/7920861' },
+        { label: '1880 U.S. Federal Census (T9-880, ED 284, p. 28) — Disambiguation Lead: 267 Seventh Ave. (Thomas B. Fisher & Butcher Isaac Westerfeld; neither spouse listed)', url: 'https://archive.org/download/10thcensus0880unit/10thcensus0880unit.pdf#page=339' },
+        { label: 'Trow’s NYC Directory (1883–84, pp. 523 & 1024) — Officiant/Witness Lead: Alderman Fred. Finck (170 Eldridge) & Emil B. Luger (NYPL)', url: 'https://spacetime-nypl-org.s3.amazonaws.com/city-directories/pdfs/1883-1884.pdf#page=546' },
+        { label: 'Trow’s NYC Directory (1883–84, pp. 531, 1781–82) — Address Lead: Thomas B. Fisher, Isaac Westerfeld & Westheimer Meat Dealers at 267/303 Seventh (NYPL)', url: 'https://spacetime-nypl-org.s3.amazonaws.com/city-directories/pdfs/1883-1884.pdf#page=554' },
+        { label: 'Trow’s NYC Directory (1884–85, pp. 547, 694, 1866) — Address Lead: Thomas B. Fisher, Ellen Haddock & Abraham/Amelia Westheimer at 267 Seventh (NYPL)', url: 'https://spacetime-nypl-org.s3.amazonaws.com/city-directories/pdfs/1884-1885.pdf#page=580' },
         { label: 'NYC Historical Vital Records — Marriage Cert #2949, Matthias J. Fischer & Ella A. Haas (Apr. 2, 1907)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/8143410' },
         { label: 'Pennsylvania Certificate of Death #070409-65 — Mathias J. Fischer (1965)', url: 'https://www.ancestry.com/' }
       ],
-      chartNotes: '1882 Manhattan marriage #13634 confirms he signed as Mathias Fischer Jr. (age next birthday 37, butcher, born Austria, parents Mathias Fischer & Josephine Blat/Blas). No Austrian town or parish is stated.',
+      chartNotes: '1882 Manhattan marriage #13634 confirms he signed as Mathias Fischer Jr. (age next birthday 37, butcher, born Austria, parents Mathias Fischer & Josephine Blat/Blas). No Austrian town or parish is stated. Caveated 267 Seventh Ave. disambiguation & official leads (neither spouse listed; no kinship, employment, or continued residence proved): 1880 NYC census (T9-880, ED 284, p. 28, dwelling 72, lines 15–38) separates NY-born twine agent Thomas B. Fisher (33) & Ellen A./Ellen Haddock from Austrian butcher Mathias Fischer and lists butcher Isaac Westerfeld on line 35; 1883–85 Trow directories confirm 1882 officiant Alderman Fred. Finck (City Hall, 170 Eldridge), separate witness candidate Emil B. Luger (388 Fourth Ave.) from grocer Emil Luger, and list Thomas B. Fisher, Ellen Haddock, and meat dealers Isaac Westerfeld (303 Seventh) & Amelia/Emil/Abraham Westheimer (267 Seventh / 272 Tenth).',
+      nextLookups: [
+        'Inspect EDNY naturalization lead Mathew Fischer (1906, Vol. 99, Pet. 298, ID 723326; NARA M1164 roll 5 / M1674 roll 73) for age, origin, and signature, and inspect Manhattan birth #456521 (Apr. 23, 1886, despite female index entry)'
+      ],
     },
     {
       id: 'louise-draeger',
@@ -4133,10 +4174,17 @@
       ],
       sources: [
         { label: 'NYC Historical Vital Records — Marriage Cert #13634, Mathias Fischer Jr. & Louise Drager (May 11, 1882)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/7920861' },
+        { label: '1880 U.S. Federal Census (T9-880, ED 284, p. 28) — Disambiguation Lead: 267 Seventh Ave. (Thomas B. Fisher & Butcher Isaac Westerfeld; neither spouse listed)', url: 'https://archive.org/download/10thcensus0880unit/10thcensus0880unit.pdf#page=339' },
+        { label: 'Trow’s NYC Directory (1883–84, pp. 523 & 1024) — Officiant/Witness Lead: Alderman Fred. Finck (170 Eldridge) & Emil B. Luger (NYPL)', url: 'https://spacetime-nypl-org.s3.amazonaws.com/city-directories/pdfs/1883-1884.pdf#page=546' },
+        { label: 'Trow’s NYC Directory (1883–84, pp. 531, 1781–82) — Address Lead: Thomas B. Fisher, Isaac Westerfeld & Westheimer Meat Dealers at 267/303 Seventh (NYPL)', url: 'https://spacetime-nypl-org.s3.amazonaws.com/city-directories/pdfs/1883-1884.pdf#page=554' },
+        { label: 'Trow’s NYC Directory (1884–85, pp. 547, 694, 1866) — Address Lead: Thomas B. Fisher, Ellen Haddock & Abraham/Amelia Westheimer at 267 Seventh (NYPL)', url: 'https://spacetime-nypl-org.s3.amazonaws.com/city-directories/pdfs/1884-1885.pdf#page=580' },
         { label: 'NYC Historical Vital Records — Marriage Cert #2949, Matthias J. Fischer & Ella A. Haas (Apr. 2, 1907)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/8143410' },
         { label: 'Pennsylvania Certificate of Death #070409-65 — Mathias J. Fischer (1965)', url: 'https://www.ancestry.com/' }
       ],
-      chartNotes: '1882 Manhattan marriage #13634 confirms Baltimore, Maryland birthplace (age next birthday 22 -> b. c. 1860–61) and parents Charles Drager & Caroline Peterson.',
+      chartNotes: '1882 Manhattan marriage #13634 confirms Baltimore, Maryland birthplace (age next birthday 22 -> b. c. 1860–61) and parents Charles Drager & Caroline Peterson. Caveated 267 Seventh Ave. address & marriage-official leads (neither spouse listed; no kinship, employer, or continued residence proved): 1880 NYC census (T9-880, ED 284, p. 28) separates NY-born Thomas B. Fisher & Ellen A./Ellen Haddock at 267 Seventh Ave. from Mathias Fischer, and 1883–85 Trow directories trace officiant Alderman Fred. Finck (170 Eldridge), witness candidate Emil B. Luger (distinct from Emil Luger), and neighboring meat dealers Isaac Westerfeld & the Westheimers at 267/303 Seventh Ave.',
+      nextLookups: [
+        'Compare NYC/Baltimore death candidates and 1860–80 censuses against parents Charles Drager and Caroline Peterson, and inspect Manhattan birth #456521 (Apr. 23, 1886)'
+      ],
     },
     {
       id: 'j-carl-lang',
@@ -7518,6 +7566,17 @@
         'Contest details: Won first prize (cut glass vase) over six younger entrants at the Grand Central Palace Health Exhibit podiatry contest judged by Drs. H. Schlenberg and Isaac Siegel',
         'Verbatim quotation (public domain): "I had no idea I would win the contest," Mrs. Donovan said. "I only entered it because my husband and son begged me so hard to do so."',
         'Evidentiary caveat: Converges with Jan. 1905 marriage #1491, June 1906 birth #27333, and 1922–23 Trow directory at 80 Edgecombe Ave.; printed age 39 conflicts with March 5, 1880 vitals'
+      ].join('\n')
+    },
+    'george-koenig-1881-correspondent-todesanzeige.jpg': {
+      sourceUrl: 'https://www.loc.gov/resource/sn83045081/1881-09-07/ed-1/?sp=2',
+      transcript: [
+        '### DER DEUTSCHE CORRESPONDENT (BALTIMORE) • SEPT. 7, 1881, PAGE 2',
+        'Publication: Der Deutsche Correspondent (Baltimore), Wednesday, Sept. 7, 1881, p. 2, col. 3 (Library of Congress sn83045081, frame 0333)',
+        'German text (public domain): "Todesanzeige. Theilnehmenden Freunden und Bekannten die traurige Nachricht, daß unser treuer Gatte und Vater Georg König Montag Morgen, ½8 Uhr, sanft verschied. Die Beerdigung findet heute, Mittwoch, Morgens 10 Uhr, vom Trauerhause Nr. 29, Nord-Carolinestr., aus statt. (214) Die trauernden Hinterbliebenen."',
+        'English translation: Death notice announcing that our faithful husband and father Georg König [George Koenig] passed away peacefully Monday morning at 7:30 a.m. (Sept. 5, 1881); funeral today, Wednesday at 10 a.m., from the mourning home at 29 North Caroline Street — The bereaved family',
+        'Address comparison: Funeral address 29 N. Caroline matches 1880–81 directory dwelling (vs. Permit 51001 place of death 27 N. Caroline and 1880 census / 1882 widow listing 25 N. Caroline)',
+        'Evidentiary caveat: Collective family notice with no individual author; probable widow Margaret and children are unnamed, and parentage of tailor William Frederick Koenig remains provisional'
       ].join('\n')
     }
   };

@@ -7,7 +7,7 @@
   }
 
   // =========================================================================
-  // 0. TYPED-PRINT EXTRACTS (111 Nacios & Wormelle Audited Primary Records)
+  // 0. TYPED-PRINT EXTRACTS (115 Nacios & Wormelle Audited Primary Records)
   // =========================================================================
   const TR = {
     'william-nacios-sr-1960-scranton-obit.jpg': `### HEADLINE & PUBLICATION
@@ -1385,7 +1385,38 @@ Publication: The Chelsea, Revere and Winthrop Directory 1908, Regular Edition No
 Pages Excerpted: Title leaf, printed p. 210 (Hixon), printed p. 319 (Pratt) (Archive.org PDF leaves 5, 178, 285)
 Pratt Entry (p. 319): Pratt, Oriann, wid Allen, h 20 John (immediately below distinct "Mary D., wid Andrew M., h 15 John"; separate from Herman W., Charles H., and George W., real estate bds 166 Broadway)
 Hixon Entry (p. 210): Hixon, William E., real estate, bds 20 John
-Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with boarder William E. Hixon (matching her 1910 census & Dec. 3, 1910 death certificate address) while separating Andrew M.'s widow Mary D. at 15 John. Neither William E. Hixon's exact relationship nor the directory canvass date relative to the April 1908 Chelsea fire is stated.`
+Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with boarder William E. Hixon (matching her 1910 census & Dec. 3, 1910 death certificate address) while separating Andrew M.'s widow Mary D. at 15 John. Neither William E. Hixon's exact relationship nor the directory canvass date relative to the April 1908 Chelsea fire is stated.`,
+
+    'william-nacios-jr-1932-collegian-golf-title.jpg': `### CAMPUS NEWSPAPER REPORT (POST-1928 EXTRACT)
+Publication: The Penn State Collegian (State College, Pennsylvania)
+Date & Page: Tuesday, November 1, 1932, p. 3 (Edition 1, upper right column)
+Headline: Nacios '33 Wins Final in All-College Golf Tourney
+Final Result: William A. Nacios '33 defeated J. Richmond Ritenour '34, 6 and 4, on the College course Saturday morning
+Semifinal Results: Nacios defeated H. Lloyd Beyer Jr. '35, 3 and 2; Ritenour defeated Roger H. Hetzel '35, 3 and 2
+Archival Note: Documents his second All-College golf title (following his Oct. 30, 1931 3-and-1 victory over Chick Musser); unsigned student sports report.`,
+
+    'william-nacios-jr-1934-collegian-graduation.jpg': `### CAMPUS NEWSPAPER REPORT (POST-1928 EXTRACT)
+Publication: The Penn State Collegian (State College, Pennsylvania)
+Date & Page: Thursday, January 25, 1934, Vol. 30, No. 35, p. 1 (Column 1)
+Headline: 129 Students To Get Degrees at Mid-Year Graduation Exercises
+Ceremony Details: 20th mid-year commencement at Schwab Auditorium, Friday, February 2, 1934; speaker William Trufant Foster (90 Bachelor's, 29 Master's, 2 doctoral degrees)
+Candidate Entry: School of Liberal Arts — Arts and Letters curriculum: William A. Nacios (explicitly separate from the following Commerce and Finance list)
+Archival Caveats: Compiled from tentative Registrar's lists (prospective notice; corroborated by Feb. 3, 1934 Scranton Tribune B.A. conferral report).`,
+
+    'frederick-wormelle-jr-1947-falmouth-harbor-resolution.jpg': `### FALMOUTH ANNUAL TOWN MEETING MINUTES (POST-1928 EXTRACT)
+Publication: Annual Report of the Town of Falmouth, Massachusetts (1947)
+Session & Page: Annual Town Meeting (Feb. 11–14, 1947) · Thursday Evening Session, February 13, 1947 · Printed p. 26 (following Article 70)
+Presenter Named: Frederick Wormelle, Jr. (recorded as presenting and reading the unnumbered harbor resolution aloud)
+Resolution Summary: Directed to the Board of Selectmen and Town Harbor Master, urging termination of LCT Susanna Marie operations in Falmouth Inner Harbor and careful scrutiny of future oversized commercial operations to protect harbor safety, growth, and the vacation/yachting/fishing economy
+Action Recorded: Unanimously adopted by the Annual Town Meeting
+Archival Caveats: Official minutes document presentation and unanimous adoption of the printed text, without identifying the drafter, supplying a manuscript signature, or recording subsequent enforcement.`,
+
+    'frederick-wormelle-jr-1966-falmouth-precinct3.jpg': `### FALMOUTH ANNUAL TOWN ELECTION RETURNS (POST-1928 EXTRACT)
+Publication: Annual Report of the Town of Falmouth, Massachusetts (1966)
+Election & Page: Annual Town Election, March 15, 1966 (pp. 19 & 93; index p. 13 prints March 7, opening date of Town Meeting) · Printed p. 95 (roster p. 11)
+Office & Precinct: Town Meeting Members, Precinct 3 (For 3 Years — Elect 27; asterisk * marks elected candidates per p. 93)
+Wormelle Returns: *Beatrice H. Wormelle — 711 votes (elected, term expires 1969) · *Frederick W. Wormelle, Jr. — 726 votes (elected, term expires 1969) · *Fred Phillips Wormelle — 656 votes (separate elected entry, term expires 1969)
+Archival Note: Extends Frederick W. Wormelle Jr. and Beatrice H. Wormelle's Precinct III Town Meeting elections through 1969 alongside son Fred Phillips Wormelle; official returns record ballot totals only (no individual roll-call votes or statements).`
   };
 
   // =========================================================================
@@ -1586,9 +1617,9 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
       id: 'frederick-wormelle-jr',
       nextLookups: [
         "Obtain the 1916 Brockton birth return, 1939 Massachusetts marriage entry, and Fred C. Phillips’s Norfolk County probate file to confirm middle-name usage (William vs. Walter) and estate distribution.",
-        "Check JFK Library Senate files (1957–59 Menauhant & Eel River dredging), Falmouth School Committee 1965 incoming files (Woods Hole school site), and original Falmouth Town Meeting warrant petitions for manuscript signatures."
+        "Check Falmouth Marine Railway, Inc. 1940 articles / corporate annual returns (MA state ID 041299555), the Nov. 19, 1943 Falmouth Enterprise clipping ('Army Gives Back Wormelle Boatyard', Woods Hole WWII register item 12-14), Feb. 1947 stenographer notes / original harbor resolution, JFK Library Senate files (1957–59 Menauhant & Eel River dredging), and Falmouth School Committee 1965 incoming files."
       ],
-      chartNotes: 'Verified by signed Oct. 16, 1940 Falmouth WWII draft card ("Frederick William Wormelle Jr.", Apr. 16, 1916 Brockton, Falmouth Marine Railways, wife Beatrice Hall Wormelle), 39 Falmouth Town Report entries (1941–1968), U.S. Patent 3,133,363 (Aug. 4, 1964 Certificate of Correction Warmelle → Wormelle), 1963 Boston Globe feature, and Dec. 22, 1999 Patriot Ledger obituary.',
+      chartNotes: 'Verified by signed Oct. 16, 1940 Falmouth WWII draft card ("Frederick William Wormelle Jr.", Apr. 16, 1916 Brockton, Falmouth Marine Railways, wife Beatrice Hall Wormelle), 40+ Falmouth Town Report entries (1941–1968, incl. Feb. 13, 1947 Inner Harbor LCT Susanna Marie resolution & Mar. 15, 1966 Precinct III re-election alongside Beatrice & son Fred Phillips Wormelle), U.S. Patent 3,133,363 (Aug. 4, 1964 Certificate of Correction Warmelle → Wormelle), 1963 Boston Globe feature, and Dec. 22, 1999 Patriot Ledger obituary. Cited-only leads: 1943 Water Dept. p. 166 (Army closing at Marine Railway, spouses unnamed), 1946 alarm box p. 122, Nov. 19, 1943 Woods Hole clipping index, 1995 Spritsail Turkington wartime recollection, 2020 Donald Fish oral history (generation uncertain), and undated Digital Commonwealth Shipmate/Flying Bridge postcards (ca. 1900–1999 range cannot date to couple’s management).',
       name: 'Frederick Walter Wormelle Jr.',
       nicknames: ['Frederick William Wormelle Jr.'],
       dates: 'Apr. 16, 1916 – Dec. 20, 1999',
@@ -1608,9 +1639,14 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
           confidence: 'verified'
         },
         {
-          title: '27 Years of Falmouth Civic Service (1941–1968 Town Reports)',
-          text: 'Thirty-nine Falmouth Town Report entries (1941–1968) trace his civic career: rezoning petitions for Falmouth Marine Railways & Scranton Ave. waterfront parcels (1941 Art. 31 no action; 1942 Art. 44 & 1951 Arts. 97–98 unanimous; 1963 Art. 62 indefinitely postponed), Fire Dept. thanks for his all-day/night June 8, 1941 harbor boat search (later suspected a hoax), 1946 Art. 66 fire alarm extension, six Precinct III Town Meeting terms with wife Beatrice (1942–1963; distinct from son Fred Phillips Wormelle in 1966), Finance Committee Vice-Chairman (elected Dec. 11, 1947; 1947–49 reports), 1950 School Committee run (634 votes, unelected), Wharves & Harbor/Beach Committees (1951–54), and Waterways Committee (1955–67, reorganized under 1958 Art. 28; 1957–59 reports note Eel River/dredging requests via Sen. John F. Kennedy). In March 1968 Town Meeting extended a formal vote of thanks upon his retirement (committee reports are collective; exact secretary years vary across 1966–67 rosters).',
+          title: '27 Years of Falmouth Civic Service (1941–1969 Town Reports)',
+          text: 'Over forty Falmouth Town Report entries (1941–1968) trace his civic career: rezoning petitions for Falmouth Marine Railways & Scranton Ave. waterfront parcels (1941 Art. 31 no action; 1942 Art. 44 & 1951 Arts. 97–98 unanimous; 1963 Art. 62 indefinitely postponed), Fire Dept. thanks for his all-day/night June 8, 1941 harbor boat search (later suspected a hoax), 1946 Art. 66 fire alarm extension (followed by ~1,000-ft Scranton Ave. loop & box installation near Marine Railways on pp. 121–122, unnamed), presenting and reading aloud the unanimous Feb. 13, 1947 Inner Harbor resolution seeking termination of LCT Susanna Marie operations (p. 26; no drafter, autograph, or enforcement proved), seven Precinct III Town Meeting terms with wife Beatrice (1942–1966, extending through 1969 via the Mar. 15, 1966 election [index p. 13 prints Mar. 7] where Frederick W. Jr. won 726 votes, Beatrice H. 711, and son Fred Phillips Wormelle 656 as a separate entry), Finance Committee Vice-Chairman (elected Dec. 11, 1947; 1947–49 reports), 1950 School Committee run (634 votes, unelected), Wharves & Harbor/Beach Committees (1951–54), and Waterways Committee (1955–67, reorganized under 1958 Art. 28; 1957–59 reports note Eel River/dredging requests via Sen. John F. Kennedy). In March 1968 Town Meeting extended a formal vote of thanks upon his retirement (committee reports are collective; exact secretary years vary across 1966–67 rosters).',
           confidence: 'verified'
+        },
+        {
+          title: 'WWII Army Use of Falmouth Marine Railway & Postwar Recollections (Cited Only)',
+          text: 'Falmouth’s 1943 Water Department report (p. 166; neither spouse named) links late-1943 reduced military water consumption in part to ending Army operations at Falmouth Marine Railway, matching an unchecked Woods Hole Historical Collection register entry for a Nov. 19, 1943 Falmouth Enterprise clipping ("Army Gives Back Wormelle Boatyard," Folder 12, Item 12-14). Secondary local recollections add color without primary ledgers or transcripts: Frederick T. Turkington’s 1995 Spritsail article (9[1], p. 10) names Fred and Beatrice (noting Beatrice kept yard books near the sheds for several months and identifying her father Fred C. Phillips as owner of the ketch Kingfisher; attributes a harbor-freezing remark to Mr. Wormelle without interview date); Donald Fish’s Jan. 17, 2020 oral history (Falmouth Public Library item 375, pp. 1–2 & 7; audio unchecked) recalls the 1944 boatyard and Flying Bridge site while leaving the couple’s generation unclear; and two undated Digital Commonwealth CC BY-NC-ND postcards (Anita Gunning 0377 Shipmate interior & 0382 Flying Bridge exterior; broad ca. 1900–1999 range cannot place them during the couple’s management and neither spouse is named).',
+          confidence: 'strong-lead'
         },
         {
           title: '1956 Fluoridation Statement & 1965 Letter to Oceanographer Dr. Mary Sears',
@@ -1671,6 +1707,17 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
           transcript: TR['wormelle-1942-falmouth-precinct-iii.pdf']
         },
         {
+          file: 'sources/frederick-wormelle-jr-1947-falmouth-harbor-resolution.jpg',
+          thumb: 'sources/thumbs/frederick-wormelle-jr-1947-falmouth-harbor-resolution.jpg',
+          title: 'Falmouth Inner Harbor Resolution (LCT Susanna Marie) — Feb. 13, 1947 Town Report (p. 26)',
+          year: 1947,
+          type: 'vital',
+          citation: 'Annual Report of the Town of Falmouth, MA (1947), Thursday Evening Session, Feb. 13, 1947, p. 26 (Archive.org)',
+          sourceUrl: 'https://archive.org/details/falmouth-town-report-1947/page/n26/mode/1up',
+          notes: 'Records Frederick Wormelle Jr. presenting and reading aloud a unanimously adopted resolution seeking termination of LCT Susanna Marie operations in Falmouth Inner Harbor (no drafter, autograph, or enforcement proved).',
+          transcript: TR['frederick-wormelle-jr-1947-falmouth-harbor-resolution.jpg']
+        },
+        {
           file: 'sources/frederick-wormelle-jr-1947-falmouth-finance-committee.pdf',
           title: 'Report of the Finance Committee (Elected Vice-Chairman) — 1947 Falmouth Town Report (pp. 340–342)',
           year: 1947,
@@ -1701,6 +1748,17 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
           sourceUrl: 'https://archive.org/details/falmouthtownrepo1963town/page/n911/mode/1up',
           notes: 'Printed Waterways Committee letter over the sole name of F. W. Wormelle Jr., Secretary, asking Woods Hole oceanographer Dr. Mary Sears (School Committee) to consider releasing the Woods Hole school site for boating facilities.',
           transcript: TR['frederick-wormelle-jr-1965-falmouth-mary-sears-letter.jpg']
+        },
+        {
+          file: 'sources/frederick-wormelle-jr-1966-falmouth-precinct3.jpg',
+          thumb: 'sources/thumbs/frederick-wormelle-jr-1966-falmouth-precinct3.jpg',
+          title: 'Precinct III Town Meeting Election (Frederick W. Jr., Beatrice H. & Fred Phillips) — Mar. 15, 1966 Falmouth Report (p. 95)',
+          year: 1966,
+          type: 'vital',
+          citation: 'Annual Report of the Town of Falmouth, MA (1966), Annual Town Election Mar. 15, 1966, p. 95 / Archive.org leaf n102',
+          sourceUrl: 'https://archive.org/details/falmouthtownrepo1966town/page/n102/mode/1up',
+          notes: 'Records Precinct III election of Frederick W. Wormelle Jr. (726 votes), Beatrice H. Wormelle (711), and separate Fred Phillips Wormelle (656), terms through 1969 (note p. 13 Mar. 7 index vs. Mar. 15 election date).',
+          transcript: TR['frederick-wormelle-jr-1966-falmouth-precinct3.jpg']
         },
         {
           file: 'sources/frederick-phillips-1964-patent-us3133363.pdf',
@@ -1741,12 +1799,21 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
         { label: 'Falmouth Town Report 1941, pp. 302–303 — Fire Dept. Harbor Search Thanks (Archive.org)', url: 'https://archive.org/download/falmouth-town-report-1941/Falmouth%20Town%20Report%201941_text.pdf#page=303' },
         { label: 'Falmouth Town Report 1942, pp. 7 & 36 — Precinct III Town Meeting Roster (Archive.org)', url: 'https://archive.org/download/falmouth-town-report-1942/Falmouth%20Town%20Report%201942_text.pdf#page=8' },
         { label: 'Falmouth Town Report 1942, pp. 22–23 — Marine Railways Art. 44 Rezoning (Archive.org)', url: 'https://archive.org/download/falmouth-town-report-1942/Falmouth%20Town%20Report%201942_text.pdf#page=23' },
+        { label: 'Falmouth Town Report 1943, p. 166 (Lead) — Water Dept. Note on Army Closing at Marine Railway (Archive.org)', url: 'https://archive.org/details/falmouth-town-report-1943/page/n166/mode/1up' },
+        { label: 'Woods Hole Historical Collection WWII Register (p. 10, Item 12-14) — Index to Nov. 19, 1943 Clipping', url: 'https://woodsholemuseum.org/oldpages/archive/WorldWarII.pdf#page=10' },
+        { label: 'Falmouth Town Report 1946, pp. 121–122 (Lead) — Scranton Ave. Fire Alarm Box Near Marine Railways (Archive.org)', url: 'https://archive.org/details/falmouth-town-report-1946/page/n122/mode/1up' },
+        { label: 'Falmouth Town Report 1947, p. 26 — Feb. 13 Inner Harbor LCT Susanna Marie Resolution (Archive.org)', url: 'https://archive.org/details/falmouth-town-report-1947/page/n26/mode/1up' },
         { label: 'Falmouth Town Report 1947, pp. 340–342 — Finance Committee Vice-Chairman (Archive.org)', url: 'https://archive.org/download/falmouth-town-report-1947/Falmouth%20Town%20Report%201947_text.pdf#page=341' },
         { label: 'Falmouth Town Report 1951, pp. 38–39 — Scranton Ave. Arts. 97–98 Petitions (Archive.org)', url: 'https://archive.org/details/ars-1951-12-31-1/page/n38/mode/1up' },
         { label: 'Falmouth Town Report 1956, p. 142 — Fluoridation Study Individual Statement (Archive.org)', url: 'https://archive.org/details/ars-1956-12-31/page/n143/mode/1up' },
         { label: 'Falmouth Town Report 1958, pp. 25–26 — Waterways Committee Art. 28 Reorganization (Archive.org)', url: 'https://archive.org/details/ars-1958-12-31-1/page/n26/mode/1up' },
         { label: 'Falmouth Town Report 1965, p. 124 — Waterways Letter to Dr. Mary Sears (Archive.org)', url: 'https://archive.org/details/falmouthtownrepo1963town/page/n911/mode/1up' },
+        { label: 'Falmouth Town Report 1966, p. 95 — Mar. 15 Precinct III Election Returns (Archive.org)', url: 'https://archive.org/details/falmouthtownrepo1966town/page/n102/mode/1up' },
         { label: 'Falmouth Town Report 1968, pp. 21 & 109–110 — Waterways Retirement Vote of Thanks (Archive.org)', url: 'https://archive.org/details/falmouthtownrepo1966town/page/n796/mode/1up' },
+        { label: 'Frederick T. Turkington, "The War Years in Falmouth," Spritsail 9(1) (1995), p. 10 (Lead, Woods Hole Museum)', url: 'https://www.woodsholemuseum.org/oldpages/sprtsl/v9n1-WarFal.pdf#page=9' },
+        { label: 'Donald Fish Oral History (Jan. 17, 2020, Lead) — Wormelle Boatyard & Flying Bridge Site (Falmouth Library)', url: 'https://falmouthpubliclibrary.omeka.net/items/show/375' },
+        { label: 'Anita Gunning Postcard 0377 (Undated Lead, CC BY-NC-ND) — Flying Bridge / Shipmate Interior (Digital Commonwealth)', url: 'https://ark.digitalcommonwealth.org/ark:/50959/1257cm849' },
+        { label: 'Anita Gunning Postcard 0382 (Undated Lead, CC BY-NC-ND) — Flying Bridge Restaurant Exterior (Digital Commonwealth)', url: 'https://ark.digitalcommonwealth.org/ark:/50959/1257cm99x' },
         { label: 'U.S. Patent 3,133,363 & Certificate of Correction (USPTO, May/Aug. 1964)', url: 'https://patentimages.storage.googleapis.com/4f/0b/b9/bcdd209a9b9843/US3133363.pdf' },
         { label: 'U.S. Patent 2,639,502 — Combined Can Opener and Handle (USPTO)', url: 'https://patentimages.storage.googleapis.com/42/f8/24/993fa95d76704f/US2639502.pdf' },
         { label: 'The Boston Globe — "Fiberglass Boom No Problem to Boat Yards" (Apr. 14, 1963, p. 69)', url: 'https://www.newspapers.com/image/428555205/' },
@@ -1758,9 +1825,9 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
     {
       id: 'beatrice-phillips',
       nextLookups: [
-        "Obtain the 1916 Stoughton birth return and 1939 Massachusetts marriage entry to supplement the 1940 draft card, 1963 Globe feature, and 1998 Patriot Ledger obituary."
+        "Obtain the 1916 Stoughton birth return, 1939 Massachusetts marriage entry, and Falmouth Marine Railway, Inc. corporate annual returns / wartime cashbooks (MA state ID 041299555) to supplement the 1940 draft card, Precinct III Town Reports, 1963 Globe feature, and 1998 Patriot Ledger obituary."
       ],
-      chartNotes: 'Verified by husband’s Oct. 16, 1940 Falmouth draft card (naming Mrs. Beatrice Hall Wormelle), 1920 Stoughton census, 1934 Stoughton HS Semaphore, 1963 Boston Globe feature, and June 16, 1998 Patriot Ledger obituary.',
+      chartNotes: 'Verified by husband’s Oct. 16, 1940 Falmouth draft card (naming Mrs. Beatrice Hall Wormelle), 1920 Stoughton census, 1934 Stoughton HS Semaphore, 1942–1966 Falmouth Precinct III Town Meeting elections (terms through 1969, incl. Mar. 15, 1966 return p. 95 with 711 votes alongside Frederick W. Jr. 726 & son Fred Phillips Wormelle 656), 1963 Boston Globe feature, and June 16, 1998 Patriot Ledger obituary. Cited-only leads: 1943 Water Dept. p. 166 & Nov. 19, 1943 Woods Hole clipping index (spouses unnamed), 1995 Spritsail 9(1) p. 10 Turkington recollection (attributing wartime yard bookkeeping to Beatrice & ketch Kingfisher to father Fred C. Phillips — no primary ledger), 2020 Donald Fish oral history (generation uncertain), and undated Digital Commonwealth Shipmate/Flying Bridge postcards (ca. 1900–1999 range cannot place during couple’s management).',
       name: 'Beatrice Hall Phillips',
       maidenName: 'Phillips',
       nicknames: ['Bea'],
@@ -1781,8 +1848,8 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
           confidence: 'verified'
         },
         {
-          title: 'Elected Falmouth Precinct III Town Meeting Member (1942–1966)',
-          text: 'Falmouth Annual Town Reports record Beatrice H. Wormelle elected alongside husband Frederick across six three-year Precinct III Town Meeting terms: 1942 (222 votes), 1945 (150), 1948 (328), 1951 (326), 1954 (316), and 1963 (646 votes, outpolling Frederick’s 639; term expiring 1966). Official returns document election and roster service only (no roll-call votes or personal writings preserved).',
+          title: 'Elected Falmouth Precinct III Town Meeting Member (1942–1969)',
+          text: 'Falmouth Annual Town Reports record Beatrice H. Wormelle elected alongside husband Frederick across seven three-year Precinct III Town Meeting terms: 1942 (222 votes), 1945 (150), 1948 (328), 1951 (326), 1954 (316), 1963 (646 votes, outpolling Frederick’s 639), and March 15, 1966 (p. 95: 711 votes alongside Frederick W. Jr.’s 726 and separate entry Fred Phillips Wormelle’s 656, terms expiring 1969; index p. 13 prints March 7). Official returns document election and roster service only (no roll-call votes or personal writings preserved). Note: Frederick T. Turkington’s 1995 Spritsail wartime recollection (p. 10, lead) also attributes several months of wartime Falmouth Marine Railway bookkeeping to Beatrice (no primary cashbook located).',
           confidence: 'verified'
         },
         {
@@ -1839,7 +1906,14 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
       sources: [
         { label: '1940 WWII Draft Card — Frederick William Wormelle Jr. (Falmouth, Fold3)', url: 'https://www.fold3.com/file/688821345' },
         { label: 'Falmouth Town Report 1942, pp. 7 & 36 — Precinct III Town Meeting (Beatrice H. Wormelle, Archive.org)', url: 'https://archive.org/download/falmouth-town-report-1942/Falmouth%20Town%20Report%201942_text.pdf#page=8' },
+        { label: 'Falmouth Town Report 1943, p. 166 (Lead) — Water Dept. Note on Army Closing at Marine Railway (Archive.org)', url: 'https://archive.org/details/falmouth-town-report-1943/page/n166/mode/1up' },
+        { label: 'Woods Hole Historical Collection WWII Register (p. 10, Item 12-14) — Index to Nov. 19, 1943 Clipping', url: 'https://woodsholemuseum.org/oldpages/archive/WorldWarII.pdf#page=10' },
         { label: 'Falmouth Town Report 1963, pp. 11 & 98 — Precinct III Town Meeting (646 Votes, Archive.org)', url: 'https://archive.org/details/falmouthtownrepo1963town/page/n18/mode/1up' },
+        { label: 'Falmouth Town Report 1966, p. 95 — Mar. 15 Precinct III Election (Beatrice H. 711 Votes, Archive.org)', url: 'https://archive.org/details/falmouthtownrepo1966town/page/n102/mode/1up' },
+        { label: 'Frederick T. Turkington, "The War Years in Falmouth," Spritsail 9(1) (1995), p. 10 (Lead, Woods Hole Museum)', url: 'https://www.woodsholemuseum.org/oldpages/sprtsl/v9n1-WarFal.pdf#page=9' },
+        { label: 'Donald Fish Oral History (Jan. 17, 2020, Lead) — Wormelle Boatyard & Flying Bridge Site (Falmouth Library)', url: 'https://falmouthpubliclibrary.omeka.net/items/show/375' },
+        { label: 'Anita Gunning Postcard 0377 (Undated Lead, CC BY-NC-ND) — Flying Bridge / Shipmate Interior (Digital Commonwealth)', url: 'https://ark.digitalcommonwealth.org/ark:/50959/1257cm849' },
+        { label: 'Anita Gunning Postcard 0382 (Undated Lead, CC BY-NC-ND) — Flying Bridge Restaurant Exterior (Digital Commonwealth)', url: 'https://ark.digitalcommonwealth.org/ark:/50959/1257cm99x' },
         { label: 'The Patriot Ledger — Beatrice H. Wormelle Obituary (June 16, 1998, p. 16)', url: 'https://www.newspapers.com/image/1344956600/' },
         { label: 'The Boston Globe — "Fiberglass Boom No Problem to Boat Yards" (Apr. 14, 1963, p. 69)', url: 'https://www.newspapers.com/image/428555205/' },
         { label: '1920 U.S. Census (Stoughton, MA, ED 269, Archive.org)', url: 'https://archive.org/download/14thcensusofpopu724unit/14thcensusofpopu724unit.pdf#page=722' },
@@ -1873,6 +1947,11 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
           confidence: 'verified'
         },
         {
+          title: 'Penn State Collegian Trail (1931–1935): Two All-College Titles, Storm King Par-70 & 1936 M.S. Lead',
+          text: 'Fourteen Penn State Collegian issues trace his varsity golf and academic path: Colgate match (May 26, 1931, p. 3 — preserving an internal printing conflict between a 25-yard and 25-foot extra-hole putt defeating Nelson); prospective Olympia Chicago intercollegiate entry (June 2, 1931, p. 3); first All-College title beating Chick Musser 3 & 1 (Oct. 30, 1931, p. 6; trophy presentation unverified); unsigned classified reward for a lost Johnny Farrell #6 mashie returned to "Bill Nacios, 210 Frear Hall" (Apr. 19, 1932, p. 4); tying the Storm King amateur course record with par 70 in Penn State’s 5–1 victory over Army (May 17, 1932, p. 4; no scorecard seen); reaching the national collegiate quarterfinals at Hot Springs, VA in June 1932 before falling to Yale’s Sydney Noyes (Sept. 15, 1932, p. 4; separate from 1931 Chicago); winning his second All-College title 6 & 4 over J. Richmond Ritenour after defeating H. Lloyd Beyer Jr. (Nov. 1, 1932, p. 3); Skull and Bones listing ("William A. Nacios ’34", Dec. 16, 1932, p. 3 — confirming La Vie p. 126 despite p. 444 omission); convalescence at Bellefonte General Hospital since Dec. 16 (Jan. 13, 1933, p. 1), leaving the spring 1933 captaincy vacant after surgery (Apr. 21, p. 3) with Dick Ritenour acting captain (May 9, p. 3); returning as Oct. 2, 1933 qualifying medalist with 72 (p. 3); appearing on the Jan. 25, 1934 tentative Mid-Year Registrar’s list in Arts & Letters (p. 1, separate from Commerce & Finance); and a later Oct. 11, 1935 column (p. 3) calling him a Penn State graduate student ("eleven course records" hearsay). Secondary lead: Albert R. Jarrett’s History of the State College Water System (2021, pp. 19 & 80) cites a 1936 Penn State M.S. thesis on acquiring privately owned water systems by "W. A. Nacios" (original thesis and degree confirmation still needed).',
+          confidence: 'verified'
+        },
+        {
           title: 'Throop HS Class Photo (1929), Dickinson Law (1942), USF&G & 1958 Watson St. Quiet Title',
           text: 'The June 12, 1929 Scranton Republican (p. 24, photo by Prestwood) lists both future spouses ("William Nacios" and "Jule Sakosky") in the prospective Throop High School graduating class. After reporting Dickinson School of Law on his 1940 draft card (while the 1940 census overstated his age as 29), Scranton’s Tribune (June 1, 1942, p. 9) listed him in Dickinson Law’s graduating class (prospective notice). On July 11, 1958 (Scranton Times-Tribune, p. 17), "William Nacios and Jule Nacios, his wife" published notice of Lackawanna Common Pleas Action to Quiet Title (No. 610, Sept. Term 1958, attorney William T. Malone) for north-side Watson Street Lot 28, Block 27 (Keystone Land Co. Lot 28, Block 14) in Scranton Ward 22 — matching the 1258 Watson St. residence in 1960/1993 obituaries. Both obituaries also document his career with USF&G in Dickson City and the PA State Welfare Office.',
           confidence: 'verified'
@@ -1891,6 +1970,17 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
           transcript: TR['william-nacios-jr-1912-pa-birth-cert.jpg']
         },
         {
+          file: 'sources/william-nacios-jr-1932-collegian-golf-title.jpg',
+          thumb: 'sources/thumbs/william-nacios-jr-1932-collegian-golf-title.jpg',
+          title: 'Nacios ’33 Wins Second All-College Golf Title (6 & 4 Over Ritenour) — Nov. 1, 1932 Penn State Collegian',
+          year: 1932,
+          type: 'newspaper',
+          citation: 'The Penn State Collegian (State College, PA), Tuesday, November 1, 1932, p. 3 (PA Newspaper Archive)',
+          sourceUrl: 'https://panewsarchive.psu.edu/lccn/sn85054903/1932-11-01/ed-1/seq-3/',
+          notes: 'Contemporary student newspaper report of William A. Nacios ’33 winning his second All-College golf title 6 & 4 over J. Richmond Ritenour after defeating H. Lloyd Beyer Jr.',
+          transcript: TR['william-nacios-jr-1932-collegian-golf-title.jpg']
+        },
+        {
           file: 'sources/william-nacios-jr-1933-pennstate-portrait.jpg',
           thumb: 'sources/thumbs/william-nacios-jr-1933-pennstate-portrait.jpg',
           title: 'William A. Nacios Senior Portrait (Golf Captain) — 1933 Penn State La Vie',
@@ -1900,6 +1990,17 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
           sourceUrl: 'https://digital.libraries.psu.edu/iiif/2/lavie:51651/full/full/0/default.jpg',
           notes: 'Senior studio portrait from Penn State’s 1933 La Vie confirming Throop hometown, Arts and Letters, Skull and Bones, International Relations Club, and varsity Golf Captain (4).',
           transcript: TR['william-nacios-jr-1933-pennstate-portrait.jpg']
+        },
+        {
+          file: 'sources/william-nacios-jr-1934-collegian-graduation.jpg',
+          thumb: 'sources/thumbs/william-nacios-jr-1934-collegian-graduation.jpg',
+          title: 'Mid-Year Graduation Registrar’s List (Arts & Letters) — Jan. 25, 1934 Penn State Collegian',
+          year: 1934,
+          type: 'newspaper',
+          citation: 'The Penn State Collegian (State College, PA), Thursday, January 25, 1934, Vol. 30, No. 35, p. 1 (PA Newspaper Archive)',
+          sourceUrl: 'https://panewsarchive.psu.edu/lccn/sn85054903/1934-01-25/ed-1/seq-1/',
+          notes: 'Tentative mid-year Registrar’s graduation list naming William A. Nacios in the Arts and Letters curriculum (separate from Commerce and Finance).',
+          transcript: TR['william-nacios-jr-1934-collegian-graduation.jpg']
         },
         {
           file: 'sources/william-nacios-jr-1993-scranton-obit.jpg',
@@ -1966,18 +2067,35 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
       ],
       chartNotes: 'Exact July 11, 1912 Throop birth, parents Wicenty Nacios & Mary Domalofski, and Penn State golf captaincy verified by PA Birth Cert 110847, 1933 La Vie yearbook, 1940 draft card, and 1993 obituary (1940 census overstated age as 29). Note: a Jan. 16, 1920 Throop census entry on Bellman St. (ED 204 sheet 4A, lines 16–18: William & "Hannah" Nachey/Nachy with unclear son age 8, house number marked X between 110 & 108) remains an unverified lead.',
       nextLookups: [
-        "Obtain Lackawanna County marriage return (c. June 1934) for William A. Nacios Jr. and Julia Sakosky.",
-        "Inspect Lackawanna County Common Pleas Docket No. 610, Sept. Term 1958 (William & Jule Nacios Action to Quiet Title, Watson St.) for original signed complaint and disposition, plus Penn State / Dickinson commencement programs."
+        "Obtain Lackawanna County marriage license & return for William A. Nacios Jr. and Julia Sakosky using PHMC film guide pp. 6–8 (1937–57: Nacios roll 13127 / Sakosky roll 13126; 1915–36: 13123 / 13125; check 1937–40 first against 1940 census).",
+        "Check Penn State Libraries print/microfilm theses for the cited 1936 M.S. thesis on acquiring privately owned water systems by 'W. A. Nacios' (Jarrett 2021 pp. 19, 80) and 1936 graduate roster.",
+        "Inspect Lackawanna County Common Pleas Docket No. 610, Sept. Term 1958 (William & Jule Nacios Action to Quiet Title, Watson St.; pre-1996 archivist search) for original signed complaint and disposition, plus Penn State / Dickinson commencement programs."
       ],
       sources: [
         { label: 'Pennsylvania Certificate of Birth 110847 — William Nacios (July 11, 1912, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04309' },
         { label: '1920 U.S. Census Lead — William & Hannah Nachey/Nachy, Bellman St., Throop (Archive.org)', url: 'https://archive.org/download/14thcensusofpopu1581unit/14thcensusofpopu1581unit.pdf#page=804' },
         { label: 'The Scranton Republican — Throop High School Graduating Class Photo (June 12, 1929, p. 24)', url: 'https://www.newspapers.com/image/529192585/' },
+        { label: 'Penn State Collegian — Colgate Match (25-yd vs. 25-ft Putt, May 26, 1931, p. 3)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1931-05-26/ed-1/seq-3/' },
+        { label: 'Penn State Collegian — Prospective Chicago Olympia Golf Entry (June 2, 1931, p. 3)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1931-06-02/ed-1/seq-3/' },
+        { label: 'Penn State Collegian — Nacios Downs Musser 3 & 1 for Links Title (Oct. 30, 1931, p. 6)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1931-10-30/ed-1/seq-6/' },
+        { label: 'Penn State Collegian — Lost Johnny Farrell #6 Mashie, 210 Frear Hall (Apr. 19, 1932, p. 4)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1932-04-19/ed-1/seq-4/' },
+        { label: 'Penn State Collegian — Storm King Par-70 Record Tie vs. Army (May 17, 1932, p. 4)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1932-05-17/ed-1/seq-4/' },
         { label: 'Scranton Times-Tribune — "Nacios Named Golf Captain of Penn State College Team" (June 10, 1932, p. 29)', url: 'https://www.newspapers.com/image/532238784/' },
+        { label: 'Penn State Collegian — Hot Springs National Quarterfinals vs. Sydney Noyes (Sept. 15, 1932, p. 4)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1932-09-15/ed-1/seq-4/' },
+        { label: 'Penn State Collegian — Second All-College Golf Title 6 & 4 Over Ritenour (Nov. 1, 1932, p. 3)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1932-11-01/ed-1/seq-3/' },
+        { label: 'Penn State Collegian — Skull and Bones Upperclass Society List (Dec. 16, 1932, p. 3)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1932-12-16/ed-1/seq-3/' },
+        { label: 'Penn State Collegian — Bellefonte Hospital Convalescence (Jan. 13, 1933, p. 1)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1933-01-13/ed-1/seq-1/' },
+        { label: 'Penn State Collegian — Vacant Spring Golf Captaincy After Surgery (Apr. 21, 1933, p. 3)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1933-04-21/ed-1/seq-3/' },
+        { label: 'Penn State Collegian — Dick Ritenour Acting Captain vs. Lafayette (May 9, 1933, p. 3)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1933-05-09/ed-1/seq-3/' },
         { label: 'Penn State La Vie 1933, p. 126 — William A. Nacios Portrait (PSU Digital Collections)', url: 'https://digital.libraries.psu.edu/iiif/2/lavie:51651/full/full/0/default.jpg' },
         { label: 'Harrisburg Telegraph — "Penn State Golf Captain Returns" (Sept. 18, 1933, p. 15)', url: 'https://www.newspapers.com/image/41550986/' },
+        { label: 'Penn State Collegian — All-College Qualifying Medalist 72 (Oct. 2, 1933, p. 3)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1933-10-02/ed-1/seq-3/' },
+        { label: 'Penn State Collegian — Mid-Year Graduation Registrar’s List, Arts & Letters (Jan. 25, 1934, p. 1)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1934-01-25/ed-1/seq-1/' },
         { label: 'The Tribune (Scranton) — Midyear Penn State B.A. Degree (Feb. 3, 1934, p. 5)', url: 'https://www.newspapers.com/image/49481004/' },
         { label: 'Lancaster Intelligencer Journal — "Beyer Named Captain" (May 7, 1934, p. 8)', url: 'https://www.newspapers.com/image/557500498/' },
+        { label: 'Penn State Collegian — Graduate Student Column (Oct. 11, 1935, p. 3)', url: 'https://panewsarchive.psu.edu/lccn/sn85054903/1935-10-11/ed-1/seq-3/' },
+        { label: 'Albert R. Jarrett, History of the State College Water System (2021, pp. 19 & 80) — 1936 M.S. Thesis Lead', url: 'https://www.scbwa.org/sites/default/files/pages/history_of_state_college_water_system.pdf#page=19' },
+        { label: 'PHMC Lackawanna County Marriage License Film Guide (pp. 6–8) — Rolls 13123/13125/13126/13127', url: 'https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/Lackawanna.pdf#page=6' },
         { label: 'The Tribune (Scranton) — Dickinson Law School Graduating Class (June 1, 1942, p. 9)', url: 'https://www.newspapers.com/image/530098515/' },
         { label: 'Scranton Times-Tribune — Action to Quiet Title, Watson St. (July 11, 1958, p. 17)', url: 'https://www.newspapers.com/image/534191861/' },
         { label: 'The Scranton Times — William A. Nacios Obituary (Dec. 27, 1993, p. 8)', url: 'https://www.newspapers.com/image/531094903/' },
@@ -2075,13 +2193,14 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
       ],
       chartNotes: 'Exact June 30, 1912 birth and Sakosky/Pendel parentage verified by PA Birth Cert 110859 and 1920 Throop census (resolving chart June 23 typo and 1940 census age 29 discrepancy; 1912 birth gives parents’ birthplace as Russia vs. Austria-Hungary later).',
       nextLookups: [
-        "Obtain Lackawanna County marriage return (c. June 1934) for William A. Nacios Jr. and Julia Sakosky.",
-        "Inspect Lackawanna County Common Pleas Docket No. 610, Sept. Term 1958 (William & Jule Nacios Action to Quiet Title, Watson St.) for original complaint signatures and disposition."
+        "Obtain Lackawanna County marriage license & return for William A. Nacios Jr. and Julia Sakosky using PHMC film guide pp. 6–8 (1937–57: Nacios roll 13127 / Sakosky roll 13126; 1915–36: 13123 / 13125; verify reciprocal entry & inspect application/duplicate return).",
+        "Inspect Lackawanna County Common Pleas Docket No. 610, Sept. Term 1958 (William & Jule Nacios Action to Quiet Title, Watson St.; pre-1996 archivist search) for original complaint signatures and disposition."
       ],
       sources: [
         { label: 'Pennsylvania Certificate of Birth 110859 — Julley Sukosky (June 30, 1912, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60484/images/48840_302022005604_0252-04329' },
         { label: '1920 U.S. Census — Mike & Theresa Sukoskey Household, Throop, PA (Archive.org)', url: 'https://archive.org/download/14thcensusofpopu1581unit/page/n813.jpg' },
         { label: 'The Scranton Republican — Throop High School Graduating Class Photo (June 12, 1929, p. 24)', url: 'https://www.newspapers.com/image/529192585/' },
+        { label: 'PHMC Lackawanna County Marriage License Film Guide (pp. 6–8) — Rolls 13123/13125/13126/13127', url: 'https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/Lackawanna.pdf#page=6' },
         { label: 'Scranton Times-Tribune — St. Anthony’s Church Mothers Club Bake Sale (Oct. 20, 1956, p. 3)', url: 'https://www.newspapers.com/image/535586129/' },
         { label: 'Scranton Times-Tribune — Action to Quiet Title, Watson St. (July 11, 1958, p. 17)', url: 'https://www.newspapers.com/image/534191861/' },
         { label: 'The Times-Tribune — Jule L. Nacios Obituary (Mar. 17, 2008, p. B8)', url: 'https://www.newspapers.com/image/521020905/' },
@@ -2398,7 +2517,7 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
         "Obtain Fred C. Phillips’s Norfolk County probate file to confirm will provisions for executors Frederick W. Wormelle Jr., Robert B. Snow, and Robert C. Howard.",
         "Inspect original USPTO declarations for Serial Nos. 215,095 (1927) & 324,556 (1928) for manuscript signatures, and Stoughton Co-operative Bank minutes prior to Oct. 1920."
       ],
-      chartNotes: 'Birth (July 16, 1884 Wilbraham #12), 1900 Chicopee census (ED 510 Sheet 15B, 62 Chicopee, age 15 stepson of widowed John Connors; mother’s birthplace entered Ireland in conflict with Viola’s MA records, father Canada [Fr]), marriage (Aug. 15, 1914 Stoughton #40), Stoughton Co-operative Bank directorship (1920, 1921, 1936, 1944–63), patents (1929–1964, incl. US2120711A shoe-calk tooling & US3133363 Warmelle → Wormelle correction; US2266580A assignee interest only), and May 7, 1963 Fort Lauderdale death verified by primary scans. Leads cited only: unsigned 1918 History of Norfolk County Vol. II pp. 256–258 (Springfield toolmaking/Mellor partnership, Nov. 16, 1911 move to Stoughton, 471 Washington St. — prints conflicting July 18, 1914 marriage vs. primary Aug. 15!) and Feb. 1959 Fort Lauderdale phone directory p. 127 (705 SE 5 Court address lead; distinct namesakes in 1960).',
+      chartNotes: 'Birth (July 16, 1884 Wilbraham #12), 1900 Chicopee census (ED 510 Sheet 15B, 62 Chicopee, age 15 stepson of widowed John Connors; mother’s birthplace entered Ireland in conflict with Viola’s MA records, father Canada [Fr]), marriage (Aug. 15, 1914 Stoughton #40), Stoughton Co-operative Bank directorship (1920, 1921, 1936, 1944–63), patents (1929–1964, incl. US2120711A shoe-calk tooling & US3133363 Warmelle → Wormelle correction; US2266580A assignee interest only), and May 7, 1963 Fort Lauderdale death verified by primary scans. Leads cited only: unsigned 1918 History of Norfolk County Vol. II pp. 256–258 (Springfield toolmaking/Mellor partnership, Nov. 16, 1911 move to Stoughton, 471 Washington St. — prints conflicting July 18, 1914 marriage vs. primary Aug. 15!), Feb. 1959 Fort Lauderdale phone directory p. 127 (705 SE 5 Court address lead; distinct namesakes in 1960), and Frederick T. Turkington’s 1995 Spritsail 9(1) p. 10 wartime recollection naming Fred C. Phillips as Beatrice Wormelle’s father and owner of the ketch Kingfisher (secondary account).',
       name: 'Frederick Camille "Fred" Phillips',
       nicknames: ['Fred'],
       dates: 'July 16, 1884 – May 7, 1963',
@@ -2580,6 +2699,7 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
         { label: 'Falmouth Town Report 1951, pp. 38–39 — Scranton Ave. Art. 97 (Fred C. Phillips Land, Archive.org)', url: 'https://archive.org/details/ars-1951-12-31-1/page/n38/mode/1up' },
         { label: 'Fort Lauderdale Telephone Directory (Feb. 1959, p. 127) — 705 SE 5 Ct. Lead (Library of Congress)', url: 'https://www.loc.gov/resource/gdcmassbookdig.usteledirec06910/?sp=423' },
         { label: 'Falmouth Town Report 1963, p. 56 — Scranton Ave. Art. 62 (Fred C. Phillips Property, Archive.org)', url: 'https://archive.org/details/falmouthtownrepo1963town/page/n63/mode/1up' },
+        { label: 'Frederick T. Turkington, "The War Years in Falmouth," Spritsail 9(1) (1995), p. 10 — Ketch Kingfisher Lead (Woods Hole Museum)', url: 'https://www.woodsholemuseum.org/oldpages/sprtsl/v9n1-WarFal.pdf#page=9' },
         { label: 'U.S. Patent 3,133,363 & Certificate of Correction (USPTO, May/Aug. 1964)', url: 'https://patentimages.storage.googleapis.com/4f/0b/b9/bcdd209a9b9843/US3133363.pdf' },
         { label: '1920 U.S. Census (Stoughton, MA, ED 269, Archive.org)', url: 'https://archive.org/download/14thcensusofpopu724unit/14thcensusofpopu724unit.pdf#page=722' },
         { label: 'The Boston Globe — Fred C. Phillips Obituary (May 9, 1963, p. 20)', url: 'https://www.newspapers.com/image/433901511/' },

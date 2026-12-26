@@ -986,6 +986,11 @@
           confidence: 'verified'
         },
         {
+          title: '1904 Lowndesboro Youth Letter, 1934–37 General Convention, 1946 Signed Chase Home Letter & 1948 Lambeth/Memphis Notices',
+          text: 'Primary archival publications preserve both his earliest known youth voice and a rare reproduced handwritten signature: at age 13, The Alabama Baptist (Mar. 29, 1905, p. 11; variant Mar. 1, p. 7 without composition date) printed his December 1904 Lowndesboro letter as Secretary of the "Elliott Sunbeam Society" (one underlying letter, no autograph). As Maryland deputy to the 1934 General Convention (Journal pp. 93, 202–204, 218–220), he moved to delete Canon 24’s proposed deaconess baptism duties (keep Mr. Bennett’s separate amendment distinct) and presented the Canon 44 preamble/amendment for uniform Book of Common Prayer pagination (adopted with a delay to 1936 via Message 112; presentation does not prove sole drafting), and sat on the 1937 Army & Navy Commission (Journal p. 392; report signed by Freeman & Wheat p. 393, no personal writing credit). University of Maryland’s Chase-Lloyd House at 250 (2015, pp. 49–50, fig. 73) reproduces a typed 1946 letter from Bishop Powell to Col. Douglas F. Duval proposing Chase Home matron staffing transitions ("Fault" typo for Faust) with his handwritten signature "Noble C. Powell" and "NCP:G" (editorial 1946 date; distinct from the adjacent Mar. 1949 trustees’ secretary letter; p. 49 also quotes his Oct. 1945 visit). The Living Church further documents his service on the 1948 Lambeth committee on The Christian Doctrine of Man and racial discrimination (Aug. 22, 1948, p. 7 — separate from the Communism committee) and his Sept. 21, 1948 consecration sermon for Bishop Theodore Nott Barth in Memphis (Oct. 3, 1948, p. 7 — Springfield prayers separate). Lead: Emmanuel Church’s Past Clergy page quotes his condition "…that the pulpit of Emmanuel Church…be entirely free" (date, original wording, and signature unverified; distinct from Mary’s 1948 letter).',
+          confidence: 'verified'
+        },
+        {
           title: '1947 Andover Chapel Schedule, 1950 Charlottesville Visit & 1953–54 Richmond Family Notices',
           text: 'The Phillipian (Phillips Academy, Andover, Oct. 1, 1947, p. 1) lists "Nov. 9 — Rt. Rev. Noble C. Powell, Diocese of Maryland, Baltimore, Md." on the fall 11 a.m. Cochran Chapel preaching schedule (followed Nov. 16 by Rabbi Morris S. Lazaron; printed schedule at son Philip’s school establishes neither attendance nor a delivered sermon). The Daily Progress (Dec. 1, 1950, p. 6) places Bishop and Mrs. Noble C. Powell of Baltimore at the "Old Manse" in Charlottesville visiting son Philip N. Powell at the University and Mrs. Powell’s sister Miss Jennette Rustin on Chancellor Street, while Richmond’s Dec. 14, 1953 engagement notice (Times-Dispatch, p. 22) and Aug. 28, 1954 advance wedding notice (News Leader, p. 18) name him as Philip’s father and co-officiant with Dr. Churchill J. Gibson.',
           confidence: 'verified'
@@ -1000,6 +1005,15 @@
           type: 'newspaper',
           citation: 'The Baltimore Sun, Oct. 3, 2018, p. A14 (by Frederick N. Rasmussen)',
           notes: 'The notice says Saturday. September 29, 2018 is the preceding Saturday based on the October 3 issue date.'
+        },
+        {
+          file: 'sources/noble-cilley-powell-1905-alabama-baptist-sunbeam.jpg',
+          thumb: 'sources/thumbs/noble-cilley-powell-1905-alabama-baptist-sunbeam.jpg',
+          title: '13-Year-Old Noble Cilley Powell’s Elliott Sunbeam Society Letter (Dec. 1904) — Mar. 29, 1905 Alabama Baptist',
+          year: 1905,
+          type: 'newspaper',
+          citation: 'The Alabama Baptist (Birmingham), March 29, 1905, p. 11, col. 2 (Samford University Digital Library)',
+          notes: 'Printed letter signed "NOBLE CILLEY POWELL, Secretary of the Sunbeam Society of Lowndesboro, Ala., December, 1904" (same underlying letter as Mar. 1, p. 7 variant; no autograph).'
         },
         {
           file: 'sources/mamie-powell-1910-census.jpg',
@@ -1192,6 +1206,15 @@
           notes: 'Core middle pages of the joint placement report (chair & signatory attribution appears on pp. 384 and 388 of the 1946 Journal), detailing returning-chaplain placement hurdles and proposing a national bureau.'
         },
         {
+          file: 'sources/noble-cilley-powell-1946-letter-duval-chase-home.jpg',
+          thumb: 'sources/thumbs/noble-cilley-powell-1946-letter-duval-chase-home.jpg',
+          title: 'Bishop Powell’s Signed Letter to Col. Douglas F. Duval on Chase Home Staff (Fig. 73) — 1946',
+          year: 1946,
+          type: 'vital',
+          citation: 'University of Maryland, Chase-Lloyd House at 250 (Dec. 2015), p. 50, fig. 73 (with p. 49 narrative, UMD DRUM)',
+          notes: 'Reproduces typed 1946 letter with handwritten signature "Noble C. Powell" & "NCP:G" replying to Duval’s Feb. 23 letter regarding Chase Home matron staffing (editorial 1946 caption; adjacent Mar. 1949 fig. 74 is by the trustees’ secretary).'
+        },
+        {
           file: 'sources/noble-powell-1950-census.jpg',
           thumb: 'sources/thumbs/noble-powell-1950-census.jpg',
           title: 'Bishop Noble C. & Mary R. Powell (3601 N. Charles St.) — 1950 Census (Baltimore)',
@@ -1265,12 +1288,18 @@
       ],
       sources: [
         { label: 'Baltimore City Death Certificate — Rev. Noble C. Powell (MSA CE502-493, n126, Internet Archive)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-ce-502-000388-523/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_ce502_000493/page/n126.jpg' },
+        { label: 'The Alabama Baptist — Elliott Sunbeam Society Letter by Noble Cilley Powell (Mar. 29, 1905, p. 11, Samford Digital Library)', url: 'https://library.samford.edu/digitallibrary/tab/1905/1905032901r.pdf#page=11' },
+        { label: 'The Alabama Baptist — Earlier Variant Printing of Lowndesboro Sunbeam Letter (Mar. 1, 1905, p. 7, Samford Digital Library)', url: 'https://library.samford.edu/digitallibrary/tab/1905/1905030101r.pdf#page=7' },
         { label: '1940 U.S. Federal Census — Washington, D.C. ED 1-254, Sheet 5A (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/dc/district-of-columbia-county/ed/1-254/m-t0627-00561-00635.jpg' },
         { label: 'Diocese of Virginia 126th Annual Council Journal (May 20, 1921, p. 82 — Advance Notice Resolution)', url: 'https://episcopalvirginia.org/wp-content/uploads/2024/04/1921-Diocese-Journal.pdf#page=43' },
         { label: 'Diocese of Virginia 130th Annual Council Journal (May 28, 1925, p. 83 — St. Paul’s UVA Budget Request)', url: 'https://episcopalvirginia.org/wp-content/uploads/2024/04/1925-Diocese-Journal.pdf#page=42' },
         { label: 'Diocese of Virginia 131st Annual Council Journal (May 20, 1926, pp. 66–67 — Increase of Ministry Report)', url: 'https://episcopalvirginia.org/wp-content/uploads/2024/04/1926-Diocese-Journal.pdf#page=34' },
         { label: 'Diocese of Virginia 134th Annual Council Journal (May 15, 1929, pp. 44–45 — Blue Ridge Board Petition)', url: 'https://episcopalvirginia.org/wp-content/uploads/2024/04/1929-Diocese-Journal.pdf#page=23' },
         { label: 'Diocese of Virginia 135th Annual Council Journal (May 21, 1930, pp. 32–35 — Joint Placement Proposal)', url: 'https://episcopalvirginia.org/wp-content/uploads/2024/04/1930-Diocese-Journal.pdf#page=17' },
+        { label: 'Emmanuel Episcopal Church (Baltimore) — Past Clergy ("Free Pulpit" Vestry Letter Lead, Unverified Original)', url: 'https://www.emmanueldowntown.org/past-clergy' },
+        { label: 'Episcopal General Convention Journal 1934 — Canon 24 Deaconesses & Baptism Motion (pp. 93, 202–204)', url: 'https://www.episcopalarchives.org/files/publications/1934_GC_Journal.pdf#page=122' },
+        { label: 'Episcopal General Convention Journal 1934 — Canon 44 Uniform Book of Common Prayer Pagination (pp. 218–220)', url: 'https://www.episcopalarchives.org/files/publications/1934_GC_Journal.pdf#page=247' },
+        { label: 'Episcopal General Convention Journal 1937 — Appendix II, Army & Navy Commission (pp. 391–393)', url: 'https://www.episcopalarchives.org/files/publications/1937_GC_Journal.pdf#page=433' },
         { label: 'Library of Congress Harris & Ewing — Bishop Freeman Congratulating Dean Powell (May 6, 1937, hec.22666)', url: 'https://www.loc.gov/item/2016871642/' },
         { label: 'Library of Congress Harris & Ewing — Powell & Freeman Closer Portrait (1937, hec.22929)', url: 'https://www.loc.gov/item/2016871905/' },
         { label: 'Library of Congress Harris & Ewing — Dean Powell Presenting Choir Awards (June 1937, hec.23051)', url: 'https://www.loc.gov/item/2016872026/' },
@@ -1290,8 +1319,11 @@
         { label: 'Episcopal General Convention Registrar — Oct. 17, 1941 Consecration Certificate CDXXVIII (1943 Journal, p. 503)', url: 'https://www.episcopalarchives.org/files/publications/1943_GC_Journal.pdf#page=554' },
         { label: 'The Witness — "Maryland Bishop Speaks Out" on Transport Segregation Repeal (Feb. 15, 1945, p. 4; DFMS archive)', url: 'https://digitalarchives.episcopalarchives.org/the_witness/pdf/1945_Watermarked/Witness_19450215.pdf#page=4' },
         { label: 'Episcopal General Convention Journal 1946 — Appendix 9, Clergy Placement Report (pp. 385–387)', url: 'https://www.episcopalarchives.org/files/publications/1946_GC_Journal.pdf#page=430' },
+        { label: 'University of Maryland — Chase-Lloyd House at 250 (pp. 49–50, fig. 73: 1946 Signed Letter to Col. Douglas F. Duval, DRUM)', url: 'https://api.drum.lib.umd.edu/server/api/core/bitstreams/50f30bb0-b81e-404b-94c6-a968f0ff001e/content#page=49' },
         { label: 'The Phillipian (Phillips Academy, Andover) — Cochran Chapel Fall Schedule Listing Nov. 9 Rt. Rev. Noble C. Powell (Oct. 1, 1947, p. 1)', url: 'https://pdf.phillipian.net/1947/10011947.pdf#page=1' },
         { label: 'The Baltimore Sun — London Lambeth Dispatch (July 19, 1948, p. 9) & Post-Lambeth Interview (Aug. 20, 1948, p. 7)', url: 'https://www.newspapers.com/image/373963951/' },
+        { label: 'The Living Church — Lambeth Committee on Christian Doctrine of Man & Racial Discrimination (Aug. 22, 1948, p. 7)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1948/8.22.1948.pdf#page=7' },
+        { label: 'The Living Church — Preaching at Consecration of Bishop Theodore Nott Barth in Memphis (Oct. 3, 1948, p. 7)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1948/10.3.1948.pdf#page=7' },
         { label: 'Episcopal General Convention Journal 1949 — Appendix 22, Joint Seabury House Report (pp. 446–449)', url: 'https://www.episcopalarchives.org/files/publications/1949_GC_Journal.pdf#page=490' },
         { label: 'The Daily Progress (Charlottesville) — Bishop & Mrs. Powell Visiting Son Philip at UVA & Jennette Rustin (Dec. 1, 1950, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/1070420085/' },
         { label: 'Congressional Record Vol. 97 — Message to Sen. Herbert R. O’Conor on Military Grave Crosses (Oct. 4, 1951, p. 12575)', url: 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1951-pt10/pdf/GPO-CRECB-1951-pt10-2-1.pdf#page=4' },
@@ -1311,6 +1343,7 @@
       ],
       nextLookups: [
         'Diocese of Maryland Archives: check Bishop Noble C. Powell’s 1945 transport-desegregation correspondence, 1947 diocesan journal/itinerary (with Phillips Academy Cochran Chapel’s Nov. 9, 1947 register to confirm whether his scheduled sermon was delivered), Oct. 1951 outgoing messages, Oct. 1954 school desegregation statements, and annual diocesan addresses',
+        'Emmanuel Episcopal Church (Baltimore) & Calvary Church / Diocese of Tennessee Archives: locate the late-1930 vestry acceptance letter behind the "free pulpit" quote and any surviving text of his Sept. 21, 1948 consecration sermon for Bishop Theodore Nott Barth',
         'Washington National Cathedral Archives: check Dean Powell’s 1939–40 files for copies of the two Senate prayers, autumn 1939 Louisiana declination letters, and the June 1937 choir-awards ledger (June 26 vs. June 27 conflict)',
         'Seabury-Western Theological Seminary historical files: locate the 1939 Hale Memorial Sermon program and any retained manuscript of "The Post-Ordination Training of the Clergy"'
       ]
@@ -1625,7 +1658,7 @@
         },
         {
           title: 'Roofing, Contracting, Owens-Corning Fiberglas & Civil Engineering Career',
-          text: 'Saved primary records trace his career arc: wholesale roofing district manager living at Richmond’s University Club (1930) → contracting president (1940, C-4 education) → Owens-Corning Fiberglas Corp. employee in Atlanta (1942 WWII draft card; no job title printed) → Civil Engineer in Concrete Structures on his Jan. 27, 1960 Virginia death certificate. (Press obituary also cites Vanderbilt University and the Commonwealth Club, pending rolls.)',
+          text: 'Saved primary records trace his career arc: wholesale roofing district manager living at Richmond’s University Club (1930) → contracting president (1940, C-4 education) → Owens-Corning Fiberglas Corp. employee in Atlanta (1942 WWII draft card; no job title printed) → Suffolk Rotary Club guest speaker for Owens-Corning Fiberglas Corp. showing a fiberglass film and products at the Hotel Elliott (The Virginian-Pilot, May 7, 1948, p. 9; Toledo is corporate HQ, not his residence; no speech text, title, or film authorship) → Richmond district manager (1950 census) → Civil Engineer in Concrete Structures on his Jan. 27, 1960 Virginia death certificate. (Press obituary also cites Vanderbilt University and the Commonwealth Club, pending rolls.)',
           confidence: 'verified'
         },
         {
@@ -1699,6 +1732,15 @@
           notes: 'The registration names the employer and location, without a job title.'
         },
         {
+          file: 'sources/owen-morris-sr-1948-virginian-pilot-fiberglass.jpg',
+          thumb: 'sources/thumbs/owen-morris-sr-1948-virginian-pilot-fiberglass.jpg',
+          title: '"Rotarians Hear Address on Use Of Fiberglass" (Suffolk Rotary) — May 7, 1948 Virginian-Pilot',
+          year: 1948,
+          type: 'newspaper',
+          citation: 'The Virginian-Pilot (Norfolk, VA), Friday, May 7, 1948, p. 9 (Suffolk dateline May 6, Newspapers.com)',
+          notes: 'Reports guest speaker Owen Morris of Owens-Corning Fiberglas Corp. (Toledo HQ, not his residence) screening a fiberglass film and showing products at Suffolk’s Hotel Elliott Rotary luncheon (no speech text, job title, or film authorship).'
+        },
+        {
           file: 'sources/owen-morris-1950-richmond-census.jpg',
           thumb: 'sources/thumbs/owen-morris-1950-richmond-census.jpg',
           title: 'Owen & Priscilla Morris — 1950 U.S. Census (2118 Stuart Ave., Richmond, VA)',
@@ -1735,9 +1777,13 @@
           notes: 'Obituary confirming 2118 Stuart Ave., Vanderbilt University graduation, St. James’s Episcopal Church, Commonwealth Club, Sigma Chi, Hollywood Cemetery service, and surviving family.'
         }
       ],
-      chartNotes: 'The 1950 Richmond census (district manager, Fiber glass Corp.), 1941–47 Atlanta telephone directories (Norris & Whitehead Bldgs. alongside Owens-Corning Fiberglas Corp.), and May 23, 1941 internal company report corroborate his Owens-Corning career; Vanderbilt graduation awaits university rolls. The Nov. 9, 1926 Nashville Banner obituary of uncle K. J. Morris (605 Demonbreun St.) explicitly distinguishes brother T. O. Morris Jr. from intended pallbearers T. O. Morris III, Glenn S. Morris, and Owen Morris (grouping five nephews and two cousins without stating each man’s parents — keep T. O. III and Owen distinct in searches). Indirect Atlanta subscriber lead (July 1946 p. 272, June 1947 p. 303, Jan. 1948 pp. 300/317/320): E. S. Parks replaces Owen at 3754 Peachtree Rd. NE (CHerokee-8121) by July 1946, while Owens-Corning retains the Whitehead Bldg. office and CYpress-6491 in Jan. 1948 after Owen’s individual line drops out (indirect directory lead only — names neither spouse and cannot alone establish an exact move, transfer, or sale date). Richmond’s Dec. 14, 1953 engagement notice (Times-Dispatch, viewer p. 22) and Aug. 28, 1954 bridal portrait & advance notice (News Leader, viewer p. 18) name "Mr. and Mrs. Owen Morris" of Richmond as parents of bride Margaret Glenn Morris (neither notice prints either mother’s given name).',
+      chartNotes: 'The 1950 Richmond census (district manager, Fiber glass Corp.), May 7, 1948 Virginian-Pilot Suffolk Rotary address (p. 9), 1941–47 Atlanta telephone directories (Norris & Whitehead Bldgs. alongside Owens-Corning Fiberglas Corp.), and May 23, 1941 internal company report corroborate his Owens-Corning career; Vanderbilt graduation awaits university rolls. The Mar. 8, 1930 Richmond News Leader engagement caption (p. 10) prints his name as "Owen Thomas Morris" (retain exact form alongside 1920 "Owen T." and 1930 civil marriage without extending across records). The Nov. 9, 1926 Nashville Banner obituary of uncle K. J. Morris (605 Demonbreun St.) explicitly distinguishes brother T. O. Morris Jr. from intended pallbearers T. O. Morris III, Glenn S. Morris, and Owen Morris (grouping five nephews and two cousins without stating each man’s parents — keep T. O. III and Owen distinct in searches). Caveated leads: (1) The Tennessean (June 6, 1922, p. 8, by W. J. Elliston) pairs Belle Meade junior golfer "Owen Morris" with Sol Lowenstein Jr. — plausible name/city/age, no parents or Vanderbilt confirmation; (2) Richmond Times-Dispatch (Jan. 2, 1939, p. 4, "Owen Morris Completing Unique Work" & WMBG caption) profiles an insulation/waterproofing firm "Owen Morris" at 412 W. Broad St. (indirect rock-wool remark on Salem, WMBG basement auditorium & NACA Langley Field wind tunnel — provisional firm/individual overlap; do NOT infer tunnel design or invention without directory/contract proof); (3) Indirect Atlanta subscriber lead (July 1946 p. 272, June 1947 p. 303, Jan. 1948 pp. 300/317/320): E. S. Parks replaces Owen at 3754 Peachtree Rd. NE (CHerokee-8121) by July 1946, while Owens-Corning retains the Whitehead Bldg. office and CYpress-6491 in Jan. 1948 after Owen’s individual line drops out (indirect directory lead only — names neither spouse and cannot alone establish an exact move, transfer, or sale date). Richmond’s Dec. 14, 1953 engagement notice (Times-Dispatch, viewer p. 22) and Aug. 28, 1954 bridal portrait & advance notice (News Leader, viewer p. 18) name "Mr. and Mrs. Owen Morris" of Richmond as parents of bride Margaret Glenn Morris (neither notice prints either mother’s given name).',
       sources: [
+        { label: 'The Tennessean (Nashville) — Belle Meade Junior Golf Pairing Lead: Owen Morris (June 6, 1922, p. 8 via Newspapers.com)', url: 'https://www.newspapers.com/image/119015952/' },
         { label: 'Nashville Banner — K. J. Morris Obituary (Nov. 9, 1926, p. 1 — Distinguishing T. O. Jr., T. O. III & Owen via Newspapers.com)', url: 'https://www.newspapers.com/image/604821769/' },
+        { label: 'The Richmond News Leader — Engagement Caption Naming "Owen Thomas Morris" (Mar. 8, 1930, p. 10 via Newspapers.com)', url: 'https://www.newspapers.com/image/759526795/' },
+        { label: 'Richmond Times-Dispatch — Provisional Commercial Lead: 412 W. Broad St. Waterproofing, WMBG & Langley Field (Jan. 2, 1939, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/827986225/' },
+        { label: 'The Virginian-Pilot (Norfolk) — "Rotarians Hear Address on Use Of Fiberglass" by Owen Morris at Suffolk (May 7, 1948, p. 9 via Newspapers.com)', url: 'https://www.newspapers.com/image/851890124/' },
         { label: '1950 U.S. Federal Census — Richmond, VA ED 119-253, Sheet 8 (NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Virginia/43290879-Virginia-028019/43290879-Virginia-028019-0009.jpg' },
         { label: 'Richmond Times-Dispatch — "Morris Betrothal Announced" (Dec. 14, 1953, viewer p. 22 via Newspapers.com)', url: 'https://www.newspapers.com/image/828665297/' },
         { label: 'Richmond News Leader — "BRIDE TODAY" Bridal Portrait & Advance Notice (Aug. 28, 1954, viewer p. 18 via Newspapers.com)', url: 'https://www.newspapers.com/image/760944881/' },
@@ -1752,6 +1798,7 @@
       ],
       nextLookups: [
         'Check Vanderbilt University engineering commencement and Sigma Chi rolls (1922–28) for Owen Morris (b. May 19, 1904).',
+        'Check 1938–40 Richmond city directories and contracting records for the 412 W. Broad St. insulation/waterproofing firm named in the Jan. 2, 1939 Times-Dispatch.',
         'Check 1945–48 Fulton County deed indexes for 3754 Peachtree Rd. NE, Richmond city directories for 2118 Stuart Ave., and University of Toledo Canaday Center MSS-222 (Owens-Corning PR boxes 15–18) for his Richmond transfer date.'
       ],
     },
@@ -1779,6 +1826,11 @@
         {
           title: 'Richmond (1910) & Harford County, Maryland (1920) Childhood',
           text: 'Enumerated at age 3 in Richmond (1910) with physician father Basil D. Spalding and mother Margaret, then at age 13 in Harford County, Maryland (1920 ED 92, District 3, Precinct 2; incorporated-place field blank) — foreshadowing daughter Margie’s Maryland life.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Friends School of Baltimore ’26 (Hockey & Basketball Captain "Silly") & Richmond Debut (1927–30)',
+          text: 'Friends School of Baltimore’s 1926 yearbook The Quaker documents her eight years there (entered 1918): Senior roster (p. 15), senior portrait and unsigned classmate sketch (p. 47) nicknamed "Silly" praising her leadership and "drawling Southern accent," varsity captain of both hockey (p. 91, coach Corning) and basketball (p. 93), class basketball captain (Fr.–Jr.), Glee Club (Fr.–Sr.), Student Council (Fr.–Jr.), and the girls’ morale honorary society Square (Jr.–Sr., defined p. 75). Bel Air’s Aegis notes her June 1926 graduation and return to parents near Churchville (June 25, p. 8), a planned Connecticut visit with Miss Leach (July 2, p. 8, naming Dr. & Mrs. Denis Spalding), and a Canada motor trip via Boston and the Thousand Islands with Dr. & Mrs. Dennis Spalding and Mr. Henry Spalding (July 30, p. 8; relationship unstated, no border crossing established). Following the family’s return to 1108 Grove Ave. in Richmond, The Richmond News Leader (Sept. 28, 1927, p. 6) announced her debut as daughter of Dr. & Mrs. Basil Dennis Spalding (formerly Margaret Cannon) and niece of Arthur and James Cannon; the Richmond Times-Dispatch (Dec. 8, 1927, p. 7) carried her debut portrait and afternoon tea hosted by her mother; and The Richmond News Leader (Mar. 8, 1930, p. 10) published her Foster engagement portrait naming fiancé "Owen Thomas Morris."',
           confidence: 'verified'
         },
         {
@@ -1814,6 +1866,33 @@
           type: 'census',
           citation: '1920 U.S. Federal Census, Harford County, Maryland, ED 92, sheet 1B, lines 63–68',
           notes: 'The district is listed. The incorporated-place field is blank.'
+        },
+        {
+          file: 'sources/priscilla-spalding-morris-1926-quaker-senior-p47.jpg',
+          thumb: 'sources/thumbs/priscilla-spalding-morris-1926-quaker-senior-p47.jpg',
+          title: 'Priscilla Moore Spalding ("Silly") Senior Portrait & Activities — 1926 The Quaker (Friends School, p. 47)',
+          year: 1926,
+          type: 'vital',
+          citation: 'Friends School of Baltimore, The Quaker (1926), p. 47 (Ancestry U.S. School Yearbooks viewer 44/101)',
+          notes: 'Senior portrait and unsigned sketch noting 1918 entry, hockey & basketball captaincies, Glee Club, Square, Student Council, nickname "Silly," and Southern accent (green boxes are viewer marks).'
+        },
+        {
+          file: 'sources/priscilla-spalding-morris-1926-quaker-basketball-p93.jpg',
+          thumb: 'sources/thumbs/priscilla-spalding-morris-1926-quaker-basketball-p93.jpg',
+          title: 'Priscilla Spalding Named Varsity Basketball Captain — 1926 The Quaker (Friends School, p. 93)',
+          year: 1926,
+          type: 'vital',
+          citation: 'Friends School of Baltimore, The Quaker (1926), p. 93 (Ancestry U.S. School Yearbooks viewer 87/101)',
+          notes: 'Unsigned varsity basketball season account explicitly naming Priscilla Spalding as varsity captain alongside six teammates (no byline for her).'
+        },
+        {
+          file: 'sources/priscilla-spalding-morris-1927-richmond-debut-portrait.jpg',
+          thumb: 'sources/thumbs/priscilla-spalding-morris-1927-richmond-debut-portrait.jpg',
+          title: 'Debut Portrait & 1108 Grove Ave. Presentation Tea — Dec. 8, 1927 Richmond Times-Dispatch',
+          year: 1927,
+          type: 'newspaper',
+          citation: 'Richmond Times-Dispatch, Thursday, December 8, 1927, p. 7 (The Social World, Newspapers.com)',
+          notes: 'Paired debutante portrait and afternoon presentation tea hosted by mother Mrs. Basil D. Spalding at 1108 Grove Ave. (adjacent St. Catherine’s play notice does not identify Priscilla as a student).'
         },
         {
           file: 'sources/basil-spalding-1930-richmond-census.jpg',
@@ -1897,8 +1976,20 @@
           notes: 'Lists “Mrs. Priscilla Spalding Morris, of 2118 Stuart Ave., widow of Owen Morris.”'
         }
       ],
-      chartNotes: 'The birth card supplies no town. The death record gives Richmond. Ovarian cancer appears in Part II after the entry in Part I was struck through. Daughter Margaret Glenn Morris’s Dec. 14, 1953 engagement notice (Richmond Times-Dispatch, viewer p. 22) and Aug. 28, 1954 bridal portrait & advance notice (Richmond News Leader, viewer p. 18) reference her only through her husband as "Mr. and Mrs. Owen Morris" (neither notice prints either mother’s given name).',
+      chartNotes: 'The birth card supplies no town. The death record gives Richmond. Ovarian cancer appears in Part II after the entry in Part I was struck through. Friends School 1926 Quaker caveats: unkeyed group photos (Senior Class frame 11, Square frame 68, Hockey frame 84, Basketball frame 86) establish neither position nor presence; pp. 67–68 ("The Seven Keys to Friends School" 1955 dream Prophecy satire jokingly pairing Priscilla with an unnamed lacrosse captain) is pure class humor unusable as family fact or evidence about Owen; no personal byline appears in the yearbook. Note the June 25, 1926 Aegis p. 8 also names an earlier deceased grandmother namesake ("Priscilla Moore Spalding") in Hargraves Spalding’s obituary on the same page, and the Mar. 8, 1930 News Leader engagement caption prints fiancé "Owen Thomas Morris" (preserve exact form). Daughter Margaret Glenn Morris’s Dec. 14, 1953 engagement notice (Richmond Times-Dispatch, viewer p. 22) and Aug. 28, 1954 bridal portrait & advance notice (Richmond News Leader, viewer p. 18) reference her only through her husband as "Mr. and Mrs. Owen Morris" (neither notice prints either mother’s given name).',
       sources: [
+        { label: 'Friends School of Baltimore — The Quaker (1926), p. 47 Senior Portrait & Sketch (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1265/images/1265_b889410-00043' },
+        { label: 'Friends School of Baltimore — The Quaker (1926), p. 15 Senior Class Roster (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1265/images/1265_b889410-00011' },
+        { label: 'Friends School of Baltimore — The Quaker (1926), pp. 67–68 Fictional 1955 Prophecy Satire Caveat (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1265/images/1265_b889410-00061' },
+        { label: 'Friends School of Baltimore — The Quaker (1926), p. 75 The Square Society Definition (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1265/images/1265_b889410-00068' },
+        { label: 'Friends School of Baltimore — The Quaker (1926), p. 91 Hockey Season Account (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1265/images/1265_b889410-00084' },
+        { label: 'Friends School of Baltimore — The Quaker (1926), p. 93 Varsity Basketball Captain (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1265/images/1265_b889410-00086' },
+        { label: 'The Aegis (Bel Air, MD) — Friends School Graduation & Return to Churchville (June 25, 1926, p. 8 via Newspapers.com)', url: 'https://www.newspapers.com/image/868361795/' },
+        { label: 'The Aegis (Bel Air, MD) — Churchville Notice: Dr. & Mrs. Denis Spalding (July 2, 1926, p. 8 via Newspapers.com)', url: 'https://www.newspapers.com/image/868361942/' },
+        { label: 'The Aegis (Bel Air, MD) — Canada Motor Trip: Dr. & Mrs. Dennis Spalding, Priscilla & Henry (July 30, 1926, p. 8 via Newspapers.com)', url: 'https://www.newspapers.com/image/868362541/' },
+        { label: 'The Richmond News Leader — "Miss Priscilla Spalding to Be Debutante" (Sept. 28, 1927, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/759095785/' },
+        { label: 'Richmond Times-Dispatch — Debut Portrait & 1108 Grove Ave. Tea (Dec. 8, 1927, p. 7 via Newspapers.com)', url: 'https://www.newspapers.com/image/827823597/' },
+        { label: 'The Richmond News Leader — Foster Engagement Portrait & Caption ("Owen Thomas Morris", Mar. 8, 1930, p. 10 via Newspapers.com)', url: 'https://www.newspapers.com/image/759526795/' },
         { label: '1930 U.S. Federal Census — Richmond, VA ED 116-33, Sheet 5B (Internet Archive)', url: 'https://archive.org/download/15thcensus2477unit/page/n209.jpg' },
         { label: '1950 U.S. Federal Census — Richmond, VA ED 119-253, Sheet 8 (NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Virginia/43290879-Virginia-028019/43290879-Virginia-028019-0009.jpg' },
         { label: 'Richmond Times-Dispatch — "Morris Betrothal Announced" (Dec. 14, 1953, viewer p. 22 via Newspapers.com)', url: 'https://www.newspapers.com/image/828665297/' },
@@ -2038,10 +2129,10 @@
           notes: 'The return names Margaret Cannon. Compare the father’s name with the initials on the birth card.'
         }
       ],
-      chartNotes: 'Date & spelling notes: (1) Birth year — 1934 VA death certificate #3103 gives Aug. 23, 1863 in Charles Co., MD vs. 1864 in 1906–23 AMA directories; seek Charles Co. baptismal register. (2) Death date — VA death certificate #3103 and Feb. 18 Times-Dispatch give 11:30 p.m. Feb. 17, 1934, whereas March 1934 Virginia Medical Monthly (p. 762) prints Feb. 18; retain both and favor the certificate for timing. (3) Probable licensing & alumni leads (variant "Dennis Spaulding", omitting Basil): May 1892 Virginia Medical Monthly XIX(2) (PDF p. 171) lists "Dr. Dennis Spaulding, Hosp. of U. of Md., Balt., University of Maryland 1891" granted a Virginia license after Apr. 20–21, 1892 exams (seek original board application), and Cordell’s 1907 University of Maryland Vol. II (p. 52) repeats "Spaulding, Dennis, 1891." (4) Initials-only leads in Virginia Medical Semi-Monthly: Mar. 13, 1914 (p. 599, B. D. Spalding offices at 400 E. Franklin) and May 21, 1915 (p. 104, B. D. Spalding returning from Maryland) — verify 400 E. Franklin in city directory; neither the 1917–19 Aberdeen notices nor the 1919 specialty article prove wartime service or society meeting attendance.',
+      chartNotes: 'Date & spelling notes: (1) Birth year — 1934 VA death certificate #3103 gives Aug. 23, 1863 in Charles Co., MD vs. 1864 in 1906–23 AMA directories; seek Charles Co. baptismal register. (2) Death date — VA death certificate #3103 and Feb. 18 Times-Dispatch give 11:30 p.m. Feb. 17, 1934, whereas March 1934 Virginia Medical Monthly (p. 762) prints Feb. 18; retain both and favor the certificate for timing. (3) Probable licensing & alumni leads (variant "Dennis Spaulding", omitting Basil): May 1892 Virginia Medical Monthly XIX(2) (PDF p. 171) lists "Dr. Dennis Spaulding, Hosp. of U. of Md., Balt., University of Maryland 1891" granted a Virginia license after Apr. 20–21, 1892 exams (seek original board application), and Cordell’s 1907 University of Maryland Vol. II (p. 52) repeats "Spaulding, Dennis, 1891." (4) Initials-only leads in Virginia Medical Semi-Monthly: Mar. 13, 1914 (p. 599, B. D. Spalding offices at 400 E. Franklin) and May 21, 1915 (p. 104, B. D. Spalding returning from Maryland) — verify 400 E. Franklin in city directory; neither the 1917–19 Aberdeen notices nor the 1919 specialty article prove wartime service or society meeting attendance. (5) 1926–27 Harford County & Richmond press: The Aegis (June 25, 1926, p. 8) obituary of Hargraves Spalding (age 67, Churchville, son of the late elder Basil D. and Priscilla Moore Spalding — distinct from granddaughter graduate Priscilla on the same page) names surviving brother "Dr. B. D. Spalding" [impression "Spaiding"] and explicitly separates Hargraves’s son Capt. Basil D. Spalding, U.S.A. of Lexington, KY from the physician brother and late father (note obituary does not state whether Hargraves and Dr. B. D. shared both parents — verify independently alongside 1934 death certificate naming Sarah Ann P. Moore). Later Aegis notices (July 2 & July 30, 1926, p. 8) style him Dr. Denis / Dennis Spalding of Churchville (Canada motor trip with Priscilla and Mr. Henry Spalding [relationship unstated]), and The Richmond News Leader (Sept. 28, 1927, p. 6) reports Dr. and Mrs. Basil Dennis Spalding’s move from Baltimore to 1108 Grove Ave.',
       nextLookups: [
         'Locate April 20–21, 1892 Virginia Medical Examining Board application (under Dennis Spaulding / Basil D. Spalding) and Richmond Academy of Medicine membership applications for a personal signature.',
-        'Check Charles County, MD baptismal registers for Aug. 23, 1863 vs. 1864 birth year, and Richmond city directories (1914–15) for 400 E. Franklin vs. 317 W. Franklin St.'
+        'Check Charles County, MD baptismal registers and elder Basil D. Spalding’s marriages/estate to verify Aug. 23, 1863 vs. 1864 birth year and whether half-sibling or full-sibling parents link Sarah Ann P. Moore and Priscilla Moore Spalding, plus 1914–15 Richmond city directories for 400 E. Franklin vs. 317 W. Franklin St.'
       ],
       sources: [
         { label: 'Physicians’, Dentists’ and Druggists’ Directory (1892, p. 212 — B. D. Spalding, Richmond, Internet Archive)', url: 'https://archive.org/download/physiciansdentis00unse/physiciansdentis00unse.pdf#page=128' },
@@ -2050,6 +2141,10 @@
         { label: 'Virginia Medical Semi-Monthly (Oct. 23, 1914, p. 364 — Basil D. Spalding, 317 W. Franklin St., Internet Archive)', url: 'https://archive.org/download/virginiamedicals1919unse/page/n377.jpg' },
         { label: 'Virginia Medical Semi-Monthly (Feb. 23, 1917, p. 570 & Oct. 12, 1917, p. 333 — Aberdeen, MD, Internet Archive)', url: 'https://archive.org/download/virginiamedicals2219unse/page/n342.jpg' },
         { label: 'Virginia Medical Monthly (Feb. 1918, p. 528 & Feb. 1919, p. 300 — Aberdeen, MD Visits, Internet Archive)', url: 'https://archive.org/download/virginiamedicalm4519medi/virginiamedicalm4519medi.pdf#page=310' },
+        { label: 'The Aegis (Bel Air, MD) — Hargraves Spalding Obituary Naming Brother Dr. B. D. Spalding (June 25, 1926, p. 8 via Newspapers.com)', url: 'https://www.newspapers.com/image/868361795/' },
+        { label: 'The Aegis (Bel Air, MD) — Churchville Notice: Dr. & Mrs. Denis Spalding (July 2, 1926, p. 8 via Newspapers.com)', url: 'https://www.newspapers.com/image/868361942/' },
+        { label: 'The Aegis (Bel Air, MD) — Canada Motor Trip: Dr. & Mrs. Dennis Spalding (July 30, 1926, p. 8 via Newspapers.com)', url: 'https://www.newspapers.com/image/868362541/' },
+        { label: 'The Richmond News Leader — Dr. & Mrs. Basil Dennis Spalding Move to 1108 Grove Ave. (Sept. 28, 1927, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/759095785/' },
         { label: 'Virginia Medical Monthly Vol. 60 (Mar. 1934, p. 762 — Obituary Record: Dr. Basil Dennis Spalding, Internet Archive)', url: 'https://archive.org/download/virginiamedicalm60unse/virginiamedicalm60unse.pdf#page=836' },
         { label: 'Virginia Certificate of Death — Basil Dennis Spalding (#3103, Feb. 17, 1934 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9278/images/43004_172028008151_0103-00169' },
         { label: '1930 U.S. Federal Census — Richmond, VA ED 116-33, Sheet 5B (Internet Archive)', url: 'https://archive.org/download/15thcensus2477unit/page/n209.jpg' },
@@ -2182,11 +2277,15 @@
           notes: 'Corroborates Margaret Cannon as mother of Priscilla Spalding Morris.'
         }
       ],
-      chartNotes: 'Blairs of Richmond, Virginia (1933, p. ix) credits Mrs. Basil Dennis Spalding as an acknowledged contributor of data (content, medium, and date unspecified — do NOT claim authorship of p. 51 entry 362) and supplies "Margaret Antoinette Cannon" as a search variant; her verified death date remains Oct. 9, 1943 (Oct. 10, 1943 Richmond Times-Dispatch).',
+      chartNotes: 'Blairs of Richmond, Virginia (1933, p. ix) credits Mrs. Basil Dennis Spalding as an acknowledged contributor of data (content, medium, and date unspecified — do NOT claim authorship of p. 51 entry 362) and supplies "Margaret Antoinette Cannon" as a search variant; her verified death date remains Oct. 9, 1943 (Oct. 10, 1943 Richmond Times-Dispatch). Contemporary 1926–27 notices trace her return from Churchville/Baltimore to Richmond: Bel Air Aegis notices (July 2 & July 30, 1926, p. 8) place Dr. & Mrs. Denis/Dennis Spalding at Churchville and on a Canada motor trip; The Richmond News Leader (Sept. 28, 1927, p. 6) identifies Mrs. Basil Dennis Spalding of 1108 Grove Ave. as formerly Miss Margaret Cannon of Richmond and names brothers Arthur and James Cannon; and the Richmond Times-Dispatch (Dec. 8, 1927, p. 7) reports her hosting daughter Priscilla’s debut tea assisted by Mrs. Arthur M. Cannon, Mrs. George M. Cannon, Mrs. Henry Cannon, Mrs. Milnor Price, Mrs. F. Dallam Barksdale, and Miss May Spalding.',
       nextLookups: [
         'Search Virginia archival repositories for Louisa Coleman Gordon Blair or Rolfe Eldridge Glover correspondence and contributor forms (winter 1930 – July 1933) behind Blairs of Richmond, Virginia (1933).'
       ],
       sources: [
+        { label: 'The Aegis (Bel Air, MD) — Churchville Notice: Dr. & Mrs. Denis Spalding (July 2, 1926, p. 8 via Newspapers.com)', url: 'https://www.newspapers.com/image/868361942/' },
+        { label: 'The Aegis (Bel Air, MD) — Canada Motor Trip: Dr. & Mrs. Dennis Spalding (July 30, 1926, p. 8 via Newspapers.com)', url: 'https://www.newspapers.com/image/868362541/' },
+        { label: 'The Richmond News Leader — Priscilla Debutante Notice Naming Formerly Margaret Cannon & Uncles Arthur/James Cannon (Sept. 28, 1927, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/759095785/' },
+        { label: 'Richmond Times-Dispatch — Mrs. Basil D. Spalding Hosting Priscilla’s Debut Tea at 1108 Grove Ave. (Dec. 8, 1927, p. 7 via Newspapers.com)', url: 'https://www.newspapers.com/image/827823597/' },
         { label: 'Blairs of Richmond, Virginia (William Byrd Press, 1933, p. ix Acknowledgments & p. 51 entry 362, Internet Archive)', url: 'https://archive.org/download/blairsofrichmond00blai/blairsofrichmond00blai.pdf#page=15' },
         { label: '1930 U.S. Federal Census — Richmond, VA ED 116-33, Sheet 5B (Internet Archive)', url: 'https://archive.org/download/15thcensus2477unit/page/n209.jpg' },
         { label: 'Virginia Certificate of Death — Basil Dennis Spalding (#3103, Feb. 17, 1934 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9278/images/43004_172028008151_0103-00169' },
@@ -11098,6 +11197,74 @@
         'Caption Names: Lists Mrs. Bernard C. Boykin, Mrs. W. Page Dame, and Mrs. Philip Noble Powell without explicit left-to-right positions',
         'Tour Chair Listing: Second-column schedule names Mrs. Philip N. Powell as Ruxton chair for the April 30 Ruxton and Lake Roland tour',
         'Audit Caveat: Post-1928 structured extract; photo caption omits order of subjects, and article supplies no evidence of authorship or an executive title (compare 1976 Evening Sun photo and later Sweet Briar columns).'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1905-alabama-baptist-sunbeam.jpg': {
+      sourceUrl: 'https://library.samford.edu/digitallibrary/tab/1905/1905032901r.pdf#page=11',
+      transcript: [
+        '### THE ALABAMA BAPTIST (MAR. 29, 1905, P. 11, COL. 2 — DEC. 1904 LETTER)',
+        'Publication: The Alabama Baptist (Birmingham, Ala.), Wednesday, March 29, 1905, printed p. 11, middle of column 2',
+        'Heading: Dear Little Sunbeams Corner',
+        'Letter Text: "We want to send in a word or so from our little band. We are small in numbers, but large in happiness... about seven or eight of our number left us lately, which made us sad; some bright little girls and boys and the Sunbeam organist was among [th]em, Miss Mable Gordon. We call our society the \'Elliott Sunbeam Society,\' and when our pastor, Brother W. J. Elliott, is absent, we miss him. God blesses us; we bring in our mites... Our meeting is every first Sunday afternoon. We hope there are many Sunbeam societies full of many Sunbeams."',
+        'Signature & Date: NOBLE CILLEY POWELL, Secretary of the Sunbeam Society of Lowndesboro, Ala. · December, 1904',
+        'Earlier Variant: Printed March 1, 1905, p. 7 (col. 1 top) without the December 1904 composition date, with an indistinct middle initial, "Mabel Gordon," and minor wording differences (hymn-book piece below is by S. M. Provence)',
+        'Audit Caveat: Pre-1928 printed youth letter (age 13); both March 1905 printings reflect one underlying letter with no surviving manuscript autograph.'
+      ].join('\n')
+    },
+    'sources/noble-cilley-powell-1946-letter-duval-chase-home.jpg': {
+      sourceUrl: 'https://api.drum.lib.umd.edu/server/api/core/bitstreams/50f30bb0-b81e-404b-94c6-a968f0ff001e/content#page=49',
+      transcript: [
+        '### CHASE-LLOYD HOUSE AT 250 (UMD, DEC. 2015, P. 50, FIG. 73 — 1946 LETTER)',
+        'Publication: University of Maryland, Chase-Lloyd House at 250 (Dec. 2015), p. 50, Figure 73 (accompanying p. 49 account)',
+        'Addressee & Reply: Typed letter to Col. Douglas F. Duval, 221 Duke of Gloucester Street, Annapolis, Maryland, acknowledging Duval’s February 23rd letter and a parallel letter from Mrs. Iglehart',
+        'Content Summary: Proposes asking Mrs. Faust to continue until April 1, inviting Mrs. Iglehart to return in charge with much of the work delegated to Mrs. Faust [typed "Mrs. Fault" on second mention], and meeting with the Executive Committee upon her return',
+        'Signature & Initials: Signed "Faithfully yours," with reproduced handwritten cursive signature "Noble C. Powell" and secretarial initials "NCP:G"',
+        'Editorial Dating & Adjacent Items: Caption supplies 1946 (no visible date line on letter) and compresses the proposal into "concurring with appointment of Lola Faust"; p. 49 separately quotes Powell after an Oct. 1945 visit; adjacent Fig. 74 (Mar. 1949 letter to Mrs. Faust) is from the Board of Trustees’ Secretary, not Powell',
+        'Audit Caveat: Post-1928 structured extract reproducing an authentic handwritten signature specimen in secondary exhibition publication.'
+      ].join('\n')
+    },
+    'sources/priscilla-spalding-morris-1926-quaker-senior-p47.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/1265/images/1265_b889410-00043',
+      transcript: [
+        '### THE QUAKER (FRIENDS SCHOOL OF BALTIMORE, 1926, P. 47)',
+        'Publication: Friends School of Baltimore, The Quaker (1926), Page Forty-seven (Ancestry viewer 44 of 101)',
+        'Subject & Entry Year: PRISCILLA MOORE SPALDING · Entered 1918 (senior portrait at upper left)',
+        'Activities Listed: Hockey, Soph., Jr., Sr. (Capt.); Basketball Class Team, Fr. (Capt.), Soph. (Capt.), Jr. (Capt.); Basketball, Sr. (Capt.); Glee Club, Fr., Soph., Jr., Sr.; Square, Jr., Sr.; Student Council, Fr., Soph., Jr.',
+        'Class Sketch Summary: Unsigned tribute noting the rare dual hockey and basketball captaincies by "Silly," praising her leadership, dancing, study-hall popularity, and "drawling Southern accent"',
+        'Audit Caveat: Pre-1928 senior profile written about her (no personal byline); green rectangles are Ancestry index-viewer highlights.'
+      ].join('\n')
+    },
+    'sources/priscilla-spalding-morris-1926-quaker-basketball-p93.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/1265/images/1265_b889410-00086',
+      transcript: [
+        '### THE QUAKER (FRIENDS SCHOOL OF BALTIMORE, 1926, P. 93 — BASKET-BALL)',
+        'Publication: Friends School of Baltimore, The Quaker (1926), p. 93 (Ancestry viewer 87 of 101)',
+        'Heading: BASKET-BALL',
+        'Varsity Roster & Captain: Unsigned season report praising team spirit and explicitly naming Priscilla Spalding as captain of the varsity alongside Henrietta Baker, Grace Evans, Dorothy Luebbers, Eleanor Buchholz, Gloria Garcia, and Isabelle Craig',
+        'Companion Yearbook Pages: P. 15 lists her in the Seniors roster; p. 91 credits her hockey team spirit alongside coach Corning; p. 75 defines Square as a girls’ morale society; pp. 67–68 "Prophecy" is a fictional 1955 dream satire unusable as family fact',
+        'Audit Caveat: Pre-1928 unsigned student sports report (no personal byline; unkeyed team photos do not identify her position).'
+      ].join('\n')
+    },
+    'sources/priscilla-spalding-morris-1927-richmond-debut-portrait.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/827823597/',
+      transcript: [
+        '### RICHMOND TIMES-DISPATCH (DEC. 8, 1927, P. 7 — THE SOCIAL WORLD)',
+        'Publication: Richmond Times-Dispatch, Thursday, December 8, 1927, p. 7 (paired debut article and portrait)',
+        'Portrait Caption: "DEBUTANTE PRESENTED—Miss Priscilla Spalding will make her bow to the married set at a tea given by her mother, Mrs. Basil D. Spalding, in their home this afternoon."',
+        'Presentation Tea Notice: Mrs. Basil D. Spalding presenting daughter Miss Priscilla Moore Spalding at 1108 Grove Avenue (Mrs. Spalding in transparent blue velvet; Priscilla in white satin trimmed in deep fringe with orchids; yellow and green decorations)',
+        'Assisting Hostesses: Mrs. Arthur M. Cannon, Mrs. F. Dallam Barksdale, Mrs. George M. Cannon, Mrs. Henry Cannon, Miss May Spalding, and Mrs. Milnor Price',
+        'Audit Caveat: Pre-1928 debut announcement matching Sept. 28, 1927 News Leader notice; adjacent St. Catherine’s play item on page 7 does not identify Priscilla as a student.'
+      ].join('\n')
+    },
+    'sources/owen-morris-sr-1948-virginian-pilot-fiberglass.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/851890124/',
+      transcript: [
+        '### THE VIRGINIAN-PILOT (MAY 7, 1948, P. 9 — SUFFOLK ROTARY)',
+        'Publication: The Virginian-Pilot (Norfolk, Va.), Friday, May 7, 1948, p. 9 (Suffolk dateline May 6)',
+        'Headline: Rotarians Hear Address on Use Of Fiberglass',
+        'Event Summary: Owen Morris of Owens-Corning Fiberglass Corporation addressed the Suffolk Rotary Club luncheon at the Hotel Elliott (Floyd Turner presiding), screening a moving picture on fiberglass uses and displaying fiberglass products',
+        'Company & Location Note: "of Toledo, Ohio" refers to Owens-Corning corporate headquarters rather than Morris’s personal residence',
+        'Audit Caveat: Post-1928 structured extract; reports appearance and demonstration without printing speech text, job title, or claiming film authorship.'
       ].join('\n')
     }
   };
