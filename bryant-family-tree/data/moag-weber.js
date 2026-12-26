@@ -2671,6 +2671,22 @@
         'Installation Footnote: Asterisk marks lodges installing officers on Festival of St. John the Evangelist',
         'Scope Caveat: Annual directory listing prepared before his April 1, 1897 death; establishes neither post-April service nor Irish lodge affiliation.'
       ].join('\n')
+    },
+    andrewMoagPaisley1876: {
+      file: 'sources/andrew-moag-1876-bruce-paisley-directory.pdf',
+      title: 'Directory for the County of Bruce, Ontario (May 1876, Paisley p. 166) — "Moag, Andrew, cabinetmaker"',
+      year: 1876,
+      type: 'vital',
+      citation: 'J. H. Brownell, Compiler, Directory for the County of Bruce, Ontario, Canada, 1876 (Kincardine: Crabbe & Brownell, Reporter Office, preface May 1876), Title, Preface & Paisley pp. 163–166 (Archive.org, PDF p. 186).',
+      sourceUrl: 'https://archive.org/download/directoryforcoun00brow/directoryforcoun00brow.pdf#page=186',
+      notes: 'Lossless 6-page directory extract providing a contemporary residential and occupational bridge during Andrew Moag’s Paisley, Bruce County years — directly between son Benjamin’s June 1875 Paisley birth (#901674) and daughter Mary’s June 1877 Paisley registration (#002518). Page 163 notes Paisley (pop. ~1,200) had three cabinet factories without identifying Andrew’s employer, street, kin, or autograph.',
+      transcript: [
+        '### DIRECTORY FOR THE COUNTY OF BRUCE, ONTARIO (MAY 1876 — PAISLEY, PAGE 166)',
+        'Publication & Date: J. H. Brownell, Compiler · Crabbe & Brownell, Kincardine · Preface dated May 1876',
+        'Village Context (p. 163): Paisley, Elderslie Twp. (~1,200 inhabitants; incorporates 1873; notes three cabinet factories)',
+        'Paisley Resident Entry (p. 166): "Moag, Andrew, cabinetmaker" (between Thos Mitchell, agent, and Alex Murdoch, woollen manufacturer)',
+        'Scope Caveat: Strong village and trade match to 1875–77 Paisley births; supplies no employer, street address, household names, or autograph.'
+      ].join('\n')
     }
   };
 
@@ -3810,8 +3826,8 @@
           confidence: 'verified'
         },
         {
-          title: '1861–1871 Montague Childhood, Ontario Births (Hamilton -> Paisley -> Owen Sound) & 1916 Death Listings',
-          text: 'The 1861 Montague census shows Irish-born children Mary (14), James (12), and Andrew (10) followed by younger brothers Stuart Jr. (8) and John (6) born in Upper Canada — bracketing the Moag family’s Ireland-to-Ontario migration to c. 1851–53. Ontario civil birth registers and 1940–43 delayed declarations by maternal aunt Louisa Brooks track Andrew and Rachel Isabella’s family across Ontario: Stewart (b. Dec. 11, 1871 Hamilton, #002531 & #480, informant cabinet maker Andrew Moag), Benjamin F. (b. June 23, 1875 Paisley, delayed #901674; m. Etta B. Hunter Mar. 8, 1905 Smiths Falls #011803), Mary / Mary Louise (contemporaneous June 22, 1877 Paisley birth #002518 [indexed R S Jones] kept strictly separate from May 4, 1879 delayed declaration #901596 notarized by grandson Edwin S. Moag; m. William H. Leavens July 1, 1905 Detroit #46534, witnesses Walter Jones & Margaret Moag), Margaret (b. July 15, 1881 Owen Sound, delayed #901699), Isabella (b. July 31, 1883 Owen Sound #009540, father Andrew Moag mechanic), and John (b. Apr. 3, 1886 Owen Sound #010249, father cabinet maker; later Dr. J. A. Moag — distinct from Detroit-born grandson John Andrew Moag, 1900–1937). The March 28, 1916 Detroit Evening Times (p. 11) independently confirmed Andrew’s death at 188 Owen (age 65, lobar pneumonia).',
+          title: '1861–1871 Montague Childhood, Ontario Trajectory (Hamilton -> 1876 Paisley Directory -> Owen Sound) & 1916 Death Listings',
+          text: 'The 1861 Montague census shows Irish-born children Mary (14), James (12), and Andrew (10) followed by younger brothers Stuart Jr. (8) and John (6) born in Upper Canada — bracketing the Moag family’s Ireland-to-Ontario migration to c. 1851–53. Ontario civil birth registers, J. H. Brownell’s May 1876 Directory for the County of Bruce (Paisley p. 166: "Moag, Andrew, cabinetmaker", between Thos Mitchell and Alex Murdoch — contemporaneous with his Paisley residence; p. 163 notes three cabinet factories without identifying his employer, street, or kin), and 1940–43 delayed declarations by maternal aunt Louisa Brooks track Andrew and Rachel Isabella’s family across Ontario: Stewart (b. Dec. 11, 1871 Hamilton, #002531 & #480, informant cabinet maker Andrew Moag), Benjamin F. (b. June 23, 1875 Paisley, delayed #901674; m. Etta B. Hunter Mar. 8, 1905 Smiths Falls #011803), Mary / Mary Louise (contemporaneous June 22, 1877 Paisley birth #002518 [indexed R S Jones] kept strictly separate from May 4, 1879 delayed declaration #901596 notarized by grandson Edwin S. Moag; m. William H. Leavens July 1, 1905 Detroit #46534, witnesses Walter Jones & Margaret Moag), Margaret (b. July 15, 1881 Owen Sound, delayed #901699), Isabella (b. July 31, 1883 Owen Sound #009540, father Andrew Moag mechanic), and John (b. Apr. 3, 1886 Owen Sound #010249, father cabinet maker; later Dr. J. A. Moag — distinct from Detroit-born grandson John Andrew Moag, 1900–1937). The March 28, 1916 Detroit Evening Times (p. 11) independently confirmed Andrew’s death at 188 Owen (age 65, lobar pneumonia).',
           confidence: 'verified'
         },
         {
@@ -3823,7 +3839,7 @@
       chartNotes:
         'Keep the contemporaneous June 22, 1877 Paisley birth entry #002518 (Mary Moag, indexed R S Jones) strictly separate from the May 4, 1879 delayed declaration #901596 for Mary Louise Moag until Paisley parish/burial checks or a clearer 1881 census scan resolve whether one or two children existed. Collateral lead: Arnprior birth #039411 (Dec. 29, 1905 [indexed 1906], Renfrew Co.) records Gertrude Isabel Moag to merchant Benjamin Frederick Moag & Henrietta Isabella Hunter (neither grandparent named). Naturalization lead: the 1920 Census Instructions to Enumerators (p. 29, ¶¶129 & 132) explain son Stewart’s 1920 Detroit col. 14–15 notation ("Na" / "fathers Papers") as derivative citizenship through a parent naturalized before age 21 — making Andrew’s final papers (~1885–92) the primary search target across DPL Burton BHC 1257 (Detroit Recorder’s Court naturalizations 1854–1906 & MS/Detroit Recorders Court declarations 1860–1906), Wayne Co. RG 85-36, and NARA Chicago RG 21 (registers 71962661/18215980 & applications 71962684/1151178; neither the census line nor instructions names Andrew directly).',
       nextLookups: [
-        'Search Paisley, Bruce Co. baptism/burial registers (1877–80) and obtain a clearer scan of the 1881 Owen Sound census household to reconcile the June 22, 1877 birth (#002518) vs. May 4, 1879 delayed birth (#901596) for Mary / Mary Louise Moag; check Grace Episcopal Church (Detroit; Rector John McCarroll, 1905 Clerical Directory pp. 188, 364) for the July 1, 1905 Leavens–Moag register.',
+        'Search Paisley, Bruce Co. 1875–77 village assessment rolls, signed petitions, and baptism/burial registers (1877–80) alongside Owen Sound rolls through April 1886 and a clearer scan of the 1881 Owen Sound census to reconcile the June 22, 1877 birth (#002518) vs. May 4, 1879 delayed birth (#901596) for Mary / Mary Louise Moag; check Grace Episcopal Church (Detroit; Rector John McCarroll, 1905 Clerical Directory pp. 188, 364) for the July 1, 1905 Leavens–Moag register.',
         'Search Andrew Moag’s naturalization (~1885–92) in DPL Burton BHC 1257 (Detroit Recorder’s Court 1854–1906) / MS/Detroit Recorders Court (declarations 1860–1906), Wayne Co. RG 85-36, and NARA Chicago RG 21 to test son Stewart’s 1920 "fathers Papers" entry.'
       ],
       dnaLinks: ['dna-ulster', 'dna-scotland'],
@@ -3832,6 +3848,7 @@
         doc('stewartMoagLanark1871'),
         doc('andrewMoagMarriage1871'),
         doc('stewartMoagBirth1871'),
+        doc('andrewMoagPaisley1876'),
         doc('andrewMoagOwenSound1881'),
         doc('stuartMoagObit1897'),
         doc('moagClancyMarriage1899'),
@@ -3853,6 +3870,7 @@
         { label: 'Ontario Birth Register #002531 — Son Stewart Moag (Dec. 11, 1871, Hamilton; parallel #480)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS929_4-0158' },
         { label: 'Ontario Parallel Birth Register #480 — Son Stewart Moag (Dec. 11, 1871, Hamilton)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS940_10-0945' },
         { label: 'Ontario Delayed Birth #901674 — Son Benjamin Moag (June 23, 1875, Paisley; Louisa Brooks, Apr. 3, 1940)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS933_4-0840' },
+        { label: 'Directory for the County of Bruce, Ontario (May 1876, Paisley p. 166 — "Moag, Andrew, cabinetmaker", Archive.org)', url: 'https://archive.org/download/directoryforcoun00brow/directoryforcoun00brow.pdf#page=186' },
         { label: 'Ontario Birth Register #002518 — Mary Moag (June 22, 1877, Paisley; indexed R S Jones)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS929_27-0390' },
         { label: 'Ontario Delayed Birth #901596 — Mary Louise Moag (May 4, 1879, Paisley; Louisa Brooks & Notary Edwin S. Moag, Oct. 1943)', url: 'https://www.ancestry.com/imageviewer/collections/8838/images/ONMS933_7-0871' },
         { label: '1881 Census of Canada — Owen Sound, Grey North, ON (Andrew & Isabella Moag)', url: 'https://www.ancestry.com/' },
@@ -4893,7 +4911,7 @@
     {
       id: 'stewart-moag-1823',
       nextLookups: [
-        "Consult Grand Lodge of Ireland Archives (Dublin) for Newry Lodge No. 77’s full column heading on the May 10, 1852 entry (frames 366, 369, 370 & 371 of Ancestry 60904 supply NO label for the right-hand June 24, 1853 date — do not assign it to transfer, degree, certificate, departure, or death), subsequent lodge returns for a Rule 123 retirement notice, and any Rule 122 signed/sealed Master & Secretary Grand Lodge certificate order (note 1858 Dublin Constitutions postdate 1852).",
+        "Consult Grand Lodge of Ireland Archives (Dublin) for the volume’s opening column instructions on Newry Lodge No. 77’s May 10, 1852 entry (frames 366, 369, 370 & 371 of Ancestry 60904 supply NO label for the right-hand June 24, 1853 date — do not assign it to transfer, degree, certificate, departure, or death), the original 1852 Report and Abstract of Accounts, subsequent Lodge 77 returns for a Rule 123 retirement notice, and certificate orders near June 24, 1853 (note 1858 Dublin Constitutions postdate 1852, and 1899 signature rules cannot be applied retrospectively).",
         "Search St. Francis Lodge No. 24 (Smiths Falls, and predecessor 17 P.R.) pre-June 1859 minute books/pasted summonses for an affiliation summons naming prior lodge/number, departure certificate, by-laws book signature, or Grand Lodge certificate margin signature (per July 1859 Canada Constitution pp. 47, 61–64, 69–70; admission may precede July 1859)."
       ],
       name: 'Stewart Moag (Newry lodge entry)',
@@ -4917,13 +4935,14 @@
         }
       ],
       chartNotes:
-        'Keep the May 10, 1852 Newry Lodge #77 entry separate from verified Ontario schoolmaster stuart-moag-ireland (c. 1823–1897, St. Francis Lodge No. 24, Smiths Falls) until a lodge transfer, family record, or migration record proves they are the same man. Multi-leaf register control (Ancestry 60904, image group 43991_3082375_0009, frames 366, 369, 370 & 371): Stewart Moag appears as the second row on frame 370 (May 10, 1852 by repetition) with "24 June 1853" aligned at right, and surrounding leaves supply NO column label for that right-hand date — do NOT assign it to a transfer, degree, certificate, departure, or death. Procedural archival guides (no personal entries; do not establish retirement, emigration, or Canadian affiliation): (1) Grand Lodge of Ireland Constitutions (Dublin, 1858, pp. 67, 70–73, Rules 109, 118–119, 122–123) document separate 3-month returns for raisings vs. incoming transfers, Rule 122 signed/sealed Master & Secretary orders for Grand Lodge certificates, and Rule 123 retirement notices (postdates 1852); (2) Grand Lodge of Canada Book of Constitution (Hamilton, July 1859, CIHM 50895, pp. 47, 61–64, 69–70) specifies affiliation summonses stating prior/initiating lodge name and number, departure certificates, by-laws book signatures, and certificate margin signatures (admission may precede July 1859).',
+        'Keep the May 10, 1852 Newry Lodge #77 entry separate from verified Ontario schoolmaster stuart-moag-ireland (c. 1823–1897, St. Francis Lodge No. 24, Smiths Falls) until a lodge transfer, family record, or migration record proves they are the same man. Multi-leaf register control (Ancestry 60904, image group 43991_3082375_0009, frames 366, 369, 370 & 371): Stewart Moag appears as the second row on frame 370 (May 10, 1852 by repetition) with "24 June 1853" aligned at right, and surrounding leaves supply NO column label for that right-hand date — do NOT assign it to a transfer, degree, certificate, departure, or death. Procedural archival guides (no Moag entries; do not establish retirement, emigration, or Canadian affiliation): (1) John Robinson, Irish Masonic Certificates (Leicester, 1903, ed. J. T. Thorp, pp. 33–36, 50 & Plate VII) reprints the Grand Lodge notice for the year ending Dec. 27, 1852 requiring an existing member to produce a certificate to join another lodge (distinct from 1849 retirement returns; year-end notice cannot date a May event), attributes reporting all three degree dates to 1863 (do not back-project 1899 signature rules on p. 35), and illustrates Belfast Lodge #106 member William Galway’s two-date certificate (registered Oct. 2, 1865, certificate Mar. 2, 1866; lower panel changed in 1860 — later example only, neither defines Newry frame 370’s unlabeled right-hand date nor proves migration); (2) Grand Lodge of Ireland Constitutions (Dublin, 1858, pp. 67, 70–73, Rules 109, 118–119, 122–123) document separate 3-month returns for raisings vs. incoming transfers, Rule 122 signed/sealed Master & Secretary orders for Grand Lodge certificates, and Rule 123 retirement notices (postdates 1852); (3) Grand Lodge of Canada Book of Constitution (Hamilton, July 1859, CIHM 50895, pp. 47, 61–64, 69–70) specifies affiliation summonses stating prior/initiating lodge name and number, departure certificates, by-laws book signatures, and certificate margin signatures (admission may precede July 1859).',
       documents: [
         doc('stewartMoagNewry1852')
       ],
       sources: [
         { label: 'Grand Lodge of Freemasons of Ireland — Lodge No. 77, Newry, Co. Down (May 10, 1852, Frame 370 & Adjacent Leaves 366/369/371)', url: 'https://www.ancestry.com/imageviewer/collections/60904/images/43991_3082375_0009-00370' },
         { label: 'Grand Lodge of Canada Proceedings (1897, p. 231 — St. Francis Lodge No. 24, Archive.org)', url: 'https://archive.org/download/grandlodge1897onta/page/n234.jpg' },
+        { label: 'Administrative Comparison: John Robinson, Irish Masonic Certificates (1903, pp. 33–36, 50 & Plate VII — 1852 Notice & Two-Date Specimen)', url: 'https://research2429.org.uk/wp-content/uploads/2018/12/Irish-Masonic-Cetificates.pdf#page=34' },
         { label: 'Procedural Research Guide: Grand Lodge of Ireland Constitutions (Dublin, 1858, pp. 67, 70–73, Rules 109, 118–119, 122–123, Archive.org)', url: 'https://archive.org/download/constitutionsoff00free/constitutionsoff00free.pdf#page=82' },
         { label: 'Procedural Research Guide: Grand Lodge of Canada Book of Constitution (July 1859, pp. 47, 61–64, 69–70 — Affiliation Summons & Signatures, CIHM 50895)', url: 'https://archive.org/download/cihm_50895/cihm_50895.pdf#page=64' },
         { label: 'Irish Family Roots — Smiths Falls Stewart Moag (b. ~1823)', url: 'https://www.irishfamilyroots.com/' }
