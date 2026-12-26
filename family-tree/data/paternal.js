@@ -668,9 +668,9 @@
           confidence: 'strong-lead'
         },
         {
-          title: 'First & Franklin Presbyterian All Saints\' Roll',
-          text: 'Longtime beloved members of Baltimore\'s historic First & Franklin Presbyterian Church (Mount Vernon), which memorialized Mara and Lou together with memorial flowers on its November 5, 2023 All Saints\' Day roll.',
-          confidence: 'strong-lead'
+          title: 'First & Franklin Presbyterian Memorial Notice (Mar. 2023) & All Saints’ Roll',
+          text: 'Longtime beloved members of Baltimore’s historic First & Franklin Presbyterian Church (Mount Vernon): the church’s March 2023 newsletter (PDF p. 2) announced Lou Dudrow’s passing on Feb. 2, 2023 at age 98, held "his wife of 43 years, Mara" (rounded from Feb. 9, 1980—seven days short of 43 years) in prayer, and scheduled his March 11 memorial at Homewood’s chapel in Frederick, before First & Franklin memorialized Mara and Lou together on its November 5, 2023 All Saints’ Day roll.',
+          confidence: 'verified'
         },
         {
           title: 'Poignant Mirror of the Maternal Grandparents',
@@ -769,10 +769,20 @@
           type: 'marriage',
           citation: 'Maryland State Dept. of Health Certificate of Marriage 80-04027, License 9690, Howard County (MSA SM259-478, p. 1030)',
           notes: 'Confirms February 9, 1980 marriage in Columbia, Maryland between Louis Albert Dudrow (55, born Md., Ellicott City) and Mara Lang (47, born N.J., Baltimore City, div. 1965).'
+        },
+        {
+          file: 'sources/lou-dudrow-2023-first-franklin-memorial.jpg',
+          thumb: 'sources/thumbs/lou-dudrow-2023-first-franklin-memorial.jpg',
+          title: 'Lou Dudrow Memorial Service (Naming Wife Mara of 43 Years) — Mar. 2023 First & Franklin Newsletter',
+          year: 2023,
+          type: 'newspaper',
+          citation: 'First & Franklin Presbyterian Church (Baltimore), March 2023 Newsletter, PDF p. 2',
+          notes: 'Congregational announcement of Lou Dudrow’s Feb. 2, 2023 death at age 98, naming wife Mara ("43 years"—rounded, 7 days short of their Feb. 9, 1980 wedding) and announcing the March 11 memorial at Homewood chapel, Frederick.'
         }
       ],
       sources: [
         { label: 'Maryland Marriage Certificate 80-04027 — Louis Albert Dudrow & Mara Lang (Feb. 9, 1980, MSA SM259-478)', url: 'https://archive.org/download/reclaim-the-records-maryland-marriage-certificates-1951-1981-msa-sm-259-00460/Reclaim_The_Records_-_Maryland_Marriage_Certificates_1951-1981_-_msa_sm259_-_00478.pdf#page=1030' },
+        { label: 'First & Franklin Presbyterian Church — March 2023 Newsletter (p. 2: Lou Dudrow Memorial & Wife Mara)', url: 'https://www.firstfranklin.org/wp-content/uploads/March-2023-Newsletter.pdf#page=2' },
         { label: 'White House Conference on Handicapped Individuals Final Report, Vol. II, Part C, p. 308 (May 1977)', url: 'https://archive.org/download/whitehousefinac02whit/page/n315.jpg' },
         { label: 'The Baltimore Sun — Friends School Graduation List (June 12, 1950, p. 7)', url: 'https://www.newspapers.com/image/373205719/' },
         { label: 'The Baltimore Sun — Muriel Donovan Wedding (May 6, 1951, p. 110)', url: 'https://www.newspapers.com/image/373967238/' },
@@ -809,13 +819,18 @@
           confidence: 'verified'
         },
         {
+          title: '1935–1937 Granville Boy Scouts (Troop 18): 56-Mile Bike Ride, Patrol Leader & Bridge Exhibit',
+          text: 'Ten contemporary reports in The Granville Times (Ohio Memory p16007coll151; none gives a middle name or parents, linked via his May 11, 1924 birth, 1935 Granville residence on the 1940 census, and recurring troopmates) chronicle his Boy Scout youth in Granville Troop 18: anticipating Scout eligibility for spring 1936 (Nov. 28, 1935, p. 3), riding 56 miles by bicycle with the Scouts on March 7 (Mar. 19, 1936, p. 3, distance per Dick Deeds’s cyclometer), Tenderfoot investiture with Robert Campbell at a Sunset Hill campfire under Asst. Scoutmaster Warren Sivertsen (May 28, 1936, p. 6), Court of Review preview, Second Class requirements, and Second Class rank award at Newark’s Trinity Parish house Court of Honor (Nov. 12 p. 4, Nov. 26 p. 4, Dec. 24, 1936 p. 1), Troop 18 roster under Thomas Quick (Feb. 11, 1937, p. 2), appointment in charge of one of four patrols (Apr. 1, 1937, p. 2), joint credit with four Scouts for building three pioneering bridges at the Newark exhibit (May 13, 1937, p. 4), and performing a "Hot News" stunt with the Hawk patrol (Judson Albaugh, Dick Dean, Ernest Leach) at the Parent Banquet (Nov. 18, 1937, p. 1; no script or authorship stated; a probable spelling variant "Lewis Dudrow" also appears on an Oct. 28, 1937 p. 4 Camp Falling Rock hike with Albaugh and Dean).',
+          confidence: 'verified'
+        },
+        {
           title: 'Granville High School to Denison ’45 & Navy V-12 Blue Key Honorary',
           text: 'Earned Ohio state scholarship honors in chemistry and physics at Granville High School (Class of 1941), graduated from Denison University (Class of 1945, Lambda Chi Alpha), and was elected to the Blue Key national honorary fraternity in April 1944 while serving as an Apprentice Seaman in Denison’s Navy V-12 unit (Newark Advocate, Apr. 4, 1944).',
           confidence: 'verified'
         },
         {
-          title: 'Union Trust Company Executive & Feb. 9, 1980 Marriage to Mara Lang',
-          text: 'Joined Union Trust Company of Maryland in 1948 (enumerated as assistant branch manager at a trust company on Midwood Rd., Baltimore in the 1950 Census), was elected Vice President in July 1969 while continuing as corporate secretary (Evening Sun, July 2, 1969), and served as VP & Treasurer and Baltimore Employees Retirement System trustee (Baltimore Sun, May 31, 1973). Married Mara Lang on February 9, 1980, in Columbia, Maryland (Certificate 80-04027).',
+          title: 'Union Trust Company Executive, Feb. 9, 1980 Marriage & First & Franklin Memorial (2023)',
+          text: 'Joined Union Trust Company of Maryland in 1948 (enumerated as assistant branch manager at a trust company on Midwood Rd., Baltimore in the 1950 Census), was elected Vice President in July 1969 while continuing as corporate secretary (Evening Sun, July 2, 1969), and served as VP & Treasurer and Baltimore Employees Retirement System trustee (Baltimore Sun, May 31, 1973). Married Mara Lang on February 9, 1980, in Columbia, Maryland (Certificate 80-04027). First & Franklin Presbyterian Church’s May 2021 newsletter (p. 5) listed "Lou Dudrow" for May 11 on its Birthday & Anniversary calendar (matching his 1924 birth), and its March 2023 newsletter (p. 2) announced his Feb. 2, 2023 death at age 98, naming wife Mara ("43 years"—rounded, seven days short of their 43rd anniversary) and scheduling a March 11 memorial at Homewood’s chapel in Frederick.',
           confidence: 'verified'
         }
       ],
@@ -873,21 +888,45 @@
           type: 'marriage',
           citation: 'Maryland State Dept. of Health Certificate of Marriage 80-04027, License 9690, Howard County (MSA SM259-478, p. 1030)',
           notes: 'Confirms February 9, 1980 marriage in Columbia, Maryland between Louis Albert Dudrow (55, born Md., Ellicott City) and Mara Lang (47, born N.J., Baltimore City, div. 1965).'
+        },
+        {
+          file: 'sources/lou-dudrow-2023-first-franklin-memorial.jpg',
+          thumb: 'sources/thumbs/lou-dudrow-2023-first-franklin-memorial.jpg',
+          title: 'Lou Dudrow Memorial Service (Feb. 2, 2023, Age 98) — Mar. 2023 First & Franklin Newsletter',
+          year: 2023,
+          type: 'newspaper',
+          citation: 'First & Franklin Presbyterian Church (Baltimore), March 2023 Newsletter, PDF p. 2',
+          notes: 'Congregational announcement of Lou Dudrow’s Feb. 2, 2023 death at age 98, naming wife Mara ("43 years"—rounded, 7 days short of their Feb. 9, 1980 wedding) and announcing the March 11 memorial at Homewood chapel, Frederick.'
         }
       ],
       sources: [
         { label: 'Maryland Marriage Certificate 80-04027 — Louis Albert Dudrow & Mara Lang (Feb. 9, 1980, MSA SM259-478)', url: 'https://archive.org/download/reclaim-the-records-maryland-marriage-certificates-1951-1981-msa-sm-259-00460/Reclaim_The_Records_-_Maryland_Marriage_Certificates_1951-1981_-_msa_sm259_-_00478.pdf#page=1030' },
+        { label: 'The Granville Times (Nov. 28, 1935, p. 3) — Louis Dudrow Expects to Join Scouts in Spring (Ohio Memory)', url: 'https://ohiomemory.org/digital/collection/p16007coll151/id/21682/' },
+        { label: 'The Granville Times (Mar. 19, 1936, p. 3) — 56-Mile Scout Bicycle Tour (Ohio Memory)', url: 'https://ohiomemory.org/digital/collection/p16007coll151/id/22386/' },
+        { label: 'The Granville Times (May 28, 1936, p. 6) — Troop 18 Tenderfoot Investiture at Sunset Hill (Ohio Memory)', url: 'https://ohiomemory.org/digital/collection/p16007coll151/id/22300/' },
+        { label: 'The Granville Times (Nov. 12, 1936, p. 4) — Troop 18 Review Forecast (Ohio Memory)', url: 'https://ohiomemory.org/digital/collection/p16007coll151/id/24886/' },
+        { label: 'The Granville Times (Nov. 26, 1936, p. 4) — Completes Second Class Requirements (Ohio Memory)', url: 'https://ohiomemory.org/digital/collection/p16007coll151/id/24956/' },
+        { label: 'The Granville Times (Dec. 24, 1936, p. 1) — Receives Second Class Rank at Newark Court of Honor (Ohio Memory)', url: 'https://ohiomemory.org/digital/collection/p16007coll151/id/24910/' },
+        { label: 'The Granville Times (Feb. 11, 1937, p. 2) — Troop 18 Roster Under Thomas Quick (Ohio Memory)', url: 'https://ohiomemory.org/digital/collection/p16007coll151/id/24918/' },
+        { label: 'The Granville Times (Apr. 1, 1937, p. 2) — Placed in Charge of Granville Scout Patrol (Ohio Memory)', url: 'https://ohiomemory.org/digital/collection/p16007coll151/id/24901/' },
+        { label: 'The Granville Times (May 13, 1937, p. 4) — Jointly Credited for Three Pioneering Bridges at Newark Exhibit (Ohio Memory)', url: 'https://ohiomemory.org/digital/collection/p16007coll151/id/24866/' },
+        { label: 'The Granville Times (Oct. 28, 1937, p. 4) — Spelling-Variant Lead: "Lewis Dudrow" at Camp Falling Rock (Ohio Memory)', url: 'https://ohiomemory.org/digital/collection/p16007coll151/id/26101/' },
+        { label: 'The Granville Times (Nov. 18, 1937, p. 1) — Hawk Patrol "Hot News" Stunt at Parent Banquet (Ohio Memory)', url: 'https://ohiomemory.org/digital/collection/p16007coll151/id/26256/' },
         { label: '1940 U.S. Federal Census — Granville Twp., Licking Co., OH (ED 45-9, Sheet 17A, NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/oh/licking-county/ed/45-9/m-t0627-03098-00214.jpg' },
         { label: 'WWII Draft Registration Card — Louis Albert Dudrow (June 30, 1942, Fold3)', url: 'https://www.fold3.com/file/678659038' },
         { label: '1950 U.S. Federal Census — Baltimore, MD (Midwood Rd., ED 4-1411B, Sheet 81, NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Maryland/43290879-Maryland-233911/43290879-Maryland-233911-0083.jpg' },
         { label: 'The Newark Advocate — Navy V-12 & Blue Key Honorary (Apr. 4, 1944, p. 7)', url: 'https://www.newspapers.com/image/287614496/' },
         { label: 'The Evening Sun — Elected VP, Union Trust Co. of Maryland (July 2, 1969, p. D9)', url: 'https://www.newspapers.com/image/372137823/' },
         { label: 'The Baltimore Sun — Letter as VP & Treasurer, Union Trust Co. (May 31, 1973, p. A18)', url: 'https://www.newspapers.com/image/377047412/' },
-        { label: 'First & Franklin Presbyterian Church Memorial Notice (Feb. 2023)', url: 'https://www.firstfranklin.org/' },
+        { label: 'First & Franklin Presbyterian Church — May 2021 Newsletter (p. 5: Lou Dudrow May 11 Calendar Listing)', url: 'https://www.firstfranklin.org/wp-content/uploads/May-Newsletter-2021-Final-Edition.pdf#page=5' },
+        { label: 'First & Franklin Presbyterian Church — March 2023 Newsletter (p. 2: Lou Dudrow Memorial Notice)', url: 'https://www.firstfranklin.org/wp-content/uploads/March-2023-Newsletter.pdf#page=2' },
         { label: 'Denison Magazine Alumni Notes (Issuu)', url: 'https://issuu.com/' },
         { label: 'Homewood Living Ministries — The Fireside', url: 'https://www.homewoodlivingministries.com/' }
       ],
-      chartNotes: '1940 Granville census and signed 1942 WWII draft card lock his May 11, 1924 birth in New Windsor, Maryland (correcting earlier Granville birthplace assumptions); 1980 Howard County Certificate 80-04027 verifies his Feb. 9, 1980 marriage to Mara Lang.',
+      chartNotes: '1940 Granville census and signed 1942 WWII draft card lock his May 11, 1924 birth in New Windsor, Maryland (correcting earlier Granville birthplace assumptions); 1980 Howard County Certificate 80-04027 verifies his Feb. 9, 1980 marriage to Mara Lang (note First & Franklin’s March 2023 memorial rounds their marriage to "43 years," seven days short of the anniversary). Ohio Memory’s digitized Granville Times ends in 1937 (two apparent 1944 index hits are actually 1994), and the April 7, 1944 Denisonian PDF returned HTTP 403. Keep the Oct. 28, 1937 "Lewis Dudrow" Camp Falling Rock hike as a probable spelling-variant lead, and do not treat the unattributed Granville High Class of 1941 AlumniClass military blurb (1943–53) as verified without official naval staff rosters.',
+      nextLookups: [
+        'Inspect Granville High School’s Blue & White News (1938–41), Troop 18 records, the April 7, 1944 Denisonian (Denison Digital Commons), the March 11, 2023 Homewood memorial order of service, and 1952–53 Middle East Force / commander’s staff lists (including Garrett’s 1954 USS Valcour AVP-55, Of Jazirats and Men, USS Midway Museum catalog p. 401—unconfirmed lead) for direct naval assignments or writings'
+      ],
     },
     {
       id: 'charles-e-lang',
@@ -1552,6 +1591,11 @@
           confidence: 'verified'
         },
         {
+          title: '1937–1940 Glenarm Farm & Long Green Valley Horse Show: Jumper "Marokan", Guernseys & Kraut Cabbage',
+          text: 'Contemporary Bel Air Aegis and Baltimore Sun reports capture the Langs’ early Glen Arm estate and equestrian circle: on Dec. 31, 1937 (The Aegis, p. 2, "Mr. Lang Buys a Good One"), Charles G. Lang paid $850 at Louis Merryman’s Virginia auction for the noted jumper "Marokan" (originally brought to the National show by the Swedish army team and later owned by Mrs. M. R. Guggenheim), while noting Lang had assembled a large herd of registered Guernseys at his Glenarm farm and grew cabbage on an extensive scale for his pickle and kraut plants; on March 11, 1938 (The Aegis, p. 1), Albert L. Thomas, foreman on Lang’s Glenarm farm for several years, moved to Edward Foreman’s Mt. Vista farm; and in The Baltimore Sun, Mr. and Mrs. Charles G. Lang appeared jointly as trophy donors for the 6th annual Long Green Horse Show (Aug. 22, 1937, p. 56, Noyes estate / Long Green Volunteer Fire Co.) and on Victor P. Noyes’s committee for the 9th annual Long Green Valley Horse Show (Aug. 18, 1940, p. 62, where Col. M. Robert Guggenheim judged classes; committee listing alone does not prove attendance).',
+          confidence: 'verified'
+        },
+        {
           title: 'World-Record $37,000 Guernsey Bull (Dec. 13, 1945 Evening Sun)',
           text: 'The Evening Sun of December 13, 1945 reports a $37,000 sale of a 2-year-old Guernsey bull to Charles G. Lang, Glen Arm. The previous reported record was $35,000. The article does not name the bull.',
           confidence: 'verified'
@@ -1573,7 +1617,7 @@
         },
         {
           title: 'Apr. 27, 1914 Marriage & Aug. 27, 1956 Baltimore Death Certificate (7844)',
-          text: 'Maryland Dept. of Health Report of Marriage (MSA S1738-1, corroborated by Baltimore Marriage Register CM206-34) verifies his April 27, 1914 marriage to Jennie Koenig (22) by Rev. Edwin E. Ide. Baltimore City Death Certificate 56-7844 (MSA CE502-168, Box 16 SSN withheld) confirms "Mr. Charles Gotlieb Lang, Sr." died August 27, 1956 (8:55 a.m., age 66) at Union Memorial Hospital of arteriosclerotic heart disease (usual residence Glen Arm; parents Charles C. Lang and Elizabeth Kratz; informant Mrs. Jennie Lang; Loudon Park burial Aug. 31).',
+          text: 'Maryland Dept. of Health Report of Marriage (MSA S1738-1, corroborated by Baltimore Marriage Register CM206-34 and the April 28, 1914 Baltimore Sun p. 4 marriage-license column—where applicant J. W. Jenkins’s 1728 Hanover St. address belongs to Jenkins) verifies his April 27, 1914 marriage to Jennie Koenig (22) by Rev. Edwin E. Ide. Baltimore City Death Certificate 56-7844 (MSA CE502-168, Box 16 SSN withheld) confirms "Mr. Charles Gotlieb Lang, Sr." died August 27, 1956 (8:55 a.m., age 66) at Union Memorial Hospital of arteriosclerotic heart disease (usual residence Glen Arm; parents Charles C. Lang and Elizabeth Kratz; informant Mrs. Jennie Lang; Loudon Park burial Aug. 31).',
           confidence: 'verified'
         },
         {
@@ -1760,6 +1804,24 @@
           notes: 'Records May 13, 1954 transfer of CA 3641 (Eakins’s "Baby at Play") to John Hay Whitney (Manhasset, L.I.) alongside trade-in credits for Camille Pissarro’s "Bouquet de Fleurs" (A 5711) and Jean-Louis Forain’s "Champ du Course" (A 5712) plus $14,000—do not treat $14,000 as the standalone Eakins price or Lang’s proceeds.'
         },
         {
+          file: 'sources/charles-g-lang-1937-aegis-marokan.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1937-aegis-marokan.jpg',
+          title: '"Mr. Lang Buys a Good One" (Jumper Marokan, Guernseys & Cabbage Farm) — Dec. 31, 1937 Bel Air Aegis',
+          year: 1937,
+          type: 'newspaper',
+          citation: 'The Aegis (Bel Air, MD), December 31, 1937, p. 2 (Newspapers.com)',
+          notes: 'Reports Charles G. Lang of Glenarm paying $850 at Louis Merryman’s Virginia auction for jumper Marokan (formerly Swedish army team & Mrs. M. R. Guggenheim), while noting his Glenarm registered Guernseys and extensive cabbage acreage for his pickle and kraut plants.'
+        },
+        {
+          file: 'sources/genevieve-koenig-1940-sun-long-green.jpg',
+          thumb: 'sources/thumbs/genevieve-koenig-1940-sun-long-green.jpg',
+          title: 'Long Green Valley Horse Show Committee (Mr. & Mrs. Charles G. Lang) — Aug. 18, 1940 Baltimore Sun',
+          year: 1940,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, August 18, 1940, p. 62 (Newspapers.com)',
+          notes: 'Lists Mr. and Mrs. Charles G. Lang on Victor P. Noyes’s committee for the 9th annual Long Green Valley Horse Show benefiting the Long Green Volunteer Fire Co. (with Col. M. Robert Guggenheim judging; listing alone does not prove attendance).'
+        },
+        {
           file: 'sources/charles-g-lang-1949-art-loan.jpg',
           thumb: 'sources/thumbs/charles-g-lang-1949-art-loan.jpg',
           title: 'Charles G. Lang — possible match in exhibition report',
@@ -1906,10 +1968,15 @@
       ],
       sources: [
         { label: 'Maryland Marriage Report — Chas. G. Lang & Jennie Koenig (Apr. 27, 1914, MSA S1738-001-012 & CM206-34)', url: 'https://archive.org/download/reclaim-the-records-baltimore-maryland-marriage-certificates-1914-1940-s-1738-001-030/Reclaim_The_Records_-_Baltimore_Maryland_Marriage_Certificates_-_1914-1940_-_S1738-001-012/page/n6.jpg' },
+        { label: 'The Baltimore Sun — Marriage Licenses Issued Apr. 27, 1914: Charles G. Lang & Jennie Koenig (Apr. 28, 1914, p. 4)', url: 'https://www.newspapers.com/image/365387703/' },
         { label: 'Library of Congress — 1914 Baltimore Sanborn Map, Vol. 4 Sheet 369 (445): "C. C. Lang & Son, Kraut Packers" (E. Williamson St.)', url: 'https://tile.loc.gov/image-services/iiif/service:gmd:gmd384m:g3844m:g3844bm:g3844bm_g03573191404:03573_04_1914-0369/full/3000,/0/default.jpg' },
         { label: 'Baltimore City Death Certificate 56-7844 — Charles G. Lang Sr. (Aug. 27, 1956, MSA CE502-168)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-msa-ce-502-000095-387/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_-_msa_ce502_000168.pdf#page=687' },
         { label: 'Baltimore Sun — 725 Haven St. Plant Purchase (Dec. 5, 1930, p. 19)', url: 'https://www.newspapers.com/image/373478135/' },
         { label: 'Baltimore Sun — C. C. Lang & Son $300K Incorporation (Apr. 4, 1934, p. 20)', url: 'https://www.newspapers.com/image/373828184/' },
+        { label: 'The Baltimore Sun — 6th Annual Long Green Horse Show Trophy Donors: Mr. & Mrs. Charles G. Lang (Aug. 22, 1937, p. 56)', url: 'https://www.newspapers.com/image/373905336/' },
+        { label: 'The Aegis (Bel Air, MD) — "Mr. Lang Buys a Good One": Jumper Marokan, Guernseys & Cabbage Farm (Dec. 31, 1937, p. 2)', url: 'https://www.newspapers.com/image/868383874/' },
+        { label: 'The Aegis (Bel Air, MD) — Former Glenarm Farm Foreman Albert L. Thomas (Mar. 11, 1938, p. 1)', url: 'https://www.newspapers.com/image/868385513/' },
+        { label: 'The Baltimore Sun — 9th Annual Long Green Valley Horse Show Committee: Mr. & Mrs. Charles G. Lang (Aug. 18, 1940, p. 62)', url: 'https://www.newspapers.com/image/374111307/' },
         { label: 'Evening Sun — World-Record $37,000 Guernsey Bull (Dec. 13, 1945, p. 39)', url: 'https://www.newspapers.com/image/369688565/' },
         { label: 'Fort Worth Star-Telegram — $2.5M Loan Art Collection (Mar. 12, 1949, p. 3)', url: 'https://www.newspapers.com/image/637922621/' },
         { label: 'Baltimore Sun — 6-Alarm Pickle Plant Fire Photo & Report (Jan. 8, 1953, p. 34)', url: 'https://www.newspapers.com/image/373684529/' },
@@ -1958,7 +2025,12 @@
       tidbits: [
         {
           title: 'May 1, 1891 Birth Return (A30769) & Apr. 27, 1914 Marriage to Charles G. Lang',
-          text: 'Baltimore City Birth Return A30769 (filed June 5, 1891 by midwife Anna Walter) records her May 1, 1891 ("1 Mai 1891") birth at 1305 Eager St. as second child of Marie Koenig née Kummer (Germany) and tailor Willie Koenig (Baltimore)—with "JENNIE KOENIG" formally added on March 17, 1965 ("GIVEN NAME ADDED 3/17/65"). Maryland marriage records (S1738-001-012 & CM206-34) verify her April 27, 1914 marriage to Charles G. Lang.',
+          text: 'Baltimore City Birth Return A30769 (filed June 5, 1891 by midwife Anna Walter) records her May 1, 1891 ("1 Mai 1891") birth at 1305 Eager St. as second child of Marie Koenig née Kummer (Germany) and tailor Willie Koenig (Baltimore)—with "JENNIE KOENIG" formally added on March 17, 1965 ("GIVEN NAME ADDED 3/17/65"). Maryland marriage records (S1738-001-012 & CM206-34, corroborated by the April 28, 1914 Baltimore Sun p. 4 license column—where applicant J. W. Jenkins’s 1728 Hanover St. address belongs to Jenkins) verify her April 27, 1914 marriage to Charles G. Lang.',
+          confidence: 'verified'
+        },
+        {
+          title: '1937–1940 Long Green Valley Horse Show Donors & Committee (Baltimore Sun)',
+          text: 'Two Baltimore Sun equestrian reports place Jennie and Charles inside Baltimore County’s Long Green Valley social and philanthropic circle (naming her solely by her husband’s name): "Mr. and Mrs. Charles G. Lang" appear among trophy donors for the 6th annual Long Green Horse Show benefiting the Long Green Volunteer Fire Company (Aug. 22, 1937, p. 56, at the Victor P. Noyes estate; no particular trophy specified) and on Victor P. Noyes’s committee for the 9th annual Long Green Valley Horse Show (Aug. 18, 1940, p. 62, with Col. M. Robert Guggenheim judging; committee listing alone does not prove attendance).',
           confidence: 'verified'
         },
         {
@@ -1973,7 +2045,10 @@
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
-      chartNotes: 'Exact vital dates (May 1, 1891 – Apr. 25, 1983), parents (Willie/William Frederick Koenig & Marie/Mary Jenny Kummer), and Apr. 27, 1914 marriage to Charles G. Lang are verified across Birth Return A30769, Marriage Report S1738, 1900–1950 censuses, headstone, and April 27, 1983 Sun obituary. Note 1915 birth cert B12015 records her given name as "Johannah Koenig."',
+      chartNotes: 'Exact vital dates (May 1, 1891 – Apr. 25, 1983), parents (Willie/William Frederick Koenig & Marie/Mary Jenny Kummer), and Apr. 27, 1914 marriage to Charles G. Lang are verified across Birth Return A30769, Marriage Report S1738, Apr. 28, 1914 Sun license column (1728 Hanover St. is applicant J. W. Jenkins’s address, not Jennie’s), 1900–1950 censuses, headstone, and April 27, 1983 Sun obituary. Note 1915 birth cert B12015 records her given name as "Johannah Koenig." Caveated unverified lead: The Baltimore Sun (Jan. 11, 1914, p. 27) twice names an unidentified "Miss Jennie Koenig" accompanying Chester Daughton (with Edna Henneberger) at a France family musical gathering (instrument unspecified, no address or kinship bridging to the April 1914 bride—could be a namesake; do not assign without a music-student roster or address).',
+      nextLookups: [
+        'Check Long Green Volunteer Fire Company horse-show programs, donor correspondence, and committee minutes (1937–40) and Baltimore music-student rosters/society notes with home addresses to test the Jan. 11, 1914 Sun "Miss Jennie Koenig" accompanist lead'
+      ],
       documents: [
         {
           file: 'sources/charles-g-lang-1942-wwii-draft.jpg',
@@ -2066,6 +2141,15 @@
           notes: 'Lines 29–34 include the four children.'
         },
         {
+          file: 'sources/genevieve-koenig-1940-sun-long-green.jpg',
+          thumb: 'sources/thumbs/genevieve-koenig-1940-sun-long-green.jpg',
+          title: 'Long Green Valley Horse Show Committee (Mr. & Mrs. Charles G. Lang) — Aug. 18, 1940 Baltimore Sun',
+          year: 1940,
+          type: 'newspaper',
+          citation: 'The Baltimore Sun, August 18, 1940, p. 62 (Newspapers.com)',
+          notes: 'Lists Mr. and Mrs. Charles G. Lang on Victor P. Noyes’s committee for the 9th annual Long Green Valley Horse Show benefiting the Long Green Volunteer Fire Co. (wife named solely by husband’s name; listing alone does not prove attendance).'
+        },
+        {
           file: 'sources/jennie-koenig-1891-birth-cert.jpg',
           thumb: 'sources/thumbs/jennie-koenig-1891-birth-cert.jpg',
           title: 'Jennie Koenig — May 1, 1891 Baltimore Birth Return (A30769)',
@@ -2132,9 +2216,12 @@
       sources: [
         { label: 'Baltimore City Birth Return A30769 — Jennie Koenig (May 1, 1891, MSA CM1135-035)', url: 'https://archive.org/download/reclaim-the-records-baltimore-maryland-birth-certificates-1875-1922-cm-1135-001/Reclaim_The_Records_-_Baltimore_Maryland_Birth_Certificates_-_1875-1922_-_CM1135-035/page/n1759.jpg' },
         { label: 'Maryland Marriage Report — Chas. G. Lang & Jennie Koenig (Apr. 27, 1914, MSA S1738-001-012)', url: 'https://archive.org/download/reclaim-the-records-baltimore-maryland-marriage-certificates-1914-1940-s-1738-001-030/Reclaim_The_Records_-_Baltimore_Maryland_Marriage_Certificates_-_1914-1940_-_S1738-001-012/page/n6.jpg' },
+        { label: 'The Baltimore Sun — Unverified Lead: "Miss Jennie Koenig" Accompanist at France Gathering (Jan. 11, 1914, p. 27)', url: 'https://www.newspapers.com/image/365360980/' },
+        { label: 'The Baltimore Sun — Marriage Licenses Issued Apr. 27, 1914: Charles G. Lang & Jennie Koenig (Apr. 28, 1914, p. 4)', url: 'https://www.newspapers.com/image/365387703/' },
+        { label: 'The Baltimore Sun — 6th Annual Long Green Horse Show Trophy Donors: Mr. & Mrs. Charles G. Lang (Aug. 22, 1937, p. 56)', url: 'https://www.newspapers.com/image/373905336/' },
+        { label: 'The Baltimore Sun — 9th Annual Long Green Valley Horse Show Committee: Mr. & Mrs. Charles G. Lang (Aug. 18, 1940, p. 62)', url: 'https://www.newspapers.com/image/374111307/' },
         { label: 'Baltimore Sun Obituary — Jennie (Koenig) Lang (Apr. 27, 1983, p. 47)', url: 'https://www.newspapers.com/image/377525163/?article=8432d5bd-2cb6-44e8-b7b0-cc91c8fbefa3' },
-        { label: 'Loudon Park Cemetery Headstone — Genevieve Koenig Lang (1891–1983)', url: 'https://www.ancestry.com/' },
-        { label: '1900 & 1910 Baltimore Federal Censuses (William F. Koenig)', url: 'https://www.ancestry.com/' },
+        { label: 'Loudon Park Cemetery Headstone & 1900–1910 Baltimore Censuses (Ancestry)', url: 'https://www.ancestry.com/' },
         { label: 'FamilySearch — Genevieve I. "Jennie" Koenig Lang', url: 'https://www.familysearch.org/' },
         { label: 'German Marylanders — Charles Gottlieb Lang Family', url: 'https://www.germanmarylanders.org/' }
       ]
@@ -2180,8 +2267,8 @@
           confidence: 'verified'
         },
         {
-          title: '1947–1952 Business Screen Trade Press: TWA "Flight To The Sun" & Sound Masters Portrait',
-          text: 'Four contemporary Business Screen reports document Frank Donovan’s post-Pathé industrial-film career: preparing material with TWA’s Frank Hargrove for a Kodachrome Southwest travel film (1947, 8:4 p. 34); reporting field color-projection findings on printing brighter release prints for ordinary screening rooms as producer of "Flight To The Sun" (1948, 9:1; unsigned indirect speech); a four-reel case history crediting Frank Donovan Associates with "Flight To The Sun" for TWA (1948, 9:5 p. 26; no scriptwriter named); and a 1952 captioned portrait announcing his return to Sound Masters while explicitly identifying him as a former Pathé News VP who had independently produced for DuPont, GM, Ford, Nash Kelvinator, and TWA (1952, 13:7 p. 61).',
+          title: '1947–1952 Business Screen Trade Press, 1947 Copyright MP1549 & 1950 Hempstead Sample Return',
+          text: 'Four contemporary Business Screen reports document Frank Donovan’s post-Pathé industrial-film career: preparing material with TWA’s Frank Hargrove for a Kodachrome Southwest travel film (1947, 8:4 p. 34); reporting field color-projection findings on printing brighter release prints for ordinary screening rooms as producer of "Flight To The Sun" (1948, 9:1; unsigned indirect speech); a four-reel case history crediting Frank Donovan Associates with "Flight To The Sun" for TWA (1948, 9:5 p. 26; no scriptwriter named); and a 1952 captioned portrait announcing his return to Sound Masters while explicitly identifying him as a former Pathé News VP who had independently produced for DuPont, GM, Ford, Nash Kelvinator, and TWA (1952, 13:7 p. 61). In parallel, the period U.S. Catalog of Copyright Entries (Jan.–June 1947, pp. 36 & 40, registration MP1549, Dec. 23, 1946) verifies "Frank R. Donovan" as director of Frank Donovan Associates’ two-reel sound 35mm film "Village Storekeeper" (no writer or editor credited), and his 1950 Hempstead, NY census return (ED 30-277, Sheet 74, Household 158, lines 15–16, Apr. 11, 1950) enumerates Frank (43, producer, own business, 40 hrs; sample line 15: same house 1949, both parents US, grade S12 completed, ~52 weeks, business income above §236 special-reporting threshold [exact figure omitted per §236], negative military-service answers) with wife Joan (32, Kansas, "film editor," private employer code P with handwritten line-16 note "Works in husbands business. No salary."—in tension with NP under 1950 census instructions §§179–180; occupation alone does not establish specific film credits).',
           confidence: 'verified'
         },
         {
@@ -2391,10 +2478,14 @@
         { label: 'Motion Picture Herald (Feb. 13, 1943, p. 38) — Sound Masters Appoints Frank R. Donovan VP of Production (Internet Archive)', url: 'https://archive.org/download/motionpictureher150unse/page/n467.jpg' },
         { label: 'The Film Daily (Jan. 13, 1944, p. 3) — Frank Donovan Production Office in General Motors Bldg. (Internet Archive)', url: 'https://archive.org/download/filmdaily85wids/page/n98.jpg' },
         { label: 'Prelinger Archives — "Made in the U.S.A." (Sound Masters, directed by Frank Donovan; date unverified)', url: 'https://archive.org/details/MadeInTheUsa' },
+        { label: 'U.S. Catalog of Copyright Entries (Jan.–June 1947, pp. 36 & 40) — MP1549 "Village Storekeeper" Directed by Frank R. Donovan (Internet Archive)', url: 'https://archive.org/download/catalogofcopyrig31121libr/catalogofcopyrig31121libr.pdf#page=46' },
         { label: 'Business Screen (Vol. 8, No. 4, 1947, p. 34) — Frank Donovan Associates & TWA Southwest Film (Internet Archive)', url: 'https://archive.org/download/businesss1947creenma8and91948rich/page/n213.jpg' },
         { label: 'Business Screen (Vol. 9, No. 1, 1948, n535) — Frank Donovan Checks Color in Field Research Project (Internet Archive)', url: 'https://archive.org/download/businesss1947creenma8and91948rich/page/n535.jpg' },
         { label: 'Business Screen (Vol. 9, No. 5, 1948, p. 26) — Case History: TWA "Flight To The Sun" (Internet Archive)', url: 'https://archive.org/download/businesss1947creenma8and91948rich/page/n753.jpg' },
+        { label: '1950 U.S. Federal Census — Hempstead, NY (ED 30-277, Sheet 74, Lines 15–16: Frank & Joan Donovan, Sample Line 15, Ancestry / NARA)', url: 'https://www.ancestry.com/search/collections/62308/records/289223826' },
+        { label: 'U.S. Census Bureau — 1950 Census Enumerator Instructions (pp. 1-475–480: §§178–189, 217, 227–228, 236–239)', url: 'https://www.census.gov/content/dam/Census/programs-surveys/decennial/technical-documentation/questionnaires/1950instructions.pdf#page=13' },
         { label: 'Business Screen (Vol. 13, No. 7, 1952, p. 61) — "Donovan Returns to Sound Masters" + Portrait (Internet Archive)', url: 'https://archive.org/download/business19511952screenmav121v3rich/page/n1000.jpg' },
+        { label: 'The Atlanta Journal-Constitution — Joan Donovan Obituary Feature Naming Husband Frank Donovan (May 29, 2003, p. B6)', url: 'https://www.newspapers.com/image/424703750/' },
         { label: 'Bridgeport Sunday Post — "5 Area Authors to Speak At YW Book Luncheon" (Oct. 28, 1962, p. C-7)', url: 'https://www.newspapers.com/image/1249996370/' },
         { label: 'Baltimore Sun Feature — Frank Donovan Filming Dionne Quints at −20°F (Jan. 30, 1938, p. 40)', url: 'https://www.newspapers.com/image/374038827/' },
         { label: 'Danbury News-Times Obituary — Frank R. Donovan (Sept. 27, 1975, p. 8)', url: 'https://www.newspapers.com/image/1316572472/?article=924d0404-4bd6-4be7-a0bb-fac7883a6db1' },
@@ -2421,19 +2512,22 @@
       deathPlace: 'Dawsonville, Georgia',
       branch: 'donovan',
       generation: 3,
-      chartNotes: 'Obtain the Stamford marriage application for November 15, 1947. Compare the bride’s prior surname, birthplace and parents with the Orner family.',
+      chartNotes: 'Obtain the Stamford marriage application for November 15, 1947 and inspect the full May 28–29, 2003 AJC obituary columns to bridge "Joan Douglas" (1975 Ridgefield Press) and "Gwendolyn Joan Orner" (May 28, 2003 AJC p. B6 preview, Garden City, KS, birth year cut off). Preserve two age discrepancies: (1) May 29, 2003 AJC p. B6 prints age 89 vs. age 88 in the May 28 p. B5 preview and June 3, 1914 – May 24, 2003; (2) the 1950 Hempstead census (ED 30-277, Sheet 74, line 16) enters Joan age 32 (b. Kansas, "film editor," private employer code P paired with handwritten note "Works in husbands business. No salary."—in tension with NP unpaid family worker under 1950 census instructions §§179–180; occupation alone does not establish editing credit on Flight to the Sun or any specific film) vs. age 35 on June 1914 dates. Contextual lead: the 1945 Radio City Music Hall Pictorial (Columbia AV00084174, pp. 8, 12, 15) documents a 46-member Rockettes roster (36 onstage) without an individual performer list—do NOT identify any unnamed dancer by resemblance.',
+      nextLookups: [
+        'Inspect the Nov. 15, 1947 Stamford, CT marriage application (bridging Joan Douglas vs. Gwendolyn Joan Orner), the full May 28 (pp. B5–B6) and lower May 29, 2003 AJC columns, and Radio City Music Hall archival records (costumes under Hattie Rogge; rehearsals under Russell Markert, Gene Snyder, Emilia Sherman; NYPL collection *T-Vim 1993-036)'
+      ],
       status: 'strong-lead',
-      tagline: 'Joan Douglas in Frank R. Donovan’s obituary',
-      summary: 'The Ridgefield Press describes Frank’s surviving wife as the former Joan Douglas. It lists his children without specifying their mothers. The proposed identification with Gwendolyn Joan Orner needs corroboration.',
+      tagline: '1939 European cabaret dancer, Rockettes alumna & 1950 Hempstead "film editor" (Joan Donovan / Joan Douglas)',
+      summary: 'Frank R. Donovan’s second wife, called "the former Joan Douglas" in his 1975 Ridgefield Press obituary and enumerated as Kansas-born "Joan" (32, "film editor" working in husband’s business without salary) in the 1950 Hempstead, NY census. J. E. Geshwiler’s May 29, 2003 Atlanta Journal-Constitution feature (p. B6) preserves a 1939 family photograph of Joan Donovan dancing on a European cabaret tour and recounts her Boulder tap training, Folies Bergère appearance, three years with the Rockettes (from 1942), 1946 meeting with Frank Donovan, and Zoo Atlanta volunteering—while the Stamford 1947 marriage record and full May 28 AJC notice are still needed to lock "Gwendolyn Joan Orner" and "Joan Douglas" together.',
       tidbits: [
         {
-          title: 'Rockettes, Paris Follies-Bergere & WWII Egypt',
-          text: 'Per her May 2003 obituary (GenealogyBuff / Atlanta Journal-Constitution), she performed professionally with the Rockettes at Radio City Music Hall (home of RKO!), at the Follies-Bergere Theater in Paris, and entertained British troops in Alexandria, Egypt, during World War II.',
-          confidence: 'strong-lead'
+          title: 'May 29, 2003 Atlanta Journal-Constitution Feature & 1939 European Cabaret Photograph',
+          text: 'J. E. Geshwiler’s May 29, 2003 AJC obituary feature (p. B6) reproduces a family photograph captioned "Joan Donovan (right) joined another dancer in a cabaret troupe touring European capitals in 1939" (troupe and venue not independently identified from the photo alone). The feature reports her death Saturday [May 24] of congestive heart failure at son Kevin Donovan’s Dawsonville, GA home (service at Atherton Place, Marietta), childhood tap lessons in Boulder, CO (25¢ vs. 50¢ for ballet, per friend Jill Pettijohn), moving to New York in 1935 and being hired for the Folies Bergère (recalled by son Michael Donovan of Key Largo, FL as picked by Josephine Baker), touring Europe "one step ahead of the Nazis," dancing three years with the Rockettes after returning to NYC in 1942 (son Michael’s reported recollection of her telling her sons "I could kick higher than they can"—reported speech, not an autograph), meeting producer Frank Donovan in 1946 to become his assistant and wife, retiring to Marietta in 1984, volunteering for Zoo Atlanta, and taking a Serengeti balloon trip and India elephant ride (prints age 89 vs. 88 in the May 28 p. B5 preview).',
+          confidence: 'verified'
         },
         {
-          title: 'Names in the 1975 obituary',
-          text: 'The Ridgefield Press names Joan Douglas, Mrs. Mara Long of Baltimore and Mrs. Muriel Nicholas. The saved Danbury clipping does not list survivors.',
+          title: '1950 Hempstead, NY Census ("Film Editor" Working in Husband’s Business) & 1975 Obituary',
+          text: 'On April 11, 1950 in Hempstead, NY (ED 30-277, Sheet 74, Household 158, line 16), Joan (entered age 32, born Kansas) is recorded as a "film editor" working 40 hours under private-employer code P alongside the enumerator’s note "Works in husbands business. No salary." (in tension with unpaid family code NP under §§179–180; does not by itself prove screen editing credit on any specific film). Later, Frank’s Oct. 2, 1975 Ridgefield Press obituary names surviving wife "the former Joan Douglas" alongside daughters Mrs. Mara Long [Lang] and Mrs. Muriel Nicholas.',
           confidence: 'strong-lead'
         }
       ],
@@ -2446,10 +2540,25 @@
           type: 'newspaper',
           citation: 'The Ridgefield Press (CT), Oct. 2, 1975, p. 2 (Newspapers.com)',
           notes: 'The printed Baltimore surname reads Long. Compare the census household.'
+        },
+        {
+          file: 'sources/gwendolyn-joan-orner-2003-ajc-obit-photo.jpg',
+          thumb: 'sources/thumbs/gwendolyn-joan-orner-2003-ajc-obit-photo.jpg',
+          title: 'Joan Donovan (1939 European Cabaret Tour Family Photo & Feature) — May 29, 2003 Atlanta Journal-Constitution',
+          year: 2003,
+          type: 'photo',
+          citation: 'The Atlanta Journal-Constitution, Thursday, May 29, 2003, p. B6, by J. E. Geshwiler (Newspapers.com)',
+          notes: 'Reproduces 1939 family photograph of Joan Donovan (right) on a European cabaret tour alongside J. E. Geshwiler’s retrospective feature (prints age 89 vs. 88 on May 28 preview; no proof of stage name "Joan Douglas" or film credits here).'
         }
       ],
       sources: [
+        { label: '1950 U.S. Federal Census — Hempstead, NY (ED 30-277, Sheet 74, Lines 15–16: Frank & Joan Donovan, Ancestry / NARA)', url: 'https://www.ancestry.com/search/collections/62308/records/289223826' },
+        { label: 'U.S. Census Bureau — 1950 Census Enumerator Instructions (pp. 1-475–480: §§178–189 Family Workers & Sample Lines)', url: 'https://www.census.gov/content/dam/Census/programs-surveys/decennial/technical-documentation/questionnaires/1950instructions.pdf#page=13' },
+        { label: 'Columbia University Libraries — Contextual Lead: 1945 Radio City Music Hall Pictorial (AV00084174, pp. 8, 12, 15: Rockettes Context, No Roster)', url: 'https://archive.org/download/radiocitymusicha00radi/radiocitymusicha00radi.pdf#page=8' },
         { label: 'Ridgefield Press — Frank R. Donovan Obituary (Oct. 2, 1975, p. 2)', url: 'https://www.newspapers.com/image/1301263645/?article=bd14df12-3a4e-4c8f-9ddd-bdeca7bca5b6' },
+        { label: 'The Atlanta Journal-Constitution — Joan Donovan Obituary Feature & 1939 Family Photo (May 29, 2003, p. B6)', url: 'https://www.newspapers.com/image/424703750/' },
+        { label: 'The Atlanta Journal-Constitution — May 28, 2003 p. B5 Preview (Age 88)', url: 'https://www.newspapers.com/image/424697369/' },
+        { label: 'The Atlanta Journal-Constitution — May 28, 2003 p. B6 Preview (Gwendolyn Joan Orner, Garden City, KS)', url: 'https://www.newspapers.com/image/424696918/' },
         { label: 'Connecticut Marriage Index — Stamford, CT (Nov. 15, 1947)', url: 'https://www.ancestry.com/' },
         { label: 'GenealogyBuff — Gwendolyn Joan Donovan Obituary (May 2003)', url: 'https://www.genealogybuff.com/' },
         { label: 'Legacy / Atlanta Journal-Constitution (May 28, 2003)', url: 'https://www.legacy.com/' }
@@ -2487,15 +2596,15 @@
           confidence: 'verified'
         },
         {
-          title: '1951 Nashua Remarriage & 1961–1966 Walpole Land Extracts',
-          text: 'Resided at Buck Hill Falls, PA with father Mathias J. Fischer when she married Don Richard Dayhoff on July 26, 1951 in Nashua, NH (State File 51-3719, five-day waiver by Judge Emile Lemelin); widowed March 25, 1958 in Vermont. Saved Cheshire County deed extracts record her 5.9-acre Walpole purchase from Guy H. and Marion K. Bemis (while living in Saxtons River, VT) and son Robert F. Donovan’s $14,000 executor deed to Penelope R. Otis under a March 18, 1966 probate license.',
+          title: '1951 Nashua Remarriage, 1953–54 Saxtons River Property & 1961–1966 Walpole Land Extracts',
+          text: 'Resided at Buck Hill Falls, PA with father Mathias J. Fischer when she married Don Richard Dayhoff on July 26, 1951 in Nashua, NH (State File 51-3719, five-day waiver by Judge Emile Lemelin). Three contemporary Vermont press items trace their Rockingham / Saxtons River home prior to Walpole: The Bellows Falls Times (Oct. 8, 1953, p. 11) listed September 1953 transfers including a Saxtons River place from Leon and Dorothy A. Parker to Don R. and Muriel E. Dayhoff (no deed date or bounds); The Brattleboro Reformer (Sept. 11, 1954, p. 8) reported Rockingham listers raising the District 10 assessment on their house, barn, 166 acres of land, and 35-acre pasture from $3,500 to $5,500 (do not sum acreages without inspecting the deed); and The Bellows Falls Times (Oct. 14, 1954, p. 8) reported the Board of Civil Authority reducing their assessed appraisal to $4,000. Widowed March 25, 1958 in Vermont, saved Cheshire County deed extracts later record her 5.9-acre Walpole purchase from Guy H. and Marion K. Bemis (while living in Saxtons River, VT) and son Robert F. Donovan’s $14,000 executor deed to Penelope R. Otis under a March 18, 1966 probate license.',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['dna-nw-germany', 'dna-bavaria-austria'],
       chartNotes: 'Identity locked across 16 scans including Brooklyn birth cert #14183 ("Muriel Elenor Fischer," May 9, 1909) and Manhattan marriage cert #3516 (Dec. 30, 1925, age stated as 18 vs. actual age 16). Clerical variants noted: NH 65-2421 spells her name Murial and enters Brookline, New Hampshire (conflicting with Brooklyn, New York); middle name appears as Elenor (1909 birth), Elinor (1951 marriage), and Eleanor (1940 draft). Note that A History of Walpole, New Hampshire, Vol. II (1963, pp. 77, 82) prints Dec. 25 rather than Dec. 30 for her 1925 marriage; printed p. viii explains the compilers solicited family data by direct mail to all residents and newspaper notices (without naming individual respondents), while digitized Oranges directories (1928 p. 316, 1929 p. 298) show no matching Donovan couple and available Maplewood directories skip 1942–48.',
       nextLookups: [
-        'Seek retained Walpole History Vol. II direct-mail family replies to Martha Frizzell or Anita Aldrich under Dayhoff and Donovan (per printed p. viii preface) to test the Dec. 25 vs. Dec. 30 marriage discrepancy, plus Cheshire County probate papers leading to the March 1966 executor deed'
+        'Seek retained Walpole History Vol. II direct-mail family replies to Martha Frizzell or Anita Aldrich under Dayhoff and Donovan (per printed p. viii preface) to test the Dec. 25 vs. Dec. 30 marriage discrepancy, plus Rockingham, VT town clerk Sept. 1953 grantee index, land book, and 1954 District 10 BCA appeal papers (distinguishing Saxtons River acreage from Walpole) and Cheshire County probate papers leading to the March 1966 executor deed'
       ],
       documents: [
         {
@@ -2650,6 +2759,9 @@
         { label: 'NYC Historical Vital Records — Marriage Cert #3516, Frank Donovan & Muriel E. Fischer (Dec. 30, 1925)', url: 'https://a860-historicalvitalrecords.nyc.gov/view/9228215' },
         { label: 'Green-Wood Cemetery Burial Register Vol. 56 p. 118 — Stillborn Son of Muriel Donovan (Sept. 1926)', url: 'https://www.green-wood.com/scans/Volume%2056/Volume%2056_118.jpg' },
         { label: 'Cheshire County Registry of Deeds (NH) — Vols. 686 p. 34, 719 p. 226, 748 p. 98 & Estate Deeds', url: 'https://www.nhdeeds.org/' },
+        { label: 'Bellows Falls Times (Oct. 8, 1953, p. 11) — Sept. 1953 Rockingham Transfer: Parker to Don R. & Muriel E. Dayhoff (Saxtons River)', url: 'https://www.newspapers.com/image/661087667/' },
+        { label: 'Brattleboro Reformer (Sept. 11, 1954, p. 8) — District 10 Assessment Increase: Don R. & Muriel E. Dayhoff (166 Acres & 35-Acre Pasture)', url: 'https://www.newspapers.com/image/547855193/' },
+        { label: 'Bellows Falls Times (Oct. 14, 1954, p. 8) — Rockingham BCA Appraisal Reduced to $4,000: Don R. & Muriel E. Dayhoff', url: 'https://www.newspapers.com/image/656592017/' },
         { label: 'UNH Scholars\' Repository — 1965 Walpole Annual Town Report (p. 110)', url: 'https://scholars.unh.edu/walpole_nh_reports/' },
         { label: 'A History of Walpole, New Hampshire, Vol. II (1963, printed p. viii) — Direct-Mail Resident Solicitation Preface (Internet Archive)', url: 'https://archive.org/download/historyofwalpole02friz/page/n13.jpg' },
         { label: 'A History of Walpole, New Hampshire, Vols. I–II (1963)', url: 'https://archive.org/' }
@@ -2772,14 +2884,16 @@
         { label: '1940 Hempstead, NY Census & 1942 Madison, NJ WWII Draft Card (Don Richard Dayhoff)', url: 'https://www.fold3.com/file/674763189' },
         { label: '1950 U.S. Federal Census — Harding Twp., Morris Co., NJ (Don R. & Gertrude Dayhoff, NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-New_Jersey/43290879-New_Jersey-201721/43290879-New_Jersey-201721-0003.jpg' },
         { label: 'Brattleboro Reformer Obituary — Don R. Dayhoff (Mar. 26, 1958, p. 12)', url: 'https://www.newspapers.com/image/547980143/' },
-        { label: 'Vermont Certificate of Death — State File #0798 (Mar. 25, 1958)', url: 'https://www.ancestry.com/' },
-        { label: 'New Hampshire Marriage Record — Nashua, NH (July 26, 1951)', url: 'https://www.ancestry.com/' },
+        { label: 'Bellows Falls Times (Oct. 8, 1953, p. 11) — Sept. 1953 Rockingham Transfer: Parker to Don R. & Muriel E. Dayhoff (Saxtons River)', url: 'https://www.newspapers.com/image/661087667/' },
+        { label: 'Brattleboro Reformer (Sept. 11, 1954, p. 8) — District 10 Assessment Increase: Don R. & Muriel E. Dayhoff (166 Acres & 35-Acre Pasture)', url: 'https://www.newspapers.com/image/547855193/' },
+        { label: 'Bellows Falls Times (Oct. 14, 1954, p. 8) — Rockingham BCA Appraisal Reduced to $4,000: Don R. & Muriel E. Dayhoff', url: 'https://www.newspapers.com/image/656592017/' },
+        { label: 'Vermont Certificate of Death (#0798, Mar. 25, 1958) & Nashua, NH Marriage Record (July 26, 1951) — Ancestry', url: 'https://www.ancestry.com/' },
         { label: 'Parker Pen Shoptalker (Aug. 1957, pp. 8–9) — Unconfirmed Lead Naming D. R. Dayhoff Jr. & R. F. Donovan (Internet Archive)', url: 'https://archive.org/download/466SheafferCatalogOfDeskSets1970s39Pages_201410/787-parker-shoptalker-1957-august_text.pdf#page=5' },
         { label: 'A History of Walpole, New Hampshire, Vol. II (1963)', url: 'https://archive.org/' }
       ],
-      chartNotes: 'Two conflicts remain documented: (1) his mother appears as Almira M. Bordeaux (Kansas) on the 1951 marriage and Almira Mossman (Indiana) on the 1958 death return (1900 Hutchinson census gives Almira, born Kansas); (2) three Jan. 5–8, 1898 Hutchinson birth notices, the 1900 census (Jan. 1898, age 2), and 1942–1958 records strongly favor Jan. 1898 over Jan. 3, 1895 on his 1917 WWI draft card. Note: the Aug. 1957 Parker Pen Shoptalker group portrait ("Portrait of a Winning Team," pp. 8–9) names "D. R. Dayhoff Jr." (distinguished by the Jr. suffix from Don Richard Dayhoff Sr.) alongside an "R. F. Donovan" (unconfirmed lead).',
+      chartNotes: 'Two conflicts remain documented: (1) his mother appears as Almira M. Bordeaux (Kansas) on the 1951 marriage and Almira Mossman (Indiana) on the 1958 death return (1900 Hutchinson census gives Almira, born Kansas); (2) three Jan. 5–8, 1898 Hutchinson birth notices, the 1900 census (Jan. 1898, age 2), and 1942–1958 records strongly favor Jan. 1898 over Jan. 3, 1895 on his 1917 WWI draft card. Rockingham, VT press reports (Oct. 8, 1953 Bellows Falls Times p. 11; Sept. 11, 1954 Brattleboro Reformer p. 8; Oct. 14, 1954 Bellows Falls Times p. 8) document Don R. & Muriel E. Dayhoff’s Saxtons River purchase from Leon & Dorothy A. Parker and a 1954 District 10 assessment appeal ($3,500 -> $5,500 -> $4,000 BCA appraisal on house, barn, 166 acres, and 35-acre pasture; do not sum acreages without the deed). Note: the Aug. 1957 Parker Pen Shoptalker group portrait ("Portrait of a Winning Team," pp. 8–9) names "D. R. Dayhoff Jr." (distinguished by the Jr. suffix from Don Richard Dayhoff Sr.) alongside an "R. F. Donovan" (unconfirmed lead).',
       nextLookups: [
-        'Inspect Clay County, Missouri marriage license, age affidavits, and return for Don Dayhoff & Gertrude George (Feb. 7, 1916, Liberty, MO; FamilySearch Missouri Marriage collection 2060668 / Clay County Recorder) to check Don’s stated age in Feb. 1916'
+        'Inspect Clay County, Missouri marriage license, age affidavits, and return for Don Dayhoff & Gertrude George (Feb. 7, 1916, Liberty, MO; FamilySearch Missouri Marriage collection 2060668 / Clay County Recorder) to check Don’s stated age in Feb. 1916, plus Rockingham, VT Sept. 1953 grantee index, land book, and 1954 District 10 BCA appeal papers for signatures'
       ],
     },
 
@@ -4271,7 +4385,7 @@
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
-      chartNotes: 'Baltimore Death Certificate 44697, Dec. 13, 1880 Sun notice, and Dec. 13–14, 1880 Der Deutsche Correspondent reports lock Dec. 11, 1880 death, age 50y 10m, 294 Light St., and Martini German Lutheran funeral. Three-way birthplace conflict remains: Saxony (1880 death cert & German Correspondent, ~1832 arrival) vs. Hesse-Darmstadt (1870 census) vs. Prussia (1880 census). Caroline’s Nov. 22, 1908 Correspondent obituary misprinted his name as "Charles C. Lang" and an erroneous 1874 year while adding a testable ~1851–52 marriage lead (Pastor Keil/Keyl, Holliday St. Lutheran church).',
+      chartNotes: 'Baltimore Death Certificate 44697, Dec. 13, 1880 Sun notice, and Dec. 13–14, 1880 Der Deutsche Correspondent reports lock Dec. 11, 1880 death, age 50y 10m, 294 Light St., and Martini German Lutheran funeral. Full-resolution NARA M593 roll 579 (image 261, p. 254, stamp 514, lines 27 & 35) confirms Column 19 citizenship slashes (male U.S. citizen >= 21) on BOTH Charles Lang (40) and Everhart Muhly (69)—recording enumerator citizenship marks without proving court naturalization dates. Three-way birthplace conflict remains: Saxony (1880 death cert & German Correspondent, ~1832 arrival) vs. Hesse-Darmstadt (1870 census) vs. Prussia (1880 census). Negative screens of Baltimore passenger indexes (federal M400 reel 88 & city reel 12; ruling out 1888 Rhein Charles Lang and 1861 Carl Lange) and Baltimore naturalization index S1416 file 39 found no secure match. Caroline’s Nov. 22, 1908 Correspondent obituary misprinted his name as "Charles C. Lang" and an erroneous 1874 year while adding a testable ~1851–52 marriage lead (Pastor Keil/Keyl, Holliday St. Lutheran church).',
       nextLookups: [
         'Search Second German / St. Paul’s Lutheran (Saratoga & Holliday Sts., Pastor Keyl) marriages c. 1851–53 for the Lang–Muhly wedding cited in Caroline’s Nov. 22, 1908 Correspondent obituary',
         'Search ~1832 Baltimore/East Coast family passenger arrivals from the Kingdom of Saxony to resolve Saxony vs. Hesse-Darmstadt/Prussia and locate a specific Saxon town'
@@ -4611,6 +4725,15 @@
           notes: 'Indexed "Mailey"; enumerates German-born cabinetmaker Everhart (49), Louisa (35), Caroline (20), Fred. (18), Wm. (13), and MD-born Herman (11), Christian (9), George (7), Louisa (5), and infant Henry (6/12).'
         },
         {
+          file: 'sources/christian-muhly-1874-woods-directory-p415.jpg',
+          thumb: 'sources/thumbs/christian-muhly-1874-woods-directory-p415.jpg',
+          title: 'Muhly Family Cluster (Christian Baker 391 S. Charles & Eberhard Light St.) — 1874 Woods’ Directory (p. 415)',
+          year: 1874,
+          type: 'vital',
+          citation: 'Woods’ Baltimore City Directory, 1874, p. 415 (Internet Archive n426)',
+          notes: 'Earliest of four consecutive 1874–77 Woods’ directories (1874 p. 415, 1875 p. 418, 1876 p. 454, 1877 p. 486) listing Christian (baker, 391 S. Charles), Eberhard (Light & Williamson al), Henry (cabinetmaker, 391), John (baker, 391), Geo. H. (police, 393), Herman (baker, 14 N. Eden), and distinct Charles W. (baker, 652 Light); directory proximity alone does not prove kinship, ownership, or continuous occupancy.'
+        },
+        {
           file: 'sources/muhly-1879-woods-directory.jpg',
           thumb: 'sources/thumbs/muhly-1879-woods-directory.jpg',
           title: 'Christian Muhly (Baker, 391 S. Charles) & Dr. Eberhard Muhly — 1879 Woods’ Baltimore Directory (p. 547)',
@@ -4694,6 +4817,10 @@
         { label: 'Baltimore City Register of Wills — Eberhardt Muhly Administration Docket (CE305-12, f. 138, Aug. 31, 1885, MSA)', url: 'https://msa.maryland.gov/megafile/msa/coagsere/ce300/ce305/000000/000012/pdf/mdsa_ce305_12.pdf#page=91' },
         { label: 'Baltimore City Register of Wills — Christian Muhly Administration Docket (CE305-13, f. 151, Dec. 21, 1887, MSA)', url: 'https://msa.maryland.gov/megafile/msa/coagsere/ce300/ce305/000000/000013/pdf/mdsa_ce305_13.pdf#page=145' },
         { label: 'Baltimore City Death Certificate Permit A4612 — Christian Muhly (Nov. 27, 1887, MSA CM1132-32)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-1875-1921-msa-cm-1132-00032-40/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_1875-1921_-_msa_cm1132_-_00032/page/n2651.jpg' },
+        { label: 'Woods’ Baltimore City Directory (1874, p. 415) — Christian (Baker, 391 S. Charles) & Eberhard Muhly (Internet Archive)', url: 'https://archive.org/download/woodsbaltimoreci1874balt/page/n426.jpg' },
+        { label: 'Woods’ Baltimore City Directory (1875, p. 418) — Christian & Eberhard Muhly (Scan Corrects OCR "Mulily", Internet Archive)', url: 'https://archive.org/download/woodsbaltimoreci1875balt/page/n429.jpg' },
+        { label: 'Woods’ Baltimore City Directory (1876, p. 454) — Christian & Eberhard Muhly (Internet Archive)', url: 'https://archive.org/download/woodsbaltimoreci1876balt/page/n467.jpg' },
+        { label: 'Woods’ Baltimore City Directory (1877, p. 486) — Christian & Eberhard Muhly (Scan Corrects OCR "Munly", Internet Archive)', url: 'https://archive.org/download/woodsbaltimoreci1877balt/page/n487.jpg' },
         { label: 'Woods’ Baltimore City Directories (1879 p. 547 & 1880 p. 568, Internet Archive)', url: 'https://archive.org/download/woodsbaltimoreci1880balt/page/n567.jpg' },
         { label: 'Baltimore Mayor’s Message (1880) — Officers of Baltimore City Jail: Charles W. Muhly, Baker', url: 'https://archive.org/download/mayorsmessage18802balt/page/n174.jpg' },
         { label: '1850 U.S. Federal Census — Baltimore Ward 17 ("Everhart Mailey" household, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4199327_00601' },
@@ -4713,7 +4840,7 @@
         { label: 'WikiTree — Muhly Family of Baltimore', url: 'https://www.wikitree.com/' },
         { label: 'German Marylanders — Eberhard Muhly', url: 'https://www.germanmarylanders.org/' }
       ],
-      chartNotes: 'Two conflicts flagged: (1) Death Cert A4612 and Der Deutsche Correspondent (Nov. 29 p. 2 & Dec. 1 p. 5) agree on age 46y 9m 13d (implying Feb. 14, 1841) vs. Sun notice 46y 9m 18d (implying Feb. 9, 1841; do not fix day within Feb. 1841 without a baptismal entry—targeted Zion Lutheran SCM 1546 check found no secure 1841 baptism, do not infer biological mother from the 1840 marriage year alone, and note A4612’s 5-month sepsis stands in tension with the Martini history’s short horse-injury story); (2) 1880 Woods Dir p. 568 assigns "jail" to Christian W., whereas the official 1880 municipal roster names Charles W. Muhly as Baltimore City Jail baker. Selective checks of Baltimore marriage indexes MSA CM206-2 (pp. 89–103), CM206-3 (pp. 119–130), and CM206-4 (pp. 92–101) around search date Feb. 4, 1869 found no secure Christian Muhly / Sarah Bauer entry. Caveated press leads (not yet independently verified to this Christian Muhly): (a) Aug. 5, 1875 Sun (p. 4, "Transfers of Real Estate") notes "Robert Frederick to Christian Muhly" for a south-side Brown St. lot (11 × 65 ft, $1,750, $25 ground rent) without occupation or residence—keep separate from the South Charles St. bakehouse pending deed inspection; (b) Jan. 5, 1877 Sun (p. 4, "Station Relief," Southern subsection, 115 families relieved) credits "C. Muhly, 150 loaves of bread"—initial, neighborhood, and goods fit, but no full given name or street appears.',
+      chartNotes: 'Two conflicts flagged: (1) Death Cert A4612 and Der Deutsche Correspondent (Nov. 29 p. 2 & Dec. 1 p. 5) agree on age 46y 9m 13d (implying Feb. 14, 1841) vs. Sun notice 46y 9m 18d (implying Feb. 9, 1841; do not fix day within Feb. 1841 without a baptismal entry—targeted Zion Lutheran SCM 1546 check found no secure 1841 baptism, do not infer biological mother from the 1840 marriage year alone, and note A4612’s 5-month sepsis stands in tension with the Martini history’s short horse-injury story); (2) 1880 Woods Dir p. 568 assigns "jail" to Christian W., whereas the official 1880 municipal roster names Charles W. Muhly as Baltimore City Jail baker. Four consecutive Woods’ directories (1874 p. 415, 1875 p. 418 [OCR "Mulily"], 1876 p. 454, 1877 p. 486 [OCR "Munly"]) continuously place Christian (baker) at 391 S. Charles alongside Henry (cabinetmaker) and John (baker) while distinguishing Charles W. (baker, 652 Light)—because multiple Muhly bakers operated simultaneously, these directories alone cannot resolve the Jan. 5, 1877 "C. Muhly, 150 loaves" relief credit. Selective checks of Baltimore marriage indexes MSA CM206-2 (pp. 89–103), CM206-3 (pp. 119–130), and CM206-4 (pp. 92–101) around search date Feb. 4, 1869 found no secure Christian Muhly / Sarah Bauer entry. Caveated press leads (not yet independently verified to this Christian Muhly): (a) Aug. 5, 1875 Sun (p. 4, "Transfers of Real Estate") notes "Robert Frederick to Christian Muhly" for a south-side Brown St. lot (11 × 65 ft, $1,750, $25 ground rent) without occupation or residence—keep separate from the South Charles St. bakehouse pending deed inspection; (b) Jan. 5, 1877 Sun (p. 4, "Station Relief," Southern subsection, 115 families relieved) credits "C. Muhly, 150 loaves of bread"—initial, neighborhood, and goods fit, but no full given name or street appears.',
       nextLookups: [
         'Inspect Carl Frincke’s Martini Lutheran marriage register (Feb. 1869 for Christian & Sarah) and Second German / St. Paul’s Lutheran register via Gary B. Ruppert’s 1835–1867 index (F189.B1 R87, checking Feb. 1841 baptism), plus Christian’s original will (MSA C2551-36, 02/33/14/012/S00), Sarah’s Dec. 1887 executor bond (MSA C3353-20/21), Christian’s Aug. 1885 surety signature on Eberhard’s bond (MSA C3353-18/19), Baltimore grantee/grantor indexes (Aug. 1875 Brown St. transfer; A.M. 324/232), April 9, 1881 Inspector of Buildings file (393 S. Charles St.), and German bakers’ minutes under D. H. Rice (Apr. 28, 1877)'
       ],
@@ -4841,7 +4968,16 @@
           year: 1870,
           type: 'census',
           citation: '1870 U.S. Federal Census, Baltimore Ward 17, Maryland (p. 254, Dwelling 1228, Family 1950)',
-          notes: 'The last name and age suggest a possible match with Eberhard Muhly. No relationship is specified.'
+          notes: 'The last name and age suggest a possible match with Eberhard Muhly. No relationship is specified. Full NARA JP2 (M593 r579 img 261) also shows Column 19 citizenship slashes on both Charles Lang and Everhart Muhly ($2,000 real estate).'
+        },
+        {
+          file: 'sources/christian-muhly-1874-woods-directory-p415.jpg',
+          thumb: 'sources/thumbs/christian-muhly-1874-woods-directory-p415.jpg',
+          title: 'Muhly Family Cluster (Eberhard Light & Williamson Al.; Christian Baker 391 S. Charles) — 1874 Woods’ Directory (p. 415)',
+          year: 1874,
+          type: 'vital',
+          citation: 'Woods’ Baltimore City Directory, 1874, p. 415 (Internet Archive n426)',
+          notes: 'Earliest of four consecutive 1874–77 Woods’ directories (1874 p. 415, 1875 p. 418, 1876 p. 454, 1877 p. 486) listing Eberhard at Light & Williamson al (without "Dr." before 1879) alongside Christian, Henry, and John at 391 S. Charles St.'
         },
         {
           file: 'sources/muhly-1879-woods-directory.jpg',
@@ -4926,6 +5062,13 @@
         { label: 'Baltimore City Death Certificate Permit 86071 — Eberhart Muhly (Aug. 22, 1885, MSA CM1132-28)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-death-certificates-1875-1921-msa-cm-1132-00001-30/Reclaim_The_Records_-_Baltimore_City_Death_Certificates_1875-1921_-_msa_cm1132_-_00028/page/n1783.jpg' },
         { label: 'Woods’ Baltimore City Directories (1864 p. 287, 1879 p. 547 & 1880 p. 568, Internet Archive)', url: 'https://archive.org/download/woodsbaltimoreci1879balt/page/n554.jpg' },
         { label: 'Woods’ Baltimore City Directory (1872, p. 186) — Unconfirmed Lead: "Everhart Muhley, cabinetmaker, 294 Light" (Internet Archive)', url: 'https://archive.org/download/woodsbaltimoreci1872balt/page/n203.jpg' },
+        { label: 'Woods’ Baltimore City Directory (1874, p. 415) — Eberhard (Light & Williamson Al.) & Christian Muhly (Internet Archive)', url: 'https://archive.org/download/woodsbaltimoreci1874balt/page/n426.jpg' },
+        { label: 'Woods’ Baltimore City Directory (1875, p. 418) — Eberhard & Christian Muhly (Internet Archive)', url: 'https://archive.org/download/woodsbaltimoreci1875balt/page/n429.jpg' },
+        { label: 'Woods’ Baltimore City Directory (1876, p. 454) — Eberhard & Christian Muhly (Internet Archive)', url: 'https://archive.org/download/woodsbaltimoreci1876balt/page/n467.jpg' },
+        { label: 'Woods’ Baltimore City Directory (1877, p. 486) — Eberhard & Christian Muhly (Internet Archive)', url: 'https://archive.org/download/woodsbaltimoreci1877balt/page/n487.jpg' },
+        { label: 'Maryland State Archives — Naturalization Index CM1318-1 (PDF p. 137: Everhard Muhly, 1882, Witness John Meeth, Book 3 Folio 214)', url: 'https://msa.maryland.gov/megafile/msa/coagserm/cm1300/cm1318/000000/000001/pdf/msa_cm1318_000001.pdf#page=137' },
+        { label: 'Maryland State Archives — Retroactive Naturalization Index Card S1416-48 (PDF p. 974: Everhard Muhly, Conflicting "1876–78", Book 3 Folio 214)', url: 'https://archive.org/download/reclaim-the-records-baltimore-city-and-baltimore-county-naturalization-index-43-/Reclaim_The_Records_-_Baltimore_City_and_Baltimore_County_Naturalization_Index_43_Moi-Mul_-_mdsa_s1416_-_00048.pdf#page=974' },
+        { label: 'Woods’ Baltimore City Directory (1882, p. 605) — Unresolved Witness Candidates for John Meeth (Internet Archive)', url: 'https://archive.org/download/woodsbaltimoreci1882balt/woodsbaltimoreci1882balt.pdf#page=607' },
         { label: 'Baltimore Sun — "An Octogenarian’s Festival": Dr. Everhard Muhly’s 80th Birthday & Daughter Elizabeth’s Wedding (June 9, 1881, p. 4)', url: 'https://www.newspapers.com/image/372078574/' },
         { label: 'Baltimore Sun — Unresolved Lead: Funeral of Herman Frederick Thiemeyer Naming Pallbearer Eberhard Muhly (Jan. 12, 1882, p. 4)', url: 'https://www.newspapers.com/image/370582549/' },
         { label: 'Baltimore Sun — Dr. Eberhard Muhly Career & Funeral Notice (Aug. 25, 1885, p. 4)', url: 'https://www.newspapers.com/image/371778415/' },
@@ -4938,9 +5081,10 @@
         { label: 'FamilySearch — Eberhard Muhly (1801–1885)', url: 'https://www.familysearch.org/' },
         { label: 'Wikipedia — Murder of Cathy Cesnik (Edmondson Village Muhly\'s Buns)', url: 'https://en.wikipedia.org/wiki/Murder_of_Cathy_Cesnik' }
       ],
-      chartNotes: 'Allendorf a.d. Lumda baptism #14 (June 8/10, 1801, Kleinmühle; acknowledged paternity + subsequent-marriage note) matches Elberfeld civil marriage #113 (1829; scan 234 shows Eberhard and Johanna signed in distinct hands—participation, not authorship of the civil text; 1831 birth #1143 Helena Auguste excluded as unrelated Adolph Mühels & Johanna Rosetta Dinger; note the 1836 infant death omits Eberhard’s signature vs. March 1836 declarant death #238) and birth #279 (1830), linking to Caroline Lang’s 1908 Baltimore death cert C17309 and Eberhard’s 1885 death cert 86071 (49 yrs in Baltimore = 1836 arrival). Zion Lutheran Church Record (MSA SCM 1546, p. 281, 1840 #2) verifies his union with Louisa Eitel ("pub. 29 Mar[z]"—preserve banns vs. ceremony-date distinction), while the Aug. 25, 1885 Der Deutsche Correspondent gives retrospective death dates for both unnamed wives (Sept. 15, 1839 & July 2, 1861; compare the Oct. 1862 Schneider license card—no third ceremony proved; do not apply Druid Hill Park burial to either wife without a register/lot entry). Note that the June 9, 1881 Sun 80th-birthday report estimates 46 years in Baltimore (implying by June 1835), conflicting with the March 23, 1836 Elberfeld declaration—preserve both without fixing an exact landing date. Allendorf 1812 baptism #8 rules out Christina Muhly (b. June 2, 1812 to farmer Anton Muhly & Catharina Nispelin) as Eberhard’s sister. Woods’ 1879–80 directories style him "Dr." without proving a medical degree. Caveated unresolved leads: (1) Woods’ 1872 directory (p. 186, indexed under E) lists "Everhart Muhley, cabinetmaker, 294 Light" (compare p. 437 Eberhard Muhly at 652 Light); (2) Jan. 12, 1882 Baltimore Sun (p. 4, Funeral of Herman Frederick Thiemeyer at St. Paul’s German Lutheran Church) lists "Eberhard Muhly" among active pallbearers, matching exact name and local context but omitting age, title, address, and relationship (age 80 warrants caution pending St. Paul’s records).',
+      chartNotes: 'Allendorf a.d. Lumda baptism #14 (June 8/10, 1801, Kleinmühle; acknowledged paternity + subsequent-marriage note) matches Elberfeld civil marriage #113 (1829; scan 234 shows Eberhard and Johanna signed in distinct hands—participation, not authorship of the civil text; 1831 birth #1143 Helena Auguste excluded as unrelated Adolph Mühels & Johanna Rosetta Dinger; note the 1836 infant death omits Eberhard’s signature vs. March 1836 declarant death #238) and birth #279 (1830), linking to Caroline Lang’s 1908 Baltimore death cert C17309 and Eberhard’s 1885 death cert 86071 (49 yrs in Baltimore = 1836 arrival). Negative screens of Baltimore passenger indexes (federal M400 reel 95 & city reel 13) found no secure 1836–40 Muhly/Klotz arrival (excluding unrelated Netherland Mehl group & 1890 Karoline Maly). Citizenship conflict flagged: full NARA 1870 census frame (M593 r579 img 261, p. 254, lines 27 & 35) marks Column 19 (male U.S. citizen >= 21) for BOTH Everhart Muhly (69, $2,000 real estate) and Charles Lang (40), conflicting with assuming first naturalization in 1882 from two Baltimore City Court indexes referencing Book 3, folio 214 (CM1318-1 PDF p. 137: "Muhly, Everhard, 1882, witness John Meeth, native of Germany"; vs. retroactive S1416-48 card p. 974 printing "1876–78" across C233-2’s 1876–1886 span; neither index has a signature/age/address, CM1312 p. 57 showed no declaration match, and 1882 Woods p. 605 lists multiple unresolved John Meeth candidates). Zion Lutheran Church Record (MSA SCM 1546, p. 281, 1840 #2) verifies his union with Louisa Eitel ("pub. 29 Mar[z]"—preserve banns vs. ceremony-date distinction), while the Aug. 25, 1885 Der Deutsche Correspondent gives retrospective death dates for both unnamed wives (Sept. 15, 1839 & July 2, 1861; compare the Oct. 1862 Schneider license card—no third ceremony proved; do not apply Druid Hill Park burial to either wife without a register/lot entry). Note that the June 9, 1881 Sun 80th-birthday report estimates 46 years in Baltimore (implying by June 1835), conflicting with the March 23, 1836 Elberfeld declaration—preserve both without fixing an exact landing date. Allendorf 1812 baptism #8 rules out Christina Muhly (b. June 2, 1812 to farmer Anton Muhly & Catharina Nispelin) as Eberhard’s sister. Woods’ 1874–77 directories list Eberhard at Light & Williamson al without "Dr."; 1879–80 directories style him "Dr." without proving a medical degree. Caveated unresolved leads: (1) Woods’ 1872 directory (p. 186, indexed under E) lists "Everhart Muhley, cabinetmaker, 294 Light" (compare p. 437 Eberhard Muhly at 652 Light); (2) Jan. 12, 1882 Baltimore Sun (p. 4, Funeral of Herman Frederick Thiemeyer at St. Paul’s German Lutheran Church) lists "Eberhard Muhly" among active pallbearers, matching exact name and local context but omitting age, title, address, and relationship (age 80 warrants caution pending St. Paul’s records).',
       nextLookups: [
-        'Inspect Second German / St. Paul’s Lutheran Church registers via Gary B. Ruppert’s 1835–1867 index (F189.B1 R87) for Sept. 15–19, 1839 (Johanna Carolina Klotz) and July 2–6, 1861 (Louisa Eitel) burials, plus July 3–5, 1861 Baltimore Sun issues, Eberhard’s original will (MSA C2551-31, 02/33/14/007/S00), Henry A. Muhly’s Aug. 1885 executor/security bond (MSA C3353-18/19), recorded inventory (RTB 129, f. 42, MSA CM200-63), Baltimore marriage register (c. June 8, 1881, groom variants Mesz/Mess/Metz) for daughter Elizabeth’s wedding, St. Paul’s Lutheran records (Jan. 1882), and early Martini Lutheran council minutes'
+        'Inspect Baltimore City Court Naturalization Book 3, folio 214 (MSA C233-2, loc. 02/12/07/007 / searchroom CM1317-2 CR 75529-2) for Everhard Muhly’s 1882 proceeding, residence, prior declaration, and signature (compare with 1829–36 Elberfeld signatures) to resolve the 1870 Column 19 citizenship slash vs. 1882 index conflict',
+        'Inspect Second German / St. Paul’s Lutheran Church registers via Gary B. Ruppert’s 1835–1867 index (F189.B1 R87) for Sept. 15–19, 1839 (Johanna Carolina Klotz) and July 2–6, 1861 (Louisa Eitel) burials, plus July 3–6, 1861 Baltimore Sun death columns, Eberhard’s original will (MSA C2551-31, 02/33/14/007/S00), Henry A. Muhly’s Aug. 1885 executor/security bond (MSA C3353-18/19), recorded inventory (RTB 129, f. 42, MSA CM200-63), Baltimore marriage register (c. June 8, 1881, groom variants Mesz/Mess/Metz) for daughter Elizabeth’s wedding, St. Paul’s Lutheran records (Jan. 1882), and early Martini Lutheran council minutes'
       ],
     },
     {
@@ -5079,7 +5223,7 @@
         }
       ],
       nextLookups: [
-        'Check Second German / St. Paul’s German Lutheran burials via Gary B. Ruppert’s 1835–1867 index (F189.B1 R87) for July 2–6, 1861 and July 3–5, 1861 Baltimore Sun issues (after Library of Congress JSON checks for July 3–5, 1861 Correspondent returned 503), plus 1830s passenger/church records for Louisa Eitel’s German hometown and parents'
+        'Check Second German / St. Paul’s German Lutheran burials via Gary B. Ruppert’s 1835–1867 index (F189.B1 R87) for July 2–6, 1861 and July 3–6, 1861 Baltimore Sun death columns (UMD’s digitization report notes an 1861 gap in early digitized Der Deutsche Correspondent releases, and July 3–6, 1861 Correspondent / Daily Exchange / reel 00296026396 requests timed out or returned 503), plus 1830s passenger/church records for Louisa Eitel’s German hometown and parents'
       ],
       sources: [
         { label: 'Zion Lutheran Church (Baltimore) — Marriage Register 1840 #2, Eberhard Muhlie & Louisa Eitel (MSA SCM 1546, p. 281)', url: 'https://msa.maryland.gov/megafile/msa/speccolm/m1000/m1500/m1546/pdf/m1546.pdf#page=149' },
@@ -5225,8 +5369,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Pentecost 1793 Confirmation, Feb. 1795 Forester Stroh Burial & 1795–97 Hesse-Darmstadt State Directories',
-          text: 'Three newly verified primary sources sharpen her youth and her forester father’s identity: (1) Allendorf Book 01 (image 146, p. 278, "Confirmirte 1793. Fer: I. Pentecostes"—calculated May 19, 1793) confirms "Puellae 18, Anna Catharina Strohin, [H.] Försters Stroh Tochter" at age 13 in the same class as future husband Joh. Christoph Muhli (Pueri #7); (2) Allendorf Book 01 (image 232, p. 451, 1795 #4) records the death of serving Allendorf forester "Herr Johann Wilhelm Stroh, zeitiger Förster allhier" on Feb. 19, 1795 (buried Feb. 21, aged 68 [-> b. c. 1726–27]; illness tentatively read "Ein [Krebsschaden?] am Kopf"; names no family, matching her 1779 baptism, 1793 confirmation, deceased-forester citations in 1801/1806, and 1836 Elberfeld death #67 when Anna Catharina was 15); and (3) the 1795 Hessen-Darmstadt Staats- und Adreßkalender (p. 65, SUB Göttingen PPN1730487580 scan 87, Forst Grünberg) independently prints "Förster, Herr Joh. Wilh. Stroh, zu Allendorf" while p. 66 simultaneously lists Unterförster Joh. Mart. Stroh at Burggemünden—and after Johann Wilhelm’s Feb. 1795 death, the 1796–97 directories list Förster Herr Martin Stroh at Allendorf (p. 65) alongside Unterförster Joh. Martin Stroh at Burggemünden (p. 66), proving the Hessian archive catalogue entry HStAD R 21 C 3 is unsafe in conflating Johann Wilhelm with Johann Martin (1796).',
+          title: 'Pentecost 1793 Confirmation, Feb. 1795 Forester Stroh Burial & 1781–1802 Hesse-Darmstadt State Directories',
+          text: 'Newly verified Allendorf church entries and an extended 1781–1802 run of the Hochfürstlich Hessen-Darmstädtischer Staats- und Adreßkalender sharpen her youth and her forester father’s identity: (1) Allendorf Book 01 (image 146, p. 278, "Confirmirte 1793. Fer: I. Pentecostes"—calculated May 19, 1793) confirms "Puellae 18, Anna Catharina Strohin, [H.] Försters Stroh Tochter" at age 13 in the same class as future husband Joh. Christoph Muhli (Pueri #7); (2) Allendorf Book 01 (image 232, p. 451, 1795 #4) records the death of serving Allendorf forester "Herr Johann Wilhelm Stroh, zeitiger Förster allhier" on Feb. 19, 1795 (buried Feb. 21, aged 68 [-> b. c. 1726–27]; illness tentatively read "Ein [Krebsschaden?] am Kopf"; names no family, matching her 1779 baptism, 1793 confirmation, deceased-forester citations in 1801/1806, and 1836 Elberfeld death #67 when Anna Catharina was 15); and (3) contemporary state directories continuously confirm "Förster, Hr./Herr Joh. Wilh. Stroh, zu Allendorf" under Forst Grünberg in 1781 (p. 67, Staatsbibliothek zu Berlin PPN1678953644 scan 71—expanding "H. J. W. Stroh" just two years after her 1779 baptism), 1793 (p. 65, SUB Göttingen PPN1730487246 scan 83—the year of her confirmation), and 1795 (p. 65, SUB Göttingen PPN1730487580 scan 87), while control pages across 1781 (p. 68: both Unterförster Joh. Martin Stroh at Burgemünde and Förster Johann Martin Stroh at Stauffenberg), 1793–95 (p. 66: Joh. Mart. Stroh at Burggemünden), and 1796–1802 (1796–97 pp. 65–66, 1799 pp. 68–69, 1800 pp. 67–68, 1802 p. 73: post-1795 Förster Martin Stroh at Allendorf alongside Unterförster Joh. Martin / J. Mart. Stroh at Burggemünden) decisively prove HStAD R 21 C 3 is unsafe in merging Johann Wilhelm with Johann Martin (1796).',
           confidence: 'verified'
         },
         {
@@ -5250,6 +5394,15 @@
           type: 'birth',
           citation: 'ARCHION, Dekanat Kirchberg, Allendorf a.d.Lumda 01, Image 77 (right), p. 145, Entry #28 (Dec. 13 / Dec. 16 [or 14], 1779)',
           notes: 'Facing page to Johann Christoph Muhly’s 1779 baptism: Anna Catharina born Dec. 13, 1779 (baptized Dec. 16, overwritten digit possibly 14) to local forester H. J. W. Stroh ("H." likely honorific Herr; no mother column). Strong provisional match—note 1-year age variance against age 55 at her Jan. 25, 1836 Elberfeld death (would be 56).'
+        },
+        {
+          file: 'sources/anna-catharina-stroh-1781-hessen-kalender-p67.jpg',
+          thumb: 'sources/thumbs/anna-catharina-stroh-1781-hessen-kalender-p67.jpg',
+          title: 'Forester Joh. Wilh. Stroh at Allendorf — 1781 Hessen-Darmstadt Staats- und Adreßkalender (p. 67)',
+          year: 1781,
+          type: 'vital',
+          citation: 'Hochfürstlich Hessen-Darmstädtischer Staats- und Adreß-Kalender 1781, p. 67, Forst Grünberg (Staatsbibliothek zu Berlin PPN1678953644, scan 71)',
+          notes: 'Earliest located state directory expansion ("Förster, Hr. Joh. Wilh. Stroh, zu Allendorf") just two years after Anna Catharina’s Dec. 1779 baptism; paired with p. 68 listing two Martin Stroh posts (Burgemünde & Stauffenberg) in the same edition (no relatives or appointment date).'
         },
         {
           file: 'sources/anna-catharina-stroh-1795-hessen-kalender-p65.jpg',
@@ -5311,12 +5464,21 @@
       ],
       sources: [
         { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 01 (Images 77, 121, 146, 180, 232: 1779 Stroh Baptism #28, 1793 Confirmation, 1795 Forester Stroh Burial #4, 1801 Eberhard Baptism & 1806 Marriage)', url: 'https://www.archion.de/de/viewer/churchRegister/344222?cHash=fa0c3ab43fbba122a2ff559eb30539c7' },
+        { label: 'Staatsbibliothek zu Berlin — 1781 Hessen-Darmstadt Staats- und Adreßkalender (p. 67, Scan 71: Förster Joh. Wilh. Stroh, Allendorf)', url: 'https://content.staatsbibliothek-berlin.de/dc/1678953644-0071/full/full/0/default.png' },
+        { label: 'Staatsbibliothek zu Berlin — Control Lead: 1781 Staats- und Adreßkalender (p. 68, Scan 72: Two Martin Stroh Entries, Burgemünde & Stauffenberg)', url: 'https://content.staatsbibliothek-berlin.de/dc/1678953644-0072/full/full/0/default.png' },
+        { label: 'SUB Göttingen — 1793 Hessen-Darmstadt Staats- und Adreßkalender (p. 65, Scan 83: Förster Joh. Wilh. Stroh, Allendorf)', url: 'https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN1730487246:00000083/full/full/0/default.jpg' },
+        { label: 'SUB Göttingen — Control Lead: 1793 Staats- und Adreßkalender (p. 66, Scan 84: Unterförster Joh. Mart. Stroh, Burggemünden)', url: 'https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN1730487246:00000084/full/full/0/default.jpg' },
         { label: 'SUB Göttingen — 1795 Hessen-Darmstadt Staats- und Adreßkalender (p. 65, Scan 87: Förster Joh. Wilh. Stroh, Allendorf)', url: 'https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN1730487580:00000087/full/full/0/default.jpg' },
         { label: 'SUB Göttingen — Control Lead: 1795 Staats- und Adreßkalender (p. 66, Scan 88: Unterförster Joh. Mart. Stroh, Burggemünden)', url: 'https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN1730487580:00000088/full/full/0/default.jpg' },
         { label: 'BSB München — Control Lead: 1796 Staats- und Adreßkalender (p. 65, Scan 83: Förster Martin Stroh, Allendorf)', url: 'https://api.digitale-sammlungen.de/iiif/image/v2/bsb10021584_00083/full/full/0/default.jpg' },
         { label: 'BSB München — Control Lead: 1796 Staats- und Adreßkalender (p. 66, Scan 84: Unterförster Joh. Martin Stroh, Burggemünden)', url: 'https://api.digitale-sammlungen.de/iiif/image/v2/bsb10021584_00084/full/full/0/default.jpg' },
         { label: 'SUB Göttingen — Control Lead: 1797 Staats- und Adreßkalender (p. 65, Scan 87: Förster Martin Stroh, Allendorf)', url: 'https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN1730487718:00000087/full/full/0/default.jpg' },
         { label: 'SUB Göttingen — Control Lead: 1797 Staats- und Adreßkalender (p. 66, Scan 88: Unterförster Joh. Martin Stroh, Burggemünden)', url: 'https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN1730487718:00000088/full/full/0/default.jpg' },
+        { label: 'Google Books / Princeton — Control Lead: 1799 Staats- und Adreßkalender (p. 68: Förster Martin Stroh, Allendorf)', url: 'https://books.google.com/books?id=stUpAAAAYAAJ&pg=PA68' },
+        { label: 'Google Books / Princeton — Control Lead: 1799 Staats- und Adreßkalender (p. 69: Unterförster Joh. Martin Stroh, Burggemünden)', url: 'https://books.google.com/books?id=stUpAAAAYAAJ&pg=PA69' },
+        { label: 'Google Books / Princeton — Control Lead: 1800 Staats- und Adreßkalender (p. 67: Förster Martin Stroh, Reinhardshain & Lauter)', url: 'https://books.google.com/books?id=5tkpAAAAYAAJ&pg=PA67' },
+        { label: 'Google Books / Princeton — Control Lead: 1800 Staats- und Adreßkalender (p. 68: Unterförster J. Mart. Stroh, Burggemünden)', url: 'https://books.google.com/books?id=5tkpAAAAYAAJ&pg=PA68' },
+        { label: 'Google Books / Princeton — Control Lead: 1802 Staats- und Adreßkalender (p. 73: Martin Stroh & J. Mart. Stroh)', url: 'https://books.google.com/books?id=XcopAAAAYAAJ&pg=PA73' },
         { label: 'Hessisches Staatsarchiv Darmstadt (Arcinsys) — Control Warning: HStAD R 21 C 3 (Unsafe Conflation of Johann Wilhelm & Johann Martin Stroh)', url: 'https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=3439014' },
         { label: 'Hessisches Staatsarchiv Darmstadt (Arcinsys) — Lookup Lead: HStAD E 14 E 225/10 (1780–1797 Forestry Complaint, Original Only)', url: 'https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails.action?archivalDescriptionId=5194254' },
         { label: 'ARCHION — Allendorf a.d. Lumda Evangelical Church Book 02 (Image 37, p. 78, #8: Counterevidence Christina Muhly Nispel, 1812)', url: 'https://www.archion.de/de/viewer/churchRegister/344223?cHash=8e613710a6b972346fcc29c679719f71' },
@@ -6265,11 +6427,12 @@
     'charles-j-lang-1870-census.jpg': {
       transcript: [
         '### BALTIMORE • 1870',
-        'Ward & page: Ward 17, handwritten page 254 (stamped 514), dwelling 1228, family 1950, lines 27–35',
+        'Ward & page: Ward 17, handwritten page 254 (stamped 514), dwelling 1228, family 1950, lines 27–35 (NARA M593 roll 579, img 261)',
         'Charles Lang: 40, confectioner, $500, Hesse Darmstadt',
         'Caroline: 40, same birthplace',
         'Children in household: Charles 17, Frederick 14, Henry 10, Edward 8, Amelia 5, William 1',
-        'Additional resident: Muhley, Everhart [?], 69, $2,000, Hesse Darmstadt',
+        'Additional resident: Muhley, Everhart [?], 69, $2,000 real estate, Hesse Darmstadt',
+        'Citizenship marks (Col. 19): Both Charles Lang (line 27) and Everhart Muhly (line 35) carry a slash in Column 19 (male U.S. citizens >= 21), conflicting with assuming first naturalization in 1882',
         '[The schedule provides no relationship column; neighboring families are 1949 and 1951.]'
       ].join('\n')
     },
@@ -7767,6 +7930,71 @@
         'Other screen credits: Opening re-release card (00:10) dates original film to 1939; photography and description credited at 00:34 to Julien H. Bryan',
         'Corroboration: Matches The Film Daily review (Feb. 9, 1940, p. 7, Reviews of Short Subjects) crediting Frederic Ullman Jr. and Frank Donovan jointly as producers and editors',
         'Evidentiary caveat: Joint production/editing credit only (no script or sole-editing claim; no middle initial on screen; attributed via RKO Pathé and Frederic Ullman Jr. pairing)'
+      ].join('\n')
+    },
+    'gwendolyn-joan-orner-2003-ajc-obit-photo.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/424703750/',
+      transcript: [
+        '### THE ATLANTA JOURNAL-CONSTITUTION • MAY 29, 2003, PAGE B6',
+        'Publication: The Atlanta Journal-Constitution, Thursday, May 29, 2003, p. B6, by J. E. Geshwiler (Newspapers.com)',
+        'Photograph: Family photo captioned "Joan Donovan (right) joined another dancer in a cabaret troupe touring European capitals in 1939"',
+        'Death and service: Died Saturday [May 24, 2003] of congestive heart failure at son Kevin Donovan’s home in Dawsonville, GA; memorial service 4 p.m. at Atherton Place, Marietta; National Cremation Society',
+        'Career summary: Learned tap in Boulder, CO; moved to New York in 1935 and danced at Folies Bergère in Paris (son Michael Donovan of Key Largo, FL recalls selection by Josephine Baker); toured Europe in 1939; danced three years with Radio City Music Hall Rockettes from 1942; met producer Frank Donovan in 1946, becoming assistant and wife (d. 1975); retired to Marietta in 1984 and volunteered for Zoo Atlanta',
+        'Evidentiary caveat: Retrospective obituary printing age 89 (vs. 88 in May 28 p. B5 preview and June 3, 1914 dates); lower columns incomplete; does not establish stage name "Joan Douglas" or specific film credits'
+      ].join('\n')
+    },
+    'lou-dudrow-2023-first-franklin-memorial.jpg': {
+      sourceUrl: 'https://www.firstfranklin.org/wp-content/uploads/March-2023-Newsletter.pdf#page=2',
+      transcript: [
+        '### FIRST & FRANKLIN PRESBYTERIAN NEWSLETTER • MARCH 2023, PAGE 2',
+        'Publication: First & Franklin Presbyterian Church (Baltimore, MD), March 2023 Newsletter, PDF p. 2 ("LOU DUDROW MEMORIAL SERVICE")',
+        'Subject and death: Former member and longtime friend Lou Dudrow departed Thursday, February 2, 2023, aged 98',
+        'Survivors noted: Wife Mara ("43 years") and extended family',
+        'Scheduled memorial: Saturday, March 11, 2023, 10:00 a.m., Homewood Retirement Community Campus chapel, 7407 Willow Rd., Frederick, MD',
+        'Evidentiary caveat: Congregational announcement of scheduled service; "43 years" rounds their Feb. 9, 1980 marriage (Cert. 80-04027), which fell seven days after his death'
+      ].join('\n')
+    },
+    'charles-g-lang-1937-aegis-marokan.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/868383874/',
+      transcript: [
+        '### THE AEGIS (BEL AIR, MD) • DEC. 31, 1937, PAGE 2',
+        'Publication: The Aegis (Bel Air, Harford County, MD), December 31, 1937, p. 2 ("MR. LANG BUYS A GGOD ONE" [sic])',
+        'Purchase reported: Charles G. Lang of Glenarm bought the noted jumper Marokan for $850 at a Virginia auction held by Louis Merryman',
+        'Horse provenance: Originally brought to the National show by the Swedish army team and later owned by Mrs. M. R. Guggenheim',
+        'Farm operations: Reports Lang assembled a large herd of registered Guernseys at his Glenarm farm and grew cabbage extensively for his pickle and kraut plants',
+        'Evidentiary caveat: Contemporary local press notice distinct from his Dec. 1945 $37,000 Guernsey bull purchase; no direct quotation'
+      ].join('\n')
+    },
+    'genevieve-koenig-1940-sun-long-green.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/374111307/',
+      transcript: [
+        '### THE BALTIMORE SUN • AUG. 18, 1940, PAGE 62',
+        'Publication: The Baltimore Sun, Sunday, August 18, 1940, p. 62 (Newspapers.com)',
+        'Event and venue: Ninth annual Long Green Valley Horse Show benefiting Long Green Volunteer Fire Company, held at estate of chairman Victor P. Noyes',
+        'Judges and exhibition: Hunter class judged by Mrs. Lawrence D. Robert; saddle horses by Mr. & Mrs. Danny Shea; remaining classes by Col. M. Robert Guggenheim; Wythemore Hounds (Courtenay Jenifer, master) exhibited',
+        'Committee listing: Names "Mr. and Mrs. Charles G. Lang" among Victor P. Noyes’s committee alongside Chester F. Hockley, Nelson Bond, H. Streett Baldwin, and J. Walbach Edelen',
+        'Evidentiary caveat: "Mrs. Charles G. Lang" identifies Genevieve "Jennie" (Koenig) Lang contextually solely by her husband’s name (via their 1914 marriage and Glen Arm residence); committee announcement does not independently prove attendance'
+      ].join('\n')
+    },
+    'anna-catharina-stroh-1781-hessen-kalender-p67.jpg': {
+      sourceUrl: 'https://content.staatsbibliothek-berlin.de/dc/1678953644-0071/full/full/0/default.png',
+      transcript: [
+        '### HESSEN-DARMSTADT STAATS- UND ADRESSKALENDER • 1781, PAGE 67',
+        'Publication: Hochfürstlich Hessen-Darmstädtischer Staats- und Adreß-Kalender auf das Jahr 1781, p. 67 (Staatsbibliothek zu Berlin PPN1678953644, scan 71)',
+        'District heading: Forst Grünberg (followed by Forst Romrod and Forst Schellnhausen, Niederohmen und Deckenbach)',
+        'Verbatim entry (public domain): "Förster, Hr. Joh. Wilh. Stroh, zu Allendorf." (immediately after Adjunct Friedrich Wilhelm Nieß and before Unterförster Joh. Köhler zu Grünberg)',
+        'Control comparison: Facing p. 68 in the same 1781 edition separately lists Unterförster Joh. Martin Stroh at Burgemünde and Förster Johann Martin Stroh at Stauffenberg (Forst Gießen), reinforcing distinction from Johann Wilhelm Stroh',
+        'Evidentiary caveat: Earliest located contemporary state directory expansion of "H. J. W. Stroh" (two years after Anna Catharina’s 1779 baptism); names no relatives or appointment date'
+      ].join('\n')
+    },
+    'christian-muhly-1874-woods-directory-p415.jpg': {
+      sourceUrl: 'https://archive.org/download/woodsbaltimoreci1874balt/page/n426.jpg',
+      transcript: [
+        '### WOODS’ BALTIMORE CITY DIRECTORY • 1874, PAGE 415',
+        'Publication: Woods’ Baltimore City Directory, 1874, p. 415, left column (Internet Archive woodsbaltimoreci1874balt n426)',
+        'Verbatim Muhly entries (public domain): "Muhly Charles W. baker, 652 Light | Muhly Christian, baker, 391 s Charles | Muhly Eberhard, Light and Williamson al | Muhly Geo. H. police, 393 s Charles | Muhly Henry, cabinetmkr, 391 s Charles | Muhly Herman, baker, 14 n Eden | Muhly John, baker, 391 s Charles"',
+        'Continuity (1874–1877): Matching Christian (391 S. Charles) and Eberhard (Light & Williamson al) listings recur in 1875 p. 418 (scan corrects OCR "Mulily"), 1876 p. 454, and 1877 p. 486 (scan corrects OCR "Munly")',
+        'Evidentiary caveat: Directory entries establish addresses and trades without proving kinship, property ownership, continuous occupancy, or which baker supplied the Jan. 1877 "C. Muhly, 150 loaves" relief donation'
       ].join('\n')
     }
   };

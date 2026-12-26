@@ -3460,6 +3460,11 @@
           title: 'Sacrificed His Health at St. Louis (d. Feb. 27, 1906)',
           text: 'Contracted a severe lung cold during the wintry St. Louis dedication week and refused physicians’ orders to abandon his work until the fair’s opening; after serving a year as superintendent of the Omaha Water Company, succumbed to consumption on Feb. 27, 1906 at Florence.',
           confidence: 'verified'
+        },
+        {
+          title: 'Engineers’ Club of St. Louis (1901–04), Exposition Portraits & Stevens’s 1905 Letter',
+          text: 'Thirteen newly audited technical & exposition records sharpen his Buffalo–St. Louis chronology: noted studying Buffalo plans by Nov. 30, 1899 (Engineering News XLII supp. p. 172), profiled with gradual-intensity plans on Jan. 19, 1901 (Brush, Sci. Am. Supp. #1307 p. 20944), and paired in portrait with Luther Stieringer in June 1901 (Knaufft, Review of Reviews p. 693, crediting Rustin as Stieringer’s Omaha assistant with the greater executive share at Buffalo). In St. Louis, he was recorded absent from his scheduled Dec. 18, 1901 Engineers’ Club talk (Assoc. Eng. Soc. XXVII p. 35), then delivered "Exposition Engineering Problems" on Feb. 5, 1902 before 50 attendees (XXVIII pp. 20–21; Feb. 22 EMJ p. 284 covers the same single address) before election Mar. 19, 1902 (pp. 45–46; listed as LPE Chief Electrical & Mechanical Engineer in Dec. 31, 1902, Dec. 31, 1903 [distinct from Chief Eng. Richard H. Phillips], and 1904 Club souvenir rosters). June 1904 Electrical Age (pp. 394, 397–401; misdates Buffalo 1902) describes Terrace of States emerald/amethyst/yellow triple sockets, while Sept. 1904 AIEE St. Louis Electrical Handbook (pp. 70–72, colonnade clear/ruby/emerald bulbs) already styles him "formerly chief," explained by LPE Secretary Walter B. Stevens’s Mar. 23, 1905 Senate Doc. 202 letter (pp. 114–116) stating sickness forced Rustin to leave (do NOT attribute the Nov. 1904 office wire estimate to Rustin). W. M. Probasco’s May 1906 Electrical Age tribute & portrait (pp. 395–396) adds personal recollections of his Buffalo dimmer work, Denver Electric Lighting Co., and Omaha waterworks.',
+          confidence: 'verified'
         }
       ],
       documents: [
@@ -3533,6 +3538,15 @@
           notes: 'Three-column portrait obituary verifying exact dates (Sept. 4, 1865 – Feb. 27, 1906), Andover/Yale training, Portland streetcars, all three World’s Fairs, 1894 marriage to Lola Goodwin, and surviving family.'
         },
         {
+          file: 'sources/henry-b-rustin-1906-electrical-age-portrait.jpg',
+          thumb: 'sources/thumbs/henry-b-rustin-1906-electrical-age-portrait.jpg',
+          title: 'Henry Rustin Portrait & W. M. Probasco Remembrance — May 1906 The Electrical Age (p. 395)',
+          year: 1906,
+          type: 'photo',
+          citation: 'W. M. Probasco, "Henry Rustin," The Electrical Age, Vol. XXXVI, No. 5 (May 1906), p. 395 (cont. p. 396; Internet Archive)',
+          notes: 'Signed remembrance by a longtime acquaintance with labeled studio portrait, reporting Omaha Sept. 4, 1865 birth, father Capt. Charles B. Rustin, Florence Feb. 27 death, Buffalo voltage-control design, Denver Electric Lighting Co., and Omaha waterworks (personal recollection of illness).'
+        },
+        {
           file: 'sources/frederick-rustin-1908-three-brothers.jpg',
           thumb: 'sources/thumbs/frederick-rustin-1908-three-brothers.jpg',
           title: '“Last of Three Brothers to Meet Untimely Death” — Sept. 2, 1908 Omaha Daily News',
@@ -3543,23 +3557,37 @@
         }
       ],
       chartNotes:
-        'Collateral great-great-uncle: elder brother of Dr. Frederick Rustin (child of Charles Bradley Rustin & Mary Elizabeth Wilkins), NOT a direct ancestor. His 1901 Art Hand-Book essay and Sept. 7 Electrical World and Engineer letter are verified printed writings (no autograph recovered). Note AIEE Vol. XX p. 390 date "Oct. 24, 1900" is his AIEE election date (not St. Louis hiring date), and Feb. 9, 1901 North Bay fountain plans identify him as recipient alongside consulting engineer Luther Stieringer without proving authorship or completion.',
+        'Collateral great-great-uncle: elder brother of Dr. Frederick Rustin (child of Charles Bradley Rustin & Mary Elizabeth Wilkins), NOT a direct ancestor. His 1901 Art Hand-Book essay and Sept. 7 Electrical World and Engineer letter are verified printed writings (no autograph recovered). Note AIEE Vol. XX p. 390 date "Oct. 24, 1900" is his AIEE election date (not St. Louis hiring date), Mar. 19, 1902 in the 1904 Engineers’ Club souvenir is his club election date (not hiring date), Feb. 9, 1901 North Bay fountain plans identify him as recipient alongside consulting engineer Luther Stieringer without proving authorship or completion, Feb. 22, 1902 EMJ summarizes the same Feb. 5 St. Louis paper (count once; the XXVIII p. 20 publication footnote applies to Mr. Kerr), June 1904 Electrical Age misdates Buffalo to 1902 and describes Terrace of States triple sockets (distinct from Sept. 1904 AIEE Handbook colonnade clear/ruby/emerald bulbs), and Walter B. Stevens’s Mar. 23, 1905 Senate Doc. 202 letter (pp. 114–116) confirms sickness forced Rustin to leave without attributing the Nov. 1904 office copper-wire estimate to him.',
       nextLookups: [
         'Locate the Jan. 1901 Pan-American Magazine electrical articles by Henry Rustin and G. F. Sever noticed in Electrical World and Engineer (Feb. 16, 1901 p. 295).',
-        'Request Henry Rustin’s Oct. 24, 1900 AIEE Associate membership application/references and inspect Buffalo Dept. of Works correspondence and St. Louis Exposition payrolls for exact appointment dates.'
+        'Request Henry Rustin’s Oct. 24, 1900 AIEE Associate membership application/references, check SHSMO S0621 (Engineers Club of St. Louis Records, Box 44 Rummel–Schenler; also Box 4 journals & Box 8 yearbooks) for his Feb. 19, 1902 membership application, and inspect Buffalo Dept. of Works correspondence and St. Louis Exposition payrolls for exact appointment dates.'
       ],
       sources: [
+        { label: 'Engineering News Vol. XLII Supp. (Nov. 30, 1899, p. 172 — Studying Buffalo Pan-American Plans, Internet Archive)', url: 'https://archive.org/download/sim_enr_engineering-news-record-_1899-11-30_42_supplement/sim_enr_engineering-news-record-_1899-11-30_42_supplement.pdf#page=4' },
         { label: 'Transactions of the AIEE Vol. XVII (1901, pp. 787, 805 — Elected Associate Oct. 24, 1900, Internet Archive)', url: 'https://archive.org/download/transactionsame62unkngoog/transactionsame62unkngoog.pdf#page=802' },
+        { label: 'Scientific American Supplement No. 1307 (Jan. 19, 1901, p. 20944 — Edward Hale Brush on Planned Buffalo Illumination, Zenodo)', url: 'https://zenodo.org/records/1931139/files/article.pdf' },
         { label: 'Pan-American Exposition Official Catalogue & Guide Book (1901, p. 7 — Dept. of Works Roster, Internet Archive)', url: 'https://archive.org/download/officialcatalog00panaa/officialcatalog00panaa.pdf#page=9' },
         { label: 'Henry Rustin, "The Exposition Illuminated" — 1901 Pan-American Art Hand-Book (pp. 23–24, Internet Archive)', url: 'https://archive.org/download/arthandbooksculp00gray/arthandbooksculp00gray.pdf#page=29' },
+        { label: 'American Monthly Review of Reviews (June 1901, pp. 686–693 — Ernest Knaufft, Paired Portraits of Rustin & Stieringer, Internet Archive)', url: 'https://archive.org/download/sim_review-of-reviews-us_1901-06_23_137/sim_review-of-reviews-us_1901-06_23_137.pdf#page=55' },
         { label: 'Electrical World & Engineer — O. E. Dunlap, North Bay Fountain Plans Sent to Rustin (Feb. 9, 1901, pp. 242–243, Internet Archive)', url: 'https://archive.org/download/sim_electrical-world_1901-02-09_37_6/sim_electrical-world_1901-02-09_37_6.pdf#page=22' },
         { label: 'Electrical World & Engineer — Notice of Jan. Pan-American Magazine Articles (Feb. 16, 1901, p. 295, Internet Archive)', url: 'https://archive.org/download/sim_electrical-world_1901-02-16_37_7/sim_electrical-world_1901-02-16_37_7.pdf#page=35' },
         { label: 'Electrical World & Engineer — "The Electrical Hazard at the Pan-American" Context (Aug. 24, 1901, p. 298, Internet Archive)', url: 'https://archive.org/download/sim_electrical-world_1901-08-24_38_8/sim_electrical-world_1901-08-24_38_8.pdf#page=18' },
         { label: 'Electrical World & Engineer — Electrical Day Fireworks Depicting Rustin (Aug. 31, 1901, p. 341, Internet Archive)', url: 'https://archive.org/download/sim_electrical-world_1901-08-31_38_9/sim_electrical-world_1901-08-31_38_9.pdf#page=23' },
         { label: 'Electrical World & Engineer — Henry Rustin Letter: "The Pan-American Electrical Hazard" (Sept. 7, 1901, pp. 385–386, Internet Archive)', url: 'https://archive.org/download/sim_electrical-world_1901-09-07_38_10/sim_electrical-world_1901-09-07_38_10.pdf#page=23' },
+        { label: 'Journal of the Association of Engineering Societies XXVII (Dec. 1901, pp. 34–35 — Absent From Dec. 18 Dinner, Internet Archive)', url: 'https://archive.org/download/journalofassoci271901asso/journalofassoci271901asso.pdf#page=343' },
+        { label: 'Journal of the Association of Engineering Societies XXVIII (Feb./May 1902, pp. 20–21, 45–46 — Feb. 5 Paper & Mar. 19 Election, Internet Archive)', url: 'https://archive.org/download/journalofassoci281902asso/journalofassoci281902asso.pdf#page=440' },
+        { label: 'Engineering and Mining Journal Vol. 73 No. 8 (Feb. 22, 1902, p. 284 — Summary of Feb. 5 Paper, Internet Archive)', url: 'https://archive.org/download/sim_engineering-and-mining-journal_1902-02-22_73_8/sim_engineering-and-mining-journal_1902-02-22_73_8.pdf#page=18' },
+        { label: 'Association of Engineering Societies Member Rosters (Dec. 31, 1902 p. 46 & Dec. 31, 1903 p. 48, Internet Archive)', url: 'https://archive.org/download/journalofassocia3031asso/journalofassocia3031asso.pdf#page=522' },
+        { label: 'Association of Engineering Societies Vol. XXXII Roster (Dec. 31, 1903, p. 48 — Separate From Chief Eng. R. H. Phillips, Internet Archive)', url: 'https://archive.org/download/journalofassoci321904asso/journalofassoci321904asso.pdf#page=638' },
+        { label: 'Engineers’ Club of Saint Louis 1904 World’s Fair Souvenir (p. 143 — Mar. 19, 1902 Election Roster, Internet Archive)', url: 'https://archive.org/download/worldsfairsouve00louigoog/worldsfairsouve00louigoog.pdf#page=147' },
         { label: 'Transactions of the AIEE Vol. XVIII (1902, p. 1026 — St. Louis World’s Fair Directory, Internet Archive)', url: 'https://archive.org/download/transactions34unkngoog/transactions34unkngoog.pdf#page=1051' },
+        { label: 'The Electrical Age Vol. XXXII No. 6 (June 1904, pp. 394, 397–401 — St. Louis Illumination & Terrace Triple Sockets, Internet Archive)', url: 'https://archive.org/details/electricalage32unse/page/n426/mode/1up' },
+        { label: 'AIEE St. Louis Electrical Handbook (Sept. 1904, pp. 70–72 — Credits "Formerly Chief" Henry Rustin, Internet Archive)', url: 'https://archive.org/download/stlouiselectric00unkngoog/stlouiselectric00unkngoog.pdf#page=87' },
+        { label: 'Final Report of the Louisiana Purchase Exposition Commission (1906, S. Doc. 202, pp. 114–116 — Stevens Mar. 23, 1905 Letter, Internet Archive)', url: 'https://archive.org/details/finalreportloui00statgoog/page/n122/mode/1up' },
         { label: 'World’s Fair Authentic Guide (St. Louis, 1904, pp. 44, 46 & Varied Industries Night Frontispiece, Internet Archive)', url: 'https://archive.org/download/worldsfairauthen00offi/worldsfairauthen00offi.pdf#page=50' },
         { label: 'Transactions of the AIEE Vol. XX (1904, p. 390 — Chief Electrical & Mechanical Engineer, St. Louis, Internet Archive)', url: 'https://archive.org/download/transactions-american-institute-of-electrical-engineers_july-1-december-31-1902_20/transactions-american-institute-of-electrical-engineers_july-1-december-31-1902_20.pdf#page=404' },
+        { label: 'The Electrical Age Vol. XXXVI No. 5 (May 1906, pp. 395–396 — W. M. Probasco Remembrance & Portrait, Internet Archive)', url: 'https://archive.org/details/electricalage36unse/page/n400/mode/1up' },
+        { label: 'Lead — SHSMO Finding Aid S0621 (Engineers Club of St. Louis Records, Box 44 Rummel–Schenler)', url: 'https://files.shsmo.org/manuscripts/saint-louis/S0621.pdf' },
         { label: 'Transactions of the AIEE Vol. XXV (1906/07, p. 939 — Annual Report Deaths, Associates, Internet Archive)', url: 'https://archive.org/download/transactions56unkngoog/transactions56unkngoog.pdf#page=934' },
         { label: 'Henry Rustin, "Machinery and Electricity" in John A. Wakefield’s 1903 Omaha Exposition History (UNL Transcription)', url: 'https://trans-mississippi.unl.edu/texts/view/transmiss.book.wakefield.1903.html' },
         { label: 'Evening World-Herald — St. Louis World’s Fair Feature (Nov. 9, 1901, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/859691343/' },
@@ -3611,6 +3639,11 @@
         {
           title: 'Demonbreun Street Household Across Five Censuses (1880–1920)',
           text: 'Enumerated at 104 Demonbreun St. in 1880 (35, salesman, with brother H. Baxter Morris) and at 605 Demonbreun St. across 1900 (wholesale grocer), 1910 (produce merchant), and 1920 (74, magistrate, "Own Office") alongside wife Mary, widowed son Thomas O. Jr., and grandsons Glenn S. and Owen T.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Royal Arch Grand High Priest (1890–91) & National Knights Templar Leadership (1892–98)',
+          text: 'Contemporary fraternal proceedings across four states document his post-1887 Masonic rise: Grand High Priest of Tennessee Royal Arch Masons (1890–91, organizing four chapters and announcing Benjamin F. Haller’s death at the Jan. 26–27, 1891 62nd convocation; Canada 1891 pp. xxxvi–xxxvii & PA 1891 p. 125 leads); elected Tennessee Grand Commander of Knights Templar in May 1892 (NC 1892 pp. 9–10); active at the 25th U.S. Grand Encampment in Denver (Aug. 1892, pp. 99, 173–177, 216 — moving civilian dress with insignia, joining the five-man finance report dated Aug. 13, and probable sponsor of two expense/audit motions); delivering his Memphis 31st Tennessee conclave address (planned May 9 vs. dated May 10, 1893 — distinct from his 1887 Grand Lodge speech!) quoted in NC 1894 (pp. 48–50, leadership duties, Widows’ & Orphans’ Home appeal, frontispiece portrait noted) and CO 1894 (pp. 73–75, Memphis & George C. Connor’s ritual); received at Nashville May 8, 1895 as Grand Sword Bearer (NC 1896 pp. 104, 106 lead); and listed on the 1895–98 U.S. Grand Encampment national roster as Grand Standard Bearer (CO 1897, preceding Grand Sword Bearer Edgar S. Dudley).',
           confidence: 'verified'
         }
       ],
@@ -3722,20 +3755,30 @@
           notes: 'Records Mary Snow Morris as widow of T. O. Morris at 605 Demonbreun St.'
         }
       ],
-      chartNotes: 'Verify the Aug. 2, 1845 birth date on his 1924 death certificate (where the year is overtyped and day/month match son Thomas O. Morris Jr.’s Aug. 2 birthday) against an earlier family or census record. Contemporary Nashville council coverage (Oct. 17, 1905 oath; Oct. 15, 1907 outgoing veto & successor oath) locks his mayoral term to 1905–1907, refuting the secondary "1906–08" error in Ralph L. Scott Jr.’s Grand Masters of Tennessee Book 1 (p. 86). Portrait warning: the lower photograph on Scott p. 86 depicts Thomas O. Martin, Sr.—do NOT reassign it to Morris; Scott attributes Morris’s 1886 Grand Master oil portrait to W. A. Clendenning and points to the Aug. 6, 1886 Masonic Widows and Orphans Home charter.',
+      chartNotes: 'Verify the Aug. 2, 1845 birth date on his 1924 death certificate (where the year is overtyped and day/month match son Thomas O. Morris Jr.’s Aug. 2 birthday) against an earlier family or census record. Contemporary Nashville council coverage (Oct. 17, 1905 oath; Oct. 15, 1907 outgoing veto & successor oath) locks his mayoral term to 1905–1907 (supported procedurally by the 1909 Nashville City Charter pp. 53–54, 64–68, §§7 & 10 — later compilation only, proving no personal signature), refuting the secondary "1906–08" error in Ralph L. Scott Jr.’s Grand Masters of Tennessee Book 1 (p. 86). Portrait warning: the lower photograph on Scott p. 86 depicts Thomas O. Martin, Sr.—do NOT reassign it to Morris; Scott attributes Morris’s 1886 Grand Master oil portrait to W. A. Clendenning and points to the Aug. 6, 1886 Masonic Widows and Orphans Home charter. In Knights Templar records keep May 9 vs. May 10, 1893 Memphis conclave dates open, distinguish his May 1893 Memphis address from his Jan. 1887 Grand Lodge speech, and distinguish his May 1895 Nashville Grand Sword Bearer reception (check appointment post-George C. Connor) from his 1895–98 national Grand Standard Bearer post.',
       nextLookups: [
         'Check Davidson County Marriage Book 5 p. 341 for the May 27, 1866 Thomas O. Morris – Mary Snow marriage cited in Scott’s secondary Grand Masters sketch.',
-        'Locate the original 1887 Tennessee Grand Lodge Proceedings for the full text of his Jan. 25, 1887 address and verify his Aug. 6, 1886 Masonic Widows and Orphans Home charter role.',
-        'Cross-check his Aug. 2, 1845 birth date against 1850–1870 Sumner/Davidson County censuses or family Bible records.'
+        'Locate the original 1887 Tennessee Grand Lodge Proceedings and 1893 Tennessee Knights Templar Proceedings (reported to carry his portrait facing the title page) and verify his Aug. 6, 1886 Masonic Widows and Orphans Home charter role.',
+        'Inspect TSLA Davidson/Nashville microfilm rolls A-16,469 (minutes index), A-16,495 (City Minutes vols. 10–11, Oct. 1905), A-16,496 (vols. 12–14, Oct. 1907 veto of Bill 405), and A-16,481 (Board of Public Works vols. 21–23, 1906–08; note Ordinances A-16,512 may omit rejected bills), and cross-check his Aug. 2, 1845 birth date against 1850–1870 Sumner/Davidson County censuses.'
       ],
       sources: [
         { label: 'Maryland Grand Lodge Proceedings (May 1887, pp. 132–134 — Grand Master Thomas O. Morris Jan. 25, 1887 Address, Internet Archive)', url: 'https://archive.org/download/proceedingsgran05freegoog/proceedingsgran05freegoog.pdf#page=455' },
         { label: 'North Carolina Grand Lodge Proceedings (Jan. 1887 app. pp. 141–142 — Jan. 1886 Election as TN Grand Master, Internet Archive)', url: 'https://archive.org/download/proceedingsofgr1887free_0/proceedingsofgr1887free_0.pdf#page=144' },
         { label: 'North Carolina Grand Lodge Proceedings (Jan. 1888 app. p. 59 — Dates 73rd TN Communication to Jan. 25, 1887, Internet Archive)', url: 'https://archive.org/download/proceedingsofgra1888free/proceedingsofgra1888free.pdf#page=149' },
+        { label: 'Lead — Royal Arch Masons of Canada (1891, pp. xxxvi–xxxvii — TN Grand High Priest 1890–91, Internet Archive)', url: 'https://archive.org/download/royalarchmasons1891cana/royalarchmasons1891cana.pdf#page=102' },
+        { label: 'Lead — Grand Holy Royal Arch Chapter of Pennsylvania (1891, p. 125 — Jan. 1891 Nashville Convocation & Haller Tribute, Internet Archive)', url: 'https://archive.org/download/volume188618871800unse/volume188618871800unse.pdf#page=525' },
+        { label: 'North Carolina Knights Templar (Winston, 1892, app. pp. 9–10 — Elected TN Grand Commander, Internet Archive)', url: 'https://archive.org/download/proceedingsofgr1896free_0/proceedingsofgr1896free_0.pdf#page=62' },
+        { label: '25th Triennial Grand Encampment of Knights Templar, Denver (Aug. 1892, pp. 99, 173–177, 216 — Finance Report & Motions, Internet Archive)', url: 'https://archive.org/download/proceedingstrie00unkngoog/proceedingstrie00unkngoog.pdf#page=183' },
+        { label: 'North Carolina Knights Templar (Charlotte, 1894, app. pp. 48–50 — May 1893 Memphis Address Extracts, Internet Archive)', url: 'https://archive.org/download/proceedingsofgr1896free_0/proceedingsofgr1896free_0.pdf#page=244' },
+        { label: 'Colorado Knights Templar (Denver, June 1894, app. pp. 73–75 — Additional May 1893 Memphis Address Excerpts, Internet Archive)', url: 'https://archive.org/download/proceedingsvolu00commgoog/proceedingsvolu00commgoog.pdf#page=232' },
+        { label: 'Lead — North Carolina Knights Templar (Newbern, 1896, pp. 104, 106 — May 8, 1895 Nashville Grand Sword Bearer Reception, Internet Archive)', url: 'https://archive.org/download/proceedingsofgr1896free_0/proceedingsofgr1896free_0.pdf#page=564' },
+        { label: 'Colorado Knights Templar (Denver, 1897, roster — 1895–98 U.S. Grand Encampment Grand Standard Bearer, Internet Archive)', url: 'https://archive.org/download/proceedingsvolu00commgoog/proceedingsvolu00commgoog.pdf#page=765' },
         { label: 'The Nashville American — Mayor T. O. Morris Inaugural Oath & Speech (Oct. 18, 1905, p. 9; cf. Oct. 18 Banner p. 2, Newspapers.com)', url: 'https://www.newspapers.com/image/119522535/' },
         { label: 'Nashville Banner — First Official Function Welcoming Railway Officials (Oct. 21, 1905, p. 5 via Newspapers.com)', url: 'https://www.newspapers.com/image/603681996/' },
         { label: 'The Book of American Municipalities (1907, p. 105 — Nashville Profile & Present Mayor T. O. Morris, Internet Archive)', url: 'https://archive.org/download/bookofamericanmu00leagrich/bookofamericanmu00leagrich.pdf#page=109' },
         { label: 'Nashville Banner — Outgoing Veto of Bill No. 405 & Incoming Mayor Brown Oath (Oct. 16, 1907, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/604101266/' },
+        { label: 'Lead — Charter of the City of Nashville (1909 ed., pp. 53–54, 64–68 §§7 & 10 — Oath, Veto & Election Timetable Context, Internet Archive)', url: 'https://archive.org/download/charterofcityofn00nash/charterofcityofn00nash.pdf#page=69' },
+        { label: 'Index — TSLA Davidson County / City of Nashville Microfilm Inventory (pp. 48–49 — Minutes Rolls A-16,495/496 & BPW A-16,481)', url: 'https://sostngovbuckets.s3.amazonaws.com/tsla/preservation/countymicro/davi.pdf#page=51' },
         { label: 'Tennessee State Fair Official Souvenir (1907, p. 95 — Mayor T. O. Morris Portrait, Internet Archive)', url: 'https://archive.org/download/officialsouvenir00tenn/page/n96.jpg' },
         { label: 'Tennessee Certificate of Death — Thomas Owen Morris (#2398, Nov. 8, 1924 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2376/images/33113_257858-00890' },
         { label: 'Tennessee Certificate of Death — Thomas Owen Morris Jr. (#22464, Oct. 10, 1930 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2376/images/33113_257937-02486' },
@@ -3851,10 +3894,10 @@
           notes: 'Confirms Mar. 28, 1934 death at age 87 in her childhood home (605 Demonbreun St.), parents Anthony Snow & Catherine Stratton Snow, Mount Olivet burial, and grandson Owen Morris of Richmond, Va.'
         }
       ],
-      chartNotes: 'The Mar. 29, 1934 Nashville Banner death notice (p. 23) names officiating clergy (Rev. Howard I. Kerr and Dr. E. P. Dandridge), which alone does not prove denominational membership (Hillsboro Presbyterian comes from the separate Tennessean obituary). Two secondary/wartime leads remain provisional: (1) Ralph L. Scott Jr.’s Grand Masters of Tennessee Book 1 (p. 86) lists a May 27, 1866 marriage and reproduces a portrait of Mary Snow without archival provenance; (2) Rose Long Gilmore’s Davidson County Women in the World War, 1914–1919 (1923, pp. 203 & 210) lists "Mrs. T. O. Morris" (between Miss Mary Anne Morris and Mrs. C. C. Morrison) among general Nashville Red Cross Knitting Department supporters (distinct from exceptional knitters)—because it uses married initials without address, attribution remains unproved even though daughter-in-law Addie Glenn Morris died in 1910.',
+      chartNotes: 'The Mar. 29, 1934 Nashville Banner death notice (p. 23) names officiating clergy (Rev. Howard I. Kerr and Dr. E. P. Dandridge), which alone does not prove denominational membership (Hillsboro Presbyterian comes from the separate Tennessean obituary). Provisional secondary/wartime & collateral leads (cite-only, 0 copied): (1) Ralph L. Scott Jr.’s Grand Masters of Tennessee Book 1 (p. 86) lists a May 27, 1866 marriage and reproduces a portrait of Mary Snow without archival provenance; (2) Rose Long Gilmore’s Davidson County Women in the World War, 1914–1919 (1923) lists "Mrs. T. O. Morris" both in the Red Cross Knitting Department (pp. 203, 210) and the Davidson County Circle of King’s Daughters (p. 470, between Mrs. Tilden O’Kane & Mrs. T. M. Shields — same book, no individual circle, address, duty, or group-photo identification on pp. 468–469; Ida Clyde Clarke’s 1912 All About Nashville pp. 88–89 lists 16 King’s Daughters leaders with no Morris); (3) probable daughter Katherine Morris appears as YWCA membership secretary in 1912 All About Nashville (p. 60, 7th Ave. N.) and in Gilmore 1923 (pp. 90, 93–95, 109, 279, 319, 345–346, 418: YWCA industrial chair, Girls’ Patriotic League recruiter, statewide speaker, captioned Woman’s Committee board portrait p. 345, and Friday Morning Literary Club p. 109 — quotes/journalism there are anonymous and no parent named); (4) probable daughter-in-law Eska Shumpert Holt ("Mrs. Ed L. / Edward L. Morris") appears in Gilmore 1923 (pp. 323, 325: portrait & Tenth Ward chairman; preserve Eska/Eske & Edward/Edwin), matching Metro Nashville’s Davidson County marriage index entry for Eske S. Holt & Edwin L. Morris (Oct. 18, 1893, Vol. 10 p. 200 — recording date possible, no parents/signatures).',
       nextLookups: [
-        'Verify the May 27, 1866 Thomas O. Morris – Mary Snow marriage in Davidson County Marriage Book 5 p. 341 and trace archival provenance for the portrait in Scott’s Grand Masters compilation.',
-        'Check original WWI Nashville Red Cross Knitting Department wool ledgers to see whether "Mrs. T. O. Morris" links to 605 Demonbreun St.'
+        'Verify the May 27, 1866 Thomas O. Morris – Mary Snow marriage in Davidson County Marriage Book 5 p. 341, check Davidson County Marriage Vol. 10 p. 200 (Oct. 18, 1893 Edwin L. Morris – Eske S. Holt), and trace archival provenance for the portrait in Scott’s Grand Masters compilation.',
+        'Check original WWI Nashville Red Cross Knitting Department ledgers and King’s Daughters rosters to see whether "Mrs. T. O. Morris" links to 605 Demonbreun St.'
       ],
       sources: [
         { label: '1930 U.S. Federal Census — Nashville, TN ED 19-22, Sheet 2A (Internet Archive)', url: 'https://archive.org/download/15thcensus2239unit/page/n1040.jpg' },
@@ -3864,7 +3907,12 @@
         { label: 'The Tennessean — Mrs. Mary Snow Morris Obituary (Mar. 29, 1934, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/168072485/' },
         { label: 'Nashville Banner — Mary Snow Morris Death Notice (Mar. 29, 1934, p. 23 via Newspapers.com)', url: 'https://www.newspapers.com/image/605253237/' },
         { label: 'Nashville Banner — Thomas O. Morris Jr. Obituary (Oct. 13, 1930, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/604851837/' },
+        { label: 'Index — Metro Nashville Marriage Records 1864–1902 (Oct. 18, 1893, Vol. 10 p. 200: Eske S. Holt & Edwin L. Morris)', url: 'https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/Marriage_Records_1864_to_1902/FeatureServer/0/query?where=Groom%20like%20%27Morris%2C%25%27%20AND%20Bride%20like%20%27Holt%2C%25%27&outFields=*&returnGeometry=false&f=pjson' },
+        { label: 'Lead — Ida Clyde Clarke, All About Nashville (1912, pp. 60, 88–89 — Miss Katherine Morris YWCA Secretary & King’s Daughters Leaders, Internet Archive)', url: 'https://archive.org/download/allaboutnashvill00clar/allaboutnashvill00clar.pdf#page=72' },
         { label: 'Lead (Caveated): Rose Long Gilmore, Davidson County Women in the World War (1923, pp. 203 & 210 — "Mrs. T. O. Morris" Knitting Lead, Internet Archive)', url: 'https://archive.org/download/davidsoncountywo01gilm/davidsoncountywo01gilm.pdf#page=218' },
+        { label: 'Lead (Caveated): Rose Long Gilmore (1923, pp. 468–470 — "Mrs. T. O. Morris" King’s Daughters Lead, Internet Archive)', url: 'https://archive.org/download/davidsoncountywo01gilm/davidsoncountywo01gilm.pdf#page=478' },
+        { label: 'Lead — Rose Long Gilmore (1923, pp. 90, 93–95, 109, 319, 345–346, 418 — Katherine Morris YWCA & Woman’s Committee Portrait, Internet Archive)', url: 'https://archive.org/download/davidsoncountywo01gilm/davidsoncountywo01gilm.pdf#page=353' },
+        { label: 'Lead — Rose Long Gilmore (1923, pp. 323, 325 — Eska Shumpert Holt / Mrs. Ed L. Morris Portrait & Tenth Ward Lead, Internet Archive)', url: 'https://archive.org/download/davidsoncountywo01gilm/davidsoncountywo01gilm.pdf#page=331' },
         { label: 'Lead (Caveated Secondary): Ralph L. Scott Jr., Grand Masters of Tennessee Book 1 (p. 86 — May 27, 1866 Marriage & Unprovenanced Portrait)', url: 'https://www.unity95.org/storage/35179/01a0d163-8818-7157-b64b-bf2290ae2c30/grand_masters_of_tennessee_book1.pdf#page=86' }
       ]
     },
@@ -4340,8 +4388,8 @@
         'Born March 1836 in Vermont (Mt. Holly 1850 census places 15-year-old Charles Rustin in farmer Orlando B. Dickerman’s household; Sioux City June 6, 1860 census records 24-year-old Vermont-born C. B. Rustin and Ohio-born Mary, married within the year). Served as District 5 Nebraska State Senator and smelter in 1875, signed the 1880 Omaha branch-mint Senate memorial, and headed the 205 S. 37th St. household as "Broker, Cap’t’list" on Sheet 1A of the June 1, 1900 Omaha census (married 41 years) while sailing north to Cape Nome, Alaska — where he died of pneumonia on July 18, 1900 (buried Forest Lawn Cemetery, Omaha, Aug. 6, 1900).',
       tidbits: [
         {
-          title: 'Mar. 28, 1849 Rutland Probate Guardian Order: Heir of James Rustin Under Sally L. Rustin',
-          text: 'Two consecutive District of Rutland Probate Court orders in the Mar. 28, 1849 Rutland Weekly Herald (p. 3, certified by Register Henry Hall; Apr. 11 repeat counted once) record Mar. 20 applications for Apr. 16 hearings by "Sally L. Rustin, guardian of Charles B. Rustin" and immediately below by "Lincoln Andrus, guardian of Gilbert Rustin" to sell each ward’s undivided fifth (plus dower reversion) of the Wallingford village house and lot of "James Rustin, late of Wallingford," deceased intestate, putting proceeds at interest. This contemporary court record links James, Charles B., and Gilbert as heirs and helps explain Charles and Gilbert’s separate 1850 households (compare Andrus vs. census Andrews), though the printed orders call them heirs rather than sons, omit Sally’s maiden name/signature, and do not confirm a completed sale.',
+          title: 'Feb. 1849 Rutland Probate Vol. 22 Proves Parentage (Sally L. & James Rustin) & Equal Fifth Heirship',
+          text: 'Original District of Rutland Probate Records Vol. 22 (film 28790 / 007714886) directly prove Charles B. Rustin’s exact parentage and sibling group: (1) on Feb. 6, 1849 (p. 597, fr. 687 — scan on Sarah Louise Dickerman’s profile), Register Henry Hall records the court’s order appointing "Sally L. Rustin" guardian ($500 bond, Cephas Dale surety) of "Charles B. Rustin a minor child of said Sally L. & of James Rustin late of Wallingford deceased intestate" (no maiden name, exact age, or autograph); and (2) on Feb. 9, 1849 (p. 610, fr. 694–695 — scan on James Rustin’s profile), the Assignment to Heirs names all five living children of James Rustin — Pamelia wife of Howard Harris (less $200 advancement from James’s original account book), James Rustin, William Rustin, Gilbert Rustin, and Charles B. Rustin — each receiving an equal fifth share of personalty ($175.28 goods, $200 note, $1,078.65 cash) and the Wallingford village house and lot subject to the widow’s dower. Consecutive Mar. 28, 1849 Rutland Weekly Herald orders (p. 3) then record Sally L. Rustin and Lincoln Andrus applying to sell Charles’s and Gilbert’s fifths.',
           confidence: 'verified'
         },
         {
@@ -4434,12 +4482,14 @@
           notes: 'Summarizes the passing of Col./Capt. C. B. Rustin in Alaska and all three of his sons (Henry, Wilkins, and Frederick).'
         }
       ],
-      chartNotes: 'The Mar. 28, 1849 Rutland Weekly Herald probate orders prove Charles B. & Gilbert Rustin were heirs of intestate James Rustin of Wallingford under separate guardians Sally L. Rustin and Lincoln Andrus (without expressly stating "sons" or confirming a completed sale). Annals of Iowa (Oct. 1902, p. 504 & plate after p. 506) documents his Apr. 1863 command completing the Cherokee stockade and preserves his published portrait (compare Sept. 27, 1862 "enlisted" vs. 1911 roster "appointed" / Oct. 7 muster; neither report nor plans authored by Charles). Secondary leads (NOT copied): History of the Counties of Woodbury and Plymouth, Iowa (1890–91, p. 100 school subscriber; p. 202 retrospective officer list naming C. B. Rustin secretary of Sioux City Chapter No. 26, Royal Arch Masons, instituted Apr. 9, 1860 — no proof he signed charter); Past and Present of Sioux City and Woodbury County, Iowa (1904, pp. 800, 807) attributes two 1857 joint plats to C. B. Rustin (May 10 & June 8, 1857 — verify original signatures); Feb. 1890 Omaha High School Register (p. 6) reports Wilk Rustin and his unnamed father in Mexico (next item Fred at Andover; do NOT attribute nearby assay-office visit); Winona Evans Reeves’s 1916 Blue Book of Nebraska Women (pp. 138–139) and Wakeley’s 1917 Omaha, The Gate City Vol. II (pp. 269–270, preserving "Sawyer" vs. 1863 "Sawyers", naming Mary’s father Daniel Putnam Wilkins & June 29, 1859 Keosauqua marriage, and summarizing smelting/rail/mining/tramway roles — neither telegram nor service record) require verification in primary corporate/government records.',
+      chartNotes: 'District of Rutland Probate Vol. 22 (Feb. 6, 1849 p. 597 guardianship directly calling Charles B. Rustin a minor child of Sally L. & James Rustin late of Wallingford, plus Feb. 9, 1849 p. 610 Assignment to Heirs naming five living children Pamelia Harris, James, William, Gilbert & Charles B.) directly proves parentage alongside the Mar. 28, 1849 Rutland Weekly Herald sale orders. Annals of Iowa (Oct. 1902, p. 504 & plate after p. 506) documents his Apr. 1863 command completing the Cherokee stockade and preserves his published portrait (compare Sept. 27, 1862 "enlisted" vs. 1911 roster "appointed" / Oct. 7 muster; neither report nor plans authored by Charles). Secondary leads (NOT copied): History of the Counties of Woodbury and Plymouth, Iowa (1890–91, p. 100 school subscriber; p. 202 retrospective officer list naming C. B. Rustin secretary of Sioux City Chapter No. 26, Royal Arch Masons, instituted Apr. 9, 1860 — no proof he signed charter); Past and Present of Sioux City and Woodbury County, Iowa (1904, pp. 800, 807) attributes two 1857 joint plats to C. B. Rustin (May 10 & June 8, 1857 — verify original signatures); Feb. 1890 Omaha High School Register (p. 6) reports Wilk Rustin and his unnamed father in Mexico (next item Fred at Andover; do NOT attribute nearby assay-office visit); Winona Evans Reeves’s 1916 Blue Book of Nebraska Women (pp. 138–139) and Wakeley’s 1917 Omaha, The Gate City Vol. II (pp. 269–270, preserving "Sawyer" vs. 1863 "Sawyers", naming Mary’s father Daniel Putnam Wilkins & June 29, 1859 Keosauqua marriage, and summarizing smelting/rail/mining/tramway roles — neither telegram nor service record) require verification in primary corporate/government records.',
       nextLookups: [
-        'Inspect Rutland District Probate special sessions of Mar. 20 & Apr. 16, 1849 (original guardian applications, orders & guardian’s deeds) for Sally L. Rustin’s signature and explicit heirship of Charles B. & Gilbert Rustin.',
+        'Inspect Rutland District Probate special sessions of Mar. 20 & Apr. 16, 1849 (original guardian applications, orders & guardian’s deeds) for Sally L. Rustin’s signature and completed fifth-share sales.',
         'Woodbury County Recorder (Sioux City, IA): inspect original May 10, 1857 (C. B. Rustin & Co. Addition) and June 8, 1857 (Central Sioux City) plat acknowledgments for C. B. Rustin’s signature, Sioux City Royal Arch Masons Chapter No. 26 minutes/returns (1860), post-1859 deeds naming Mary Rustin, Gov. Kirkwood papers for the frontier telegram, and 1875 Nebraska Senate journals/committee reports.'
       ],
       sources: [
+        { label: 'District of Rutland, VT Probate Vol. 22 p. 597 — Sally L. Rustin Guardian of Minor Child Charles B. Rustin (Feb. 6, 1849, fr. 687 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9084/images/007714886_00687' },
+        { label: 'District of Rutland, VT Probate Vol. 22 pp. 609–610 — Assignment to Five Living Children incl. Charles B. Rustin (Feb. 9, 1849, fr. 694–695 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9084/images/007714886_00694' },
         { label: 'Rutland Weekly Herald — District of Rutland Probate Guardian Orders for Charles B. & Gilbert Rustin (Mar. 28, 1849, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/519096245/' },
         { label: '1850 U.S. Federal Census — Mount Holly, VT (Charles Rustin in Orlando Dickerman Home, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4206190_00731' },
         { label: 'History of the Counties of Woodbury and Plymouth, Iowa (1890–91, p. 100 — 1857 Sioux City School Subscriber C. B. Rustin, Internet Archive)', url: 'https://archive.org/download/historyofcountie00warn/historyofcountie00warn.pdf#page=108' },
@@ -4898,7 +4948,7 @@
         },
         {
           title: '1839–57 Alabama Press: Weddings, Hayneville Courthouse Committee, School Petition & Circuit Preaching',
-          text: 'Seven newly audited Alabama press notices trace his Lowndes and central Alabama ministry: officiated Lowndes marriages of Thomas J. Judge & Susan Graves (Feb. 2, 1839 Daily Selma Reporter p. 3; problematic "17th inst." date needs civil return) and William Zeigler & Nancy Graves (Sept. 15, 1857 Wetumpka Spectator p. 2, married Sept. 10 — distinct from the unverified Sept. 6 Wheeler marriage lead); served on the Oct. 1841 Hayneville courthouse committee (with John Varner, John L. Powell, and E. Marvin) obtaining Judge John D. Phelan’s published sentencing address to Isaac Davis (Dec. 18, 1841 Huntsville Democrat p. 4); named prospective speaker alongside Rev. P. S. Alexander for the Union Juvenile Bible Society at Hayneville’s M.P. Church (Aug. 24, 1850 Hayneville Chronicle p. 2; delivery unproved); headed the June 24, 1851 Hayneville Academies petition as "Wm. Rice, Sen." while "Wm. A. Rice" signed separately in the right column (July 10, 1851 Chronicle p. 4); cited as Lowndes reference for Miss Jessie E. Gill’s Montgomery M.P. Church school (Jan. 10, 1855 Weekly Advertiser p. 3); and announced as expected minister for the July 11–12 Rocky Mount Circuit quarterly meeting at Prattville (June 25, 1857 Autauga Citizen p. 2; attendance unproved).',
+          text: 'Nine newly audited Alabama press and family-Bible transcriptions trace his Lowndes and central Alabama ministry: officiated Lowndes marriages of Thomas J. Judge & Susan Graves (Feb. 2, 1839 Daily Selma Reporter p. 3; problematic "17th inst." date needs civil return), George W. O. Harbin & Elizabeth G. Coburn at Jail St., Hayneville on Monday Feb. 15, 1841 (Elizabeth G. Harbin Bible transcription, LCHS Apr. 1985 p. 33, ADAH 39407 — original leaf unexamined), four Hayneville Chronicle weddings in 1850–51 (Edson–Farley June 29, 1850; Waters–Giddings Apr. 10, 1851; Saffold–Harrison Apr. 17, 1851; Harrell–Robinson May 8, 1851; LCHS Apr. 2009 pp. 14–15, ADAH 40946 — alongside Wesley P. Rice & Rebecca C. Judge Dec. 29, 1849 by Peyton S. Alexander, weekday conflict, and distinct P. N. Cilley Apr. 1851 marriage), and William Zeigler & Nancy Graves (Sept. 15, 1857 Wetumpka Spectator p. 2, married Sept. 10 — distinct from the unverified Sept. 6 Wheeler lead); served on the Oct. 1841 Hayneville courthouse committee obtaining Judge John D. Phelan’s sentencing address (Dec. 18, 1841 Huntsville Democrat p. 4); named prospective speaker for the Union Juvenile Bible Society at Hayneville’s M.P. Church (Aug. 24, 1850 Chronicle p. 2); headed the June 24, 1851 Hayneville Academies petition as "Wm. Rice, Sen." while "Wm. A. Rice" signed separately (July 10, 1851 Chronicle p. 4); cited as Lowndes reference for Miss Jessie E. Gill’s school (Jan. 10, 1855 Weekly Advertiser p. 3); and announced for the July 11–12 Rocky Mount Circuit quarterly meeting at Prattville (June 25, 1857 Autauga Citizen p. 2).',
           confidence: 'verified'
         },
         {
@@ -4959,13 +5009,29 @@
         { label: 'Lowndes County Chronicle Extracts (1841–43, Methodist-Protestant Church, Russell p. 78–79, Internet Archive)', url: 'https://archive.org/download/lowndescourthouse/lowndescourthouse.pdf#page=94' },
         { label: '1860 U.S. Federal Census — Escambia County, FL Family 88 (Wm. & Elizabeth Rice, Internet Archive)', url: 'https://archive.org/download/populationschedu106unit/populationschedu106unit.pdf#page=423' },
         { label: 'Alabama Christian Advocate Abstract (Feb. 18, 1909, FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SH-W367-6' },
+        { label: 'LCHS Vol. 18 No. 2 (Apr. 1985, p. 33 — Elizabeth G. Harbin Bible: Feb. 15, 1841 Hayneville Marriage by Rev. Wm. Rice, ADAH 39407)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/39407' },
+        { label: 'LCHS Vol. 44 No. 1 (Apr. 2009, pp. 14–15 — 1850–51 Hayneville Chronicle Marriages by Rev. Wm. Rice & 1849 W. P. Rice, ADAH 40946)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/40946' },
+        { label: 'Lead — 1939 Combined Alabama Methodist Protestant Conference Journal (pp. 10, 16 — Nov. 1858 President William Rice & Deceased Roll)', url: 'https://www.awfumc.org/files/websites/www/1939_JOURNAL.pdf#page=10' },
+        { label: 'Lead — LCHS Vol. 10 No. 1 (Jan. 1977, pp. 1–2 — Hayneville Cemetery Survey: Charlotte d. Nov. 6, 1855 & Children, ADAH 38893)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38893' },
+        { label: 'Lead — LCHS Vol. 2 No. 4 (Oct. 1969, p. 9 — Fort Deposit Cemetery Survey: Rev. William Rice 1787–1867, ADAH 38569)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38569' },
+        { label: 'Lead — Autauga Ancestry 19(3) (Spring 2010, pp. 32–33 — May 15, 1829 Deed Book C pp. 76–77 John & Sarah Huddleston to Wm. Rice, ADAH 38460)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38460' },
+        { label: 'Lead — Autauga Ancestry 11(4) (Winter 2002, p. 34 — Apr. 1826 Washington PO List: William Rice & Joseph Hudleston, ADAH 36791)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/36791' },
+        { label: 'Lead — Autauga Ancestry 2(1) (May 1992, p. 10 — Dec. 11, 1828 Selma Courier Obituary of James Huddleston, ADAH 35409)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/35409' },
+        { label: 'Lead (Private-Use Cite-Only) — Alabama Secretary of State St. Stephens Tract Register T17 R16 p. 186 s.30 (James & John Huddleston)', url: 'https://arc-sos.state.al.us/ucp/B03143AA.AZ6.PDF' },
+        { label: 'Lead (Private-Use Cite-Only) — Alabama Secretary of State St. Stephens Tract Register T17 R16 p. 187 s.31 (James Huddleston & Wm. Rice #858, May 10, 1820)', url: 'https://arc-sos.state.al.us/ucp/B03143AA.AZ7.PDF' },
+        { label: 'Lead (Private-Use Cite-Only) — Alabama Secretary of State Cahaba Plat Book T17 R16 p. 69 (Location Context Only)', url: 'https://arc-sos.state.al.us/ucp/B03155AA.B3O.PDF' },
+        { label: 'Lead — LCHS 12(4) (Oct. 1979 — Oct. 12, 1855 Abigail Hearne Will Book B pp. 324–325: Unresolved Witness William Rice, ADAH 39105)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/39105' },
+        { label: 'Namesake Control — LCHS 13(2) (Apr. 1980 — William A. Rice County/Probate Clerk 1849–59, ADAH 39521)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/39521' },
+        { label: 'Namesake Exclusion — Hunley v. Hunley, ADAH SC00082 pp. 121–123 (Feb. 1847 Deposition of Deputy Clerk William A. Rice)', url: 'https://digital.archives.alabama.gov/digital/collection/supreme_court/id/6301' },
+        { label: 'Collateral Lead — LCHS 36(1) (Jan. 2002, p. 17 — 1881 Pleasant Hill Obituary of William A. Rice, ADAH 40354)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/40354' },
+        { label: 'Collateral Lead — LCHS 51(1) (Apr. 2016, pp. 18–19 — 1906–07 Greenville Advocate Obituaries of Granddaughter Eliza Rice Flowers, ADAH 41269)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/41269' },
         { label: 'Lead — Wesley P. Rice 1857 Bible Variant Transcription (LCHS Apr. 1995, 28(2), pp. 26–27: Aug. 10 vs. Mar. 10, 1809 Marriage, ADAH 40184)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/40184' }
       ],
       nextLookups: [
         'Check Maryland State Archives Methodist Protestant microfilm reels SC 3879/3881 (SCM 8673-7 / 8674-1 for Charlotte late 1855–56; SCM 8675-1 for William from Feb. 1867) and ADAH Church Records box 023/folder 003 (Greenville/Lowndes M.P. minute book 1867–79) & box 163/folder 007 (1862 Autaugaville conference).',
-        'Check Lowndes County T12 R15 land/probate records, Cedar Creek 1832 quarterly conference minutes, original June 24, 1851 Hayneville Academies appeal, original leaves of the 1857 Wesley P. Rice Bible (reconciling Aug. 10 vs. Mar. 10, 1809 marriage), and Lowndes civil marriage returns (1839 Judge–Graves & 1857 Zeigler–Graves) alongside Escambia Co., FL probate.'
+        'Check original Autauga Deed Book C pp. 76–77 & Federal land entry file #858 (May 10, 1820 James Huddleston / Wm. Rice s.31 T17 R16), estate papers of James Huddleston (d. Dec. 1828 Autauga), original Hayneville & Fort Deposit gravestones (testing 1787–1867 & Charlotte Nov. 6, 1855), original Lowndes Will Book B pp. 324–325 (Abigail Hearne witness), Lowndes County T12 R15 land/probate records, original 1857 Wesley P. Rice Bible leaves, and Escambia Co., FL probate.'
       ],
-      chartNotes: 'The 1831–34 Mutual Rights and Methodist Protestant minutes, 1839–57 Alabama press, 1841–43 Chronicle, and 1850 Lowndes census ("M P Clergyman") lock his Methodist Protestant ministry and Virginia birth (~1787). Lead caveats: (1) May 1850 Baltimore Fifth General Conference journal (mislabeled 1842 on Internet Archive, p. 5) lists "W. Rice*" as absent Alabama minister — Illinois layman Joel Rice (p. 4) is the active layman "Rice", so do NOT credit votes/motions to Rev. William Rice; (2) explicit namesake exclusions (NOT copied): separate younger "Wm A Rice" in 1855 (DSC01151: 6 white, 6 enslaved) and "W A Rice" in 1866 (DSC01213, Sched. 1 p. 3: 10 white), separate "Wm. A. Rice" on the July 10, 1851 Hayneville Academies petition, and Hunley v. Hunley witness William A. Rice — do NOT merge with "Wm Rice sen./Sr." (1855 DSC01147; 1866 DSC01181/1237; DSC01166 cancelled) or infer kinship.',
+      chartNotes: 'The 1831–34 Mutual Rights and Methodist Protestant minutes, 1839–57 Alabama press/Bible transcriptions, 1841–43 Chronicle, and 1850 Lowndes census ("M P Clergyman") lock his Methodist Protestant ministry and Virginia birth (~1787). Lead caveats (cite-only; Alabama Secretary of State land scans NOT copied due to private-use restriction): (1) May 1850 Baltimore Fifth General Conference journal (mislabeled 1842 on IA, p. 5) lists "W. Rice*" absent — Illinois layman Joel Rice (p. 4) is the active "Rice"; (2) 1939 Alabama M.P. Conference Journal (pp. 10, 16) lists Nov. 1858 President William Rice & deceased roll (compare flawed 1831–33 table); (3) cemetery surveys report "Charlotte, wife of Rev. William Rice, d. Nov. 6, 1855" at Hayneville (ADAH 38893) and "Rev. William Rice, 1787–1867" opposite Maggie Bessie Bates at Fort Deposit (ADAH 38569 — do NOT silently merge with Hayneville); (4) Autauga leads (1826 Washington PO William Rice & Joseph Hudleston; Dec. 1828 James Huddleston obit; May 15, 1829 John & Sarah Huddleston->William Rice deed Book C pp. 76–77; AL SOS T17 R16 pp. 186–187 & Cahaba plat p. 69) show Autauga association without proving kinship to Charlotte; (5) explicit namesake exclusions: separate younger clerk William A. Rice (1847 Hunley v. Hunley ADAH SC00082 pp. 121–123 deputy clerk deposition on enslaved-people litigation — DO NOT assign to the preacher; 1849–59 clerk roll ADAH 39521; 1855 DSC01151 & 1866 DSC01213 censuses; 1851 Academies petition right col.; 1881 Pleasant Hill obit ADAH 40354 [Jan. 26 vs. 27 / age 65 vs. b. 1819]; collateral 1906–07 Eliza Rice Flowers obits ADAH 41269) — keep Oct. 12, 1855 Abigail Hearne will witness "William Rice" (ADAH 39105) unresolved between minister and clerk.',
     },
 
     {
@@ -5010,9 +5076,13 @@
       sources: [
         { label: '1850 U.S. Federal Census — Lowndes District, AL Sheet 104 (William & Charlotte Rice, Internet Archive)', url: 'https://archive.org/download/7thcensus0007unit/7thcensus0007unit.pdf#page=453' },
         { label: 'Alabama Christian Advocate Abstract (Feb. 18, 1909, FamilySearch ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SH-W367-6' },
+        { label: 'Lead — LCHS Vol. 10 No. 1 (Jan. 1977, pp. 1–2 — Hayneville Cemetery Survey: Charlotte d. Nov. 6, 1855, ADAH 38893)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38893' },
+        { label: 'Lead — Autauga Ancestry 2(1) (May 1992, p. 10 — Dec. 11, 1828 Selma Courier Obituary of James Huddleston, ADAH 35409)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/35409' },
+        { label: 'Lead — Autauga Ancestry 19(3) (Spring 2010, pp. 32–33 — May 15, 1829 John & Sarah Huddleston to Wm. Rice Deed, ADAH 38460)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38460' },
+        { label: 'Lead (Private-Use Cite-Only) — Alabama Secretary of State St. Stephens Tract Registers T17 R16 pp. 186–187 & Cahaba Plat p. 69', url: 'https://arc-sos.state.al.us/ucp/B03143AA.AZ7.PDF' },
         { label: 'Lead — Wesley P. Rice 1857 Bible Variant Transcription (LCHS Apr. 1995, 28(2), pp. 26–27: Aug. 10 vs. Mar. 10, 1809 Marriage, ADAH 40184)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/40184' }
       ],
-      chartNotes: 'The 1850 Lowndes census establishes Georgia birthplace (~1793) and household with William & Josephine J. Rice; a 1970 DAR printed transcription of Wesley P. Rice’s 1857 Bible (LCHS Apr. 1995 28(2) pp. 26–27, ADAH 40184) prints "William Rice and Charlotte Huddleston married August 10, 1809" (whereas another printed copy reads "March 10" — same Bible, no independent corroboration). Seek original Bible leaves, a Georgia/Alabama marriage return, and her exact 1850s death date.',
+      chartNotes: 'The 1850 Lowndes census establishes Georgia birthplace (~1793) and household with William & Josephine J. Rice; published Hayneville Cemetery readings (LCHS Jan. 1977 10(1) pp. 1–2, ADAH 38893 — no stone photo) report "Charlotte, wife of Rev. William Rice, d. Nov. 6, 1855" (last digit of GA birth year clipped/faint; preceding lines group Henrietta Holman & Seymour William, then Josephue [sic] A. & Thomas Ford — test chronology against stones). Autauga County Huddleston–Rice leads (Dec. 1828 James Huddleston obit ADAH 35409; May 15, 1829 John & Sarah Huddleston->William Rice deed Book C pp. 76–77 ADAH 38460; AL SOS private-use T17 R16 tract registers pp. 186–187 & plat p. 69, cite-only) show Autauga association without proving kinship to Charlotte; a 1970 DAR printed transcription of Wesley P. Rice’s 1857 Bible (ADAH 40184) prints "August 10, 1809" (vs. another copy’s "March 10"). Seek original stones, James Huddleston’s Autauga estate, original Bible leaves, and MSA Methodist Protestant death notice (late 1855–56).',
     },
     {
       id: 'seymour-powell-jr',
@@ -5033,8 +5103,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Columbia County, GA Marriage Corrected: License Oct. 1, Wedding Oct. 4, 1814',
-          text: 'Georgia Archives Columbia County Ordinary Court Book A p. 80 (indexed under Cowling->Powell) proves license Oct. 1, 1814 (A. Crawford Clk), marriage Oct. 4, 1814 returned by Drury Powell, and registration Oct. 11, 1814 — correcting the erroneous "Oglethorpe County, Oct. 1, 1814" claim. Neither parents, "Jr.", nor "Ursula" appear on the return.',
+          title: 'Columbia County, GA Marriage Corrected: Oct. 6, 1814 Augusta Herald & Book A Return (Oct. 4, 1814)',
+          text: 'Two contemporary Georgia primary records lock both venue and bride’s father: Georgia Archives Columbia County Ordinary Court Book A p. 80 proves license Oct. 1, 1814 (A. Crawford Clk), wedding Oct. 4, 1814 by Drury Powell, and registration Oct. 11, 1814 — correcting the erroneous "Oglethorpe County, Oct. 1, 1814" claim — while the Oct. 6, 1814 Augusta Herald (p. 3 col. 4) explicitly prints: "MARRIED, on Tuesday evening last [Oct. 4], by the Rev’d. Drury Powell, Mr. Seymour Powell, of Oglethorpe County, to Miss Martha U. Cowling, of Columbia County, only daughter of Mr. S. Cowling, late of Savannah" (confirming Oglethorpe residence and initial "U.", while still omitting "Jr." and any expansion of "U."; the Oct. 7 Augusta Chronicle reprints essentially the same notice with variants "Seymore Powell" and "Drury Cowell" — count as one announcement).',
           confidence: 'verified'
         },
         {
@@ -5057,6 +5127,15 @@
           type: 'marriage',
           citation: 'Georgia Archives, Columbia County Ordinary Court Marriage Book A (1806–29), p. 80, GRG 1-5666/5667 (Oct. 1/4/11, 1814)',
           notes: 'Corrects Oglethorpe Oct. 1 error: Columbia County license Oct. 1, marriage Oct. 4, 1814 by Drury Powell, registered Oct. 11; clerk writes "Martha U. [possibly W.] Cowling" with no Jr. suffix or parents.'
+        },
+        {
+          file: 'sources/seymour-powell-jr-1814-augusta-herald-wedding.jpg',
+          thumb: 'sources/thumbs/seymour-powell-jr-1814-augusta-herald-wedding.jpg',
+          title: 'Seymour Powell (Oglethorpe Co.) & Martha U. Cowling Wedding Notice — Oct. 6, 1814 Augusta Herald (p. 3)',
+          year: 1814,
+          type: 'newspaper',
+          citation: 'Augusta Herald (Augusta, GA), Thursday, October 6, 1814, p. 3, col. 4 (GALILEO Georgia Historic Newspapers)',
+          notes: 'Contemporary wedding notice confirming groom Seymour Powell of Oglethorpe County, bride Martha U. Cowling of Columbia County ("only daughter of Mr. S. Cowling, late of Savannah"), Rev. Drury Powell officiating on Tuesday evening last (Oct. 4, 1814); no Jr. suffix or expansion of U.'
         },
         {
           file: 'sources/seymour-powell-sr-1816-oglethorpe-will.jpg',
@@ -5120,6 +5199,10 @@
       ],
       sources: [
         { label: 'Georgia Archives — Columbia County Marriage Book A, p. 80 (Oct. 1/4, 1814)', url: 'https://vault.georgiaarchives.org/digital/collection/countyfilm/id/41562/' },
+        { label: 'Augusta Herald — Seymour Powell & Martha U. Cowling Wedding Notice (Oct. 6, 1814, p. 3 col. 4, GALILEO)', url: 'https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82014178/1814-10-06/ed-1/seq-3/' },
+        { label: 'Augusta Chronicle — Variant Printing of Wedding Notice ("Seymore" / "Drury Cowell", Oct. 7, 1814, p. 3 col. 3, GALILEO)', url: 'https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82014185/1814-10-07/ed-1/seq-3/' },
+        { label: 'Collateral Lead — Georgia Argus (Jan. 9, 1810, p. 2 — Southern Conference St. Marys Appointment of Drury Powell, GALILEO)', url: 'https://gahistoricnewspapers.galileo.usg.edu/lccn/sn86053070/1810-01-09/ed-1/seq-2/' },
+        { label: 'Collateral Lead — Foreign Correspondent & Georgia Express (Oct. 27, 1810, p. 3 — Edward & Hudson Powell $100 Freeman Note Dispute, GALILEO)', url: 'https://gahistoricnewspapers.galileo.usg.edu/lccn/sn85027025/1810-10-27/ed-1/seq-3/' },
         { label: 'Oglethorpe County, GA Estate Packet — Will of Seymour Powell Sr. (1816–18 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8635/images/007702317_01056' },
         { label: 'Oglethorpe County, GA Estate Packet — 1818 Alabama Territory Executors’ Return ("Thos Powell" & "Sey. Powell", Frame 1063 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8635/images/007702317_01063' },
         { label: 'Georgia Archives RG 209-2-6 — Oglethorpe Unbound Court Inventory (1811–15 Powell Debts & Cases)', url: 'https://georgiaarchives.org/what_do_we_have/online_indexes/pdi/RG209/209-02-006.htm' },
@@ -5167,7 +5250,7 @@
         },
         {
           title: 'Middle Initial Evidence & Conflicts ("Martha U." vs. "Martha A. / M. A." — "Ursula" Unproved)',
-          text: 'Three primary records support initial "U." (1814 Columbia Co. marriage index & p. 80 [U. or W.], Nov. 26, 1835 Lowndesboro $160 horse receipt, and 1837/38 Cowling will), while none expands "U." to "Ursula." By contrast, 1845–46 Alabama Supreme Court appeals (7 Ala. 582; 10 Ala. 900) call deceased Seymour Powell’s administratrix "Martha A. / M. A. Powell," and the 1850 Lowndes census lists a 50-year-old "Martha A." with Wm. F. & Seymour H. Powell while 1860 lists a separate 65-year-old "M. U. Powell" nearby — preserve both initials until original estate settlements resolve the discrepancy.',
+          text: 'Four primary records support initial "U." — the Oct. 6, 1814 Augusta Herald p. 3 wedding notice ("Miss Martha U. Cowling, of Columbia County, only daughter of Mr. S. Cowling, late of Savannah"; Oct. 7 Augusta Chronicle variant counted once), 1814 Columbia Co. Book A p. 80 (U. or W.), Nov. 26, 1835 Lowndesboro $160 horse receipt, and 1837/38 Cowling will — while none expands "U." to "Ursula." By contrast, 1845–46 Alabama Supreme Court appeals (7 Ala. 582; 10 Ala. 900) call deceased Seymour Powell’s administratrix "Martha A. / M. A. Powell," and the 1850 Lowndes census lists a 50-year-old "Martha A." with Wm. F. & Seymour H. Powell while 1860 lists a separate 65-year-old "M. U. Powell" nearby — preserve both initials until original estate settlements resolve the discrepancy.',
           confidence: 'conflict'
         },
         {
@@ -5223,12 +5306,18 @@
           notes: 'Lowndes voucher for daughter Caroline M. Powell paid via guardian J. H. Howard (executor Joseph H. Howard of Slaughter Cowling’s will) and signed J. K. Whitman.'
         }
       ],
-      chartNotes: 'Slaughter Cowling’s July 23, 1837 will proves martha-ursula-cowling -> seymour-h-powell (upgraded to verified parent; also abstracted LCHS 9(2) p. 12, ADAH 38955), though no primary contemporary record yet expands "U." to "Ursula" or reconciles "Martha U." with "Martha A. / M. A. Powell" in 7 Ala. 582, 10 Ala. 900, and the 1850 census (compare also Lowndes Deed Book 1 p. 185 abstract, Jan. 28/29, 1833 Hayneville lot 8, ADAH 40098 — verify wife’s apparent "W." vs. "U." on original deed). Explicit 1866 namesake exclusions (NOT copied): Lowndes 1866 State Census Schedule 3 p. 61 T15 R13 (DSC01202: "Mrs Martha Powell" next to a Cowling, 2 males / 3 females) and Schedule 1 p. 32 (DSC01242: female bands <10, 10–20, 40–50) have NO female old enough to be the Oct. 1814 bride — exclusion only, NOT proof of survival in 1866. Test the Jan. 2, 1866 Lowndes letters of administration (John W. Powell, admr. of Martha U. Powell dec’d) against both elder Martha U. Cowling Powell and the younger "Mrs. Martha U. Powell, d. Dec. 10, 1865, age 21" transcribed on Oakview Cemetery survey p. 4 (p. 8 also transcribes Josiah Whittaker Powell [1832–91] as "son of Seymour Powell and Martha Ursula Cowling").',
+      chartNotes: 'The Oct. 6, 1814 Augusta Herald wedding notice ("only daughter of Mr. S. Cowling, late of Savannah"; scan on Seymour Powell Jr.’s profile) and Slaughter Cowling’s July 23, 1837 will prove martha-ursula-cowling -> seymour-h-powell (upgraded to verified parent; also abstracted LCHS 9(2) p. 12, ADAH 38955), though no primary contemporary record yet expands "U." to "Ursula" or reconciles "Martha U." with "Martha A. / M. A. Powell" in 7 Ala. 582, 10 Ala. 900, and the 1850 census (compare also Lowndes Deed Book 1 p. 185 abstract, Jan. 28/29, 1833 Hayneville lot 8, ADAH 40098 — verify wife’s apparent "W." vs. "U." on original deed). Savannah & Camden Co., GA Slaughter Cowling leads (1799–1813, cite-only; Georgia Archives Vault scans NOT copied per permission notice): 1799 Chatham Co. Tax Digest (RHS 2294 pp. 1, 4: Slaughter Cowling, Sea islands planter, return by George Herb, Feb. 3); 1800 & 1813 Savannah postal lists; Aug. 31, 1803 Anson Ward election manager at Mr. Fort’s school room (not Cowling’s school); Jan. 1805 Camden Co. Headright plat RG 3-3-26 camd0432 (Slauter/Slaughter Cowling, 443 ac fork of White Oak Creek — survey alone proves no title, differs in acreage/watercourse from Lowndes will codicil); May 4, 1809 Chatham sheriff’s levy on enslaved boy June in favor of John Davis (no proof of sale); and Apr. 2, 1811 Savannah Republican notice that Mr. Robinson will keep Slaughter Cowling’s school during his indisposition — full bridge from Savannah schoolmaster to Lowndes testator remains open. Explicit 1866 namesake exclusions (NOT copied): Lowndes 1866 State Census Schedule 3 p. 61 T15 R13 (DSC01202: "Mrs Martha Powell" next to a Cowling, 2 males / 3 females) and Schedule 1 p. 32 (DSC01242: female bands <10, 10–20, 40–50) have NO female old enough to be the Oct. 1814 bride — exclusion only, NOT proof of survival in 1866. Test the Jan. 2, 1866 Lowndes letters of administration (John W. Powell, admr. of Martha U. Powell dec’d) against both elder Martha U. Cowling Powell and the younger "Mrs. Martha U. Powell, d. Dec. 10, 1865, age 21" transcribed on Oakview Cemetery survey p. 4 (p. 8 also transcribes Josiah Whittaker Powell [1832–91] as "son of Seymour Powell and Martha Ursula Cowling").',
       nextLookups: [
-        'Pull Lowndes County Probate Jan. 2, 1866 administration order, bond, petition, and heir list for Martha U. Powell (John W. Powell, admr.), original Lowndes Deed Book 1 p. 185 (verifying Martha W. vs. U.), plus the Mar. 1881 partition file (M. E. Russell guardian v. S. H., J. W. Powell et al.) for the Mrs. M. U. Powell residence in Lowndesboro.'
+        'Pull Lowndes County Probate Jan. 2, 1866 administration order, bond, petition, and heir list for Martha U. Powell (John W. Powell, admr.), original Lowndes Deed Book 1 p. 185 (verifying Martha W. vs. U.), Camden Co., GA deeds for Slaughter Cowling’s 443-ac White Oak Creek plat (Book E p. 152 / WW p. 256) vs. his Lowndes codicil, plus the Mar. 1881 partition file (M. E. Russell guardian v. S. H., J. W. Powell et al.) for the Mrs. M. U. Powell residence in Lowndesboro.'
       ],
       sources: [
         { label: 'Georgia Archives — Columbia County Marriage Book A, p. 80 (Oct. 1/4, 1814)', url: 'https://vault.georgiaarchives.org/digital/collection/countyfilm/id/41562/' },
+        { label: 'Augusta Herald — Seymour Powell & Martha U. Cowling Wedding Notice ("Only Daughter of Mr. S. Cowling, Late of Savannah", Oct. 6, 1814, p. 3, GALILEO)', url: 'https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82014178/1814-10-06/ed-1/seq-3/' },
+        { label: 'Augusta Chronicle — Variant Printing of Wedding Notice (Oct. 7, 1814, p. 3, GALILEO)', url: 'https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82014185/1814-10-07/ed-1/seq-3/' },
+        { label: 'Lead (GA Archives Cite-Only) — 1799 Chatham Co. Tax Digest pp. 1, 4 (Slaughter Cowling, Sea Islands Planter, RHS 2294)', url: 'https://vault.georgiaarchives.org/digital/collection/tax/id/1736' },
+        { label: 'Lead (GA Archives Cite-Only) — 1805 Camden Co. Loose Plat camd0432 (Slaughter Cowling, 443 ac White Oak Creek, Survey & Endorsement)', url: 'https://vault.georgiaarchives.org/digital/collection/looseplats/id/12670' },
+        { label: 'Lead — Columbian Museum & Savannah Advertiser (Jan. 3, 1800 p. 2 Postal List & Aug. 31, 1803 p. 2 Anson Ward Election Manager, GALILEO)', url: 'https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82014741/1803-08-31/ed-1/seq-2/' },
+        { label: 'Lead — Republican & Savannah Evening Ledger (May 4, 1809 p. 4 Sheriff Levy on Boy June; Apr. 2, 1811 p. 3 Cowling School Notice; Apr. 8, 1813 p. 2 Postal List, GALILEO)', url: 'https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82014388/1811-04-02/ed-1/seq-3/' },
         { label: 'Lead — Lowndes Deed Book 1 p. 185 Abstract: Jan. 1833 Hayneville Lot 8 (LCHS Apr. 1994, 27(2), pp. 25–26, ADAH 40098)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/40098' },
         { label: 'Lowndes County Historical Society 9(2) — Will Book B p. 63 Slaughter Cowling Abstract (Apr. 1976, p. 12, ADAH 38955)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/38955' },
         { label: 'Lead — Frank H. Hawthorne, Historic Lowndesboro Memoir (Jan. 2001, 34(1), pp. 4–8, ADAH 40463)', url: 'https://digital.archives.alabama.gov/digital/collection/hgpub/id/40463' },
@@ -5274,8 +5363,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Major Identity Conflict: 1880 Henniker History Assigns Sally Kast to Boston-Born 1750 Daniel',
-          text: 'Cogswell’s History of Henniker (1880, pp. 778–779) claims Sally Kast of Hopkinton married on May 6, 1792 (as second wife) a Daniel Whitman born in Boston June 8, 1750 (1st marriage June 15, 1773, died in Virginia), while a Daniel Whitman already heads a 5-person Henniker household in the 1790 NH census. Even though the 1830 Madison male 60–69 tally favors the 1765 Stow birth over 1750, do not combine the 1765 Stow son, 1792 Henniker groom, and 1834 Tennessee captain without original NH marriage/deed and TN probate proofs.',
+          title: 'Henniker Vital Cards (1792 Marriage & 1793–94 Births) & 1800 Warner Census Favor 1765 Birth Over 1750 Conflict',
+          text: 'Newly audited New Hampshire primary records bridge Henniker and Warner: (1) NH state marriage transcript certified Sept. 1, 1905 by Henniker clerk W. N. Whitney (confirmed in 1906 Annual Report p. 5) records Daniel Whitman of Henniker & "Sally Rast" [clerk’s misreading of Kast] of Hopkinton married by Jacob Rice of Henniker on "May 6, 17[9]2" (year digit overwritten; no parents, ceremony place, or party signatures); (2) matching Dec. 13, 1905 Henniker birth cards record children of Daniel & Sally Whitman — 1st child "Phillip [Rast] Whitman" (Feb. 1, 1793) and 2nd child "Betsey Whitman" (Apr. 12, 1794), distinct from a nearby Feb. 1, 1792 birth to a DIFFERENT couple, John & Sarah Whitman; and (3) the 1800 Warner, Hillsborough Co., NH census (p. 97, 7th row from bottom) enumerates Daniel Whitman in age bands favoring the younger 1765 Stow birth over Cogswell’s 1750 Boston merchant claim (compare also Cogswell pp. 130, 297, 307, 707–708 placing Daniel in Henniker 1791–94, Harriman p. 288 naming him Warner selectman Mar. 1801, and sister Susan Gordon’s 1844 pension declaration naming a "Daniel Whitman" among her 1783/84 Stow wedding guests without identifying which Daniel). Keep conflict open until original Henniker/Warner deeds and Bedford Co. probate confirm identity.',
           confidence: 'conflict'
         }
       ],
@@ -5287,6 +5376,15 @@
           type: 'vital',
           citation: 'Vital Records of Stow, Massachusetts, to the Year 1850 (NEHGS, 1911), pp. 98–100 (Internet Archive)',
           notes: 'Records "Daniel, s. Zachariah and Elizabeth, Mar. 7, 1765" alongside older generations Zacheriah (1722) and John Esq. (1688, Hull); no maternal maiden names stated.'
+        },
+        {
+          file: 'sources/daniel-whitman-1792-henniker-marriage-card.jpg',
+          thumb: 'sources/thumbs/daniel-whitman-1792-henniker-marriage-card.jpg',
+          title: 'Daniel Whitman (Henniker) & Sally [Kast/Rast] (Hopkinton) — May 6, 1792 NH Marriage Card (Cert. 1905)',
+          year: 1792,
+          type: 'vital',
+          citation: 'New Hampshire Marriage Records (Box 736, image 1834; certified Sept. 1, 1905 by Henniker Town Clerk W. N. Whitney; Ancestry)',
+          notes: 'Clerk-certified 1905 state transcript naming groom Daniel Whitman (Henniker), bride "Sally Rast" [misreading of Kast] (Hopkinton), officiant Jacob Rice (Henniker), and date May 6, 17[9]2 (overwritten year; no parents, ceremony place, or party signatures).'
         },
         {
           file: 'sources/daniel-whitman-1820-halifax-census.jpg',
@@ -5327,6 +5425,13 @@
       ],
       sources: [
         { label: 'Vital Records of Stow, MA — Whitman Births (pp. 98–100, Daniel Mar. 7, 1765, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=100' },
+        { label: 'NARA M804 W. 19,515 — Susan Gordon 1844 Declaration Naming Wedding Guests John, Daniel & Lydia Whitman (Image 8)', url: 'https://catalog.archives.gov/id/54695935?objectPage=8' },
+        { label: 'New Hampshire Marriage Transcript (Cert. Sept. 1, 1905) — Daniel Whitman & Sally [Rast/Kast], May 6, 17[9]2 (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61836/images/61836_01_0736-01834' },
+        { label: 'New Hampshire Birth Transcripts (Cert. Dec. 13, 1905) — Phillip (Feb. 1, 1793) & Betsey (Apr. 12, 1794), Children of Daniel & Sally (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61833/images/61833_01_0268-00528' },
+        { label: 'Namesake Exclusion — NH Birth Card Feb. 1, 1792 Child of John & Sarah Whitman of Henniker (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61833/images/61833_01_0268-00532' },
+        { label: '1800 U.S. Federal Census — Warner, Hillsborough Co., NH p. 97 (Daniel Whitman, Age Bands Favor 1765, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7590/images/4440855_00367' },
+        { label: 'Lead — Henniker Annual Report for 1905 (p. 5: Town Clerk W. N. Whitney) & Cogswell (1880, pp. 130, 297, 307, 707–708, Internet Archive)', url: 'https://archive.org/details/annualreporthenn00henn_43/page/n6/mode/1up' },
+        { label: 'Lead — Walter Harriman, History of Warner, NH (1879, p. 288 — Mar. 1801 Selectman Daniel Whitman, Internet Archive)', url: 'https://archive.org/details/historyofwarnern00harr/page/n307/mode/1up' },
         { label: '1820 U.S. Federal Census — Halifax County, VA p. 73 (Daniel Whitman & William P. Carr, Internet Archive)', url: 'https://archive.org/download/populationsc18200131unit/page/n87.jpg' },
         { label: '1830 U.S. Federal Census — Madison County, AL p. 81 Left (Daniel Whitman Free White Tallies, Internet Archive)', url: 'https://archive.org/download/populationsc18300004unit/page/n163.jpg' },
         { label: '1830 U.S. Federal Census — Madison County, AL p. 81 Right Continuation (Total 22 incl. Enslaved/Free Colored Columns, Internet Archive)', url: 'https://archive.org/download/populationsc18300004unit/page/n164.jpg' },
@@ -5376,8 +5481,13 @@
           confidence: 'strong-lead'
         },
         {
-          title: 'Henniker 1792 Marriage Conflict Preserved',
-          text: 'Secondary sources place her May 6, 1792 marriage in Henniker, NH to Daniel Whitman, but Cogswell’s 1880 Henniker history (pp. 778–779) identifies Sally Kast’s husband as a 1750 Boston-born Daniel Whitman rather than the 1765 Stow man; obtain original NH marriage and Madison/Lowndes estate records to confirm husband and son James Kast Whitman Sr.',
+          title: '1860 Madison County, AL Census ("Sallie Whitman, 88, Massachusetts") & Madison Collateral Controls',
+          text: 'The June 18, 1860 Madison County, Alabama census (District 1, Hayes Store PO, p. 48, family 325, line 23) enumerates "Sallie Whitman, 88, F, Massachusetts" living with Virginia-born farmer Ed Darnaby (58) and NC-born Ellin Darnaby (54) — an exact fit for Salem-born Sarah (Apr. 3, 1772, age 88 in June 1860) three years before her May 6, 1863 New Market death (though no maiden surname, husband, or relationship is stated; compare Edward & Elin Darnaby in 1850 family 421 p. 359B and Farnam p. 936 entry 14031). Adjacent 1840–60 Madison census controls confirm Sarah does NOT appear in either W. F. Whitman’s (1850 p. 342B / 1860 p. 43) or Allice Whitman’s (1850 p. 359A) household (correcting online queries about an 1850 Sarah age 78 there; 1840 p. 130 lists an unnamed female 60–69 in Wm. F.’s row alongside D. W. Whitman, who cannot be deceased Daniel d. 1834).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Henniker 1792 Marriage Card ("Sally Rast"), 1793–94 Births & 1800 Warner Census',
+          text: 'Certified 1905 New Hampshire town transcripts record Daniel Whitman of Henniker marrying "Sally Rast" [Kast] of Hopkinton on May 6, 17[9]2 (overwritten year; officiant Jacob Rice; scan on Daniel Whitman’s profile) and children Phillip [Rast] (Feb. 1, 1793) and Betsey (Apr. 12, 1794; separate from a Feb. 1, 1792 child of John & Sarah Whitman), followed by Daniel Whitman’s 1800 Warner, NH household (p. 97) whose age bands favor the 1765 Stow birth over Cogswell’s 1880 Boston-1750 claim. Obtain original NH town books and Madison/Lowndes estate records to confirm husband and son James Kast Whitman Sr.',
           confidence: 'conflict'
         }
       ],
@@ -5418,6 +5528,15 @@
           notes: 'Carved stone reads: "Sarah K. Whitman / Born in Salem Mass April 3, 1772 and died at New market Ala. May 6, 1863." Matches Salem birth entry verbatim; names no husband, parents, or children.'
         },
         {
+          file: 'sources/sarah-kast-1860-madison-census-p48.jpg',
+          thumb: 'sources/thumbs/sarah-kast-1860-madison-census-p48.jpg',
+          title: 'Sallie Whitman (Age 88, Born Massachusetts, Darnaby Household) — June 18, 1860 Census (Madison Co., AL, p. 48)',
+          year: 1860,
+          type: 'census',
+          citation: '1860 U.S. Federal Census, District No. 1, Madison County, Alabama (Hayes Store PO), M653 roll 15, p. 48, dwelling/family 325, lines 19–23 (June 18, 1860; Internet Archive)',
+          notes: 'Line 23 enumerates "Sallie Whitman, 88, F, Massachusetts" in the household of Ed (58, Va) & Ellin (54, NC) Darnaby — matching Salem-born Sarah (Apr. 3, 1772) three years before her May 6, 1863 New Market death (no maiden name, relationship, or husband stated).'
+        },
+        {
           file: 'sources/daniel-whitman-1886-carr-letter-p924.jpg',
           thumb: 'sources/thumbs/daniel-whitman-1886-carr-letter-p924.jpg',
           title: 'Grandson Harrison T. Carr’s Apr. 26, 1886 Letter Recalling "Sallie Kast" — Farnam (1889, p. 924)',
@@ -5429,17 +5548,24 @@
       ],
       sources: [
         { label: 'Vital Records of Salem, MA, Vol. I — Kast Births (pp. 479–480, Apr. 3, 1772, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofsa01sale/vitalrecordsofsa01sale.pdf#page=483' },
+        { label: 'New Hampshire Marriage Transcript (Cert. Sept. 1, 1905) — Daniel Whitman & Sally [Rast/Kast], May 6, 17[9]2 (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61836/images/61836_01_0736-01834' },
+        { label: 'New Hampshire Birth Transcripts (Cert. Dec. 13, 1905) — Phillip (1793) & Betsey (1794), Children of Daniel & Sally (Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/61833/images/61833_01_0268-00528' },
+        { label: '1800 U.S. Federal Census — Warner, Hillsborough Co., NH p. 97 (Daniel Whitman, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7590/images/4440855_00367' },
         { label: '1820 U.S. Federal Census — Halifax County, VA p. 73 (Daniel Whitman & William P. Carr, Internet Archive)', url: 'https://archive.org/download/populationsc18200131unit/page/n87.jpg' },
         { label: '1830 U.S. Federal Census — Madison County, AL p. 81 Left (Daniel Whitman Household, Internet Archive)', url: 'https://archive.org/download/populationsc18300004unit/page/n163.jpg' },
         { label: '1830 U.S. Federal Census — Madison County, AL p. 81 Right Continuation (Total 22, Internet Archive)', url: 'https://archive.org/download/populationsc18300004unit/page/n164.jpg' },
-        { label: 'Whitman Cemetery, New Market, Madison Co., AL — Sarah K. Whitman Gravestone (Image 9643)', url: 'https://jparkes.github.io/smtc-website/AlabamaCemeteriesWeb/MadisonCounty/WhitmanCem/WhitmanCemListing.html' },
-        { label: 'Lead — William Fenno Whitman Gravestone, New Market, AL (IMG 9653, 1809–1888)', url: 'https://smtc-website.s3.us-east-2.amazonaws.com/AlabamaCemeteriesImages/MadisonCounty/WhitmanCem/IMG_9653.JPG' },
+        { label: 'Lead — 1840 Madison County, AL Census p. 130 (Wm. F. & D. W. Whitman Households, Internet Archive)', url: 'https://archive.org/download/populationsc18400013unit/page/n266.jpg' },
+        { label: 'Lead — 1850 Madison County, AL Census Dist. 34 pp. 342A–B, 359A–B (Laxson, W. F. & Allice Whitman Negative Controls; Darnaby Family 421, Internet Archive)', url: 'https://archive.org/download/7thcensusark0025unit/page/n139.jpg' },
+        { label: 'Lead — 1860 Madison County, AL Census Dist. 1 pp. 23, 24, 43 (Robt., Henry, Jas. & W. F. Whitman Collateral Controls, Internet Archive)', url: 'https://archive.org/download/populationschedu015unit/page/n259.jpg' },
+        { label: '1860 U.S. Federal Census — Madison County, AL Dist. 1 p. 48 (Sallie Whitman, 88, Massachusetts, Darnaby Family 325, Internet Archive)', url: 'https://archive.org/download/populationschedu015unit/page/n284.jpg' },
+        { label: 'Whitman Cemetery, New Market, Madison Co., AL — Sarah K. Whitman Gravestone (Images 9643 & Wider View 9644)', url: 'https://jparkes.github.io/smtc-website/AlabamaCemeteriesWeb/MadisonCounty/WhitmanCem/WhitmanCemListing.html' },
+        { label: 'Lead — Whitman Cemetery Collateral Stones: Rebecca Alice Pettey (9641), Unity Whitman (9645), Ann B. Whitman (9647) & William Fenno Whitman (9653)', url: 'https://smtc-website.s3.us-east-2.amazonaws.com/AlabamaCemeteriesImages/MadisonCounty/WhitmanCem/IMG_9653.JPG' },
         { label: 'Lead — Whitman-Cobb House NRHP 82002057 Section 8 (William F. Whitman 1849 Purchase, NPS)', url: 'https://npgallery.nps.gov/NRHP/GetAsset/NRHP/82002057_text#page=3' },
         { label: 'Harrison Thomas Carr to Charles H. Farnam (Apr. 26–27, 1886, Farnam pp. 923–929, Internet Archive)', url: 'https://archive.org/details/historyofdescenda00farn/page/n941/mode/1up' },
         { label: 'Lead — Farnam Collateral Whitman Entries (1889, pp. 930–937, Internet Archive)', url: 'https://archive.org/details/historyofdescenda00farn/page/n947/mode/1up' },
         { label: 'Conflict Lead — L. W. Cogswell, History of Henniker, NH (1880, pp. 778–779, Internet Archive)', url: 'https://archive.org/download/historyoftownofh00cogs/historyoftownofh00cogs.pdf#page=829' }
       ],
-      chartNotes: 'Exact April 3, 1772 Salem birth and May 6, 1863 New Market, AL death are visually verified, and the 1820 Halifax, 1830 Madison, and 1886 Carr recollections bridge New England to northern Alabama (note Farnam p. 923 prints mother’s maiden name as "McCard" vs. Salem/Hopkinton "McHard", and NRHP 82002057 Whitman-Cobb House does not establish residence by Sarah or Daniel). Keep parent link to James Kast Whitman Sr. as candidate-parent pending probate/deed linking Sarah K. Whitman of Madison Co. to James K. Whitman of Lowndesboro.',
+      chartNotes: 'Exact April 3, 1772 Salem birth, 1860 Madison Co., AL census ("Sallie Whitman, 88, Massachusetts" in Ed & Ellin Darnaby’s family 325), and May 6, 1863 New Market, AL death (IMG 9643; wider view IMG 9644 is the same stone, not independent evidence) are visually verified, while 1792–94 Henniker NH cards, 1800 Warner, 1820 Halifax, 1830 Madison, and 1886 Carr recollections bridge New England to northern Alabama. Collateral Madison controls (0 copied): 1850 Dist. 34 (AL vol. 7 mislabeled ark0025 on IA) pp. 342B (W. F. Whitman) and 359A (Allice Whitman) contain NO Sarah age 78; 1860 p. 23 Jas. P. Whitman (20, clerk) is distinct from James Kast Whitman and 1860 p. 43 W. F. Whitman (57 vs. 41 in 1850) has an internal age conflict; collateral Whitman Cemetery markers 9641 (Rebecca Alice Pettey 1835–95), 9645 (Unity Whitman 1830–58), and 9647 (broken Ann B. Whitman b. May 11, 1811 — unproved link to Nancy Whitman mortality entry) state no maiden surnames or parentage (note Farnam p. 923 prints mother’s maiden name as "McCard" vs. Salem/Hopkinton "McHard", and NRHP 82002057 Whitman-Cobb House does not establish residence by Sarah or Daniel). Keep parent link to James Kast Whitman Sr. as candidate-parent pending probate/deed linking Sarah K. Whitman of Madison Co. to James K. Whitman of Lowndesboro.',
     },
 
     {
@@ -5462,8 +5588,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Mar. 28, 1849 Rutland Probate Orders Link Intestate Estate to Heirs Charles B. & Gilbert Rustin',
-          text: 'Two consecutive District of Rutland Probate Court orders (Rutland Weekly Herald, Mar. 28, 1849, p. 3; Apr. 11 repeat counted once; Register Henry Hall) publish Mar. 20 applications (set for Apr. 16 hearings) by Sally L. Rustin (guardian of Charles B. Rustin) and Lincoln Andrus (guardian of Gilbert Rustin) to sell each ward’s undivided fifth (plus dower reversion) of James Rustin’s Wallingford village house and lot—expressly identifying James as deceased intestate and both Charles B. and Gilbert as heirs (though not using the word "sons" or confirming a completed sale).',
+          title: 'Rutland Probate Vol. 22 (1848–49): Hatter’s Shop Inventory, Account Book & Five Named Living Children',
+          text: 'Nine newly audited District of Rutland Probate Vol. 22 proceedings (film 28790 / 007714886) open his entire Wallingford estate: July 5, 1848 appointment of administrator Harvey Button ($2,500 bond, p. 379); July 7/8 appraisal (pp. 370–372) listing the 16-acre Hulett lot & north house lot with "hatters shop barns &c as sold by bargain to A. & W. Adams by deceased" ($1,100; July 29 license pp. 383–384 to convey under lifetime contract with Abraham & Warren Adams of Ludlow) plus village house & lot ($625), 29 gray & 20 black wool hats ($25), 41 fur & silk hats ($51.25), hatters’ tools & blocks ($5), a hatters’ copper kettle ($5), and a trunk of hat trimmings ($10); Jan. 1849 claims return (pp. 543–544); Jan. 11 family support for widow Sally L. ($76.50, p. 546); Jan. 15 custody of 15-year-old son Gilbert (guardian Lincoln Andrus, mother Sally L. Rustin to care for custody/education until 21 while unmarried, p. 552); Feb. 6 personal assignment to Sally ($912.62 incl. three $200 Adams notes & $100 cash, p. 572) and guardianship naming Charles B. Rustin minor child of Sally L. & James Rustin (p. 597); Feb. 7 administrator’s account (pp. 607–609); and Feb. 9, 1849 Advancement & Assignment to Heirs (pp. 609–610), where Harvey Button produced James’s original account book proving a $200 lifetime charge to daughter Pamelia (wife of Howard Harris) and the court distributed the residue ($175.28 goods, $200 note, $1,078.65 cash, and village house/lot subject to widow’s dower) in equal fifths among all five living children: Pamelia Harris, James Rustin, William Rustin, Gilbert Rustin, and Charles B. Rustin.',
           confidence: 'verified'
         },
         {
@@ -5481,10 +5607,29 @@
           type: 'newspaper',
           citation: 'Rutland Weekly Herald (VT), Wednesday, July 12, 1848, p. 3 (Newspapers.com)',
           notes: 'Rutland District Probate Court notice (July 8, 1848) for James Rustin, late of Wallingford, deceased intestate, describing his 16-acre Hulett Lot and house lot with hatter’s shop, barns, and other buildings.'
+        },
+        {
+          file: 'sources/james-rustin-1849-rutland-heirs-p610.jpg',
+          thumb: 'sources/thumbs/james-rustin-1849-rutland-heirs-p610.jpg',
+          title: 'James Rustin Estate: Account-Book Advancement & Assignment to Five Living Children — Feb. 9, 1849 (Rutland Probate Vol. 22, p. 610)',
+          year: 1849,
+          type: 'probate',
+          citation: 'District of Rutland, Vermont, Probate Records Vol. 22, p. 610 (cont. from p. 609; film 28790 / 007714886, fr. 694–695; Feb. 9, 1849; Ancestry)',
+          notes: 'Court records production of James Rustin’s original account book ($200 advancement to daughter Pamelia, wife of Howard Harris) and decrees equal fifth shares to all five living children: Pamelia Harris, James Rustin, William Rustin, Gilbert Rustin, and Charles B. Rustin (widow named by role only; no image of account book).'
         }
       ],
       sources: [
+        { label: 'District of Rutland, VT Probate Vol. 22 pp. 370, 383–384 — Lifetime Adams Contract & Conveyance License (July 1848, fr. 575, 582–583 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9084/images/007714886_00575' },
+        { label: 'District of Rutland, VT Probate Vol. 22 pp. 370–372, 379 — Administration & Wallingford Hatter’s Shop Inventory (July 5–8, 1848, fr. 580, 575–576 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9084/images/007714886_00580' },
         { label: 'Rutland Weekly Herald — Estate of James Rustin Probate Notice (July 12, 1848, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/533693313/' },
+        { label: 'District of Rutland, VT Probate Vol. 22 pp. 543–544 — Commissioners’ Claims Return & Settlement Notice (Jan. 1849, fr. 660–661 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9084/images/007714886_00660' },
+        { label: 'District of Rutland, VT Probate Vol. 22 p. 546 — Widow Sally L. Rustin Family Support Order ($76.50, Jan. 11, 1849, fr. 662 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9084/images/007714886_00662' },
+        { label: 'District of Rutland, VT Probate Vol. 22 p. 552 — Gilbert Rustin (Age 15) Guardianship & Custody Order (Jan. 15, 1849, fr. 665 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9084/images/007714886_00665' },
+        { label: 'District of Rutland, VT Probate Vol. 22 p. 572 — Widow Sally L. Rustin Personal Assignment ($912.62, Feb. 6, 1849, fr. 675 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9084/images/007714886_00675' },
+        { label: 'District of Rutland, VT Probate Vol. 22 p. 597 — Sally L. Rustin Guardian of Minor Child Charles B. Rustin (Feb. 6, 1849, fr. 687 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9084/images/007714886_00687' },
+        { label: 'District of Rutland, VT Probate Vol. 22 pp. 607–609 — Administrator Harvey Button’s Account & Payment Order (Feb. 7, 1849, fr. 692–694 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9084/images/007714886_00692' },
+        { label: 'District of Rutland, VT Probate Vol. 22 pp. 609–610 — Account Book Advancement & Assignment to Five Heirs (Feb. 9, 1849, fr. 694–695 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9084/images/007714886_00694' },
+        { label: 'Index — District of Rutland, VT Probate Vol. 22 R-Leaf Estate Index (fr. 702 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9084/images/007714886_00702' },
         { label: 'Rutland Weekly Herald — Probate Guardian Sale Orders for Heirs Charles B. & Gilbert Rustin (Mar. 28, 1849, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/519096245/' },
         { label: 'Vermont Session Laws (Oct. 27, 1820, Ch. 118 — Wallingford Aqueduct Society Incorporator)', url: 'https://www.waterworkshistory.us/VT/Wallingford/1820VTchap118.pdf' },
         { label: '1840 U.S. Federal Census — Wallingford, Rutland Co., VT (James Rustin, Internet Archive)', url: 'https://archive.org/download/populationsch1840545unit/populationsch1840545unit.pdf#page=321' },
@@ -5493,10 +5638,10 @@
         { label: 'Omaha Daily Bee — "Honorable Old Age" (Sarah L. Rustin, Mar. 11, 1890, p. 8 via Library of Congress)', url: 'https://www.loc.gov/resource/sn99021999/1890-03-11/ed-1/?sp=8' }
       ],
       nextLookups: [
-        'Inspect Rutland District Probate special sessions of Mar. 20 & Apr. 16, 1849 (original guardian applications by Sally L. Rustin & Lincoln Andrus, decrees, and guardian’s deeds) plus full 1848–49 heir distribution naming the five fifth-shares.',
+        'Locate the original lifetime contract with Abraham & Warren Adams of Ludlow (seeking James Rustin’s signature), the recorded Wallingford conveyance deed, James’s original account book/ledger (cited Feb. 9, 1849), and Mar. 20 / Apr. 16, 1849 guardian sale deeds.',
         'Check Wallingford school district minutes (1814–19) to settle the 1815 vs. 1818 Ives–Rustin schoolhouse date conflict, plus Wallingford land deeds (house, hat shop & garden before/after 1848, transfer to Sherman Pratt) and the Oct. 16, 1826 Howard Harris – Pamela Rustin marriage.'
       ],
-      chartNotes: '1820 Vermont act, 1840 Wallingford census, July 12, 1848 probate notice, and Mar. 28, 1849 guardian orders anchor James Rustin in Wallingford and directly prove Charles B. & Gilbert Rustin were fifth-share heirs of his intestate village house and lot (though the 1849 printed notices say "heir" without "son" — keep candidate-parent pending the full Rutland probate distribution). Two retrospective town-history leads (NOT copied) add site detail and a date conflict: Smith & Rann (1886, pp. 840–841, crediting informants Mr. & Mrs. Howard Harris) identify James as father of Pamela Rustin (m. Howard Harris Oct. 16, 1826), place his hat shop just north of his home at the later Main & Depot junction (later Sherman Pratt), and imply the Lent Ives & James Rustin schoolhouse was operating by 1815—conflicting with Walter Thorpe’s 1911 History of Wallingford (pp. 106, 154), which places the shop near the Gilbert Hart Library site and dates the Ives–Rustin school building to 1818.',
+      chartNotes: 'District of Rutland Probate Vol. 22 (1848–49) directly proves parentage of Charles B. Rustin (Feb. 6, 1849 p. 597 guardianship explicitly calling him minor child of Sally L. & James Rustin late of Wallingford) and names all five living children in the Feb. 9, 1849 Assignment to Heirs (p. 610: Pamelia Harris, James, William, Gilbert & Charles B. Rustin), alongside the July 7, 1848 Wallingford hatter’s shop inventory (pp. 370–372), Adams contract license (pp. 370, 383–384), and widow Sally’s support/assignment orders (pp. 546, 552, 572; Vol. 22 index fr. 702). No original signature of James survives in the clerk’s register copies. Two retrospective town-history leads (NOT copied) add site detail and a date conflict: Smith & Rann (1886, pp. 840–841, crediting informants Mr. & Mrs. Howard Harris) identify James as father of Pamela Rustin (m. Howard Harris Oct. 16, 1826), place his hat shop just north of his home at the later Main & Depot junction (later Sherman Pratt), and imply the Lent Ives & James Rustin schoolhouse was operating by 1815—conflicting with Walter Thorpe’s 1911 History of Wallingford (pp. 106, 154), which places the shop near the Gilbert Hart Library site and dates the Ives–Rustin school building to 1818.',
     },
 
     {
@@ -5521,8 +5666,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Mar. 28, 1849 Rutland Probate Guardian Order ("Sally L. Rustin, Guardian of Charles B. Rustin")',
-          text: 'A Mar. 28, 1849 Rutland Weekly Herald probate order (p. 3, certified by Register Henry Hall; Apr. 11 repeat counted once) records the Mar. 20 application of "Sally L. Rustin, guardian of Charles B. Rustin" (heard Apr. 16 alongside Lincoln Andrus as guardian of Gilbert Rustin) to sell Charles’s undivided fifth and dower reversion in intestate James Rustin’s Wallingford village house and lot, putting proceeds at interest. The order provides contemporary Vermont evidence linking Sally, Charles B., and James’s estate without stating Sally’s maiden surname, calling her Charles’s mother, or carrying her signature.',
+          title: 'Jan.–Feb. 1849 Rutland Probate Vol. 22 Proves Maternity of Charles B. & Gilbert Rustin + Widow’s Allowances',
+          text: 'Four newly audited District of Rutland Probate Vol. 22 entries (film 28790 / 007714886) document Sally L. Rustin directly after James Rustin’s death: (1) Jan. 11, 1849 (p. 546, fr. 662) grants her application for family support ($76.50 in seven lines of provisions/goods); (2) Jan. 15, 1849 (p. 552, fr. 665) appoints Lincoln Andrus guardian of 15-year-old son Gilbert Rustin while awarding "his mother Sally L. Rustin, widow of James" his custody and care of education until age 21 while she remains unmarried; (3) Feb. 6, 1849 (p. 572, fr. 675) grants her personal-estate assignment totaling $912.62 (three $200 Adams notes, $100 cash, and household articles, distinct from support and real-property dower); and (4) Feb. 6, 1849 (p. 597, fr. 687) appoints "Sally L. Rustin" guardian ($500 bond, Cephas Dale surety) of "Charles B. Rustin a minor child of said Sally L. & of James Rustin late of Wallingford deceased intestate" — directly proving her maternity of Charles B. and Gilbert Rustin without supplying her maiden surname or original signature (followed by the Mar. 28, 1849 Rutland Weekly Herald sale orders).',
           confidence: 'verified'
         },
         {
@@ -5532,6 +5677,15 @@
         }
       ],
       documents: [
+        {
+          file: 'sources/sarah-louise-dickerman-1849-charles-guardianship.jpg',
+          thumb: 'sources/thumbs/sarah-louise-dickerman-1849-charles-guardianship.jpg',
+          title: 'Sally L. Rustin Appointed Guardian of Minor Child Charles B. Rustin — Feb. 6, 1849 (Rutland Probate Vol. 22, p. 597)',
+          year: 1849,
+          type: 'probate',
+          citation: 'District of Rutland, Vermont, Probate Records Vol. 22, p. 597 (film 28790 / 007714886, fr. 687; Feb. 6, 1849; Ancestry)',
+          notes: 'Direct parentage proof: court appoints Sally L. Rustin guardian ($500 bond, Cephas Dale surety) of "Charles B. Rustin a minor child of said Sally L. & of James Rustin late of Wallingford deceased intestate" (clerk’s copy; no maiden name, exact age, or autograph).'
+        },
         {
           file: 'sources/sarah-louise-dickerman-1860-sioux-city-census.jpg',
           thumb: 'sources/thumbs/sarah-louise-dickerman-1860-sioux-city-census.jpg',
@@ -5552,6 +5706,10 @@
         }
       ],
       sources: [
+        { label: 'District of Rutland, VT Probate Vol. 22 p. 546 — Sally L. Rustin Family Support Order ($76.50, Jan. 11, 1849, fr. 662 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9084/images/007714886_00662' },
+        { label: 'District of Rutland, VT Probate Vol. 22 p. 552 — Custody & Education of Son Gilbert Rustin (Age 15, Jan. 15, 1849, fr. 665 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9084/images/007714886_00665' },
+        { label: 'District of Rutland, VT Probate Vol. 22 p. 572 — Widow Sally L. Rustin Personal Assignment ($912.62, Feb. 6, 1849, fr. 675 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9084/images/007714886_00675' },
+        { label: 'District of Rutland, VT Probate Vol. 22 p. 597 — Sally L. Rustin Guardian of Minor Child Charles B. Rustin (Feb. 6, 1849, fr. 687 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9084/images/007714886_00687' },
         { label: 'Rutland Weekly Herald — Sally L. Rustin Guardian Application for Charles B. Rustin (Mar. 28, 1849, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/519096245/' },
         { label: '1860 U.S. Federal Census — Sioux City, IA p. 8 (Gilbert & Sarah Rustin, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7667/images/4230555_00450' },
         { label: 'Omaha Daily World-Herald — Mrs. Sarah L. Rustin Death Notice (Mar. 10, 1890, p. 1 via Newspapers.com)', url: 'https://www.newspapers.com/image/857828444/' },
@@ -5559,9 +5717,9 @@
         { label: '1850 U.S. Federal Census — Mount Holly, VT (Son Charles with Orlando B. Dickerman, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8054/images/4206190_00731' }
       ],
       nextLookups: [
-        'Inspect the original Mar. 20 & Apr. 16, 1849 Rutland District Probate guardianship petitions and deeds for Sally L. Rustin’s autograph, and verify parentage to Simeon Dickerman via Vermont vital/probate records.'
+        'Inspect the original loose Jan.–Apr. 1849 Rutland Probate petitions, guardian bond, and deeds for Sally L. Rustin’s autograph, and verify parentage to Simeon Dickerman via Vermont vital/probate records.'
       ],
-      chartNotes: 'Mar. 28, 1849 Rutland probate notice ("Sally L. Rustin, guardian of Charles B. Rustin"), 1860 Sioux City census (flagging age 52 vs. 58 conflict), 1880 Omaha census, and four March 1890 Omaha press reports establish her guardianship, Omaha death, and motherhood of Capt. C. B. & Gilbert Rustin; verify parentage to Simeon Dickerman via Vermont vital/probate records.',
+      chartNotes: 'District of Rutland Probate Vol. 22 (Jan. 11 p. 546 support $76.50, Jan. 15 p. 552 custody of son Gilbert aged 15, Feb. 6 p. 572 assignment $912.62, and Feb. 6 p. 597 guardianship directly calling Charles B. Rustin a minor child of Sally L. & James Rustin late of Wallingford) directly proves her widowhood of James Rustin and maternity of Charles B. & Gilbert Rustin alongside the 1860 Sioux City census (flagging age 52 vs. 58 conflict), 1880 Omaha census, and four March 1890 Omaha press reports; verify maiden surname & parentage to Simeon Dickerman via Vermont vital/probate records.',
     },
 
     {
@@ -5720,6 +5878,14 @@
         { label: 'The Journal (Palmer, MA) — Jan. 5, 1856 Report of Boston Election Sermon (Internet Archive)', url: 'https://archive.org/download/janfeb1856images/JanFeb1856.pdf#page=2' },
         { label: 'The Springfield Daily Republican — Signed Letter "R. H. Seeley: The American Chapel in Paris" (Jan. 19, 1858, p. 2; cf. Jan. 23 editorial p. 4, Newspapers.com)', url: 'https://www.newspapers.com/image/1062378209/' },
         { label: 'The Evangelist — Paris Letter by H. M. F. on Rev. Seeley & American Chapel (Aug. 12, 1858, p. 1, Internet Archive)', url: 'https://archive.org/download/sim_evangelist-and-religious-review_1858-08-12_29_32/sim_evangelist-and-religious-review_1858-08-12_29_32.pdf#page=1' },
+        { label: 'American & Foreign Christian Union (Apr. 1858, pp. 101–102 — Reprinted Springfield Republican Paris Assessment, Internet Archive)', url: 'https://archive.org/download/americanforeignc94amer/americanforeignc94amer.pdf#page=10' },
+        { label: 'American & Foreign Christian Union Ninth Annual Report (June 1858, p. 215 — Feb. Sailing & Board Ownership, Internet Archive)', url: 'https://archive.org/download/americanforeignc96amer/americanforeignc96amer.pdf#page=59' },
+        { label: 'American & Foreign Christian Union Vol. 9 No. 8 (Aug. 1858, pp. 286–287 — Paris Chapel Fundraising Appeal, Internet Archive)', url: 'https://archive.org/download/christian-world_1858-08_9_8/christian-world_1858-08_9_8.pdf#page=31' },
+        { label: 'American & Foreign Christian Union (May 1859, p. 143 — Edward Verrue Proposed Poitou Inspection Request, Internet Archive)', url: 'https://archive.org/download/americanforeignc105amer/americanforeignc105amer.pdf#page=19' },
+        { label: 'American & Foreign Christian Union Tenth Annual Report (June 1859, pp. 211–212 — Rue de Berri Services & Dedication Context, Internet Archive)', url: 'https://archive.org/download/americanforeignc106amer/americanforeignc106amer.pdf#page=56' },
+        { label: 'Lead — American Art-Union Transactions (1847 p. 116 "Seely, R. H., Hartford") & Bulletin No. 16 (Dec. 1848 p. 27 #9761 "Rev. R. H. Seeley", Internet Archive)', url: 'https://archive.org/download/bulletinofameric00amer_1/bulletinofameric00amer_1.pdf#page=27' },
+        { label: 'Initial Conflict (Exclusion) — 45th ABCFM Annual Report (1854, p. 6 — Prints "Rev. R. K. Seeley" Springfield, Do Not Assign Attendance, Internet Archive)', url: 'https://archive.org/download/annualreportofam00amer_25/annualreportofam00amer_25.pdf#page=8' },
+        { label: 'Lead — Noah Porter, Farmington Historical Discourse (1873, pp. 70–72 — Oct. 16, 1872 Rev. Leverett Griggs Remarks, Internet Archive)', url: 'https://archive.org/download/historicaldiscou00porta/historicaldiscou00porta.pdf#page=76' },
         { label: 'BnF Catalogue FRBNF31344774 — Christian Unity (Paris: N. Chaix, 1858, 24 pp.; Tolbiac D2-11232 & Arsenal BR-27718)', url: 'https://catalogue.bnf.fr/ark:/12148/cb313447749' },
         { label: 'Drew University Methodist Library Pamphlets Finding Aid (p. 951 — R. H. Seeley, Christian Unity, Paris 1858)', url: 'https://drew.edu/wp-content/uploads/2024/02/Methodist_FindingAids_MethodistLibraryPamphlets_20240207.pdf#page=951' },
         { label: 'Regeneration; Being Five Discourses — R. H. Seeley London Abridgment (RTS ca. 1860, pp. 135–158, Internet Archive)', url: 'https://archive.org/download/MN41640ucmf_4/MN41640ucmf_4.pdf#page=138' },
@@ -5736,7 +5902,7 @@
         { label: 'Haverhill Public Library — MSS 55 North Congregational Church Finding Aid (p. 6: 1862 Autograph, 1874 Letter & Manuscript Sermons)', url: 'https://haverhillpl.org/wp-content/uploads/2024/08/North_Congregational_Church_Records_FA_rvsd2024.2.pdf#page=6' },
         { label: 'The Boston Globe — Daughter Mrs. George C. How Obituary (Jan. 1, 1913, p. 4 via Newspapers.com)', url: 'https://www.newspapers.com/image/430621758/' }
       ],
-      chartNotes: 'Four corrections/clarifications from primary scans: (1) mother was Nancy R. (Raymond), NOT Mary; (2) educated at NYU (1839, D.D. 1864) and Union Theological Seminary (1842), NOT Yale; (3) preached the Massachusetts Election Sermon Jan. 2, 1856 (printed British Library pamphlet + Jan. 3–5 press — count as one delivery), NOT 1857; (4) returned from Paris in Nov. 1859 (not 1860) and was installed at North Church Haverhill Aug. 8, 1860. Note London RTS Regeneration (ca. 1860) is an abridgment of his Nov. 1851 Hosea sermon (count ONCE as a composition), and distinguish three separate 1858 Paris voices: Seeley’s signed Jan. 18 letter, the Republican’s Jan. 23 editorial, and H. M. F.’s Aug. 12 Evangelist tribute. Archival locators: Haverhill Public Library MSS 55 (p. 6: 1862 autograph, 1874 letter, manuscript sermons — "Holt" vs. "Hoyt" typo); BnF FRBNF31344774 & Drew p. 951 for the 1858 Christian Unity pamphlet.',
+      chartNotes: 'Four corrections/clarifications from primary scans: (1) mother was Nancy R. (Raymond), NOT Mary; (2) educated at NYU (1839, D.D. 1864) and Union Theological Seminary (1842), NOT Yale; (3) preached the Massachusetts Election Sermon Jan. 2, 1856 (printed British Library pamphlet + Jan. 3–5 press — count as one delivery), NOT 1857; (4) returned from Paris in Nov. 1859 (not 1860) and was installed at North Church Haverhill Aug. 8, 1860. Five 1858–59 American and Foreign Christian Union issues (Apr. 1858 pp. 101–102 reprinting Springfield Republican; June 1858 Ninth Report p. 215 Feb. sailing & Board ownership; Aug. 1858 pp. 286–287 fundraising appeal; May 1859 p. 143 Edward Verrue’s Poitou inspection request — request only, no visit proved; June 1859 Tenth Report pp. 211–212 Rue de Berri services) trace his Paris chaplaincy alongside H. M. F.’s Aug. 12 Evangelist tribute. Lead caveats & exclusions (0 copied): 1847 (p. 116) & Dec. 1848 (#9761, p. 27) American Art-Union Hartford lists use initials without proving residence or artwork award; 1854 ABCFM 45th Annual Report (p. 6) prints "Rev. R. K. Seeley" (Springfield) — do NOT assign attendance to Raymond H. Seeley; Oct. 16, 1872 Farmington anniversary remarks by Rev. Leverett Griggs (Noah Porter 1873 pp. 70–72) are retrospective. Note London RTS Regeneration (ca. 1860) is an abridgment of his Nov. 1851 Hosea sermon (count ONCE as a composition). Archival locators: Haverhill Public Library MSS 55 (p. 6: 1862 autograph, 1874 letter, manuscript sermons — "Holt" vs. "Hoyt" typo); BnF FRBNF31344774 & Drew p. 951 for the 1858 Christian Unity pamphlet.',
       nextLookups: [
         'Obtain scans of the 24-page May 2, 1858 Paris dedication pamphlet Christian Unity (Paris: N. Chaix, 1858) via BnF (Tolbiac D2-11232 / Arsenal BR-27718) or Drew University Methodist Library (p. 951).',
         'Haverhill Public Library Special Collections, MSS 55 (North Congregational Church Records): inspect container 2 f. 5 (1862 autograph & 1874 letter) and containers 2/6 & 10 (manuscript sermons of Rev. R. H. Seeley).',
@@ -5842,12 +6008,14 @@
         { label: 'Massachusetts Marriage Register — George C. How & Frances H. Seeley (#122, Oct. 14, 1868 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2511/images/41262_B139170-00189' },
         { label: 'Massachusetts Certificate of Death — Frances Seeley How (#3, Jan. 1, 1913 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/2101/images/41262_b132251-00362' },
         { label: 'Bristol Congregational Church History (1852, pp. 15–16, 68–70 — Oct. 9, 1843 Marriage, Internet Archive)', url: 'https://archive.org/download/historicalsketch00firs_2/historicalsketch00firs_2.pdf#page=37' },
+        { label: 'Lead (Ambiguity Control) — American Tract Society 25th Report (May 8, 1850, p. 183 — Separate "Mrs. Catharine" & "Mrs. Catharine L. Cowles", Internet Archive)', url: 'https://archive.org/details/annualreportofam00amer_36/page/n182/mode/1up' },
+        { label: 'Lead — Noah Porter, Farmington Historical Discourse (1873, pp. 70–72 — Oct. 16, 1872 Rev. Leverett Griggs on Catharine L. Seeley, Internet Archive)', url: 'https://archive.org/download/historicaldiscou00porta/historicaldiscou00porta.pdf#page=76' },
         { label: 'Essex North Association Sketch (1865, pp. 215–216 — Oct. 7, 1843 Marriage & Mother Catharine Deming)', url: 'https://archive.org/download/contributionstoe00esse/contributionstoe00esse.pdf#page=231' }
       ],
       nextLookups: [
         'Check Farmington church letters of dismission, Bristol Congregational admission (Aug. 1847), and transfer to Springfield, plus Farmington birth/probate records confirming maternity of Catherine Deming.'
       ],
-      chartNotes: 'Both timothy-cowles -> catharine-lucina-cowles (1854 death register) and catharine-lucina-cowles -> frances-hooker-seeley (1868 marriage register) are verified parents (note neither the 1836/38 ATS rolls nor the May 24, 1854 Boston Evening Transcript notice independently proves parentage or Frances’s maternity); keep catherine-deming -> catharine-lucina-cowles as candidate-parent pending Farmington birth/probate record. Note Oct. 7 vs. Oct. 9, 1843 marriage date conflict and caveated Dec. 1849 Art-Union lead ("Mrs. R. H. Seeley", #7509, Springfield, initials only).',
+      chartNotes: 'Both timothy-cowles -> catharine-lucina-cowles (1854 death register) and catharine-lucina-cowles -> frances-hooker-seeley (1868 marriage register) are verified parents (note neither the 1836/38 ATS rolls nor the May 24, 1854 Boston Evening Transcript notice independently proves parentage or Frances’s maternity); keep catherine-deming -> catharine-lucina-cowles as candidate-parent pending Farmington birth/probate record. Additional leads/controls (0 copied): (1) ATS 25th Annual Report (May 8, 1850, p. 183) lists Timothy Cowles alongside separate "Mrs. Catharine Cowles" and "Mrs. Catharine L. Cowles" — because Catharine Lucina was already married to Seeley by 1850, this cumulative list cannot identify "Mrs. Catharine L. Cowles" as Catharine Seeley; (2) Rev. Leverett Griggs’s Oct. 16, 1872 Farmington anniversary remarks (Noah Porter 1873 pp. 70–72) retrospectively identify Mrs. Catharine L. Seeley as daughter of Hon. Timothy Cowles and wife of the sixth Bristol pastor without proving marriage date or maternity. Note Oct. 7 vs. Oct. 9, 1843 marriage date conflict and caveated Dec. 1849 Art-Union lead ("Mrs. R. H. Seeley", #7509, Springfield, initials only).',
     },
 
     // -----------------------------------------------------------------------
@@ -5869,8 +6037,8 @@
         'Oglethorpe County, Georgia planter ("Seymour Powell senior" in his estate packet) whose will dated May 24, 1816 and codicil were proved before the Court of Ordinary on June 15, 1818 (establishing death by June 15, 1818; estate appraised June 30, 1818). Names wife Elizabeth and sons Thomas, Edward W., Drury, Hudson, and in the eighth clause "my beloved son Seymour Powell" (devising the 300-acre home tract after Elizabeth’s death or remarriage, enslaved people Jim, Sterling, Nan & children, Jinny, and Pharo, and a 69-gallon still). Because the packet does not name son Seymour’s wife or Alabama move, the bridge to Lowndes County remains a candidate-parent link.',
       tidbits: [
         {
-          title: 'Oglethorpe County Tax Digests (1799–1802, Long Creek) & 1805 Land Lottery Drawer Lead',
-          text: 'Four consecutive Georgia Archives tax digests in Capt. Isaac Collier’s District (Long Creek, Oglethorpe Co.) trace Seymour Powell before his will (no "Sr." suffix or personal signature): 1799 (p. 31 no. 36, immediately after Thomas: 522 ac L.C., 16 enslaved people, grantee Thomas Rutledge, adjoining George Young), 1800 (p. 32 "for Seymour Powell": 422 ac, 15 enslaved, grantee Geo. Lumpkin, adjoining Geo. Young — preserve acreage/grantee difference), 1801 (p. 37 no. 37: 522 ac, 14 enslaved, Thos. Rutledge / Charles Smith; next page p. 38 keeps separate John Powell’s 300-ac tract distinct), and 1802 (p. 39 nos. 57–59: 522 ac, 14 enslaved, Thos. Rutledge / Geo. Young, followed immediately by "for Thomas Powell" and "for Edward W. Powell"). On the 1805 Oglethorpe Land Lottery eligible-drawers list (p. 10, nos. 40–43, lead only — neither winning draw nor deed), "Semore" Powell (2 draws) precedes Thomas, Edward W., and Drury Powell (1 draw each).',
+          title: 'Oglethorpe County Tax Digests (1798–1805, Long Creek) & 1797 Edward Powell Estate Citation',
+          text: 'The Aug. 12, 1797 Augusta Chronicle (p. 2 col. 3; June 25 citation by Oglethorpe Register of Probates Matthew Rainey) records Seymour Powell seeking letters of administration on Edward Powell, dec’d, with a Sept. 28 Superior Court hearing on repeal and letters testamentary to [a second?] Edward Powell (kinship and outcome unstated; county/year favor the elder Seymour). Consecutive Georgia Archives Oglethorpe tax digests (RHS 346, Collier’s / Beasley’s District on Long Creek — 1798 & 1803–05 newly audited cite-only per GA Archives notice; no "Sr." suffix or personal signature) trace his Long Creek landholding continuously across eight years: 1798 (p. 15 no. 56: "Semour Powell", 522 ac L.C., 15 enslaved, grantee Thos. Rutledge, adjoining Geo. Young — Thomas Rutledge himself held the 522 ac in 1797 pp. 31–32), 1799 (p. 31: 522 ac, 16 enslaved), 1800 (p. 32: 422 ac, 15 enslaved, Geo. Lumpkin), 1801 (p. 37: 522 ac, 14 enslaved, Rutledge/Charles Smith; p. 38 John Powell’s 300 ac distinct), 1802 (p. 39: 522 ac, 14 enslaved, followed by Thomas & Edward W.; p. 38 separates John & "for Edward Powell decd" 500 ac / 12 enslaved), 1803 (p. 1 no. 13: 522 ac, 15 enslaved confirmed by heading flap 13309, Rutledge/Smith, Alexr Brown adjoining; Sept. 26 Beasley cert. matches Collier total), and 1805 (Beasley p. 38 Joshua Tillery adjoining Seymour + Drewry Powell; p. 39 no. 46: TWO Long Creek tracts of 522 & 350 ac, 16 enslaved, Rutledge/Smith & Matthew Rainey, alongside Edward W., Thomas & John; p. 40 Martha Dunn). On the 1805 Lottery list (p. 10, lead only), "Semore" Powell (2 draws) precedes Thomas, Edward W., and Drury Powell.',
           confidence: 'verified'
         },
         {
@@ -5880,6 +6048,15 @@
         }
       ],
       documents: [
+        {
+          file: 'sources/seymour-powell-sr-1797-augusta-chronicle-citation.jpg',
+          thumb: 'sources/thumbs/seymour-powell-sr-1797-augusta-chronicle-citation.jpg',
+          title: 'Oglethorpe County Probate Citation: Seymour Powell Petition on Estate of Edward Powell — Aug. 12, 1797 Augusta Chronicle (p. 2)',
+          year: 1797,
+          type: 'newspaper',
+          citation: 'The Augusta Chronicle and Gazette of the State (Augusta, GA), Saturday, August 12, 1797, p. 2, col. 3 (GALILEO Georgia Historic Newspapers)',
+          notes: 'June 25, 1797 citation by Oglethorpe Register of Probates Matthew Rainey summoning Seymour Powell and interested parties before the Sept. 28 Superior Court regarding his petition for letters of administration on Edward Powell, dec’d, vs. letters testamentary to Edward Powell (kinship & court outcome unstated; county/year favor Seymour Sr.).'
+        },
         {
           file: 'sources/seymour-powell-sr-1799-oglethorpe-tax.jpg',
           thumb: 'sources/thumbs/seymour-powell-sr-1799-oglethorpe-tax.jpg',
@@ -5908,17 +6085,24 @@
           notes: 'Clause 8 devises the 300-acre home tract (after wife Elizabeth’s death/remarriage), named enslaved people, and 69-gallon still to "my beloved son Seymour Powell" (body written by scrivener Thos. W. Cobb per June 15, 1818 oath on frame 1062); does not name son’s wife or Alabama migration.'
         }
       ],
-      chartNotes: '1799–1802 Collier’s District tax digests anchor Seymour Powell on 522 acres on Long Creek alongside Thomas & Edward W. Powell (keep separate 1801 p. 38 John Powell’s 300-acre tract distinct from Seymour’s 1816 300-acre home tract; keep 1800 422-ac/Geo. Lumpkin entry noted without silently altering to 522). Note witness Thomas W. Cobb wrote the 1816 will & codicil (do NOT attach the 1818 executors’ names on frame 1063 as handwriting of Seymour Sr.), and keep Georgia Archives RG 209-2-6 court inventory entries (1812 Upson v. Hudson & Seymour Powell, Sr.; 1811 Allison v. Seymour Powell [identity unverified]) as lookup leads. Keep seymour-powell-sr -> seymour-powell-jr as candidate-parent pending Oglethorpe estate receipts/deeds.',
+      chartNotes: '1797 Oglethorpe Edward Powell probate citation and 1798–1805 Collier’s/Beasley’s District tax digests (1798, 1803, 1805 newly cited from Georgia Archives Vault — 0 Vault scans copied per GA Archives permission notice) anchor Seymour Powell on 522 acres on Long Creek (expanding to 522 + 350 ac in 1805) alongside Thomas, Edward W., Drury, and John Powell (keep 1796 John/Edmond, 1797 Thomas Rutledge 522 ac, 1798 p. 16 Edward 300 ac, 1801 p. 38 John 300 ac, 1802 p. 38 Edward dec’d, and 1806 First Battalion lottery collateral lists 42860–42862 distinct; keep 1800 422-ac/Geo. Lumpkin entry noted without silently altering to 522; Oct. 21, 1797 Washington PO letter for "Seymor Powell" & 1810 Georgia Argus / Georgia Express notices for Drury, Edward & Hudson Powell are unresolved leads). Note witness Thomas W. Cobb wrote the 1816 will & codicil (do NOT attach the 1818 executors’ names on frame 1063 as handwriting of Seymour Sr.), and keep Georgia Archives RG 209-2-6 court inventory entries (1812 Upson v. Hudson & Seymour Powell, Sr.; 1811 Allison v. Seymour Powell [identity unverified]) as lookup leads. Keep seymour-powell-sr -> seymour-powell-jr as candidate-parent pending Oglethorpe estate receipts/deeds.',
       nextLookups: [
-        'Check 1798 and 1803–05 Oglethorpe tax digests for the 522-acre Thomas Rutledge Long Creek tract and trace its original grant/chain of title alongside the Buffalo Fork parcel.',
+        'Inspect Sept. 28, 1797 Oglethorpe Superior Court minutes on the contested Edward Powell estate citation, plus deeds transferring Thomas Rutledge’s 522-acre Long Creek tract (1797–98) and the 350-acre tract (added by 1805).',
         'Request Georgia Archives RG 209-2-6 unbound Oglethorpe court files (1811 Allison v. Seymour Powell; 1812 Upson v. Hudson & Seymour Powell Sr.; 1811 Freeman v. Hudson & Whitaker Powell; 1815 Hudson Powell v. Nowel) and full 1818 executor bonds/vouchers.'
       ],
       sources: [
+        { label: 'The Augusta Chronicle & Gazette of the State — Oglethorpe Probate Citation: Seymour Powell on Estate of Edward Powell (Aug. 12, 1797, p. 2 col. 3, GALILEO)', url: 'https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82015220/1797-08-12/ed-1/seq-2/' },
+        { label: 'Lead — The Augusta Chronicle & Gazette of the State (Oct. 21, 1797, p. 4 — Washington PO Uncollected Letter for Seymor Powell, GALILEO)', url: 'https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82015220/1797-10-21/ed-1/seq-4/' },
+        { label: 'Georgia Archives (Cite-Only) — 1798 Oglethorpe Tax Digest, Collier p. 15 (Semour Powell 522 ac L.C., 15 Enslaved, Image 12927; cf. 1796–98 Controls 12776/12855/12858/12928)', url: 'https://vault.georgiaarchives.org/digital/collection/tax/id/12927' },
         { label: 'Georgia Archives — 1799 Oglethorpe Tax Digest, Collier’s District p. 31 (Seymour Powell, 522 ac, Image 12991)', url: 'https://vault.georgiaarchives.org/digital/collection/tax/id/12991' },
         { label: 'Georgia Archives — 1800 Oglethorpe Tax Digest, Collier’s District p. 32 ("for Seymour Powell", 422 ac, Image 13201)', url: 'https://vault.georgiaarchives.org/digital/collection/tax/id/13201' },
         { label: 'Georgia Archives — 1801 Oglethorpe Tax Digest, Collier’s District p. 37 (Seymour Powell, 522 ac, Image 13254; cf. p. 38 John Powell 13255)', url: 'https://vault.georgiaarchives.org/digital/collection/tax/id/13254' },
-        { label: 'Georgia Archives — 1802 Oglethorpe Tax Digest, Collier’s District p. 39 (Seymour, Thomas & Edward W. Powell, Image 13304)', url: 'https://vault.georgiaarchives.org/digital/collection/tax/id/13304' },
+        { label: 'Georgia Archives — 1802 Oglethorpe Tax Digest, Collier’s District p. 39 (Seymour, Thomas & Edward W. Powell, Image 13304; cf. p. 38 Edward Decd 13302)', url: 'https://vault.georgiaarchives.org/digital/collection/tax/id/13304' },
+        { label: 'Georgia Archives (Cite-Only) — 1803 Oglethorpe Tax Digest, Collier p. 1 (Seymour Powell 522 ac L.C., 15 Enslaved, Images 13308/13309/13311/13354)', url: 'https://vault.georgiaarchives.org/digital/collection/tax/id/13308' },
+        { label: 'Georgia Archives (Cite-Only) — 1805 Oglethorpe Tax Digest, Beasley pp. 38–39 (Seymour Powell 522 + 350 ac L.C., 16 Enslaved, Images 13394/13395/13396/13399)', url: 'https://vault.georgiaarchives.org/digital/collection/tax/id/13395' },
         { label: 'Lead — Georgia Archives 1805 Oglethorpe Land Lottery Eligible Drawers p. 10 (Semore, Thomas, Edward W., Drury Powell, Image 42550)', url: 'https://vault.georgiaarchives.org/digital/collection/tax/id/42550' },
+        { label: 'Lead (GA Archives Cite-Only) — 1806 Oglethorpe First Battalion Lottery Collateral Lists (Drewry, Thomas, John, Edward Decd Orphans, Edward W., Images 42860–42862)', url: 'https://vault.georgiaarchives.org/digital/collection/tax/id/42860' },
+        { label: 'Collateral Leads — Georgia Argus (Jan. 9, 1810 Drury Powell) & Foreign Correspondent (Oct. 27, 1810 Edward & Hudson Powell Note Dispute, GALILEO)', url: 'https://gahistoricnewspapers.galileo.usg.edu/lccn/sn85027025/1810-10-27/ed-1/seq-3/' },
         { label: 'Oglethorpe County, GA Estate Packet — Will, Codicil & Thomas W. Cobb Oath (1816–18, Frames 1056–1062 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8635/images/007702317_01056' },
         { label: 'Oglethorpe County, GA Estate Packet — 1818 Alabama Territory Executors’ Return (Frame 1063 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8635/images/007702317_01063' },
         { label: 'Georgia Archives RG 209-2-6 — Oglethorpe Unbound Court Inventory (1811–15 Powell Debts & Cases)', url: 'https://georgiaarchives.org/what_do_we_have/online_indexes/pdi/RG209/209-02-006.htm' }
@@ -5946,8 +6130,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Stow Intention (Feb. 14, 1746/47) & 1776 Middlesex Alarm List Distinction',
-          text: 'Stow Vital Records p. 222 record "Zechariah and Elizabeth Gates, int. Feb. 14, 1746–7" (an intention ONLY, not the wedding date!). Massachusetts Soldiers & Sailors Vol. XVII p. 193 places Zachariah on Capt. Benjamin Munroe’s 6th Co., 4th Middlesex Regt. alarm list (ages 50–60, c. 1776 — fitting 1722 and excluding 1747, without printing rank "Private" — keep separate from Lt. Joshua Alden’s Bristol alarm sergeant and the 1790 Westminster namesake).',
+          title: 'Stow Intention (Feb. 14, 1746/47), 1776 Alarm List Context & Daughter Susannah Gordon’s 1839–44 Pension Testimony',
+          text: 'Stow Vital Records p. 222 record "Zechariah and Elizabeth Gates, int. Feb. 14, 1746–7" (an intention ONLY, not the wedding date!). Massachusetts Soldiers & Sailors Vol. XVII p. 193 places Zachariah on Capt. Benjamin Munroe’s 6th Co. (2nd Stow Co., commissioned Dec. 1776, XI p. 216; cf. W. 15,106), 4th Middlesex Regt. alarm list (ages 50–60; Jacob Hale’s matching entry VII p. 51 dates the return Dec. 1776; Israel & John Gates VI p. 315 are under-50 controls with no proved kinship). Crucially, NARA Revolutionary War Widow’s Pension W. 19,515 (John Gordon, June 20, 1839 declaration by mark at Edinburgh, Saratoga Co., NY, age 76; sister Lydia Gibson corroborating by mark) preserves daughter Susannah Gordon’s sworn testimony identifying herself as "Susannah Whitman, daughter of Zechariah Whitman" (naming no mother; her 1844 declaration recalls John, Daniel [which Daniel unspecified] & Lydia Whitman as Stow wedding guests, while Andrew Gordon’s Bible copy lacks the wedding date — note wedding-date conflicts between May 31, 1784, May 1783, and Rev. Newell’s 1844 church copy May 31, 1785 in figures / 1783 in words; separate Acton VRs p. 136 Dec. 24, 1797 Oliver Blood × Susanna Whitman is a different woman; soldier service in W. 19,515 is John Gordon’s). Compare also Anna (Whitman) Taylor Weatherbee’s 1842 pension R. 11,360 (parents unnamed) and Stow p. 221 intentions (Jane–Israel Gates 1768; Lucy–John Smith of Hannaker 1781).',
           confidence: 'verified'
         }
       ],
@@ -5976,14 +6160,28 @@
           type: 'probate',
           citation: 'Middlesex County, MA Probate File 24574, image 000896 / p. 3 (will dated Oct. 15, 1767; proved Sept. 8, 1772; Ancestry)',
           notes: 'Proves "my Son Zechariah Whitman" (half pine land east of Boons Pond & personal property) and contains interlined clause directing executor Charles Whitman to support and free enslaved man Boston after John’s death.'
+        },
+        {
+          file: 'sources/zachariah-whitman-ii-1839-susannah-gordon-pension.jpg',
+          thumb: 'sources/thumbs/zachariah-whitman-ii-1839-susannah-gordon-pension.jpg',
+          title: 'Daughter Susannah (Whitman) Gordon Sworn Pension Declaration Naming Father Zechariah Whitman — June 20, 1839 (NARA W. 19,515)',
+          year: 1839,
+          type: 'military',
+          citation: 'NARA M804 Revolutionary War Pension File W. 19,515 (John Gordon, MA), image 12 (June 20, 1839, Saratoga Co., NY)',
+          notes: 'Original sworn declaration (signed by mark on leaf 2) of Susannah Gordon, aged 76, of Edinburgh, NY stating her maiden name was "Susannah Whitman, daughter of Zechariah Whitman" (mother unnamed; military service belongs to husband John Gordon).'
         }
       ],
       sources: [
         { label: 'Middlesex County Probate File 24574 — Will of John Whitman of Stow (1767/1772, Frames 896–897 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9069/images/007553818_00895' },
         { label: 'Index — 1771 Massachusetts Tax Valuation List, Stow (Charles, Zechariah & Zechariah Jr., New Horizons)', url: 'https://mail.newhorizonsgenealogicalservices.com/ma-tax-list/ma-tax-list-1771-stow-middlesex.htm' },
         { label: 'Vital Records of Stow, MA — Whitman Births (pp. 98–100, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=100' },
-        { label: 'Vital Records of Stow, MA — Gates Birth & Whitman Intention (pp. 37, 222, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=39' },
-        { label: 'Massachusetts Soldiers & Sailors of the Revolutionary War Vol. XVII, p. 193 (1776 Alarm List, Internet Archive)', url: 'https://archive.org/download/massachusettssol17mass/massachusettssol17mass.pdf#page=203' },
+        { label: 'Vital Records of Stow, MA — Gates Birth & Whitman Intentions (pp. 37, 221–222, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=39' },
+        { label: 'Massachusetts Soldiers & Sailors of the Revolutionary War Vol. XVII, p. 193 (1776 Alarm List; cf. Munroe XI p. 216, Hale VII p. 51, Gates VI p. 315, Internet Archive)', url: 'https://archive.org/download/massachusettssol17mass/massachusettssol17mass.pdf#page=203' },
+        { label: 'Lead — Mass. Soldiers & Sailors Vol. VII p. 51 (Jacob Hale Dec. 1776 Stow 50–60 Alarm Return Control, Internet Archive)', url: 'https://archive.org/download/massachusettssol07mass/massachusettssol07mass.pdf#page=61' },
+        { label: 'NARA M804 W. 19,515 (John Gordon) — Susannah Gordon’s June 20, 1839 Declaration Naming Father Zechariah Whitman (Images 12–18)', url: 'https://catalog.archives.gov/id/54695935?objectPage=12' },
+        { label: 'NARA M804 W. 19,515 — 1844 Susan Gordon Guests (John, Daniel & Lydia Whitman), Andrew Gordon Bible Copy & Rev. Newell Marriage Copy (Images 4–10, 26–36)', url: 'https://catalog.archives.gov/id/54695935?objectPage=8' },
+        { label: 'Lead — NARA M804 R. 11,360 (Solomon Taylor) — 1842 Declaration of Anna (Whitman) Taylor Weatherbee (Parents Unnamed, Image 6)', url: 'https://catalog.archives.gov/id/144309132?objectPage=6' },
+        { label: 'Lead — NARA M804 W. 15,106 (Capt. Benjamin Munroe, Stow Context) & Acton VRs p. 136 Exclusion (1797 Blood–Whitman, Internet Archive)', url: 'https://catalog.archives.gov/id/196293528?objectPage=5' },
         { label: '1790 U.S. Federal Census — Stow (p. 561) vs. Westminster (p. 663) Zachariah Whitmans (Internet Archive)', url: 'https://archive.org/download/populationsc17900004unit/populationsc17900004unit.pdf#page=606' },
         { label: 'Lead — Ezekiel Whitman, Memoir of John Whitman (1832, pp. 25, 35, Internet Archive)', url: 'https://archive.org/download/memoirjohnwhitm00whitgoog/memoirjohnwhitm00whitgoog.pdf#page=8' },
         { label: 'Lead — Farnam (1889, pp. 45–46, 67–70 & 840–841 — Stow vs. Westminster Conflicts, Internet Archive)', url: 'https://archive.org/download/historyofdescend01farn/historyofdescend01farn.pdf#page=113' },
@@ -6037,16 +6235,18 @@
         }
       ],
       sources: [
-        { label: 'Vital Records of Stow, MA — Gates Birth & Whitman Intention (pp. 37, 222, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=39' },
+        { label: 'Vital Records of Stow, MA — Gates Birth & Whitman Intentions (pp. 37, 221–222, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=39' },
         { label: 'Vital Records of Stow, MA — Whitman Births (pp. 98–100, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=100' },
         { label: 'Vital Records of Stow, MA — Gates Family Birth Group (pp. 41–42, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofst00stowm/vitalrecordsofst00stowm.pdf#page=43' },
+        { label: 'Comparison — NARA M804 W. 19,515 (Susannah Gordon 1839/44 Declarations — Names Father Zechariah, Mother Unnamed)', url: 'https://catalog.archives.gov/id/54695935?objectPage=12' },
+        { label: 'Comparison Leads — Mass. Soldiers & Sailors VI p. 315 (Israel & John Gates 1776), R. 11,360 (Anna Weatherbee 1842) & Acton VRs p. 136 Exclusion (Internet Archive)', url: 'https://archive.org/download/massachusettssol06mass/massachusettssol06mass.pdf#page=325' },
         { label: 'Lead — Farnam (1889, p. 68 Entry 515: Elizabeth Gates b. 1727 Conflict, Internet Archive)', url: 'https://archive.org/download/historyofdescend01farn/historyofdescend01farn.pdf#page=157' },
         { label: 'Lead — W. S. Heywood, History of Westminster (1893, Pt. 2 p. 915 — Feb. 18, 1773 Lot 88 Deed Lookup, Internet Archive)', url: 'https://archive.org/download/historyofwestmin2172heyw/historyofwestmin2172heyw.pdf#page=911' }
       ],
       nextLookups: [
         'Check Worcester Registry of Deeds for the reported Feb. 18, 1773 Westminster Lot 88 deed by Zachariah Whitman for any dower release signed or marked by Elizabeth, plus Middlesex heir releases distinguishing Daniel & Anna Gates (1741 deed) from later Daniel Gates (1778).'
       ],
-      chartNotes: 'Feb. 14, 1746/47 is a marriage intention only (without parents, age, or wedding day). Secondary date conflict: Farnam entry 515 (p. 68) gives Elizabeth Gates born 1727, conflicting with the May 30, 1724 Stow candidate (daughter of Daniel & Anna Gates, p. 37), and Heywood (1893, Pt. 2 p. 915) expressly lacks her maiden surname while pointing to a testable Feb. 18, 1773 Westminster Lot 88 deed. Keep elizabeth-gates -> daniel-whitman as candidate-parent pending resolution of the Henniker 1750 vs. Stow 1765 Daniel Whitman conflict.',
+      chartNotes: 'Feb. 14, 1746/47 is a marriage intention only (without parents, age, or wedding day). Daughter Susannah (Whitman) Gordon’s 1839/44 pension papers (W. 19,515) name father Zechariah Whitman without naming her mother (compare Stow births & R. 11,360 Anna Weatherbee, parents unnamed; Israel & John Gates on the Dec. 1776 Stow under-50 alarm list [MSS VI p. 315] & Jane Whitman’s 1768 intention to Israel Gates [Stow p. 221] prove no kinship; exclude Acton VRs p. 136 Dec. 24, 1797 Oliver Blood × Susanna Whitman). Secondary date conflict: Farnam entry 515 (p. 68) gives Elizabeth Gates born 1727, conflicting with the May 30, 1724 Stow candidate (daughter of Daniel & Anna Gates, p. 37), and Heywood (1893, Pt. 2 p. 915) expressly lacks her maiden surname while pointing to a testable Feb. 18, 1773 Westminster Lot 88 deed. Keep elizabeth-gates -> daniel-whitman as candidate-parent pending resolution of the Henniker 1750 vs. Stow 1765 Daniel Whitman conflict.',
     },
 
     {
@@ -6138,7 +6338,7 @@
           notes: '£2,000 bond naming widow Sally Kast (Londonderry) & physician Thomas Kast (Boston) administrators of physician Philip Godfrid Kast late of Londonderry, with co-sureties John Calfe & fourth signer James McHard (Haverhill merchant, separate £65 10s creditor alongside separate £477 10s 6d creditor "Dr Philip Godfrid Kast").'
         }
       ],
-      chartNotes: 'Salem VRs (Apr. 3, 1772) match Sarah K. Whitman’s Alabama headstone verbatim, though no explicit probate legacy yet links the 1772 Salem child to the 1863 Alabama widow — keep philip-godfrid-kast -> sarah-kast as candidate-parent pending estate/deed confirmation (and keep the 1761–75 Salem apothecary’s link to the 1781 Londonderry decedent provisional). Namesake warning: do NOT attribute to this Salem man either the Boston physician receipts in Clark v. Kast (Mar. 17, 1761, Mass. SCJ Ames Foundation pp. 309–310, 549–551, witness Arodi Thayer), the 1757/67 Boston King’s Chapel entries, the separate £477 10s 6d creditor "Dr Philip Godfrid Kast" in Estate #4740 (frames 442/446), or the 1791 Essex probate file 15263.',
+      chartNotes: 'Salem VRs (Apr. 3, 1772) match Sarah K. Whitman’s Alabama headstone verbatim, though no explicit probate legacy yet links the 1772 Salem child to the 1863 Alabama widow — keep philip-godfrid-kast -> sarah-kast as candidate-parent pending estate/deed confirmation (and keep the 1761–75 Salem apothecary’s link to the 1781 Londonderry decedent provisional). Collateral & namesake controls (cite-only): Boston City Doc. 101 (pp. 299, 419, 460) transcribes the Jan. 21, 1764 Haverhill marriage (George Duncan & Sarah Mchaud/McHard) and the Dec. 8, 1789 unrecorded Boston intention of Robert Mollineux & "Peggy Mchard Kast of Hopkington" (no parents/state — Peggy->Margaret McHard Kast remains an inference); Nellie Molyneux (1904, pp. 79–81) mixes Marie Ada Molineux stone readings & an unverified 1758 Kast Hill Bible locator with incompatible fathers for Peggy/Margaret; Haverhill VRs II pp. 430, 486 record separate Haverhill widow Abigail Kast (d. Mar. 12, 1812 age 82) & Mary Webster (sister of Mrs. Kast, d. May 1803 at Henry West’s — DO NOT merge with Sally!). Namesake warning: do NOT attribute to this Salem man either the Boston physician receipts in Clark v. Kast (Mar. 17, 1761, Mass. SCJ Ames Foundation pp. 309–310, 549–551, witness Arodi Thayer), the 1757/67 Boston King’s Chapel entries, the separate £477 10s 6d creditor "Dr Philip Godfrid Kast" in Estate #4740 (frames 442/446), or the 1791 Essex probate file 15263.',
       nextLookups: [
         'Inspect 1791 Essex County probate file 15263 (separate Dr. Kast estate) for any Londonderry estate claims, check original June 8, 1761 & Jan. 23, 1764 Boston Gazette issues against the 1912–13 Essex Institute transcriptions, and keep Boston SCJ reel 7942988 (images 123 & 220) separate.'
       ],
@@ -6146,7 +6346,10 @@
         { label: 'Essex Institute Historical Collections Vol. 48 (1912, p. 92 — June 8, 1761 Salem Shop Opening Notice, Internet Archive)', url: 'https://archive.org/details/essexinstitutehi48esseuoft/page/n111/mode/1up' },
         { label: 'Essex Institute Historical Collections Vol. 49 (1913, p. 143 — Jan. 23, 1764 Lyon & Mortar Notice, Internet Archive)', url: 'https://archive.org/details/historicalcollec49esse/page/n158/mode/1up' },
         { label: 'Namesake Warning — Clark v. Kast (1760–62 Mass. SCJ, Ames Foundation pp. 309–310 & 549–551, Boston Physician Receipts)', url: 'https://amesfoundation.law.harvard.edu/MassSCJ/1760-1762.pdf#page=313' },
+        { label: 'Boston City Document 101 (pp. v, 299, 419, 460 — 1764 Sarah Mchaud/McHard Marriage & 1789 Peggy Mchard Kast Intention, Internet Archive)', url: 'https://archive.org/download/volumeofrecordsr1903bost/volumeofrecordsr1903bost.pdf#page=313' },
         { label: 'Vital Records of Haverhill, MA Vol. II — Duncan/McHard/Kast Marriages (pp. 95–96, 186, 210, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofha02have/vitalrecordsofha02have.pdf#page=101' },
+        { label: 'Namesake Control — Vital Records of Haverhill Vol. II pp. 430, 486 (Widow Abigail Kast d. 1812 & Mary Webster d. 1803, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofha02have/vitalrecordsofha02have.pdf#page=436' },
+        { label: 'Lead (Contradictory Secondary) — N. Z. R. Molyneux, Molyneux Families (1904, pp. 79–81: Epitaph Copies & 1758 Bible Locator, Internet Archive)', url: 'https://archive.org/download/historygenealogic00moly/historygenealogic00moly.pdf#page=87' },
         { label: 'Vital Records of Salem, MA Vol. I — Kast Births (pp. 479–480, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofsa01sale/vitalrecordsofsa01sale.pdf#page=483' },
         { label: 'The Essex Gazette — P. G. Kast Advertisement (June 9, 1772, Adverts 250 Project)', url: 'https://adverts250project.org/wp-content/uploads/2022/06/Jun-9-1772-Essex-Gazette.jpg' },
         { label: 'Philip Godfrid Kast Salem Trade Card (c. 1774, Readex)', url: 'https://www.readex.com/sites/default/files/Readex/newsletters/The%20Readex%20Report/April2011/images/kast.jpg' },
@@ -6210,16 +6413,24 @@
         }
       ],
       sources: [
+        { label: 'Boston City Document 101 (pp. v, 299, 419, 460 — 1764 Sarah Mchaud/McHard Marriage & 1789 Peggy Mchard Kast Intention, Internet Archive)', url: 'https://archive.org/download/volumeofrecordsr1903bost/volumeofrecordsr1903bost.pdf#page=313' },
         { label: 'Vital Records of Haverhill, MA Vol. II — McHard/Duncan/Kast Entries (Internet Archive)', url: 'https://archive.org/download/vitalrecordsofha02have/vitalrecordsofha02have.pdf#page=101' },
+        { label: 'Namesake Control — Vital Records of Haverhill Vol. II pp. 430, 486 (Widow Abigail Kast d. 1812 & Mary Webster d. 1803, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofha02have/vitalrecordsofha02have.pdf#page=436' },
         { label: 'Collateral Lead — Vital Records of Haverhill Vol. II pp. 439–440 (Three James McHard Deaths 1736–1823, Internet Archive)', url: 'https://archive.org/details/vitalrecordsofha02have/page/n444/mode/2up' },
+        { label: 'Lead — NH State Papers Vol. 39 p. 87 (Jan. 13, 1768 Bond of James McHard of Haverhill, Admr. of David Barker, Internet Archive)', url: 'https://archive.org/download/provincialstatep39newh/provincialstatep39newh.pdf#page=123' },
         { label: 'Vital Records of Salem, MA Vol. I — Kast Births (pp. 479–480, Internet Archive)', url: 'https://archive.org/download/vitalrecordsofsa01sale/vitalrecordsofsa01sale.pdf#page=483' },
         { label: 'Rockingham County, NH Probate File 4740 — Administration Bond & Accounts (1781–84, Frames 421–446 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/8996/images/007129595_00430' },
+        { label: 'Lead — 1790 Heads of Families, NH p. 48 (Hopkinton: James McHard & Sarah Kart [MS p. 341 Permits Kast], Internet Archive)', url: 'https://archive.org/download/headsoffamiliesa1790unit/headsoffamiliesa1790unit.pdf#page=103' },
+        { label: 'Adverse Comparison — 1810 Hopkinton, NH Census p. 607 ("Thomas K…t" [Kett/Kitt], Ages Incompatible, Internet Archive)', url: 'https://archive.org/download/populationschedu0024unix/populationschedu0024unix.pdf#page=184' },
+        { label: 'Index — Haverhill Public Library MSS 78 (James Duncan Jr. Papers, p. 1: 1802 Main St. Sale by James McHard of Hopkinton, NH)', url: 'https://haverhillpl.org/wp-content/uploads/2021/10/James_Duncan_Jr_Papers_Finding_Aid.pdf' },
+        { label: 'Index — Hopkinton Historical Society 2010 Annual Report (p. 13, Acc. 2010.42: Kast Lot Deeds incl. Abigail Kast -> Eli A. Boutwell)', url: 'https://www.hopkintonhistory.org/uploads/2/6/4/1/26419645/2010_annual_report.pdf#page=13' },
+        { label: 'Lead (Contradictory Secondary) — N. Z. R. Molyneux, Molyneux Families (1904, pp. 79–81: Epitaph Copies & 1758 Bible Locator, Internet Archive)', url: 'https://archive.org/download/historygenealogic00moly/historygenealogic00moly.pdf#page=87' },
         { label: 'Town of Hopkinton, NH — Old Hopkinton Cemetery Survey Section D, Row 5 Pos. 20 (May 17, 1835)', url: 'https://www.hopkinton-nh.gov/sites/g/files/vyhlif716/f/uploads/06-section_d.pdf#page=26' }
       ],
       nextLookups: [
-        'Test the Nov. 27, 1746 Haverhill-born James McHard (d. Apr. 1823 Hopkinton, state unspecified) against 1772 Essex probate for his father James McHard and 1823 Hopkinton (NH/MA) probate for a matching signature and named sisters/heirs linking him to Sally Kast.'
+        'Test the Nov. 27, 1746 Haverhill-born James McHard (d. Apr. 1823 Hopkinton, state unspecified) against Essex grantor deeds (1802 Main St. Haverhill sale to James Duncan Jr., MSS 78 lead), NH Probate Vol. 25 p. 62 (1768 David Barker bond signatures), 1772 Essex probate for his father, Hopkinton Hist. Soc. 2010.42 title recitals, and 1823 Hopkinton probate for named sisters/heirs linking him to Sally Kast.'
       ],
-      chartNotes: '1764/1770 Haverhill entries, 1770 Salem McHard middle names, and James McHard’s 1781 bond signature/£65 10s claim strongly triangulate Sarah McHard -> Sarah Duncan -> Sally Kast—though Rockingham #4740 proves neither her maiden name, her exact kinship to McHard, nor body-text authorship, and her Jan. 1770 age 29 (~1740) sits uneasily against both the Jan. 24, 1738/9 Haverhill birth and her 98th year in May 1835 (~1737–38). Collateral lead (Haverhill VRs II pp. 439–440): rules out older James McHard (husband of Margret Whitely, d. June 1772) and infant son James (d. July 31, 1736) from signing the 1781 bond, pointing to son James born Nov. 27, 1746 who died Apr. 1823 at Hopkinton (state unspecified; identification still unproved). Keep sarah-mchard -> sarah-kast as candidate-parent pending estate record naming daughter Sarah Whitman.',
+      chartNotes: '1764/1770 Haverhill & Boston City Doc. 101 entries (pp. 299, 419, 460: Jan. 21, 1764 George Duncan × Sarah Mchaud/McHard; Dec. 8, 1789 unrecorded Boston intention of Robert Mollineux × Peggy Mchard Kast of Hopkington — inferences remain open), 1770 Salem McHard middle names, and James McHard’s 1781 bond signature/£65 10s claim strongly triangulate Sarah McHard -> Sarah Duncan -> Sally Kast—though Rockingham #4740 proves neither her maiden name, her exact kinship to McHard, nor body-text authorship, and her Jan. 1770 age 29 (~1740) sits uneasily against both the Jan. 24, 1738/9 Haverhill birth and her 98th year in May 1835 (~1737–38). Additional Hopkinton & Haverhill controls (0 copied): 1790 printed Hopkinton return p. 48 lists James McHard five lines above Sarah Kart (MS p. 341 permits Kast; no kinship inferred); 1810 Hopkinton p. 607 "Thomas K…t" looks closer to Kett/Kitt with incompatible ages (adverse comparison — NOT the widow); Haverhill VRs II pp. 430, 486 separate Haverhill widow Abigail Kast (d. Mar. 12, 1812 age 82) & Mary Webster (d. May 1803 at Henry West’s, sister of Mrs. Kast — DO NOT merge with Sally!); 1904 Molyneux genealogy (pp. 79–81) gives contradictory fathers for Peggy/Margaret around Marie Ada Molineux’s epitaph copies & an unverified 1758 Bible locator. Collateral lead (Haverhill VRs II pp. 439–440): rules out older James McHard (husband of Margret Whitely, d. June 1772) and infant son James (d. July 31, 1736) from signing the 1781 bond, pointing to son James born Nov. 27, 1746 who died Apr. 1823 at Hopkinton (compare 1768 NH State Papers 39 p. 87 David Barker bond & 1802 MSS 78 sale lead). Keep sarah-mchard -> sarah-kast as candidate-parent pending estate record naming daughter Sarah Whitman.',
     },
 
     {
@@ -6431,6 +6642,8 @@
         { label: 'Green’s Connecticut Annual Register (1836, pp. 91–92 / scan n95 — Yale College Corporation Roster, Hon. Timothy Cowles, Internet Archive)', url: 'https://archive.org/details/greensconnectic183640gree/page/n95/mode/1up' },
         { label: 'American Tract Society 11th Annual Report (May 1836, p. 142 — Farmington Cowles Life Members, Google Books)', url: 'https://books.google.com/books?id=TZdVAAAAYAAJ&pg=RA10-PA142' },
         { label: 'American Tract Society 13th Annual Report (May 1838, p. 183 — Continuing Farmington Roll, Google Books)', url: 'https://books.google.com/books?id=gm0yAAAAYAAJ&pg=RA1-PA183' },
+        { label: 'Lead (Ambiguity Control) — American Tract Society 25th Report (May 8, 1850, p. 183 — Timothy, Mrs. Catharine & Mrs. Catharine L. Cowles, Internet Archive)', url: 'https://archive.org/details/annualreportofam00amer_36/page/n182/mode/1up' },
+        { label: 'Lead — Noah Porter, Farmington Historical Discourse (1873, pp. 70–72 — Oct. 16, 1872 Griggs & Fessenden Remarks, Internet Archive)', url: 'https://archive.org/download/historicaldiscou00porta/historicaldiscou00porta.pdf#page=76' },
         { label: 'Green’s Connecticut Annual Register (1839 p. 24 & 1840 scan n832 — Farmington House Roll & Unresolved Hartford Bank Lead, Internet Archive)', url: 'https://archive.org/details/greensconnectic183640gree/page/n555/mode/1up' },
         { label: 'Green’s Connecticut Annual Register (1843 p. 24 & 1844 p. 18 — Farmington House Rolls w/ Hart & Welch, Internet Archive)', url: 'https://archive.org/details/greensconnectic184144gree/page/n403/mode/1up' },
         { label: 'The Connecticut Register for 1850 (p. 22 — 1835 3rd District Vote Table, Cowles of Farmington 1,331 vs. Mitchell 1,310, Internet Archive)', url: 'https://archive.org/details/connecticutregis00unse/page/n25/mode/1up' },
@@ -6447,7 +6660,7 @@
         { label: 'Farmington Probate File 727 — Sons’ Signed Executor Declination (Horace, Timothy & Richard Cowles, Apr. 9, 1838, fr. 248 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007628044_00248' },
         { label: 'Yale College Obituary Record No. 40 (June 28, 1881, p. 23 — Son Chauncey Deming Cowles Naming Timothy & Catharine Deming Cowles)', url: 'https://www.mindmapchannel.com/Obit/Yale%20Obit%201880-81.pdf#page=23' }
       ],
-      chartNotes: '1854 Springfield death register proves timothy-cowles -> catharine-lucina-cowles (verified parent); Farmington Probate File 727 (Jan. 3, 1832 signed will naming son Timothy twice + Apr. 9, 1838 joint declination signed by Horace, Timothy & Richard as sons of Isaac Cowles, late of Farmington) establishes the father–son tie in primary text (archive/visually audit fr. 245–248 & compare Timothy’s signature to a bank/land record before flipping isaac-cowles -> timothy-cowles from candidate-parent; keep lucina-hooker -> timothy-cowles candidate-parent since neither paper names the mother). Next lookups: Yale RU 307 (box 7 reel 5); Farmington town minutes Nov. 18 & 29, 1833; Savings Bank 1851–53 minutes; Farmington films 1315116 & 4241–4242 & lifetime transfers from Isaac; keep Middletown Timothy Cowles & Hartford Bank director entries separate.',
+      chartNotes: '1854 Springfield death register proves timothy-cowles -> catharine-lucina-cowles (verified parent); Farmington Probate File 727 (Jan. 3, 1832 signed will naming son Timothy twice + Apr. 9, 1838 joint declination signed by Horace, Timothy & Richard as sons of Isaac Cowles, late of Farmington) establishes the father–son tie in primary text (archive/visually audit fr. 245–248 & compare Timothy’s signature to a bank/land record before flipping isaac-cowles -> timothy-cowles from candidate-parent; keep lucina-hooker -> timothy-cowles candidate-parent since neither paper names the mother). Additional leads/controls (0 copied): May 8, 1850 ATS 25th Report (p. 183) lists Timothy alongside separate "Mrs. Catharine Cowles" and "Mrs. Catharine L. Cowles" (cumulative roll cannot identify the second woman with already-married Catharine Seeley); Oct. 16, 1872 Farmington anniversary remarks (Noah Porter 1873 pp. 70–72) retrospectively recall Hon. Timothy & Solomon Cowles and daughter Mrs. Catharine L. Seeley. Next lookups: Yale RU 307 (box 7 reel 5); Farmington town minutes Nov. 18 & 29, 1833; Savings Bank 1851–53 minutes; Farmington films 1315116 & 4241–4242 & lifetime transfers from Isaac; keep Middletown Timothy Cowles & Hartford Bank director entries separate.',
     },
 
     {
@@ -6507,12 +6720,13 @@
       sources: [
         { label: 'American Tract Society 11th Annual Report (May 1836, p. 142 — Farmington Cowles Life Members, Google Books)', url: 'https://books.google.com/books?id=TZdVAAAAYAAJ&pg=RA10-PA142' },
         { label: 'American Tract Society 13th Annual Report (May 1838, p. 183 — Continuing Farmington Roll, Google Books)', url: 'https://books.google.com/books?id=gm0yAAAAYAAJ&pg=RA1-PA183' },
+        { label: 'Lead (Ambiguity Control) — American Tract Society 25th Report (May 8, 1850, p. 183 — Separate "Mrs. Catharine" & "Mrs. Catharine L. Cowles", Internet Archive)', url: 'https://archive.org/details/annualreportofam00amer_36/page/n182/mode/1up' },
         { label: '1850 U.S. Federal Census — Farmington, CT Dwelling 380 (Timothy & Catharine Cowles, Internet Archive)', url: 'https://archive.org/download/7thcensus0034unit/7thcensus0034unit.pdf#page=240' },
         { label: 'Essex North Association Sketch (1865, pp. 215–216 — Timothy & Catharine Deming Cowles, Internet Archive)', url: 'https://archive.org/download/contributionstoe00esse/contributionstoe00esse.pdf#page=231' },
         { label: 'Yale College Obituary Record No. 40 (June 28, 1881, p. 23 — Son Chauncey Deming Cowles Naming Timothy & Catharine Deming Cowles)', url: 'https://www.mindmapchannel.com/Obit/Yale%20Obit%201880-81.pdf#page=23' },
         { label: 'Hartford Courant — Catharine Cowles Death Notice (Nov. 1, 1859, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/367416329/' }
       ],
-      chartNotes: '1850 Farmington census and Nov. 1, 1859 Hartford Courant confirm Catharine (b. c. 1787, d. Oct. 30, 1859 Æ 73) as wife/widow of Timothy Cowles; June 28, 1881 Yale Obituary Record (p. 23) adds a second retrospective notice naming "Timothy and Catharine (Deming) Cowles" for son Chauncey (b. June 27, 1812) without proving ancestry or wedding date. Keep catherine-deming -> catharine-lucina-cowles as candidate-parent; check Farmington town film 1315116 & First Congregational films 4241–4242 (test proposed Nov. 5, 1809 marriage & births, keeping Rachel, Charlotte, Catharine L., and Catharine Williams distinct).',
+      chartNotes: '1850 Farmington census and Nov. 1, 1859 Hartford Courant confirm Catharine (b. c. 1787, d. Oct. 30, 1859 Æ 73) as wife/widow of Timothy Cowles; June 28, 1881 Yale Obituary Record (p. 23) adds a second retrospective notice naming "Timothy and Catharine (Deming) Cowles" for son Chauncey (b. June 27, 1812) without proving ancestry or wedding date. Note May 8, 1850 ATS 25th Report (p. 183) lists separate "Mrs. Catharine Cowles" and "Mrs. Catharine L. Cowles" under Farmington (cumulative roll ambiguity — do NOT assign "Mrs. Catharine L." to already-married Catharine Seeley). Keep catherine-deming -> catharine-lucina-cowles as candidate-parent; check Farmington town film 1315116 & First Congregational films 4241–4242 (test proposed Nov. 5, 1809 marriage & births, keeping Rachel, Charlotte, Catharine L., and Catharine Williams distinct).',
     },
 
     // -----------------------------------------------------------------------
@@ -11508,6 +11722,87 @@
         'Mistaken-Identity Testimony: Defense witness Emily Allen testifies she encountered Mrs. Abbie Rice buying an early-morning paper near 16th St. about 4 a.m., initially mistaking Rice for Mrs. Rustin until later realizing her error (contradicting prosecution placement of Rice at Clara Gleason’s house)',
         'Police & Medical Testimony: Officers Lahey and Morgan testify Dr. Rustin’s statements at Clarkson Hospital were contested/denied; Dr. Lord and Mrs. Rustin deny statements attributed to them; Latham Davis testifies to a prior conversation with Dr. Rustin',
         'Insurance & Chronology Caveat: Wire summary of agents M. E. Gould and John Dale claiming lapsed policies diverges from the local Dec. 8 Omaha Daily Bee p. 3 account (describing a signed, unreturned Aetna extension note); reporter-mediated press dispatch, not a certified court transcript.'
+      ].join('\n')
+    },
+    'sources/seymour-powell-jr-1814-augusta-herald-wedding.jpg': {
+      sourceUrl: 'https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82014178/1814-10-06/ed-1/seq-3/',
+      transcript: [
+        '### AUGUSTA HERALD (THURSDAY, OCT. 6, 1814, P. 3, COL. 4)',
+        'Publication: Augusta Herald (Augusta, GA), Thursday, October 6, 1814, p. 3, col. 4 (below Congressional committees)',
+        'Marriage Notice: "MARRIED, on Tuesday evening last, by the Rev’d. Drury Powell, Mr. Seymour Powell, of Oglethorpe County, to Miss Martha U. Cowling, of Columbia County, only daughter of Mr. S. Cowling, late of Savannah."',
+        'Date & Corroboration: "Tuesday evening last" corresponds to October 4, 1814, matching Columbia County Ordinary Court Marriage Book A p. 80 (license Oct. 1, return Oct. 4 by Drury Powell)',
+        'Audit Caveat: Names neither "Jr." nor any expansion of initial "U."; the Oct. 7, 1814 Augusta Chronicle prints the same notice with variants "Seymore Powell" and "Drury Cowell" (count as one announcement).'
+      ].join('\n')
+    },
+    'sources/seymour-powell-sr-1797-augusta-chronicle-citation.jpg': {
+      sourceUrl: 'https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82015220/1797-08-12/ed-1/seq-2/',
+      transcript: [
+        '### AUGUSTA CHRONICLE & GAZETTE OF THE STATE (AUG. 12, 1797, P. 2, COL. 3)',
+        'Publication: The Augusta Chronicle and Gazette of the State (Augusta, GA), Saturday, August 12, 1797, p. 2, col. 3 (lower section)',
+        'Jurisdiction & Officer: GEORGIA, Oglethorpe county (L. S.) · By Matthew Rainey Esq. Register of Probats for said county · Given under hand and seal 25th day of June 1797',
+        'Citation Text: Recites that a citation issued at the request of Seymour Powell to obtain letters of administration on the goods and chattles of Edward Powell, deceased; cites Seymour Powell and all concerned to appear before Oglethorpe Superior Court on Sept. 28 next to show cause why the citation should not be repealed and letters testamentary granted unto Edward Powell',
+        'Audit Caveat: May involve two Edwards; no kinship, "Sr." suffix, or Superior Court ruling stated (county and 1797 date favor elder Seymour Powell).'
+      ].join('\n')
+    },
+    'sources/daniel-whitman-1792-henniker-marriage-card.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/61836/images/61836_01_0736-01834',
+      transcript: [
+        '### NEW HAMPSHIRE MARRIAGE TRANSCRIPT CARD (MAY 6, 17[9]2 · CERT. SEPT. 1, 1905)',
+        'Source: New Hampshire Vital Records (Box 736, image 1834; certified Sept. 1, 1905 on reverse by Henniker Town Clerk W. N. Whitney under Ch. 21, Session Laws 1905)',
+        'Groom & Bride: Daniel Whitman (Residence: Henniker) & Sally Rast [clerk’s misreading of Kast] (Residence: Hopkinton)',
+        'Officiant & Date: By Jacob Rice (Residence: Henniker) · Date of Marriage: May-6-17[9]2 (third year digit overwritten from 2 to 9; 1792 corroborated by 1793–94 births)',
+        'Audit Caveat: Clerk-certified 1905 transcript with blank parent, age, birthplace, and ceremony-place lines and no party signatures; preserve Cogswell’s 1880 Henniker conflict (1750 Boston vs. 1765 Stow Daniel).'
+      ].join('\n')
+    },
+    'sources/sarah-kast-1860-madison-census-p48.jpg': {
+      sourceUrl: 'https://archive.org/download/populationschedu015unit/page/n284.jpg',
+      transcript: [
+        '### 1860 U.S. FEDERAL CENSUS · MADISON COUNTY, ALABAMA (DISTRICT NO. 1, P. 48)',
+        'Schedule: Free Inhabitants in District No. 1, County of Madison, State of Alabama (Post Office: Hayes Store), enumerated June 18, 1860 by M. R. Taylor, Ass’t Marshal (M653 roll 15, scan n284)',
+        'Dwelling 325 / Family 325 (Lines 19–22): Ed Darnaby (58, M, Farmer, $1,000 real / $2,800 personal, Va), Ellin Darnaby (54, F, N. C.), Saphronia (18, F, Tenn), William (16, M, Tenn)',
+        'Target Entry (Line 23): Sallie Whitman · Age 88 · Female · [White] · Born Massachusetts',
+        'Audit Caveat: Age 88 and Massachusetts birthplace fit Salem-born Sarah (Kast) Whitman (Apr. 3, 1772 – May 6, 1863, New Market, AL), though 1860 schedules omit maiden names, marital status, and household relationships.'
+      ].join('\n')
+    },
+    'sources/henry-b-rustin-1906-electrical-age-portrait.jpg': {
+      sourceUrl: 'https://archive.org/details/electricalage36unse/page/n400/mode/1up',
+      transcript: [
+        '### THE ELECTRICAL AGE · VOL. XXXVI, NO. 5 (MAY 1906, P. 395 & CONT. P. 396)',
+        'Publication: The Electrical Age (New York), Vol. XXXVI, No. 5 (May 1906), p. 395 right column (with halftone portrait captioned "HENRY RUSTIN"; continued p. 396)',
+        'Author & Tribute: Signed "BY W. M. PROBASCO" (longtime acquaintance), reporting Henry Rustin died Feb. 27, 1906 in Florence, Neb.',
+        'Biographical Details: Born Omaha, Neb., Sept. 4, 1865, son of Capt. Charles B. Rustin ("one of the pioneers of Omaha"); Phillips Academy Andover (1883) & Yale Sheffield Scientific School (1886); Portland, Ore. streetcar electrification (3 to 50 miles); Omaha 1898–99, Buffalo Pan-American (largely credited with gradual voltage-control dimmer design), and St. Louis 1904 Chief Electrical & Mechanical Engineer; later Denver Electric Lighting Co. & chief engineer of Omaha waterworks',
+        'Audit Caveat: Signed retrospective remembrance by a friend (treat account of contracting a fatal lung cold during St. Louis dedication week as personal recollection; compare Mar. 1906 Electrical World & Feb. 28 World-Herald).'
+      ].join('\n')
+    },
+    'sources/james-rustin-1849-rutland-heirs-p610.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/9084/images/007714886_00694',
+      transcript: [
+        '### DISTRICT OF RUTLAND, VT PROBATE VOL. 22 · P. 610 (FEB. 9, 1849)',
+        'Source: District of Rutland, Vermont, Probate Records Vol. 22, p. 610 (continuing Advancement order from p. 609; film 28790 / 007714886, fr. 694–695; attested Henry Hall, Register)',
+        'Advancement Ruling (Top): Administrator Harvey Button produced in court "the original book of sd deceased" showing James Rustin charged $200 in his lifetime to daughter Pamelia (wife of Howard Harris of Wallingford); court decrees $200 deducted from Pamelia’s share',
+        'Estate Balance (Assignment to Heirs): After paying administration, funeral, last sickness, taxes, debts, and widow’s support & personal assignment, administrator holds $175.28 specific articles, one $200 promissory note, $1,078.65 cash, and the Wallingford village house & lot (subject to widow’s dower)',
+        'Five Named Living Children: "Pamelia wife of Howard Harris, James Rustin, William Rustin, Gilbert Rustin & Charles B. Rustin" — decreed each an equal fifth part (deducting $200 from Pamelia’s share)',
+        'Audit Caveat: Clerk’s register copy naming the widow by role only (see p. 597 for Sally L. Rustin); no image of James’s original account book survives here.'
+      ].join('\n')
+    },
+    'sources/sarah-louise-dickerman-1849-charles-guardianship.jpg': {
+      sourceUrl: 'https://www.ancestry.com/imageviewer/collections/9084/images/007714886_00687',
+      transcript: [
+        '### DISTRICT OF RUTLAND, VT PROBATE VOL. 22 · P. 597 (FEB. 6, 1849)',
+        'Source: District of Rutland, Vermont, Probate Records Vol. 22, p. 597, "James Rustin’s Estate — Guardianship" (film 28790 / 007714886, fr. 687)',
+        'Court Session: Special Probate Court held at Rutland within & for the District of Rutland on the 6th day of February A.D. 1849 · Present H. Hall, Register',
+        'Decree Verbatim: "It is Ordered by said Court that Sally L. Rustin be appointed Guardian of Charles B. Rustin a minor child of said Sally L. & of James Rustin late of Wallingford deceased intestate bond 500 dollars. Cephas Dale surety. A true record, Henry Hall, Register"',
+        'Audit Caveat: Direct primary parentage proof linking Sally L. Rustin and deceased James Rustin to minor child Charles B. Rustin (omits Sally’s maiden surname, Charles’s exact age, and Sally’s autograph).'
+      ].join('\n')
+    },
+    'sources/zachariah-whitman-ii-1839-susannah-gordon-pension.jpg': {
+      sourceUrl: 'https://catalog.archives.gov/id/54695935?objectPage=12',
+      transcript: [
+        '### NARA M804 REVOLUTIONARY WAR PENSION W. 19,515 (JOHN GORDON · JUNE 20, 1839)',
+        'Source: NARA M804 Revolutionary War Widow’s Pension W. 19,515, image 12 (leaf 1 of sworn declaration taken June 20, 1839 before Judge Geo. G. Scott, Saratoga Co., NY)',
+        'Declarant & Claim: Susannah Gordon, resident of Edinburgh, Saratoga Co., NY, aged 76 years, applying under Act of July 7, 1838 as widow of John Gordon (enlisted at Stow, MA early 1780 for three years in Lt. Col. William Hull’s regt., served as NCO, returned home with Jonathan Robeson & Elijah Gould; died Mar. 5, 1818 in Edinburgh, NY)',
+        'Parentage Statement (Lower Paragraph): Declares she married John Gordon on May 31, 1784 in Stow, MA by Rev. Mr. Newell, Pastor of the Congregational Church, and "That her name prior to being thus married was, Susannah Whitman, daughter of Zechariah Whitman."',
+        'Audit Caveat: Signed by mark on leaf 2 (with sister Lydia Gibson’s corroboration by mark on p. 6); names father Zechariah Whitman without naming her mother, and military service belongs to husband John Gordon (compare 1783/1784/1785 wedding-year conflicts in later 1844 filings).'
       ].join('\n')
     }
   };
