@@ -248,6 +248,8 @@
       ],
       sources: [
         { label: '1920 U.S. Federal Census — Chicago Ward 25, ED 1447, Sheet 8A (Vernon Swanson, Head)', url: 'https://archive.org/download/14thcensusofpopu342unit/page/n207.jpg' },
+        { label: '1920 Illinois Soundex S525 — Vernon & Clara Family Card (n4213, 1432 Argyle, ED 1447, Archive.org)', url: 'https://archive.org/download/soundex1920il429/page/n4213.jpg' },
+        { label: '1920 Illinois Soundex S525 — Clara Individual Card Naming Brother Vernon (n740, Archive.org)', url: 'https://archive.org/download/soundex1920il429/page/n740.jpg' },
         { label: 'Polk’s San Francisco City Directory (1931 p. 1231; also 1932 p. 1186 & 1933 p. 1138)', url: 'https://archive.org/download/polkscrockerlang1931dire/page/n1228.jpg' },
         { label: 'Polk’s San Francisco City Directory (1931 p. 36 key, pp. 1039/1854 Railway Express Agency & p. 1888 Clerks District Board R844, Archive.org)', url: 'https://archive.org/download/polkscrockerlang1931dire/page/n1038.jpg' },
         { label: 'San Francisco Directories & Phone Lists — 2430 Geary Identity Exclusion (1927 LOC, 1929/1930/1934/1935 Polk & June 1933 Street List)', url: 'https://archive.org/download/polkscrockerlang1934dire/page/n1081.jpg' },
@@ -384,20 +386,25 @@
         }
       ],
       chartNotes:
-        'The 1895 St. Olaf Lutheran baptism in Bode, Iowa matches Herbert’s exact self-reported Feb. 11, 1895 Bode birth on both his 1917 and 1942 draft cards, naming unmarried parents "John Smith med pigen Kari Svensen" (uægte). Limit John Smith strictly to Herbert — never infer him as father of Vernon or Clara or carry him into Samuel’s direct line. Note also the 1920 N. Crawford Ave. candidate census (Herbert L. 25, May 24, Herbert Jr., bond salesman) corroborating his Mae/May household. Conflation alert (Chicago White Pages): keep 4246 W. Washington (KEDzie-8948, Nov. 1941–1949) distinct from the 11550 S. Oakly Herbert L namesake (also in June 1940 pp. 1336–37), and do NOT assign the Oct. 1951 / June 1952 / June 1954 31 N. Austin (COlumbus 1-5264) Herbert L listing without a reverse directory, voter register, or notice tying Mae or a documented child to Austin.',
+        'The 1895 St. Olaf Lutheran baptism in Bode, Iowa matches Herbert’s exact self-reported Feb. 11, 1895 Bode birth on both his 1917 and 1942 draft cards, naming unmarried parents "John Smith med pigen Kari Svensen" (uægte). Limit John Smith strictly to Herbert — never infer him as father of Vernon or Clara or carry him into Samuel’s direct line. 1900 Soundex S525 checks (IA T1045 r. 164 & IL T1043 r. 410) found no 5-yr-old Iowa-born Herbert individually indexed (and 1900 ED 749 Sheet 16B line 59 "Samson, Herbert M." with Alice at rear Fullerton is excluded as a different surname/adult). 1920 Illinois Soundex S525 (M1559 roll 429 n2062, ED 1614 sheet 9 line 1) clarifies the crowded house number on his 1920 candidate census as 4208 N. Crawford Ave. (Herbert L. 25 Iowa, May 24, Herbert L. Jr. 3 mos; preserve May vs. Mae; Polk 1923 p. 2589 M F & Co Whol / S. Sangamon lacks link to Crawford). Chicago White Pages confirm 4246 W. Washington (KED ze-8948) across Nov. 1941, Sept. 1942, June 1943 (p. 1475, below 1110 W. 90 & 11550 S. Oakly), June 1946 (p. 1678), Mar. 1947, and 1949 before disappearing by Oct. 1951 (p. 1869); keep 4246 W. Washington distinct from the 11550 S. Oakly, 1110 W. 90 / 9022 S. Loomis (CEdrcrst 3-6064), and 5006 S. Spaulding namesakes, and do NOT assign Oct. 1951 / June 1954 / June 1956 31 N. Austin (COlumbus 1-5264) or June 1956 "Herbert L Jr" at 11024 S. Homan (HIltop 5-1263 — listed without Jr in 1951–54) without a reverse directory, voter register, or press notice naming Mae or a documented child.',
       nextLookups: [
         'Check Humboldt County, Iowa birth registers (1895) and State Historical Society of Iowa Humboldt County naturalization (1870–1906) and probate (1857–1950) indexes to corroborate Kari Svensen and the 1895 Bode sponsors.',
-        'Search Chicago/Oak Park press using 4246 W. Washington, Kedzie 8948 / KE 3-8948, and Goldblatt Bros., and test a post-1950 reverse directory or voter register before assigning the 1951–54 31 N. Austin listing or verifying the 1968 death year.'
+        'Search Chicago/Oak Park press (incl. Oak Leaves 1929–31 near 1154 S. Harvey) using 4246 W. Washington, Kedzie 8948 / KE 3-8948, and Goldblatt Bros., and test post-1950 reverse directories or voter registers for 31 N. Austin and 11024 S. Homan alongside Mae before assigning either listing or verifying the 1968 death year.'
       ],
       sources: [
         { label: 'St. Olaf Lutheran Church (Bode, IA) Ministerial Register — 1895 Baptism #10 (Ancestry 60722/2337199)', url: 'https://www.ancestry.com/imageviewer/collections/60722/images/41742_314813-00684' },
+        { label: '1920 Illinois Soundex S525 — Herbert L., May & Herbert L. Jr. at 4208 N. Crawford Ave. (M1559 r. 429 n2062, Archive.org)', url: 'https://archive.org/download/soundex1920il429/page/n2062.jpg' },
         { label: '1930 U.S. Federal Census — Oak Park, IL, ED 16-2284, Sheet 12B (Herbert L. & Mae Swanson)', url: 'https://www.ancestry.com/imageviewer/collections/6224/images/4584586_00830' },
         { label: '1940 U.S. Federal Census — Chicago Ward 30, ED 103-1927, Sheet 8A (4110 Washington Blvd.)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/il/cook-county/ed/103-1927/m-t0627-00982-00634.jpg' },
         { label: 'Chicago White Pages (Nov. 1941, p. 1421 — 4246 W. Washington, KED 8948, LoC usteledirec04797x)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04797x:usteledirec04797x_0309/full/4200,/0/default.jpg' },
         { label: '1942 WWII Draft Registration Card — Chicago Local Board 45 (Apr. 27, 1942, Fold3)', url: 'https://www.fold3.com/file/272251664' },
         { label: 'Chicago White Pages (Sept. 1942, p. 1454 — [4246] W. Washington, KED 8948, LoC usteledirec04800x PDF p. 318)', url: 'https://tile.loc.gov/storage-services/public/gdcmassbookdig/usteledirec04800x/usteledirec04800x.pdf#page=318' },
+        { label: 'Chicago White Pages (June 1943, p. 1475 — 4246 W. Washington, KED 8948, LoC usteledirec04807x)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04807x:usteledirec04807x_0323/full/4600,/0/default.jpg' },
         { label: '1950 U.S. Federal Census — Chicago, ED 103-2852, Sheet 6 (4246 Washington Blvd.)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Illinois/43290879-Illinois-073882/43290879-Illinois-073882-0007.jpg' },
         { label: 'Chicago White Pages (Mar. 1947, p. 1765 — 4246 W. Washington, LoC)', url: 'https://tile.loc.gov/storage-services/public/gdcmassbookdig/usteledirec04808x/usteledirec04808x.pdf#page=396' },
+        { label: 'Chicago White Pages (Oct. 1951 p. 1869, June 1954 p. 1855 & June 1956 p. 1887 — Unassigned 31 N. Austin & 11024 S. Homan Jr Controls, LoC)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04842x:usteledirec04842x_0425/full/4600,/0/default.jpg' },
+        { label: 'Chicago White Pages (Oct. 1951, p. 1869 — Post-1950 Herbert L. Namesake Comparison, LoC usteledirec04827x)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04827x:usteledirec04827x_0418/full/4600,/0/default.jpg' },
+        { label: 'Chicago White Pages (June 1954, p. 1855 — Post-1950 Herbert L. Namesake Comparison, LoC usteledirec04840x)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04840x:usteledirec04840x_0402/full/4200,/0/default.jpg' },
         { label: '1917 WWI Draft Card & 1910 Chicago Census (411 Campbell Ave.)', url: 'https://www.ancestry.com/' }
       ]
     },
@@ -479,9 +486,9 @@
         }
       ],
       chartNotes:
-        'Collateral great-aunt (elder sister of Vernon and Herbert Leo Swanson). Confirmed at 1432 Argyle St. through Polk’s 1923 directory (p. 2588, "sec"; distinct from "Clara sten r10344 Ind av"). Candidate leads only (unverified identity): the Feb. 1914 Chicago telephone directory (LOC usteledirec04766x frame 0371) confirms printed listing "Swanson Clara M r 3435 W Congress — Kedzie 6374" (no family, age, or employer; may be a different Clara M.), and the 1922 Sanborn map (vol. 11, sheet 124, block 6, between S. St. Louis and S. Trumbull) shows 3435–3437 W. Congress sharing a multi-unit footprint (identifying no Swanson or continuity back to 1914). No confirmed post-1923 Chicago marriage or death record has yet been recovered; keep separate from unrelated Chicago Clara Swansons.',
+        'Collateral great-aunt (elder sister of Vernon and Herbert Leo Swanson). Confirmed at 1432 Argyle St. through Polk’s 1923 directory (p. 2588, "sec"; distinct from "Clara sten r10344 Ind av"); 1920 Illinois Soundex S525 (M1559 roll 429 n740 individual card spelling out "Sister" under Vernon Swanson, & n4213 family card joining Sheet 8A line 50 and Sheet 8B line 51 at 1432 Argyle — derivative index cards only). Candidate leads only (unverified identity): the Feb. 1914 Chicago telephone directory (LOC usteledirec04766x frame 0371) confirms printed listing "Swanson Clara M r 3435 W Congress — Kedzie 6374" (no family, age, or employer; may be a different Clara M.), and the 1922 Sanborn map (vol. 11, sheet 124, block 6, between S. St. Louis and S. Trumbull) shows 3435–3437 W. Congress sharing a multi-unit footprint (identifying no Swanson or continuity back to 1914). Exclusions: June 1943 Chicago White Pages listings for Clara (6730 S. Emerald) & Clara L (7815 S. Wood) lack any Argyle link, and 1951/1954/1956 directories skip directly from Christ to Clarence. No confirmed post-1923 Chicago marriage or death record has yet been recovered; keep separate from unrelated Chicago Clara Swansons.',
       nextLookups: [
-        'Trace Kedzie 6374 / 3435 W. Congress in adjacent 1913–16 directories against Herbert and Vernon before linking to 1912 (411 S. Campbell) or 1923 (1432 Argyle), inspect 1928 Polk (PolkA.pdf) at 1432 Argyle St., and seek post-1923 employer, church, marriage, or death records identifying Clara through a documented relative.'
+        'Trace Kedzie 6374 / 3435 W. Congress in adjacent 1913–16 directories against Herbert and Vernon before linking to 1912 (411 S. Campbell) or 1923 (1432 Argyle), inspect 1928 Polk (PolkA.pdf) at 1432 Argyle St., and seek post-1923 employer, church, marriage, or death records identifying Clara through brother Vernon or another documented relative.'
       ],
       sources: [
         { label: 'Chicago Telephone Directory — Clara M. Swanson at 411 S. Campbell Ave. (Oct. 1912, p. 787, LoC)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04770x:usteledirec04770x_0398/full/3800,/0/default.jpg' },
@@ -489,6 +496,8 @@
         { label: 'Sanborn Fire Insurance Map, Chicago (1922, vol. 11 sheet 124 — Multi-Unit 3435–3437 W. Congress Candidate Control, LoC)', url: 'https://tile.loc.gov/image-services/iiif/service:gmd:gmd410m:g4104m:g4104cm:g01790192211:01790_11_1922-0124/full/4000,/0/default.jpg' },
         { label: '1920 U.S. Federal Census — Chicago Ward 25, ED 1447, Sheet 8A (Vernon Swanson, Head)', url: 'https://archive.org/download/14thcensusofpopu342unit/page/n207.jpg' },
         { label: '1920 U.S. Federal Census — Chicago Ward 25, ED 1447, Sheet 8B (Clara Swanson, Sister, Archive.org)', url: 'https://archive.org/download/14thcensusofpopu342unit/page/n208.jpg' },
+        { label: '1920 Illinois Soundex S525 — Clara Individual Card (n740, "Sister" of Vernon Swanson, Archive.org)', url: 'https://archive.org/download/soundex1920il429/page/n740.jpg' },
+        { label: '1920 Illinois Soundex S525 — Vernon & Clara Family Card (n4213, 1432 Argyle, Archive.org)', url: 'https://archive.org/download/soundex1920il429/page/n4213.jpg' },
         { label: 'Polk’s Chicago Directory (1923, p. 2588 col. 6 — Clara M. Swanson "sec" at 1432 Argyle, Newberry)', url: 'https://collections.newberry.org/asset-management/2KXJ8Z8MIP92B' },
         { label: '1900 & 1910 U.S. Federal Censuses & 1918 WWI Draft Card', url: 'https://www.ancestry.com/' }
       ]
@@ -1666,7 +1675,7 @@
         }
       ],
       chartNotes:
-        'Paired Cook County birth indexes (Ancestry 2545/698187 & 2153711, mother Josephine Dorigali Plattner) record November 21, 1896 vs. November 22 on his signed 1918 draft card. Preserve both Maplewood numbers: 5338 S. Maplewood (1918 draft card & Mabry 1919 Co. C roster p. 205 — also the 1910/1920 home of Rudolph & Hulda Plattner and their separate son Henry, 14 in 1910) vs. father Henry’s 5234 S. Maplewood (4th Pioneer Inf. embarkation roster — whose header required obtaining data directly from the individual — burial card, and Sept. 25, 1920 Abendpost funeral notice). Always keep soldier #4246159 distinct from surviving namesake Henry J. / Henry J. W. Plattner at 5748 S. Spaulding (1920–1940 censuses, Veteran: No, wife Josephine). Undertaker Joseph A. Kowske links Josephine’s 1916 death cert to Henry John’s 1920 removal card, and the 1922 Cook County Roll of Honor (p. 303) documents St. Maria Cemetery, Section B, Block 19, Grave S (lot blank; 1911 Lakeside p. 13 puts German Catholic St. Maria at 89th & Grand Trunk Ry. vs. modern St. Mary at 87th & Hamlin — confirm exact plot & purchaser in St. Mary’s Sept. 1920 lot ledger and St. Clare de Montefalco parish register). Note also: Jan. 1920 ED 1747 Sheet 10B odd Maplewood numbers jump 5231→5241 (preserve 5233 vs. 5234 inquiry notes), Sept. 24–27, 1920 Chicago Daily Tribune death notices showed no Plattner entry, and a partial March 2026 NARA RG 92 NAID 595318 catalog sample found no Plattner title (does not exclude an archival box — request #4246159 disposition election, June 2 captain’s letter, and May 14, 1919 Co. C morning report).',
+        'Paired Cook County birth indexes (Ancestry 2545/698187 & 2153711, mother Josephine Dorigali Plattner) record November 21, 1896 vs. November 22 on his signed 1918 draft card. Preserve both Maplewood numbers: 5338 S. Maplewood (1918 draft card & Mabry 1919 Co. C roster p. 205 — also the 1910/1920/1930 home of Rudolph & Hulda Plattner and their separate son Henry, 14 in 1910; 1930 ED 16-555 Sheet 32B lines 62–65 shows Rudolph 65, Hulda 60, daughter Helen Miller 23 & Clarence Miller 25 with no Henry — namesake control only) vs. father Henry’s 5234 S. Maplewood (4th Pioneer Inf. embarkation roster — whose header required obtaining data directly from the individual — burial card, and Sept. 25, 1920 Abendpost funeral notice). Always keep soldier #4246159 distinct from surviving namesake Henry J. / Henry J. W. Plattner at 5748 S. Spaulding (1920–1940 censuses, Veteran: No, wife Josephine). Undertaker Joseph A. Kowske links Josephine’s 1916 death cert to Henry John’s 1920 removal card, and the 1922 Cook County Roll of Honor (p. 303) documents St. Maria Cemetery, Section B, Block 19, Grave S (lot blank; 1911 Lakeside p. 13 puts German Catholic St. Maria at 89th & Grand Trunk Ry. vs. modern St. Mary at 87th & Hamlin — confirm exact plot & purchaser in St. Mary’s Sept. 1920 lot ledger and St. Clare de Montefalco parish register). Note also: Jan. 1920 ED 1747 Sheet 10B odd Maplewood numbers jump 5231→5241 (preserve 5233 vs. 5234 inquiry notes), Sept. 24–27, 1920 Chicago Daily Tribune death notices showed no Plattner entry, and a partial March 2026 NARA RG 92 NAID 595318 catalog sample found no Plattner title (does not exclude an archival box — request #4246159 disposition election, June 2 captain’s letter, and May 14, 1919 Co. C morning report).',
       sources: [
         { label: 'Chicago Abendpost — Pvt. Henry J. Plattner Funeral Notice (Sept. 25, 1920, p. 5; also Sept. 24, Archive.org)', url: 'https://archive.org/download/sim_abendpost-sonntagpost_1920-09-25_32_229/sim_abendpost-sonntagpost_1920-09-25_32_229.pdf#page=5' },
         { label: 'Cook County Board Roll of Honor (1922, p. 303 — St. Maria Cemetery Sec. B, Blk. 19, Grave S, Archive.org)', url: 'https://archive.org/download/rollofhonorconta00lewi/rollofhonorconta00lewi.pdf#page=341' },
@@ -1677,6 +1686,7 @@
         { label: 'U.S. Army Returning List — USAT Princess Matoika (Antwerp → Hoboken, Sept. 4, 1920, Ancestry 61174)', url: 'https://www.ancestry.com/imageviewer/collections/61174/images/46920_3421606189_0170-00659' },
         { label: '1910 U.S. Census — Chicago ED 1288, Sheet 11A (Separate Boy Henry, 14, Son of Rudolph at 5338 S. Maplewood, Archive.org)', url: 'https://archive.org/download/13thcensus1910po275unit/page/n993.jpg' },
         { label: '1920 U.S. Census — Chicago ED 1747, Sheet 16A (Rudolph & Hulda Plattner at 5338 S. Maplewood, Archive.org)', url: 'https://archive.org/download/14thcensusofpopu345unit/page/n73.jpg' },
+        { label: '1930 U.S. Census — Chicago ED 16-555, Sheet 32B (Control Household: Rudolph & Hulda at 5338 Maplewood, No Henry, Archive.org)', url: 'https://archive.org/details/illinoiscensus00reel439/page/n390/mode/1up' },
         { label: '1920 Illinois Soundex M1559 Roll 356, p. 1410 — Excluded Surviving Namesake Henry J. at 5748 S. Spaulding (Archive.org)', url: 'https://archive.org/download/soundex1920il356/soundex1920il356.pdf#page=1410' },
         { label: '1920 U.S. Census — Chicago ED 1786, Sheet 11B (Excluded Namesake Henry J. & Josephine at 5748 S. Spaulding, Archive.org)', url: 'https://archive.org/download/14thcensusofpopu346unit/14thcensusofpopu346unit.pdf#page=209' },
         { label: '1930 U.S. Census — Chicago ED 16-565, Sheet 4B (Excluded Namesake Henry J. W., Veteran: No, 5748 S. Spaulding, Archive.org)', url: 'https://archive.org/download/illinoiscensus00reel439/page/n1023.jpg' },
@@ -1712,8 +1722,8 @@
           confidence: 'verified'
         },
         {
-          title: '1930 Census Breakthrough: "Germany-Hessen" Birthplace & 1884 Immigration',
-          text: 'The 1930 Chicago census (6107 S. Artesian Ave., owned $8,000, motorman on surface lines) records "Germany-Hessen" for Martin (58, immig. 1884) and BOTH of his parents, alongside wife Christina M. (55, Germany-Schleswig-Holstein, immig. 1891) and daughter Anna H. (33, railroad stenographer). Earlier records track the household from 2563 W. 45th (1902 directory, renumbered to 2463 W. 45th by 1909) through the 1910 census (ED 1266, indexed "Palttner," children John 14, Anna 13, Fred 11, Thomas 4), 1920 census (ED 1794, 6107 S. Artesian), 1923 Polk directory, 1932/1940/1947 White Pages, and 1940 census (Martin 68, Christine 65, Ann 43). Caution: neither the shared 1884 immigration year nor the Hessen region alone proves he was Henry Plattner’s brother without a record naming his parents.',
+          title: 'Oct. 23, 1894 Marriage License Lead ("Christine Carstens") & 1930 "Germany-Hessen" Census',
+          text: 'Two Oct. 23, 1894 Chicago German-language newspapers independently print the Cook County clerk’s marriage license list (between Threedy and Marth): Abendblatt der Illinois Staats-Zeitung (ed. 1, p. 3, col. 4, Heirathsscheine) and Chicago Abendpost (Vol. 6 No. 252, p. 2, final col., Heiraths-Licenzen) both list "Martin Plattner, Christine Carstens, 22—19" (obtained since prior day’s report, c. Oct. 22–23, 1894 — fitting the 15 completed years married in April 1910 while differing by 1 yr from 23 & 20 reported in 1930; inspect the signed Cook County application/return and children’s birth records before adopting Carstens, as neither paper gives a wedding date or parents). Later, the 1930 Chicago census (6107 S. Artesian Ave., owned $8,000, motorman on surface lines) records "Germany-Hessen" for Martin (58, immig. 1884) and BOTH of his parents, alongside wife Christina M. (55, Germany-Schleswig-Holstein, immig. 1891) and daughter Anna H. (33, railroad stenographer). Earlier records track the household from 2563 W. 45th (1902 directory, renumbered to 2463 W. 45th by 1909) through the 1910 census (ED 1266, indexed "Palttner," children John 14, Anna 13, Fred 11, Thomas 4), 1920 census (ED 1794, 6107 S. Artesian), 1923 Polk directory, 1932/1940/1947 White Pages, and 1940 census (Martin 68, Christine 65, Ann 43). Caution: neither the shared 1884 immigration year nor the Hessen region alone proves he was Henry Plattner’s brother without a record naming his parents.',
           confidence: 'verified'
         },
         {
@@ -1728,6 +1738,15 @@
         }
       ],
       documents: [
+        {
+          file: 'sources/elder-martin-plattner-1894-abendblatt-license.jpg',
+          thumb: 'sources/thumbs/elder-martin-plattner-1894-abendblatt-license.jpg',
+          title: 'Martin Plattner & Christine Carstens (Heirathsscheine) — Oct. 23, 1894 Chicago Abendblatt',
+          year: 1894,
+          type: 'newspaper',
+          citation: 'Abendblatt der Illinois Staats-Zeitung (Chicago), Oct. 23, 1894, ed. 1, p. 3, col. 4 (repeated same day in Chicago Abendpost p. 2; Library of Congress sn83045003)',
+          notes: 'Probable Cook County marriage license listing (between Threedy and Marth): "Martin Plattner, Christine Carstens .. 22—19." Fits 15 yrs married in 1910 (vs. ages 23/20 in 1930); check signed Cook application/return before adopting Carstens. Supplies no wedding date or parents.'
+        },
         {
           file: 'sources/amalia-rosalia-plattner-1919-abendpost-obit.jpg',
           thumb: 'sources/thumbs/amalia-rosalia-plattner-1919-abendpost-obit.jpg',
@@ -1777,9 +1796,11 @@
       chartNotes:
         'The 1910–1940 censuses and July 16, 1948 Tribune notice confirm his Chicago household, four children, and 1930 "Germany-Hessen" / 1884 immigration testimony (1910 ED 1266 records both Martin & Christina M1, 15 yrs married → target Apr. 1894–Apr. 1895 wedding matching 1930 first-marriage ages 23/20 per 1930 Instructions §§156/161/167–168/174, 4 born/4 living, literate, and Martin immig. ~1885 Na). 1900 Census address check (T623 roll 281, Ward 29, ED 888, stamped 274A–274B, PDF pp. 130–131): W. 45th Street enumeration (lines 34–78) ends at 2559 (line 69 — matching the family at renumbered 2459 beside Martin’s 2463 in 1910, per the 1909 table p. 55: 2559→2459, 2563→2463), stopping two odd numbers short of his 1900/1902 directory address 2563 W. 45th, while lines 56–61 on the same block (2547 W. 45th; 1900 Soundex p. 2710) record candidate collateral brother Bernard Plattner (b. May 1863 Germany, immig. 1882, Na, later at 4346 S. Mozart in 1910 ED 1258 Sheet 39A [exclude line 42 Genz, Alina from Soundex p. 939] & 1920 ED 278 Sheet 20A — proximity proves no kinship, and 1900 Illinois Soundex P435 shows no recognized head match for Martin). Tentative employee-press leads for daughter Ann (C M & St P Ry stenographer in 1923 Polk p. 2241): The Milwaukee Employes Magazine "East Wind" column (May 1921 p. 42 Whipple’s office illness return; July 1921 p. 62 Kilbourn/Dells outing; Oct. 1922 p. 34 vacation return — NOT in adjacent photo; written by "Mile-a-Minute," not Ann’s writing; tentative until Whipple’s office payroll ties 6107 S. Artesian). The June 14, 1919 Abendpost notice names son Martin alongside Henry, Rudolph, and Bernhard, but the dashed line to Henry remains provisional until a record independently names elder Martin’s parents.',
       nextLookups: [
-        'Pull the July 1948 Cook County death certificate for Martin Plattner (6107 S. Artesian Ave.) to verify his exact death day and parents’ names against Henry Plattner’s parents (alongside Bernard’s & Rudolph’s death records); check NARA M1285 roll 140 (P435 Platner/Plattner — Martin, Philipp, Bernhard c. 1885, Rudolph, Henry) for court naturalization petitions, seek Martin & Christina’s Apr. 1894–Apr. 1895 marriage record, test 1900 cross-street Campbell Ave., and check C M & St P Ry Whipple’s office payroll for Ann.'
+        'Pull the July 1948 Cook County death certificate for Martin Plattner (6107 S. Artesian Ave.) to verify his exact death day and parents’ names against Henry Plattner’s parents (alongside Bernard’s & Rudolph’s death records); pull Cook County signed marriage application/return around Oct. 22–23, 1894 (Martin Plattner & Christine Carstens) and verify Carstens on children’s birth records; check NARA M1285 roll 140 (P435 Platner/Plattner — Martin, Philipp, Bernhard c. 1885, Rudolph, Henry) for court naturalization petitions, test 1900 cross-street Campbell Ave., and check C M & St P Ry Whipple’s office payroll for Ann.'
       ],
       sources: [
+        { label: 'Abendblatt der Illinois Staats-Zeitung — Marriage License: Martin Plattner & Christine Carstens (Oct. 23, 1894, p. 3 col. 4, LoC sn83045003)', url: 'https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_garnet_ver01:data:sn83045003:00332897238:1894102301:0735/full/full/0/default.jpg' },
+        { label: 'Chicago Abendpost — Heiraths-Licenzen: Martin Plattner & Christine Carstens (Oct. 23, 1894, p. 2, Archive.org)', url: 'https://archive.org/download/sim_abendpost-sonntagpost_1894-10-23_6_252/page/n1.jpg' },
         { label: '1900 U.S. Census — Chicago Ward 29, ED 888, stamped 274A–274B (W. 45th ends at 2559, 2 odd nos. short of 2563; Bernard at 2547, Archive.org)', url: 'https://archive.org/download/12thcensusofpopu281unit/12thcensusofpopu281unit.pdf#page=130' },
         { label: '1900 Illinois Soundex P435 (p. 2710 — Neighbor/Candidate Collateral Bernard Plattner at 2547 W. 45th, Archive.org)', url: 'https://archive.org/download/soundex1900il343/soundex1900il343.pdf#page=2710' },
         { label: '1910 & 1920 Censuses — Candidate Collateral Bernard Plattner at 4346 S. Mozart (ED 1258 Sheet 39A & ED 278 Sheet 20A, Archive.org)', url: 'https://archive.org/download/13thcensus1910po274unit/page/n448.jpg' },
@@ -2015,7 +2036,7 @@
   ]);
 
   // =========================================================================
-  // TYPED PRINT EXTRACTS (63/63 SWANSON & PLATTNER SCANS)
+  // TYPED PRINT EXTRACTS (64/64 SWANSON & PLATTNER SCANS)
   // =========================================================================
   const DOC_PRINTS = {
     'sources/carrie-svenson-1900-census.jpg': {
@@ -2874,6 +2895,16 @@
         'Street Address: 6107 S. Artesian Avenue [reached from first-call sheet frame 29 lines 3–4, no one home; elder Martin absent following July 1948 death]',
         'Household 1 (Line 16, Serial 250): Plattner, Anna — Head, W, F, Age 52, Never Married, born Illinois, Secretary, Locomotives (40 hrs/wk, Private) [matches 1940 daughter Ann, 43; 1-yr age gap]',
         'Household 2 (Lines 17–19, Serial 249): Plattner, Edith — Head, W, F, Age 42, Separated, born Illinois, Housework (Sample Line 17: same house 1949, parents U.S./U.S., Grade S10 finished, 0 wks/$0 wages, $1,664 other income, $350 relatives’ wages), with sons Robert (19, OT) and Fred (9) — kinship between households unstated'
+      ].join('\n')
+    },
+    'sources/elder-martin-plattner-1894-abendblatt-license.jpg': {
+      sourceUrl: 'https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_garnet_ver01:data:sn83045003:00332897238:1894102301:0735/full/full/0/default.jpg',
+      transcript: [
+        '### ABENDBLATT DER ILLINOIS STAATS-ZEITUNG • TUESDAY, OCTOBER 23, 1894, P. 3 (COL. 4)',
+        'Section: Heirathsscheine — Subheading: "Seit Veröffentlichung unseres gestrigen Berichts erwirkt:" [obtained since yesterday’s report; repeated same day in Chicago Abendpost p. 2]',
+        'Entry (Between Threedy & Marth): "Martin Plattner, Christine Carstens .. 22—19"',
+        '### ARCHIVAL NOTE',
+        '- Probable license for elder Martin and Christine (fits 15 completed years married in April 1910; compare ages 23 & 20 at first marriage in 1930). County clerk permit list only: gives no wedding date, parents’ names, or sibling proof to Henry. Inspect the signed Oct. 22–23, 1894 Cook County application/return before adopting Carstens.'
       ].join('\n')
     }
   };
