@@ -653,8 +653,8 @@
           title: 'Charles G., Jennie & Robert A. Lang (Glen Arm Rd.) — 1950 U.S. Census',
           year: 1950,
           type: 'census',
-          citation: '1950 U.S. Federal Census, Baltimore County, Maryland (Glenarm Rd.)',
-          notes: 'Robert is recorded as a co-owner. The displaced-person note is singular.'
+          citation: '1950 U.S. Federal Census, Baltimore County, Maryland, ED 3-158, Sheet 19, Lines 21–23, Serial 171 (Glenarm Rd., NARA Frame 20)',
+          notes: 'Robert is recorded as a co-owner. Column 6 enters Agricultural Questionnaire 65 (repeating on adjacent dairy farm manager Serial 172 and Sheet 20 helper Serials 173–176). The displaced-person note is singular.'
         }
       ],
       sources: [
@@ -673,6 +673,7 @@
         { label: 'The Johns Hopkins News-Letter — Lead: Predicted Soccer Halves "Lang" vs. Loyola (Nov. 12, 1948, p. 8; identity open)', url: 'https://jscholarship.library.jhu.edu/server/api/core/bitstreams/086c8d39-8e60-47ed-9848-ccbb6ef4a7e7/content#page=8' },
         { label: 'Johns Hopkins University Athletics — Wrestling Record Book (Jan. 2026, p. 22: Bob Lang, 1948 Mason-Dixon 155 lb)', url: 'https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/hopkinssports.com/documents/2026/1/19/Wrestling_Records__01-18-26_.pdf#page=22' },
         { label: 'Johns Hopkins University — Hullabaloo 1951 Yearbook, pp. 116–117 (Lead: Freshman Soccer "Bob Lang" vs. p. 181 Robert W. of Medford)', url: 'https://jscholarship.library.jhu.edu/server/api/core/bitstreams/67c20bbc-1983-468a-8bec-620433415334/content#page=118' },
+        { label: 'NARA 1950 U.S. Federal Census — Baltimore County ED 3-158, Sheet 19, Lines 21–23, Serial 171 (Glenarm Rd., Agricultural Questionnaire 65)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Maryland/43290879-Maryland-216500/43290879-Maryland-216500-0020.jpg' },
         { label: 'Johns Hopkins University — Hullabaloo 1954 Yearbook, p. 55 (Disambiguation: Robert W. Lang of Medford, MA — Soccer namesake)', url: 'https://jscholarship.library.jhu.edu/server/api/core/bitstreams/544a0650-4638-4cf2-8ee7-707de3dc7e69/content#page=55' },
         { label: 'McDonogh School Archives Finding Aid — Alumni Association MS-08 (1947–49 Correspondence & 1946–47 The Week Subscriptions; no named Lang item)', url: 'https://www.mcdonogh.org/static/files/Archives/ms08_alumni_association_final.pdf#page=5' },
         { label: 'Ancestry U.S. Obituary Collection — Robert Allen Lang (Aug. 12, 2011)', url: 'https://www.ancestry.com/search/collections/7545/records/314305233' },
@@ -1021,7 +1022,10 @@
         }
       ],
       dnaLinks: ['journey-hesse', 'dna-nw-germany'],
-      chartNotes: 'Keep Charles E. Lang credited strictly for US2302701A ("Pickle pricker"). Do NOT attribute C.C. Lang & Son\'s 1951 corporate patent US2536507A ("Agricultural picker and assorter") to him, as its individual inventor is unnamed in open snippets.',
+      chartNotes: 'Keep Charles E. Lang credited strictly for US2302701A ("Pickle pricker"). Do NOT attribute C.C. Lang & Son\'s 1951 corporate patent US2536507A ("Agricultural picker and assorter") to him, as its individual inventor is unnamed in open snippets. Unverified equestrian leads (1941–43 The Maryland Horse; identity open): seven contemporary reports track an owner/rider named "Charles E. Lang," "C. E. Lang," or "Buddy Lang" showing hunters Post Meridian and Quintillian (spelled Quintillion in Jan. 1943)—June 1941 p. 30 (Post Meridian 1st, rider unnamed), July 1941 p. 27 (Mershon photo captioned "Buddy" on Post Meridian + C. E. Lang results), Sept. 1941 p. 32 (Aug. 23 Long Green fire company show, Danny Shea riding C. E. Lang’s horse, Linky Smith pictured separately), Feb. 1942 p. 35 (unsigned sale notice via Linky Smith Stable for Post Meridian & Quintillian as unnamed owner reports for military service—no proof of sale or ad copy authorship), July 1942 p. 22 (Sherwood Show: "Buddy" reported serving in the Army with Linky Smith exhibiting; Charles E. Lang with Quintillian—no unit/address), Sept. 1942 p. 17 (Aug. 8 Westminster Riding Club: prints "Charles E. Lang, Jr." as owner of Post Meridian—repeated "Jr." complicates identification with Charles Edwin, whose father was Charles G. Lang), and Jan. 1943 pp. 8–9 (Quintillion sold by C. E. Lang to Charles Freeland; photo unrelated). Note Worrall’s 1984 Maryland Horse Shows (pp. 59, 76) closely follows these issues and is not independent evidence; reject the unrelated Baltimore burial candidate born 1914.',
+      nextLookups: [
+        'Inspect Linky Smith stable ledgers, November 27, 1942 Maryland Horse Shows Association awards films, and WWII Army service records (comparing against Charles Edwin Lang’s Oct. 16, 1940 draft registration and Apr. 5, 1942 betrothal) to test the 1941–43 "Buddy" / "Charles E. Lang, Jr." Post Meridian & Quintillian leads'
+      ],
       documents: [
         {
           file: 'sources/charles-g-lang-1956-eveningsun-obit.jpg',
@@ -1099,8 +1103,15 @@
       sources: [
         { label: 'Maryland Birth Certificate #15227 — Charles Edwin Lang (July 9, 1917, Anne Arundel Co., MSA SM35-29)', url: 'https://archive.org/download/reclaim-the-records-maryland-birth-certificates-1914-1922-sm-35-1/Reclaim_The_Records_-_Maryland_Birth_Certificates_-_1914-1922_-_SM35-sr3279/page/n255.jpg' },
         { label: 'WWII Draft Registration Card — Charles Edwin Lang (Oct. 16, 1940, Fold3)', url: 'https://www.fold3.com/file/539911494' },
-        { label: '1950 U.S. Federal Census — Baltimore County, MD (Long Green Rd., ED 3-155, Sheet 2, NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Maryland/43290879-Maryland-216497/43290879-Maryland-216497-0003.jpg' },
+        { label: 'The Maryland Horse (June 1941, p. 30) — Lead: Charles E. Lang & Post Meridian in Dame Trot Results (Internet Archive; identity open)', url: 'https://archive.org/download/nslm-maryland-horse-june-1941/MH_194106.pdf#page=32' },
+        { label: 'The Maryland Horse (July 1941, p. 27) — Lead: Mershon Photo Captioned "Buddy" on Post Meridian & C. E. Lang Results (Internet Archive; identity open)', url: 'https://archive.org/download/nslm-maryland-horse-july-1941/MH_194107.pdf#page=29' },
+        { label: 'The Maryland Horse (Sept. 1941, p. 32) — Lead: Post Meridian at Aug. 23 Long Green Fire Co. Show (Danny Shea Riding C. E. Lang’s Horse)', url: 'https://archive.org/download/nslm-maryland-horse-september-1941/MH_194109.pdf#page=34' },
+        { label: 'The Maryland Horse (Feb. 1942, p. 35) — Lead: Unsigned Sale Notice for Post Meridian & Quintillian via Linky Smith Stable (Owner Reporting for Service)', url: 'https://archive.org/download/nslm-maryland-horse-february-1942/MH_194202.pdf#page=37' },
         { label: 'The Baltimore Sun — Lang–Garman Betrothal (Apr. 5, 1942, p. 62)', url: 'https://www.newspapers.com/image/373596058/' },
+        { label: 'The Maryland Horse (July 1942, p. 22) — Lead: Sherwood Show Naming "Buddy" in Army & Charles E. Lang With Quintillian (Internet Archive)', url: 'https://archive.org/download/nslm-maryland-horse-july-1942/MH_194207.pdf#page=24' },
+        { label: 'The Maryland Horse (Sept. 1942, p. 17) — Lead: Westminster Riding Club Printing "Charles E. Lang, Jr." as Owner of Post Meridian (Suffix Conflict)', url: 'https://archive.org/download/nslm-maryland-horse-september-1942/MH_194209.pdf#page=19' },
+        { label: 'The Maryland Horse (Jan. 1943, pp. 8–9) — Lead: Quintillion Reported Sold by C. E. Lang to Charles Freeland (Internet Archive)', url: 'https://archive.org/download/nslm-maryland-horse-january-1943/MH_194301.pdf#page=10' },
+        { label: '1950 U.S. Federal Census — Baltimore County, MD (Long Green Rd., ED 3-155, Sheet 2, NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Maryland/43290879-Maryland-216497/43290879-Maryland-216497-0003.jpg' },
         { label: 'The Aegis (Bel Air, MD) — Charles G. Lang Obituary Naming President Charles E. Lang (Aug. 30, 1956, p. 7)', url: 'https://www.newspapers.com/image/868383076/' },
         { label: 'The Star-Democrat (Easton, MD) — Charles E. Lang Obituary (Jan. 12, 2011, p. 11)', url: 'https://www.newspapers.com/image/116049906/' },
         { label: 'U.S. Patent US2302701A — Pickle Pricker (Google Patents)', url: 'https://patents.google.com/patent/US2302701A/en' },
@@ -1678,6 +1689,11 @@
           confidence: 'verified'
         },
         {
+          title: '1940–1942 Langvalley Percherons, Holsteins & Guernseys (The Maryland Horse) & 1950 Farm Questionnaire 65',
+          text: 'Two contemporary issues of The Maryland Horse document his Glen Arm draft-horse and dairy breeding operations: a September 1940 Herrick Merryman Sales Co. display ad (p. 4, "Property of Charles G. Lang, Glenarm, Md.") advertised a September 19 Timonium auction of eight Langvalley Percherons (including yearling filly "Cabbage" by Kalix 210786), the entire 31-head Langvalley Holstein herd (led by three-time Reserve All-American sire Osborndale Sir Inka Aaggie 668375), and 46 T.B.-accredited Langvalley Guernseys (no proof all advertised lots sold); and the February 1942 "Maryland’s Percherons" breeders report (p. 19) credited Charles G. Lang of Glen Arm with selling 10 Percherons during the preceding year (do not equate with the eight advertised in Sept. 1940; the left-column horse photograph belongs to G. Ray Bryson). A decade later, NARA’s 1950 Baltimore County census return (ED 3-158, Sheet 19, lines 21–23, Serial 171—same return as his attached 1950 census) records Agricultural Questionnaire 65 in column 6 for Charles G., Jennie, and Robert A., repeating on adjacent Serial 172 (line 26, a dairy farm manager) and across four dairy farm helper households on Sheet 20 (lines 1, 7, 14, 17; Serials 173–176—indicating a cluster of farm dwellings linked to Questionnaire 65 without naming an employer, farm name, or title evidence; searches of ED 3-155, 3-157, and 3-158 did not locate daughters Elizabeth Stewart or Charlotte Downey).',
+          confidence: 'verified'
+        },
+        {
           title: 'World-Record $37,000 Guernsey Bull (Dec. 13, 1945 Evening Sun)',
           text: 'The Evening Sun of December 13, 1945 reports a $37,000 sale of a 2-year-old Guernsey bull to Charles G. Lang, Glen Arm. The previous reported record was $35,000. The article does not name the bull.',
           confidence: 'verified'
@@ -1712,7 +1728,7 @@
       chartNotes: 'The 1945 Guernsey report prints "Langvalley Farms," Knoedler Sales Book 14 (1945–46) writes "Lang Valley Farm, Glen Arm" (and "Glenarme" on p. 272), and the 1956 obituaries use "Long Valley Farm." The 1945 newspaper gives no registered name for the bull. Knoedler ledgers and Box 128 buyer-index cards (Getty 2012.M.54) are dealer entries without customer signatures and contain clerk initial slips ("Charles D." on CA1858 and "Charles W." on CA2621 vs. corrected "G" on Sales Book 14 f. 228 and Box 118 customer card—do not adopt D or W as middle names, nor treat Commission Book 3 f. 130’s 1942 Stuart entry as a Lang purchase).',
       nextLookups: [
         'Check non-digitized M. Knoedler & Co. correspondence and financial records at Getty Research Institute (2012.M.54: Daybooks Boxes 281 & 284; NY Correspondence Boxes 803 [1946], 825 [1947], & 877 [1950]; Outgoing Copies 1596–97; Approval Bills 4366 [Apr. 1945 Stuart]; La–Ley Ledger 4398; Payable Book 4411; Client Statement Books 4416–4418 [check 4416 for Mar. 31–Apr. 1, 1947 filed statement note referenced on Stock Book 9 f. 148]; Shipping Sheets I–N 4423; Financial Invoices/Whitney tickets 4317–18, 4328, 4347–49) for Lang’s original letters or signed loan agreements, plus the 1949 Fort Worth exhibition catalogue (no. 21)',
-        'Check 1926–30 Baltimore city ordinances, street indexes, and MSA T4612-36 file 4 PDF p. 7 (locator only; page rendering failed) for the legal renaming date of Potomac → Pontiac Ave. in Brooklyn, plus 1920 Census T625 Ward 25 Brooklyn schedules between Third and Fourth Sts.'
+        'Seek Herrick Merryman Sales Co.’s September 19, 1940 Langvalley Timonium auction catalogue and Glen Arm land/payroll records comparing the six 1950 ED 3-158 Agricultural Questionnaire 65 dwellings (Serials 171–176), plus check 1926–30 Baltimore city ordinances, street indexes, and MSA T4612-36 file 4 PDF p. 7 (locator only; page rendering failed) for the legal renaming date of Potomac → Pontiac Ave. in Brooklyn and 1920 Census T625 Ward 25 Brooklyn schedules between Third and Fourth Sts.'
       ],
       documents: [
         {
@@ -1914,6 +1930,24 @@
           notes: 'Lists Mr. and Mrs. Charles G. Lang on Victor P. Noyes’s committee for the 9th annual Long Green Valley Horse Show benefiting the Long Green Volunteer Fire Co. (with Col. M. Robert Guggenheim judging; listing alone does not prove attendance).'
         },
         {
+          file: 'sources/charles-g-lang-1940-mdhorse-langvalley.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1940-mdhorse-langvalley.jpg',
+          title: 'Langvalley Percherons, Holsteins & Guernseys at Auction (Charles G. Lang, Glenarm) — Sept. 1940 The Maryland Horse (p. 4)',
+          year: 1940,
+          type: 'newspaper',
+          citation: 'The Maryland Horse, September 1940, p. 4 (National Sporting Library & Museum / Internet Archive MH_194009.pdf#page=6)',
+          notes: 'Herrick Merryman Sales Co. ad naming Property of Charles G. Lang, Glenarm, Md. for the Sept. 19, 1940 Timonium sale of 8 Percherons (including yearling filly Cabbage), 31 Langvalley Holsteins, and 46 Langvalley Guernseys (no proof all lots sold).'
+        },
+        {
+          file: 'sources/charles-g-lang-1942-mdhorse-percherons.jpg',
+          thumb: 'sources/thumbs/charles-g-lang-1942-mdhorse-percherons.jpg',
+          title: '"Maryland’s Percherons": Charles G. Lang of Glen Arm Sold 10 Head — Feb. 1942 The Maryland Horse (p. 19)',
+          year: 1942,
+          type: 'newspaper',
+          citation: 'The Maryland Horse, February 1942, p. 19 (National Sporting Library & Museum / Internet Archive MH_194202.pdf#page=21)',
+          notes: 'Breeders report crediting Charles G. Lang, Glen Arm with selling 10 Percherons in the preceding year (do not equate with the 8 advertised in Sept. 1940; left-column photograph is G. Ray Bryson’s Knickerbocker, another owner).'
+        },
+        {
           file: 'sources/charles-g-lang-1949-art-loan.jpg',
           thumb: 'sources/thumbs/charles-g-lang-1949-art-loan.jpg',
           title: 'Charles G. Lang — possible match in exhibition report',
@@ -2054,8 +2088,8 @@
           title: 'Charles G., Jennie & Robert A. Lang (Glen Arm Rd.) — 1950 U.S. Census',
           year: 1950,
           type: 'census',
-          citation: '1950 U.S. Federal Census, Baltimore County, Maryland (Glenarm Rd.)',
-          notes: 'Robert is recorded as a co-owner. The displaced-person note is singular.'
+          citation: '1950 U.S. Federal Census, Baltimore County, Maryland, ED 3-158, Sheet 19, Lines 21–23, Serial 171 (Glenarm Rd., NARA Frame 20)',
+          notes: 'Robert is recorded as a co-owner. Column 6 enters Agricultural Questionnaire 65 (repeating on adjacent dairy farm manager Serial 172 and Sheet 20 helper Serials 173–176). The displaced-person note is singular.'
         }
       ],
       sources: [
@@ -2076,8 +2110,12 @@
         { label: 'The Aegis (Bel Air, MD) — "Mr. Lang Buys a Good One": Jumper Marokan, Guernseys & Cabbage Farm (Dec. 31, 1937, p. 2)', url: 'https://www.newspapers.com/image/868383874/' },
         { label: 'The Aegis (Bel Air, MD) — Former Glenarm Farm Foreman Albert L. Thomas (Mar. 11, 1938, p. 1)', url: 'https://www.newspapers.com/image/868385513/' },
         { label: 'The Baltimore Sun — 9th Annual Long Green Valley Horse Show Committee: Mr. & Mrs. Charles G. Lang (Aug. 18, 1940, p. 62)', url: 'https://www.newspapers.com/image/374111307/' },
+        { label: 'The Maryland Horse (Sept. 1940, p. 4) — Herrick Merryman Auction Ad: Langvalley Percherons, Holsteins & Guernseys (Charles G. Lang, Glenarm)', url: 'https://archive.org/download/nslm-maryland-horse-september-1940/MH_194009.pdf#page=6' },
+        { label: 'The Maryland Horse (Feb. 1942, p. 19) — "Maryland’s Percherons": Charles G. Lang, Glen Arm Sold 10 Head (Internet Archive)', url: 'https://archive.org/download/nslm-maryland-horse-february-1942/MH_194202.pdf#page=21' },
         { label: 'Evening Sun — World-Record $37,000 Guernsey Bull (Dec. 13, 1945, p. 39)', url: 'https://www.newspapers.com/image/369688565/' },
         { label: 'Fort Worth Star-Telegram — $2.5M Loan Art Collection (Mar. 12, 1949, p. 3)', url: 'https://www.newspapers.com/image/637922621/' },
+        { label: 'NARA 1950 U.S. Federal Census — Baltimore County ED 3-158, Sheet 19, Lines 21–23, Serial 171 (Glenarm Rd., Agricultural Questionnaire 65)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Maryland/43290879-Maryland-216500/43290879-Maryland-216500-0020.jpg' },
+        { label: 'NARA 1950 U.S. Federal Census Lead — Baltimore County ED 3-158, Sheet 20, Serials 173–176 (Four Dairy Farm Helper Households Under Questionnaire 65)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Maryland/43290879-Maryland-216500/43290879-Maryland-216500-0021.jpg' },
         { label: 'Baltimore Sun — 6-Alarm Pickle Plant Fire Photo & Report (Jan. 8, 1953, p. 34)', url: 'https://www.newspapers.com/image/373684529/' },
         { label: 'Muskegon Chronicle — Fremont, MI Plant Strike & NLRB (Nov. 5, 1953, p. 45)', url: 'https://www.newspapers.com/image/1078402080/' },
         { label: 'Getty Research Institute — M. Knoedler & Co. Customer Card (Box 118, #168): All Six Lang Valley Farm Paintings (1945–47)', url: 'https://rosettaapp.getty.edu/delivery/DeliveryManagerServlet?dps_pid=FL3538231&dps_func=stream' },
@@ -2308,8 +2346,8 @@
           title: 'Charles G., Jennie & Robert A. Lang (Glen Arm Rd.) — 1950 U.S. Census',
           year: 1950,
           type: 'census',
-          citation: '1950 U.S. Federal Census, Baltimore County, Maryland (Glenarm Rd.)',
-          notes: 'Robert is recorded as a co-owner. The displaced-person note is singular.'
+          citation: '1950 U.S. Federal Census, Baltimore County, Maryland, ED 3-158, Sheet 19, Lines 21–23, Serial 171 (Glenarm Rd., NARA Frame 20)',
+          notes: 'Robert is recorded as a co-owner. Column 6 enters Agricultural Questionnaire 65 (repeating on adjacent dairy farm manager Serial 172 and Sheet 20 helper Serials 173–176). The displaced-person note is singular.'
         }
       ],
       sources: [
@@ -2321,6 +2359,7 @@
         { label: 'Maryland State Archives Municipal Survey Lead (MSA T4612-36-1, Book 12 p. 73 / PDF p. 70) — "PONTIAC ST. WAS POTOMAC ST. (BROOKLYN)"', url: 'https://msa.maryland.gov/megafile/msa/transer/t4600/t4612/000000/000036/000000/000001/pdf/msa_t4612_000036_000001.pdf#page=70' },
         { label: 'The Baltimore Sun — 6th Annual Long Green Horse Show Trophy Donors: Mr. & Mrs. Charles G. Lang (Aug. 22, 1937, p. 56)', url: 'https://www.newspapers.com/image/373905336/' },
         { label: 'The Baltimore Sun — 9th Annual Long Green Valley Horse Show Committee: Mr. & Mrs. Charles G. Lang (Aug. 18, 1940, p. 62)', url: 'https://www.newspapers.com/image/374111307/' },
+        { label: 'NARA 1950 U.S. Federal Census — Baltimore County ED 3-158, Sheet 19, Lines 21–23, Serial 171 (Glenarm Rd., Agricultural Questionnaire 65)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Maryland/43290879-Maryland-216500/43290879-Maryland-216500-0020.jpg' },
         { label: 'Baltimore Sun Obituary — Jennie (Koenig) Lang (Apr. 27, 1983, p. 47)', url: 'https://www.newspapers.com/image/377525163/?article=8432d5bd-2cb6-44e8-b7b0-cc91c8fbefa3' },
         { label: 'Loudon Park Cemetery Headstone & 1900–1910 Baltimore Censuses (Ancestry)', url: 'https://www.ancestry.com/' },
         { label: 'FamilySearch — Genevieve I. "Jennie" Koenig Lang', url: 'https://www.familysearch.org/' },
@@ -6501,14 +6540,15 @@
       ].join('\n')
     },
     'charles-g-lang-1950-census.jpg': {
+      sourceUrl: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Maryland/43290879-Maryland-216500/43290879-Maryland-216500-0020.jpg',
       transcript: [
-        '### BALTIMORE COUNTY • 1950',
-        'Lines: 21–25, Glenarm Road',
-        'Head: Charles G. Lang, 60, president, packing company, 40 hours',
-        'Wife: Jennie, 58',
+        '### BALTIMORE COUNTY • 1950 (ED 3-158, SHEET 19)',
+        'Location and serial: Glenarm Road, Sheet 19, Lines 21–25, Dwelling Serial 171 (NARA Frame 20, started April 21, 1950)',
+        'Agricultural questionnaire: Column 6 enters 65 for Serial 171, repeating on adjacent dairy farm manager Serial 172 (line 26) and four dairy farm helper households on Sheet 20 (Serials 173–176; no employer or title proof)',
+        'Head: Charles G. Lang, 60, president & owner, packing company, 40 hours',
+        'Wife: Jennie, 58, keeping house',
         'Son: Robert A., 21, co-owner, packing company, 40 hours',
-        'Household workers: Cook and houseman, born in Latvia, 60 hours each',
-        '[A margin note refers to one person as a D.P., displaced person.]'
+        'Household workers: Cook and houseman (private home, 60 hours each; singular margin note "D.P." for displaced person)'
       ].join('\n')
     },
     'charles-c-lang-1926-sun-obit.jpg': {
@@ -8255,6 +8295,29 @@
         'Enumerator entry: NO ONE AT HOME — SEE SHEET 75 LINES 15-17',
         'Linked callback household: Serial 70 on Sheet 75, lines 15–17 (June 1, 1950, sources/muriel-donovan-1950-census.jpg) enumerates Muriel E. Donovan, son Robert F. Donovan, and daughter Mara Donovan, correcting the earlier tentative "57" reading to Apartment 51',
         'Evidentiary caveat: No resident names or autographs appear on Sheet 7 itself; younger Muriel F. Donovan’s separate ED 4-1537 Sheet 77 line 10 ("4 Upland, apt 51") entry remains distinct from this three-person return'
+      ].join('\n')
+    },
+    'charles-g-lang-1940-mdhorse-langvalley.jpg': {
+      sourceUrl: 'https://archive.org/download/nslm-maryland-horse-september-1940/MH_194009.pdf#page=6',
+      transcript: [
+        '### THE MARYLAND HORSE • SEPTEMBER 1940, PAGE 4',
+        'Publication: The Maryland Horse, September 1940, p. 4, left column (NSLM / Internet Archive MH_194009.pdf#page=6)',
+        'Sale heading: Langvalley Percherons AT AUCTION — Maryland State Fair Grounds, Timonium, Maryland, Thursday, September 19, 1940, 12:30 P.M.',
+        'Owner named: Property of Charles G. Lang, Glenarm, Md. (sales manager Herrick Merryman Sales Co., Louis McL. Merryman, Pres., Sparks, Md.)',
+        'Percherons listed (8 head): Lakewood Laetta (6 yr., bred to Konbell Carnot), stud colt by Konbell Carnot, Koncarcalyps Dude (1 yr.), Lolaetta (2 yr.), Fair Degas (5 yr.), Koncarcalyps Fairy (1 yr.), Imp. Neva (5 yr.), and yearling filly Cabbage (by Kalix 210786 out of Audrey 2nd 217273)',
+        'Dairy cattle listed: Beginning at 9:45 A.M. and afternoon — entire Langvalley Holstein herd (31 head, featuring sire Osborndale Sir Inka Aaggie 668375, Reserve All-American 1933–35) and 46 Langvalley Guernseys (2 bulls, 15 cows, 14 bred heifers, 15 open heifers; T.B. Accredited No. 462594, Bang’s State Free No. 2653)',
+        'Evidentiary caveat: Pre-sale advertisement only; does not establish which lots sold or realized prices'
+      ].join('\n')
+    },
+    'charles-g-lang-1942-mdhorse-percherons.jpg': {
+      sourceUrl: 'https://archive.org/download/nslm-maryland-horse-february-1942/MH_194202.pdf#page=21',
+      transcript: [
+        '### THE MARYLAND HORSE • FEBRUARY 1942, PAGE 19',
+        'Publication: The Maryland Horse, February 1942, p. 19, lower right ("Maryland’s Percherons", NSLM / Internet Archive MH_194202.pdf#page=21)',
+        'State ranking reported: Maryland ranked 8th nationally with 96 purebred Percheron colts recorded (of 2,472 U.S. total) and 9th in purchases (117 of 2,859 transferred)',
+        'Lang sales entry: "Charles G. Lang, Glen Arm, sold 10 head" (reported alongside Oldfields Farm at Galena 16, Monocacy Farms at Frederick 12, and Edward N. Derr of Union Bridge 12)',
+        'Unrelated illustration: Left-column snow photograph depicts G. Ray Bryson’s Knickerbocker at Country Life Farm, Bel Air — another owner',
+        'Evidentiary caveat: Annual transfer summary only; do not equate these 10 head sold with the eight Percherons advertised in September 1940'
       ].join('\n')
     }
   };

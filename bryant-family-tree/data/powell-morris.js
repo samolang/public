@@ -323,6 +323,11 @@
           confidence: 'verified'
         },
         {
+          title: '1950 UVA Census (169 Rugby Rd., Zeta Psi House) Bridges Charlottesville & Jan. 1951 Address',
+          text: 'The 1950 U.S. Federal Census (Albemarle Co., Charlottesville Magisterial District, ED 2-3B, Sheet 64, line 30, started Apr. 4, 1950 — scanned; continuation Sheet 65 lines 1–5 confirming "Zeta Psi House, University of Virginia" at 169 Rugby Rd., Kappa Sigma starting line 6, no second enumeration) enumerates "Powell, Phillip N" (student, W M, never married, "Maryland" struck through with "Va" written above) among the Zeta Psi fraternity group at 169 Rugby Rd. (building independently identified as the 1926 Zeta Psi house in Virginia DHR VHLC 104-0133 Rugby Road–University Corner Historic District nomination, 1984, Sec. 7 cont. sheets 7 & 34 — building survey only, no resident list). The enumerator’s age "21" conflicts by one year with his Jan. 12, 1930 birth (age 20 on Apr. 4, 1950; 1940 census & 1948 Andover yearbook). Matching name, middle initial, and exact street address (169 Rugby Rd.) strongly corroborate the Jan. 8, 1951 Daily Progress Army ORC enlistment notice, though the 1950 census itself proves neither fraternity initiation, graduation, nor military service.',
+          confidence: 'verified'
+        },
+        {
           title: '64-Year Marriage Officiated by Bishop Powell (Aug. 28, 1954)',
           text: 'His verified Virginia marriage certificate lists his occupation as Engineer and confirms that his own father, Bishop Noble Cilley Powell, officiated his August 28, 1954 marriage to Margaret Glenn "Margie" Morris at St. James’s Episcopal Church in Richmond — launching a 64-year partnership.',
           confidence: 'verified'
@@ -371,6 +376,15 @@
           notes: 'Senior portrait and biography listing 3601 N. Charles St., Baltimore, Jan. 12, 1930 birth in Charlottesville, VA, Glee Club, J.V. Football, and J.V. Lacrosse (notes prospective college Princeton; he matriculated at UVA).'
         },
         {
+          file: 'sources/philip-noble-powell-1950-uva-census.jpg',
+          thumb: 'sources/thumbs/philip-noble-powell-1950-uva-census.jpg',
+          title: 'Philip N. Powell (Student, 169 Rugby Rd. / Zeta Psi House) — 1950 U.S. Census (UVA, Albemarle Co., VA)',
+          year: 1950,
+          type: 'census',
+          citation: '1950 U.S. Federal Census, Charlottesville Magisterial District, Albemarle County, VA, ED 2-3B, Sheet 64, line 30 (started Apr. 4, 1950; NARA roll 2669, frame 65)',
+          notes: 'Enumerates "Powell, Phillip N" (student, W M, age 21 [1-yr conflict with Jan. 1930 birth], never married, Maryland struck out with Va above) at 169 Rugby Rd. (Zeta Psi Fraternity); matches exact name & address in Jan. 8, 1951 Daily Progress without proving initiation, graduation, or military service.'
+        },
+        {
           file: 'sources/philip-noble-powell-1953-richmond-engagement.jpg',
           thumb: 'sources/thumbs/philip-noble-powell-1953-richmond-engagement.jpg',
           title: '"Morris Betrothal Announced" (Andover, UVA & JHU Graduate Study) — Dec. 14, 1953 Richmond Times-Dispatch',
@@ -416,9 +430,9 @@
           notes: 'The notice says Saturday. September 29, 2018 is the preceding Saturday based on the October 3 issue date.'
         }
       ],
-      chartNotes: 'The obituary reports death on a Saturday (Sept. 29, 2018 from the Oct. 3 issue date); Phillips Academy 1948 Pot Pourri (p. 80), Dec. 14, 1953 Times-Dispatch engagement notice (viewer p. 22), and Johns Hopkins Conferring of Degrees (June 14, 1960, p. 12, B.S. in Engineering) corroborate his Andover, UVA, and Hopkins milestones (his father’s Dec. 3, 1968 Baltimore Afro-American obituary, p. 18, also names him among survivors with extra-letter typo "Phillpp N. Powell"). Unconfirmed Charlottesville namesake lead (NOT claimed as military service): The Daily Progress (Jan. 8, 1951, p. 3, "Four Men Enlist In Artillery Unit Here") names Recruit Philip N. Powell at 169 Rugby Rd. assigned to "C" Battery, Army ORC (battalion number appears as 787th Field Artillery Bn. — verify from a second source; the 3-year reenlistment in the item describes another man, Sgt. William P. Shulhof). Compare the 1950–51 UVA student directory and ORC unit roll before linking to this Philip; check the death return for independent confirmation.',
+      chartNotes: 'The obituary reports death on a Saturday (Sept. 29, 2018 from the Oct. 3 issue date); Phillips Academy 1948 Pot Pourri (p. 80), 1950 UVA census (ED 2-3B Sheet 64 line 30, scanned: "Powell, Phillip N", 169 Rugby Rd. Zeta Psi House, age 21 [1-yr conflict with 1940/Andover], Maryland struck out -> Va; continuation Sheet 65 confirms Zeta Psi House at 169 Rugby Rd. without re-enumerating Powell; 1984 VA DHR VHLC 104-0133 Sec. 7 sheets 7 & 34 independently identify the 1926 Zeta Psi house), Dec. 14, 1953 Times-Dispatch engagement notice (viewer p. 22), and Johns Hopkins Conferring of Degrees (June 14, 1960, p. 12, B.S. in Engineering) corroborate his Andover, UVA, and Hopkins milestones (his father’s Dec. 3, 1968 Baltimore Afro-American obituary, p. 18, also names him among survivors with extra-letter typo "Phillpp N. Powell"). Charlottesville ORC lead (strong address match, military service still unproved): The Daily Progress (Jan. 8, 1951, p. 3, "Four Men Enlist In Artillery Unit Here") names Recruit Philip N. Powell at 169 Rugby Rd. assigned to "C" Battery, Army ORC (battalion number appears as 787th Field Artillery Bn. — verify from a second source; the 3-year reenlistment describes Sgt. William P. Shulhof). The 1950 census confirms the exact 169 Rugby Rd. address, but verify the 1950–51 UVA directory and ORC unit roll before claiming military service; check the death return for independent confirmation.',
       nextLookups: [
-        'Compare the 1950–51 UVA student directory (for 169 Rugby Rd.), UVA 1952 commencement rolls, and Army ORC 787th Field Artillery Bn. unit roll before connecting the Jan. 8, 1951 Daily Progress enlistment lead to Philip Noble Powell.',
+        'Compare the 1950–51 UVA student directory, UVA 1952 commencement rolls, and Army ORC 787th Field Artillery Bn. unit roll to confirm the Jan. 8, 1951 Daily Progress enlistment notice for Philip N. Powell at 169 Rugby Rd.',
         'Inspect the Dec. 12, 1953 Richmond News Leader engagement notice (Newspapers.com image 760689988) and Philip’s 2018 Maryland death return for independent confirmation.'
       ],
       sources: [
@@ -426,6 +440,9 @@
         { label: 'The Baltimore Sun Obituary (Oct. 3, 2018, p. A14 via Newspapers.com)', url: 'https://www.newspapers.com/image/491319266/?article=53174b35-87da-4572-8f09-a14ec6593da2' },
         { label: '1940 U.S. Federal Census — Washington, D.C. ED 1-254, Sheet 5A (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/dc/district-of-columbia-county/ed/1-254/m-t0627-00561-00635.jpg' },
         { label: 'Phillips Academy, Andover — The 1948 Pot Pourri, p. 80 (Internet Archive)', url: 'https://archive.org/download/potpourri00unse_55/potpourri00unse_55.pdf#page=84' },
+        { label: '1950 U.S. Federal Census — UVA, Albemarle Co., VA ED 2-3B Sheet 64 line 30 (169 Rugby Rd., Zeta Psi House, NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Virginia/43290879-Virginia-232586/43290879-Virginia-232586-0065.jpg' },
+        { label: 'Lead — 1950 U.S. Federal Census Continuation Sheet 65 (Confirming Zeta Psi House at 169 Rugby Rd., Powell on Sheet 64 Only, NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Virginia/43290879-Virginia-232586/43290879-Virginia-232586-0066.jpg' },
+        { label: 'Lead — Virginia DHR VHLC 104-0133 Rugby Road–University Corner Historic District (1984, Sec. 7 Sheets 7 & 34: 1926 Zeta Psi House at 169 Rugby Rd.)', url: 'https://www.dhr.virginia.gov/VLR_to_transfer/PDFNoms/104-0133_Rugby_Rd-University_Corner_HD_1984_Final_Nomination.pdf#page=38' },
         { label: 'The Daily Progress (Charlottesville) — Bishop & Mrs. Powell Visiting Son Philip at UVA & Jennette Rustin (Dec. 1, 1950, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/1070420085/' },
         { label: 'The Daily Progress (Charlottesville) — Unconfirmed Army ORC Enlistment Lead for Recruit Philip N. Powell, 169 Rugby Rd. (Jan. 8, 1951, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/1070423428/' },
         { label: 'Richmond Times-Dispatch — "Morris Betrothal Announced" (Dec. 14, 1953, viewer p. 22 via Newspapers.com)', url: 'https://www.newspapers.com/image/828665297/' },
@@ -518,8 +535,8 @@
         'The 1940 census lists eight-year-old Margaret in Owen and Priscilla Morris’s household. In Richmond on August 28, 1954, Bishop Noble C. Powell officiated at Margaret’s marriage to his son Philip. Her certificate gives age 22 and Richmond as her birthplace.',
       tidbits: [
         {
-          title: '50 Years & MHGP Leadership: Baltimore Sun (1975–79), Sweet Briar Columns (1967–2006) & 2004 Washington Post',
-          text: 'Contemporary Baltimore press and Sweet Briar College Alumnae Magazine Class of 1954 columns trace Margie’s four-decade civic and teaching arc: judging flower shows and giving ballet lessons (Summer 1967, p. 24); chairing the Apr. 30 Ruxton & Lake Roland tour for the Maryland House and Garden Pilgrimage in The Sun (Apr. 20, 1975, p. E2, Ellis J. Malashuk group photo listing Mrs. Bernard C. Boykin, Mrs. W. Page Dame, and Mrs. Philip Noble Powell without explicit positions; no authorship or executive title) and appearing 3rd from left (at right) in Joseph A. DiPaola’s planning photo for the 39th Pilgrimage in The Evening Sun (Mar. 4, 1976, p. B3 — recording secretary belongs to Mrs. Guy T. Warfield, 3d); teaching tennis and geriatric movement therapy (Winter 1979, p. 44); serving in Baltimore as MHGP executive secretary and teaching an exercise class (Winter 1983, p. 34 — compare Winter 1994, p. 31 noting 30 volunteer years and an executive secretary post); stepping into the new Executive Director role with secretarial support (Winter 1996, p. 30) and hosting two visiting Sweet Briar Classics Club students for a November Walters Art Gallery trip (Spring 1996, p. 13); and writing in Spring/Summer 2006 (p. 45) about her part-time MHGP directorship, Philip’s post-retirement pathology lab work, winters at the Island Inn on Sanibel Island, home gardening, and two rescued dogs. In The Washington Post (Apr. 28/29, 2004, by Sandra Travis-Bildahl), Margaret Powell — described as 11-year MHGP executive director (tenure estimate) — spoke about preserving Annapolis historic houses ("This day recalls a gracious way of living"), joining her Apr. 22, 1979 Baltimore Sun and Feb. 1, 2008 Bay Times MHGP appearances.',
+          title: '50 Years & MHGP Leadership: Baltimore Sun (1975–79), Sweet Briar Columns (1967–2006) & Washington Post (2004, 2008)',
+          text: 'Contemporary Baltimore press and Sweet Briar College Alumnae Magazine Class of 1954 columns trace Margie’s four-decade civic and teaching arc: judging flower shows and giving ballet lessons (Summer 1967, p. 24); chairing the Apr. 30 Ruxton & Lake Roland tour for the Maryland House and Garden Pilgrimage in The Sun (Apr. 20, 1975, p. E2, Ellis J. Malashuk group photo listing Mrs. Bernard C. Boykin, Mrs. W. Page Dame, and Mrs. Philip Noble Powell without explicit positions; no authorship or executive title) and appearing 3rd from left (at right) in Joseph A. DiPaola’s planning photo for the 39th Pilgrimage in The Evening Sun (Mar. 4, 1976, p. B3 — recording secretary belongs to Mrs. Guy T. Warfield, 3d); teaching tennis and geriatric movement therapy (Winter 1979, p. 44); serving in Baltimore as MHGP executive secretary and teaching an exercise class (Winter 1983, p. 34 — compare Winter 1994, p. 31 noting 30 volunteer years and an executive secretary post); stepping into the new Executive Director role with secretarial support (Winter 1996, p. 30) and hosting two visiting Sweet Briar Classics Club students for a November Walters Art Gallery trip (Spring 1996, p. 13); and writing in Spring/Summer 2006 (p. 45) about her part-time MHGP directorship, Philip’s post-retirement pathology lab work, winters at the Island Inn on Sanibel Island, home gardening, and two rescued dogs. Two Washington Post features preserve her voice as MHGP executive director: Apr. 28/29, 2004 (Sandra Travis-Bildahl, estimating 11-year tenure, quoting "This day recalls a gracious way of living") and May 8, 2008 (Christy Goodman, "House and Garden Tour Returns to Calvert", quoting her on preserving historic places for younger generations: "Our children and grandchildren won’t have this heritage to discover for themselves." — newspaper quotation only; preview article’s projected attendance is not an actual count), joining her Apr. 22, 1979 Baltimore Sun and Feb. 1, 2008 Bay Times MHGP appearances.',
           confidence: 'verified'
         },
         {
@@ -681,7 +698,7 @@
         }
       ],
       chartNotes:
-        'The 1950 census, Dec. 14, 1953 Richmond engagement notice (St. Catherine’s graduation, Sweet Briar attendance, 1951 debut), Aug. 28, 1954 bridal portrait & marriage certificate, Sweet Briar College 1951–95 yearbooks/directories, Apr. 20, 1975 Sun & Mar. 4, 1976 Evening Sun Pilgrimage photos, Boxwood Bulletin (Jan. 1999), and later press notices verify her parentage, wedding, Sweet Briar Class of 1954 affiliation, and decades of MHGP leadership. Exact 2026 death date and Colonial Dames application details remain to be confirmed from primary records.',
+        'The 1950 census, Dec. 14, 1953 Richmond engagement notice (St. Catherine’s graduation, Sweet Briar attendance, 1951 debut), Aug. 28, 1954 bridal portrait & marriage certificate, Sweet Briar College 1951–95 yearbooks/directories, Apr. 20, 1975 Sun & Mar. 4, 1976 Evening Sun Pilgrimage photos, Boxwood Bulletin (Jan. 1999), and 2004/2008 Washington Post & Bay Times press features verify her parentage, wedding, Sweet Briar Class of 1954 affiliation, and decades of MHGP leadership. Death-date caveat: Legacy.com index record 62727961 displays "Margaret M. Powell (1931–2026)" with intro identifying Margie, Richmond, Sweet Briar College, and her 1954 marriage/move to Baltimore, while "Oct. 16, 2026", "age 95", and index locality "Baltimore, Maryland" appear in the browser title only (not a proven death place, full dated notice, death certificate, or confirmation of Oct. 3 birthday) — keep exact 2026 death date and Colonial Dames application details provisional pending direct documentation.',
       nextLookups: [
         'Request Margie Morris Powell’s qualifying ancestor record from NSCDA-MD (Mount Clare Museum House / Baltimore archives).',
         'Check Maryland House and Garden Pilgrimage board minutes (1983 and 1993–96), the Apr. 30, 1975 Ruxton & Lake Roland tour program, and 1973/1977/1980 Sun clippings (Newspapers.com images 377256939, 373139657, 377703888) plus Sweet Briar Class of 1954 correspondent files for Spring/Summer 2006.'
@@ -704,9 +721,10 @@
         { label: 'The Washington Post — "Looking Back At ’Gracious Way of Living’" (Apr. 28/29, 2004, Sandra Travis-Bildahl)', url: 'https://www.washingtonpost.com/archive/local/2004/04/29/looking-back-at-gracious-way-of-living/3d70f2a7-93c9-461b-86e3-b3e83615ccac/' },
         { label: 'Sweet Briar Alumnae Magazine — Spring/Summer 2006, p. 45 (Margie & Philip Update, Internet Archive)', url: 'https://archive.org/details/alumnaemagazine7576swee/page/n562/mode/1up' },
         { label: 'Bay Times & Record Observer — MHGP Executive Director Feature (Feb. 1, 2008, p. A6 via Newspapers.com)', url: 'https://www.newspapers.com/image/115890387/' },
+        { label: 'The Washington Post — "House and Garden Tour Returns to Calvert" (May 8, 2008, Christy Goodman: Executive Director Margaret Powell Quote)', url: 'https://www.washingtonpost.com/archive/local/2008/05/08/house-and-garden-tour-returns-to-calvert/66176727-051f-49cf-9f41-e2904f8531b3/' },
         { label: 'Sweet Briar College — Briar Patch (1951–52) & Alumnae Directories (1960–95, Internet Archive)', url: 'https://archive.org/download/sweetbriaralumna1995unse/sweetbriaralumna1995unse.pdf#page=185' },
         { label: 'Virginia Certificate of Marriage (Aug. 28, 1954) & 1940 Richmond Census', url: 'https://www.ancestry.com/' },
-        { label: 'Margaret Glenn "Margie" Morris Powell Obituary (Oct. 2026)', url: 'https://www.legacy.com/' }
+        { label: 'Index — Legacy.com Obituary Locator #62727961 ("Margaret M. Powell, 1931–2026"; Title Prints Oct. 16, 2026 / Age 95, Provisional)', url: 'https://www.legacy.com/person/margaret-m-powell-62727961' }
       ]
     },
 
@@ -12806,6 +12824,17 @@
         'Public Printing & Distribution: Directs the Treasurer "to procure it printed and to defray the charge thereof out of the pub: Treasurie; and to distribute the bookes by proportion in the seuerall countyes, by advice of the Gouernor or Assistants here."',
         'Surviving Imprint Context: Published as Righteousness Rained from Heaven (Cambridge: Samuel Green, 1677, EEBO H2638; distinct from Hooker’s May 1693 election sermon)',
         'Audit Caveat: Official printed colony minutes confirming preacher and public print order — delivery of the counties’ copies is unconfirmed here.'
+      ].join('\n')
+    },
+    'sources/philip-noble-powell-1950-uva-census.jpg': {
+      sourceUrl: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Virginia/43290879-Virginia-232586/43290879-Virginia-232586-0065.jpg',
+      transcript: [
+        '### 1950 U.S. FEDERAL CENSUS · UNIVERSITY OF VIRGINIA, ALBEMARLE CO., VA (ED 2-3B, SHEET 64)',
+        'Source: NARA 1950 Census, Virginia, Albemarle County, Charlottesville Magisterial District, ED 2-3B, Sheet 64, line 30 (started April 4, 1950; roll 2669, folder 232586, frame 65)',
+        'Group Quarters & Street: Top note "c. Zeta Psi Fraternity (non dwelling unit) lines 18–30" at "169 Rugby Rd" (continued onto Sheet 65 lines 1–5 confirming "Zeta Psi House, University of Virginia")',
+        'Entry (Line 30): "Powell, Phillip N" — student, White, Male, age 21, Never married ("nev"), birthplace "Maryland" struck through with "Va" written above',
+        'Activity Status: "OT" (other / attending school), not working or seeking work ("no / no / no"); not a sample line',
+        'Audit Caveat: Age 21 conflicts by one year with verified Jan. 12, 1930 birth (1940 census & 1948 Andover yearbook); exact 169 Rugby Rd. address strongly matches the Jan. 8, 1951 Daily Progress ORC notice without proving fraternity initiation, graduation, or military service.'
       ].join('\n')
     }
   };

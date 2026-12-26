@@ -88,8 +88,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Two-Generation Advisory Team at RCR Wealth Advisors',
-          text: 'Serves alongside father Ric Bryant as Assistant Vice President / Financial Advisor with RCR Wealth Advisors of Janney Montgomery Scott in Towson, Maryland.',
+          title: 'Two-Generation Advisory Team at RCR Wealth Advisors & Civic Board Service',
+          text: 'Serves alongside father Ric Bryant as Assistant Vice President / Financial Advisor with RCR Wealth Advisors of Janney Montgomery Scott in Towson, Maryland, and is independently listed on the public Board of Directors roster of the My Neighbors Foundation (undated listing without officer title or personal writing, corroborating the affiliation cited in his Janney team biography).',
           confidence: 'verified'
         },
         {
@@ -99,7 +99,7 @@
         }
       ],
       chartNotes:
-        'Official umterps.com Terrapins athletic bio explicitly names parents Ric and Margaret Bryant and siblings Carter and Jack (Frederic Jackson "Freddy" Bryant); June 10, 2010 Baltimore Sun feature documents his All-Metro Boys Lacrosse Player of the Year honor and three straight Hereford HS state titles; 2012 Maryland final release (pp. 15–17) and 2014 final season statistics (through May 24, 2014: #6, 17 GP, 6G, 6A, 4 UP) document collegiate scoring (team recaps/stats, not personal writing).',
+        'Official umterps.com Terrapins athletic bio explicitly names parents Ric and Margaret Bryant and siblings Carter and Jack (Frederic Jackson "Freddy" Bryant); June 10, 2010 Baltimore Sun feature documents his All-Metro Boys Lacrosse Player of the Year honor and three straight Hereford HS state titles; 2012 Maryland final release (pp. 15–17) and 2014 final season statistics (through May 24, 2014: #6, 17 GP, 6G, 6A, 4 UP) document collegiate scoring (team recaps/stats, not personal writing). My Neighbors Foundation’s public Board of Directors page independently corroborates his Janney/RCR civic affiliation (no dates of service, officer title, or personal writing established).',
       documents: [
         {
           file: 'sources/rustin-bryant-2010-sun-lacrosse.jpg',
@@ -112,7 +112,7 @@
         }
       ],
       nextLookups: [
-        'Archive remaining 2013–2014 University of Maryland Terrapins lacrosse game recaps as desired.'
+        'Archive remaining 2013–2014 University of Maryland Terrapins lacrosse game recaps, signed My Neighbors Foundation board letters, or RCR event programs as desired.'
       ],
       sources: [
         { label: 'The Baltimore Sun — 2010 All-Metro Boys Lacrosse Player of the Year (June 10, 2010, p. D6)', url: 'https://www.newspapers.com/image/252375884/' },
@@ -120,7 +120,8 @@
         { label: 'University of Maryland Athletics — 2012 Men’s Lacrosse Final Release Game Recaps (pp. 15–17: Hartford, Georgetown & Marist)', url: 'https://static.umterps.com/custompages/old_site/pdf/m-lacros/2011-12/release/release_final.pdf#page=15' },
         { label: 'University of Maryland Athletics — 2014 Men’s Lacrosse Overall Individual Statistics (through May 24, 2014: #6, 17 GP, 6G/6A, 4 UP)', url: 'https://umterps.com/sports/2018/7/6/874057.html' },
         { label: 'University of Maryland Athletics — 2010 Incoming Men’s Lacrosse Class Announcement', url: 'https://umterps.com/news/2010/6/30/207267988' },
-        { label: 'RCR Wealth Advisors / Janney Montgomery Scott — Team Profile', url: 'https://advisor.janney.com/rcrwealthadvisors/who-we-are/our-team/' }
+        { label: 'RCR Wealth Advisors / Janney Montgomery Scott — Team Profile', url: 'https://advisor.janney.com/rcrwealthadvisors/who-we-are/our-team/' },
+        { label: 'My Neighbors Foundation — Who / Board of Directors Roster (Public Non-Vital Corroboration; Undated, No Officer Title)', url: 'https://myneighborsfoundation.org/who/' }
       ]
     },
 
@@ -143,6 +144,11 @@
           confidence: 'verified'
         },
         {
+          title: '2025 Ad Club Colorado & One Club Denver Team Credits & 2021 Clutch Interview',
+          text: 'Independent industry listings credit Fred Bryant as UI/UX Director on collaborative Moxie Sozo teams (no personal award or individual authorship of unsigned narratives, logos, packaging, or code inferred; award years alone do not date the work): Ad Club Colorado’s The Fifty 2025 (pp. 19 & 83) lists him among six team members on Mama Bird (dated 2024 on his portfolio) and four on City of Seaside (distinct from Visit Bend and absent from his 15-project archive), while The One Club’s 2025 Denver Awards separately record team wins with Interactive Director Sean Bradley for Mama Bird (DEN25_DE005S, Silver) and City of Seaside (DEN25_IN006B, Bronze; credits may derive from the same agency submissions). Earlier, an October 13, 2021 edited Clutch telephone interview on Brival’s profile identifies him as UI/UX Designer at Moxie Sozo describing project kickoff and design handoff (note location discrepancy: the reviewer card prints Boulder, Wyoming while the Background answer states the Boulder, Colorado area; exact unedited wording and interview date unverified).',
+          confidence: 'verified'
+        },
+        {
           title: 'Published Essay: "All Roads Lead to Brand Success" (Oct. 2, 2024)',
           text: 'Authored the bylined Moxie Sozo essay "All Roads Lead to Brand Success" (published Oct. 2, 2024; updated Oct. 7, 2024), examining how UX strategy aligns business and consumer objectives into intentional omnichannel digital journeys and flexible, humanistic brand personas.',
           confidence: 'verified'
@@ -159,14 +165,18 @@
         }
       ],
       chartNotes:
-        'Full name Frederic Jackson Bryant ("Freddy") confirmed directly by family; canonical node ID kept as jack-bryant for cross-link continuity (also appears as "Jack" in Rustin’s umterps.com roster bio). Public portfolio (fredbryant.co — including Kodiak Cakes, Mighty Swell, and Visit Bend UI + UX Director case studies/visuals), 2024/2026 résumés, and independent Moxie Sozo credits match the exact full name contextually without asserting family kinship; unsigned team-voice portfolio narratives do not establish individual copywriting, photography, coding, or sole authorship.',
+        'Full name Frederic Jackson Bryant ("Freddy") confirmed directly by family; canonical node ID kept as jack-bryant for cross-link continuity (also appears as "Jack" in Rustin’s umterps.com roster bio). Public portfolio (fredbryant.co — including Kodiak Cakes, Mighty Swell, and Visit Bend UI + UX Director case studies/visuals), 2024/2026 résumés, independent Moxie Sozo credits, Oct. 13, 2021 Clutch Brival edited interview (preserving the reviewer card’s Boulder, WY vs. Background text’s Boulder, CO discrepancy), Ad Club Colorado The Fifty 2025 (pp. 19 & 83), and The One Club 2025 Denver Awards (DEN25_DE005S Silver for Mama Bird; DEN25_IN006B Bronze for City of Seaside) match the professional identity contextually without asserting family kinship; unsigned team-voice narratives, packaging, logos, coding, and personal award ownership are not assigned individually.',
       nextLookups: [
-        'Seek independent tourism-agency or Moxie Sozo team credit announcements for Kodiak Cakes, Mighty Swell, and Visit Bend, and add family-supplied milestones as desired.'
+        'Seek recorded Moxie Sozo presentations, a signed City of Seaside visitor-bureau case study, or independent credit announcements for Kodiak Cakes, Mighty Swell, and Visit Bend, and add family-supplied milestones as desired.'
       ],
       sources: [
         { label: 'Family Confirmation (Frederic Jackson "Freddy" Bryant)', url: '' },
         { label: 'University of Maryland Athletics — Rustin Bryant 2014 Lacrosse Roster Bio (names siblings Carter & Jack)', url: 'https://umterps.com/sports/mens-lacrosse/roster/rustin-bryant/3104' },
         { label: 'Moxie Sozo — "All Roads Lead to Brand Success" by Fred Bryant (Oct. 2, 2024)', url: 'https://moxiesozo.com/ideas/all-roads-lead-to-brand-success' },
+        { label: 'Clutch — Brival Review: Edited Telephone Interview With Fred Bryant, UI/UX Designer at Moxie Sozo (Oct. 13, 2021; Card WY vs. Text CO Discrepancy Preserved)', url: 'https://clutch.co/profile/brival' },
+        { label: 'Ad Club Colorado — The Fifty 2025 Annual (pp. 19 & 83: Moxie Sozo UI/UX Director Team Credits on Mama Bird & City of Seaside — Cite-Only)', url: 'https://static1.squarespace.com/static/5a988196f2e6b1a42b0fe8ab/t/697a8deb9c03b33d9dec59cf/1769639403952/theFifty2025_010426_M_Digital.pdf#page=10' },
+        { label: 'The One Club for Creativity — 2025 Denver Awards: City of Seaside Website Bronze (DEN25_IN006B, Moxie Sozo Team Credit: Fred Bryant UI/UX Director)', url: 'https://www.oneclub.org/awards/denver/-award/60030/city-of-seaside-website/' },
+        { label: 'The One Club for Creativity — 2025 Denver Awards: Mama Bird Brand Identity & Packaging Silver (DEN25_DE005S, Moxie Sozo Team Credit: Fred Bryant UI/UX Director)', url: 'https://www.oneclub.org/awards/denver/-award/59963/brand-identity-and-packaging-design/' },
         { label: 'Frederic Jackson Bryant — Public Résumé (2026 PDF: Penn State ’16, Fred Bryant LLC & Moxie Sozo)', url: 'https://www.fredbryant.co/wp-content/themes/fjbryant/assets/PDF/FredericJacksonBryant-Resume-2026.pdf' },
         { label: 'Frederic Jackson Bryant — Selected Works Portfolio Archive (15 Projects)', url: 'https://www.fredbryant.co/archive' },
         { label: 'Fred Bryant Portfolio — Kodiak Cakes Case Study (Moxie Sozo, UI + UX Director; Unsigned Team Narrative)', url: 'https://www.fredbryant.co/projects/kodiak-cakes/' },
