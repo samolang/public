@@ -230,7 +230,7 @@
         }
       ],
       chartNotes:
-        'July 14 and October 20, 1985 Baltimore Sun engagement and wedding reports independently verify parents Frederic M. Bryant 3rd & Mary Bryant of Ruxton, Washington College degree, and marriage to Margaret Cannon Rustin Powell at Episcopal Church of the Good Shepherd; FINRA BrokerCheck CRD #1697941 (distinct from father Fred III’s CRD #33974) confirms Towson Janney Montgomery Scott LLC broker (June 28, 2002) and IA (Dec. 16, 2004) registrations.',
+        'July 14 and October 20, 1985 Baltimore Sun engagement and wedding reports independently verify parents Frederic M. Bryant 3rd & Mary Bryant of Ruxton, Washington College degree, and marriage to Margaret Cannon Rustin Powell at Episcopal Church of the Good Shepherd; FINRA BrokerCheck CRD #1697941 (distinct from father Fred III’s CRD #33974) confirms Towson Janney Montgomery Scott LLC broker (June 28, 2002) and IA (Dec. 16, 2004) registrations. Provisional association leads (cite-only; 0 PDFs copied): six public NSSA Clay Target Nation scoreboards (Sept. 2015, Apr. 2017 [incl. Easton, MD], Mar. & Apr. 2018, July 2019, and Sept. 2020) record a "RIC BRYANT" competing at Loch Raven Skeet/Trap Center in Phoenix, MD (matching the club named in his Janney bio; note Apr. 2018 B3/SSRU 82, July 2019 D1/SR3 97, and Sept. 2020 B1/SRCH 99 are concurrent-class double listings of the same event score). Because every scoreboard prints bare "RIC BRYANT" without suffix, middle initial, board role, signature, or personal writing, keep identity provisional pending a full-name program or signed club roster.',
       documents: [
         {
           file: 'sources/ric-bryant-1985-sun-engagement.jpg',
@@ -252,7 +252,8 @@
         }
       ],
       nextLookups: [
-        'Confirm Washington College graduation year and earliest Alex. Brown & Sons tenure dates for biographical completeness.'
+        'Confirm Washington College graduation year and earliest Alex. Brown & Sons tenure dates for biographical completeness.',
+        'Seek a full-name Loch Raven Skeet & Trap Club program, officer roster, or signed report to confirm whether the 2015–2020 NSSA "RIC BRYANT" scoreboard entries belong to Frederic Morse Bryant IV.'
       ],
       sources: [
         { label: 'The Baltimore Sun — Bryant–Powell Engagement (July 14, 1985, p. 10G)', url: 'https://www.newspapers.com/image/377784721/' },
@@ -263,7 +264,13 @@
         { label: 'University of Maryland Athletics — Rustin Bryant 2014 Lacrosse Roster Bio', url: 'https://umterps.com/sports/mens-lacrosse/roster/rustin-bryant/3104' },
         { label: 'Forbes Best-in-State Wealth Management Teams', url: 'https://www.forbes.com/' },
         { label: '3 Blessings Christmas Tree Farm (2605 Hunter Mill Rd., White Hall, MD)', url: 'https://www.3blessingstreefarm.com/' },
-        { label: 'Washington College Alumni & Donor Publications', url: 'https://www.washcoll.edu/' }
+        { label: 'Washington College Alumni & Donor Publications', url: 'https://www.washcoll.edu/' },
+        { label: 'NSSA Clay Target Nation Scoreboard (Sept. 2015, p. 16) — "RIC BRYANT" at Loch Raven Skeet/Trap Center, Shooters Memorial (Provisional Candidate Lead Only)', url: 'https://mynssa.nssa-nsca.org/NSSA/Scoreboard/2015/NSSA-SBU-2015-09.pdf#page=16' },
+        { label: 'NSSA Clay Target Nation Scoreboard (Apr. 2017, p. 17) — "RIC BRYANT" at Talbot Rod & Gun (Easton) & Loch Raven Thurs Doubles (Provisional Candidate Lead Only)', url: 'https://mynssa.nssa-nsca.org/NSSA/Scoreboard/2017/NSSA-SBU-2017-04.pdf#page=17' },
+        { label: 'NSSA Clay Target Nation Scoreboard (Mar. 2018, p. 16) — "RIC BRYANT" at Loch Raven St. Patricks Day Open (Provisional Candidate Lead Only)', url: 'https://mynssa.nssa-nsca.org/NSSA/Scoreboard/2018/NSSA-SBU-2018-03.pdf#page=16' },
+        { label: 'NSSA Clay Target Nation Scoreboard (Apr. 2018, p. 20) — "RIC BRYANT" at Loch Raven Thursday Night Doubles (Concurrent Class Double Listing — Provisional Candidate Lead Only)', url: 'https://mynssa.nssa-nsca.org/NSSA/Scoreboard/2018/NSSA-SBU-2018-04.pdf#page=20' },
+        { label: 'NSSA Clay Target Nation Scoreboard (July 2019, pp. 16–17) — "RIC BRYANT" at Loch Raven Harry Wright Memorial (Provisional Candidate Lead Only)', url: 'https://mynssa.nssa-nsca.org/NSSA/Scoreboard/2019/NSSA-SBU-2019-07.pdf#page=16' },
+        { label: 'NSSA Clay Target Nation Scoreboard (Sept. 2020, p. 13) — "RIC BRYANT" at Loch Raven James Bealmear 500 (Provisional Candidate Lead Only)', url: 'https://mynssa.nssa-nsca.org/NSSA/Scoreboard/2020/NSSA-SBU-2020-09.pdf#page=13' }
       ]
     },
 
