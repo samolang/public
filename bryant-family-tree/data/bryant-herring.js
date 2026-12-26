@@ -3196,6 +3196,11 @@
           title: 'Proved Bridge Between Joseph Herring & Medal of Honor Branch',
           text: 'Two primary records now lock both generations: Joseph Herring’s April 5, 1880 Sampson County administration application lists sons Joseph B. Herring and Rufus K. Herring side by side, while the Feb. 1, 1912 News Dispatch memorial for Paulina (Westbrook) Herring identifies her as widow of Mr. Rufus K. Herring (d. ~15 years earlier, c. 1897) and mother of Troy I. Herring and Rufus Herring — resolving the typed "R-T. Herring" error on Troy’s 1935 death cert.',
           confidence: 'verified'
+        },
+        {
+          title: '1860 School Attendance & Oct. 1, 1898 R. K. Herring Widow’s Year’s-Support Report',
+          text: 'Re-reading line 22 of the June 1860 Honeycutts schedule adds a school-attendance mark (col. 12) for 12-year-old "Rufus R[?]" (apparent R after Rufus — do not silently harmonize to K; no relationship column and no occupation carried down from Joseph B.). In Sampson County estate film 007384325 (frames 1320–1322, jacket "Herring, R. K. 1898"), an Oct. 1, 1898 commissioners’ report signed by Allen Daughtry, JP, Joel Jones, and R. H. Vann [?] finds six family members exclusive of the unnamed widow and assesses a $149 year’s-support deficiency (endorsed "Paid," no payee signature). Identification with Rufus K. is probable by initials, place, and year only, and the count of six cannot exclude any heir in Paulina’s later nine-share settlement.',
+          confidence: 'strong-lead'
         }
       ],
       documents: [
@@ -3206,7 +3211,7 @@
           year: 1860,
           type: 'census',
           citation: '1860 U.S. Federal Census, Honeycutts District, Northern Division, Sampson County, NC, p. 13 (Ancestry / NARA)',
-          notes: 'Dwelling 106, family 94, lines 17–27: farmer Joseph Herring (58, $5,000 real / $10,000 personal), Elizabeth (48), Alexander (20), Joseph B. (18), Erastas (15), Rufus K. (12), Edward (10), Barsheba A. E. (9), Mary C. (7), Allmana H. (2), and seamstress Mary E. Jackson (18).'
+          notes: 'Dwelling 106, family 94, lines 17–27: farmer Joseph Herring (58, $5,000 real / $10,000 personal), Elizabeth (48), Alexander (20), Joseph B. (18, farm laborer), Erastas (15), Rufus R[?] (12, line 22, school attendance marked in col. 12, apparent R after Rufus, no occupation carried down, no relationship column), Edward (10), Barsheba A. E. (9), Mary C. (7), Allmana H. (2), and seamstress Mary E. Jackson (18).'
         },
         {
           file: 'sources/joseph-herring-1880-nc-estate.jpg',
@@ -3228,11 +3233,15 @@
         }
       ],
       chartNotes:
-        '1860 Honeycutts census, April 5, 1880 Joseph Herring estate application, and Feb. 1, 1912 News Dispatch memorial for widow Pauline Herring prove both his paternity under Joseph Herring and his fatherhood of Troy I. Herring. Note: death c. 1897 ("about fifteen years ago" in Feb. 1912) vs. secondary 1898; confirm exact death date in Sampson estate records.',
-      nextLookups: ['Locate Rufus King Herring’s Sampson County estate settlement (~1897–98) for his exact date of death and marriage date to Paulina Westbrook.'],
+        '1860 Honeycutts census (line 22: Rufus R[?], 12, attended school; apparent R after Rufus, no relationship column, no occupation carried down), April 5, 1880 Joseph Herring estate application (initial after Rufus inconclusive at enlargement), and Feb. 1, 1912 News Dispatch memorial for widow Pauline Herring establish his paternity under Joseph Herring and fatherhood of Troy I. Herring. Oct. 1, 1898 Sampson County year’s-support report ("Herring, R. K. 1898," film 007384325 frames 1320–1322: unnamed widow + 6 family members, $149 deficiency, endorsed "Paid") is a probable match by initials, county, and year without naming Paulina or excluding anyone from the 1912/1914 nine-heir estate. NCGS Sampson index neighbors (Richard L 1939, R Ira 1967, R K 1898, R Liv 1956, R N 1884) differ in order from film 007384325 (Owen 1309–1319, R. K. 1320–1322, R. N. 1323). Note: death c. 1897 ("about fifteen years ago" in Feb. 1912) vs. Oct. 1898 probate report.',
+      nextLookups: [
+        'Inspect Sampson County’s October 1898 recorded Year’s Support book and administrator/inventory dockets for a complete copy of R. K. Herring’s estate naming widow Paulina and exact death date, plus Hall and Piney Grove townships on the 1880 Sampson census (preceding NARA T9 roll 982).'
+      ],
       sources: [
         { label: '1860 U.S. Census — Honeycutts, Sampson Co., NC (Joseph Herring Household, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7667/images/4237519_00341' },
         { label: 'Sampson County Probate — Estate of Joseph Herring (Apr. 5, 1880, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007384325_00935' },
+        { label: 'Sampson County Estate Papers — R. K. Herring Widow’s Year’s-Support Report (Oct. 1, 1898, film 007384325 fr. 1321, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007384325_01321' },
+        { label: 'NCGS — North Carolina Estate Files, Sampson County Index (R K Herring 1898 & Flanking Entries)', url: 'https://www.ncgenealogy.org/north-carolina-estate-files-sampson-county-index/' },
         { label: 'The News Dispatch (Clinton, NC) — Mrs. Pauline Herring Memorial (Feb. 1, 1912, p. 2 via DigitalNC)', url: 'https://newspapers.digitalnc.org/lccn/sn91068085/1912-02-01/ed-1/seq-2.pdf' },
         { label: 'Find a Grave — Sampson County, NC (Rufus King Herring)', url: 'https://www.findagrave.com/' }
       ]
@@ -3391,9 +3400,9 @@
           confidence: 'verified'
         }
       ],
-      chartNotes: 'Primary probate, census, and marriage records verify his marriage to Elizabeth A. McPhail and fatherhood of both Joseph B. and Rufus K. Herring. Caveats from refined 1838 and 1854–55 probate readings: Duncan McPhail’s 1838 will names co-executor Joseph Hering and two Herring daughters (Mary and Elizabeth) without stating a marriage to Joseph; Bathsheba Herring’s 1854–55 inventory/sale returns in the name Joseph Herring Adm[r] establish neither which Joseph Herring served, nor his kinship to Bathsheba, nor her maiden name, nor who penned the returns. His parentage under Jonathan Bruce Herring & Bathsheba Sessions stays candidate-parent pending an explicit record calling him their son.',
+      chartNotes: 'Primary probate, census, and marriage records verify his marriage to Elizabeth A. McPhail and fatherhood of both Joseph B. and Rufus K. Herring. Caveats from refined 1838 and 1854–55 probate readings: Duncan McPhail’s 1838 will names co-executor Joseph Hering and two Herring daughters (Mary and Elizabeth) without stating a marriage to Joseph; Bathsheba Herring’s 1854–55 inventory/sale returns in the name Joseph Herring Adm[r] establish neither which Joseph Herring served, nor his kinship to Bathsheba, nor her maiden name, nor who penned the returns. Comparison lead (not archived as a scan): Peter Cromartie’s Dec. 6, 1823 Richard Sessions life-estate sale (film 007392903 fr. 271) lists buyers "B. Herring" (chair, bedstead, steer, cow [B?]) and "Joseph Herring" (bedstead, ~10¢) alongside a separate Lot 9 distribution to Barsheba Herring — initials and buyer names alone do not resolve identity or prove kinship to this Joseph. His parentage under John / proposed Jonathan Bruce Herring & Bathsheba Sessions stays candidate-parent pending an explicit record calling him their son.',
       nextLookups: [
-        'Locate explicit Sampson County probate or deed proof naming Joseph Herring as son of Jonathan Herring and Bathsheba Sessions, plus Bathsheba Herring’s 1855 sale bonds and John H. Spearman estate records (to trace Jacob and Owen separately).'
+        'Inspect the full John Herring estate packet (film 007384325, earlier divisions before 1828) and Richard Sessions 1823 sale notes/vouchers for explicit proof naming Joseph Herring as son of John and Bathsheba Herring, plus Bathsheba Herring’s 1855 sale bonds and John H. Spearman estate records (to trace Jacob and Owen separately).'
       ],
       documents: [
         {
@@ -3462,6 +3471,7 @@
       ],
       sources: [
         { label: 'Sampson County Original Wills — Duncan McPhail (Oct. 12, 1838 / Feb. Term 1841, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640078_01354' },
+        { label: 'Sampson County Estate Papers — Richard Sessions 1823 Sale (B. Herring & Joseph Herring Buyer Lead Only, fr. 271, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007392903_00271' },
         { label: 'Sampson County Estate Papers — Bathsheba Herring Inventory (Dec. 23, 1854, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007384325_00638' },
         { label: '1860 U.S. Census — Honeycutts, Sampson Co., NC (Joseph Herring Household, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/7667/images/4237519_00341' },
         { label: 'Sampson County, NC Marriage Register — Joseph B. Herring & Emily Underwood (Feb. 25, 1869, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/60548/images/42091_342856-00239' },
@@ -3618,7 +3628,7 @@
           year: 1854,
           type: 'probate',
           citation: 'Sampson County, NC Original Wills — Josiah Underwood, p. 1 (dated Mar. 24, 1854, proved Aug. Term 1854, Ancestry)',
-          notes: 'Item 3rd bequeaths one dollar to "my Son Jacob Underwood in addition to what I hav heretofore given him," alongside sons Thomas, Theophilus (dec’d), and Uriah.'
+          notes: 'Item 3rd bequeaths $1 to "my Son Jacob Underwood in addition to what I hav heretofore given him" (without valuing prior gifts or identifying a parcel); all 11 items appoint sons Thomas & Uriah executors and name no wife or child’s mother; signature beside seal on p. 2 is partly blotted.'
         },
         {
           file: 'sources/jacob-underwood-1859-clinton-trustees.pdf',
@@ -3879,24 +3889,36 @@
       branch: 'herring',
       generation: 7,
       status: 'strong-lead',
-      tagline: 'Proposed husband of Bathsheba Sessions & son "John" in Richard Herring’s 1802 will copy (no primary scan yet)',
+      tagline: 'Deceased "John Herring" in Bathsheba’s 1821 713-acre dower & Silas’s 1828 share (expanded "Jonathan Bruce" unproved)',
       summary:
-        'Traditional Sampson County reconstructions identify Jonathan Bruce Herring I (c. 1766 – Mar. 3, 1814) as husband of Bathsheba Sessions, father of Joseph Herring, and son of Richard Herring. Overnight archival index checks found Sampson deeds for an unexpanded "John Herring" (DB 12 p. 21; DB 15 pp. 74 & 87, Apr. 17, 1810, near Richard Sessions) and a Nov. Term 1802 road jury order summoning John and Stephen Herring under Constable Richard Sessions — but no primary record yet expands "John" to "Jonathan Bruce," names wife Bathsheba or son Joseph, or confirms an 1814 death.',
+        'Traditional Sampson County reconstructions identify Jonathan Bruce Herring I (c. 1766 – Mar. 3, 1814) as husband of Bathsheba Sessions, father of Joseph Herring, and son of Richard Herring. Direct Sampson County probate filings now establish a deceased "John Herring" whose widow Bathsheba Herring received a 713-acre dower on Little Coharie and Rattlesnake Branch on September 25, 1821 (film 007384325, frame 875), and whose son Silas Herring received his share on November 13, 1828 (frame 864) — while no primary record yet expands "John" to "Jonathan Bruce," confirms an 1814 death date, or explicitly names Joseph as his son.',
       tidbits: [
         {
-          title: 'Overnight Archival Leads: Unexpanded "John Herring" Deeds & 1802 Road Jury With Richard Sessions',
-          text: 'Sampson County deed indexes note 265 acres from Richard to John (DB 12 p. 21) and April 17, 1810 instruments involving John, Stephen, and lands near Richard Sessions (DB 15 pp. 74 & 87), alongside a Nov. Term 1802 court minute ordering Constable Richard Sessions to summon a road jury including Stephen and John Herring; meanwhile a namesake John Herring appears on the 1815 Sampson tax list (SR.204.1.8, scan 34, a different district from Bathsheba on scan 54).',
+          title: 'Sept. 25, 1821 Dower Plat (713 Acres) & Nov. 13, 1828 Silas Herring Share Prove John & Bathsheba Herring',
+          text: 'Under an August Term 1821 Sampson County Court order, surveyor E. Herring and a signed jury (including George Robinson and Lott Rich, readings tentative) laid off 713 acres on Little Cohera [Coharie] and "Rattle Snake branch" on Sept. 25, 1821 "to Bathsheba Herring Widow of John Herring Dec’d her Dower in the lands of her Dec’d husband" (film 007384325, fr. 875). A Nov. 13, 1828 commissioners’ report (fr. 864; Wm Robinson, John Wright Senr, Jas Matthews [tentative]) allots "a full share to the sd Silas of the Estate of his Dec’d Father" John Herring (recording forced division of enslaved people including Huda [?], Flora, and Rose; compare companion Feb. 16, 1824 committee report [fr. 872] and Dec. 20, 1829 allotment to Hanson [?] W. Herring [fr. 866]). Neither instrument expands John to Jonathan Bruce, supplies Bathsheba’s maiden name, gives a death date, or names son Joseph.',
+          confidence: 'verified'
+        },
+        {
+          title: 'Archival Deed, Tax & Black River Patent Leads (Unexpanded "John Herring")',
+          text: 'Sampson deed abstracts note 265 acres from Richard to John (DB 12 p. 21) and Apr. 17, 1810 instruments involving John, Stephen, and lands near Richard Sessions (DB 15 pp. 74 & 87 — note components 265+100+225 = 590, not 690, with 225a referencing John Treadwell; compare 1,815 vs. 1,715 taxed acres in original deeds), alongside a Nov. Term 1802 road jury order under Constable Richard Sessions and a separate 1815 namesake John Herring (SR.204.1.8 scan 34 vs. Bathsheba on scan 54). Four New Hanover Black River land patent files (0359 [1802, 100a], 2668 [1802–05, 150a], 2825 [1809–10, 200a jointly w/ Anthony D. Burdeaux], 2839 [1809–10, 63a]) are independent search leads only — test chain carriers against Sampson File 1086 (225a, 1804) and DB 15 p. 74 before equating with John/Jonathan or Bathsheba.',
           confidence: 'strong-lead'
         }
       ],
-      chartNotes: 'No primary scan directly identifies "Jonathan Bruce Herring I" yet. Overnight leads show an unexpanded John Herring in Sampson DB 12 p. 21, DB 15 pp. 74 & 87 (1810), a Nov. Term 1802 road jury order with Constable Richard Sessions (film 008139513 frames 182–87), and a namesake John on the 1815 tax list (SR.204.1.8 scan 34 vs. Bathsheba on scan 54). All parent/spouse edges stay provisional.',
+      chartNotes: 'Direct primary proof now anchors deceased "John Herring" as husband of widow Bathsheba Herring (Sept. 25, 1821 713-acre Little Coharie / Rattlesnake Branch dower plat, film 007384325 fr. 875) and father of Silas Herring (Nov. 13, 1828 commissioners’ return, fr. 864; companion 1824 fr. 872 & 1829 fr. 866 returns in same packet). However, NO primary record expands "John" to "Jonathan Bruce," proves a Mar. 3, 1814 death, or explicitly names Joseph Herring as his son; all parent/child edges remain provisional. Neighborhood & collateral leads (cited only, not archived as scans): 1820 Sampson p. 280 (M33/85 #page=213) places Lot Rich and an abbreviated Wright Senr immediately above apparent Bathsheba Herring (comparing to tentative jury/commissioner names Lott Rich [1821] & John Wright Senr [1828]); 1820 pp. 282–283 (#page=214) list Stephen, Enoch, and Gabriel Herring with Treadwell, Charity Vann, and Solomon Johnson (district comparison only); four New Hanover Black River patent files (0359, 2668, 2825, 2839) require independent chain-carrier comparison (distinguish 1766 John and Mill Branch vs. Rattlesnake Branch); collateral DAR Bible citations for Gabriel Herring & Jannet Andres (NC:S1:V268 p. 28 & V178 p. 37) and Pender Library’s W. Dallas Herring Collection await direct inspection.',
       nextLookups: [
-        'Pull original Sampson County deeds DB 12 p. 21 and DB 15 pp. 74 & 87 (Apr. 17, 1810) to check dower releases, boundaries, and heirs.',
-        'Inspect Nov. Term 1802 Sampson Court minutes (film 008139513 frames 182–87) and 1814–15 estate packets for Jonathan/John Herring.'
+        'Inspect earlier divisions in the John Herring Sampson estate packet (film 007384325, before frame 864) for any share naming son Joseph Herring and the exact jury/appointment orders naming Lott Rich and John Wright Senr.',
+        'Pull original Sampson deeds DB 12 p. 21 and DB 15 pp. 74 & 87 (reconciling 590 vs. 690 and 1,815 vs. 1,715 acres), Sampson File 1086 (1804), and New Hanover Black River patents 0359, 2668, 2825 (Burdeaux), and 2839.',
+        'Inspect Nov. Term 1802 Sampson Court minutes (film 008139513 fr. 182–87), NC DAR Gabriel Herring Bible copies (V268 p. 28; V178 p. 37), and Pender Library’s W. Dallas Herring Collection (John & John Senior folders).'
       ],
       sources: [
-        { label: 'FamilySearch — Sampson County, NC Deeds (DB 12 p. 21; DB 15 pp. 74, 87) & Court Minutes', url: 'https://www.familysearch.org/' },
-        { label: 'Sampson County Historical Society — Herring Family Land Surveys', url: 'https://www.ncgenweb.us/sampson/' }
+        { label: 'Sampson County Estate Papers — Bathsheba Herring 713-Acre Dower Plat (Widow of John Herring Dec’d, Sept. 25, 1821, fr. 875, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007384325_00875' },
+        { label: 'Sampson County Estate Papers — Silas Herring Share of Father John Herring’s Estate (Nov. 13, 1828, fr. 864, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007384325_00864' },
+        { label: '1820 U.S. Census — Sampson County, NC, p. 280 (Lot Rich, Wright Senr & Bathsheba Herring Comparison Lead, Internet Archive)', url: 'https://archive.org/download/populationsc18200085unit/populationsc18200085unit.pdf#page=213' },
+        { label: '1820 U.S. Census — Sampson County, NC, pp. 282–283 (Stephen, Enoch & Gabriel Herring / Treadwell Comparison Lead, Internet Archive)', url: 'https://archive.org/download/populationsc18200085unit/populationsc18200085unit.pdf#page=214' },
+        { label: 'GenealogyFacts — Sampson / New Hanover Black River Herring Land Patents (Files 0359, 2668, 2825, 2839 Lead Only)', url: 'https://www.genealogyfacts.org/GFData/NC/NCSampson/NCSampson_County_Land_Patents_Herring.htm' },
+        { label: 'Yancey Family Genealogy — NC DAR Herring Bible Finding List (Gabriel Herring & Jannet Andres Collateral Locator)', url: 'https://yanceyfamilygenealogy.org/Family_Bibles_starting_with_letter/H/HERRING.htm' },
+        { label: 'Pender County Public Library — W. Dallas Herring Collection Inventory (John / John Senior / Gabriel Files)', url: 'https://penderpubliclibrary.org/CarolinaHeritageResearch/w-dallas-herring-collection' },
+        { label: 'FamilySearch — Sampson County, NC Deeds (DB 12 p. 21; DB 15 pp. 74, 87) & Court Minutes', url: 'https://www.familysearch.org/' }
       ]
     },
 
@@ -3912,12 +3934,17 @@
       branch: 'herring',
       generation: 7,
       status: 'verified',
-      tagline: 'Daughter "Bathshaba Herring" in Richard Sessoms’ 1812 will; 1854 Sampson inventory filed by Joseph Herring',
-      summary: 'Directly named "Bathshaba Herring" among the twelve children of Richard Sessoms and wife Esther in Richard’s April 7, 1812 Sampson County will (archived under 1816), alongside brother Boon Sessoms — documenting the Sessoms/Boon naming trail in Sampson County. Following her death by late 1854, her Sampson County estate inventory (Dec. 23, 1854, Book G p. 412) and Dec. 23, 1854 / Jan. 20, 1855 estate sales were returned in the name "Joseph Herring Adm[r]" (with a companion Aug. 7, 1855 $176.70 receipt signed by Isaiah McPhail Gdn for the minor heirs of Willie Herring dec’d).',
+      tagline: 'Daughter "Bathshaba Herring" in Richard Sessions’ 1812 will; widow of John Herring in 1821 713-acre dower & 1854 estate',
+      summary: 'Directly named "Bathshaba Herring" among the children of Richard Sessions and wife Esther in Richard’s Sampson County will (probable execution date April 11, 1812; archived under 1816 folder), alongside brother Boon Sessoms — documenting the Sessions/Boon naming trail without naming her husband. On September 25, 1821, a Sampson County jury laid off 713 acres on Little Coharie and Rattlesnake Branch to "Bathsheba Herring Widow of John Herring Dec’d" as her dower (film 007384325, frame 875). Following her death by late 1854, her estate inventory (Dec. 23, 1854, Book G p. 412) and 1854–55 sales were returned in the name "Joseph Herring Adm[r]" (with a companion Aug. 7, 1855 $176.70 receipt signed by Isaiah McPhail Gdn for minor heirs of Willie Herring dec’d).',
       tidbits: [
         {
-          title: 'Apr. 7, 1812 Will of Richard Sessoms Proves Maiden Family & Brother "Boon Sessoms"',
-          text: 'Richard Sessoms’ original Sampson County will (dated April 7, 1812, filed in 1816 folder) divides his estate after wife Esther Sessoms’ death equally among twelve children: Joseph, Bathshaba Herring, Richard, Mary Dodd, Jesse, Winifred, heirs of Philip dec’d, David, Boon Sessoms, Sarah Cromartie, William, and Uriah Sessoms — directly establishing both her Sessoms parentage and the family’s "Boon" given name.',
+          title: 'Probable Apr. 11, 1812 Will of Richard Sessions Proves Maiden Family & Brother "Boon Sessoms"',
+          text: 'Fresh enlarged reading of Richard Sessions’ original Sampson County will (docket "The will of Richd Sessions"; execution line reads probable "Eleventh day of April... one Thousand Eight hundred and Twelve," preserving 1816 separately as the archive filing year) gives wife Esther a life estate and divides the remainder among twelve children including Bathshaba Herring and Boon Sessoms — establishing her Sessions parentage and "Boon" naming trail (signed by mark; names no husband for Bathshaba and no maiden name for Esther).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Sept. 25, 1821 713-Acre Dower Plat Proves Widowhood From "John Herring Dec’d"',
+          text: 'Surveyor E. Herring and a signed Sampson County jury (including George Robinson and Lott Rich [tentative]) laid off 713 acres along Little Cohera [Coharie] and "Rattle Snake branch" on Sept. 25, 1821 "to Bathsheba Herring Widow of John Herring Dec’d her Dower in the lands of her Dec’d husband" (film 007384325, fr. 875; Aug. Term 1821 order). Proves her marriage to deceased John Herring without expanding John to Jonathan Bruce, stating her maiden name Sessions, or naming Joseph as her son.',
           confidence: 'verified'
         },
         {
@@ -3930,11 +3957,11 @@
         {
           file: 'sources/richard-sessoms-1812-nc-will.jpg',
           thumb: 'sources/thumbs/richard-sessoms-1812-nc-will.jpg',
-          title: 'Richard Sessoms Original Will (Names Daughter Bathshaba Herring & Son Boon Sessoms) — Apr. 7, 1812',
+          title: 'Richard Sessions Original Will (Names Daughter Bathshaba Herring & Son Boon Sessoms) — Probable Apr. 11, 1812',
           year: 1812,
           type: 'probate',
-          citation: 'Sampson County, NC Original Wills — Richard Sessoms, dated Apr. 7, 1812 (1816 folder, Ancestry)',
-          notes: 'Names wife Esther Sessoms and twelve children including Bathshaba Herring and Boon Sessoms; proves Bathsheba’s maiden family and Sampson County Sessoms–Boon naming heritage.'
+          citation: 'Sampson County, NC Original Wills — Richard Sessions, probable Apr. 11, 1812 (1816 archive folder, Ancestry)',
+          notes: 'Docket reads "The will of Richd Sessions"; enlarged date reads probable "Eleventh day of April... Twelve" (preserve 1816 separately as archive filing year). Names wife Esther and children including Bathshaba Herring and Boon Sessoms; signed by mark, no husband named.'
         },
         {
           file: 'sources/bathsheba-herring-1854-nc-inventory.jpg',
@@ -3946,12 +3973,17 @@
           notes: 'Inventory and 1854–55 sale returns submitted in the name Joseph Herring, Adm[r] (recording Jacob aged 47 and Owen 38 sold on 6-month credit to John H. Spearman, Jan. 20, 1855 sale at Spearman’s, and companion Aug. 7, 1855 $176.70 receipt by Isaiah McPhail Gdn for Willie Herring’s minor heirs); establishes death by Dec. 23, 1854 without proving which Joseph Herring served, kinship, maiden name, or individual penmanship.'
         }
       ],
-      chartNotes: 'Richard Sessoms’ Apr. 7, 1812 will proves Bathshaba Herring’s parentage (Richard & Esther Sessoms) and brother Boon Sessoms; the Dec. 23, 1854 estate inventory and 1854–55 sale returns in the name Joseph Herring Adm[r] prove her death by Dec. 1854 and record Jacob (47) and Owen (38) sold to John H. Spearman, while establishing neither which Joseph Herring served, nor kinship to Bathsheba, nor her maiden name, nor who penned the returns. Her husband’s given name and explicit maternal link to Joseph remain candidate edges.',
+      chartNotes: 'Richard Sessions’ will (probable Apr. 11, 1812 execution; 1816 archive folder) proves Bathshaba Herring’s parentage (Richard & Esther Sessions; no husband named); the Sept. 25, 1821 713-acre dower plat (film 007384325 fr. 875) proves she was widow of "John Herring Dec’d" (without expanding John to Jonathan Bruce or naming son Joseph); and the 1854–55 inventory/sales in the name Joseph Herring Adm[r] prove death by Dec. 23, 1854 while leaving kinship, which Joseph, maiden name, and penmanship open. Additional leads & exclusions (cited only, not archived as scans): (1) Dec. 6, 1823 Sessions life-estate sale by Peter Cromartie (film 007392903 fr. 271) records buyers "B. Herring" (chair, bedstead, steer, cow [B?]) and "Joseph Herring" (bedstead) alongside a Lot 9 distribution to Barsheba Herring (enslaved Owen + $104.25 equalization) — initials alone do not resolve buyer identity or kinship; (2) 1820 Sampson p. 280 (#page=213) lists Lot Rich and Wright Senr two lines above apparent Bathsheba Herring (compare tentative 1821 juror Lott Rich & 1828 Silas-share commissioner John Wright Senr), and pp. 282–283 (#page=214) list Stephen, Enoch, and Gabriel Herring + Treadwell + Charity Vann + Solomon Johnson (do NOT conflate the separate B[e]tsy-like name around row 10 with Bathsheba!); (3) EXCLUSION — 1840 Sampson p. 27 row 7 (M704/371 #page=57, faint initials possibly indexed "B S Herring") shows a male 30–39, two girls under 5, and a woman 20–29 with NO older free white female — do NOT attach 1840 p. 27 to Bathsheba as her census!',
       nextLookups: [
-        'Inspect Bathsheba Herring’s 1855 Sampson estate final distribution (Book G pp. 427–28), sale bonds, and John H. Spearman estate records (to confirm heirs and trace Jacob and Owen separately).'
+        'Inspect Bathsheba Herring’s 1855 Sampson estate final distribution (Book G pp. 427–28), sale bonds, John H. Spearman estate records (to trace Jacob and Owen separately), the recorded copy/probate minutes of Richard Sessions’ 1812 will, the 1823 Sessions sale notes/receipts, and earlier John Herring estate divisions before 1828.'
       ],
       sources: [
-        { label: 'Sampson County Original Wills — Richard Sessoms (Apr. 7, 1812 / 1816 folder, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640077_01483' },
+        { label: 'Sampson County Original Wills — Richard Sessions (Probable Apr. 11, 1812 / 1816 folder, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640077_01483' },
+        { label: 'Sampson County Estate Papers — Bathsheba Herring 713-Acre Dower Plat (Widow of John Herring Dec’d, Sept. 25, 1821, fr. 875, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007384325_00875' },
+        { label: 'Sampson County Estate Papers — Richard Sessions 1823 Sale (B. Herring & Joseph Herring Buyer Lead Only, fr. 271, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007392903_00271' },
+        { label: '1820 U.S. Census — Sampson County, NC, p. 280 (Lot Rich, Wright Senr & Bathsheba Herring Comparison Lead, Internet Archive)', url: 'https://archive.org/download/populationsc18200085unit/populationsc18200085unit.pdf#page=213' },
+        { label: '1820 U.S. Census — Sampson County, NC, pp. 282–283 (Stephen, Enoch & Gabriel Herring / Treadwell Comparison Lead, Internet Archive)', url: 'https://archive.org/download/populationsc18200085unit/populationsc18200085unit.pdf#page=214' },
+        { label: '1840 U.S. Census — Sampson County, NC, p. 27 (EXCLUSION: Young B S Herring Household — Not Bathsheba, Internet Archive)', url: 'https://archive.org/download/populationsc18400371unit/populationsc18400371unit.pdf#page=57' },
         { label: 'Sampson County Estate Papers — Bathsheba Herring Inventory (Dec. 23, 1854, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007384325_00638' },
         { label: 'NCGenWeb — Sampson County Pioneers (Herring & Sessions Families)', url: 'https://www.ncgenweb.us/sampson/' }
       ]
@@ -3984,8 +4016,10 @@
         }
       ],
       chartNotes:
-        'Original Sampson will (Oct. 12, 1838, proved Feb. Term 1841; Will Book 1 p. 237 locator) establishes death by Feb. 1841, both Mary Herring and Elizabeth Herring as daughters, wife [Phereby?], and co-executors Joseph Hering and son Duncan C. McPhail. No middle name "Campbell" or initial "C." appears on the father; the will states neither Elizabeth’s middle name "Ann," nor a marriage to Joseph Hering, nor wife Phereby’s maiden name Warren or maternity of every child, and leaves body handwriting/authorship and birthplace (Scotland vs. N.C.) open.',
-      nextLookups: ['Verify doubtful name spellings against the recorded copy in Sampson Will Book 1, p. 237, and check Cumberland/Sampson land grants and 1800–1840 censuses for birthplace (Scotland vs. N.C.).'],
+        'Original Sampson will (Oct. 12, 1838, proved Feb. Term 1841; Will Book 1 p. 237 locator) establishes death by Feb. 1841, both Mary Herring and Elizabeth Herring as daughters, wife [Phereby?], and co-executors Joseph Hering and son Duncan C. McPhail. No middle name "Campbell" or initial "C." appears on the father; the will states neither Elizabeth’s middle name "Ann," nor a marriage to Joseph Hering, nor wife Phereby’s maiden name Warren or maternity of every child, and leaves body handwriting/authorship and birthplace (Scotland vs. N.C.) open. Disambiguation & cemetery index leads (cited only): NCGS Sampson estate index lists THREE consecutive files — Duncan (1823), Duncan C (1841), and Duncan C (1854) (plus Daniel 1822, reinforcing not reading faded 1820 p. 308 Daniel McPhail as Duncan; Dec. 4, 1854 Fayetteville Observer abstract reports younger D. C. McPhail d. Nov. 7, 1854 aged ~36, widow Elizabeth). Test the 1841 loose file against named executors Joseph Herring & Duncan C. McPhail rather than silently expanding "C." Cemetery Census survey 533 (2004, no marker images) entry 5 prints the conflicting secondary label "Duncan Campbell McPhail, 1770–1847" (and entry 25 omits daughter Mary Herring) — adopt no middle name or 1847 death date from that survey.',
+      nextLookups: [
+        'Inspect the loose 1841 Sampson estate file indexed under Duncan C. McPhail (FamilySearch collection 1911121) against executors Joseph Herring & Duncan C. McPhail, verify doubtful spellings against Will Book 1 p. 237, and check the 1806 Carraway grantor index and Cumberland/Sampson grants for birthplace (Scotland vs. N.C.).'
+      ],
       documents: [
         {
           file: 'sources/duncan-mcphail-1838-nc-will.jpg',
@@ -4017,6 +4051,8 @@
       ],
       sources: [
         { label: 'Sampson County Original Wills — Duncan McPhail (Oct. 12, 1838 / Feb. Term 1841, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640078_01354' },
+        { label: 'NCGS — North Carolina Estate Files, Sampson County Index (1823, 1841 [C.], 1854 McPhail Disambiguation)', url: 'https://www.ncgenealogy.org/north-carolina-estate-files-sampson-county-index/' },
+        { label: 'Cemetery Census — Sampson County Survey 533 (Entries 5 & 25 Conflicting Secondary Dates Source Only)', url: 'https://cemeterycensus.com/nc/samp/cem533.htm' },
         { label: 'FamilySearch — Sampson County, NC Censuses (1800–1840) & McPhail Estates', url: 'https://www.familysearch.org/' },
         { label: 'NCpedia — Highland Scots Settlement of the Cape Fear Valley', url: 'https://www.ncpedia.org/' }
       ]
@@ -4035,16 +4071,16 @@
       status: 'verified',
       tagline: 'Named wife Phereby in Duncan McPhail’s 1838 will, daughter Phereba McPhail in Isaiah Warren’s 1846 will & age 82 in 1870',
       summary:
-        'Named beloved wife "Phereby Mcphail" in Duncan McPhail’s Oct. 12, 1838 Sampson County will (proved Feb. 1841) and explicitly named heir "Phereba McPhail" in her father Isaiah Warren Sr.’s Sept. 4, 1846 Sampson County will (proved Aug. Term 1847). Enumerated at age 82 ("McPhail, Pheebe, at Home") on August 30, 1870 in Honeycutts Township at the continuation of Joseph and Elizabeth A. Herring’s household — supporting a birth near 1787–88 (rather than secondary c. 1777 estimates).',
+        'Named beloved wife "[Phereby?] Mcphail" in Duncan McPhail’s Oct. 12, 1838 Sampson County will (proved Feb. 1841) and explicitly named among the nine residuary heirs as "Pheroba McPhail" in Isaiah Warren Sr.’s Sept. 4, 1846 Sampson County will (proved Aug. Term 1847; fourth clause omits a "daughter" label and names no husband). Detailed readings of Isaiah Warren’s 1847–1851 estate accounts (film 007392906) also list buyer "[Pharebo?] McPhail" at item #104, an Aug. 1849 nine-share calculation of $30.69 per share, and a $430.00 May 1851 aggregate balance (no signed receipt by Pheroba). Enumerated at age 82 ("McPhail, Pheebe, at Home") on August 30, 1870 in Honeycutts Township — supporting a birth near 1787–88 (rather than Cemetery Census 533’s secondary 1777–1876 range).',
       tidbits: [
         {
-          title: 'Two Sampson County Wills (1838 & 1846) Prove Both Marriage & Warren Parentage',
-          text: 'Duncan McPhail’s 1838 will names wife [Phereby?] McPhail (using "lend" for enslaved Ben and [Nett? / Kete?] in contrast to daughters’ outright bequests, without stating her maiden name Warren), while Isaiah Warren Sr.’s Sept. 4, 1846 will (proved Aug. Term 1847) explicitly divides his residuary estate among his heirs including Phereba McPhail — establishing her Warren parentage independently of Duncan’s will.',
+          title: '1838 & 1846 Wills + 1847–1851 Warren Estate Accounts (Nine Shares & Buyer #104)',
+          text: 'Duncan McPhail’s 1838 will names wife [Phereby?] McPhail (using "lend" for enslaved Ben and [Nett? / Kete?], no maiden name Warren). Isaiah Warren Sr.’s Sept. 4, 1846 will (4th clause, interlined direction to sell Tom after Nancy’s decease) divides the residue among nine units including "Pheroba McPhail" alongside Needham’s heirs collectively (no daughter designation or signature by Pheroba). In Isaiah’s 1847–1851 estate accounts (film 007392906, frames 1562–1575), the July 15, 1847 sale list (Book F pp. 125–130) records "[Pharebo?] McPhail" at no. 104 for "Rachel and [Clue?]" ($[3?].10, joined 13 not excluded — consistent with possible short-term hiring, no permanent transfer inferred; compare Isaiah McPhail at nos. 57, 59 & Sept. no. 5); the Aug. 1849 settlement (Book G p. 22) divides $276.25 into nine shares of $30.69 each; and the May 1851 report (Book G pp. 208–209) reports $430.00 due heirs in aggregate (following the Jan. 1, 1850 $397 sale of Tom to Richard Warren Jr.), with no signed receipt by Pheroba.',
           confidence: 'verified'
         },
         {
           title: 'Age 82 in the 1870 Honeycutts Census Continuation of the Herring Household',
-          text: 'On page 4 of the August 30, 1870 Honeycutts Township census (line 2, directly following Almana H. Herring from Joseph & Elizabeth A. Herring’s dwelling 26 on page 3), she is recorded as "McPhail, Pheebe," age 82, born N.C., at home (matching age 63 in the 1850 Sampson census, pointing to c. 1787–88 rather than c. 1777).',
+          text: 'On page 4 of the August 30, 1870 Honeycutts Township census (line 2, directly following Almana H. Herring from Joseph & Elizabeth A. Herring’s dwelling 26 on page 3), she is recorded as "McPhail, Pheebe," age 82, born N.C., at home (matching age 63 in the 1850 Sampson census and 70 in 1860 — contradicting Cemetery Census 533 entry 25’s secondary 1777–1876 dates).',
           confidence: 'verified'
         }
       ],
@@ -4061,11 +4097,11 @@
         {
           file: 'sources/isaiah-warren-1846-nc-will.jpg',
           thumb: 'sources/thumbs/isaiah-warren-1846-nc-will.jpg',
-          title: 'Isaiah Warren Sr. Original Will (Names Daughter Phereba McPhail) — Sept. 4, 1846 Sampson County',
+          title: 'Isaiah Warren Sr. Original Will (Names Heir Pheroba McPhail) — Sept. 4, 1846 Sampson County',
           year: 1846,
           type: 'probate',
           citation: 'Sampson County, NC Original Wills — Isaiah Warren Sr., Sept. 4, 1846 (proved Aug. Term 1847, Ancestry)',
-          notes: 'Names loving wife Nancy, son Isaiah Warren Jr. (executor, Little Coharie land), heirs of deceased son Needham, and residuary heirs Richard, Blake, Right, Handy, Isaiah Jr., Phereba McPhail, Nancy Jackson, and Mary Williaford.'
+          notes: 'Fourth clause divides residue among nine apparent units including Needham Warren’s heirs collectively (plus $10 each), Richard, Blake, Right, Pheroba McPhail, Nancy Jackson, Mary [Hillyard? / Williaford?], Handy, and executor Isaiah Jr. (interlined clause to sell Tom after Nancy’s decease); no "daughter" label or signature by Pheroba here.'
         },
         {
           file: 'sources/pheroba-mcphail-1870-census.jpg',
@@ -4077,13 +4113,16 @@
           notes: 'Line 2 (continuing Joseph & Elizabeth A. Herring’s dwelling 26 from p. 3): McPhail, Pheebe, 82, F, W, at Home, N.C.; Jacob & Mary J. Underwood’s household appears five doors down on lines 23–32.'
         }
       ],
-      chartNotes: '1838 Duncan McPhail will (naming wife [Phereby?] McPhail with "lend" wording and no maiden name Warren), 1846 Isaiah Warren Sr. will (proving Warren parentage independently), and 1870 Honeycutts census (age 82; consistent with age 63 in 1850) verify her Warren parentage, McPhail marriage, and residence with the Herring family in 1870; her maternity of Elizabeth Ann McPhail remains candidate-parent because Duncan’s will names no mother for any child.',
+      chartNotes: '1838 Duncan McPhail will (naming wife [Phereby?] McPhail with "lend" wording and no maiden name Warren), 1846 Isaiah Warren Sr. will (nine residual units including Pheroba McPhail; no explicit "daughter" label or husband named in clause 4), 1847–51 Warren estate accounts (film 007392906 fr. 1562–75: buyer "[Pharebo?] McPhail" at #104, $30.69/share Aug. 1849, $430 aggregate May 1851, no signed receipt by Pheroba), and 1850/1860/1870 censuses (ages 63 / 70 / 82) anchor her identity while conflicting with Cemetery Census survey 533 entry 25 ("Pheroba Warren McPhail, 1777–1876," no marker photo; family note omits Mary Herring). Her maternity of Elizabeth Ann McPhail remains candidate-parent because Duncan’s will names no mother for any child.',
       nextLookups: [
-        'Confirm Pheroba McPhail’s exact death date after August 1870 in Sampson County estate or cemetery records.'
+        'Inspect Sampson recorded estate books Book F pp. 125–130 and Book G pp. 22, 30, 208–209 (for Warren sale/receipt wording and item #104 digits), the loose 1841 Duncan C. McPhail file (NCGS index: 1823 / 1841 [C.] / 1854), and post-1870 markers/estates for Pheroba’s exact death date.'
       ],
       sources: [
         { label: 'Sampson County Original Wills — Duncan McPhail (Oct. 12, 1838 / Feb. Term 1841, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640078_01354' },
         { label: 'Sampson County Original Wills — Isaiah Warren Sr. (Sept. 4, 1846 / Aug. Term 1847, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640081_01012' },
+        { label: 'Sampson County Estate Papers — Isaiah Warren Sr. Sale & 1847–51 Accounts (Pharebo McPhail #104 & $30.69/Share, fr. 1564, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007392906_01564' },
+        { label: 'NCGS — North Carolina Estate Files, Sampson County Index (1823, 1841 [C.], 1854 McPhail Disambiguation)', url: 'https://www.ncgenealogy.org/north-carolina-estate-files-sampson-county-index/' },
+        { label: 'Cemetery Census — Sampson County Survey 533 (Entry 25 Conflicting Secondary Dates Source Only)', url: 'https://cemeterycensus.com/nc/samp/cem533.htm' },
         { label: '1870 U.S. Census — Honeycutts Twp., Sampson Co., NC, p. 4 (Pheebe McPhail, Internet Archive)', url: 'https://archive.org/download/populationschedu1159unit/page/n478.jpg' }
       ]
     },
@@ -4101,11 +4140,11 @@
       status: 'verified',
       tagline: 'Heir of Thomas Underwood (1821 settlement), 1850 Northern Division farmer & testator naming son Jacob (1854)',
       summary:
-        'Named heir Josiah Underwood (receipt dated March 9, 1811 for his $7.12½ distributive share) in the February Term 1821 Sampson County settlement of Thomas Underwood deceased (executors Nathaniel and Thomas Thornton). Enumerated August 19, 1850 in Sampson County’s Northern Division (age 63, farmer, $1,200 real estate) with Sabra (60), Rebecca (21), and student Eli (17). Signed his will March 24, 1854 (proved August Term 1854, Will Book pp. 464–466), explicitly naming son Jacob Underwood in Item 3.',
+        'Named heir Josiah Underwood (receipt dated March 9, 1811 for his $7.12½ distributive share) in the February Term 1821 Sampson County settlement of Thomas Underwood deceased (executors Nathaniel and Thomas Thornton). Enumerated August 19, 1850 in Sampson County’s Northern Division (age 63, farmer, $1,200 real estate) with Sabra (60), Rebecca (21), and student Eli (17). Executed his eleven-provision will March 24, 1854 (proved August Term 1854, Will Book pp. 464–466), appointing sons Thomas and Uriah executors and naming son Jacob Underwood in Item 3 (in addition to earlier gifts; no real-estate division, named wife, or child’s mother stated).',
       tidbits: [
         {
-          title: '1821 Estate Settlement & 1854 Will Prove Both Thomas-to-Josiah and Josiah-to-Jacob Links',
-          text: 'The Feb. Term 1821 Sampson County committee settlement of Thomas Underwood deceased lists Josiah Underwood among Thomas’s equal heirs alongside John, David, Sampson, Timothy, Ellender, Sarah Jackson, Ann Jackson, and Rebekah Butler. Josiah’s own March 24, 1854 will (proved Aug. Term 1854 before Clerk J. R. Beaman) explicitly leaves one dollar to "my Son Jacob Underwood in addition to what I hav heretofore given him" (Item 3rd), alongside sons Thomas, Theophilus (dec’d), Uriah, and Eli, and daughters Martha Cooper, Alpha Branch (dec’d), Penelope J. Howard, Annamariah Butler, Rebecca E. Butler, and Sarah J. Crumpler.',
+          title: '1821 Estate Settlement & Full 11-Clause 1854 Will Prove Both Thomas-to-Josiah and Josiah-to-Jacob Links',
+          text: 'The Feb. Term 1821 Sampson County committee settlement of Thomas Underwood deceased lists Josiah Underwood among Thomas’s equal heirs alongside John, David, Sampson, Timothy, Ellender, Sarah Jackson, Ann Jackson, and Rebekah Butler. Full transcription of Josiah’s March 24, 1854 will (frames 787–789; proved Aug. Term 1854 before Clerk J. R. Beaman) covers all eleven clauses: Thomas (Item 1, incl. corn/bacon/lard/fodder/peas owed by Reddin Butler Jr.), heirs of dec’d son [Theophilus? / Theo. T.?] (2, $1), son Jacob Underwood (3, $1 in addition to prior gifts — value/parcel unstated), son [struck name] Uriah (4, household/farm gear), Eli (5, $1), Martha Cooper (6, large table), heirs of dec’d Alpha Branch (7, $1), Penelope J. Howard (8, $1), [Annamariah?] Butler (9, $1), Rebecca [L.?] Butler (10, $1), and Sarah J. Crumpler (11, $1), binding sons Thomas & Uriah to pay legacies as executors. Note: the signature beside the seal on frame 788 is partly blotted and in a different style from the body; the will records intentions only, without a settlement, real-estate distribution, named wife, or named mother.',
           confidence: 'verified'
         },
         {
@@ -4139,7 +4178,7 @@
           year: 1854,
           type: 'probate',
           citation: 'Sampson County, NC Original Wills — Josiah Underwood, p. 1 (dated Mar. 24, 1854, proved Aug. Term 1854, Ancestry)',
-          notes: 'Item 3rd bequeaths one dollar to "my Son Jacob Underwood in addition to what I hav heretofore given him," alongside sons Thomas, Theophilus (dec’d), and Uriah.'
+          notes: 'Item 3rd bequeaths $1 to "my Son Jacob Underwood in addition to what I hav heretofore given him" (without valuing prior gifts or identifying a parcel); all 11 items appoint sons Thomas & Uriah executors and name no wife or child’s mother; signature beside seal on p. 2 is partly blotted.'
         },
         {
           file: 'sources/josiah-underwood-1854-nc-probate.jpg',
@@ -4148,12 +4187,12 @@
           year: 1854,
           type: 'probate',
           citation: 'Sampson County, NC Original Wills — Josiah Underwood Probate Proof, Aug. Term 1854, Clerk J. R. Beaman (Ancestry)',
-          notes: 'Offered for probate at August Term 1854 and ordered recorded in Will Book pp. 464–466, establishing Josiah’s death between March 24 and August 1854.'
+          notes: 'Offered for probate at August Term 1854 (court entry in a separate clerk’s hand) and ordered recorded in Will Book pp. 464–466, establishing Josiah’s death between March 24 and August 1854.'
         }
       ],
-      chartNotes: '1821 Thomas Underwood estate settlement proves Josiah as Thomas’s heir; 1850 census documents Josiah (63) & Sabra (60); 1854 will (Item 3) & Aug. Term 1854 probate prove son Jacob Underwood and death in 1854.',
+      chartNotes: '1821 Thomas Underwood estate settlement proves Josiah as Thomas’s heir; 1850 census documents Josiah (63) & Sabra (60); full 11-clause reading of his Mar. 24, 1854 will (proved Aug. Term 1854, Will Book pp. 464–466) proves son Jacob Underwood (Item 3, prior gifts unvalued), appoints Thomas & Uriah executors, carries a partly blotted signature beside the seal (different style from body), and supplies no real-estate division, settlement return, named wife, or named mother for any child.',
       nextLookups: [
-        'Compare Sampson County deeds between Josiah Underwood and Jacob Underwood to document the earlier gifts referenced in Item 3 of his 1854 will.'
+        'Search Sampson County deeds (incl. DB 18 p. 11, DB 23 p. 357, and grantor entries under Josiah, Jacob, Thomas & Uriah before/after Mar. 24, 1854) and 1854–57 Court of Pleas & Quarter Sessions minutes / estate accounts (incl. Reddin Butler Jr. supplies debt) to confirm actual division and earlier gifts.'
       ],
       sources: [
         { label: 'Sampson County Estate Papers — Thomas Underwood Settlement (Feb. Term 1821, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007392906_00598' },
@@ -4194,12 +4233,15 @@
           notes: 'Dwelling 170, family 170, lines 35–38: farmer Josiah Underwood (63, $1,200 real estate, NC), Sabra (60), Rebecca (21), and student Eli (17); will witnesses Owen & Haywood Butler live next door at dwelling 169.'
         }
       ],
-      chartNotes: '1850 Sampson County census proves Sabra (age 60, N.C.) in Josiah Underwood’s household (omitted from his Mar. 24, 1854 will); her maiden surname Royal and maternity of Jacob remain provisional pending Royal estate records.',
+      chartNotes: '1850 Sampson County census proves Sabra (age 60, N.C.) in Josiah Underwood’s household (omitted from his Mar. 24, 1854 will, which names no wife or child’s mother); her maiden surname Royal and maternity of Jacob remain provisional. NARA M804 roll 2106 W.6108 exclusion/test lead (William Ryall / Royal, North Carolina, NAID 196558421 — cited only, not archived as a scan): on Nov. 5, 1834 (catalog image 8), son Olin Royal and witnesses Thomas Brown & Andrew Odom swore that Revolutionary pensioner William Royal’s ONLY heirs at law were seven children — William, Alfred, Betsy, Vincent, Jonathan, Thomas, and Olin — with NO Sabra (likewise absent from the copied 1794–1807 family register attributed by Alfred to schoolmaster David Dawson on images 4–5 & 14–16). Although Sabra lived aged 60 with Josiah in 1850, her omission from Olin’s 1834 heir oath weighs substantially against assigning her as a daughter of W.6108 pensioner William Ryall/Royal (without establishing another maiden name or excluding other Sampson Royal households). Note also the Apr. 24, 1845 joint affidavit of Sarah Underwood ("about ninety") & Rezin Royal (64) before David Underwood JP in the same file (image 48) — search cross-reference only, no kinship to Sabra stated.',
       nextLookups: [
-        'Search early Sampson County Royal / Royall wills and estate divisions for an heir named Sabra Underwood.'
+        'Inspect Sampson County estate files (NCGS index: Young Royal 1823, William Royal 1832, Edith Royal 1845, Reason Royal 1856) for releases by married daughters or any mention of Josiah, Sabra, or Sabry Underwood (testing non-W.6108 Royal lines).'
       ],
       sources: [
         { label: '1850 U.S. Census — Northern Division, Sampson Co., NC (Josiah & Sabra Underwood, Internet Archive)', url: 'https://archive.org/download/populationschedu0644unix/populationschedu0644unix.pdf#page=285' },
+        { label: 'NARA M804 Roll 2106, W.6108 — William Ryall/Royal Pension File (Nov. 5, 1834 Seven-Heirs Oath — Sabra Absent, NAID 196558421 p. 8)', url: 'https://catalog.archives.gov/id/196558421?objectPage=8' },
+        { label: 'NARA M804 Roll 2106, W.6108 — Sarah Underwood & Rezin Royal 1845 Affidavit (Search Cross-Reference Only, NAID 196558421 p. 48)', url: 'https://catalog.archives.gov/id/196558421?objectPage=48' },
+        { label: 'NCGS — North Carolina Estate Files, Sampson County Index (Royal Estates 1823–1856 Lookup)', url: 'https://www.ncgenealogy.org/north-carolina-estate-files-sampson-county-index/' },
         { label: 'FamilySearch — Sampson County, NC Probate & Royal Estate Indexes', url: 'https://www.familysearch.org/' }
       ]
     },
@@ -4342,12 +4384,15 @@
         }
       ],
       chartNotes:
-        'The will does not identify Richard’s mother, wife or son. His identity as the arms maker and commissioner needs an independent link.',
+        'The 1773/1774 will does not identify Richard’s mother, wife, or son. His identity as the arms maker and commissioner needs an independent link. Collateral Sampson leads (cited only, not archived as scans): 1820 Sampson pp. 282–283 (M33/85 #page=214) list Stephen, Enoch, and Gabriel Herring in succession followed by Treadwell, Charity Vann, and Solomon Johnson (district comparison only, no relationships stated); two uninspected NC DAR Bible citations for Gabriel Herring (1767–1845) & Jannet Andres (DAR NC:S1:V268 p. 28, Memory Aldridge Lester; NC:S1:V178 p. 37, Stamp Defiance Chapter) plus Pender County’s W. Dallas Herring Collection (John, John Senior, Gabriel, Enoch, Stephen, Meredith & Owen Richard microfiche) require direct inspection before treating as independent proof.',
       nextLookups: [
-        'Photograph NC Highway Historical Marker I-44 ("Gun Factory") and archive Richard Herring’s 1803 Sampson County probate records.'
+        'Photograph NC Highway Historical Marker I-44 ("Gun Factory"), archive Richard Herring’s 1802/1803 Sampson probate records, and inspect the NC DAR Gabriel Herring Bible copies (V268 p. 28; V178 p. 37) and Pender Library’s W. Dallas Herring Collection.'
       ],
       sources: [
         { label: 'FamilySearch — John Herring Last Will & Testament (Oct. 23, 1773 / Apr. 1774, New Hanover Co., NC)', url: 'https://www.familysearch.org/ark:/61903/3:1:3QHJ-1QMB-X99M' },
+        { label: '1820 U.S. Census — Sampson County, NC, pp. 282–283 (Stephen, Enoch & Gabriel Herring / Treadwell Comparison Lead, Internet Archive)', url: 'https://archive.org/download/populationsc18200085unit/populationsc18200085unit.pdf#page=214' },
+        { label: 'Yancey Family Genealogy — NC DAR Herring Bible Finding List (Gabriel Herring & Jannet Andres Collateral Locator)', url: 'https://yanceyfamilygenealogy.org/Family_Bibles_starting_with_letter/H/HERRING.htm' },
+        { label: 'Pender County Public Library — W. Dallas Herring Collection Inventory', url: 'https://penderpubliclibrary.org/CarolinaHeritageResearch/w-dallas-herring-collection' },
         { label: 'NC Office of Archives & History — Highway Historical Marker I-44 ("Gun Factory")', url: 'https://www.dncr.nc.gov/' },
         { label: 'Documenting the American South — Colonial & State Records of NC (Apr. 24, 1776)', url: 'https://docsouth.unc.edu/csr/' },
         { label: 'DAR Patriot Index — Richard Herring (NC Patriotic Service & Civil Officer)', url: 'https://services.dar.org/' }
@@ -4376,11 +4421,13 @@
           confidence: 'strong-lead'
         }
       ],
-      chartNotes: 'No primary scan proves maiden name Andrews or middle name Meredith yet. Overnight leads point to Richard Herring’s Mar. 3, 1802 will copy (Sampson film 004779668 pp. 173, 175; 1961 recording letter on film 007640055 frames 1031–32) naming wife Sarah, and the unexamined Richard Herring family Bible microfiche in Pender County’s W. Dallas Herring Collection (Burgaw).',
+      chartNotes: 'No primary scan proves maiden name Andrews or middle name Meredith yet. Overnight leads point to Richard Herring’s Mar. 3, 1802 will copy (Sampson film 004779668 pp. 173, 175; 1961 recording letter on film 007640055 frames 1031–32) naming wife Sarah, and collateral Bible locators awaiting direct inspection: two NC DAR submissions for Gabriel Herring (1767–1845) & Jannet Andres (DAR NC:S1:V268 p. 28 & V178 p. 37 — inspect provenance/certifications before counting as independent testimony) and Pender County’s W. Dallas Herring Collection (listing John, Gabriel, Enoch, Stephen, Meredith & Owen Richard Bible microfiche; keep distinct from NC State Archives’ Alexander Thomas Herring Bible [FamilySearch memory 191654809] and Duke’s reported Meredith Bible).',
       nextLookups: [
-        'Inspect the Richard Herring family Bible microfiche in the W. Dallas Herring Collection (Pender County Library, Burgaw, NC) and compare against original Duplin/Sampson Andrews/Anders deeds.'
+        'Inspect the W. Dallas Herring Collection (Pender County Library, Burgaw, NC — Meredith & Owen Richard Bible microfiche), the NC DAR Gabriel Herring & Jannet Andres Bible copies (V268 p. 28; V178 p. 37), and original Duplin/Sampson Andrews/Anders deeds.'
       ],
       sources: [
+        { label: 'Yancey Family Genealogy — NC DAR Herring Bible Finding List (Gabriel Herring & Jannet Andres Collateral Locator)', url: 'https://yanceyfamilygenealogy.org/Family_Bibles_starting_with_letter/H/HERRING.htm' },
+        { label: 'Pender County Public Library — W. Dallas Herring Collection Inventory (Herring & Meredith Files)', url: 'https://penderpubliclibrary.org/CarolinaHeritageResearch/w-dallas-herring-collection' },
         { label: 'FamilySearch — Sampson County Will Book Copy (Richard Herring, Mar. 3, 1802, pp. 173 & 175)', url: 'https://www.familysearch.org/' },
         { label: 'DAR Ancestor Record — Richard Herring & Sarah Meredith Andrews', url: 'https://services.dar.org/' }
       ]
@@ -4399,16 +4446,16 @@
       status: 'conflict',
       tagline: 'Sampson testator naming Phereba McPhail (will Sept. 4, 1846, proved Aug. Term 1847 vs. 1848 obit)',
       summary:
-        'Signed his original Sampson County will as "Isaiah Warren Senr" on September 4, 1846 — proven in open court at August Term 1847 before Clerk Thomas I. Faison by witnesses Willie B. Jackson and Isaac Strickland — naming wife Nancy, executor-son Isaiah Warren Jr. (Little Coharie land), and residuary heirs including daughter Phereba McPhail. This original August 1847 court probate directly conflicts by one year with the September 5, 1848 Fayetteville Weekly Observer obituary reporting that Revolutionary soldier Mr. Isaiah Warren died in Sampson County "on Friday the 11th ult." (Aug. 11, 1848) in his 99th year.',
+        'Signed his original Sampson County will as "Isaiah Warren Senr" on September 4, 1846 — proven in open court at August Term 1847 before Clerk Thomas I. Faison by witnesses Willie B. Jackson and Isaac Strickland — naming wife Nancy, executor-son Isaiah Warren Jr. (Little Coharie land), and nine residual heir units including "Pheroba McPhail" (fourth clause, interlined direction to sell enslaved Tom after Nancy’s decease; no "daughter" label for Pheroba in that clause). Estate accounts (1847–1851, film 007392906) independently confirm nine residual shares ($30.69 each in Aug. 1849; $430.00 aggregate balance in May 1851). This August 1847 court probate directly conflicts by one year with the September 5, 1848 Fayetteville Weekly Observer obituary reporting that Revolutionary soldier Mr. Isaiah Warren died in Sampson County "on Friday the 11th ult." (Aug. 11, 1848) in his 99th year.',
       tidbits: [
         {
-          title: 'Original 1846 Will & Aug. Term 1847 Probate Prove Daughter Phereba McPhail & Create 1847 vs. 1848 Conflict',
-          text: 'Sampson County’s original probate packet preserves Isaiah Warren Sr.’s September 4, 1846 will (leaving Little Coharie land to Isaiah Jr., a life estate to wife Nancy, and equal residuary shares to Richard, Blake, Needham’s heirs, Right, Phereba McPhail, Nancy Jackson, Mary Williaford, Handy, and Isaiah Jr.) together with Clerk Thomas I. Faison’s endorsement proving the will in open court at August Term 1847 — directly proving Pheroba (Warren) McPhail’s parentage while conflicting with the 1848 newspaper obituary date.',
+          title: 'Original 1846 Will (Nine Residual Shares & Interlined Clause) & 1847–1851 Estate Accounts',
+          text: 'Sampson County’s original probate packet preserves Isaiah Warren Sr.’s Sept. 4, 1846 will (4th clause: $10 each to deceased son Needham’s heirs, interlined direction "{Tom [to?] be Sold after the Widows Decease and}", then equal division among nine apparent units — Richard Warren, Blake Warren, Needham Warrens Heirs, Right Warren, Pheroba McPhail, Nancy Jackson, Mary [Hillyard? / Williaford?], Handy Warren, and executor Isaiah Warren Junr — with no daughter designation or signature by Pheroba; heavier signature "Isaiah Warren Senr" beside seal warrants handwriting comparison with body) and Clerk Thomas I. Faison’s Aug. Term 1847 proof. Estate accounts (film 007392906, frames 1562–1575) confirm sales starting July 15, 1847 (Book F pp. 125–130, incl. buyer "[Pharebo?] McPhail" at #104), an Aug. 1849 settlement (Book G p. 22: $296.25 less $20 to Needham’s heirs = $276.25 ÷ 9 = $30.69 per share), the Jan. 1, 1850 $397 sale of Tom to Richard Warren Jr. (Book G p. 30, recorded twice — count once; does not date Nancy’s death), and a May 1851 aggregate balance of $430.00 (Book G pp. 208–209).',
           confidence: 'verified'
         },
         {
           title: 'Sept. 5, 1848 Fayetteville Weekly Observer Obituary (99th Year & Pension Refusal)',
-          text: 'The Sept. 5, 1848 Fayetteville Weekly Observer (p. 3) reports Mr. Isaiah Warren died in Sampson County "on Friday the 11th ult." (Aug. 11, 1848) in his 99th year — a Revolutionary soldier who refused on patriotic principle ever to draw a pension, staunch Whig, survived by his fourth wife. Both the 1847 court proof and 1848 newspaper dispatch are preserved here pending explanation of the one-year gap.',
+          text: 'The Sept. 5, 1848 Fayetteville Weekly Observer (p. 3) reports Mr. Isaiah Warren died in Sampson County "on Friday the 11th ult." (Aug. 11, 1848) in his 99th year — a Revolutionary soldier who refused on patriotic principle ever to draw a pension, staunch Whig, survived by his fourth wife. Both the 1847 court proof/July 1847 estate sales and 1848 newspaper dispatch are preserved here pending explanation of the one-year gap.',
           confidence: 'verified'
         }
       ],
@@ -4416,11 +4463,11 @@
         {
           file: 'sources/isaiah-warren-1846-nc-will.jpg',
           thumb: 'sources/thumbs/isaiah-warren-1846-nc-will.jpg',
-          title: 'Isaiah Warren Sr. Original Will (Names Daughter Phereba McPhail) — Sept. 4, 1846 Sampson County',
+          title: 'Isaiah Warren Sr. Original Will (Names Heir Pheroba McPhail) — Sept. 4, 1846 Sampson County',
           year: 1846,
           type: 'probate',
           citation: 'Sampson County, NC Original Wills — Isaiah Warren Sr., Sept. 4, 1846 (proved Aug. Term 1847, Ancestry)',
-          notes: 'Names loving wife Nancy, son Isaiah Warren Jr. (executor, Little Coharie land), heirs of deceased son Needham, and residuary heirs Richard, Blake, Right, Handy, Isaiah Jr., Phereba McPhail, Nancy Jackson, and Mary Williaford.'
+          notes: 'Fourth clause lists nine apparent units (Needham’s heirs collectively + $10 each, Richard, Blake, Right, Pheroba McPhail, Nancy Jackson, Mary [Hillyard? / Williaford?], Handy, executor Isaiah Jr.) with interlined sale clause for Tom after Nancy’s decease; no "daughter" designation or signature by Pheroba here.'
         },
         {
           file: 'sources/isaiah-warren-1847-nc-probate.jpg',
@@ -4441,12 +4488,13 @@
           notes: 'Prints death "on Friday the 11th ult." (Aug. 11, 1848) in his 99th year, Revolutionary service, pension refusal, fourth wife, and Whig principles — conflicting by one year with his Aug. Term 1847 Sampson probate.'
         }
       ],
-      chartNotes: 'Direct primary conflict preserved: Sampson County Court proved Isaiah Warren Sr.’s 1846 will at August Term 1847 (with estate sales/settlements starting 1847), whereas the Sept. 5, 1848 Fayetteville Weekly Observer printed his death as Friday, Aug. 11, 1848 (delayed submission or newspaper date error). The 1846 will directly proves daughter Phereba McPhail.',
+      chartNotes: 'Direct primary conflict preserved: Sampson County Court proved Isaiah Warren Sr.’s Sept. 4, 1846 will at August Term 1847 and estate sales began July 15, 1847 (film 007392906: Book F pp. 125–130; Aug. 1849 nine-share settlement of $30.69 each in Book G p. 22; Jan. 1, 1850 Tom sale in Book G p. 30; May 1851 $430.00 aggregate balance in Book G pp. 208–209), whereas the Sept. 5, 1848 Fayetteville Weekly Observer printed death as Friday, Aug. 11, 1848. Note: clause 4 names Pheroba McPhail among the nine residual units without a "daughter" label, and no signed receipt by Pheroba appears in the 1847–51 estate packet.',
       nextLookups: [
-        'Compare Sampson County Court Minutes (Aug. 1847) and estate sale dates (1847–1851) to determine why the Fayetteville Weekly Observer published the obituary a full year later in Sept. 1848.'
+        'Inspect Sampson recorded estate books Book F pp. 125–130 and Book G pp. 22, 30, 208–209 (plus Aug. 1847 Court Minutes) for separate heir receipts, surname variants, and why the Fayetteville Weekly Observer printed the obituary in Sept. 1848.'
       ],
       sources: [
         { label: 'Sampson County Original Wills — Isaiah Warren Sr. (Sept. 4, 1846 / Aug. Term 1847, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640081_01012' },
+        { label: 'Sampson County Estate Papers — Isaiah Warren Sr. 1847–51 Sale & Settlement Accounts (fr. 1564, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007392906_01564' },
         { label: 'Fayetteville Weekly Observer — Isaiah Warren Obituary (Sept. 5, 1848, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/63248302/' },
         { label: 'DAR Patriot Index — Isaiah Warren (NC Revolutionary Soldier)', url: 'https://services.dar.org/' },
         { label: 'Find a Grave — Sampson County, NC (Isaiah Warren I)', url: 'https://www.findagrave.com/' }
@@ -4555,10 +4603,13 @@
         }
       ],
       chartNotes:
-        'May 4, 1807 Sampson County distribution proves Sarah Underwood as an heir of Thomas Thornton deceased, bridging directly to executors Nathaniel & Thomas Thornton in Thomas Underwood’s 1821 settlement; Sarah’s maternity of Josiah remains candidate-parent.',
-      nextLookups: ['Retrieve the original 1783 Johnston County marriage bond for Thomas Underwood and Sarah Thornton for exact marriage verification.'],
+        'May 4, 1807 Sampson County distribution proves Sarah Underwood as an heir of Thomas Thornton deceased, bridging directly to executors Nathaniel & Thomas Thornton in Thomas Underwood’s 1821 settlement; Sarah’s maternity of Josiah remains candidate-parent. Unresolved identity / age-conflict lead (NARA M804 roll 2106, W.6108 William Ryall/Royal pension file, NAID 196558421 p. 48 — cited only, not archived as a scan): on ~Apr. 24, 1845 before David Underwood JP (authenticated Apr. 26 by Clerk Thomas J. Faison, p. 49), Sampson resident "Sarah Underwood, aged about ninety years" (signing by mark) and Rezin Royal (64) jointly testified they knew William & Talitha Royal as husband and wife ~55 years earlier / before 1794. Caveats: age "about ninety" (~1755 birth) conflicts sharply with this profile’s proposed c. 1767 birth (~78 in 1845); the joint affidavit states neither Sarah’s husband nor any relationship to David Underwood or the Royals, and surrounding handwriting is not Sarah’s — retain both the age conflict and the possibility of another Sampson Sarah Underwood.',
+      nextLookups: [
+        'Retrieve the original 1783 Johnston County marriage bond for Thomas Underwood & Sarah Thornton, compare her reported 1849 death age against earlier Sampson court records and another example of her mark before assigning the April 1845 W.6108 affidavit, and verify the 484-acre 1817 deed against Sarah’s 1815 tax acreage.'
+      ],
       sources: [
         { label: 'Sampson County Estate Papers — Thomas Thornton Distribution (May 4, 1807, Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9061/images/007392905_01667' },
+        { label: 'NARA M804 Roll 2106, W.6108 — William Ryall/Royal Pension File (Apr. 1845 Sarah Underwood "About Ninety" & Rezin Royal Affidavit — Unresolved Identity Lead, NAID 196558421 p. 48)', url: 'https://catalog.archives.gov/id/196558421?objectPage=48' },
         { label: 'FamilySearch — Underwood Cemetery 1937 NC Historical Records Survey (ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3QHV-13RK-Y35H' },
         { label: 'FamilySearch — Sampson County Court Minutes (Thomas Thornton Probate, Aug. 1806 ARK)', url: 'https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSK7-TS1X-F' }
       ]
@@ -5772,13 +5823,15 @@
     'richard-sessoms-1812-nc-will.jpg': {
       sourceUrl: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640077_01483',
       transcript: [
-        '### ORIGINAL WILL OF RICHARD SESSOMS • SAMPSON COUNTY, NC',
-        'Date of will: April 7, 1812 [archived in NC folder SESSOMS, Richard 1816]',
-        'Testator signature: Richard (his mark) Sessoms',
-        'Wife named: Beloved wife Esther Sessoms (life estate in enslaved people, livestock, furniture, and working tools)',
-        'Twelve children named: Joseph Sessoms, Bathshaba Herring, Richard Sessoms, Mary Dodd, Jesse Sessoms, Winifred Sessoms, heirs of Philip Sessoms dec’d, David Sessoms, Boon Sessoms, Sarah Cromartie, William Sessoms, and Uriah Sessoms',
-        'Guardian and executors: Son Uriah Sessoms guardian for David; executors William Sessoms, Uriah Sessoms, and Peter Cromartie',
-        'Witnesses: Eoom [?] Blackman, James Williamson, Solon [?] Tatom, and Jno. Wright Jur.'
+        '### ORIGINAL WILL OF RICHARD SESSIONS • SAMPSON COUNTY, NC (FRAMES 1483–1484)',
+        'Docket and folder: Endorsed "The will of Richd Sessions"; archived in NC folder SESSOMS, Richard 1816 (preserve 1816 separately as archive filing year)',
+        'Execution date: Probable April 11, 1812 — "this Eleventh day of April In the Year of our Lord one Thousand Eight hundred and Twelve" (second word somewhat faded; final word Twelve)',
+        'Testator mark: Richard (his [X] mark) Sessions',
+        'Wife provision: Beloved wife Esther (life estate in enslaved people, livestock, furniture, and working tools; no maiden name stated)',
+        'Children named: Under "my Children" — Joseph Sessions, Bathshaba Herring [spelling approx.], Richard Sessions, Mary Dodd, Is[e] / Jesse Sessions, Winifred, heirs of Philip dec’d, David, Boon Sessoms, Sarah Cromartie, William Sessions, and Uriah Sessions',
+        'Guardian and executors: Uriah guardian for David; executors William Sessions, Uriah Sessions, and Peter Cromartie',
+        'Witnesses: Eoom [?] Blackman, James Williamson, Solon [?] Tatom, and Jno. Wright Jur.',
+        'Archival caveat: Records Richard’s testamentary wishes by mark without proving he penned the body; neither execution date nor 1816 folder label dates death; supplies no signature from Bathshaba and names no husband'
       ].join('\n')
     },
     'bathsheba-herring-1854-nc-inventory.jpg': {
@@ -5796,11 +5849,13 @@
       sourceUrl: 'https://www.ancestry.com/imageviewer/collections/7667/images/4237519_00341',
       transcript: [
         '### 1860 U.S. CENSUS • HONEYCUTTS DISTRICT, SAMPSON COUNTY, NC',
-        'Page and date: P. 13 (stamped 899 / 450), Post Office Clinton, June 9, 1860 (Isham Royal, Asst. Marshal)',
+        'Page and date: P. 13 (stamped 899 / 450), Post Office Clinton, June 7/9, 1860 (Isham Royal, Asst. Marshal)',
         'Dwelling and family: 106 / 94, lines 17–27',
-        'Head: Joseph Herring, 58, M, Farmer, $5,000 real / $10,000 personal estate, N. Carolina',
-        'Wife and children: Elizabeth 48 F, Alexander 20 M (farm laborer), Joseph B. 18 M (farm laborer), Erastas 15 M, Rufus K. 12 M, Edward 10 M, Barsheba A. E. 9 F, Mary C. 7 F, Allmana H. 2 [written M]',
-        'Other resident: Mary E. Jackson, 18, F, Seamstress'
+        'Head (line 17): Joseph Herring, 58, M, Farmer, $5,000 real / $10,000 personal estate, N. Carolina',
+        'Household (lines 18–21): Elizabeth 48 F, Alexander 20 M (farm laborer), Joseph B. 18 M (farm laborer), Erastas 15 M',
+        'Line 22 (Rufus): Rufus R[?], 12, M; col. 7 & col. 10 blank (no occupation carried down); col. 12 marked (attended school within the year)',
+        'Household (lines 23–27): Edward 10 M, Barsheba A. E. 9 F, Mary C. 7 F, Allmana H. 2 [written M], and seamstress Mary E. Jackson 18 F',
+        'Archival caveat: Initial after Rufus on line 22 resembles his capital R (do not silently transcribe K); 1860 schedule specifies no family relationships'
       ].join('\n')
     },
     'joseph-herring-1880-nc-estate.jpg': {
@@ -5836,22 +5891,22 @@
     'isaiah-warren-1846-nc-will.jpg': {
       sourceUrl: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640081_01012',
       transcript: [
-        '### ORIGINAL WILL OF ISAIAH WARREN SR. • SAMPSON COUNTY, NC',
-        'Date and testator: September 4, 1846 [6 written over 5]; signed Isaiah Warren Senr',
-        'Wife named: Loving wife Nancy (mare Blase, bed and stead, livestock, one-third of home plantation, and enslaved boy Tom during life or widowhood)',
-        'Land devise: Beloved son Isaiah Warren Junr, all land on Little Cohary and home tract (subject to wife’s third)',
-        'Residuary heirs named: Heirs of deceased son Needham Warren ($10 each); remainder divided equally among Richard Warren, Blake Warren, Needham Warren’s heirs, Right Warren, Phereba [Pheroba] McPhail, Nancy Jackson, Mary Williaford, Handy Warren, and Isaiah Warren Junr',
-        'Executor: Son Isaiah Warren Junr'
+        '### ORIGINAL WILL OF ISAIAH WARREN SR. • SAMPSON COUNTY, NC (FRAMES 1012–1013)',
+        'Date and testator: September 4, 1846 [6 over 5]; heavier signature Isaiah Warren Senr beside seal (body/signature handwriting needs independent comparison)',
+        'Wife & land provisions: Loving wife Nancy (third of home plantation and life/widowhood loan of enslaved Tom, who is to remain in Sampson County); son Isaiah Warren Junr (Little Coharie land and executor)',
+        'Fourth clause (nine units): $10 each to heirs of deceased son Needham Warren; interlined direction "{Tom [to?] be Sold after the Widows Decease and}" rest sold and equally divided among nine apparent units — Richard Warren, Blake Warren, Needham Warrens Heirs, Right Warren, Pheroba McPhail, Nancy Jackson, Mary [Hillyard? / Williaford?], Handy Warren, and Isaiah Warren Junr',
+        'Companion 1847–51 accounts: Film 007392906 (fr. 1562–75) records July 15, 1847 sale (Book F pp. 125–130, buyer "[Pharebo?] McPhail" at #104 for Rachel & [Clue?], $[3?].10 — no permanent transfer inferred), Aug. 1849 nine-share settlement ($276.25 ÷ 9 = $30.69/share, Book G p. 22), Jan. 1, 1850 $397 sale of Tom (Book G p. 30), and May 1851 $430.00 aggregate balance (Book G pp. 208–209)',
+        'Archival caveat: Fourth clause gives Pheroba McPhail no "daughter" label and names no husband; no signed receipt by Pheroba appears in the 1846 will or 1847–51 estate packet'
       ].join('\n')
     },
     'isaiah-warren-1847-nc-probate.jpg': {
       sourceUrl: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640081_01012',
       transcript: [
         '### SAMPSON COUNTY COURT OF PLEAS & QUARTER SESSIONS • AUGUST TERM 1847',
-        'Subscribing witnesses: Willie B. Jackson and Isaac Strickland',
-        'Probate proof: Will of Isaiah Warren Sr. dec’d offered by executor Isaiah Warren Jr., duly proven according to law by both witnesses, and Isaiah Warren Jr. qualified as executor',
-        'Clerk: Thomas I. Faison, Clerk [folder tab: WARREN, Isaiah 1847]',
-        '[Directly conflicts by one year with the Sept. 5, 1848 Fayetteville Weekly Observer obituary printing Aug. 11, 1848.]'
+        'Subscribing witnesses: Willie B. Jackson and Isaac Strickland (frame 1013)',
+        'Probate proof: Will of Isaiah Warren Sr. dec’d offered by named executor Isaiah Warren Jr., duly proven according to law by both witnesses, and Isaiah Warren Jr. qualified as executor',
+        'Clerk and folder: Thomas I. Faison, Clerk (folder tab WARREN, Isaiah 1847)',
+        'Archival caveat: Directly conflicts by one year with the Sept. 5, 1848 Fayetteville Weekly Observer obituary printing Aug. 11, 1848 (estate sales already opened July 15, 1847)'
       ].join('\n')
     },
     'josiah-underwood-1850-census.pdf': {
@@ -5868,21 +5923,24 @@
     'josiah-underwood-1854-nc-will.jpg': {
       sourceUrl: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640081_00787',
       transcript: [
-        '### ORIGINAL WILL OF JOSIAH UNDERWOOD (PAGE 1) • SAMPSON COUNTY, NC',
-        'Testator: Josiah Underwood [folder tab: Josiah Underwood 1854; signed Mar. 24, 1854 on p. 2]',
-        'Item First: Beloved son Thomas Underwood (sheep, hogs, colt, bed, half farming utensils, bookcase, provisions including debt from Redden Butler Jr.)',
-        'Item 2nd: One dollar to heirs of deceased son Theophilus [Theo. S.] Underwood in addition to prior gifts',
-        'Item 3rd: "I give to my Son Jacob Underwood one Dollar in addition to what I hav heretofore given him"',
-        'Item 4th: Son Uriah Underwood (bed, cupboards, cart, oxen, shotgun, family wagon, chairs, half kitchen furniture and farming utensils)'
+        '### ORIGINAL WILL OF JOSIAH UNDERWOOD (ALL 11 ITEMS) • SAMPSON COUNTY, NC',
+        'Date and signature: Dated March 24, 1854 (frames 787–788); "Josiah Underwood [seal]" partly blotted over given name and in a different style from the body; witnesses Owen Butler and [Haywood?] Butler',
+        'Items 1 & 2: Son Thomas Underwood (15 sheep, 10 hogs, 2-yr yellow colt, cutting box, grain cradle, bed, ½ farming/kitchen utensils, fire dogs, 2 pot racks, chest, bookcase, provisions on hand + corn/bacon/lard/fodder/peas owed by Reddin Butler Jr.); $1 to heirs of dec’d son [Theophilus? / Theo. T.?] Underwood in addition to prior gifts',
+        'Item 3rd (Jacob): "I give to my son Jacob Underwood one dollar in addition to what I have heretofore given him" (prior gifts unvalued; no parcel or receipt here)',
+        'Item 4th (Uriah): Son [struck name] Uriah Underwood (bed, 2 cupboards, fire dogs, chest, grindstone, cart/wheels, oxen/yoke, shotgun, family wagon/harness, 8 chairs, ½ kitchen/farming utensils, saddlebags, table, saddle)',
+        'Items 5–11 (frame 788): $1 each (in addition to prior gifts) to son Eli Underwood (5), heirs of dec’d daughter Alpha Branch (7), Penelope J. Howard (8), [Annamariah?] Butler (9), Rebecca [L.?] Butler (10), Sarah J. Crumpler (11), plus one large table to daughter Martha Cooper (6)',
+        'Executors: Sons Thomas Underwood and Uriah Underwood bound to pay legacies and appointed executors',
+        'Archival caveat: Records testamentary intentions only — no real-estate distribution, no settlement/division return, no named wife, no identification of any child’s mother, and no body penmanship attribution'
       ].join('\n')
     },
     'josiah-underwood-1854-nc-probate.jpg': {
       sourceUrl: 'https://www.ancestry.com/imageviewer/collections/9061/images/007640081_00787',
       transcript: [
-        '### SAMPSON COUNTY COURT OF PLEAS & QUARTER SESSIONS • AUGUST TERM 1854',
-        'Probate order: Offered for probate as the last will and testament of Josiah Underwood dec’d and ordered recorded',
-        'Recording docket: Recorded in Will Book Pages 464–65 & 466, August Term 1854',
-        'Clerk: J. R. Beaman, Clk'
+        '### SAMPSON COUNTY COURT OF PLEAS & QUARTER SESSIONS • AUGUST TERM 1854 (FRAME 789)',
+        'Probate order: Offered for probate as the last will & testament of Josiah Underwood dec’d and ordered recorded (court entry in a separate clerk’s hand)',
+        'Recording docket: Recorded in Will Book pages 464–65 & 466, August Term 1854',
+        'Clerk: J. R. Beaman, Clk',
+        'Archival caveat: Establishes probate presentation by August Term 1854 without naming the draftsman or proving subsequent estate division'
       ].join('\n')
     },
     'jacob-underwood-1896-nc-will.jpg': {
