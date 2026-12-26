@@ -303,6 +303,11 @@
           confidence: 'strong-lead'
         },
         {
+          title: 'Charlottesville Student Visit (1950), Richmond Engagement (1953) & Wedding Notices (1954)',
+          text: 'Contemporary press notices trace his college years and courtship: The Daily Progress (Dec. 1, 1950, p. 6) reports Bishop and Mrs. Noble C. Powell of Baltimore staying at the "Old Manse" in Charlottesville to visit son Philip N. Powell, a student at the University [UVA by context; no graduation year printed], and Mrs. Powell’s sister Miss Jennette Rustin on Chancellor Street. The Richmond Times-Dispatch (Dec. 14, 1953, viewer p. 22, "Morris Betrothal Announced") announces his engagement to Margaret Glenn Morris, stating he graduated from Phillips Academy, Andover, and the University of Virginia and was doing graduate study at Johns Hopkins University (no degree dates, subjects, or mothers’ given names printed). On wedding day, The Richmond News Leader (Aug. 28, 1954, viewer p. 18, "BRIDE TODAY") carried Margaret’s bridal portrait and an advance 5 p.m. ceremony notice naming Bishop Powell and Dr. Churchill J. Gibson as officiants (corroborated by the Aug. 30 Times-Dispatch report and VA marriage certificate).',
+          confidence: 'verified'
+        },
+        {
           title: '64-Year Marriage Officiated by Bishop Powell (Aug. 28, 1954)',
           text: 'His verified Virginia marriage certificate lists his occupation as Engineer and confirms that his own father, Bishop Noble Cilley Powell, officiated his August 28, 1954 marriage to Margaret Glenn "Margie" Morris at St. James’s Episcopal Church in Richmond — launching a 64-year partnership.',
           confidence: 'verified'
@@ -351,6 +356,15 @@
           notes: 'Senior portrait and biography listing 3601 N. Charles St., Baltimore, Jan. 12, 1930 birth in Charlottesville, VA, Glee Club, J.V. Football, and J.V. Lacrosse (notes prospective college Princeton; he matriculated at UVA).'
         },
         {
+          file: 'sources/philip-noble-powell-1953-richmond-engagement.jpg',
+          thumb: 'sources/thumbs/philip-noble-powell-1953-richmond-engagement.jpg',
+          title: '"Morris Betrothal Announced" (Andover, UVA & JHU Graduate Study) — Dec. 14, 1953 Richmond Times-Dispatch',
+          year: 1953,
+          type: 'newspaper',
+          citation: 'Richmond Times-Dispatch, Monday, December 14, 1953, viewer p. 22 (Newspapers.com)',
+          notes: 'Engagement notice announcing Margaret Glenn Morris and Philip Noble Powell; reports his graduation from Phillips Academy, Andover, and UVA plus current Johns Hopkins graduate study (no degree dates, subjects, or mothers’ given names printed).'
+        },
+        {
           file: 'sources/powell-morris-1954-va-marriage.jpg',
           thumb: 'sources/thumbs/powell-morris-1954-va-marriage.jpg',
           title: 'Philip Noble Powell & Margaret Glenn Morris — 1954 VA Marriage Certificate',
@@ -387,11 +401,19 @@
           notes: 'The notice says Saturday. September 29, 2018 is the preceding Saturday based on the October 3 issue date.'
         }
       ],
-      chartNotes: 'The obituary reports death on a Saturday (Sept. 29, 2018 from the Oct. 3 issue date); Phillips Academy 1948 Pot Pourri (p. 80) and Johns Hopkins Conferring of Degrees (June 14, 1960, p. 12, B.S. in Engineering) directly corroborate his Andover and Hopkins milestones. Check the death return for independent confirmation.',
+      chartNotes: 'The obituary reports death on a Saturday (Sept. 29, 2018 from the Oct. 3 issue date); Phillips Academy 1948 Pot Pourri (p. 80), Dec. 14, 1953 Times-Dispatch engagement notice (viewer p. 22), and Johns Hopkins Conferring of Degrees (June 14, 1960, p. 12, B.S. in Engineering) corroborate his Andover, UVA, and Hopkins milestones. Unconfirmed Charlottesville namesake lead (NOT claimed as military service): The Daily Progress (Jan. 8, 1951, p. 3, "Four Men Enlist In Artillery Unit Here") names Recruit Philip N. Powell at 169 Rugby Rd. assigned to "C" Battery, Army ORC (battalion number appears as 787th Field Artillery Bn. — verify from a second source; the 3-year reenlistment in the item describes another man, Sgt. William P. Shulhof). Compare the 1950–51 UVA student directory and ORC unit roll before linking to this Philip; check the death return for independent confirmation.',
+      nextLookups: [
+        'Compare the 1950–51 UVA student directory (for 169 Rugby Rd.), UVA 1952 commencement rolls, and Army ORC 787th Field Artillery Bn. unit roll before connecting the Jan. 8, 1951 Daily Progress enlistment lead to Philip Noble Powell.',
+        'Inspect the Dec. 12, 1953 Richmond News Leader engagement notice (Newspapers.com image 760689988) and Philip’s 2018 Maryland death return for independent confirmation.'
+      ],
       sources: [
         { label: 'The Baltimore Sun Obituary (Oct. 3, 2018, p. A14 via Newspapers.com)', url: 'https://www.newspapers.com/image/491319266/?article=53174b35-87da-4572-8f09-a14ec6593da2' },
         { label: '1940 U.S. Federal Census — Washington, D.C. ED 1-254, Sheet 5A (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/dc/district-of-columbia-county/ed/1-254/m-t0627-00561-00635.jpg' },
         { label: 'Phillips Academy, Andover — The 1948 Pot Pourri, p. 80 (Internet Archive)', url: 'https://archive.org/download/potpourri00unse_55/potpourri00unse_55.pdf#page=84' },
+        { label: 'The Daily Progress (Charlottesville) — Bishop & Mrs. Powell Visiting Son Philip at UVA & Jennette Rustin (Dec. 1, 1950, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/1070420085/' },
+        { label: 'The Daily Progress (Charlottesville) — Unconfirmed Army ORC Enlistment Lead for Recruit Philip N. Powell, 169 Rugby Rd. (Jan. 8, 1951, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/1070423428/' },
+        { label: 'Richmond Times-Dispatch — "Morris Betrothal Announced" (Dec. 14, 1953, viewer p. 22 via Newspapers.com)', url: 'https://www.newspapers.com/image/828665297/' },
+        { label: 'Richmond News Leader — "BRIDE TODAY" Bridal Portrait & Advance Notice (Aug. 28, 1954, viewer p. 18 via Newspapers.com)', url: 'https://www.newspapers.com/image/760944881/' },
         { label: 'Johns Hopkins University — Conferring of Degrees, June 14, 1960, p. 12 (JScholarship)', url: 'https://jscholarship.library.jhu.edu/server/api/core/bitstreams/4591f3d1-fb51-485d-84aa-9e0147118616/content#page=14' },
         { label: 'Sweet Briar Alumnae Magazine — Class of 1954 Retirement Update on Margie & Philip (Spring/Summer 2006, p. 45, Internet Archive)', url: 'https://archive.org/details/alumnaemagazine7576swee/page/n562/mode/1up' },
         { label: 'Richmond Times-Dispatch Wedding Report (Aug. 30, 1954 via Newspapers.com)', url: 'https://www.newspapers.com/image/828637025/' },
@@ -478,8 +500,13 @@
         'The 1940 census lists eight-year-old Margaret in Owen and Priscilla Morris’s household. In Richmond on August 28, 1954, Bishop Noble C. Powell officiated at Margaret’s marriage to his son Philip. Her certificate gives age 22 and Richmond as her birthplace.',
       tidbits: [
         {
-          title: '50 Years & MHGP Leadership: Sweet Briar Alumnae Columns (1967–2006) & 2004 Washington Post',
-          text: 'Contemporary Sweet Briar College Alumnae Magazine Class of 1954 columns trace Margie’s four-decade civic and teaching arc: judging flower shows and giving ballet lessons (Summer 1967, p. 24); teaching tennis and geriatric movement therapy (Winter 1979, p. 44); serving in Baltimore as MHGP executive secretary and teaching an exercise class (Winter 1983, p. 34 — compare Winter 1994, p. 31 noting 30 volunteer years and an executive secretary post); stepping into the new Executive Director role with secretarial support (Winter 1996, p. 30) and hosting two visiting Sweet Briar Classics Club students for a November Walters Art Gallery trip (Spring 1996, p. 13); and writing in Spring/Summer 2006 (p. 45) about her part-time MHGP directorship, Philip’s post-retirement pathology lab work, winters at the Island Inn on Sanibel Island, home gardening, and two rescued dogs. In The Washington Post (Apr. 28/29, 2004, by Sandra Travis-Bildahl), Margaret Powell — described as 11-year MHGP executive director (tenure estimate) — spoke about preserving Annapolis historic houses ("This day recalls a gracious way of living"), joining her Apr. 22, 1979 Baltimore Sun and Feb. 1, 2008 Bay Times MHGP appearances.',
+          title: '50 Years & MHGP Leadership: Baltimore Sun (1975–79), Sweet Briar Columns (1967–2006) & 2004 Washington Post',
+          text: 'Contemporary Baltimore press and Sweet Briar College Alumnae Magazine Class of 1954 columns trace Margie’s four-decade civic and teaching arc: judging flower shows and giving ballet lessons (Summer 1967, p. 24); chairing the Apr. 30 Ruxton & Lake Roland tour for the Maryland House and Garden Pilgrimage in The Sun (Apr. 20, 1975, p. E2, Ellis J. Malashuk group photo listing Mrs. Bernard C. Boykin, Mrs. W. Page Dame, and Mrs. Philip Noble Powell without explicit positions; no authorship or executive title) and appearing 3rd from left (at right) in Joseph A. DiPaola’s planning photo for the 39th Pilgrimage in The Evening Sun (Mar. 4, 1976, p. B3 — recording secretary belongs to Mrs. Guy T. Warfield, 3d); teaching tennis and geriatric movement therapy (Winter 1979, p. 44); serving in Baltimore as MHGP executive secretary and teaching an exercise class (Winter 1983, p. 34 — compare Winter 1994, p. 31 noting 30 volunteer years and an executive secretary post); stepping into the new Executive Director role with secretarial support (Winter 1996, p. 30) and hosting two visiting Sweet Briar Classics Club students for a November Walters Art Gallery trip (Spring 1996, p. 13); and writing in Spring/Summer 2006 (p. 45) about her part-time MHGP directorship, Philip’s post-retirement pathology lab work, winters at the Island Inn on Sanibel Island, home gardening, and two rescued dogs. In The Washington Post (Apr. 28/29, 2004, by Sandra Travis-Bildahl), Margaret Powell — described as 11-year MHGP executive director (tenure estimate) — spoke about preserving Annapolis historic houses ("This day recalls a gracious way of living"), joining her Apr. 22, 1979 Baltimore Sun and Feb. 1, 2008 Bay Times MHGP appearances.',
+          confidence: 'verified'
+        },
+        {
+          title: 'St. Catherine’s School, 1951 Debut, 1953 Engagement & 1954 Bridal Portrait',
+          text: 'The Richmond Times-Dispatch (Dec. 14, 1953, viewer p. 22, "Morris Betrothal Announced") reports that Margaret Glenn Morris graduated from St. Catherine’s School, attended Sweet Briar College (distinguishing St. Catherine’s graduation from Sweet Briar attendance; no degree date printed), and made her debut in 1951. On her wedding day, The Richmond News Leader (Aug. 28, 1954, viewer p. 18, "BRIDE TODAY") published her bridal portrait (publication date, not sitting date; faint/unclear studio credit) beside an advance 5 p.m. ceremony notice at St. James’s Episcopal Church (officiants Bishop Powell & Dr. Churchill J. Gibson; neither 1953 nor 1954 notice prints either mother’s given name).',
           confidence: 'verified'
         },
         {
@@ -536,6 +563,15 @@
           notes: 'Confirms parents Owen Morris & Priscilla Spalding and documents Bishop Noble C. Powell officiating her marriage to Philip Noble Powell.'
         },
         {
+          file: 'sources/margie-morris-powell-1954-richmond-bridal-portrait.jpg',
+          thumb: 'sources/thumbs/margie-morris-powell-1954-richmond-bridal-portrait.jpg',
+          title: '"BRIDE TODAY" Bridal Portrait & Advance Ceremony Notice — Aug. 28, 1954 Richmond News Leader',
+          year: 1954,
+          type: 'newspaper',
+          citation: 'The Richmond News Leader, Saturday, August 28, 1954, viewer p. 18 (Newspapers.com)',
+          notes: 'Captioned wedding-day portrait of Margaret Glenn Morris (studio credit faint/unclear; date is publication, not sitting) beside an advance 5 p.m. St. James’s Episcopal ceremony notice naming Bishop Powell & Dr. Churchill J. Gibson.'
+        },
+        {
           file: 'sources/powell-morris-1954-timesdispatch-wedding.jpg',
           thumb: 'sources/thumbs/powell-morris-1954-timesdispatch-wedding.jpg',
           title: '"Miss Margaret Glenn Morris Weds Philip Noble Powell" — Aug. 30, 1954 Richmond Times-Dispatch',
@@ -552,6 +588,15 @@
           type: 'newspaper',
           citation: 'Sweet Briar Alumnae Magazine, Summer 1967, Class of 1954 notes, p. 24 (Internet Archive)',
           notes: 'Classmate report via Dodo noting Margie Morris Powell judging flower shows and giving ballet lessons (no direct statement from Margie).'
+        },
+        {
+          file: 'sources/margie-morris-powell-1975-sun-pilgrimage.jpg',
+          thumb: 'sources/thumbs/margie-morris-powell-1975-sun-pilgrimage.jpg',
+          title: 'Maryland House & Garden Pilgrimage Group Photo (Ruxton Tour Chair) — Apr. 20, 1975 Baltimore Sun',
+          year: 1975,
+          type: 'newspaper',
+          citation: 'The Sun (Baltimore), Sunday, April 20, 1975, p. E2 / viewer 78 (Sunpapers photo by Ellis J. Malashuk, Newspapers.com)',
+          notes: 'Group photo caption lists Mrs. Bernard C. Boykin, Mrs. W. Page Dame, and Mrs. Philip Noble Powell without explicit positions; col. 2 tour-chair list names Mrs. Philip N. Powell for the Apr. 30 Ruxton & Lake Roland tour (no authorship or executive title).'
         },
         {
           file: 'sources/margie-powell-1979-sweetbriar-tennis.jpg',
@@ -618,15 +663,19 @@
         }
       ],
       chartNotes:
-        'The 1950 census, 1954 certificate, Sweet Briar College 1951–95 yearbooks/directories, Boxwood Bulletin (Jan. 1999), and press notices verify her parentage, wedding, Sweet Briar Class of 1954 affiliation, and decades of MHGP leadership. Exact 2026 death date and Colonial Dames application details remain to be confirmed from primary records.',
+        'The 1950 census, Dec. 14, 1953 Richmond engagement notice (St. Catherine’s graduation, Sweet Briar attendance, 1951 debut), Aug. 28, 1954 bridal portrait & marriage certificate, Sweet Briar College 1951–95 yearbooks/directories, Apr. 20, 1975 Sun & Mar. 4, 1976 Evening Sun Pilgrimage photos, Boxwood Bulletin (Jan. 1999), and later press notices verify her parentage, wedding, Sweet Briar Class of 1954 affiliation, and decades of MHGP leadership. Exact 2026 death date and Colonial Dames application details remain to be confirmed from primary records.',
       nextLookups: [
         'Request Margie Morris Powell’s qualifying ancestor record from NSCDA-MD (Mount Clare Museum House / Baltimore archives).',
-        'Check Maryland House and Garden Pilgrimage board minutes (1983 and 1993–96) to clarify title/payroll transitions between executive secretary and Executive Director, and Sweet Briar Class of 1954 correspondent files for Spring/Summer 2006.'
+        'Check Maryland House and Garden Pilgrimage board minutes (1983 and 1993–96), the Apr. 30, 1975 Ruxton & Lake Roland tour program, and 1973/1977/1980 Sun clippings (Newspapers.com images 377256939, 373139657, 377703888) plus Sweet Briar Class of 1954 correspondent files for Spring/Summer 2006.'
       ],
       sources: [
         { label: '1950 U.S. Federal Census — Richmond, VA ED 119-253, Sheet 8 (NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Virginia/43290879-Virginia-028019/43290879-Virginia-028019-0009.jpg' },
+        { label: 'Richmond Times-Dispatch — "Morris Betrothal Announced" (Dec. 14, 1953, viewer p. 22 via Newspapers.com)', url: 'https://www.newspapers.com/image/828665297/' },
+        { label: 'Richmond News Leader — "BRIDE TODAY" Bridal Portrait & Advance Notice (Aug. 28, 1954, viewer p. 18 via Newspapers.com)', url: 'https://www.newspapers.com/image/760944881/' },
         { label: 'Richmond Times-Dispatch Wedding Report (Aug. 30, 1954 via Newspapers.com)', url: 'https://www.newspapers.com/image/828637025/' },
         { label: 'Sweet Briar Alumnae Magazine — Summer 1967, p. 24 (Flower Shows & Ballet, Internet Archive)', url: 'https://archive.org/details/alumnaemagazine3740swee/page/n163/mode/1up' },
+        { label: 'The Sun (Baltimore) — Annual Pilgrimage Photo by Ellis J. Malashuk & Ruxton Tour Chair (Apr. 20, 1975, p. E2 / viewer 78 via Newspapers.com)', url: 'https://www.newspapers.com/image/377546592/' },
+        { label: 'The Evening Sun (Baltimore) — "Women Prepare For Pilgrimage" Photo by Joseph A. DiPaola (Mar. 4, 1976, p. B3 / viewer 19 via Newspapers.com)', url: 'https://www.newspapers.com/image/371509963/' },
         { label: 'Sweet Briar Alumnae Magazine — Winter 1979, p. 44 (Tennis & Movement Therapy, Internet Archive)', url: 'https://archive.org/details/alumnaemagazine4952swee/page/n297/mode/1up' },
         { label: 'The Baltimore Sun — MHGP Central Committee (Apr. 22, 1979, p. 66 via Newspapers.com)', url: 'https://www.newspapers.com/image/373458905/' },
         { label: 'Sweet Briar Alumnae Magazine — Winter 1983, p. 34 (MHGP Executive Secretary, Internet Archive)', url: 'https://archive.org/details/alumnaemagazine5356swee/page/n297/mode/1up' },
@@ -919,6 +968,11 @@
         {
           title: 'Washington Cathedral Deanery, 1939 Hale Sermon, Harris & Ewing Photos (1937–42) & 1948 Lambeth Interview',
           text: 'Library of Congress Harris & Ewing photographs (May–Sept. 1937) and The Cathedral Age (1937–42) richly document his tenure as Dean of Washington National Cathedral and Warden of the College of Preachers: May 6, 1937 installation (with Bishop Freeman; note Spring 1937 biographical sketch lead prints conflicting Lowndesboro vs. Bessemer birthplaces and unverified "Seymour Herb Powell"), Spring 1937 "From the Warden’s Study" alumni letter and Canon William Levering De Vries tribute (p. 35), his 25th Annual Hale Memorial Sermon "The Post-Ordination Training of the Clergy" (preached Jan. 26, 1939 at Seabury-Western Theological Seminary on II Timothy 1:6; published in Midsummer & Autumn 1939 issues and acknowledged Nov. 20, 1939 by seminary secretary Ruth Meier), his Autumn 1940 bylined College of Preachers article (1,700+ monthly circulating-library readers), 1937–40 speaking tours (Brookline, Wickcliffe, Georgia) & Oct. 19, 1939 St. Albans editorial on twice declining Louisiana, 1941–42 consecration/successor/Church Pension Fund/Camp Meade Christmas Eucharist milestones, and his 1948 Lambeth Conference coverage (July 19 London dispatch quoting his quip "Which palace?" and Aug. 20 Sun interview after arriving Aug. 19 in NY aboard the America, praising the conclave’s "complete equality").',
+          confidence: 'verified'
+        },
+        {
+          title: '1947 Andover Chapel Schedule, 1950 Charlottesville Visit & 1953–54 Richmond Family Notices',
+          text: 'The Phillipian (Phillips Academy, Andover, Oct. 1, 1947, p. 1) lists "Nov. 9 — Rt. Rev. Noble C. Powell, Diocese of Maryland, Baltimore, Md." on the fall 11 a.m. Cochran Chapel preaching schedule (followed Nov. 16 by Rabbi Morris S. Lazaron; printed schedule at son Philip’s school establishes neither attendance nor a delivered sermon). The Daily Progress (Dec. 1, 1950, p. 6) places Bishop and Mrs. Noble C. Powell of Baltimore at the "Old Manse" in Charlottesville visiting son Philip N. Powell at the University and Mrs. Powell’s sister Miss Jennette Rustin on Chancellor Street, while Richmond’s Dec. 14, 1953 engagement notice (Times-Dispatch, p. 22) and Aug. 28, 1954 advance wedding notice (News Leader, p. 18) name him as Philip’s father and co-officiant with Dr. Churchill J. Gibson.',
           confidence: 'verified'
         }
       ],
@@ -1221,9 +1275,13 @@
         { label: 'Episcopal General Convention Registrar — Oct. 17, 1941 Consecration Certificate CDXXVIII (1943 Journal, p. 503)', url: 'https://www.episcopalarchives.org/files/publications/1943_GC_Journal.pdf#page=554' },
         { label: 'The Witness — "Maryland Bishop Speaks Out" on Transport Segregation Repeal (Feb. 15, 1945, p. 4; DFMS archive)', url: 'https://digitalarchives.episcopalarchives.org/the_witness/pdf/1945_Watermarked/Witness_19450215.pdf#page=4' },
         { label: 'Episcopal General Convention Journal 1946 — Appendix 9, Clergy Placement Report (pp. 385–387)', url: 'https://www.episcopalarchives.org/files/publications/1946_GC_Journal.pdf#page=430' },
+        { label: 'The Phillipian (Phillips Academy, Andover) — Cochran Chapel Fall Schedule Listing Nov. 9 Rt. Rev. Noble C. Powell (Oct. 1, 1947, p. 1)', url: 'https://pdf.phillipian.net/1947/10011947.pdf#page=1' },
         { label: 'The Baltimore Sun — London Lambeth Dispatch (July 19, 1948, p. 9) & Post-Lambeth Interview (Aug. 20, 1948, p. 7)', url: 'https://www.newspapers.com/image/373963951/' },
         { label: 'Episcopal General Convention Journal 1949 — Appendix 22, Joint Seabury House Report (pp. 446–449)', url: 'https://www.episcopalarchives.org/files/publications/1949_GC_Journal.pdf#page=490' },
+        { label: 'The Daily Progress (Charlottesville) — Bishop & Mrs. Powell Visiting Son Philip at UVA & Jennette Rustin (Dec. 1, 1950, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/1070420085/' },
         { label: 'Congressional Record Vol. 97 — Message to Sen. Herbert R. O’Conor on Military Grave Crosses (Oct. 4, 1951, p. 12575)', url: 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1951-pt10/pdf/GPO-CRECB-1951-pt10-2-1.pdf#page=4' },
+        { label: 'Richmond Times-Dispatch — "Morris Betrothal Announced" (Dec. 14, 1953, viewer p. 22 via Newspapers.com)', url: 'https://www.newspapers.com/image/828665297/' },
+        { label: 'Richmond News Leader — "BRIDE TODAY" Advance Wedding Notice (Aug. 28, 1954, viewer p. 18 via Newspapers.com)', url: 'https://www.newspapers.com/image/760944881/' },
         { label: 'The Baltimore Sun — "19 Groups O.K. School Board Firmness On Desegregation" (Oct. 3, 1954, pp. 38 & 36)', url: 'https://www.newspapers.com/image/374864866/' },
         { label: 'The Witness — "Washington-Baltimore Clergy Act On Segregation" (Oct. 21, 1954, p. 5; DFMS archive)', url: 'https://digitalarchives.episcopalarchives.org/the_witness/pdf/1954_Watermarked/Witness_19541021.pdf#page=5' },
         { label: 'The Living Church — "Race Relations: Peace, Justice, Right" (Oct. 31, 1954, p. 9)', url: 'https://living-church-back-issues.s3.us-east-2.amazonaws.com/tlc/1954/10.31.1954.pdf#page=9' },
@@ -1237,7 +1295,7 @@
         { label: 'David Hein, Noble Powell and the Episcopal Establishment in the Twentieth Century (Univ. of Illinois Press, 2001)', url: 'https://www.worldcat.org/' }
       ],
       nextLookups: [
-        'Diocese of Maryland Archives: check Bishop Noble C. Powell’s 1945 transport-desegregation correspondence, Oct. 1951 outgoing messages, Oct. 1954 school desegregation statements, and annual diocesan addresses',
+        'Diocese of Maryland Archives: check Bishop Noble C. Powell’s 1945 transport-desegregation correspondence, 1947 diocesan journal/itinerary (with Phillips Academy Cochran Chapel’s Nov. 9, 1947 register to confirm whether his scheduled sermon was delivered), Oct. 1951 outgoing messages, Oct. 1954 school desegregation statements, and annual diocesan addresses',
         'Washington National Cathedral Archives: check Dean Powell’s 1939–40 files for copies of the two Senate prayers, autumn 1939 Louisiana declination letters, and the June 1937 choir-awards ledger (June 26 vs. June 27 conflict)',
         'Seabury-Western Theological Seminary historical files: locate the 1939 Hale Memorial Sermon program and any retained manuscript of "The Post-Ordination Training of the Clergy"'
       ]
@@ -1272,6 +1330,11 @@
         {
           title: '1948 Lambeth Interview ("Britons Endure Hardships Gamely"), Letter Excerpts & Community Chest Chair',
           text: 'Contemporary Baltimore press preserves Mary’s own voice upon returning from the 1948 Lambeth Conference: in The Evening Sun (Aug. 18, 1948, p. 38, with captioned portrait), she laughed that crossing aboard the America was "the first time in 24 years I’ve known exactly where to find my husband," praised British resilience under Blitz damage and rationing, and recalled Canterbury and St. Paul’s Cathedral on July 4. Note a travel-date caveat: the July 19 Sun dispatch mentions a shorter stay including Scotland, the Aug. 18 Evening Sun reports she returned ahead of Bishop Powell via New York (he arrived Aug. 19), whereas archivist Mary Klein’s Aug. 21, 2018 Episcopal Maryland feature (quoting unverified Maryland Churchman excerpts of Mary’s thank-you letter to Emmanuel Church — recalling Canterbury snapdragons in ruined stone and the Buckingham Palace garden party) cites an Aug. 13 departure; leave her exact homeward sailing open pending manifests. Weeks later, The Baltimore Sun (Sept. 26, Oct. 17 & Oct. 21, 1948) documents her appointment and presidency as Women’s Division chairman of Baltimore’s Community Chest leading 3,000 volunteers (preserving the printed division goal discrepancy of $147,880 vs. $151,800).',
+          confidence: 'verified'
+        },
+        {
+          title: '1950 Charlottesville Family Visit & 1953–54 Richmond Engagement/Wedding Notices',
+          text: 'The Daily Progress (Dec. 1, 1950, p. 6) reports Bishop and Mrs. Noble C. Powell of Baltimore staying at Charlottesville’s "Old Manse" to visit son Philip N. Powell (student at the University) and Mrs. Powell’s sister Miss Jennette Rustin on Chancellor Street. Richmond’s Dec. 14, 1953 engagement notice (Times-Dispatch, p. 22) and Aug. 28, 1954 advance wedding notice (News Leader, p. 18) reference her through her husband as "Mrs. Noble C. Powell" / "Mrs. Powell" without printing either mother’s given name.',
           confidence: 'verified'
         },
         {
@@ -1403,6 +1466,9 @@
         { label: 'The Cathedral Age (Spring 1941, PDF p. 20) — All Hallows Guild Annual Flower Mart Photo (May 7, 1941)', url: 'https://archive.org/download/sim_cathedral-age_spring-1941_16_2/sim_cathedral-age_spring-1941_16_2.pdf#page=20' },
         { label: 'The Evening Sun (Baltimore) — "Britons Endure Hardships Gamely, Mrs. Powell Says" (Aug. 18, 1948, p. 38)', url: 'https://www.newspapers.com/image/369833399/' },
         { label: 'The Baltimore Sun — Community Chest Women’s Division Chair (Sept. 26 p. 32, Oct. 17 p. 30, Oct. 21 p. 36, 1948)', url: 'https://www.newspapers.com/image/373605487/' },
+        { label: 'The Daily Progress (Charlottesville) — Bishop & Mrs. Powell Visiting Son Philip at UVA & Sister Jennette Rustin (Dec. 1, 1950, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/1070420085/' },
+        { label: 'Richmond Times-Dispatch — "Morris Betrothal Announced" (Dec. 14, 1953, viewer p. 22 via Newspapers.com)', url: 'https://www.newspapers.com/image/828665297/' },
+        { label: 'Richmond News Leader — "BRIDE TODAY" Advance Wedding Notice (Aug. 28, 1954, viewer p. 18 via Newspapers.com)', url: 'https://www.newspapers.com/image/760944881/' },
         { label: 'Episcopal Maryland — From the Archives: Lambeth Conference, 1948 (Mary Klein, Aug. 21, 2018)', url: 'https://episcopalmaryland.org/2018/08/21/from-the-archives-lambeth-conference-1948/' },
         { label: 'The Baltimore Sun Obituary (May 29, 1974, p. 15 via Newspapers.com)', url: 'https://www.newspapers.com/image/377008458/' },
         { label: 'Omaha World-Herald (Apr. 20, 1924) & Daily Progress (Apr. 21, 1924) Wedding Reports', url: 'https://www.newspapers.com/image/862754310/' },
@@ -1436,7 +1502,7 @@
         },
         {
           title: 'Charlottesville Civic & Horticultural Leader (1920–1983) & Feb. 7, 1985 Passing',
-          text: 'Moved to Charlottesville in 1920 with her mother Grace and sister Mary; served as parish secretary of St. Paul’s Memorial Church, president of the Albemarle Garden Club, and chair of the Garden Club of Virginia’s Daffodil Test Committee (honored by the annual Jennette H. Rustin Trophy). Spent her final two years in Lutherville, MD near nephews Philip & Dr. Thomas H. Powell, dying Feb. 7, 1985.',
+          text: 'Moved to Charlottesville in 1920 with her mother Grace and sister Mary; served as parish secretary of St. Paul’s Memorial Church, president of the Albemarle Garden Club, and chair of the Garden Club of Virginia’s Daffodil Test Committee (honored by the annual Jennette H. Rustin Trophy). The Daily Progress (Dec. 1, 1950, p. 6) places Miss Jennette Rustin (name in soft print) on Chancellor Street during a visit by Bishop and Mrs. Noble C. Powell of Baltimore (staying at the "Old Manse" to see son Philip at UVA and Mary’s sister Jennette). Spent her final two years in Lutherville, MD near nephews Philip & Dr. Thomas H. Powell, dying Feb. 7, 1985.',
           confidence: 'verified'
         }
       ],
@@ -1510,6 +1576,7 @@
         { label: 'University of Pennsylvania — 1924 Women’s Yearbook (School of Education Freshmen, pp. 133, 143, 145, UPenn Archives)', url: 'https://archives.upenn.edu/wp-content/uploads/2018/02/womens-yearbook-1924.pdf#page=138' },
         { label: '1930 U.S. Federal Census — Albemarle Co., VA ED 2-1, Sheet 11B (Internet Archive)', url: 'https://archive.org/download/15thcensus2434unit/page/n24.jpg' },
         { label: '1940 U.S. Federal Census — Charlottesville, VA ED 104-8, Sheet 61A (NARA)', url: 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/va/charlottesville-city-county/ed/104-8/m-t0627-04305-00667.jpg' },
+        { label: 'The Daily Progress (Charlottesville) — Bishop & Mrs. Powell Visiting Son Philip & Sister Jennette Rustin on Chancellor St. (Dec. 1, 1950, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/1070420085/' },
         { label: 'Garden Club of Virginia — Daffodil Day 2026 Horticulture Schedule (Jennette H. Rustin Trophy, p. 23)', url: 'https://gcvirginia.org/wp-content/uploads/2026/01/Daffodil-Day-2026-Horticulture-Schedule.pdf' },
         { label: 'Smithsonian Institution Archives — RU 7335 S. Stillman Berry Papers Finding Aid (p. 39: unconfirmed 1942 "Jeannette H. Rustin" lead)', url: 'https://sirismm.si.edu/EADpdfs/SIA.FARU7335.pdf#page=41' },
         { label: 'The Daily Progress Obituary (Feb. 10, 1985, p. 26 via Newspapers.com)', url: 'https://www.newspapers.com/image/965535776/' },
@@ -1653,10 +1720,12 @@
           notes: 'Obituary confirming 2118 Stuart Ave., Vanderbilt University graduation, St. James’s Episcopal Church, Commonwealth Club, Sigma Chi, Hollywood Cemetery service, and surviving family.'
         }
       ],
-      chartNotes: 'The 1950 Richmond census (district manager, Fiber glass Corp.), 1941–47 Atlanta telephone directories (Norris & Whitehead Bldgs. alongside Owens-Corning Fiberglas Corp.), and May 23, 1941 internal company report corroborate his Owens-Corning career; Vanderbilt graduation awaits university rolls. The Nov. 9, 1926 Nashville Banner obituary of uncle K. J. Morris (605 Demonbreun St.) explicitly distinguishes brother T. O. Morris Jr. from intended pallbearers T. O. Morris III, Glenn S. Morris, and Owen Morris (grouping five nephews and two cousins without stating each man’s parents — keep T. O. III and Owen distinct in searches). Indirect Atlanta subscriber lead (July 1946 p. 272, June 1947 p. 303, Jan. 1948 pp. 300/317/320): E. S. Parks replaces Owen at 3754 Peachtree Rd. NE (CHerokee-8121) by July 1946, while Owens-Corning retains the Whitehead Bldg. office and CYpress-6491 in Jan. 1948 after Owen’s individual line drops out (indirect directory lead only — names neither spouse and cannot alone establish an exact move, transfer, or sale date).',
+      chartNotes: 'The 1950 Richmond census (district manager, Fiber glass Corp.), 1941–47 Atlanta telephone directories (Norris & Whitehead Bldgs. alongside Owens-Corning Fiberglas Corp.), and May 23, 1941 internal company report corroborate his Owens-Corning career; Vanderbilt graduation awaits university rolls. The Nov. 9, 1926 Nashville Banner obituary of uncle K. J. Morris (605 Demonbreun St.) explicitly distinguishes brother T. O. Morris Jr. from intended pallbearers T. O. Morris III, Glenn S. Morris, and Owen Morris (grouping five nephews and two cousins without stating each man’s parents — keep T. O. III and Owen distinct in searches). Indirect Atlanta subscriber lead (July 1946 p. 272, June 1947 p. 303, Jan. 1948 pp. 300/317/320): E. S. Parks replaces Owen at 3754 Peachtree Rd. NE (CHerokee-8121) by July 1946, while Owens-Corning retains the Whitehead Bldg. office and CYpress-6491 in Jan. 1948 after Owen’s individual line drops out (indirect directory lead only — names neither spouse and cannot alone establish an exact move, transfer, or sale date). Richmond’s Dec. 14, 1953 engagement notice (Times-Dispatch, viewer p. 22) and Aug. 28, 1954 bridal portrait & advance notice (News Leader, viewer p. 18) name "Mr. and Mrs. Owen Morris" of Richmond as parents of bride Margaret Glenn Morris (neither notice prints either mother’s given name).',
       sources: [
         { label: 'Nashville Banner — K. J. Morris Obituary (Nov. 9, 1926, p. 1 — Distinguishing T. O. Jr., T. O. III & Owen via Newspapers.com)', url: 'https://www.newspapers.com/image/604821769/' },
         { label: '1950 U.S. Federal Census — Richmond, VA ED 119-253, Sheet 8 (NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Virginia/43290879-Virginia-028019/43290879-Virginia-028019-0009.jpg' },
+        { label: 'Richmond Times-Dispatch — "Morris Betrothal Announced" (Dec. 14, 1953, viewer p. 22 via Newspapers.com)', url: 'https://www.newspapers.com/image/828665297/' },
+        { label: 'Richmond News Leader — "BRIDE TODAY" Bridal Portrait & Advance Notice (Aug. 28, 1954, viewer p. 18 via Newspapers.com)', url: 'https://www.newspapers.com/image/760944881/' },
         { label: 'Atlanta Telephone Directories (1941–47, Owen Morris & Owens-Corning Fiberglas Corp., Library of Congress)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec06215:usteledirec06215_0366/full/4600,/0/default.jpg' },
         { label: 'Southern Bell Atlanta Telephone Directories (July 1946 p. 272, June 1947 p. 303 & Jan. 1948 pp. 300/317/320 — Peachtree/Whitehead Lead, LOC)', url: 'https://www.loc.gov/resource/gdcmassbookdig.usteledirec06212/?sp=150' },
         { label: 'Owens-Corning Fiberglas Corp. Internal Report (May 23, 1941, Toxic Docs OC068)', url: 'https://www.toxicdocs.org/d/g2kyXLbv2yMgKqbgpB6dNV2gJ' },
@@ -1813,10 +1882,12 @@
           notes: 'Lists “Mrs. Priscilla Spalding Morris, of 2118 Stuart Ave., widow of Owen Morris.”'
         }
       ],
-      chartNotes: 'The birth card supplies no town. The death record gives Richmond. Ovarian cancer appears in Part II after the entry in Part I was struck through.',
+      chartNotes: 'The birth card supplies no town. The death record gives Richmond. Ovarian cancer appears in Part II after the entry in Part I was struck through. Daughter Margaret Glenn Morris’s Dec. 14, 1953 engagement notice (Richmond Times-Dispatch, viewer p. 22) and Aug. 28, 1954 bridal portrait & advance notice (Richmond News Leader, viewer p. 18) reference her only through her husband as "Mr. and Mrs. Owen Morris" (neither notice prints either mother’s given name).',
       sources: [
         { label: '1930 U.S. Federal Census — Richmond, VA ED 116-33, Sheet 5B (Internet Archive)', url: 'https://archive.org/download/15thcensus2477unit/page/n209.jpg' },
         { label: '1950 U.S. Federal Census — Richmond, VA ED 119-253, Sheet 8 (NARA)', url: 'https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Virginia/43290879-Virginia-028019/43290879-Virginia-028019-0009.jpg' },
+        { label: 'Richmond Times-Dispatch — "Morris Betrothal Announced" (Dec. 14, 1953, viewer p. 22 via Newspapers.com)', url: 'https://www.newspapers.com/image/828665297/' },
+        { label: 'Richmond News Leader — "BRIDE TODAY" Bridal Portrait & Advance Notice (Aug. 28, 1954, viewer p. 18 via Newspapers.com)', url: 'https://www.newspapers.com/image/760944881/' },
         { label: 'Richmond Times-Dispatch Wedding Report (June 8, 1930, p. 45 via Newspapers.com)', url: 'https://www.newspapers.com/image/827822510/' },
         { label: '1906 VA Birth Reg #764, 1910 Richmond & 1920 Harford County MD Censuses, 1930 Marriage & 1978 VA Death Cert', url: 'https://www.ancestry.com/' },
         { label: 'Hollywood Cemetery, Richmond, VA Interment Records', url: 'https://www.hollywoodcemetery.org/' }
@@ -10978,6 +11049,40 @@
         'Escape & Farewell Caveat (Secs. 14–15): Recounts Mr. Stone’s tobacco-pipe diversion and the 1633 voyage to New England with Cotton & Stone; §15 questions "imperfect and shattered, and I believe, Injurious Notes" of Hooker’s farewell sermon on Jer. 14:9',
         'Companion Pages (pp. 65–66, 68): Pages 65–66 warn against misleading shorthand editions (noting John Higginson’s copies); p. 68 independently identifies Farmington minister Samuel Hooker as Thomas’s son',
         'Audit Caveat: Undated, unsigned letter excerpt mediated through Mather’s 1702 printed biography; p. 68 identification of Samuel is Mather’s testimony rather than a line of the letter.'
+      ].join('\n')
+    },
+    'sources/philip-noble-powell-1953-richmond-engagement.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/828665297/',
+      transcript: [
+        '### RICHMOND TIMES-DISPATCH (DEC. 14, 1953, VIEWER P. 22)',
+        'Publication: Richmond Times-Dispatch, Monday, December 14, 1953, viewer p. 22 (above "Williamsburg Club Slates Yule Meeting")',
+        'Headline: Morris Betrothal Announced',
+        'Announcement: Mr. and Mrs. Owen Morris announce the engagement of daughter Margaret Glenn to Philip Noble Powell, son of the Right Rev. and Mrs. Noble C. Powell of Baltimore',
+        'Bride Education & Debut: Graduated from St. Catherine’s School; attended Sweet Briar College; made her debut in 1951 (distinguishes St. Catherine’s graduation from Sweet Briar attendance)',
+        'Groom Education: Graduated from Phillips Academy, Andover, Mass., and the University of Virginia; currently doing graduate study at Johns Hopkins University',
+        'Audit Caveat: Post-1928 structured extract; prints no degree dates, fields of study, or either mother’s given name (compare 1948 Andover yearbook and June 14, 1960 JHU degree list).'
+      ].join('\n')
+    },
+    'sources/margie-morris-powell-1954-richmond-bridal-portrait.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/760944881/',
+      transcript: [
+        '### RICHMOND NEWS LEADER (AUG. 28, 1954, VIEWER P. 18)',
+        'Publication: The Richmond News Leader, Saturday, August 28, 1954, viewer p. 18',
+        'Caption Summary: "BRIDE TODAY" portrait of Miss Margaret Glenn Morris before her 5 p.m. wedding to Philip Noble Powell at St. James’s Episcopal Church (daughter of Mr. and Mrs. Owen Morris of Richmond; son of Right Rev. Noble C. Powell, Diocese of Maryland, and Mrs. Powell)',
+        'Adjacent Advance Notice: "Miss Morris, Mr. Powell Marry Today" reports planned 5 p.m. ceremony at St. James’s Episcopal Church officiated by Bishop Powell and Dr. Churchill J. Gibson',
+        'Portrait Credit & Dating: Faint bracketed studio credit at lower right (unclear in print, resembles Dementi Studio); Aug. 28, 1954 is publication date, not sitting date',
+        'Audit Caveat: Post-1928 structured extract; advance notice naming both sets of parents through the fathers only (corroborate completed marriage via Aug. 30 Times-Dispatch image 828637025 and VA marriage certificate).'
+      ].join('\n')
+    },
+    'sources/margie-morris-powell-1975-sun-pilgrimage.jpg': {
+      sourceUrl: 'https://www.newspapers.com/image/377546592/',
+      transcript: [
+        '### THE SUN (BALTIMORE, APR. 20, 1975, P. E2 / VIEWER 78)',
+        'Publication: The Sun (Baltimore), Sunday, April 20, 1975, p. E2 (viewer p. 78) — "Annual Pilgrimage"',
+        'Photograph Credit: Sunpapers photo — Ellis J. Malashuk (three women outdoors holding an open guidebook/program)',
+        'Caption Names: Lists Mrs. Bernard C. Boykin, Mrs. W. Page Dame, and Mrs. Philip Noble Powell without explicit left-to-right positions',
+        'Tour Chair Listing: Second-column schedule names Mrs. Philip N. Powell as Ruxton chair for the April 30 Ruxton and Lake Roland tour',
+        'Audit Caveat: Post-1928 structured extract; photo caption omits order of subjects, and article supplies no evidence of authorship or an executive title (compare 1976 Evening Sun photo and later Sweet Briar columns).'
       ].join('\n')
     }
   };

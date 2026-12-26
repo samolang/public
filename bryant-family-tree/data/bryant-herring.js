@@ -83,8 +83,8 @@
           confidence: 'verified'
         },
         {
-          title: '2012 Maryland Terrapins Game Recaps: First Career Goal & Early Assists',
-          text: 'Official University of Maryland 2012 men’s lacrosse game recaps (pp. 15–17) record sophomore attackman Rustin Bryant scoring his first career goal in the fourth quarter (7:41 remaining, off a feed from John Haus) during the Feb. 18, 2012 12–6 opener over Hartford, assisting the opening man-up goal in the Feb. 24 16–11 win at Georgetown, and assisting the 10–0 goal in the Mar. 10 17–4 win over Marist.',
+          title: '2012–2014 Maryland Terrapins Game Recaps & Final 2014 Season Statistics',
+          text: 'Official University of Maryland 2012 men’s lacrosse game recaps (pp. 15–17) record sophomore attackman Rustin Bryant scoring his first career goal in the fourth quarter (7:41 remaining, off a feed from John Haus) during the Feb. 18, 2012 12–6 opener over Hartford, assisting the opening man-up goal in the Feb. 24 16–11 win at Georgetown, and assisting the 10–0 goal in the Mar. 10 17–4 win over Marist. Official 2014 overall individual statistics (all games through May 24, 2014; team 13–4) record #6 Rustin Bryant playing 17 games (0 starts) with 6 goals (4 extra-man/UP), 6 assists (12 points), 14 shots (.429), 11 SOG (.786), 4 ground balls, and 1 caused turnover (statistical line only; no player statement, and URL date differs from the May 24, 2014 cutoff).',
           confidence: 'verified'
         },
         {
@@ -99,7 +99,7 @@
         }
       ],
       chartNotes:
-        'Official umterps.com Terrapins athletic bio explicitly names parents Ric and Margaret Bryant and siblings Carter and Jack (Frederic Jackson "Freddy" Bryant); June 10, 2010 Baltimore Sun feature documents his All-Metro Boys Lacrosse Player of the Year honor and three straight Hereford HS state titles; 2012 Maryland final release (pp. 15–17) documents his first career goal and early assists (team recaps, not personal writing).',
+        'Official umterps.com Terrapins athletic bio explicitly names parents Ric and Margaret Bryant and siblings Carter and Jack (Frederic Jackson "Freddy" Bryant); June 10, 2010 Baltimore Sun feature documents his All-Metro Boys Lacrosse Player of the Year honor and three straight Hereford HS state titles; 2012 Maryland final release (pp. 15–17) and 2014 final season statistics (through May 24, 2014: #6, 17 GP, 6G, 6A, 4 UP) document collegiate scoring (team recaps/stats, not personal writing).',
       documents: [
         {
           file: 'sources/rustin-bryant-2010-sun-lacrosse.jpg',
@@ -118,6 +118,7 @@
         { label: 'The Baltimore Sun — 2010 All-Metro Boys Lacrosse Player of the Year (June 10, 2010, p. D6)', url: 'https://www.newspapers.com/image/252375884/' },
         { label: 'University of Maryland Athletics — Rustin Bryant 2014 Lacrosse Roster Bio', url: 'https://umterps.com/sports/mens-lacrosse/roster/rustin-bryant/3104' },
         { label: 'University of Maryland Athletics — 2012 Men’s Lacrosse Final Release Game Recaps (pp. 15–17: Hartford, Georgetown & Marist)', url: 'https://static.umterps.com/custompages/old_site/pdf/m-lacros/2011-12/release/release_final.pdf#page=15' },
+        { label: 'University of Maryland Athletics — 2014 Men’s Lacrosse Overall Individual Statistics (through May 24, 2014: #6, 17 GP, 6G/6A, 4 UP)', url: 'https://umterps.com/sports/2018/7/6/874057.html' },
         { label: 'University of Maryland Athletics — 2010 Incoming Men’s Lacrosse Class Announcement', url: 'https://umterps.com/news/2010/6/30/207267988' },
         { label: 'RCR Wealth Advisors / Janney Montgomery Scott — Team Profile', url: 'https://advisor.janney.com/rcrwealthadvisors/who-we-are/our-team/' }
       ]
@@ -138,7 +139,7 @@
       tidbits: [
         {
           title: 'UX/UI Design Career & Moxie Sozo Direction Credits (Penn State ’16)',
-          text: 'Working professionally as Fred Bryant (with full name Frederic Jackson Bryant on his public portfolio and résumés), he earned a B.A. in Integrative Arts from Penn State (2016), founded Fred Bryant, LLC (UX consulting, 2013–present per his 2026 résumé), and served at Moxie Sozo as UX & UI Designer (2019–2021) and Director of UX & UI (2021–2025). Moxie Sozo independently credits him for UI/UX Direction on five collaborative brand projects — Bubbies, Mauna Loa, LOVO Chocolate, Great Lakes Wellness, and Cave Pets — alongside a 15-project public portfolio register (including Kodiak Cakes, Sierra Nevada, Visit Bend, and City of Bend; UI/UX direction reflects collaborative team work and portfolio project years do not establish employment dates).',
+          text: 'Working professionally as Fred Bryant (with full name Frederic Jackson Bryant on his public portfolio and résumés), he earned a B.A. in Integrative Arts from Penn State (2016), founded Fred Bryant, LLC (UX consulting, 2013–present per his 2026 résumé), and served at Moxie Sozo as UX & UI Designer (2019–2021) and Director of UX & UI (2021–2025). Moxie Sozo independently credits him for UI/UX Direction on five collaborative brand projects — Bubbies, Mauna Loa, LOVO Chocolate, Great Lakes Wellness, and Cave Pets — alongside a 15-project public portfolio register including detailed Moxie Sozo case studies credited to him as UI + UX Director for Kodiak Cakes (listed 2024: eCommerce shopping, subscriptions & collage identity), Mighty Swell (listed 2024: custom beverage finder & sub-brand worlds), and Visit Bend (listed 2019–2024: tourism partnerships, local-business engagement, visual identity & fly-fishing Experiences screen). Caveat: portfolio project narratives are unsigned and written in team language — individual copywriting, photography, coding, and sole authorship are unverified, and project years do not establish publication or employment dates.',
           confidence: 'verified'
         },
         {
@@ -158,9 +159,9 @@
         }
       ],
       chartNotes:
-        'Full name Frederic Jackson Bryant ("Freddy") confirmed directly by family; canonical node ID kept as jack-bryant for cross-link continuity (also appears as "Jack" in Rustin’s umterps.com roster bio). Public portfolio (fredbryant.co), 2024/2026 résumés, and independent Moxie Sozo credits match the exact full name contextually without asserting family kinship.',
+        'Full name Frederic Jackson Bryant ("Freddy") confirmed directly by family; canonical node ID kept as jack-bryant for cross-link continuity (also appears as "Jack" in Rustin’s umterps.com roster bio). Public portfolio (fredbryant.co — including Kodiak Cakes, Mighty Swell, and Visit Bend UI + UX Director case studies/visuals), 2024/2026 résumés, and independent Moxie Sozo credits match the exact full name contextually without asserting family kinship; unsigned team-voice portfolio narratives do not establish individual copywriting, photography, coding, or sole authorship.',
       nextLookups: [
-        'Add family-supplied educational or career milestones as desired.'
+        'Seek independent tourism-agency or Moxie Sozo team credit announcements for Kodiak Cakes, Mighty Swell, and Visit Bend, and add family-supplied milestones as desired.'
       ],
       sources: [
         { label: 'Family Confirmation (Frederic Jackson "Freddy" Bryant)', url: '' },
@@ -168,6 +169,10 @@
         { label: 'Moxie Sozo — "All Roads Lead to Brand Success" by Fred Bryant (Oct. 2, 2024)', url: 'https://moxiesozo.com/ideas/all-roads-lead-to-brand-success' },
         { label: 'Frederic Jackson Bryant — Public Résumé (2026 PDF: Penn State ’16, Fred Bryant LLC & Moxie Sozo)', url: 'https://www.fredbryant.co/wp-content/themes/fjbryant/assets/PDF/FredericJacksonBryant-Resume-2026.pdf' },
         { label: 'Frederic Jackson Bryant — Selected Works Portfolio Archive (15 Projects)', url: 'https://www.fredbryant.co/archive' },
+        { label: 'Fred Bryant Portfolio — Kodiak Cakes Case Study (Moxie Sozo, UI + UX Director; Unsigned Team Narrative)', url: 'https://www.fredbryant.co/projects/kodiak-cakes/' },
+        { label: 'Fred Bryant Portfolio — Mighty Swell Case Study (Moxie Sozo, UI + UX Director; Unsigned Team Narrative)', url: 'https://www.fredbryant.co/projects/mighty-swell/' },
+        { label: 'Fred Bryant Portfolio — Visit Bend Case Study (Moxie Sozo, UI + UX Director; Unsigned Team Narrative)', url: 'https://www.fredbryant.co/projects/visit-bend/' },
+        { label: 'Fred Bryant Portfolio — Visit Bend Fly-Fishing Experiences Screen Image (Cite-Only; UI + UX Direction Credit, No Photo/Code Credit)', url: 'https://www.fredbryant.co/wp-content/uploads/2024/07/opt-009-FredBryant-Portfolio-VisitBend.jpg' },
         { label: 'Moxie Sozo — Independent UI/UX Direction Credit: Bubbies (also credited on Mauna Loa, LOVO, Great Lakes Wellness & Cave Pets)', url: 'https://moxiesozo.com/work/bubbies' }
       ]
     },
@@ -275,9 +280,9 @@
           confidence: 'strong-lead'
         },
         {
-          title: 'Towson HS ’51 & Washington and Lee ’55 (1749 Circle & Doremus Society)',
-          text: 'Attended Towson High School (Class of 1951) and graduated from Washington and Lee University in 1955; he and wife Mary Herring Bryant are recognized together in W&L’s 1749 Circle and Doremus Society donor honor rolls.',
-          confidence: 'strong-lead'
+          title: 'Towson HS ’51, Washington & Lee (1952–54) & Univ. of Maryland 1956 B.A. Candidate',
+          text: 'Attended Towson High School (Class of 1951) and Washington and Lee University (1952–54 Calyx yearbooks; Phi Gamma Delta; he and wife Mary Herring Bryant are recognized together in W&L’s 1749 Circle and Doremus Society donor rolls). Following his July 17, 1955 Baltimore Sun engagement notice (referencing both W&L and the University of Maryland), the June 9, 1956 University of Maryland Commencement Exercises program (College Park, pp. 11–12) lists "Frederic Morse Bryant, III, Maryland" among College of Arts and Sciences Bachelor of Arts candidates (caveat: the program lists candidates and does not independently document actual degree conferral).',
+          confidence: 'verified'
         },
         {
           title: 'Johns Hopkins Medicine, Baltimore Community Foundation & Washington College Donor',
@@ -291,7 +296,7 @@
         }
       ],
       chartNotes:
-        'July 17, 1955 Baltimore Sun engagement notice verifies parents Frederic M. Bryant Jr. of Stoneleigh, Washington & Lee (Phi Gamma Delta), University of Maryland study, and betrothal to Mary Herring; 1985 son’s wedding notices place them in Ruxton; FINRA BrokerCheck CRD #33974 verifies Frederic Morse Bryant III’s 1960–1994 registration with Alex. Brown & Sons Incorporated (distinct from son IV’s CRD #1697941).',
+        'July 17, 1955 Baltimore Sun engagement notice verifies parents Frederic M. Bryant Jr. of Stoneleigh, Washington & Lee (Phi Gamma Delta), University of Maryland study, and betrothal to Mary Herring; the June 9, 1956 University of Maryland Commencement Exercises program (pp. 11–12) lists "Frederic Morse Bryant, III, Maryland" as a College of Arts and Sciences B.A. candidate (candidate list only — actual degree conferral not independently documented); 1985 son’s wedding notices place them in Ruxton; FINRA BrokerCheck CRD #33974 verifies Frederic Morse Bryant III’s 1960–1994 registration with Alex. Brown & Sons Incorporated (distinct from son IV’s CRD #1697941).',
       documents: [
         {
           file: 'sources/fred-bryant-iii-1955-sun-engagement.jpg',
@@ -304,11 +309,13 @@
         }
       ],
       nextLookups: [
+        'Locate a published June 1956 University of Maryland list of degrees actually conferred to confirm B.A. conferral beyond the June 9, 1956 commencement candidate program.',
         'Archive a copy of Frederic Morse Bryant Jr.’s test-pilot memoir to pair with his 1942/1943 Glenn L. Martin Omaha draft card.',
         'Verify Preservation Maryland donor/board listings and Baltimore County land records for Yeoho Rd., Sparks, MD before upgrading that lead.'
       ],
       sources: [
         { label: 'The Baltimore Sun — Herring–Bryant Engagement (July 17, 1955, p. 106)', url: 'https://www.newspapers.com/image/374904576/' },
+        { label: 'University of Maryland Commencement Exercises Program — June 9, 1956, pp. 11–12 ("Frederic Morse Bryant, III, Maryland", B.A. Candidate — Conferral Unverified, Internet Archive)', url: 'https://archive.org/download/commencementexer1956univ/commencementexer1956univ.pdf#page=14' },
         { label: 'FINRA BrokerCheck — Frederic Morse Bryant III (CRD #33974, Alex. Brown & Sons 1960–1994 Registration)', url: 'https://files.brokercheck.finra.org/individual/individual_33974.pdf' },
         { label: 'Washington and Lee University — Calyx Yearbooks (1952 p. 78, 1953 p. 73, 1954 p. 56 via Internet Archive)', url: 'https://archive.org/download/calyx1954wash/calyx1954wash.pdf#page=56' },
         { label: '1940 U.S. Census (Camden, Kershaw Co., SC) & 1950 U.S. Census (Kingston Rd., Towson, MD)', url: 'https://www.ancestry.com/' },
@@ -339,8 +346,8 @@
           confidence: 'strong-lead'
         },
         {
-          title: 'Woman’s College of UNC (UNCG ’55): Class of ’55 Vice-President, Phi Beta Kappa & Alumni Chair',
-          text: 'After Towson High School (1951), attended Woman’s College of the University of North Carolina (Class of 1955), where contemporary Pine Needles yearbooks document "Mary Herring" as sophomore Class of ’55 Vice-President (1953, leaf n118 — a sophomore class office, not a campus-wide presidency; also pictured in the p. 124 sophomore class group) and "Mary Myrtle Herring, Towson, Md." in the 1954 Juniors section (pp. 118–119, second in row one), matching her 1955 senior entry (p. 83) and July 17, 1955 Baltimore Sun Phi Beta Kappa engagement notice; later chaired the UNCG Baltimore Area Alumni Chapter.',
+          title: 'Woman’s College of UNC (UNCG ’55): Class Vice-President, Mina Weil Scholarship, Campus Committees & Phi Beta Kappa',
+          text: 'After Towson High School (1951), attended Woman’s College of the University of North Carolina (Class of 1955), where Pine Needles yearbooks document "Mary Herring" as sophomore Class of ’55 Vice-President (1953, leaf n118 — sophomore office, not campus-wide presidency; p. 124 group) and "Mary Myrtle Herring, Towson, Md." (1954 Juniors pp. 118–119; 1955 senior p. 79/83). Contemporary campus print corroborates her academic and leadership record: The Carolinian lists Mary Herring on the executive committee of Sigma Delta Pi (Nov. 6, 1953, p. 5, Spanish honorary; plans for Nov. 12, no minutes/authorship) and as Sociology representative on the Student Advisory Curriculum Committee (Oct. 22, 1954, p. 1; no individual authorship assigned for the prior spring’s 8-page curriculum proposals); the April 1955 Woman’s College Bulletin (Vol. XLIV, No. 3, pp. 33, 60, 259, 261, 264) names "Mary Myrtle Herring, Class ’55" recipient of the 1954–55 Mina Weil Memorial Scholarship (social sciences fund; individual dollar award unstated) and lists "Herring, Mary, A.B., Towson, Md." in the senior roster (curriculum listing only — degree conferral not inferred from catalogue alone), alongside her July 17, 1955 Baltimore Sun Phi Beta Kappa engagement notice and later service chairing the UNCG Baltimore Area Alumni Chapter.',
           confidence: 'verified'
         },
         {
@@ -355,7 +362,7 @@
         }
       ],
       chartNotes:
-        'July 17, 1955 Baltimore Sun engagement notice verifies Woman’s College of UNC (Phi Beta Kappa), parents Mr. & Mrs. Odie B. Herring of Towson, and betrothal to Frederic Morse Bryant 3d; 1953 Pine Needles (leaf n118 Class of ’55 Vice-President; p. 124 sophomore group), 1954 Pine Needles (pp. 118–119, "Mary Myrtle Herring, Towson, Md."), and 1955 Pine Needles (p. 83) corroborate her Woman’s College cohort and full middle name.',
+        'July 17, 1955 Baltimore Sun engagement notice verifies Woman’s College of UNC (Phi Beta Kappa), parents Mr. & Mrs. Odie B. Herring of Towson, and betrothal to Frederic Morse Bryant 3d; 1953–55 Pine Needles yearbooks, The Carolinian (Nov. 6, 1953 p. 5 Sigma Delta Pi executive committee; Oct. 22, 1954 p. 1 Sociology representative on Student Advisory Curriculum Committee — no individual authorship of 8-page proposals), and the April 1955 Woman’s College Bulletin (pp. 33, 60, 259, 261, 264: 1954–55 Mina Weil Memorial Scholarship & senior A.B. listing for Towson, Md. — no dollar amount or degree conferral inferred) corroborate her Woman’s College cohort and full middle name "Mary Myrtle Herring".',
       documents: [
         {
           file: 'sources/fred-bryant-iii-1955-sun-engagement.jpg',
@@ -368,10 +375,13 @@
         }
       ],
       nextLookups: [
-        'Trace maternal Harris ancestors in Sampson County, NC back beyond grandfather Avner Rose Harris.'
+        'Seek spring 1954 Woman’s College Student Advisory Curriculum Committee recommendations, Mr. Keister’s scholarship committee reports, and maternal Harris ancestors in Sampson County, NC beyond grandfather Avner Rose Harris.'
       ],
       sources: [
         { label: 'The Baltimore Sun — Herring–Bryant Engagement (July 17, 1955, p. 106)', url: 'https://www.newspapers.com/image/374904576/' },
+        { label: 'Woman’s College of UNC — The Carolinian (Nov. 6, 1953, p. 5: Sigma Delta Pi Executive Committee, Digital Greensboro)', url: 'https://www.digitalgreensboro.org/nanna/record/61851/files/ua_1004_OBJ.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=5' },
+        { label: 'Woman’s College of UNC — The Carolinian (Oct. 22, 1954, p. 1: Sociology Rep., Student Advisory Curriculum Committee, Digital Greensboro)', url: 'https://www.digitalgreensboro.org/nanna/record/79856/files/ua_990_OBJ.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=1' },
+        { label: 'Woman’s College of UNC Bulletin — April 1955, Vol. XLIV, No. 3, pp. 33, 60, 259, 261, 264 (1954–55 Mina Weil Memorial Scholarship & Senior A.B. List — No Conferral/Award Amount Inferred, Internet Archive)', url: 'https://archive.org/download/bulletinofwomans19551956/bulletinofwomans19551956.pdf#page=268' },
         { label: 'Woman’s College of UNC — 1953 Pine Needles Yearbook (Class of ’55 Officers, Vice-President, leaf n118)', url: 'https://archive.org/details/pineneedlesseria1953nort/page/n118/mode/1up' },
         { label: 'Woman’s College of UNC — 1953 Pine Needles Yearbook (Sophomore Class p. 124, leaf n127)', url: 'https://archive.org/details/pineneedlesseria1953nort/page/n127/mode/1up' },
         { label: 'Woman’s College of UNC — 1954 Pine Needles Yearbook (Juniors pp. 118–119: Mary Myrtle Herring, Towson, Md.)', url: 'https://archive.org/details/pineneedlesseria1954nort/page/n121/mode/2up' },

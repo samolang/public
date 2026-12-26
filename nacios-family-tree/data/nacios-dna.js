@@ -1473,8 +1473,8 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
       summary: 'Daughter of Frederick Walter Wormelle Jr. and Beatrice Hall "Bea" Phillips; sister of Fred Phillips "Phil" Wormelle (1943–2010), James Lawley Wormelle, and Jeanne Sewall. Graduated Walnut Hill School (Natick, MA, 1971) and Bucknell University (BA mathematics, 1975) before joining Computer Sciences Corp. in Silver Spring, MD. Married Edward Paul Nacios on June 24, 1978 at Rooke Chapel, Bucknell University; later resided in Wayne, PA and Chapel Hill, NC.',
       tidbits: [
         {
-          title: 'Bucknell University (Class of 1975): Pi Mu Epsilon & Varsity Basketball (#24)',
-          text: 'Bucknell’s L’Agenda ’75 (Vol. 1, pp. 130 & 167) lists Gail Wormelle of Falmouth, Mass., majoring in Mathematics, as a member of Phi Mu (years 1–4), national mathematics honor society Pi Mu Epsilon (years 3–4), Women’s Rec. Assoc., Lacrosse Club, Softball Club, Intramurals, and Varsity Basketball (years 2–4). Bucknell’s official Women’s Basketball Record Book (pp. 20 & 36) and 2005–06 Media Guide (p. 21) list #24 Gail Wormelle on the 1974–75 roster (7 games, 1.1 PPG) and all-time roster (1975); earlier-season game appearances remain unverified pending contemporary box scores.',
+          title: 'Bucknell University (Class of 1975): Phi Mu, Pi Mu Epsilon & Varsity Basketball (#24)',
+          text: 'Bucknell’s L’Agenda ’75 (Vol. 1, pp. 130 & 167) lists Gail Wormelle of Falmouth, Mass., majoring in Mathematics, as a member of Phi Mu (years 1–4), national mathematics honor society Pi Mu Epsilon (years 3–4), Women’s Rec. Assoc., Lacrosse Club, Softball Club, Intramurals, and Varsity Basketball (years 2–4). Contemporary campus reporting in The Bucknellian corroborates both: Feb. 11, 1972 (p. 3) lists her among freshman Panhellenic rush pledges for Phi Mu (no initiation date stated), and Feb. 14, 1975 (p. 14, unsigned) notes senior co-captain Gail Wormelle in the women’s basketball team’s usual starting lineup (photo caption identifies two other players; does not confirm starts in specific games or prior-season play). Bucknell’s official Women’s Basketball Record Book (pp. 20 & 36) and 2005–06 Media Guide (p. 21) list #24 Gail Wormelle on the 1974–75 roster (7 games, 1.1 PPG) and all-time roster (1975); earlier-season game appearances remain unverified pending contemporary 1972–74 scorebooks.',
           confidence: 'verified'
         },
         {
@@ -1508,6 +1508,8 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
         }
       ],
       sources: [
+        { label: 'The Bucknellian (Feb. 11, 1972, p. 3) — "Girls Go Greek" Freshman Phi Mu Pledge List (Archive.org)', url: 'https://archive.org/details/bucknellian_1971-1972/page/n73/mode/1up' },
+        { label: 'The Bucknellian (Feb. 14, 1975, p. 14) — "Women shoot for .500" Senior Co-Captain Gail Wormelle (Archive.org)', url: 'https://archive.org/details/bucknellian_1974-1975/page/n221/mode/1up' },
         { label: 'Bucknell University, L’Agenda ’75, Vol. 1, pp. 130 & 167 — Gail Wormelle', url: 'https://img1.wsimg.com/blobby/go/335a42cb-b8ef-4420-9f1d-d8d7a3619f3e/downloads/1c3u10uk6_76206.pdf' },
         { label: 'Bucknell Women’s Basketball Record Book (2026–27, pp. 20 & 36 — #24 Gail Wormelle, 1974–75)', url: 'https://bucknellbison.com/documents/download/2026/4/1/2026-27_WBB_Record_Book.pdf' },
         { label: 'Bucknell Women’s Basketball 2005–06 Media Guide (p. 21 — All-Time Roster: Gail Wormelle, 1975)', url: 'https://bucknellbison.com/documents/download/2013/8/26/historyWBBMG0506.pdf#page=21' },
@@ -1519,6 +1521,10 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
     },
     {
       id: 'edward-nacios',
+      chartNotes: 'Verified by July 23, 1978 wedding reports (Scranton Sunday Times & Boston Globe naming Lehigh ’71 EE degree & Digital Equipment Corp.) and family obituaries (1993, 2008, 2010). Unresolved public non-vital identity leads (cited only; no living scans copied): (1) Lehigh University Epitome yearbooks list "E. Nacios" in Thornburg (1968 p. 239), "Ed Nacios" in Thornburg (#12 on 1969 p. 246; #21 on 1970 p. 250), "E. Nacios" in IEEE (1970 n330, no office), and senior "Edward P. Nacios" (1970 p. 149 — no hometown, major, or family link on page), matched by 1971 Lehigh Alumni Directory academic fields "Nacios Edward P, BS 70" (n239; differs by one year from 1978 press "’71" and states no major or family link); (2) Apple Computer’s So Far: The First Ten Years of a Vision (Feb. 1987, text by Rob Price, p. 143 / n153) includes an exact-name entry "Edward P. Nacios" on its acknowledgment roll of former and current employees as of Jan. 1, 1987 — gives no position, dates of service, location, or college, and supplies no confirmed link to the Lehigh alumnus or this family.',
+      nextLookups: [
+        'Check May–June 1970/1971 Lehigh commencement programs and Brown and White issues (to test BS ’70 vs. 1978 press ’71) and public trade/conference rosters before linking the 1987 Apple So Far exact-name roll entry.'
+      ],
       name: 'Edward P. Nacios',
       nicknames: ['Ed'],
       dates: 'b. Sept. 12, 1948',
@@ -1561,8 +1567,15 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
         }
       ],
       sources: [
+        { label: 'Lehigh Epitome 1968 (p. 239) — Thornburg Group Listing "E. Nacios" Lead (Archive.org)', url: 'https://archive.org/details/epitomeyearbook192lehi/page/n242/mode/1up' },
+        { label: 'Lehigh Epitome 1969 (p. 246) — Thornburg Group Key #12 "Ed Nacios" Lead (Archive.org)', url: 'https://archive.org/details/epitomeyearbook193lehi/page/n249/mode/1up' },
+        { label: 'Lehigh Epitome 1970 (p. 149) — Senior Entry "Edward P. Nacios" Lead (Archive.org)', url: 'https://archive.org/details/epitomeyearbook194lehi/page/n152/mode/1up' },
+        { label: 'Lehigh Epitome 1970 (p. 250) — Thornburg Group Key #21 "Ed Nacios" Lead (Archive.org)', url: 'https://archive.org/details/epitomeyearbook194lehi/page/n253/mode/1up' },
+        { label: 'Lehigh Epitome 1970 (n330) — IEEE Student Roster "E. Nacios" Lead (Archive.org)', url: 'https://archive.org/details/epitomeyearbook194lehi/page/n330/mode/1up' },
+        { label: 'Lehigh Alumni Directory 1971 (n239) — Academic Entry "Nacios Edward P, BS 70" Lead (Archive.org)', url: 'https://archive.org/details/lehigh-alumni-directory-1971/page/n239/mode/1up' },
         { label: 'The Sunday Times (Scranton) — Mr. & Mrs. Edward Paul Nacios (July 23, 1978, p. C-2)', url: 'https://www.newspapers.com/image/531175607/' },
         { label: 'The Boston Globe — Nacios–Wormelle Wedding (July 23, 1978, p. 49)', url: 'https://www.newspapers.com/image/437033898/' },
+        { label: 'Apple Computer, So Far (Feb. 1987, p. 143 / n153) — Unresolved Name Lead "Edward P. Nacios" on Employee Roll (Archive.org)', url: 'https://archive.org/details/apple-so-far-the-first-ten-years-of-a-vision-ph/page/n153/mode/1up' },
         { label: 'Jule L. Nacios Obituary (The Times-Tribune, Mar. 17, 2008, p. B8)', url: 'https://www.newspapers.com/image/521020905/' },
         { label: 'Fred Phillips Wormelle Obituary (Chapman Funeral, Mar. 2010)', url: 'https://www.chapmanfuneral.com/' }
       ]
