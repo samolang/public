@@ -5318,9 +5318,10 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
     {
       id: 'bartholomew-musgrave',
       nextLookups: [
-        "Inspect Cape Breton probate papers and the original Sept. 27, 1778 New York marriage bond (indexed as Bartholomew Mercereau & Ann Sparling) to verify Ann’s maiden name and confirm Elizabeth (Musgrave) Kelly as an heir."
+        "Inspect Shelburne County Deeds Index 1784–1820 (NS Archives reel 18703) & Vol. 1 (reel 18707, 2014-011 Vol. 1, pp. 451–452 cited by Jackson 1983 p. 11 n.15 — deed unseen; UNB Loyalist Coll. reels 1–2) and Cape Breton Deeds Index 1 (1786–1865, reel 20657) & Register L (1837–38, reel 17282) under Musgrove/Musgrave/Kelly/Green (distinguishing younger 1807 Bartholomew).",
+        "Check Cape Breton probate estates (FamilySearch J1–J8 1833–35 & J8–L 1835–44), St. George’s Sydney Reel 1/2 (NS Archives 11909–11910), and the original Sept. 27, 1778 New York marriage bond (indexed as Bartholomew Mercereau & Ann Sparling) to verify Ann’s maiden name and confirm Elizabeth (Musgrave) Kelly as an heir."
       ],
-      chartNotes: 'Verified by four primary LAC archival scans (1782–83 Port Roseway Associates NY roll showing "Barthow: Musgrave" with household of 5 recommended by "Mr. Sparling"; 1785 Shelburne & 1795/1801 Sydney Anglican registers with wife Ann) plus 1785 McNutt’s Island lot 33 grant, 1788 Shelburne baptism of son Bartholomew Jr., 1802 NW Arm petition, and son Peter’s 1866 North Sydney death (born NY c. 1783, father Bartholomew Musgrave, Seaman).',
+      chartNotes: 'Verified by four primary LAC archival scans (1782–83 Port Roseway Associates NY roll showing "Barthow: Musgrave" with household of 5 recommended by "Mr. Sparling"; 1785 Shelburne & 1795/1801 Sydney Anglican registers with wife Ann) plus 1785 McNutt’s Island lot 33 grant, 1788 Shelburne baptism of son Bartholomew Jr., 1802 NW Arm petition, and son Peter’s 1866 North Sydney death (born NY c. 1783, father Bartholomew Musgrave, Seaman). Additional St. George’s Sydney C-3026 entries (cited only): primary image 632 (1799: Bartholomew Musgrove as sponsor at William’s baptism — older man favored since Bartholomew Jr. was ~11; no age/seniority/autograph); primary image 597 (1804: baptism of Jane, daughter of Bartholomew Musgrove — older man favored, mother & birth date omitted; compare Jackson 1983 p. 20 Jane b. Mar. 24, 1803 without assuming Ann as mother); lead image 593 (~July 14, 1805: Bartholomew Musgrove sponsoring with Peter Grant & Ann Grant — younger Bartholomew was ~17, cannot allocate conclusively). Collateral Jacob Sparling Cape Breton land leads (cited only; kinship to Ann & petitioner identity unproved): RG 20 B2150 pp. 4–5 (Aug. 29, 1818 letter to Charles R. Ward consenting to William Jackson grant on former Lemyn lot, two weeks after Adam Moore caveat naming two Bartholomews; copyist unknown), B2278 pp. 1–3 (June 1, 1819 Sugar Loaf / Gliding Streams: NY native >39, married w/ 3 children, unnamed brother’s title), and B2961 pp. 1–3 (June 12, 1823 Aspey Bay: age 43, NY→Shelburne — chronological conflict between "commencement of the Revolution" and Sept. 27, 1779 NYC birth; parents unnamed).',
       name: 'Bartholomew Musgrave',
       nicknames: ['Bartholomew Musgrove', 'Barthow. Musgrave'],
       dates: '1757 – 1837',
@@ -5336,7 +5337,7 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
       tidbits: [
         {
           title: '1782–83 Port Roseway Roll ("Recommended by Mr. Sparling") & Shelburne/Sydney Registers',
-          text: 'LAC MG 9, B 9-14 Vol. 1 p. (14) lists "Barthow: Musgrave" with 1 man, 1 woman, and 3 children (total 5) recommended directly by "Mr. Sparling" — corroborated by son Peter Musgrave’s Aug. 1, 1866 North Sydney death (age 83, born New York, parents Bartholomew Musgrave, Seaman & Ann). Subsequent Christ Church Shelburne (1785, 1788) and St. George’s Sydney (1792, c. 1795, 1801) Anglican registers track Bartholomew & Ann Musgrove from Shelburne to Cape Breton, while distinguishing Bartholomew Sr. from son Bartholomew Jr. (bapt. Apr. 13, 1788; m. Hannah 1807).',
+          text: 'LAC MG 9, B 9-14 Vol. 1 p. (14) lists "Barthow: Musgrave" with 1 man, 1 woman, and 3 children (total 5) recommended directly by "Mr. Sparling" — corroborated by son Peter Musgrave’s Aug. 1, 1866 North Sydney death (age 83, born New York, parents Bartholomew Musgrave, Seaman & Ann). Subsequent Christ Church Shelburne (1785, 1788) and St. George’s Sydney (1792, c. 1795, 1799 sponsor C-3026/632, 1801 Isabel, 1804 daughter Jane C-3026/597 [no mother/DOB given]) Anglican registers track Bartholomew & Ann Musgrove from Shelburne to Cape Breton, while distinguishing Bartholomew Sr. from son Bartholomew Jr. (bapt. Apr. 13, 1788; m. Hannah 1807; making a ~July 14, 1805 sponsor entry C-3026/593 with Peter & Ann Grant ambiguous between father and 17-year-old son).',
           confidence: 'verified'
         }
       ],
@@ -5390,17 +5391,26 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
         { label: 'Port Roseway Associates Roll (1782–83) — Bartholomew Musgrave (LAC H-984/20)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_h984/20' },
         { label: 'Christ Church, Shelburne Anglican Register — Anna (1785, C-3026/363) & Bartholomew Jr. (1788, C-3026/369)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/363' },
         { label: 'St. George’s, Sydney Anglican Register — Musgrove/Sparling Sponsors (c. 1795, C-3026/562)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/562' },
+        { label: 'St. George’s, Sydney Anglican Register — Bartholomew Musgrove Sponsor (1799, C-3026/632)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/632' },
         { label: 'St. George’s, Sydney Anglican Register — Isabel Musgrove Baptism (1801, C-3026/618)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/618' },
-        { label: 'Nova Scotia Death #4620 — Peter Musgrave (Aug. 1, 1866, NS Archives)', url: 'https://archives.novascotia.ca/vital-statistics/death/?ID=4620' },
-        { label: 'Cape Breton Land Petition #25 — Northwest Arm Gristmill (July 22, 1802, NS Archives)', url: 'https://archives.novascotia.ca/cape-breton-land/archives/?ID=43&Doc=document&Page=202514133' }
+        { label: 'St. George’s, Sydney Anglican Register — Jane, Daughter of Bartholomew Musgrove (1804, C-3026/597)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/597' },
+        { label: 'St. George’s, Sydney Anglican Register (Ambiguous Seniority Lead) — Bartholomew Musgrove w/ Peter & Ann Grant (c. July 1805, C-3026/593)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/593' },
+        { label: 'Cape Breton Land Petition #25 — Northwest Arm Gristmill (July 22, 1802, NS Archives)', url: 'https://archives.novascotia.ca/cape-breton-land/archives/?ID=43&Doc=document&Page=202514133' },
+        { label: 'Cape Breton Land File RG 20 B2150 p. 4 (Collateral Lead) — Jacob Sparling to Charles R. Ward (Aug. 29, 1818, NS Archives)', url: 'https://archives.novascotia.ca/cape-breton-land/archives/?ID=2145&Doc=document&Page=202542770' },
+        { label: 'Cape Breton Land Petition RG 20 B2278 (Collateral Lead) — Jacob Sparling, Sugar Loaf / Gliding Streams (June 1, 1819, NS Archives)', url: 'https://archives.novascotia.ca/cape-breton-land/archives/?ID=2275&Doc=document&Page=202543284' },
+        { label: 'Cape Breton Land Petition RG 20 B2961 (Collateral Lead) — Jacob Sparling, Aspey Bay (June 12, 1823, NS Archives)', url: 'https://archives.novascotia.ca/cape-breton-land/archives/?ID=2960&Doc=document&Page=202545478' },
+        { label: 'NS Archives Shelburne County Registry of Deeds Guide — Index Reel 18703 & Vol. 1 Reel 18707', url: 'https://archives.novascotia.ca/lists/shelburne-county-registry-of-deeds-records.pdf' },
+        { label: 'NS Archives Cape Breton County Registry of Deeds Guide — Index 1 Reel 20657 & Register L Reel 17282', url: 'https://archives.novascotia.ca/lists/cape-breton-county-registry-of-deeds-records.pdf' },
+        { label: 'Nova Scotia Death #4620 — Peter Musgrave (Aug. 1, 1866, NS Archives)', url: 'https://archives.novascotia.ca/vital-statistics/death/?ID=4620' }
       ]
     },
     {
       id: 'anne-sparling',
       nextLookups: [
-        "Inspect the original Sept. 27, 1778 New York marriage license/bond (printed index reads 'Bartholomew Mercereau and Ann Sparling') and Cape Breton probate papers to establish Ann’s maiden surname directly."
+        "Inspect the original Sept. 27, 1778 New York marriage license/bond (printed index reads 'Bartholomew Mercereau and Ann Sparling') and Shelburne County Deeds (reel 18703 index; reel 18707 Vol. 1 pp. 451–452 cited by Jackson 1983 p. 11 n.15 — deed unseen) for spousal acknowledgment.",
+        "Check Cape Breton Deeds Index 1 (1786–1865, reel 20657), Register L (1837–38, reel 17282), Cape Breton probate (J1–J8 1833–35 & J8–L 1835–44; Jackson 1983 p. 17 gives death only as 'before 1837'), and St. George’s Sydney burials (NS Archives 11909–11910)."
       ],
-      chartNotes: 'Confirmed as "Ann" (wife of Bartholomew Musgrave/Musgrove) across Shelburne (1785 Anna, 1788 Bartholomew Jr.) and Sydney (1792 Sarah, c. 1795 child, 1801 Isabel) Anglican registers, closely embedded with Philip, Peter & Eleanor Sparling (plus "Mr. Sparling" recommending Bartholomew in 1782 NY). None of the Nova Scotia parish registers explicitly writes her maiden surname; the 1778 NY marriage index spells the groom "Mercereau."',
+      chartNotes: 'Confirmed as "Ann" (wife of Bartholomew Musgrave/Musgrove) across Shelburne (1785 Anna, 1788 Bartholomew Jr.) and Sydney (1792 Sarah, c. 1795 child, 1801 Isabel) Anglican registers, closely embedded with Philip, Peter & Eleanor Sparling (plus "Mr. Sparling" recommending Bartholomew in 1782 NY). None of the Nova Scotia parish registers explicitly writes her maiden surname; the 1778 NY marriage index spells the groom "Mercereau." Collateral Sparling leads (cited only; kinship to Ann unproved): (1) St. George’s Sydney C-3026/576 (Oct. 30, 1791): marriage of Peter Sparling & Eleanor [Lever/Leaver] (matches 1795 sponsor group C-3026/562 without naming parents, generation, or Ann); (2) Jacob Sparling Cape Breton land files — RG 20 B2150 pp. 4–5 (Aug. 29, 1818 letter to Charles R. Ward consenting to William Jackson grant, copyist unknown; compare Adam Moore caveat naming two Bartholomews), B2278 pp. 1–3 (June 1, 1819 Sugar Loaf / Gliding Streams: NY native >39, married w/ 3 children, unnamed brother’s title), and B2961 pp. 1–3 (June 12, 1823 Aspey Bay: age 43, NY→Shelburne — chronological conflict between "commencement of the Revolution" and Sept. 27, 1779 NYC baptism sponsored by Bartholomew & Ann Musgrove; parents unnamed).',
       name: 'Anne Sparling',
       maidenName: 'Sparling',
       nicknames: ['Ann Musgrove', 'Ann Musgrave'],
@@ -5457,8 +5467,14 @@ Archival Caveats: Independently links widow Oriann Pratt at 20 John Street with 
       ],
       sources: [
         { label: 'Christ Church, Shelburne Anglican Register — Anna (1785, LAC C-3026/363)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/363' },
+        { label: 'St. George’s, Sydney Anglican Register (Collateral Lead) — Peter Sparling & Eleanor [Lever/Leaver] Marriage (Oct. 30, 1791, LAC C-3026/576)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/576' },
         { label: 'St. George’s, Sydney Anglican Register — Musgrove/Sparling Sponsors (c. 1795, LAC C-3026/562)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/562' },
         { label: 'St. George’s, Sydney Anglican Register — Isabel Musgrove Baptism (1801, LAC C-3026/618)', url: 'https://heritage.canadiana.ca/view/oocihm.lac_reel_c3026/618' },
+        { label: 'Cape Breton Land File RG 20 B2150 p. 4 (Collateral Lead) — Jacob Sparling to Charles R. Ward (Aug. 29, 1818, NS Archives)', url: 'https://archives.novascotia.ca/cape-breton-land/archives/?ID=2145&Doc=document&Page=202542770' },
+        { label: 'Cape Breton Land Petition RG 20 B2278 (Collateral Lead) — Jacob Sparling, Sugar Loaf / Gliding Streams (June 1, 1819, NS Archives)', url: 'https://archives.novascotia.ca/cape-breton-land/archives/?ID=2275&Doc=document&Page=202543284' },
+        { label: 'Cape Breton Land Petition RG 20 B2961 (Collateral Lead) — Jacob Sparling, Aspey Bay (June 12, 1823, NS Archives)', url: 'https://archives.novascotia.ca/cape-breton-land/archives/?ID=2960&Doc=document&Page=202545478' },
+        { label: 'NS Archives Shelburne County Registry of Deeds Guide — Index Reel 18703 & Vol. 1 Reel 18707', url: 'https://archives.novascotia.ca/lists/shelburne-county-registry-of-deeds-records.pdf' },
+        { label: 'NS Archives Cape Breton County Registry of Deeds Guide — Index 1 Reel 20657 & Register L Reel 17282', url: 'https://archives.novascotia.ca/lists/cape-breton-county-registry-of-deeds-records.pdf' },
         { label: 'Nova Scotia Death #4620 — Peter Musgrave (Aug. 1, 1866, NS Archives)', url: 'https://archives.novascotia.ca/vital-statistics/death/?ID=4620' }
       ]
     }

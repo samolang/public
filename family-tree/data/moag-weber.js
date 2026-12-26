@@ -2231,6 +2231,23 @@
         'Scope Caveat: Pairs initial "B. Jones" to Benjamin Jones at 16 Catharine St. (distinct from cab driver M. Jones); no claim that Benjamin authored the printed copy.'
       ].join('\n')
     },
+    stuartMoagAlmanac1860: {
+      file: 'sources/stuart-moag-1860-canadian-almanac-st-francis.jpg',
+      thumb: 'sources/thumbs/stuart-moag-1860-canadian-almanac-st-francis.jpg',
+      title: 'S. [Stewart] Moag, Secretary of St. Francis No. 24 — Canadian Almanac for 1860 (p. 67)',
+      year: 1860,
+      type: 'vital',
+      citation: 'The Canadian Almanac for 1860, Masonic section (The Grand Lodge of Canada, List of Grand Officers 1859–60), p. 67 (CIHM 32381, PDF p. 71, Archive.org).',
+      sourceUrl: 'https://archive.org/download/cihm_32381/cihm_32381.pdf#page=71',
+      notes: 'Bookend directory listing opening a 1860–1884 Canadian Almanac sequence documenting S. / Stewart Moag as Secretary of St. Francis Lodge No. 24 at Smith’s Falls (Row 24: *St. Francis, Worshipful Master A. Matheson, Secretary S. Moag; asterisk denotes St. John the Evangelist election festival). Published directory entry only; supplies no signature or prior lodge.',
+      transcript: [
+        '### THE CANADIAN ALMANAC FOR 1860 — MASONIC LODGES, G. R. C. (PAGE 67)',
+        'Directory Section: The Grand Lodge of Canada — List of Grand Officers for 1859–60',
+        'Lodge Row (No. 24): *St. Francis · Where Held: Smith’s Falls · Nights of Meeting: Friday on or before F. M. of every month',
+        'Officers Listed: Worshipful Master W.Br. A. Matheson · Secretary Br. S. [Stewart] Moag',
+        'Scope Caveat: Contemporary directory listing (asterisk marks St. John the Evangelist election festival); supplies no signature or prior lodge.'
+      ].join('\n')
+    },
     stuartMoagGrandLodge1860: {
       file: 'sources/stuart-moag-1860-grand-lodge-return.pdf',
       title: 'Stewart Moag, Secretary of St. Francis Lodge No. 24 — June 24, 1860 Grand Lodge Return (p. ii)',
@@ -2245,6 +2262,22 @@
         'Lodge Row (No. 24): *St. Francis · Where Held: Smith’s Falls · Meeting: Friday on or before full moon of every month',
         'Officers Listed: Worshipful Master W.Br. Edwd. Chambers · Secretary Br. Stewart Moag',
         'Installation Note: Asterisk (*) denotes installation of officers on the Festival of St. John the Evangelist.'
+      ].join('\n')
+    },
+    stuartMoagGrandLodge1874: {
+      file: 'sources/stuart-moag-1874-grand-lodge-st-francis.pdf',
+      title: 'Stewart Moag, Secretary of St. Francis Lodge No. 24 — June 24, 1874 Grand Lodge Return (p. 688)',
+      year: 1874,
+      type: 'vital',
+      citation: 'Grand Lodge of A.F. & A.M. of Canada, Proceedings 1874, printed p. 688 (PDF p. 138), Returns of Subordinate Lodges rendered 24th June, 1874 (Archive.org).',
+      sourceUrl: 'https://archive.org/download/ProceedingsGrandLodgeOfA.F.A.M.OfCanada1874/Proceedings%20-%20Grand%20Lodge%20of%20A.F.%20%26%20A.M.%20of%20Canada%20-%201874.pdf#page=138',
+      notes: 'Printed annual return filling the exact gap between the 1873 and 1875 Grand Lodge proceedings returns for St. Francis Lodge No. 24, Smith’s Falls (Row 24: *St Francis, W. Master D. A. Ferguson, Secretary Stewart Moag; meetings Friday on or before full moon). Retained as a compact 63 KB upright archival PDF (rotated clockwise in PDF display metadata); shows no handwriting or previous affiliation.',
+      transcript: [
+        '### GRAND LODGE OF CANADA PROCEEDINGS (JUNE 24, 1874, PAGE 688)',
+        'Table Heading: Returns of Subordinate Lodges, rendered 24th June, 1874',
+        'Lodge Row (No. 24): *St Francis · Where Held: Smith’s Falls · Night of Meeting: Friday on or before full moon',
+        'Officers Listed: W. Master D. A. Ferguson · Secretary Stewart Moag',
+        'Scope Caveat: Printed annual return bridging 1873 and 1875 Proceedings; supplies no signature or previous lodge affiliation.'
       ].join('\n')
     },
     stuartMoagGrandLodge1893: {
@@ -3721,9 +3754,9 @@
     {
       id: 'stuart-moag-ireland',
       nextLookups: [
+        "Search pre-June 1859 minute books and pasted notices of St. Francis Lodge No. 24 (and predecessor 17 P.R.) for Stewart Moag’s affiliation summons (under the July 1859 Grand Lodge of Canada Constitution p. 63, summonses stated occupation, abode, and prior/initiating lodge name & number; check departure certificate pp. 61–62, by-laws book signature p. 47, and Grand Lodge certificate margin signature pp. 69–70, noting admission may precede July 1859).",
         "Request Archives of Ontario RG 2-114-1 (1820–1919 teacher superannuation service accounts, Guide 216 p. 11 sec. 2.3) and RG 2-110 (payments) for Stewart Moag of Smith’s Falls, using 1882 superannuation entry 684 as a search key only (not a box/file number).",
-        "Locate original signed 1894–96 returns, sealed certificates, or outgoing notices of St. Francis Lodge No. 24 (distinguishing Stewart’s hand from assistant secretary J. A. Houston’s), compare with the 1860–64 minute book, and seek an affiliation/clearance record naming Newry Lodge No. 77.",
-        "Inspect the Smiths Falls Rideau Record (April 1897) for Stewart’s obituary and 1871–81 Lanark / Leeds & Grenville burial registers for wife Margaret."
+        "Locate original signed 1894–96 returns, sealed certificates, or outgoing notices of St. Francis Lodge No. 24 (distinguishing Stewart’s hand from assistant secretary J. A. Houston’s), inspect the Smiths Falls Rideau Record (April 1897) for Stewart’s obituary, and check 1871–81 Lanark / Leeds & Grenville burial registers for wife Margaret."
       ],
       name: 'Stewart "Stuart" Moag',
       nicknames: ['Stuart Moag', 'Stewart Moag'],
@@ -3737,7 +3770,7 @@
       status: 'verified',
       tagline: 'Irish-born Montague/Smiths Falls schoolmaster, insurance agent & 38-year secretary of St. Francis Lodge No. 24',
       summary:
-        'Father of Andrew Moag (named on Andrew’s Aug. 22, 1871 Hamilton marriage register and 1916 Detroit death certificate). Enumerated continuously across the 1861 Montague, 1871 Montague, and 1881 Smiths Falls (widowed) censuses as an Irish-born Anglican schoolteacher, he served across four decades (documented in Grand Lodge of Canada printed returns from 1860 through 1896 and 1895 lodge by-laws) as Secretary of St. Francis Lodge, No. 24, G.R.C. in Smith’s Falls before dying April 1, 1897 at age 74 (insurance agent; informant son James Moag). Identity with the May 10, 1852 Newry, Co. Down Freemason remains a separate unconfirmed lead.',
+        'Father of Andrew Moag (named on Andrew’s Aug. 22, 1871 Hamilton marriage register and 1916 Detroit death certificate). Enumerated continuously across the 1861 Montague, 1871 Montague, and 1881 Smiths Falls (widowed) censuses as an Irish-born Anglican schoolteacher, he served across four decades (documented in Grand Lodge of Canada printed returns from 1860 through 1896, Canadian Almanacs 1860–1884, and 1895 lodge by-laws) as Secretary of St. Francis Lodge, No. 24, G.R.C. in Smith’s Falls before dying April 1, 1897 at age 74 (insurance agent; informant son James Moag). Identity with the May 10, 1852 Newry, Co. Down Freemason remains a separate unconfirmed lead.',
       tidbits: [
         {
           title: 'Continuous 1861–1897 Ontario Documentation & 1851–53 Emigration Window',
@@ -3745,19 +3778,21 @@
           confidence: 'verified'
         },
         {
-          title: '1860–1897 St. Francis Lodge No. 24 Secretary: "Models of Neatness", Rule XII Duties & Assistant J. A. Houston',
-          text: 'Grand Lodge of Canada annual proceedings document Stewart Moag as Secretary of St. Francis Lodge, No. 24, Smith’s Falls across 1860–61, 1863–64, 1875–80, and 1884–96 (including printed variant "Stewart Moug" in 1892, p. 194). In 1893 (p. 227) the district visitor praised both the Secretary’s and Treasurer’s books as "models of neatness and correctly kept" in Moag’s 35th year; the 1895 lodge by-laws (CIHM 03253, adopted Nov. 9, 1894, approved Feb. 21, 1895, Rule XII p. 4, accompanying the p. 11 printed attestation of S. Hislop & S. Moag) specify his duties over minutes, member register, sealed certificates, notices, orders, Grand Lodge returns, and moneys; and 1894–96 reports (pp. 199–200, 206, 182, 222) show J. A. Houston assisting and serving as assistant Secretary through his 37th year before the 1897 memorial (p. 231) honors his 38 years of service. Earlier 1868 warrant/minute-book and 1871 revival records caution against assuming all 38 years were uninterrupted, and Newry Lodge No. 77 remains unbridged.',
+          title: '1860–1897 St. Francis Lodge No. 24 Secretary: Almanac & Grand Lodge Sequence, Rule XII Duties & Assistant Houston',
+          text: 'Grand Lodge of Canada annual proceedings (1860–61, 1863–64, 1874 p. 688 under D. A. Ferguson, 1875–80, 1884–96, incl. printed variant "Stewart Moug" in 1892 p. 194) and the Canadian Almanac (1860 p. 67 under A. Matheson through 1868, post-revival 1872–73, and 1880–84 — with 1869–71 omissions mirroring the warrant surrender) document Stewart Moag’s four-decade tenure as Secretary of St. Francis Lodge No. 24, Smith’s Falls without supplying any prior lodge. In 1893 (p. 227) the district visitor praised both the Secretary’s and Treasurer’s books as "models of neatness and correctly kept" (35th year); the 1895 lodge by-laws (CIHM 03253, Rule XII p. 4, accompanying the p. 11 printed attestation of S. Hislop & S. Moag) specify his duties over minutes, register, sealed certificates, notices, orders, returns, and moneys; and 1894–96 reports name J. A. Houston assisting/assistant Secretary through his 37th year before the 1897 memorial (p. 231) honors 38 years of service (cautioning against assuming uninterrupted service across the 1868–71 hiatus).',
           confidence: 'verified'
         }
       ],
       dnaLinks: ['dna-ulster', 'dna-scotland'],
       chartNotes:
-        'Fully verified in Ontario across 1861, 1871, 1881 censuses, 1871 son Andrew’s marriage, 1897 Smiths Falls death registration (#013957), 1895 St. Francis No. 24 by-laws (CIHM 03253, Rule VI election / Rule XII secretary duties accompanying p. 11 attestation by S. Hislop & S. Moag — no claim he authored the rules), and Grand Lodge of Canada proceedings across 1860–61, 1863–64, 1875–80, 1884–97 (1892 p. 194 visibly prints "Stewart Moug"; 1886 prints S. M. Percival; 1888 heading looks like "21th"; 1894–96 reports name J. A. Houston assisting/assistant secretary, so distinguish their hands on surviving 1894–96 lodge minutes). Earlier 1868/1871 revival records caution against assuming 38 uninterrupted years. Keep separate from the May 10, 1852 Newry Lodge #77 entry (stewart-moag-1823) until a lodge demit or Irish parish record proves one-man identity. Archives of Ontario Research Guide 216 (p. 11, sec. 2.3) identifies RG 2-114-1 (teacher superannuation service accounts, 1820–1919) & RG 2-110 (payments) — use 1882 entry 684 strictly as a search key; no application inspected yet. Family-recollection lead: an unsigned March 6, 1931 typed transcription attributed to James Moag of Pavilion, NY (published by Donna M. Moughty) recalls a namesake "James Moag who migrated to Smith Falls Ont. Canada" as a "school Teacher" — conflicting with contemporary Canadian records (1871 directory names Stewart Moag as schoolmaster; 1879 Ottawa marriage & 1891 Smiths Falls census list son James Moag as a cabinet maker), likely conflating father and son; cannot bridge the Irish and Canadian generations.',
+        'Fully verified in Ontario across 1861, 1871, 1881 censuses, 1871 son Andrew’s marriage, 1897 Smiths Falls death registration (#013957), 1895 St. Francis No. 24 by-laws (CIHM 03253, Rule VI election / Rule XII secretary duties accompanying p. 11 attestation by S. Hislop & S. Moag — no claim he authored the rules), Grand Lodge of Canada proceedings across 1860–61, 1863–64, 1874 (p. 688 bridging 1873–75), 1875–80, 1884–97 (1892 p. 194 prints "Stewart Moug"; 1886 prints S. M. Percival; 1888 looks like "21th"; 1894–96 reports name J. A. Houston assisting/assistant secretary — distinguish their hands on surviving minutes), and the 1860–1884 Canadian Almanac run: 1860 (p. 67, A. Matheson / S. Moag), 1861–68 continuous listings (1866 faint "Stewart Moa[g?]"; 1868 dotted/blank master slot), 1869–71 omissions jumping 23->25 (consistent with 1868 warrant surrender; distinct from No. 67 St. Francis in Richmond), 1872–73 post-revival (E. B. Read / Stewart Moag), and 1880–84 (T. H. Johnston, Ogle Carss 1881–82, J. J. Fairgrieve 1883, Geo. Brown 1884 — note annual directory carryover/lag vs. 1884 Proceedings master D. A. Ferguson; ZERO prior-lodge evidence across the entire run). Procedural lead: Grand Lodge of Canada Book of Constitution (July 1859, CIHM 50895, pp. 47, 61–64, 69–70) specifies affiliation summonses naming prior lodge/number, departure certificates, by-laws book signatures, and certificate margin signatures (Thomas Bird Harris’s publication facsimile is unrelated to Moag; no application located and Stewart’s entry may precede July 1859). Keep separate from the May 10, 1852 Newry Lodge #77 entry (stewart-moag-1823) until a lodge demit or Irish parish record proves one-man identity. Archives of Ontario Research Guide 216 (p. 11, sec. 2.3) identifies RG 2-114-1 (teacher superannuation, 1820–1919) & RG 2-110 — use 1882 entry 684 as a search key only. Family-recollection lead: unsigned March 6, 1931 Pavilion, NY typed transcription attributed to James Moag recalls namesake "James Moag" as a Smith Falls "school Teacher" — conflicting with contemporary records (1871 directory names Stewart as schoolmaster; 1879 Ottawa marriage & 1891 Smiths Falls census list son James as cabinet maker), likely conflating father and son.',
       documents: [
+        doc('stuartMoagAlmanac1860'),
         doc('stuartMoagGrandLodge1860'),
         doc('stuartMoagCensus1861'),
         doc('stewartMoagLanark1871'),
         doc('andrewMoagMarriage1871'),
+        doc('stuartMoagGrandLodge1874'),
         doc('stuartMoagCensus1881'),
         doc('stuartMoagGrandLodge1893'),
         doc('stuartMoagByLawsRule12_1895'),
@@ -3767,7 +3802,13 @@
         doc('andrewMoagDeath1916')
       ],
       sources: [
+        { label: 'The Canadian Almanac for 1860 (p. 67 — St. Francis No. 24, Master A. Matheson, Sec. S. Moag, CIHM 32381, Archive.org)', url: 'https://archive.org/download/cihm_32381/cihm_32381.pdf#page=71' },
         { label: 'Grand Lodge of Canada Proceedings (June 24, 1860, p. ii — St. Francis No. 24, Sec. Stewart Moag, Archive.org)', url: 'https://archive.org/download/grandlodge1860onta/grandlodge1860onta.pdf#page=122' },
+        { label: 'The Canadian Almanac (1861–68 St. Francis No. 24 Sequence — 1868 Blank Master / Stewart Moag p. 91, CIHM 28639, Archive.org)', url: 'https://archive.org/download/cihm_28639/cihm_28639.pdf#page=101' },
+        { label: 'The Canadian Almanac (1869–71 Omissions of No. 24 During Warrant Hiatus — 1869 p. 100, CIHM 32266, Archive.org)', url: 'https://archive.org/download/cihm_32266/cihm_32266.pdf#page=104' },
+        { label: 'The Canadian Almanac (1872–73 Post-Revival & 1880–84 Sequence — 1872 p. 117, CIHM 32697; 1884 p. 129 lag, Archive.org)', url: 'https://archive.org/download/cihm_32697/cihm_32697.pdf#page=125' },
+        { label: 'The Canadian Almanac for 1884 (p. 129 — Geo. Brown / S. Moag Directory Lag vs. 1884 Proceedings, CIHM 29839, Archive.org)', url: 'https://archive.org/download/cihm_29839/cihm_29839.pdf#page=144' },
+        { label: 'Grand Lodge of Canada Proceedings (June 24, 1874, p. 688 — D. A. Ferguson / Sec. Stewart Moag, Archive.org)', url: 'https://archive.org/download/ProceedingsGrandLodgeOfA.F.A.M.OfCanada1874/Proceedings%20-%20Grand%20Lodge%20of%20A.F.%20%26%20A.M.%20of%20Canada%20-%201874.pdf#page=138' },
         { label: 'Grand Lodge of Canada Proceedings (1861 p. xc, 1875–80, 1884–92 incl. 1892 "Stewart Moug" p. 194, Archive.org)', url: 'https://archive.org/download/grandlodge1892onta/grandlodge1892onta.pdf#page=202' },
         { label: '1861 Census of Canada West — Montague, Lanark Co., ON (LAC C-1042)', url: 'https://data2.collectionscanada.gc.ca/1861/jpg/4391940_00504.jpg' },
         { label: '1871 Census of Canada — Montague, Lanark South, ON, p. 7', url: 'https://www.ancestry.com/' },
@@ -3781,6 +3822,7 @@
         { label: 'Ontario Death Registration #013957 — Stewart Moag (Apr. 1, 1897, Smiths Falls)', url: 'https://www.ancestry.com/imageviewer/collections/8946/images/ONMS935_84-0091' },
         { label: 'Grand Lodge of Canada Proceedings (1897, p. 231 — St. Francis Lodge No. 24, Archive.org)', url: 'https://archive.org/download/grandlodge1897onta/page/n234.jpg' },
         { label: 'Michigan Certificate of Death of Son Andrew Moag (Mar. 22, 1916, Detroit)', url: 'https://www.ancestry.com/' },
+        { label: 'Procedural Research Guide: Grand Lodge of Canada Book of Constitution (July 1859, pp. 47, 61–64, 69–70 — Affiliation Summons & Signatures, CIHM 50895)', url: 'https://archive.org/download/cihm_50895/cihm_50895.pdf#page=64' },
         { label: 'Research Target: Archives of Ontario Research Guide 216 (p. 11, sec. 2.3 — RG 2-114-1 Teacher Superannuation, 1882 Entry 684 Lead)', url: 'https://www.archives.gov.on.ca/ao-content/media/uploads/2025/08/research_guide_216_student_and_teacher-1.pdf#page=11' },
         { label: 'Family-Recollection Lead: Mar. 6, 1931 Pavilion, NY Typed Transcription (Attributed to James Moag — Smith Falls Teacher Conflict, Irish Family Roots)', url: 'https://www.irishfamilyroots.com/post/re-read-everything' }
       ]
@@ -4144,7 +4186,8 @@
     {
       id: 'stewart-moag-1823',
       nextLookups: [
-        "Search for a Newry lodge withdrawal or St. Francis Lodge No. 24 (Smiths Falls) admission record identifying the former lodge, occupation, and age."
+        "Consult Grand Lodge of Ireland Archives (Dublin) for Newry Lodge No. 77’s full column heading on the May 10, 1852 entry (before interpreting the unlabeled June 24, 1853 margin date), subsequent lodge returns for a Rule 123 retirement notice, and any Rule 122 signed/sealed Master & Secretary Grand Lodge certificate order (note 1858 Dublin Constitutions postdate 1852).",
+        "Search St. Francis Lodge No. 24 (Smiths Falls, and predecessor 17 P.R.) pre-June 1859 minute books/pasted summonses for an affiliation summons naming prior lodge/number, departure certificate, by-laws book signature, or Grand Lodge certificate margin signature (per July 1859 Canada Constitution pp. 47, 61–64, 69–70; admission may precede July 1859)."
       ],
       name: 'Stewart Moag (Newry lodge entry)',
       dates: 'fl. 1852',
@@ -4167,13 +4210,15 @@
         }
       ],
       chartNotes:
-        'Keep the May 10, 1852 Newry Lodge #77 entry separate from verified Ontario schoolmaster stuart-moag-ireland (c. 1823–1897, St. Francis Lodge No. 24, Smiths Falls) until a lodge transfer, family record, or migration record proves they are the same man.',
+        'Keep the May 10, 1852 Newry Lodge #77 entry separate from verified Ontario schoolmaster stuart-moag-ireland (c. 1823–1897, St. Francis Lodge No. 24, Smiths Falls) until a lodge transfer, family record, or migration record proves they are the same man. Procedural archival guides (no personal entries; do not establish retirement, emigration, or Canadian affiliation): (1) Grand Lodge of Ireland Constitutions (Dublin, 1858, pp. 67, 70–73, Rules 109, 118–119, 122–123) document separate 3-month returns for raisings vs. incoming transfers (specifying date & prior lodge number), Rule 122 signed/sealed Master & Secretary orders for Grand Lodge certificates, and Rule 123 retirement notices on the next return — postdates 1852 and supplies no evidence on the unlabeled 1853 date; (2) Grand Lodge of Canada Book of Constitution (Hamilton, July 1859, CIHM 50895, pp. 47, 61–64, 69–70) specifies affiliation summonses stating occupation, abode & prior/initiating lodge name and number, departure certificates, by-laws book signatures, and certificate margin signatures (Thomas Bird Harris’s facsimile signature in the publication statement is unrelated to Moag; no application located and admission may precede July 1859).',
       documents: [
         doc('stewartMoagNewry1852')
       ],
       sources: [
         { label: 'Grand Lodge of Freemasons of Ireland — Lodge No. 77, Newry, Co. Down (May 10, 1852)', url: 'https://www.ancestry.com/' },
         { label: 'Grand Lodge of Canada Proceedings (1897, p. 231 — St. Francis Lodge No. 24, Archive.org)', url: 'https://archive.org/download/grandlodge1897onta/page/n234.jpg' },
+        { label: 'Procedural Research Guide: Grand Lodge of Ireland Constitutions (Dublin, 1858, pp. 67, 70–73, Rules 109, 118–119, 122–123, Archive.org)', url: 'https://archive.org/download/constitutionsoff00free/constitutionsoff00free.pdf#page=82' },
+        { label: 'Procedural Research Guide: Grand Lodge of Canada Book of Constitution (July 1859, pp. 47, 61–64, 69–70 — Affiliation Summons & Signatures, CIHM 50895)', url: 'https://archive.org/download/cihm_50895/cihm_50895.pdf#page=64' },
         { label: 'Irish Family Roots — Smiths Falls Stewart Moag (b. ~1823)', url: 'https://www.irishfamilyroots.com/' }
       ]
     },

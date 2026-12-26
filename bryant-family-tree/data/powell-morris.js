@@ -6003,6 +6003,11 @@
           title: 'Town Committee, Bank Directorship & 1881 Yale Obituary Leads (Caveated)',
           text: 'Keep 1834 (p. 75) and 1840 (scan n832) Hartford Bank director listings without residence strictly as leads given a separate Middletown Timothy Cowles. Mabel S. Hurlburt (Farmington Town Clerks and Their Times, 1943) places Timothy last of nine members on the Nov. 18 & 29, 1833 town committee setting conditions (75×50 ft cap, occupancy limit) for a proposed Methodist meetinghouse on the public green (pp. 161–162 — later quotation/paraphrase without drafter, vote, or signature; seek original town minutes), dates the Cowles–Hart House choice relative to 1841 (p. 175), and retrospectively dates his savings bank presidency 1851–53 with John Treadwell Norton succeeding (p. 210). The June 28, 1881 Yale Obituary Record (no. 40, Class of 1834, p. 23) names "Timothy and Catharine (Deming) Cowles" as parents of son Chauncey Deming Cowles (b. June 27, 1812 Farmington, d. Jan. 12, 1881 Farmington; retrospective, proving neither Catharine’s ancestry nor wedding date).',
           confidence: 'lead'
+        },
+        {
+          title: 'Father Isaac Cowles’s 1832 Will & Sons’ Signed Apr. 9, 1838 Declination (Farmington Probate File 727)',
+          text: 'Farmington Probate District File 727 (film 007628044, fr. 244–248) preserves two complementary primary texts linking Timothy to Isaac Cowles: Isaac’s signed Jan. 3, 1832 will (read fr. 246 before 245; Apr. 1838 endorsement fr. 247) twice calls Timothy his son ("To my Sons Horace and Timothy and my Daughter Lucy Andrews what I have heretofore given them and no more," and directing "my said four Sons Horace Timothy Richard & Solomon" to share support equally if needed and serve as executors), and on Apr. 9, 1838 (fr. 248) Horace Cowles, Timothy Cowles, and Richard Cowles jointly signed a declination as "sons of Isaac Cowles, late of Farmington deceased" stepping aside as executors in favor of Solomon Cowles [2d?]. This declination concerns the office of executor only (no release of inheritance); neither document identifies the children’s mother (Lucina) or body-text scribe.',
+          confidence: 'verified'
         }
       ],
       documents: [
@@ -6097,9 +6102,11 @@
         { label: 'Connecticut Registers (1811–1819 — Lt., Capt. & Maj. Timothy Cowles, Internet Archive)', url: 'https://archive.org/download/greensconnectic181620gree/greensconnectic181620gree.pdf#page=5' },
         { label: 'Chauncey Jerome, History of the American Clock Business (1860, p. 29 — Building Maj. Timothy Cowles’s House)', url: 'https://archive.org/download/historyofamerica00jero/historyofamerica00jero.pdf#page=33' },
         { label: 'Hartford Courant — Timothy Cowles Death Notice (Apr. 29, 1858, p. 2 via Newspapers.com)', url: 'https://www.newspapers.com/image/369034190/' },
+        { label: 'Farmington Probate File 727 — Signed Will of Isaac Cowles Naming Son Timothy Twice (Jan. 3, 1832 / Apr. 1838, fr. 244–247 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007628044_00245' },
+        { label: 'Farmington Probate File 727 — Sons’ Signed Executor Declination (Horace, Timothy & Richard Cowles, Apr. 9, 1838, fr. 248 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007628044_00248' },
         { label: 'Yale College Obituary Record No. 40 (June 28, 1881, p. 23 — Son Chauncey Deming Cowles Naming Timothy & Catharine Deming Cowles)', url: 'https://www.mindmapchannel.com/Obit/Yale%20Obit%201880-81.pdf#page=23' }
       ],
-      chartNotes: '1854 Springfield death register proves timothy-cowles -> catharine-lucina-cowles (verified parent); May 1815 CT Assembly appt., 1834–44 House & 1835/36 Senate + Yale Corporation rolls, 1852–53 Farmington Savings Bank returns, and Chauncey Jerome (1860) document his public career. Next lookups: (1) Yale RU 307, Series I, FILM HM 49, box 7, reel 5 (indexed Corporation minutes July 1829–July 1857) for 1835–36 attendance/committees; (2) Farmington town meeting minutes for Nov. 18 & 29, 1833 (Methodist green report) & Farmington Savings Bank 1851–53 board/loan minutes for signatures; (3) Farmington birth/probate distribution to test isaac-cowles/lucina-hooker -> timothy-cowles (keep candidate-parent); keep Middletown Timothy Cowles & Hartford Bank director entries separate.',
+      chartNotes: '1854 Springfield death register proves timothy-cowles -> catharine-lucina-cowles (verified parent); Farmington Probate File 727 (Jan. 3, 1832 signed will naming son Timothy twice + Apr. 9, 1838 joint declination signed by Horace, Timothy & Richard as sons of Isaac Cowles, late of Farmington) establishes the father–son tie in primary text (archive/visually audit fr. 245–248 & compare Timothy’s signature to a bank/land record before flipping isaac-cowles -> timothy-cowles from candidate-parent; keep lucina-hooker -> timothy-cowles candidate-parent since neither paper names the mother). Next lookups: Yale RU 307 (box 7 reel 5); Farmington town minutes Nov. 18 & 29, 1833; Savings Bank 1851–53 minutes; Farmington films 1315116 & 4241–4242 & lifetime transfers from Isaac; keep Middletown Timothy Cowles & Hartford Bank director entries separate.',
     },
 
     {
@@ -6517,6 +6524,16 @@
           title: 'Fiery Aug. 6, 1835 Protest to Secretary of War Lewis Cass Written "Free of Glasses" at 79',
           text: 'Rated only a private at $20.88/year, Isaac Cowles penned a spirited two-page protest directly to War Secretary Lewis Cass on Aug. 6, 1835 ("written by myself free of glasses" at age 79), itemizing every commission from 1776 4th Sergeant through Lt. Col. Commandant (May 27, 1796, postwar militia) and 1813 War of 1812 service — independently corroborated by Connecticut General Assembly Public Records (1785, 1789, 1793, 1796) and Green’s Connecticut Registers (1786–1800).',
           confidence: 'verified'
+        },
+        {
+          title: 'Signed Jan. 3, 1832 Will, Apr. 9, 1838 Declination & Executor Bond (Farmington Probate File 727)',
+          text: 'Farmington Probate District File 727 (film 007628044, fr. 244–251) preserves Isaac Cowles’s signed Jan. 3, 1832 will (read fr. 246 before 245; Apr. 1838 probate endorsement fr. 247): "It is at present my wish to live in my own house," leaving sons Horace & Timothy and daughter Lucy Andrews what he had heretofore given them "and no more," giving son Solomon the residuary estate, reserving north home-lot use east of the cider mill, Indian Neck land, firewood, and chestnut fencing over the second mountain to son Richard for life, and directing "my said four Sons Horace Timothy Richard & Solomon" to share any support equally and act as executors (neither body hand nor mother is named, and the support clause proves no payments). On Apr. 9, 1838, Horace, Timothy, and Richard signed a declination of executorship (fr. 248 — office only, no property disclaimer, no mother) in favor of Solomon Cowles [2d?], who executed a $4,000 executor bond with Chauncy Morse [spelling uncertain] (fr. 249, duplicate 250, reverse 251; $4,000 is bond penalty, NOT estate valuation).',
+          confidence: 'verified'
+        },
+        {
+          title: 'Farmington Barbour Index Entry (July 29 vs. July 31, 1756 Conflict)',
+          text: 'The Farmington Barbour index (p. 196, citing LR9 p. 6) abstracts "Isaac, s. Solomon, b. July 29, 1756" — two days earlier than Isaac’s family-Bible statement of July 31 in pension file S.16089 (pp. 4, 18) and naming father Solomon without a mother or adult identity proof. Keep separate an earlier Isaac, son of Solomon, who died Aug. 20, 1755 in his 3rd year (LR9 p. 495), Capt. Isaac who died Feb. 7, 1756 (LR8 p. 12), and Dr. Isaac Cowles who married Margaret Catlin at Harwinton Apr. 23, 1782.',
+          confidence: 'conflict'
         }
       ],
       documents: [
@@ -6552,9 +6569,13 @@
         { label: 'Revolutionary War Pension File S.16089 — Isaac Cowles (Farmington, CT, 28 sheets via Fold3)', url: 'https://www.fold3.com/file/12680964' },
         { label: 'Public Records of the State of Connecticut Vol. VI (1785/89) & Vol. VIII (1793/96 — Lt. Col. Comdt. 15th Regt.)', url: 'https://archive.org/download/publicrecordsofs08hoad/publicrecordsofs08hoad.pdf#page=58' },
         { label: 'U.S. Senate Pension Roll (1835, Serial Set 249, CT p. 97) & 1790–1820 Farmington Censuses', url: 'https://www.govinfo.gov/content/pkg/SERIALSET-00249_00_00/pdf/SERIALSET-00249_00_00.pdf#page=807' },
-        { label: 'Litchfield Enquirer — Col. Isaac Cowles Death Notice (June 15, 1837, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/884030329/' }
+        { label: 'Litchfield Enquirer — Col. Isaac Cowles Death Notice (June 15, 1837, p. 3 via Newspapers.com)', url: 'https://www.newspapers.com/image/884030329/' },
+        { label: 'Farmington Probate File 727 — Signed Will of Isaac Cowles (Jan. 3, 1832 / Apr. 1838, fr. 244–247 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007628044_00245' },
+        { label: 'Farmington Probate File 727 — Sons’ Signed Declination (Horace, Timothy & Richard Cowles, Apr. 9, 1838, fr. 248 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007628044_00248' },
+        { label: 'Farmington Probate File 727 — Solomon Cowles $4,000 Executor Bond (Apr. 9, 1838, fr. 249–251 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007628044_00249' },
+        { label: 'Barbour Collection, Farmington p. 196 (LR9 p. 6 — Isaac, s. Solomon, b. July 29, 1756 Index via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1062/images/VBMDUSACT1634_0012-0206' }
       ],
-      chartNotes: 'Pension file S.16089 establishes Saratoga service, July 31, 1756 family Bible birth (vs. July 29), postwar 1796 Lt. Col. commission (do not claim Revolutionary War Colonel rank!), and June 5, 1837 death (Treasury p. 28). Keep isaac-cowles -> timothy-cowles as candidate-parent until Farmington probate distribution names Timothy.',
+      chartNotes: 'Pension file S.16089 establishes Saratoga service, July 31, 1756 family Bible birth (vs. July 29 in Barbour p. 196 / LR9 p. 6 — check original LR9 pp. 6 & 495), postwar 1796 Lt. Col. commission (do not claim Rev. War Colonel rank!), and June 5, 1837 death. Farmington Probate File 727 (Jan. 3, 1832 signed will naming sons Horace, Timothy [twice], Richard, Solomon & dau. Lucy Andrews + Apr. 9, 1838 signed declination by Horace, Timothy & Richard + $4,000 Solomon Cowles bond [penalty only, not valuation]) documents the father–son link to Timothy without naming the children’s mother (archive/visually inspect fr. 245–249 & check Apr. 9, 1838 probate court minute/inventory/lifetime deeds before upgrading isaac-cowles -> timothy-cowles from candidate-parent).',
     },
 
     {
@@ -6746,8 +6767,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Farmington Grand Juror (1741), Gristmill Petition (1760) & Proposed Son of Hon. John Hooker',
-          text: 'Chosen grand juror Dec. 14, 1741 and protected in operating Farmington’s principal gristmill in May 1760 (CT Colony Records XI pp. 428–429); published Hartford probate abstracts (Manwaring III p. 573 & II pp. 402–404) identify Roger as sole executor of John Hooker Sr.’s Sept. 6, 1745 will (pending inspection of original 1745 probate manuscript).',
+          title: 'Farmington Grand Juror (1741), Gristmill Petition (1760) & Barbour Namesake Separation (p. 250)',
+          text: 'Chosen grand juror Dec. 14, 1741 and protected in operating Farmington’s principal gristmill in May 1760 (CT Colony Records XI pp. 428–429); published Hartford probate abstracts (Manwaring III p. 573 & II pp. 402–404) identify Roger as sole executor of John Hooker Sr.’s Sept. 6, 1745 will. Farmington Barbour p. 250 distinguishes "Roger, s. John" born Sept. 7, 1710 (LR1 p. 5) from later namesakes: Roger, son of William (b. May 20, 1723 LR2 p. 87; d. Oct. 15, 1750 LR7 p. 540, predating the elder Roger’s 1773 will) and Roger, son of Roger (b. June 9, 1751 LR8 p. 5 — candidate for Roger Jr. in the 1773 will without proving link or mother); it also abstracts Roger & Mercy Hart’s Jan. 29, 1739/40 marriage (LR6 p. 27, father unnamed) and Mercy’s Aug. 27, 1745 death (age 26 wanting 2 days, LR7 p. 36). Neither p. 250 nor the 1773 will identifies Lucina’s mother.',
           confidence: 'verified'
         }
       ],
@@ -6774,10 +6795,11 @@
       sources: [
         { label: 'Farmington, CT Probate Book p. 165 — Will of Roger Hooker (Oct. 25, 1773 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627285_00098' },
         { label: 'Farmington, CT Probate Book pp. 166–167 — Probate Order (Dec. 15, 1774 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627285_00099' },
+        { label: 'Barbour Collection, Farmington p. 250 (LR1 p. 5 Sept. 7, 1710 Birth & Namesake Rogers Index via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1062/images/VBMDUSACT1634_0012-0260' },
         { label: 'Public Records of the Colony of Connecticut Vol. XI, pp. 428–429 (May 1760 Gristmill Petition, Internet Archive)', url: 'https://archive.org/download/publicrecordsofc011conn/publicrecordsofc011conn.pdf#page=438' },
         { label: 'Farmington Town Clerks (1741 Grand Juror, p. 57) & Manwaring Probate Digest Vol. III p. 573', url: 'https://archive.org/download/farmingtontowncl00hulb/farmingtontowncl00hulb.pdf#page=95' }
       ],
-      chartNotes: 'Farmington Probate Book pp. 165–167 prove roger-hooker -> lucina-hooker (upgraded to verified parent); keep hon-john-hooker -> roger-hooker as candidate-parent until the original Sept. 6, 1745 Hartford will manuscript is visually inspected.',
+      chartNotes: 'Farmington Probate Book pp. 165–167 prove roger-hooker -> lucina-hooker (verified parent); Barbour p. 250 separates Roger s. John (Sept. 7, 1710, LR1 p. 5) from William’s son (1723–50) and Roger’s son (1751) without identifying Lucina’s mother. Inspect original LR1 p. 5, LR6 p. 27, LR7 p. 36, LR8 p. 5 & the Sept. 6, 1745 Hartford will manuscript before upgrading hon-john-hooker -> roger-hooker from candidate-parent.',
     },
 
     {
@@ -6898,8 +6920,8 @@
           confidence: 'verified'
         },
         {
-          title: 'Capt. John Stanly’s 1705/06 Will & Autograph Signatures With Wife Abigail (1724)',
-          text: 'Hartford Probate Register p. 162 (Apr. 24, 1705 will of Capt. John Stanly, d. Dec. 19, 1706) explicitly names "my Sonn in Law John Hooker" and daughter "Abiegail Hooker," and Hartford File #3940 (Apr. 24, 1724 will of Joseph North Sr.) preserves the original signatures "John Hooker Senr" and "Abigail Hooker Senr" (sworn Feb. 1730/31 before John Hooker, Assistant). Note calendar/date checks: Hopkins prints birth Feb. 10, 1664/65 vs. Feb. 20, and his own will is dated Sept. 6, 1745 (inventory Mar. 19, 1745/46, proved Apr. 1, 1746 — so "Feb. 1745" death is Old Style Feb. 1745/46!).',
+          title: 'Capt. John Stanly’s 1705/06 Will, 1724 Signatures & Farmington Barbour Index References (pp. 249–250)',
+          text: 'Hartford Probate Register p. 162 (Apr. 24, 1705 will of Capt. John Stanly, d. Dec. 19, 1706) explicitly names "my Sonn in Law John Hooker" and daughter "Abiegail Hooker," and Hartford File #3940 (Apr. 24, 1724 will of Joseph North Sr.) preserves the original signatures "John Hooker Senr" and "Abigail Hooker Senr" (sworn Feb. 1730/31 before John Hooker, Assistant). Farmington Barbour p. 249 cites two Feb. 20, 1664/5 birth references favoring Feb. 20 over Hopkins’s Feb. 10 ("John, s. Samuell," LR1 p. 2; "John, [s. Rev. Samuel & Mary (d. Capt. Thomas WILLETT)]," LR3 p. 553 — compare original books before treating the two refs as independent or bracketed parentage as original), marriage to "Abigall STANLEY" Nov. 24, 1687 (LR1 p. 5, also citing son Roger b. Sept. 7, 1710 on p. 250 alongside two distinct younger Johns, sons of John), and death Feb. 21, 1745/6 aged 82 (LR7 p. 36; matching his Sept. 6, 1745 will proved Apr. 1, 1746).',
           confidence: 'verified'
         }
       ],
@@ -6926,10 +6948,12 @@
       sources: [
         { label: 'Hartford Probate Register p. 162 — Will of Capt. John Stanly (1705–07 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627224_00114' },
         { label: 'Hartford Probate File 3940 — Autograph Signatures of John & Abigail Hooker Senr (1724 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627852_00187' },
+        { label: 'Barbour Collection, Farmington p. 249 (LR1 pp. 2 & 5, LR3 p. 553, LR7 p. 36 — Birth, 1687 Marriage & 1745/6 Death Index via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1062/images/VBMDUSACT1634_0012-0259' },
+        { label: 'Barbour Collection, Farmington p. 250 (LR1 p. 5 — Son Roger Hooker Sept. 7, 1710 Index via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1062/images/VBMDUSACT1634_0012-0260' },
         { label: 'Public Records of the Colony of Connecticut Vol. VI, pp. 367–375 (1723–25 Superior Court) & Vol. VII (1726–32)', url: 'https://archive.org/download/publicrecordsofc006conn/publicrecordsofc006conn.pdf#page=375' },
         { label: 'Public Records of the Colony of Connecticut Vols. V–VI (Six House Speaker Sessions, 1713–20)', url: 'https://archive.org/download/publicrecordsofc005conn/publicrecordsofc005conn.pdf#page=405' }
       ],
-      chartNotes: 'Corrected Superior Court tenure to 1723–31 (May 1732 lists him as Assistant only) and flagged Old Style calendar check on Feb. 21, 1745/46 death (his will is dated Sept. 6, 1745, proved Apr. 1, 1746 in Manwaring III p. 573). Keep parent/child edges as candidate-parent until original 1698 & 1745 probate manuscripts are inspected.',
+      chartNotes: 'Corrected Superior Court tenure to 1723–31 (May 1732 lists him as Assistant only) and preserved Old Style dual dates (Feb. 20, 1664/5 birth vs. Kellogg Feb. 10; Feb. 21, 1745/6 death age 82 on Barbour p. 249 / LR7 p. 36 matching Sept. 6, 1745 will proved Apr. 1, 1746). Inspect original LR1 pp. 2 & 5, LR3 p. 553, LR7 p. 36, and the 1698 & 1745 probate manuscripts before upgrading parent/child edges from candidate-parent (check bracketed parentage in Barbour LR3 p. 553).',
     },
 
     {
@@ -6976,9 +7000,10 @@
       ],
       sources: [
         { label: 'Hartford Probate Register p. 162 — Will of Capt. John Stanly (1705–07 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627224_00114' },
-        { label: 'Hartford Probate File 3940 — Autograph Signatures of John & Abigail Hooker Senr (1724 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627852_00187' }
+        { label: 'Hartford Probate File 3940 — Autograph Signatures of John & Abigail Hooker Senr (1724 via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/9049/images/007627852_00187' },
+        { label: 'Barbour Collection, Farmington p. 249 (LR1 p. 5 — John Hooker m. Abigall Stanley, Nov. 24, 1687 Index via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1062/images/VBMDUSACT1634_0012-0259' }
       ],
-      chartNotes: '1705/06 will of Capt. John Stanly and 1724 Joseph North will prove Abigail’s parentage and marriage to John Hooker Senr; keep abigail-stanley -> roger-hooker as candidate-parent pending Farmington birth register.',
+      chartNotes: '1705/06 will of Capt. John Stanly and 1724 Joseph North will prove Abigail’s parentage and marriage to John Hooker Senr; Farmington Barbour p. 249 cites "John, m. Abigall STANLEY, Nov. 24, 1687" on LR1 p. 5 (same original book page cited for Roger, s. John, Sept. 7, 1710). Inspect original LR1 p. 5 before upgrading abigail-stanley -> roger-hooker from candidate-parent.',
     },
 
     // -----------------------------------------------------------------------
@@ -7043,9 +7068,10 @@
         { label: 'Manwaring, Hartford Probate Digest Vol. I, pp. 564–566 (Nov. 5, 1697 Death & 1698 Heirs’ Agreement)', url: 'https://archive.org/download/digestofearlycon01manw/digestofearlycon01manw.pdf#page=602' },
         { label: 'Harvard College Book I (Aug. 9, 1653 — Samuel Hooker, Socius, Colonial Society of Mass.)', url: 'https://www.colonialsociety.org/node/595' },
         { label: 'CT Colony Records Vol. IV, pp. 63, 95, 350 (1693 Election Sermon) & 1908 Hartford Courant Tablet', url: 'https://archive.org/download/publicrecordsofc004conn/publicrecordsofc004conn.pdf#page=73' },
-        { label: 'Hartford Courant — Marble Memorial to Rev. Samuel Hooker (Mar. 4, 1908, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/369447423/' }
+        { label: 'Hartford Courant — Marble Memorial to Rev. Samuel Hooker (Mar. 4, 1908, p. 6 via Newspapers.com)', url: 'https://www.newspapers.com/image/369447423/' },
+        { label: 'Barbour Collection, Farmington p. 249 (LR1 p. 2 & LR3 p. 553 — Son John Hooker b. Feb. 20, 1664/5 Index via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1062/images/VBMDUSACT1634_0012-0259' }
       ],
-      chartNotes: 'Thomas Hooker’s 1647 will proves rev-thomas-hooker -> rev-samuel-hooker (upgraded to verified parent). Preserve Nov. 5 vs. Nov. 6, 1697 death conflict (Manwaring I p. 564 vs. secondary sources) and keep rev-samuel-hooker -> hon-john-hooker as candidate-parent until the original 1698 Hartford probate agreement manuscript is visually inspected.',
+      chartNotes: 'Thomas Hooker’s 1647 will proves rev-thomas-hooker -> rev-samuel-hooker (verified parent). Farmington Barbour p. 249 indexes son John’s Feb. 20, 1664/5 birth under LR1 p. 2 ("s. Samuell") and LR3 p. 553 ("[s. Rev. Samuel & Mary (d. Capt. Thomas WILLETT)]" — expanded parentage in brackets; inspect original LR1 p. 2 & LR3 p. 553 before treating as independent). Preserve Nov. 5 vs. Nov. 6, 1697 death conflict and keep rev-samuel-hooker -> hon-john-hooker as candidate-parent until original 1698 probate & LR1/LR3 manuscripts are inspected.',
     },
 
     {
@@ -7098,9 +7124,10 @@
         { label: 'NYGBR Apr. 1887, pp. 73–75 — Eyewitness Reading of Original Norwalk Slate (Internet Archive)', url: 'https://archive.org/download/newyorkgenealogi1887gree/newyorkgenealogi1887gree.pdf#page=161' },
         { label: 'Charles H. Pope, Pioneers of Massachusetts p. 499 — 1671 Thomas Willett Will Abstract (Internet Archive)', url: 'https://archive.org/download/pioneersofmassac00pope/pioneersofmassac00pope.pdf#page=517' },
         { label: 'Magazine of New England History Vol. II (1892, pp. 111–113 — 1890 Descendant Replacement Monument)', url: 'https://archive.org/download/magazineofneweng03newp/magazineofneweng03newp.pdf#page=129' },
-        { label: 'Manwaring, Hartford Probate Digest Vol. I, pp. 564–566 (Rev. Samuel Hooker 1698 Estate)', url: 'https://archive.org/download/digestofearlycon01manw/digestofearlycon01manw.pdf#page=602' }
+        { label: 'Manwaring, Hartford Probate Digest Vol. I, pp. 564–566 (Rev. Samuel Hooker 1698 Estate)', url: 'https://archive.org/download/digestofearlycon01manw/digestofearlycon01manw.pdf#page=602' },
+        { label: 'Barbour Collection, Farmington p. 249 (LR3 p. 553 — Bracketed Editorial Parentage on Son John Hooker 1664/5 Birth Index via Ancestry)', url: 'https://www.ancestry.com/imageviewer/collections/1062/images/VBMDUSACT1634_0012-0259' }
       ],
-      chartNotes: 'Original 1712 slate gave age 77 (conflicting with age 74 for Nov. 10, 1637 birth) and did NOT name Capt. Thomas Willett (added on the 1890 descendant monument). Keep capt-thomas-willett/mary-browne -> mary-willett as candidate-parent until the original Apr. 26, 1671 Plymouth will manuscript is visually inspected.',
+      chartNotes: 'Original 1712 slate gave age 77 (conflicting with age 74 for Nov. 10, 1637 birth) and did NOT name Capt. Thomas Willett (added on the 1890 descendant monument); Farmington Barbour p. 249 cites "John, [s. Rev. Samuel & Mary (d. Capt. Thomas WILLETT)], b. Feb. 20, 1664/5" (LR3 p. 553), but expanded parentage sits in editorial brackets and requires inspecting original LR1 p. 2 & LR3 p. 553. Keep capt-thomas-willett/mary-browne -> mary-willett and mary-willett -> hon-john-hooker as candidate-parent until original 1671 & 1698 probate manuscripts are visually inspected.',
     },
 
     // -----------------------------------------------------------------------

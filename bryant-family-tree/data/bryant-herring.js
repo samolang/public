@@ -1697,12 +1697,44 @@
           confidence: 'verified'
         },
         {
+          title: 'Davidson College Years (1938–42): The Davidsonian, Quips & Cranks & Pi Kappa Phi Presidency',
+          text: 'Contemporary Davidson College press and yearbooks trace Rufus Geddie Herring of Roseboro across all four undergraduate years (Class of ’42): freshman/sophomore/junior listings in Quips and Cranks (1939 pp. 120, 226–227, 273 [repeated portrait — do not count as two sittings]; 1940 pp. 81, 250; 1941 p. 37 / PDF p. 41 portrait & roster p. 247, distinct from fraternity spreads), student directory entry "Herring, R. G., 101 West" (Sept. 21, 1939 p. 3 — distinct from Hevener, R. W., Jr. below and younger 1942 freshman Robert Burke Herring of Rosehill), and The Davidsonian reports tracking his Oct. 12, 1939 Roseboro visit, Nov. 30, 1939 p. 3 "Question of the Week" sophomore opinion favoring a Thanksgiving football game against V.M.I. in Winston on neutral ground (no byline/manuscript; separate from preceding Winston-Salem answer), May 9, 1940 pp. 3 & 5 election as Epsilon chapter Pi Kappa Phi warden, Apr. 24, 1941 p. 1 finish as head cheerleader runner-up to George Mitchell (2nd vs. 3rd ballot conflict), May 15, 1941 p. 1 election as Pi Kappa Phi president (printed "Geddy Herring" — note next sentence names John Crichton as Davidsonian business manager; do not transfer to Herring), and May 14, 1942 p. 1 handover to Jack Wayman (image reads Pi Kappa Phi despite OCR printing "Phi Delta Theta"). Provisional early notice: Feb. 8, 1939 p. 5 lists "Geddie Herrin" (missing final g) among 13 Pi Kappa Phi initiates.',
+          confidence: 'verified'
+        },
+        {
           title: '1943 Chesapeake Bay Watch Logs Aboard USS LCI(L)-449 (NARA RG 38)',
           text: 'Before LCI(L)-449’s conversion to rocket gunboat LCI(G)-449, its October 1943 War Diary (NARA RG 38, frames 6, 7, and 9) preserves official handwritten watch entries bearing Ens. R. G. Herring, U.S.N.R.’s name and rank (approved by CO Lt.(jg) W. V. Nash, USNR) — including the Oct. 5, 1943 0800–1200 underway watch steaming north up Chesapeake Bay past York Spit, New Point Comfort, Wolf Trap, and Smith Point lights to port on course 000° true at 9.7 knots (2/3 speed), plus anchored watches on Oct. 4 (0000–0400, 2000–2400) and Oct. 6 (0000–0800) before mooring at A.T.B. Solomons, Maryland. Because the scan cannot independently authenticate handwriting, it establishes official watch entries credited to Herring without proving every word is in his own hand.',
           confidence: 'verified'
         }
       ],
       documents: [
+        {
+          file: 'sources/rufus-geddie-herring-1939-davidsonian-qotw.jpg',
+          thumb: 'sources/thumbs/rufus-geddie-herring-1939-davidsonian-qotw.jpg',
+          title: 'Sophomore Geddie Herring in "Question of the Week" — Nov. 30, 1939 The Davidsonian (p. 3)',
+          year: 1939,
+          type: 'newspaper',
+          citation: 'The Davidsonian (Davidson College, NC), Thursday, November 30, 1939, p. 3, col. 1 (Open Davidson)',
+          notes: 'Reported sophomore response between Gene Shannon and Bob Garvey proposing V.M.I. in Winston on neutral ground for Thanksgiving football; keep adjacent Winston-Salem reply separate; no byline or manuscript.'
+        },
+        {
+          file: 'sources/rufus-geddie-herring-1941-quips-cranks-junior.jpg',
+          thumb: 'sources/thumbs/rufus-geddie-herring-1941-quips-cranks-junior.jpg',
+          title: 'Rufus Geddie Herring (Roseboro, Pi Kappa Phi) — 1941 Quips and Cranks Junior Portrait Page (p. 37)',
+          year: 1941,
+          type: 'vital',
+          citation: 'Quips and Cranks (Davidson College, NC), 1941, printed p. 37 / PDF p. 41 (Internet Archive)',
+          notes: 'Junior class portrait (bottom row, third from left) and caption listing full name Rufus Geddie Herring, Roseboro, N.C., and Pi Kappa Phi (distinct from fraternity spread pp. 192–193); editorial caption only.'
+        },
+        {
+          file: 'sources/rufus-geddie-herring-1941-davidsonian-president.jpg',
+          thumb: 'sources/thumbs/rufus-geddie-herring-1941-davidsonian-president.jpg',
+          title: 'Geddy Herring of Roseboro Elected Pi Kappa Phi President — May 15, 1941 The Davidsonian (p. 1)',
+          year: 1941,
+          type: 'newspaper',
+          citation: 'The Davidsonian (Davidson College, NC), Vol. XXVIII No. 27, May 15, 1941, p. 1, col. 6 (Open Davidson)',
+          notes: 'Front-page election report naming Geddy Herring of Roseboro, N.C. as Pi Kappa Phi president (succeeding Paul Bumbarger & Louis Hite); next sentence names John Crichton as Davidsonian business manager — do not transfer that role to Herring.'
+        },
         {
           file: 'sources/rufus-herring-1942-wwii-draft.jpg',
           thumb: 'sources/thumbs/rufus-herring-1942-wwii-draft.jpg',
@@ -1768,18 +1800,34 @@
         }
       ],
       chartNotes:
-        'Identity, parents Troy Isaiah & Susan Geddie Herring, WWII service aboard USS LCI(L)/LCI(G)-449 (including NARA RG 38 Oct. 4–6, 1943 war diary watch logs bearing Ens. R. G. Herring’s name/rank and approved by CO W. V. Nash; handwriting not independently authenticated), Medal of Honor presentation (NH 104043), and second-cousin kinship to Odie Boone Herring are now verified across primary NARA, NHHC, Sampson County probate (1880 & 1912), and NC press records.',
+        'Identity, parents Troy Isaiah & Susan Geddie Herring, Davidson College ’42 career (1939–42 Davidsonian & Quips and Cranks), WWII service aboard USS LCI(L)/LCI(G)-449 (NARA RG 38 Oct. 4–6, 1943 watch logs; handwriting not independently authenticated), Medal of Honor presentation (NH 104043), and second-cousin kinship to Odie Boone Herring are verified across primary NARA, NHHC, college, Sampson probate (1880 & 1912), and NC press records. Additional cited-only caveats (0 graphic/post-war files copied): (1) NH 65317 (Feb. 17, 1945 disabled gunboat — graphic casualties, NOT ingested) leaves the vessel unnamed in NHHC’s catalog with no legible hull number on the print; The Elsie Item #89 (Feb. 2015, p. 17, citing Reilly p. 214, NOT ingested) attributes NH 65317 to LCI(G)-449 alongside USS Terror (beside a separate bow photo showing "449"), unverified on the print; (2) May 27, 2016 Davidson College news feature summarizes an undated alumni-office questionnaire answer (high academic standards & fellowship — no facsimile/handwriting proof) and posthumously reported Iwo Jima recollections (no interview date/tape/questioner cited — verify against original files); (3) Dec. 4, 2017 Sampson County Commissioners agenda (pp. 40 & 42) preserves an unsigned draft proposal for "LCDR R. Geddie Herring Highway" on NC 24 — no signed minutes/letters here, and check its 1947–50 mayoral dates against the narrower 2016 college account and Roseboro town minutes; (4) distinguish Feb. 8, 1939 provisional "Geddie Herrin" initiation notice, Sept. 21, 1939 directory neighbor Hevener (406 West), and younger 1942 freshman Robert Burke Herring of Rosehill.',
       nextLookups: [
-        'Review remaining NARA USS LCI(L)/LCI(G)-449 war diaries and deck logs (1943–1945) for additional watches or firsthand accounts beyond the October 1943 shakedown frames (frames 6, 7, and 9); the March 1945 war diary was compiled after his Feb. 17, 1945 wounding.'
+        'Seek Rufus Geddie Herring’s 1942 Davidson College alumni-office questionnaire file, Pi Kappa Phi Epsilon initiation book (Feb. 1939), Roseboro municipal minutes (to confirm 1947–50 mayoral term dates), signed Dec. 2017 Sampson County NC 24 resolution minutes, Reilly p. 214 / CINCPAC caption file for NH 65317, and remaining NARA USS LCI(L)/LCI(G)-449 war diaries and deck logs (1943–1945).'
       ],
       sources: [
+        { label: 'The Davidsonian — Feb. 8, 1939, p. 5 (Provisional "Geddie Herrin" Pi Kappa Phi Initiation Lead, Open Davidson)', url: 'https://open.davidson.edu/app_data/slurm-output-files/1939/19390208/PDFs/19390208_005.pdf' },
+        { label: 'Quips and Cranks (1939) — Freshman & Pi Kappa Phi Roster (PDF p. 120, Repeated Portrait Caveat, Internet Archive)', url: 'https://archive.org/download/quipscranks1939davi/quipscranks1939davi.pdf#page=120' },
+        { label: 'The Davidsonian — Sept. 21, 1939, p. 3 / img 4 (Student Directory "Herring, R. G., 101 West", Open Davidson)', url: 'https://open.davidson.edu/app_data/slurm-output-files/1939/19390921/PDFs/19390921_004.pdf' },
+        { label: 'The Davidsonian — Oct. 12, 1939, p. 5 ("Geddy Herring" Roseboro Home Visit, Open Davidson)', url: 'https://open.davidson.edu/app_data/slurm-output-files/1939/19391012/PDFs/19391012_005.pdf' },
+        { label: 'The Davidsonian — Nov. 30, 1939, p. 3 ("Question of the Week": Sophomore Geddie Herring, Open Davidson)', url: 'https://open.davidson.edu/app_data/slurm-output-files/1939/19391130/PDFs/19391130_003.pdf' },
+        { label: 'The Davidsonian — May 9, 1940, p. 3 (Pi Kappa Phi Chapter Warden Report, Open Davidson)', url: 'https://open.davidson.edu/app_data/slurm-output-files/1940/19400509/PDFs/19400509_003.pdf' },
+        { label: 'The Davidsonian — May 9, 1940, p. 5 (Epsilon Chapter Warden "Geddie Herring of Roseboro", Open Davidson)', url: 'https://open.davidson.edu/app_data/slurm-output-files/1940/19400509/PDFs/19400509_005.pdf' },
+        { label: 'Quips and Cranks (1940) — Sophomore Listing & Roster (PDF p. 81, Internet Archive)', url: 'https://archive.org/download/quipscranks1940davi/quipscranks1940davi.pdf#page=81' },
+        { label: 'Quips and Cranks (1941) — Junior Portrait Page p. 37 / PDF p. 41 ("Rufus Geddie Herring", Internet Archive)', url: 'https://archive.org/download/quipscranks1941davi/quipscranks1941davi.pdf#page=41' },
+        { label: 'The Davidsonian — Apr. 24, 1941, p. 1 (Head Cheerleader Runner-Up Election Report, Open Davidson)', url: 'https://open.davidson.edu/app_data/slurm-output-files/1941/19410424/PDFs/19410424_001.pdf' },
+        { label: 'The Davidsonian — May 15, 1941, p. 1 ("Geddy Herring" Elected Pi Kappa Phi President, Open Davidson)', url: 'https://open.davidson.edu/app_data/slurm-output-files/1941/19410515/PDFs/19410515_001.pdf' },
+        { label: 'The Davidsonian — May 14, 1942, p. 1 (Jack Wayman Succeeds Pi Kappa Phi President Geddie Herring, Open Davidson)', url: 'https://open.davidson.edu/app_data/slurm-output-files/1942/19420514/PDFs/19420514_001.pdf' },
         { label: 'Fold3 — WWII Draft Registration Card, Rufus Geddie Herring (Feb. 16, 1942)', url: 'https://www.fold3.com/file/299406584' },
         { label: 'National Archives (NARA RG 38) — USS LCI(L)-449 October 1943 War Diary, Frame 7 (Ens. R. G. Herring Watch Log)', url: 'https://catalog.archives.gov/id/135967097?objectPage=7' },
         { label: 'Fold3 / NARA — USS LCI(G)-449 Battle Casualty Report (Feb. 1945)', url: 'https://www.fold3.com/image/295352974' },
+        { label: 'Official U.S. Navy Photo NH 65317 — Disabled Gunboat at Iwo Jima (Unconfirmed Hull Attribution Caveat Only, HyperWar / NHHC)', url: 'https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/images/h65000/h65317.jpg' },
+        { label: 'The Elsie Item #89 (Feb. 2015, p. 17 — Retrospective LCI-449 Bow Photo & Unverified NH 65317 Attribution Lead)', url: 'https://zachsmorris.com/wp-content/uploads/2021/11/ELSIEITEM-89-Feb-2015.pdf#page=17' },
         { label: 'Naval History and Heritage Command — Official Navy Photo NH 104043 (Medal of Honor Presentation)', url: 'https://www.history.navy.mil/our-collections/photography/numerical-list-of-images/nhhc-series/nh-series/NH-104000/NH-104043.html' },
         { label: 'The Fayetteville Observer — Front-Page Medal of Honor Coverage (Sept. 6, 1945, p. 1)', url: 'https://www.newspapers.com/image/1385726460/' },
         { label: 'The News & Observer — R. Geddie Herring Portrait Obituary (Feb. 1, 1996, p. 6B)', url: 'https://www.newspapers.com/image/656863173/' },
         { label: 'The News & Observer — Lt. Rufus G. Herring Medal of Honor Portrait (Sept. 6, 1945, p. 12)', url: 'https://www.newspapers.com/' },
+        { label: 'Davidson College News (May 27, 2016) — Alumni Questionnaire Summary & Retrospective War Recollections Lead', url: 'https://www.davidson.edu/news/2016/05/27/alumnus-earns-medal-honor-serves-peacefully-home' },
+        { label: 'Sampson County Board of Commissioners Agenda (Dec. 4, 2017, pp. 40 & 42 — Unsigned NC 24 Highway Proposal Draft)', url: 'https://www.sampsoncountync.gov/files/sharedassets/public/v/1/documents/boc/meetings/2017/december-4-2017-agenda.pdf#page=42' },
         { label: 'Congressional Medal of Honor Society — Rufus Geddie Herring Citation', url: 'https://www.cmohs.org/' }
       ]
     },
@@ -6476,6 +6524,36 @@
         '> "Rept. J. Devane & R. Herring, Tim. Bloodworth."',
         'Manuscript journal variant: NC State Archives GA.HRJ.66.27.005 frame 599 transcribed as "Ditto J. Devan & R Herring / Tim: Bloodworth"',
         'Archival caveat: Undated legislative memorandum linking abbreviated petitioner names to Tim. Bloodworth without specifying authorship, receipt, or present custody'
+      ].join('\n')
+    },
+    'rufus-geddie-herring-1939-davidsonian-qotw.jpg': {
+      sourceUrl: 'https://open.davidson.edu/app_data/slurm-output-files/1939/19391130/PDFs/19391130_003.pdf',
+      transcript: [
+        '### THE DAVIDSONIAN (DAVIDSON COLLEGE, NC) • NOV. 30, 1939, PAGE 3',
+        'Column and placement: Question of the Week, col. 1 lower section (between Gene Shannon and Bob Garvey)',
+        'Subject listed: Geddie Herring, Sophomore',
+        'Reported opinion summary: Proposes Davidson play V.M.I. in Winston on neutral ground for a future Thanksgiving Day football game',
+        'Archival caveat: Reported campus-poll response with no byline or manuscript; keep preceding Winston-Salem answer (Gene Shannon) separate'
+      ].join('\n')
+    },
+    'rufus-geddie-herring-1941-quips-cranks-junior.jpg': {
+      sourceUrl: 'https://archive.org/download/quipscranks1941davi/quipscranks1941davi.pdf#page=41',
+      transcript: [
+        '### QUIPS AND CRANKS (DAVIDSON COLLEGE, NC) • 1941, JUNIORS, PAGE 37',
+        'Page and placement: Printed p. 37 (PDF p. 41), bottom portrait row third from left; last four-name caption block on right',
+        'Subject entry: RUFUS GEDDIE HERRING — Roseboro, N. C. — Pi Kappa Phi',
+        'Roster cross-reference: Printed junior roster (PDF p. 247, upper right after D. N. Henderson) lists Herring, R. G., Roseboro, N. C.',
+        'Archival caveat: Editorial yearbook caption and studio portrait (distinct from fraternity spread pp. 192–193); no student byline'
+      ].join('\n')
+    },
+    'rufus-geddie-herring-1941-davidsonian-president.jpg': {
+      sourceUrl: 'https://open.davidson.edu/app_data/slurm-output-files/1941/19410515/PDFs/19410515_001.pdf',
+      transcript: [
+        '### THE DAVIDSONIAN (DAVIDSON COLLEGE, NC) • VOL. XXVIII NO. 27, MAY 15, 1941, P. 1',
+        'Column and heading: Front page, col. 6 mid-column — "Frats Choose Officers From Rising Seniors"',
+        'Election summary: Pi Kappa Phi elected Geddy Herring of Roseboro, N.C., as president (succeeding Paul Bumbarger and Louis Hite)',
+        'Follow-up confirmation: May 14, 1942 p. 1 reports Jack Wayman succeeding outgoing Pi Kappa Phi president Geddie Herring (page reads Pi Kappa Phi despite OCR "Phi Delta Theta")',
+        'Archival caveat: Next sentence names John Crichton (Minden, La., Sigma Alpha Epsilon) as Davidsonian business manager — do not transfer that office to Herring'
       ].join('\n')
     }
   };
