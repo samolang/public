@@ -693,14 +693,18 @@
         }
       ],
       chartNotes:
-        'Compare the 1895 Bode, IA baptism ("pigen Kari Svensen," uægte — strong lead for Carrie pending Humboldt Co. birth register corroboration; supplies no father for Vernon or Clara) with Cook County marriage/divorce records (checking the 1910–11 "Mrs. Chas. Swenson" 411 S. Campbell lead). Setesdal remains a DNA-guided search area only.',
+        'Compare the 1895 Bode, IA baptism ("pigen Kari Svensen," uægte — strong lead for Carrie pending Humboldt Co. birth register corroboration; supplies no father for Vernon or Clara) with Cook County marriage/divorce records (checking the 1910–11 "Mrs. Chas. Swenson" 411 S. Campbell lead). 1900 Ann Street direction note (indirect leads): 1900 Lakeside Directory p. 890 ("Hoffman, Nellie wid Frank h 56 S Ann," matching 6A line 20 at Carrie’s house number; no kinship established), the 1900 Street Guide p. 56 (North Ann runs Randolph→Kinzie; South Ann runs Randolph→Madison crossing Washington at 31 and reaching Madison at 65), and ED 571 adjacent sheets (6B/7A/7B, Ward 18, T623-268 — Carrie appears on 6A only — switching from "North Ann" to "South Ann" at struck-through 46 before turning onto Washington Blvd.) strongly indicate the enumerator’s "North Ann" margin label for 56 (repeated by Soundex) was a direction error for 56 S. Ann St. Per the 1909 Chicago house renumbering table (p. 6), old 56 S. Ann became 11 N. Ann, while old 18 S is omitted between 20 S and 14 S (do not apply the separate unsuffixed 18→166 entry to the 1902 "rear 18 S Ann" Mrs. Carrie Swenson listing, whose occupant identity remains open). Setesdal remains a DNA-guided search area only.',
       nextLookups: [
         'Check Humboldt County, Iowa birth registers (1895) and St. Olaf Bode sponsors (Amund Pedersen, Berthe L. Kinseth, Lauritz Larsen) to verify Kari Svensen as Carrie.',
-        'Locate Carrie’s Chicago death record and Cook County marriage/divorce dockets (testing the 1910–11 "Mrs. Chas. Swenson" lead at 411 S. Campbell Ave.) before searching Norwegian parish registers.'
+        'Inspect 1898–1903 Chicago Sanborn/building maps for 56 S. Ann St. (post-1909: 11 N. Ann) and rear 18 S. Ann (testing the 1902 Mrs. Carrie Swenson directory lead), alongside Chicago death records and Cook County marriage/divorce dockets (testing the 1910–11 "Mrs. Chas. Swenson" lead at 411 S. Campbell Ave.) before searching Norwegian parish registers.'
       ],
       sources: [
         { label: 'St. Olaf Lutheran Church (Bode, IA) — 1895 Baptism #10 ("pigen Kari Svensen", strong lead, Ancestry 60722/2337199)', url: 'https://www.ancestry.com/imageviewer/collections/60722/images/41742_314813-00684' },
-        { label: '1900 & 1910 U.S. Federal Censuses & 1900 Illinois Soundex (56 N. Ann & 411 S. Campbell, Chicago)', url: 'https://www.ancestry.com/' },
+        { label: '1900 & 1910 U.S. Federal Censuses & 1900 Illinois Soundex (56 [S.] Ann & 411 S. Campbell, Chicago)', url: 'https://www.ancestry.com/' },
+        { label: '1900 U.S. Census, Chicago Ward 18, ED 571 — Adjacent Sheets 6B/7A/7B (Ann St. direction switch at Washington Blvd., Archive.org)', url: 'https://archive.org/download/12thcensusofpopu268unit/page/n311/scale/2.jpg' },
+        { label: 'Lakeside Chicago Directory (1900, p. 890 — Nellie Hoffman at 56 S. Ann, Newberry)', url: 'https://collections.newberry.org/asset-management/2KXJ8Z8MIXLJQ' },
+        { label: 'Lakeside Chicago Street & Avenue Guide (1900, p. 56 — North vs. South Ann St. sequences, Newberry)', url: 'https://collections.newberry.org/asset-management/2KXJ8Z8MI4SV8' },
+        { label: 'Chicago Street Renumbering (1909, p. 6 — 56 S. Ann → 11 N. Ann; 18 S omitted, Northwestern)', url: 'https://homicide.northwestern.edu/docs_hc/renumbering/Chicago-Street-Renumbering-1909-Citywide-House-Numbers.pdf#page=10' },
         { label: 'Lakeside Chicago Directories (1910 p. 1294 & 1911 p. 1339 — "Mrs. Chas. Swenson" 411 S. Campbell lead)', url: 'https://archive.org/' },
         { label: 'Setesdalswiki (Amerikafeber i Setesdal & Bygland/Valle Emigration)', url: 'https://setesdalswiki.no/' },
         { label: 'Digitalarkivet & Historisk befolkningsregister (Histreg.no)', url: 'https://histreg.no/' }

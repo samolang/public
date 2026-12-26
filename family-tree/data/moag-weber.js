@@ -2329,6 +2329,61 @@
         'June 24, 1896 Return (p. 238): Row 24a · St Francis, Smith’s Falls · W. Master Wm. Hyndman · Secretary Stewart Moag',
         'Handwriting Caveat: J. A. Houston assisted in 1894 and served as assistant Secretary in 1896; distinguish Moag’s hand from Houston’s on any surviving 1894–96 lodge minutes.'
       ].join('\n')
+    },
+    josephMoagRipon1978: {
+      file: 'sources/prof-joseph-stewart-moag-1978-oshkosh-ripon.jpg',
+      thumb: 'sources/thumbs/prof-joseph-stewart-moag-1978-oshkosh-ripon.jpg',
+      title: 'Ripon College "Education for Moral Leadership" Keynote Notice — Oshkosh Northwestern (Mar. 17, 1978, p. 10)',
+      year: 1978,
+      type: 'newspaper',
+      citation: 'The Oshkosh Northwestern (Oshkosh, Wis.), March 17, 1978, p. 10 ("Ripon calls leadership sessions," Newspapers.com).',
+      sourceUrl: 'https://www.newspapers.com/image/248041601/',
+      notes: 'Advance conference notice identifying Northwestern University Graduate School of Management professor of organizational behavior Joseph Moag as keynote speaker for Ripon College’s March 30–31, 1978 "Education for Moral Leadership" conference (unrelated neighboring articles cropped out). Because it is an advance notice, it cannot confirm delivery or preserve the spoken text.',
+      transcript: [
+        '### THE OSHKOSH NORTHWESTERN (MARCH 17, 1978, PAGE 10 — STRUCTURED EXTRACT)',
+        'Headline: Ripon calls leadership sessions',
+        'Sponsors: United Church of Christ & Ripon Project on Leadership, Organizations, and Values',
+        'Conference: "Education for Moral Leadership," March 30–31, 1978, Ripon College campus',
+        'Speaker & Title: Joseph Moag, professor of organizational behavior, Northwestern University Graduate School of Management',
+        'Announced Keynote: "In What Ways Does American Society Lack Leadership?"',
+        'Schedule & Venue: 8 p.m. Thursday, March 30, 1978, Great Hall, Harwood Memorial Union (free, open to the public)',
+        'Follow-up Panel: 9 a.m. Friday, March 31, moderated by Ripon College President Bernard S. Adams',
+        'Scope Caveat: Advance conference announcement only; cannot confirm delivery or exact wording of the address.'
+      ].join('\n')
+    },
+    josephWeberPlumbers1912: {
+      file: 'sources/joseph-weber-1912-plumbers-journal-wisconsin.jpg',
+      thumb: 'sources/thumbs/joseph-weber-1912-plumbers-journal-wisconsin.jpg',
+      title: 'Jos. B. Weber (4753 Evanston Ave.) Northern Wisconsin Trip — Plumbers’ Trade Journal (Oct. 15, 1912, p. 589)',
+      year: 1912,
+      type: 'newspaper',
+      citation: 'The Plumbers’ Trade Journal, Steam and Hot Water Fitters’ Review, Oct. 15, 1912, p. 589, col. 2 ("Chicago as Seen by the Plumber," Archive.org).',
+      sourceUrl: 'https://archive.org/download/plumberstradejou5219unse/page/n618.jpg',
+      notes: 'Pre-1928 trade-press personal note tying Jos. B. Weber to his verified 4753 Evanston Ave. Chicago shop/address after a Northern Wisconsin hunting and fishing trip. The portrait directly beneath this paragraph depicts salesman H. Vollum (Clifford Peterson) — NOT Joseph B. Weber — and the game-warden and beard remarks should be read as trade-press humor.',
+      transcript: [
+        '### THE PLUMBERS’ TRADE JOURNAL (OCTOBER 15, 1912, PAGE 589, COL. 2)',
+        'Column: CHICAGO AS SEEN BY THE PLUMBER',
+        'Subject & Address: Jos. B. Weber, 4753 Evanston avenue, Chicago, Ill.',
+        'Verbatim Extract: "Jos. B. Weber, 4753 Evanston avenue, Chicago, Ill., has just gotten back from a hunting and fishing trip in Northern Wisconsin, bringing back with him forty ducks and one \'musky,\' the latter weighing ten pounds more or less. We understand he had quite a time dodging the game warden. Besides shooting and other things, Joe managed to raise a fine crop of alfalfa on his face, there being no barbers in that particular neck of the woods."',
+        'Portrait Caveat: The photograph directly below this paragraph depicts H. Vollum, Salesman for Clifford Peterson — NOT Joseph B. Weber; treat the game-warden and beard lines as humor.'
+      ].join('\n')
+    },
+    josephWeberPlumbers1915: {
+      file: 'sources/joseph-weber-1915-plumbers-journal-pennington.jpg',
+      thumb: 'sources/thumbs/joseph-weber-1915-plumbers-journal-pennington.jpg',
+      title: 'Jos. B. Weber (4834 Broadway) $2,500 Pennington, Wis. Contract — Plumbers’ Trade Journal (Feb. 1, 1915, p. 163)',
+      year: 1915,
+      type: 'newspaper',
+      citation: 'The Plumbers’ Trade Journal, Steam and Hot Water Fitters’ Review, Feb. 1, 1915, p. 163, col. 1 ("Trade Notes from Chicago and Other Cities in Illinois," Archive.org).',
+      sourceUrl: 'https://archive.org/download/plumberstradejou5719unse/page/n188.jpg',
+      notes: 'Pre-1928 trade-press report linking Jos. B. Weber at 4834 Broadway (matching his July 1914 classified shop address) to a $2,500 residential plumbing contract near Pennington, Wisconsin (~300 miles from Chicago). No client is named, and the neighboring Jan. 9 Chicago Master Plumbers’ Association banquet group photograph and officer portraits (Pres. Chas. F. Taffe, Sec’y F. W. Page) do not establish Joseph’s attendance.',
+      transcript: [
+        '### THE PLUMBERS’ TRADE JOURNAL (FEBRUARY 1, 1915, PAGE 163, COL. 1)',
+        'Column: Trade Notes from Chicago AND OTHER CITIES IN ILLINOIS',
+        'Subject & Address: Jos. B. Weber, 4834 Broadway, Chicago, Ill.',
+        'Verbatim Extract: "Jos. B. Weber, 4834 Broadway, Chicago, Ill., has lately returned from a several days\' trip to northern Wisconsin, about 300 miles from Chicago, where he has the contract for a $2,500 plumbing job in a residence being built by a Chicago man, in the woods near Pennington, Wis."',
+        'Illustration Caveat: No client is named; the adjacent Jan. 9 Chicago Master Plumbers’ Association banquet group photo and officer portraits (Pres. Chas. F. Taffe, Sec’y F. W. Page) do not establish Joseph B. Weber’s attendance.'
+      ].join('\n')
     }
   };
 
@@ -2766,15 +2821,22 @@
           confidence: 'verified'
         },
         {
+          title: '1966–67 Sole-Authored JBC Articles & 1978 Ripon Leadership Keynote',
+          text: 'Two sole-authored Journal of Business Communication papers from his early Northwestern years document his communication-theory research: "Field Logic and Communication" (Vol. 3, No. 2, July 1966, pp. 11–13; bibliographic deposit only, citing Toulmin, no abstract or full text retrieved) and "Computers, Artificial Languages, and Linguistic Behavior" (Vol. 4, No. 2, Nov. 1967, pp. 47–52; publisher-deposited abstract examines how computer block diagrams, flowcharts, and artificial languages such as COBOL sharpen human communication, while Note 2 explicitly narrows his scope to cognitive rather than emotional obstacles; full text not yet retrieved). On March 17, 1978, The Oshkosh Northwestern (p. 10) announced Northwestern organizational behavior professor Joseph Moag to open Ripon College’s two-day "Education for Moral Leadership" conference on March 30 with a free public keynote titled "In What Ways Does American Society Lack Leadership?" in Great Hall of Harwood Memorial Union (advance notice only; delivery and spoken text unconfirmed).',
+          confidence: 'verified'
+        },
+        {
           title: 'A Double-Grandfather Name Bridging Both Maternal Lines',
           text: 'His full name — Joseph Stewart Moag — directly combines maternal grandfather Joseph Baptist Weber with paternal grandfather Stewart Moag! He and wife Helen (née Thorn) raised four children in Evanston: Alicia (Scott) Stahlberg, Peter, Joseph, and late David Moag.',
           confidence: 'verified'
         }
       ],
       chartNotes:
-        'Unassigned namesake lead: a 1992 Chicago Urban League report ("Maintaining Set-Aside Programs Under School Decentralization," ERIC ED404411, with Nikolas C. Theodore) names "Joseph S. Moag" without "Jr.", degree, or Kellogg affiliation — because son Joseph S. Moag Jr. shared the exact same name in Chicago, leave authorship unassigned unless a League staff list disambiguates father vs. son.',
+        'Caveated leads awaiting primary corroboration: (1) Probable Naval Reserve lead — The Daily Calumet (Chicago, Apr. 15, 1954, p. 4) places Navy Ensign Joseph S. Moag of 7922 Ingleside (cf. 1950 census 7926 Ingleside) in Operation Flag Hoist training on Iwo Jima (a training exercise distinct from the 1945 battle; absent from 1954–55 regular Navy Registers, pending Naval Reserve / muster-roll check). (2) Unresolved Chicago namesake — Effingham Daily News (July 8, 1949, p. 3) names a Chicago Joseph Moag receiving the First Order Franciscan habit at Teutopolis as "Frater Malcolm" (no middle name or family named; receiving the habit does not prove vows or ordination; check Sacred Heart Province records before attributing). (3) Unassigned 1992–93 Chicago Urban League leads — alongside 1992 ERIC ED404411 ("Joseph S. Moag"), two further League reports thank "Joe Moag" without generational suffix: The Job Seekers (Feb. 1992, ED403343, p. 3, research specialist thanked for advice/commentary) and Dispelling Myths (May 1993, ED404413, p. 5, draft reader); because son Joseph S. Moag Jr. shared the same name and Kellogg affiliation (1993 MBA), leave all three League citations unassigned unless a staff list disambiguates father vs. son.',
       nextLookups: [
-        'Check Chicago Urban League 1992–94 staff rosters to determine whether coauthor Joseph S. Moag (ERIC ED404411) was Prof. Joseph S. Moag or his son Joseph S. Moag Jr.'
+        'Check Chicago Urban League 1992–94 staff rosters to disambiguate Prof. Joseph S. Moag vs. son Joseph S. Moag Jr. across ERIC ED404411, ED403343, and ED404413.',
+        'Query Ripon College Archives (3:2/4 folder 1 Guest Speakers, 3:2/3 folder 6 Guest Professors 1977–78, College Days 1977–78 bound volume on shelf 9, and Leadership Studies folders; collection guide does not name Moag) for confirmation or coverage of the March 30, 1978 keynote.',
+        'Check U.S. Naval Reserve / NARA muster rolls and 1950–54 Chicago directories to test 7922 vs. 7926 Ingleside for Ensign Joseph S. Moag (Apr. 15, 1954), and Sacred Heart Province Franciscan entrance records to verify or rule out the July 1949 Teutopolis namesake (Frater Malcolm).'
       ],
       documents: [
         doc('johnMoagCensus1930'),
@@ -2784,17 +2846,24 @@
         doc('josephMoagCornish1971'),
         doc('josephMoagSherbrooke1974'),
         doc('josephMoagSherbrooke1977'),
+        doc('josephMoagRipon1978'),
         doc('josephMoagObit2010')
       ],
       sources: [
         { label: '1930 & 1950 U.S. Federal Censuses (Detroit, MI & Chicago, IL)', url: 'https://www.ancestry.com/' },
+        { label: 'Effingham Daily News — Chicago Namesake Joseph Moag ("Frater Malcolm," July 8, 1949, p. 3, Unresolved Lead)', url: 'https://www.newspapers.com/image/898304708/' },
+        { label: 'The Daily Calumet — Ensign Joseph S. Moag at 7922 Ingleside, Operation Flag Hoist (Apr. 15, 1954, p. 4, Probable Lead)', url: 'https://www.newspapers.com/image/755833074/' },
         { label: 'Chicago Tribune — Northwestern Business Faculty Appointment (Sept. 25, 1960, p. 23)', url: 'https://www.newspapers.com/image/374686992/' },
         { label: 'Alton Evening Telegraph — Dr. Joseph Moag Workshop (May 21, 1966, p. A-5)', url: 'https://www.newspapers.com/image/14793083/' },
+        { label: 'Journal of Business Communication 3(2) (July 1966, pp. 11–13) — Joseph S. Moag, "Field Logic and Communication" (DOI)', url: 'https://doi.org/10.1177/002194366600300202' },
+        { label: 'Journal of Business Communication 4(2) (Nov. 1967, pp. 47–52) — Joseph S. Moag, "Computers, Artificial Languages, and Linguistic Behavior" (SAGE)', url: 'https://journals.sagepub.com/doi/10.1177/002194366700400206' },
         { label: 'The Journal of Finance 22 (1967, p. 543) — Moag, Carleton & Lerner (DOI)', url: 'https://doi.org/10.1111/j.1540-6261.1967.tb00291.x' },
         { label: 'The Journal of Finance 24 (1969, p. 613) — Moag & Lerner (DOI)', url: 'https://doi.org/10.1111/j.1540-6261.1969.tb00386.x' },
         { label: 'Northwestern University Arch — Alan F. Cornish Vita Listing Prof. J. S. Moag (Aug. 1971, p. ii)', url: 'https://arch.library.northwestern.edu/downloads/9s161651q?locale=en#page=4' },
         { label: 'Université de Sherbrooke — Faculté d’administration 1974–75 Calendar (Visiting Prof. Joe Moag, p. 21)', url: 'https://www.usherbrooke.ca/registraire/fileadmin/sites/registraire/Annuaires_en_PDF/1970-1980/1974-1975_administration.PDF#page=21' },
         { label: 'Université de Sherbrooke — Faculté d’administration 1977–78 Calendar (MBA & M.Sc. Rosters, pp. 26 & 35)', url: 'https://www.usherbrooke.ca/registraire/fileadmin/sites/registraire/Annuaires_en_PDF/1970-1980/1977-1978_administration.PDF#page=23' },
+        { label: 'The Oshkosh Northwestern — Ripon "Education for Moral Leadership" Keynote Notice (Mar. 17, 1978, p. 10)', url: 'https://www.newspapers.com/image/248041601/' },
+        { label: 'Ripon College Archives Collection Guide (pp. 36, 58–59, 129 — Guest Speakers & College Days 1977–78 Locator)', url: 'https://ripon.edu/wp-content/uploads/2024/10/Ripon-College-Archives-Collection-Guide-1.pdf#page=36' },
         { label: 'Robert J. Bies — "Interactional (In)Justice" Retrospective on Bies & Moag (1986) (MIT PDF)', url: 'https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Justice/Interactional%28In%29JusticeTheSacredAndTheProfane_Bies.pdf#page=2' },
         { label: 'Valley, Moag & Bazerman (1998) — "A matter of trust," JEBO 34(2), pp. 211–238 (DOI)', url: 'https://doi.org/10.1016/S0167-2681(97)00054-1' },
         { label: 'Kathleen L. McGinn (HBS CV, 2024, p. 5) — Valley, Moag & Bazerman (1998) Listing', url: 'https://www.hbs.edu/ris/Profile%20Files/AcademicVita_McGinn_202501_91f5aec9-c144-445c-9c17-05a5bcd13c88.pdf#page=5' },
@@ -2802,7 +2871,9 @@
         { label: 'EuropePMC / MEDLINE 10579965 — The Negotiation Matching Process (1999 Abstract)', url: 'https://europepmc.org/article/MED/10579965' },
         { label: 'Chicago Tribune — Prof. Joseph S. Moag Obituary (Oct. 31, 2010, Sec. 1, p. 32)', url: 'https://www.newspapers.com/image/233325682/' },
         { label: 'Chicago Tribune (Legacy.com) — Nov. 2010 Kellogg Colleagues’ Tributes (MORS Chair & Bangkok)', url: 'https://www.legacy.com/us/obituaries/chicagotribune/name/joseph-moag-obituary?id=2797312' },
+        { label: 'ERIC ED403343 — Chicago Urban League "The Job Seekers" (Feb. 1992, p. 3, Joe Moag Unassigned Lead)', url: 'https://files.eric.ed.gov/fulltext/ED403343.pdf#page=3' },
         { label: 'ERIC ED404411 — 1992 Chicago Urban League Report (Joseph S. Moag, Father vs. Son Unassigned Lead)', url: 'https://files.eric.ed.gov/fulltext/ED404411.pdf#page=3' },
+        { label: 'ERIC ED404413 — Chicago Urban League "Dispelling Myths" (May 1993, p. 5, Joe Moag Unassigned Lead)', url: 'https://files.eric.ed.gov/fulltext/ED404413.pdf#page=5' },
         { label: 'Haben Funeral Home — Joseph S. "Joe" Moag Jr. Obituary (Dec. 2023)', url: 'https://www.habenfuneral.com/' }
       ]
     },
@@ -3147,9 +3218,11 @@
       ],
       dnaLinks: ['dna-ulster', 'dna-scotland', 'dna-wales'],
       chartNotes:
-        '1900–1920 censuses, 1906 birth/death certificates for Dorothy Marie and Edwin, and the 1926 death certificate document his family and career. His own birthplace is reported as Hamilton, Ontario (1906/1926) and Smiths Falls, Canada (Jan. 1906). U.S. Official Register rosters confirm his Detroit postal carrier service in 1909 and 1911 (he is absent from the 1907 Detroit list, and 1911 was the last Postal Service volume); check DPL BHC 1286 Reel 78 (St. Vincent marriage index) for July 12, 1899 and Detroit naturalization holdings (Wayne Co. RG 85-36, BHC 1257, NARA Chicago RG 21) for his pre-1900 naturalization.',
+        '1900–1920 censuses, 1906 birth/death certificates for Dorothy Marie and Edwin, and the 1926 death certificate document his family and career. His own birthplace is reported as Hamilton, Ontario (1906/1926) and Smiths Falls, Canada (Jan. 1906). U.S. Official Register rosters confirm his Detroit postal carrier service in 1909 and 1911 (he is absent from the 1907 Detroit list, and 1911 was the last Postal Service volume); NARA St. Louis civilian personnel holdings cover Post Office Department OPFs (1919–1951) and Civil Service Commission files (1883–1950, incomplete coverage; no individual file located yet). The 1920 Census Instructions to Enumerators (p. 29, ¶¶129 & 132) clarify Stewart’s col. 14–15 entry ("Na" / "fathers Papers" on Detroit ED 110 sh. 3A line 21) as derivative citizenship through a parent naturalized before age 21 — directing naturalization searches toward father Andrew Moag (~1885–92) in DPL Burton BHC 1257 (Detroit Recorder’s Court naturalizations 1854–1906 & MS/Detroit Recorders Court declarations 1860–1906), Wayne Co. RG 85-36, and NARA Chicago RG 21. Detroit’s Jan. 1, 1921 street renumbering concordance (DetroitManson.pdf, pp. 27, 98, 101) maps 259 Chandler Ave. -> 669, 101 Leicester Ct. -> 223, and 148 Linden St. -> 2226 (1900 street/last-digit caution; address concordance only, no occupancy or ownership proved); Burton BHC 1593 covers Mt. Elliott interments (~1865–1997, for Dorothy Marie’s Feb. 1906 burial; BHC 1571 estate index ends in 1901).',
       nextLookups: [
-        'Check Detroit Public Library BHC 1286 Reel 78 (St. Vincent marriage index, 1867–1930) for the July 12, 1899 Stewart Moag & Mary Clancy marriage and Wayne Co. / NARA RG 21 naturalization petitions through June 1900.'
+        'Check Detroit Public Library BHC 1286 Reel 78 (St. Vincent marriage index, 1867–1930) for the July 12, 1899 Stewart Moag & Mary Clancy marriage.',
+        'Search father Andrew Moag’s naturalization (~1885–92) in DPL Burton BHC 1257 (Recorder’s Court 1854–1906) / MS/Detroit Recorders Court (declarations 1860–1906), Wayne Co. RG 85-36, and NARA Chicago RG 21 to verify the 1920 "fathers Papers" entry.',
+        'Query NARA St. Louis (Post Office Department OPFs 1919–1951 / CSC 1883–1950) for a possible postal personnel file or appointment affidavit, and inspect DPL Burton BHC 1593 (Mt. Elliott interments) for Dorothy Marie’s Feb. 20, 1906 burial.'
       ],
       documents: [
         doc('andrewMoagOwenSound1881'),
@@ -3177,6 +3250,10 @@
         { label: 'Michigan Certificate of Birth #7355 — Edwin Stewart Moag (Dec. 2, 1906, Detroit)', url: 'https://www.ancestry.com/imageviewer/collections/62374/images/62374_da9e8f97_0167-00125' },
         { label: '1910 U.S. Federal Census — Stewart & Mary Moag (Detroit, MI)', url: 'https://www.ancestry.com/' },
         { label: '1920 U.S. Federal Census — Stewart & Mary Moag, Jack, Edwin & Anna Clancy (Archive.org)', url: 'https://archive.org/download/14thcensusofpopu805unit/page/n69.jpg' },
+        { label: '1920 U.S. Census Instructions to Enumerators (p. 29, ¶¶129 & 132 — Derivative "fathers Papers" Rule, Census.gov)', url: 'https://www.census.gov/content/dam/Census/programs-surveys/decennial/technical-documentation/questionnaires/1920instructions.pdf#page=15' },
+        { label: 'City of Detroit — Old and New House Numbers (Jan. 1, 1921, pp. 27, 98, 101 — Chandler, Leicester Ct. & Linden)', url: 'https://dpwmaps.detroitmi.gov/dpw_maps/Maps%20and%20Records%20Bureau/Website%20%26%20OpenGov%20Links/DetroitManson.pdf#page=111' },
+        { label: 'NARA St. Louis — Civilian Personnel Holdings Table (Post Office Dept. OPFs 1919–1951 & CSC 1883–1950)', url: 'https://www.archives.gov/st-louis/civilian-personnel/holdings-table' },
+        { label: 'Detroit Public Library Burton Historical Collection — BHC 1257 (Naturalizations), BHC 1571 & BHC 1593 (Mt. Elliott) Guide', url: 'https://www.detroitpubliclibrary.org/research/burton-historical-collection/michigan-and-detroit-selected-genealogical-resources' },
         { label: 'Michigan Marriage Return #251023 — Son Jack A. Moog [Moag] & Beatrice Flemming (July 10, 1923)', url: 'https://www.ancestry.com/imageviewer/collections/9093/images/41326_342238-00201' },
         { label: 'Michigan Certificate of Death — Stewart Moag (Sept. 11, 1926, Grace Hospital, Detroit)', url: 'https://www.ancestry.com/' },
         { label: 'Detroit Free Press — Stewart Moag Death Notice (Sept. 13, 1926, p. 20)', url: 'https://www.newspapers.com/image/97459759/?article=92964648-280d-4e33-96bd-27e95f512d3e' },
@@ -3218,9 +3295,10 @@
       ],
       dnaLinks: ['journey-munster', 'dna-munster'],
       chartNotes:
-        'Wayne Co. Birth Return #1649 (Mar. 10, 1872, Ward 9, father John Clancy wood dealer) is stronger primary evidence than the later-reported Mar. 12, 1874 date, but lacks Ann’s maiden name and conflicts on Ann’s birthplace. Next parish target (guided by mother Ann’s 1894 funeral at St. Vincent’s): Detroit Public Library BHC 1286 Reel 20 (starts with St. Vincent baptisms 1866–77 under St. Boniface) for Mary’s 1872–74 baptism and Reel 78 marriage index for July 12, 1899.',
+        'Wayne Co. Birth Return #1649 (Mar. 10, 1872, Ward 9, father John Clancy wood dealer) is stronger primary evidence than the later-reported Mar. 12, 1874 date, but lacks Ann’s maiden name and conflicts on Ann’s birthplace. Next parish target (guided by mother Ann’s 1894 funeral at St. Vincent’s): Detroit Public Library BHC 1286 Reel 20 (starts with St. Vincent baptisms 1866–77 under St. Boniface) for Mary’s 1872–74 baptism and Reel 78 marriage index for July 12, 1899. Detroit’s Jan. 1, 1921 street renumbering concordance (DetroitManson.pdf, pp. 27, 98, 101) converts the family’s earlier addresses to 669 Chandler Ave. (from 259), 223 Leicester Ct. (from 101), and 2226 Linden St. (from 148; 1900 street/last-digit caution; address concordance only, no occupancy proved); DPL Burton BHC 1593 covers Mt. Elliott interments (~1865–1997, for infant Dorothy Marie’s Feb. 1906 burial) and BHC 1571 (Wayne Co. estate packet index, 1797–1901) may list a Jan. 1894 probate for mother Ann Clancy.',
       nextLookups: [
-        'Inspect Detroit Public Library BHC 1286 Reel 20 (St. Vincent baptisms 1866–77, filed at start of St. Boniface reel) for Mary Ann Clancy (1872–74) and Reel 78 marriage index for July 12, 1899.'
+        'Inspect Detroit Public Library BHC 1286 Reel 20 (St. Vincent baptisms 1866–77, filed at start of St. Boniface reel) for Mary Ann Clancy (1872–74) and Reel 78 marriage index for July 12, 1899.',
+        'Check DPL Burton BHC 1593 (Mt. Elliott interments) for Dorothy Marie (Feb. 20, 1906), BHC 1571 (Wayne Co. estate index, 1797–1901) for any Jan. 1894 estate of mother Ann Clancy naming daughter Mary, and post-1921 directories/deeds under 669 Chandler, 223 Leicester Ct., and 2226 Linden.'
       ],
       documents: [
         doc('maryClancyBirth1872'),
@@ -3250,6 +3328,8 @@
         { label: 'Michigan Certificate of Death #742 — Dorothy Marie Moag (Feb. 18, 1906, Detroit)', url: 'https://www.ancestry.com/imageviewer/collections/60872/images/44471_354668-00446' },
         { label: 'Michigan Certificate of Birth #7355 — Edwin Stewart Moag (Dec. 2, 1906, Detroit)', url: 'https://www.ancestry.com/imageviewer/collections/62374/images/62374_da9e8f97_0167-00125' },
         { label: '1920 U.S. Federal Census — Stewart & Mary Moag with Anna Clancy (Archive.org)', url: 'https://archive.org/download/14thcensusofpopu805unit/page/n69.jpg' },
+        { label: 'City of Detroit — Old and New House Numbers (Jan. 1, 1921, pp. 27, 98, 101 — Chandler, Leicester Ct. & Linden)', url: 'https://dpwmaps.detroitmi.gov/dpw_maps/Maps%20and%20Records%20Bureau/Website%20%26%20OpenGov%20Links/DetroitManson.pdf#page=111' },
+        { label: 'Detroit Public Library Burton Historical Collection — BHC 1571 (Estates 1797–1901) & BHC 1593 (Mt. Elliott) Guide', url: 'https://www.detroitpubliclibrary.org/research/burton-historical-collection/michigan-and-detroit-selected-genealogical-resources' },
         { label: 'Michigan Marriage Return #251023 — Son Jack A. Moog [Moag] & Beatrice Flemming (July 10, 1923)', url: 'https://www.ancestry.com/imageviewer/collections/9093/images/41326_342238-00201' },
         { label: 'Detroit Free Press — Husband Stewart Moag Death Notice (Sept. 13, 1926, p. 20)', url: 'https://www.newspapers.com/image/97459759/?article=92964648-280d-4e33-96bd-27e95f512d3e' },
         { label: 'Michigan Marriage Certificate #455826 — Son Edwin S. Moag & Catherine Walsh (May 9, 1935)', url: 'https://www.ancestry.com/imageviewer/collections/9093/images/41326_341707-02380' },
@@ -3278,6 +3358,11 @@
           confidence: 'verified'
         },
         {
+          title: '1906 Weber-Hofmann Co. Presidency & 1912–15 Plumbers’ Trade Journal Reports',
+          text: 'The 1906 Lakeside Directory (pp. 2405–2406) identifies Joseph B. Weber (residing at 849 Burling, matching 1902) as president of Weber-Hofmann Co., plumbers at 1410 N. Clark with secretary Fred F. Hofmann (renumbered 2841 N. Clark in 1909; by 1911 Henry H. Diedesch and Wm. Blome ran Weber-Hofmann while Joseph operated separately at 4753 Evanston Ave.; keep Jacob G. Weber Co. distinct). Two address-verified Plumbers’ Trade Journal items capture his personality and regional contracting: on Oct. 15, 1912 (p. 589), the journal teased that "Jos. B. Weber, 4753 Evanston avenue" returned from a Northern Wisconsin hunting and fishing trip with forty ducks, a ten-pound "musky," a "crop of alfalfa" on his face, and tall tales of dodging the game warden (trade-press banter; the portrait printed beneath the item depicts salesman H. Vollum, NOT Weber); on Feb. 1, 1915 (p. 163), it reported "Jos. B. Weber, 4834 Broadway" returning from northern Wisconsin (~300 miles from Chicago) with a $2,500 plumbing contract on a Chicago client’s residence near Pennington, Wis. (no client named; the neighboring Jan. 9 Chicago Master Plumbers’ Association banquet photo does not establish his attendance).',
+          confidence: 'verified'
+        },
+        {
           title: 'Evidence for the earlier Weber generation',
           text: 'The 1870 census places Joseph with Mathias and Ann Webber. On the 1930 census (2916 Burling St., ED 16-1611, Sheet 18A), Joseph reported his mother’s birthplace as France (vs. Germany in 1880, 1910, and 1920) — a Saarland/border-region variance worth noting while seeking Mathias and Anna Maria’s marriage record.',
           confidence: 'verified'
@@ -3295,12 +3380,19 @@
       ],
       dnaLinks: ['journey-saarland', 'dna-nw-germany', 'dna-belgium'],
       chartNotes:
-        'The 1870 and 1880 schedules differ about the children’s birthplaces, and the 1930 Chicago census (2916 Burling St.) gives France for Joseph’s mother (vs. Germany elsewhere). Joseph is continuously documented 1870–1942 (with an earlier Dec. 8, 1942 Chicago Daily Tribune p. 22 insertion of his death notice preceding the Dec. 9 p. 26 notice & obituary — count Dec. 8 & 9 as one death — plus a posthumous June 1943 White Pages subscriber listing at 2911 N. Halsted / 2916 N. Burling; the separate W. Addison "Ida Weber" and N. Mozart / N. Linder "Jos B Weber" directory listings are unrelated).',
+        'The 1870 and 1880 schedules differ about the children’s birthplaces, and the 1930 Chicago census (2916 Burling St.) gives France for Joseph’s mother (vs. Germany elsewhere). Joseph is continuously documented 1870–1942 (with an earlier Dec. 8, 1942 Chicago Daily Tribune p. 22 insertion of his death notice preceding the Dec. 9 p. 26 notice & obituary — count Dec. 8 & 9 as one death — plus a posthumous June 1943 White Pages subscriber listing at 2911 N. Halsted / 2916 N. Burling; the separate W. Addison "Ida Weber" and N. Mozart / N. Linder "Jos B Weber" directory listings are unrelated). Unconfirmed 1913 trade-press lead: The Plumbers’ Trade Journal (Aug. 15, 1913, p. 273) ran a report and unkeyed four-person photograph of "Jos. B. Weber" (caption "J. B. Weber") of Chicago sliding a Buick roadster into a ditch at printed "Knightstown, Ohio" (verify state — likely Indiana) during a 950-mile trip to Cincinnati; no Chicago street address is given, so keep unconfirmed pending ownership or address corroboration.',
+      nextLookups: [
+        'Inspect Illinois Secretary of State corporation filings (c. 1903–1906) for Weber-Hofmann Co. (1410 N. Clark) to document Joseph B. Weber’s departure by 1911.',
+        'Test whether the Aug. 15, 1913 Plumbers’ Trade Journal Buick roadster item (p. 273, "Jos. B. Weber, Chicago," printed "Knightstown, Ohio") belongs to Joseph B. Weber via Chicago auto registrations or trade notes.',
+        'Check German St. Boniface Catholic parish microfilms (FHL 1710640 items 6–7 for Ida’s Dec. 1870 baptism; FHL 1710641 items 1–9 for the Sept. 18, 1894 marriage; note cemetery burial does not prove parish of marriage).'
+      ],
       documents: [
         doc('matthewWeberCensus1870'),
         doc('matthewWeberCensus1880'),
         doc('weberBiesMarriage1894'),
         doc('josephWeberCensus1910'),
+        doc('josephWeberPlumbers1912'),
+        doc('josephWeberPlumbers1915'),
         doc('josephWeberCensus1920'),
         doc('josephWeberCensus1940'),
         doc('josephWeberPlumbers1942'),
@@ -3309,6 +3401,12 @@
         doc('josephWeberDirectory1943')
       ],
       sources: [
+        { label: 'Lakeside Annual Directory of Chicago (1906, p. 2405 — Weber-Hofmann Co., 1410 N. Clark, Google Books)', url: 'https://books.google.com/books?id=LvWS04kgczcC&pg=PA2405&vq=Hofmann+Co' },
+        { label: 'Lakeside Annual Directory of Chicago (1906, p. 2406 — Joseph B. Weber, pres., 849 Burling, Google Books)', url: 'https://books.google.com/books?id=LvWS04kgczcC&pg=PA2406&vq=Joseph+B+pres' },
+        { label: 'Chicago Street Renumbering Table (1909, p. 26 — 1410 to 2841 N. Clark, Northwestern Homicide Project)', url: 'https://homicide.northwestern.edu/docs_hc/renumbering/Chicago-Street-Renumbering-1909-Citywide-House-Numbers.pdf#page=30' },
+        { label: 'The Plumbers’ Trade Journal (Oct. 15, 1912, p. 589 — Jos. B. Weber, 4753 Evanston Ave., Wisconsin Trip, Archive.org)', url: 'https://archive.org/download/plumberstradejou5219unse/page/n618.jpg' },
+        { label: 'The Plumbers’ Trade Journal (Aug. 15, 1913, p. 273 — Jos. B. Weber Buick Roadster Trip, Unverified Address Lead, Archive.org)', url: 'https://archive.org/download/plumberstradejou5419unse/page/n312.jpg' },
+        { label: 'The Plumbers’ Trade Journal (Feb. 1, 1915, p. 163 — Jos. B. Weber, 4834 Broadway, $2,500 Pennington Job, Archive.org)', url: 'https://archive.org/download/plumberstradejou5719unse/page/n188.jpg' },
         { label: 'Chicago Classified Telephone Directory (Sept. 1942, p. 685 — Jos. B. Weber, Plumbers, LoC)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04798x:usteledirec04798x_0356/full/4200,/0/default.jpg' },
         { label: 'Chicago Alphabetical Telephone Directory (Sept. 1942, p. 1562 — 2911 N. Halsted & 2916 N. Burling, LoC)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04800x:usteledirec04800x_0371/full/4200,/0/default.jpg' },
         { label: 'Chicago Alphabetical Telephone Directory (June 1943, p. 1584 — Posthumous Shop & Residence Listing, LoC)', url: 'https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:usteledirec04807x:usteledirec04807x_0379/full/4200,/0/default.jpg' },
@@ -3395,9 +3493,10 @@
         }
       ],
       chartNotes:
-        'Unresolved 1904 lead: The Detroit News (Aug. 10, 1904, p. 8) printed an announcement by "Mr. and Mrs. Andrew Moag" of daughter Isabell P.’s July 21, 1904 marriage to Robert E. Edwards, but no Edwards surname appears among Isobelle’s seven children in her Aug. 27, 1930 Detroit Free Press and Detroit News notices; check the July 21, 1904 civil marriage return before assigning parentage or a later remarriage.',
+        'Unresolved 1904 lead: The Detroit News (Aug. 10, 1904, p. 8) printed an announcement by "Mr. and Mrs. Andrew Moag" of daughter Isabell P.’s July 21, 1904 marriage to Robert E. Edwards, but no Edwards surname appears among Isobelle’s seven children in her Aug. 27, 1930 Detroit Free Press and Detroit News notices; check the July 21, 1904 civil marriage return before assigning parentage or a later remarriage. Naturalization lead: the 1920 Census Instructions to Enumerators (p. 29, ¶¶129 & 132) explain son Stewart’s 1920 Detroit col. 14–15 notation ("Na" / "fathers Papers") as derivative citizenship through a parent naturalized before age 21 — making Andrew’s final papers (~1885–92) the primary search target across DPL Burton BHC 1257 (Detroit Recorder’s Court naturalizations 1854–1906 & MS/Detroit Recorders Court declarations 1860–1906), Wayne Co. RG 85-36, and NARA Chicago RG 21 (registers 71962661/18215980 & applications 71962684/1151178; neither the census line nor instructions names Andrew directly).',
       nextLookups: [
-        'Inspect the July 21, 1904 civil marriage return for Isabell P. Moag and Robert E. Edwards (Detroit News, Aug. 10, 1904, p. 8) to verify parental names and test any link to the seven children named in 1930.'
+        'Inspect the July 21, 1904 civil marriage return for Isabell P. Moag and Robert E. Edwards (Detroit News, Aug. 10, 1904, p. 8) to verify parental names and test any link to the seven children named in 1930.',
+        'Search Andrew Moag’s naturalization (~1885–92) in DPL Burton BHC 1257 (Detroit Recorder’s Court 1854–1906) / MS/Detroit Recorders Court (declarations 1860–1906), Wayne Co. RG 85-36, and NARA Chicago RG 21 to test son Stewart’s 1920 "fathers Papers" entry.'
       ],
       dnaLinks: ['dna-ulster', 'dna-scotland'],
       documents: [
@@ -3423,6 +3522,8 @@
         { label: 'The Detroit News — Death Notice (Mar. 23, 1916, p. 27)', url: 'https://www.newspapers.com/image/1378321874/' },
         { label: 'The Detroit News Tribune — The Death List (Mar. 26, 1916, p. 17)', url: 'https://www.newspapers.com/image/1378322456/' },
         { label: 'Detroit Evening Times — Deaths: Andrew Moag, 188 Owen (Mar. 28, 1916, p. 11)', url: 'https://www.newspapers.com/image/835252073/' },
+        { label: '1920 U.S. Census Instructions to Enumerators (p. 29, ¶¶129 & 132 — Derivative "fathers Papers" Rule, Census.gov)', url: 'https://www.census.gov/content/dam/Census/programs-surveys/decennial/technical-documentation/questionnaires/1920instructions.pdf#page=15' },
+        { label: 'Detroit Public Library Burton Historical Collection — BHC 1257 Detroit Recorder’s Court Naturalizations Guide', url: 'https://www.detroitpubliclibrary.org/research/burton-historical-collection/michigan-and-detroit-selected-genealogical-resources' },
         { label: 'The Detroit News — Widow Isobelle Moag Death Notice (Aug. 27, 1930, p. 34)', url: 'https://www.newspapers.com/image/1379017239/' }
       ]
     },
@@ -3544,7 +3645,8 @@
     {
       id: 'ann-mcfarlane-clancy',
       nextLookups: [
-        "Locate Ann’s Jan. 1894 Detroit death return and the 1851/1861 Ontario censuses for the McFarlane household to resolve Ireland vs. Canada birthplace."
+        "Locate Ann’s Jan. 1894 Detroit death return and the 1851/1861 Ontario censuses for the McFarlane household to resolve Ireland vs. Canada birthplace.",
+        "Check Detroit Public Library Burton Historical Collection BHC 1571 (Wayne County estate packet index, 1797–1901) for any Jan. 1894 estate packet naming surviving children (including daughter Mary Clancy Moag), and BHC 1593 for Mt. Elliott Cemetery interments."
       ],
       name: 'Ann (McFarlane) Clancy',
       maidenName: 'McFarlane',
@@ -3572,6 +3674,8 @@
           confidence: 'conflict'
         }
       ],
+      chartNotes:
+        'Archival leads (collection references only; no packet or burial retrieved yet): Detroit Public Library Burton Historical Collection BHC 1571 (Wayne County estate packet index, 1797–1901) spans Ann’s January 19, 1894 death and could locate a probate receipt or waiver naming daughter Mary Clancy, while BHC 1593 indexes Mt. Elliott Cemetery interments (~1865–1997).',
       dnaLinks: ['dna-ulster', 'dna-scotland', 'dna-munster'],
       documents: [
         doc('clancyMcFarlaneMarriage1867'),
@@ -3586,6 +3690,7 @@
         { label: '1870 U.S. Federal Census — John & Ann Clancy, Ward 9 Detroit', url: 'https://www.ancestry.com/imageviewer/collections/7163/images/4273772_00116' },
         { label: 'Michigan Birth Return #1649 — Daughter Mary Clancy (Mar. 10, 1872, Ward 9 Detroit)', url: 'https://www.ancestry.com/imageviewer/collections/62374/images/i2283833-00572' },
         { label: 'The Sunday News-Tribune (Detroit) — Ann Clancy Death Notice (Jan. 21, 1894, p. 14)', url: 'https://www.newspapers.com/image/1378023935/' },
+        { label: 'Detroit Public Library Burton Historical Collection — BHC 1571 (Wayne Co. Estates 1797–1901) & BHC 1593 Guide', url: 'https://www.detroitpubliclibrary.org/research/burton-historical-collection/michigan-and-detroit-selected-genealogical-resources' },
         { label: 'Ontario Catholic Marriage Register (Tabular) & 1880 U.S. Census', url: 'https://www.ancestry.com/' }
       ]
     },
