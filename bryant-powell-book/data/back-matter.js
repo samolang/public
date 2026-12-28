@@ -410,8 +410,8 @@
           year: '1910–12',
           sortYear: 1912,
           branch: 'Rustin / Hooker / Willett',
-          title: 'Kentucky Court of Appeals Affirms Grace Rustin’s $31,200 Verdict',
-          summary: 'On December 10, 1912, the Kentucky Court of Appeals affirms widow Grace How Rustin’s November 1910 Louisville jury victory across consolidated accident-insurance suits (*151 Ky. 103*).',
+          title: 'Kentucky Court of Appeals Affirms Grace Rustin’s Accident-Insurance Verdict',
+          summary: 'On December 10, 1912, the Kentucky Court of Appeals affirms widow Grace How Rustin’s November 1910 Louisville jury victory (reported at $31,200 face value to $38,000 with accumulations and interest) against four appealing accident insurers (*151 Ky. 103*).',
           chapterNumber: 3,
           personIds: ['grace-frances-how', 'frederick-rustin']
         },
@@ -1145,7 +1145,7 @@
           relationship: 'Paternal Great-Grandmother of Margaret',
           chapterNumber: 3,
           status: 'verified',
-          blurb: 'Haverhill-born widow of Dr. Frederick Rustin who won a $31,200 accident-insurance verdict affirmed in 1912 (*151 Ky. 103*) and later made her home at Pentucket in Charlottesville.'
+          blurb: 'Haverhill-born widow of Dr. Frederick Rustin who won a 1910 Louisville accident-insurance verdict (reported at $31,200–$38,000; affirmed against four appealing insurers in 1912, *151 Ky. 103*) and later made her home at Pentucket in Charlottesville.'
         },
         {
           id: 'jennette-how-rustin',
