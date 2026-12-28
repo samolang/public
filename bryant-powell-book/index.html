@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cream">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="From Hartford to White Hall: The Powell, Rustin, Morris, Bryant & Herring Story — a family history book prepared for Margaret (Powell) Bryant.">
+  <title>From Hartford to White Hall — The Powell, Rustin, Morris, Bryant &amp; Herring Story</title>
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('bpb.theme');
+        if (theme === 'cream' || theme === 'sepia' || theme === 'evening') {
+          document.documentElement.setAttribute('data-theme', theme);
+        }
+        var scale = parseFloat(localStorage.getItem('bpb.fontScale'));
+        if (!isNaN(scale) && scale >= 0.85 && scale <= 1.35) {
+          document.documentElement.style.setProperty('--font-scale', String(scale));
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#book-main">Skip to book content</a>
+
+  <!-- Top Reader Bar (calm, uncluttered; hidden in print) -->
+  <header class="reader-bar" role="banner">
+    <div class="reader-bar-inner">
+      <div class="reader-bar-left">
+        <button type="button" id="toc-open-btn" class="bar-btn bar-btn-toc" aria-label="Open Table of Contents" aria-expanded="false" aria-controls="toc-drawer">
+          <svg class="bar-icon" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true">
+            <path d="M3 5h14M3 10h14M3 15h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <span class="bar-label">Contents</span>
+        </button>
+        <a href="#cover" class="bar-book-title">From Hartford to White Hall</a>
+      </div>
+
+      <div class="reader-bar-center" aria-live="polite">
+        <span id="running-header" class="running-header">Title Page</span>
+      </div>
+
+      <div class="reader-bar-right">
+        <div class="font-size-group" role="group" aria-label="Text size">
+          <button type="button" id="font-dec-btn" class="bar-btn bar-btn-compact" aria-label="Decrease text size" title="Smaller text">A&minus;</button>
+          <button type="button" id="font-inc-btn" class="bar-btn bar-btn-compact" aria-label="Increase text size" title="Larger text">A+</button>
+        </div>
+
+        <button type="button" id="theme-cycle-btn" class="bar-btn" aria-label="Switch reading theme" title="Switch paper theme (Cream, Soft Sepia, Evening)">
+          <span class="theme-swatch" aria-hidden="true"></span>
+          <span id="theme-label" class="bar-label">Cream</span>
+        </button>
+
+        <button type="button" id="print-book-btn" class="bar-btn bar-btn-print" aria-label="Print or Save as PDF" title="Print or Save as PDF">
+          <svg class="bar-icon" viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
+            <path d="M5 7V3h10v4M5 14H3.5A1.5 1.5 0 0 1 2 12.5v-4A1.5 1.5 0 0 1 3.5 7h13A1.5 1.5 0 0 1 18 8.5v4a1.5 1.5 0 0 1-1.5 1.5H15M5 11h10v6H5z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+          </svg>
+          <span class="bar-label">Print</span>
+        </button>
+
+        <a href="https://samolang.github.io/public/bryant-family-tree/" target="_blank" rel="noopener noreferrer" class="bar-tree-link" title="Open the interactive Bryant &amp; Powell Family Tree">
+          <span>Family Tree</span>
+          <span aria-hidden="true">&#8599;</span>
+        </a>
+      </div>
+    </div>
+    <div class="reading-progress-track" aria-hidden="true">
+      <div id="reading-progress-fill" class="reading-progress-fill"></div>
+    </div>
+  </header>
+
+  <!-- Slide-over Table of Contents Drawer -->
+  <div id="toc-backdrop" class="toc-backdrop" hidden></div>
+  <aside id="toc-drawer" class="toc-drawer" role="dialog" aria-modal="true" aria-label="Table of Contents" hidden>
+    <div class="toc-drawer-header">
+      <div>
+        <div class="toc-drawer-kicker">Table of Contents</div>
+        <div class="toc-drawer-title">From Hartford to White Hall</div>
+      </div>
+      <button type="button" id="toc-close-btn" class="icon-close-btn" aria-label="Close Table of Contents">&times;</button>
+    </div>
+    <nav id="toc-drawer-nav" class="toc-drawer-nav" aria-label="Book navigation"></nav>
+    <div class="toc-drawer-footer">
+      <a href="https://samolang.github.io/public/bryant-family-tree/" target="_blank" rel="noopener noreferrer" class="drawer-tree-link">
+        Open Interactive Family Tree &#8599;
+      </a>
+    </div>
+  </aside>
+
+  <!-- Primary Book Canvas -->
+  <main id="book-main" class="book-main" tabindex="-1">
+    <noscript>
+      <div class="noscript-notice">
+        <h1>From Hartford to White Hall</h1>
+        <p>Please enable JavaScript in your browser to read this interactive digital book.</p>
+      </div>
+    </noscript>
+  </main>
+
+  <!-- Hardcover Colophon Footer -->
+  <footer class="book-colophon" role="contentinfo">
+    <div class="colophon-inner">
+      <div class="colophon-ornament" aria-hidden="true">&#10086;</div>
+      <p class="colophon-title">From Hartford to White Hall</p>
+      <p class="colophon-sub">The Powell, Rustin, Morris, Bryant &amp; Herring Story &middot; Prepared for Margaret (Powell) Bryant</p>
+      <div class="colophon-links">
+        <a href="#cover">Return to Title Page</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="#toc">Table of Contents</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="#cast">Cast of Characters</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="#keepsake">Family Keepsake</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="https://samolang.github.io/public/bryant-family-tree/" target="_blank" rel="noopener noreferrer">Interactive Family Tree &#8599;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Archival Plate Lightbox Modal (Zoom, Pan, Typed Transcript & Citation) -->
+  <div id="plate-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-shell">
+      <header class="lightbox-header">
+        <div class="lightbox-heading-group">
+          <div id="lightbox-meta" class="lightbox-meta">Archival Plate</div>
+          <h2 id="lightbox-title" class="lightbox-title">Plate Title</h2>
+        </div>
+        <div class="lightbox-toolbar">
+          <div class="lightbox-nav-group" role="group" aria-label="Navigate plates">
+            <button type="button" id="lb-prev-btn" class="lb-btn" aria-label="Previous archival plate" title="Previous plate (Left arrow)">&#8592;</button>
+            <span id="lb-counter" class="lb-counter">1 / 1</span>
+            <button type="button" id="lb-next-btn" class="lb-btn" aria-label="Next archival plate" title="Next plate (Right arrow)">&#8594;</button>
+          </div>
+
+          <div class="lightbox-zoom-group" role="group" aria-label="Zoom controls">
+            <button type="button" id="lb-zoom-out" class="lb-btn" aria-label="Zoom out" title="Zoom out (-)">&minus;</button>
+            <button type="button" id="lb-zoom-fit" class="lb-btn lb-btn-text" aria-label="Reset zoom to fit" title="Fit to screen (0)">Fit</button>
+            <button type="button" id="lb-zoom-in" class="lb-btn" aria-label="Zoom in" title="Zoom in (+)">+</button>
+          </div>
+
+          <button type="button" id="lb-transcript-toggle" class="lb-btn lb-btn-transcript" aria-pressed="false" title="Toggle typed transcript &amp; archival citation (T)">
+            <span id="lb-transcript-label">Typed Transcript</span>
+          </button>
+
+          <button type="button" id="lb-close-btn" class="lb-btn lb-btn-close" aria-label="Close plate viewer" title="Close (Escape)">&times;</button>
+        </div>
+      </header>
+
+      <div id="lightbox-body" class="lightbox-body">
+        <div id="lightbox-stage" class="lightbox-stage" tabindex="0" aria-label="Zoomable archival image. Double-click to zoom, drag to pan.">
+          <div id="lightbox-img-wrap" class="lightbox-img-wrap">
+            <img id="lightbox-img" class="lightbox-img" src="" alt="">
+          </div>
+          <div id="lightbox-zoom-hint" class="lightbox-zoom-hint" aria-hidden="true">Double-click or use + / &minus; to zoom &middot; Drag to pan</div>
+        </div>
+
+        <aside id="lightbox-panel" class="lightbox-panel" aria-label="Archival caption, citation, and typed transcript">
+          <div class="lb-panel-tabs" role="tablist">
+            <button type="button" id="lb-tab-transcript" class="lb-tab is-active" role="tab" aria-selected="true" aria-controls="lb-pane-transcript">Typed Transcript</button>
+            <button type="button" id="lb-tab-citation" class="lb-tab" role="tab" aria-selected="false" aria-controls="lb-pane-citation">Caption &amp; Citation</button>
+          </div>
+          <div id="lb-pane-transcript" class="lb-pane is-active" role="tabpanel" aria-labelledby="lb-tab-transcript">
+            <div id="lb-transcript-content" class="lb-transcript-content"></div>
+          </div>
+          <div id="lb-pane-citation" class="lb-pane" role="tabpanel" aria-labelledby="lb-tab-citation" hidden>
+            <div id="lb-caption-content" class="lb-caption-content"></div>
+            <div id="lb-citation-content" class="lb-citation-content"></div>
+          </div>
+        </aside>
+      </div>
+
+      <footer class="lightbox-footer">
+        <p id="lightbox-caption-bar" class="lightbox-caption-bar"></p>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Zero-dependency, file://-safe book data modules -->
+  <script>
+    window.BOOK_DATA = window.BOOK_DATA || { frontMatter: null, chapters: {}, backMatter: null };
+  </script>
+  <script src="data/front-matter.js"></script>
+  <script src="data/chapters/ch1.js"></script>
+  <script src="data/chapters/ch2.js"></script>
+  <script src="data/chapters/ch3.js"></script>
+  <script src="data/chapters/ch4.js"></script>
+  <script src="data/chapters/ch5.js"></script>
+  <script src="data/chapters/ch6.js"></script>
+  <script src="data/chapters/ch7.js"></script>
+  <script src="data/back-matter.js"></script>
+  <script src="book.js"></script>
+</body>
+</html>
