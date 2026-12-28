@@ -66,7 +66,7 @@
           {
             type: 'paragraph',
             dropCap: true,
-            text: 'In April 1904, two boys were born a single day and sixty miles apart in the Carolinas: Odie Boone Herring in Clinton on April 6, and Frederic Morse Bryant Jr. in Wilmington on April 7. Between those Carolina springs and the 1955 Towson engagement that united their children stood a century of movement and war — a self-taught test pilot flying the *Enola Gay* out of Omaha, a Wofford College poet lost returning from Berlin, an Army brother serving across four theaters, and a Roseboro second cousin holding a burning rocket gunboat off Iwo Jima.'
+            text: 'In April 1904, two boys were born a single day and sixty miles apart in the Carolinas: Odie Boone Herring in Clinton on April 6, and Frederic Morse Bryant Jr. in Wilmington on April 7. Between those Carolina springs and the 1955 Towson engagement that united their children stood half a century of movement and war — a self-taught test pilot flying the *Enola Gay* out of Omaha, a Wofford College poet lost returning from Berlin, an Army brother serving across four theaters, and a Roseboro second cousin holding a burning rocket gunboat off Iwo Jima.'
           },
           {
             type: 'paragraph',
@@ -162,7 +162,7 @@
           },
           {
             type: 'paragraph',
-            text: 'Royal Marine Launch #498 picked up seven survivors within an hour, but five of the twelve crewmen — including Capt. Ralph Bryant and 1st Lt. Kenneth Reed — were lost. When word reached mother Lillie McMillan Bryant on Evans Street in May 1944, her six surviving sons were scattered from Omaha to North Africa, Camp Peary, and the Pacific. Marion held a May 28 Methodist memorial service with the State Guard, flag presentation to widow Gleaves Fields Bryant, and an original tribute poem by C. A. Willcox Jr. Under General Orders #453 (June 12, 1944), Ralph received the posthumous Silver Star alongside the Air Medal and Purple Heart (presented to his widow at Florence AAF that December), and lies at Cambridge American Cemetery (Plot A, Row 5, Grave 32).'
+            text: 'British Rescue Motor Launch RML 498 (entered as “Royal Marine Launch #498” in MACR 5473) picked up seven survivors within an hour, but five of the twelve crewmen — including Capt. Ralph Bryant and 1st Lt. Kenneth Reed — were lost. When word reached mother Lillie McMillan Bryant on Evans Street in May 1944, her six surviving sons were scattered from Omaha to North Africa, Camp Peary, and the Pacific. Marion held a May 28 Methodist memorial service with the State Guard, flag presentation to widow Gleaves Fields Bryant, and an original tribute poem by C. A. Willcox Jr. Under General Orders #453 (June 12, 1944), Ralph received the posthumous Silver Star alongside the Air Medal and Purple Heart (presented to his widow at Florence AAF that December), and lies at Cambridge American Cemetery (Plot A, Row 5, Grave 32).'
           },
           {
             type: 'plate',
@@ -225,13 +225,13 @@
             caption: 'Page one of the declassified NARA Battle Casualty Report off Iwo Jima lists twenty-one killed aboard USS LCI(G)-449 and names Lt.(jg) Rufus Geddie Herring first among seriously injured officers.',
             credit: 'National Archives (NARA Action Report / Fold3)',
             citation: 'NARA Declassified Action Report — Battle Casualty Report of U.S.S. LCI(G) 449, p. 1 (Fold3)',
-            transcript: '### DECLASSIFIED NARA ACTION REPORT • BATTLE CASUALTY REPORT OF U.S.S. LCI(G) 449 (P. 1)\nSection 1 (Killed in Action): 3 Officers (Lt.(jg) Byron Chow Yarbrough, Ensigns Frederick Cooper Jr. and William Grandin Corkins), 15 Enlisted Men, and 3 Observers/Not Ship’s Company\nSection 2 (Seriously Injured — Officers): HERRING, Rufus Geddie, Lt.(jg), 186240, USNR; Lt.(jg) Robert Jillison Duvall; Ensign Donald Jesse Cromer (followed by 10 seriously injured enlisted men on p. 1)',
+            transcript: '### DECLASSIFIED NARA ACTION REPORT • BATTLE CASUALTY REPORT OF U.S.S. LCI(G) 449 (P. 1)\nSection 1 (Killed in Action): 3 Officers (Lt.(jg) Byron Chow Yarbrough, Ensigns Frederick Cooper Jr. and William Grandin Corkins), 15 Enlisted Men, and 3 Observers/Not Ship’s Company\nSection 2 (Seriously Injured — Officers): HERRING, Rufus Geddie, Lt.(jg), 186240, USNR; Lt.(jg) Robert Jillison Duvall; Ensign Donald Jesse Cromer (followed by 9 seriously injured enlisted men on p. 1)',
             personId: 'rufus-geddie-herring',
             layout: 'portrait'
           },
           {
             type: 'paragraph',
-            text: 'Herring became North Carolina’s only World War II Naval Medal of Honor recipient (one of thirty-five WWII Navy recipients), alongside a Presidential Unit Citation for LCI(G) Group 8. Official Navy photograph NH 104043 shows him wearing the Medal of Honor while shaking hands with Secretary of the Navy James Forrestal as family guests smile behind them. While convalescing he married Navy nurse Lt. Virginia Lee Higgs. Discharged for disability in 1947, he returned to Roseboro for nearly fifty years of civic leadership — chairing the Sampson County Board of Education, seeing the National Guard Armory named for him in October 1995, and receiving the Order of the Long Leaf Pine shortly before his death on January 31, 1996 at seventy-four.'
+            text: 'Herring became one of fifty-seven U.S. Navy Medal of Honor recipients of World War II — and one of two accredited to North Carolina (alongside fellow Davidson College student PhM2c William D. Halyburton Jr., honored posthumously for Okinawa), making Herring the state’s only surviving WWII Naval recipient and Sampson County’s only Medal of Honor recipient, alongside a Presidential Unit Citation for LCI(G) Group 8. Official Navy photograph NH 104043 shows him wearing the Medal of Honor while shaking hands with Secretary of the Navy James Forrestal as family guests smile behind them. While convalescing he married Navy nurse Lt. Virginia Lee Higgs. Discharged for disability in 1947, he returned to Roseboro for nearly fifty years of civic leadership — chairing the Sampson County Board of Education, seeing the National Guard Armory named for him in October 1995, and receiving the Order of the Long Leaf Pine shortly before his death on January 31, 1996 at seventy-four.'
           },
           {
             type: 'plate',
@@ -253,7 +253,7 @@
             summary: 'Primary Navy and NARA records confirm Herring’s service while excluding graphic or unverified later items.',
             body: [
               'October 1943 watch logs record official operational entries credited to Ens. R. G. Herring without proving individual handwriting. Graphic Navy photo NH 65317 leaves its damaged gunboat unnamed in NHHC’s catalog and is excluded.',
-              'A May 27, 2016 Davidson College profile cites an undated alumni questionnaire and posthumous Iwo Jima quotes without original interview dates, and an unsigned Dec. 4, 2017 Sampson County highway-naming draft lists wider 1947–50 mayoral dates than the 2016 profile (verify against Roseboro minutes). A Feb. 8, 1939 Davidsonian initiation notice printing “Geddie Herrin” stays provisional.'
+              'Official Apr. 1949–July 1955 USNR Retired Lists enter file 186240 as LT with a blank rank date, clashing with 1947 Lt. Cmdr. accounts, while President Eisenhower’s May 30, 1958 White House reception roster styles him “Lt. Cdr Rufus G. Herring.” His 1996 *News & Observer* obituary erroneously printed “only” North Carolina WWII Naval Medal of Honor recipient and “35” Navy recipients (official CMOHS/NHHC records count 57 WWII U.S. Navy recipients, including two accredited to North Carolina). A May 27, 2016 Davidson College profile cites an undated alumni questionnaire and posthumous Iwo Jima quotes without original interview dates, and an unsigned Dec. 4, 2017 Sampson County highway-naming draft lists wider 1947–50 mayoral dates than the 2016 profile (verify against Roseboro minutes). A Feb. 8, 1939 Davidsonian initiation notice printing “Geddie Herrin” stays provisional.'
             ],
             defaultOpen: false
           }
@@ -288,10 +288,10 @@
             type: 'archivistNote',
             title: 'Campus & Commercial Leads for Odie Boone Herring',
             status: 'strong-lead',
-            summary: 'Signed records confirm Odie’s Clinton, N.C. birth and 1952–59 Remington Ave. directories while flagging minor leads.',
+            summary: 'Signed records confirm Odie’s Clinton, N.C. birth and 1949–59 Remington Ave. business listings while flagging minor leads.',
             body: [
               'Odie’s 1982 Sun obituary misprinted South Carolina as his birthplace, conflicting with his 1942 draft card (Clinton, N.C.) and Sampson delayed birth index; the 1950 Towson sheet is a crew leader’s practice sheet.',
-              'Initials-only entries in the 1927 Yackety Yack, three 1929 Daily Tar Heel dry-cleaners coupon notices, and 1947/1951/1955 Remington Ave. auto-exchange ads remain unconfirmed leads.'
+              'Oct. 15 and Nov. 11, 1949 Baltimore Sun ads (“Odie B. Herring, Used Truck & Auto Exchange”) and the Sept. 1956 Yellow Pages (“O. B. Herring Pres.”) directly confirm Used Truck & Auto Exchange at 2718 Remington Ave.; initials-only entries in the 1927 Yackety Yack, three 1929 Daily Tar Heel dry-cleaners coupon notices, and 1943–44/1947 “Herring & Sardello” leads remain unconfirmed.'
             ],
             defaultOpen: false
           }
@@ -299,7 +299,7 @@
       },
       {
         id: 'ch6-rose-bud-barbara',
-        heading: 'Sleepy Acres, Death Row & White Hall',
+        heading: 'Sleepy Acres, Prison Ministry & White Hall',
         blocks: [
           {
             type: 'paragraph',
@@ -307,7 +307,7 @@
           },
           {
             type: 'paragraph',
-            text: 'Ordained a permanent Roman Catholic deacon in 1989, Dr. Rose entered Maryland State Penitentiary and Patuxent as prison chaplain. On death row he met Kirk N. Bloodsworth, a former Marine and Eastern Shore waterman convicted of murder in 1985 who insisted on his innocence. Believing him from the start, Deacon Rose visited weekly for theological discussions, instructed him in the faith, arranged for Bishop John Ricard to administer the sacraments through the cell bars, and accompanied Bloodsworth — escorted by guards — to his mother’s viewing in Cambridge months before DNA testing made Bloodsworth the first U.S. death-row exoneree in 1993. In later years Dr. Rose continued ministering to hospice patients, adults with developmental disabilities at St. Isaac Jogues, and GED students with mental illness at Mosaic Community Services in Towson; son Scott Rose followed him into the diaconate. When Deacon Rose died of cancer at eighty-eight on April 14, 2019, *The Catholic Review* noted that “The eulogists at Deacon Rose’s funeral Mass included Kirk Bloodsworth.”'
+            text: 'Ordained a permanent Roman Catholic deacon in 1989, Dr. Rose entered Maryland State Penitentiary and Patuxent as prison chaplain. At the penitentiary he met Kirk N. Bloodsworth, a former Marine and Eastern Shore waterman convicted of murder and sentenced to death in 1985 (resentenced to two consecutive life terms at a 1987 retrial) who insisted on his innocence. Believing him from the start, Deacon Rose visited weekly for theological discussions, instructed him in the faith, arranged for Bishop John Ricard to administer the sacraments through the cell bars, and accompanied Bloodsworth — escorted by guards — to his mother’s viewing in Cambridge months before DNA testing made Bloodsworth the first U.S. death-row exoneree in 1993. In later years Dr. Rose continued ministering to hospice patients, adults with developmental disabilities at St. Isaac Jogues, and GED students with mental illness at Mosaic Community Services in Towson; son Scott Rose followed him into the diaconate. When Deacon Rose died of cancer at eighty-eight on April 14, 2019, *The Catholic Review* noted that “The eulogists at Deacon Rose’s funeral Mass included Kirk Bloodsworth.”'
           },
           {
             type: 'plate',
@@ -315,7 +315,7 @@
             filename: 'alan-m-rose-2019-sun-obit.jpg',
             title: 'Deacon / Dr. Alan M. Rose Obituary — The Baltimore Sun (Apr. 20, 2019)',
             year: '2019',
-            caption: 'Frederick N. Rasmussen’s April 20, 2019 Baltimore Sun obituary traces Deacon Alan M. Rose’s Naval Academy and Frostburg State career, sixty-six years with Abbie Herring Rose at Sleepy Acres, and his death-row ministry to Kirk Bloodsworth.',
+            caption: 'Frederick N. Rasmussen’s April 20, 2019 Baltimore Sun obituary traces Deacon Alan M. Rose’s Naval Academy and Frostburg State career, sixty-six years with Abbie Herring Rose at Sleepy Acres, and his Maryland State Penitentiary ministry to former death-row inmate Kirk Bloodsworth.',
             credit: 'The Baltimore Sun, Apr. 20, 2019, p. A8',
             citation: 'The Baltimore Sun, Saturday, April 20, 2019, p. A8 (by Frederick N. Rasmussen, Newspapers.com)',
             transcript: '### THE BALTIMORE SUN • SATURDAY, APRIL 20, 2019, P. A8\nHeadline: Alan M. Rose — Roman Catholic deacon and prison chaplain brought hope to the incarcerated, also was a college English professor (By Frederick N. Rasmussen; includes portrait photo)\nDeath: Sunday [Apr. 14, 2019] of cancer at Gilchrist Center Towson, age 88 (resident of Oak Crest Retirement Community, Parkville, since 2015); born Chicago (parents Alvin & Anita Rose)\nCareer: U.S. Navy (1950–54), Johns Hopkins B.A. 1956 (Phi Beta Kappa), Columbia M.A./Ph.D.; U.S. Naval Academy faculty (1958–68) and fencing coach at St. John’s College in Annapolis; Frostburg State prof (1968–89)\nMinistry: Ordained permanent deacon 1989; prison chaplain at Md. State Penitentiary & Patuxent; mentored death-row inmate and future DNA exoneree Kirk N. Bloodsworth and brought him into the Catholic Church\nFamily: Married 66 years to Abbie Herring Rose ("lived at Sleepy Acres, once the home of Odie Boone Herring, on Autumn Leaf Road in Towson, that dates to 1903"); survived by wife Abbie, son Scott Rose (Frederick, also a deacon), son Dean Rose (Pocatello, Idaho), brother Peter Rose (Durham, N.H.), and four grandchildren',
@@ -367,7 +367,7 @@
           {
             type: 'crossRef',
             targetChapter: 7,
-            text: 'In Part III — Chapter 7, “Towson, Ruxton & Three Blessings” — Fred III and Mary’s son Ric Bryant marries Margaret Powell at the Church of the Good Shepherd, uniting both four-hundred-year stories.'
+            text: 'In Part III — Chapter 7, “Towson, Ruxton & Three Blessings” — Fred III and Mary’s son Ric Bryant marries Margaret Powell at the Church of the Good Shepherd, uniting Margaret’s four-century story and Ric’s three-century Carolina story.'
           }
         ]
       }

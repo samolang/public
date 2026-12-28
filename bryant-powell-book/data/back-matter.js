@@ -149,8 +149,8 @@
           year: '1797',
           sortYear: 1797,
           branch: 'Bryant / McMillan',
-          title: 'John Smith’s Marion District Will Names Daughter Mourning Bryant',
-          summary: 'Marion District planter John Smith’s June 10, 1797 will (proved 1802) leaves a 100-acre plantation and mill seat to “my daughter Mourning Bryant.”',
+          title: 'John Smith’s 1797 Catfish Creek Will Names Daughter Mourning Bryant',
+          summary: 'Catfish Creek planter John Smith’s June 10, 1797 will (written in Liberty County, renamed Marion District in 1798 before probate in 1802) leaves a 100-acre plantation and mill seat to “my daughter Mourning Bryant.”',
           chapterNumber: 5,
           personIds: ['mourning-nancy-smith', 'jesse-bryant']
         },
@@ -248,8 +248,8 @@
           year: '1846–48',
           sortYear: 1847,
           branch: 'Herring / Underwood / Warren',
-          title: 'Isaiah Warren Sr. Probate (Aug. 1847) vs. 1848 Obituary Conflict',
-          summary: 'Sampson County Court proves Isaiah Warren Sr.’s September 4, 1846 will (naming Pheroba McPhail among nine residual shares) at August Term 1847, conflicting by one year with a September 1848 Revolutionary obituary.',
+          title: 'Isaiah Warren Sr. Probate (Aug. 1847) & Dueling 1847 vs. 1848 Notices',
+          summary: 'Sampson County Court proves Isaiah Warren Sr.’s September 4, 1846 will (naming Pheroba McPhail among nine residual shares) at August Term 1847, matching three June 1847 notices (d. June 11, 1847) that duel with three September 1848 Revolutionary soldier notices (d. Aug. 11, 1848).',
           chapterNumber: 5,
           personIds: ['isaiah-warren-i', 'pheroba-warren']
         },
@@ -267,7 +267,7 @@
           sortYear: 1857,
           branch: 'Rustin / Hooker / Willett',
           title: 'Mary Elizabeth Wilkins’s Sioux City Pioneer School Tradition',
-          summary: 'The retrospective 1916 *Blue Book of Nebraska Women* recounts Ohio-born Mary Elizabeth Wilkins arriving by Missouri River steamboat in 1857 to open Sioux City’s first school before marrying Charles B. Rustin.',
+          summary: 'Mary Elizabeth Wilkins’s own recollections preserved in Prof. J. S. Shoup’s 1890–91 Woodbury County history (and the 1916 *Blue Book of Nebraska Women*) recount her Missouri River steamboat arrival (Apr. 26 vs. Apr. 27, 1857) to open Sioux City’s first school before marrying Charles B. Rustin.',
           chapterNumber: 3,
           personIds: ['mary-elizabeth-wilkins', 'charles-bradley-rustin']
         },
@@ -483,7 +483,7 @@
           sortYear: 1944,
           branch: 'Bryant / McMillan',
           title: 'Capt. Ralph Sherwood Bryant Lost Leading the Berlin Raid',
-          summary: 'Wofford alumnus and poet Capt. Ralph Sherwood Bryant (786th Bomb Squadron) is killed in action April 29, 1944 after leading B-24H 41-28784 over Berlin and ditching in the English Channel, earning a posthumous Silver Star.',
+          summary: 'Wofford alumnus and poet Capt. Ralph Sherwood Bryant (786th Bomb Squadron) is killed in action April 29, 1944 after leading B-24H 41-28784 over Berlin and ditching in the North Sea about thirty miles off the English coast, earning a posthumous Silver Star.',
           chapterNumber: 6,
           personIds: ['ralph-sherwood-bryant']
         },
@@ -492,7 +492,7 @@
           sortYear: 1945,
           branch: 'Herring / Underwood / Warren',
           title: 'Lt.(jg) Rufus Geddie Herring Earns the Medal of Honor Off Iwo Jima',
-          summary: 'Commanding rocket gunboat USS *LCI(G)-449* off Iwo Jima on February 17, 1945 despite severe wounds, Roseboro’s Rufus Geddie Herring (Odie Boone Herring’s second cousin) becomes North Carolina’s only WWII Naval Medal of Honor recipient.',
+          summary: 'Commanding rocket gunboat USS *LCI(G)-449* off Iwo Jima on February 17, 1945 despite severe wounds, Roseboro’s Rufus Geddie Herring (Odie Boone Herring’s second cousin) becomes North Carolina’s only surviving WWII Naval Medal of Honor recipient (one of two WWII U.S. Navy recipients from the state, and Sampson County’s only recipient).',
           chapterNumber: 6,
           personIds: ['rufus-geddie-herring']
         },
@@ -546,7 +546,7 @@
           sortYear: 1985,
           branch: 'Powell–Bryant',
           title: 'Bryant–Powell Wedding at Church of the Good Shepherd in Ruxton',
-          summary: '*The Baltimore Sun* (July 14 & Oct. 20, 1985) records the engagement and Good Shepherd marriage of Margaret Cannon Rustin Powell and Frederic Morse “Ric” Bryant IV, uniting both four-hundred-year family trees.',
+          summary: '*The Baltimore Sun* (July 14 & Oct. 20, 1985) records the engagement and Good Shepherd marriage of Margaret Cannon Rustin Powell and Frederic Morse “Ric” Bryant IV, uniting both multi-century family trees.',
           chapterNumber: 7,
           personIds: ['margaret-powell-bryant', 'ric-bryant', 'molly-powell-finney', 'missy-powell-adams']
         },
@@ -554,8 +554,8 @@
           year: '1989',
           sortYear: 1989,
           branch: 'Herring / Underwood / Warren',
-          title: 'Deacon Dr. Alan M. Rose Ministers on Death Row to Kirk Bloodsworth',
-          summary: 'Following Naval Academy and Frostburg State professorships, Deacon Al Rose ministers to Maryland death-row inmate Kirk Bloodsworth and receives him into the Catholic Church four years before his 1993 DNA exoneration.',
+          title: 'Deacon Dr. Alan M. Rose’s Prison Ministry to Kirk Bloodsworth',
+          summary: 'Following Naval Academy and Frostburg State professorships, Deacon Al Rose ministers at the Maryland State Penitentiary to former death-row inmate Kirk Bloodsworth and receives him into the Catholic Church four years before his 1993 DNA exoneration.',
           chapterNumber: 6,
           personIds: ['alan-m-rose', 'abbie-herring-rose']
         },
@@ -624,7 +624,7 @@
           relationship: '9× Great-Grandfather of Margaret (via candidate colonial links)',
           chapterNumber: 1,
           status: 'verified',
-          blurb: 'Dutch-speaking Plymouth magistrate, Swansey founder, and First English Mayor of New York City (1665 & 1667); married Mary Browne at Plymouth in 1636.'
+          blurb: 'Dutch-speaking Plymouth magistrate, Swansea founder, and First English Mayor of New York City (1665 & 1667); married Mary Browne at Plymouth in 1636.'
         },
         {
           id: 'mary-browne',
@@ -679,7 +679,7 @@
           relationship: '7× Great-Grandmother of Margaret (via candidate colonial links)',
           chapterNumber: 1,
           status: 'verified',
-          blurb: 'Proved daughter of Farmington’s Capt. John Stanly (1705/06 will) and wife of Hon. John Hooker, preserving her autograph witness signature in a 1724 Hartford probate file.'
+          blurb: 'Proved daughter of Farmington’s Capt. John Stanly (1705 will, proved 1706) and wife of Hon. John Hooker, preserving her autograph witness signature in a 1724 Hartford probate file.'
         },
         {
           id: 'roger-hooker',
@@ -701,7 +701,7 @@
           relationship: '6× Great-Grandmother of Margaret (proposed)',
           chapterNumber: 1,
           status: 'strong-lead',
-          blurb: 'Named “my loving wife Anne Hooker” in Roger Hooker’s 1773 Farmington will; Wethersfield church transcripts record Roger marrying Anne Kellogg in July 1747.'
+          blurb: 'Named “my well beloved Wife Anne Hooker” in Roger Hooker’s 1773 Farmington will; Wethersfield church transcripts record Roger marrying Anne Kellogg in July 1747.'
         },
         {
           id: 'deacon-john-whitman-1602',
@@ -816,13 +816,13 @@
         {
           id: 'lucina-hooker',
           name: 'Lucina (Hooker) Cowles',
-          dates: 'Mar. 11/14, 1758 – Apr. 5, 1817',
+          dates: 'bapt. Mar. 19, 1758 – Apr. 5, 1817',
           branch: 'Rustin / Hooker / Willett',
           side: 'margaret',
           relationship: '5× Great-Grandmother of Margaret (via candidate link to Timothy)',
           chapterNumber: 1,
           status: 'verified',
-          blurb: 'Proved daughter of Roger Hooker in his 1773 Farmington will and Farmington wife of Lt. Col. Isaac Cowles.'
+          blurb: 'Proved daughter of Roger Hooker in both her March 19, 1758 Farmington baptism and his 1773 will, and Farmington wife of Lt. Col. Isaac Cowles.'
         },
         {
           id: 'isaac-dickerman',
@@ -833,7 +833,7 @@
           relationship: '5× Great-Grandfather of Margaret (via candidate link to Simeon)',
           chapterNumber: 1,
           status: 'verified',
-          blurb: 'Married Cibel Sperry at North Haven (Aug. 21, 1765), served as Hamden selectman (1786–99), and appears on secondary 1776 Wadsworth’s Brigade Revolutionary rolls.'
+          blurb: 'Married Cibel Sperry at North Haven (Aug. 21, 1765), served as Hamden selectman (1786–99), and is documented in 1776 Wadsworth’s Brigade Revolutionary service across NARA M881 cards and secondary Connecticut rolls.'
         },
         {
           id: 'sybil-sperry',
@@ -1112,7 +1112,7 @@
           relationship: '2× Great-Grandmother of Margaret',
           chapterNumber: 3,
           status: 'conflict',
-          blurb: 'Ohio-born Omaha matriarch credited in 1916 retrospective accounts with opening Sioux City’s first school in 1857; censuses favor an 1836 birth year over 1835.'
+          blurb: 'Ohio-born Omaha matriarch whose own recollections in Shoup’s 1890–91 Woodbury County history (and the 1916 *Blue Book*) recount opening Sioux City’s first school in 1857 (arriving Apr. 26 vs. Apr. 27); censuses favor an 1836 birth year over 1835.'
         },
         {
           id: 'henry-b-rustin',
@@ -1301,7 +1301,7 @@
           relationship: 'Mother of Margaret',
           chapterNumber: 4,
           status: 'strong-lead',
-          blurb: 'Richmond-born Sweet Briar ’54 alumna, Hardy Garden Club gardener, and fifty-year leader (including Executive Director) of the Maryland House and Garden Pilgrimage.'
+          blurb: 'Richmond-born Sweet Briar Class of ’54 alumna, Hardy Garden Club gardener, and fifty-year leader (including Executive Director) of the Maryland House and Garden Pilgrimage.'
         },
         {
           id: 'owen-morris-jr',
@@ -1545,18 +1545,18 @@
           relationship: '5× Great-Grandmother of Ric (candidate link to Josiah)',
           chapterNumber: 5,
           status: 'verified',
-          blurb: 'Proved daughter of Thomas Thornton Sr. (1801 will & 1807 division) paired with Thomas Underwood in a 1783 Johnston County marriage bond abstract.'
+          blurb: 'Proved daughter of Thomas Thornton II (“Sr.”) (1801 will & 1807 division) paired with Thomas Underwood in a 1783 Johnston County marriage bond abstract.'
         },
         {
           id: 'isaiah-warren-i',
           name: 'Isaiah Warren I',
-          dates: 'c. 1749–50 – bef. Aug. 1847',
+          dates: 'c. 1749–50 – bef. July 15, 1847',
           branch: 'Herring / Underwood / Warren',
           side: 'ric',
           relationship: '5× Great-Grandfather of Ric (via candidate link to Elizabeth)',
           chapterNumber: 5,
           status: 'conflict',
-          blurb: 'Sampson testator whose 1846 will (proved Aug. 1847) lists Pheroba McPhail among nine residual heirs — conflicting directly with an Aug. 1848 Revolutionary obituary.'
+          blurb: 'Sampson testator whose 1846 will (proved Aug. 1847; deceased by July 15) lists Pheroba McPhail among nine residual heirs — matching June 11, 1847 NC press notices that duel directly with Aug. 11, 1848 Revolutionary obituaries.'
         },
         {
           id: 'duncan-campbell-mcphail',
@@ -1715,7 +1715,7 @@
         {
           id: 'rufus-king-herring-i',
           name: 'Rufus King Herring I',
-          dates: '1848 – c. 1897',
+          dates: '1848 – May 17, 1898',
           branch: 'Herring / Underwood / Warren',
           side: 'ric',
           relationship: '2× Great-Granduncle of Ric',
@@ -1899,7 +1899,7 @@
           relationship: 'Maternal Uncle (by marriage) of Ric',
           chapterNumber: 6,
           status: 'verified',
-          blurb: 'Johns Hopkins and Columbia Ph.D., Naval Academy and Frostburg State English professor, and Catholic deacon who ministered on death row to DNA exoneree Kirk Bloodsworth.'
+          blurb: 'Johns Hopkins and Columbia Ph.D., Naval Academy and Frostburg State English professor, and Catholic deacon who ministered at the Maryland State Penitentiary to former death-row inmate and DNA exoneree Kirk Bloodsworth.'
         },
         {
           id: 'bud-herring',

@@ -98,7 +98,7 @@
         subtitle: 'Towson, Ruxton & Three Blessings',
         eraSpan: '1960–2026',
         chapters: [7],
-        intro: 'In Baltimore County, the Powell–Morris household and the Bryant–Herring household converged at the Church of the Good Shepherd in 1985 — carrying both 400-year trees north to White Hall’s 3 Blessings Christmas Tree Farm and into the lives of Carter, Rustin, and Freddy.'
+        intro: 'In Baltimore County, the Powell–Morris household and the Bryant–Herring household converged at the Church of the Good Shepherd in 1985 — carrying both multi-century trees north to White Hall’s 3 Blessings Christmas Tree Farm and into the lives of Carter, Rustin, and Freddy.'
       }
     ]
   };
