@@ -132,7 +132,7 @@
           sortYear: 1777,
           branch: 'Rustin / Hooker / Willett',
           title: 'Revolutionary Service at Saratoga & on the Middlesex Alarm List',
-          summary: 'Pension file S.16089 documents Farmington’s Isaac Cowles fighting at Saratoga (Oct. 7, 1777) and witnessing Burgoyne’s surrender; Zachariah Whitman II appears on a Middlesex alarm list and Lt. Isaac Dickerman on secondary 1776 Connecticut rolls.',
+          summary: 'Pension file S.16089 documents Farmington’s Isaac Cowles fighting at Saratoga (Oct. 7, 1777) and witnessing Burgoyne’s surrender; Zachariah Whitman II appears on a Middlesex alarm list, and Lt. Isaac Dickerman’s 1776 service is documented on NARA M881 cards alongside secondary Connecticut rolls.',
           chapterNumber: 1,
           personIds: ['isaac-cowles', 'zachariah-whitman-ii', 'isaac-dickerman']
         },
@@ -679,7 +679,7 @@
           relationship: '7× Great-Grandmother of Margaret (via candidate colonial links)',
           chapterNumber: 1,
           status: 'verified',
-          blurb: 'Proved daughter of Farmington’s Capt. John Stanly (1705 will, proved 1706) and wife of Hon. John Hooker, preserving her autograph witness signature in a 1724 Hartford probate file.'
+          blurb: 'Proved daughter of Farmington’s Capt. John Stanly (1705 will, proved Feb. 3, 1706/07) and wife of Hon. John Hooker, preserving her autograph witness signature in a 1724 Hartford probate file.'
         },
         {
           id: 'roger-hooker',
