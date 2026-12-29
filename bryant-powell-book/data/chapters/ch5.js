@@ -275,7 +275,7 @@
             status: 'conflict',
             summary: 'Primary records establish Sidney’s career while preserving conflicts over his birth year and first wife’s name.',
             body: [
-              'Birth year & rank: The 1900 census enters February 1831 (father born Scotland), versus age 33 in his August 1865 amnesty oath (~1832) and “nearing three score and ten” in his 1902 obituary (~1833). His August 1857 militia election explains “Major” alongside his 1861–62 CMSR rank as Captain, Co. L, 10th S.C. Infantry.',
+              'Birth year & rank: The 1900 census enters February 1831 (father born Scotland), versus age 33 in his August 1865 amnesty oath (~1832) and “nearing the allotted three score and ten” in his 1902 obituary (~1833). His August 1857 militia election explains “Major” alongside his 1861–62 CMSR rank as Captain, Co. L, 10th S.C. Infantry.',
               'First wife & leads: The July 31, 1858 Charleston Mercury records the death of first wife “Mrs. Mary A. McMillan” (aged 21), and son Dr. John C. McMillan’s Dec. 18, 1902 obituary names her Mary Palmer — conflicting with Sidney’s Oct. 17, 1902 obituary naming “Cary Richardson.” Officer Pingree’s July 4, 1866 report of McMillan’s $57 claim is reported speech, and NMAAHC Charleston endorsement vol. 4, p. 207 (M869 r3 [00373]) proves the Freedmen’s Board bill was officially returned unpaid on July 13, 1866 (“This Dept. has no funds to pay such Bills. This Court Must be Self sustaining.”); 1895/1899 SC Supreme Court executor cases (44 S.C. 402; 54 S.C. 378) naming initials “S. E. McMillan” remain unresolved leads.'
             ],
             defaultOpen: false
