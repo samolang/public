@@ -91,7 +91,7 @@
           },
           {
             type: 'paragraph',
-            text: 'Every word of Margaret’s maiden name — Margaret Cannon Rustin Powell, recorded on her July 1985 *Baltimore Sun* engagement notice — carried an ancestor into the Towson and Ruxton home of Philip Noble Powell and Margaret Glenn “Margie” (Morris) Powell. “Margaret Cannon” honored Richmond great-grandmother Margaret (Cannon) Spalding; “Rustin” honored Omaha-born grandmother Mary Wilkins (Rustin) Powell; and “Powell” bridged Lowndesboro, Alabama, to Guilford, where grandfather Bishop Noble Cilley Powell retired in 1963 as ninth Bishop of Maryland.'
+            text: 'Every word of Margaret’s maiden name — Margaret Cannon Rustin Powell, recorded on her July 1985 *Baltimore Sun* engagement notice — carried an ancestor into the Towson and Ruxton home of Philip Noble Powell and Margaret Glenn “Margie” (Morris) Powell. “Margaret Cannon” honored Richmond great-grandmother Margaret (Cannon) Spalding; “Rustin” honored Omaha-born grandmother Mary Wilkins (Rustin) Powell; and “Powell” bridged Lowndesboro, Alabama, to Baltimore’s Guilford and North Charles Street corridor, where grandfather Bishop Noble Cilley Powell served for twenty years (1943–1963) as ninth Bishop of Maryland before retiring.'
           },
           {
             type: 'crossRef',

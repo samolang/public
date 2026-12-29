@@ -1754,7 +1754,7 @@
           relationship: 'First Cousin Three Times Removed of Ric',
           chapterNumber: 5,
           status: 'verified',
-          blurb: 'NC State–educated Roseboro lumberman, banker, and miller (son of Rufus King Herring I) who fathered Medal of Honor recipient Rufus Geddie Herring.'
+          blurb: 'State College (now NC State)–educated Roseboro lumberman, banker, and miller (son of Rufus King Herring I) who fathered Medal of Honor recipient Rufus Geddie Herring.'
         },
         {
           id: 'janie-herring-fisher',

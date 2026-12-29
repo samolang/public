@@ -300,7 +300,7 @@
                 year: '1863',
                 caption: 'NARA service card for Sampson County volunteer J. B. Herring recording wounds at Cold Harbor, Chancellorsville, and Gettysburg.',
                 credit: 'National Archives (NARA CMSR)',
-                citation: 'NARA Compiled Military Service Records (CMSR), Co. F, 20th NC Infantry, Card 653 / PDF p. 7 (Fold3)',
+                citation: 'NARA Compiled Military Service Records (CMSR), Co. F, 20th NC Infantry, Form 653 / PDF p. 7 (Fold3)',
                 transcript: '### NARA CMSR • CO. F, 20TH REGIMENT N.C. INFANTRY (FORM 653)\nSoldier: J. B. Herring, Pvt., Co. F, 20 Reg’t North Carolina Infantry (State Troops)\nRoll period: Entrance into service to October 1st, 1863 [Roll dated: Not dated]\nAge and enlistment: Age 18, Volunteer (V.), entered May 9, 1861, County: Sampson\nRemarks: Wounded at Cold Harbor, Chancellorsville, wounded and captured at Gettysburg July, 1863\nCopyist: J. P. Stirewalt',
                 personId: 'joseph-boon-herring'
               },
@@ -383,7 +383,7 @@
         blocks: [
           {
             type: 'paragraph',
-            text: 'Two Sampson County probate files lock the prized collateral kinship in the Herring line. Joseph Herring’s April 5, 1880 estate application named sons Joseph B. Herring and Rufus King Herring I (1848–May 17, 1898) side by side. Rufus K. married Paulina A. Westbrook near Bemans Cross Roads; when Paulina died in January 1912, her *News Dispatch* memorial, February 7 estate administration, and son Troy Isaiah Herring’s September 18, 1912 Cumberland marriage license to Susan M. Geddie proved Rufus K. was Troy’s father — resolving the clerical “R-T. Herring” slip on Troy’s death certificate and confirming Troy’s younger son, Medal of Honor hero Rufus Geddie Herring, as Odie Boone Herring’s second cousin. Educated at Newton Grove Academy and NC State, Troy (February 2, 1883–October 22, 1935) built a Roseboro lumber, banking, cotton-ginning, and mill business — signing his full name “Troy Isaiah Herring” on his 1918 WWI draft card (refuting a 1985 survey’s “Isaac” error) and executing a June 17, 1919 will before dying in a Reidsville hospital at age fifty-two on October 22, 1935, nine days after suffering a heart attack while visiting relatives there.'
+            text: 'Two Sampson County probate files lock the prized collateral kinship in the Herring line. Joseph Herring’s April 5, 1880 estate application named sons Joseph B. Herring and Rufus King Herring I (1848–May 17, 1898) side by side. Rufus K. married Paulina A. Westbrook near Bemans Cross Roads; when Paulina died in January 1912, her *News Dispatch* memorial, February 7 estate administration, and son Troy Isaiah Herring’s September 18, 1912 Cumberland marriage license to Susan M. Geddie proved Rufus K. was Troy’s father — resolving the clerical “R-T. Herring” slip on Troy’s death certificate and confirming Troy’s younger son, Medal of Honor hero Rufus Geddie Herring, as Odie Boone Herring’s second cousin. Educated at Newton Grove Academy and State College (now NC State), Troy (February 2, 1883–October 22, 1935) built a Roseboro lumber, banking, cotton-ginning, and mill business — signing his full name “Troy Isaiah Herring” on his 1918 WWI draft card (refuting a 1985 survey’s “Isaac” error) and executing a June 17, 1919 will before dying in a Reidsville hospital at age fifty-two on October 22, 1935, nine days after suffering a heart attack while visiting relatives there.'
           },
           {
             type: 'paragraph',
