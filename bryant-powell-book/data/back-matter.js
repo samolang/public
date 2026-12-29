@@ -555,7 +555,7 @@
           sortYear: 1989,
           branch: 'Herring / Underwood / Warren',
           title: 'Deacon Dr. Alan M. Rose’s Prison Ministry to Kirk Bloodsworth',
-          summary: 'Following Naval Academy and Frostburg State professorships, Deacon Al Rose ministers at the Maryland State Penitentiary to former death-row inmate Kirk Bloodsworth and receives him into the Catholic Church four years before his 1993 DNA exoneration.',
+          summary: 'Following Naval Academy and Frostburg State professorships, Deacon Al Rose ministers at the Maryland State Penitentiary to former death-row inmate Kirk Bloodsworth and arranges for Bishop John Ricard to receive him into the Catholic Church four years before his 1993 DNA exoneration.',
           chapterNumber: 6,
           personIds: ['alan-m-rose', 'abbie-herring-rose']
         },
@@ -1800,7 +1800,7 @@
           relationship: 'Paternal Grandmother of Ric',
           chapterNumber: 6,
           status: 'verified',
-          blurb: 'Florence, South Carolina bride of Frederic Morse Bryant Jr. (Nov. 9, 1929) who raised their family from Camden to Towson’s Kingston Road and Stoneleigh.'
+          blurb: 'Florence, South Carolina bride of Frederic Morse Bryant Jr. (Nov. 9, 1929) who raised their family from Camden to Kingston Road in Towson’s Stoneleigh neighborhood.'
         },
         {
           id: 'ralph-sherwood-bryant',
