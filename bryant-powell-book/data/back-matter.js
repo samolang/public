@@ -411,7 +411,7 @@
           sortYear: 1912,
           branch: 'Rustin / Hooker / Willett',
           title: 'Kentucky Court of Appeals Affirms Grace Rustin’s Accident-Insurance Verdict',
-          summary: 'On December 10, 1912, the Kentucky Court of Appeals affirms widow Grace How Rustin’s November 1910 Louisville jury victory (reported at $31,200 face value to $38,000 with accumulations and interest) against four appealing accident insurers (*151 Ky. 103*).',
+          summary: 'On December 10, 1912, the Kentucky Court of Appeals affirms widow Grace How Rustin’s November 1910 Louisville jury victory (reported at $31,200 to $38,000 across November 1910 press dispatches — itemized at $33,020 plus roughly $4,000 in interest) against four appealing accident insurers (*151 Ky. 103*).',
           chapterNumber: 3,
           personIds: ['grace-frances-how', 'frederick-rustin']
         },
@@ -1070,7 +1070,7 @@
         },
         {
           id: 'benjamin-shelley-powell',
-          name: 'Benjamin Shelley "Shell" Powell',
+          name: 'Benjamin Shelley “Shell” Powell',
           dates: 'Nov. 1, 1859 – Oct. 3, 1928',
           branch: 'Powell',
           side: 'margaret',
@@ -1081,7 +1081,7 @@
         },
         {
           id: 'mary-whitman-powell',
-          name: 'Mary "Mamie" Irving (Whitman) Powell',
+          name: 'Mary “Mamie” Irving (Whitman) Powell',
           dates: 'Dec. 23, 1857 – Apr. 19, 1942',
           branch: 'Powell',
           side: 'margaret',
@@ -1195,7 +1195,7 @@
         },
         {
           id: 'mary-ann-morris',
-          name: 'Mary Ann "Mary" (Snow) Morris',
+          name: 'Mary Ann “Mary” (Snow) Morris',
           dates: 'Feb. 5, 1847 – Mar. 28, 1934',
           branch: 'Morris / Spalding',
           side: 'margaret',
@@ -1294,7 +1294,7 @@
         },
         {
           id: 'margie-morris-powell',
-          name: 'Margaret Glenn "Margie" (Morris) Powell',
+          name: 'Margaret Glenn “Margie” (Morris) Powell',
           dates: 'Oct. 3, 1931 – Oct. 16, 2026',
           branch: 'Morris / Spalding',
           side: 'margaret',
@@ -1316,7 +1316,7 @@
         },
         {
           id: 'kathy-morris-loomis',
-          name: 'Katharine Spalding "Kathy" (Morris) Loomis',
+          name: 'Katharine Spalding “Kathy” (Morris) Loomis',
           dates: 'Living',
           branch: 'Morris / Spalding',
           side: 'margaret',
@@ -1327,7 +1327,7 @@
         },
         {
           id: 'bob-loomis',
-          name: 'CDR Robert Charles "Bob" Loomis, USN (Ret.)',
+          name: 'CDR Robert Charles “Bob” Loomis, USN (Ret.)',
           dates: 'c. 1937 – Jan. 22, 2023',
           branch: 'Morris / Spalding',
           side: 'margaret',
@@ -1351,7 +1351,7 @@
         },
         {
           id: 'mourning-nancy-smith',
-          name: 'Mourning "Nancy" (Smith) Bryant',
+          name: 'Mourning “Nancy” (Smith) Bryant',
           dates: '1758 – 1843',
           branch: 'Bryant / McMillan',
           side: 'ric',
@@ -1439,7 +1439,7 @@
         },
         {
           id: 'adelaide-sherwood-mcmillan',
-          name: 'Adelaide "Addie" (Sherwood) McMillan',
+          name: 'Adelaide “Addie” (Sherwood) McMillan',
           dates: 'Oct. 31, 1839 – Aug. 18, 1933',
           branch: 'Bryant / McMillan',
           side: 'ric',
@@ -1538,7 +1538,7 @@
         },
         {
           id: 'sarah-sally-thornton',
-          name: 'Sarah "Sally" (Thornton) Underwood',
+          name: 'Sarah “Sally” (Thornton) Underwood',
           dates: 'c. 1767 – May 1849',
           branch: 'Herring / Underwood / Warren',
           side: 'ric',
@@ -1692,7 +1692,7 @@
         },
         {
           id: 'joseph-boon-herring',
-          name: 'Pvt. Joseph "Boon" Herring',
+          name: 'Pvt. Joseph “Boon” Herring',
           dates: 'Mar. 30, 1844? – July 17, 1922',
           branch: 'Herring / Underwood / Warren',
           side: 'ric',
@@ -1793,7 +1793,7 @@
         },
         {
           id: 'martha-wooten-bryant',
-          name: 'Martha Inez "Inez" (Wooten) Bryant',
+          name: 'Martha Inez “Inez” (Wooten) Bryant',
           dates: '1906 – Jan. 30, 1998',
           branch: 'Bryant / McMillan',
           side: 'ric',
@@ -1815,7 +1815,7 @@
         },
         {
           id: 'malcolm-m-bryant',
-          name: 'Maj. Malcolm McMillan "Mac" Bryant Sr., U.S. Army',
+          name: 'Maj. Malcolm McMillan “Mac” Bryant Sr., U.S. Army',
           dates: 'July 14, 1905 – Dec. 9, 2000',
           branch: 'Bryant / McMillan',
           side: 'ric',
@@ -1859,7 +1859,7 @@
         },
         {
           id: 'fred-bryant-iii',
-          name: 'Frederic Morse "Fred" Bryant III',
+          name: 'Frederic Morse “Fred” Bryant III',
           dates: 'b. c. 1933',
           branch: 'Bryant / McMillan',
           side: 'ric',
@@ -1892,7 +1892,7 @@
         },
         {
           id: 'alan-m-rose',
-          name: 'Deacon / Dr. Alan M. "Al" Rose',
+          name: 'Deacon / Dr. Alan M. “Al” Rose',
           dates: '1930 – Apr. 14, 2019',
           branch: 'Herring / Underwood / Warren',
           side: 'ric',
@@ -1903,7 +1903,7 @@
         },
         {
           id: 'bud-herring',
-          name: 'Adrian "Bud" Deams Herring',
+          name: 'Adrian “Bud” Deams Herring',
           dates: 'Jan. 4, 1937 – Dec. 16, 2015',
           branch: 'Herring / Underwood / Warren',
           side: 'ric',
@@ -1938,7 +1938,7 @@
         },
         {
           id: 'ric-bryant',
-          name: 'Frederic Morse "Ric" Bryant IV',
+          name: 'Frederic Morse “Ric” Bryant IV',
           dates: 'Living',
           branch: 'Bryant / McMillan',
           side: 'ric',
@@ -1949,7 +1949,7 @@
         },
         {
           id: 'missy-powell-adams',
-          name: 'Priscilla Spalding "Missy" (Powell) Adams',
+          name: 'Priscilla Spalding “Missy” (Powell) Adams',
           dates: 'Sept. 28, 1956 – Apr. 17, 2026',
           branch: 'Powell',
           side: 'margaret',
@@ -1960,7 +1960,7 @@
         },
         {
           id: 'noby-powell',
-          name: 'Philip Noble "Noby" Powell Jr.',
+          name: 'Philip Noble “Noby” Powell Jr.',
           dates: 'Living',
           branch: 'Powell',
           side: 'margaret',
@@ -1971,7 +1971,7 @@
         },
         {
           id: 'molly-powell-finney',
-          name: 'Mary Blair "Molly" (Powell) Finney',
+          name: 'Mary Blair “Molly” (Powell) Finney',
           dates: 'Living',
           branch: 'Powell',
           side: 'margaret',
@@ -1982,7 +1982,7 @@
         },
         {
           id: 'caroline-bryant',
-          name: 'Caroline "Carter" Bryant',
+          name: 'Caroline “Carter” Bryant',
           dates: 'Living',
           branch: 'Powell–Bryant',
           side: 'both',
@@ -1993,7 +1993,7 @@
         },
         {
           id: 'rustin-bryant',
-          name: 'James "Rustin" Bryant',
+          name: 'James “Rustin” Bryant',
           dates: 'Living',
           branch: 'Powell–Bryant',
           side: 'both',
@@ -2004,7 +2004,7 @@
         },
         {
           id: 'jack-bryant',
-          name: 'Frederic Jackson "Freddy" Bryant',
+          name: 'Frederic Jackson “Freddy” Bryant',
           dates: 'Living',
           branch: 'Powell–Bryant',
           side: 'both',

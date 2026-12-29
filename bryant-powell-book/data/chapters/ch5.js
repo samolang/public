@@ -70,7 +70,7 @@
           nodes: [
             { label: 'Jesse Bryant', dates: 'c. 1750–1822', personId: 'jesse-bryant', inChapter: true, note: 'm. Mourning Smith' },
             { label: 'William H. → Stephen D.', dates: '1779–1892', personId: 'stephen-d-bryant', inChapter: true, uncertain: true, note: 'candidate link' },
-            { label: 'F. D. Bryant, Esq.', dates: '1849–1911', personId: 'ferdinand-davis-bryant', inChapter: true, note: 'm. Mary Glenn Morse' },
+            { label: 'F. D. Bryant, Esq.', dates: 'c. 1848/49–1911', personId: 'ferdinand-davis-bryant', inChapter: true, note: 'm. Mary Glenn Morse' },
             { label: 'Frederick M. Bryant I', dates: '1879–1965', personId: 'frederick-morse-bryant-i', inChapter: true, note: 'm. Lillie McMillan' },
             { label: 'Fred Jr. → Fred III', dates: 'Ch. 6', inChapter: false },
             { label: 'Ric', dates: 'Ch. 7', personId: 'ric-bryant', inChapter: false, isAnchor: true }
@@ -80,9 +80,9 @@
           branch: 'Herring & McPhail (NC)',
           nodes: [
             { label: 'John & Richard Herring', dates: '1701–1803', personId: 'richard-herring', inChapter: true },
-            { label: 'John ("Jonathan") Herring', dates: 'd. by 1821', personId: 'jonathan-bruce-herring-i', inChapter: true, uncertain: true, note: 'm. Bathsheba Sessions' },
+            { label: 'John (“Jonathan”) Herring', dates: 'd. by 1821', personId: 'jonathan-bruce-herring-i', inChapter: true, uncertain: true, note: 'm. Bathsheba Sessions' },
             { label: 'Joseph Herring', dates: '1802–1880', personId: 'joseph-herring', inChapter: true, note: 'm. Elizabeth McPhail' },
-            { label: 'Pvt. Joseph "Boon" Herring', dates: '1842/44–1922', personId: 'joseph-boon-herring', inChapter: true, note: 'm. Emily Underwood' },
+            { label: 'Pvt. Joseph “Boon” Herring', dates: '1842/44–1922', personId: 'joseph-boon-herring', inChapter: true, note: 'm. Emily Underwood' },
             { label: 'Rosa Myrtle Herring', dates: '1876–1966', personId: 'rosa-myrtle-herring', inChapter: true, note: 'm. Adrian Herring' },
             { label: 'Odie → Mary Herring', dates: 'Ch. 6', inChapter: false },
             { label: 'Ric', dates: 'Ch. 7', personId: 'ric-bryant', inChapter: false, isAnchor: true }
