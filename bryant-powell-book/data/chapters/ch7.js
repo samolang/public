@@ -353,7 +353,7 @@
           },
           {
             type: 'paragraph',
-            text: 'From Hereford, Rustin went on to play thirty games as an attackman for the University of Maryland Terrapins (Class of 2014). Official Maryland 2012 men’s lacrosse game recaps preserve a delightful geographic coincidence: sophomore Rustin Bryant scored his first collegiate goal with 7:41 remaining in the fourth quarter off a feed from John Haus during the Terrapins’ February 18, 2012 opener — against Hartford, the very Connecticut city whose founding opened Chapter 1 of this story nearly four centuries earlier. Later that spring, the same team recaps credit him with the opening man-up assist in Maryland’s February 24 win at Georgetown and an assist on the tenth goal against Marist on March 10.'
+            text: 'From Hereford, Rustin went on to play thirty-seven games as an attackman for the University of Maryland Terrapins (Class of 2014). Official Maryland 2012 men’s lacrosse game recaps preserve a delightful geographic coincidence: sophomore Rustin Bryant scored his first collegiate goal with 7:41 remaining in the fourth quarter off a feed from John Haus during the Terrapins’ February 18, 2012 opener — against Hartford, the very Connecticut city whose founding opened Chapter 1 of this story nearly four centuries earlier. Later that spring, the same team recaps credit him with the opening man-up assist in Maryland’s February 24 win at Georgetown and an assist on the tenth goal against Marist on March 10.'
           },
           {
             type: 'paragraph',
@@ -408,7 +408,7 @@
         { label: 'Sweet Briar College Publications & Walters Art Museum Reports (1978–2014)', detail: 'Sept. 1978 catalog, Briar Patch (1978–79), Alumnae Magazine Winter 2007–08 & 2008–09, Walters Annual Reports (2003–14, incl. 2007 & 2013)', url: '' },
         { label: 'FINRA BrokerCheck — Frederic Morse Bryant IV (CRD #1697941)', detail: 'Janney Montgomery Scott LLC Towson registrations (2002 & 2004)', url: 'https://files.brokercheck.finra.org/individual/individual_1697941.pdf' },
         { label: 'Financial Advisor (2013), The Investment Lawyer (2021) & Maury, Donnelly & Parr (2024–25)', detail: 'Public trade and firm citations for Philip Noble “Noby” Powell Jr.', url: '' },
-        { label: 'The Baltimore Sun — All-Metro Boys Lacrosse Player of the Year (June 10, 2010)', detail: 'p. D6, portrait by Gene Sweeney Jr., and UMD 2012–14 men’s lacrosse records', url: 'https://www.newspapers.com/image/252375884/' },
+        { label: 'The Baltimore Sun — All-Metro Boys Lacrosse Player of the Year (June 10, 2010)', detail: 'p. D6, portrait by Gene Sweeney Jr., and UMD 2011–14 men’s lacrosse records', url: 'https://www.newspapers.com/image/252375884/' },
         { label: 'American Farmhouse Style (2025–26) & 3 Blessings Tree Farm', detail: 'Emma Dorsey feature on Carter Bryant’s kitchen and room redesign (alongside the June/July 2025 cover issue); Maryland Christmas Tree Association directory', url: 'https://americanfarmhousestyle.com/a-maryland-tree-farm-rooted-in-tradition-and-design/' },
         { label: 'Moxie Sozo & Frederic Jackson Bryant Public Portfolio (2024–26)', detail: '“All Roads Lead to Brand Success” (Oct. 2, 2024), 2024–26 résumés & agency UI/UX credits', url: 'https://moxiesozo.com/ideas/all-roads-lead-to-brand-success' }
       ]

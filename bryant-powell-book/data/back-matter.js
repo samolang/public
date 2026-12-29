@@ -447,7 +447,7 @@
           sortYear: 1930,
           branch: 'Morris / Spalding',
           title: 'Birth of Philip Noble Powell & Richmond Wedding of Owen Morris and Priscilla Spalding',
-          summary: 'Philip Noble Powell is born in Charlottesville in January 1930; five months later, on June 7, civil engineer Owen Morris marries Priscilla Moore Spalding in Richmond, Virginia.',
+          summary: 'Philip Noble Powell is born in Charlottesville in January 1930; five months later, on June 7, wholesale roofing district manager Owen Morris marries Priscilla Moore Spalding in Richmond, Virginia.',
           chapterNumber: 4,
           personIds: ['philip-noble-powell', 'owen-morris-sr', 'priscilla-spalding-morris']
         },
@@ -582,7 +582,7 @@
           sortYear: 2010,
           branch: 'Powell–Bryant',
           title: 'Rustin Bryant’s Lacrosse Honors & Carter Bryant’s 2015 Wedding',
-          summary: 'Hereford senior Rustin Bryant wins 2010 *Baltimore Sun* All-Metro Boys Lacrosse Player of the Year before playing thirty games for Maryland (’14); on September 12, 2015, sister Caroline “Carter” Bryant marries Samuel Lang.',
+          summary: 'Hereford senior Rustin Bryant wins 2010 *Baltimore Sun* All-Metro Boys Lacrosse Player of the Year before playing thirty-seven games for Maryland (’14); on September 12, 2015, sister Caroline “Carter” Bryant marries Samuel Lang.',
           chapterNumber: 7,
           personIds: ['rustin-bryant', 'caroline-bryant']
         },
