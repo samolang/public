@@ -356,8 +356,8 @@
           year: '1895',
           sortYear: 1895,
           branch: 'Rustin / Hooker / Willett',
-          title: 'Frederick Rustin Captains Yale’s Undefeated Baseball Nine',
-          summary: 'Omaha native Frederick Rustin captains Yale University’s championship baseball team before earning his medical degree and returning home to practice surgery.',
+          title: 'Frederick Rustin Captains Yale’s Undefeated Big Three Baseball Nine',
+          summary: 'Omaha native Frederick Rustin captains Yale University’s undefeated 4–0 Big Three championship baseball team (16–7 in recorded college games) before earning his medical degree and returning home to practice surgery.',
           chapterNumber: 3,
           personIds: ['frederick-rustin']
         },
@@ -482,8 +482,8 @@
           year: '1944',
           sortYear: 1944,
           branch: 'Bryant / McMillan',
-          title: 'Capt. Ralph Sherwood Bryant Lost Leading the Berlin Raid',
-          summary: 'Wofford alumnus and poet Capt. Ralph Sherwood Bryant (786th Bomb Squadron) is killed in action April 29, 1944 after leading B-24H 41-28784 over Berlin and ditching in the North Sea about thirty miles off the English coast, earning a posthumous Silver Star.',
+          title: 'Capt. Ralph Sherwood Bryant Lost Leading the 96th Combat Bomb Wing Over Berlin',
+          summary: 'Wofford alumnus and poet Capt. Ralph Sherwood Bryant (786th Bomb Squadron) is killed in action April 29, 1944 after flying as command pilot of Pathfinder B-24H 41-28784 leading the 96th Combat Bomb Wing over Berlin and ditching in the North Sea about thirty miles off the English coast, earning a posthumous Silver Star.',
           chapterNumber: 6,
           personIds: ['ralph-sherwood-bryant']
         },
@@ -569,7 +569,7 @@
           personIds: ['ric-bryant', 'margaret-powell-bryant', 'caroline-bryant', 'rustin-bryant', 'jack-bryant']
         },
         {
-          year: '2008–26',
+          year: 'c. 2008',
           sortYear: 2008,
           branch: 'Powell',
           title: 'Priscilla “Missy” (Powell) Adams Co-Founds Themis Bar Review',
@@ -1134,7 +1134,7 @@
           relationship: 'Paternal Great-Grandfather of Margaret',
           chapterNumber: 3,
           status: 'verified',
-          blurb: 'Captain of Yale’s undefeated 1895 baseball nine and Omaha surgeon who married Grace How in 1898 and died after a September 2, 1908 Farnam Street shooting.'
+          blurb: 'Captain of Yale’s undefeated 4–0 Big Three championship 1895 baseball nine and Omaha surgeon who married Grace How in 1898 and died after a September 2, 1908 Farnam Street shooting.'
         },
         {
           id: 'grace-frances-how',
@@ -1811,7 +1811,7 @@
           relationship: 'Great-Uncle of Ric',
           chapterNumber: 6,
           status: 'verified',
-          blurb: 'Wofford ’37 poet and Georgia Military College teacher killed in action leading the April 29, 1944 Berlin B-24 raid and awarded a posthumous Silver Star.'
+          blurb: 'Wofford ’37 poet and Georgia Military College teacher killed in action leading the 96th Combat Bomb Wing in the April 29, 1944 Berlin B-24 raid and awarded a posthumous Silver Star.'
         },
         {
           id: 'malcolm-m-bryant',
@@ -1934,7 +1934,7 @@
           relationship: 'Subject of This Book (Wife of Ric)',
           chapterNumber: 7,
           status: 'verified',
-          blurb: 'Towson and Ruxton daughter of Philip and Margie Powell, St. Paul’s ’78 alumna, Johns Hopkins master’s candidate, and co-host of White Hall’s 3 Blessings Christmas Tree Farm.'
+          blurb: 'Towson and Ruxton daughter of Philip and Margie Powell, St. Paul’s ’78 alumna, 1985 Johns Hopkins master’s candidate, and co-host of White Hall’s 3 Blessings Christmas Tree Farm.'
         },
         {
           id: 'ric-bryant',
@@ -1956,7 +1956,7 @@
           relationship: 'Sister of Margaret',
           chapterNumber: 7,
           status: 'strong-lead',
-          blurb: 'Sweet Briar ’78 alumna, Gibson Island sailor, Walters Art Museum supporter, and educator who co-founded Themis Bar Review before settling with husband Bubba in Denver.'
+          blurb: 'Sweet Briar ’78 alumna, Gibson Island sailor, Walters Art Museum and Good Shepherd supporter, and educator who co-founded Themis Bar Review before moving later with husband Bubba to Denver.'
         },
         {
           id: 'noby-powell',
@@ -1967,7 +1967,7 @@
           relationship: 'Brother of Margaret',
           chapterNumber: 7,
           status: 'strong-lead',
-          blurb: 'Episcopal High and Washington College alumnus, *Pride of Baltimore* supporter, and Managing Director of Asset Management Insurance at Maury, Donnelly & Parr.'
+          blurb: 'Episcopal High graduate who attended Washington College, *Pride of Baltimore* supporter, and Managing Director of Asset Management Insurance at Maury, Donnelly & Parr.'
         },
         {
           id: 'molly-powell-finney',
@@ -1978,7 +1978,7 @@
           relationship: 'Sister of Margaret',
           chapterNumber: 7,
           status: 'verified',
-          blurb: 'St. Paul’s, Stratford College, and Towson State alumna featured in *The Baltimore Sun*’s February 1979 engagement announcement to James McDonnell “Mac” Finney.'
+          blurb: 'St. Paul’s School for Girls graduate who attended Stratford College and Towson State University, featured in *The Baltimore Sun*’s February 1979 engagement announcement to James McDonnell “Mac” Finney.'
         },
         {
           id: 'caroline-bryant',
